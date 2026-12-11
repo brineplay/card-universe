@@ -1,4 +1,4 @@
-CARD UNIVERSE v3.0
+CARD UNIVERSE v3.6
 
 Upload all extracted files to your existing GitHub Pages repository root, replacing prior files. Open online after deployment; reload or close/reopen the installed app to pick up the new offline cache.
 
@@ -25,3 +25,6 @@ Version 3.2: No Mercy-inspired black-framed playing cards for UNO and all tradit
 Version 3.3: Durak-only gameplay redesign. Dedicated stock/trump/discard rail, attack progress, readable attack-defense pairs, compact player seats, larger mobile hand. All existing rules, score storage and game modes preserved. Upload all extracted files.
 
 Version 3.4: Durak opening deal is animated card by card, with input locked until complete. Default hand sort is ascending rank with all trumps at the end, also in ascending rank. Sort toggles back to deal order. Reduced Motion skips the opening animation.
+
+
+Version 3.6: based on v3.4 (not v3.5). Durak attack cap equals the defender’s starting hand size, with no six-card ceiling. Transfer uses the new defender’s hand size. Unlimited throw-ins on pickup (default) removes the numerical limit when the defender takes; only matching table ranks can be added. Uncheck to keep the starting-hand-size limit on pickup. All players still start with and refill to six cards. Updated English/Russian rules, attack counter and offline cache.
