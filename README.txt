@@ -1,4 +1,4 @@
-CARD UNIVERSE v3.8
+CARD UNIVERSE v5.0
 
 Upload all extracted files to your existing GitHub Pages repository root, replacing prior files. Open online after deployment; reload or close/reopen the installed app to pick up the new offline cache.
 
@@ -52,3 +52,16 @@ The waiting room and game selection are separate synchronized screens. The host 
 
 4.7 — Party anti-spam
 Host enforces a minimum 700 ms between accepted chat messages, at most five per rolling 10 seconds, and suppresses matching normalized messages for five seconds. Three blocked chat attempts within 10 seconds temporarily mute chat for 10 seconds. The chat countdown and disabled send/quick buttons explain the cooldown. Messages rejected by the host are not broadcast; typed drafts are retained on rejection. Vote changes are paused for three seconds after three switches within two seconds; the last accepted ballot still counts, and only that voter's arrow is hidden. Identical votes and identical host selections do not trigger broadcasts. Host ignores additional packets for two seconds after 40 requests in a rolling two-second window per connection. No permanent bans or account tracking; intended for trusted friends, not a comprehensive anti-abuse or DDoS system. Same-device voting and automatic start are preserved. Everyone must update to 4.7 to join the same online room.
+
+5.0 — Major party update
+Create a local party with 1–6 human players, or create/join an online room. In the waiting lobby choose the number of computer players (0–5, limited by available seats). Remove any individual bot using its Remove bot button. Bots play automatically and do not vote; voting starts the winning game after all human players vote. The host may set a 15/30/60-second timer, require human readiness, kick or mute online guests, and invite by QR code. Timeout plays a legal computer-selected action. Guest reconnection reserves the seat while the host remains connected; the host can replace a disconnected active player with a bot. Spectators have a public view and cannot play or see private hands. Automatic host migration is not implemented: keep the host connected. Online features use PeerJS Cloud and direct WebRTC, with no TURN relay; real cross-device connectivity and iPhone behavior are unverified.
+
+Seven new party games: 101, Cheat, President, Hearts, Spades, Rummy and 1000. Choose Party → Same device, one human and the desired bots to play alone. 1000 requires 3 players; Hearts and Spades require 4; President requires at least 3; UNO Teams requires 4 or 6. Digital house variants, generally single rounds rather than full traditional multi-round scoring. Solitaire (Klondike) is single-player and accessible from the main menu. Total: 28 party modes plus Solitaire, alongside existing solo engines.
+
+Championship: choose 3, 5 or 7 rounds in the lobby; choose games by vote, host or random. Round winners receive 3 championship points each. Local profiles count party games and wins, with levels, achievements, avatar selection, unlockable party card backs and table themes. Profile data remains on the device.
+
+Language selector: existing English and Russian plus preview translations for Spanish, Ukrainian, Czech, German, French, Portuguese, Polish and Italian. Preview languages translate common controls only; untranslated text and game rules fall back to English. The eight new languages are not complete localizations.
+
+Upload every file inside this folder to the root of the existing GitHub repository. Reopen online to update the service-worker cache. All players need v5.0. Local games can work offline after successful caching; internet is required for connecting online parties.
+
+Validation: JavaScript syntax checks; Chromium mobile startup for six pages, English/Russian/Spanish language selector changes, local bot addition/removal, automatic voting and tournament scoring. Automated engine matches finished at each supported player count for all 28 party modes. Real-device WebRTC, host migration, full localization, and exhaustive rules fidelity are not verified.
