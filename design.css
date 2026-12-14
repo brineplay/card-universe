@@ -78,3 +78,33 @@ button,a.btn,select{background:#24312a;color:var(--ink);border:1px solid #405047
 @media(max-width:365px){.durak-match .durak-seat-head{flex-wrap:wrap;justify-content:center}.durak-match .durak-seat-head>div{flex:auto;min-width:0}.durak-match .seat-count{font-size:12px}.durak-match .avatar{display:none}.durak-match #table .pair{padding:4px 1px}.durak-match .pair-label{font-size:8px}.durak-match .series-player small{font-size:9px}.durak-match .series-player strong{font-size:15px}.durak-match .series-top small{font-size:8px}.durak-match .durak-hand-role{margin-left:3px;padding-left:4px}.durak-stock-item span{font-size:9px}}
 
 .durak-match .durak-arena[data-count="1"]{grid-template-columns:1fr}.durak-match .durak-arena[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* v3.8 — UNO only: crisp vector deck, independent play screen. */
+[hidden]{display:none!important}
+.uno-page body{background:#101914!important}
+.uno-page body.playing #menu{display:none!important}
+.uno-page body.playing #game:not([hidden]){display:block!important}
+.uno-page .vector-card.card,.uno-page .vector-card.card:not(.back):not(.wild),.uno-page .vector-card.card.wild:not(.back),.uno-page .vector-card.card.back{background:#121417!important;border:0!important;padding:0!important;box-shadow:0 3px 6px #0005!important;border-radius:8px;min-height:0;overflow:hidden;isolation:isolate;line-height:0}
+.uno-page .vector-card.card:before,.uno-page .vector-card.card:after{display:none!important;content:none!important}
+.uno-page .vector-card .uno-vector{width:100%;height:100%;display:block;flex:none;pointer-events:none;overflow:hidden}
+.uno-page .vector-card.card:disabled,.uno-page #deck.vector-card:disabled{opacity:1;filter:none}
+.uno-page #hand .vector-card:disabled{filter:brightness(.82)!important}
+.uno-page #hand .vector-card.legal{outline:2px solid #f6d68f;outline-offset:2px;box-shadow:0 4px 9px #0006!important}
+.uno-page #hand .vector-card.legal:hover{transform:translateY(-5px)!important}
+.uno-page #hand{gap:10px;padding:14px 8px;scroll-padding-inline:8px}
+.uno-page .vector-card.motion-flight{border:0!important;filter:none!important;box-shadow:0 9px 20px #0008!important}
+.uno-page .board{background:#244b3a!important;box-shadow:inset 0 0 0 5px #19382b,0 5px 14px #0003!important;overflow:visible!important}
+.uno-page .board:before{background:none!important}
+.uno-page .motion-effect{filter:none!important}
+.uno-page .motion-glyph{min-width:118px;height:118px;font-size:56px;border:4px solid var(--effect-color);box-shadow:0 0 0 8px #111a19aa,0 8px 22px #0008;background:#151a1e}
+.uno-page .motion-effect-title{font-size:15px;padding:8px 14px}
+.uno-page .choices button.card:not(.vector-card){min-width:100px;min-height:46px;box-shadow:none!important;font-size:12px;filter:none}
+@media(min-width:900px){.uno-page body.playing .uno-app{max-width:1050px;padding:18px 28px 24px}.uno-page body.playing header{margin-bottom:12px}.uno-page body.playing #game>.row:first-child{margin-bottom:10px}.uno-page body.playing #title{margin:0}.uno-page body.playing .board{padding:16px 18px 12px}.uno-page body.playing .bot{padding:8px 6px}.uno-page body.playing .piles{margin:20px 0 14px;gap:42px}.uno-page body.playing #hand{min-height:146px}.uno-page body.playing #hand .vector-card{width:84px;height:126px}.uno-page body.playing #game .actions{margin-top:10px}}
+@media(max-width:620px){.uno-page .motion-glyph{min-width:94px;height:94px;font-size:44px}.uno-page #hand{gap:8px;padding:12px 7px}.uno-page #hand .vector-card{width:62px;height:93px}.uno-page .motion-effect-title{font-size:12px}}
+/* Keep small opponent hands inside their own seats, even with three bots. */
+.uno-page .bot{min-width:0;overflow:hidden}
+.uno-page .bot .backs:not(.partner-hand){padding-left:0;min-width:0;overflow:hidden;align-items:center}
+.uno-page .bot .backs .mini.vector-card{flex:0 0 auto;width:36px;height:54px;margin-left:-15px;min-height:0}
+.uno-page .bot .backs .mini.vector-card:first-child{margin-left:0}
+@media(max-width:620px){.uno-page .bot .backs .mini.vector-card{width:27px;height:41px;margin-left:-13px}.uno-page .bot .backs:not(.partner-hand){height:48px}.uno-page .bot .backs .mini.vector-card:first-child{margin-left:0}.uno-page .bot .backs{max-width:100%}.uno-page .bots .bot{padding-inline:3px}.uno-page .board{overflow:hidden!important}.uno-page .uno-app{min-width:0}.uno-page header>div:last-child{min-width:0;flex-shrink:1}.uno-page .actions{max-width:100%}}
+@media(max-width:365px){.uno-page .bot .backs .mini.vector-card{width:23px;height:35px;margin-left:-13px}.uno-page .bot .backs .mini.vector-card:first-child{margin-left:0}.uno-page .uno-app header button{padding-inline:7px}.uno-page .uno-app header .brand{display:none}.uno-page .uno-app #title{font-size:17px}.uno-page .piles{gap:13px}}

@@ -1,4 +1,4 @@
-CARD UNIVERSE v3.6
+CARD UNIVERSE v3.8
 
 Upload all extracted files to your existing GitHub Pages repository root, replacing prior files. Open online after deployment; reload or close/reopen the installed app to pick up the new offline cache.
 
@@ -27,4 +27,8 @@ Version 3.3: Durak-only gameplay redesign. Dedicated stock/trump/discard rail, a
 Version 3.4: Durak opening deal is animated card by card, with input locked until complete. Default hand sort is ascending rank with all trumps at the end, also in ascending rank. Sort toggles back to deal order. Reduced Motion skips the opening animation.
 
 
-Version 3.6: based on v3.4 (not v3.5). Durak attack cap equals the defender’s starting hand size, with no six-card ceiling. Transfer uses the new defender’s hand size. Unlimited throw-ins on pickup (default) removes the numerical limit when the defender takes; only matching table ranks can be added. Uncheck to keep the starting-hand-size limit on pickup. All players still start with and refill to six cards. Updated English/Russian rules, attack counter and offline cache.
+Version 3.7: based on v3.4 (not v3.5). Durak attack cap equals the defender’s starting hand size, with no six-card ceiling. Transfer uses the new defender’s hand size. Unlimited throw-ins on pickup (default) removes the numerical limit when the defender takes; only matching table ranks can be added. Uncheck to keep the starting-hand-size limit on pickup. All players still start with and refill to six cards. Updated English/Russian rules, attack counter and offline cache.
+
+Version 3.8: UNO vector card faces and backs, stronger action effects, clearer desktop match spacing and explicit hidden-state handling. Durak and other game mechanics retained.
+
+Version 4.0 — Durak with friends. Select Durak → Play with a friend. Choose Same device (offline pass-and-play, hidden handover screen) or Two devices (WebRTC direct connection). One player hosts, copies invitation code to friend; friend joins, pastes invitation, generates reply and sends it back; host pastes reply and connects. No account, no signaling server. Keep both pages open. Requires working WebRTC; same Wi-Fi recommended, different networks may fail without TURN. Invitation/reply codes may contain network addresses; share only privately. Host controls game state; intended for trusted friends, not competitive anti-cheat. No reconnection to an existing match after a closed page. All three Durak variants, unlimited pickup option, sorted hands and session rematch scores. Offline mode requires first successful site load and service-worker cache. Upload all extracted files, including friend.html, friend.css, friend.js and friend-engine.js.
