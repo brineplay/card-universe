@@ -1,5 +1,5 @@
-const CACHE='uno-universe-v4.0.0';
-const ASSETS=['./','./index.html','./uno.html','./friend.html','./friend.css?v=40','./friend.js?v=40','./friend-engine.js?v=40','./motion.js?v=40','./games.js?v=40','./i18n.js?v=40','./manifest.webmanifest','./icon-192.png','./icon-512.png','./design.css?v=40'];
+const CACHE='uno-universe-v4.1.0';
+const ASSETS=['./','./index.html','./uno.html','./friend.html','./friend.css?v=41','./friend.js?v=41','./friend-engine.js?v=41','./motion.js?v=41','./games.js?v=41','./i18n.js?v=41','./manifest.webmanifest','./icon-192.png','./icon-512.png','./design.css?v=41'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('uno-universe-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;let u=new URL(e.request.url);if(e.request.mode==='navigate'){e.respondWith(fetch(e.request,{cache:'no-cache'}).catch(()=>caches.open(CACHE).then(c=>c.match(u.pathname.endsWith('/friend.html')?'./friend.html':u.pathname.endsWith('/uno.html')?'./uno.html':'./index.html'))));return}e.respondWith(caches.open(CACHE).then(c=>c.match(e.request)).then(r=>r||fetch(e.request)));});
