@@ -2,11 +2,25 @@
 .cu-card-art{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;overflow:hidden!important;contain:paint;isolation:isolate;border-radius:inherit;pointer-events:none!important;z-index:4;transform:none!important;line-height:0!important}
 .cu-card-art>.cu-atlas{position:absolute!important;display:block!important;width:800%!important;height:800%!important;max-width:none!important;max-height:none!important;min-width:0!important;min-height:0!important;object-fit:fill!important;border:0!important;border-radius:0!important;padding:0!important;margin:0!important;transform:none!important;filter:none!important;pointer-events:none!important;user-select:none!important}
 .cu-skinned{overflow:hidden!important}
-.cu-skinned:not(.motion-flight)>:not(.cu-card-art){visibility:hidden}
+
 .mini-backs i,.cu-preview-card,.cu-solitaire .card,.cu-sequence-card{position:relative;overflow:hidden;isolation:isolate}
-html[data-cu-table]:not([data-cu-table="original"]) body :is(.board,.party-board,.friend-board){background:linear-gradient(#0c18152b,#0c18154a),var(--cu-table-img) center/cover no-repeat!important}
-html[data-cu-table="white-marble"] body :is(.board,.party-board,.friend-board){background:linear-gradient(#13251b80,#13251b85),var(--cu-table-img) center/cover no-repeat!important}
-html[data-cu-table]:not([data-cu-table="original"]) .cu-solitaire .board{padding:8px;border-radius:12px}
+/* The outer table is the only texture canvas. Children never repeat or resize it. */
+.cu-table-surface{position:relative;isolation:isolate;background-repeat:repeat;background-position:0 0;background-size:256px 256px;overflow:hidden}
+.cu-table-surface[data-cu-texture]::before{background:none!important;border-color:#ffffff24!important}
+.cu-table-surface[data-cu-texture] .player,.cu-table-surface[data-cu-texture] .bot,.cu-table-surface[data-cu-texture] .seat{background:rgba(12,17,23,.36)!important;border-color:#ffffff38!important}
+.cu-table-surface[data-cu-texture] .player.current,.cu-table-surface[data-cu-texture] .bot.current,.cu-table-surface[data-cu-texture] .player.active,.cu-table-surface[data-cu-texture] .bot.active,.cu-table-surface[data-cu-texture] .seat.current{background:rgba(15,21,27,.52)!important;border-color:#e9cb86!important}
+.cu-table-surface[data-cu-texture] .stock,.cu-table-surface[data-cu-texture] .stockline,.cu-table-surface[data-cu-texture] .tablecards,.cu-table-surface[data-cu-texture] .piles,.cu-table-surface[data-cu-texture] .party-battle,.cu-table-surface[data-cu-texture] .battle{background:transparent!important}
+.cu-table-surface[data-cu-texture] .durak-arena{background:rgba(5,10,16,.09)!important;border-color:#ffffff28!important}
+.cu-table-surface[data-cu-texture] .status,.cu-table-surface[data-cu-texture] .match-status{background:rgba(9,14,20,.55)!important;border-color:#ffffff35;color:#f5f5ee!important}
+.cu-table-surface[data-cu-texture] .pair.target{background:#f4d68912!important;border-color:#f2d28b!important}
+.cu-table-surface[data-cu-texture] .arena-progress i{background:#0005}
+.cu-table-surface[data-cu-texture] .arena-progress i.available{background:#ffffff28}
+.cu-table-surface[data-cu-texture] .arena-progress i.open{background:#efc17c}
+.cu-table-surface[data-cu-texture] .arena-progress i.covered{background:#9cdfb5}
+.cu-solitaire-surface{border:1px solid #90ac86;border-radius:18px;padding:12px;margin:14px 0 0}
+.cu-solitaire-surface .board{background:transparent!important;box-shadow:none!important;margin:0 0 14px;padding:0}
+.cu-solitaire-surface #status{background:#090e148a;color:#f5f5ee;border-radius:8px;padding:8px;margin:10px 0 0}
+.cu-material-swatch{border:1px solid #ffffff38;background-size:256px 256px!important;background-repeat:repeat!important;background-position:0 0!important}
 .cu-player-id{display:inline-flex;align-items:center;gap:7px;min-width:0;max-width:100%;vertical-align:middle;text-transform:none;letter-spacing:normal;font-size:14px;font-weight:750;line-height:1.2}
 .cu-player-picture{display:inline-flex;align-items:center;justify-content:center;flex:none;line-height:0}
 .cu-player-id .cu-player-name{overflow-wrap:anywhere;min-width:0}

@@ -7,6 +7,76 @@ const suits={'♠':'S','♥':'H','♦':'D','♣':'C'};
 const sheet=(style,key)=>Object.prototype.hasOwnProperty.call(A,style)?A[style][key]:null;
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let selected=E.read().equip,context={uno:false,side:false},signature='';
+const TABLES=Object.freeze({
+ 'green-felt':['#235941','#90ac86',0],
+ 'dark-walnut':['#503120','#ad8257',.05],
+ 'black-leather':['#30313a','#858d9d',0],
+ 'emerald-casino':['#12634e','#c4ad72',.05],
+ 'blue-felt':['#204c77','#8aaed0',0],
+ 'white-marble':['#c2c6c9','#b2bcc5',.58],
+ 'burgundy-felt':['#702b3d','#c38b98',0],
+ 'royal-velvet':['#432b74','#ab92d3',0],
+ 'carbon-fiber':['#252a32','#8291a6',0],
+ 'slate-stone':['#45515d','#9aabb9',.04],
+ 'honey-oak':['#946238','#d9ba84',.33],
+ 'midnight-denim':['#233f57','#8aa6bb',0]
+});
+const TILE_SIZE='256px 256px';
+function resolveTable(id){
+ if(Object.prototype.hasOwnProperty.call(TABLES,id))return id;
+ if(id==='original'){
+  try{const theme=JSON.parse(localStorage.getItem('cu-profile')||'{}').theme;
+   if(theme==='midnight')return 'blue-felt';if(theme==='ruby')return 'burgundy-felt'
+  }catch(_){}
+ }
+ return 'green-felt';
+}
+function material(id){
+ const key=resolveTable(id),[base,edge,shade]=TABLES[key];
+ const url='url("./cu-texture-'+key+'.webp")';
+ // A flat shade, not a stretched overlay or viewport-dependent vignette.
+ const layer='linear-gradient(rgba(9,14,20,'+shade+'),rgba(9,14,20,'+shade+')), '+url;
+ return {key,base,edge,shade,url,layer,size:TILE_SIZE+', '+TILE_SIZE};
+}
+function surface(el,id){
+ if(!el)return;
+ const t=material(id);
+ if(el.dataset.cuTexture===t.key)return;
+ el.dataset.cuTexture=t.key;
+ const style=el.style;
+ for(const [key,val] of Object.entries({
+  'background-color':t.base,'background-image':t.layer,'background-size':t.size,
+  'background-position':'0px 0px, 0px 0px','background-repeat':'repeat, repeat',
+  'background-attachment':'scroll, scroll','background-origin':'padding-box',
+  'background-clip':'padding-box','border-color':t.edge,
+  'box-shadow':'inset 0 0 0 4px rgba(0,0,0,.23), inset 0 0 0 6px '+t.edge+'55, 0 8px 20px #0004'
+ }))style.setProperty(key,val,'important');
+ style.setProperty('--cu-table-edge',t.edge);
+}
+function applyTables(){
+ const t=material(selected.table),root=document.documentElement;
+ root.dataset.cuTable=selected.table==='original'?'original':t.key;
+ root.dataset.cuMaterial=t.key;
+ root.style.setProperty('--cu-table-img',t.url);
+ root.style.setProperty('--cu-table-edge',t.edge);
+ document.querySelectorAll?.('.cu-table-surface').forEach(el=>surface(el,selected.table));
+}
+function tablePreview(id){
+ const t=material(id);
+ return '<div class="item-art table cu-material-swatch" role="img" aria-label="'+escape(t.key.replace(/-/g,' '))+'" style="background-color:'+t.base+';background-image:'+escape(t.layer)+';background-size:'+t.size+';background-position:0 0;background-repeat:repeat;border-color:'+t.edge+'"></div>';
+}
+let prefetched='';
+function warmSelected(){
+ // Existing SW stores art on demand. Fetch the complete equipped sets, including
+ // rare action / Flip sides, before a game so those cards also work offline.
+ if(typeof fetch!=='function')return;
+ const key=selected.deck+'|'+selected.back;
+ if(key===prefetched)return;prefetched=key;
+ let urls=new Set();
+ for(const id of [selected.deck,selected.back])if(Object.prototype.hasOwnProperty.call(A,id))for(const p of Object.values(A[id]))urls.add(p[0]);
+ for(const url of urls){fetch('./'+url,{cache:'force-cache'}).then(r=>{if(r.body)r.body.cancel().catch(()=>{})}).catch(()=>{})}
+}
+
 function sprite(style,key,alt=''){
  const p=sheet(style,key);
  if(!p)return '';
@@ -46,10 +116,7 @@ function identity(mount,name=profileName(),own=true){
 function apply(){
  const s=E.read(),root=document.documentElement;
  selected=s.equip;
- const validTable=E.tables.includes(selected.table);
- const table=validTable?selected.table:'original';
- root.dataset.cuTable=table;
- root.style.setProperty('--cu-table-img',table!=='original'?'url("./cu-table-'+table+'.webp")':'none');
+ applyTables();warmSelected();
  const next=JSON.stringify([selected,s.avatar,profileName()]);
  const changed=signature&&next!==signature;signature=next;
  if(changed)window.dispatchEvent(new CustomEvent('cu-style-change'));
@@ -57,10 +124,13 @@ function apply(){
 function setContext(isUno=false,side=false){context={uno:!!isUno,side:!!side};apply()}
 function frame(i){i=Math.max(0,Math.min(11,Number(i)||0));return '<span class="cu-frame-art" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
 function icon(i){return '<span class="cu-reward-icon" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
-window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape};
+window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape,material,surface,tablePreview,TILE_SIZE};
 apply();
 window.addEventListener('cu-economy-change',apply);
 window.addEventListener('storage',e=>{if(!e.key||[E.KEY,'cu-profile'].includes(e.key))apply()});
 window.addEventListener('pageshow',apply);
+document.addEventListener?.('DOMContentLoaded',apply,{once:true});
+// If an art asset cannot load, keep the original playable card visible.
+document.addEventListener?.('error',e=>{const target=e.target;if(target?.classList?.contains('cu-atlas')){const art=target.closest('.cu-card-art');art?.parentElement?.classList.remove('cu-skinned');art?.remove()}},true);
 window.addEventListener('cu-cloud-status',e=>{if(e.detail?.kind==='saved')apply()});
 })();

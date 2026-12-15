@@ -1,0 +1,11 @@
+CARD UNIVERSE v5.5.7 — Texture & Deck Collection
+Installation: extract the update ZIP into the existing v5.5.6 website folder, overwrite matching files, and upload every changed file to GitHub Pages. Or extract the full version for a complete install. Do not clear site data. Keep your existing account configuration. Close and reopen the installed PWA after deployment to load the v5.5.7 service worker.
+
+TABLES — The six existing table items keep their exact IDs, names and prices. They are now seamless 512x512 raster material tiles painted at a fixed 256x256 CSS-pixel scale from the top-left corner of the complete game board. A larger board repeats the texture; it never stretches it. Opponent, stock, discard, defense, and status regions remain inside this one surface. Solitaire uses a continuous table spanning stock, foundations and columns. On the original/default setting, the free forest texture (or legacy midnight/ruby theme) is used.
+
+NEW TABLES — Burgundy Felt (350), Royal Velvet (650), Carbon Fiber (800), Slate Stone (500), Honey Oak (550), Midnight Denim (400).
+NEW DECKS — Frosted Silver (550), Royal Sapphire (800), Rose Gold (750), Aurora Prism (1100). A deck purchase unlocks standard and UNO-style faces and their corresponding backs, including Flip and Flex. Existing deck IDs, prices and artwork remain unchanged. Shop samples display the actual fixed-scale texture. Table textures are cached on installation; equipped card atlases are loaded in advance. If a card image cannot load, its original playable face appears.
+
+SAVE COMPATIBILITY — Same economy storage key/version and Firestore data format; purchases, coin balance, avatar, quests and account saves remain intact. No new Firestore rules required.
+
+VALIDATION: 29 game modes' artwork / backs checked with all 10 styles, 455 fixed-scale renderer configurations (5 game layouts, 13 selections, 7 screen widths), all 12 tile edges checked, 28 shared-engine bot-play smoke tests, original economy/quest/admin regression suites and JavaScript syntax checked. These are automated code/asset tests, not physical device or live Firebase browser sessions.
