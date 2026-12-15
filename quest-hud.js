@@ -16,5 +16,37 @@ function next(){if(!queue.length){toast?.remove();toast=null;return;}const items
 }
 window.addEventListener('cu-quest-completed',e=>{if(!Array.isArray(e.detail)||!e.detail.length)return;queue.push(e.detail);if(!toast)next()});
 function init(){const menu=document.getElementById('menu');if(menu){hud=document.createElement('nav');hud.className='cu-quest-hud';hud.setAttribute('aria-label','Player shortcuts');hud.setAttribute('translate','no');for(const [id,href] of [['profile','profile.html'],['coins','club.html#shop'],['quests','club.html#quests']]){let a=document.createElement('a');a.dataset.qh=id;a.href=href;hud.append(a)}menu.prepend(hud);update();window.addEventListener('cu-economy-change',update);window.addEventListener('app-language',update);window.addEventListener('pageshow',update);window.addEventListener('storage',e=>{if(!e.key||[E.KEY,'card-universe-app-language'].includes(e.key))update()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});setInterval(update,60000)}}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+function questSetup(){
+ const param=new URLSearchParams(location.search).get('quest');if(!param)return;
+ const q=E.activeQuest(param);if(!q)return;
+ const target=document.getElementById('setup')||document.getElementById('directSolo')||document.getElementById('top');if(!target)return;
+ const root=document.documentElement;root.classList.add('cu-quest-launch');
+ const box=document.createElement('aside');box.className='cu-quest-context';
+ const title=document.createElement('strong');title.textContent='🎯 '+q.text;
+ const info=document.createElement('small');info.textContent=(q.period==='chain'?T('Endless quest','Бесконечное задание'):q.period==='day'?T('Daily quest','Ежедневное задание'):T('Weekly quest','Еженедельное задание'))+' · '+q.progress+'/'+q.q.target;
+ const links=document.createElement('div');links.className='cu-quest-context-links';
+ let back=document.createElement('a');back.href='club.html#quests';back.textContent=T('← Quests','← Задания');links.append(back);
+ let all=document.createElement('a');all.href='library.html';all.textContent=T('All games','Все игры');links.append(all);
+ box.append(title,info,links);
+ if(target.id==='top')target.before(box);else target.prepend(box);
+ const match=document.getElementById('game')||document.getElementById('match');
+ let mini=null;if(match){mini=document.createElement('div');mini.className='cu-quest-mini';mini.setAttribute('aria-label',T('Current quest progress','Прогресс текущего задания'));match.prepend(mini)}
+ const initialLevel=q.period==='chain'?q.q.level:null;
+ const refresh=()=>{
+  let a=E.activeQuest(param),done=!a||(initialLevel!==null&&a.q.level!==initialLevel)||a.progress>=a.q.target;
+  if(done){
+   title.textContent='✓ '+T('Quest completed!','Задание выполнено!');
+   info.textContent=a&&initialLevel!==null?T('Next: ','Далее: ')+a.text:T('Open Quests to collect or continue.','Откройте задания, чтобы продолжить.');
+   if(mini)mini.textContent='✓ '+T('Quest completed!','Задание выполнено!');
+   if(initialLevel!==null&&a){all.href=E.questDestination(E.state(),a.q,'chain').href;all.textContent=T('Next challenge →','Следующее задание →')}
+  }else{
+   title.textContent='🎯 '+a.text;info.textContent=(a.period==='chain'?T('Endless quest','Бесконечное задание'):a.period==='day'?T('Daily quest','Ежедневное задание'):T('Weekly quest','Еженедельное задание'))+' · '+a.progress+'/'+a.q.target;
+   if(mini)mini.textContent='🎯 '+a.text+' · '+a.progress+'/'+a.q.target;
+  }
+ };
+ refresh();window.addEventListener('cu-economy-change',refresh);window.addEventListener('app-language',refresh);
+ // Compact setup opens immediately, but still waits for the user to choose rules and press Start.
+ if(target.id==='setup')window.scrollTo(0,0);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{init();questSetup()});else {init();questSetup()}
 })();
