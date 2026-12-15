@@ -73,3 +73,5 @@ Language selector: existing English and Russian plus preview translations for Sp
 Upload every file inside this folder to the root of the existing GitHub repository. Reopen online to update the service-worker cache. All players need v5.0. Local games can work offline after successful caching; internet is required for connecting online parties.
 
 Validation: JavaScript syntax checks; Chromium mobile startup for six pages, English/Russian/Spanish language selector changes, local bot addition/removal, automatic voting and tournament scoring. Automated engine matches finished at each supported player count for all 28 party modes. Real-device WebRTC, host migration, full localization, and exhaustive rules fidelity are not verified.
+
+5.3 — Main home screen, separate bot library and party entry, styled dropdowns, autosave every 10 seconds while visible. Cloud save uses existing Firestore owner rules, with transaction-based conflict detection. Saves local profile, existing saved scores, language, layout and motion preferences, not active games or chat. To move devices, sign in and use Restore if a conflict appears. No Firestore rule changes needed.
