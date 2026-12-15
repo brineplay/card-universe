@@ -1,3 +1,9 @@
+CARD UNIVERSE v5.5.8 — Automatic account sync
+
+Sign in to the same verified account on each device. Cloud progress loads automatically and subsequent changes sync while connected. Existing Firestore rules, account configuration, and purchases are retained. See ACCOUNT_SETUP.txt and UPDATE_5_5_8.txt for details.
+
+HISTORICAL RELEASE NOTES (below refer to earlier versions):
+
 CARD UNIVERSE v5.2 — Firebase connected
 
 Public web configuration installed for card-universe-0. Upload all extracted files to the repository root. Ensure the owner has published the included firestore.rules before testing saves. Account sign-in and cloud saves require internet. Saves are manual, not automatic. Guest mode remains available.

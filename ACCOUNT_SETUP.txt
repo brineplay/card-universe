@@ -1,7 +1,11 @@
-CARD UNIVERSE 5.2 — ACCOUNT TEST
+CARD UNIVERSE 5.5.8 — AUTOMATIC ACCOUNT SYNC
 
-The Firebase public web configuration is already installed for card-universe-0. Do not repeat project creation or edit account-config.js. Verify that Email/Password and Google are enabled, brineplay.github.io is authorized, and the included firestore.rules have been published to the default Firestore database.
+Keep your existing Firebase project, account-config.js and Firestore database. If the v5.5 firestore.rules are already published, no new rules are needed. For a new setup, enable Email/Password and Google authentication, authorize your website domain and publish the included firestore.rules.
 
-Upload all files to GitHub Pages, then open the app online and confirm v5.2. Open Account & cloud save. Sign in with Google (in a normal browser) or create an email/password account and verify the email. Use Save to account; on another device use Restore from account. Restore replaces local saved progress, so confirm carefully. Guest play is unchanged. Never upload admin credentials. Keep the Spark plan to avoid charges.
+Upload the update files to your repository root, replacing matching files. Open the app online, reload, and verify version 5.5.8. Sign in using your existing verified account on each device. The latest cloud save loads automatically, and changes are saved automatically; redisplaying a page or reconnecting checks the server again. The Account page offers optional Sync now and Reload cloud progress buttons.
 
-Live sign-in and cloud saves have not been tested against your Firebase project.
+Coins, owned and equipped cosmetics, avatar, profile, quests, saved scores, language and motion/card-layout settings sync. Live match state and chat are not synced. When two devices have overlapping unsynced changes, the existing cloud save is preferred and up to six local recovery snapshots are retained on that browser; download the latest account-specific copy from Account. If a recovery copy cannot be stored, sync pauses rather than replacing local data. Recovery files are private; do not publish them in GitHub.
+
+Guest mode is local and offline-capable. On sign-out, local progress remains on this device. Switching to another account does not seed it with the previous account's progress. Avoid shared devices for private data.
+
+Simulated two-device Firebase behavior and local game regressions were tested. Actual Google/Firebase sign-in and cloud access must be verified on your deployed website.

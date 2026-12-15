@@ -1,0 +1,13 @@
+CARD UNIVERSE 5.5.8 — CLOUD SYNC UPDATE
+
+- Automatically load the current verified account's cloud progress on sign-in, including on new devices.
+- Listen for server-confirmed Firestore changes and refresh the visible profile, shop, quests, cosmetics, scoreboard and settings.
+- Continue the 10-second autosave check; economy changes also request a debounced sync.
+- Save only changed snapshots; transactions prevent stale devices overriding newer cloud saves.
+- Keep a local recovery copy when device and cloud progress diverge. Account offers safe manual sync, reload and recovery download.
+- Keep existing saved data schema, Firestore rules, account configuration, styles and asset IDs unchanged. No database migration required.
+- Do not sync ongoing game sessions or chat.
+
+INSTALL: Extract the update ZIP and replace files in the existing GitHub Pages repository root. Do not delete other files. Reload the site online and confirm 5.5.8. On both devices sign into the same verified account; wait for Cloud saved. Test an avatar change or quest reward and check the other device.
+
+Tests: simulated two devices, sign-in, live updates, offline reconnect, pending writes, concurrent progress, backup, account isolation, admin grant regression, economy and all 29 game modes' cosmetics/texture coverage. Actual Firebase credentials and physical devices were not used in the tests.
