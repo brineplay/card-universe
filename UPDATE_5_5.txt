@@ -1,0 +1,11 @@
+CARD UNIVERSE 5.5 — Quest balance & Admin panel
+
+INSTALL: Extract the ZIP and upload its contents into the existing GitHub Pages repository root. The small update ZIP assumes the complete v5.4.1 is already installed. Do not delete the app's storage or reset Firebase.
+
+REQUIRED: In Firebase Console > Firestore Database > Rules, replace the previous rules with the complete firestore.rules file included here and press Publish. Existing owner-only cloud save permissions are unchanged. A new publicConfig/game document contains only public quest settings and an optional public announcement. Only the exact verified email brineplaychannel@gmail.com can create or update that document. All other writes are denied. You don't need to manually create a collection. No service account key or payment plan is required.
+
+Sign into the game's Account screen with the verified administrator email. Return Home and open Admin panel. Choose daily and weekly presets, the reward percentage and optionally publish a home announcement. Settings apply to newly generated quests (UTC reset); the announcement appears on home after a refresh when the local 15-minute config cache expires. Existing claimed rewards and cosmetic purchases remain intact. Unclaimed daily quests from 5.4.1 are migrated to the new balance. Existing weekly quests stay until the next weekly reset.
+
+Daily default: finish 1 favorite game (50 coins), finish 2 matches (75), finish 3 matches OR win 1 (100). All can overlap; no win required. All daily claims grant the existing +50 bonus once. Weekly: 8–10 matches, 3–4 wins, 3 types; existing match rewards unchanged. Relaxed and Challenge presets also available.
+
+Admin panel manages global quest balance and announcements, not Firebase user deletion, bans, or other players' private saves. The game's existing client-managed coins are not cheat-proof. Rules must be deployed manually and live Firebase must be tested. The included tests used local JavaScript and simulated browser authentication, not real accounts.

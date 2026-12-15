@@ -1,12 +1,39 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'brineplaychannel@gmail.com';
+    }
     match /players/{uid} {
-      function owner() { return request.auth != null && request.auth.uid == uid && request.auth.token.email_verified == true; }
+      function owner() {
+        return request.auth != null && request.auth.uid == uid
+          && request.auth.token.email_verified == true;
+      }
       allow get: if owner();
       allow list: if false;
-      allow create, update: if owner() && request.resource.data.keys().hasOnly(['version','items','savedAt']) && request.resource.data.version == 1 && request.resource.data.items is list && request.resource.data.items.size() <= 250 && request.resource.data.savedAt == request.time;
+      allow create, update: if owner()
+        && request.resource.data.keys().hasOnly(['version','items','savedAt'])
+        && request.resource.data.version == 1
+        && request.resource.data.items is list
+        && request.resource.data.items.size() <= 250
+        && request.resource.data.savedAt == request.time;
       allow delete: if owner();
+    }
+    match /publicConfig/game {
+      allow get: if true;
+      allow list: if false;
+      allow create, update: if isAdmin()
+        && request.resource.data.keys().hasAll(['daily','weekly','rewardPercent','announcement','updatedAt'])
+        && request.resource.data.keys().hasOnly(['daily','weekly','rewardPercent','announcement','updatedAt'])
+        && request.resource.data.daily in ['relaxed','balanced','challenge']
+        && request.resource.data.weekly in ['relaxed','balanced','challenge']
+        && request.resource.data.rewardPercent in [75,100,125,150]
+        && request.resource.data.announcement is string
+        && request.resource.data.announcement.size() <= 240
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if false;
     }
   }
 }
