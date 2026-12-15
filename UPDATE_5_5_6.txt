@@ -1,0 +1,10 @@
+CARD UNIVERSE v5.5.6 — Customization repair
+Install: Extract v5_5_6_Card_Universe_Update.zip into the existing v5.5.5 website folder, overwrite matching files, then upload all changed files to GitHub Pages. Or extract the full ZIP for a complete install. Keep existing assets and Firebase configuration. No new Firestore rules needed. Close and reopen the installed PWA after deployment to activate the new service worker cache.
+- All 29 game modes: separately equipped card faces, backs, and table styles.
+- UNO draw stack, opponent backs, flip side, Flex faces, teammate cards, and animated cards use the same renderer.
+- Added a clipped image-atlas viewport in place of overscaled background tiles, including Solitaire stock/foundations and in-game miniature backs.
+- Saved profile avatar and equipped frame appear next to the local player's display name.
+- Shared-device handover keeps other players' profiles separate.
+- Shop purchases automatically equip the purchased item in the selected category. Original styles remain available.
+- No coin, quest, avatar ownership, profile, or cloud save reset.
+Validation: automated deck/art mappings for all game modes and six card styles; all six tables; original fallback, profile identity, existing quest/admin/ownership tests and JavaScript syntax checks. Browser/device end-to-end testing and live Firebase were unavailable in the build environment.
