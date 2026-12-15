@@ -1,0 +1,3 @@
+Card Universe v5.5.2 — Endless quests
+Upload all files in the update ZIP over v5.5.1. Use the full package if not already on v5.5.1. No additional Firestore rules changes beyond v5.5.
+Endless quests start at level 1 and count new completed matches, in any mode, regardless of result. Rewards are automatically credited on completion and the next stage starts immediately at zero. Daily and weekly goals are unchanged. Targets rise by one per level up to 10, then one every three levels. Rewards rise with targets and use the admin reward multiplier at generation. Progress is stored with the existing economy snapshot, subject to the existing cloud sync conflict behavior. Old matches are not retroactively counted. The economy is client-managed, not cheat-proof.

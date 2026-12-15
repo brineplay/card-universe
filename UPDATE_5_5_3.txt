@@ -1,0 +1,21 @@
+CARD UNIVERSE v5.5.3 — Quest Variety
+==================================
+Install: If you already use v5.5.2, extract the small Update ZIP and upload its contents (not the folder itself) over the matching files in your GitHub Pages repository. Otherwise use the full ZIP. Wait for GitHub Pages to deploy, then reload the app. The service worker cache changes to v5.5.3.
+
+The endless chain now rotates ten quest types:
+1. Complete matches
+2. Play UNO action cards
+3. Win matches
+4. Complete different game families
+5. Successfully beat attack cards in Durak
+6. Win in different game families
+7. Move new cards to Solitaire foundations
+8. Make four-card sets in Go Fish
+9. Play wild eights in Crazy Eights
+10. Win consecutive matches
+
+Each ten-level cycle increases targets, with practical caps for diversity and streak goals. Current progress, total coins, unlocked items and earned rewards are preserved. A v5.5.2 active match quest keeps its original target/reward, then the next level uses the new rotation. All rewards are automatic; the next goal appears immediately. The active task and next objective are shown in the Club, along with progress and a shortcut to the appropriate game. Match-based tasks count solo and party results; direct card-action tasks currently count only in the dedicated bot-game pages and Solitaire. Only committed human moves count, not bot moves or interface clicks. Solitaire counts each card once per deal when first reaching a foundation. Win streaks reset on a lost or drawn match, never on an unfinished match or on midnight. Daily/weekly quests are unchanged.
+
+English and Russian quest text is included. The existing local economy/account save system and Firebase configuration/rules are unchanged; progress is included in the same autosave snapshot. No additional Firebase configuration is needed. As before, the client-managed coin economy is not cheat-proof.
+
+Validation: JavaScript syntax checks, 120 simulated levels, all ten metrics, autosave snapshot persistence on the same device, duplicate match rejection, legacy migration, reward multipliers, win-streak reset, and English/Russian title checks. A live mobile-browser/Firebase end-to-end check was not possible in this environment.

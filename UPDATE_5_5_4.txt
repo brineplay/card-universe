@@ -1,0 +1,11 @@
+CARD UNIVERSE v5.5.4 — Administrator personal rewards
+====================================================
+Install by extracting the Update ZIP (if already on v5.5.3) and uploading its root-level files over the same files in your GitHub Pages repository. Otherwise use the full ZIP. Wait for GitHub Pages deployment and reload. The service worker cache changes to v5.5.4.
+
+Sign in with the verified brineplaychannel@gmail.com Google account and open Admin Panel on the main menu. The new My Coins section shows your current balance and accepts a whole number between 1 and 1,000,000 coins per grant. Confirm the action to add coins to your own signed-in account. My Unlocked Quests lists the current endless quest plus all current daily/weekly quests. Complete + collect grants the original reward immediately and marks the quest claimed. The daily completion bonus applies normally; the endless chain advances exactly one level. Previously claimed quests cannot be rewarded again through the panel, and locked future levels are not selectable. The tools do not create artificial match results or affect any other player.
+
+Each personal action refreshes the Firebase identity, requires the verified administrator email, and uses the existing owner-scoped cloud save transaction without forcing an overwrite. When local and cloud progress conflict, resolve the conflict in Account first. The balance should change only after the server acknowledges a save. Global difficulty, reward settings and announcements remain separate. No new Firebase configuration or Firestore rules are needed if you have already published the v5.5 rules.
+
+Security scope: the app continues to use the existing client-managed player economy. The admin UI and transaction flow require verified admin identity, and Firestore restricts player documents by owner. This does not make the existing local/client-managed economy cheat-proof or introduce server-authoritative rewards.
+
+Validation: automated simulated-Firebase tests covered grants, non-admin and unverified-email rejection, amount validation, daily/weekly/endless completion, duplicate and locked quest rejection, daily bonus, failed commits, and competing local/remote changes. The 120-level quest regression and JS syntax tests passed. Live Firebase permissions and mobile UI were not tested.
