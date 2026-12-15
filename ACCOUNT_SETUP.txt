@@ -1,37 +1,7 @@
-CARD UNIVERSE 5.1 — ENABLE REAL ACCOUNTS (one-time owner setup)
+CARD UNIVERSE 5.2 — ACCOUNT TEST
 
-Guest mode, new games, and reactions work independently of this setup.
-Your GitHub Pages website hosts static files; Firebase supplies sign-in and cloud storage.
-Firebase's Spark (no-cost) plan has usage limits; keep billing disabled if you want to avoid charges.
+The Firebase public web configuration is already installed for card-universe-0. Do not repeat project creation or edit account-config.js. Verify that Email/Password and Google are enabled, brineplay.github.io is authorized, and the included firestore.rules have been published to the default Firestore database.
 
-1. Open https://console.firebase.google.com/ and create a project (Analytics is optional).
-2. Project overview > Add app > Web (</>) > register an app. You don't need Firebase Hosting.
-   Copy the firebaseConfig object displayed in the web setup instructions.
-3. Open account-config.js in a text editor. Replace null with that entire config object, for example:
-   window.CARD_UNIVERSE_FIREBASE = { apiKey: "...", authDomain: "your-project.firebaseapp.com", projectId: "your-project", appId: "..." };
-   Use your actual project's config, including the other fields Firebase provides.
-   The public web config is not an admin secret. NEVER upload private keys, OAuth client secrets,
-   passwords, or service account JSON files to your public GitHub repository.
-4. Firebase Console > Authentication > Get started > Sign-in method:
-   enable Email/Password (not email link), and optionally Google (select a support email).
-5. Authentication > Settings > Authorized domains > Add domain: brineplay.github.io
-   (If using a different host, authorize its actual hostname instead.)
-6. Build > Firestore Database > Create database (use production mode and a suitable region).
-   Open Rules, replace the rules with the contents of the included firestore.rules file, and Publish.
-   Do not use public read/write test rules. The rules allow only verified users to access their own save.
-7. Upload the edited account-config.js and all game files to the root of the GitHub repository.
-   After deployment, refresh while online and reopen the installed web app. Open Account & cloud save.
-8. Create an email account, verify your email, then use Save to account. On another device sign in
-   and use Restore from account. Google sign-in is also available if enabled; if the popup is blocked,
-   try Safari rather than an embedded browser. Email/password is the fallback.
+Upload all files to GitHub Pages, then open the app online and confirm v5.2. Open Account & cloud save. Sign in with Google (in a normal browser) or create an email/password account and verify the email. Use Save to account; on another device use Restore from account. Restore replaces local saved progress, so confirm carefully. Guest play is unchanged. Never upload admin credentials. Keep the Spark plan to avoid charges.
 
-Cloud backup is manual (Save/Restore buttons), not continuous sync. Existing local profiles remain
-on the device; the app explicitly asks before replacing an existing save. Local guest gameplay and
-offline data remain available. The cloud save contains profile/rewards, saved traditional-game scores
-and preferences; no chat, live rooms, or password data. No authoritative leaderboard is provided.
-Do not save a different person's local data to your account on a shared device.
-
-Docs: https://firebase.google.com/docs/auth/web/start
-https://firebase.google.com/docs/auth/web/password-auth
-https://firebase.google.com/docs/auth/web/google-signin
-https://firebase.google.com/docs/firestore/security/get-started
+Live sign-in and cloud saves have not been tested against your Firebase project.

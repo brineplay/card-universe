@@ -1,3 +1,7 @@
+CARD UNIVERSE v5.2 — Firebase connected
+
+Public web configuration installed for card-universe-0. Upload all extracted files to the repository root. Ensure the owner has published the included firestore.rules before testing saves. Account sign-in and cloud saves require internet. Saves are manual, not automatic. Guest mode remains available.
+
 CARD UNIVERSE v5.1
 
 New games have individual main-library tiles with direct bot setup. Reactions use a separate emoji dock and frame-driven animation; reduced-motion settings show a static reaction. Real email/password and optional Google sign-in require owner Firebase setup; see ACCOUNT_SETUP.txt. Saves are manual and guest play is unchanged.
