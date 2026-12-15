@@ -1,0 +1,11 @@
+CARD UNIVERSE v5.4 — QUESTS & COSMETICS
+
+Upload all extracted files directly into the existing GitHub Pages repository root; there are no subfolders. Commit changes. Keep your Firebase project and its published firestore.rules unchanged. After deployment, reopen the website; if the old version persists, refresh and reopen again.
+
+New: 300 starter coins; three daily and three weekly quests, personalized from available local/restored account match history; 10 coins per completed match, 25 for wins, and a 50-coin all-daily bonus. Quests reset at midnight UTC and on Monday UTC. Match records are collected from v5.4 onward. Existing solo scoreboard records can influence the initial favorite game but do not grant retroactive coins.
+
+Shop and inventory: six complete deck themes (52 traditional faces, UNO numbers/action/Flip/Flex/No Mercy variants), independent matching backs, six table surfaces, 12 profile frames, eight categories of avatar parts. Free and premium parts with coin prices; avatar is a layered vector illustration, not a photorealistic 3D character. Cosmetic sprites reuse the approved artwork. Select Equip after buying. Original card/table skins remain selectable. Party avatars use a bounded numeric configuration shared with peers.
+
+The existing 10-second cloud-save transaction includes the new economy snapshot with the same per-user Firestore rule. Verified-account cloud conflicts still require the existing manual restore/save decision. No real-money purchasing. Coins and win stats are client-side, not protected against a player modifying their own data; do not use for competitive rankings or paid rewards. Existing account ownership restrictions remain.
+
+Validation: JavaScript syntax, all atlas file references, image decoding, and core economy unit tests checked. Browser navigation was blocked in the test environment; actual phone rendering, Firebase and online multiplayer require testing on the published site. New UI uses English/Russian; other languages fall back to English.
