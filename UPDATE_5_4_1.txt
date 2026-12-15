@@ -1,0 +1,3 @@
+Card Universe 5.4.1 hotfix
+Fixed a recursive DOM mutation loop on Home that could freeze all taps. Language updates and avatar updates now run only on real changes. Refreshed asset/cache version. Core files install first; cosmetic images cache on first use. Account connection timeout changes the status only; local play continues. No changes to saved keys, Firebase config, or rules.
+Upload all files from full archive, or overwrite all files from the small hotfix archive if v5.4 was fully uploaded. Close/reopen the app after deployment. Do not clear website data.
