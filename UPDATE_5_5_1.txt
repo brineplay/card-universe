@@ -1,0 +1,4 @@
+Card Universe v5.5.1
+Upload the extracted update files to the existing v5.5 GitHub repository. Use the full package if v5.5 is not installed. No additional Firestore rules changes are needed beyond v5.5.
+New: game-library and UNO-menu profile, coins/shop and quests shortcuts; unclaimed completed-quest counter; nonblocking notifications when newly completed daily or weekly quests reach their target. Claim rewards in Quests as before.
+Tested in an isolated browser DOM with simulated storage and completed matches; real navigation, live Firebase, and physical iPhone remain unverified.
