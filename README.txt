@@ -1,3 +1,7 @@
+CARD UNIVERSE v5.1
+
+New games have individual main-library tiles with direct bot setup. Reactions use a separate emoji dock and frame-driven animation; reduced-motion settings show a static reaction. Real email/password and optional Google sign-in require owner Firebase setup; see ACCOUNT_SETUP.txt. Saves are manual and guest play is unchanged.
+
 CARD UNIVERSE v5.0
 
 Upload all extracted files to your existing GitHub Pages repository root, replacing prior files. Open online after deployment; reload or close/reopen the installed app to pick up the new offline cache.

@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /players/{uid} {
+      function owner() { return request.auth != null && request.auth.uid == uid && request.auth.token.email_verified == true; }
+      allow get: if owner();
+      allow list: if false;
+      allow create, update: if owner() && request.resource.data.keys().hasOnly(['version','items','savedAt']) && request.resource.data.version == 1 && request.resource.data.items is list && request.resource.data.items.size() <= 250 && request.resource.data.savedAt == request.time;
+      allow delete: if owner();
+    }
+  }
+}
