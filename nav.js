@@ -2,7 +2,7 @@
 const doc=document,root=doc.body,$=id=>doc.getElementById(id);
 const page=location.pathname.split('/').pop()||'index.html',query=new URLSearchParams(location.search);
 const solo=page==='party.html'&&query.get('solo')==='1',unoModes=new Set(['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos']);
-const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory'].includes(location.hash)?'profile':'quests'):page==='uno.html'||solo&&unoModes.has(query.get('game'))?'uno':page==='library.html'||page==='solitaire.html'||page==='friend.html'||page==='tutorial.html'||solo?'cards':page==='party.html'?'party':'profile';
+const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'profile':'quests'):page==='uno.html'||solo&&unoModes.has(query.get('game'))?'uno':page==='library.html'||page==='solitaire.html'||page==='friend.html'||page==='tutorial.html'||solo?'cards':page==='party.html'?'party':'profile';
 const icons={
  home:'<path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/>',
  cards:'<rect x="7" y="3" width="13" height="18" rx="2.5"/><path d="m7 5-4 1.5a2 2 0 0 0-1 2.5l4 12"/><path d="M13.5 8 10 12l3.5 4 3.5-4z"/>',

@@ -38,6 +38,199 @@ const defaultAvatar=Object.fromEntries(Object.keys(parts).map(k=>[k,0]));const c
 const CHAIN_TYPES=['matches','unoAction','wins','variety','durakDefend','winVariety','solitaireFoundation','fishBook','wildEights','winStreak'];
 const GAMES=['durak','uno','eights','fish','war','ochko','blackjack','nine','akulina','thousand','solitaire','cheat','president','hearts','spades','rummy','101'];
 const ACTIONS=['unoAction','durakDefend','solitaireFoundation','fishBook','wildEights'];
+// Achievement catalogue and lifetime progression. Stored inside the existing account economy snapshot.
+const ACH_GROUPS=[
+ ['durak','🛡️','Durak','Дурак'],['uno','🌈','UNO','UNO'],['eights','8️⃣','Crazy Eights','Безумные восьмёрки'],['fish','🐟','Go Fish','Рыбалка'],['war','⚔️','War','Война'],['ochko','🎴','21','21'],['blackjack','♦️','Blackjack','Блэкджек'],['nine','9️⃣','Devyatka','Девятка'],['akulina','🌙','Akulina','Акулина'],['thousand','💯','1000','1000'],['solitaire','♠️','Solitaire','Пасьянс'],['cheat','🎭','Cheat','Обман'],['president','👑','President','Президент'],['hearts','♥️','Hearts','Червы'],['spades','♠️','Spades','Пики'],['rummy','🧩','Rummy','Рамми'],['101','🎯','101','101']
+];
+const ACH_SKILLS=[
+ ['unoAction','⚡','Action card artist','Мастер специальных карт','uno','Play {n} UNO action cards (not number cards) in bot UNO.','Сыграйте {n} специальных карт UNO с ботами.'],
+ ['durakDefend','🛡️','Unbreakable defense','Крепкая защита','durak','Successfully beat {n} attacking cards in bot Durak.','Отбейте {n} карт в Дураке с ботами.'],
+ ['solitaireFoundation','🏛️','Foundation builder','Строитель стопок','solitaire','Place {n} new cards on the foundation piles in Solitaire.','Перенесите {n} новых карт в базовые стопки пасьянса.'],
+ ['fishBook','🐠','Four of a kind','Четвёрки','fish','Collect {n} complete sets of four matching cards in bot Go Fish.','Соберите {n} четвёрок в Рыбалке с ботами.'],
+ ['wildEights','✨','Suit switcher','Смена масти','eights','Play {n} wild eights and choose a suit in bot Crazy Eights.','Сыграйте {n} восьмёрок и выберите масть в игре с ботами.']
+];
+const ACH_SETS=[],ACH_BADGES=[],ACH_BY_METRIC={},ACH_TIERS=['Bronze','Silver','Gold','Platinum','Diamond','Legend'],ACH_TIERS_RU=['Бронза','Серебро','Золото','Платина','Алмаз','Легенда'];
+const THRESHOLDS=[1,3,5,10,15,25,40,60,90,130,180,250,350,500,750,1000];
+const SET_NAMES={games:['Game mastery','Мастерство игр'],skills:['Card skills','Навыки'],journey:['Your journey','Ваш путь'],quests:['Quest milestones','Достижения заданий'],cosmetics:['Collection','Коллекция']};
+const ACH_DEFS={
+ matches:['Finish {n} matches in any game. Wins and losses count.','Завершите {n} игр с любым результатом.'],
+ wins:['Win {n} matches in any game.','Выиграйте {n} игр.'],
+ winStreak:['Win {n} matches in a row. A loss or draw resets the current streak.','Выиграйте {n} игр подряд. Поражение или ничья сбрасывают текущую серию.'],
+ activeDays:['Finish a match on {n} different UTC dates. Days do not have to be consecutive.','Завершите игру в {n} разных дней по UTC. Не обязательно подряд.'],
+ dailyClaim:['Earn and claim {n} daily quests.','Выполните и получите награды {n} ежедневных заданий.'],
+ weeklyClaim:['Earn and claim {n} weekly quests.','Выполните и получите награды {n} еженедельных заданий.'],
+ chainComplete:['Finish {n} endless quest levels through play.','Выполните {n} уровней бесконечных заданий в игре.'],
+ 'owned:deck':['Own {n} paid card styles.','Откройте {n} платных стилей карт.'],
+ 'owned:table':['Own {n} paid table textures.','Откройте {n} платных столов.'],
+ 'owned:frame':['Own {n} paid profile frames.','Откройте {n} платных рамок.'],
+ 'owned:part':['Own {n} paid avatar customizations.','Откройте {n} платных деталей аватара.']
+};
+for(const [k,ic,en,rn,game,desc,descRU] of ACH_SKILLS)ACH_DEFS[k]=[desc,descRU];
+for(const [g,ic,name,rn] of ACH_GROUPS){
+ ACH_DEFS['match:'+g]=['Finish {n} '+name+' matches. Any result counts.','Завершите {n} игр: '+rn+'. Любой результат.'];
+ ACH_DEFS['win:'+g]=['Win {n} '+name+' matches.','Выиграйте {n} игр: '+rn+'.'];
+ ACH_DEFS['streak:'+g]=['Win {n} '+name+' matches in a row. Playing other games does not break this streak.','Выиграйте {n} игр подряд: '+rn+'. Другие игры не прерывают серию.'];
+}
+const achText=(metric,n)=>T(...(ACH_DEFS[metric]||ACH_DEFS.matches)).replace('{n}',String(n));
+function achSet(id,category,icon,name,ruName,steps){
+ const x={id,category,icon,name,ru:ruName,badges:[],steps};ACH_SETS.push(x);return x;
+}
+function achBatch(set,metric,targets,name,ruName,icon=set.icon){
+ targets.forEach((target,i)=>{
+  const tier=Math.min(5,Math.floor(i*6/targets.length)),id=set.id+'-'+(set.badges.length+1);
+  const b={id,set:set.id,metric,target,name:name+' '+(i+1),ru:ruName+' '+(i+1),tier,icon,reward:10+tier*10};
+  set.badges.push(b);ACH_BADGES.push(b);(ACH_BY_METRIC[metric]??=[]).push(b);
+ });
+}
+const finish=[1,3,5,10,15,25,40,60,90,125],win=[1,2,4,7,12,20,30,45,70,100];
+for(const [g,icon,name,rn] of ACH_GROUPS){
+ const x=achSet('game-'+g,'games',icon,name+' mastery',rn+' · мастерство',[
+  {metric:'match:'+g,target:3},{metric:'win:'+g,target:4},{metric:'win:'+g,target:7}
+ ]);
+ if(g==='solitaire'){
+  achBatch(x,'win:solitaire',[1,2,3,5,8,12,18,25,35,50,75,100],'Patient victor','Победитель', '🏆');
+  achBatch(x,'solitaireFoundation',[5,10,25,50,80,120,200,300,450,650,900,1200],'Stack architect','Архитектор стопок','♠️');
+  x.steps=[{metric:'solitaireFoundation',target:25},{metric:'win:solitaire',target:2},{metric:'solitaireFoundation',target:100}];
+ }else{
+  achBatch(x,'match:'+g,finish,'Table regular','Завсегдатай',icon);
+  achBatch(x,'win:'+g,win,'Champion','Чемпион','🏆');
+  achBatch(x,'streak:'+g,[2,3,5,8],'Winning run','Серия побед','🔥');
+ }
+}
+for(const [metric,icon,name,rn,g] of ACH_SKILLS){
+ const x=achSet('skill-'+metric,'skills',icon,name,rn,[{metric,target:10},{metric:'win:'+g,target:3},{metric,target:30}]);
+ achBatch(x,metric,THRESHOLDS,name,rn);
+}
+for(const [id,icon,name,rn,targets,steps] of [
+ ['matches','🃏','Table traveler','Путешественник',[1,5,10,20,35,50,75,100,150,200,300,450,600,800,1000,1500],[{metric:'matches',target:4},{metric:'wins',target:5},{metric:'matches',target:12}]],
+ ['wins','🏆','Victory vault','Хранилище побед',[1,3,5,10,20,30,50,75,100,150,200,300,400,500,750,1000],[{metric:'wins',target:3},{metric:'wins',target:6},{metric:'wins',target:10}]],
+ ['winStreak','🔥','On a roll','Полоса побед',[2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,20],[{metric:'wins',target:3},{metric:'matches',target:6},{metric:'wins',target:8}]],
+ ['activeDays','📆','Card calendar','Календарь игр',[1,2,3,5,7,10,14,21,30,45,60,90,120,180,270,365],[{metric:'activeDays',target:2},{metric:'activeDays',target:3},{metric:'activeDays',target:5}]]
+]){let x=achSet('journey-'+id,'journey',icon,name,rn,steps);achBatch(x,id,targets,name,rn)}
+for(const [id,icon,name,rn,targets] of [
+ ['dailyClaim','☀️','Daily dedication','Ежедневные задания',[1,3,5,10,15,20,30,45,60,90,120,150,200,250,300,365]],
+ ['weeklyClaim','📚','Weekly wisdom','Еженедельные задания',[1,2,3,5,7,10,15,20,25,30,40,50,60,75,90,100]],
+ ['chainComplete','♾️','Endless explorer','Бесконечный путь',[1,2,3,5,7,10,15,20,25,35,50,65,80,100,125,150]]
+]){const x=achSet('quest-'+id,'quests',icon,name,rn,[{metric:id,target:2},{metric:id,target:3},{metric:id,target:5}]);achBatch(x,id,targets,name,rn)}
+const cosmeticsSet=achSet('style-vault','cosmetics','💎','Style vault','Коллекция стилей',[{metric:'matches',target:4},{metric:'wins',target:5},{metric:'matches',target:10}]);
+for(const [metric,icon,name,rn,targets] of [
+ ['owned:deck','🃏','Deck curator','Коллекционер карт',[1,2,3,5,7,9]],
+ ['owned:table','🎨','Table curator','Коллекционер столов',[1,2,4,6,9,11]],
+ ['owned:frame','🖼️','Frame curator','Коллекционер рамок',[1,2,4,6,9,11]],
+ ['owned:part','👤','Avatar curator','Коллекционер деталей',[1,3,7,15,30,60]]
+])achBatch(cosmeticsSet,metric,targets,name,rn,icon);
+const legacySet=achSet('legacy','journey','⭐','First steps','Первые шаги',[{metric:'matches',target:2},{metric:'wins',target:2},{metric:'matches',target:5}]);
+for(const [metric,target,name,rn,icon] of [['matches',1,'First game','Первая игра','🃏'],['wins',1,'First win','Первая победа','🏆'],['wins',5,'Five wins','Пять побед','🏅'],['matches',10,'Ten games','Десять игр','🎴'],['wins',20,'Card master','Мастер карт','👑']]){
+ achBatch(legacySet,metric,[target],name,rn,icon);const b=legacySet.badges.at(-1);b.name=name;b.ru=rn;
+}
+const ACH_IDS=Object.fromEntries(ACH_BADGES.map(b=>[b.id,b])),ACH_SET_IDS=Object.fromEntries(ACH_SETS.map(x=>[x.id,x]));
+const ACH_JOINED=new Set(['matches','wins','winStreak','activeDays','dailyClaim','weeklyClaim','chainComplete',...ACH_SKILLS.map(a=>a[0]),...ACH_GROUPS.flatMap(a=>['match:'+a[0],'win:'+a[0],'streak:'+a[0]])]);
+function achNumber(n){return Number.isSafeInteger(n)&&n>=0?Math.min(n,1000000000):0}
+function achIncrement(a,metric,n=1){a.counts[metric]=achNumber(a.counts[metric])+n}
+function achRound(a,e){
+ if(!ACH_GROUPS.some(g=>g[0]===e.game))return;
+ const g=e.game,won=!!e.won,day=e.date;
+ achIncrement(a,'matches');achIncrement(a,'match:'+g);
+ if(won){achIncrement(a,'wins');achIncrement(a,'win:'+g)}
+ a.current=won?achNumber(a.current)+1:0;
+ a.streaks[g]=won?achNumber(a.streaks[g])+1:0;
+ a.counts.winStreak=Math.max(achNumber(a.counts.winStreak),a.current);
+ a.counts['streak:'+g]=Math.max(achNumber(a.counts['streak:'+g]),a.streaks[g]);
+ if(typeof day==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(day)&&(!a.lastDay||day>a.lastDay)){a.lastDay=day;achIncrement(a,'activeDays')}
+}
+function achievementInit(s){
+ let a=s.achievements;
+ if(!a||a.schema!==1){
+  a={schema:1,counts:{},current:0,streaks:{},lastDay:null,claimed:[],collections:{}};
+  const past=s.history.filter(e=>e?.kind==='match').slice().sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  for(const e of past)achRound(a,e);
+  try{const p=JSON.parse(localStorage.getItem('cu-profile')||'{}');a.counts.matches=Math.max(achNumber(a.counts.matches),achNumber(p.games));a.counts.wins=Math.max(achNumber(a.counts.wins),achNumber(p.wins))}catch(_){}
+  a.counts.dailyClaim=(s.day?.quests||[]).filter(q=>q.claimed).length;
+  a.counts.weeklyClaim=(s.week?.quests||[]).filter(q=>q.claimed).length;
+  a.counts.chainComplete=Math.max(0,achNumber(s.chain?.level)-1);
+  if(ACH_SKILLS.some(x=>x[0]===s.chain?.metric))a.counts[s.chain.metric]=achNumber(s.chain.progress);
+  s.achievements=a;return a;
+ }
+ // Older accounts and recovered snapshots may omit individual fields.
+ if(!a.counts||typeof a.counts!=='object'||Array.isArray(a.counts))a.counts={};
+ if(!a.streaks||typeof a.streaks!=='object'||Array.isArray(a.streaks))a.streaks={};
+ if(!Array.isArray(a.claimed))a.claimed=[];
+ if(!a.collections||typeof a.collections!=='object'||Array.isArray(a.collections))a.collections={};
+ return a;
+}
+function achValue(s,metric){
+ if(metric.startsWith('owned:')){const type=metric.slice(6);return catalog.filter(x=>x.kind===type&&x.price>0&&s.owned.includes(x.id)).length}
+ return achNumber(s.achievements?.counts?.[metric]);
+}
+const achSetReward=x=>150+x.badges.length*5;
+const achStepReward=i=>[60,110,200][i]||0;
+function achCompletion(s,x){
+ let unlocked=0,claimed=0,ready=0;
+ const claims=new Set(s.achievements?.claimed||[]);
+ for(const b of x.badges){const got=claims.has(b.id),ok=got||achValue(s,b.metric)>=b.target;if(ok)unlocked++;if(got)claimed++;else if(ok)ready++}
+ return {unlocked,claimed,ready,total:x.badges.length,complete:unlocked===x.badges.length,collectionClaimed:!!s.achievements?.collections?.[x.id],reward:achSetReward(x)}
+}
+function achSummary(s){
+ let unlocked=0,claimed=0,ready=0,collections=0,complete=0,available=0;
+ for(const x of ACH_SETS){let v=achCompletion(s,x);unlocked+=v.unlocked;claimed+=v.claimed;ready+=v.ready;if(v.collectionClaimed)collections++;if(v.complete)complete++;if(v.complete&&!v.collectionClaimed)available++}
+ return {unlocked,claimed,ready,collections,complete,available,total:ACH_BADGES.length,setTotal:ACH_SETS.length};
+}
+function achClaim(setId,badgeId=null){
+ const x=ACH_SET_IDS[setId];if(setId!==null&&!x)return {ok:false,reward:0,count:0};
+ // One economic write per claim; always re-read the latest save before paying.
+ let s=state(),a=s.achievements,claimed=new Set(a.claimed),reward=0,count=0;
+ for(const b of (x?x.badges:ACH_BADGES)){if(badgeId&&badgeId!==b.id||claimed.has(b.id)||achValue(s,b.metric)<b.target)continue;claimed.add(b.id);reward+=b.reward;count++}
+ if(!count||!Number.isSafeInteger(s.coins+reward))return {ok:false,reward:0,count:0};
+ a.claimed=[...claimed];s.coins+=reward;write(s);return {ok:true,reward,count};
+}
+function achClaimCollection(id){
+ let x=ACH_SET_IDS[id];if(!x)return false;let s=state(),a=s.achievements;
+ if(!achCompletion(s,x).complete||a.collections[id]||!Number.isSafeInteger(s.coins+achSetReward(x)))return false;
+ // Claiming the set unlocks its fresh quest line. Past progress never advances it.
+ a.collections[id]={stage:0,progress:0};s.coins+=achSetReward(x);write(s);return true;
+}
+function achSpecial(s,id){
+ const x=ACH_SET_IDS[id],r=s.achievements?.collections?.[id];
+ if(!x||!r||!Number.isInteger(r.stage)||r.stage<0||r.stage>=x.steps.length)return null;
+ const step=x.steps[r.stage];
+ return {id,level:r.stage+1,metric:step.metric,target:step.target,progress:Math.min(achNumber(r.progress),step.target),reward:achStepReward(r.stage),game:achGame(step.metric),text:achText(step.metric,step.target),set:x};
+}
+function achGame(metric){
+ if(metric.includes(':')&&!metric.startsWith('owned:'))return metric.split(':')[1];
+ return ACH_SKILLS.find(x=>x[0]===metric)?.[4]||null;
+}
+function achSpecialList(s){return ACH_SETS.filter(x=>s.achievements?.collections?.[x.id]).map(x=>({set:x,stage:achNumber(s.achievements.collections[x.id].stage),active:achSpecial(s,x.id)}))}
+function achEvent(s,event){
+ let a=achievementInit(s),before={...a.counts},old=event.oldOwned||{},completed=[];
+ if(event.kind==='match')achRound(a,event);
+ else if(ACH_JOINED.has(event.kind))achIncrement(a,event.kind);
+ // Measure only newly earned values. Even when a step completes, the remaining
+ // amount does not spill into a later stage of that same line.
+ for(const [id,line] of Object.entries(a.collections)){
+  const q=achSpecial(s,id);if(!q)continue;
+  let delta=achValue(s,q.metric)-(q.metric.startsWith('owned:')?achNumber(old[q.metric]):achNumber(before[q.metric]));
+  if(delta<=0)continue;
+  line.progress=Math.min(q.target,achNumber(line.progress)+delta);
+  if(line.progress>=q.target){
+   if(!Number.isSafeInteger(s.coins+q.reward))continue;
+   s.coins+=q.reward;line.stage++;line.progress=0;
+   completed.push({period:'special',id:id+'-'+q.level,text:T(q.set.name,q.set.ru)+' · '+T('Stage ','Этап ')+q.level,reward:q.reward,auto:true});
+  }
+ }
+ const unlocked=[];
+ for(const metric of new Set([...Object.keys(a.counts),...Object.keys(old)])){
+  const prev=metric.startsWith('owned:')?achNumber(old[metric]):achNumber(before[metric]),now=achValue(s,metric);
+  if(now<=prev)continue;
+  for(const b of ACH_BY_METRIC[metric]||[])if(prev<b.target&&now>=b.target&&!a.claimed.includes(b.id))unlocked.push(b);
+ }
+ return {completed,unlocked};
+}
+function achNotify(result){
+ if(result?.completed?.length)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:result.completed}));
+ if(result?.unlocked?.length)window.dispatchEvent(new CustomEvent('cu-achievement-unlocked',{detail:result.unlocked.map(b=>({id:b.id,text:T(b.name,b.ru),reward:b.reward,icon:b.icon}))}));
+}
+const Achievements={sets:ACH_SETS,badges:ACH_BADGES,groups:SET_NAMES,tiers:ACH_TIERS,tiersRU:ACH_TIERS_RU,text:achText,value:achValue,summary:achSummary,completion:achCompletion,claim:achClaim,claimAll:()=>achClaim(null),claimCollection:achClaimCollection,special:achSpecial,specialList:achSpecialList,game:achGame,setReward:achSetReward,stepReward:achStepReward};
+
 function chainSpec(level){
  let tier=Math.floor((level-1)/CHAIN_TYPES.length),metric=CHAIN_TYPES[(level-1)%CHAIN_TYPES.length];
  let target={matches:1+2*tier,unoAction:3+2*tier,wins:1+tier,variety:Math.min(5,2+tier),durakDefend:3+3*tier,winVariety:Math.min(4,2+tier),solitaireFoundation:6+4*tier,fishBook:2+tier,wildEights:2+tier,winStreak:Math.min(3,2+Math.floor(tier/2))}[metric];
@@ -103,7 +296,7 @@ function questDestination(s,q,period){
 function chainLink(c){return questDestination(state(),c,'chain').href}
 function activeQuest(param){
  const s=state();if(param==='chain')return {q:s.chain,period:'chain',text:chainText(s.chain),progress:s.chain.progress};
- const [period,id]=String(param||'').split(':');if(!['day','week'].includes(period))return null;
+ const [period,id]=String(param||'').split(':');if(period==='special'){let q=achSpecial(s,id);return q?{q,period,text:q.text,progress:q.progress}:null}if(!['day','week'].includes(period))return null;
  const q=s[period].quests.find(x=>x.id===id);return q&&!q.claimed?{q,period,text:questText(q),progress:Math.min(q.target,progress(s,q,period))}:null;
 }
 function advanceChain(s,event){
@@ -122,18 +315,17 @@ function advanceChain(s,event){
 }
 function action(kind){
  if(!ACTIONS.includes(kind))return false;
- // The caller invokes this only after a legal human move has committed.
- let s=state();if(s.chain.metric!==kind)return false;
- let result=advanceChain(s,{kind});if(!result.changed)return false;
- write(s);if(result.completed)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:[result.completed]}));return true;
+ let s=state(),achievement=achEvent(s,{kind}),result=advanceChain(s,{kind});
+ if(result.completed){let more=achEvent(s,{kind:'chainComplete'});achievement.completed.push(...more.completed);achievement.unlocked.push(...more.unlocked)}
+ write(s);if(result.completed)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:[result.completed]}));achNotify(achievement);return !!result.changed;
 }
-function reset(s){normalizeChain(s);let p=preferred(s),cfg=policy(),recent=s.history.filter(e=>e.kind==='match'&&e.date>=new Date(Date.now()-14*86400000).toISOString().slice(0,10)).length,regular=recent>=8;const q=(id,metric,target,reward,game=null)=>({id,metric,target,reward:Math.round(reward*cfg.rewardPercent/100),game,claimed:false});let dailyTarget=cfg.daily==='relaxed'?2:cfg.daily==='challenge'?4:3;let daily=[q('d1','matches',1,50,p),q('d2','matches',Math.max(1,dailyTarget-1),75),q('d3','matchesOrWin',dailyTarget,100)];if(s.day?.id!==day()){s.day={id:day(),balanceVersion:2,quests:daily}}else if(s.day.balanceVersion!==2){let old=s.day.quests||[];s.day={id:day(),balanceVersion:2,quests:daily.map(x=>old.find(o=>o.id===x.id&&o.claimed)||x)};}if(s.week?.id!==week()){let n=cfg.weekly==='relaxed'?6:cfg.weekly==='challenge'?14:regular?10:8;let wins=cfg.weekly==='challenge'?6:cfg.weekly==='relaxed'?2:regular?4:3;s.week={id:week(),quests:[q('w1','matches',n,500),q('w2','wins',wins,650),q('w3','variety',cfg.weekly==='challenge'?4:3,750)]}}return s}function state(){let s=read(),before=JSON.stringify(s);reset(s);if(before!==JSON.stringify(s)||!localStorage.getItem(KEY))write(s);return s}function progress(s,q,period){let h=s.history.filter(e=>e.kind==='match'&&(period==='day'?e.date===s.day.id:e.date>=s.week.id)&&(!q.game||e.game===q.game));return q.metric==='matchesOrWin'?(h.some(e=>e.won)?q.target:h.length):q.metric==='wins'?h.filter(e=>e.won).length:q.metric==='variety'?new Set(h.map(e=>e.game)).size:h.length}function creditQuest(s,period,q){
+function reset(s){normalizeChain(s);let p=preferred(s),cfg=policy(),recent=s.history.filter(e=>e.kind==='match'&&e.date>=new Date(Date.now()-14*86400000).toISOString().slice(0,10)).length,regular=recent>=8;const q=(id,metric,target,reward,game=null)=>({id,metric,target,reward:Math.round(reward*cfg.rewardPercent/100),game,claimed:false});let dailyTarget=cfg.daily==='relaxed'?2:cfg.daily==='challenge'?4:3;let daily=[q('d1','matches',1,50,p),q('d2','matches',Math.max(1,dailyTarget-1),75),q('d3','matchesOrWin',dailyTarget,100)];if(s.day?.id!==day()){s.day={id:day(),balanceVersion:2,quests:daily}}else if(s.day.balanceVersion!==2){let old=s.day.quests||[];s.day={id:day(),balanceVersion:2,quests:daily.map(x=>old.find(o=>o.id===x.id&&o.claimed)||x)};}if(s.week?.id!==week()){let n=cfg.weekly==='relaxed'?6:cfg.weekly==='challenge'?14:regular?10:8;let wins=cfg.weekly==='challenge'?6:cfg.weekly==='relaxed'?2:regular?4:3;s.week={id:week(),quests:[q('w1','matches',n,500),q('w2','wins',wins,650),q('w3','variety',cfg.weekly==='challenge'?4:3,750)]}}achievementInit(s);return s}function state(){let s=read(),before=JSON.stringify(s);reset(s);if(before!==JSON.stringify(s)||!localStorage.getItem(KEY))write(s);return s}function progress(s,q,period){let h=s.history.filter(e=>e.kind==='match'&&(period==='day'?e.date===s.day.id:e.date>=s.week.id)&&(!q.game||e.game===q.game));return q.metric==='matchesOrWin'?(h.some(e=>e.won)?q.target:h.length):q.metric==='wins'?h.filter(e=>e.won).length:q.metric==='variety'?new Set(h.map(e=>e.game)).size:h.length}function creditQuest(s,period,q){
  q.claimed=true;s.coins+=q.reward;
  if(period==='day'&&s.day.quests.every(q=>q.claimed)&&s.lastDaily!==day()){
   let yesterday=new Date(Date.now()-86400000).toISOString().slice(0,10);s.streak=s.lastDaily===yesterday?s.streak+1:1;s.lastDaily=day();s.coins+=50;
  }
 }
-function claim(period,id){if(!['day','week'].includes(period))return false;let s=state(),q=s[period]?.quests.find(q=>q.id===id);if(!q||q.claimed||progress(s,q,period)<q.target)return false;creditQuest(s,period,q);write(s);return true}
+function claim(period,id){if(!['day','week'].includes(period))return false;let s=state(),q=s[period]?.quests.find(q=>q.id===id);if(!q||q.claimed||progress(s,q,period)<q.target)return false;creditQuest(s,period,q);let ach=achEvent(s,{kind:period==='day'?'dailyClaim':'weeklyClaim'});write(s);achNotify(ach);return true}
 // Pure preparation only: the cloud layer verifies the administrator and commits
 // the resulting snapshot. This helper never writes local or remote data.
 function prepareAdminChange(op){
@@ -160,5 +352,5 @@ function prepareAdminChange(op){
  if(!Number.isSafeInteger(s.coins)||s.coins<before)throw Error('Coin balance exceeds the supported limit.');
  return {state:s,added:s.coins-before,label};
 }
-function record(game,won,id,legacy=false){let s=state();if(s.history.some(e=>e.id===id))return false;const pending=['day','week'].flatMap(period=>s[period].quests.filter(q=>!q.claimed&&progress(s,q,period)<q.target).map(q=>({period,q})));s.history.push({kind:'match',game:group(String(game)),won:!!won,id:String(id),date:day()});let cutoff=new Date(Date.now()-35*86400000).toISOString().slice(0,10);s.history=s.history.filter(e=>e.date>=cutoff).slice(-700);s.coins+=won?25:10;const completed=pending.filter(({period,q})=>progress(s,q,period)>=q.target).map(({period,q})=>({period,id:q.id,text:questText(q),reward:q.reward}));const chainResult=advanceChain(s,{kind:'match',game:group(String(game)),won:!!won});if(chainResult.completed)completed.push(chainResult.completed);write(s);if(completed.length)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:completed}));if(!legacy){try{let p=JSON.parse(localStorage.getItem('cu-profile')||'{}');p.games=(Number(p.games)||0)+1;p.wins=(Number(p.wins)||0)+(won?1:0);localStorage.setItem('cu-profile',JSON.stringify(p))}catch(e){}}return true}function buy(id){let s=state(),x=byId[id];if(!x||owns(s,id)||s.coins<x.price)return false;s.coins-=x.price;s.owned.push(id);write(s);return true}function equip(kind,id){let s=state();if(id!=='original'&&!owns(s,(kind==='back'?'deck':kind)+':'+id))return false;if(!['deck','back','table','frame'].includes(kind))return false;s.equip[kind]=id;write(s);return true}function saveAvatar(a){let s=state();for(let k of Object.keys(parts))if(!owns(s,'part:'+k+':'+a[k]))return false;s.avatar={...a};write(s);return true}function questText(q){let name=q.game?' '+pretty(q.game):'';return q.metric==='matchesOrWin'?T('Finish '+q.target+' matches or win 1','Завершите '+q.target+' игр или выиграйте 1'):q.metric==='matches'?T('Finish '+q.target+name+' matches','Завершите '+q.target+' игр'+name):q.metric==='wins'?T('Win '+q.target+' matches','Выиграйте '+q.target+' игр'):T('Play '+q.target+' different game types','Сыграйте в '+q.target+' разных игр')}
-window.CUEconomy={KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,read,state,owns,buy,equip,saveAvatar,record,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange};})();
+function record(game,won,id,legacy=false){let s=state();if(s.history.some(e=>e.id===id))return false;const pending=['day','week'].flatMap(period=>s[period].quests.filter(q=>!q.claimed&&progress(s,q,period)<q.target).map(q=>({period,q})));s.history.push({kind:'match',game:group(String(game)),won:!!won,id:String(id),date:day()});let cutoff=new Date(Date.now()-35*86400000).toISOString().slice(0,10);s.history=s.history.filter(e=>e.date>=cutoff).slice(-700);s.coins+=won?25:10;const completed=pending.filter(({period,q})=>progress(s,q,period)>=q.target).map(({period,q})=>({period,id:q.id,text:questText(q),reward:q.reward}));const event={kind:'match',game:group(String(game)),won:!!won,date:day()},ach=achEvent(s,event),chainResult=advanceChain(s,event);if(chainResult.completed){completed.push(chainResult.completed);const more=achEvent(s,{kind:'chainComplete'});ach.completed.push(...more.completed);ach.unlocked.push(...more.unlocked)}write(s);achNotify(ach);if(completed.length)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:completed}));if(!legacy){try{let p=JSON.parse(localStorage.getItem('cu-profile')||'{}');p.games=(Number(p.games)||0)+1;p.wins=(Number(p.wins)||0)+(won?1:0);localStorage.setItem('cu-profile',JSON.stringify(p))}catch(e){}}return true}function buy(id){let s=state(),x=byId[id];if(!x||owns(s,id)||s.coins<x.price)return false;let metric='owned:'+x.kind,oldOwned={[metric]:achValue(s,metric)};s.coins-=x.price;s.owned.push(id);const a=achEvent(s,{kind:'purchase',oldOwned});write(s);achNotify(a);return true}function equip(kind,id){let s=state();if(id!=='original'&&!owns(s,(kind==='back'?'deck':kind)+':'+id))return false;if(!['deck','back','table','frame'].includes(kind))return false;s.equip[kind]=id;write(s);return true}function saveAvatar(a){let s=state();for(let k of Object.keys(parts))if(!owns(s,'part:'+k+':'+a[k]))return false;s.avatar={...a};write(s);return true}function questText(q){let name=q.game?' '+pretty(q.game):'';return q.metric==='matchesOrWin'?T('Finish '+q.target+' matches or win 1','Завершите '+q.target+' игр или выиграйте 1'):q.metric==='matches'?T('Finish '+q.target+name+' matches','Завершите '+q.target+' игр'+name):q.metric==='wins'?T('Win '+q.target+' matches','Выиграйте '+q.target+' игр'):T('Play '+q.target+' different game types','Сыграйте в '+q.target+' разных игр')}
+window.CUEconomy={Achievements,KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,read,state,owns,buy,equip,saveAvatar,record,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange};})();

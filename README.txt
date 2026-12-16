@@ -1,3 +1,9 @@
+CARD UNIVERSE v5.6.2 — Achievement Collections
+
+629 achievements (624 new plus the five original badges), organized into 31 themed collections. Earn badge rewards through normal gameplay and claim them individually, by collection, or all at once. Complete each collection, claim its one-time coin bonus, and unlock a separate three-stage special quest line. Special quest goals use new activity only, grant their rewards automatically, and remain in Quests until finished. Existing daily/weekly/endless quests are retained.
+
+Historical progress: lifetime match and win totals use the existing saved profile; game-specific milestones and days are seeded from the retained recent match history. Purchased cosmetics count immediately. Action and quest counts that were not retained historically start from available recent data and count all future qualifying moves/claims. Practice and modified admin matches remain excluded from normal match rewards. All progress and claimed rewards are stored in the existing cloud-save economy snapshot. No Firestore rule changes are required.
+
 CARD UNIVERSE v5.6.1 — Profile & Quests
 
 Six bottom tabs: Home, Cards, UNO, Party, Quests, Profile. Settings are now accessed using the gear at the upper-right of Profile. Quests have their own screen and preserve existing daily/weekly/infinite progress. The avatar, collection, stats and achievements remain on Profile. Settings retains account, cloud save, language, motion, help and admin access. Existing saves, inventory, coins, party names and database rules are unchanged.

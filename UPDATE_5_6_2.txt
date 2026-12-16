@@ -1,0 +1,4 @@
+CARD UNIVERSE v5.6.2
+Achievement Collections
+
+Extract and upload the update files to your GitHub Pages repository root, replacing existing files. This cumulative delta works on both 5.6.0 and 5.6.1; use the full ZIP if your installed version is older. Open Profile > Collection > Achievements to view 629 badges and 31 collections. Earn and claim coins; claim a finished set to unlock its three-stage special quest line. All existing account information, coins and purchases remain in the same save. Firestore rules do not need to change. Reload the app after deployment.
