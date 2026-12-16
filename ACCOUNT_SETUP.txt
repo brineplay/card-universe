@@ -1,8 +1,8 @@
-CARD UNIVERSE 5.5.8 — AUTOMATIC ACCOUNT SYNC
+CARD UNIVERSE 5.5.9 — AUTOMATIC ACCOUNT SYNC
 
 Keep your existing Firebase project, account-config.js and Firestore database. If the v5.5 firestore.rules are already published, no new rules are needed. For a new setup, enable Email/Password and Google authentication, authorize your website domain and publish the included firestore.rules.
 
-Upload the update files to your repository root, replacing matching files. Open the app online, reload, and verify version 5.5.8. Sign in using your existing verified account on each device. The latest cloud save loads automatically, and changes are saved automatically; redisplaying a page or reconnecting checks the server again. The Account page offers optional Sync now and Reload cloud progress buttons.
+Upload the update files to your repository root, replacing matching files. Open the app online, reload, and verify version 5.5.9. Sign in using your existing verified account on each device. The latest cloud save loads automatically, and changes are saved automatically; redisplaying a page or reconnecting checks the server again. The Account page offers optional Sync now and Reload cloud progress buttons.
 
 Coins, owned and equipped cosmetics, avatar, profile, quests, saved scores, language and motion/card-layout settings sync. Live match state and chat are not synced. When two devices have overlapping unsynced changes, the existing cloud save is preferred and up to six local recovery snapshots are retained on that browser; download the latest account-specific copy from Account. If a recovery copy cannot be stored, sync pauses rather than replacing local data. Recovery files are private; do not publish them in GitHub.
 

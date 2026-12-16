@@ -1,0 +1,17 @@
+CARD UNIVERSE 5.5.9 — COACH MAX ACADEMY
+
+NEW
+- Coach Max portrait, generated using Max's supplied photo as a reference (the original photo is not distributed).
+- 29 full mode-specific tutorials with 4 rule topics each and 66 interactive exercises. 62 exercises validate actual engine actions; three Solitaire moves and one solo UNO call are guided visual exercises.
+- Calculated hands, valid/invalid feedback, solution hints, and practice rounds against the Max bot (with additional training bots when required by a game's player count).
+- Practice for all 28 multiplayer-capable modes uses the existing shared PartyEngine. Seeded training deals do not change normal game's random shuffling. Shared-engine practice uses its digital house variations and automatic UNO calls; solo manual UNO calls are explained in the lessons.
+- Klondike uses a fully solvable deterministic deal with Coach Max's hints; its practice is not a versus game.
+- First-time mode invitations, Rules links, a home menu lesson catalog, replay/resume normal game links.
+- Tutorial/practice progress saved as optional data inside the existing account profile (no new cloud schema or Firestore rules).
+- Offline cache includes all tutorial code, portrait and styles.
+
+INSTALL
+Extract the update ZIP over the existing 5.5.8 repository root, leaving other files intact. Reload online and verify 5.5.9. No changes to account-config.js or firestore.rules. The full ZIP contains all app assets.
+
+TESTS
+All 29 mode tutorial UI flows and 66 questions were exercised with a DOM test harness, all 28 shared-engine practice games simulated, entire 52-card Klondike practice completed, first-time prompt and repeat suppression verified, no game-stat/economy reward changes from training. Previous profile, cloud, admin, quest, cosmetic and table tests passed. No physical phone or live Firebase account testing was performed. Actual mobile layout should be checked on deployment.
