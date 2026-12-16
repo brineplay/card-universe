@@ -1,0 +1,6 @@
+CARD UNIVERSE v5.5.12
+- No separate admin practice mode or consent step. Verified admin hosts have direct tools in normal online games.
+- Revealing hands or opening the deck picker marks that round as unranked and notifies players; no rewards/stats/championship points. Next round is normal.
+- Tools require peers running v5.5.11 or later. Normal play still works with old versions.
+- All existing account data, purchases, tutorial content and gift functions are preserved.
+- Firestore rules are unchanged from v5.5.10. Upload included files to your existing GitHub repository.

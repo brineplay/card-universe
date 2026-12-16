@@ -1,8 +1,8 @@
-CARD UNIVERSE v5.5.11 — Play & Learn with Coach Max
+CARD UNIVERSE v5.5.12 — In-match Admin Tools
 
 The main tutorial now takes the player directly into a guided match. Max names cards in plain language, explains the next move, and highlights the exact card or button to press. The 28 multiplayer modes use deterministic full winning deals; Solitaire uses its calculated 52-card guide. Follow the highlighted path to win. After the first guided win, future visits open free play against Max (other bots join games that require more than two people). Replay the guide or review the optional rules and examples at any time. Practice does not affect coins, wins, or quests. Existing coach progress is retained; new guided wins are saved in the existing owner-scoped profile.
 
-ADMIN PARTY PRACTICE: in the verified administrator panel, open Admin party, create an online room and enable Admin practice in the lobby. All human participants need v5.5.11+ and must agree before play. The host may view the hands locally or select a real remaining deck card to add to their own hand on their turn. Modes with no draw pile cannot add cards. This visibly marked practice mode records no external wins, coins or quests.
+IN-MATCH ADMIN TOOLS: Host an ordinary online party with the verified administrator account. The tools appear during the match without any special mode, toggle or consent. Viewing hands or opening the real deck picker marks only that round as modified and visibly unranked, excluding it from wins, quests, coins and championship scoring. Next round returns to normal. All human players need v5.5.11+ for the admin tools to work; ordinary play is unaffected. Cards can only be taken on your turn if a draw pile exists.
 
 Party gifts, account sync, cosmetics, prior purchases and gameplay remain in place. Firestore rules are unchanged from v5.5.10. If not already published, publish the included rules. Tutorial content is English; existing app language settings remain available.
 
