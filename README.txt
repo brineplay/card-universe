@@ -1,3 +1,9 @@
+CARD UNIVERSE v5.6.3 — Reward Save Hotfix
+
+Signed-in achievement, collection and daily/weekly quest claims now use one confirmed Firestore transaction. The server stores claim receipts and the coin balance together; the interface displays success only after the transaction succeeds. The same reward cannot be paid twice on concurrent devices. Guest claims still save locally. The existing daily/weekly/endless and special quest progression remains in place.
+
+Persistent receipts mirror claim flags and completed collection quest stages without crediting coins again. A previous owner-matched cloud-confirmed record, or an exact matching recovery snapshot, can repair missing reward flags. A missing or ambiguous historical payout cannot be determined from the app code alone. If the old reward was credited but reportedly disappeared from the cabinet, verify balance before attempting a new claim. No Firestore rules changes are required. Reopen the app after deployment. Do not clear browser storage.
+
 CARD UNIVERSE v5.6.2 — Achievement Collections
 
 629 achievements (624 new plus the five original badges), organized into 31 themed collections. Earn badge rewards through normal gameplay and claim them individually, by collection, or all at once. Complete each collection, claim its one-time coin bonus, and unlock a separate three-stage special quest line. Special quest goals use new activity only, grant their rewards automatically, and remain in Quests until finished. Existing daily/weekly/endless quests are retained.

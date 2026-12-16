@@ -3,11 +3,32 @@
 const E=window.CUEconomy,A=E?.Achievements;if(!A)return;
 const T=E.T,$=id=>document.getElementById(id),safe=v=>String(v).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const n=v=>Number(v).toLocaleString(T('en-US','ru-RU')),label=x=>T(x.name,x.ru);
-let selected=null,filter='all',search='',badgeFilter='all',onChange=()=>{},announce=()=>{};
+let selected=null,filter='all',search='',badgeFilter='all',onChange=()=>{},announce=()=>{},claimBusy=false,claimNotice='';
 const track=(v,max)=>'<div class="ach-track" role="progressbar" aria-label="'+T('Progress','Прогресс')+'" aria-valuemin="0" aria-valuemax="'+max+'" aria-valuenow="'+Math.min(max,v)+'"><i style="width:'+Math.min(100,v/max*100)+'%"></i></div>';
 const medal=(icon,tier=0,unlocked=true,mini=false)=>'<span aria-hidden="true" class="ach-medal ach-tier-'+tier+(unlocked?'':' ach-locked')+(mini?' ach-mini':'')+'"><span>'+safe(icon)+'</span></span>';
-function btn(text,fn,klass='ach-btn'){let b=document.createElement('button');b.type='button';b.className=klass;b.textContent=text;b.addEventListener('click',fn);return b}
-function claim(set,id){let r=id==='all-global'?A.claimAll():A.claim(set,id);if(r.ok){announce('+'+n(r.reward)+' 🪙 · '+n(r.count)+' '+T('rewards claimed','наград получено'));onChange()}else onChange()}
+function btn(text,fn,klass='ach-btn'){let b=document.createElement('button');b.type='button';b.className=klass;b.textContent=text;b.addEventListener('click',fn);if(klass.includes('ach-gold')){b.dataset.rewardClaim='';b.disabled=claimBusy}return b}
+function claimStatus(){
+ const box=$('achClaimStatus');if(!box)return;
+ const cloud=window.CUCloud,kind=cloud?.state?.kind;
+ const label=claimBusy?T('Saving reward to your account…','Сохраняем награду в аккаунт…'):claimNotice||
+  (kind==='saved'?T('☁ Account rewards synced','☁ Награды синхронизированы'):kind==='guest'?T('Rewards save on this device','Награды сохраняются на устройстве'):kind==='offline'||kind==='denied'?T('Account is offline. Reconnect to claim cloud rewards.','Аккаунт не в сети. Подключитесь для получения наград.'):T('☁ Connecting to account…','☁ Подключение к аккаунту…'));
+ box.textContent=label;box.dataset.busy=String(claimBusy);
+ for(const b of document.querySelectorAll('[data-reward-claim]'))b.disabled=claimBusy;
+}
+async function claimOperation(op){
+ if(claimBusy)return;
+ claimBusy=true;claimNotice='';claimStatus();
+ let r;try{r=window.CUCloud?.claimReward?await window.CUCloud.claimReward(op):E.claimRewardLocal(op)}catch(e){r={ok:false,message:e?.message||T('Could not save reward.','Не удалось сохранить награду.')}}
+ claimBusy=false;
+ if(r.ok){
+  claimNotice='✓ '+(r.cloud?T('Saved to cloud account','Сохранено в облаке'):T('Saved on this device','Сохранено на устройстве'))+' · +'+n(r.reward)+' 🪙';
+  announce(claimNotice+(op.type==='collection'?' · '+T('Special quests unlocked!','Особые задания открыты!'):''))
+ }else{
+  claimNotice=r.message||T('Reward unavailable. Refresh and try again.','Награда недоступна. Повторите попытку.');announce(claimNotice)
+ }
+ onChange();claimStatus();
+}
+function claim(set,id){return claimOperation({type:'badge',setId:id==='all-global'?null:set,badgeId:id==='all-global'?null:id})}
 function profile(){
  let root=$('achievements');if(!root)return;
  let s=E.state(),v=A.summary(s);
@@ -47,7 +68,7 @@ function details(root,s,x){
  const setClaim=$('achSetClaim');
  if(v.collectionClaimed){
   let a=document.createElement('a');a.href='club.html#quests';a.className='ach-btn ach-gold';a.textContent='✓ '+T('View special quests','Особые задания');setClaim.append(a)
- }else if(v.complete)setClaim.append(btn(T('Claim reward & unlock quests','Получить награду и задания'),()=>{if(A.claimCollection(x.id))announce('+'+n(v.reward)+' 🪙 · '+T('Special quest line unlocked!','Особые задания открыты!'));onChange()},'ach-btn ach-gold'));
+ }else if(v.complete)setClaim.append(btn(T('Claim reward & unlock quests','Получить награду и задания'),()=>claimOperation({type:'collection',id:x.id}),'ach-btn ach-gold'));
  else {let p=document.createElement('span');p.className='ach-muted';p.textContent='🔒 '+n(v.total-v.unlocked)+' '+T('badges left','значков осталось');setClaim.append(p)}
  if(v.ready)$('achDetailActions').append(btn('🪙 '+T('Claim all ready rewards','Получить готовые награды')+' ('+v.ready+')',()=>claim(x.id),'ach-btn ach-gold'));
  function badges(){
@@ -70,7 +91,7 @@ function details(root,s,x){
 }
 function render(root,s,refresh,toast){
  onChange=refresh;announce=toast;
- const x=A.sets.find(x=>x.id===selected);if(x)details(root,s,x);else overview(root,s);
+ const x=A.sets.find(x=>x.id===selected);if(x)details(root,s,x);else overview(root,s);let status=document.createElement('p');status.id='achClaimStatus';status.className='ach-claim-status';status.setAttribute('role','status');root.prepend(status);claimStatus();
 }
 function special(root,s){
  const panel=document.createElement('section');panel.className='club-panel ach-special-panel';
@@ -88,6 +109,6 @@ function special(root,s){
  }
  root.append(panel);
 }
-window.CUAchievementsUI={render,profile,special,reset};
+window.CUAchievementsUI={render,profile,special,reset};window.addEventListener('cu-cloud-status',claimStatus);
 if($('achievements')){profile();window.addEventListener('cu-economy-change',profile);window.addEventListener('cu-cloud-applied',profile);window.addEventListener('app-language',profile);window.addEventListener('pageshow',profile)}
 })();

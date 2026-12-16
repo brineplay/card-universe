@@ -33,7 +33,7 @@ const partNamesRU={
  clothesColor:['Исходный','Уголь','Кремовый','Синий','Бордо','Лесной','Сланец','Песочный','Лаванда','Роза'],
  details:['Нет','Веснушки','Родинка','Румянец','Макияж','Подводка']
 };
-const defaultAvatar=Object.fromEntries(Object.keys(parts).map(k=>[k,0]));const catalog=[...styles.map((id,i)=>({id:'deck:'+id,kind:'deck',name:['Matte Black','Classic Casino','Gold Luxury','Neon Cyber','Dark Marble','Rustic Engraving','Frosted Silver','Royal Sapphire','Rose Gold','Aurora Prism'][i],ru:['Матовый чёрный','Классика','Золотой люкс','Неон','Тёмный мрамор','Гравюра','Матовое серебро','Королевский сапфир','Розовое золото','Северное сияние'][i],price:[450,0,1300,850,950,700,550,800,750,1100][i]})),...tables.map((id,i)=>({id:'table:'+id,kind:'table',name:['Green Felt','Dark Walnut','Black Leather','Emerald Casino','Blue Felt','White Marble','Burgundy Felt','Royal Velvet','Carbon Fiber','Slate Stone','Honey Oak','Midnight Denim'][i],ru:['Зелёный фетр','Орех','Чёрная кожа','Изумруд','Синий фетр','Белый мрамор','Бордовый фетр','Королевский бархат','Карбон','Сланец','Медовый дуб','Тёмный деним'][i],price:[0,500,650,1000,400,850,350,650,800,500,550,400][i]})),...['Silver','Gold','Emerald','Ruby','Ice','Fire','Neon','Royal','Wood','Black Metal','Cosmic','Celestial'].map((name,i)=>({id:'frame:'+i,kind:'frame',name,ru:['Серебро','Золото','Изумруд','Рубин','Лёд','Огонь','Неон','Корона','Дерево','Металл','Космос','Легенда'][i],price:[0,250,450,500,550,650,650,950,350,450,900,1300][i]}))];for(let [k,names] of Object.entries(parts))names.forEach((name,i)=>catalog.push({id:'part:'+k+':'+i,kind:'part',part:k,index:i,name,ru:partNamesRU[k][i],price:i<free[k]?0:100+Math.floor(i/2)*75}));const byId=Object.fromEntries(catalog.map(x=>[x.id,x]));const day=()=>new Date().toISOString().slice(0,10);const week=()=>{let d=new Date(day()+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10)};const init=()=>({version:1,coins:300,owned:[],equip:{deck:'original',back:'original',table:'original',frame:'0'},avatar:{...defaultAvatar},history:[],day:null,week:null,streak:0,lastDaily:null,chain:null});function read(){let s=init();try{let a=JSON.parse(localStorage.getItem(KEY)||'null');if(a&&a.version===1){Object.assign(s,a);s.equip={...init().equip,...a.equip};s.avatar=Object.fromEntries(Object.entries(parts).map(([k,list])=>[k,Number.isInteger(a.avatar?.[k])&&a.avatar[k]>=0&&a.avatar[k]<list.length?a.avatar[k]:0]));s.history=Array.isArray(a.history)?a.history:[];s.owned=Array.isArray(a.owned)?a.owned:[];s.coins=Math.max(0,Math.floor(Number(a.coins)||0))}}catch(e){}return s}function write(s){localStorage.setItem(KEY,JSON.stringify(s));window.dispatchEvent(new CustomEvent('cu-economy-change'))}const owns=(s,id)=>!!byId[id]&&(byId[id].price===0||s.owned.includes(id));function preferred(s){let counts={};for(let e of s.history)if(e.kind==='match')counts[e.game]=(counts[e.game]||0)+1;if(!Object.keys(counts).length){for(let i=0;i<localStorage.length;i++){let k=localStorage.key(i),m=/^card-universe-score-v1:([a-z0-9-]+):/.exec(k||'');if(m)try{counts[group(m[1])]=(counts[group(m[1])]||0)+(Number(JSON.parse(localStorage.getItem(k)).rounds)||0)}catch(e){}}}return Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0]||'durak'}const pretty=g=>({durak:'Durak',uno:'UNO',eights:'Crazy Eights',fish:'Go Fish',war:'War',ochko:'21',blackjack:'Blackjack',nine:'Devyatka',akulina:'Akulina',thousand:'1000',solitaire:'Solitaire',cheat:'Cheat',president:'President',hearts:'Hearts',spades:'Spades',rummy:'Rummy','101':'101'}[g]||g);function group(g){return g.startsWith('durak')?'durak':['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos'].includes(g)?'uno':g}const POLICY_KEY='cu-public-policy-v1';const DEFAULT_POLICY={daily:'balanced',weekly:'balanced',rewardPercent:100,announcement:''};function policy(){try{let v=JSON.parse(localStorage.getItem(POLICY_KEY)||'null')?.data||{};return {...DEFAULT_POLICY,daily:['relaxed','balanced','challenge'].includes(v.daily)?v.daily:'balanced',weekly:['relaxed','balanced','challenge'].includes(v.weekly)?v.weekly:'balanced',rewardPercent:[75,100,125,150].includes(v.rewardPercent)?v.rewardPercent:100,announcement:typeof v.announcement==='string'?v.announcement.slice(0,240):''}}catch(_){return {...DEFAULT_POLICY}}}// Endless quests: each cycle covers ten distinct skills. Targets grow per cycle,
+const defaultAvatar=Object.fromEntries(Object.keys(parts).map(k=>[k,0]));const catalog=[...styles.map((id,i)=>({id:'deck:'+id,kind:'deck',name:['Matte Black','Classic Casino','Gold Luxury','Neon Cyber','Dark Marble','Rustic Engraving','Frosted Silver','Royal Sapphire','Rose Gold','Aurora Prism'][i],ru:['Матовый чёрный','Классика','Золотой люкс','Неон','Тёмный мрамор','Гравюра','Матовое серебро','Королевский сапфир','Розовое золото','Северное сияние'][i],price:[450,0,1300,850,950,700,550,800,750,1100][i]})),...tables.map((id,i)=>({id:'table:'+id,kind:'table',name:['Green Felt','Dark Walnut','Black Leather','Emerald Casino','Blue Felt','White Marble','Burgundy Felt','Royal Velvet','Carbon Fiber','Slate Stone','Honey Oak','Midnight Denim'][i],ru:['Зелёный фетр','Орех','Чёрная кожа','Изумруд','Синий фетр','Белый мрамор','Бордовый фетр','Королевский бархат','Карбон','Сланец','Медовый дуб','Тёмный деним'][i],price:[0,500,650,1000,400,850,350,650,800,500,550,400][i]})),...['Silver','Gold','Emerald','Ruby','Ice','Fire','Neon','Royal','Wood','Black Metal','Cosmic','Celestial'].map((name,i)=>({id:'frame:'+i,kind:'frame',name,ru:['Серебро','Золото','Изумруд','Рубин','Лёд','Огонь','Неон','Корона','Дерево','Металл','Космос','Легенда'][i],price:[0,250,450,500,550,650,650,950,350,450,900,1300][i]}))];for(let [k,names] of Object.entries(parts))names.forEach((name,i)=>catalog.push({id:'part:'+k+':'+i,kind:'part',part:k,index:i,name,ru:partNamesRU[k][i],price:i<free[k]?0:100+Math.floor(i/2)*75}));const byId=Object.fromEntries(catalog.map(x=>[x.id,x]));const day=()=>new Date().toISOString().slice(0,10);const week=()=>{let d=new Date(day()+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));return d.toISOString().slice(0,10)};const init=()=>({version:1,coins:300,owned:[],equip:{deck:'original',back:'original',table:'original',frame:'0'},avatar:{...defaultAvatar},history:[],day:null,week:null,streak:0,lastDaily:null,chain:null});function read(raw){let s=init();try{let a=JSON.parse(raw===undefined?(localStorage.getItem(KEY)||'null'):(raw||'null'));if(a&&a.version===1){Object.assign(s,a);s.equip={...init().equip,...a.equip};s.avatar=Object.fromEntries(Object.entries(parts).map(([k,list])=>[k,Number.isInteger(a.avatar?.[k])&&a.avatar[k]>=0&&a.avatar[k]<list.length?a.avatar[k]:0]));s.history=Array.isArray(a.history)?a.history:[];s.owned=Array.isArray(a.owned)?a.owned:[];s.coins=Math.max(0,Math.floor(Number(a.coins)||0))}}catch(e){}return s}function write(s){rewardReceipts(s);localStorage.setItem(KEY,JSON.stringify(s));window.dispatchEvent(new CustomEvent('cu-economy-change'))}const owns=(s,id)=>!!byId[id]&&(byId[id].price===0||s.owned.includes(id));function preferred(s){let counts={};for(let e of s.history)if(e.kind==='match')counts[e.game]=(counts[e.game]||0)+1;if(!Object.keys(counts).length){for(let i=0;i<localStorage.length;i++){let k=localStorage.key(i),m=/^card-universe-score-v1:([a-z0-9-]+):/.exec(k||'');if(m)try{counts[group(m[1])]=(counts[group(m[1])]||0)+(Number(JSON.parse(localStorage.getItem(k)).rounds)||0)}catch(e){}}}return Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0]||'durak'}const pretty=g=>({durak:'Durak',uno:'UNO',eights:'Crazy Eights',fish:'Go Fish',war:'War',ochko:'21',blackjack:'Blackjack',nine:'Devyatka',akulina:'Akulina',thousand:'1000',solitaire:'Solitaire',cheat:'Cheat',president:'President',hearts:'Hearts',spades:'Spades',rummy:'Rummy','101':'101'}[g]||g);function group(g){return g.startsWith('durak')?'durak':['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos'].includes(g)?'uno':g}const POLICY_KEY='cu-public-policy-v1';const DEFAULT_POLICY={daily:'balanced',weekly:'balanced',rewardPercent:100,announcement:''};function policy(){try{let v=JSON.parse(localStorage.getItem(POLICY_KEY)||'null')?.data||{};return {...DEFAULT_POLICY,daily:['relaxed','balanced','challenge'].includes(v.daily)?v.daily:'balanced',weekly:['relaxed','balanced','challenge'].includes(v.weekly)?v.weekly:'balanced',rewardPercent:[75,100,125,150].includes(v.rewardPercent)?v.rewardPercent:100,announcement:typeof v.announcement==='string'?v.announcement.slice(0,240):''}}catch(_){return {...DEFAULT_POLICY}}}// Endless quests: each cycle covers ten distinct skills. Targets grow per cycle,
  // with sensible caps on diversity and consecutive-win requirements.
 const CHAIN_TYPES=['matches','unoAction','wins','variety','durakDefend','winVariety','solitaireFoundation','fishBook','wildEights','winStreak'];
 const GAMES=['durak','uno','eights','fish','war','ochko','blackjack','nine','akulina','thousand','solitaire','cheat','president','hearts','spades','rummy','101'];
@@ -175,20 +175,8 @@ function achSummary(s){
  for(const x of ACH_SETS){let v=achCompletion(s,x);unlocked+=v.unlocked;claimed+=v.claimed;ready+=v.ready;if(v.collectionClaimed)collections++;if(v.complete)complete++;if(v.complete&&!v.collectionClaimed)available++}
  return {unlocked,claimed,ready,collections,complete,available,total:ACH_BADGES.length,setTotal:ACH_SETS.length};
 }
-function achClaim(setId,badgeId=null){
- const x=ACH_SET_IDS[setId];if(setId!==null&&!x)return {ok:false,reward:0,count:0};
- // One economic write per claim; always re-read the latest save before paying.
- let s=state(),a=s.achievements,claimed=new Set(a.claimed),reward=0,count=0;
- for(const b of (x?x.badges:ACH_BADGES)){if(badgeId&&badgeId!==b.id||claimed.has(b.id)||achValue(s,b.metric)<b.target)continue;claimed.add(b.id);reward+=b.reward;count++}
- if(!count||!Number.isSafeInteger(s.coins+reward))return {ok:false,reward:0,count:0};
- a.claimed=[...claimed];s.coins+=reward;write(s);return {ok:true,reward,count};
-}
-function achClaimCollection(id){
- let x=ACH_SET_IDS[id];if(!x)return false;let s=state(),a=s.achievements;
- if(!achCompletion(s,x).complete||a.collections[id]||!Number.isSafeInteger(s.coins+achSetReward(x)))return false;
- // Claiming the set unlocks its fresh quest line. Past progress never advances it.
- a.collections[id]={stage:0,progress:0};s.coins+=achSetReward(x);write(s);return true;
-}
+function achClaim(setId,badgeId=null){return claimRewardLocal({type:'badge',setId,badgeId})}
+function achClaimCollection(id){return claimRewardLocal({type:'collection',id}).ok}
 function achSpecial(s,id){
  const x=ACH_SET_IDS[id],r=s.achievements?.collections?.[id];
  if(!x||!r||!Number.isInteger(r.stage)||r.stage<0||r.stage>=x.steps.length)return null;
@@ -229,6 +217,84 @@ function achNotify(result){
  if(result?.completed?.length)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:result.completed}));
  if(result?.unlocked?.length)window.dispatchEvent(new CustomEvent('cu-achievement-unlocked',{detail:result.unlocked.map(b=>({id:b.id,text:T(b.name,b.ru),reward:b.reward,icon:b.icon}))}));
 }
+// Durable reward receipts share the same atomic save as the wallet. A receipt
+// repairs only claim flags; it never adds coins when it is replayed.
+function rewardReceipts(s){
+ const r=s.rewardReceipts&&s.rewardReceipts.schema===1?s.rewardReceipts:{schema:1,badges:[],collections:{},day:null,week:null};
+ const a=s.achievements;
+ if(!a)return r;
+ const bids=new Set([...(Array.isArray(r.badges)?r.badges:[]),...(Array.isArray(a.claimed)?a.claimed:[])].filter(id=>!!ACH_IDS[id]));
+ r.badges=[...bids].sort();a.claimed=[...r.badges];
+ const sets={};
+ const add=(id,v)=>{
+  const x=ACH_SET_IDS[id];if(!x||!v||!Number.isInteger(v.stage)||v.stage<0||v.stage>x.steps.length)return;
+  const stage=v.stage,progress=stage===x.steps.length?0:Math.min(achNumber(v.progress),x.steps[stage].target-1);
+  const old=sets[id];if(!old||stage>old.stage||stage===old.stage&&progress>old.progress)sets[id]={stage,progress};
+ };
+ for(const [id,v] of Object.entries(r.collections||{}))add(id,v);
+ for(const [id,v] of Object.entries(a.collections||{}))add(id,v);
+ r.collections=Object.fromEntries(Object.keys(sets).sort().map(id=>[id,sets[id]]));
+ a.collections=Object.fromEntries(Object.entries(r.collections).map(([id,v])=>[id,{...v}]));
+ for(const period of ['day','week']){
+  const group=s[period];if(!group?.id||!Array.isArray(group.quests))continue;
+  const ids=new Set(r[period]?.id===group.id&&Array.isArray(r[period].ids)?r[period].ids:[]);
+  for(const q of group.quests)if(q.claimed)ids.add(q.id);
+  for(const q of group.quests)if(ids.has(q.id))q.claimed=true;
+  r[period]={id:group.id,ids:group.quests.filter(q=>ids.has(q.id)).map(q=>q.id).sort()};
+ }
+ s.rewardReceipts=r;return r;
+}
+// Recover reward flags from a pre-hotfix, owner-matched copy only if the entire
+// economic snapshot (including coin balance) matches except for reward flags.
+// A different balance or activity is ambiguous and is never silently merged.
+function recoverRewardReceipts(currentRaw,previousRaw,confirmed=false){
+ try{
+  const current=JSON.parse(currentRaw),previous=JSON.parse(previousRaw);
+  if(current?.version!==1||previous?.version!==1||!previous.achievements&&!previous.rewardReceipts)return null;
+  if(!current.achievements&&!confirmed)return null;
+  const canonicalValue=v=>v===null||typeof v!=='object'?v:Array.isArray(v)?v.map(canonicalValue):Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonicalValue(v[k])]));
+  function fingerprint(v){let x=JSON.parse(JSON.stringify(v));delete x.rewardReceipts;delete x.achievements.claimed;delete x.achievements.collections;for(const p of ['day','week'])for(const q of x[p]?.quests||[])delete q.claimed;return JSON.stringify(canonicalValue(x))}
+  if(!confirmed&&fingerprint(current)!==fingerprint(previous))return null;
+  achievementInit(current);achievementInit(previous);rewardReceipts(current);rewardReceipts(previous);
+  const before=JSON.stringify(current.rewardReceipts);
+  current.achievements.claimed.push(...previous.rewardReceipts.badges);
+  for(const [id,v] of Object.entries(previous.rewardReceipts.collections)){const old=current.achievements.collections[id];if(!old||v.stage>old.stage||v.stage===old.stage&&v.progress>old.progress)current.achievements.collections[id]={...v}}
+  for(const p of ['day','week'])if(current[p]?.id===previous.rewardReceipts[p]?.id){const ids=new Set(previous.rewardReceipts[p].ids);for(const q of current[p].quests)if(ids.has(q.id))q.claimed=true}
+  rewardReceipts(current);
+  return before===JSON.stringify(current.rewardReceipts)?null:JSON.stringify(current);
+ }catch(_){return null}
+}
+function prepareRewardClaim(op,raw){
+ const s=reset(read(raw)),a=s.achievements,before=s.coins;
+ const fail=()=>({ok:false,count:0,reward:0,message:'This reward is not available or was already claimed.'});
+ let count=0,achievement=null;
+ if(op?.type==='badge'){
+  const set=op.setId===null?null:ACH_SET_IDS[op.setId];
+  if(op.setId!==null&&!set)return fail();
+  const claimed=new Set(a.claimed);
+  for(const b of set?set.badges:ACH_BADGES){
+   if(op.badgeId&&op.badgeId!==b.id||claimed.has(b.id)||achValue(s,b.metric)<b.target)continue;
+   claimed.add(b.id);s.coins+=b.reward;count++;
+  }
+  if(!count)return fail();a.claimed=[...claimed];
+ }else if(op?.type==='collection'){
+  const x=ACH_SET_IDS[op.id];if(!x||!achCompletion(s,x).complete||a.collections[op.id])return fail();
+  a.collections[op.id]={stage:0,progress:0};s.coins+=achSetReward(x);count=1;
+ }else if(op?.type==='quest'){
+  if(!['day','week'].includes(op.period)||op.periodId&&op.periodId!==s[op.period]?.id)return fail();
+  const q=s[op.period]?.quests.find(q=>q.id===op.id);
+  if(!q||q.claimed||progress(s,q,op.period)<q.target)return fail();
+  creditQuest(s,op.period,q);achievement=achEvent(s,{kind:op.period==='day'?'dailyClaim':'weeklyClaim'});count=1;
+ }else return fail();
+ if(!Number.isSafeInteger(s.coins)||s.coins<before)return fail();
+ rewardReceipts(s);
+ return {ok:true,count,reward:s.coins-before,state:s,achievement};
+}
+function claimRewardLocal(op){
+ const r=prepareRewardClaim(op);if(!r.ok)return r;
+ write(r.state);achNotify(r.achievement);return {ok:true,count:r.count,reward:r.reward};
+}
+
 const Achievements={sets:ACH_SETS,badges:ACH_BADGES,groups:SET_NAMES,tiers:ACH_TIERS,tiersRU:ACH_TIERS_RU,text:achText,value:achValue,summary:achSummary,completion:achCompletion,claim:achClaim,claimAll:()=>achClaim(null),claimCollection:achClaimCollection,special:achSpecial,specialList:achSpecialList,game:achGame,setReward:achSetReward,stepReward:achStepReward};
 
 function chainSpec(level){
@@ -319,13 +385,13 @@ function action(kind){
  if(result.completed){let more=achEvent(s,{kind:'chainComplete'});achievement.completed.push(...more.completed);achievement.unlocked.push(...more.unlocked)}
  write(s);if(result.completed)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:[result.completed]}));achNotify(achievement);return !!result.changed;
 }
-function reset(s){normalizeChain(s);let p=preferred(s),cfg=policy(),recent=s.history.filter(e=>e.kind==='match'&&e.date>=new Date(Date.now()-14*86400000).toISOString().slice(0,10)).length,regular=recent>=8;const q=(id,metric,target,reward,game=null)=>({id,metric,target,reward:Math.round(reward*cfg.rewardPercent/100),game,claimed:false});let dailyTarget=cfg.daily==='relaxed'?2:cfg.daily==='challenge'?4:3;let daily=[q('d1','matches',1,50,p),q('d2','matches',Math.max(1,dailyTarget-1),75),q('d3','matchesOrWin',dailyTarget,100)];if(s.day?.id!==day()){s.day={id:day(),balanceVersion:2,quests:daily}}else if(s.day.balanceVersion!==2){let old=s.day.quests||[];s.day={id:day(),balanceVersion:2,quests:daily.map(x=>old.find(o=>o.id===x.id&&o.claimed)||x)};}if(s.week?.id!==week()){let n=cfg.weekly==='relaxed'?6:cfg.weekly==='challenge'?14:regular?10:8;let wins=cfg.weekly==='challenge'?6:cfg.weekly==='relaxed'?2:regular?4:3;s.week={id:week(),quests:[q('w1','matches',n,500),q('w2','wins',wins,650),q('w3','variety',cfg.weekly==='challenge'?4:3,750)]}}achievementInit(s);return s}function state(){let s=read(),before=JSON.stringify(s);reset(s);if(before!==JSON.stringify(s)||!localStorage.getItem(KEY))write(s);return s}function progress(s,q,period){let h=s.history.filter(e=>e.kind==='match'&&(period==='day'?e.date===s.day.id:e.date>=s.week.id)&&(!q.game||e.game===q.game));return q.metric==='matchesOrWin'?(h.some(e=>e.won)?q.target:h.length):q.metric==='wins'?h.filter(e=>e.won).length:q.metric==='variety'?new Set(h.map(e=>e.game)).size:h.length}function creditQuest(s,period,q){
+function reset(s){normalizeChain(s);let p=preferred(s),cfg=policy(),recent=s.history.filter(e=>e.kind==='match'&&e.date>=new Date(Date.now()-14*86400000).toISOString().slice(0,10)).length,regular=recent>=8;const q=(id,metric,target,reward,game=null)=>({id,metric,target,reward:Math.round(reward*cfg.rewardPercent/100),game,claimed:false});let dailyTarget=cfg.daily==='relaxed'?2:cfg.daily==='challenge'?4:3;let daily=[q('d1','matches',1,50,p),q('d2','matches',Math.max(1,dailyTarget-1),75),q('d3','matchesOrWin',dailyTarget,100)];if(s.day?.id!==day()){s.day={id:day(),balanceVersion:2,quests:daily}}else if(s.day.balanceVersion!==2){let old=s.day.quests||[];s.day={id:day(),balanceVersion:2,quests:daily.map(x=>old.find(o=>o.id===x.id&&o.claimed)||x)};}if(s.week?.id!==week()){let n=cfg.weekly==='relaxed'?6:cfg.weekly==='challenge'?14:regular?10:8;let wins=cfg.weekly==='challenge'?6:cfg.weekly==='relaxed'?2:regular?4:3;s.week={id:week(),quests:[q('w1','matches',n,500),q('w2','wins',wins,650),q('w3','variety',cfg.weekly==='challenge'?4:3,750)]}}achievementInit(s);rewardReceipts(s);return s}function state(){let s=read(),before=JSON.stringify(s);reset(s);if(before!==JSON.stringify(s)||!localStorage.getItem(KEY))write(s);return s}function progress(s,q,period){let h=s.history.filter(e=>e.kind==='match'&&(period==='day'?e.date===s.day.id:e.date>=s.week.id)&&(!q.game||e.game===q.game));return q.metric==='matchesOrWin'?(h.some(e=>e.won)?q.target:h.length):q.metric==='wins'?h.filter(e=>e.won).length:q.metric==='variety'?new Set(h.map(e=>e.game)).size:h.length}function creditQuest(s,period,q){
  q.claimed=true;s.coins+=q.reward;
  if(period==='day'&&s.day.quests.every(q=>q.claimed)&&s.lastDaily!==day()){
   let yesterday=new Date(Date.now()-86400000).toISOString().slice(0,10);s.streak=s.lastDaily===yesterday?s.streak+1:1;s.lastDaily=day();s.coins+=50;
  }
 }
-function claim(period,id){if(!['day','week'].includes(period))return false;let s=state(),q=s[period]?.quests.find(q=>q.id===id);if(!q||q.claimed||progress(s,q,period)<q.target)return false;creditQuest(s,period,q);let ach=achEvent(s,{kind:period==='day'?'dailyClaim':'weeklyClaim'});write(s);achNotify(ach);return true}
+function claim(period,id){return claimRewardLocal({type:'quest',period,id}).ok}
 // Pure preparation only: the cloud layer verifies the administrator and commits
 // the resulting snapshot. This helper never writes local or remote data.
 function prepareAdminChange(op){
@@ -350,7 +416,7 @@ function prepareAdminChange(op){
   }else throw Error('Invalid quest category.');
  }else throw Error('Invalid admin action.');
  if(!Number.isSafeInteger(s.coins)||s.coins<before)throw Error('Coin balance exceeds the supported limit.');
- return {state:s,added:s.coins-before,label};
+ rewardReceipts(s);return {state:s,added:s.coins-before,label};
 }
 function record(game,won,id,legacy=false){let s=state();if(s.history.some(e=>e.id===id))return false;const pending=['day','week'].flatMap(period=>s[period].quests.filter(q=>!q.claimed&&progress(s,q,period)<q.target).map(q=>({period,q})));s.history.push({kind:'match',game:group(String(game)),won:!!won,id:String(id),date:day()});let cutoff=new Date(Date.now()-35*86400000).toISOString().slice(0,10);s.history=s.history.filter(e=>e.date>=cutoff).slice(-700);s.coins+=won?25:10;const completed=pending.filter(({period,q})=>progress(s,q,period)>=q.target).map(({period,q})=>({period,id:q.id,text:questText(q),reward:q.reward}));const event={kind:'match',game:group(String(game)),won:!!won,date:day()},ach=achEvent(s,event),chainResult=advanceChain(s,event);if(chainResult.completed){completed.push(chainResult.completed);const more=achEvent(s,{kind:'chainComplete'});ach.completed.push(...more.completed);ach.unlocked.push(...more.unlocked)}write(s);achNotify(ach);if(completed.length)window.dispatchEvent(new CustomEvent('cu-quest-completed',{detail:completed}));if(!legacy){try{let p=JSON.parse(localStorage.getItem('cu-profile')||'{}');p.games=(Number(p.games)||0)+1;p.wins=(Number(p.wins)||0)+(won?1:0);localStorage.setItem('cu-profile',JSON.stringify(p))}catch(e){}}return true}function buy(id){let s=state(),x=byId[id];if(!x||owns(s,id)||s.coins<x.price)return false;let metric='owned:'+x.kind,oldOwned={[metric]:achValue(s,metric)};s.coins-=x.price;s.owned.push(id);const a=achEvent(s,{kind:'purchase',oldOwned});write(s);achNotify(a);return true}function equip(kind,id){let s=state();if(id!=='original'&&!owns(s,(kind==='back'?'deck':kind)+':'+id))return false;if(!['deck','back','table','frame'].includes(kind))return false;s.equip[kind]=id;write(s);return true}function saveAvatar(a){let s=state();for(let k of Object.keys(parts))if(!owns(s,'part:'+k+':'+a[k]))return false;s.avatar={...a};write(s);return true}function questText(q){let name=q.game?' '+pretty(q.game):'';return q.metric==='matchesOrWin'?T('Finish '+q.target+' matches or win 1','Завершите '+q.target+' игр или выиграйте 1'):q.metric==='matches'?T('Finish '+q.target+name+' matches','Завершите '+q.target+' игр'+name):q.metric==='wins'?T('Win '+q.target+' matches','Выиграйте '+q.target+' игр'):T('Play '+q.target+' different game types','Сыграйте в '+q.target+' разных игр')}
-window.CUEconomy={Achievements,KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,read,state,owns,buy,equip,saveAvatar,record,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange};})();
+window.CUEconomy={Achievements,prepareRewardClaim,claimRewardLocal,recoverRewardReceipts,notifyReward:achNotify,KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,read,state,owns,buy,equip,saveAvatar,record,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange};})();

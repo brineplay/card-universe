@@ -13,3 +13,7 @@
 @media(prefers-reduced-motion:reduce){.ach-track i{transition:none}}
 
 .ach-profile-subtitle{font-size:16px;margin:18px 0 9px;color:#e7dbbe}
+
+.ach-claim-status{font-size:12px;line-height:1.4;color:#c0d7c3;border:1px solid #465f4a;background:#22372a;border-radius:10px;margin:0 0 10px;padding:9px 12px;overflow-wrap:anywhere}.ach-claim-status[data-busy=true]{color:#ffe1a0;border-color:#b3985d}.ach-btn:disabled{opacity:.55;cursor:wait;box-shadow:none}
+
+@media(max-width:520px){.club-tabs.cu-collection-tabs button{font-size:clamp(10px,2.9vw,13px);padding:8px 3px;overflow-wrap:normal;word-break:normal}}
