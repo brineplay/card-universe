@@ -1,3 +1,9 @@
+CARD UNIVERSE v5.6.4 — Remembered Sign-in Hotfix
+
+Firebase now initializes with one consistent persistent-storage preference (local storage, with IndexedDB fallback). It no longer changes the persistence method on every page load. Account UI waits for Firebase to restore the session before showing sign-in, and a temporary connection failure retries automatically when online or after ten seconds. Existing Firebase project, app identity, site address, account data, cloud saves and purchase keys remain unchanged.
+
+Upload to your existing GitHub Pages repository and reopen the SAME app or website; do not delete it, clear website data, or change the site address. If the browser has already removed its saved session, or Firebase has revoked/expired the session, sign in once. No Firestore rules changes are required.
+
 CARD UNIVERSE v5.6.3 — Reward Save Hotfix
 
 Signed-in achievement, collection and daily/weekly quest claims now use one confirmed Firestore transaction. The server stores claim receipts and the coin balance together; the interface displays success only after the transaction succeeds. The same reward cannot be paid twice on concurrent devices. Guest claims still save locally. The existing daily/weekly/endless and special quest progression remains in place.

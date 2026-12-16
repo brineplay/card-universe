@@ -238,7 +238,7 @@ async function publicPolicy(){try{const k="cu-public-policy-v1";let cached=JSON.
  try{return await pull(u,g,true)}catch(e){if(same(u,g))failure(e);return false}finally{finish(g)}
 }
 async function refreshUser(){if(!sdk?.auth.currentUser)return;const u=sdk.auth.currentUser;await sdk.A.reload(u);await sdk.A.getIdToken(u,true);if(sdk.auth.currentUser?.uid===u.uid)await connectUser(sdk.auth.currentUser)}
-function resume(){if(!user?.emailVerified)return;needsPull=true;if(!unsub)listen(user,generation);schedule(0)}
+function resume(){if(!ready){ensureConnection();return}if(!user?.emailVerified)return;needsPull=true;if(!unsub)listen(user,generation);schedule(0)}
 function recovery(){const uid=user?.uid;return uid?recoveries().find(x=>x.owner===uid)||null:null}
 // Party gifts are account-bound, immutable except for one atomic recipient claim.
 // The existing client-managed economy remains the source of the account balance.
@@ -393,15 +393,39 @@ const start=async()=>{
   let cfg=window.CARD_UNIVERSE_FIREBASE;if(!cfg?.apiKey)throw Error('No Firebase configuration');
   let base='https://www.gstatic.com/firebasejs/12.0.0/';
   let [C,A,F]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-firestore.js')]);
-  let app=C.getApps().length?C.getApp():C.initializeApp(cfg),auth=A.getAuth(app),db=F.getFirestore(app);
-  sdk={A,F,auth,db};publicPolicy();await A.setPersistence(auth,A.browserLocalPersistence);
-  ready=true;A.onAuthStateChanged(auth,connectUser);return sdk;
+  // Keep the existing default Firebase app and its remembered sign-in across releases.
+  // Choose durable persistence at initialization, rather than migrating it on every page.
+  let app=C.getApps().length?C.getApp():C.initializeApp(cfg),auth;
+  try{auth=A.initializeAuth(app,{persistence:[A.browserLocalPersistence,A.indexedDBLocalPersistence],popupRedirectResolver:A.browserPopupRedirectResolver})}
+  catch(e){if(e.code!=='auth/already-initialized')throw e;auth=A.getAuth(app)}
+  const db=F.getFirestore(app);
+  // Never show the guest state before Firebase has finished restoring its session.
+  await auth.authStateReady();
+  sdk={A,F,auth,db};ready=true;
+  A.onAuthStateChanged(auth,connectUser,failure);publicPolicy();return sdk;
  }catch(e){failure(e);return null}
 };
 const connection=start();
-setTimeout(()=>{if(state.kind==='loading')emit('offline','Account connection is taking longer than expected. Local play is available.')},12000);
-window.CUCloud={connection,snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,get state(){return state},get user(){return user},check:()=>tick(false)};
-setInterval(()=>{if(document.visibilityState!=='hidden'){lastCheck=Date.now();if(!listening){needsPull=true;if(!unsub&&user?.emailVerified)listen(user,generation)}tick(false)}},10000);
+let activeConnection=connection,connecting=true,lastConnectAttempt=Date.now();
+function trackAuthConnection(p){
+ activeConnection=p;connecting=true;lastConnectAttempt=Date.now();
+ p.then(result=>{
+  if(activeConnection!==p)return;
+  connecting=false;
+  if(result)window.dispatchEvent(new CustomEvent('cu-auth-connection',{detail:{ready:true}}));
+ });
+ return p;
+}
+trackAuthConnection(connection);
+function ensureConnection(force=false){
+ if(ready||connecting)return activeConnection;
+ if(!force&&Date.now()-lastConnectAttempt<3000)return activeConnection;
+ emit('loading','Restoring your saved sign-in…');
+ return trackAuthConnection(start());
+}
+setTimeout(()=>{if(!ready&&state.kind==='loading')emit('offline','Account connection is taking longer than expected. Your saved sign-in has not been cleared.')},12000);
+window.CUCloud={get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,get state(){return state},get user(){return user},check:()=>tick(false)};
+setInterval(()=>{if(document.visibilityState!=='hidden'){lastCheck=Date.now();if(!ready){ensureConnection();return}if(!listening){needsPull=true;if(!unsub&&user?.emailVerified)listen(user,generation)}tick(false)}},10000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){lastCheck=Date.now();resume()}else tick(false)});
 window.addEventListener('online',resume);window.addEventListener('offline',()=>{if(user?.emailVerified){needsPull=true;listening=false;emit('offline','Local progress is kept until internet returns.')}});
 window.addEventListener('pageshow',resume);

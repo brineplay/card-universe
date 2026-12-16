@@ -97,5 +97,7 @@ window.addEventListener('cu-cloud-status',renderMyQuests);
 window.addEventListener('cu-economy-change',renderMyQuests);
 window.addEventListener('storage',e=>{if(e.key===E.KEY)renderMyQuests()});
 fill(defaults);
-CUCloud.connection.then(s=>{if(!s){gate('Connection unavailable','Admin requires an internet connection.');return}sdk=s;sdk.A.onAuthStateChanged(sdk.auth,identity)});
+let watchingAuth=false;
+async function connectAdmin(){if(watchingAuth)return;const s=await CUCloud.connection;if(watchingAuth)return;if(!s){gate('Connection unavailable','Admin requires an internet connection. Retrying when online.');return}watchingAuth=true;sdk=s;sdk.A.onAuthStateChanged(sdk.auth,identity)}
+window.addEventListener('cu-auth-connection',connectAdmin);connectAdmin();
 })();

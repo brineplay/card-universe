@@ -1,0 +1,3 @@
+CARD UNIVERSE v5.6.4 — Remembered sign-in
+
+Upload the extracted files to the root of your EXISTING GitHub Pages repository. This cumulative update works on 5.6.0–5.6.3. Use the full ZIP for earlier versions. Keep the same GitHub Pages address and installed home-screen app. Close and reopen after deployment. Do not clear website data or delete/reinstall the app. Firebase config, persistent data keys, app identity and Firestore rules are unchanged. An already missing or revoked session may require signing in once; the new version does not repeatedly migrate auth persistence on load. If the account service is offline, it retries instead of prompting for another password.
