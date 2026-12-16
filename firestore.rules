@@ -14,12 +14,72 @@ service cloud.firestore {
       allow get: if owner();
       allow list: if false;
       allow create, update: if owner()
-        && request.resource.data.keys().hasOnly(['version','items','savedAt'])
+        && request.resource.data.keys().hasOnly(['version','items','savedAt','coinBalance','lastGift'])
         && request.resource.data.version == 1
         && request.resource.data.items is list
         && request.resource.data.items.size() <= 250
+        && (!('coinBalance' in request.resource.data) || (request.resource.data.coinBalance is int && request.resource.data.coinBalance >= 0 && request.resource.data.coinBalance <= 9007199254740991))
+        && (!('lastGift' in request.resource.data) || (request.resource.data.lastGift is string && request.resource.data.lastGift.size() <= 180))
         && request.resource.data.savedAt == request.time;
       allow delete: if owner();
+    }
+    function verified() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+    function playerPath(uid) {
+      return /databases/$(database)/documents/players/$(uid);
+    }
+    function giftLinkPath(link) {
+      return /databases/$(database)/documents/partyGiftLinks/$(link);
+    }
+    function linkedTarget(d) {
+      let l = get(giftLinkPath(d.link)).data;
+      return l.uid == d.to && l.room == d.room && l.seat == d.seat
+        && l.createdAt > request.time - duration.value(2, 'h');
+    }
+    function changedCoins(uid, giftId, delta) {
+      let old = get(playerPath(uid)).data;
+      let next = getAfter(playerPath(uid)).data;
+      return old.coinBalance is int && next.coinBalance is int
+        && next.coinBalance == old.coinBalance + delta
+        && next.coinBalance >= 0 && next.lastGift == giftId
+        && next.savedAt == request.time;
+    }
+    match /partyGiftLinks/{id} {
+      allow get: if verified() && resource.data.createdAt > request.time - duration.value(2, 'h');
+      allow list, update, delete: if false;
+      allow create: if verified() && id.matches('[0-9a-f-]{36}')
+        && request.resource.data.keys().hasOnly(['uid','room','seat','name','createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.room is string && request.resource.data.room.matches('[0-9]{8}')
+        && request.resource.data.seat is string && request.resource.data.seat.size() >= 1 && request.resource.data.seat.size() <= 128
+        && request.resource.data.name is string && request.resource.data.name.size() <= 24
+        && request.resource.data.createdAt == request.time;
+    }
+    match /coinGifts/{id} {
+      function isRecipient() { return verified() && resource.data.to == request.auth.uid; }
+      function isSender() { return verified() && id.matches(request.auth.uid + '_[0-9a-f-]{36}'); }
+      allow get: if isSender() || isRecipient();
+      allow list: if isRecipient();
+      allow create: if isSender()
+        && request.resource.data.keys().hasAll(['from','to','amount','mode','link','room','seat','fromName','createdAt','claimedAt'])
+        && request.resource.data.keys().hasOnly(['from','to','amount','mode','link','room','seat','fromName','createdAt','claimedAt'])
+        && request.resource.data.from == request.auth.uid
+        && request.resource.data.to is string && request.resource.data.to != request.auth.uid
+        && request.resource.data.amount is int && request.resource.data.amount >= 1 && request.resource.data.amount <= 1000000
+        && request.resource.data.link is string && request.resource.data.link.matches('[0-9a-f-]{36}')
+        && request.resource.data.room is string && request.resource.data.seat is string
+        && request.resource.data.fromName is string && request.resource.data.fromName.size() <= 24
+        && request.resource.data.createdAt == request.time && request.resource.data.claimedAt == null
+        && linkedTarget(request.resource.data)
+        && ((request.resource.data.mode == 'admin' && isAdmin())
+          || (request.resource.data.mode == 'transfer' && changedCoins(request.auth.uid,id,-request.resource.data.amount)));
+      allow update: if isRecipient()
+        && resource.data.claimedAt == null
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['claimedAt'])
+        && request.resource.data.claimedAt == request.time
+        && changedCoins(request.auth.uid,id,resource.data.amount);
+      allow delete: if false;
     }
     match /publicConfig/game {
       allow get: if true;

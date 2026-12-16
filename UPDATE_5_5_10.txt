@@ -1,0 +1,16 @@
+CARD UNIVERSE 5.5.10 — PARTY COIN GIFTS
+
+NEW: Online party lobby → a human player's card → Give coins.
+- Verified accounts can transfer whole in-game coins (1–1,000,000) from their balance.
+- Verified brineplaychannel@gmail.com can choose Free admin grant; it does not deduct their balance.
+- Both players need updated app, an online room and verified accounts. Bots, spectators, same-device seats and your own account cannot receive gifts.
+- The recipient's account is linked with an expiring random party token, not email. The sender's cloud balance is deducted and an immutable gift is created atomically. A pending gift is claimed once when the recipient's account next syncs (usually within 10 seconds online). The recipient sees a coin notification.
+- Existing cosmetics, avatars, quests, saves and account data are retained.
+- The gift feature stores a temporary account-link document and one gift document per transfer. It uses Firestore reads/writes; quotas still apply.
+- Existing economy is client-managed. Transactions protect ordinary transfers/retries and prevent duplicate claims, but the existing client-writable game balance is not an authoritative anti-cheat ledger. A trusted backend would be needed for that.
+
+REQUIRED FIREBASE STEP:
+Firebase Console → card-universe-0 → Firestore Database → Rules → replace with the contents of firestore.rules → Publish.
+These rules retain owner-only cloud saves and existing administrator configuration, and add verified account party links and coin gift transactions. If you have customized the rules beyond the supplied v5.5.9 rules, merge those changes instead of removing them.
+This package does not deploy anything to Firebase or replace existing player documents.
+Upload the update files, refresh the app on both devices, sign in with verified accounts, create or join a party.

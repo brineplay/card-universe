@@ -160,6 +160,154 @@ async function publicPolicy(){try{const k="cu-public-policy-v1";let cached=JSON.
 async function refreshUser(){if(!sdk?.auth.currentUser)return;const u=sdk.auth.currentUser;await sdk.A.reload(u);await sdk.A.getIdToken(u,true);if(sdk.auth.currentUser?.uid===u.uid)await connectUser(sdk.auth.currentUser)}
 function resume(){if(!user?.emailVerified)return;needsPull=true;if(!unsub)listen(user,generation);schedule(0)}
 function recovery(){const uid=user?.uid;return uid?recoveries().find(x=>x.owner===uid)||null:null}
+// Party gifts are account-bound, immutable except for one atomic recipient claim.
+// The existing client-managed economy remains the source of the account balance.
+const GIFT_KEY='cu-economy-v1',GIFT_LIMIT=1000000;
+const verified=()=>ready&&user?.emailVerified&&sdk?.auth.currentUser?.uid===user.uid;
+const tokenPattern=/^[a-f0-9-]{36}$/;
+function giftBalance(items){
+ const e=items.find(x=>x.k===GIFT_KEY);
+ let s=e?JSON.parse(e.v):{version:1,coins:300};
+ if(s.version!==1||!Number.isSafeInteger(s.coins)||s.coins<0)throw Error('Invalid coin balance. Check your account save.');
+ return s.coins;
+}
+function giftItems(items,delta){
+ let coins=giftBalance(items)+delta;
+ if(!Number.isSafeInteger(coins)||coins<0)throw Error(delta<0?'Not enough coins.':'Coin balance is too large.');
+ const existing=items.find(x=>x.k===GIFT_KEY);
+ let value=existing?JSON.parse(existing.v):{version:1};
+ let next=items.filter(x=>x.k!==GIFT_KEY);
+ next.push({k:GIFT_KEY,v:JSON.stringify({...value,coins})});next.sort((a,b)=>a.k.localeCompare(b.k));
+ if(!valid(next))throw Error('Account save exceeds the supported size.');
+ return next;
+}
+const giftRef=id=>sdk.F.doc(sdk.db,'coinGifts',id);
+const linkRef=id=>sdk.F.doc(sdk.db,'partyGiftLinks',id);
+const accountRef=u=>ref(u);
+function giftError(e){return e?.code==='permission-denied'?'Gift permissions denied. Update the Firestore rules and verify your email.':e?.message||'Could not connect to coin gifting.'}
+async function giftLink(room,seat,name){
+ if(!verified())throw Error('Sign in with a verified email to receive coins.');
+ const u=user,g=generation;
+ if(!/^\d{8}$/.test(room)||typeof seat!=='string'||seat.length<1||seat.length>128)throw Error('Invalid party.');
+ const id=crypto.randomUUID();
+ await sdk.F.setDoc(linkRef(id),{uid:u.uid,room,seat,name:String(name).slice(0,24),createdAt:sdk.F.serverTimestamp()});
+ if(!same(u,g))throw Error('Account changed.');
+ return id;
+}
+async function giftTarget(id,room,seat){
+ if(!verified()||!tokenPattern.test(id))throw Error('This player has not linked a verified account.');
+ let u=user,g=generation,doc=await sdk.F.getDocFromServer(linkRef(id));
+ if(!same(u,g)||!doc.exists())throw Error('This player’s gift link expired.');
+ const d=doc.data();
+ if(d.room!==room||d.seat!==seat||d.uid===u.uid)throw Error('This gift link does not match the selected player.');
+ return d;
+}
+let giftPolling=false;
+// Serialize with autosave. A mirror of the current balance is written only for gifts,
+// keeping older saves and the pre-update sync format compatible.
+async function giftOperation(op){
+ if(!verified())throw Error('Sign in with a verified email first.');
+ const u=user,g=generation;
+ if(working)throw Error('Cloud save in progress. Try again in a moment.');
+ if(!await tick(true)||!same(u,g)||working||state.kind!=='saved')throw Error('Wait for your account to finish syncing, then try again.');
+ let m=meta(),beforeItems=snapshot(),before=canonical(beforeItems);
+ if(!m||m.uid!==u.uid||m.base!==before)throw Error('Your account is still syncing.');
+ working=true;
+ try{
+  const F=sdk.F,P=accountRef(u),balance=giftBalance(beforeItems);
+  let admin=false;
+  if(op.mode==='admin'){
+   const t=await sdk.A.getIdTokenResult(u,true);
+   admin=t.claims.email==='brineplaychannel@gmail.com'&&t.claims.email_verified===true;
+   if(!admin)throw Error('Administrator access denied.');
+  }
+  // Old account documents have no structured balance. Initialize it without changing any items.
+  if(!admin)await F.runTransaction(sdk.db,async tx=>{
+   const old=await tx.get(P);
+   if(!same(u,g)||remote(old)!==before)throw Error('Account changed on another device. Try again after sync.');
+   if(old.data().coinBalance!==balance)tx.set(P,{version:1,items:beforeItems,coinBalance:balance,savedAt:F.serverTimestamp()});
+  });
+  if(!same(u,g))throw Error('Account changed.');
+  let result=null;
+  await F.runTransaction(sdk.db,async tx=>{
+   result=null;
+   const G=giftRef(op.id),existing=await tx.get(G);
+   if(!same(u,g))throw Error('Account changed.');
+   if(op.mode==='claim'){
+    if(!existing.exists())return;
+    const gift=existing.data();
+    if(gift.to!==u.uid||gift.claimedAt!==null)return;
+    const old=await tx.get(P);
+    if(!same(u,g)||remote(old)!==before||old.data().coinBalance!==balance)throw Error('Your account changed. Gift will be retried.');
+    if(!Number.isSafeInteger(gift.amount)||gift.amount<1||gift.amount>GIFT_LIMIT)throw Error('Invalid gift.');
+    const items=giftItems(beforeItems,gift.amount);
+    tx.set(P,{version:1,items,coinBalance:giftBalance(items),lastGift:op.id,savedAt:F.serverTimestamp()});
+    tx.update(G,{claimedAt:F.serverTimestamp()});
+    result={items,received:gift.amount,name:gift.fromName};
+    return;
+   }
+   if(existing.exists()){
+    const d=existing.data();
+    if(d.from!==u.uid||d.amount!==op.amount||d.mode!==op.mode||d.link!==op.link)throw Error('Gift request already used.');
+    result={sent:true,replayed:true};return;
+   }
+   const L=await tx.get(linkRef(op.link));
+   if(!L.exists())throw Error('This player’s gift link expired.');
+   const target=L.data();
+   if(!same(u,g)||target.room!==op.room||target.seat!==op.seat||target.uid!==op.to||target.uid===u.uid)throw Error('This gift link does not match the selected player.');
+   if(!admin){
+    const old=await tx.get(P);
+    if(!same(u,g)||remote(old)!==before||old.data().coinBalance!==balance)throw Error('Your account changed. Try again after sync.');
+    if(balance<op.amount)throw Error('Not enough coins.');
+    const items=giftItems(beforeItems,-op.amount);
+    tx.set(P,{version:1,items,coinBalance:giftBalance(items),lastGift:op.id,savedAt:F.serverTimestamp()});
+    result={items,sent:true};
+   }else result={sent:true};
+   tx.set(G,{from:u.uid,to:target.uid,amount:op.amount,mode:op.mode,link:op.link,room:op.room,seat:op.seat,fromName:String(op.name||'Player').slice(0,24),createdAt:F.serverTimestamp(),claimedAt:null});
+  });
+  if(result?.items&&same(u,g)){
+   const next=canonical(result.items);
+   if(canonical(snapshot())===before)applied(result.items,u,next);
+   else{
+    // Keep any local changes as a recovery copy; never overwrite a committed gift with stale balance.
+    backup(snapshot(),u.uid,'gift-concurrent-progress');
+    localStorage.setItem(META,JSON.stringify({uid:u.uid,base:next,conflict:true}));needsPull=true;emit('conflict');
+   }
+  }
+  if(result?.received&&same(u,g))window.dispatchEvent(new CustomEvent('cu-coin-gift',{detail:{amount:result.received,name:result.name}}));
+  return result;
+ }finally{finish(g);if(needsPull)schedule(0)}
+}
+async function giftStatus(id){
+ if(!verified()||typeof id!=='string'||!id.startsWith(user.uid+'_')||!tokenPattern.test(id.slice(user.uid.length+1)))throw Error('Gift request belongs to another account.');
+ const u=user,g=generation,doc=await sdk.F.getDocFromServer(giftRef(id));
+ if(!same(u,g))throw Error('Account changed.');
+ return doc.exists()?doc.data():null;
+}
+async function sendCoinGift(op){
+ if(!verified())throw Error('Sign in with a verified email to gift coins.');
+ if(!op||!Number.isSafeInteger(op.amount)||op.amount<1||op.amount>GIFT_LIMIT||!['transfer','admin'].includes(op.mode)||!tokenPattern.test(op.link)||typeof op.id!=='string'||!op.id.startsWith(user.uid+'_')||!tokenPattern.test(op.id.slice(user.uid.length+1)))throw Error('Enter a whole coin amount from 1 to 1,000,000.');
+ return giftOperation(op);
+}
+async function pollGifts(){
+ if(giftPolling||working||!verified()||!sdk.F.getDocsFromServer||state.kind!=='saved')return;
+ giftPolling=true;const u=user,g=generation;
+ try{
+  const F=sdk.F,q=F.query(F.collection(sdk.db,'coinGifts'),F.where('to','==',u.uid),F.where('claimedAt','==',null),F.limit(10));
+  const gifts=await F.getDocsFromServer(q);
+  for(const gift of gifts.docs){if(!same(u,g)||working)break;await giftOperation({mode:'claim',id:gift.id})}
+ }catch(e){/* Missing gift rules, offline, or another device won the claim: retry independently of autosave. */}
+ finally{giftPolling=false}
+}
+window.addEventListener('cu-coin-gift',e=>{
+ if(!document.body||!e.detail)return;
+ const toast=document.createElement('div');toast.setAttribute('role','status');
+ toast.textContent='🪙 +'+e.detail.amount.toLocaleString()+' coins from '+(e.detail.name||'a party player');
+ Object.assign(toast.style,{position:'fixed',top:'max(12px,env(safe-area-inset-top))',left:'50%',transform:'translateX(-50%)',maxWidth:'90vw',width:'max-content',padding:'14px 20px',border:'1px solid #eace84',borderRadius:'14px',background:'#243e30',color:'#ffe5a0',boxShadow:'0 8px 30px #0008',zIndex:99999,fontWeight:'800',pointerEvents:'none'});
+ document.body.append(toast);setTimeout(()=>toast.remove(),5000);
+});
+setInterval(()=>{if(document.visibilityState!=='hidden')pollGifts()},10000);
+
 const start=async()=>{
  try{
   let cfg=window.CARD_UNIVERSE_FIREBASE;if(!cfg?.apiKey)throw Error('No Firebase configuration');
@@ -172,7 +320,7 @@ const start=async()=>{
 };
 const connection=start();
 setTimeout(()=>{if(state.kind==='loading')emit('offline','Account connection is taking longer than expected. Local play is available.')},12000);
-window.CUCloud={connection,snapshot,valid,adminOwnChange,recovery,save:()=>tick(true),restore,refreshUser,get state(){return state},get user(){return user},check:()=>tick(false)};
+window.CUCloud={connection,snapshot,valid,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,get state(){return state},get user(){return user},check:()=>tick(false)};
 setInterval(()=>{if(document.visibilityState!=='hidden'){lastCheck=Date.now();if(!listening){needsPull=true;if(!unsub&&user?.emailVerified)listen(user,generation)}tick(false)}},10000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){lastCheck=Date.now();resume()}else tick(false)});
 window.addEventListener('online',resume);window.addEventListener('offline',()=>{if(user?.emailVerified){needsPull=true;listening=false;emit('offline','Local progress is kept until internet returns.')}});

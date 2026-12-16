@@ -1,10 +1,12 @@
-CARD UNIVERSE v5.5.9 — Coach Max Academy
+CARD UNIVERSE v5.5.10 — Party Coin Gifts
+
+Online party: Give coins to verified human players from your balance. The verified administrator can also give free grants. Gifts are delivered once through cloud sync; see UPDATE_5_5_10.txt.
 
 Learn every game in Coach Max's new in-game training area. The first time you start a mode, a friendly tutorial invitation appears. Reopen lessons any time from Rules or the main menu. Practice uses deterministic starting deals and the app's existing shared game engine, with no match statistics, quest or coin rewards. For Solitaire, Max guides a deliberately solvable 52-card training deal. Live party invitations are nonblocking; rules links open in a separate tab during live matches.
 
-Existing account sync, cosmetics, gameplay and Firestore rules remain in place. Tutorial completion and practice markers are stored in the existing owner-scoped profile. Lesson content is English in this release; existing app language settings are retained.
+Existing account sync, cosmetics and gameplay remain in place. Publish the new firestore.rules for party coin gifts; see UPDATE_5_5_10.txt. Tutorial completion and practice markers are stored in the existing owner-scoped profile. Lesson content is English in this release; existing app language settings are retained.
 
-CARD UNIVERSE v5.5.9 — Automatic account sync
+CARD UNIVERSE v5.5.10 — Automatic account sync
 
 Sign in to the same verified account on each device. Cloud progress loads automatically and subsequent changes sync while connected. Existing Firestore rules, account configuration, and purchases are retained. See ACCOUNT_SETUP.txt and UPDATE_5_5_8.txt for details.
 
