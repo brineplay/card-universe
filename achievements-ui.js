@@ -10,7 +10,7 @@ function btn(text,fn,klass='ach-btn'){let b=document.createElement('button');b.t
 function claimStatus(){
  const box=$('achClaimStatus');if(!box)return;
  const cloud=window.CUCloud,kind=cloud?.state?.kind;
- const label=claimBusy?T('Saving reward to your account…','Сохраняем награду в аккаунт…'):claimNotice||
+ const label=claimBusy?(cloud?.rewardPhase==='waiting'?T('Reward queued · finishing previous cloud save…','Награда в очереди · завершаем сохранение…'):T('Saving reward to your account…','Сохраняем награду в аккаунт…')):claimNotice||
   (kind==='saved'?T('☁ Account rewards synced','☁ Награды синхронизированы'):kind==='guest'?T('Rewards save on this device','Награды сохраняются на устройстве'):kind==='offline'||kind==='denied'?T('Account is offline. Reconnect to claim cloud rewards.','Аккаунт не в сети. Подключитесь для получения наград.'):T('☁ Connecting to account…','☁ Подключение к аккаунту…'));
  box.textContent=label;box.dataset.busy=String(claimBusy);
  for(const b of document.querySelectorAll('[data-reward-claim]'))b.disabled=claimBusy;
@@ -109,6 +109,6 @@ function special(root,s){
  }
  root.append(panel);
 }
-window.CUAchievementsUI={render,profile,special,reset};window.addEventListener('cu-cloud-status',claimStatus);
+window.CUAchievementsUI={render,profile,special,reset};window.addEventListener('cu-cloud-status',claimStatus);window.addEventListener('cu-reward-status',claimStatus);
 if($('achievements')){profile();window.addEventListener('cu-economy-change',profile);window.addEventListener('cu-cloud-applied',profile);window.addEventListener('app-language',profile);window.addEventListener('pageshow',profile)}
 })();

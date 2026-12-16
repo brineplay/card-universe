@@ -1,3 +1,7 @@
+CARD UNIVERSE v5.6.5 — Reward Claim Priority Hotfix
+
+Fixes the “Cloud save is still busy” error in Achievements and Quests. Claims reserve priority over background autosave reads, cancel only the wait for stale background reads, and wait safely for any in-flight write. A claim reads the account and saves pending progress, rewards and receipts in a single Firestore transaction whenever the cloud version matches. Concurrent edits are reconciled and retried; receipts prevent duplicate payouts. Timed-out background reads cannot apply stale data later. Claim progress distinguishes queued from saving. No Firebase configuration, Firestore rule, account, coin, inventory or app identity changes. Existing accounts remain signed in as in 5.6.4.
+
 CARD UNIVERSE v5.6.4 — Remembered Sign-in Hotfix
 
 Firebase now initializes with one consistent persistent-storage preference (local storage, with IndexedDB fallback). It no longer changes the persistence method on every page load. Account UI waits for Firebase to restore the session before showing sign-in, and a temporary connection failure retries automatically when online or after ten seconds. Existing Firebase project, app identity, site address, account data, cloud saves and purchase keys remain unchanged.

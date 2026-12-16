@@ -1,0 +1,5 @@
+CARD UNIVERSE v5.6.5 — Reward Claim Priority
+
+Extract the update and upload all included files to the root of your EXISTING GitHub Pages repository, replacing old files. Cumulative for versions 5.6.0–5.6.4. Earlier versions should use the full ZIP. Reopen the same installed app after deployment; do not remove the app or clear website data.
+
+Claim All, individual achievement rewards, collection rewards, and daily/weekly quest claims now have priority over background sync. The server confirms each claim atomically with its coin balance and receipt. If another write is in progress the request queues, rather than repeatedly asking you to press Claim. No delayed read can overwrite a newly confirmed claim. A real network interruption or database permission issue can still prevent a claim; the app will not mark an unconfirmed reward as paid. No Firestore rule changes required. Existing progress and purchases are preserved.

@@ -19,6 +19,7 @@ function backup(items,owner,reason){
  try{localStorage.setItem(RECOVERY,JSON.stringify([{owner,reason,at:new Date().toISOString(),items},...all].slice(0,6)))}
  catch(e){let err=Error('Could not keep a local recovery copy. Free browser storage and sync again.');err.code='cu/recovery';throw err}
 }
+let rewardBusy=false,rewardPhase='',cancelBackgroundRead=null;
 let sdk=null,user=null,working=false,ready=false,state={kind:'loading'},generation=0,initial=true,needsPull=true,unsub=null,listening=false,scheduled=null,applying=false,lastCheck=0;
 function emit(kind,detail=''){if(state.kind===kind&&state.detail===detail)return;state={kind,detail};window.dispatchEvent(new CustomEvent('cu-cloud-status',{detail:state}))}
 const ref=u=>sdk.F.doc(sdk.db,'players',u.uid);
@@ -27,7 +28,7 @@ function same(u,g){return user?.uid===u.uid&&sdk.auth.currentUser?.uid===u.uid&&
 function failure(e){emit(e.code==='permission-denied'?'denied':e.code==='cu/recovery'?'conflict':'offline',e.message||'')}
 function applied(items,u,b){applying=true;try{replace(items);record(u.uid,b);window.dispatchEvent(new CustomEvent('cu-cloud-applied'));window.dispatchEvent(new CustomEvent('cu-economy-change'))}finally{applying=false}}
 function schedule(ms=300){if(scheduled!==null)clearTimeout(scheduled);scheduled=setTimeout(()=>{scheduled=null;tick()},ms)}
-function finish(g){working=false;if(g!==generation||state.kind==='pending'||needsPull&&state.kind!=='offline'&&state.kind!=='denied'&&state.kind!=='conflict')schedule(0)}
+function finish(g){working=false;if(rewardBusy)return;if(g!==generation||state.kind==='pending'||needsPull&&state.kind!=='offline'&&state.kind!=='denied'&&state.kind!=='conflict')schedule(0)}
 function repairMatchingRewards(u,prior,known,base){
  const E=window.CUEconomy;if(!E?.recoverRewardReceipts)return;
  const candidates=[...(known?[prior]:[]),...recoveries().filter(x=>x.owner===u.uid).map(x=>x.items)];
@@ -70,24 +71,37 @@ function reconcile(s,u,force=false){
  }else record(u.uid,null);
  emit('pending');return true;
 }
-async function pull(u,g,force=false){
- const s=await sdk.F.getDocFromServer(ref(u));
- if(!same(u,g))return false;
- const ok=reconcile(s,u,force);initial=false;return ok;
+// A slow server read must never monopolize the write lock. A reward can
+// cancel our wait for a background read; no late read is applied to local data.
+function rewardStatus(phase){rewardPhase=phase;window.dispatchEvent(new CustomEvent('cu-reward-status',{detail:{phase}}))}
+async function pull(u,g,force=false,interruptible=true){
+ let timer,interrupt;
+ const timeout=new Promise((_,reject)=>{
+  interrupt=()=>{const e=Error('Background read yielded to reward claim.');e.code='cu/reward-priority';reject(e)};
+  timer=setTimeout(()=>{const e=Error('Cloud read is taking too long. Reconnecting automatically.');e.code='unavailable';reject(e)},15000);
+ });
+ if(interruptible)cancelBackgroundRead=interrupt;
+ try{
+  const doc=await Promise.race([sdk.F.getDocFromServer(ref(u)),timeout]);
+  if(!same(u,g))return false;
+  const ok=reconcile(doc,u,force);initial=false;return ok;
+ }finally{clearTimeout(timer);if(cancelBackgroundRead===interrupt)cancelBackgroundRead=null}
 }
+function syncFailure(e,u,g){if(same(u,g)){needsPull=true;if(e.code!=='cu/reward-priority')failure(e)}}
 async function inspect(){
- if(!ready||!user?.emailVerified||working)return false;
+ if(!ready||!user?.emailVerified||working||rewardBusy)return false;
  const u=user,g=generation;working=true;needsPull=false;
- try{emit('loading');return await pull(u,g)}catch(e){if(same(u,g)){needsPull=true;failure(e)}return false}finally{finish(g)}
+ try{emit('loading');return await pull(u,g)}catch(e){syncFailure(e,u,g);return false}finally{finish(g)}
 }
 async function tick(forcePull=false){
- if(!ready||!user?.emailVerified||working)return false;
+ if(!ready||!user?.emailVerified||working||rewardBusy)return false;
  const u=user,g=generation;working=true;
  try{
   let m=meta();
   if(initial||needsPull||forcePull||!m||m.uid!==u.uid||m.conflict||!listening&&state.kind!=='saved'){
    needsPull=false;if(!await pull(u,g))return false;if(!same(u,g))return false;m=meta();
   }
+  if(rewardBusy){needsPull=true;return false}
   if(!m||m.uid!==u.uid||m.conflict||state.kind==='conflict')return false;
   const items=snapshot(),next=canonical(items);
   if(m.base===next){emit('saved');return true}
@@ -106,7 +120,7 @@ async function tick(forcePull=false){
   record(u.uid,next);
   emit(canonical(snapshot())===next?'saved':'pending');
   return true;
- }catch(e){if(same(u,g)){needsPull=true;failure(e)}return false}finally{finish(g)}
+ }catch(e){syncFailure(e,u,g);return false}finally{finish(g)}
 }
 function stopListener(){try{unsub?.()}catch(_){}unsub=null;listening=false}
 function listen(u,g){
@@ -127,11 +141,10 @@ async function connectUser(u){
 }
 // A signed-in claim is acknowledged only after Firestore atomically stores
 // the new coin balance and the receipt in the same owner-scoped save document.
-let rewardBusy=false;
 async function claimReward(op){
  const E=window.CUEconomy;
  if(!E?.prepareRewardClaim)return {ok:false,message:'Update Card Universe before claiming rewards.'};
- if(rewardBusy)return {ok:false,message:'A reward is already being saved. Please wait.'};
+ if(rewardBusy)return {ok:false,message:'A reward request is already in progress.'};
  if(!user){
   if(state.kind==='guest'||state.kind==='offline'&&!meta()?.uid)return E.claimRewardLocal(op);
   return {ok:false,message:'Your account is still connecting. Wait for the cloud save, then try again.'};
@@ -140,49 +153,71 @@ async function claimReward(op){
  if(!ready||sdk?.auth.currentUser?.uid!==user.uid)return {ok:false,message:'Your account is not ready. Open Account to reconnect.'};
  const u=user,g=generation;rewardBusy=true;let locked=false,committed=null;
  try{
-  // Wait for an existing save to finish rather than competing with it.
-  for(let i=0;working&&i<60;i++)await new Promise(resolve=>setTimeout(resolve,100));
-  if(working||!same(u,g))throw Error('Cloud save is still busy. Try again in a moment.');
-  // Save newly earned progress first, before deciding which rewards are available.
-  if(!await tick(false)||!same(u,g)||working||state.kind!=='saved')throw Error('Connect to your account and let it finish syncing before claiming. No reward was paid.');
-  const m=meta(),beforeItems=snapshot(),before=canonical(beforeItems);
-  if(!m||m.uid!==u.uid||m.base!==before)throw Error('Your account is still syncing. Try again in a moment.');
-  working=true;locked=true;emit('saving');
-  let result=null,items=null,divergent=false;
-  await sdk.F.runTransaction(sdk.db,async tx=>{
-   result=null;items=null;divergent=false;
+  // Reserve priority before waiting, so timers, gifts and admin writes cannot
+  // jump ahead. Cancel only an outstanding read, never an in-flight write.
+  rewardStatus('waiting');cancelBackgroundRead?.();
+  const deadline=Date.now()+60000;
+  while(working&&same(u,g)&&Date.now()<deadline)await new Promise(resolve=>setTimeout(resolve,100));
+  if(!same(u,g))throw Error('The account changed before the reward was submitted.');
+  if(working)throw Error('A previous cloud write has not finished. No new reward was submitted. Reconnect and try again.');
+  working=true;locked=true;rewardStatus('saving');emit('saving');
+  // The reward itself performs the server read. Save pending local changes and
+  // the receipt together when the server still matches our last known version.
+  // When another device changed the document, reconcile outside the transaction
+  // (never mutate local state inside a retryable Firestore callback), then retry.
+  for(let attempt=0;attempt<4;attempt++){
    if(!same(u,g))throw Error('Account changed.');
-   const doc=await tx.get(ref(u)),old=remote(doc);
-   if(!same(u,g))throw Error('Account changed.');
-   if(old!==m.base){divergent=true;return}
-   const authoritative=doc.exists()?doc.data().items:beforeItems;
-   result=E.prepareRewardClaim(op,authoritative.find(x=>x.k===E.KEY)?.v??null);
-   if(!result.ok)return;
-   items=authoritative.filter(x=>x.k!==E.KEY);
-   items.push({k:E.KEY,v:JSON.stringify(result.state)});items.sort((a,b)=>a.k.localeCompare(b.k));
-   if(!valid(items))throw Error('Reward save exceeds the account size limit.');
-   tx.set(ref(u),{version:1,items,savedAt:sdk.F.serverTimestamp()});
-  });
-  if(divergent){needsPull=true;emit('pending');return {ok:false,message:'Another device changed your save. Let it sync, then try again. No duplicate reward was paid.'}}
-  if(!result?.ok||!items){emit('saved');return {ok:false,message:result?.message||'Reward already claimed or not available.'}}
-  committed={ok:true,count:result.count,reward:result.reward,cloud:true};
-  if(!same(u,g))return {...committed,message:'Reward saved to the account you were using.'};
-  const next=canonical(items);
-  if(canonical(snapshot())!==before)backup(snapshot(),u.uid,'reward-concurrent-progress');
-  // Store the committed version only after the server acknowledges it.
-  applied(items,u,next);
-  E.notifyReward(result.achievement);
-  emit(canonical(snapshot())===next?'saved':'pending');
-  return committed;
+   E.state();
+   const m=meta(),beforeItems=snapshot(),before=canonical(beforeItems);
+   let result=null,items=null,divergentDoc=null,needsReconcile=false;
+   await sdk.F.runTransaction(sdk.db,async tx=>{
+    result=null;items=null;divergentDoc=null;needsReconcile=false;
+    if(!same(u,g))throw Error('Account changed.');
+    const doc=await tx.get(ref(u)),old=remote(doc);
+    if(!same(u,g))throw Error('Account changed.');
+    const known=m?.uid===u.uid&&!m.conflict&&(typeof m.base==='string'||m.base===null);
+    // Unknown owner, missing server document, or concurrent change must go
+    // through the established reconciliation/backup rules before any payout.
+    if(!known||old!==m.base&&old!==before||old===null&&typeof m.base==='string'){
+     divergentDoc=doc;needsReconcile=true;return;
+    }
+    const authoritative=beforeItems;
+    let raw=authoritative.find(x=>x.k===E.KEY)?.v??null;
+    const paid=doc.exists()?doc.data().items.find(x=>x.k===E.KEY)?.v:null;
+    if(raw&&paid)raw=E.recoverRewardReceipts(raw,paid,true)||raw;
+    result=E.prepareRewardClaim(op,raw);
+    if(!result.ok)return;
+    items=authoritative.filter(x=>x.k!==E.KEY);
+    items.push({k:E.KEY,v:JSON.stringify(result.state)});items.sort((a,b)=>a.k.localeCompare(b.k));
+    if(!valid(items))throw Error('Reward save exceeds the account size limit.');
+    tx.set(ref(u),{version:1,items,savedAt:sdk.F.serverTimestamp()});
+   });
+   if(!same(u,g)){if(result?.ok&&items)return {ok:true,count:result.count,reward:result.reward,cloud:true,message:'Reward saved to the account you were using.'};throw Error('Account changed.')}
+   if(needsReconcile){
+    if(!reconcile(divergentDoc,u))return {ok:false,message:'Your cloud progress needs reconciliation. Check Account before claiming.'};
+    initial=false;continue;
+   }
+   if(!result?.ok||!items){
+    needsPull=true;emit('pending');
+    return {ok:false,message:result?.message||'Reward already claimed or not available.'};
+   }
+   committed={ok:true,count:result.count,reward:result.reward,cloud:true};
+   const next=canonical(items);
+   if(canonical(snapshot())!==before)backup(snapshot(),u.uid,'reward-concurrent-progress');
+   applied(items,u,next);initial=false;E.notifyReward(result.achievement);
+   emit(canonical(snapshot())===next?'saved':'pending');return committed;
+  }
+  needsPull=true;emit('pending');return {ok:false,message:'Your account changed several times on another device. No duplicate reward was paid. Please try again.'};
  }catch(e){
   if(same(u,g)){
    if(committed){needsPull=true;emit('pending');return {...committed,message:'Reward saved to your account. Local synchronization will recover it.'}}
-   if(state.kind==='saving'||e.code==='permission-denied'||e.code==='unavailable')failure(e);
+   needsPull=true;if(state.kind==='saving'||e.code==='permission-denied'||e.code==='unavailable')failure(e);
   }
-  return {ok:false,message:e?.message||'Could not save the reward. Try again when connected.'};
+  return {ok:false,message:e?.code==='permission-denied'?'Cloud access denied. Check Account verification and Firestore rules.': ['unavailable','deadline-exceeded','auth/network-request-failed'].includes(e?.code)?'Cloud connection interrupted. Reward not confirmed. Stay online and retry; any saved reward will not be paid twice.':e?.message||'Could not save the reward. Try again when connected.'};
  }finally{
-  rewardBusy=false;
-  if(locked){finish(g);if(needsPull)schedule(0)}
+  rewardBusy=false;rewardStatus('');
+  if(locked){finish(g);if(needsPull&&state.kind!=='offline'&&state.kind!=='denied'&&state.kind!=='conflict')schedule(0)}
+  else if(!working&&needsPull)schedule(0);
  }
 }
 
@@ -190,12 +225,12 @@ async function claimReward(op){
 // remain uncommitted until a verified administrator's transaction succeeds.
 async function adminOwnChange(op){
  if(!ready||!user?.emailVerified||!sdk?.auth.currentUser)return {ok:false,message:'Sign in with the verified administrator account.'};
- if(working)return {ok:false,message:'Account save in progress. Wait a moment and try again.'};
+ if(working||rewardBusy)return {ok:false,message:'Account save in progress. Wait a moment and try again.'};
  const u=user,g=generation;
  if(state.kind==='conflict')return {ok:false,message:'Cloud and device progress differ. Sync in Account before granting anything.'};
  let m=meta();
  if(initial||!m||m.uid!==u.uid){await inspect();m=meta()}
- if(!same(u,g)||working||!m||m.uid!==u.uid||m.conflict||state.kind==='conflict'||!(typeof m.base==='string'||m.base===null))return {ok:false,message:'Your account save is not ready. Open Account to check synchronization.'};
+ if(!same(u,g)||working||rewardBusy||!m||m.uid!==u.uid||m.conflict||state.kind==='conflict'||!(typeof m.base==='string'||m.base===null))return {ok:false,message:'Your account save is not ready. Open Account to check synchronization.'};
  working=true;let committed=false;
  try{
   const token=await sdk.A.getIdTokenResult(u,true);
@@ -233,9 +268,9 @@ async function adminOwnChange(op){
  }finally{if(state.kind==='conflict')needsPull=true;finish(g);if(needsPull&&state.kind==='conflict')schedule(0)}
 }
 async function publicPolicy(){try{const k="cu-public-policy-v1";let cached=JSON.parse(localStorage.getItem(k)||"null");if(cached&&Date.now()-cached.checked<900000)return;let x=await sdk.F.getDocFromServer(sdk.F.doc(sdk.db,"publicConfig","game"));localStorage.setItem(k,JSON.stringify({checked:Date.now(),data:x.exists()?x.data():{}}));window.dispatchEvent(new CustomEvent("cu-policy-change"))}catch(_){}}async function restore(){
- if(!user?.emailVerified||working)return false;
+ if(!user?.emailVerified||working||rewardBusy)return false;
  const u=user,g=generation;working=true;needsPull=false;
- try{return await pull(u,g,true)}catch(e){if(same(u,g))failure(e);return false}finally{finish(g)}
+ try{return await pull(u,g,true,false)}catch(e){if(same(u,g))failure(e);return false}finally{finish(g)}
 }
 async function refreshUser(){if(!sdk?.auth.currentUser)return;const u=sdk.auth.currentUser;await sdk.A.reload(u);await sdk.A.getIdToken(u,true);if(sdk.auth.currentUser?.uid===u.uid)await connectUser(sdk.auth.currentUser)}
 function resume(){if(!ready){ensureConnection();return}if(!user?.emailVerified)return;needsPull=true;if(!unsub)listen(user,generation);schedule(0)}
@@ -288,8 +323,8 @@ let giftPolling=false;
 async function giftOperation(op){
  if(!verified())throw Error('Sign in with a verified email first.');
  const u=user,g=generation;
- if(working)throw Error('Cloud save in progress. Try again in a moment.');
- if(!await tick(true)||!same(u,g)||working||state.kind!=='saved')throw Error('Wait for your account to finish syncing, then try again.');
+ if(working||rewardBusy)throw Error('Cloud save in progress. Try again in a moment.');
+ if(!await tick(true)||!same(u,g)||working||rewardBusy||state.kind!=='saved')throw Error('Wait for your account to finish syncing, then try again.');
  let m=meta(),beforeItems=snapshot(),before=canonical(beforeItems);
  if(!m||m.uid!==u.uid||m.base!==before)throw Error('Your account is still syncing.');
  working=true;
@@ -370,12 +405,12 @@ async function sendCoinGift(op){
  return giftOperation(op);
 }
 async function pollGifts(){
- if(giftPolling||working||!verified()||!sdk.F.getDocsFromServer||state.kind!=='saved')return;
+ if(giftPolling||working||rewardBusy||!verified()||!sdk.F.getDocsFromServer||state.kind!=='saved')return;
  giftPolling=true;const u=user,g=generation;
  try{
   const F=sdk.F,q=F.query(F.collection(sdk.db,'coinGifts'),F.where('to','==',u.uid),F.where('claimedAt','==',null),F.limit(10));
   const gifts=await F.getDocsFromServer(q);
-  for(const gift of gifts.docs){if(!same(u,g)||working)break;await giftOperation({mode:'claim',id:gift.id})}
+  for(const gift of gifts.docs){if(!same(u,g)||working||rewardBusy)break;await giftOperation({mode:'claim',id:gift.id})}
  }catch(e){/* Missing gift rules, offline, or another device won the claim: retry independently of autosave. */}
  finally{giftPolling=false}
 }
@@ -424,7 +459,7 @@ function ensureConnection(force=false){
  return trackAuthConnection(start());
 }
 setTimeout(()=>{if(!ready&&state.kind==='loading')emit('offline','Account connection is taking longer than expected. Your saved sign-in has not been cleared.')},12000);
-window.CUCloud={get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,get state(){return state},get user(){return user},check:()=>tick(false)};
+window.CUCloud={get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},get rewardPhase(){return rewardPhase},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,get state(){return state},get user(){return user},check:()=>tick(false)};
 setInterval(()=>{if(document.visibilityState!=='hidden'){lastCheck=Date.now();if(!ready){ensureConnection();return}if(!listening){needsPull=true;if(!unsub&&user?.emailVerified)listen(user,generation)}tick(false)}},10000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){lastCheck=Date.now();resume()}else tick(false)});
 window.addEventListener('online',resume);window.addEventListener('offline',()=>{if(user?.emailVerified){needsPull=true;listening=false;emit('offline','Local progress is kept until internet returns.')}});
