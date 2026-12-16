@@ -1,0 +1,9 @@
+CARD UNIVERSE v5.6.0 — GAME HUB
+- Home dashboard, five-tab bottom navigation and cohesive Settings screen.
+- Separate 18 classic-card modes and 11 UNO editions; existing games/rules/quest routes unchanged.
+- Single enhanced dropdown for each source control, including language and difficulty. Removed redundant UNO quest-edition selector; edition tiles still work.
+- Consistent touch-friendly utility links on all 12 HTML pages. Navigation hides during active games.
+- Party names can be edited after joining in the lobby or between rounds. Host can rename any player/bot; guests only themselves. No account/name/seat data migration.
+- Existing progress, purchases, assets, Firestore rules and game engine stay intact.
+- Upgrade: extract the update ZIP and replace matching files in the repository root. Keep existing database and account configuration. All game files and new settings.html, nav.js and nav.css must be uploaded together. Open the site online to refresh service worker cache.
+- Verified using automated engine, simulated UI/party/cloud tests and static link/asset audit. Live browser and Firebase deployment validation remain necessary.
