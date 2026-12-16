@@ -1,3 +1,17 @@
+CARD UNIVERSE v6.0.0 — Poker Update
+
+INSTALL:
+Extract the Update ZIP and upload all files inside it to the root of your EXISTING GitHub Pages repository, replacing the old files. This update is cumulative for v5.6.0 through v5.6.5. If you have an older version, use the full ZIP. Keep the same site address and installed app. Do not clear site data. Existing Firebase configuration and rules are unchanged; no new rules are required.
+
+NEW:
+Two original poker modes in Cards: Texas Hold'em and Five-Card Draw.
+Casual practice is free. Learn each variant with Coach Max and then practice independently. Four to six-player tables are optional; choose one to five bots.
+Chip Poker has a separate virtual wallet. Exchange existing in-game coins at the chip shop (100 coins = 1,000 chips). Chips are never convertible back into coins or money; no real-money purchases, prizes or cashouts are supported. Chip play is against bots only; friend parties use free practice stacks.
+Both variants use fixed-limit betting. In Chip Poker the chip wallet, committed buy-in, active hand, unused chip return and stats save to the existing account snapshot. An interrupted hand can be resumed, or folded to leave it. Signed-in wallet operations use cloud-confirmed transactions. Guest wallets save locally. Six separate practice badges track lessons and practice activity.
+Existing coin balances, cosmetics, achievement collections and other games use the same save keys.
+The new Poker interface is currently in English. Live multiplayer and phone hardware were not tested; game rules, wallet transactions, party engine and button flows were tested in simulation.
+
+
 CARD UNIVERSE v5.6.5 — Reward Claim Priority Hotfix
 
 Fixes the “Cloud save is still busy” error in Achievements and Quests. Claims reserve priority over background autosave reads, cancel only the wait for stale background reads, and wait safely for any in-flight write. A claim reads the account and saves pending progress, rewards and receipts in a single Firestore transaction whenever the cloud version matches. Concurrent edits are reconciled and retried; receipts prevent duplicate payouts. Timed-out background reads cannot apply stale data later. Claim progress distinguishes queued from saving. No Firebase configuration, Firestore rule, account, coin, inventory or app identity changes. Existing accounts remain signed in as in 5.6.4.

@@ -142,11 +142,13 @@ async function connectUser(u){
 // A signed-in claim is acknowledged only after Firestore atomically stores
 // the new coin balance and the receipt in the same owner-scoped save document.
 async function claimReward(op){
- const E=window.CUEconomy;
- if(!E?.prepareRewardClaim)return {ok:false,message:'Update Card Universe before claiming rewards.'};
+ const E=window.CUEconomy,P=op?.type==='poker'?window.CUPokerWallet:null;
+ if(op?.type==='poker'&&!P)return {ok:false,message:'Open the Poker page first.'};
+ const prepare=P?P.prepare:E?.prepareRewardClaim,local=P?P.local:E?.claimRewardLocal;
+ if(!prepare)return {ok:false,message:'Update Card Universe before claiming rewards.'};
  if(rewardBusy)return {ok:false,message:'A reward request is already in progress.'};
  if(!user){
-  if(state.kind==='guest'||state.kind==='offline'&&!meta()?.uid)return E.claimRewardLocal(op);
+  if(state.kind==='guest'||state.kind==='offline'&&!meta()?.uid)return local(op);
   return {ok:false,message:'Your account is still connecting. Wait for the cloud save, then try again.'};
  }
  if(!user.emailVerified)return {ok:false,message:'Verify your account before claiming cloud rewards.'};
@@ -185,7 +187,7 @@ async function claimReward(op){
     let raw=authoritative.find(x=>x.k===E.KEY)?.v??null;
     const paid=doc.exists()?doc.data().items.find(x=>x.k===E.KEY)?.v:null;
     if(raw&&paid)raw=E.recoverRewardReceipts(raw,paid,true)||raw;
-    result=E.prepareRewardClaim(op,raw);
+    result=prepare(op,raw);
     if(!result.ok)return;
     items=authoritative.filter(x=>x.k!==E.KEY);
     items.push({k:E.KEY,v:JSON.stringify(result.state)});items.sort((a,b)=>a.k.localeCompare(b.k));
