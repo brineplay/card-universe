@@ -1,14 +1,10 @@
-CARD UNIVERSE v5.5.10 — Party Coin Gifts
+CARD UNIVERSE v5.5.11 — Play & Learn with Coach Max
 
-Online party: Give coins to verified human players from your balance. The verified administrator can also give free grants. Gifts are delivered once through cloud sync; see UPDATE_5_5_10.txt.
+The main tutorial now takes the player directly into a guided match. Max names cards in plain language, explains the next move, and highlights the exact card or button to press. The 28 multiplayer modes use deterministic full winning deals; Solitaire uses its calculated 52-card guide. Follow the highlighted path to win. After the first guided win, future visits open free play against Max (other bots join games that require more than two people). Replay the guide or review the optional rules and examples at any time. Practice does not affect coins, wins, or quests. Existing coach progress is retained; new guided wins are saved in the existing owner-scoped profile.
 
-Learn every game in Coach Max's new in-game training area. The first time you start a mode, a friendly tutorial invitation appears. Reopen lessons any time from Rules or the main menu. Practice uses deterministic starting deals and the app's existing shared game engine, with no match statistics, quest or coin rewards. For Solitaire, Max guides a deliberately solvable 52-card training deal. Live party invitations are nonblocking; rules links open in a separate tab during live matches.
+ADMIN PARTY PRACTICE: in the verified administrator panel, open Admin party, create an online room and enable Admin practice in the lobby. All human participants need v5.5.11+ and must agree before play. The host may view the hands locally or select a real remaining deck card to add to their own hand on their turn. Modes with no draw pile cannot add cards. This visibly marked practice mode records no external wins, coins or quests.
 
-Existing account sync, cosmetics and gameplay remain in place. Publish the new firestore.rules for party coin gifts; see UPDATE_5_5_10.txt. Tutorial completion and practice markers are stored in the existing owner-scoped profile. Lesson content is English in this release; existing app language settings are retained.
-
-CARD UNIVERSE v5.5.10 — Automatic account sync
-
-Sign in to the same verified account on each device. Cloud progress loads automatically and subsequent changes sync while connected. Existing Firestore rules, account configuration, and purchases are retained. See ACCOUNT_SETUP.txt and UPDATE_5_5_8.txt for details.
+Party gifts, account sync, cosmetics, prior purchases and gameplay remain in place. Firestore rules are unchanged from v5.5.10. If not already published, publish the included rules. Tutorial content is English; existing app language settings remain available.
 
 HISTORICAL RELEASE NOTES (below refer to earlier versions):
 

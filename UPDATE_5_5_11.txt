@@ -1,0 +1,20 @@
+CARD UNIVERSE 5.5.11 — Play & Learn with Max + Admin Practice
+
+COACH MAX
+- Beginner-friendly card names, explanations and examples. A new player starts directly in a real guided game instead of reading a long rules lesson.
+- A calculated winning path in every shared-engine game mode (28), plus a calculated Solitaire guide. Follow the highlighted card/button to win; alternate legal choices are explained but are not played during the guided sequence, to keep it solvable.
+- After the first guided victory, the same coach page opens free play. Every normal allowed move is available; ask for a hint if needed. No practice round affects coins, actual game stats or quests.
+- The rules and existing examples remain available at any time. A glossary explains symbols, ranks and common card terms. Guided wins are synced as profile progress.
+- Some modes require three, four or more players; other training bots take the required seats.
+
+ADMIN PARTY PRACTICE
+- Open the link in the verified administrator panel and create a hosted online party.
+- Enable Admin practice in the lobby. All human players must use the updated app and explicitly agree to the mode before play. It is publicly marked as unranked admin practice.
+- View other players' hands from the host's in-match admin panel. This information is rendered only on the host's device.
+- Pick an actual card from the remaining draw pile and add to your own hand on your turn. Games without a draw pile cannot grant cards. Taking a card moves it rather than creating a duplicate.
+- The mode is disabled in normal, local and guest-hosted games, and gives no account win, quest or coin rewards. The existing peer-to-peer engine is not a trusted anti-cheat server.
+- No new Firestore rules are required if the v5.5.10 party-gifting rules have already been published.
+
+INSTALL: Extract the update zip and upload all files to the root of the existing 5.5.10 repository. Refresh each device. Existing player accounts, preferences, purchased items, gift transactions and data are retained.
+
+VALIDATION: All 28 deterministic guided games were replayed to victory using highlighted controls in a simulated DOM. The full calculated Solitaire deal also completed with the highlighted controls. Regression tests for cosmetics, quests, old cloud sync and party coin transfers passed. Admin authorization, consent, private hand payload isolation, card conservation, and no reward recording were exercised in mocked local tests. Live multiplayer and actual mobile browser behavior have not been verified.
