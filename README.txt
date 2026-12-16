@@ -1,3 +1,7 @@
+CARD UNIVERSE v5.6.1 — Profile & Quests
+
+Six bottom tabs: Home, Cards, UNO, Party, Quests, Profile. Settings are now accessed using the gear at the upper-right of Profile. Quests have their own screen and preserve existing daily/weekly/infinite progress. The avatar, collection, stats and achievements remain on Profile. Settings retains account, cloud save, language, motion, help and admin access. Existing saves, inventory, coins, party names and database rules are unchanged.
+
 CARD UNIVERSE v5.6.0 — Game Hub & Party Names
 
 NEW GAME HUB: Five bottom tabs (Home, Cards, UNO, Party, Settings) organize the existing games and account features. The dock is shown in menus and party lobbies, and hidden during active matches to keep the playing area clear. Solitaire uses its top back button. Home includes game artwork, party entry, profile/coins, club quests, shop, avatar, inventory and Max tutorials. Settings groups cloud accounts, language, animations, profile, appearance, game rules and the verified admin link. UNO has one difficulty control and edition tiles instead of a second quest-edition dropdown; every enhanced dropdown hides its native source, follows hidden/disabled states and reuses one picker.

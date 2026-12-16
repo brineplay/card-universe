@@ -1,0 +1,4 @@
+CARD UNIVERSE v5.6.1
+Profile & Quests
+
+Extract the update ZIP and upload all included files to the root of your existing GitHub Pages repository, replacing the old copies. This update is for 5.6.0; use the full ZIP if coming from an older version. Quests and Profile are separate bottom tabs. Open Profile > gear icon for Settings > Account & cloud save. No Firestore rule updates or account reconfiguration are required if already set up. Existing player data is retained. Reload or reopen the installed PWA after GitHub Pages deploys.
