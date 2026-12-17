@@ -2,7 +2,7 @@
 const doc=document,root=doc.body,$=id=>doc.getElementById(id);
 const page=location.pathname.split('/').pop()||'index.html',query=new URLSearchParams(location.search);
 const solo=page==='party.html'&&query.get('solo')==='1',unoModes=new Set(['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos']);
-const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'profile':'quests'):page==='uno.html'||solo&&unoModes.has(query.get('game'))?'uno':page==='library.html'||page==='poker.html'||page==='solitaire.html'||page==='friend.html'||page==='tutorial.html'||solo?'cards':page==='party.html'?'party':'profile';
+const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'profile':'quests'):page==='uno.html'||solo&&unoModes.has(query.get('game'))?'uno':page==='library.html'||page==='poker.html'||page==='solitaire.html'||page==='friend.html'||page==='tutorial.html'||solo?'cards':(page==='party.html'||page==='arena.html')?'party':'profile';
 const icons={
  home:'<path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/>',
  cards:'<rect x="7" y="3" width="13" height="18" rx="2.5"/><path d="m7 5-4 1.5a2 2 0 0 0-1 2.5l4 12"/><path d="M13.5 8 10 12l3.5 4 3.5-4z"/>',
@@ -16,7 +16,7 @@ const labels={es:['Inicio','Cartas','UNO','Grupo','Misiones','Perfil'],uk:['Го
 const lang=()=>window.CardLocales?.get()||doc.documentElement.lang||'en';
 let dock;
 function visible(id){const e=$(id);return !!e&&!e.hidden&&e.style.display!=='none'&&!e.closest('[hidden]')}
-function activeMatch(){return page==='poker.html'&&visible('pkGame')||Array.from(doc.querySelectorAll?.('.dialog')||[]).some(e=>!e.hidden&&e.style.display!=='none')||(page==='uno.html'||page==='library.html')&&visible('game')||page==='party.html'&&(doc.querySelector('.party-app')?.dataset.screen==='match'||visible('spectatorScreen'))||page==='friend.html'&&(visible('match')||visible('handover'))||page==='solitaire.html'||page==='tutorial.html'&&visible('practiceArea')}
+function activeMatch(){return page==='arena.html'&&visible('arMatch')||page==='poker.html'&&visible('pkGame')||Array.from(doc.querySelectorAll?.('.dialog')||[]).some(e=>!e.hidden&&e.style.display!=='none')||(page==='uno.html'||page==='library.html')&&visible('game')||page==='party.html'&&(doc.querySelector('.party-app')?.dataset.screen==='match'||visible('spectatorScreen'))||page==='friend.html'&&(visible('match')||visible('handover'))||page==='solitaire.html'||page==='tutorial.html'&&visible('practiceArea')}
 function update(){if(!dock)return;let hide=activeMatch();if(dock.hidden!==hide)dock.hidden=hide;if(root.classList.contains('cu-dock-visible')===hide)root.classList.toggle('cu-dock-visible',!hide);
  let l=lang(),current=currentTab();[...dock.children].forEach((a,i)=>{let value=l==='ru'?tabs[i][3]:(labels[l]?.[i]||tabs[i][2]);if(a.lastChild.textContent!==value)a.lastChild.textContent=value;if(a.getAttribute('aria-label')!==value)a.setAttribute('aria-label',value);if(a.dataset.tab===current){if(a.getAttribute('aria-current')!=='page')a.setAttribute('aria-current','page')}else if(a.hasAttribute('aria-current'))a.removeAttribute('aria-current')});
 }

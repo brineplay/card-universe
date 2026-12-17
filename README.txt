@@ -1,3 +1,28 @@
+CARD UNIVERSE 6.1.0 — COMPETITIVE UPDATE
+
+WEBSITE INSTALL (works over version 6.0.0):
+1. Extract v6_1_0_Card_Universe_Update.zip. Upload all the contents to the root of the EXISTING GitHub Pages repository and replace the matching files.
+2. If coming from an older version, upload the full v6_1_0_Card_Universe.zip instead.
+3. Keep the same website address and installed app. Do not clear website data, remove the app, or change Firebase configuration. Existing accounts, coins, chip wallet, cosmetics, quests and achievements are unchanged.
+4. Reopen Card Universe. The Arena link appears on Home, Party, Profile and Quests.
+
+ONLINE ARENA SETUP — REQUIRED TO USE THE NEW ONLINE FEATURES:
+The Arena uses a trusted Firebase Cloud Function rather than the older peer-hosted party system. The server creates the deck, verifies every move, saves both players' separate private views, and calculates results. The Firebase backend is supplied separately as v6_1_0_Card_Universe_Backend.zip. GitHub Pages cannot run this backend. The existing private parties and solo games continue working without it.
+
+Firebase Cloud Functions deployment requires the Blaze billing-enabled plan, which may incur usage charges; do not enable billing unless the project owner approves. This update does not enable billing, deploy to Firebase, or change remote rules for you. Read BACKEND_SETUP.txt in the backend package to install. No new real-money or virtual-currency wagering is included.
+
+ARENA FEATURES:
+- Quick public one-on-one matches for 9 game variants: Throw-in, Transfer and Combined Durak, Classic UNO, Crazy Eights, Go Fish, Devyatka, 101 and Rummy.
+- Ranked duels: 1,000 starting points each UTC calendar month. Bronze, Silver, Gold, Platinum, Diamond. Win +25, loss -15 (minimum 0), draw unchanged. Only the first three completed ranked games against the same account per UTC day affect rating; this reduces repeated opponent boosting. Rankings use points, not Elo.
+- Four-player elimination cups: two semifinals, a final, draws replay. No entry fee or currency rewards.
+- Friends by unique 12-character code, explicit accept/decline, remove friend, invite to a private 1v1 game. Generated aliases protect account names and emails. No free-text chat in Arena; the original private party chat is unchanged.
+- Global/friend ranked boards (top 50), online match history (last 30 visible), lifetime record, monthly seasonal missions, five permanent Arena emblem designs with equip/unequip. The emblems are separate from the classic shop inventory.
+- Online tables resume on any device signed into the same verified account. Queue tickets expire in two minutes unless renewed while Arena is open. A turn is limited to three minutes; a player can resolve a timed-out turn. If a finalist is waiting on an expired semifinal, Check bracket can resolve that semifinal. Leaving an active game deliberately counts as a forfeit.
+- Admin card modifications in private parties do not grant Arena rank, and Arena has no admin card controls. Moves, private views and score changes are server-controlled. This is not a guarantee against human collusion, multiple accounts or bots.
+- Arena is currently in English. Competitive matches are restricted to the 9 supported variants; other games and all Poker modes still use the previous menus. Arena does not modify the shop coin wallet or regular achievement counts.
+- Automated tests cover engine moves, server logic with a simulated transactional store and the UI with mock Firebase. Actual deployed Cloud Functions, Firestore rules enforcement, multi-device network tests and physical-device layouts must be checked after setup.
+
+
 CARD UNIVERSE v6.0.0 — Poker Update
 
 INSTALL:

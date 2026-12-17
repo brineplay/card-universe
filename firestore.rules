@@ -95,5 +95,28 @@ service cloud.firestore {
         && request.resource.data.updatedAt == request.time;
       allow delete: if false;
     }
+    // Competitive documents are written only by the trusted Arena function.
+    // Opponents' private card views, email addresses and account saves are never public.
+    match /onlinePlayers/{uid} {
+      allow get: if verified() && request.auth.uid == uid;
+      allow list, write: if false;
+      match /views/{id} {
+        allow get: if verified() && request.auth.uid == uid;
+        allow list, write: if false;
+      }
+      match /history/{id} {
+        allow read: if verified() && request.auth.uid == uid;
+        allow write: if false;
+      }
+    }
+    match /onlineSeasons/{seasonId}/scores/{uid} {
+      allow get: if verified() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+    match /onlineMatches/{id} { allow read, write: if false; }
+    match /onlineQueues/{id} { allow read, write: if false; }
+    match /onlineTournaments/{id} { allow read, write: if false; }
+    match /onlineCodes/{id} { allow read, write: if false; }
+    match /onlineSeasons/{seasonId}/ranked/{uid} { allow read, write: if false; }
   }
 }
