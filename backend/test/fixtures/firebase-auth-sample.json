@@ -1,0 +1,48 @@
+{
+ "users": [
+  {
+   "localId": "FirebaseUidAlice0000000000",
+   "email": "Alice@Example.test",
+   "emailVerified": true,
+   "passwordHash": "lSrfV15cpx95/sZS2W9c9Kp6i/LVgQNDNC/qzrCnh1SAyZvqmZqAjTdn3aoItz+VHjoZilo78198JAdRuid5lQ==",
+   "salt": "42xEC+ixf3L2lw==",
+   "createdAt": "1700000000000",
+   "lastSignedInAt": "1765400000000",
+   "providerUserInfo": [
+    {
+     "providerId": "password",
+     "rawId": "alice@example.test"
+    }
+   ]
+  },
+  {
+   "localId": "FirebaseUidBob000000000000000",
+   "email": "bob@example.test",
+   "emailVerified": true,
+   "displayName": "Bob",
+   "createdAt": "1700000000001",
+   "providerUserInfo": [
+    {
+     "providerId": "google.com",
+     "rawId": "109876543210",
+     "email": "bob@example.test"
+    }
+   ]
+  },
+  {
+   "localId": "FirebaseUidUnverified00000000",
+   "email": "late@example.test",
+   "emailVerified": false,
+   "passwordHash": "aGFzaA==",
+   "salt": "c2FsdA==",
+   "createdAt": "1700000000002",
+   "providerUserInfo": []
+  },
+  {
+   "localId": "bad/uid",
+   "email": "weird@example.test",
+   "emailVerified": true,
+   "providerUserInfo": []
+  }
+ ]
+}

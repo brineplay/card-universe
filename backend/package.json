@@ -1,0 +1,18 @@
+{
+  "name": "card-universe-backend",
+  "version": "6.2.0",
+  "private": true,
+  "description": "Card Universe API on PostgreSQL 18: accounts, cloud saves, gifts, policy and the server-authoritative Arena.",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "migrate": "node db/migrate.js",
+    "test": "node --test --test-concurrency=1 test/",
+    "test:arena-logic": "node --test arena/service.test.cjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.0"
+  }
+}

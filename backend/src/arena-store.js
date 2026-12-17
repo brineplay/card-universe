@@ -1,0 +1,86 @@
+'use strict';
+// Postgres implementation of the small document store interface the trusted
+// Arena service (arena/service.cjs) was written against:
+//   read(path), top(path, n), transaction(fn(tx: {get(path), set(path, data)}))
+// Paths are the original Firestore paths; each maps to one table and key.
+// Transactions run SERIALIZABLE as cu_arena and are retried on conflicts,
+// matching Firestore's optimistic transactions.
+
+const ROUTES = [
+  [/^onlinePlayers\/([^/]+)$/, 'online_players', ['uid'], true],
+  [/^onlinePlayers\/([^/]+)\/views\/([^/]+)$/, 'online_player_views', ['uid', 'match_id'], true],
+  [/^onlinePlayers\/([^/]+)\/history\/([^/]+)$/, 'online_history', ['uid', 'match_id'], false],
+  [/^onlineSeasons\/([^/]+)\/scores\/([^/]+)$/, 'online_season_scores', ['season', 'uid'], false],
+  [/^onlineSeasons\/([^/]+)\/ranked\/([^/]+)$/, 'online_season_ranked', ['season', 'uid'], false],
+  [/^onlineMatches\/([^/]+)$/, 'online_matches', ['id'], true],
+  [/^onlineQueues\/([^/]+)$/, 'online_queues', ['id'], false],
+  [/^onlineTournaments\/([^/]+)$/, 'online_tournaments', ['id'], false],
+  [/^onlineCodes\/([^/]+)$/, 'online_codes', ['id'], false],
+  [/^onlineRankLimits\/([^/]+)$/, 'online_rank_limits', ['id'], false],
+];
+
+function route(path) {
+  if (typeof path !== 'string' || path.length > 400) throw new Error('Invalid store path.');
+  for (const [re, table, keys, stamped] of ROUTES) {
+    const m = re.exec(path);
+    if (m) return { table, keys, values: m.slice(1), stamped };
+  }
+  throw new Error('Unmapped store path: ' + path.split('/')[0]);
+}
+
+const where = keys => keys.map((k, i) => `${k} = $${i + 1}`).join(' and ');
+const clone = x => JSON.parse(JSON.stringify(x));
+
+async function readWith(client, path) {
+  const r = route(path);
+  const res = await client.query(`select data from cu.${r.table} where ${where(r.keys)}`, r.values);
+  return res.rows[0] ? res.rows[0].data : null;
+}
+
+async function writeWith(client, path, data) {
+  const r = route(path);
+  const cols = [...r.keys, 'data'];
+  const params = [...r.values, JSON.stringify(data)];
+  const set = 'data = excluded.data' + (r.stamped ? ', updated_at = now()' : '');
+  await client.query(
+    `insert into cu.${r.table} (${cols.join(', ')}) values (${cols.map((_, i) => '$' + (i + 1) + (i === cols.length - 1 ? '::jsonb' : '')).join(', ')})
+     on conflict (${r.keys.join(', ')}) do update set ${set}`, params);
+}
+
+const RETRYABLE = new Set(['40001', '40P01']);
+
+function createArenaStore(db, { maxAttempts = 12 } = {}) {
+  return {
+    read: path => db.arena(c => readWith(c, path)),
+
+    async top(path, n) {
+      const m = /^onlineSeasons\/([^/]+)\/ranked$/.exec(path);
+      if (!m) throw new Error('Unsupported ranking path.');
+      return db.arena(c => c.query(
+        'select data from cu.online_season_ranked where season = $1 order by points desc, uid limit $2',
+        [m[1], Math.min(Math.max(1, n | 0), 100)]).then(r => r.rows.map(x => x.data)));
+    },
+
+    async transaction(fn) {
+      for (let attempt = 1; ; attempt++) {
+        try {
+          return await db.arena(async c => {
+            const pending = new Map();
+            const tx = {
+              async get(p) { return pending.has(p) ? clone(pending.get(p)) : readWith(c, p); },
+              set(p, d) { route(p); pending.set(p, clone(d)); },
+            };
+            const result = await fn(tx);
+            for (const [p, d] of pending) await writeWith(c, p, d);
+            return result;
+          }, { isolation: 'serializable' });
+        } catch (e) {
+          if (!RETRYABLE.has(e.code) || attempt >= maxAttempts) throw e;
+          await new Promise(r => setTimeout(r, Math.random() * 20 * attempt));
+        }
+      }
+    },
+  };
+}
+
+module.exports = { createArenaStore, route };
