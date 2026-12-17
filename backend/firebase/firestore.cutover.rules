@@ -1,0 +1,20 @@
+rules_version = '2';
+// Publish these rules in the Firebase console at cutover, right before the
+// final export. Firestore becomes read-only: players can still read their own
+// old save (so nothing looks lost on a stale installed app), but no client can
+// change anything, so the export cannot drift from what was imported into
+// PostgreSQL. Do not delete the Firebase project until the import is verified.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /players/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid
+        && request.auth.token.email_verified == true;
+    }
+    match /publicConfig/game {
+      allow get: if true;
+    }
+    match /{document=**} {
+      allow write: if false;
+    }
+  }
+}

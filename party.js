@@ -279,7 +279,7 @@ function giftButton(p,i,r){
  if(role==='local'||watching||i===me||p.bot||p.connected===false)return null;
  let b=button(T('🪙 Give coins','🪙 Подарить монеты'),()=>openGift(p,r),'mini-control cu-gift-button');
  b.disabled=!window.CUCloud?.user?.emailVerified||!p.giftLink;
- b.title=b.disabled?T('Both players need verified accounts and the updated Firestore rules.','Оба игрока должны подтвердить аккаунт и обновить правила Firestore.'):T('Send coins to '+p.name,'Подарить монеты: '+p.name);
+ b.title=b.disabled?T('Both players need verified accounts and the cloud server online.','Оба игрока должны подтвердить аккаунт, а облачный сервер должен быть доступен.'):T('Send coins to '+p.name,'Подарить монеты: '+p.name);
  return b;
 }
 async function openGift(p,r){

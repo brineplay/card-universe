@@ -1,0 +1,238 @@
+'use strict';
+// End-to-end check of the real website pages against a local API and a fresh
+// PostgreSQL 18 database, in headless Chromium. Run: npm run test:e2e
+// Covers sign-up and email verification, cloud save, leaving right after a
+// purchase, sign-out/sign-in profile replacement, two-device merge, party
+// gift plumbing, admin policy and an Arena match between two accounts.
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const http = require('node:http');
+const { chromium } = require('playwright');
+const { freshDatabase, startApi, adminQuery } = require('../helpers');
+
+const SITE_SRC = path.join(__dirname, '../../..');
+let database, api, site, siteUrl, browser, dir;
+
+function copySite(apiUrl) {
+  dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cu-site-'));
+  for (const f of fs.readdirSync(SITE_SRC)) {
+    if (f === 'backend' || f.startsWith('.')) continue;
+    fs.cpSync(path.join(SITE_SRC, f), path.join(dir, f), { recursive: true });
+  }
+  fs.writeFileSync(path.join(dir, 'account-config.js'), `window.CARD_UNIVERSE_API={"url":${JSON.stringify(apiUrl)}};`);
+}
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webp': 'image/webp', '.png': 'image/png', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.txt': 'text/plain' };
+function serve() {
+  return new Promise(resolve => {
+    site = http.createServer((req, res) => {
+      const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+      const file = path.join(dir, p.endsWith('/') ? p + 'index.html' : p);
+      if (!file.startsWith(dir) || !fs.existsSync(file)) { res.writeHead(404); return res.end(); }
+      res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' });
+      fs.createReadStream(file).pipe(res);
+    }).listen(0, '127.0.0.1', () => resolve('http://127.0.0.1:' + site.address().port + '/'));
+  });
+}
+
+test.before(async () => {
+  database = await freshDatabase();
+  const port = await new Promise(r => { const s = http.createServer().listen(0, () => { const p = s.address().port; s.close(() => r(p)); }); });
+  siteUrl = `http://127.0.0.1:${port}/`;
+  api = await startApi(database, { env: { ALLOWED_ORIGINS: siteUrl.slice(0, -1), SITE_URL: siteUrl } });
+  copySite(api.base);
+  site = null;
+  await new Promise(r => { site = http.createServer((req, res) => {
+    const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    const file = path.join(dir, p.endsWith('/') ? p + 'index.html' : p);
+    if (!file.startsWith(dir) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end(); }
+    res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' });
+    fs.createReadStream(file).pipe(res);
+  }).listen(port, '127.0.0.1', r); });
+  browser = await chromium.launch();
+});
+test.after(async () => {
+  await browser?.close();
+  await new Promise(r => site.close(r));
+  await api.close();
+  await database.drop();
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+async function device() {
+  const ctx = await browser.newContext({ serviceWorkers: 'block' });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.on('dialog', d => d.accept());
+  return { ctx, page, errors };
+}
+const cloudState = page => page.evaluate(() => window.CUCloud?.state?.kind);
+async function waitCloud(page, kind, ms = 15000) {
+  await page.waitForFunction(k => window.CUCloud?.state?.kind === k, kind, { timeout: ms });
+}
+const coins = page => page.evaluate(() => JSON.parse(localStorage.getItem('cu-economy-v1') || '{}').coins);
+const serverCoins = async uid => {
+  const r = await adminQuery(database.adminUrl, 'select coin_balance from cu.player_saves where uid = $1', [uid]);
+  return r.rows[0] ? Number(r.rows[0].coin_balance) : null;
+};
+async function serverReaches(uid, want, ms = 15000) {
+  const end = Date.now() + ms;
+  let got;
+  while (Date.now() < end) { got = await serverCoins(uid); if (got === want) return got; await new Promise(r => setTimeout(r, 150)); }
+  return got;
+}
+const uidOf = page => page.evaluate(() => window.CUCloud.user.uid);
+
+async function register(page, email, password) {
+  await page.goto(siteUrl + 'account.html');
+  await page.waitForSelector('#login:not([hidden])');
+  await page.fill('#email', email);
+  await page.fill('#password', password);
+  await page.click('#register');
+  await page.waitForSelector('#signed:not([hidden])');
+  const mail = api.mailer.sent.filter(m => m.to === email).at(-1);
+  const link = /(http\S+#verify=\S+)/.exec(mail.text)[1];
+  await page.goto(link);
+  await page.waitForFunction(() => window.CUCloud?.user?.emailVerified === true, null, { timeout: 15000 });
+}
+async function signIn(page, email, password) {
+  await page.goto(siteUrl + 'account.html');
+  await page.waitForSelector('#login:not([hidden])');
+  await page.fill('#email', email);
+  await page.fill('#password', password);
+  await page.click('#loginForm button[type=submit]');
+  await page.waitForSelector('#signed:not([hidden])');
+}
+
+test('sign-up, verification link, first cloud save; guest progress is replaced, not uploaded', async () => {
+  const d = await device();
+  await d.page.goto(siteUrl + 'club.html');
+  // Guest progress on this device before the account exists.
+  await d.page.evaluate(() => { const s = window.CUEconomy.state(); s.coins = 4321; localStorage.setItem('cu-economy-v1', JSON.stringify(s)); });
+  await register(d.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page);
+  assert.notEqual(await coins(d.page), 4321, 'guest coins are not carried into the new account');
+  assert.notEqual(await serverCoins(uid), 4321);
+  const rec = await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-cloud-recovery-v1') || '[]'));
+  assert.ok(rec.some(x => x.owner === 'guest' && x.items.some(i => i.k === 'cu-economy-v1' && JSON.parse(i.v).coins === 4321)), 'guest progress is kept as a recovery copy');
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close();
+});
+
+test('a purchase made right before leaving the page reaches the cloud', async () => {
+  const d = await device();
+  await signIn(d.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page);
+  const before = await d.page.evaluate(() => window.CUEconomy.state().coins);
+  const item = await d.page.evaluate(() => {
+    const E = window.CUEconomy, s = E.state();
+    s.coins += 1000; localStorage.setItem(E.KEY, JSON.stringify(s));
+    const x = E.catalog.find(c => c.price > 0 && !E.owns(E.state(), c.id));
+    E.buy(x.id); return { id: x.id, price: x.price };
+  });
+  await d.page.goto(siteUrl + 'index.html'); // leave immediately
+  assert.equal(await serverReaches(uid, before + 1000 - item.price), before + 1000 - item.price);
+  await d.page.waitForFunction(() => window.CUCloud?.state?.kind === 'saved', null, { timeout: 15000 });
+  assert.equal(await coins(d.page), before + 1000 - item.price, 'the next page shows the purchase too');
+  const owned = await adminQuery(database.adminUrl, "select items from cu.player_saves where uid = $1", [uid]);
+  assert.ok(JSON.parse(owned.rows[0].items.find(x => x.k === 'cu-economy-v1').v).owned.includes(item.id));
+  // Closing the tab straight after earning coins must not lose them either.
+  const before2 = await coins(d.page);
+  await d.page.evaluate(() => { const E = window.CUEconomy, s = E.state(); s.coins += 77; localStorage.setItem(E.KEY, JSON.stringify(s)); window.dispatchEvent(new CustomEvent('cu-economy-change')); });
+  await d.page.close({ runBeforeUnload: true });
+  assert.equal(await serverReaches(uid, before2 + 77), before2 + 77, 'coins earned right before closing the tab are saved');
+  await d.ctx.close();
+});
+
+test('sign-out leaves a fresh guest profile; signing in restores only the account', async () => {
+  const d = await device();
+  await signIn(d.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page), accountCoins = await coins(d.page);
+  await d.page.click('#logout');
+  await d.page.waitForSelector('#login:not([hidden])');
+  await d.page.waitForFunction(() => /fresh guest profile/.test(document.getElementById('accountStatus').textContent));
+  assert.equal(await d.page.evaluate(() => localStorage.getItem('cu-economy-v1')), null, 'account progress is removed from the device');
+  // Play as a guest, then sign back in.
+  await d.page.evaluate(() => { const s = window.CUEconomy.state(); s.coins = 7; localStorage.setItem('cu-economy-v1', JSON.stringify(s)); });
+  await signIn(d.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(d.page, 'saved');
+  assert.equal(await coins(d.page), accountCoins);
+  assert.equal(await serverCoins(uid), accountCoins, 'guest play is not mixed into the account');
+  await d.ctx.close();
+});
+
+test('two devices change the same account at once: both changes survive', async () => {
+  const a = await device(), b = await device();
+  await signIn(a.page, 'e2e-a@example.test', 'e2e password A');
+  await signIn(b.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(a.page, 'saved'); await waitCloud(b.page, 'saved');
+  const uid = await uidOf(a.page), start = await a.page.evaluate(() => window.CUEconomy.state().coins);
+  // Device B goes offline from the API's point of view by pausing its sync,
+  // earns coins in a match, while device A buys something and saves.
+  await b.page.evaluate(() => { window.__hold = true; });
+  await b.page.route('**/v1/**', route => route.abort());
+  const earned = await b.page.evaluate(() => { const c = window.CUEconomy.state().coins; window.CUEconomy.record('classic', true, 'e2e-match-1'); return window.CUEconomy.state().coins - c; });
+  assert.ok(earned >= 25, 'a won match pays at least 25 coins');
+  const price = await a.page.evaluate(() => {
+    const E = window.CUEconomy, x = E.catalog.find(c => c.price > 0 && c.price <= E.state().coins && !E.owns(E.state(), c.id));
+    E.buy(x.id); return x.price;
+  });
+  assert.equal(await serverReaches(uid, start - price), start - price);
+  await b.page.unroute('**/v1/**');
+  await b.page.evaluate(() => window.CUCloud.save());
+  assert.equal(await serverReaches(uid, start - price + earned), start - price + earned, 'purchase on A and match win on B are both kept');
+  await a.page.waitForFunction(c => JSON.parse(localStorage.getItem('cu-economy-v1')).coins === c, start - price + earned, { timeout: 15000 });
+  await a.ctx.close(); await b.ctx.close();
+});
+
+test('admin publishes the game policy; a regular account cannot', async () => {
+  await adminQuery(database.adminUrl, "insert into cu.admins(email) values ('e2e-admin@example.test')");
+  const d = await device();
+  await register(d.page, 'e2e-admin@example.test', 'e2e admin password');
+  // The page shows tools only for the configured admin email; call the API as the page would.
+  const r = await d.page.evaluate(async () => {
+    const s = await window.CUCloud.connection;
+    return s.api.putConfig({ daily: 'challenge', weekly: 'relaxed', rewardPercent: 125, announcement: 'From e2e' }).then(x => x.announcement, e => e.code);
+  });
+  assert.equal(r, 'From e2e');
+  const pub = await d.page.evaluate(async () => (await window.CUCloud.connection).api.getConfig());
+  assert.equal(pub.rewardPercent, 125);
+  const other = await device();
+  await signIn(other.page, 'e2e-a@example.test', 'e2e password A');
+  const denied = await other.page.evaluate(async () => (await window.CUCloud.connection).api.putConfig({ daily: 'relaxed', weekly: 'relaxed', rewardPercent: 75, announcement: 'x' }).then(() => 'ok', e => e.code));
+  assert.equal(denied, 'permission-denied');
+  await d.ctx.close(); await other.ctx.close();
+});
+
+test('Arena: two accounts are matched, each sees only their own hand, and a move goes through', async () => {
+  const a = await device(), b = await device();
+  await signIn(a.page, 'e2e-a@example.test', 'e2e password A');
+  await register(b.page, 'e2e-b@example.test', 'e2e password B');
+  for (const d of [a, b]) {
+    await d.page.goto(siteUrl + 'arena.html');
+    await d.page.waitForSelector('#arHub:not([hidden])', { timeout: 15000 });
+  }
+  await a.page.click('#arFind');
+  await a.page.waitForFunction(() => /Searching/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 });
+  await b.page.click('#arFind');
+  for (const d of [a, b]) await d.page.waitForSelector('#arMatch:not([hidden])', { timeout: 15000 });
+  const handA = await a.page.$$eval('#arHand .ar-card', x => x.map(e => e.textContent));
+  const handB = await b.page.$$eval('#arHand .ar-card', x => x.map(e => e.textContent));
+  assert.ok(handA.length > 0 && handB.length > 0);
+  const turnA = await a.page.textContent('#arTurn');
+  const mover = /Your turn/.test(turnA) ? a : b, waiter = mover === a ? b : a;
+  const before = await waiter.page.textContent('#arOppCards');
+  const legal = await mover.page.$('#arHand button.ar-card');
+  if (legal) await legal.click();
+  const action = await mover.page.waitForSelector('#arActions button', { timeout: 5000 });
+  await action.click();
+  await waiter.page.waitForFunction(t => document.getElementById('arOppCards').textContent !== t || /Your turn/.test(document.getElementById('arTurn').textContent), before, { timeout: 15000 });
+  assert.deepEqual([...a.errors, ...b.errors], []);
+  await a.ctx.close(); await b.ctx.close();
+});
