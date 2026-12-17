@@ -1,0 +1,11 @@
+const { chromium, newPage, sleep, waitFor, BASE } = require('./lib');
+(async()=>{const b=await chromium.launch({args:['--disable-features=WebRtcHideLocalIpsWithMdns','--allow-loopback-in-peer-connection']});
+const h=await newPage(b,'h'),g=await newPage(b,'g');
+await h.goto(BASE+'/party.html');await h.fill('#name','H');await h.click('#create');
+const code=await waitFor(async()=>{const c=await h.$eval('#roomCode',e=>e.textContent.trim());return /^\d{8}$/.test(c)&&c});
+await g.goto(BASE+'/party.html?join='+code);await g.fill('#name','G');await g.click('#connect');
+await waitFor(async()=>(await h.$eval('#roomNote',e=>e.textContent)).startsWith('2/6'));
+const t0=Date.now();await h.context().close();
+const seen=await waitFor(async()=>{const t=await g.evaluate(()=>document.body.innerText);return /Reconnecting|Unable to reconnect|Connection lost|timed out/i.test(t)&&t.match(/(Reconnecting[^\n]*|Unable to reconnect[^\n]*|Connection lost[^\n]*)/)[0]},40000).catch(()=>false);
+console.log(seen?'PASS':'FAIL','guest notices vanished host after',((Date.now()-t0)/1000).toFixed(1)+'s:',seen, g.errors);
+await b.close()})();

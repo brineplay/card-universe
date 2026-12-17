@@ -1,3 +1,36 @@
+CARD UNIVERSE 6.1.1 — FIXES UPDATE
+
+INSTALL (works over 6.1.0):
+Upload the changed files to the root of the EXISTING GitHub Pages repository, replacing the matching files. Keep the same website address and installed app. Do not clear website data. Firebase configuration, Firestore rules and the Arena backend are unchanged; nothing needs to be deployed to Firebase. Accounts, coins, chip wallet, cosmetics, quests and achievements are unchanged.
+
+PARTY FIXES:
+- A guest can no longer take over host controls by connecting with a crafted peer name.
+- When a player vanishes without closing (killed tab, lost network), the room now notices within about 15 seconds, marks the seat as reconnecting and offers the bot replacement. A guest whose host vanishes now sees "Reconnecting" instead of waiting forever.
+- The host reconnects to the signalling service after a drop, so new guests can still join.
+- Rematch waits until every player is connected and ready.
+- Guest names are cleaned and duplicate names get a number. Bot-replacement names stay within the name limit.
+- Turn countdown is corrected for clock differences between devices.
+- The admin sandbox notice only shows to the admin.
+- Lobby text says 30 games.
+- UNO: when the draw pile runs out during a stacked draw penalty, the penalty is no longer lost.
+
+GAME AND PAGE FIXES:
+- Playing over plain HTTP on a local network (no HTTPS) no longer breaks Solitaire, the classic games, UNO or the two-player Durak page.
+- Classic UNO page loads its finishing styles.
+- Poker: "Resume your saved hand" is no longer disabled when every chip is on the table; menu navigation is set up before entering a game.
+- Solitaire records a win once per deal.
+- Arena: stops re-running season setup on every snapshot and tolerates missing profile fields.
+- Profile save no longer overwrites stats written by another tab.
+- Card details on the two-player Durak page are drawn as text, not HTML.
+- Animations follow the system "reduce motion" setting until changed in Settings.
+- Background polish timer pauses while the tab is hidden.
+- Coach Max picture is 10 times smaller (same file name).
+- Result grammar ("You win!", "Ann wins with").
+
+TESTING:
+All 30 party games were played to the end through the real interface with 2, 3 and 4 players over a local signalling server. Every page was loaded on desktop and phone sizes and stress-clicked. The dev/ folder holds these tests; see dev/README.md. They do not touch Firebase or any live service.
+
+
 CARD UNIVERSE 6.1.0 — COMPETITIVE UPDATE
 
 WEBSITE INSTALL (works over version 6.0.0):

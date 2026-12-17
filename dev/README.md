@@ -1,0 +1,39 @@
+# Card Universe dev tooling
+
+Local test tools. Nothing in this folder is loaded by the game, and the service worker does not cache it.
+
+## Setup (once)
+
+```
+cd dev
+npm install            # peer server, PeerJS 1.5.5, Playwright
+npx playwright install chromium   # skip if a Chromium is already available
+```
+
+## Run
+
+Open two terminals from `dev/`:
+
+```
+npm run serve          # static site on http://127.0.0.1:8080
+npm run peer           # local PeerJS signalling server on 127.0.0.1:9000
+```
+
+The browser tests reroute the PeerJS CDN script to the local copy and point it at the local signalling server, and block every other outside host (Firebase stays offline). No live service is touched.
+
+| Command | What it checks |
+|---|---|
+| `npm run engine` | Coach Max guided routes replay, lesson answers, and bot play of every party mode at every player count (no browser) |
+| `npm run party` | Host plus two guests: join, chat, rename, host impersonation, kick, spectator, vote, reconnect mid-match, bot takeover |
+| `PLAYERS=3 npm run sweep` | Plays every party game to the end through the UI (`ONLY=hearts,spades PLAYERS=4` to pick games) |
+| `npm run pages` | Loads every page on desktop and phone sizes; reports JS errors and horizontal overflow |
+| `npm run monkey` | Random clicks on every solo page; reports JS errors |
+| `npm run regressions` | Browser checks for fixed bugs (plain-HTTP LAN play, UNO styles, reduced motion, profile save, poker resume) |
+| `node host-vanish.js` | A guest notices when the host disappears without closing |
+| `PEERPID=<pid> node signal-restart.js` | Host keeps accepting guests after the signalling server restarts (kills and restarts `peer-server.cjs`) |
+
+Set `BASE=http://127.0.0.1:8081` to run the same tests against another checkout. Screenshots go to `dev/out/`.
+
+## Releasing
+
+`python3 dev/bump-version.py 6.1.1 6.1.2` updates every `?v=` cache-busting query, the service-worker cache name and the visible version labels. Add `UPDATE_x_y_z.txt` and a README.txt entry by hand.
