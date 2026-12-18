@@ -1,0 +1,49 @@
+[hidden]{display:none!important}
+.st-shell h2{margin:0 0 12px;font-size:18px}.st-head h2{margin:0}.st-shell h3{margin:14px 0 8px;font-size:14px;color:#e6cf92}
+.st-head{margin:0 0 12px;row-gap:10px}
+.quiet{color:#c0d1bf;line-height:1.5}
+.st-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.st-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#7ee2a0;box-shadow:0 0 0 0 #7ee2a088;animation:st-pulse 2s infinite;vertical-align:middle;margin-right:4px}
+@keyframes st-pulse{70%{box-shadow:0 0 0 8px #7ee2a000}100%{box-shadow:0 0 0 0 #7ee2a000}}
+@media (prefers-reduced-motion:reduce){.st-dot{animation:none}}
+.st-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:12px}
+.st-tile{background:#13261e;border:1px solid #3f5a48;border-radius:14px;padding:10px 12px;min-width:0}
+.st-tile span{display:block;font-size:12px;color:#c0d1bf;line-height:1.3}
+.st-tile strong{display:block;font-size:26px;font-variant-numeric:tabular-nums;color:#fff3d0;margin-top:4px;overflow-wrap:anywhere}
+.st-tiles-live .st-tile strong{font-size:32px}
+.st-seg{display:flex;gap:4px;flex-wrap:wrap}
+.st-seg button{border:1px solid #587461;background:#152920;color:#e8efe2;border-radius:10px;padding:8px 10px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;min-height:36px}
+.st-seg button[aria-pressed="true"]{border-color:#f6d990;color:#1d281e;background:#e6cf92}
+.st-seg button:focus-visible,.st-chart rect:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.st-chart{position:relative;height:220px;margin:4px 0 10px}
+.st-chart svg{display:block;width:100%;height:100%;overflow:visible}
+.st-chart .bar{fill:#e6cf92}.st-chart .bar.zero{fill:#3f5a48}
+.st-chart .hit{fill:transparent;cursor:default}.st-chart .hit:hover+.bar,.st-chart g:hover .bar{fill:#fff0c4}
+.st-chart .grid{stroke:#9bb59b30;stroke-width:1}.st-chart .base{stroke:#9bb59b80;stroke-width:1}
+.st-chart text{fill:#c0d1bf;font-size:11px;font-variant-numeric:tabular-nums}
+.st-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 12px}
+.st-bars{display:grid;gap:6px}
+.st-bar{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) auto;align-items:center;gap:8px;font-size:13px}
+.st-bar .name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st-bar .track{display:block;height:10px;border-radius:5px;background:#13261e;overflow:hidden}
+.st-bar .fill{display:block;height:100%;border-radius:0 5px 5px 0;background:#e6cf92;min-width:2px}
+.st-bar .val{font-variant-numeric:tabular-nums;color:#fff3d0;text-align:right;min-width:3.5em}
+.st-bar .val small{color:#a8c0ae;margin-left:4px}
+.st-hours{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:2px;align-items:end;height:110px;padding-bottom:18px;position:relative}
+.st-hours div{background:#e6cf92;border-radius:3px 3px 0 0;min-height:2px;position:relative}
+.st-hours div.zero{background:#3f5a48}
+.st-hours span{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);font-size:10px;color:#a8c0ae}
+.st-table-wrap{overflow-x:auto;margin:0 -4px}
+.st-table{width:100%;border-collapse:collapse;font-size:13px}
+.st-table th{text-align:left;font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:#a8c0ae;font-weight:700;padding:6px 6px;border-bottom:1px solid #9bb59b38;white-space:nowrap}
+.st-table td{padding:8px 6px;border-bottom:1px solid #9bb59b1f;vertical-align:top}
+.st-table .st-num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.st-table td.st-who{font-weight:750;overflow-wrap:anywhere;min-width:90px}
+.st-table td small{display:block;color:#a8c0ae;font-weight:400}
+.st-tag{display:inline-block;font-size:11px;border-radius:8px;padding:1px 7px;background:#2c4a39;color:#cfe7d3;margin:1px 0;white-space:nowrap}
+.st-tag.play{background:#5a4a1f;color:#ffe6a5}
+.st-empty{margin:8px 4px}
+.st-tip{position:fixed;z-index:50;pointer-events:none;background:#0d1b15;border:1px solid #c7a86a;border-radius:10px;padding:7px 10px;font-size:13px;box-shadow:0 6px 20px #0008;white-space:nowrap}
+.st-tip b{color:#ffe6a5;font-variant-numeric:tabular-nums}
+#status{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:520px){.st-tile strong{font-size:22px}.st-tiles-live .st-tile strong{font-size:26px}.st-table .st-hide-sm{display:none}}

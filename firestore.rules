@@ -12,7 +12,8 @@ service cloud.firestore {
           && request.auth.token.email_verified == true;
       }
       allow get: if owner();
-      allow list: if false;
+      // The admin may count accounts on the Statistics page.
+      allow list: if isAdmin();
       allow create, update: if owner()
         && request.resource.data.keys().hasOnly(['version','items','savedAt','coinBalance','lastGift'])
         && request.resource.data.version == 1
@@ -94,6 +95,74 @@ service cloud.firestore {
         && request.resource.data.announcement.size() <= 240
         && request.resource.data.updatedAt == request.time;
       allow delete: if false;
+    }
+    // Anonymous usage statistics (stats.js). Anyone may add to the counters, one step at a time;
+    // only the verified administrator may read them. No email or IP address is stored.
+    // Only fields this write touches are checked, to stay well inside the rules evaluation limit.
+    function touched() {
+      return resource == null ? request.resource.data.keys().toSet()
+        : request.resource.data.diff(resource.data).affectedKeys();
+    }
+    function stepInt(k, t) {
+      return !(k in t) || (request.resource.data[k] is int
+        && request.resource.data[k] == (resource == null ? 0 : resource.data.get(k, 0)) + 1);
+    }
+    // Map counters change exactly one entry per write. The writer names that entry in
+    // the 'k' map (for example k.pages = 'party'), because rules cannot read a key out of a set.
+    function stepMap(m, t) {
+      return !(m in t) || mapStep(request.resource.data[m],
+        resource == null ? {} : resource.data.get(m, {}), request.resource.data.get(['k', m], ''));
+    }
+    function mapStep(n, o, key) {
+      return n is map && n.size() <= 200 && key is string && key.matches('[A-Za-z0-9_/+.-]{1,48}')
+        && n.diff(o).affectedKeys().hasOnly([key]) && n[key] == o.get(key, 0) + 1;
+    }
+    function dayCounters(t) {
+      return stepInt('views', t) && stepInt('visits', t) && stepInt('visitors', t) && stepInt('newVisitors', t)
+        && stepInt('matches', t) && stepInt('wins', t)
+        && stepMap('pages', t) && stepMap('hours', t) && stepMap('refs', t) && stepMap('devices', t) && stepMap('apps', t)
+        && stepMap('langs', t) && stepMap('regions', t) && stepMap('games', t) && stepMap('starts', t);
+    }
+    function nearToday(day) {
+      let p = day.split('-');
+      let t = timestamp.date(int(p[0]), int(p[1]), int(p[2]));
+      return request.time > t - duration.value(1, 'd') && request.time < t + duration.value(2, 'd');
+    }
+    match /statsDays/{day} {
+      allow get, list: if isAdmin();
+      allow delete: if false;
+      allow create, update: if day.matches('20[0-9]{2}-[01][0-9]-[0-3][0-9]') && nearToday(day)
+        && request.resource.data.keys().hasOnly(['views','visits','visitors','newVisitors','matches','wins',
+          'pages','hours','refs','devices','apps','langs','regions','games','starts','k'])
+        && request.resource.data.get('k', {}) is map
+        && request.resource.data.get('k', {}).keys().hasOnly(['pages','hours','refs','devices','apps','langs','regions','games','starts'])
+        && dayCounters(touched());
+    }
+    function countStep(k) {
+      let o = resource == null ? 0 : resource.data.get(k, 0);
+      return request.resource.data.get(k, 0) is int
+        && (request.resource.data.get(k, 0) == o || request.resource.data.get(k, 0) == o + 1);
+    }
+    function visitorShape(d) {
+      return d.keys().hasAll(['seen','first','page','playing','tz','lang','device','app','name','coins','account'])
+        && d.keys().hasOnly(['seen','first','page','playing','tz','lang','device','app','name','coins','account','views','visits','days','matches'])
+        && d.seen == request.time && d.first is timestamp
+        && d.page is string && d.page.size() <= 24
+        && d.playing is string && d.playing.size() <= 24
+        && d.tz is string && d.tz.size() <= 48
+        && d.lang is string && d.lang.size() <= 16
+        && d.device in ['phone','tablet','desktop']
+        && d.app is bool && d.account is bool
+        && d.name is string && d.name.size() <= 24
+        && d.coins is int && d.coins >= 0 && d.coins <= 9007199254740991
+        && countStep('views') && countStep('visits') && countStep('days') && countStep('matches');
+    }
+    match /statsVisitors/{vid} {
+      allow get, list, delete: if isAdmin();
+      allow create: if vid.matches('[a-z0-9]{20}') && visitorShape(request.resource.data)
+        && request.resource.data.first == request.time;
+      allow update: if visitorShape(request.resource.data)
+        && request.resource.data.first == resource.data.first;
     }
     // Competitive documents are written only by the trusted Arena function.
     // Opponents' private card views, email addresses and account saves are never public.
