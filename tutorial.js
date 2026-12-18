@@ -6,7 +6,7 @@ const icons={skip:'⊘',reverse:'⇄',all:'↻',discard:'▤',d1:'+1',d2:'+2',d4
 const actionNames={skip:'Skip',reverse:'Reverse',all:'Skip everyone',discard:'Discard all',d1:'Draw one',d2:'Draw two',d4:'Draw four',d5:'Draw five',d6:'Draw six',d10:'Draw ten',r4:'Reverse +4',roulette:'Color Roulette',wild:'Wild',flip:'Flip',skip2:'Skip two',swap:'Swap hands',target:'Target +2',hit:'Hit twice',attack:'Attack',power:'Power flip',powerall:'All power flip',point:'Point Taken',pile:'Pile Up',link:'Drawn Together',team:'Team Exchange',partner:'Partner Discard'};
 const colors={red:'#a5273d',blue:'#2259a0',green:'#23734c',yellow:'#b18213',pink:'#a43175',teal:'#147d83',orange:'#b45724',purple:'#75449a',wild:'#29312e'};
 const colorText=c=>c?String(c).replace(/^./,a=>a.toUpperCase()):'';
-let id=ids.includes(q.get('game'))?q.get('game'):'classic',step=0,exerciseState=null,answered=false,question=null,practice=null,seed=2026,token=0,selected=null,hint=false,log=[],practiceFinished=false,stage='lesson',guided=false,route=null,guideIndex=0,guideIntro=false;
+let id=q.get('game')==='durak-combined'?'durak-transfer':ids.includes(q.get('game'))&&q.get('game')!=='durak-combined'?q.get('game'):'classic',step=0,exerciseState=null,answered=false,question=null,practice=null,seed=2026,token=0,selected=null,hint=false,log=[],practiceFinished=false,stage='lesson',guided=false,route=null,guideIndex=0,guideIntro=false;
 function el(tag,cls='',content=''){let e=document.createElement(tag);if(cls)e.className=cls;if(content!==undefined)e.textContent=content;return e}
 function btn(text,fn,cls=''){let b=el('button',cls,text);b.type='button';b.onclick=fn;return b}
 function speak(text,tone='',p=false){$(p?'practiceSpeech':'speech').textContent=text;$(p?'practiceBubble':'bubble').dataset.tone=tone}
@@ -64,7 +64,7 @@ function normalLink(){
  return './party.html?solo=1&game='+encodeURIComponent(id)
 }
 function catalog(){stopPractice();stage='catalog';document.body.classList.remove('playing');$('catalog').hidden=false;$('lessonArea').hidden=true;$('practiceArea').hidden=true;$('catalogGrid').replaceChildren();let p=coach.progress();
- for(let k of ids){let b=btn(L.entries[k].name,()=>choose(k));b.append(el('small','',p.guidedWins.includes(k)?'✓ Guided win · play Max':'Play a guided match'));$('catalogGrid').append(b)}
+ for(let k of ids){if(k==='durak-combined')continue;let b=btn(L.entries[k].name,()=>choose(k));b.append(el('small','',p.guidedWins.includes(k)?'✓ Guided win · play Max':'Play a guided match'));$('catalogGrid').append(b)}
 }
 function choose(k){if(!ids.includes(k))return;stopPractice();id=k;step=0;answered=false;exerciseState=null;question=null;$('gameSelect').value=id;coach.mark(id);historyReplace();startPractice(!coach.progress().guidedWins.includes(k))}
 function historyReplace(){try{window.history.replaceState(null,'','tutorial.html?game='+encodeURIComponent(id))}catch{}}

@@ -1,7 +1,7 @@
 (()=>{'use strict';
 const $=x=>document.getElementById(x),show=(id,yes)=>$(id).hidden=!yes,txt=(id,s)=>$(id).textContent=s;
-const games=[['durak-throw','🛡️','Throw-in Durak'],['durak-transfer','🔁','Transfer Durak'],['durak-combined','♠','Combined Durak'],['classic','🌈','Classic UNO'],['eights','8️⃣','Crazy Eights'],['fish','🐟','Go Fish'],['nine','9️⃣','Devyatka'],['101','♦','101'],['rummy','🃏','Rummy']];
-const gameName=id=>games.find(g=>g[0]===id)?.[2]||id,modeName=m=>({casual:'Quick match',ranked:'Ranked duel',tournament:'Cup',friend:'Friend match'})[m]||m,rank=n=>n>=1600?'Diamond':n>=1400?'Platinum':n>=1250?'Gold':n>=1100?'Silver':'Bronze';
+const games=[['durak-throw','🛡️','Throw-in Durak'],['durak-transfer','🔁','Transfer Durak'],['classic','🌈','Classic UNO'],['eights','8️⃣','Crazy Eights'],['fish','🐟','Go Fish'],['nine','9️⃣','Devyatka'],['101','♦','101'],['rummy','🃏','Rummy']];
+const gameName=id=>games.find(g=>g[0]===id)?.[2]||(id==='durak-combined'?'Combined Durak':id),modeName=m=>({casual:'Quick match',ranked:'Ranked duel',tournament:'Cup',friend:'Friend match'})[m]||m,rank=n=>n>=1600?'Diamond':n>=1400?'Platinum':n>=1250?'Gold':n>=1100?'Silver':'Bronze';
 const badgeNames={first:'First steps',winner:'Season champion',regular:'Ten tables',rank:'Ranked contender',cup:'Cup champion'},badgeIcons={first:'✦',winner:'♛',regular:'♠',rank:'⚜',cup:'🏆'};
 const fmt=x=>Number(x||0).toLocaleString(),E=window.CUEconomy,C=window.CUCosmetics;
 const node=(tag,cls='',text='')=>{let el=document.createElement(tag);if(cls)el.className=cls;el.textContent=text;return el};

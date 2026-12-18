@@ -80,7 +80,10 @@ async function join(p, code, name, watch = false) {
     await join(spec, code, 'Watcher', true);
     const specOk = await waitFor(() => spec.$eval('#spectatorScreen', e => !e.hidden && getComputedStyle(e).display !== 'none'), 10000).catch(() => false);
     ok('spectator joins in watch-only mode', !!specOk, await txt(host, '#roomNote'));
+    const seen = await waitFor(async () => (await txt(g1, '#roomNote')).includes('Watching: Watcher') && (await txt(host, '#roomNote')).includes('Watching: Watcher'), 8000).catch(() => false);
+    ok('B24 players see who is watching', !!seen, await txt(g1, '#roomNote'));
 
+    const tiles0 = await host.$$eval('#library .game-tile', els => els.map(e => e.dataset.game)).catch(() => []);
     // Vote mode: everyone votes for the same game
     await host.click('#votePick');
     await waitFor(() => host.$eval('#openChooser', e => !e.disabled), 8000);
@@ -92,6 +95,7 @@ async function join(p, code, name, watch = false) {
     for (const p of [host, g1, g2]) { await p.click(`#library .game-tile[data-game="${pick}"]`); await sleep(300); }
     await waitFor(async () => (await screen(g1)) === 'match', 15000);
     ok('vote mode: unanimous vote starts the match', true, pick);
+    ok('B41 Combined Durak is no longer offered', !tiles.includes('durak-combined') && tiles.includes('durak-transfer'), tiles.length + ' games');
 
     // Reconnect mid-match: reload Alice's tab (same sessionStorage secret) and rejoin
     await g1.reload();
@@ -104,6 +108,9 @@ async function join(p, code, name, watch = false) {
     const back = await waitFor(async () => (await screen(g1)) === 'match', 15000).catch(() => false);
     ok('guest reconnects into the running match with the same seat', !!back && (await txt(host, '#roomNote')).startsWith('3/6'), await txt(host, '#roomNote'));
 
+    await spec.context().close();
+    const gone = await waitFor(async () => !(await txt(host, '#roomNote')).includes('Watcher'), 25000).catch(() => false);
+    ok('B24 spectator name disappears after they leave', !!gone, await txt(host, '#roomNote'));
     // Takeover: Bob leaves for good; host replaces him with a bot
     await g2.context().close();
     await sleep(2500);
@@ -126,7 +133,7 @@ async function join(p, code, name, watch = false) {
     const r = await rosterText(host);
     ok('host replaces a disconnected player with a bot', !!took && /🤖/.test(r), String(took) + ' | ' + r.slice(0, 160));
 
-    console.log('ERRORS:', [].concat(...[host, g1, spec].map(p => p.errors || [])));
+    console.log('ERRORS:', [].concat(...[host, g1].map(p => p.errors || [])));
     for (const p of [host, g1]) await p.screenshot({ path: `${OUT}/scen-${p.label}.png` });
   } catch (e) {
     console.log('FATAL', e.stack);

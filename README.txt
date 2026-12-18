@@ -11,10 +11,12 @@ PARTY FIXES:
 - Guest names are cleaned and duplicate names get a number. Bot-replacement names stay within the name limit.
 - Turn countdown is corrected for clock differences between devices.
 - The admin sandbox notice only shows to the admin.
-- Lobby text says 30 games.
+- Players now see who is watching the room ("Watching: …" next to the player count).
+- Durak Combined is removed. It played exactly like Transfer; 1,000 bot games with 2 to 6 players matched move for move. Old links to Combined open Transfer instead. Old Combined scoreboards and coach progress stay saved but are no longer shown. Arena no longer offers Combined, and past Combined matches still show in Arena history. Quests and achievements are unaffected because they count all Durak variants together. The party now has 29 games; the default party game is Transfer.
 - UNO: when the draw pile runs out during a stacked draw penalty, the penalty is no longer lost.
 
 GAME AND PAGE FIXES:
+- Poker: the dealer button now moves between seats instead of always being yours, and bots fold weak hands and raise strong ones instead of calling almost every bet. Coach lessons keep their fixed deal.
 - Playing over plain HTTP on a local network (no HTTPS) no longer breaks Solitaire, the classic games, UNO or the two-player Durak page.
 - Classic UNO page loads its finishing styles.
 - Poker: "Resume your saved hand" is no longer disabled when every chip is on the table; menu navigation is set up before entering a game.
@@ -28,7 +30,7 @@ GAME AND PAGE FIXES:
 - Result grammar ("You win!", "Ann wins with").
 
 TESTING:
-All 30 party games were played to the end through the real interface with 2, 3 and 4 players over a local signalling server. Every page was loaded on desktop and phone sizes and stress-clicked. The dev/ folder holds these tests; see dev/README.md. They do not touch Firebase or any live service.
+All 29 party games were played to the end through the real interface with 2, 3 and 4 players over a local signalling server. Every page was loaded on desktop and phone sizes and stress-clicked. The dev/ folder holds these tests; see dev/README.md. They do not touch Firebase or any live service.
 
 
 CARD UNIVERSE 6.1.0 — COMPETITIVE UPDATE
