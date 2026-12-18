@@ -136,11 +136,18 @@ function reconcile(s,u,force=false){
   emit('conflict','The cloud save is missing. Local progress is retained.');return false;
  }
  if(!known){
-  // A new account starts from its own empty profile. Whatever was on this
-  // device before (guest or another account) is kept as a recovery copy.
-  backup(items,m?.uid||'guest',m?.uid?'account-switch':'account-sign-in');
   const previous=recoveries().find(x=>x.owner===u.uid&&x.reason!=='signed-out-unsynced');
-  applied(withDevicePrefs(previous?.items||[],items),u,null,null);
+  if(!m?.uid&&!previous){
+   // A brand-new account created after playing as a guest on this device
+   // keeps that guest progress; it is uploaded as the account's first save.
+   backup(items,'guest','account-created');
+   record(u.uid,null,null);
+  }else{
+   // Otherwise a new account starts from its own profile. Another account's
+   // data on this device is kept only as a recovery copy.
+   backup(items,m?.uid||'guest',m?.uid?'account-switch':'account-sign-in');
+   applied(withDevicePrefs(previous?.items||[],items),u,null,null);
+  }
  }
  emit('pending');return true;
 }

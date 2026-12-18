@@ -107,7 +107,7 @@ async function signIn(page, email, password) {
   await page.waitForSelector('#signed:not([hidden])');
 }
 
-test('sign-up, verification link, first cloud save; guest progress is replaced, not uploaded', async () => {
+test('sign-up after playing as a guest: the new account keeps the guest progress', async () => {
   const d = await device();
   await d.page.goto(siteUrl + 'club.html');
   // Guest progress on this device before the account exists.
@@ -115,11 +115,23 @@ test('sign-up, verification link, first cloud save; guest progress is replaced, 
   await register(d.page, 'e2e-a@example.test', 'e2e password A');
   await waitCloud(d.page, 'saved');
   const uid = await uidOf(d.page);
-  assert.notEqual(await coins(d.page), 4321, 'guest coins are not carried into the new account');
-  assert.notEqual(await serverCoins(uid), 4321);
-  const rec = await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-cloud-recovery-v1') || '[]'));
-  assert.ok(rec.some(x => x.owner === 'guest' && x.items.some(i => i.k === 'cu-economy-v1' && JSON.parse(i.v).coins === 4321)), 'guest progress is kept as a recovery copy');
+  assert.equal(await coins(d.page), 4321);
+  assert.equal(await serverReaches(uid, 4321), 4321, 'guest progress becomes the new account\'s first save');
   assert.deepEqual(d.errors, []);
+  await d.ctx.close();
+});
+
+test('signing in to an existing account on a device with guest progress shows only the account', async () => {
+  const d = await device();
+  await d.page.goto(siteUrl + 'club.html');
+  await d.page.evaluate(() => { const s = window.CUEconomy.state(); s.coins = 9999; localStorage.setItem('cu-economy-v1', JSON.stringify(s)); });
+  await signIn(d.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page);
+  assert.equal(await coins(d.page), 4321);
+  assert.equal(await serverCoins(uid), 4321, 'guest coins are not mixed into the account');
+  const rec = await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-cloud-recovery-v1') || '[]'));
+  assert.ok(rec.some(x => x.owner === 'guest' && x.items.some(i => i.k === 'cu-economy-v1' && JSON.parse(i.v).coins === 9999)), 'guest progress is kept as a recovery copy');
   await d.ctx.close();
 });
 
