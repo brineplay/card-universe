@@ -1,5 +1,5 @@
 (function(){'use strict';
-let motionMode='full';try{motionMode=localStorage.getItem('card-motion-mode')||'full'}catch(e){}
+let motionMode='full';try{motionMode=localStorage.getItem('card-motion-mode')||(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches?'reduced':'full')}catch(e){}
 const reduced=()=>motionMode==='reduced';function setMode(m){motionMode=m==='reduced'?'reduced':'full';try{localStorage.setItem('card-motion-mode',motionMode)}catch(e){}document.documentElement.dataset.cardMotion=motionMode;syncButton()}function syncButton(){let b=document.getElementById('motionToggle');if(b){b.textContent=motionMode==='full'?'Motion: on':'Motion: reduced';b.setAttribute('aria-pressed',String(!reduced()))}}
 const poses=new WeakMap();
 function pose(c){if(!poses.has(c))poses.set(c,{x:(Math.random()-.5)*12,y:(Math.random()-.5)*9,a:(Math.random()-.5)*24});return poses.get(c)}

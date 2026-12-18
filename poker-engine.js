@@ -63,7 +63,7 @@ function advance(s){
 }
 function create(variant,n,stack=200,seed=Date.now(),lesson=false){
  if(!VARIANTS.includes(variant)||!Number.isInteger(n)||n<2||n>6||!STACKS.includes(stack))throw Error('Invalid poker table.');
- const s={id:variant==='holdem'?'poker-holdem':'poker-draw',kind:'poker',variant,n,h:Array.from({length:n},()=>[]),deck:deck(seed),discard:[],board:[],stacks:Array(n).fill(stack),startStack:stack,folded:Array(n).fill(false),streetBet:Array(n).fill(0),total:Array(n).fill(0),drawCount:Array(n).fill(0),drawn:Array.from({length:n},()=>[]),dealer:0,street:0,raises:0,toCall:0,rev:0,winners:[],last:'',lastPlayer:-1,lesson:!!lesson,phase:'bet',actor:0,pending:[]};
+ const s={id:variant==='holdem'?'poker-holdem':'poker-draw',kind:'poker',variant,n,h:Array.from({length:n},()=>[]),deck:deck(seed),discard:[],board:[],stacks:Array(n).fill(stack),startStack:stack,folded:Array(n).fill(false),streetBet:Array(n).fill(0),total:Array(n).fill(0),drawCount:Array(n).fill(0),drawn:Array.from({length:n},()=>[]),dealer:lesson?0:(Math.imul((seed>>>0)^0x9E3779B9,0x85EBCA6B)>>>0)%n,street:0,raises:0,toCall:0,rev:0,winners:[],last:'',lastPlayer:-1,lesson:!!lesson,phase:'bet',actor:0,pending:[]};
  for(let i=0;i<(variant==='holdem'?2:5);i++)for(let p=0;p<n;p++)s.h[p].push(s.deck.pop());
  if(lesson){
   const wanted=variant==='holdem'?[card('♠','A'),card('♠','K')]:[card('♠','A'),card('♥','A'),card('♦','A'),card('♠','K'),card('♥','K')];
@@ -75,7 +75,7 @@ function create(variant,n,stack=200,seed=Date.now(),lesson=false){
   s.deck=d;
  }
  if(variant==='holdem'){
-  let sb=n===2?0:1,bb=(sb+1)%n;pay(s,sb,5);pay(s,bb,10);s.toCall=10;startBet(s,bb);
+  let sb=n===2?s.dealer:(s.dealer+1)%n,bb=(sb+1)%n;pay(s,sb,5);pay(s,bb,10);s.toCall=10;startBet(s,bb);
  }else{for(let p=0;p<n;p++)pay(s,p,5,false);startBet(s,s.dealer)}
  return s;
 }
@@ -100,6 +100,18 @@ function apply(s,p,a){
  if(a.type==='raise'){pay(s,p,a.amount);s.toCall=s.streetBet[p];s.raises++;s.pending=order(s,p).filter(i=>able(s,i))}
  advance(s);return true;
 }
+function strength(s,p){
+ const h=s.h[p];
+ if(s.variant==='holdem'&&!s.board.length){const [x,y]=h[0].v>=h[1].v?h:[h[1],h[0]];if(x.v===y.v)return Math.min(0.97,0.55+x.v/30);return Math.max(0.02,Math.min(0.75,(x.v+y.v-10)/30+(x.s===y.s?0.06:0)+(x.v-y.v===1?0.04:0)+(x.v===14?0.06:0)))}
+ const rank=best(s.variant==='holdem'?[...h,...s.board]:h);if(!rank)return 0.3;
+ let v=[0.12,0.42,0.64,0.74,0.82,0.86,0.93,0.97,0.99][rank[0]];
+ if(rank[0]===0)v+=(rank[1]-2)/120;
+ if(rank[0]===1)v+=(rank[1]-2)/80;
+ // A pair or better that lives entirely on the shared board helps every player.
+ if(s.variant==='holdem'&&s.board.length===5&&compare(rank,best(s.board))===0)v*=0.55;
+ else if(s.variant==='holdem'&&rank[0]>=1&&rank[0]<=3&&!h.some(c=>s.board.filter(b=>b.v===c.v).length>=1||h.filter(d=>d.v===c.v).length>1))v*=0.6;
+ return v;
+}
 function botAction(s,p){
  const a=legal(s,p);if(!a.length)return null;
  if(s.phase==='draw'){
@@ -110,11 +122,11 @@ function botAction(s,p){
  }
  const call=a.find(x=>x.type==='call'),check=a.find(x=>x.type==='check'),raise=a.find(x=>x.type==='raise');
  if(s.lesson)return check||call||a[0];
- const cs=s.variant==='holdem'?[...s.h[p],...s.board]:s.h[p],rank=best(cs);
- let strong=rank?rank[0]>=2:s.h[p][0].v===s.h[p][1].v||s.h[p].every(c=>c.v>=11);
- const random=((s.rev*1103515245+(p+1)*12345+s.h[p][0].id*2654435761)>>>0)%100;
- if(raise&&strong&&random<42)return raise;
- if(call&&!strong&&call.amount>=20&&random<22)return a[0];
+ const random=((s.rev*1103515245+(p+1)*12345+s.h[p][0].id*2654435761)>>>0)%100,str=strength(s,p),price=call?call.amount/(pot(s)+call.amount):0;
+ // Value-raise good hands, bluff rarely, and fold when the hand is worse than the price of calling.
+ if(raise&&(str>=0.9&&random<85||str>=0.7&&random<55||str<0.3&&random<5))return raise;
+ if(call&&str<price+0.1&&random>=12)return a[0];
+ if(call&&str<0.28&&call.amount>=20&&random<70)return a[0];
  return check||call||a[0];
 }
 function view(s,p){

@@ -1,0 +1,21 @@
+{
+  "name": "card-universe-dev",
+  "private": true,
+  "description": "Local test tooling for Card Universe. Not part of the published game.",
+  "scripts": {
+    "peer": "node peer-server.cjs",
+    "serve": "python3 -m http.server 8080 --bind 127.0.0.1 --directory ..",
+    "engine": "node engine-check.js",
+    "party": "node party-scenarios.js",
+    "sweep": "node party-sweep.js",
+    "pages": "node pages-smoke.js",
+    "monkey": "node monkey.js",
+    "regressions": "node regression-checks.js"
+  },
+  "devDependencies": {
+    "express": "^4.21.2",
+    "peer": "^1.0.2",
+    "peerjs": "1.5.5",
+    "playwright": "^1.50.0"
+  }
+}

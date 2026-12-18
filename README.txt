@@ -1,3 +1,53 @@
+CARD UNIVERSE 6.2.0 — OWN ACCOUNTS SERVER (POSTGRESQL 18)
+
+INSTALL: do not publish this release on its own. It replaces Firebase with the Card Universe API in backend/, so the API must be running, accounts and saves must be imported from Firebase, and account-config.js must hold the API address first. Follow backend/MIGRATION.md. Until then the live site stays on 6.1.1.
+
+ACCOUNTS:
+- Signing in shows only that account's progress. Progress already on the device is kept as a recovery copy instead of being mixed in.
+- Signing out saves first, then starts a fresh guest profile on the device.
+- Purchases and coins are saved within a moment, and again when the page is closed.
+- Two devices that change the same account are merged: coin changes from both are added up and owned items are combined.
+- Existing accounts keep their email, password and Google sign-in. Everyone signs in once after the switch.
+
+SERVER:
+- Party coin gifts and claims are checked by the server; gifts can no longer create coins.
+- Arena runs the same match logic on the new server.
+
+CARD UNIVERSE 6.1.1 — FIXES UPDATE
+
+INSTALL (works over 6.1.0):
+Upload the changed files to the root of the EXISTING GitHub Pages repository, replacing the matching files. Keep the same website address and installed app. Do not clear website data. Firebase configuration, Firestore rules and the Arena backend are unchanged; nothing needs to be deployed to Firebase. Accounts, coins, chip wallet, cosmetics, quests and achievements are unchanged.
+
+PARTY FIXES:
+- A guest can no longer take over host controls by connecting with a crafted peer name.
+- When a player vanishes without closing (killed tab, lost network), the room now notices within about 15 seconds, marks the seat as reconnecting and offers the bot replacement. A guest whose host vanishes now sees "Reconnecting" instead of waiting forever.
+- The host reconnects to the signalling service after a drop, so new guests can still join.
+- Rematch waits until every player is connected and ready.
+- Guest names are cleaned and duplicate names get a number. Bot-replacement names stay within the name limit.
+- Turn countdown is corrected for clock differences between devices.
+- The admin sandbox notice only shows to the admin.
+- Players now see who is watching the room ("Watching: …" next to the player count).
+- Durak Combined is removed. It played exactly like Transfer; 1,000 bot games with 2 to 6 players matched move for move. Old links to Combined open Transfer instead. Old Combined scoreboards and coach progress stay saved but are no longer shown. Arena no longer offers Combined, and past Combined matches still show in Arena history. Quests and achievements are unaffected because they count all Durak variants together. The party now has 29 games; the default party game is Transfer.
+- UNO: when the draw pile runs out during a stacked draw penalty, the penalty is no longer lost.
+
+GAME AND PAGE FIXES:
+- Poker: the dealer button now moves between seats instead of always being yours, and bots fold weak hands and raise strong ones instead of calling almost every bet. Coach lessons keep their fixed deal.
+- Playing over plain HTTP on a local network (no HTTPS) no longer breaks Solitaire, the classic games, UNO or the two-player Durak page.
+- Classic UNO page loads its finishing styles.
+- Poker: "Resume your saved hand" is no longer disabled when every chip is on the table; menu navigation is set up before entering a game.
+- Solitaire records a win once per deal.
+- Arena: stops re-running season setup on every snapshot and tolerates missing profile fields.
+- Profile save no longer overwrites stats written by another tab.
+- Card details on the two-player Durak page are drawn as text, not HTML.
+- Animations follow the system "reduce motion" setting until changed in Settings.
+- Background polish timer pauses while the tab is hidden.
+- Coach Max picture is 10 times smaller (same file name).
+- Result grammar ("You win!", "Ann wins with").
+
+TESTING:
+All 29 party games were played to the end through the real interface with 2, 3 and 4 players over a local signalling server. Every page was loaded on desktop and phone sizes and stress-clicked. The dev/ folder holds these tests; see dev/README.md. They do not touch Firebase or any live service.
+
+
 CARD UNIVERSE 6.1.0 — COMPETITIVE UPDATE
 
 WEBSITE INSTALL (works over version 6.0.0):
