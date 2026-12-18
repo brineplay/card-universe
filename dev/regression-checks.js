@@ -58,7 +58,7 @@ const ORIG_BASE = process.env.BASE;
     await ctx.close();
   }
   // B11: poker Resume after spending all chips on the buy-in
-  {
+  for (let attempt = 0; attempt < 8; attempt++) {
     const p = await newPage(browser, 'poker');
     p.on('dialog', d => d.accept());
     await p.goto(BASE + '/poker.html?shop=1'); await sleep(1000);
@@ -79,9 +79,13 @@ const ORIG_BASE = process.env.BASE;
     const after = await p.$eval('#pkStart', e => e.textContent + (e.disabled ? ' (disabled)' : ''));
     await p.click('#pkStart').catch(() => {}); await sleep(1000);
     const resumed = await p.$eval('#pkGame', e => !e.hidden && !!e.offsetWidth).catch(() => false);
+    // Bots may all fold before the player's first turn (a real outcome since 6.1.1), which ends
+    // the hand at once; that deal cannot test Resume, so try a fresh table.
+    if (!w.active && attempt < 7) { await p.context().close(); continue; }
     ok('B11 poker Resume stays enabled after buying in with every chip', w.active && w.chips === 0 && /Resume/.test(after) && !/disabled/.test(after) && resumed, JSON.stringify({ packs, chips1, stacks, startTxt, w, after, resumed }));
     if (p.errors.length) console.log('   poker errors', p.errors);
     await p.context().close();
-  }
+    break;
+    }
   await browser.close();
 })();

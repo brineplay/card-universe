@@ -27,7 +27,11 @@ function backup(items,owner,reason,extra){
  const all=recoveries(),key=canonical(items);
  if(all.some(x=>x.owner===owner&&canonical(x.items)===key))return;
  // Never replace progress if the browser cannot keep a recovery copy.
- try{localStorage.setItem(RECOVERY,JSON.stringify([{owner,reason,at:new Date().toISOString(),items,...(extra||{})},...all].slice(0,6)))}
+ // Keep 6 copies. Routine merge copies are dropped before a copy made at sign-in or an
+ // account switch, so frequent merges never push out another account's or a guest's progress.
+ const list=[{owner,reason,at:new Date().toISOString(),items,...(extra||{})},...all];
+ while(list.length>6){let i=list.length-1;while(i>0&&!/concurrent-progress$/.test(list[i].reason))i--;list.splice(i>0?i:list.length-1,1)}
+ try{localStorage.setItem(RECOVERY,JSON.stringify(list))}
  catch(e){let err=Error('Could not keep a local recovery copy. Free browser storage and sync again.');err.code='cu/recovery';throw err}
 }
 let rewardBusy=false,rewardPhase='',cancelBackgroundRead=null;
@@ -60,29 +64,68 @@ function repairMatchingRewards(u,prior,known,base){
  }
  if(repaired!==current){localStorage.setItem(E.KEY,repaired);window.dispatchEvent(new CustomEvent('cu-economy-change'))}
 }
-
-/* Three-way merge for one account edited on two devices at once (base = the
-   save both started from). Purchases, coins earned or spent in matches,
-   match history, equipment and avatar made on this device are carried over
-   on top of the other device's save. Reward claims and poker chips are
-   committed on the server, so the cloud copy is already authoritative for
-   them. Returns null when a safe merge is impossible (the caller then keeps
-   the cloud copy and a recovery copy, as before). */
+/* Three-way merge for one account played on two devices at once (base = the
+   save both devices last agreed on). What this device added since then
+   (coins earned or spent, purchases, match history, achievement and quest
+   progress, profile stats, coach progress, scoreboards, equipment, avatar) is
+   carried over on top of the other device's save. Reward claims, gifts and
+   chip purchases are committed to the cloud directly, so the cloud copy is
+   already right for them. Returns null when a safe merge is impossible; the
+   caller then keeps the cloud copy, and a recovery copy as before. */
+const mergeArr=x=>Array.isArray(x)?x:[],mergeNum=x=>Number.isSafeInteger(x)&&x>=0?x:0;
+const mergeAdd=(r,l,b)=>mergeNum(r)+Math.max(0,mergeNum(l)-mergeNum(b));
+function mergeJSON(v){try{const x=JSON.parse(v);return x&&typeof x==='object'&&!Array.isArray(x)?x:null}catch(_){return null}}
 function mergeEconomy(bRaw,lRaw,rRaw){
- let b,l,r;try{b=JSON.parse(bRaw);l=JSON.parse(lRaw);r=JSON.parse(rRaw)}catch(_){return null}
+ const b=mergeJSON(bRaw),l=mergeJSON(lRaw),r=mergeJSON(rRaw);
  if(![b,l,r].every(x=>x&&x.version===1&&Number.isSafeInteger(x.coins)))return null;
  const m=JSON.parse(JSON.stringify(r));
+ const baseIds=new Set(mergeArr(b.history).map(e=>e&&e.id)),remoteIds=new Set(mergeArr(r.history).map(e=>e&&e.id));
+ const added=mergeArr(l.history).filter(e=>e&&!baseIds.has(e.id));
+ // If the cloud already holds a match this device added, the cloud already
+ // contains this device's changes (a save that landed without confirmation).
+ if(added.some(e=>remoteIds.has(e.id)))return null;
  m.coins=r.coins+(l.coins-b.coins);
  if(!Number.isSafeInteger(m.coins)||m.coins<0)return null;
- const arr=x=>Array.isArray(x)?x:[];
- const baseOwned=new Set(arr(b.owned));
- m.owned=[...new Set([...arr(r.owned),...arr(l.owned).filter(id=>!baseOwned.has(id))])];
- const baseIds=new Set(arr(b.history).map(e=>e&&e.id)),remoteIds=new Set(arr(r.history).map(e=>e&&e.id));
- const added=arr(l.history).filter(e=>e&&!baseIds.has(e.id)&&!remoteIds.has(e.id));
- if(added.length)m.history=[...arr(r.history),...added].sort((x,y)=>String(x.date).localeCompare(String(y.date))).slice(-700);
+ if(added.length){const cutoff=new Date(Date.now()-35*86400000).toISOString().slice(0,10);m.history=[...mergeArr(r.history),...added].filter(e=>!e||!e.date||e.date>=cutoff).sort((x,y)=>String(x?.date).localeCompare(String(y?.date))).slice(-700)}
+ const baseOwned=new Set(mergeArr(b.owned));
+ m.owned=[...new Set([...mergeArr(r.owned),...mergeArr(l.owned).filter(id=>!baseOwned.has(id))])];
  if(l.equip&&b.equip){m.equip={...(r.equip||{})};for(const k of Object.keys(l.equip))if(l.equip[k]!==b.equip[k])m.equip[k]=l.equip[k]}
  if(JSON.stringify(l.avatar)!==JSON.stringify(b.avatar))m.avatar=l.avatar;
+ // Achievement progress: counters add up, best streaks keep the higher one.
+ const la=l.achievements,ba=b.achievements,ra=m.achievements;
+ if(la?.counts&&ra?.counts&&typeof ra.counts==='object'){
+  const bc=ba?.counts||{};
+  for(const k of Object.keys(la.counts)){
+   if(k==='winStreak'||k.startsWith('streak:')||k==='activeDays')ra.counts[k]=Math.max(mergeNum(ra.counts[k]),mergeNum(la.counts[k]));
+   else ra.counts[k]=mergeAdd(ra.counts[k],la.counts[k],bc[k]);
+  }
+  if(typeof la.lastDay==='string'&&(!ra.lastDay||la.lastDay>ra.lastDay))ra.lastDay=la.lastDay;
+ }
+ // Endless quest: add this device's progress when both are on the same step.
+ const lc=l.chain,bc=b.chain,rc=m.chain;
+ if(lc&&bc&&rc&&lc.level===bc.level&&rc.level===bc.level&&Number.isSafeInteger(rc.target)){
+  rc.progress=Math.min(rc.target-1,mergeAdd(rc.progress,lc.progress,bc.progress));
+  rc.seen=[...new Set([...mergeArr(rc.seen),...mergeArr(lc.seen)])].slice(0,Math.max(0,rc.target-1));
+ }
+ // Poker: chips move only through cloud-confirmed saves; practice stats are local.
+ const lp=l.poker?.practice,bp=b.poker?.practice,rp=m.poker?.practice;
+ if(lp&&rp){for(const k of ['hands','wins','holdem','draw'])rp[k]=mergeAdd(rp[k],lp[k],bp?.[k]);rp.lessons=[...new Set([...mergeArr(rp.lessons),...mergeArr(lp.lessons)])]}
  return JSON.stringify(m);
+}
+function mergeProfile(bRaw,lRaw,rRaw){
+ const b=bRaw===undefined?{}:mergeJSON(bRaw),l=mergeJSON(lRaw),r=mergeJSON(rRaw);
+ if(!b||!l||!r)return null;
+ const m={...r};
+ for(const k of ['games','wins'])m[k]=mergeAdd(r[k],l[k],b[k]);
+ for(const k of Object.keys(l))if(!['games','wins','seen','coach'].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];
+ if(Array.isArray(l.seen)||Array.isArray(r.seen))m.seen=[...new Set([...mergeArr(r.seen),...mergeArr(l.seen)])].slice(-200);
+ if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
+ return JSON.stringify(m);
+}
+function mergeScore(bRaw,lRaw,rRaw){
+ const l=mergeJSON(lRaw),r=mergeJSON(rRaw),b=bRaw===undefined?{}:mergeJSON(bRaw);
+ if(!l||!r||!b||!Array.isArray(l.wins)||!Array.isArray(r.wins)||l.wins.length!==r.wins.length)return null;
+ return JSON.stringify({...r,rounds:mergeAdd(r.rounds,l.rounds,b.rounds),draws:mergeAdd(r.draws,l.draws,b.draws),wins:r.wins.map((v,i)=>mergeAdd(v,l.wins[i],b.wins?.[i]))});
 }
 function merge3(baseCanonical,local,remoteItems){
  const E=window.CUEconomy;let base;
@@ -94,14 +137,16 @@ function merge3(baseCanonical,local,remoteItems){
   if(l===r)v=l;
   else if(l===b)v=r;
   else if(r===b)v=l;
-  else if(E&&k===E.KEY&&b!==undefined&&l!==undefined&&r!==undefined){v=mergeEconomy(b,l,r);if(v===null)return null}
+  else if(l===undefined||r===undefined)v=r;
+  else if(E&&k===E.KEY){if(b===undefined)return null;v=mergeEconomy(b,l,r);if(v===null)return null}
+  else if(k==='cu-profile')v=mergeProfile(b,l,r)??r;
+  else if(k.startsWith('card-universe-score-v1:'))v=mergeScore(b,l,r)??r;
   else v=r;
   if(v!==undefined)out.push({k,v});
  }
  out.sort((x,y)=>x.k.localeCompare(y.k));
  return valid(out)?out:null;
 }
-
 function reconcile(s,u,force=false){
  const r=remote(s),rev=s.revision,items=snapshot(),local=canonical(items);
  let m=meta();
