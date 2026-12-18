@@ -10,7 +10,8 @@
     "sweep": "node party-sweep.js",
     "pages": "node pages-smoke.js",
     "monkey": "node monkey.js",
-    "regressions": "node regression-checks.js"
+    "regressions": "node regression-checks.js",
+    "saves": "node save-scenarios.js"
   },
   "devDependencies": {
     "express": "^4.21.2",
