@@ -51,46 +51,54 @@ function profileName(){try{return clean(JSON.parse(ls.get('cu-profile')||'{}').n
 function coins(){try{const n=window.CUEconomy?.state?.().coins;return Number.isSafeInteger(n)&&n>=0?n:0}catch(e){return 0}}
 
 const vid=optedOut()?null:visitorId();
-let sdk=null,lastBeat=0,lastInput=Date.now(),current='',beatTimer=0,sending=Promise.resolve(),pendingMatches=0;
-const one=F=>F.increment(1);
-// Day counters: ints add one; maps add one to a single entry named in 'k' (the rules check it).
-function counters(F,ints,maps){const d={k:{}};for(const n of ints)d[n]=one(F);for(const [m,k] of Object.entries(maps)){d[m]={[k]:one(F)};d.k[m]=k}return d}
+let sdk=null,lastBeat=0,lastInput=Date.now(),current='',beatTimer=0,sending=Promise.resolve();
 
 async function connection(){
  if(sdk)return sdk;
  try{const s=await window.CUCloud?.connection;if(s?.F&&s.db){sdk=s;return s}}catch(e){}
  return null;
 }
-async function visitorDoc(s,extra={}){
- const F=s.F,u=window.CUCloud?.user,isNew=ls.get(NEW)==='1';
- const d={seen:F.serverTimestamp(),page,playing:current,tz:key(zone(),48),lang:language(),device:device(),app:!!installed(),
-  name:profileName(),coins:coins(),account:!!(u&&u.emailVerified),...extra};
- if(isNew)d.first=F.serverTimestamp();
- try{await F.setDoc(F.doc(s.db,'statsVisitors',vid),d,{merge:true})}
+// The only function that talks to the database. To move statistics to another backend, replace this one.
+//  kind: 'statsDays' (id = UTC date) or 'statsVisitors' (id = this device's random id)
+//  add:   counters to raise, {views:1}
+//  bump:  one map entry to raise by one per map, {pages:'party'} (the rules also need its name in k)
+//  set:   plain fields to overwrite
+//  stamp: fields to set to the server's time
+// Rejects when offline or refused; callers ignore that, so the game never waits on statistics.
+async function record(kind,id,{add={},bump={},set={},stamp=[]}={}){
+ const s=await connection();if(!s)throw Object.assign(Error('Statistics offline'),{code:'unavailable'});
+ const F=s.F,d={...set};
+ for(const [k,n] of Object.entries(add))if(n)d[k]=F.increment(n);
+ const maps=Object.entries(bump);if(maps.length){d.k={};for(const [m,k] of maps){d[m]={[k]:F.increment(1)};d.k[m]=k}}
+ for(const k of stamp)d[k]=F.serverTimestamp();
+ await F.setDoc(F.doc(s.db,kind,id),d,{merge:true});
+}
+async function visitor(add={}){
+ const u=window.CUCloud?.user,isNew=ls.get(NEW)==='1';
+ const set={page,playing:current,tz:key(zone(),48),lang:language(),device:device(),app:!!installed(),name:profileName(),coins:coins(),account:!!(u&&u.emailVerified)};
+ try{await record('statsVisitors',vid,{add,set,stamp:isNew?['seen','first']:['seen']})}
  // A missing record (never created, or removed by the admin) must be created with 'first'; an existing one must not change it.
  catch(e){if(e?.code==='permission-denied'){if(isNew)ls.del(NEW);else ls.set(NEW,'1')}throw e}
  if(isNew)ls.del(NEW);
 }
+const day=(add,bump)=>record('statsDays',today(),{add,bump});
 function queue(job){sending=sending.then(job).catch(()=>{});return sending}
 
 // One write per page view to the shared day document, plus the visitor's own record.
 function pageView(){
  if(!vid)return;
  queue(async()=>{
-  const s=await connection();if(!s)return;
-  const F=s.F,now=Date.now(),day=today(),last=Number(ls.get(LAST))||0;
-  const newVisit=now-last>SESSION,firstToday=ls.get(DAYK)!==day,isNew=ls.get(NEW)==='1';
-  const hour='h'+String(new Date().getUTCHours()).padStart(2,'0');
-  const ints=['views'],maps={pages:page,hours:hour};
-  if(newVisit){ints.push('visits');maps.refs=referrer()}
-  if(firstToday){ints.push('visitors');Object.assign(maps,{devices:device(),apps:installed()?'app':'browser',langs:language(),regions:key(zone(),48)})}
-  if(isNew&&firstToday)ints.push('newVisitors');
-  const inc=counters(F,ints,maps);
+  const now=Date.now(),date=today(),last=Number(ls.get(LAST))||0;
+  const newVisit=now-last>SESSION,firstToday=ls.get(DAYK)!==date,isNew=ls.get(NEW)==='1';
+  const add={views:1},bump={pages:page,hours:'h'+String(new Date().getUTCHours()).padStart(2,'0')};
+  if(newVisit){add.visits=1;bump.refs=referrer()}
+  if(firstToday){add.visitors=1;Object.assign(bump,{devices:device(),apps:installed()?'app':'browser',langs:language(),regions:key(zone(),48)})}
+  if(isNew&&firstToday)add.newVisitors=1;
   try{
-   await visitorDoc(s,{views:one(F),visits:F.increment(newVisit?1:0),days:F.increment(firstToday?1:0)});
+   await visitor({views:1,visits:newVisit?1:0,days:firstToday?1:0});
    ls.set(LAST,String(now));lastBeat=now;
-   await F.setDoc(F.doc(s.db,'statsDays',day),inc,{merge:true});
-   if(firstToday)ls.set(DAYK,day);
+   await day(add,bump);
+   if(firstToday)ls.set(DAYK,date);
   }catch(e){/* Offline or rules not published yet: nothing is lost from the game. */}
  });
 }
@@ -99,16 +107,11 @@ function heartbeat(force=false){
  const now=Date.now();if(!force&&(now-lastInput>IDLE||now-lastBeat<HEARTBEAT-2000))return;
  if(force&&now-lastBeat<15000)return;
  lastBeat=now;
- queue(async()=>{const s=await connection();if(!s)return;try{await visitorDoc(s);ls.set(LAST,String(Date.now()))}catch(e){}});
+ queue(async()=>{await visitor();ls.set(LAST,String(Date.now()))});
 }
-function gameStarted(game){
- queue(async()=>{const s=await connection();if(!s)return;try{await s.F.setDoc(s.F.doc(s.db,'statsDays',today()),counters(s.F,[],{starts:key(game,24)}),{merge:true})}catch(e){}});
-}
+function gameStarted(game){queue(()=>day({},{starts:key(game,24)}))}
 function matchFinished(game,won){
- queue(async()=>{
-  const s=await connection();if(!s)return;const F=s.F;
-  try{await visitorDoc(s,{matches:one(F)});lastBeat=Date.now();await F.setDoc(F.doc(s.db,'statsDays',today()),counters(F,won?['matches','wins']:['matches'],{games:key(game,24)}),{merge:true})}catch(e){}
- });
+ queue(async()=>{await visitor({matches:1});lastBeat=Date.now();await day({matches:1,wins:won?1:0},{games:key(game,24)})});
 }
 function watchPlaying(){
  const next=playing();if(next===current)return;
