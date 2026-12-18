@@ -20,5 +20,5 @@ DESIGN FIXES:
 - Arena shows plain messages when it cannot connect, instead of Firebase setup text meant for the site owner.
 
 TESTING:
-New dev/save-scenarios.js runs 10 cloud-save checks on two simulated devices with a fake Firebase (dev/mock-firebase.js); 3 of them fail on 6.1.1 and all pass on 6.1.2. Coach routes, bot games (UNO Party longest bot game: 3,000 moves before, about 500 now), all pages on desktop and phone sizes, random-click tests, earlier regression checks, the party scenarios and the full party sweep pass. No live service is touched.
+New dev/save-scenarios.js runs 10 cloud-save checks on two simulated devices with a fake Firebase (dev/mock-firebase.js); 6 of them fail on 6.1.1 (lost offline progress, history, profile stats, an offline purchase, and the damaged-save reset) and all pass on 6.1.2. Coach routes, bot games (UNO Party longest bot game: 3,000 moves before, about 500 now), all pages on desktop and phone sizes, random-click tests, earlier regression checks, the party scenarios and the full party sweep pass. No live service is touched.
 
