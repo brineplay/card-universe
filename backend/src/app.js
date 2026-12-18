@@ -153,6 +153,12 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
   }
 
   return async function handle(req, res) {
+    // The API is never meant for search engines.
+    res.setHeader('x-robots-tag', 'noindex, nofollow');
+    if (req.method === 'GET' && req.url === '/robots.txt') {
+      res.writeHead(200, { 'content-type': 'text/plain; charset=utf-8' });
+      return res.end('User-agent: *\nDisallow: /\n');
+    }
     const reqOrigin = req.headers.origin;
     const origin = reqOrigin && cfg.allowedOrigins.includes(reqOrigin) ? reqOrigin : null;
     if (reqOrigin && !origin) return send(res, 403, { code: 'permission-denied', message: 'Origin not allowed.' });

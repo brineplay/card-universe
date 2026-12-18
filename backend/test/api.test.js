@@ -113,3 +113,13 @@ test('Arena over HTTP with realtime notifications and private views', async () =
   assert.equal((await api.call('POST', '/v1/arena', { op: 'x'.repeat(40) }, ann.accessToken)).status, 400);
   a.close(); b.close();
 });
+
+test('the API asks search engines not to index it', async () => {
+  const r = await fetch(api.base + '/robots.txt');
+  assert.equal(r.status, 200);
+  assert.match(await r.text(), /Disallow: \//);
+  const h = await fetch(api.base + '/v1/health');
+  assert.equal(h.headers.get('x-robots-tag'), 'noindex, nofollow');
+  const miss = await fetch(api.base + '/nope');
+  assert.equal(miss.headers.get('x-robots-tag'), 'noindex, nofollow');
+});
