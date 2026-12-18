@@ -157,7 +157,7 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
     res.setHeader('x-robots-tag', 'noindex, nofollow');
     if (req.method === 'GET' && req.url === '/robots.txt') {
       res.writeHead(200, { 'content-type': 'text/plain; charset=utf-8' });
-      return res.end('User-agent: *\nDisallow: /\n');
+      return res.end('User-agent: *\nAllow: /\n'); // crawlers must reach the noindex header
     }
     const reqOrigin = req.headers.origin;
     const origin = reqOrigin && cfg.allowedOrigins.includes(reqOrigin) ? reqOrigin : null;

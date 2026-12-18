@@ -117,7 +117,7 @@ test('Arena over HTTP with realtime notifications and private views', async () =
 test('the API asks search engines not to index it', async () => {
   const r = await fetch(api.base + '/robots.txt');
   assert.equal(r.status, 200);
-  assert.match(await r.text(), /Disallow: \//);
+  assert.doesNotMatch(await r.text(), /Disallow/, 'crawlers must be able to see the noindex header');
   const h = await fetch(api.base + '/v1/health');
   assert.equal(h.headers.get('x-robots-tag'), 'noindex, nofollow');
   const miss = await fetch(api.base + '/nope');

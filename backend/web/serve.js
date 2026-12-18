@@ -6,8 +6,8 @@
 //   CU_API_URL=https://api.example.com PORT=8080 node backend/web/serve.js
 //
 // The preview is hidden from search engines: every response carries
-// X-Robots-Tag, /robots.txt disallows everything, and each HTML page gets a
-// robots noindex meta tag. Server code (backend/, dev/) and dotfiles are never served.
+// X-Robots-Tag and each HTML page has a robots noindex meta tag. robots.txt
+// deliberately allows crawling, because a blocked page's noindex is never seen. Server code (backend/, dev/) and dotfiles are never served.
 const http = require('node:http');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -39,7 +39,8 @@ const server = http.createServer((req, res) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'text/plain', 'Method not allowed');
   let p;
   try { p = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch { return send(res, 400, 'text/plain', 'Bad request'); }
-  if (p === '/robots.txt') return send(res, 200, TYPES['.txt'], 'User-agent: *\nDisallow: /\n');
+  // No Disallow: crawlers must be able to fetch pages to see the noindex.
+  if (p === '/robots.txt') return send(res, 200, TYPES['.txt'], 'User-agent: *\nAllow: /\n');
   if (p === '/healthz') return send(res, 200, 'text/plain', 'ok');
   if (p === '/account-config.js') {
     return send(res, 200, TYPES['.js'], `window.CARD_UNIVERSE_API = ${JSON.stringify({ url: API_URL })};\n`, { 'cache-control': 'no-cache' });
@@ -55,7 +56,7 @@ const server = http.createServer((req, res) => {
     if (ext === '.html') {
       fs.readFile(file, 'utf8', (e, text) => {
         if (e) return send(res, 500, 'text/plain', 'Error');
-        const html = text.replace(/<head([^>]*)>/i, `<head$1><meta name="robots" content="${NOINDEX}">`);
+        const html = /<meta name="robots"/i.test(text) ? text : text.replace(/<head([^>]*)>/i, `<head$1><meta name="robots" content="${NOINDEX}">`);
         send(res, 200, type, req.method === 'HEAD' ? '' : html, { 'cache-control': cache });
       });
       return;
