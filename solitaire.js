@@ -1,6 +1,6 @@
 (function(){
 'use strict';
-let cols,stock,waste,found,sel,moves,cuRound,foundationHigh;
+let cols,stock,waste,found,sel,moves,cuRound,foundationHigh,cuRecorded;
 const $=id=>document.getElementById(id),suits=['♠','♥','♦','♣'],ranks=['','A','2','3','4','5','6','7','8','9','10','J','Q','K'],names=['spades','hearts','diamonds','clubs'],red=c=>'♥♦'.includes(c.s),params=new URLSearchParams(location.search),guided=params.get('coachPractice')==='1',practiceMode=guided||params.get('coachFree')==='1';
 const name=c=>({1:'Ace',11:'Jack',12:'Queen',13:'King'}[c.v]||c.v)+' of '+names[suits.indexOf(c.s)]+' ('+c.s+')';
 function trainingDeck(){
@@ -41,7 +41,7 @@ function practiceHint(){
  coachMessage('Try drawing a card from the face-down pile, or moving a card onto one that is one number higher and a different color. Your choice!')
 }
 function start(){
- cuRound=crypto.randomUUID();let deck=guided?trainingDeck():suits.flatMap(s=>ranks.slice(1).map((r,i)=>({s,v:i+1,up:false})));
+ cuRound=(globalThis.crypto?.randomUUID?.()||(Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)));let deck=guided?trainingDeck():suits.flatMap(s=>ranks.slice(1).map((r,i)=>({s,v:i+1,up:false})));
  if(!guided)for(let i=deck.length-1;i>0;i--){let j=Math.random()*(i+1)|0;[deck[i],deck[j]]=[deck[j],deck[i]]}
  cols=Array.from({length:7},(_,i)=>{let a=deck.splice(0,i+1);a.at(-1).up=true;return a});stock=deck;waste=[];found=suits.map(()=>[]);foundationHigh=[0,0,0,0];sel=null;moves=0;document.getElementById('coachFreeLink')?.remove();draw()
 }
@@ -64,7 +64,7 @@ function draw(){
  t.replaceChildren(b(stock.length?{up:false}:null,()=>{sel=null;if(stock.length){let c=stock.pop();c.up=true;waste.push(c)}else{stock=waste.reverse();stock.forEach(c=>c.up=false);waste=[]}moves++;draw()},false,'↻',{type:'draw'}),b(waste.at(-1),()=>{sel=waste.length?{type:'waste'}:null;draw()},sel?.type==='waste','Waste',{type:'waste'}),document.createElement('span'));
  found.forEach((a,i)=>t.append(b(a.at(-1),()=>{if(move('found',i))return;sel=a.length?{type:'found',i}:null;draw()},sel?.type==='found'&&sel.i===i,suits[i],{type:'found',i})));
  table.replaceChildren();cols.forEach((a,i)=>{let d=document.createElement('div');d.className='column';if(!a.length)d.append(b(null,()=>move('col',i),false,'K',{type:'col',i,j:0}));a.forEach((c,j)=>d.append(b(c,()=>{if(move('col',i))return;if(c.up){sel={type:'col',i,j};draw()}},sel?.type==='col'&&sel.i===i&&sel.j===j,'',{type:'col',i,j})));table.append(d)});
- if(!practiceMode&&found.every(a=>a.length===13))window.CUEconomy?.record('solitaire',true,'solitaire:'+cuRound);
+ if(!practiceMode&&found.every(a=>a.length===13)&&cuRecorded!==cuRound){cuRecorded=cuRound;window.CUEconomy?.record('solitaire',true,'solitaire:'+cuRound)}
  $('status').textContent=found.every(a=>a.length===13)?'You won! '+moves+' moves':'Moves: '+moves+' · Cards to draw: '+stock.length+' · Home piles: '+found.reduce((n,a)=>n+a.length,0)+'/52';practiceHint()
 }
 window.addEventListener('cu-style-change',draw);$('new').onclick=start;window.CUCoach?.mountLink($('coachSetup'),'solitaire',true);
