@@ -149,15 +149,56 @@ test('a purchase made right before leaving the page reaches the cloud', async ()
   await d.ctx.close();
 });
 
+test('a large save still reaches the cloud when the tab closes (only the changed part is sent)', async () => {
+  const d = await device();
+  await signIn(d.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page);
+  // A long-time player's save is bigger than the 64 KB a closing page may send.
+  await d.page.evaluate(() => { for (let i = 2; i <= 6; i++) for (const g of ['durak', 'uno', 'hearts']) localStorage.setItem(`card-universe-score-v1:${g}:e2e:${i}`, JSON.stringify({ rounds: i, pad: 'x'.repeat(5000) })); window.CUCloud.save(); });
+  await d.page.waitForFunction(() => window.CUCloud.state.kind === 'saved' && JSON.parse(localStorage.getItem('cu-cloud-sync-v1')).base.length > 60000, null, { timeout: 15000 });
+  const before = await coins(d.page);
+  await d.page.evaluate(() => { const E = window.CUEconomy, s = E.state(); s.coins += 55; localStorage.setItem(E.KEY, JSON.stringify(s)); });
+  await d.page.close({ runBeforeUnload: true });
+  assert.equal(await serverReaches(uid, before + 55), before + 55);
+  await d.ctx.close();
+});
+
+test('a save that landed without an answer is not counted twice', async () => {
+  const d = await device();
+  await signIn(d.page, 'e2e-a@example.test', 'e2e password A');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page), start = await coins(d.page);
+  // The server stores the save, but the answer is lost on the way back.
+  let swallowed = 0;
+  await d.page.route('**/v1/save', async route => {
+    if (route.request().method() !== 'PUT' || swallowed) return route.continue();
+    swallowed++; await route.fetch(); await route.abort('connectionreset');
+  });
+  await d.page.evaluate(() => { const E = window.CUEconomy, s = E.state(); s.coins += 10; localStorage.setItem(E.KEY, JSON.stringify(s)); window.CUCloud.save(); });
+  assert.equal(await serverReaches(uid, start + 10), start + 10);
+  await d.page.waitForFunction(() => window.CUCloud.state.kind !== 'saving', null, { timeout: 15000 });
+  await d.page.evaluate(() => { const E = window.CUEconomy, s = E.state(); s.coins += 25; localStorage.setItem(E.KEY, JSON.stringify(s)); });
+  await d.page.unroute('**/v1/save');
+  await d.page.evaluate(() => window.CUCloud.save());
+  assert.equal(await serverReaches(uid, start + 35), start + 35);
+  await new Promise(r => setTimeout(r, 1000));
+  assert.equal(await serverCoins(uid), start + 35, 'the first 10 coins are not added a second time');
+  assert.equal(await coins(d.page), start + 35);
+  await d.ctx.close();
+});
+
 test('sign-out leaves a fresh guest profile; signing in restores only the account', async () => {
   const d = await device();
   await signIn(d.page, 'e2e-a@example.test', 'e2e password A');
   await waitCloud(d.page, 'saved');
   const uid = await uidOf(d.page), accountCoins = await coins(d.page);
+  await d.page.evaluate(() => localStorage.setItem('card-motion-mode', 'reduced'));
   await d.page.click('#logout');
   await d.page.waitForSelector('#login:not([hidden])');
   await d.page.waitForFunction(() => /fresh guest profile/.test(document.getElementById('accountStatus').textContent));
   assert.equal(await d.page.evaluate(() => localStorage.getItem('cu-economy-v1')), null, 'account progress is removed from the device');
+  assert.equal(await d.page.evaluate(() => localStorage.getItem('card-motion-mode')), 'reduced', 'device settings stay on the device');
   // Play as a guest, then sign back in.
   await d.page.evaluate(() => { const s = window.CUEconomy.state(); s.coins = 7; localStorage.setItem('cu-economy-v1', JSON.stringify(s)); });
   await signIn(d.page, 'e2e-a@example.test', 'e2e password A');

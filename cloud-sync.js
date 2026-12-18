@@ -5,6 +5,8 @@
 'use strict';
 const META='cu-cloud-sync-v1',RECOVERY='cu-cloud-recovery-v1';
 const PREF=new Set(['cu-economy-v1','cu-profile','card-universe-app-language','card-universe-rules-language','card-universe-hand-layout','card-motion-mode']);
+// Device preferences stay on the device across sign-in and sign-out.
+const DEVICE=new Set(['card-universe-app-language','card-universe-rules-language','card-universe-hand-layout','card-motion-mode']);
 const allowed=k=>PREF.has(k)||/^card-universe-score-v1:[a-z0-9-]+:[a-z0-9-]*:[2-6]$/i.test(k);
 const canonical=a=>JSON.stringify(a.slice().sort((x,y)=>x.k.localeCompare(y.k)));
 function valid(a){return Array.isArray(a)&&a.length<=250&&JSON.stringify(a).length<=180000&&a.every(x=>x&&typeof x.k==='string'&&allowed(x.k)&&typeof x.v==='string')&&new Set(a.map(x=>x.k)).size===a.length}
@@ -13,6 +15,12 @@ function replace(a){if(!valid(a))throw Error('Invalid cloud save.');let old=snap
 function meta(){try{return JSON.parse(localStorage.getItem(META)||'null')}catch(e){return null}}
 // base: canonical items the server last acknowledged; rev: that save's server revision.
 function record(uid,base,rev){localStorage.setItem(META,JSON.stringify({uid,base,rev:Number.isSafeInteger(rev)?rev:null}))}
+// A save whose answer never arrived (closed tab, dropped connection) may still
+// have landed. Its fingerprint is kept so the next sync recognises it as this
+// device's own save instead of merging the same change in twice.
+function fingerprint(str){let h=0x811c9dc5;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,0x01000193)}return (h>>>0).toString(36)+':'+str.length}
+function sending(uid,next){const m=meta();if(m?.uid===uid)localStorage.setItem(META,JSON.stringify({...m,inflight:fingerprint(next)}))}
+function withDevicePrefs(items,local){const keys=new Set(items.map(x=>x.k));const out=items.concat(local.filter(x=>DEVICE.has(x.k)&&!keys.has(x.k)));return valid(out)?out.sort((x,y)=>x.k.localeCompare(y.k)):items}
 function recoveries(){try{let a=JSON.parse(localStorage.getItem(RECOVERY)||'[]');return Array.isArray(a)?a.filter(x=>x&&valid(x.items)):[]}catch(e){return []}}
 function backup(items,owner,reason,extra){
  if(!items.length)return;
@@ -95,7 +103,10 @@ function merge3(baseCanonical,local,remoteItems){
 }
 
 function reconcile(s,u,force=false){
- const r=remote(s),rev=s.revision,m=meta(),items=snapshot(),local=canonical(items),own=m?.uid===u.uid,known=own&&(typeof m.base==='string'||m.base===null);
+ const r=remote(s),rev=s.revision,items=snapshot(),local=canonical(items);
+ let m=meta();
+ if(r!==null&&m?.uid===u.uid&&!m.conflict&&m.inflight&&m.inflight===fingerprint(r)){record(u.uid,r,rev);m=meta()}
+ const own=m?.uid===u.uid,known=own&&(typeof m.base==='string'||m.base===null);
  if(r!==null){
   if(known&&!m.conflict&&!force&&local!==m.base&&r===m.base){emit('pending');return true}
   if(local!==r){
@@ -103,7 +114,7 @@ function reconcile(s,u,force=false){
     // Signing in on a device that holds someone else's (or guest) progress:
     // keep that progress as a recovery copy, then show only this account's data.
     backup(items,m?.uid||'guest','account-sign-in');
-    applied(s.data().items,u,r,rev);
+    applied(withDevicePrefs(s.data().items,items),u,r,rev);
     restoreSignedOutChanges(u,r,rev);
    }else if(!m.conflict&&!force&&typeof m.base==='string'&&local!==m.base){
     // Both this device and another one changed the save since the last sync.
@@ -129,7 +140,7 @@ function reconcile(s,u,force=false){
   // device before (guest or another account) is kept as a recovery copy.
   backup(items,m?.uid||'guest',m?.uid?'account-switch':'account-sign-in');
   const previous=recoveries().find(x=>x.owner===u.uid&&x.reason!=='signed-out-unsynced');
-  applied(previous?.items||[],u,null,null);
+  applied(withDevicePrefs(previous?.items||[],items),u,null,null);
  }
  emit('pending');return true;
 }
@@ -188,6 +199,7 @@ async function tick(forcePull=false){
   if(old===next){record(u.uid,next,doc.revision);emit('saved');return true}
   if(old!==m.base){needsPull=false;return reconcile(doc,u)}
   let result;
+  sending(u.uid,next);
   try{result=await sdk.api.putSave(items,doc.revision)}
   catch(e){if(isConflict(e)&&same(u,g)){needsPull=false;return await pull(u,g)}throw e}
   if(!same(u,g))return false;
@@ -359,7 +371,7 @@ async function signOut(){
  }
  await sdk.A.signOut(sdk.auth);
  applying=true;
- try{replace([]);localStorage.removeItem(META)}finally{applying=false}
+ try{replace(snapshot().filter(x=>DEVICE.has(x.k)));localStorage.removeItem(META)}finally{applying=false}
  window.dispatchEvent(new CustomEvent('cu-cloud-applied'));window.dispatchEvent(new CustomEvent('cu-economy-change'));
  return {ok:true,unsynced};
 }
@@ -460,11 +472,17 @@ setInterval(()=>{if(document.visibilityState!=='hidden'&&Date.now()-lastGiftPoll
 function flushOnLeave(){
  try{
   if(!ready||!user?.emailVerified||working||rewardBusy||!sdk)return;
-  const m=meta();if(!m||m.uid!==user.uid||m.conflict||!Number.isSafeInteger(m.rev))return;
+  const m=meta();if(!m||m.uid!==user.uid||m.conflict||!Number.isSafeInteger(m.rev)||typeof m.base!=='string')return;
   const items=snapshot(),next=canonical(items);
-  if(next===m.base||next.length>60000)return; // keepalive bodies are limited to 64 KB
-  const u=user;
-  sdk.api.putSave(items,m.rev,{keepalive:true}).then(r=>{if(user?.uid===u.uid&&canonical(snapshot())===next)record(u.uid,next,r.revision)},()=>{needsPull=true});
+  if(next===m.base)return;
+  const u=user,done=r=>{if(user?.uid===u.uid&&canonical(snapshot())===next)record(u.uid,next,r.revision)},fail=()=>{needsPull=true};
+  // keepalive bodies are limited to 64 KB: send the whole save when it fits,
+  // otherwise only the keys that changed since the last acknowledged save.
+  if(next.length<=60000){sending(u.uid,next);sdk.api.putSave(items,m.rev,{keepalive:true}).then(done,fail);return}
+  const base=new Map(JSON.parse(m.base).map(x=>[x.k,x.v])),now=new Map(items.map(x=>[x.k,x.v]));
+  const set=items.filter(x=>base.get(x.k)!==x.v),remove=[...base.keys()].filter(k=>!now.has(k));
+  if(JSON.stringify(set).length+JSON.stringify(remove).length>60000)return;
+  sending(u.uid,next);sdk.api.patchSave(set,remove,m.rev,{keepalive:true}).then(done,fail);
  }catch(_){}
 }
 

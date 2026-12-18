@@ -123,3 +123,20 @@ test('the API asks search engines not to index it', async () => {
   const miss = await fetch(api.base + '/nope');
   assert.equal(miss.headers.get('x-robots-tag'), 'noindex, nofollow');
 });
+
+test('cloud save patch: only changed keys, same compare-and-swap rule', async () => {
+  const u = await verifiedUser(api, 'patch@example.test'), t = u.accessToken;
+  const pref = v => ({ k: 'card-motion-mode', v });
+  const c = await api.call('PUT', '/v1/save', { items: [econ(500), pref('full')], expectedRevision: null }, t);
+  const p = await api.call('POST', '/v1/save/patch', { set: [econ(450)], remove: ['card-motion-mode'], expectedRevision: c.body.revision }, t);
+  assert.equal(p.status, 200);
+  const got = await api.call('GET', '/v1/save', undefined, t);
+  assert.deepEqual(got.body.items, [econ(450)]);
+  assert.equal(got.body.revision, p.body.revision);
+  const stale = await api.call('POST', '/v1/save/patch', { set: [econ(1)], remove: [], expectedRevision: c.body.revision }, t);
+  assert.equal(stale.status, 409);
+  const reset = await api.call('POST', '/v1/save/patch', { set: [], remove: ['cu-economy-v1'], expectedRevision: p.body.revision }, t);
+  assert.notEqual(reset.status, 200, 'the wallet guard still applies');
+  const junk = await api.call('POST', '/v1/save/patch', { set: [{ k: 'not-allowed', v: 'x' }], remove: [], expectedRevision: p.body.revision }, t);
+  assert.notEqual(junk.status, 200, 'the key allowlist still applies');
+});

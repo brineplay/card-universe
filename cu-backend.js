@@ -269,6 +269,7 @@ const api = {
   call, events, watch,
   getSave: () => call('GET', '/v1/save'),
   putSave: (items, expectedRevision, opts) => call('PUT', '/v1/save', { items, expectedRevision }, opts),
+  patchSave: (set, remove, expectedRevision, opts) => call('POST', '/v1/save/patch', { set, remove, expectedRevision }, opts),
   getConfig: () => http('GET', '/v1/config'),
   putConfig: v => call('PUT', '/v1/config', v),
   createGiftLink: (room, seat, name) => call('POST', '/v1/gift-links', { room, seat, name }),

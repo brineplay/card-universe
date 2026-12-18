@@ -69,6 +69,26 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
     if (!row) throw new HttpError(409, 'cu/conflict', 'The cloud save changed on another device.');
     return { revision: Number(row.revision), savedAt: new Date(row.saved_at).getTime() };
   }, SAVE);
+  // Only the changed keys, for saves sent while the page closes (browsers cap
+  // those requests at 64 KB). Same compare-and-swap rule as PUT.
+  on('POST', '/v1/save/patch', 'verified', async ctx => {
+    const { set, remove, expectedRevision } = ctx.body;
+    need(Array.isArray(set) && set.length <= 250 && set.every(x => x && typeof x.k === 'string' && typeof x.v === 'string')
+      && Array.isArray(remove) && remove.length <= 250 && remove.every(k => typeof k === 'string')
+      && Number.isSafeInteger(expectedRevision), 'Invalid save.');
+    const row = await asPlayer(ctx, async c => {
+      const cur = (await c.query('select items, revision from cu.player_saves where uid = cu.uid() for update')).rows[0];
+      if (!cur || Number(cur.revision) !== expectedRevision) return null;
+      const items = new Map(cur.items.map(x => [x.k, x.v]));
+      for (const k of remove) items.delete(k);
+      for (const x of set) items.set(x.k, x.v);
+      const next = [...items].map(([k, v]) => ({ k, v })).sort((a, b) => a.k.localeCompare(b.k));
+      return (await c.query('update cu.player_saves set items = $1::jsonb where uid = cu.uid() and revision = $2 returning revision, saved_at',
+        [JSON.stringify(next), expectedRevision])).rows[0];
+    });
+    if (!row) throw new HttpError(409, 'cu/conflict', 'The cloud save changed on another device.');
+    return { revision: Number(row.revision), savedAt: new Date(row.saved_at).getTime() };
+  }, SAVE);
 
   // ---- party coin gifts (partyGiftLinks, coinGifts) -------------------------
   on('POST', '/v1/gift-links', 'verified', async ctx => {
