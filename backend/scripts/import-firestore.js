@@ -109,6 +109,30 @@ async function importFirestore({ adminUrl, file, dryRun = false, force = false, 
              on conflict (id) do update set claimed_at = coalesce(cu.coin_gifts.claimed_at, excluded.claimed_at)`,
             [m[1], d.from, d.to, d.amount, d.mode, d.link, d.room, d.seat, d.fromName ?? '', iso(d.createdAt), iso(d.claimedAt)]);
           bump('coin_gifts');
+        } else if ((m = /^statsDays\/(\d{4}-\d{2}-\d{2})$/.exec(p))) {
+          const num = v => (Number.isSafeInteger(v) && v >= 0 ? v : 0);
+          const maps = {};
+          for (const name of ['pages', 'hours', 'refs', 'devices', 'apps', 'langs', 'regions', 'games', 'starts']) {
+            if (d[name] && typeof d[name] === 'object') maps[name] = Object.fromEntries(Object.entries(d[name]).filter(([, v]) => Number.isSafeInteger(v) && v >= 0).slice(0, 200));
+          }
+          await client.query(
+            `insert into cu.stats_days(day, views, visits, visitors, new_visitors, matches, wins, maps) values ($1, $2, $3, $4, $5, $6, $7, $8::jsonb)
+             on conflict (day) do update set views = greatest(cu.stats_days.views, excluded.views), visits = greatest(cu.stats_days.visits, excluded.visits),
+               visitors = greatest(cu.stats_days.visitors, excluded.visitors), new_visitors = greatest(cu.stats_days.new_visitors, excluded.new_visitors),
+               matches = greatest(cu.stats_days.matches, excluded.matches), wins = greatest(cu.stats_days.wins, excluded.wins), maps = excluded.maps`,
+            [m[1], num(d.views), num(d.visits), num(d.visitors), num(d.newVisitors), num(d.matches), num(d.wins), JSON.stringify(maps)]);
+          bump('stats_days');
+        } else if ((m = /^statsVisitors\/([a-z0-9]{20})$/.exec(p))) {
+          const num = v => (Number.isSafeInteger(v) && v >= 0 ? v : 0), str = (v, n) => (typeof v === 'string' ? v.slice(0, n) : '');
+          await client.query(
+            `insert into cu.stats_visitors(id, first, seen, page, playing, tz, lang, device, app, name, coins, account, views, visits, days, matches)
+             values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16)
+             on conflict (id) do update set first = least(cu.stats_visitors.first, excluded.first), seen = greatest(cu.stats_visitors.seen, excluded.seen),
+               views = greatest(cu.stats_visitors.views, excluded.views), visits = greatest(cu.stats_visitors.visits, excluded.visits),
+               days = greatest(cu.stats_visitors.days, excluded.days), matches = greatest(cu.stats_visitors.matches, excluded.matches)`,
+            [m[1], iso(d.first), iso(d.seen), str(d.page, 24), str(d.playing, 24), str(d.tz, 48), str(d.lang, 16), str(d.device, 16), d.app === true,
+              str(d.name, 24), num(d.coins), d.account === true, num(d.views), num(d.visits), num(d.days), num(d.matches)]);
+          bump('stats_visitors');
         } else {
           const r = ARENA.find(([re]) => re.test(p));
           if (!r) await quarantine(p, raw, 'unmapped Firestore path');

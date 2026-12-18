@@ -29,8 +29,16 @@ test('imports every collection, keeps coins exactly, quarantines what it cannot 
   assert.deepEqual(r.counts, {
     player_saves: 3, public_config: 1, party_gift_links: 1, coin_gifts: 2, online_players: 1, online_player_views: 1,
     online_history: 1, online_season_scores: 1, online_season_ranked: 1, online_matches: 1, online_queues: 1,
-    online_codes: 1, online_rank_limits: 1,
+    online_codes: 1, online_rank_limits: 1, stats_days: 1, stats_visitors: 1,
   });
+  const day = (await q("select views, new_visitors, maps from cu.stats_days where day = '2026-12-17'"))[0];
+  assert.equal(Number(day.views), 40);
+  assert.equal(Number(day.new_visitors), 3);
+  assert.deepEqual(day.maps.pages, { index: 20, party: 20 });
+  assert.equal(day.maps.k, undefined, 'the rules helper field is not imported');
+  const v = (await q("select name, coins, first from cu.stats_visitors where id = 'abcdefghij0123456789'"))[0];
+  assert.equal(v.name, 'Restik');
+  assert.equal(new Date(v.first).toISOString(), '2026-12-10T10:00:00.000Z');
   assert.equal(r.coin.sourceTotal, 1234 + 77 + 5);
   assert.equal(r.coin.importedTotal, r.coin.sourceTotal);
   assert.deepEqual(r.coin.mismatches, []);

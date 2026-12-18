@@ -263,6 +263,53 @@ test('admin publishes the game policy; a regular account cannot', async () => {
   await d.ctx.close(); await other.ctx.close();
 });
 
+test('statistics: a visit is counted anonymously and only the administrator can open the Statistics page', async () => {
+  const guest = await device();
+  await guest.page.goto(siteUrl + 'index.html');
+  await guest.page.waitForFunction(() => window.CUStats?.visitor, null, { timeout: 15000 });
+  const vid = await guest.page.evaluate(() => window.CUStats.visitor);
+  const end = Date.now() + 15000;
+  let row;
+  while (Date.now() < end && !row) { row = (await adminQuery(database.adminUrl, 'select * from cu.stats_visitors where id = $1', [vid])).rows[0]; if (!row) await new Promise(r => setTimeout(r, 200)); }
+  assert.ok(row, 'visitor recorded');
+  assert.ok(row.first && row.seen);
+  const day = (await adminQuery(database.adminUrl, 'select views, maps from cu.stats_days order by day desc limit 1')).rows[0];
+  assert.ok(Number(day.views) >= 1);
+  assert.ok(day.maps.pages.index >= 1);
+  assert.deepEqual(guest.errors, []);
+
+  const player = await device();
+  await signIn(player.page, 'e2e-a@example.test', 'e2e password A');
+  await player.page.goto(siteUrl + 'stats.html');
+  await player.page.waitForFunction(() => document.getElementById('gateTitle')?.textContent === 'Access denied', null, { timeout: 15000 });
+  assert.ok(await player.page.locator('#controls').isHidden());
+
+  await adminQuery(database.adminUrl, "insert into cu.admins(email) values ('brineplaychannel@gmail.com') on conflict do nothing");
+  // All test accounts sign up from one address; stay under the 10 sign-ups per hour limit.
+  await adminQuery(database.adminUrl, "delete from cu_auth.rate_limits where key like 'signup:%'");
+  const boss = await device();
+  await register(boss.page, 'brineplaychannel@gmail.com', 'e2e boss password');
+  await boss.page.goto(siteUrl + 'stats.html');
+  await boss.page.waitForSelector('#controls:not([hidden])', { timeout: 15000 });
+  await boss.page.waitForFunction(() => /^\d/.test(document.getElementById('tVisitors')?.textContent || ''), null, { timeout: 15000 });
+  const shown = await boss.page.evaluate(() => ({
+    visitors: document.getElementById('tVisitors').textContent,
+    accounts: document.getElementById('tAccounts').textContent,
+    recent: document.querySelectorAll('#recentTable tbody tr').length,
+    views: document.getElementById('rViews').textContent,
+    status: document.getElementById('status').hidden ? '' : document.getElementById('status').textContent,
+  }));
+  assert.equal(shown.status, '');
+  assert.ok(Number(shown.visitors.replace(/\D/g, '')) >= 1, JSON.stringify(shown));
+  assert.ok(Number(shown.accounts.replace(/\D/g, '')) >= 1, JSON.stringify(shown));
+  assert.ok(Number(shown.views.replace(/\D/g, '')) >= 1, JSON.stringify(shown));
+  assert.ok(shown.recent >= 1);
+  assert.deepEqual(boss.errors, []);
+  await guest.ctx.close(); await player.ctx.close(); await boss.ctx.close();
+  // The sign-in limits are per address and per email; reset them for the tests that follow.
+  await adminQuery(database.adminUrl, "delete from cu_auth.rate_limits where key like 'signin:%' or key like 'signup:%'");
+});
+
 test('Arena: two accounts are matched, each sees only their own hand, and a move goes through', async () => {
   const a = await device(), b = await device();
   await signIn(a.page, 'e2e-a@example.test', 'e2e password A');

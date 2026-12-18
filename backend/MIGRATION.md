@@ -15,6 +15,7 @@ Nothing here has been provisioned or deployed. Production Firebase is untouched.
 | `coinGifts/{id}` | `cu.coin_gifts`, `cu.gift_send()`, `cu.gift_claim()`, and the append-only `cu.economy_audit`. |
 | `onlinePlayers`, `onlineSeasons`, `onlineMatches`, `onlineQueues`, `onlineTournaments`, `onlineCodes`, `onlineRankLimits` | `cu.online_*` tables. The Arena logic (`arena/service.cjs`, `party-engine.js`, `poker-engine.js`) is the unchanged Cloud Functions code, running on a Postgres document store (`src/arena-store.js`). |
 | Cloud Functions `arena` callable | `POST /v1/arena {op, data}` |
+| `statsDays/{date}`, `statsVisitors/{id}` | `cu.stats_days`, `cu.stats_visitors`. Anyone can add to the counters through `POST /v1/stats` (counters only go up by one, known names only); only an administrator can read them (`GET /v1/stats/live`, `/recent`, `/totals`, `/days`). |
 | `onSnapshot` listeners | `GET /v1/events` (Server-Sent Events from `pg_notify`). The page then re-reads through RLS, with a 30-second poll as a fallback. |
 
 ## RLS compared with the old Firestore rules
@@ -45,7 +46,7 @@ You need PostgreSQL 18 and Node 22.
 ```
 cd backend
 npm install
-DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm test         # 41 tests: RLS, gifts, Arena, auth, API, import
+DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm test         # 46 tests: RLS, gifts, Arena, auth, API, statistics, import
 DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm run test:e2e # 6 browser tests of the real pages (Playwright)
 ```
 

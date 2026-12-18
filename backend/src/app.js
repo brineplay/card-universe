@@ -90,6 +90,61 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
     return { revision: Number(row.revision), savedAt: new Date(row.saved_at).getTime() };
   }, SAVE);
 
+  // ---- anonymous statistics (statsDays, statsVisitors) ---------------------
+  // Writes are anonymous and counted per IP in memory; reads are admin-only.
+  const statsHits = new Map();
+  setInterval(() => statsHits.clear(), 10 * 60 * 1000).unref();
+  const DAY_ADD = { views: 'views', visits: 'visits', visitors: 'visitors', newVisitors: 'new_visitors', matches: 'matches', wins: 'wins' };
+  on('POST', '/v1/stats', 'none', async ctx => {
+    const n = (statsHits.get(ctx.ip) || 0) + 1; statsHits.set(ctx.ip, n);
+    if (n > 600) throw new HttpError(429, 'resource-exhausted', 'Too many statistics requests.');
+    const { kind, id, add = {}, bump = {}, set = {}, stamp = [] } = ctx.body;
+    const obj = x => x && typeof x === 'object' && !Array.isArray(x);
+    need((kind === 'statsDays' || kind === 'statsVisitors') && typeof id === 'string' && id.length <= 20
+      && obj(add) && obj(bump) && obj(set) && Array.isArray(stamp) && stamp.length <= 2
+      && Object.values(add).every(v => v === 0 || v === 1), 'Invalid statistics.');
+    const addDb = {};
+    for (const [k, v] of Object.entries(add)) {
+      const col = kind === 'statsDays' ? DAY_ADD[k] : k;
+      need(col, 'Invalid statistics.');
+      if (v) addDb[col] = v;
+    }
+    await db.anon(c => c.query('select cu.stats_record($1, $2, $3::jsonb, $4::jsonb, $5::jsonb, $6::text[])',
+      [kind, id, JSON.stringify(addDb), JSON.stringify(bump), JSON.stringify(set), stamp]));
+    return { ok: true };
+  });
+  const adminOnly = async c => {
+    if (!(await c.query('select cu.is_admin() as a')).rows[0].a) throw new HttpError(403, 'permission-denied', 'Administrator only.');
+  };
+  const visitorOut = r => ({ id: r.id, name: r.name, account: r.account, page: r.page, playing: r.playing, tz: r.tz, lang: r.lang,
+    device: r.device, app: r.app, coins: Number(r.coins), views: Number(r.views), visits: Number(r.visits), days: Number(r.days),
+    matches: Number(r.matches), seen: r.seen ? new Date(r.seen).getTime() : 0, first: r.first ? new Date(r.first).getTime() : 0 });
+  on('GET', '/v1/stats/live', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const since = Math.min(Math.max(Number(new URL(ctx.req.url, 'http://x').searchParams.get('ms')) || 180000, 10000), 86400000);
+    const r = await c.query("select * from cu.stats_visitors where seen >= now() - make_interval(secs => $1::float8 / 1000) order by seen desc limit 300", [since]);
+    return { rows: r.rows.map(visitorOut) };
+  }));
+  on('GET', '/v1/stats/recent', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const r = await c.query('select * from cu.stats_visitors where seen is not null order by seen desc limit 100');
+    return { rows: r.rows.map(visitorOut) };
+  }));
+  on('GET', '/v1/stats/totals', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const m = Number(new URL(ctx.req.url, 'http://x').searchParams.get('midnight'));
+    need(Number.isFinite(m) && m > 0, 'Invalid date.');
+    return (await c.query('select cu.stats_totals($1) as t', [new Date(m).toISOString()])).rows[0].t;
+  }));
+  on('GET', '/v1/stats/days', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const from = new URL(ctx.req.url, 'http://x').searchParams.get('from') || '';
+    need(/^\d{4}-\d{2}-\d{2}$/.test(from), 'Invalid date.');
+    const r = await c.query("select *, to_char(day, 'YYYY-MM-DD') as id from cu.stats_days where day >= $1::date order by day limit 400", [from]);
+    return { rows: r.rows.map(d => ({ ...d.maps, id: d.id, views: Number(d.views), visits: Number(d.visits),
+      visitors: Number(d.visitors), newVisitors: Number(d.new_visitors), matches: Number(d.matches), wins: Number(d.wins) })) };
+  }));
+
   // ---- party coin gifts (partyGiftLinks, coinGifts) -------------------------
   on('POST', '/v1/gift-links', 'verified', async ctx => {
     const { room, seat, name } = ctx.body;

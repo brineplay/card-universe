@@ -1,6 +1,6 @@
 CARD UNIVERSE 6.2.0 — OWN ACCOUNTS SERVER (POSTGRESQL 18)
 
-INSTALL: do not publish this release on its own. It replaces Firebase with the Card Universe API in backend/, so the API must be running, accounts and saves must be imported from Firebase, and account-config.js must hold the API address first. Follow backend/MIGRATION.md. Until then the live site stays on 6.1.1.
+INSTALL: do not publish this release on its own. It replaces Firebase with the Card Universe API in backend/, so the API must be running, accounts and saves must be imported from Firebase, and account-config.js must hold the API address first. Follow backend/MIGRATION.md. Until then the live site stays on 6.1.3.
 
 ACCOUNTS:
 - Signing in shows only that account's progress. Progress already on the device is kept as a recovery copy instead of being mixed in.
@@ -12,6 +12,37 @@ ACCOUNTS:
 SERVER:
 - Party coin gifts and claims are checked by the server; gifts can no longer create coins.
 - Arena runs the same match logic on the new server.
+- Anonymous statistics are counted by the new server, and only the verified administrator can read them on the Statistics page. No Firestore rules are needed any more.
+
+CARD UNIVERSE 6.1.3 — STATISTICS UPDATE
+
+INSTALL (works over 6.1.2):
+1. Upload the changed and new files to the root of the EXISTING GitHub Pages repository, replacing the matching files. Keep the same website address and installed app. Do not clear website data. Accounts, coins, saves, quests and achievements are unchanged.
+2. Publish the new Firestore rules (required for statistics): Firebase console > Firestore Database > Rules, replace everything with the contents of firestore.rules from this update, then press Publish. Or, with the Firebase CLI: firebase deploy --only firestore:rules --project card-universe-0. The rules only add the two statistics collections and let the administrator count accounts; every other rule is unchanged.
+3. Open Admin panel > Statistics while signed in with the administrator account.
+Until the rules are published, the game works normally, nothing is recorded, and the Statistics page says permission is denied.
+
+STATISTICS PAGE (administrator only):
+- Live now, refreshed every 20 seconds: how many people are on the website, how many are playing a game, how many are in menus, how many are signed in, and a list with each person's nickname (or Guest), what they are doing, region, device, coins and when they were last active.
+- Players: registered cloud accounts, unique visitors ever, active today, last 7 days and last 30 days, new in the last 7 days, and visitors who came back.
+- Activity for 7, 30 or 90 days: page views, visits, average visitors per day, pages per visit, matches finished, games started, and a daily chart of visitors, page views, visits or matches. Download CSV saves the daily numbers.
+- Breakdowns: pages visited, matches finished by game, games started, regions, languages, phone/tablet/computer, installed app or browser, where visits come from, and busy hours in your own time zone.
+- Recent players: the last 100 devices with nickname, last seen, region, device, coins, visits, pages, matches and first visit.
+
+PRIVACY:
+- No email address, IP address or cookie is stored. The region comes from the device's time zone (for example "Prague · Europe"). Each device gets a random id kept on that device only.
+- Nicknames and coins are what each device last reported, shown only to the administrator.
+- Players can turn it off in Settings > Anonymous statistics. Browsers that send Global Privacy Control are never counted.
+- Firestore usage: one small write per page view and one every 90 seconds while the game is open and in use (none after 10 idle minutes or in a hidden tab).
+
+LIMITS:
+- Counting starts when this update is installed; there is no earlier history.
+- Visitors are counted per device and browser, so one person on a phone and a laptop counts twice.
+- Anyone can add to the counters (only one at a time and only to known fields), so a determined person could inflate them.
+
+TESTING:
+dev/stats-rules.test.cjs runs 37 rules checks on the Firestore emulator. dev/stats-e2e.cjs opens real pages with the Firebase SDK against the Firestore and Auth emulators: two players browse and play, a third turns statistics off, the administrator sees the live list, totals, regions and chart on desktop and phone, and a non-admin account is refused. Pages, regression and random-click tests pass. No live service is touched.
+
 
 CARD UNIVERSE 6.1.2 — SAVE SAFETY UPDATE
 

@@ -16,3 +16,5 @@
 {"path": "onlineCodes/1A2B3C4D5E6F", "data": {"uid": "FirebaseUidAlice0000000000"}}
 {"path": "onlineRankLimits/2026-12-10_abc", "data": {"count": 1}}
 {"path": "somethingNew/doc1", "data": {"x": 1}}
+{"path":"statsDays/2026-12-17","data":{"views":40,"visits":12,"visitors":9,"newVisitors":3,"matches":7,"wins":4,"pages":{"index":20,"party":20},"hours":{"h09":40},"k":{"pages":"party"}}}
+{"path":"statsVisitors/abcdefghij0123456789","data":{"first":{"__ts":"2026-12-10T10:00:00.000Z"},"seen":{"__ts":"2026-12-17T09:30:00.000Z"},"page":"party","playing":"","tz":"Europe/Prague","lang":"en","device":"phone","app":true,"name":"Restik","coins":1200,"account":true,"views":30,"visits":5,"days":3,"matches":7}}
