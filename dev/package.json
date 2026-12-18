@@ -11,6 +11,7 @@
     "pages": "node pages-smoke.js",
     "monkey": "node monkey.js",
     "regressions": "node regression-checks.js",
+    "saves": "node save-scenarios.js",
     "serve:stats": "python3 -m http.server 8090 --bind 127.0.0.1 --directory ..",
     "stats": "cd .. && firebase emulators:exec --only firestore,auth --project demo-cu \"node dev/stats-rules.test.cjs && node dev/stats-e2e.cjs\""
   },
