@@ -39,3 +39,6 @@
 .club-tabs[hidden]{display:none!important}.club-tabs.cu-collection-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}.club-tabs.cu-collection-tabs[hidden]{display:none!important}.club-tabs.cu-collection-tabs button{white-space:normal;min-width:0;padding:10px 4px;overflow-wrap:anywhere}
 @media(max-width:420px){.cu-bottom-nav{gap:1px;padding-left:max(3px,env(safe-area-inset-left,0px));padding-right:max(3px,env(safe-area-inset-right,0px))}.cu-nav-item{padding-inline:0;gap:3px}.cu-profile-shell .cu-profile-hero{gap:11px;padding:14px}.cu-profile-shell #profilePortrait{width:106px;min-height:106px}.cu-profile-shell #profilePortrait .cu-portrait{max-width:106px;max-height:106px}.cu-profile-collection .cu-link{font-size:11px}}
 @media(max-width:350px){.cu-profile-shell .cu-profile-hero{flex-direction:column;align-items:stretch}.cu-profile-shell #profilePortrait{align-self:center}.cu-nav-item{font-size:9px}}
+
+/* 6.1.2: keep the hero tagline clear of the card art on phones */
+@media(max-width:520px){.cu-hero-content p{max-width:78%;text-shadow:0 1px 6px #0b1d15}}

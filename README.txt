@@ -1,3 +1,28 @@
+CARD UNIVERSE 6.1.2 — SAVE SAFETY UPDATE
+
+INSTALL (works over 6.1.1):
+Upload the changed files to the root of the EXISTING GitHub Pages repository, replacing the matching files. Keep the same website address and installed app. Do not clear website data. Firebase configuration, Firestore rules and the Arena backend are unchanged; nothing needs to be deployed to Firebase. The save format is unchanged, so 6.1.1 and 6.1.2 devices on the same account keep syncing.
+
+SAVE FIXES:
+- Playing on two devices no longer throws away progress. Before, when one device played offline (or between syncs) while another device on the same account also played, the first device's coins, matches and purchases were replaced by the other device's save and only kept as a downloadable recovery file. Now both sets of progress are merged: coins earned or spent, purchases, match history, achievement and endless-quest progress, profile games and wins, coach progress, scoreboards, equipment and avatar. Rewards, gifts and chip purchases are already confirmed in the cloud, so they are never paid twice. A recovery copy is still kept.
+- A damaged save on the device can no longer reset the account. Before, if the saved coins data on a device could not be read, the game started over at 300 coins and uploaded that over the cloud save. Now the unreadable data is kept on the device and the cloud save is restored instead.
+- Recovery copies made at sign-in or when switching accounts are no longer pushed out by routine merge copies.
+- Scoreboards add each finished round to the latest saved score, so a score updated in another tab or by cloud sync is not overwritten.
+- The game asks the browser once to keep its storage, so saved progress is less likely to be cleared when the device runs low on space.
+
+GAME FIXES:
+- UNO Party: the Drawn Together card now links two players for one shared draw, then the link ends. Before, the link lasted for the rest of the game, so in 2-player games every draw was doubled and about 1 game in 70 never finished (it hit the 3,000-move draw). The solo UNO page and party games both use the new rule; Coach Max explains it.
+
+DESIGN FIXES:
+- The version now shows on the Home screen under the Card Universe logo.
+- Home screen: the tagline no longer runs under the card picture on phones; mode counts are corrected (Card games 18, Play solo 29) after Durak Combined was removed.
+- Quests read "Finish 1 Durak match" and "Win 1 match" instead of "matches".
+- Arena shows plain messages when it cannot connect, instead of Firebase setup text meant for the site owner.
+
+TESTING:
+New dev/save-scenarios.js runs 10 cloud-save checks on two simulated devices with a fake Firebase (dev/mock-firebase.js); 6 of them fail on 6.1.1 (lost offline progress, history, profile stats, an offline purchase, and the damaged-save reset) and all pass on 6.1.2. Coach routes, bot games (UNO Party longest bot game: 3,000 moves before, about 500 now), all pages on desktop and phone sizes, random-click tests, earlier regression checks, the party scenarios and the full party sweep pass. No live service is touched.
+
+
 CARD UNIVERSE 6.1.1 — FIXES UPDATE
 
 INSTALL (works over 6.1.0):
