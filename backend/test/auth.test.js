@@ -156,6 +156,17 @@ test('GOOGLE_SIGNIN=off hides Google and refuses it; the same account still sign
   } finally { await off.close(); }
 });
 
+test('TRUST_PROXY=1: limits follow the address the proxy saw, not one the browser made up', async () => {
+  const proxied = await startApi(database, { env: { TRUST_PROXY: '1' } });
+  try {
+    const signup = (i, xff) => proxied.call('POST', '/v1/auth/signup', { email: `proxy${i}@example.test`, password: 'long enough pw' }, undefined, { 'x-forwarded-for': xff });
+    for (let i = 0; i < 10; i++) assert.equal((await signup(i, `198.51.100.${i}, 203.0.113.7`)).status, 200);
+    const spoofed = await signup(10, '198.51.100.99, 203.0.113.7');
+    assert.equal(spoofed.body.code, 'auth/too-many-requests');
+    assert.equal((await signup(11, '203.0.113.8')).status, 200, 'another player is not blocked');
+  } finally { await proxied.close(); }
+});
+
 test('CORS: only the configured website origin may call the API', async () => {
   const ok = await api.call('GET', '/v1/config', undefined, undefined, { origin: 'https://play.example.test' });
   assert.equal(ok.headers.get('access-control-allow-origin'), 'https://play.example.test');
