@@ -16,10 +16,38 @@ const SCOPES = [
   'https://www.googleapis.com/auth/datastore',
 ].join(' ');
 
+// Accepts the key file as pasted into a host's settings, including common paste
+// damage: surrounding quotes, real line breaks inside the private key, base64.
 function parseServiceAccount(text) {
-  let key;
-  try { key = typeof text === 'string' ? JSON.parse(text) : text; } catch { throw new Error('FIREBASE_SERVICE_ACCOUNT is not valid JSON. Paste the whole downloaded key file.'); }
-  if (!key || key.type !== 'service_account' || !key.private_key || !key.client_email || !key.project_id) {
+  let key = typeof text === 'object' && text ? text : null;
+  const raw = String(typeof text === 'string' ? text : '').trim();
+  const attempts = [
+    t => JSON.parse(t),
+    t => JSON.parse(/^(['"])[\s\S]*\1$/.test(t) ? t.slice(1, -1) : t),
+    t => JSON.parse(JSON.parse(t)),
+    t => { // line breaks inside strings
+      let out = '', inStr = false, esc = false;
+      for (const ch of t) {
+        if (inStr) {
+          if (esc) { esc = false; out += ch; continue; }
+          if (ch === '\\') { esc = true; out += ch; continue; }
+          if (ch === '"') inStr = false;
+          out += ch === '\n' ? '\\n' : ch === '\r' ? '' : ch;
+        } else { if (ch === '"') inStr = true; out += ch; }
+      }
+      return JSON.parse(out);
+    },
+    t => JSON.parse(Buffer.from(t, 'base64').toString('utf8')),
+  ];
+  for (const f of attempts) {
+    if (key && typeof key === 'object') break;
+    try { const v = f(raw); if (v && typeof v === 'object') key = v; } catch { /* next */ }
+  }
+  if (!key) {
+    throw new Error(`FIREBASE_SERVICE_ACCOUNT is not valid JSON (${raw.length} characters, starts with ${JSON.stringify(raw.slice(0, 1))}, ends with ${JSON.stringify(raw.slice(-1))}). Paste the whole downloaded key file.`);
+  }
+  if (typeof key.private_key === 'string' && !key.private_key.includes('\n') && key.private_key.includes('\\n')) key.private_key = key.private_key.replace(/\\n/g, '\n');
+  if (key.type !== 'service_account' || !key.private_key || !key.client_email || !key.project_id) {
     throw new Error('FIREBASE_SERVICE_ACCOUNT is not a service account key (needs type, project_id, client_email, private_key).');
   }
   return key;
