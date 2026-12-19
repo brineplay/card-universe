@@ -1,0 +1,6 @@
+CARD UNIVERSE 6.4.2 — DURAK TRUMP CARD
+
+INSTALL: merge into main, then deploy the web service. No database change and no new settings.
+
+CHANGE (reported by Restik):
+- In Durak parties and solo Durak, the face-up trump card no longer sits in the same row as the attacks. It now lies sideways under the deck in its own strip at the top of the table, with "Trump ♣ · 9♣ under the deck · 18 left" beside it, and a dashed line and an "On the table" label separate it from the cards to beat. Before, players took it for an attack they had to cover. When the deck runs out, the strip just shows the trump suit.
