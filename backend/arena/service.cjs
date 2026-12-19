@@ -9,6 +9,9 @@ const gameOk=g=>GAMES.includes(g)&&E.compatible(g,2);
 const id=()=>crypto.randomUUID();
 const codeFor=u=>crypto.createHash('sha256').update('cu-online:'+u).digest('hex').slice(0,12).toUpperCase();
 const aliasFor=u=>'Player '+codeFor(u).slice(0,6);
+// Opaque per-player tag for public lists and chat (join a waiting player, mute a sender).
+// It is not the friend code, so it cannot be used to send friend requests.
+const tagFor=u=>crypto.createHash('sha256').update('cu-public:'+u).digest('hex').slice(0,12);
 const clone=x=>JSON.parse(JSON.stringify(x));
 const rank=n=>n>=1600?'Diamond':n>=1400?'Platinum':n>=1250?'Gold':n>=1100?'Silver':'Bronze';
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
@@ -76,6 +79,7 @@ async function finalize(tx,m,state,now){
 }
 async function enterQueue(tx,u,p,d,now){
  check(MODES.includes(d.mode)&&gameOk(d.game),'Choose a supported game and mode.');
+ check(d.host===undefined||typeof d.host==='string'&&/^[0-9a-f]{12}$/.test(d.host),'Invalid table.','invalid-argument');
  clearExpired(p,now);check(!p.active&&!p.tournament,'Finish your current online match first.');
  const k=key(d.mode,d.game);check(!p.queue||p.queue.key===k,'Cancel your other queue first.');
  let pool=await tx.get(path.q(k))||{wait:[]},fresh=[];
@@ -83,6 +87,8 @@ async function enterQueue(tx,u,p,d,now){
   if(row.uid===u||row.until<=now)continue;let q=await tx.get(path.p(row.uid));if(q?.queue?.key===k&&q.queue.until>now&&!q.active&&!q.tournament)fresh.push(row)
  }
  const need=d.mode==='tournament'?4:2;
+ // Joining a table from the current matches list seats that player first.
+ if(d.host){let at=fresh.findIndex(x=>tagFor(x.uid)===d.host);check(at>=0,'That table has already started or closed. Pick another one.');fresh.unshift(...fresh.splice(at,1))}
  if(fresh.length>=need-1){
   let entries=fresh.splice(0,need-1),players=[...entries.map(x=>x.uid),u];
   p.queue=null;tx.set(path.p(u),p);tx.set(path.q(k),{wait:fresh});
@@ -134,6 +140,42 @@ async function social(tx,u,p,op,d,now){
  }else fail('Unknown social action.','invalid-argument');
  tx.set(path.p(u),p);return {ok:true}
 }
+// ---- Current matches: open tables to join and public tables to watch -------
+const LIVE_STALE=10*60000;
+function publicView(state){
+ // A seat view with everything private taken out: no hand, legal moves, powers or partner hand.
+ let v=E.view(state,0);for(const k of ['hand','legal','power','partner','seat','total'])delete v[k];return v
+}
+function liveRow(m,u){let state=JSON.parse(m.state);return {id:m.id,game:m.game,mode:m.mode,stage:m.stage||null,players:m.players.map(aliasFor),counts:state.h.map(h=>h.length),actor:state.actor,mine:m.players.includes(u),updated:m.updated}}
+async function liveList(store,u,now){
+ const queues=await store.queues(),open=[];let reads=0;
+ for(const {id:k,data:pool} of queues){
+  const [mode,...g]=k.split('_'),game=g.join('_');if(!MODES.includes(mode)||!gameOk(game))continue;
+  let waiting=[];
+  for(const row of (pool?.wait||[]).slice(0,8)){
+   if(row.until<=now||reads>=60)continue;reads++;
+   let q=await store.read(path.p(row.uid));if(q?.queue?.key===k&&q.queue.until>now&&!q.active&&!q.tournament)waiting.push(row.uid)
+  }
+  if(!waiting.length)continue;
+  if(mode==='tournament')open.push({key:k,game,mode,need:4,have:waiting.length,players:waiting.map(aliasFor),host:null,mine:waiting.includes(u)});
+  else for(const w of waiting)open.push({key:k,game,mode,need:2,have:1,players:[aliasFor(w)],host:tagFor(w),mine:w===u});
+ }
+ const live=(await store.liveMatches(40)).filter(m=>!m.finished&&m.mode!=='friend'&&m.deadline>now-LIVE_STALE).slice(0,30).map(m=>liveRow(m,u));
+ return {open:open.slice(0,30),live,at:now}
+}
+async function spectate(store,u,id,now){
+ check(typeof id==='string'&&/^[0-9a-f-]{36}$/.test(id),'Invalid match.','invalid-argument');
+ let m=await store.read(path.m(id));
+ if(!m||(m.mode==='friend'&&!m.players.includes(u)))return null;
+ let state=JSON.parse(m.state);
+ return {id:m.id,game:m.game,mode:m.mode,season:m.season,stage:m.stage||null,round:m.round,players:m.players.map(aliasFor),deadline:m.deadline,finished:m.finished,updated:m.updated,result:m.result||null,mine:m.players.includes(u),view:JSON.stringify(publicView(state)),at:now}
+}
+// May this player read and write the chat of `room` ('lobby' or a match id)?
+async function chatAllowed(store,u,room){
+ if(room==='lobby')return true;
+ let m=await store.read(path.m(room));
+ return !!m&&(m.mode!=='friend'||m.players.includes(u))
+}
 async function dispatch(store,u,op,d={},now=Date.now()){
  check(typeof u==='string'&&u.length>0&&u.length<=128&&!u.includes('/'),'Sign in first.','unauthenticated');
  check(d&&typeof d==='object'&&!Array.isArray(d),'Invalid request.','invalid-argument');
@@ -178,4 +220,4 @@ async function dispatch(store,u,op,d={},now=Date.now()){
   return {finished:m.finished}
  })
 }
-module.exports={dispatch,privateView,rank,rewardBadges,season,GAMES,path,TURN};
+module.exports={dispatch,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,tagFor,rank,rewardBadges,season,GAMES,path,TURN};

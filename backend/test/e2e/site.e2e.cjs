@@ -415,3 +415,82 @@ test('Arena: two accounts are matched, each sees only their own hand, and a move
   assert.deepEqual([...a.errors, ...b.errors], []);
   await a.ctx.close(); await b.ctx.close();
 });
+
+test('Arena: join an open table from the Live tab, watch it as a spectator, and chat', async () => {
+  const shots = process.env.SHOTS; // a folder for screenshots, if set
+  const a = await device(), b = await device(), c = await device();
+  await register(a.page, 'e2e-live-a@example.test', 'e2e password LA');
+  await register(b.page, 'e2e-live-b@example.test', 'e2e password LB');
+  await register(c.page, 'e2e-live-c@example.test', 'e2e password LC');
+  for (const d of [a, b, c]) {
+    await d.page.goto(siteUrl + 'arena.html');
+    await d.page.waitForSelector('#arHub:not([hidden])', { timeout: 15000 });
+  }
+  // A starts a search; B sees A's open table in Live and joins it.
+  await a.page.click('#arFind');
+  await a.page.waitForFunction(() => /Searching/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 });
+  await b.page.click('[data-tab=live]');
+  await b.page.waitForSelector('#arOpenList .ar-row button.ar-primary', { timeout: 10000 });
+  if (shots) await b.page.screenshot({ path: shots + '/live-open.png', fullPage: true });
+  assert.match(await b.page.textContent('#arOpenList'), /is waiting for an opponent/);
+  await b.page.click('#arOpenList .ar-row button.ar-primary');
+  for (const d of [a, b]) await d.page.waitForSelector('#arMatch:not([hidden])', { timeout: 15000 });
+
+  // C, already on the Live tab, is told about the new table without reloading and watches it.
+  await c.page.click('[data-tab=live]');
+  await c.page.waitForSelector('#arLiveList .ar-row button', { timeout: 10000 });
+  assert.match(await c.page.textContent('#arLiveList'), / vs /);
+  await c.page.click('#arLiveList .ar-row button');
+  await c.page.waitForFunction(() => /Watching/.test(document.getElementById('arMatchMode').textContent) && document.querySelectorAll('#arHand .ar-card').length > 0, null, { timeout: 15000 });
+  assert.equal(await c.page.$$eval('#arHand button', x => x.length), 0, 'spectators get no playable cards');
+  assert.ok(await c.page.isHidden('#arForfeit'));
+  // What a spectator sees of the table: turn, card counts, piles.
+  const tableText = () => ['arTurn', 'arOppCards', 'arHandCount', 'arBoardInfo', 'arBoard'].map(id => document.getElementById(id).textContent).join('|');
+  const before = await c.page.evaluate(tableText);
+  const mover = /Your turn/.test(await a.page.textContent('#arTurn')) ? a : b;
+  const legal = await mover.page.$('#arHand button.ar-card');
+  if (legal) await legal.click();
+  await (await mover.page.waitForSelector('#arActions button', { timeout: 5000 })).click();
+  await c.page.waitForFunction(t => ['arTurn', 'arOppCards', 'arHandCount', 'arBoardInfo', 'arBoard'].map(id => document.getElementById(id).textContent).join('|') !== t, before, { timeout: 15000 });
+
+  // Table chat: the spectator writes, a player sees an unread count, then the message.
+  await c.page.click('#arTableChat summary');
+  await c.page.fill('#arTableChatBox input', 'nice move!');
+  await c.page.click('#arTableChatBox button[type=submit]');
+  await c.page.waitForFunction(() => /nice move!/.test(document.querySelector('#arTableChatBox .ar-chat-log').textContent), null, { timeout: 10000 });
+  if (shots) {
+    await c.page.screenshot({ path: shots + '/spectate.png', fullPage: true });
+    await c.page.setViewportSize({ width: 390, height: 844 });
+    await c.page.screenshot({ path: shots + '/spectate-phone.png', fullPage: true });
+    await c.page.setViewportSize({ width: 1280, height: 720 });
+  }
+  await a.page.waitForSelector('#arChatUnread:not([hidden])', { timeout: 10000 });
+  await a.page.click('#arTableChat summary');
+  await a.page.waitForFunction(() => /nice move!/.test(document.querySelector('#arTableChatBox .ar-chat-log').textContent), null, { timeout: 10000 });
+  await a.page.waitForSelector('#arChatUnread', { state: 'hidden', timeout: 5000 });
+  if (shots) { await a.page.setViewportSize({ width: 390, height: 844 }); await a.page.screenshot({ path: shots + '/player-chat-phone.png', fullPage: true }); }
+
+  // Lobby chat: C posts; links are refused; D sees the message and mutes C.
+  await c.page.click('#arLobby');
+  await c.page.click('[data-tab=chat]');
+  await c.page.waitForTimeout(1100); // one message a second
+  await c.page.fill('#arLobbyChat input', 'hello arena');
+  await c.page.click('#arLobbyChat button[type=submit]');
+  await c.page.waitForFunction(() => /hello arena/.test(document.querySelector('#arLobbyChat .ar-chat-log').textContent), null, { timeout: 10000 });
+  await c.page.waitForTimeout(1100);
+  await c.page.fill('#arLobbyChat input', 'find me on discord');
+  await c.page.click('#arLobbyChat button[type=submit]');
+  await c.page.waitForFunction(() => /can’t be shared/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 });
+  const d = await device();
+  await register(d.page, 'e2e-live-d@example.test', 'e2e password LD');
+  await d.page.goto(siteUrl + 'arena.html#chat');
+  await d.page.waitForFunction(() => /hello arena/.test(document.querySelector('#arLobbyChat .ar-chat-log')?.textContent || ''), null, { timeout: 15000 });
+  if (shots) {
+    await d.page.setViewportSize({ width: 390, height: 844 });
+    await d.page.screenshot({ path: shots + '/chat-phone.png', fullPage: true });
+  }
+  await d.page.click('#arLobbyChat .ar-mute');
+  await d.page.waitForFunction(() => !/hello arena/.test(document.querySelector('#arLobbyChat .ar-chat-log').textContent) && /1 muted player/.test(document.getElementById('arLobbyChat').textContent));
+  assert.deepEqual([...a.errors, ...b.errors, ...c.errors, ...d.errors], []);
+  for (const x of [a, b, c, d]) await x.ctx.close();
+});

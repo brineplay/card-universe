@@ -2,6 +2,9 @@
 // Postgres implementation of the small document store interface the trusted
 // Arena service (arena/service.cjs) was written against:
 //   read(path), top(path, n), transaction(fn(tx: {get(path), set(path, data)}))
+// plus two lists for the Arena's current matches screen:
+//   queues() -> [{id, data}] every matchmaking queue
+//   liveMatches(n) -> the n most recently moved unfinished matches
 // Paths are the original Firestore paths; each maps to one table and key.
 // Transactions run SERIALIZABLE as cu_arena and are retried on conflicts,
 // matching Firestore's optimistic transactions.
@@ -60,6 +63,12 @@ function createArenaStore(db, { maxAttempts = 12 } = {}) {
         'select data from cu.online_season_ranked where season = $1 order by points desc, uid limit $2',
         [m[1], Math.min(Math.max(1, n | 0), 100)]).then(r => r.rows.map(x => x.data)));
     },
+
+    queues: () => db.arena(c => c.query('select id, data from cu.online_queues order by id').then(r => r.rows)),
+
+    liveMatches: n => db.arena(c => c.query(
+      "select data from cu.online_matches where (data ->> 'finished') = 'false' order by updated_at desc limit $1",
+      [Math.min(Math.max(1, n | 0), 100)]).then(r => r.rows.map(x => x.data))),
 
     async transaction(fn) {
       for (let attempt = 1; ; attempt++) {

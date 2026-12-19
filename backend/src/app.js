@@ -3,12 +3,12 @@ const crypto = require('node:crypto');
 const { HttpError, fromDatabase } = require('./errors');
 const { verifyAccessToken } = require('./tokens');
 const { googleOn } = require('./config');
-const { dispatch } = require('../arena/service.cjs');
+const { dispatch, liveList, spectate } = require('../arena/service.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, passkeys, arenaStore, events, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, events, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -235,8 +235,31 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, events, now = () => Da
   on('GET', '/v1/arena/history', 'verified', ctx => asPlayer(ctx, c => c.query(
     'select data from cu.online_history where uid = cu.uid() order by at desc limit 30').then(r => ({ rows: r.rows.map(x => x.data) }))));
 
+  // Current matches: tables waiting for a player and public tables in progress.
+  // These read server-only tables as the Arena service, which hides account ids
+  // and every private hand; friend matches are never listed or shown.
+  const arenaRead = fn => async ctx => {
+    try { return await fn(ctx); }
+    catch (e) { if (ARENA_ERRORS[e.code]) throw new HttpError(ARENA_ERRORS[e.code], e.code, e.message); throw e; }
+  };
+  on('GET', '/v1/arena/live', 'verified', arenaRead(async ctx => ({ exists: true, data: await liveList(arenaStore, ctx.token.sub, now()) })));
+  on('GET', '/v1/arena/watch/([0-9a-f-]{36})', 'verified', arenaRead(async ctx => {
+    const data = await spectate(arenaStore, ctx.token.sub, ctx.params[0], now());
+    return { exists: !!data, data };
+  }));
+  // Arena chat: the lobby ('lobby') and one room per table (the match id).
+  const CHAT_ROOM = '(lobby|[0-9a-f-]{36})';
+  on('GET', '/v1/arena/chat/' + CHAT_ROOM, 'verified', async ctx => ({ exists: true, data: await arenaChat.list(ctx.token.sub, ctx.params[0]) }));
+  on('POST', '/v1/arena/chat/' + CHAT_ROOM, 'verified', ctx => arenaChat.post(ctx.token.sub, ctx.params[0], ctx.body.text));
+
   // ---- realtime --------------------------------------------------------------
-  on('GET', '/v1/events', 'verified', ctx => { events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin }); return undefined; });
+  // ?topics=arena,match:<id> adds public Arena notices to the player's own.
+  const TOPIC = /^(arena|match:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/;
+  on('GET', '/v1/events', 'verified', ctx => {
+    const topics = String(new URL(ctx.req.url, 'http://x').searchParams.get('topics') || '').split(',').filter(t => TOPIC.test(t)).slice(0, 4);
+    events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin, topics });
+    return undefined;
+  });
 
   on('GET', '/v1/health', 'none', () => db.anon(c => c.query('select 1')).then(() => ({ ok: true })));
 

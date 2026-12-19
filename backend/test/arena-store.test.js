@@ -34,6 +34,8 @@ function makeStore() {
     read: p => ready.then(() => store.read(p)),
     top: (p, n) => ready.then(() => store.top(p, n)),
     transaction: fn => ready.then(() => store.transaction(fn)),
+    queues: () => ready.then(() => store.queues()),
+    liveMatches: n => ready.then(() => store.liveMatches(n)),
   };
 }
 
@@ -52,7 +54,7 @@ test('original Arena service suite passes on PostgreSQL', async t => {
   m.paths = Module._nodeModulePaths(path.dirname(file));
   const shim = id => (id === 'node:test' ? (name, fn) => cases.push([name, fn]) : m.require(id));
   new Function('require', 'module', 'exports', '__filename', '__dirname', src)(shim, m, m.exports, file, path.dirname(file));
-  assert.equal(cases.length, 5);
+  assert.equal(cases.length, 6);
   for (const [name, fn] of cases) await t.test(name, fn);
   void realTest;
 });

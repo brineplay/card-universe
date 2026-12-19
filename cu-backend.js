@@ -290,9 +290,12 @@ const snapshot = d => ({ exists: () => !!d.exists, data: () => (d.exists ? d.dat
 
 // One realtime stream per tab (fetch-based server-sent events, so the access
 // token travels in a header). Change notices carry no data; watchers re-read.
+// Public Arena topics ('arena', 'match:<id>') ride on the same stream: the
+// stream reopens with ?topics= whenever the set of watched topics changes.
 const events = (() => {
-  const subs = new Set();
-  let ctrl = null, running = false, backoff = 1000;
+  const subs = new Set(), topics = new Map();
+  let ctrl = null, running = false, backoff = 1000, openTopics = '', switching = false;
+  const topicList = () => [...topics.keys()].sort().slice(0, 4).join(',');
   function dispatch(ev) { for (const fn of [...subs]) { try { fn(ev); } catch (e) { console.error(e); } } }
   async function loop() {
     running = true;
@@ -301,7 +304,8 @@ const events = (() => {
       try {
         const t = await token();
         if (!t) break;
-        const res = await fetch(BASE + '/v1/events', { headers: { authorization: 'Bearer ' + t }, signal: ctrl.signal, cache: 'no-store' });
+        openTopics = topicList();
+        const res = await fetch(BASE + '/v1/events' + (openTopics ? '?topics=' + encodeURIComponent(openTopics) : ''), { headers: { authorization: 'Bearer ' + t }, signal: ctrl.signal, cache: 'no-store' });
         if (res.status === 401) { await token(true).catch(() => {}); continue; }
         if (!res.ok || !res.body) throw Error('stream ' + res.status);
         const reader = res.body.getReader(), dec = new TextDecoder();
@@ -320,6 +324,7 @@ const events = (() => {
           }
         }
       } catch (e) { if (e.name === 'AbortError' && !subs.size) break; }
+      if (switching) { switching = false; continue; }
       dispatch({ t: 'offline' });
       if (!subs.size) break;
       await new Promise(r => setTimeout(r, backoff));
@@ -330,13 +335,21 @@ const events = (() => {
   return {
     subscribe(fn) { subs.add(fn); if (!running) loop(); return () => { subs.delete(fn); if (!subs.size) ctrl?.abort(); }; },
     restart() { ctrl?.abort(); if (!running && subs.size) loop(); },
+    // Count a watcher of a public topic; returns its release function.
+    topic(name) {
+      topics.set(name, (topics.get(name) || 0) + 1);
+      const changed = () => { if (running && topicList() !== openTopics) { switching = true; ctrl?.abort(); } };
+      changed();
+      return () => { const n = (topics.get(name) || 1) - 1; if (n > 0) topics.set(name, n); else topics.delete(name); setTimeout(changed, 0); };
+    },
   };
 })();
 
 // Firestore-onSnapshot replacement: read now, then again whenever the server
 // says this document changed (plus a slow safety poll and on reconnect).
-function watch(path, match, onNext, onError) {
+function watch(path, match, onNext, onError, topic) {
   let alive = true, inflight = false, again = false;
+  const release = topic ? events.topic(topic) : null;
   async function load() {
     if (!alive) return;
     if (inflight) { again = true; return; }
@@ -350,7 +363,7 @@ function watch(path, match, onNext, onError) {
   const online = () => load();
   window.addEventListener('online', online);
   load();
-  return () => { alive = false; off(); clearInterval(poll); window.removeEventListener('online', online); };
+  return () => { alive = false; off(); release?.(); clearInterval(poll); window.removeEventListener('online', online); };
 }
 
 const api = {
@@ -369,6 +382,7 @@ const api = {
   giftStatus: id => call('GET', '/v1/gifts/' + encodeURIComponent(id)),
   arena: (op, data) => call('POST', '/v1/arena', { op, data }),
   arenaHistory: () => call('GET', '/v1/arena/history'),
+  arenaChat: (room, text) => call('POST', '/v1/arena/chat/' + encodeURIComponent(room), { text }),
 };
 
 // ---------------------------------------------------------------------------
