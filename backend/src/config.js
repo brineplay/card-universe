@@ -21,6 +21,9 @@ function loadConfig(env = process.env) {
       minPasswordLength: int(env.MIN_PASSWORD_LENGTH, 8),
     },
     google: {
+      // GOOGLE_SIGNIN=off hides the Google button and refuses Google sign-in,
+      // even when a client id was copied from Firebase. Accounts are kept.
+      enabled: !/^(off|false|0|no)$/i.test(String(env.GOOGLE_SIGNIN || '').trim()),
       clientId: env.GOOGLE_CLIENT_ID || '',
       clientSecret: env.GOOGLE_CLIENT_SECRET || '',
       redirectUri: env.GOOGLE_REDIRECT_URI || '',
@@ -92,4 +95,6 @@ function applyProviderSettings(cfg, rows) {
   return cfg;
 }
 
-module.exports = { loadConfig, assertProductionConfig, applyProviderSettings };
+const googleOn = g => !!(g && g.enabled !== false && g.clientId && g.clientSecret && g.redirectUri);
+
+module.exports = { googleOn, loadConfig, assertProductionConfig, applyProviderSettings };

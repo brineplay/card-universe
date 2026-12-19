@@ -7,7 +7,7 @@ PLAYERS:
 - Signed out: "Sign in with a passkey" on Account signs in with no email or password. Saved passkeys are also offered in the email field's autofill.
 - Works in Safari and Chrome on iPhone and iPad (iOS 16 or newer), Android 9 or newer, Mac, Windows and Chromebook, in the browser and in the installed app. Passkeys in iCloud Keychain, Google Password Manager, Samsung Pass, 1Password, Bitwarden and similar sync to the player's other devices; on a computer, a passkey on a phone can be used by scanning a QR code.
 - Each passkey is listed with where it is saved, when it was added and last used, and can be removed. Removed passkeys are also dropped from the device's password manager where the browser supports it.
-- Email, password and Google sign-in keep working as before.
+- Email and password sign-in keep working as before. (Google sign-in stays off, as set with GOOGLE_SIGNIN=off.)
 
 SECURITY:
 - Only the public key is stored on the server; the private key never leaves the player's device or password manager.

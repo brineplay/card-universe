@@ -1,6 +1,6 @@
 'use strict';
 const http = require('node:http');
-const { loadConfig, assertProductionConfig, applyProviderSettings } = require('./config');
+const { loadConfig, assertProductionConfig, applyProviderSettings, googleOn } = require('./config');
 const { Db } = require('./db');
 const { createAuthService } = require('./auth-service');
 const { createPasskeyService } = require('./passkeys');
@@ -32,7 +32,7 @@ async function loadProviderSettings(cfg) {
   try { applyProviderSettings(cfg, (await db.authService(c => c.query('select key, value from cu_auth.provider_settings'))).rows); }
   catch (e) { console.error('Could not read sign-in settings:', e.message); }
   finally { await db.end(); }
-  console.log(`Sign-in: imported Firebase passwords ${cfg.firebaseScrypt ? 'accepted' : 'NOT configured'}; Google ${cfg.google.clientId && cfg.google.clientSecret && cfg.google.redirectUri ? 'on' : 'off'}; passkeys ${cfg.passkeys.enabled ? 'on for ' + cfg.passkeys.rpId + ' (' + cfg.passkeys.origins.join(', ') + ')' : 'off'}; email ${cfg.mail.transport}.`);
+  console.log(`Sign-in: imported Firebase passwords ${cfg.firebaseScrypt ? 'accepted' : 'NOT configured'}; Google ${googleOn(cfg.google) ? 'on' : cfg.google.enabled === false ? 'off (GOOGLE_SIGNIN=off)' : 'off'}; passkeys ${cfg.passkeys.enabled ? 'on for ' + cfg.passkeys.rpId + ' (' + cfg.passkeys.origins.join(', ') + ')' : 'off'}; email ${cfg.mail.transport}.`);
 }
 
 // Copy from Firebase while moving off it (scripts/firebase-migrate.js), run by

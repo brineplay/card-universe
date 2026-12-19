@@ -145,6 +145,17 @@ test('Google: links to the imported account by verified email, keeps the UID, an
   assert.equal((await api.call('POST', '/v1/auth/signin', { email: 'victim@example.test', password: 'squatter password' })).status, 400);
 });
 
+test('GOOGLE_SIGNIN=off hides Google and refuses it; the same account still signs in by email', async () => {
+  const off = await startApi(database, { env: { ...FB, GOOGLE_SIGNIN: 'off', GOOGLE_CLIENT_ID: 'cid', GOOGLE_CLIENT_SECRET: 's', GOOGLE_REDIRECT_URI: 'https://play.example.test/cu/oauth-callback.html' }, google });
+  try {
+    assert.equal((await off.call('GET', '/v1/auth/config')).body.google, false);
+    assert.equal((await api.call('GET', '/v1/auth/config')).body.google, true);
+    const r = await off.call('POST', '/v1/auth/google', { code: 'code-existing', codeVerifier: 'v'.repeat(43) });
+    assert.equal(r.status, 400);
+    assert.equal(r.body.code, 'auth/operation-not-allowed');
+  } finally { await off.close(); }
+});
+
 test('CORS: only the configured website origin may call the API', async () => {
   const ok = await api.call('GET', '/v1/config', undefined, undefined, { origin: 'https://play.example.test' });
   assert.equal(ok.headers.get('access-control-allow-origin'), 'https://play.example.test');

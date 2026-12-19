@@ -63,7 +63,7 @@ function publicPasskey(p) {
 
 function createPasskeyService({ db, cfg, mailer, issueSession, limit }) {
   const P = cfg.passkeys;
-  const failed = () => new HttpError(400, 'auth/passkey-failed', 'This passkey could not be used. Try again, or sign in with your email or Google.');
+  const failed = () => new HttpError(400, 'auth/passkey-failed', 'This passkey could not be used. Try again, or sign in with your email.');
   const off = () => new HttpError(400, 'auth/operation-not-allowed', 'Passkeys are not enabled on this server.');
 
   // The challenge the browser signed, read from clientDataJSON before verifying.
@@ -181,7 +181,7 @@ function createPasskeyService({ db, cfg, mailer, issueSession, limit }) {
     await consume(challenge, 'signin');
     if (typeof response.id !== 'string' || !B64U.test(response.id) || response.id.length > 1400 || response.rawId !== response.id) throw failed();
     const pk = await db.authService(c => c.query('select * from cu_auth.passkeys where credential_id = $1', [response.id]).then(r => r.rows[0]));
-    if (!pk) throw new HttpError(404, 'auth/passkey-not-found', 'This passkey is no longer linked to a Card Universe account. Sign in with your email or Google.');
+    if (!pk) throw new HttpError(404, 'auth/passkey-not-found', 'This passkey is no longer linked to a Card Universe account. Sign in with your email.');
     const handle = response.response && response.response.userHandle;
     if (handle !== undefined && handle !== null && handle !== userHandle(pk.user_id).toString('base64url')) throw failed();
     let info;

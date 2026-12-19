@@ -271,6 +271,8 @@ const A = {
   async applyActionCode(_auth, code) { await http('POST', '/v1/auth/verify/confirm', { token: code }); if (session) await refresh(true).catch(() => {}); },
   signInWithPopup,
   passkeysSupported, passkeyAutofill, signInWithPasskey, addPasskey, listPasskeys, removePasskey,
+  // Whether the server offers Google sign-in (GOOGLE_SIGNIN on the API).
+  async googleAvailable() { try { return !!(await config()).google; } catch (_) { return false; } },
   async signOut() { const s = readSession(); clearSession(); if (s) http('POST', '/v1/auth/signout', { refreshToken: s.refreshToken }).catch(() => {}); },
   async reload() { if (session) await refresh(true); },
   async getIdToken(_user, force) { return token(!!force); },
