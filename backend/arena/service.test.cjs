@@ -1,11 +1,12 @@
 'use strict';
-const test=require('node:test'),assert=require('node:assert/strict'),E=require('./party-engine.js'),{dispatch,path,GAMES,TURN,liveList,spectate,chatAllowed,tagFor}=require('./service.cjs');
+const test=require('node:test'),assert=require('node:assert/strict'),E=require('./party-engine.js'),{dispatch,path,GAMES,TURN,liveList,spectate,chatAllowed,tagFor,messagePeer,findPlayers}=require('./service.cjs');
 const copy=x=>x===undefined?null:JSON.parse(JSON.stringify(x));
 class Store{
  constructor(){this.docs=new Map;this.tail=Promise.resolve()}
  async read(p){return copy(this.docs.get(p))}
  async top(p,n){return [...this.docs.entries()].filter(([k])=>k.startsWith(p+'/')).map(([,v])=>copy(v)).sort((a,b)=>b.points-a.points).slice(0,n)}
  async queues(){return [...this.docs.entries()].filter(([k])=>k.startsWith('onlineQueues/')).map(([k,v])=>({id:k.slice(13),data:copy(v)}))}
+ async searchPlayers(q,n){return [...this.docs.entries()].filter(([k])=>/^onlinePlayers\/[^/]+$/.test(k)).map(([k,v])=>({uid:k.slice(14),data:copy(v)})).filter(r=>(r.data.name||r.data.alias).toLowerCase().includes(q)).slice(0,n)}
  async liveMatches(n){return [...this.docs.entries()].filter(([k,v])=>k.startsWith('onlineMatches/')&&!v.finished).map(([,v])=>copy(v)).sort((a,b)=>b.updated-a.updated).slice(0,n)}
  transaction(fn){const execute=async()=>{let temp=new Map([...this.docs].map(([k,v])=>[k,copy(v)]));let r=await fn({get:async p=>copy(temp.get(p)),set:(p,d)=>temp.set(p,copy(d))});this.docs=temp;return r};let r=this.tail.then(execute);this.tail=r.catch(()=>{});return r}
 }
@@ -93,4 +94,41 @@ test('current matches: open tables, joining a chosen player, watching without pr
  assert.equal(await chatAllowed(s.S,'viewer',fid),false);assert.equal(await chatAllowed(s.S,'fb',fid),true);assert.equal(await chatAllowed(s.S,'viewer',live.id),true);assert.equal(await chatAllowed(s.S,'viewer','lobby'),true);
  // Finished matches leave the list.
  await s.run(m.players[0],'forfeit',{id:live.id});assert.equal((await liveList(s.S,'viewer',t)).live.some(x=>x.id===live.id),false);
+});
+test('find players by name, friend requests by tag, invite links and short codes, blocking, message permissions',async()=>{
+ let s=setup();for(const [u,name] of [['ann','Annie'],['ben','Ben'],['cat','Cat'],['dan','Annabel']])await s.run(u,'init',{name});
+ const tag=u=>tagFor(u),t=()=>Date.UTC(2026,11,17);
+ // Search by name: exact, partial, never yourself; results carry tag and name only.
+ let found=await findPlayers(s.S,'ben','ann');assert.deepEqual(found.rows.map(r=>r.name).sort(),['Annabel','Annie']);assert.equal(found.rows[0].tag.length,12);assert.equal(JSON.stringify(found).includes('"uid"'),false);
+ assert.equal((await findPlayers(s.S,'ann','ann')).rows.some(r=>r.name==='Annie'),false);await assert.rejects(findPlayers(s.S,'ann','a'),/at least 2/);
+ // Tags are registered for everyone who opens Arena.
+ assert.deepEqual(await s.S.read(path.g(tag('cat'))),{uid:'cat'});assert.equal((await s.S.read(path.p('cat'))).tag,tag('cat'));
+ // Friend request by tag, then the other side asks back: that accepts it.
+ await s.run('ben','friendRequest',{tag:tag('ann')});assert.equal((await s.S.read(path.p('ann'))).requests[0].tag,tag('ben'));
+ assert.equal((await findPlayers(s.S,'ben','annie')).rows[0].requested,true);
+ let r=await s.run('ann','friendRequest',{tag:tag('ben')});assert.equal(r.friends,true);
+ assert.equal((await s.S.read(path.p('ann'))).friends[0].uid,'ben');assert.equal((await s.S.read(path.p('ben'))).friends[0].tag,tag('ann'));assert.equal((await s.S.read(path.p('ben'))).requests.length,0);
+ await assert.rejects(s.run('ann','friendRequest',{tag:tag('ann')}),/That’s you/);await assert.rejects(s.run('ann','friendRequest',{tag:'000000000000'}),/not found/);
+ // Invite link: the same code until renewed; opening it shows the owner; accepting makes friends at once.
+ let link=await s.run('cat','friendLink');assert.match(link.code,/^[2-9A-HJ-NP-Z]{6}$/);assert.equal((await s.run('cat','friendLink')).code,link.code);
+ let info=await s.run('dan','friendLinkInfo',{code:link.code.toLowerCase().slice(0,3)+'-'+link.code.slice(3)});assert.equal(info.name,'Cat');assert.equal(info.friend,false);assert.equal(info.self,false);
+ assert.equal((await s.run('cat','friendLinkInfo',{code:link.code})).self,true);
+ let added=await s.run('dan','acceptFriendLink',{code:link.code});assert.equal(added.added,true);assert.ok((await s.S.read(path.p('cat'))).friends.some(x=>x.uid==='dan'));assert.ok((await s.S.read(path.p('dan'))).friends.some(x=>x.uid==='cat'));
+ assert.equal((await s.run('dan','acceptFriendLink',{code:link.code})).friend,true);
+ let renewed=await s.run('cat','friendLink',{renew:true});assert.notEqual(renewed.code,link.code);assert.equal((await s.run('ben','acceptFriendLink',{code:link.code})).missing,true);
+ // Expired links stop working; wrong codes are limited.
+ assert.equal((await s.run('ben','friendLinkInfo',{code:renewed.code},8*86400000)).missing,true);
+ for(let i=0;i<19;i++)await s.run('ben','friendLinkInfo',{code:'ZZZZZZ'});await assert.rejects(s.run('ben','friendLinkInfo',{code:'ZZZZZZ'}),/Too many wrong codes/);
+ await assert.rejects(s.run('ann','friendLinkInfo',{code:'12'}),/6-character/);
+ // Messages: friends may write; "friends only" stops strangers; blocks stop both ways without saying so.
+ assert.equal((await messagePeer(s.S,'ann',tag('ben'))).canSend,true);assert.equal((await messagePeer(s.S,'ann',tag('cat'))).canSend,true);
+ await s.run('cat','dmSetting',{who:'friends'});let p=await messagePeer(s.S,'ann',tag('cat'));assert.equal(p.canSend,false);assert.match(p.reason,/friends/);assert.equal((await messagePeer(s.S,'dan',tag('cat'))).canSend,true);
+ assert.equal((await findPlayers(s.S,'ann','cat')).rows[0].dm,false);
+ await s.run('ann','block',{tag:tag('ben')});assert.equal((await s.S.read(path.p('ann'))).friends.length,0);assert.equal((await s.S.read(path.p('ben'))).friends.length,0);
+ assert.equal((await messagePeer(s.S,'ann',tag('ben'))).blocked,true);let b=await messagePeer(s.S,'ben',tag('ann'));assert.equal(b.canSend,false);assert.equal(b.blocked,false);assert.doesNotMatch(b.reason,/block/i);
+ // A blocked player's friend request is dropped silently.
+ await s.run('ben','friendRequest',{tag:tag('ann')});assert.equal((await s.S.read(path.p('ann'))).requests.length,0);
+ await assert.rejects(s.run('ann','friendRequest',{tag:tag('ben')}),/Unblock/);
+ await s.run('ann','unblock',{tag:tag('ben')});assert.equal((await messagePeer(s.S,'ben',tag('ann'))).canSend,true);
+ await assert.rejects(s.run('ann','dmSetting',{who:'nobody'}),/Choose/);void t;
 });

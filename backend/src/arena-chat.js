@@ -17,14 +17,15 @@ const PHONE = /(\d[\s().-]*){7,}/;
 const SWEARS = ['fuck', 'shit', 'bitch', 'cunt', 'asshole', 'bastard', 'dickhead', 'slut', 'whore', 'nigger', 'nigga', 'faggot', 'retard', 'motherfucker', 'wanker', 'twat'];
 const SWEAR = new RegExp('\\b(' + SWEARS.join('|') + ')(s|es|ed|ing|er|ers|y|ty|head|heads)?\\b', 'gi');
 
-// Clean one message, or say why it cannot be sent.
+// Clean one message, or say why it cannot be sent. Private messages use the
+// same rules (src/direct-messages.js).
 function clean(text) {
   if (typeof text !== 'string') return { error: 'Type a message first.' };
   let s = text.normalize('NFKC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, ' ').replace(/\s+/g, ' ').trim();
   if (!s) return { error: 'Type a message first.' };
   if (s.length > MAX_LENGTH) return { error: 'Messages can be up to ' + MAX_LENGTH + ' characters.' };
-  if (LINK.test(s) || EMAIL.test(s)) return { error: 'Links, emails and social accounts can’t be shared in Arena chat.' };
-  if (PHONE.test(s)) return { error: 'Phone numbers can’t be shared in Arena chat.' };
+  if (LINK.test(s) || EMAIL.test(s)) return { error: 'Links, emails and social accounts can’t be shared in chat.' };
+  if (PHONE.test(s)) return { error: 'Phone numbers can’t be shared in chat.' };
   s = s.replace(SWEAR, w => w[0] + '*'.repeat(w.length - 1));
   return { text: s };
 }

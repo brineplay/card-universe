@@ -234,3 +234,64 @@ test('cloud save patch: only changed keys, same compare-and-swap rule', async ()
   const junk = await api.call('POST', '/v1/save/patch', { set: [{ k: 'not-allowed', v: 'x' }], remove: [], expectedRevision: p.body.revision }, t);
   assert.notEqual(junk.status, 200, 'the key allowlist still applies');
 });
+
+test('finding players, friend invite links and private messages over HTTP', async () => {
+  // Ann and Ben from the first tests, plus Hal (sign-ups are rate limited per address).
+  const fay = ann, gus = ben, hal = await verifiedUser(api, 'dm-hal@example.test');
+  const arena = (u, op, data = {}) => api.call('POST', '/v1/arena', { op, data }, u.accessToken);
+  await arena(fay, 'init', { name: 'Fay Wray' }); await arena(gus, 'init', { name: 'Gus' }); await arena(hal, 'init', { name: 'Hal' });
+  const tagOf = async u => (await api.call('GET', '/v1/arena/me', undefined, u.accessToken)).body.data.tag;
+  const [fayTag, gusTag, halTag] = [await tagOf(fay), await tagOf(gus), await tagOf(hal)];
+  assert.match(fayTag, /^[0-9a-f]{12}$/);
+
+  // Search by name: tag and name only.
+  const found = await api.call('GET', '/v1/arena/players?q=' + encodeURIComponent('fay w'), undefined, gus.accessToken);
+  assert.equal(found.status, 200);
+  assert.deepEqual(found.body.rows.map(r => [r.name, r.tag]), [['Fay Wray', fayTag]]);
+  assert.equal(JSON.stringify(found.body).includes('@'), false, 'no emails');
+  assert.equal((await api.call('GET', '/v1/arena/players?q=f', undefined, gus.accessToken)).status, 400);
+  assert.equal((await api.call('GET', '/v1/arena/players?q=fay')).status, 401);
+
+  // Gus messages Fay, who has not added him: delivered, filtered, pushed to her.
+  const feed = listen(fay.accessToken);
+  await feed.ready; await waitFor(() => feed.events.some(e => e.ev === 'ready'));
+  const sent = await api.call('POST', '/v1/dm/' + fayTag, { text: 'hi Fay, good  shit game' }, gus.accessToken);
+  assert.equal(sent.status, 200);
+  assert.equal(sent.body.text, 'hi Fay, good s*** game');
+  assert.ok(await waitFor(() => feed.events.some(e => e.data?.t === 'dm')), 'the other player hears about the message');
+  let list = (await api.call('GET', '/v1/dm', undefined, fay.accessToken)).body.data;
+  assert.equal(list.unread, 1);
+  assert.deepEqual([list.rows[0].name, list.rows[0].tag, list.rows[0].last.text, list.rows[0].unread], ['Gus', gusTag, 'hi Fay, good s*** game', 1]);
+  const thread = (await api.call('GET', '/v1/dm/' + gusTag, undefined, fay.accessToken)).body.data;
+  assert.equal(thread.peer.name, 'Gus'); assert.equal(thread.peer.friend, false); assert.equal(thread.peer.canSend, true);
+  assert.equal(thread.rows.length, 1); assert.equal(thread.rows[0].mine, false);
+  assert.equal((await api.call('GET', '/v1/dm', undefined, fay.accessToken)).body.data.unread, 0, 'reading marks it read');
+  assert.equal((await api.call('POST', '/v1/dm/' + fayTag, { text: 'again' }, gus.accessToken)).status, 429, 'one message a second');
+  assert.equal((await api.call('POST', '/v1/dm/' + gusTag, { text: 'call me 777 123 456' }, fay.accessToken)).status, 400, 'no phone numbers');
+  assert.equal((await api.call('POST', '/v1/dm/' + gusTag, { text: 'see www.example.com' }, fay.accessToken)).status, 400, 'no links');
+  assert.equal((await api.call('POST', '/v1/dm/' + fayTag, { text: 'hi me' }, fay.accessToken)).status, 400, 'not yourself');
+  assert.equal((await api.call('POST', '/v1/dm/000000000000', { text: 'hello?' }, fay.accessToken)).status, 400);
+  assert.equal((await api.call('GET', '/v1/dm/' + gusTag, undefined, hal.accessToken)).body.data.rows.length, 0, 'others never see the conversation');
+
+  // Fay allows messages from friends only: Hal is stopped, Gus too until they are friends.
+  await arena(fay, 'dmSetting', { who: 'friends' });
+  const stopped = await api.call('POST', '/v1/dm/' + fayTag, { text: 'hello' }, hal.accessToken);
+  assert.equal(stopped.status, 403); assert.match(stopped.body.message, /friends/);
+  // Fay shares her invite link; Gus opens it and is her friend straight away.
+  const link = (await arena(fay, 'friendLink')).body;
+  assert.match(link.code, /^[2-9A-HJ-NP-Z]{6}$/);
+  assert.equal((await arena(gus, 'friendLinkInfo', { code: link.code })).body.name, 'Fay Wray');
+  assert.equal((await arena(gus, 'acceptFriendLink', { code: link.code })).body.added, true);
+  await new Promise(r => setTimeout(r, 1100));
+  assert.equal((await api.call('POST', '/v1/dm/' + fayTag, { text: 'thanks for the link' }, gus.accessToken)).status, 200);
+
+  // Hal sends a friend request by tag; Fay blocks him: the request is gone and he cannot write.
+  await new Promise(r => setTimeout(r, 700));
+  await arena(hal, 'friendRequest', { tag: fayTag });
+  assert.equal((await api.call('GET', '/v1/arena/me', undefined, fay.accessToken)).body.data.requests[0].tag, halTag);
+  await arena(fay, 'block', { tag: halTag });
+  assert.equal((await api.call('GET', '/v1/arena/me', undefined, fay.accessToken)).body.data.requests.length, 0);
+  await arena(fay, 'dmSetting', { who: 'everyone' });
+  assert.equal((await api.call('POST', '/v1/dm/' + fayTag, { text: 'please' }, hal.accessToken)).status, 403);
+  feed.close();
+});

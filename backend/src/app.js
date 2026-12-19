@@ -3,12 +3,12 @@ const crypto = require('node:crypto');
 const { HttpError, fromDatabase } = require('./errors');
 const { verifyAccessToken } = require('./tokens');
 const { googleOn } = require('./config');
-const { dispatch, liveList, spectate } = require('../arena/service.cjs');
+const { dispatch, liveList, spectate, findPlayers } = require('../arena/service.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, events, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessages, events, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -251,6 +251,22 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, events, now
   const CHAT_ROOM = '(lobby|[0-9a-f-]{36})';
   on('GET', '/v1/arena/chat/' + CHAT_ROOM, 'verified', async ctx => ({ exists: true, data: await arenaChat.list(ctx.token.sub, ctx.params[0]) }));
   on('POST', '/v1/arena/chat/' + CHAT_ROOM, 'verified', ctx => arenaChat.post(ctx.token.sub, ctx.params[0], ctx.body.text));
+
+  // Finding players by name, to message them or send a friend request.
+  // Results carry the public tag and name only, never an account id or email.
+  const searchHits = new Map();
+  setInterval(() => searchHits.clear(), 60 * 1000).unref();
+  on('GET', '/v1/arena/players', 'verified', arenaRead(async ctx => {
+    const n = (searchHits.get(ctx.token.sub) || 0) + 1; searchHits.set(ctx.token.sub, n);
+    if (n > 30) throw new HttpError(429, 'resource-exhausted', 'Too many searches. Wait a minute.');
+    const q = String(new URL(ctx.req.url, 'http://x').searchParams.get('q') || '').slice(0, 40);
+    return findPlayers(arenaStore, ctx.token.sub, q);
+  }));
+  // Private messages, addressed by the other player's public tag.
+  const TAG = '([0-9a-f]{12})';
+  on('GET', '/v1/dm', 'verified', async ctx => ({ exists: true, data: await directMessages.conversations(ctx.token.sub) }));
+  on('GET', '/v1/dm/' + TAG, 'verified', async ctx => ({ exists: true, data: await directMessages.thread(ctx.token.sub, ctx.params[0]) }));
+  on('POST', '/v1/dm/' + TAG, 'verified', ctx => directMessages.send(ctx.token.sub, ctx.params[0], ctx.body.text));
 
   // ---- realtime --------------------------------------------------------------
   // ?topics=arena,match:<id> adds public Arena notices to the player's own.
