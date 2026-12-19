@@ -249,9 +249,14 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, events, now = () => Da
   function clientIp(req) {
     if (cfg.trustProxy) {
       const list = String(req.headers['x-forwarded-for'] || '').split(',').map(x => x.trim()).filter(Boolean);
-      if (proxyNotes < 5 && list.length) {
+      if (req.headers['x-cu-proxy-probe'] === '1' && proxyNotes < 20) {
+        // A check from Railway's verifier sends made-up 192.0.2.x (TEST-NET)
+        // addresses; this shows which entries the edge keeps, never a real address.
         proxyNotes++;
-        console.log(`[proxy] x-forwarded-for entries: ${list.length}; x-real-ip ${req.headers['x-real-ip'] ? 'set' : 'not set'}`);
+        const real = String(req.headers['x-real-ip'] || '').trim();
+        const fake = x => x.startsWith('192.0.2.');
+        console.log('[proxy] ' + JSON.stringify({ entries: list.length, fakeAt: list.map((x, i) => fake(x) ? i : -1).filter(i => i >= 0),
+          realIp: real ? (fake(real) ? 'made-up' : real === list[0] ? 'first' : real === list[list.length - 1] ? 'last' : 'other') : 'none' }));
       }
       if (list.length) return list[list.length - 1].slice(0, 64);
     }
