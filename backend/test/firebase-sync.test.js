@@ -124,6 +124,7 @@ test('import copies accounts, saves and settings; migrated players sign in with 
   assert.equal(r.ok, true, r.error);
   assert.equal(r.data.coins.sourceTotal, 1234 + 77 + 5);
   assert.equal(r.data.coins.importedTotal, r.data.coins.sourceTotal);
+  assert.equal(r.adminAccounts, 0, 'none of the test accounts is an admin');
   assert.equal((await q("select coin_balance from cu.player_saves where uid = 'FirebaseUidAlice0000000000'"))[0].coin_balance, '1234');
   assert.deepEqual((await q('select key from cu_auth.provider_settings order by key')).map(x => x.key), ['firebase_scrypt', 'google']);
 

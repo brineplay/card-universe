@@ -2,6 +2,7 @@
 const crypto = require('node:crypto');
 const { HttpError, fromDatabase } = require('./errors');
 const { verifyAccessToken } = require('./tokens');
+const { googleOn } = require('./config');
 const { dispatch } = require('../arena/service.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
@@ -21,13 +22,16 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
 
   // ---- accounts (replaces Firebase Auth) -----------------------------------
   on('GET', '/v1/auth/config', 'none', () => ({
-    google: !!(cfg.google.clientId && cfg.google.clientSecret && cfg.google.redirectUri),
+    google: googleOn(cfg.google),
     googleClientId: cfg.google.clientId || null, googleRedirectUri: cfg.google.redirectUri || null,
     minPasswordLength: cfg.auth.minPasswordLength,
   }));
   on('POST', '/v1/auth/signup', 'none', ctx => auth.signUp(ctx.body, ctx.ip, ua(ctx.req)));
   on('POST', '/v1/auth/signin', 'none', ctx => auth.signIn(ctx.body, ctx.ip, ua(ctx.req)));
-  on('POST', '/v1/auth/google', 'none', ctx => auth.signInWithGoogle(ctx.body, ctx.ip, ua(ctx.req)));
+  on('POST', '/v1/auth/google', 'none', ctx => {
+    if (!googleOn(cfg.google)) throw new HttpError(400, 'auth/operation-not-allowed', 'Google sign-in is not enabled.');
+    return auth.signInWithGoogle(ctx.body, ctx.ip, ua(ctx.req));
+  });
   on('POST', '/v1/auth/refresh', 'none', ctx => auth.refresh(ctx.body, ua(ctx.req)));
   on('POST', '/v1/auth/signout', 'none', ctx => auth.signOut(ctx.body));
   on('POST', '/v1/auth/verify/send', 'user', ctx => auth.sendVerification(ctx.token.sub));
