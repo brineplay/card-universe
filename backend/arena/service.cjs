@@ -10,24 +10,29 @@ const id=()=>crypto.randomUUID();
 const codeFor=u=>crypto.createHash('sha256').update('cu-online:'+u).digest('hex').slice(0,12).toUpperCase();
 const aliasFor=u=>'Player '+codeFor(u).slice(0,6);
 const clone=x=>JSON.parse(JSON.stringify(x));
-const rank=n=>n>=1600?'Diamond':n>=1400?'Platinum':n>=1250?'Gold':n>=1100?'Silver':'Bronze';
+// Ranks have three divisions each (III is the lowest); a ranked win is worth 25 points.
+const LADDER=[[1800,'Diamond I'],[1700,'Diamond II'],[1600,'Diamond III'],[1530,'Platinum I'],[1465,'Platinum II'],[1400,'Platinum III'],[1350,'Gold I'],[1300,'Gold II'],[1250,'Gold III'],[1200,'Silver I'],[1150,'Silver II'],[1100,'Silver III'],[1070,'Bronze I'],[1035,'Bronze II'],[-Infinity,'Bronze III']];
+const rank=n=>LADDER.find(([min])=>n>=min)[1];
+// The player's own profile name, cleaned; the code-based alias is the fallback.
+const cleanName=n=>typeof n==='string'?n.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g,'').replace(/\s+/g,' ').trim().slice(0,24):'';
+const nameOf=(u,p)=>cleanName(p?.name)||aliasFor(u);
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
 function check(x,msg,code){if(!x)fail(msg,code)}
 function score(u,now){return {alias:aliasFor(u),points:1000,played:0,wins:0,losses:0,draws:0,ranked:0,rankedWins:0,tournaments:0,season:season(now)}}
 function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,lastMatch:null,friends:[],requests:[],invites:[],badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
 function key(mode,g){return mode+'_'+g}
 function available(p){return !p.active&&!p.tournament&&!p.queue}
-function label(u){return {code:codeFor(u),alias:aliasFor(u)}}
+function label(u,p){return {code:codeFor(u),alias:nameOf(u,p)}}
 function bounded(a,n){return a.slice(-n)}
 function rewardBadges(s,ss){return [['first','First steps',s.played>=3],['winner','Season champion',s.wins>=5],['regular','Ten tables',s.played>=10],['rank','Ranked contender',s.ranked>=5],['cup','Cup champion',s.tournaments>=1]].map(([k,name,unlocked])=>({id:ss+':'+k,name,unlocked}))}
-function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,players:m.players.map(aliasFor),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
+function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
 function writeViews(tx,m){for(const u of m.players)tx.set(path.v(u,m.id),privateView(m,u));tx.set(path.m(m.id),m)}
 async function ensure(tx,u){let p=await tx.get(path.p(u));if(p)return p;p=player(u);let c=await tx.get(path.c(p.code));check(!c||c.uid===u,'Unable to create player code. Contact support.');tx.set(path.c(p.code),{uid:u});tx.set(path.p(u),p);return p}
 function touch(p,now){check(now-p.lastSocial>=650,'Please wait a moment.','resource-exhausted');p.lastSocial=now}
 function clearExpired(p,now){if(p.queue&&p.queue.until<=now)p.queue=null;p.invites=p.invites.filter(x=>x.expires>now)}
 async function newMatch(tx,players,game,mode,now,tournament=null,stage=null,round=1){
- const state=E.create(game,2,crypto.randomInt(0,4294967296));let m={id:id(),players,game,mode,season:season(now),tournament,stage,round,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,result:null};
- for(const u of players){let p=await ensure(tx,u);p.queue=null;p.active=m.id;p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
+ const state=E.create(game,2,crypto.randomInt(0,4294967296));let m={id:id(),players,names:[],game,mode,season:season(now),tournament,stage,round,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,lastSeat:-1,result:null};
+ for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));p.queue=null;p.active=m.id;p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
 }
 async function finalize(tx,m,state,now){
  m.finished=true;m.deadline=0;m.updated=now;m.state=JSON.stringify(state);
@@ -49,12 +54,13 @@ async function finalize(tx,m,state,now){
   const outcome=winner===null?'draw':winner===i?'win':'loss';
   p.lifetime.played++;s.played++;if(outcome==='win'){p.lifetime.wins++;s.wins++}else if(outcome==='loss'){p.lifetime.losses++;s.losses++}else{p.lifetime.draws++;s.draws++}
   let delta=0;
+  s.alias=nameOf(u,p);
   if(rated){s.ranked++;if(outcome==='win'){s.rankedWins++;delta=25}else if(outcome==='loss'){delta=-Math.min(15,s.points)}s.points+=delta}m.result.points[i]=delta;
   if(m.mode==='tournament'&&m.stage==='final'&&outcome==='win'){p.lifetime.tournaments++;s.tournaments++}
   for(const b of rewardBadges(s,m.season))if(b.unlocked&&!p.badges.includes(b.id))p.badges=bounded([...p.badges,b.id],100);
   if(p.active===m.id)p.active=null;p.lastMatch=m.id;
   tx.set(path.p(u),p);tx.set(path.s(m.season,u),s);if(rated)tx.set('onlineSeasons/'+m.season+'/ranked/'+u,s);
-  tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:aliasFor(players[1-i]),points:delta,at:now,reason:m.result.reason,stage:m.stage||null});
+  tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:m.names?.[1-i]||aliasFor(players[1-i]),points:delta,at:now,reason:m.result.reason,stage:m.stage||null});
  }
  writeViews(tx,m);
  if(m.mode!=='tournament')return;
@@ -79,13 +85,15 @@ async function enterQueue(tx,u,p,d,now){
  clearExpired(p,now);check(!p.active&&!p.tournament,'Finish your current online match first.');
  const k=key(d.mode,d.game);check(!p.queue||p.queue.key===k,'Cancel your other queue first.');
  let pool=await tx.get(path.q(k))||{wait:[]},fresh=[];
+ // Only the oldest 8 are checked per request; later entries are kept, not dropped.
+ const rest=pool.wait.slice(8).filter(row=>row.uid!==u&&row.until>now);
  for(const row of pool.wait.slice(0,8)){
   if(row.uid===u||row.until<=now)continue;let q=await tx.get(path.p(row.uid));if(q?.queue?.key===k&&q.queue.until>now&&!q.active&&!q.tournament)fresh.push(row)
  }
  const need=d.mode==='tournament'?4:2;
  if(fresh.length>=need-1){
   let entries=fresh.splice(0,need-1),players=[...entries.map(x=>x.uid),u];
-  p.queue=null;tx.set(path.p(u),p);tx.set(path.q(k),{wait:fresh});
+  p.queue=null;tx.set(path.p(u),p);tx.set(path.q(k),{wait:[...fresh,...rest]});
   if(d.mode==='tournament'){
    let t={id:id(),game:d.game,players,status:'playing',winners:{},matches:{},winner:null,created:now};
    let a=await newMatch(tx,players.slice(0,2),d.game,'tournament',now,t.id,'semi1'),b=await newMatch(tx,players.slice(2),d.game,'tournament',now,t.id,'semi2');
@@ -94,9 +102,9 @@ async function enterQueue(tx,u,p,d,now){
   await newMatch(tx,players,d.game,d.mode,now);return {matched:true}
  }
  // Heartbeat extends an already queued account without creating extra entries.
- if(p.queue&&p.queue.until-now>60000)return {waiting:true,count:fresh.length+1,need};
+ if(p.queue&&p.queue.until-now>60000&&pool.wait.some(x=>x.uid===u))return {waiting:true,count:fresh.length+1,need};
  let until=now+QUEUE;p.queue={key:k,mode:d.mode,game:d.game,until};tx.set(path.p(u),p);
- tx.set(path.q(k),{wait:[...fresh,{uid:u,until}]});return {waiting:true,count:fresh.length+1,need}
+ tx.set(path.q(k),{wait:[...fresh,...rest,{uid:u,until}]});return {waiting:true,count:fresh.length+1+rest.length,need}
 }
 async function cancelQueue(tx,u,p){if(p.queue){const k=p.queue.key,pool=await tx.get(path.q(k));if(pool)tx.set(path.q(k),{wait:pool.wait.filter(x=>x.uid!==u)});p.queue=null;tx.set(path.p(u),p)}return {ok:true}}
 async function social(tx,u,p,op,d,now){
@@ -106,7 +114,7 @@ async function social(tx,u,p,op,d,now){
   let code=await tx.get(path.c(d.code));check(code&&code.uid!==u,'Friend code not found.');
   let target=await ensure(tx,code.uid);check(!target.friends.some(x=>x.uid===u),'Already friends.');
   check(target.requests.length<30,'That player has too many pending requests.');
-  if(!target.requests.some(x=>x.uid===u))target.requests.push({uid:u,...label(u),at:now});
+  if(!target.requests.some(x=>x.uid===u))target.requests.push({uid:u,...label(u,p),at:now});
   tx.set(path.p(code.uid),target);tx.set(path.p(u),p);return {ok:true}
  }
  const target=typeof d.uid==='string'&&d.uid.length<129&&!d.uid.includes('/')?d.uid:null;check(target&&target!==u,'Invalid player.');
@@ -114,8 +122,8 @@ async function social(tx,u,p,op,d,now){
   check(p.requests.some(x=>x.uid===target),'Request is no longer available.');
   p.requests=p.requests.filter(x=>x.uid!==target);
   if(d.accept===true){let other=await ensure(tx,target);check(p.friends.length<MAX_FRIENDS&&other.friends.length<MAX_FRIENDS,'Friend list is full.');
-   if(!p.friends.some(x=>x.uid===target))p.friends.push({uid:target,...label(target)});
-   if(!other.friends.some(x=>x.uid===u))other.friends.push({uid:u,...label(u)});
+   if(!p.friends.some(x=>x.uid===target))p.friends.push({uid:target,...label(target,other)});
+   if(!other.friends.some(x=>x.uid===u))other.friends.push({uid:u,...label(u,p)});
    other.requests=other.requests.filter(x=>x.uid!==u);tx.set(path.p(target),other)
   }
  }else if(op==='removeFriend'){
@@ -124,7 +132,7 @@ async function social(tx,u,p,op,d,now){
   check(gameOk(d.game)&&available(p)&&p.friends.some(x=>x.uid===target),'Choose an available friend and a game.');let other=await ensure(tx,target);clearExpired(other,now);
   check(available(other)&&other.friends.some(x=>x.uid===u),'Your friend is currently busy.');
   check(!other.invites.some(x=>x.uid===u),'Invitation already sent.');check(other.invites.length<15,'Friend has too many invitations.');
-  other.invites.push({uid:u,...label(u),game:d.game,expires:now+INVITE});tx.set(path.p(target),other)
+  other.invites.push({uid:u,...label(u,p),game:d.game,expires:now+INVITE});tx.set(path.p(target),other)
  }else if(op==='respondInvite'){
   let inv=p.invites.find(x=>x.uid===target);check(inv,'Invitation expired.');
   p.invites=p.invites.filter(x=>x!==inv);if(d.accept===true){let other=await ensure(tx,target);clearExpired(other,now);
@@ -144,6 +152,7 @@ async function dispatch(store,u,op,d={},now=Date.now()){
  }
  return store.transaction(async tx=>{
   let p=await ensure(tx,u);
+  if(typeof d.name==='string'){const n=cleanName(d.name);if(n!==(p.name||'')){p.name=n;tx.set(path.p(u),p)}}
   if(op==='init'){let ss=season(now),s=await tx.get(path.s(ss,u));if(!s){s=score(u,now);tx.set(path.s(ss,u),s)}return {season:ss}}
   if(op==='queue')return enterQueue(tx,u,p,d,now);
   if(op==='cancel')return cancelQueue(tx,u,p);
@@ -154,7 +163,7 @@ async function dispatch(store,u,op,d={},now=Date.now()){
    let stage=!t.winners.semi1?'semi1':'semi2';let m=await tx.get(path.m(t.matches[stage]));check(m&&!m.finished&&now>m.deadline,'The other semifinal is still running.');
    let state=JSON.parse(m.state),loser=state.actor;state.phase='end';state.actor=-1;state.winners=[1-loser];state.reason='Turn timed out';state.rev++;await finalize(tx,m,state,now);return {ok:true}
   }
-  if(op==='tournament'){check(p.tournament,'No active tournament.');let t=await tx.get(path.t(p.tournament));check(t&&t.players.includes(u),'Not your tournament.');return {stage:t.matches.final?'Final':'Semi-finals',players:t.players.map(aliasFor),winners:Object.values(t.winners).map(aliasFor),status:t.status}}
+  if(op==='tournament'){check(p.tournament,'No active tournament.');let t=await tx.get(path.t(p.tournament));check(t&&t.players.includes(u),'Not your tournament.');const names={};for(const x of t.players)names[x]=nameOf(x,await tx.get(path.p(x)));return {stage:t.matches.final?'Final':'Semi-finals',players:t.players.map(x=>names[x]),winners:Object.values(t.winners).map(x=>names[x]),status:t.status}}
   check(['move','forfeit','timeout'].includes(op),'Unknown request.','invalid-argument');
   check(typeof d.id==='string'&&/^[0-9a-f-]{36}$/.test(d.id),'Invalid match.','invalid-argument');
   let m=await tx.get(path.m(d.id));check(m&&m.players.includes(u),'Not your match.','permission-denied');
@@ -164,10 +173,10 @@ async function dispatch(store,u,op,d={},now=Date.now()){
   if(op==='move'){
    check(now<=m.deadline,'Turn expired.');check(state.actor===seat,'Not your turn.');
    check(d.rev===state.rev,'The table changed. Wait for the latest cards.');
-   check(now-m.lastAction>=180,'Slow down.','resource-exhausted');
+   check(m.lastSeat!==seat||now-m.lastAction>=180,'Slow down.','resource-exhausted');
    check(d.action&&JSON.stringify(d.action).length<=400,'Invalid move.','invalid-argument');
    check(E.apply(state,seat,d.action),'That move is not allowed.','invalid-argument');
-   m.lastAction=now;m.deadline=now+TURN
+   m.lastAction=now;m.lastSeat=seat;m.deadline=now+TURN
   }else{
    if(op==='timeout')check(now>m.deadline,'The turn timer is still running.');
    const losing=op==='forfeit'?seat:state.actor;

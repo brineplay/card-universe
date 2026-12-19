@@ -1,3 +1,31 @@
+CARD UNIVERSE 6.3.2 — ARENA AND MULTIPLAYER CHECK
+
+INSTALL: merge into main, then deploy the web and api services. No database change and no new settings.
+
+WHAT WAS CHECKED:
+Arena was played by 16 simulated players in Europe (Prague, London, Berlin, Madrid) and the Americas (New York, Chicago, Los Angeles, Sao Paulo), each with its own network delay: every Arena game in Quick match and Ranked duel, four-player cups with two European and two American players, friend requests and invitations across the ocean, double-tapped moves, a move racing a forfeit, 12 players pressing "Find match" at the same moment, 10 players joining a cup at once, the daily ranked limit, timeouts, and a phone reloading in the middle of a match. A phone in Prague (Czech date format) and a desktop in Los Angeles also played full matches through the real pages while their device clocks were 2.5 minutes fast and 1.5 minutes slow. Private online parties were played in all 29 games with every message delayed like a transatlantic link. No server errors were found.
+
+ARENA (reported by Restik):
+- Players are shown by their profile name instead of "Player D88EDC". The name also appears in match history, friend lists and the leaderboard. Players without a profile name still get the short code name.
+- Ranks have divisions: Bronze III, II, I, then Silver, Gold, Platinum and Diamond, each with III, II and I. The progress bar shows the next division. Before, a player below 1,000 points saw "Next rank · Bronze" while already Bronze.
+- Your hand is sorted: Durak by value with trumps last, UNO by color then number, Go Fish by value, other games by suit then value.
+- With the original card deck, red suits (hearts and diamonds) are red and UNO cards keep their color on the cards you can play. Before, playable cards turned black and white.
+
+UNO AND OTHER GAMES (reported by Restik):
+- Choosing a color in UNO no longer blurs the whole screen. The choice sits at the top, so your hand stays visible while you choose. The same applies to choosing a suit in Crazy Eights, Beat or Transfer in Durak, Ask in Go Fish, and the move list in friend games.
+
+ARENA (found in the check):
+- The turn timer and "Finding players" use the server's clock. Before, a phone whose clock was a few minutes off showed the wrong time left, could show the opponent's time as already up, and could drop back to the game picker while still searching.
+- "Slow down" no longer appears when you move right after your opponent. The limit is now per player, and a too-fast tap is retried once automatically.
+- A searching player who fell out of a busy queue is put back by the next automatic check.
+- The game and match type you picked are remembered after a reload, so a reload no longer silently switches you to Classic UNO.
+- The "Searching" message disappears when the match opens.
+- When a turn timer runs out, the button says whose time ran out: "Opponent ran out of time · claim the win" or "Your time ran out · end the match".
+- The Season tab says when the season ends in your own time zone (seasons change at midnight UTC, which is the afternoon of the last day of the month in the Americas).
+
+SERVER:
+- Every API answer includes the server time, so pages can correct a wrong device clock. Sign-in tokens are also refreshed on the server's clock.
+
 CARD UNIVERSE 6.3.1 — PHONE CHECK FIXES
 
 INSTALL: merge into main. Railway deploys the web and api services from main. No database change and no new settings.

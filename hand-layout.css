@@ -30,3 +30,9 @@
 .cu-hand-dock+.activity,.cu-hand-dock~details{margin-top:14px}
 }
 @media (max-width:700px) and (orientation:portrait){.cu-hand-docked .party-app .chat-open{bottom:calc(var(--cu-hand-dock-h,0px) + 12px)}.cu-hand-docked .party-app .reaction-dock{bottom:calc(var(--cu-hand-dock-h,0px) + 86px)}.cu-hand-docked .cu-coach-notice{bottom:calc(var(--cu-hand-dock-h,0px) + 12px)}}
+/* 6.3.2: in-game choices (colour, suit, move) sit at the top of the screen
+   without blurring the table, so the player can still read their hand. */
+dialog.cu-choice-sheet::backdrop{background:#04080640!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+dialog.cu-choice-sheet[open]{position:fixed!important;inset:max(10px,env(safe-area-inset-top,0px)) 0 auto 0!important;margin:0 auto!important;transform:none!important;width:min(520px,calc(100vw - 20px))!important;max-height:46vh!important;max-height:46dvh!important;overflow:auto!important;box-shadow:0 14px 40px #000c!important}
+.dialog.cu-choice-sheet{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#04080640!important;place-items:start center!important;align-items:start!important;padding-top:max(10px,env(safe-area-inset-top,0px))!important}
+.dialog.cu-choice-sheet>div{max-height:46vh;max-height:46dvh;overflow:auto;box-shadow:0 14px 40px #000c}
