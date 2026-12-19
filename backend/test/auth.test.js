@@ -156,14 +156,17 @@ test('GOOGLE_SIGNIN=off hides Google and refuses it; the same account still sign
   } finally { await off.close(); }
 });
 
-test('TRUST_PROXY=1: limits follow the address the proxy saw, not one the browser made up', async () => {
+test('TRUST_PROXY=1: limits follow the player address the proxy reports', async () => {
+  // Railway's edge replaces both headers: X-Real-IP is the player and
+  // X-Forwarded-For is "player, internal hop" (the hop is the same for everyone).
   const proxied = await startApi(database, { env: { TRUST_PROXY: '1' } });
   try {
-    const signup = (i, xff) => proxied.call('POST', '/v1/auth/signup', { email: `proxy${i}@example.test`, password: 'long enough pw' }, undefined, { 'x-forwarded-for': xff });
-    for (let i = 0; i < 10; i++) assert.equal((await signup(i, `198.51.100.${i}, 203.0.113.7`)).status, 200);
-    const spoofed = await signup(10, '198.51.100.99, 203.0.113.7');
-    assert.equal(spoofed.body.code, 'auth/too-many-requests');
-    assert.equal((await signup(11, '203.0.113.8')).status, 200, 'another player is not blocked');
+    const signup = (i, headers) => proxied.call('POST', '/v1/auth/signup', { email: `proxy${i}@example.test`, password: 'long enough pw' }, undefined, headers);
+    const player = ip => ({ 'x-real-ip': ip, 'x-forwarded-for': `${ip}, 10.0.0.1` });
+    for (let i = 0; i < 10; i++) assert.equal((await signup(i, player('203.0.113.7'))).status, 200);
+    assert.equal((await signup(10, player('203.0.113.7'))).body.code, 'auth/too-many-requests');
+    assert.equal((await signup(11, player('203.0.113.8'))).status, 200, 'another player behind the same hop is not blocked');
+    assert.equal((await signup(12, { 'x-forwarded-for': '203.0.113.9, 10.0.0.1' })).status, 200, 'without X-Real-IP the first entry is the player');
   } finally { await proxied.close(); }
 });
 

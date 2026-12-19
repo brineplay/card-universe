@@ -242,23 +242,17 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, events, now = () => Da
 
   // ---- dispatcher ------------------------------------------------------------
   // Behind Railway's edge every request arrives from the proxy, so with
-  // TRUST_PROXY=1 the player's address comes from X-Forwarded-For. The edge
-  // adds the address it saw at the END of that list; anything before it was
-  // sent by the browser and can be made up, so only the last entry counts.
-  let proxyNotes = 0;
+  // TRUST_PROXY=1 the player's address comes from the edge's headers. Checked
+  // on Railway (Dec 2026): the edge throws away X-Forwarded-For and X-Real-IP
+  // sent by the browser, sets X-Real-IP to the player's address and
+  // X-Forwarded-For to "player, internal hop". So X-Real-IP, else the FIRST
+  // X-Forwarded-For entry; the last one is shared by every player.
   function clientIp(req) {
     if (cfg.trustProxy) {
-      const list = String(req.headers['x-forwarded-for'] || '').split(',').map(x => x.trim()).filter(Boolean);
-      if (req.headers['x-cu-proxy-probe'] === '1' && proxyNotes < 20) {
-        // A check from Railway's verifier sends made-up 192.0.2.x (TEST-NET)
-        // addresses; this shows which entries the edge keeps, never a real address.
-        proxyNotes++;
-        const real = String(req.headers['x-real-ip'] || '').trim();
-        const fake = x => x.startsWith('192.0.2.');
-        console.log('[proxy] ' + JSON.stringify({ entries: list.length, fakeAt: list.map((x, i) => fake(x) ? i : -1).filter(i => i >= 0),
-          realIp: real ? (fake(real) ? 'made-up' : real === list[0] ? 'first' : real === list[list.length - 1] ? 'last' : 'other') : 'none' }));
-      }
-      if (list.length) return list[list.length - 1].slice(0, 64);
+      const real = String(req.headers['x-real-ip'] || '').trim();
+      if (real) return real.slice(0, 64);
+      const first = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+      if (first) return first.slice(0, 64);
     }
     return String(req.socket.remoteAddress || 'unknown').slice(0, 64);
   }
