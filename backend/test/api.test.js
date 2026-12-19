@@ -71,10 +71,10 @@ test('party gift over HTTP: link, send, pending, claim once, status', async () =
   assert.equal(JSON.parse((await api.call('GET', '/v1/save', undefined, ben.accessToken)).body.items[0].v).coins, 50);
 });
 
-function listen(token) {
+function listen(token, topics = '') {
   const events = [];
   const ctrl = new AbortController();
-  const ready = fetch(api.base + '/v1/events', { headers: { authorization: 'Bearer ' + token }, signal: ctrl.signal }).then(async res => {
+  const ready = fetch(api.base + '/v1/events' + (topics ? '?topics=' + encodeURIComponent(topics) : ''), { headers: { authorization: 'Bearer ' + token }, signal: ctrl.signal }).then(async res => {
     assert.equal(res.status, 200);
     const reader = res.body.getReader(); let buf = '';
     (async () => { try { for (;;) { const { value, done } = await reader.read(); if (done) break; buf += Buffer.from(value).toString(); let i; while ((i = buf.indexOf('\n\n')) >= 0) { const chunk = buf.slice(0, i); buf = buf.slice(i + 2); const ev = /event: (\w+)/.exec(chunk)?.[1]; const data = /data: (.*)/.exec(chunk)?.[1]; if (ev) events.push({ ev, data: data ? JSON.parse(data) : null }); } } } catch {} })();
@@ -112,6 +112,66 @@ test('Arena over HTTP with realtime notifications and private views', async () =
   assert.equal((await api.call('GET', '/v1/arena/scores/' + season, undefined, seat.accessToken)).body.data.wins, 1);
   assert.equal((await api.call('POST', '/v1/arena', { op: 'x'.repeat(40) }, ann.accessToken)).status, 400);
   a.close(); b.close();
+});
+
+test('Arena chat, current matches and spectating over HTTP', async () => {
+  const cy = await verifiedUser(api, 'chat-cy@example.test'), dee = await verifiedUser(api, 'chat-dee@example.test'), eve = await verifiedUser(api, 'chat-eve@example.test');
+  for (const u of [cy, dee, eve]) await api.call('POST', '/v1/arena', { op: 'init', data: {} }, u.accessToken);
+  const lobby = listen(eve.accessToken, 'arena'), plain = listen(dee.accessToken);
+  await Promise.all([lobby.ready, plain.ready]);
+  await waitFor(() => lobby.events.some(e => e.ev === 'ready') && plain.events.some(e => e.ev === 'ready'));
+
+  // Lobby chat: sent, cleaned, listed with the sender's alias, pushed to 'arena' listeners only.
+  const sent = await api.call('POST', '/v1/arena/chat/lobby', { text: '  good  game, what the fuck  ' }, cy.accessToken);
+  assert.equal(sent.status, 200);
+  assert.equal(sent.body.text, 'good game, what the f***');
+  assert.ok(await waitFor(() => lobby.events.some(e => e.data?.t === 'chat' && e.data.id === 'lobby')), 'lobby listeners hear about chat');
+  const rows = (await api.call('GET', '/v1/arena/chat/lobby', undefined, eve.accessToken)).body.data.rows;
+  assert.equal(rows.at(-1).text, 'good game, what the f***');
+  assert.match(rows.at(-1).name, /^Player [0-9A-F]{6}$/);
+  assert.equal(rows.at(-1).mine, false);
+  assert.equal(rows.at(-1).uid, undefined, 'no account ids in chat');
+  assert.equal((await api.call('GET', '/v1/arena/chat/lobby', undefined, cy.accessToken)).body.data.rows.at(-1).mine, true);
+  assert.equal((await api.call('POST', '/v1/arena/chat/lobby', { text: 'again' }, cy.accessToken)).status, 429, 'one message a second');
+  assert.equal((await api.call('POST', '/v1/arena/chat/lobby', { text: 'join me at discord.gg/abc' }, dee.accessToken)).status, 400);
+  assert.equal((await api.call('POST', '/v1/arena/chat/lobby', { text: '' }, dee.accessToken)).status, 400);
+  assert.equal((await api.call('GET', '/v1/arena/chat/lobby')).status, 401);
+
+  // Current matches: Cy waits at an open table; Eve sees it and joins that table.
+  await api.call('POST', '/v1/arena', { op: 'queue', data: { game: 'eights', mode: 'casual' } }, cy.accessToken);
+  assert.ok(await waitFor(() => lobby.events.some(e => e.data?.t === 'live')), 'a new open table is pushed to the lobby');
+  let live = (await api.call('GET', '/v1/arena/live', undefined, eve.accessToken)).body.data;
+  const table = live.open.find(x => x.game === 'eights');
+  assert.ok(table && table.host && !table.mine);
+  assert.equal((await api.call('POST', '/v1/arena', { op: 'queue', data: { game: 'eights', mode: 'casual', host: table.host } }, eve.accessToken)).body.matched, true);
+  const id = (await api.call('GET', '/v1/arena/me', undefined, eve.accessToken)).body.data.active;
+  live = (await api.call('GET', '/v1/arena/live', undefined, dee.accessToken)).body.data;
+  assert.ok(live.live.some(x => x.id === id), 'the started table is listed for spectators');
+  assert.ok(!live.open.some(x => x.game === 'eights'), 'and no longer open');
+
+  // Dee watches: public view only, pushed on every move, and can use the table chat.
+  const watcher = listen(dee.accessToken, 'match:' + id);
+  await watcher.ready;
+  await waitFor(() => watcher.events.some(e => e.ev === 'ready'));
+  const spec = (await api.call('GET', '/v1/arena/watch/' + id, undefined, dee.accessToken)).body;
+  assert.ok(spec.exists);
+  const view = JSON.parse(spec.data.view);
+  assert.equal(view.hand, undefined);
+  assert.equal(view.legal, undefined);
+  assert.equal(spec.data.players.length, 2);
+  const seats = [cy, eve];
+  let actorTok = null;
+  for (const u of seats) { const v = (await api.call('GET', '/v1/arena/views/' + id, undefined, u.accessToken)).body.data; if (JSON.parse(v.view).actor === v.seat) actorTok = { u, v: JSON.parse(v.view) }; }
+  assert.equal((await api.call('POST', '/v1/arena', { op: 'move', data: { id, rev: actorTok.v.rev, action: actorTok.v.legal[0] } }, actorTok.u.accessToken)).status, 200);
+  assert.ok(await waitFor(() => watcher.events.some(e => e.data?.t === 'live' && e.data.id === id)), 'spectators hear about moves');
+  assert.ok(!plain.events.some(e => e.data?.t === 'live' || e.data?.t === 'chat'), 'streams without topics get no public notices');
+  assert.equal((await api.call('POST', '/v1/arena/chat/' + id, { text: 'nice play' }, dee.accessToken)).status, 200);
+  assert.ok(await waitFor(() => watcher.events.some(e => e.data?.t === 'chat' && e.data.id === id)));
+  assert.equal((await api.call('GET', '/v1/arena/chat/' + id, undefined, eve.accessToken)).body.data.rows.at(-1).text, 'nice play');
+  assert.equal((await api.call('GET', '/v1/arena/watch/' + crypto.randomUUID(), undefined, dee.accessToken)).body.exists, false);
+  await api.call('POST', '/v1/arena', { op: 'forfeit', data: { id } }, cy.accessToken);
+  assert.ok(!(await api.call('GET', '/v1/arena/live', undefined, dee.accessToken)).body.data.live.some(x => x.id === id));
+  lobby.close(); plain.close(); watcher.close();
 });
 
 test('the API asks search engines not to index it', async () => {

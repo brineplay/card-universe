@@ -9,6 +9,7 @@ const { createMailer } = require('./mailer');
 const { createArenaStore } = require('./arena-store');
 const { createEventHub } = require('./events');
 const { createApp } = require('./app');
+const { createArenaChat } = require('./arena-chat');
 
 function build(cfg, overrides = {}) {
   const db = overrides.db || new Db(cfg.databaseUrl);
@@ -18,7 +19,8 @@ function build(cfg, overrides = {}) {
   const passkeys = createPasskeyService({ db, cfg, mailer, issueSession: auth.issueSession, limit: auth.limit });
   const arenaStore = createArenaStore(db);
   const events = overrides.events || createEventHub(cfg.databaseUrl);
-  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, events, now: overrides.now });
+  const arenaChat = createArenaChat(db, arenaStore);
+  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, events, now: overrides.now });
   const server = http.createServer(handler);
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;

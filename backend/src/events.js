@@ -6,6 +6,9 @@ const { Client } = require('pg');
 // changed, no data) and forwards each one only to that owner's open streams.
 // Clients then re-read through the API, so row-level security still decides
 // what they can see.
+// Public Arena notices carry a topic instead of an owner ('arena' for the
+// lobby chat and current matches list, 'match:<id>' for one table) and go to
+// every stream that asked for that topic when it opened.
 function createEventHub(connectionString, { log = console.error } = {}) {
   const streams = new Map(); // uid -> Set<res>
   let client = null, stopped = false, retry = 1000;
@@ -15,9 +18,14 @@ function createEventHub(connectionString, { log = console.error } = {}) {
     client = new Client({ connectionString });
     client.on('notification', msg => {
       let p; try { p = JSON.parse(msg.payload); } catch { return; }
-      const set = p && streams.get(p.u);
-      if (!set) return;
+      if (!p) return;
       const line = 'event: change\ndata: ' + JSON.stringify({ t: p.t, id: p.id || null }) + '\n\n';
+      if (typeof p.topic === 'string') {
+        for (const set of streams.values()) for (const res of set) if (res.cuTopics?.has(p.topic)) res.write(line);
+        return;
+      }
+      const set = streams.get(p.u);
+      if (!set) return;
       for (const res of set) res.write(line);
     });
     client.on('error', e => { log('event feed error', e.message); reconnect(); });
@@ -38,7 +46,7 @@ function createEventHub(connectionString, { log = console.error } = {}) {
 
   // Open a stream for `uid` that closes itself when the access token expires;
   // the browser reconnects with a fresh token.
-  function open(uid, req, res, { expiresAt, origin }) {
+  function open(uid, req, res, { expiresAt, origin, topics = [] }) {
     const set = streams.get(uid) || new Set();
     if (set.size >= 8) { res.writeHead(429, { 'content-type': 'application/json' }); res.end('{"code":"resource-exhausted","message":"Too many open connections."}'); return; }
     res.writeHead(200, {
@@ -46,6 +54,7 @@ function createEventHub(connectionString, { log = console.error } = {}) {
       'x-accel-buffering': 'no', ...(origin ? { 'access-control-allow-origin': origin, vary: 'Origin' } : {}),
     });
     res.write('retry: 3000\nevent: ready\ndata: {}\n\n');
+    res.cuTopics = new Set(topics);
     set.add(res); streams.set(uid, set);
     const ping = setInterval(() => res.write(': ping\n\n'), 25000);
     const until = setTimeout(() => res.end('event: expired\ndata: {}\n\n'), Math.max(1000, expiresAt - Date.now()));
