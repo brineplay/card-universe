@@ -12,6 +12,10 @@ const path = require('node:path');
 const http = require('node:http');
 const { chromium } = require('playwright');
 const { freshDatabase, startApi, adminQuery } = require('../helpers');
+const { importAuthUsers } = require('../../scripts/import-auth-users');
+const { importFirestore } = require('../../scripts/import-firestore');
+// Firebase's published scrypt test vector, as in migration.test.js.
+const FB = { FIREBASE_SCRYPT_SIGNER_KEY: 'jxspr8Ki0RYycVU8zykbdLGjFQ3McFUH0uiiTvC8pVMXAn210wjLNmdZJzxUECKbm0QsEmYUSDzZvpjeJ9WmXA==', FIREBASE_SCRYPT_SALT_SEPARATOR: 'Bw==', FIREBASE_SCRYPT_ROUNDS: '8', FIREBASE_SCRYPT_MEM_COST: '14' };
 
 const SITE_SRC = path.join(__dirname, '../../..');
 let database, api, site, siteUrl, browser, dir;
@@ -41,7 +45,7 @@ test.before(async () => {
   database = await freshDatabase();
   const port = await new Promise(r => { const s = http.createServer().listen(0, () => { const p = s.address().port; s.close(() => r(p)); }); });
   siteUrl = `http://127.0.0.1:${port}/`;
-  api = await startApi(database, { env: { ALLOWED_ORIGINS: siteUrl.slice(0, -1), SITE_URL: siteUrl } });
+  api = await startApi(database, { env: { ALLOWED_ORIGINS: siteUrl.slice(0, -1), SITE_URL: siteUrl, ...FB } });
   copySite(api.base);
   site = null;
   await new Promise(r => { site = http.createServer((req, res) => {
@@ -308,6 +312,32 @@ test('statistics: a visit is counted anonymously and only the administrator can 
   await guest.ctx.close(); await player.ctx.close(); await boss.ctx.close();
   // The sign-in limits are per address and per email; reset them for the tests that follow.
   await adminQuery(database.adminUrl, "delete from cu_auth.rate_limits where key like 'signin:%' or key like 'signup:%'");
+});
+
+test('a player coming from the Firebase version keeps progress made after their last cloud save', async () => {
+  const fixtures = path.join(__dirname, '../fixtures');
+  await importAuthUsers({ adminUrl: database.adminUrl, file: path.join(fixtures, 'firebase-auth-sample.json'), log: () => {} });
+  await importFirestore({ adminUrl: database.adminUrl, file: path.join(fixtures, 'firestore-sample.ndjson'), log: () => {} });
+  const alice = JSON.parse(fs.readFileSync(path.join(fixtures, 'firestore-sample.ndjson'), 'utf8').split('\n')[0]).data.items;
+  const d = await device();
+  await d.page.goto(siteUrl + 'club.html');
+  // What a 6.1 device holds: the last save it synced with Firebase (its META), plus 66 coins earned since.
+  await d.page.evaluate(items => {
+    for (const { k, v } of items) localStorage.setItem(k, v);
+    const canonical = JSON.stringify(items.slice().sort((x, y) => x.k.localeCompare(y.k)));
+    localStorage.setItem('cu-cloud-sync-v1', JSON.stringify({ uid: 'FirebaseUidAlice0000000000', base: canonical }));
+    const e = JSON.parse(localStorage.getItem('cu-economy-v1')); e.coins += 66; localStorage.setItem('cu-economy-v1', JSON.stringify(e));
+  }, alice);
+  await d.page.reload();
+  assert.equal(await coins(d.page), 1300, 'nothing is wiped before signing in');
+  await signIn(d.page, 'alice@example.test', 'user1password');
+  assert.equal(await uidOf(d.page), 'FirebaseUidAlice0000000000');
+  assert.equal(await serverReaches('FirebaseUidAlice0000000000', 1300), 1300, 'the unsynced coins reach the new server');
+  assert.equal(await coins(d.page), 1300);
+  const owned = await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-economy-v1')).owned);
+  assert.ok(owned.includes('deck-gold'), 'purchases are kept');
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close();
 });
 
 test('Arena: two accounts are matched, each sees only their own hand, and a move goes through', async () => {

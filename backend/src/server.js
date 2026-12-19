@@ -1,6 +1,6 @@
 'use strict';
 const http = require('node:http');
-const { loadConfig, assertProductionConfig } = require('./config');
+const { loadConfig, assertProductionConfig, applyProviderSettings } = require('./config');
 const { Db } = require('./db');
 const { createAuthService } = require('./auth-service');
 const { createGoogle } = require('./google');
@@ -25,9 +25,42 @@ function build(cfg, overrides = {}) {
 
 module.exports = { build };
 
-if (require.main === module) {
+async function loadProviderSettings(cfg) {
+  const db = new Db(cfg.databaseUrl);
+  try { applyProviderSettings(cfg, (await db.authService(c => c.query('select key, value from cu_auth.provider_settings'))).rows); }
+  catch (e) { console.error('Could not read sign-in settings:', e.message); }
+  finally { await db.end(); }
+  console.log(`Sign-in: imported Firebase passwords ${cfg.firebaseScrypt ? 'accepted' : 'NOT configured'}; Google ${cfg.google.clientId && cfg.google.clientSecret && cfg.google.redirectUri ? 'on' : 'off'}; email ${cfg.mail.transport}.`);
+}
+
+// Copy from Firebase while moving off it (scripts/firebase-migrate.js), run by
+// the API itself so the service account key stays in the host's secret settings.
+// FIREBASE_SYNC = check | dry-run | import (once after start) or follow (import
+// now and every FIREBASE_SYNC_MINUTES, default 10, until the setting is removed).
+function startFirebaseSync(cfg, env = process.env) {
+  const mode = (env.FIREBASE_SYNC || '').trim();
+  if (!mode || mode === 'off') return;
+  if (!env.FIREBASE_SERVICE_ACCOUNT || !env.DATABASE_ADMIN_URL) { console.error('[firebase-sync] FIREBASE_SERVICE_ACCOUNT and DATABASE_ADMIN_URL are required.'); return; }
+  const { firebaseSync } = require('../scripts/firebase-migrate');
+  const follow = mode === 'follow';
+  let running = false;
+  const run = async () => {
+    if (running) return;
+    running = true;
+    try {
+      const r = await firebaseSync({ adminUrl: env.DATABASE_ADMIN_URL, serviceAccount: env.FIREBASE_SERVICE_ACCOUNT, mode: follow ? 'import' : mode });
+      if (r.ok && (follow || mode === 'import')) await loadProviderSettings(cfg);
+    } catch (e) { console.error('[firebase-sync] failed:', e.message); }
+    finally { running = false; }
+  };
+  setTimeout(run, 5000).unref();
+  if (follow) setInterval(run, Math.max(2, Number(env.FIREBASE_SYNC_MINUTES) || 10) * 60_000).unref();
+}
+
+if (require.main === module) (async () => {
   const cfg = loadConfig();
   assertProductionConfig(cfg);
+  await loadProviderSettings(cfg);
   const app = build(cfg);
   app.events.start();
   app.server.listen(cfg.port, () => console.log(`Card Universe API listening on ${cfg.port}`));
@@ -44,4 +77,5 @@ if (require.main === module) {
     }),
   ]).catch(e => console.error('housekeeping failed', e.message));
   setInterval(housekeeping, 3600_000).unref();
-}
+  startFirebaseSync(cfg);
+})().catch(e => { console.error(e.message); process.exit(1); });

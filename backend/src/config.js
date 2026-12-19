@@ -34,9 +34,12 @@ function loadConfig(env = process.env) {
       memCost: int(env.FIREBASE_SCRYPT_MEM_COST, 14),
     } : null,
     mail: {
-      transport: env.MAIL_TRANSPORT || 'log',
-      from: env.MAIL_FROM || 'Card Universe <no-reply@example.invalid>',
+      // 'auto' (default) picks Brevo or Resend when its API key is set, otherwise 'log'.
+      transport: (!env.MAIL_TRANSPORT || env.MAIL_TRANSPORT === 'auto')
+        ? (env.BREVO_API_KEY ? 'brevo' : env.RESEND_API_KEY ? 'resend' : 'log') : env.MAIL_TRANSPORT,
+      from: env.MAIL_FROM || '',
       resendApiKey: env.RESEND_API_KEY || '',
+      brevoApiKey: env.BREVO_API_KEY || '',
     },
   };
   return cfg;
@@ -51,4 +54,23 @@ function assertProductionConfig(cfg) {
   if (problems.length) throw new Error(problems.join(' '));
 }
 
-module.exports = { loadConfig, assertProductionConfig };
+// Sign-in settings copied from Firebase by scripts/firebase-migrate.js
+// (cu_auth.provider_settings). Environment values always win.
+function applyProviderSettings(cfg, rows) {
+  const byKey = Object.fromEntries((rows || []).map(r => [r.key, r.value]));
+  const s = byKey.firebase_scrypt;
+  if (!cfg.firebaseScrypt && s && typeof s.signerKey === 'string' && s.signerKey) {
+    cfg.firebaseScrypt = { signerKey: s.signerKey, saltSeparator: s.saltSeparator || '', rounds: Number(s.rounds) || 8, memCost: Number(s.memCost) || 14 };
+  }
+  const g = byKey.google;
+  if (!cfg.google.clientId && !cfg.google.clientSecret && g && g.clientId && g.clientSecret) {
+    cfg.google.clientId = g.clientId;
+    cfg.google.clientSecret = g.clientSecret;
+  }
+  if (cfg.google.clientId && !cfg.google.redirectUri && /^https:\/\//.test(cfg.siteUrl)) {
+    cfg.google.redirectUri = new URL('oauth-callback.html', cfg.siteUrl).href;
+  }
+  return cfg;
+}
+
+module.exports = { loadConfig, assertProductionConfig, applyProviderSettings };

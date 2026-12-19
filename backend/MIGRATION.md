@@ -46,8 +46,8 @@ You need PostgreSQL 18 and Node 22.
 ```
 cd backend
 npm install
-DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm test         # 46 tests: RLS, gifts, Arena, auth, API, statistics, import
-DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm run test:e2e # 6 browser tests of the real pages (Playwright)
+DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm test         # 54 tests: RLS, gifts, Arena, auth, API, statistics, import, Firebase copy, email
+DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm run test:e2e # 11 browser tests of the real pages (Playwright)
 ```
 
 ## Runbook
@@ -74,39 +74,31 @@ The migrations refuse to run again if a file changed after it was applied.
 | `ALLOWED_ORIGINS` | The website origin, e.g. `https://brineplay.github.io` (no trailing slash) |
 | `SITE_URL` | The website address used in email links |
 | `TRUST_PROXY` | `1` behind Railway or another proxy |
-| `MAIL_TRANSPORT`, `MAIL_FROM`, `RESEND_API_KEY` | `resend` is built in. Another provider needs one more transport in `src/mailer.js`. |
-| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | Google Cloud OAuth web client. The redirect URI is `<SITE_URL>oauth-callback.html`. |
-| `FIREBASE_SCRYPT_SIGNER_KEY`, `FIREBASE_SCRYPT_SALT_SEPARATOR`, `FIREBASE_SCRYPT_ROUNDS`, `FIREBASE_SCRYPT_MEM_COST` | From Firebase console › Authentication › Users › ⋮ › Password hash parameters. These values let existing passwords keep working. Each password is re-hashed on the player's first sign-in. |
+| `BREVO_API_KEY` or `RESEND_API_KEY` (+ `MAIL_FROM`) | Account emails. With `MAIL_TRANSPORT` unset or `auto`, the provider whose key is set is used. Brevo needs no domain: it sends from the address confirmed in the Brevo account. Railway blocks SMTP, so both use HTTP APIs. |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | Optional: the Firebase copy stores Firebase's own Google client. The redirect URI defaults to `<SITE_URL>oauth-callback.html` and must be listed in Google Cloud Console › Credentials › that client. |
+| `FIREBASE_SCRYPT_SIGNER_KEY`, `FIREBASE_SCRYPT_SALT_SEPARATOR`, `FIREBASE_SCRYPT_ROUNDS`, `FIREBASE_SCRYPT_MEM_COST` | Optional: the Firebase copy reads them from Firebase and stores them in `cu_auth.provider_settings`. They let existing passwords keep working; each password is re-hashed on the player's first sign-in. |
+| `FIREBASE_SERVICE_ACCOUNT`, `FIREBASE_SYNC` | The Firebase copy (step 4). Remove both once the switch is done. |
 
 Start the API with `npm start`. `GET /v1/health` reports its status.
 
-### 4. Export from Firebase (read-only)
+### 4. Copy from Firebase (Firebase is only read)
 
-```
-npm install --no-save firebase-admin
-GOOGLE_APPLICATION_CREDENTIALS=key.json node scripts/export-firestore.js --project card-universe-0 --out exports/firestore.ndjson
-firebase auth:export exports/auth-users.json --format=json --project card-universe-0
-```
+1. Firebase console › Project settings › Service accounts › Generate new private key. Paste the whole file into the API's `FIREBASE_SERVICE_ACCOUNT` variable on Railway. Never commit it or send it in a chat.
+2. Set `FIREBASE_SYNC` on the API and redeploy. The API runs the copy 5 seconds after it starts and logs one `[firebase-sync]` line with counts and account IDs only (also stored in `cu_meta.firebase_sync_runs`):
+   - `check`: reads accounts, password settings, the Google client and every Firestore document; writes nothing.
+   - `dry-run`: the whole import in transactions that are rolled back, with the coin reconciliation.
+   - `import`: commits. It also stores the password settings and Google client, which the API starts using at once.
+   - `follow`: `import` now and every `FIREBASE_SYNC_MINUTES` (default 10). Use it during the switch, so saves made in pages that were still open on the old version are copied too.
+3. Read the report: `ok` means every coin balance matches. `needsReview` lists accounts with unusable IDs or shared emails and documents kept in quarantine (never dropped). `keptNewerSaves` are players whose save already changed on the new server; the copy never rolls those back.
 
-### 5. Rehearse the import
+The same copy runs from a computer: `FIREBASE_SERVICE_ACCOUNT="$(cat key.json)" DATABASE_ADMIN_URL=... node scripts/firebase-migrate.js check|dry-run|import`. The older file-based route (`scripts/export-firestore.js`, `firebase auth:export`, then `import-auth-users.js` and `import-firestore.js`) still works.
 
-```
-DATABASE_ADMIN_URL=... node scripts/import-auth-users.js exports/auth-users.json --dry-run
-DATABASE_ADMIN_URL=... node scripts/import-firestore.js exports/firestore.ndjson --dry-run
-```
+### 5. Switch
 
-Check the report:
-
-- **Coin reconciliation:** the import exits with code 3 if any balance differs.
-- **Rejected UIDs and email collisions.**
-- **Quarantined documents:** they are never dropped.
-
-### 6. Cutover
-
-1. Publish `firebase/firestore.cutover.rules` in the Firebase console. This makes Firestore read-only, so stale installed apps can't change data after the export (B05).
-2. Export again, then import for real (without `--dry-run`). Re-running is safe.
-3. Put the API address in `account-config.js` (`window.CARD_UNIVERSE_API = { "url": "https://…" }`) and publish the site. The service worker cache version is `uno-universe-v6.2.0`, so installed apps pick up the new code.
-4. Keep the Firebase project until players have been checked on the new backend.
+1. `FIREBASE_SYNC=follow` on the API; check the first report.
+2. Set `SITE_URL` to the live site (`https://brineplay.github.io/card-universe/`), put the API address in `account-config.js` (`window.CARD_UNIVERSE_API = { "url": "https://…" }`) and publish the site. The service worker cache version is `uno-universe-v6.2.0`, so installed apps load the new code on their next visit.
+3. Players sign in once. A device that still holds progress made after its last Firebase save keeps it: the save format and the sync record are unchanged, so it is merged like any other device.
+4. After a day or two, check the last report, then set `FIREBASE_SYNC=off` and remove `FIREBASE_SERVICE_ACCOUNT`. Keep the Firebase project as a backup until players have been checked.
 
 ## Known limits
 
