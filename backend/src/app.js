@@ -241,8 +241,20 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, events, now = () => Da
   on('GET', '/v1/health', 'none', () => db.anon(c => c.query('select 1')).then(() => ({ ok: true })));
 
   // ---- dispatcher ------------------------------------------------------------
+  // Behind Railway's edge every request arrives from the proxy, so with
+  // TRUST_PROXY=1 the player's address comes from X-Forwarded-For. The edge
+  // adds the address it saw at the END of that list; anything before it was
+  // sent by the browser and can be made up, so only the last entry counts.
+  let proxyNotes = 0;
   function clientIp(req) {
-    if (cfg.trustProxy) { const f = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim(); if (f) return f.slice(0, 64); }
+    if (cfg.trustProxy) {
+      const list = String(req.headers['x-forwarded-for'] || '').split(',').map(x => x.trim()).filter(Boolean);
+      if (proxyNotes < 5 && list.length) {
+        proxyNotes++;
+        console.log(`[proxy] x-forwarded-for entries: ${list.length}; x-real-ip ${req.headers['x-real-ip'] ? 'set' : 'not set'}`);
+      }
+      if (list.length) return list[list.length - 1].slice(0, 64);
+    }
     return String(req.socket.remoteAddress || 'unknown').slice(0, 64);
   }
 
