@@ -11,6 +11,9 @@ function loadConfig(env = process.env) {
     allowedOrigins: list(env.ALLOWED_ORIGINS),
     siteUrl: (env.SITE_URL || '').replace(/\/?$/, '/'),
     trustProxy: env.TRUST_PROXY === '1',
+    // ARENA_TEST_MODE=1 (test site only): weekend tournaments can be started early
+    // with two players, and this month's season reward can be claimed as a preview.
+    arenaTesting: env.ARENA_TEST_MODE === '1',
     auth: {
       jwtSecret: env.AUTH_JWT_SECRET || '',
       issuer: env.AUTH_ISSUER || 'card-universe',

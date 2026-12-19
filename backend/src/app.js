@@ -3,7 +3,7 @@ const crypto = require('node:crypto');
 const { HttpError, fromDatabase } = require('./errors');
 const { verifyAccessToken } = require('./tokens');
 const { googleOn } = require('./config');
-const { dispatch, liveList, spectate, findPlayers } = require('../arena/service.cjs');
+const { dispatch, liveList, spectate, findPlayers, profile } = require('../arena/service.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
@@ -221,7 +221,7 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
   on('POST', '/v1/arena', 'verified', async ctx => {
     const { op, data = {} } = ctx.body;
     if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 4000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
-    try { return await dispatch(arenaStore, ctx.token.sub, op, data, now()); }
+    try { return await dispatch(arenaStore, ctx.token.sub, op, data, now(), { testing: !!cfg.arenaTesting }); }
     catch (e) {
       if (ARENA_ERRORS[e.code]) throw new HttpError(ARENA_ERRORS[e.code], e.code, e.message);
       console.error('Arena operation failed', op, e);
@@ -251,6 +251,10 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
   const CHAT_ROOM = '(lobby|[0-9a-f-]{36})';
   on('GET', '/v1/arena/chat/' + CHAT_ROOM, 'verified', async ctx => ({ exists: true, data: await arenaChat.list(ctx.token.sub, ctx.params[0]) }));
   on('POST', '/v1/arena/chat/' + CHAT_ROOM, 'verified', ctx => arenaChat.post(ctx.token.sub, ctx.params[0], ctx.body.text));
+  // Quick reactions at a table (players only): shown as a bubble by the sender's seat.
+  on('POST', '/v1/arena/emote/([0-9a-f-]{36})', 'verified', ctx => arenaChat.emote(ctx.token.sub, ctx.params[0], ctx.body.emote));
+  // A player's public profile, by their public tag.
+  on('GET', '/v1/arena/profile/([0-9a-f]{12})', 'verified', arenaRead(async ctx => ({ exists: true, data: await profile(arenaStore, ctx.token.sub, ctx.params[0], now()) })));
 
   // Finding players by name, to message them or send a friend request.
   // Results carry the public tag and name only, never an account id or email.

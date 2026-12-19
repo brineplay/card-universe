@@ -24,6 +24,7 @@ const ROUTES = [
   [/^onlineRankLimits\/([^/]+)$/, 'online_rank_limits', ['id'], false],
   [/^onlineTags\/([^/]+)$/, 'online_tags', ['id'], false],
   [/^onlineFriendLinks\/([^/]+)$/, 'online_friend_links', ['id'], false],
+  [/^onlineRooms\/([^/]+)$/, 'online_rooms', ['id'], true],
 ];
 
 function route(path) {
@@ -64,8 +65,8 @@ function createArenaStore(db, { maxAttempts = 12 } = {}) {
       const m = /^onlineSeasons\/([^/]+)\/ranked$/.exec(path);
       if (!m) throw new Error('Unsupported ranking path.');
       return db.arena(c => c.query(
-        'select data from cu.online_season_ranked where season = $1 order by points desc, uid limit $2',
-        [m[1], Math.min(Math.max(1, n | 0), 100)]).then(r => r.rows.map(x => x.data)));
+        'select uid, data from cu.online_season_ranked where season = $1 order by points desc, uid limit $2',
+        [m[1], Math.min(Math.max(1, n | 0), 100)]).then(r => r.rows.map(x => ({ ...x.data, _uid: x.uid }))));
     },
 
     queues: () => db.arena(c => c.query('select id, data from cu.online_queues order by id').then(r => r.rows)),
@@ -90,13 +91,17 @@ function createArenaStore(db, { maxAttempts = 12 } = {}) {
       for (let attempt = 1; ; attempt++) {
         try {
           return await db.arena(async c => {
-            const pending = new Map();
+            const pending = new Map(), rewards = [];
             const tx = {
               async get(p) { return pending.has(p) ? clone(pending.get(p)) : readWith(c, p); },
               set(p, d) { route(p); pending.set(p, clone(d)); },
+              // Coins and items paid into a player's cloud save (season rewards,
+              // tournament prizes), in the same transaction as the Arena change.
+              reward(uid, coins, items, name, ref) { rewards.push([uid, coins, items, name, ref]); },
             };
             const result = await fn(tx);
             for (const [p, d] of pending) await writeWith(c, p, d);
+            for (const r of rewards) await c.query('select cu.reward_grant($1, $2, $3::text[], $4, $5)', r);
             return result;
           }, { isolation: 'serializable' });
         } catch (e) {

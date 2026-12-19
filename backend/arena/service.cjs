@@ -5,7 +5,7 @@ const MODES=['casual','ranked','tournament'];
 const TURN=180000,QUEUE=120000,INVITE=600000,MAX_FRIENDS=50,MAX_BLOCKED=200,LINK_TTL=7*86400000,LINK_MISSES=20;
 // Invite link codes: 6 characters without 0, 1, I and O, so they are easy to read out.
 const LINK_CHARS='23456789ABCDEFGHJKLMNPQRSTUVWXYZ',LINK_RE=/^[2-9A-HJ-NP-Z]{6}$/,TAG_RE=/^[0-9a-f]{12}$/;
-const path={p:u=>'onlinePlayers/'+u,c:c=>'onlineCodes/'+c,q:k=>'onlineQueues/'+k,m:id=>'onlineMatches/'+id,t:id=>'onlineTournaments/'+id,v:(u,id)=>'onlinePlayers/'+u+'/views/'+id,h:(u,id)=>'onlinePlayers/'+u+'/history/'+id,s:(s,u)=>'onlineSeasons/'+s+'/scores/'+u,g:t=>'onlineTags/'+t,l:c=>'onlineFriendLinks/'+c};
+const path={p:u=>'onlinePlayers/'+u,c:c=>'onlineCodes/'+c,q:k=>'onlineQueues/'+k,m:id=>'onlineMatches/'+id,t:id=>'onlineTournaments/'+id,v:(u,id)=>'onlinePlayers/'+u+'/views/'+id,h:(u,id)=>'onlinePlayers/'+u+'/history/'+id,s:(s,u)=>'onlineSeasons/'+s+'/scores/'+u,g:t=>'onlineTags/'+t,l:c=>'onlineFriendLinks/'+c,r:c=>'onlineRooms/'+c};
 const season=now=>new Date(now).toISOString().slice(0,7);
 const gameOk=g=>GAMES.includes(g)&&E.compatible(g,2);
 const id=()=>crypto.randomUUID();
@@ -29,26 +29,28 @@ const nameOf=(u,p)=>cleanName(p?.name)||aliasFor(u);
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
 function check(x,msg,code){if(!x)fail(msg,code)}
 function score(u,now){return {alias:aliasFor(u),points:1000,played:0,wins:0,losses:0,draws:0,ranked:0,rankedWins:0,tournaments:0,season:season(now)}}
-function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,lastMatch:null,friends:[],requests:[],invites:[],blocked:[],dm:'everyone',badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
+function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,room:null,weekend:null,games:{},lastMatch:null,friends:[],requests:[],invites:[],blocked:[],dm:'everyone',badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
 function key(mode,g){return mode+'_'+g}
-function available(p){return !p.active&&!p.tournament&&!p.queue}
+function available(p){return !p.active&&!p.tournament&&!p.queue&&!p.room&&!p.weekend}
 function label(u,p){return {code:codeFor(u),alias:nameOf(u,p),tag:tagFor(u)}}
 const blockedBy=(p,u)=>(p?.blocked||[]).some(x=>x.uid===u);
 function bounded(a,n){return a.slice(-n)}
+// Every seat except `seat`: who wins when one player forfeits or runs out of time.
+const others=(m,seat)=>m.players.map((_,i)=>i).filter(i=>i!==seat);
 function rewardBadges(s,ss){return [['first','First steps',s.played>=3],['winner','Season champion',s.wins>=5],['regular','Ten tables',s.played>=10],['rank','Ranked contender',s.ranked>=5],['cup','Cup champion',s.tournaments>=1]].map(([k,name,unlocked])=>({id:ss+':'+k,name,unlocked}))}
-function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
+function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,weekend:m.weekend||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),tags:m.players.map(tagFor),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
 function writeViews(tx,m){for(const u of m.players)tx.set(path.v(u,m.id),privateView(m,u));tx.set(path.m(m.id),m)}
 async function ensure(tx,u){let p=await tx.get(path.p(u));if(p)return p;p=player(u);let c=await tx.get(path.c(p.code));check(!c||c.uid===u,'Unable to create player code. Contact support.');tx.set(path.c(p.code),{uid:u});tx.set(path.p(u),p);return p}
 function touch(p,now){check(now-p.lastSocial>=650,'Please wait a moment.','resource-exhausted');p.lastSocial=now}
 function clearExpired(p,now){if(p.queue&&p.queue.until<=now)p.queue=null;p.invites=p.invites.filter(x=>x.expires>now)}
-async function newMatch(tx,players,game,mode,now,tournament=null,stage=null,round=1){
- const state=E.create(game,2,crypto.randomInt(0,4294967296));let m={id:id(),players,names:[],game,mode,season:season(now),tournament,stage,round,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,lastSeat:-1,result:null};
- for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));p.queue=null;p.active=m.id;p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
+async function newMatch(tx,players,game,mode,now,tournament=null,stage=null,round=1,weekend=null){
+ const state=E.create(game,players.length,crypto.randomInt(0,4294967296));let m={id:id(),players,names:[],game,mode,season:season(now),tournament,stage,round,weekend,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,lastSeat:-1,result:null};
+ for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));p.queue=null;p.active=m.id;if(!weekend)p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
 }
 async function finalize(tx,m,state,now){
  m.finished=true;m.deadline=0;m.updated=now;m.state=JSON.stringify(state);
- const winner=state.winners.length===1?state.winners[0]:null;
- m.result={winner,reason:state.reason||'Round complete'};
+ const winners=Array.isArray(state.winners)?state.winners:[],winner=winners.length===1?winners[0]:null;
+ m.result={winner,winners,reason:state.reason||'Round complete'};
  const players=m.players;
  let rated=m.mode==='ranked';
  if(rated){
@@ -59,21 +61,26 @@ async function finalize(tx,m,state,now){
   if(rated)tx.set(key,{count:count.count+1});
   m.result.rated=rated;
  }
- m.result.points=[0,0];
+ m.result.points=players.map(()=>0);
  for(let i=0;i<players.length;i++){
   let u=players[i],p=await ensure(tx,u),s=await tx.get(path.s(m.season,u))||{...score(u,now),season:m.season};
-  const outcome=winner===null?'draw':winner===i?'win':'loss';
+  // One winner: everyone else lost. Shared first place counts as a draw for
+  // those players; nobody (or everybody) winning is a draw for all.
+  const outcome=winner!==null?(winner===i?'win':'loss'):!winners.length||winners.length===players.length||winners.includes(i)?'draw':'loss';
   p.lifetime.played++;s.played++;if(outcome==='win'){p.lifetime.wins++;s.wins++}else if(outcome==='loss'){p.lifetime.losses++;s.losses++}else{p.lifetime.draws++;s.draws++}
   let delta=0;
-  s.alias=nameOf(u,p);
+  s.alias=nameOf(u,p);s.tag=tagFor(u);
+  // Per-game record for player profiles: played and won.
+  p.games=p.games&&typeof p.games==='object'?p.games:{};const g=p.games[m.game]||{p:0,w:0};g.p++;if(outcome==='win')g.w++;p.games[m.game]=g;
   if(rated){s.ranked++;if(outcome==='win'){s.rankedWins++;delta=25}else if(outcome==='loss'){delta=-Math.min(15,s.points)}s.points+=delta}m.result.points[i]=delta;
   if(m.mode==='tournament'&&m.stage==='final'&&outcome==='win'){p.lifetime.tournaments++;s.tournaments++}
   for(const b of rewardBadges(s,m.season))if(b.unlocked&&!p.badges.includes(b.id))p.badges=bounded([...p.badges,b.id],100);
   if(p.active===m.id)p.active=null;p.lastMatch=m.id;
   tx.set(path.p(u),p);tx.set(path.s(m.season,u),s);if(rated)tx.set('onlineSeasons/'+m.season+'/ranked/'+u,s);
-  tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:m.names?.[1-i]||aliasFor(players[1-i]),points:delta,at:now,reason:m.result.reason,stage:m.stage||null});
+  tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:players.map((x,j)=>j===i?null:m.names?.[j]||aliasFor(x)).filter(Boolean).join(', '),points:delta,at:now,reason:m.result.reason,stage:m.stage||null});
  }
  writeViews(tx,m);
+ if(m.weekend){await weekendResult(tx,m,winner===null?null:players[winner],now);return}
  if(m.mode!=='tournament')return;
  const t=await tx.get(path.t(m.tournament));
  check(t&&t.status==='playing','Tournament state is unavailable.');
@@ -94,7 +101,7 @@ async function finalize(tx,m,state,now){
 async function enterQueue(tx,u,p,d,now){
  check(MODES.includes(d.mode)&&gameOk(d.game),'Choose a supported game and mode.');
  check(d.host===undefined||typeof d.host==='string'&&/^[0-9a-f]{12}$/.test(d.host),'Invalid table.','invalid-argument');
- clearExpired(p,now);check(!p.active&&!p.tournament,'Finish your current online match first.');
+ clearExpired(p,now);check(!p.active&&!p.tournament&&!p.weekend,'Finish your current online match first.');check(!p.room,'Leave your private table first.');weekendSoon(p,now);
  const k=key(d.mode,d.game);check(!p.queue||p.queue.key===k,'Cancel your other queue first.');
  let pool=await tx.get(path.q(k))||{wait:[]},fresh=[];
  // Only the oldest 8 are checked per request; later entries are kept, not dropped.
@@ -209,7 +216,10 @@ async function social(tx,u,p,op,d,now){
   other.invites.push({uid:u,...label(u,p),game:d.game,expires:now+INVITE});tx.set(path.p(target),other)
  }else if(op==='respondInvite'){
   let inv=p.invites.find(x=>x.uid===target);check(inv,'Invitation expired.');
-  p.invites=p.invites.filter(x=>x!==inv);if(d.accept===true){let other=await ensure(tx,target);clearExpired(other,now);
+  p.invites=p.invites.filter(x=>x!==inv);
+  // An invitation to a private table seats the player there; the host starts the game.
+  if(inv.room){if(d.accept===true)return joinRoom(tx,u,p,inv.room,now);tx.set(path.p(u),p);return {ok:true}}
+  if(d.accept===true){weekendSoon(p,now);let other=await ensure(tx,target);clearExpired(other,now);
    check(available(p)&&available(other)&&other.friends.some(x=>x.uid===u)&&p.friends.some(x=>x.uid===target),'One of the players is busy.');
    tx.set(path.p(u),p);tx.set(path.p(target),other);await newMatch(tx,[target,u],inv.game,'friend',now);return {matched:true}
   }
@@ -274,13 +284,244 @@ async function findPlayers(store,u,q){
  return {rows:rows.map(r=>{const o=r.data||{},friend=me.friends.some(x=>x.uid===r.uid),theyBlocked=blockedBy(o,u);
   return {tag:tagFor(r.uid),name:nameOf(r.uid,o),friend,blocked:blockedBy(me,r.uid),requested:!theyBlocked&&(o.requests||[]).some(x=>x.uid===u),asked:me.requests.some(x=>x.uid===r.uid),dm:!theyBlocked&&(friend||o.dm!=='friends')}})}
 }
-async function dispatch(store,u,op,d={},now=Date.now()){
+
+// ---- Private tables for friends --------------------------------------------
+// The host opens a table for 2 to 4 players and picks the game. Friends are
+// invited from Friends or Messages, or join with the table's code or link.
+// When everyone is seated the host starts a private (friend) match: it is
+// never listed in Live, cannot be watched and changes no rank points.
+const ROOM_TTL=60*60000,ROOM_SEATS=[2,3,4];
+function roomSummary(room,u){return {code:room.code,game:room.game,seats:room.seats,host:room.host===u,hostName:room.names[room.host]||'',players:room.players.map(x=>({name:room.names[x]||aliasFor(x),tag:tagFor(x),host:x===room.host,me:x===u})),expires:room.expires}}
+async function syncRoom(tx,room){for(const x of room.players){let q=await ensure(tx,x);q.room=room.code;q.roomView=roomSummary(room,x);tx.set(path.p(x),q)}tx.set(path.r(room.code),room)}
+async function roomOf(tx,u,p,now){
+ if(!p.room)return null;let room=await tx.get(path.r(p.room));
+ if(!room||room.status!=='open'||room.expires<=now||!room.players.includes(u)){p.room=null;p.roomView=null;tx.set(path.p(u),p);return null}
+ return room
+}
+async function createRoom(tx,u,p,d,now){
+ check(gameOk(d.game),'Choose a game for your table.','invalid-argument');
+ const seats=ROOM_SEATS.includes(d.seats)?d.seats:2;
+ clearExpired(p,now);check(available(p),p.room?'You already have a private table open.':'Finish your current online match or search first.');weekendSoon(p,now);
+ let code=null;for(let i=0;i<8&&!code;i++){let c=linkCode(),x=await tx.get(path.r(c));if(!x||x.status!=='open'||x.expires<=now)code=c}
+ check(code,'Could not open a table. Try again.');
+ const room={code,host:u,game:d.game,seats,players:[u],names:{[u]:nameOf(u,p)},created:now,expires:now+ROOM_TTL,status:'open',match:null};
+ p.room=code;tx.set(path.p(u),p);await syncRoom(tx,room);return {code,room:roomSummary(room,u)}
+}
+async function joinRoom(tx,u,p,raw,now){
+ const code=normCode(raw);check(LINK_RE.test(code),'Enter the 6-character table code.','invalid-argument');
+ if(!p.misses||p.misses.until<=now)p.misses={n:0,until:now+3600000};
+ check(p.misses.n<LINK_MISSES,'Too many wrong codes. Try again in an hour.','resource-exhausted');
+ let room=await tx.get(path.r(code));
+ if(!room||room.status!=='open'||room.expires<=now){p.misses.n++;tx.set(path.p(u),p);return {missing:true}}
+ if(room.players.includes(u))return {ok:true,code,room:roomSummary(room,u)};
+ let host=await ensure(tx,room.host);check(!blockedBy(host,u)&&!blockedBy(p,room.host),'This table is private.');
+ clearExpired(p,now);check(available(p),p.room?'Leave your other table first.':'Finish your current online match or search first.');weekendSoon(p,now);
+ check(room.players.length<room.seats,'This table is full.');
+ room.players.push(u);room.names[u]=nameOf(u,p);room.expires=now+ROOM_TTL;
+ p.invites=p.invites.filter(x=>x.room!==code);p.room=code;tx.set(path.p(u),p);await syncRoom(tx,room);return {ok:true,code,room:roomSummary(room,u)}
+}
+async function closeRoom(tx,room,status='closed'){
+ room.status=status;tx.set(path.r(room.code),room);
+ for(const x of room.players){let q=await ensure(tx,x);if(q.room===room.code){q.room=null;q.roomView=null;tx.set(path.p(x),q)}}
+}
+async function roomOp(tx,u,p,op,d,now){
+ if(op==='roomCreate')return createRoom(tx,u,p,d,now);
+ if(op==='roomJoin')return joinRoom(tx,u,p,d.code,now);
+ const room=await roomOf(tx,u,p,now);check(room,'Your private table has closed.');
+ const isHost=room.host===u;
+ if(op==='roomLeave'){
+  room.players=room.players.filter(x=>x!==u);p.room=null;p.roomView=null;tx.set(path.p(u),p);
+  if(!room.players.length){await closeRoom(tx,room);return {ok:true}}
+  // The longest-seated player takes over as host.
+  if(isHost)room.host=room.players[0];await syncRoom(tx,room);return {ok:true}
+ }
+ if(op==='roomSettings'){
+  check(isHost,'Only the host can change the table.','permission-denied');
+  if(d.game!==undefined){check(gameOk(d.game),'Choose a supported game.','invalid-argument');room.game=d.game}
+  if(d.seats!==undefined){check(ROOM_SEATS.includes(d.seats),'Choose 2, 3 or 4 seats.','invalid-argument');check(d.seats>=room.players.length,'Ask a player to leave before removing their seat.');room.seats=d.seats}
+  room.expires=now+ROOM_TTL;await syncRoom(tx,room);return {ok:true}
+ }
+ if(op==='roomInvite'){
+  touch(p,now);tx.set(path.p(u),p);
+  let to=null;if(typeof d.tag==='string')to=await resolveTag(tx,p,d.tag);else if(typeof d.uid==='string')to=d.uid;
+  check(to&&to!==u&&p.friends.some(x=>x.uid===to),'Invite a friend to your table.');
+  let other=await ensure(tx,to);check(other.friends.some(x=>x.uid===u),'Invite a friend to your table.');
+  check(!room.players.includes(to),'Already at your table.');check(room.players.length<room.seats,'Your table is full. Add a seat first.');
+  clearExpired(other,now);other.invites=other.invites.filter(x=>x.uid!==u);check(other.invites.length<15,'Your friend has too many invitations.');
+  other.invites.push({uid:u,...label(u,p),game:room.game,room:room.code,seats:room.seats,expires:room.expires});tx.set(path.p(to),other);
+  room.expires=now+ROOM_TTL;await syncRoom(tx,room);return {ok:true}
+ }
+ if(op==='roomStart'){
+  check(isHost,'Only the host can start the game.','permission-denied');
+  check(room.players.length>=2,'Wait for at least one more player.');check(E.compatible(room.game,room.players.length),'This game can’t be played with this many players.');
+  for(const x of room.players){let q=await ensure(tx,x);clearExpired(q,now);check(!q.active&&!q.queue&&!q.tournament&&!q.weekend,(room.names[x]||'A player')+' is busy in another match.')}
+  await closeRoom(tx,room,'started');
+  const m=await newMatch(tx,[...room.players],room.game,'friend',now);room.match=m.id;tx.set(path.r(room.code),room);return {matched:true,id:m.id}
+ }
+ fail('Unknown table action.','invalid-argument')
+}
+
+// ---- Monthly seasons and rank rewards ----------------------------------------
+// Ranked points start again at 1,000 each month (UTC). After a month ends, every
+// player who played at least one ranked duel claims a reward for the rank they
+// finished on. Coins and exclusive tables are paid into the cloud save.
+const SEASON_REWARDS={Bronze:{coins:100,items:[]},Silver:{coins:250,items:[]},Gold:{coins:500,items:[],badge:'gold'},Platinum:{coins:1000,items:['table:platinum-arena'],badge:'platinum'},Diamond:{coins:2000,items:['table:diamond-arena','table:platinum-arena'],badge:'diamond'}};
+const previousSeason=now=>{let d=new Date(now);return new Date(Date.UTC(d.getUTCFullYear(),d.getUTCMonth()-1,1)).toISOString().slice(0,7)};
+const tierOf=points=>rank(points).split(' ')[0];
+async function seasonInfo(tx,u,p,now,opts){
+ const prev=previousSeason(now),s=await tx.get(path.s(prev,u)),claims=p.seasonClaims||[];
+ const tier=s&&s.ranked>0?tierOf(s.points):null;
+ const out={season:season(now),ends:Date.UTC(new Date(now).getUTCFullYear(),new Date(now).getUTCMonth()+1,1),rewards:SEASON_REWARDS,last:{season:prev,tier,points:s?.points??null,ranked:s?.ranked||0,claimed:claims.includes(prev),reward:tier?SEASON_REWARDS[tier]:null}};
+ if(opts.testing){const cur=await tx.get(path.s(season(now),u)),ct=cur&&cur.ranked>0?tierOf(cur.points):null;out.test={season:season(now),tier:ct,claimed:claims.includes('test:'+season(now)),reward:ct?SEASON_REWARDS[ct]:null}}
+ return out
+}
+async function claimSeason(tx,u,p,d,now,opts){
+ const test=d.test===true;check(!test||opts.testing,'Season rewards open after the season ends.');
+ const ss=test?season(now):previousSeason(now),key=test?'test:'+ss:ss,s=await tx.get(path.s(ss,u));
+ check(s&&s.ranked>0,'Play at least one ranked duel in a season to earn its reward.');
+ p.seasonClaims=p.seasonClaims||[];check(!p.seasonClaims.includes(key),'You already claimed this season’s reward.');
+ const tier=tierOf(s.points),r=SEASON_REWARDS[tier];
+ p.seasonClaims=bounded([...p.seasonClaims,key],24);
+ if(r.badge){const b=ss+':'+r.badge;if(!p.badges.includes(b))p.badges=bounded([...p.badges,b],100)}
+ tx.set(path.p(u),p);
+ tx.reward(u,r.coins,r.items,'Arena season '+ss+' · '+tier,'season:'+key+':'+u);
+ return {ok:true,season:ss,tier,coins:r.coins,items:r.items}
+}
+
+// ---- Weekend tournaments ---------------------------------------------------------
+// Every Saturday and Sunday at 18:00 UTC a knockout tournament starts for one
+// featured game. Entry is free and the prize pool is paid by Card Universe:
+// winner 50%, runner-up 25%, each losing semifinalist 12.5%. Registration is
+// open all week until the start. Matches are created as soon as both players
+// of a bracket slot are known; a player who doesn't move in time loses that
+// match (checked whenever anyone opens the tournament).
+const WEEKEND_GAMES=['durak-throw','classic','eights','durak-transfer','101','fish','rummy','nine'];
+const WEEKEND_HOUR=18,WEEKEND_MAX=32,WEEKEND_MIN=4,WEEKEND_SOON=10*60000,WEEKEND_RUN=24*3600000;
+const weekendPool=n=>Math.max(1000,n*150);
+function weekendStarts(now){ // the start times around now, oldest first
+ const out=[],d=new Date(now),base=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());
+ for(let i=-2;i<=8;i++){const t=base+i*86400000,w=new Date(t).getUTCDay();if(w===6||w===0)out.push(t+WEEKEND_HOUR*3600000)}return out
+}
+const weekendId=start=>'wk-'+new Date(start).toISOString().slice(0,10);
+const weekendGame=start=>WEEKEND_GAMES[Math.floor(start/86400000)%WEEKEND_GAMES.length];
+function weekendNext(now){return weekendStarts(now).find(t=>t>now)}
+function weekendCurrent(now){return weekendStarts(now).filter(t=>t<=now&&now-t<WEEKEND_RUN).at(-1)||null}
+async function weekendDoc(tx,start){const id=weekendId(start);return await tx.get(path.t(id))||{id,kind:'weekend',game:weekendGame(start),start,status:'open',entrants:[],names:{},rounds:[],places:{},pool:0}}
+function weekendSoon(p,now){const r=p.weekendReg;if(r&&!p.weekend&&now>=r.start-WEEKEND_SOON&&now<r.start)fail('Your weekend tournament starts soon. Stay free for your first match.')}
+async function weekendStart(tx,t,now,opts){
+ const min=opts.testing?2:WEEKEND_MIN;
+ if(t.entrants.length<min){t.status='cancelled';for(const x of t.entrants){let q=await ensure(tx,x);if(q.weekendReg?.id===t.id){q.weekendReg=null;tx.set(path.p(x),q)}}tx.set(path.t(t.id),t);return}
+ const seeds=[...t.entrants];for(let i=seeds.length-1;i>0;i--){const j=crypto.randomInt(0,i+1);[seeds[i],seeds[j]]=[seeds[j],seeds[i]]}
+ let size=2;while(size<seeds.length)size*=2;const pairs=size/2;
+ // Each first-round pair gets at most one bye, so nobody gets two free rounds.
+ t.rounds=[Array.from({length:pairs},(_,i)=>({a:seeds[i]||null,b:seeds[pairs+i]||null,winner:null,match:null}))];
+ for(let n=pairs/2;n>=1;n/=2)t.rounds.push(Array.from({length:n},()=>({a:null,b:null,winner:null,match:null})));
+ for(const slot of t.rounds[0])if(!slot.b)slot.winner=slot.a;
+ t.status='playing';t.pool=weekendPool(t.entrants.length);t.started=now;
+ for(const x of t.entrants){let q=await ensure(tx,x);q.weekend=t.id;q.queue=null;tx.set(path.p(x),q)}
+ await weekendProgress(tx,t,now)
+}
+async function weekendProgress(tx,t,now){
+ for(let r=0;r<t.rounds.length;r++)for(let i=0;i<t.rounds[r].length;i++){
+  const slot=t.rounds[r][i];
+  if(r>0&&!slot.winner){const [x,y]=[t.rounds[r-1][2*i],t.rounds[r-1][2*i+1]];slot.a=x.winner;slot.b=y.winner;
+   if(x.winner&&y.winner===null&&!y.a&&!y.b)slot.winner=x.winner}
+  if(slot.a&&slot.b&&!slot.winner&&!slot.match){const m=await newMatch(tx,[slot.a,slot.b],t.game,'weekend',now,null,t.rounds.length-r===1?'final':t.rounds.length-r===2?'semi':'round',r+1,t.id);slot.match=m.id}
+ }
+ const final=t.rounds.at(-1)[0];
+ if(final.winner&&t.status==='playing'){
+  t.status='finished';t.finished=now;t.champion=final.winner;
+  const runner=final.a===final.winner?final.b:final.a,semis=t.rounds.length>=2?t.rounds.at(-2).map(x=>x.winner===x.a?x.b:x.a).filter(Boolean):[];
+  const pay=[[final.winner,0.5,1],[runner,0.25,2],...semis.map(x=>[x,0.125,3])];
+  for(const [x,share,place] of pay){if(!x)continue;const coins=Math.round(t.pool*share/10)*10;t.places[x]={place,coins};
+   tx.reward(x,coins,[],'Weekend tournament · '+(place===1?'Winner':place===2?'Runner-up':'Semifinal'),'weekend:'+t.id+':'+x)}
+  let champ=await ensure(tx,final.winner);const b=t.id.slice(3)+':weekend';if(!champ.badges.includes(b))champ.badges=bounded([...champ.badges,b],100);
+  champ.weekendWins=(champ.weekendWins||0)+1;champ.weekend=null;champ.weekendReg=null;tx.set(path.p(final.winner),champ)
+ }
+ tx.set(path.t(t.id),t)
+}
+async function weekendResult(tx,m,win,now){
+ const t=await tx.get(path.t(m.weekend));if(!t||t.status!=='playing')return;
+ let slot=null;for(const round of t.rounds)for(const x of round)if(x.match===m.id)slot=x;if(!slot)return;
+ // A drawn knockout game is replayed with the same two players.
+ if(!win){const next=await newMatch(tx,[slot.a,slot.b],t.game,'weekend',now,null,m.stage,m.round,t.id);slot.match=next.id;tx.set(path.t(t.id),t);return}
+ slot.winner=win;const lose=slot.a===win?slot.b:slot.a;
+ let lp=await ensure(tx,lose);lp.weekend=null;lp.weekendReg=null;tx.set(path.p(lose),lp);
+ await weekendProgress(tx,t,now)
+}
+// Expired turns end the match for the player who should have moved.
+async function weekendSweep(tx,t,now){
+ if(t.status!=='playing')return;let n=0;
+ for(const round of t.rounds)for(const slot of round){
+  if(n>=4||!slot.match||slot.winner)continue;const m=await tx.get(path.m(slot.match));
+  if(!m||m.finished||now<=m.deadline+30000)continue;n++;
+  const state=JSON.parse(m.state),loser=state.actor>=0?state.actor:0;state.phase='end';state.actor=-1;state.winners=others(m,loser);state.reason='Turn timed out';state.rev++;
+  await finalize(tx,m,state,now);t=await tx.get(path.t(t.id))
+ }
+}
+function weekendOut(t,u,now,opts){
+ const who=x=>x?{name:t.names[x]||aliasFor(x),tag:tagFor(x),me:x===u}:null;
+ return {id:t.id,game:t.game,start:t.start,status:t.status,count:t.entrants.length,max:WEEKEND_MAX,registered:t.entrants.includes(u),pool:t.status==='open'?weekendPool(t.entrants.length):t.pool,
+  players:t.status==='open'?t.entrants.slice(0,WEEKEND_MAX).map(who):[],
+  rounds:(t.rounds||[]).map(round=>round.map(x=>({a:who(x.a),b:who(x.b),winner:x.winner?(x.winner===x.a?'a':'b'):null,match:x.match&&(x.a===u||x.b===u)?x.match:null,live:!!x.match&&!x.winner}))),
+  champion:t.champion?who(t.champion):null,place:t.places?.[u]||null,canStart:!!opts.testing&&t.status==='open'&&t.entrants.includes(u)&&t.entrants.length>=2}
+}
+async function weekendOp(tx,u,p,op,d,now,opts){
+ const cur=weekendCurrent(now),next=weekendNext(now);
+ let curDoc=cur?await weekendDoc(tx,cur):null,nextDoc=await weekendDoc(tx,next);
+ if(curDoc&&curDoc.status==='open'&&now>=curDoc.start)await weekendStart(tx,curDoc,now,opts);
+ for(const doc of [curDoc,nextDoc])if(doc?.status==='playing')await weekendSweep(tx,doc,now);
+ if(curDoc)curDoc=await tx.get(path.t(curDoc.id))||curDoc;nextDoc=await tx.get(path.t(nextDoc.id))||nextDoc;
+ p=await ensure(tx,u);
+ if(op==='weekendJoin'||op==='weekendLeave'||op==='weekendStart'){
+  const t=d.id===nextDoc.id?nextDoc:d.id===curDoc?.id&&curDoc.status==='open'?curDoc:null;
+  check(t&&t.status==='open','Registration for this tournament has closed.');
+  if(op==='weekendJoin'){
+   check(!t.entrants.includes(u),'You are already registered.');check(t.entrants.length<WEEKEND_MAX,'This tournament is full.');
+   check(!p.weekend,'Finish your current tournament first.');
+   t.entrants.push(u);t.names[u]=nameOf(u,p);p.weekendReg={id:t.id,start:t.start}
+  }else if(op==='weekendLeave'){
+   check(t.entrants.includes(u),'You are not registered.');t.entrants=t.entrants.filter(x=>x!==u);delete t.names[u];if(p.weekendReg?.id===t.id)p.weekendReg=null
+  }else{
+   check(opts.testing,'The tournament starts at its scheduled time.');check(t.entrants.includes(u)&&t.entrants.length>=2,'At least two registered players are needed.');
+   for(const x of t.entrants){let q=await ensure(tx,x);check(!q.active&&!q.room,(t.names[x]||'A player')+' is busy in another match.')}
+   tx.set(path.p(u),p);t.start=Math.min(t.start,now);await weekendStart(tx,t,now,opts);return {ok:true,started:t.status==='playing'}
+  }
+  tx.set(path.t(t.id),t);tx.set(path.p(u),p);return {ok:true}
+ }
+ // Show the tournament the player is in, else the one running now, and the next one.
+ p=await ensure(tx,u);
+ const mine=p.weekend&&p.weekend!==curDoc?.id&&p.weekend!==nextDoc.id?await tx.get(path.t(p.weekend)):null;
+ if(mine&&mine.status==='playing'){await weekendSweep(tx,mine,now);p=await ensure(tx,u)}
+ const show=[mine&&await tx.get(path.t(mine.id)),curDoc,nextDoc].filter(Boolean);
+ if(p.weekend){const t=await tx.get(path.t(p.weekend));if(!t||t.status!=='playing'||!t.entrants.includes(u)){p.weekend=null;tx.set(path.p(u),p)}}
+ if(p.weekendReg){const t=await tx.get(path.t(p.weekendReg.id));if(t&&['cancelled','finished'].includes(t.status)){p.weekendReg=null;tx.set(path.p(u),p)}}
+ return {now,list:show.map(t=>weekendOut(t,u,now,opts)),games:WEEKEND_GAMES}
+}
+
+// ---- Player profiles --------------------------------------------------------------
+// What anyone sees when they tap a player: name, this season's rank, record per
+// game, favourite game and emblems. Never an account id or email.
+async function profile(store,u,tag,now){
+ check(typeof tag==='string'&&TAG_RE.test(tag),'Player not found.','invalid-argument');
+ let me=await store.read(path.p(u));check(me,'Open Arena first.');
+ let to=tagFor(u)===tag?u:[...me.friends,...me.requests,...(me.blocked||[])].find(x=>(x.tag||tagFor(x.uid))===tag)?.uid||(await store.read(path.g(tag)))?.uid;
+ check(typeof to==='string','Player not found.');
+ const p=await store.read(path.p(to));check(p&&!blockedBy(p,u),'Player not found.');
+ const ss=season(now),s=await store.read(path.s(ss,to)),life=Object.assign({played:0,wins:0,losses:0,draws:0,tournaments:0},p.lifetime);
+ const games=Object.entries(p.games||{}).filter(([g,x])=>x&&x.p>0).map(([game,x])=>({game,played:x.p,wins:x.w,rate:Math.round(x.w/x.p*100)})).sort((a,b)=>b.played-a.played||b.wins-a.wins);
+ return {tag,name:nameOf(to,p),self:to===u,friend:me.friends.some(x=>x.uid===to),blocked:blockedBy(me,to),
+  season:ss,rank:rank(s?.points??1000),points:s?.points??1000,ranked:s?.ranked||0,rankedWins:s?.rankedWins||0,
+  lifetime:life,winRate:life.played?Math.round(life.wins/life.played*100):null,games,favorite:games[0]?.game||null,
+  badges:(p.badges||[]).slice(-40),equipped:p.equipped||'',weekendWins:p.weekendWins||0}
+}
+async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
  check(typeof u==='string'&&u.length>0&&u.length<=128&&!u.includes('/'),'Sign in first.','unauthenticated');
  check(d&&typeof d==='object'&&!Array.isArray(d),'Invalid request.','invalid-argument');
  if(op==='leaderboard'){
   const ss=season(now),p=await store.read(path.p(u));check(p,'Open Arena first.');
   let rows=d.friends===true?await Promise.all([u,...p.friends.map(x=>x.uid)].map(x=>store.read(path.s(ss,x)))):await store.top('onlineSeasons/'+ss+'/ranked',50);
-  return {season:ss,rows:rows.filter(Boolean).filter(s=>s.ranked>0).sort((a,b)=>b.points-a.points||a.alias.localeCompare(b.alias)).slice(0,50).map(s=>({alias:s.alias,points:s.points,rank:rank(s.points),wins:s.rankedWins,played:s.ranked}))}
+  return {season:ss,rows:rows.filter(Boolean).filter(s=>s.ranked>0).sort((a,b)=>b.points-a.points||a.alias.localeCompare(b.alias)).slice(0,50).map(s=>({alias:s.alias,tag:s.tag||(s._uid?tagFor(s._uid):null),points:s.points,rank:rank(s.points),wins:s.rankedWins,played:s.ranked}))}
  }
  return store.transaction(async tx=>{
   let p=await ensure(tx,u);
@@ -288,7 +529,14 @@ async function dispatch(store,u,op,d={},now=Date.now()){
   if(p.tag!==tagFor(u)||[...p.friends,...p.requests].some(x=>!x.tag)){p.tag=tagFor(u);p.blocked=p.blocked||[];p.dm=p.dm||'everyone';tx.set(path.g(p.tag),{uid:u});
    for(const x of [...p.friends,...p.requests])if(!x.tag){x.tag=tagFor(x.uid);tx.set(path.g(x.tag),{uid:x.uid})}tx.set(path.p(u),p)}
   if(typeof d.name==='string'){const n=cleanName(d.name);if(n!==(p.name||'')){p.name=n;tx.set(path.p(u),p)}}
-  if(op==='init'){let ss=season(now),s=await tx.get(path.s(ss,u));if(!s){s=score(u,now);tx.set(path.s(ss,u),s)}return {season:ss}}
+  // A registered player's tournament starts (or is called off) at its start time,
+  // whichever request comes first, so nobody can be pulled out of another match.
+  if(p.weekendReg&&!p.weekend&&now>=p.weekendReg.start&&!['weekend','weekendJoin','weekendLeave','weekendStart'].includes(op)){await weekendOp(tx,u,p,'weekend',{},now,opts);p=await ensure(tx,u)}
+  if(op==='init'){let ss=season(now),s=await tx.get(path.s(ss,u));if(!s){s={...score(u,now),tag:tagFor(u)};tx.set(path.s(ss,u),s)}await roomOf(tx,u,p,now);return {season:ss,testing:!!opts.testing}}
+  if(['roomCreate','roomJoin','roomLeave','roomSettings','roomInvite','roomStart'].includes(op))return roomOp(tx,u,p,op,d,now);
+  if(op==='seasonInfo')return seasonInfo(tx,u,p,now,opts);
+  if(op==='claimSeason')return claimSeason(tx,u,p,d,now,opts);
+  if(['weekend','weekendJoin','weekendLeave','weekendStart'].includes(op))return weekendOp(tx,u,p,op,d,now,opts);
   if(op==='queue')return enterQueue(tx,u,p,d,now);
   if(op==='cancel')return cancelQueue(tx,u,p);
   if(op==='friendLink')return friendLink(tx,u,p,d,now);
@@ -297,7 +545,7 @@ async function dispatch(store,u,op,d={},now=Date.now()){
   if(op==='advanceCup'){
    check(p.tournament&&!p.active,'You are not waiting for another semifinal.');let t=await tx.get(path.t(p.tournament));check(t&&t.players.includes(u)&&t.status==='playing','Tournament unavailable.');
    let stage=!t.winners.semi1?'semi1':'semi2';let m=await tx.get(path.m(t.matches[stage]));check(m&&!m.finished&&now>m.deadline,'The other semifinal is still running.');
-   let state=JSON.parse(m.state),loser=state.actor;state.phase='end';state.actor=-1;state.winners=[1-loser];state.reason='Turn timed out';state.rev++;await finalize(tx,m,state,now);return {ok:true}
+   let state=JSON.parse(m.state),loser=state.actor;state.phase='end';state.actor=-1;state.winners=others(m,loser);state.reason='Turn timed out';state.rev++;await finalize(tx,m,state,now);return {ok:true}
   }
   if(op==='tournament'){check(p.tournament,'No active tournament.');let t=await tx.get(path.t(p.tournament));check(t&&t.players.includes(u),'Not your tournament.');const names={};for(const x of t.players)names[x]=nameOf(x,await tx.get(path.p(x)));return {stage:t.matches.final?'Final':'Semi-finals',players:t.players.map(x=>names[x]),winners:Object.values(t.winners).map(x=>names[x]),status:t.status}}
   check(['move','forfeit','timeout'].includes(op),'Unknown request.','invalid-argument');
@@ -316,11 +564,11 @@ async function dispatch(store,u,op,d={},now=Date.now()){
   }else{
    if(op==='timeout')check(now>m.deadline,'The turn timer is still running.');
    const losing=op==='forfeit'?seat:state.actor;
-   state.phase='end';state.actor=-1;state.winners=[1-losing];state.reason=op==='forfeit'?'Player forfeited':'Turn timed out';state.rev++;
+   state.phase='end';state.actor=-1;state.winners=others(m,losing);state.reason=op==='forfeit'?'Player forfeited':'Turn timed out';state.rev++;
   }
   if(state.phase==='end')await finalize(tx,m,state,now);
   else{m.state=JSON.stringify(state);m.updated=now;writeViews(tx,m)}
   return {finished:m.finished}
  })
 }
-module.exports={dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN};
+module.exports={profile,SEASON_REWARDS,weekendStarts,weekendId,previousSeason,dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN};
