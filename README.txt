@@ -22,6 +22,13 @@ SERVER:
 - /v1/arena/players?q=<name> (search, 30 a minute), /v1/dm (conversations), /v1/dm/<tag> (read a conversation, which marks it read, and send).
 - Players are addressed by the public tag Arena chat already used, never by account id or email. Wrong invite codes are limited to 20 an hour per player.
 
+CARD UNIVERSE 6.4.2 — DURAK TRUMP CARD
+
+INSTALL: merge into main, then deploy the web service. No database change and no new settings.
+
+CHANGE (reported by Restik):
+- In Durak parties and solo Durak, the face-up trump card no longer sits in the same row as the attacks. It now lies sideways under the deck in its own strip at the top of the table, with "Trump ♣ · 9♣ under the deck · 18 left" beside it, and a dashed line and an "On the table" label separate it from the cards to beat. Before, players took it for an attack they had to cover. When the deck runs out, the strip just shows the trump suit.
+
 CARD UNIVERSE 6.4.1 — ARENA TAB AND RANK ORDER
 
 INSTALL: merge into main, then deploy the web and api services. No database change and no new settings.
