@@ -3,8 +3,9 @@
 // is on <html data-ui-style="..."> before the page is drawn. The original design is
 // the default: with no style equipped the attribute is absent and ui-styles.css
 // changes nothing. Reads the same save the shop writes (cu-economy-v1).
+// One style per card design, so STYLES maps each id to its browser bar colour.
 (function(){
-  var KEY='cu-economy-v1',STYLES={graphite:1,midnight:1,royal:1};
+  var KEY='cu-economy-v1',STYLES={'gold-luxury':'#0b0d10','matte-black':'#050505','classic-casino':'#06130f','neon-cyber':'#05060b','dark-marble':'#0c0e10','rustic-engraving':'#140e09','frosted-silver':'#0b1015','royal-sapphire':'#070c1a','rose-gold':'#13090c','aurora-prism':'#061018'};
   function current(){
     try{
       var s=JSON.parse(localStorage.getItem(KEY)||'null'),id=s&&s.equip&&s.equip.ui;
@@ -20,7 +21,7 @@
     var meta=document.querySelector('meta[name="theme-color"]');
     if(meta){
       if(!meta.hasAttribute('data-original'))meta.setAttribute('data-original',meta.getAttribute('content')||'');
-      meta.setAttribute('content',id?({graphite:'#0b0d10',midnight:'#080d18',royal:'#120a10'})[id]:meta.getAttribute('data-original'));
+      meta.setAttribute('content',id?STYLES[id]:meta.getAttribute('data-original'));
     }
   }
   apply();

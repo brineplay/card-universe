@@ -1,19 +1,33 @@
-CARD UNIVERSE 6.6.0 — UI STYLES IN THE SHOP
+CARD UNIVERSE 6.6.0 — UI STYLES AND BUNDLES IN THE SHOP
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from this branch). When it looks right, merge into main and Railway deploys the web service. No database change and no new settings.
 
 UI STYLES (requested by Restik):
 - The game keeps its original look by default. Nothing changes for a player who doesn't buy a style.
-- New shop category: Quests > Shop > 🎨 UI styles. Each style restyles the app on every page (home, game menus, Arena, Party, Quests, Profile, Settings, Account and the bottom bar):
-  - Graphite, 400 coins: dark graphite panels, thin borders, gold for the main button.
-  - Midnight, 600 coins: deep navy with an electric-blue accent.
-  - Royal, 800 coins: plum panels, rose-gold accent and serif headings.
+- New shop category: Quests > Shop > 🎨 UI styles. A style restyles the app on every page (home, game menus, Arena, Party, Quests, Profile, Settings, Account and the bottom bar).
+- There are 10 styles, one for each card design, and each is made to sit with that deck and one of the existing tables (the table's texture shows through the page banners):
+  - Gold Luxury (500): black and gold, with the Black Leather table.
+  - Matte Black (400): black and white with a red accent, with Dark Walnut.
+  - Classic Casino (400): green, red and cream with serif headings, with Emerald Casino.
+  - Neon Cyber (600): dark with magenta and cyan glow, with Carbon Fiber.
+  - Dark Marble (500): grey stone with copper, with Slate Stone.
+  - Rustic Engraving (450): wood brown and parchment with serif headings, with Honey Oak.
+  - Frosted Silver (450): cool silver and ice blue, with White Marble.
+  - Royal Sapphire (550): deep blue with serif headings, with Blue Felt.
+  - Rose Gold (550): wine red and rose gold, with Burgundy Felt.
+  - Aurora Prism (650): dark with a teal-to-violet gradient, with Midnight Denim.
+- Each shop card shows a small preview of the style in its own colours and table texture.
 - Buying asks for confirmation like other shop items and switches the style on straight away. Owned styles are in Inventory > 🎨 UI styles, and "Use original design" switches back.
-- Styles use the Inter font, shipped with the game (Latin and Cyrillic; other alphabets use the device's font). Royal uses a serif for headings.
-- Game tables, playing cards, card backs, table textures and avatars keep their own look in every style.
+- Styles use the Inter font, shipped with the game (Latin and Cyrillic; other alphabets use the device's font).
+- Playing cards, card backs, tables and avatars keep their own look; the style changes the app around them.
 - The equipped style is part of the save, so it follows the player's account to other devices, and the phone's title bar colour follows it.
+
+BUNDLES:
+- New first shop category: 🎁 Bundles. Each bundle is a card design, its matching table and its matching UI style, for 30% less than buying them one by one, and buying it equips all three.
+- Full bundle prices: Gold Luxury 1720, Matte Black 940, Classic Casino 980, Neon Cyber 1580, Dark Marble 1370, Rustic Engraving 1190, Frosted Silver 1300, Royal Sapphire 1230, Rose Gold 1160, Aurora Prism 1510.
+- Items the player already owns are not charged again: the price drops to 30% off whatever is still missing. When everything is owned, the button becomes "Equip all".
 
 FIX:
 - UNO on a wide screen: the "UNO games" banner now sits at the top, above the editions and match setup (before, it dropped below them).
 
-FILES: ui-style.js (puts the equipped style on the page before it is drawn), ui-styles.css (the styles, all scoped to an equipped style), inter-latin.woff2, inter-cyrillic.woff2 and INTER-LICENSE.txt (SIL Open Font License). economy.js adds the three ui: items and the ui equip slot; club.js adds the shop and inventory tab and previews.
+FILES: ui-style.js (puts the equipped style on the page before it is drawn), ui-styles.css (the styles, all scoped to an equipped style), inter-latin.woff2, inter-cyrillic.woff2 and INTER-LICENSE.txt (SIL Open Font License). economy.js adds the ten ui: items, the ui equip slot and bundles; club.js adds the Bundles and UI styles tabs and their previews.
