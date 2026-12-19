@@ -529,9 +529,13 @@ setInterval(()=>{if(document.visibilityState!=='hidden'&&Date.now()-lastGiftPoll
 
 // Leaving the page right after a purchase or a match: send the latest save
 // with keepalive so the browser finishes the request after the page closes.
+// A background check or save may still be running (working): send anyway. The
+// write is compare-and-swap on the revision, so if both land only one wins and
+// the other is refused; skipping here lost the last coins when a routine check
+// happened to be in flight as the tab closed.
 function flushOnLeave(){
  try{
-  if(!ready||!user?.emailVerified||working||rewardBusy||!sdk)return;
+  if(!ready||!user?.emailVerified||rewardBusy||!sdk)return;
   const m=meta();if(!m||m.uid!==user.uid||m.conflict||!Number.isSafeInteger(m.rev)||typeof m.base!=='string')return;
   const items=snapshot(),next=canonical(items);
   if(next===m.base)return;
