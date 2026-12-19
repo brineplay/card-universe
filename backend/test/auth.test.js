@@ -145,6 +145,31 @@ test('Google: links to the imported account by verified email, keeps the UID, an
   assert.equal((await api.call('POST', '/v1/auth/signin', { email: 'victim@example.test', password: 'squatter password' })).status, 400);
 });
 
+test('GOOGLE_SIGNIN=off hides Google and refuses it; the same account still signs in by email', async () => {
+  const off = await startApi(database, { env: { ...FB, GOOGLE_SIGNIN: 'off', GOOGLE_CLIENT_ID: 'cid', GOOGLE_CLIENT_SECRET: 's', GOOGLE_REDIRECT_URI: 'https://play.example.test/cu/oauth-callback.html' }, google });
+  try {
+    assert.equal((await off.call('GET', '/v1/auth/config')).body.google, false);
+    assert.equal((await api.call('GET', '/v1/auth/config')).body.google, true);
+    const r = await off.call('POST', '/v1/auth/google', { code: 'code-existing', codeVerifier: 'v'.repeat(43) });
+    assert.equal(r.status, 400);
+    assert.equal(r.body.code, 'auth/operation-not-allowed');
+  } finally { await off.close(); }
+});
+
+test('TRUST_PROXY=1: limits follow the player address the proxy reports', async () => {
+  // Railway's edge replaces both headers: X-Real-IP is the player and
+  // X-Forwarded-For is "player, internal hop" (the hop is the same for everyone).
+  const proxied = await startApi(database, { env: { TRUST_PROXY: '1' } });
+  try {
+    const signup = (i, headers) => proxied.call('POST', '/v1/auth/signup', { email: `proxy${i}@example.test`, password: 'long enough pw' }, undefined, headers);
+    const player = ip => ({ 'x-real-ip': ip, 'x-forwarded-for': `${ip}, 10.0.0.1` });
+    for (let i = 0; i < 10; i++) assert.equal((await signup(i, player('203.0.113.7'))).status, 200);
+    assert.equal((await signup(10, player('203.0.113.7'))).body.code, 'auth/too-many-requests');
+    assert.equal((await signup(11, player('203.0.113.8'))).status, 200, 'another player behind the same hop is not blocked');
+    assert.equal((await signup(12, { 'x-forwarded-for': '203.0.113.9, 10.0.0.1' })).status, 200, 'without X-Real-IP the first entry is the player');
+  } finally { await proxied.close(); }
+});
+
 test('CORS: only the configured website origin may call the API', async () => {
   const ok = await api.call('GET', '/v1/config', undefined, undefined, { origin: 'https://play.example.test' });
   assert.equal(ok.headers.get('access-control-allow-origin'), 'https://play.example.test');

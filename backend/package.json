@@ -1,6 +1,6 @@
 {
   "name": "card-universe-backend",
-  "version": "6.2.0",
+  "version": "6.3.0",
   "private": true,
   "description": "Card Universe API on PostgreSQL 18: accounts, cloud saves, gifts, policy and the server-authoritative Arena.",
   "type": "commonjs",
@@ -16,6 +16,7 @@
     "test:e2e": "node --test --test-concurrency=1 \"test/e2e/*.e2e.cjs\""
   },
   "dependencies": {
+    "@simplewebauthn/server": "^14.2.1",
     "pg": "^8.16.0"
   },
   "devDependencies": {

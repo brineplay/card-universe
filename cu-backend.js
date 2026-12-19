@@ -171,6 +171,92 @@ async function completeRedirect() {
 }
 
 // ---------------------------------------------------------------------------
+// Passkeys: Face ID, Touch ID, fingerprint, Windows Hello or the phone's screen
+// lock instead of a password (WebAuthn). The server sends JSON options with
+// base64url fields; they are converted by hand so older Safari and Chrome work.
+// ---------------------------------------------------------------------------
+const fromB64u = s => Uint8Array.from(atob(String(s).replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((String(s).length + 3) % 4)), c => c.charCodeAt(0));
+const hasWebAuthn = () => !!(window.PublicKeyCredential && navigator.credentials && window.isSecureContext);
+
+function credentialJSON(c) {
+  const r = c.response;
+  const out = { id: c.id, rawId: b64u(c.rawId), type: c.type, clientExtensionResults: c.getClientExtensionResults?.() || {}, response: { clientDataJSON: b64u(r.clientDataJSON) } };
+  if (c.authenticatorAttachment) out.authenticatorAttachment = c.authenticatorAttachment;
+  if (r.attestationObject) {
+    out.response.attestationObject = b64u(r.attestationObject);
+    try { out.response.transports = r.getTransports?.() || []; } catch (_) { out.response.transports = []; }
+  } else {
+    out.response.authenticatorData = b64u(r.authenticatorData);
+    out.response.signature = b64u(r.signature);
+    if (r.userHandle && r.userHandle.byteLength) out.response.userHandle = b64u(r.userHandle);
+  }
+  return out;
+}
+
+function passkeyError(e) {
+  if (e?.code) return e;
+  if (e?.name === 'AbortError') return authError('auth/passkey-aborted', 'Passkey request stopped.');
+  if (e?.name === 'NotAllowedError') return authError('auth/passkey-cancelled', 'Passkey request was cancelled or timed out.');
+  if (e?.name === 'InvalidStateError') return authError('auth/passkey-exists', 'This device already has a passkey for your account.');
+  if (e?.name === 'SecurityError') return authError('auth/passkey-wrong-site', 'Passkeys work only on the Card Universe website.');
+  if (e?.name === 'NotSupportedError') return authError('auth/passkey-unsupported', 'This device or browser cannot use passkeys.');
+  return authError('auth/passkey-failed', e?.message || 'Passkey request failed.');
+}
+
+async function passkeysSupported() {
+  if (!hasWebAuthn()) return false;
+  try { return !!(await config()).passkeys; } catch (_) { return false; }
+}
+
+// Passkeys offered in the email field's autofill list (iOS, Android, Chrome, Safari).
+async function passkeyAutofill() {
+  try { return hasWebAuthn() && !!(await PublicKeyCredential.isConditionalMediationAvailable?.()) && await passkeysSupported(); } catch (_) { return false; }
+}
+
+async function signInWithPasskey({ conditional = false, signal } = {}) {
+  if (!hasWebAuthn()) throw authError('auth/passkey-unsupported', 'This device or browser cannot use passkeys.');
+  const o = await http('POST', '/v1/auth/passkeys/signin/options', {});
+  let cred;
+  try {
+    cred = await navigator.credentials.get({
+      mediation: conditional ? 'conditional' : undefined, signal,
+      publicKey: { challenge: fromB64u(o.challenge), rpId: o.rpId, timeout: o.timeout, userVerification: o.userVerification || 'required',
+        allowCredentials: (o.allowCredentials || []).map(c => ({ ...c, id: fromB64u(c.id) })) },
+    });
+  } catch (e) { throw passkeyError(e); }
+  if (!cred) throw authError('auth/passkey-cancelled', 'Passkey request was cancelled.');
+  try { adopt(await http('POST', '/v1/auth/passkeys/signin', { response: credentialJSON(cred) })); }
+  catch (e) {
+    // Ask the password manager to forget a passkey whose account no longer has it.
+    if (e.code === 'auth/passkey-not-found') window.PublicKeyCredential?.signalUnknownCredential?.({ rpId: o.rpId, credentialId: cred.id })?.catch?.(() => {});
+    throw e;
+  }
+  return { user: auth.currentUser };
+}
+
+async function addPasskey() {
+  if (!hasWebAuthn()) throw authError('auth/passkey-unsupported', 'This device or browser cannot use passkeys.');
+  const o = await call('POST', '/v1/auth/passkeys/register/options', {});
+  let cred;
+  try {
+    cred = await navigator.credentials.create({ publicKey: {
+      ...o, challenge: fromB64u(o.challenge), user: { ...o.user, id: fromB64u(o.user.id) },
+      excludeCredentials: (o.excludeCredentials || []).map(c => ({ ...c, id: fromB64u(c.id) })),
+    } });
+  } catch (e) { throw passkeyError(e); }
+  if (!cred) throw authError('auth/passkey-cancelled', 'Passkey request was cancelled.');
+  return (await call('POST', '/v1/auth/passkeys/register', { response: credentialJSON(cred) })).passkey;
+}
+
+const listPasskeys = () => call('GET', '/v1/auth/passkeys');
+async function removePasskey(id) {
+  const r = await call('POST', '/v1/auth/passkeys/' + encodeURIComponent(id) + '/remove', {});
+  // Tell the device's password manager which passkeys still work, so the removed one disappears there too.
+  if (r.rpId) window.PublicKeyCredential?.signalAllAcceptedCredentials?.({ rpId: r.rpId, userId: r.userHandle, allAcceptedCredentialIds: r.credentialIds })?.catch?.(() => {});
+  return r;
+}
+
+// ---------------------------------------------------------------------------
 // Firebase-Auth-shaped helpers used by the existing pages.
 // ---------------------------------------------------------------------------
 class GoogleAuthProvider {}
@@ -184,6 +270,9 @@ const A = {
   async confirmPasswordReset(_auth, code, password) { await http('POST', '/v1/auth/reset/confirm', { token: code, password }); },
   async applyActionCode(_auth, code) { await http('POST', '/v1/auth/verify/confirm', { token: code }); if (session) await refresh(true).catch(() => {}); },
   signInWithPopup,
+  passkeysSupported, passkeyAutofill, signInWithPasskey, addPasskey, listPasskeys, removePasskey,
+  // Whether the server offers Google sign-in (GOOGLE_SIGNIN on the API).
+  async googleAvailable() { try { return !!(await config()).google; } catch (_) { return false; } },
   async signOut() { const s = readSession(); clearSession(); if (s) http('POST', '/v1/auth/signout', { refreshToken: s.refreshToken }).catch(() => {}); },
   async reload() { if (session) await refresh(true); },
   async getIdToken(_user, force) { return token(!!force); },

@@ -2,12 +2,13 @@
 const crypto = require('node:crypto');
 const { HttpError, fromDatabase } = require('./errors');
 const { verifyAccessToken } = require('./tokens');
+const { googleOn } = require('./config');
 const { dispatch } = require('../arena/service.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, events, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -21,13 +22,17 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
 
   // ---- accounts (replaces Firebase Auth) -----------------------------------
   on('GET', '/v1/auth/config', 'none', () => ({
-    google: !!(cfg.google.clientId && cfg.google.clientSecret && cfg.google.redirectUri),
+    google: googleOn(cfg.google),
     googleClientId: cfg.google.clientId || null, googleRedirectUri: cfg.google.redirectUri || null,
     minPasswordLength: cfg.auth.minPasswordLength,
+    passkeys: !!cfg.passkeys.enabled,
   }));
   on('POST', '/v1/auth/signup', 'none', ctx => auth.signUp(ctx.body, ctx.ip, ua(ctx.req)));
   on('POST', '/v1/auth/signin', 'none', ctx => auth.signIn(ctx.body, ctx.ip, ua(ctx.req)));
-  on('POST', '/v1/auth/google', 'none', ctx => auth.signInWithGoogle(ctx.body, ctx.ip, ua(ctx.req)));
+  on('POST', '/v1/auth/google', 'none', ctx => {
+    if (!googleOn(cfg.google)) throw new HttpError(400, 'auth/operation-not-allowed', 'Google sign-in is not enabled.');
+    return auth.signInWithGoogle(ctx.body, ctx.ip, ua(ctx.req));
+  });
   on('POST', '/v1/auth/refresh', 'none', ctx => auth.refresh(ctx.body, ua(ctx.req)));
   on('POST', '/v1/auth/signout', 'none', ctx => auth.signOut(ctx.body));
   on('POST', '/v1/auth/verify/send', 'user', ctx => auth.sendVerification(ctx.token.sub));
@@ -35,6 +40,17 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
   on('POST', '/v1/auth/reset/send', 'none', ctx => auth.sendPasswordReset(ctx.body, ctx.ip));
   on('POST', '/v1/auth/reset/confirm', 'none', ctx => auth.confirmPasswordReset(ctx.body, ctx.ip));
   on('GET', '/v1/auth/me', 'user', ctx => auth.me(ctx.token.sub));
+
+  // ---- passkeys (Face ID, fingerprint, screen lock) -------------------------
+  // Adding one needs a verified email, so nobody can park a passkey on an
+  // address they do not own; signing in with one needs nothing else.
+  const PASSKEY_BODY = 64 * 1024;
+  on('POST', '/v1/auth/passkeys/signin/options', 'none', ctx => passkeys.signInOptions(ctx.ip));
+  on('POST', '/v1/auth/passkeys/signin', 'none', ctx => passkeys.signIn(ctx.body, ctx.ip, ua(ctx.req)), PASSKEY_BODY);
+  on('POST', '/v1/auth/passkeys/register/options', 'verified', ctx => passkeys.registrationOptions(ctx.token.sub));
+  on('POST', '/v1/auth/passkeys/register', 'verified', ctx => passkeys.register(ctx.token.sub, ctx.body, ua(ctx.req)), PASSKEY_BODY);
+  on('GET', '/v1/auth/passkeys', 'user', ctx => passkeys.list(ctx.token.sub));
+  on('POST', '/v1/auth/passkeys/([0-9a-f-]{36})/remove', 'user', ctx => { need(isUuid(ctx.params[0]), 'Invalid passkey.'); return passkeys.remove(ctx.token.sub, ctx.params[0]); });
 
   // ---- public game policy (publicConfig/game) ------------------------------
   on('GET', '/v1/config', 'none', () => db.anon(c => c.query(
@@ -225,8 +241,19 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
   on('GET', '/v1/health', 'none', () => db.anon(c => c.query('select 1')).then(() => ({ ok: true })));
 
   // ---- dispatcher ------------------------------------------------------------
+  // Behind Railway's edge every request arrives from the proxy, so with
+  // TRUST_PROXY=1 the player's address comes from the edge's headers. Checked
+  // on Railway (Dec 2026): the edge throws away X-Forwarded-For and X-Real-IP
+  // sent by the browser, sets X-Real-IP to the player's address and
+  // X-Forwarded-For to "player, internal hop". So X-Real-IP, else the FIRST
+  // X-Forwarded-For entry; the last one is shared by every player.
   function clientIp(req) {
-    if (cfg.trustProxy) { const f = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim(); if (f) return f.slice(0, 64); }
+    if (cfg.trustProxy) {
+      const real = String(req.headers['x-real-ip'] || '').trim();
+      if (real) return real.slice(0, 64);
+      const first = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+      if (first) return first.slice(0, 64);
+    }
     return String(req.socket.remoteAddress || 'unknown').slice(0, 64);
   }
 

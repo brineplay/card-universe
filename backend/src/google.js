@@ -40,7 +40,7 @@ function createGoogle(cfg, { fetch = globalThis.fetch, now = () => Date.now() } 
   }
 
   async function exchange(code, codeVerifier) {
-    if (!cfg.clientId || !cfg.clientSecret || !cfg.redirectUri) throw new HttpError(400, 'auth/operation-not-allowed', 'Google sign-in is not enabled.');
+    if (cfg.enabled === false || !cfg.clientId || !cfg.clientSecret || !cfg.redirectUri) throw new HttpError(400, 'auth/operation-not-allowed', 'Google sign-in is not enabled.');
     if (typeof code !== 'string' || code.length > 2048 || typeof codeVerifier !== 'string' || !/^[A-Za-z0-9._~-]{43,128}$/.test(codeVerifier)) {
       throw new HttpError(400, 'auth/invalid-credential', 'Google sign-in failed.');
     }
