@@ -13,7 +13,7 @@ const { dispatch, path: P } = require('../arena/service.cjs');
 
 let database, db;
 const ARENA_TABLES = ['online_players', 'online_player_views', 'online_history', 'online_season_scores', 'online_season_ranked',
-  'online_matches', 'online_queues', 'online_tournaments', 'online_codes', 'online_rank_limits'];
+  'online_matches', 'online_queues', 'online_tournaments', 'online_codes', 'online_rank_limits', 'online_tags', 'online_friend_links'];
 
 async function resetArena() {
   const { Client } = require('pg');
@@ -36,6 +36,7 @@ function makeStore() {
     transaction: fn => ready.then(() => store.transaction(fn)),
     queues: () => ready.then(() => store.queues()),
     liveMatches: n => ready.then(() => store.liveMatches(n)),
+    searchPlayers: (q, n) => ready.then(() => store.searchPlayers(q, n)),
   };
 }
 
@@ -54,7 +55,7 @@ test('original Arena service suite passes on PostgreSQL', async t => {
   m.paths = Module._nodeModulePaths(path.dirname(file));
   const shim = id => (id === 'node:test' ? (name, fn) => cases.push([name, fn]) : m.require(id));
   new Function('require', 'module', 'exports', '__filename', '__dirname', src)(shim, m, m.exports, file, path.dirname(file));
-  assert.equal(cases.length, 6);
+  assert.equal(cases.length, 7);
   for (const [name, fn] of cases) await t.test(name, fn);
   void realTest;
 });

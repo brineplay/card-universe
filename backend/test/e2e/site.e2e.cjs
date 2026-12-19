@@ -494,3 +494,84 @@ test('Arena: join an open table from the Live tab, watch it as a spectator, and 
   assert.deepEqual([...a.errors, ...b.errors, ...c.errors, ...d.errors], []);
   for (const x of [a, b, c, d]) await x.ctx.close();
 });
+
+test('Friends: invite link and QR code accepted without typing a code, find a player by name, private messages', async () => {
+  const shots = process.env.SHOTS;
+  await adminQuery(database.adminUrl, "delete from cu_auth.rate_limits where key like 'signup:%'");
+  const a = await device(), b = await device(), c = await device();
+  const named = (d, name) => d.page.evaluate(n => localStorage.setItem('cu-profile', JSON.stringify({ name: n })), name);
+  await register(a.page, 'e2e-fr-a@example.test', 'e2e password FA'); await named(a, 'Restik Ace');
+  await register(b.page, 'e2e-fr-b@example.test', 'e2e password FB'); await named(b, 'Bella');
+  for (const d of [a, b]) {
+    await d.page.goto(siteUrl + 'arena.html');
+    await d.page.waitForSelector('#arHub:not([hidden])', { timeout: 15000 });
+  }
+
+  // A opens Friends: an invite link, its QR code and a 6-character code are ready.
+  await a.page.click('[data-tab=friends]');
+  await a.page.waitForFunction(() => /^[2-9A-HJ-NP-Z]{6}$/.test(document.getElementById('arLinkCode').textContent), null, { timeout: 10000 });
+  const code = await a.page.textContent('#arLinkCode');
+  assert.equal(await a.page.evaluate(() => !document.getElementById('arLinkQr').hidden && document.getElementById('arLinkQr').width > 100), true, 'QR code drawn');
+  await a.ctx.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: siteUrl.slice(0, -1) });
+  await a.page.click('#arCopyLink');
+  const link = await a.page.evaluate(() => navigator.clipboard.readText());
+  assert.equal(link, siteUrl + 'arena.html?friend=' + code);
+  if (shots) { await a.page.setViewportSize({ width: 390, height: 844 }); await a.page.screenshot({ path: shots + '/friends-invite-phone.png', fullPage: true }); }
+
+  // C opens the link before having an account, signs up, comes back and only taps Accept.
+  await c.page.goto(link);
+  await c.page.waitForFunction(() => /accept your friend invitation/.test(document.getElementById('arLockText').textContent), null, { timeout: 15000 });
+  await register(c.page, 'e2e-fr-c@example.test', 'e2e password FC'); await named(c, 'Cleo');
+  await c.page.click('#friendInviteBack'); // the Account page leads back to the invitation
+  await c.page.waitForSelector('#arLinkPrompt:not([hidden])', { timeout: 15000 });
+  assert.match(await c.page.textContent('#arLinkPromptTitle'), /Restik Ace invited you to be friends/);
+  if (shots) { await c.page.setViewportSize({ width: 390, height: 844 }); await c.page.screenshot({ path: shots + '/friend-link-accept-phone.png' }); }
+  await c.page.click('#arLinkAccept');
+  await c.page.waitForFunction(() => /Restik Ace/.test(document.getElementById('arFriendList').textContent), null, { timeout: 10000 });
+  await a.page.waitForFunction(() => /Cleo/.test(document.getElementById('arFriendList').textContent), null, { timeout: 10000 });
+
+  // B finds A by name in Messages and writes; links are refused.
+  await b.page.click('[data-tab=messages]');
+  await b.page.fill('#arDmFindName', 'resti');
+  await b.page.click('#arDmFindForm button');
+  await b.page.waitForFunction(() => /Restik Ace/.test(document.getElementById('arDmFindList').textContent), null, { timeout: 10000 });
+  if (shots) { await b.page.setViewportSize({ width: 390, height: 844 }); await b.page.screenshot({ path: shots + '/messages-search-phone.png', fullPage: true }); }
+  await b.page.click('#arDmFindList .ar-row button.ar-primary');
+  await b.page.waitForSelector('#arDmThread:not([hidden])');
+  await b.page.waitForFunction(() => /Restik Ace/.test(document.getElementById('arDmName').textContent));
+  await b.page.fill('#arDmBox input', 'hi! want to play durak?');
+  await b.page.click('#arDmBox button[type=submit]');
+  await b.page.waitForFunction(() => /want to play durak/.test(document.querySelector('#arDmBox .ar-chat-log').textContent), null, { timeout: 10000 });
+  await b.page.waitForTimeout(1100);
+  await b.page.fill('#arDmBox input', 'add me on instagram');
+  await b.page.click('#arDmBox button[type=submit]');
+  await b.page.waitForFunction(() => /can’t be shared/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 });
+  // B also sends a friend request from the conversation.
+  await b.page.click('#arDmActions button.ar-primary');
+  await b.page.waitForFunction(() => /Friend request sent/.test(document.getElementById('arDmState').textContent), null, { timeout: 10000 });
+
+  // A sees an unread count on Messages without reloading, opens the conversation and answers.
+  await a.page.waitForSelector('#arDmBadge:not([hidden])', { timeout: 15000 });
+  assert.equal(await a.page.textContent('#arDmBadge'), '1');
+  await a.page.click('[data-tab=messages]');
+  await a.page.waitForSelector('#arDmList .ar-convo.unread');
+  await a.page.click('#arDmList .ar-convo');
+  await a.page.waitForFunction(() => /want to play durak/.test(document.querySelector('#arDmBox .ar-chat-log').textContent), null, { timeout: 10000 });
+  assert.match(await a.page.textContent('#arDmState'), /Wants to be your friend/);
+  await a.page.fill('#arDmBox input', 'sure, accepting now');
+  await a.page.click('#arDmBox button[type=submit]');
+  await a.page.click('#arDmActions button.ar-primary');
+  await a.page.waitForFunction(() => /^Friend/.test(document.getElementById('arDmState').textContent), null, { timeout: 10000 });
+  await a.page.waitForSelector('#arDmBadge[hidden]', { state: 'attached', timeout: 10000 });
+  await b.page.waitForFunction(() => /accepting now/.test(document.querySelector('#arDmBox .ar-chat-log').textContent), null, { timeout: 15000 });
+  if (shots) await b.page.screenshot({ path: shots + '/conversation-phone.png' });
+  await b.page.click('#arDmBack');
+  await b.page.waitForFunction(() => /accepting now/.test(document.getElementById('arDmList').textContent));
+
+  // A turns on "friends only": C (a friend) still can, a stranger could not.
+  await a.page.click('#arDmBack');
+  await a.page.selectOption('#arDmWho', 'friends');
+  await a.page.waitForFunction(() => /Only your friends/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 }).catch(async e => { console.log('STATUS', await a.page.textContent('#arStatus'), await a.page.evaluate(() => [document.getElementById('arDmWho').value, document.getElementById('arDmHome').hidden, document.getElementById('arMessages').hidden])); throw e; });
+  assert.deepEqual([...a.errors, ...b.errors, ...c.errors], []);
+  for (const x of [a, b, c]) await x.ctx.close();
+});

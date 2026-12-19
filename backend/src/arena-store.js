@@ -5,6 +5,8 @@
 // plus two lists for the Arena's current matches screen:
 //   queues() -> [{id, data}] every matchmaking queue
 //   liveMatches(n) -> the n most recently moved unfinished matches
+// and one search for finding players by name:
+//   searchPlayers(q, n) -> [{uid, data}] whose Arena name contains q
 // Paths are the original Firestore paths; each maps to one table and key.
 // Transactions run SERIALIZABLE as cu_arena and are retried on conflicts,
 // matching Firestore's optimistic transactions.
@@ -20,6 +22,8 @@ const ROUTES = [
   [/^onlineTournaments\/([^/]+)$/, 'online_tournaments', ['id'], false],
   [/^onlineCodes\/([^/]+)$/, 'online_codes', ['id'], false],
   [/^onlineRankLimits\/([^/]+)$/, 'online_rank_limits', ['id'], false],
+  [/^onlineTags\/([^/]+)$/, 'online_tags', ['id'], false],
+  [/^onlineFriendLinks\/([^/]+)$/, 'online_friend_links', ['id'], false],
 ];
 
 function route(path) {
@@ -69,6 +73,18 @@ function createArenaStore(db, { maxAttempts = 12 } = {}) {
     liveMatches: n => db.arena(c => c.query(
       "select data from cu.online_matches where (data ->> 'finished') = 'false' order by updated_at desc limit $1",
       [Math.min(Math.max(1, n | 0), 100)]).then(r => r.rows.map(x => x.data))),
+
+    // Name search (q is already lower case). Exact names first, then names
+    // that start with q, then the rest, most recently active first.
+    searchPlayers(q, n) {
+      const like = String(q).replace(/[\\%_]/g, '\\$&');
+      return db.arena(c => c.query(
+        `select uid, data from (
+           select uid, data, updated_at, lower(coalesce(nullif(data ->> 'name', ''), data ->> 'alias', '')) as n from cu.online_players) x
+          where n like $1 escape '\\'
+          order by (n = $2) desc, (n like $3 escape '\\') desc, updated_at desc limit $4`,
+        ['%' + like + '%', String(q), like + '%', Math.min(Math.max(1, n | 0), 50)]).then(r => r.rows));
+    },
 
     async transaction(fn) {
       for (let attempt = 1; ; attempt++) {

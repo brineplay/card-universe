@@ -2,8 +2,10 @@
 const crypto=require('node:crypto'), E=require('./party-engine.js');
 const GAMES=['durak-throw','durak-transfer','durak-combined','classic','eights','fish','nine','101','rummy'];
 const MODES=['casual','ranked','tournament'];
-const TURN=180000,QUEUE=120000,INVITE=600000,MAX_FRIENDS=50;
-const path={p:u=>'onlinePlayers/'+u,c:c=>'onlineCodes/'+c,q:k=>'onlineQueues/'+k,m:id=>'onlineMatches/'+id,t:id=>'onlineTournaments/'+id,v:(u,id)=>'onlinePlayers/'+u+'/views/'+id,h:(u,id)=>'onlinePlayers/'+u+'/history/'+id,s:(s,u)=>'onlineSeasons/'+s+'/scores/'+u};
+const TURN=180000,QUEUE=120000,INVITE=600000,MAX_FRIENDS=50,MAX_BLOCKED=200,LINK_TTL=7*86400000,LINK_MISSES=20;
+// Invite link codes: 6 characters without 0, 1, I and O, so they are easy to read out.
+const LINK_CHARS='23456789ABCDEFGHJKLMNPQRSTUVWXYZ',LINK_RE=/^[2-9A-HJ-NP-Z]{6}$/,TAG_RE=/^[0-9a-f]{12}$/;
+const path={p:u=>'onlinePlayers/'+u,c:c=>'onlineCodes/'+c,q:k=>'onlineQueues/'+k,m:id=>'onlineMatches/'+id,t:id=>'onlineTournaments/'+id,v:(u,id)=>'onlinePlayers/'+u+'/views/'+id,h:(u,id)=>'onlinePlayers/'+u+'/history/'+id,s:(s,u)=>'onlineSeasons/'+s+'/scores/'+u,g:t=>'onlineTags/'+t,l:c=>'onlineFriendLinks/'+c};
 const season=now=>new Date(now).toISOString().slice(0,7);
 const gameOk=g=>GAMES.includes(g)&&E.compatible(g,2);
 const id=()=>crypto.randomUUID();
@@ -12,6 +14,11 @@ const aliasFor=u=>'Player '+codeFor(u).slice(0,6);
 // Opaque per-player tag for public lists and chat (join a waiting player, mute a sender).
 // It is not the friend code, so it cannot be used to send friend requests.
 const tagFor=u=>crypto.createHash('sha256').update('cu-public:'+u).digest('hex').slice(0,12);
+// Players found by name, in a chat or a conversation are addressed by this tag
+// (onlineTags/{tag} -> uid). Adding them sends a request they must accept;
+// only an invite link or its short code makes two players friends at once.
+const linkCode=()=>Array.from(crypto.randomBytes(6),b=>LINK_CHARS[b&31]).join('');
+const normCode=c=>typeof c==='string'?c.toUpperCase().replace(/[\s-]/g,''):'';
 const clone=x=>JSON.parse(JSON.stringify(x));
 // Ranks have three divisions each (I is the lowest, III the highest); a ranked win is worth 25 points.
 const LADDER=[[1800,'Diamond III'],[1700,'Diamond II'],[1600,'Diamond I'],[1530,'Platinum III'],[1465,'Platinum II'],[1400,'Platinum I'],[1350,'Gold III'],[1300,'Gold II'],[1250,'Gold I'],[1200,'Silver III'],[1150,'Silver II'],[1100,'Silver I'],[1070,'Bronze III'],[1035,'Bronze II'],[-Infinity,'Bronze I']];
@@ -22,10 +29,11 @@ const nameOf=(u,p)=>cleanName(p?.name)||aliasFor(u);
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
 function check(x,msg,code){if(!x)fail(msg,code)}
 function score(u,now){return {alias:aliasFor(u),points:1000,played:0,wins:0,losses:0,draws:0,ranked:0,rankedWins:0,tournaments:0,season:season(now)}}
-function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,lastMatch:null,friends:[],requests:[],invites:[],badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
+function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,lastMatch:null,friends:[],requests:[],invites:[],blocked:[],dm:'everyone',badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
 function key(mode,g){return mode+'_'+g}
 function available(p){return !p.active&&!p.tournament&&!p.queue}
-function label(u,p){return {code:codeFor(u),alias:nameOf(u,p)}}
+function label(u,p){return {code:codeFor(u),alias:nameOf(u,p),tag:tagFor(u)}}
+const blockedBy=(p,u)=>(p?.blocked||[]).some(x=>x.uid===u);
 function bounded(a,n){return a.slice(-n)}
 function rewardBadges(s,ss){return [['first','First steps',s.played>=3],['winner','Season champion',s.wins>=5],['regular','Ten tables',s.played>=10],['rank','Ranked contender',s.ranked>=5],['cup','Cup champion',s.tournaments>=1]].map(([k,name,unlocked])=>({id:ss+':'+k,name,unlocked}))}
 function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
@@ -113,25 +121,85 @@ async function enterQueue(tx,u,p,d,now){
  tx.set(path.q(k),{wait:[...fresh,...rest,{uid:u,until}]});return {waiting:true,count:fresh.length+1+rest.length,need}
 }
 async function cancelQueue(tx,u,p){if(p.queue){const k=p.queue.key,pool=await tx.get(path.q(k));if(pool)tx.set(path.q(k),{wait:pool.wait.filter(x=>x.uid!==u)});p.queue=null;tx.set(path.p(u),p)}return {ok:true}}
+// Make u and t friends (both sides), clearing requests between them.
+function befriend(tx,u,p,t,other){
+ check(p.friends.length<MAX_FRIENDS&&other.friends.length<MAX_FRIENDS,'Friend list is full.');
+ if(!p.friends.some(x=>x.uid===t))p.friends.push({uid:t,...label(t,other)});
+ if(!other.friends.some(x=>x.uid===u))other.friends.push({uid:u,...label(u,p)});
+ p.requests=p.requests.filter(x=>x.uid!==t);other.requests=other.requests.filter(x=>x.uid!==u);
+ tx.set(path.p(t),other);tx.set(path.p(u),p)
+}
+async function resolveTag(tx,p,tag){
+ check(typeof tag==='string'&&TAG_RE.test(tag),'Player not found.','invalid-argument');
+ let known=[...p.friends,...p.requests].find(x=>(x.tag||tagFor(x.uid))===tag);if(known)return known.uid;
+ let r=await tx.get(path.g(tag));check(r&&typeof r.uid==='string','Player not found.');return r.uid
+}
+// Look up an invite link code. Wrong codes are counted (20 an hour) so codes
+// cannot be guessed; the count is saved, so a miss is returned, not thrown.
+async function openLink(tx,u,p,raw,now){
+ const code=normCode(raw);check(LINK_RE.test(code),'Enter the 6-character invite code.','invalid-argument');
+ if(!p.misses||p.misses.until<=now)p.misses={n:0,until:now+3600000};
+ check(p.misses.n<LINK_MISSES,'Too many wrong codes. Try again in an hour.','resource-exhausted');
+ let link=await tx.get(path.l(code));if(link&&link.expires>now&&typeof link.uid==='string')return link;
+ p.misses.n++;return null
+}
+// The player's own invite link: the same one until it expires or is renewed.
+async function friendLink(tx,u,p,d,now){
+ if(p.link&&p.link.expires>now&&d.renew!==true)return {code:p.link.code,expires:p.link.expires};
+ if(d.renew===true)touch(p,now);
+ if(p.link)tx.set(path.l(p.link.code),{uid:u,expires:0});
+ let code=null;for(let i=0;i<6&&!code;i++){let c=linkCode(),x=await tx.get(path.l(c));if(!x||x.expires<=now)code=c}
+ check(code,'Could not make a link. Try again.');
+ p.link={code,expires:now+LINK_TTL};tx.set(path.l(code),{uid:u,expires:p.link.expires});tx.set(path.p(u),p);return {...p.link}
+}
 async function social(tx,u,p,op,d,now){
- clearExpired(p,now);touch(p,now);
+ // Opening an invite link is limited by its wrong-code count instead, and the
+ // messages setting only changes this player's own document.
+ clearExpired(p,now);if(op!=='friendLinkInfo'&&op!=='dmSetting')touch(p,now);
  if(op==='friendRequest'){
-  check(typeof d.code==='string'&&/^[A-F0-9]{12}$/.test(d.code),'Enter a valid 12-character friend code.');
-  let code=await tx.get(path.c(d.code));check(code&&code.uid!==u,'Friend code not found.');
-  let target=await ensure(tx,code.uid);check(!target.friends.some(x=>x.uid===u),'Already friends.');
-  check(target.requests.length<30,'That player has too many pending requests.');
-  if(!target.requests.some(x=>x.uid===u))target.requests.push({uid:u,...label(u,p),at:now});
-  tx.set(path.p(code.uid),target);tx.set(path.p(u),p);return {ok:true}
+  let to;
+  if(typeof d.tag==='string')to=await resolveTag(tx,p,d.tag);
+  else{check(typeof d.code==='string'&&/^[A-F0-9]{12}$/.test(d.code),'Enter a valid 12-character friend code.');
+   let code=await tx.get(path.c(d.code));check(code&&code.uid!==u,'Friend code not found.');to=code.uid}
+  check(to!==u,'That’s you.');check(!blockedBy(p,to),'Unblock this player first.');
+  let target=await ensure(tx,to);check(!target.friends.some(x=>x.uid===u),'Already friends.');
+  // They already asked to be friends: this answers their request.
+  if(p.requests.some(x=>x.uid===to)){befriend(tx,u,p,to,target);return {ok:true,friends:true}}
+  // A player who blocked you never sees your requests; you are not told.
+  if(!blockedBy(target,u)){
+   check(target.requests.length<30,'That player has too many pending requests.');
+   if(!target.requests.some(x=>x.uid===u))target.requests.push({uid:u,...label(u,p),at:now});
+   tx.set(path.p(to),target)}
+  tx.set(path.p(u),p);return {ok:true}
  }
+ if(op==='friendLinkInfo'||op==='acceptFriendLink'){
+  const link=await openLink(tx,u,p,d.code,now);tx.set(path.p(u),p);
+  if(!link)return {missing:true};
+  let owner=await ensure(tx,link.uid),friend=p.friends.some(x=>x.uid===link.uid);
+  const info={name:nameOf(link.uid,owner),tag:tagFor(link.uid),self:link.uid===u,friend};
+  if(op==='friendLinkInfo'||info.self||friend)return info;
+  check(!blockedBy(owner,u),'This invite link no longer works.');
+  p.blocked=(p.blocked||[]).filter(x=>x.uid!==link.uid);
+  befriend(tx,u,p,link.uid,owner);return {...info,friend:true,added:true}
+ }
+ if(op==='block'||op==='unblock'){
+  p.blocked=p.blocked||[];
+  const listed=typeof d.tag==='string'?p.blocked.find(x=>x.tag===d.tag):null;
+  const to=listed?listed.uid:await resolveTag(tx,p,d.tag);check(to!==u,'That’s you.');
+  p.blocked=p.blocked.filter(x=>x.uid!==to);
+  if(op==='block'){
+   let other=await ensure(tx,to);check(p.blocked.length<MAX_BLOCKED,'Your block list is full.');
+   p.blocked.push({uid:to,tag:tagFor(to),alias:nameOf(to,other),at:now});
+   for(const [a,b] of [[p,to],[other,u]]){a.friends=a.friends.filter(x=>x.uid!==b);a.requests=a.requests.filter(x=>x.uid!==b);a.invites=a.invites.filter(x=>x.uid!==b)}
+   tx.set(path.p(to),other)}
+  tx.set(path.p(u),p);return {ok:true}
+ }
+ if(op==='dmSetting'){check(d.who==='everyone'||d.who==='friends','Choose who can message you.','invalid-argument');p.dm=d.who;tx.set(path.p(u),p);return {ok:true}}
  const target=typeof d.uid==='string'&&d.uid.length<129&&!d.uid.includes('/')?d.uid:null;check(target&&target!==u,'Invalid player.');
  if(op==='respondFriend'){
   check(p.requests.some(x=>x.uid===target),'Request is no longer available.');
   p.requests=p.requests.filter(x=>x.uid!==target);
-  if(d.accept===true){let other=await ensure(tx,target);check(p.friends.length<MAX_FRIENDS&&other.friends.length<MAX_FRIENDS,'Friend list is full.');
-   if(!p.friends.some(x=>x.uid===target))p.friends.push({uid:target,...label(target,other)});
-   if(!other.friends.some(x=>x.uid===u))other.friends.push({uid:u,...label(u,p)});
-   other.requests=other.requests.filter(x=>x.uid!==u);tx.set(path.p(target),other)
-  }
+  if(d.accept===true){let other=await ensure(tx,target);befriend(tx,u,p,target,other)}
  }else if(op==='removeFriend'){
   check(p.friends.some(x=>x.uid===target),'Not on your friend list.');let other=await ensure(tx,target);p.friends=p.friends.filter(x=>x.uid!==target);p.invites=p.invites.filter(x=>x.uid!==target);other.friends=other.friends.filter(x=>x.uid!==u);other.invites=other.invites.filter(x=>x.uid!==u);tx.set(path.p(target),other)
  }else if(op==='invite'){
@@ -185,6 +253,27 @@ async function chatAllowed(store,u,room){
  let m=await store.read(path.m(room));
  return !!m&&(m.mode!=='friend'||m.players.includes(u))
 }
+// ---- Finding players and private messages ---------------------------------
+// Who is behind `tag`, as seen by player u: name, friendship, and whether u
+// may message them (not blocked either way, and they accept messages from
+// everyone or u is their friend). A block is never revealed as such.
+async function messagePeer(store,u,tag){
+ check(typeof tag==='string'&&TAG_RE.test(tag),'Player not found.','invalid-argument');
+ let me=await store.read(path.p(u));check(me,'Open Arena first.');
+ let to=[...me.friends,...me.requests,...(me.blocked||[])].find(x=>(x.tag||tagFor(x.uid))===tag)?.uid||(await store.read(path.g(tag)))?.uid;
+ check(typeof to==='string','Player not found.');check(to!==u,'That’s you.');
+ let other=await store.read(path.p(to));check(other,'Player not found.');
+ const friend=me.friends.some(x=>x.uid===to)&&other.friends.some(x=>x.uid===u),mine=blockedBy(me,to),open=!blockedBy(other,u)&&(friend||other.dm!=='friends');
+ return {uid:to,tag,name:nameOf(to,other),friend,blocked:mine,requested:other.requests.some(x=>x.uid===u)&&!blockedBy(other,u),asked:me.requests.some(x=>x.uid===to),canSend:!mine&&open,
+  reason:mine?'You blocked this player. Unblock them to send messages.':open?'':'This player only gets messages from friends. Send a friend request first.'}
+}
+async function findPlayers(store,u,q){
+ const query=cleanName(q).toLowerCase();check(query.length>=2,'Type at least 2 letters of a name.','invalid-argument');
+ let me=await store.read(path.p(u));check(me,'Open Arena first.');
+ const rows=(await store.searchPlayers(query,25)).filter(r=>r.uid!==u).slice(0,20);
+ return {rows:rows.map(r=>{const o=r.data||{},friend=me.friends.some(x=>x.uid===r.uid),theyBlocked=blockedBy(o,u);
+  return {tag:tagFor(r.uid),name:nameOf(r.uid,o),friend,blocked:blockedBy(me,r.uid),requested:!theyBlocked&&(o.requests||[]).some(x=>x.uid===u),asked:me.requests.some(x=>x.uid===r.uid),dm:!theyBlocked&&(friend||o.dm!=='friends')}})}
+}
 async function dispatch(store,u,op,d={},now=Date.now()){
  check(typeof u==='string'&&u.length>0&&u.length<=128&&!u.includes('/'),'Sign in first.','unauthenticated');
  check(d&&typeof d==='object'&&!Array.isArray(d),'Invalid request.','invalid-argument');
@@ -195,11 +284,15 @@ async function dispatch(store,u,op,d={},now=Date.now()){
  }
  return store.transaction(async tx=>{
   let p=await ensure(tx,u);
+  // Register the public tag once, and give older friend entries theirs.
+  if(p.tag!==tagFor(u)||[...p.friends,...p.requests].some(x=>!x.tag)){p.tag=tagFor(u);p.blocked=p.blocked||[];p.dm=p.dm||'everyone';tx.set(path.g(p.tag),{uid:u});
+   for(const x of [...p.friends,...p.requests])if(!x.tag){x.tag=tagFor(x.uid);tx.set(path.g(x.tag),{uid:x.uid})}tx.set(path.p(u),p)}
   if(typeof d.name==='string'){const n=cleanName(d.name);if(n!==(p.name||'')){p.name=n;tx.set(path.p(u),p)}}
   if(op==='init'){let ss=season(now),s=await tx.get(path.s(ss,u));if(!s){s=score(u,now);tx.set(path.s(ss,u),s)}return {season:ss}}
   if(op==='queue')return enterQueue(tx,u,p,d,now);
   if(op==='cancel')return cancelQueue(tx,u,p);
-  if(['friendRequest','respondFriend','removeFriend','invite','respondInvite'].includes(op))return social(tx,u,p,op,d,now);
+  if(op==='friendLink')return friendLink(tx,u,p,d,now);
+  if(['friendRequest','respondFriend','removeFriend','invite','respondInvite','friendLinkInfo','acceptFriendLink','block','unblock','dmSetting'].includes(op))return social(tx,u,p,op,d,now);
   if(op==='equip'){check(d.badge===''||p.badges.includes(d.badge),'Badge is locked.');p.equipped=d.badge;tx.set(path.p(u),p);return {ok:true}}
   if(op==='advanceCup'){
    check(p.tournament&&!p.active,'You are not waiting for another semifinal.');let t=await tx.get(path.t(p.tournament));check(t&&t.players.includes(u)&&t.status==='playing','Tournament unavailable.');
@@ -230,4 +323,4 @@ async function dispatch(store,u,op,d={},now=Date.now()){
   return {finished:m.finished}
  })
 }
-module.exports={dispatch,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN};
+module.exports={dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN};
