@@ -1,0 +1,15 @@
+CARD UNIVERSE 6.6.0 — CLEAN, PROFESSIONAL LOOK
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from the redesign branch). When it looks right, merge into main and Railway deploys the web service. No database change and no new settings.
+
+REDESIGN (requested by Restik):
+- One calm look on every page: graphite surfaces instead of green felt panels, thin borders, the same corner rounding everywhere, and gold used only for the main action on each screen.
+- New type: Inter, shipped with the game (no outside font service), for Latin and Cyrillic text. Other alphabets use the device's own font.
+- Home, Cards, UNO, Poker, Party, Arena, Quests, Profile, Settings, Account, Statistics, Coach Max and the admin page share the same buttons, fields, cards, lists and dialogs.
+- Bottom bar: frosted dark bar, the current tab is highlighted, and the Arena button is a flat gold circle.
+- Selected options (bots, editions, tabs) are shown with a lighter panel instead of olive gold, so the one gold button on a screen stands out.
+- Game tables, playing cards, card backs, table textures and avatars keep their look, so the table is the one colourful thing on screen.
+- UNO on a wide screen: the "UNO games" banner now sits at the top, above the editions and match setup (before, it dropped below them).
+- Browser and installed-app title bar colour follows the new background.
+
+FILES: theme.css (new, loaded last on every page), inter-latin.woff2, inter-cyrillic.woff2 and INTER-LICENSE.txt (SIL Open Font License). Every page links theme.css; the service worker caches the new files.
