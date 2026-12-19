@@ -133,6 +133,31 @@ test('opening the API address or its favicon is not logged as a 404', async () =
   assert.equal((await fetch(api.base + '/nope')).status, 404);
 });
 
+test('every API answer carries the server clock, readable by the site', async () => {
+  const before = Date.now();
+  const r = await fetch(api.base + '/v1/health', { headers: { origin: 'http://127.0.0.1:5500' } });
+  const t = Number(r.headers.get('x-server-time'));
+  assert.ok(t >= before - 5 && t <= Date.now() + 5, 'server time ' + t);
+  if (r.headers.get('access-control-allow-origin')) assert.match(r.headers.get('access-control-expose-headers') || '', /x-server-time/);
+});
+
+test('Arena shows players by their profile names, cleaned, and ranks have divisions', async () => {
+  const x = await verifiedUser(api, 'namea@example.test'), y = await verifiedUser(api, 'nameb@example.test');
+  const call = (u, op, data) => api.call('POST', '/v1/arena', { op, data }, u.accessToken);
+  assert.equal((await call(x, 'init', { name: '  Restik\u202e\u0000  the   Great  ' })).status, 200);
+  await call(x, 'queue', { game: 'eights', mode: 'casual', name: '  Restik\u202e\u0000  the   Great  ' });
+  await call(y, 'queue', { game: 'eights', mode: 'casual', name: '' });
+  const me = (await api.call('GET', '/v1/arena/me', undefined, y.accessToken)).body.data;
+  const v = (await api.call('GET', '/v1/arena/views/' + me.active, undefined, y.accessToken)).body.data;
+  assert.equal(v.players[1 - v.seat], 'Restik the Great');
+  assert.match(v.players[v.seat], /^Player [0-9A-F]{6}$/);
+  await call(y, 'forfeit', { id: me.active });
+  const h = (await api.call('GET', '/v1/arena/history', undefined, y.accessToken)).body.rows;
+  assert.equal(h[0].opponent, 'Restik the Great');
+  const { rank } = require('../arena/service.cjs');
+  assert.deepEqual([985, 1035, 1100, 1260, 1600].map(rank), ['Bronze III', 'Bronze II', 'Silver III', 'Gold III', 'Diamond III']);
+});
+
 test('cloud save patch: only changed keys, same compare-and-swap rule', async () => {
   const u = await verifiedUser(api, 'patch@example.test'), t = u.accessToken;
   const pref = v => ({ k: 'card-motion-mode', v });

@@ -60,6 +60,7 @@ const step = p => p.evaluate(() => {
         await sleep(120);
       }
       const res = await txt(host, '#resultTitle');
+      if (end) await waitFor(async () => (await txt(pages[N - 1], '#resultTitle')) === res, 5000).catch(() => {});
       const guestRes = await txt(pages[N - 1], '#resultTitle');
       const errs = pages.flatMap(p => p.errors).slice(errBefore);
       let status = end && res === guestRes ? 'PASS' : 'FAIL';
@@ -68,7 +69,7 @@ const step = p => p.evaluate(() => {
       if (errs.length) { status = 'FAIL'; note += ' | errors: ' + errs.join(' ; ').slice(0, 300); }
       if (!end) { for (const p of pages) await p.screenshot({ path: `${OUT}/stuck-${game}-${p.label}.png` }); }
       summary.push([game, status, note]); console.log(game, status, note);
-      if (!end) break;
+      if (!end && idle > 60) break;
     }
   } catch (e) { console.log('FATAL', e.stack); for (const p of pages) await p.screenshot({ path: `${OUT}/fail-${p.label}.png` }).catch(() => {}); }
   console.log('\nSUMMARY'); for (const s of summary) console.log(s.join(' | '));

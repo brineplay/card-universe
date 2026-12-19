@@ -2,7 +2,7 @@ const fs = require('fs');
 const { chromium } = require('playwright');
 const BASE = process.env.BASE || 'http://127.0.0.1:8080';
 const peerSrc = fs.readFileSync(__dirname + '/node_modules/peerjs/dist/peerjs.min.js', 'utf8') + `
-;(function(){const P=window.Peer;function W(id,opts){if(id&&typeof id==='object'){opts=id;id=undefined}opts=Object.assign({},opts||{},{host:'127.0.0.1',port:9000,path:'/',secure:false,config:{iceServers:[]}});return id===undefined?new P(opts):new P(id,opts)}W.prototype=P.prototype;window.__PeerOrig=P;window.Peer=W})();`;
+;(function(){const LAG=${JSON.stringify(process.env.PEER_LAG ? process.env.PEER_LAG.split('-').map(Number) : null)};const P=window.Peer;function W(id,opts){if(id&&typeof id==='object'){opts=id;id=undefined}opts=Object.assign({},opts||{},{host:'127.0.0.1',port:9000,path:'/',secure:false,config:{iceServers:[]}});const p=id===undefined?new P(opts):new P(id,opts);if(LAG){const lag=c=>{if(c.__lag)return c;c.__lag=1;const emit=c.emit.bind(c),q=[];let timer=0;const pump=()=>{timer=0;while(q.length&&q[0][0]<=Date.now())emit('data',...q.shift()[1]);if(q.length)timer=setTimeout(pump,Math.max(1,q[0][0]-Date.now()))};c.emit=(ev,...a)=>{if(ev!=='data')return emit(ev,...a);const due=Math.max(q.length?q[q.length-1][0]:0,Date.now()+LAG[0]+Math.random()*(LAG[1]-LAG[0]));q.push([due,a]);if(!timer)timer=setTimeout(pump,Math.max(1,q[0][0]-Date.now()));return true};return c};p.on('connection',lag);const k=p.connect.bind(p);p.connect=(...a)=>lag(k(...a))}return p}W.prototype=P.prototype;window.__PeerOrig=P;window.Peer=W})();`;
 
 async function newPage(browser, label, opts = {}) {
   const ctx = await browser.newContext(Object.assign({ viewport: { width: 1100, height: 900 } }, opts));
