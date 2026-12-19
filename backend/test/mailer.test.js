@@ -37,3 +37,19 @@ test('a refused message is an error, so the player is told to try again', async 
   const m = createMailer({ transport: 'brevo', brevoApiKey: 'bad', from: 'Card Universe <owner@example.test>' }, { fetch });
   await assert.rejects(m.verification('p@example.test', 'https://x/#verify=1'), /rejected/);
 });
+
+test('Cloudflare Email Sending uses the account API with the configured sender', async () => {
+  assert.equal(loadConfig({ CLOUDFLARE_EMAIL_TOKEN: 't', CLOUDFLARE_ACCOUNT_ID: 'a', BREVO_API_KEY: 'b' }).mail.transport, 'cloudflare');
+  const calls = [];
+  const fetch = async (url, opts) => { calls.push({ url, opts }); return { ok: true, status: 200, json: async () => ({ success: true, result: { message_id: 'm' } }) }; };
+  const m = createMailer({ transport: 'cloudflare', cloudflareToken: 'tok', cloudflareAccountId: 'acc1', from: 'Card Universe <no-reply@carduniverse.app>' }, { fetch });
+  await m.verification('player@example.test', 'https://carduniverse.app/account.html#verify=abc');
+  assert.equal(calls[0].url, 'https://api.cloudflare.com/client/v4/accounts/acc1/email/sending/send');
+  assert.equal(calls[0].opts.headers.authorization, 'Bearer tok');
+  const body = JSON.parse(calls[0].opts.body);
+  assert.deepEqual(body.from, { address: 'no-reply@carduniverse.app', name: 'Card Universe' });
+  assert.equal(body.to, 'player@example.test');
+  const bad = createMailer({ transport: 'cloudflare', cloudflareToken: 'tok', cloudflareAccountId: 'acc1', from: 'no-reply@carduniverse.app' },
+    { fetch: async () => ({ ok: false, status: 403, json: async () => ({ success: false, errors: [{ code: 10204 }] }) }) });
+  await assert.rejects(bad.passwordReset('p@example.test', 'https://x/#reset=1'), /403 10204/);
+});

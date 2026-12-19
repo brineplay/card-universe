@@ -36,10 +36,12 @@ function loadConfig(env = process.env) {
     mail: {
       // 'auto' (default) picks Brevo or Resend when its API key is set, otherwise 'log'.
       transport: (!env.MAIL_TRANSPORT || env.MAIL_TRANSPORT === 'auto')
-        ? (env.BREVO_API_KEY ? 'brevo' : env.RESEND_API_KEY ? 'resend' : 'log') : env.MAIL_TRANSPORT,
+        ? (env.CLOUDFLARE_EMAIL_TOKEN && env.CLOUDFLARE_ACCOUNT_ID ? 'cloudflare' : env.BREVO_API_KEY ? 'brevo' : env.RESEND_API_KEY ? 'resend' : 'log') : env.MAIL_TRANSPORT,
       from: env.MAIL_FROM || '',
       resendApiKey: env.RESEND_API_KEY || '',
       brevoApiKey: env.BREVO_API_KEY || '',
+      cloudflareToken: env.CLOUDFLARE_EMAIL_TOKEN || '',
+      cloudflareAccountId: env.CLOUDFLARE_ACCOUNT_ID || '',
     },
   };
   return cfg;

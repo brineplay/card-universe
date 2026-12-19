@@ -1,6 +1,6 @@
 'use strict';
 // Account emails (verification and password reset). 'log' prints links for
-// local development; 'resend' and 'brevo' send through those providers' HTTP
+// local development; 'cloudflare' (Cloudflare Email Sending), 'resend' and 'brevo' send through those providers' HTTP
 // APIs (hosts such as Railway block SMTP). With Brevo and no MAIL_FROM, the
 // first active sender confirmed in the Brevo account is used.
 
@@ -29,6 +29,18 @@ function createMailer(cfg, { fetch = globalThis.fetch, log = console.log } = {})
         body: JSON.stringify({ from: cfg.from, to: [to], subject, text }),
       });
       if (!res.ok) throw new Error('Email provider rejected the message (' + res.status + ').');
+      return;
+    }
+    if (cfg.transport === 'cloudflare') {
+      const from = parseFrom(cfg.from);
+      if (!from) throw new Error('MAIL_FROM is required for Cloudflare Email Sending.');
+      const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(cfg.cloudflareAccountId)}/email/sending/send`, {
+        method: 'POST',
+        headers: { authorization: 'Bearer ' + cfg.cloudflareToken, 'content-type': 'application/json' },
+        body: JSON.stringify({ from: { address: from.email, name: from.name }, to: to, subject, text }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || data?.success === false) throw new Error('Email provider rejected the message (' + res.status + (data?.errors?.[0]?.code ? ' ' + data.errors[0].code : '') + ').');
       return;
     }
     if (cfg.transport === 'brevo') {
