@@ -126,6 +126,7 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
             `update cu_auth.users set google_sub = $2, email_verified = true,
                password_hash = case when email_verified then password_hash else null end
              where id = $1 returning *`, [byEmail.id, g.sub])).rows[0];
+          if (!byEmail.email_verified) await c.query('delete from cu_auth.passkeys where user_id = $1', [byEmail.id]);
         } else if (byEmail) {
           throw new HttpError(409, 'auth/account-exists-with-different-credential', 'This email is linked to a different Google account.');
         }
@@ -232,6 +233,8 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
         `update cu_auth.users set password_hash = $2, password_updated_at = now(), email_verified = true,
            sessions_valid_after = now() where id = $1`, [uid, hash]);
       await c.query('update cu_auth.refresh_tokens set revoked_at = now() where user_id = $1 and revoked_at is null', [uid]);
+      // Passkeys too: a reset is how a player takes back an account someone else got into.
+      await c.query('delete from cu_auth.passkeys where user_id = $1', [uid]);
       return { ok: true };
     });
   }
@@ -242,7 +245,9 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
     return publicUser(u);
   }
 
-  return { signUp, signIn, signInWithGoogle, refresh, signOut, sendVerification, confirmVerification, sendPasswordReset, confirmPasswordReset, me, normalizeEmail };
+  return { signUp, signIn, signInWithGoogle, refresh, signOut, sendVerification, confirmVerification, sendPasswordReset, confirmPasswordReset, me, normalizeEmail,
+    // For other sign-in methods (passkeys.js).
+    issueSession: (c, u, userAgent) => session(c, u, userAgent), limit };
 }
 
 module.exports = { createAuthService, publicUser };

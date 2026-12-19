@@ -12,5 +12,6 @@ What players see:
 - Purchases and coins are saved within a moment of the change and again when the page is closed.
 - Two devices that change the same account are merged: coin changes from both are added up and owned items are combined.
 - Existing accounts keep their email, password and Google sign-in. Everyone signs in once after the switch.
+- Passkeys (6.3.0): on Account, a signed-in player with a verified email can add a passkey, then sign in with Face ID, Touch ID, a fingerprint, Windows Hello or the phone's screen lock. Passkeys work in Safari and Chrome on iPhone, iPad, Android, Mac, Windows and Chromebook, including the installed app, and sync through iCloud Keychain, Google Password Manager or the player's password manager. They are tied to the site's domain (carduniverse.app), so they work only there. Resetting the password removes all of an account's passkeys.
 
 Recovery files are private; do not publish them in GitHub. Never fix an account problem by deleting the app or clearing site data.

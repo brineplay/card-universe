@@ -1,5 +1,5 @@
 'use strict';
-// Account emails (verification and password reset). 'log' prints links for
+// Account emails (verification, password reset and new-passkey notices). 'log' prints links for
 // local development; 'cloudflare' (Cloudflare Email Sending), 'resend' and 'brevo' send through those providers' HTTP
 // APIs (hosts such as Railway block SMTP). With Brevo and no MAIL_FROM, the
 // first active sender confirmed in the Brevo account is used.
@@ -61,6 +61,8 @@ function createMailer(cfg, { fetch = globalThis.fetch, log = console.log } = {})
       `Open this link to verify your email and turn on cloud saves:\n\n${link}\n\nThe link works for 3 days. If you did not create a Card Universe account, ignore this email.`),
     passwordReset: (to, link) => send(to, 'Reset your Card Universe password',
       `Open this link to choose a new password:\n\n${link}\n\nThe link works for 1 hour and only once. If you did not ask for this, ignore this email; your password stays the same.`),
+    passkeyAdded: (to, name, link) => send(to, 'A passkey was added to your Card Universe account',
+      `A passkey (${name}) was just added to your Card Universe account. You can now sign in with Face ID, your fingerprint or your device's screen lock.\n\nIf this was not you, reset your password right away; that signs out every device and removes all passkeys:\n\n${link}`),
   };
 }
 

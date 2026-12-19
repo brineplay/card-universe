@@ -1,3 +1,20 @@
+CARD UNIVERSE 6.3.0 — SIGN IN WITH A PASSKEY (FACE ID, FINGERPRINT)
+
+INSTALL: merge into main. Railway deploys the api and web services from main, and the api's pre-deploy step (node db/migrate.js) adds the two new tables (db/migrations/010_passkeys.sql). No new settings are needed: passkeys use the domain of SITE_URL (carduniverse.app) and the ALLOWED_ORIGINS on it.
+
+PLAYERS:
+- Account > Passkeys > Add a passkey. Needs a signed-in account with a verified email. The phone or computer asks for Face ID, Touch ID, a fingerprint, Windows Hello or the screen lock, and saves the passkey.
+- Signed out: "Sign in with a passkey" on Account signs in with no email or password. Saved passkeys are also offered in the email field's autofill.
+- Works in Safari and Chrome on iPhone and iPad (iOS 16 or newer), Android 9 or newer, Mac, Windows and Chromebook, in the browser and in the installed app. Passkeys in iCloud Keychain, Google Password Manager, Samsung Pass, 1Password, Bitwarden and similar sync to the player's other devices; on a computer, a passkey on a phone can be used by scanning a QR code.
+- Each passkey is listed with where it is saved, when it was added and last used, and can be removed. Removed passkeys are also dropped from the device's password manager where the browser supports it.
+- Email, password and Google sign-in keep working as before.
+
+SECURITY:
+- Only the public key is stored on the server; the private key never leaves the player's device or password manager.
+- The device must verify the player (Face ID, fingerprint, PIN or screen lock) every time.
+- The owner gets an email whenever a passkey is added. Resetting the password removes every passkey along with signing out every device, so a player can take back an account someone else got into.
+- Each sign-in challenge works once and for five minutes; responses for another website, replayed responses and cloned security keys are refused.
+
 CARD UNIVERSE 6.2.0 — OWN ACCOUNTS SERVER (POSTGRESQL 18)
 
 INSTALL: do not publish this release on its own. It replaces Firebase with the Card Universe API in backend/, so the API must be running, accounts and saves must be imported from Firebase, and account-config.js must hold the API address first. Follow backend/MIGRATION.md. Until then the live site stays on 6.1.3.
