@@ -6,7 +6,7 @@
 // pull each other off the site, and common swear words are masked.
 const crypto = require('node:crypto');
 const { HttpError } = require('./errors');
-const { chatAllowed, aliasFor, tagFor, path } = require('../arena/service.cjs');
+const { chatAllowed, nameOf, tagFor, path } = require('../arena/service.cjs');
 
 const MAX_LENGTH = 200, PAGE = 40, KEEP_HOURS = 48;
 const ROOM = /^(lobby|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/;
@@ -53,7 +53,7 @@ function createArenaChat(db, arenaStore) {
       if (msg.error) throw new HttpError(400, 'invalid-argument', msg.error);
       const player = await arenaStore.read(path.p(uid));
       if (!player) throw new HttpError(400, 'failed-precondition', 'Open Arena first.');
-      const name = String(player.name || player.alias || aliasFor(uid)).slice(0, 40);
+      const name = String(nameOf(uid, player)).slice(0, 40);
       return db.arena(async c => {
         // At most one message a second and eight every 20 seconds per player.
         const recent = (await c.query(

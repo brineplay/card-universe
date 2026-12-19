@@ -15,8 +15,20 @@ function authError(code, message) { const e = Error(message || code); e.code = c
 // ---------------------------------------------------------------------------
 // HTTP
 // ---------------------------------------------------------------------------
+// Device clocks can be minutes off. Every API answer carries the server time,
+// so timers and expiry checks use the server's clock instead of the device's.
+let clockOffset = 0, clockRtt = Infinity, clockAt = 0;
+function learnClock(res, sent) {
+  const server = Number(res.headers.get('x-server-time')), got = Date.now(), rtt = got - sent;
+  if (!(server > 0) || rtt < 0) return;
+  // Prefer the fastest round trip; accept a slower one after a minute so a changed device clock is noticed.
+  if (rtt <= clockRtt + 50 || got - clockAt > 60000) { clockOffset = server - (sent + got) / 2; clockRtt = rtt; clockAt = got; }
+}
+const serverNow = () => Date.now() + clockOffset;
+
 async function http(method, path, body, token, { keepalive = false } = {}) {
   let res;
+  const sent = Date.now();
   try {
     res = await fetch(BASE + path, {
       method, keepalive, cache: 'no-store',
@@ -24,6 +36,7 @@ async function http(method, path, body, token, { keepalive = false } = {}) {
       body: body !== undefined ? JSON.stringify(body) : undefined,
     });
   } catch (e) { throw authError('unavailable', 'Network error. Check your connection.'); }
+  learnClock(res, sent);
   let data = null;
   try { data = await res.json(); } catch (_) {}
   if (!res.ok) {
@@ -74,7 +87,7 @@ async function refresh(force = false) {
   refreshing = withLock(async () => {
     const stored = readSession();
     if (!stored) { if (session) clearSession(); return null; }
-    const fresh = stored.accessToken && stored.expiresAt - Date.now() > 60000;
+    const fresh = stored.accessToken && stored.expiresAt - serverNow() > 60000;
     // Another tab may already have rotated the token while we waited for the lock.
     if (fresh && (!force || stored.refreshToken !== session?.refreshToken)) { adopt(stored); return stored; }
     try {
@@ -90,7 +103,7 @@ async function refresh(force = false) {
 
 async function token(force = false) {
   if (!session) return null;
-  if (!force && session.accessToken && session.expiresAt - Date.now() > 60000) return session.accessToken;
+  if (!force && session.accessToken && session.expiresAt - serverNow() > 60000) return session.accessToken;
   const s = await refresh(force);
   return s ? s.accessToken : null;
 }
@@ -368,6 +381,7 @@ function watch(path, match, onNext, onError, topic) {
 
 const api = {
   base: BASE,
+  now: serverNow,
   call, events, watch,
   getSave: () => call('GET', '/v1/save'),
   putSave: (items, expectedRevision, opts) => call('PUT', '/v1/save', { items, expectedRevision }, opts),

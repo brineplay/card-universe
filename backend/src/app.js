@@ -294,8 +294,9 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, events, now
   }
 
   function send(res, status, body, origin) {
-    const headers = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', 'referrer-policy': 'no-referrer' };
-    if (origin) Object.assign(headers, { 'access-control-allow-origin': origin, vary: 'Origin' });
+    // x-server-time lets players whose device clock is wrong still see the right turn timer.
+    const headers = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', 'referrer-policy': 'no-referrer', 'x-server-time': String(now()) };
+    if (origin) Object.assign(headers, { 'access-control-allow-origin': origin, 'access-control-expose-headers': 'x-server-time', vary: 'Origin' });
     res.writeHead(status, headers);
     res.end(body === undefined ? '' : JSON.stringify(body));
   }
