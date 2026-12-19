@@ -73,7 +73,7 @@ The migrations refuse to run again if a file changed after it was applied.
 | `AUTH_JWT_SECRET` | At least 32 random bytes |
 | `ALLOWED_ORIGINS` | The website origin, e.g. `https://brineplay.github.io` (no trailing slash) |
 | `SITE_URL` | The website address used in email links |
-| `TRUST_PROXY` | `1` behind Railway or another proxy |
+| `TRUST_PROXY` | `1` on Railway. Rate limits then use the player address from `X-Real-IP` (or the first `X-Forwarded-For` entry). Railway replaces both headers, so a browser cannot fake them. Leave it unset anywhere the API is reached without such a proxy. |
 | `CLOUDFLARE_EMAIL_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`, or `RESEND_API_KEY`, or `BREVO_API_KEY` (+ `MAIL_FROM`, e.g. `Card Universe <no-reply@carduniverse.app>`) | Account emails. With `MAIL_TRANSPORT` unset or `auto`, the provider whose key is set is used. Cloudflare Email Sending needs the Workers Paid plan to email any address. Brevo needs no domain: it sends from the address confirmed in the Brevo account. Railway blocks SMTP, so both use HTTP APIs. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | Optional: the Firebase copy stores Firebase's own Google client. The redirect URI defaults to `<SITE_URL>oauth-callback.html` and must be listed in Google Cloud Console › Credentials › that client. |
 | `GOOGLE_SIGNIN` | `off` hides the "Continue with Google" button and refuses Google sign-in. Accounts that only used Google get in with "Reset password" on the account page. Remove the variable to turn Google back on. |
