@@ -36,6 +36,14 @@ function loadConfig(env = process.env) {
       rounds: int(env.FIREBASE_SCRYPT_ROUNDS, 8),
       memCost: int(env.FIREBASE_SCRYPT_MEM_COST, 14),
     } : null,
+    // Passkeys (WebAuthn). The relying party ID is the site's domain, so passkeys
+    // made on carduniverse.app work on every page of it. Origins are the site
+    // addresses allowed to use them (by default the ALLOWED_ORIGINS on that domain).
+    passkeys: {
+      rpId: (env.WEBAUTHN_RP_ID || '').trim().toLowerCase(),
+      rpName: env.WEBAUTHN_RP_NAME || 'Card Universe',
+      origins: list(env.WEBAUTHN_ORIGINS),
+    },
     mail: {
       // 'auto' (default) picks Brevo or Resend when its API key is set, otherwise 'log'.
       transport: (!env.MAIL_TRANSPORT || env.MAIL_TRANSPORT === 'auto')
@@ -47,6 +55,15 @@ function loadConfig(env = process.env) {
       cloudflareAccountId: env.CLOUDFLARE_ACCOUNT_ID || '',
     },
   };
+  const pk = cfg.passkeys;
+  if (!pk.rpId) { try { pk.rpId = new URL(cfg.siteUrl).hostname; } catch { pk.rpId = ''; } }
+  if (!pk.origins.length && pk.rpId) {
+    const site = (() => { try { return new URL(cfg.siteUrl).origin; } catch { return null; } })();
+    pk.origins = [...new Set([site, ...cfg.allowedOrigins].filter(Boolean))].filter(o => {
+      try { const h = new URL(o).hostname; return h === pk.rpId || h.endsWith('.' + pk.rpId); } catch { return false; }
+    });
+  }
+  pk.enabled = !!(pk.rpId && pk.origins.length);
   return cfg;
 }
 

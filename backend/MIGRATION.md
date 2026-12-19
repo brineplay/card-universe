@@ -46,8 +46,8 @@ You need PostgreSQL 18 and Node 22.
 ```
 cd backend
 npm install
-DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm test         # 54 tests: RLS, gifts, Arena, auth, API, statistics, import, Firebase copy, email
-DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm run test:e2e # 11 browser tests of the real pages (Playwright)
+DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm test         # 70 tests: RLS, gifts, Arena, auth, passkeys, API, statistics, import, Firebase copy, email
+DATABASE_ADMIN_URL=postgres://postgres@localhost:5432/postgres npm run test:e2e # 14 browser tests of the real pages (Playwright), including passkeys with a virtual authenticator
 ```
 
 ## Runbook
@@ -78,6 +78,7 @@ The migrations refuse to run again if a file changed after it was applied.
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_REDIRECT_URI` | Optional: the Firebase copy stores Firebase's own Google client. The redirect URI defaults to `<SITE_URL>oauth-callback.html` and must be listed in Google Cloud Console › Credentials › that client. |
 | `GOOGLE_SIGNIN` | `off` hides the "Continue with Google" button and refuses Google sign-in. Accounts that only used Google get in with "Reset password" on the account page. Remove the variable to turn Google back on. |
 | `FIREBASE_SCRYPT_SIGNER_KEY`, `FIREBASE_SCRYPT_SALT_SEPARATOR`, `FIREBASE_SCRYPT_ROUNDS`, `FIREBASE_SCRYPT_MEM_COST` | Optional: the Firebase copy reads them from Firebase and stores them in `cu_auth.provider_settings`. They let existing passwords keep working; each password is re-hashed on the player's first sign-in. |
+| `WEBAUTHN_RP_ID`, `WEBAUTHN_ORIGINS` | Optional, for passkeys. By default the passkey domain is the host of `SITE_URL` (for example `carduniverse.app`) and the allowed origins are the `ALLOWED_ORIGINS` on that domain. Passkeys are tied to that domain: changing it later makes existing passkeys stop working. |
 | `FIREBASE_SERVICE_ACCOUNT`, `FIREBASE_SYNC` | The Firebase copy (step 4). Remove both once the switch is done. |
 
 Start the API with `npm start`. `GET /v1/health` reports its status.

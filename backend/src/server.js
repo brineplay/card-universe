@@ -3,6 +3,7 @@ const http = require('node:http');
 const { loadConfig, assertProductionConfig, applyProviderSettings, googleOn } = require('./config');
 const { Db } = require('./db');
 const { createAuthService } = require('./auth-service');
+const { createPasskeyService } = require('./passkeys');
 const { createGoogle } = require('./google');
 const { createMailer } = require('./mailer');
 const { createArenaStore } = require('./arena-store');
@@ -14,13 +15,14 @@ function build(cfg, overrides = {}) {
   const mailer = overrides.mailer || createMailer(cfg.mail);
   const google = overrides.google || createGoogle(cfg.google);
   const auth = createAuthService({ db, cfg, mailer, google });
+  const passkeys = createPasskeyService({ db, cfg, mailer, issueSession: auth.issueSession, limit: auth.limit });
   const arenaStore = createArenaStore(db);
   const events = overrides.events || createEventHub(cfg.databaseUrl);
-  const handler = createApp({ cfg, db, auth, arenaStore, events, now: overrides.now });
+  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, events, now: overrides.now });
   const server = http.createServer(handler);
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;
-  return { server, db, events, mailer, auth };
+  return { server, db, events, mailer, auth, passkeys };
 }
 
 module.exports = { build };
@@ -30,7 +32,7 @@ async function loadProviderSettings(cfg) {
   try { applyProviderSettings(cfg, (await db.authService(c => c.query('select key, value from cu_auth.provider_settings'))).rows); }
   catch (e) { console.error('Could not read sign-in settings:', e.message); }
   finally { await db.end(); }
-  console.log(`Sign-in: imported Firebase passwords ${cfg.firebaseScrypt ? 'accepted' : 'NOT configured'}; Google ${googleOn(cfg.google) ? 'on' : cfg.google.enabled === false ? 'off (GOOGLE_SIGNIN=off)' : 'off'}; email ${cfg.mail.transport}.`);
+  console.log(`Sign-in: imported Firebase passwords ${cfg.firebaseScrypt ? 'accepted' : 'NOT configured'}; Google ${googleOn(cfg.google) ? 'on' : cfg.google.enabled === false ? 'off (GOOGLE_SIGNIN=off)' : 'off'}; passkeys ${cfg.passkeys.enabled ? 'on for ' + cfg.passkeys.rpId + ' (' + cfg.passkeys.origins.join(', ') + ')' : 'off'}; email ${cfg.mail.transport}.`);
 }
 
 // Copy from Firebase while moving off it (scripts/firebase-migrate.js), run by
@@ -74,6 +76,7 @@ if (require.main === module) (async () => {
       await c.query("delete from cu_auth.rate_limits where window_start < now() - interval '1 day'");
       await c.query("delete from cu_auth.refresh_tokens where expires_at < now() - interval '30 days' or revoked_at < now() - interval '30 days'");
       await c.query("delete from cu_auth.email_tokens where expires_at < now() - interval '30 days'");
+      await c.query('delete from cu_auth.passkey_challenges where expires_at < now()');
     }),
   ]).catch(e => console.error('housekeeping failed', e.message));
   setInterval(housekeeping, 3600_000).unref();
