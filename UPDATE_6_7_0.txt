@@ -1,0 +1,29 @@
+CARD UNIVERSE 6.7.0 — DAILY REWARDS, ARENA SEASONS, PRIVATE TABLES, WEEKEND TOURNAMENTS, PROFILES AND REACTIONS
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from this branch). When it looks right, merge into main. Railway deploys the api and web services from main, and the api's pre-deploy step (node db/migrate.js) applies db/migrations/013_rewards_rooms.sql (server-paid rewards, private tables). Staging also sets ARENA_TEST_MODE=1 on the api, which adds test buttons for seasons and weekend tournaments. Never set ARENA_TEST_MODE on production.
+
+DAILY REWARDS (requested by Restik):
+- New card on the home page: claim coins once a day (UTC). Days in a row build a streak over a 7-day track: 50, 75, 100, 125, 150, 200 and 400 coins on day 7, then the track starts again. Missing a day starts again from day 1.
+- Signed-in players claim through the server copy of their save, like quests; guests claim locally. The streak is part of the save and follows the account.
+
+ARENA SEASONS:
+- Seasons are monthly and end at midnight UTC on the 1st. When a season ends, ranked players get a reward for their final tier on the Ranked tab:
+  Bronze 100 coins, Silver 250, Gold 500 and a Gold badge, Platinum 1000, the Platinum Arena table and a badge, Diamond 2000, the Diamond Arena table (plus Platinum Arena) and a badge.
+- The rewards are paid by the server once per season (it can't be claimed twice) and arrive in the save like gifts. The two arena tables are exclusive: they can't be bought and only show in Inventory once earned.
+
+PRIVATE TABLES:
+- Arena > Play > Private table: create a table for 2, 3 or 4 players in any Arena game and get a short code and a link. Friends join with the code or link, or the host invites them from Friends ("Invite to table") or from a private message (the invite shows as a card with a Join button). The host starts the match when the seats are full. Private matches don't change ranks. Tables close after an hour without a start.
+
+WEEKEND TOURNAMENTS:
+- Arena > Weekend: a free knockout cup every Saturday and Sunday at 18:00 UTC, with a different game each day. Register any time before the start (up to 32 players, at least 4 to run). The bracket draws itself at the start time; byes go to the first round.
+- Prize pool: 1000 coins or 150 per player, whichever is more. The winner gets half, the runner-up a quarter, and the two semifinalists share the rest. The winner also gets a champion badge. A player who doesn't move in time loses the match.
+
+PLAYER PROFILES:
+- Tap any player name (leaderboard, friends, search, chat, opponents, tables, brackets) to see their profile: rank and points this season, win rate, wins per game, favourite game, badges and weekend wins, with buttons to message them, add them as a friend, or invite a friend to a table.
+
+TABLE REACTIONS:
+- During an Arena match, a reaction bar sends quick emotes (GG, 👍, 😂, 😮, 😅, 🤔, 😠, 🙏). They show as a bubble by the player's name and are limited so they can't be spammed.
+
+ALSO: Arena matches can now have 3 or 4 players (private tables), and the match screen lists every opponent.
+
+FILES: daily-reward.js and daily.css (home card), cu-texture-platinum-arena.webp and cu-texture-diamond-arena.webp (exclusive tables). economy.js adds the login reward and exclusive items; arena.js/arena.html/arena.css add the new Arena screens; backend/arena/service.cjs adds tables, seasons, weekend cups and profiles; backend/src/arena-chat.js adds reactions.

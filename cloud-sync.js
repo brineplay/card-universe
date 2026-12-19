@@ -109,6 +109,8 @@ function mergeEconomy(bRaw,lRaw,rRaw){
   }
   if(typeof la.lastDay==='string'&&(!ra.lastDay||la.lastDay>ra.lastDay))ra.lastDay=la.lastDay;
  }
+ // Daily login reward: keep the most recent claim (the coins already merged above).
+ if(l.login&&typeof l.login==='object'&&typeof l.login.last==='string'&&(!m.login||!(m.login.last>=l.login.last)))m.login=l.login;
  // Endless quest: add this device's progress when both are on the same step.
  const lc=l.chain,bc=b.chain,rc=m.chain;
  if(lc&&bc&&rc&&lc.level===bc.level&&rc.level===bc.level&&Number.isSafeInteger(rc.target)){
@@ -491,7 +493,7 @@ async function giftOperation(op){
     localStorage.setItem(META,JSON.stringify({uid:u.uid,base:next,rev:result.revision,conflict:true}));needsPull=true;emit('conflict');
    }
   }
-  if(result?.received&&same(u,g))window.dispatchEvent(new CustomEvent('cu-coin-gift',{detail:{amount:result.received,name:result.name}}));
+  if(result?.received&&same(u,g))window.dispatchEvent(new CustomEvent('cu-coin-gift',{detail:{amount:result.received,name:result.name,reward:!!result.reward,items:result.owned||[]}}));
   return result;
  }finally{finish(g);if(needsPull)schedule(0)}
 }
@@ -520,7 +522,7 @@ async function pollGifts(){
 window.addEventListener('cu-coin-gift',e=>{
  if(!document.body||!e.detail)return;
  const toast=document.createElement('div');toast.setAttribute('role','status');
- toast.textContent='🪙 +'+e.detail.amount.toLocaleString()+' coins from '+(e.detail.name||'a party player');
+ toast.textContent=e.detail.reward?'🏆 '+(e.detail.name||'Arena reward')+': +'+e.detail.amount.toLocaleString()+' coins'+(e.detail.items?.length?' and '+(e.detail.items.length===1?'a new table':e.detail.items.length+' new tables'):''):'🪙 +'+e.detail.amount.toLocaleString()+' coins from '+(e.detail.name||'a party player');
  Object.assign(toast.style,{position:'fixed',top:'max(12px,env(safe-area-inset-top))',left:'50%',transform:'translateX(-50%)',maxWidth:'90vw',width:'max-content',padding:'14px 20px',border:'1px solid #eace84',borderRadius:'14px',background:'#243e30',color:'#ffe5a0',boxShadow:'0 8px 30px #0008',zIndex:99999,fontWeight:'800',pointerEvents:'none'});
  document.body.append(toast);setTimeout(()=>toast.remove(),5000);
 });
@@ -553,7 +555,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=661');
+  const B=await import('./cu-backend.js?v=670');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;

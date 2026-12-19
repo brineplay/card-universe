@@ -384,7 +384,7 @@ async function claimSeason(tx,u,p,d,now,opts){
  p.seasonClaims=bounded([...p.seasonClaims,key],24);
  if(r.badge){const b=ss+':'+r.badge;if(!p.badges.includes(b))p.badges=bounded([...p.badges,b],100)}
  tx.set(path.p(u),p);
- tx.reward(u,r.coins,r.items,'Arena season '+ss+' · '+tier,'season:'+key+':'+u);
+ tx.reward(u,r.coins,r.items,'Season '+ss+' '+tier,'season:'+key+':'+u);
  return {ok:true,season:ss,tier,coins:r.coins,items:r.items}
 }
 
@@ -434,7 +434,7 @@ async function weekendProgress(tx,t,now){
   const runner=final.a===final.winner?final.b:final.a,semis=t.rounds.length>=2?t.rounds.at(-2).map(x=>x.winner===x.a?x.b:x.a).filter(Boolean):[];
   const pay=[[final.winner,0.5,1],[runner,0.25,2],...semis.map(x=>[x,0.125,3])];
   for(const [x,share,place] of pay){if(!x)continue;const coins=Math.round(t.pool*share/10)*10;t.places[x]={place,coins};
-   tx.reward(x,coins,[],'Weekend tournament · '+(place===1?'Winner':place===2?'Runner-up':'Semifinal'),'weekend:'+t.id+':'+x)}
+   tx.reward(x,coins,[],'Weekend cup '+(place===1?'winner':place===2?'runner-up':'semifinal'),'weekend:'+t.id+':'+x)}
   let champ=await ensure(tx,final.winner);const b=t.id.slice(3)+':weekend';if(!champ.badges.includes(b))champ.badges=bounded([...champ.badges,b],100);
   champ.weekendWins=(champ.weekendWins||0)+1;champ.weekend=null;champ.weekendReg=null;tx.set(path.p(final.winner),champ)
  }

@@ -1,0 +1,21 @@
+/* 6.7 Daily reward card on the home page */
+.cu-daily{margin:14px 0;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,rgba(239,207,144,.16),rgba(255,255,255,.04));border:1px solid rgba(239,207,144,.45);color:inherit}
+.cu-daily.done{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.04)}
+.cu-daily.pop{animation:cuDailyPop .8s ease}
+@keyframes cuDailyPop{40%{transform:scale(1.02);box-shadow:0 0 0 4px rgba(239,207,144,.35)}}
+.cu-daily-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cu-daily-head strong{display:block;font-size:1.05rem}
+.cu-daily-head small{opacity:.78}
+.cu-daily-claim{border:0;border-radius:999px;padding:10px 16px;font-weight:700;background:#efcf90;color:#2a2010;cursor:pointer;white-space:nowrap;font:inherit;font-weight:700}
+.cu-daily-claim:disabled{background:rgba(255,255,255,.12);color:inherit;opacity:.8;cursor:default}
+.cu-daily-days{list-style:none;display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:12px 0 6px;padding:0}
+.cu-daily-days li{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border-radius:12px;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.08);font-size:.78rem;text-align:center}
+.cu-daily-days li b{font-size:1.15rem;line-height:1.2}
+.cu-daily-days li small{opacity:.7;font-size:.68rem}
+.cu-daily-days li.got{opacity:.55}
+.cu-daily-days li.got b::after{content:' ✓';font-size:.8rem}
+.cu-daily-days li.today{border-color:#efcf90;background:rgba(239,207,144,.2);box-shadow:0 0 0 2px rgba(239,207,144,.25)}
+.cu-daily-days li.next{border-style:dashed;border-color:rgba(239,207,144,.6)}
+.cu-daily-days li.big{background:rgba(239,207,144,.1)}
+.cu-daily-note{margin:4px 0 0;font-size:.82rem;opacity:.8}
+@media (max-width:380px){.cu-daily-days{gap:3px}.cu-daily-days li{padding:6px 0;font-size:.7rem}}
