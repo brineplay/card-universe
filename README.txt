@@ -1,3 +1,19 @@
+CARD UNIVERSE 6.4.0 — ARENA CHAT AND CURRENT MATCHES
+
+INSTALL: merge into main. Railway deploys the api and web services from main, and the api's pre-deploy step (node db/migrate.js) adds the chat table and its realtime notices (db/migrations/011_arena_live.sql). No new settings.
+
+ARENA:
+- New Live tab: "Open tables" lists players waiting for an opponent, with Join to sit down with that player (a four-player cup shows how many have joined). "Playing now" lists public tables in progress, with Watch. The list updates by itself.
+- Watching a table shows the board, whose turn it is, both players' card counts and the timer, live. Spectators never see anyone's cards. Friend matches are never listed and cannot be watched.
+- New Chat tab: one chat for everyone in the Arena.
+- Table chat under the cards during a match, shared by both players and anyone watching. It folds away, and shows a count of new messages while folded.
+- Chat safety: links, email addresses, social account names and phone numbers cannot be sent, common swear words are masked, and each player can send one message a second. The 🔇 button next to a message mutes that player on the device (Unmute all undoes it). Messages show the Arena player name, never an email, and are deleted after two days.
+
+SERVER:
+- /v1/arena/live (open and playing tables), /v1/arena/watch/<match> (spectator view without hands), /v1/arena/chat/<lobby or match> (read and send).
+- The realtime stream takes ?topics=arena,match:<id> so the lobby and spectators hear about public changes; streams without topics are unchanged.
+
+
 CARD UNIVERSE 6.3.1 — PHONE CHECK FIXES
 
 INSTALL: merge into main. Railway deploys the web and api services from main. No database change and no new settings.
