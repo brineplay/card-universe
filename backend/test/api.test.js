@@ -215,7 +215,7 @@ test('Arena shows players by their profile names, cleaned, and ranks have divisi
   const h = (await api.call('GET', '/v1/arena/history', undefined, y.accessToken)).body.rows;
   assert.equal(h[0].opponent, 'Restik the Great');
   const { rank } = require('../arena/service.cjs');
-  assert.deepEqual([985, 1035, 1100, 1260, 1600].map(rank), ['Bronze III', 'Bronze II', 'Silver III', 'Gold III', 'Diamond III']);
+  assert.deepEqual([985, 1035, 1100, 1260, 1600].map(rank), ['Bronze I', 'Bronze II', 'Silver I', 'Gold I', 'Diamond I']);
 });
 
 test('cloud save patch: only changed keys, same compare-and-swap rule', async () => {

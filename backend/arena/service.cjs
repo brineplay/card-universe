@@ -13,8 +13,8 @@ const aliasFor=u=>'Player '+codeFor(u).slice(0,6);
 // It is not the friend code, so it cannot be used to send friend requests.
 const tagFor=u=>crypto.createHash('sha256').update('cu-public:'+u).digest('hex').slice(0,12);
 const clone=x=>JSON.parse(JSON.stringify(x));
-// Ranks have three divisions each (III is the lowest); a ranked win is worth 25 points.
-const LADDER=[[1800,'Diamond I'],[1700,'Diamond II'],[1600,'Diamond III'],[1530,'Platinum I'],[1465,'Platinum II'],[1400,'Platinum III'],[1350,'Gold I'],[1300,'Gold II'],[1250,'Gold III'],[1200,'Silver I'],[1150,'Silver II'],[1100,'Silver III'],[1070,'Bronze I'],[1035,'Bronze II'],[-Infinity,'Bronze III']];
+// Ranks have three divisions each (I is the lowest, III the highest); a ranked win is worth 25 points.
+const LADDER=[[1800,'Diamond III'],[1700,'Diamond II'],[1600,'Diamond I'],[1530,'Platinum III'],[1465,'Platinum II'],[1400,'Platinum I'],[1350,'Gold III'],[1300,'Gold II'],[1250,'Gold I'],[1200,'Silver III'],[1150,'Silver II'],[1100,'Silver I'],[1070,'Bronze III'],[1035,'Bronze II'],[-Infinity,'Bronze I']];
 const rank=n=>LADDER.find(([min])=>n>=min)[1];
 // The player's own profile name, cleaned; the code-based alias is the fallback.
 const cleanName=n=>typeof n==='string'?n.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g,'').replace(/\s+/g,' ').trim().slice(0,24):'';
