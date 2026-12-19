@@ -1,18 +1,22 @@
-CARD UNIVERSE 6.6.0 — CLEAN, PROFESSIONAL LOOK
+CARD UNIVERSE 6.6.0 — UI STYLES IN THE SHOP
 
-INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from the redesign branch). When it looks right, merge into main and Railway deploys the web service. No database change and no new settings.
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from this branch). When it looks right, merge into main and Railway deploys the web service. No database change and no new settings.
 
-REDESIGN (requested by Restik):
-- One calm look on every page: graphite surfaces instead of green felt panels, thin borders, the same corner rounding everywhere, and gold used only for the main action on each screen.
-- New type: Inter, shipped with the game (no outside font service), for Latin and Cyrillic text. Other alphabets use the device's own font.
-- Home, Cards, UNO, Poker, Party, Arena, Quests, Profile, Settings, Account, Statistics, Coach Max and the admin page share the same buttons, fields, cards, lists and dialogs.
-- Bottom bar: frosted dark bar, the current tab is highlighted, and the Arena button is a flat gold circle.
-- Selected options (bots, editions, tabs) are shown with a lighter panel instead of olive gold, so the one gold button on a screen stands out.
-- Game tables, playing cards, card backs, table textures and avatars keep their look, so the table is the one colourful thing on screen.
+UI STYLES (requested by Restik):
+- The game keeps its original look by default. Nothing changes for a player who doesn't buy a style.
+- New shop category: Quests > Shop > 🎨 UI styles. Each style restyles the app on every page (home, game menus, Arena, Party, Quests, Profile, Settings, Account and the bottom bar):
+  - Graphite, 400 coins: dark graphite panels, thin borders, gold for the main button.
+  - Midnight, 600 coins: deep navy with an electric-blue accent.
+  - Royal, 800 coins: plum panels, rose-gold accent and serif headings.
+- Buying asks for confirmation like other shop items and switches the style on straight away. Owned styles are in Inventory > 🎨 UI styles, and "Use original design" switches back.
+- Styles use the Inter font, shipped with the game (Latin and Cyrillic; other alphabets use the device's font). Royal uses a serif for headings.
+- Game tables, playing cards, card backs, table textures and avatars keep their own look in every style.
+- The equipped style is part of the save, so it follows the player's account to other devices, and the phone's title bar colour follows it.
+
+FIX:
 - UNO on a wide screen: the "UNO games" banner now sits at the top, above the editions and match setup (before, it dropped below them).
-- Browser and installed-app title bar colour follows the new background.
 
-FILES: theme.css (new, loaded last on every page), inter-latin.woff2, inter-cyrillic.woff2 and INTER-LICENSE.txt (SIL Open Font License). Every page links theme.css; the service worker caches the new files.
+FILES: ui-style.js (puts the equipped style on the page before it is drawn), ui-styles.css (the styles, all scoped to an equipped style), inter-latin.woff2, inter-cyrillic.woff2 and INTER-LICENSE.txt (SIL Open Font License). economy.js adds the three ui: items and the ui equip slot; club.js adds the shop and inventory tab and previews.
 
 CARD UNIVERSE 6.5.0 — FRIEND INVITE LINKS, FINDING PLAYERS AND PRIVATE MESSAGES
 

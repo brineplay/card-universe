@@ -8,7 +8,7 @@ ASSETS.push('./favicon.ico','./settings.html','./nav.css?v=660','./nav.js?v=660'
 ASSETS.push('./poker.html','./poker.css?v=660','./poker-engine.js?v=660','./poker-wallet.js?v=660','./poker.js?v=660');
 ASSETS.push('./arena.html','./arena.css?v=660','./arena.js?v=660');
 ASSETS.push('./stats.html','./stats.css?v=660','./stats.js?v=660','./stats-admin.js?v=660');
-ASSETS.push('./theme.css?v=660','./inter-latin.woff2','./inter-cyrillic.woff2');
+ASSETS.push('./ui-style.js?v=660','./ui-styles.css?v=660','./inter-latin.woff2','./inter-cyrillic.woff2');
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
