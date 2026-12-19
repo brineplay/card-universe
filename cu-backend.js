@@ -1,0 +1,298 @@
+// Card Universe account and data client for the PostgreSQL API (replaces the
+// Firebase Auth and Firestore SDKs). Loaded on demand by cloud-sync.js.
+//
+// `A` keeps the small part of the Firebase Auth API the pages already use
+// (onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, ...), so
+// account, admin and party pages keep working with few changes.
+const CFG = window.CARD_UNIVERSE_API || {};
+const BASE = String(CFG.url || '').replace(/\/+$/, '');
+const SESSION = 'cu-auth-session-v1';
+const OAUTH = 'cu-oauth-pending-v1', OAUTH_RESULT = 'cu-oauth-result-v1';
+if (!BASE) throw Error('No Card Universe API configured.');
+
+function authError(code, message) { const e = Error(message || code); e.code = code; return e; }
+
+// ---------------------------------------------------------------------------
+// HTTP
+// ---------------------------------------------------------------------------
+async function http(method, path, body, token, { keepalive = false } = {}) {
+  let res;
+  try {
+    res = await fetch(BASE + path, {
+      method, keepalive, cache: 'no-store',
+      headers: { ...(body !== undefined ? { 'content-type': 'application/json' } : {}), ...(token ? { authorization: 'Bearer ' + token } : {}) },
+      body: body !== undefined ? JSON.stringify(body) : undefined,
+    });
+  } catch (e) { throw authError('unavailable', 'Network error. Check your connection.'); }
+  let data = null;
+  try { data = await res.json(); } catch (_) {}
+  if (!res.ok) {
+    const e = authError((data && data.code) || (res.status >= 500 ? 'unavailable' : 'unknown'), (data && data.message) || 'Request failed.');
+    e.status = res.status; throw e;
+  }
+  return data;
+}
+
+// ---------------------------------------------------------------------------
+// Session: access token in memory and storage; rotating refresh token.
+// ---------------------------------------------------------------------------
+function readSession() { try { const s = JSON.parse(localStorage.getItem(SESSION) || 'null'); return s && typeof s.refreshToken === 'string' && s.user?.uid ? s : null; } catch (_) { return null; } }
+function writeSession(s) { if (s) localStorage.setItem(SESSION, JSON.stringify(s)); else localStorage.removeItem(SESSION); }
+
+const listeners = new Set();
+let session = readSession(), ready = false, refreshing = null;
+const auth = { app: {}, currentUser: null, async authStateReady() { await readyPromise; } };
+
+function makeUser(u) {
+  return { uid: u.uid, email: u.email || null, emailVerified: !!u.emailVerified, displayName: u.displayName || null, providerData: (u.providers || []).map(providerId => ({ providerId })) };
+}
+function setUser(u, notify = true) {
+  const prev = auth.currentUser, prevUid = prev?.uid, prevVerified = prev?.emailVerified;
+  if (u && prev && prev.uid === u.uid) { Object.assign(prev, makeUser(u)); }
+  else auth.currentUser = u ? makeUser(u) : null;
+  const now = auth.currentUser;
+  if (notify && (prevUid !== now?.uid || (prev && now && prevVerified !== now.emailVerified))) emit();
+}
+function emit() { for (const fn of [...listeners]) { try { fn(auth.currentUser); } catch (e) { console.error(e); } } }
+
+function adopt(s) {
+  session = { refreshToken: s.refreshToken, accessToken: s.accessToken, expiresAt: s.expiresAt, user: s.user };
+  writeSession(session);
+  setUser(s.user);
+}
+
+function clearSession() { session = null; writeSession(null); setUser(null); }
+
+// Serialize refreshes across tabs so one rotated token is never presented twice.
+async function withLock(fn) {
+  if (navigator.locks?.request) return navigator.locks.request('cu-auth-refresh', fn);
+  return fn();
+}
+
+async function refresh(force = false) {
+  if (refreshing) return refreshing;
+  refreshing = withLock(async () => {
+    const stored = readSession();
+    if (!stored) { if (session) clearSession(); return null; }
+    const fresh = stored.accessToken && stored.expiresAt - Date.now() > 60000;
+    // Another tab may already have rotated the token while we waited for the lock.
+    if (fresh && (!force || stored.refreshToken !== session?.refreshToken)) { adopt(stored); return stored; }
+    try {
+      const s = await http('POST', '/v1/auth/refresh', { refreshToken: stored.refreshToken });
+      adopt(s); return s;
+    } catch (e) {
+      if (e.status === 401) { clearSession(); return null; }
+      throw e; // offline: keep the saved session, like Firebase does
+    }
+  }).finally(() => { refreshing = null; });
+  return refreshing;
+}
+
+async function token(force = false) {
+  if (!session) return null;
+  if (!force && session.accessToken && session.expiresAt - Date.now() > 60000) return session.accessToken;
+  const s = await refresh(force);
+  return s ? s.accessToken : null;
+}
+
+// Signed-in request with one transparent retry after a token refresh.
+async function call(method, path, body, opts) {
+  let t = await token();
+  if (!t) throw authError('unauthenticated', 'Sign in first.');
+  try { return await http(method, path, body, t, opts); }
+  catch (e) {
+    if (e.status !== 401) throw e;
+    t = await token(true);
+    if (!t) throw authError('unauthenticated', 'Sign in first.');
+    return http(method, path, body, t, opts);
+  }
+}
+
+window.addEventListener('storage', e => {
+  if (e.key !== SESSION) return;
+  const s = readSession();
+  if (!s) { session = null; setUser(null); return; }
+  session = s; setUser(s.user);
+});
+
+// ---------------------------------------------------------------------------
+// Google sign-in: authorization code + PKCE in a popup, with a same-tab
+// redirect fallback for browsers and installed apps that block popups.
+// ---------------------------------------------------------------------------
+let configPromise = null;
+const config = () => configPromise || (configPromise = http('GET', '/v1/auth/config').catch(e => { configPromise = null; throw e; }));
+const b64u = bytes => btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const randomString = n => b64u(crypto.getRandomValues(new Uint8Array(n)));
+
+async function googleUrl(state, verifier) {
+  const c = await config();
+  if (!c.google) throw authError('auth/operation-not-allowed', 'Google sign-in is not enabled.');
+  const challenge = b64u(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)));
+  const q = new URLSearchParams({ client_id: c.googleClientId, redirect_uri: c.googleRedirectUri, response_type: 'code', scope: 'openid email profile', code_challenge: challenge, code_challenge_method: 'S256', state, prompt: 'select_account' });
+  return 'https://accounts.google.com/o/oauth2/v2/auth?' + q;
+}
+
+async function finishGoogle(code, verifier) {
+  const s = await http('POST', '/v1/auth/google', { code, codeVerifier: verifier });
+  adopt(s);
+  return { user: auth.currentUser };
+}
+
+function signInWithPopup(_auth, _provider) {
+  const state = randomString(24), verifier = randomString(48);
+  // Open synchronously inside the click so the browser allows the popup.
+  const popup = window.open(new URL('oauth-callback.html#start', location.href).href, 'cu-google', 'width=480,height=640');
+  if (!popup) {
+    sessionStorage.setItem(OAUTH, JSON.stringify({ state, verifier, back: location.href }));
+    return googleUrl(state, verifier).then(url => { location.assign(url); return new Promise(() => {}); });
+  }
+  return new Promise((resolve, reject) => {
+    let done = false;
+    const finish = (fn, v) => { if (done) return; done = true; clearInterval(timer); window.removeEventListener('message', onMessage); try { popup.close(); } catch (_) {} fn(v); };
+    const onMessage = e => {
+      if (e.origin !== location.origin || e.data?.type !== 'cu-oauth' || e.data.state !== state) return;
+      if (e.data.error || !e.data.code) return finish(reject, authError('auth/popup-closed-by-user', 'Sign-in window closed. Try again, or use email.'));
+      finishGoogle(e.data.code, verifier).then(v => finish(resolve, v), err => finish(reject, err));
+    };
+    window.addEventListener('message', onMessage);
+    const timer = setInterval(() => { if (popup.closed && !done) finish(reject, authError('auth/popup-closed-by-user', 'Sign-in window closed. Try again, or use email.')); }, 600);
+    googleUrl(state, verifier).then(url => { if (!done) popup.location.replace(url); }, err => finish(reject, err));
+  });
+}
+
+// Completes a redirect-based Google sign-in when we return to the site.
+async function completeRedirect() {
+  let pending, result;
+  try { pending = JSON.parse(sessionStorage.getItem(OAUTH) || 'null'); result = JSON.parse(sessionStorage.getItem(OAUTH_RESULT) || 'null'); } catch (_) {}
+  if (!pending || !result) return;
+  sessionStorage.removeItem(OAUTH); sessionStorage.removeItem(OAUTH_RESULT);
+  if (result.state !== pending.state || !result.code) return;
+  try { await finishGoogle(result.code, pending.verifier); } catch (e) { console.warn('Google sign-in failed', e.code || e.message); }
+}
+
+// ---------------------------------------------------------------------------
+// Firebase-Auth-shaped helpers used by the existing pages.
+// ---------------------------------------------------------------------------
+class GoogleAuthProvider {}
+const A = {
+  GoogleAuthProvider,
+  onAuthStateChanged(_auth, cb) { listeners.add(cb); if (ready) queueMicrotask(() => listeners.has(cb) && cb(auth.currentUser)); return () => listeners.delete(cb); },
+  async signInWithEmailAndPassword(_auth, email, password) { adopt(await http('POST', '/v1/auth/signin', { email, password })); return { user: auth.currentUser }; },
+  async createUserWithEmailAndPassword(_auth, email, password) { adopt(await http('POST', '/v1/auth/signup', { email, password })); return { user: auth.currentUser }; },
+  async sendEmailVerification() { await call('POST', '/v1/auth/verify/send', {}); },
+  async sendPasswordResetEmail(_auth, email) { await http('POST', '/v1/auth/reset/send', { email }); },
+  async confirmPasswordReset(_auth, code, password) { await http('POST', '/v1/auth/reset/confirm', { token: code, password }); },
+  async applyActionCode(_auth, code) { await http('POST', '/v1/auth/verify/confirm', { token: code }); if (session) await refresh(true).catch(() => {}); },
+  signInWithPopup,
+  async signOut() { const s = readSession(); clearSession(); if (s) http('POST', '/v1/auth/signout', { refreshToken: s.refreshToken }).catch(() => {}); },
+  async reload() { if (session) await refresh(true); },
+  async getIdToken(_user, force) { return token(!!force); },
+  async getIdTokenResult(_user, force) {
+    const t = await token(!!force);
+    if (!t) throw authError('unauthenticated', 'Sign in first.');
+    return { token: t, claims: JSON.parse(atob(t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/'))) };
+  },
+};
+
+// ---------------------------------------------------------------------------
+// Data API
+// ---------------------------------------------------------------------------
+const snapshot = d => ({ exists: () => !!d.exists, data: () => (d.exists ? d.data : undefined), metadata: { fromCache: false, hasPendingWrites: false } });
+
+// One realtime stream per tab (fetch-based server-sent events, so the access
+// token travels in a header). Change notices carry no data; watchers re-read.
+const events = (() => {
+  const subs = new Set();
+  let ctrl = null, running = false, backoff = 1000;
+  function dispatch(ev) { for (const fn of [...subs]) { try { fn(ev); } catch (e) { console.error(e); } } }
+  async function loop() {
+    running = true;
+    while (subs.size && auth.currentUser?.emailVerified) {
+      ctrl = new AbortController();
+      try {
+        const t = await token();
+        if (!t) break;
+        const res = await fetch(BASE + '/v1/events', { headers: { authorization: 'Bearer ' + t }, signal: ctrl.signal, cache: 'no-store' });
+        if (res.status === 401) { await token(true).catch(() => {}); continue; }
+        if (!res.ok || !res.body) throw Error('stream ' + res.status);
+        const reader = res.body.getReader(), dec = new TextDecoder();
+        let buf = '';
+        for (;;) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += dec.decode(value, { stream: true });
+          let i;
+          while ((i = buf.indexOf('\n\n')) >= 0) {
+            const chunk = buf.slice(0, i); buf = buf.slice(i + 2);
+            const name = /^event: (.+)$/m.exec(chunk)?.[1], data = /^data: (.*)$/m.exec(chunk)?.[1];
+            if (!name) continue;
+            if (name === 'ready' || name === 'resync') { backoff = 1000; dispatch({ t: 'resync' }); }
+            else if (name === 'change') { try { dispatch(JSON.parse(data)); } catch (_) {} }
+          }
+        }
+      } catch (e) { if (e.name === 'AbortError' && !subs.size) break; }
+      dispatch({ t: 'offline' });
+      if (!subs.size) break;
+      await new Promise(r => setTimeout(r, backoff));
+      backoff = Math.min(backoff * 2, 30000);
+    }
+    running = false;
+  }
+  return {
+    subscribe(fn) { subs.add(fn); if (!running) loop(); return () => { subs.delete(fn); if (!subs.size) ctrl?.abort(); }; },
+    restart() { ctrl?.abort(); if (!running && subs.size) loop(); },
+  };
+})();
+
+// Firestore-onSnapshot replacement: read now, then again whenever the server
+// says this document changed (plus a slow safety poll and on reconnect).
+function watch(path, match, onNext, onError) {
+  let alive = true, inflight = false, again = false;
+  async function load() {
+    if (!alive) return;
+    if (inflight) { again = true; return; }
+    inflight = true;
+    try { const d = await call('GET', path); if (alive) onNext(snapshot(d)); }
+    catch (e) { if (alive && onError) onError(e); }
+    finally { inflight = false; if (again && alive) { again = false; load(); } }
+  }
+  const off = events.subscribe(ev => { if (ev.t === 'resync' || match(ev)) load(); });
+  const poll = setInterval(() => { if (document.visibilityState !== 'hidden') load(); }, 30000);
+  const online = () => load();
+  window.addEventListener('online', online);
+  load();
+  return () => { alive = false; off(); clearInterval(poll); window.removeEventListener('online', online); };
+}
+
+const api = {
+  base: BASE,
+  call, events, watch,
+  getSave: () => call('GET', '/v1/save'),
+  putSave: (items, expectedRevision, opts) => call('PUT', '/v1/save', { items, expectedRevision }, opts),
+  patchSave: (set, remove, expectedRevision, opts) => call('POST', '/v1/save/patch', { set, remove, expectedRevision }, opts),
+  getConfig: () => http('GET', '/v1/config'),
+  putConfig: v => call('PUT', '/v1/config', v),
+  createGiftLink: (room, seat, name) => call('POST', '/v1/gift-links', { room, seat, name }),
+  getGiftLink: id => call('GET', '/v1/gift-links/' + encodeURIComponent(id)),
+  sendGift: op => call('POST', '/v1/gifts', op),
+  claimGift: (id, expectedRevision) => call('POST', '/v1/gifts/' + encodeURIComponent(id) + '/claim', { expectedRevision }),
+  pendingGifts: () => call('GET', '/v1/gifts/pending'),
+  giftStatus: id => call('GET', '/v1/gifts/' + encodeURIComponent(id)),
+  arena: (op, data) => call('POST', '/v1/arena', { op, data }),
+  arenaHistory: () => call('GET', '/v1/arena/history'),
+};
+
+// ---------------------------------------------------------------------------
+// Start-up: restore the saved session before anyone sees a signed-out state.
+// ---------------------------------------------------------------------------
+const readyPromise = (async () => {
+  await completeRedirect();
+  if (session) {
+    setUser(session.user, false);
+    try { await refresh(false); } catch (_) { /* offline: keep the saved session */ }
+  }
+  ready = true;
+  emit();
+})();
+
+export { A, auth, api, authError };

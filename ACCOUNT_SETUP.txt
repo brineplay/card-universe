@@ -1,14 +1,16 @@
-CARD UNIVERSE 6.0.0 — AUTOMATIC ACCOUNT SYNC
+CARD UNIVERSE 6.2.0 — ACCOUNTS ON POSTGRESQL 18
 
-Keep your existing Firebase project, account-config.js and Firestore database. If the v5.5.10 firestore.rules for party gifts are already published, no new rules are needed. For a new setup, enable Email/Password and Google authentication, authorize your website domain and publish the included firestore.rules.
+Accounts, cloud saves, party coin gifts, the game policy and the Arena now run on the Card Universe API (backend/) with a PostgreSQL 18 database. Firebase is no longer used by the website. The full setup, data import and cutover steps are in backend/MIGRATION.md.
 
-Upload the update files to your repository root, replacing matching files. Open the app online, reload, and verify version 6.0.0. Sign in using your existing verified account on each device. The latest cloud save loads automatically, and changes are saved automatically; redisplaying a page or reconnecting checks the server again. The Account page offers optional Sync now and Reload cloud progress buttons.
+Website setting: account-config.js holds only the API address, for example
+  window.CARD_UNIVERSE_API = { "url": "https://api.example.com" };
+Leave it empty to run the app as guest-only.
 
-Coins, owned and equipped cosmetics, avatar, profile, quests, saved scores, language and motion/card-layout settings sync. Live match state and chat are not synced. When two devices have overlapping unsynced changes, the existing cloud save is preferred and up to six local recovery snapshots are retained on that browser; download the latest account-specific copy from Account. If a recovery copy cannot be stored, sync pauses rather than replacing local data. Recovery files are private; do not publish them in GitHub.
+What players see:
+- Signing in shows only that account's progress. Progress that was on the device before is not mixed in; it is kept as a recovery copy on the Account page.
+- Signing out saves first, then removes the account's progress from the device and starts a fresh guest profile.
+- Purchases and coins are saved within a moment of the change and again when the page is closed.
+- Two devices that change the same account are merged: coin changes from both are added up and owned items are combined.
+- Existing accounts keep their email, password and Google sign-in. Everyone signs in once after the switch.
 
-Guest mode is local and offline-capable. On sign-out, local progress remains on this device. Switching to another account does not seed it with the previous account's progress. Avoid shared devices for private data.
-
-Simulated two-device Firebase behavior and local game regressions were tested. Actual Google/Firebase sign-in and cloud access must be verified on your deployed website.
-
-
-For online party coin gifts: publish the included v5.5.10 firestore.rules if you have not published them already. v6.0.0 does not change these rules. Existing player saves do not need a migration or deletion. Both players need confirmed email accounts.
+Recovery files are private; do not publish them in GitHub. Never fix an account problem by deleting the app or clearing site data.

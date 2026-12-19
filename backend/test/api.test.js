@@ -1,0 +1,142 @@
+'use strict';
+// Data endpoints over HTTP: cloud save compare-and-swap, game policy, party
+// gifts, the Arena and the realtime change feed.
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+const { freshDatabase, adminQuery, startApi, verifiedUser } = require('./helpers');
+
+const econ = coins => ({ k: 'cu-economy-v1', v: JSON.stringify({ version: 1, coins }) });
+let database, api, ann, ben;
+test.before(async () => {
+  database = await freshDatabase();
+  api = await startApi(database);
+  ann = await verifiedUser(api, 'ann@example.test');
+  ben = await verifiedUser(api, 'ben@example.test');
+});
+test.after(async () => { await api.close(); await database.drop(); });
+
+test('cloud save: create, compare-and-swap update, stale writes rejected', async () => {
+  const t = ann.accessToken;
+  assert.deepEqual((await api.call('GET', '/v1/save', undefined, t)).body, { exists: false });
+  const c1 = await api.call('PUT', '/v1/save', { items: [econ(300)], expectedRevision: null }, t);
+  assert.equal(c1.body.revision, 1);
+  assert.equal((await api.call('PUT', '/v1/save', { items: [econ(1)], expectedRevision: null }, t)).status, 409, 'create twice');
+  const u = await api.call('PUT', '/v1/save', { items: [econ(350)], expectedRevision: 1 }, t);
+  assert.equal(u.body.revision, 2);
+  const stale = await api.call('PUT', '/v1/save', { items: [econ(999)], expectedRevision: 1 }, t);
+  assert.equal(stale.status, 409);
+  assert.equal(stale.body.code, 'cu/conflict');
+  const got = await api.call('GET', '/v1/save', undefined, t);
+  assert.deepEqual(got.body.items, [econ(350)]);
+  assert.equal(got.body.revision, 2);
+  assert.equal((await api.call('GET', '/v1/save', undefined, ben.accessToken)).body.exists, false, 'Ben cannot see Ann');
+  assert.equal((await api.call('PUT', '/v1/save', { items: [{ k: 'other', v: '1' }], expectedRevision: 2 }, t)).status, 400);
+  assert.equal((await api.call('GET', '/v1/save')).status, 401);
+});
+
+test('game policy: public read, admin-only write', async () => {
+  assert.deepEqual((await api.call('GET', '/v1/config')).body, {});
+  const body = { daily: 'relaxed', weekly: 'challenge', rewardPercent: 150, announcement: 'Welcome back!' };
+  assert.equal((await api.call('PUT', '/v1/config', body, ann.accessToken)).status, 403);
+  await adminQuery(database.adminUrl, "insert into cu.admins(email) values ('ann@example.test')");
+  const ok = await api.call('PUT', '/v1/config', body, ann.accessToken);
+  assert.equal(ok.status, 200);
+  const pub = (await api.call('GET', '/v1/config')).body;
+  assert.equal(pub.announcement, 'Welcome back!');
+  assert.equal(pub.rewardPercent, 150);
+  await adminQuery(database.adminUrl, "delete from cu.admins where email = 'ann@example.test'");
+});
+
+test('party gift over HTTP: link, send, pending, claim once, status', async () => {
+  await api.call('PUT', '/v1/save', { items: [econ(0)], expectedRevision: null }, ben.accessToken);
+  const link = (await api.call('POST', '/v1/gift-links', { room: '87654321', seat: 'seat-ben', name: 'Ben' }, ben.accessToken)).body.id;
+  const target = (await api.call('GET', '/v1/gift-links/' + link, undefined, ann.accessToken)).body;
+  assert.equal(target.name, 'Ben');
+  assert.match(target.uid, /^g_/);
+  assert.equal((await api.call('GET', '/v1/gift-links/' + link, undefined, ben.accessToken)).status, 400, 'own link');
+  const rev = (await api.call('GET', '/v1/save', undefined, ann.accessToken)).body.revision;
+  const id = ann.user.uid + '_' + crypto.randomUUID();
+  const sent = await api.call('POST', '/v1/gifts', { id, to: target.uid, amount: 50, mode: 'transfer', link, room: '87654321', seat: 'seat-ben', name: 'Ann', expectedRevision: rev }, ann.accessToken);
+  assert.equal(sent.status, 200);
+  assert.equal(JSON.parse(sent.body.items[0].v).coins, 300);
+  assert.equal((await api.call('GET', '/v1/gifts/' + encodeURIComponent(id), undefined, ann.accessToken)).body.claimed, false);
+  const pending = (await api.call('GET', '/v1/gifts/pending', undefined, ben.accessToken)).body.ids;
+  assert.deepEqual(pending, [id]);
+  const bRev = (await api.call('GET', '/v1/save', undefined, ben.accessToken)).body.revision;
+  const claimed = await api.call('POST', '/v1/gifts/' + encodeURIComponent(id) + '/claim', { expectedRevision: bRev }, ben.accessToken);
+  assert.equal(claimed.body.received, 50);
+  const twice = await api.call('POST', '/v1/gifts/' + encodeURIComponent(id) + '/claim', { expectedRevision: claimed.body.revision }, ben.accessToken);
+  assert.deepEqual(twice.body, { claimed: false });
+  assert.equal(JSON.parse((await api.call('GET', '/v1/save', undefined, ben.accessToken)).body.items[0].v).coins, 50);
+});
+
+function listen(token) {
+  const events = [];
+  const ctrl = new AbortController();
+  const ready = fetch(api.base + '/v1/events', { headers: { authorization: 'Bearer ' + token }, signal: ctrl.signal }).then(async res => {
+    assert.equal(res.status, 200);
+    const reader = res.body.getReader(); let buf = '';
+    (async () => { try { for (;;) { const { value, done } = await reader.read(); if (done) break; buf += Buffer.from(value).toString(); let i; while ((i = buf.indexOf('\n\n')) >= 0) { const chunk = buf.slice(0, i); buf = buf.slice(i + 2); const ev = /event: (\w+)/.exec(chunk)?.[1]; const data = /data: (.*)/.exec(chunk)?.[1]; if (ev) events.push({ ev, data: data ? JSON.parse(data) : null }); } } } catch {} })();
+  });
+  return { events, ready, close: () => ctrl.abort() };
+}
+const waitFor = async (fn, ms = 3000) => { const end = Date.now() + ms; while (Date.now() < end) { if (fn()) return true; await new Promise(r => setTimeout(r, 25)); } return false; };
+
+test('Arena over HTTP with realtime notifications and private views', async () => {
+  const a = listen(ann.accessToken), b = listen(ben.accessToken);
+  await Promise.all([a.ready, b.ready]);
+  await waitFor(() => a.events.some(e => e.ev === 'ready') && b.events.some(e => e.ev === 'ready'));
+  assert.equal((await api.call('POST', '/v1/arena', { op: 'init', data: {} }, ann.accessToken)).status, 200);
+  await api.call('POST', '/v1/arena', { op: 'init', data: {} }, ben.accessToken);
+  assert.equal((await api.call('POST', '/v1/arena', { op: 'queue', data: { game: 'classic', mode: 'casual' } }, ann.accessToken)).body.waiting, true);
+  assert.equal((await api.call('POST', '/v1/arena', { op: 'queue', data: { game: 'classic', mode: 'casual' } }, ben.accessToken)).body.matched, true);
+  const me = (await api.call('GET', '/v1/arena/me', undefined, ann.accessToken)).body.data;
+  assert.ok(me.active);
+  assert.ok(await waitFor(() => a.events.some(e => e.data?.t === 'view' && e.data.id === me.active)), 'Ann is told her view changed');
+  assert.ok(!a.events.some(e => e.data && e.data.u), 'events never carry the owner UID or data');
+  const va = (await api.call('GET', '/v1/arena/views/' + me.active, undefined, ann.accessToken)).body;
+  const vb = (await api.call('GET', '/v1/arena/views/' + me.active, undefined, ben.accessToken)).body;
+  assert.ok(va.exists && vb.exists);
+  const outsider = await verifiedUser(api, 'cy@example.test');
+  assert.equal((await api.call('GET', '/v1/arena/views/' + me.active, undefined, outsider.accessToken)).body.exists, false);
+  const bad = await api.call('POST', '/v1/arena', { op: 'move', data: { id: me.active, rev: 0, action: { type: 'fake' } } }, outsider.accessToken);
+  assert.equal(bad.status, 403);
+  assert.equal(bad.body.code, 'permission-denied');
+  const seat = JSON.parse(va.data.view).actor === va.data.seat ? ann : ben;
+  const other = seat === ann ? ben : ann;
+  assert.equal((await api.call('POST', '/v1/arena', { op: 'forfeit', data: { id: me.active } }, other.accessToken)).status, 200);
+  const hist = (await api.call('GET', '/v1/arena/history', undefined, seat.accessToken)).body.rows;
+  assert.equal(hist[0].outcome, 'win');
+  const season = new Date().toISOString().slice(0, 7);
+  assert.equal((await api.call('GET', '/v1/arena/scores/' + season, undefined, seat.accessToken)).body.data.wins, 1);
+  assert.equal((await api.call('POST', '/v1/arena', { op: 'x'.repeat(40) }, ann.accessToken)).status, 400);
+  a.close(); b.close();
+});
+
+test('the API asks search engines not to index it', async () => {
+  const r = await fetch(api.base + '/robots.txt');
+  assert.equal(r.status, 200);
+  assert.doesNotMatch(await r.text(), /Disallow/, 'crawlers must be able to see the noindex header');
+  const h = await fetch(api.base + '/v1/health');
+  assert.equal(h.headers.get('x-robots-tag'), 'noindex, nofollow');
+  const miss = await fetch(api.base + '/nope');
+  assert.equal(miss.headers.get('x-robots-tag'), 'noindex, nofollow');
+});
+
+test('cloud save patch: only changed keys, same compare-and-swap rule', async () => {
+  const u = await verifiedUser(api, 'patch@example.test'), t = u.accessToken;
+  const pref = v => ({ k: 'card-motion-mode', v });
+  const c = await api.call('PUT', '/v1/save', { items: [econ(500), pref('full')], expectedRevision: null }, t);
+  const p = await api.call('POST', '/v1/save/patch', { set: [econ(450)], remove: ['card-motion-mode'], expectedRevision: c.body.revision }, t);
+  assert.equal(p.status, 200);
+  const got = await api.call('GET', '/v1/save', undefined, t);
+  assert.deepEqual(got.body.items, [econ(450)]);
+  assert.equal(got.body.revision, p.body.revision);
+  const stale = await api.call('POST', '/v1/save/patch', { set: [econ(1)], remove: [], expectedRevision: c.body.revision }, t);
+  assert.equal(stale.status, 409);
+  const reset = await api.call('POST', '/v1/save/patch', { set: [], remove: ['cu-economy-v1'], expectedRevision: p.body.revision }, t);
+  assert.notEqual(reset.status, 200, 'the wallet guard still applies');
+  const junk = await api.call('POST', '/v1/save/patch', { set: [{ k: 'not-allowed', v: 'x' }], remove: [], expectedRevision: p.body.revision }, t);
+  assert.notEqual(junk.status, 200, 'the key allowlist still applies');
+});

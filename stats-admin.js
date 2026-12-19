@@ -1,6 +1,6 @@
 // Admin Statistics page: reads the counters written by stats.js. Only the verified administrator can read them.
 (()=>{'use strict';
-const $=id=>document.getElementById(id),ADMIN='brineplaychannel@gmail.com',LIVE_MS=3*60000;
+const $=id=>document.getElementById(id),LIVE_MS=3*60000;
 let sdk,epoch=0,authorized=false,range=30,metric='visitors',days=[],liveTimer=0,loading=false;
 const nf=new Intl.NumberFormat();
 const fmt=n=>Number.isFinite(n)?nf.format(Math.round(n)):'—';
@@ -24,18 +24,18 @@ function pretty(g){try{const p=window.CUEconomy?.pretty?.(g);if(p&&p!==g)return 
 function region(tz){if(!tz||tz==='unknown')return 'Unknown';const p=tz.split('/');if(p.length<2)return tz;return p[p.length-1].replace(/_/g,' ')+' · '+p[0].replace(/_/g,' ')}
 function language(l){try{return new Intl.DisplayNames(['en'],{type:'language'}).of(l)||l}catch(e){return l}}
 function ago(ms){const s=Math.max(0,Math.round((Date.now()-ms)/1000));if(s<60)return s+'s ago';const m=Math.round(s/60);if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<48)return h+' h ago';return Math.round(h/24)+' days ago'}
-const when=t=>t?.toMillis?.()||0;
+const when=t=>typeof t==='number'?t:t?.toMillis?.()||0;
+const get=path=>sdk.api.call('GET',path);
 const shortDate=ms=>ms?new Date(ms).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'2-digit'}):'—';
 
 // ---------- live ----------
 function who(d){const td=el('td',undefined,'st-who');td.append(el('span',d.name||'Guest'));if(d.account)td.append(el('span',' ✓'));return td}
 function doing(d){const td=el('td');if(d.playing)td.append(el('span','🎮 '+gameName(d.playing),'st-tag play'));else td.append(el('span',PAGES[d.page]||d.page||'—','st-tag'));return td}
 async function loadLive(g=epoch){
- const F=sdk.F,since=F.Timestamp.fromMillis(Date.now()-LIVE_MS);
- const snap=await F.getDocsFromServer(F.query(F.collection(sdk.db,'statsVisitors'),F.where('seen','>=',since),F.orderBy('seen','desc'),F.limit(300)));
+ const res=await get('/v1/stats/live?ms='+LIVE_MS),rows=res.rows||[];
  if(g!==epoch||!authorized)return;
- const rows=snap.docs.map(d=>d.data()),playingN=rows.filter(r=>r.playing&&r.playing!=='party-lobby').length;
- $('liveOnline').textContent=fmt(rows.length)+(snap.size>=300?'+':'');$('livePlaying').textContent=fmt(playingN);$('liveBrowsing').textContent=fmt(rows.length-playingN);$('liveAccounts').textContent=fmt(rows.filter(r=>r.account).length);
+ const playingN=rows.filter(r=>r.playing&&r.playing!=='party-lobby').length;
+ $('liveOnline').textContent=fmt(rows.length)+(rows.length>=300?'+':'');$('livePlaying').textContent=fmt(playingN);$('liveBrowsing').textContent=fmt(rows.length-playingN);$('liveAccounts').textContent=fmt(rows.filter(r=>r.account).length);
  const body=$('liveTable').tBodies[0];body.replaceChildren();
  for(const r of rows){const tr=el('tr');tr.append(who(r),doing(r),el('td',region(r.tz)),deviceCell(r.device),el('td',fmt(r.coins),'st-num'),el('td',ago(when(r.seen)),'st-num'));body.append(tr)}
  $('liveEmpty').hidden=rows.length>0;$('liveTable').hidden=!rows.length;
@@ -43,30 +43,20 @@ async function loadLive(g=epoch){
 }
 
 // ---------- totals ----------
-async function count(q){try{return (await sdk.F.getCountFromServer(q)).data().count}catch(e){return NaN}}
 async function loadTotals(g=epoch){
- const F=sdk.F,V=F.collection(sdk.db,'statsVisitors'),ts=ms=>F.Timestamp.fromMillis(ms),now=Date.now();
  const midnight=new Date();midnight.setUTCHours(0,0,0,0);
- const ids=['tAccounts','tVisitors','tToday','tWeek','tMonth','tNew','tReturning'];
- const values=await Promise.all([
-  count(F.collection(sdk.db,'players')),count(V),
-  count(F.query(V,F.where('seen','>=',ts(midnight.getTime())))),
-  count(F.query(V,F.where('seen','>=',ts(now-7*864e5)))),
-  count(F.query(V,F.where('seen','>=',ts(now-30*864e5)))),
-  count(F.query(V,F.where('first','>=',ts(now-7*864e5)))),
-  count(F.query(V,F.where('visits','>=',2))),
- ]);
+ const t=await get('/v1/stats/totals?midnight='+midnight.getTime());
  if(g!==epoch||!authorized)return;
- ids.forEach((id,i)=>$(id).textContent=fmt(values[i]));
- if(Number.isNaN(values[0]))status('Accounts could not be counted. Publish the Firestore rules from this update.');
+ const map={tAccounts:'accounts',tVisitors:'visitors',tToday:'today',tWeek:'week',tMonth:'month',tNew:'newWeek',tReturning:'returning'};
+ for(const [id,k] of Object.entries(map))$(id).textContent=fmt(Number(t?.[k]));
 }
 
 // ---------- range ----------
 async function loadDays(g=epoch){
- const F=sdk.F,start=new Date();start.setUTCHours(0,0,0,0);start.setUTCDate(start.getUTCDate()-(range-1));
- const snap=await F.getDocsFromServer(F.query(F.collection(sdk.db,'statsDays'),F.where(F.documentId(),'>=',dayId(start)),F.orderBy(F.documentId())));
+ const start=new Date();start.setUTCHours(0,0,0,0);start.setUTCDate(start.getUTCDate()-(range-1));
+ const res=await get('/v1/stats/days?from='+dayId(start));
  if(g!==epoch||!authorized)return;
- const byId=new Map(snap.docs.map(d=>[d.id,d.data()]));days=[];
+ const byId=new Map((res.rows||[]).map(d=>[d.id,d]));days=[];
  for(let i=0;i<range;i++){const d=new Date(start);d.setUTCDate(start.getUTCDate()+i);const id=dayId(d);days.push({id,...(byId.get(id)||{})})}
  renderRange();
 }
@@ -141,13 +131,13 @@ function renderHours(map){
 
 // ---------- recent players ----------
 async function loadRecent(g=epoch){
- const F=sdk.F,snap=await F.getDocsFromServer(F.query(F.collection(sdk.db,'statsVisitors'),F.orderBy('seen','desc'),F.limit(100)));
+ const res=await get('/v1/stats/recent'),list=res.rows||[];
  if(g!==epoch||!authorized)return;
  const body=$('recentTable').tBodies[0];body.replaceChildren();
- for(const doc of snap.docs){const r=doc.data(),tr=el('tr'),seen=when(r.seen),online=Date.now()-seen<LIVE_MS;
+ for(const r of list){const tr=el('tr'),seen=when(r.seen),online=Date.now()-seen<LIVE_MS;
   const last=el('td',online?'🟢 Online':ago(seen));if(online&&r.playing)last.append(el('small',gameName(r.playing)));
   tr.append(who(r),last,el('td',region(r.tz)),deviceCell(r.device),el('td',fmt(r.coins),'st-num'),el('td',fmt(r.visits||0),'st-num'),el('td',fmt(r.views||0),'st-num'),el('td',fmt(r.matches||0),'st-num'),el('td',shortDate(when(r.first))));body.append(tr)}
- if(!snap.size){const tr=el('tr'),td=el('td','No players recorded yet.');td.colSpan=9;tr.append(td);body.append(tr)}
+ if(!list.length){const tr=el('tr'),td=el('td','No players recorded yet.');td.colSpan=9;tr.append(td);body.append(tr)}
 }
 
 function csv(){
@@ -158,16 +148,16 @@ function csv(){
 
 async function loadAll(){
  if(!authorized||loading)return;loading=true;const g=epoch;$('stRefresh').disabled=true;status('');
- const fail=e=>{if(g===epoch)status(e?.code==='permission-denied'?'Permission denied. Publish the Firestore rules from this update, then refresh.':'Could not load statistics: '+(e?.message||e))};
+ const fail=e=>{if(g===epoch)status(e?.status===403||e?.code==='permission-denied'?'Permission denied. Only the verified administrator can read statistics.':'Could not load statistics: '+(e?.message||e))};
  try{await Promise.all([loadLive(g).catch(fail),loadTotals(g).catch(fail),loadDays(g).catch(fail),loadRecent(g).catch(fail)])}
  finally{loading=false;if(g===epoch)$('stRefresh').disabled=false}
 }
 async function identity(u){
- const g=++epoch;gate('Checking administrator…','Verifying Firebase identity.');status('');
+ const g=++epoch;gate('Checking administrator…','Verifying your account.');status('');
  if(!u){gate('Sign in required','Sign in with the authorized Google account.');return}
  try{
   const token=await sdk.A.getIdTokenResult(u,true);if(g!==epoch)return;
-  if(token.claims.email!==ADMIN||token.claims.email_verified!==true){gate('Access denied','This account is not the verified administrator.');return}
+  if(!CUCloud.isAdminClaims(token.claims)){gate('Access denied','This account is not the verified administrator.');return}
   authorized=true;$('gate').hidden=true;$('controls').hidden=false;
   await loadAll();
   clearInterval(liveTimer);liveTimer=setInterval(()=>{if(authorized&&document.visibilityState!=='hidden')loadLive().catch(()=>{})},20000);

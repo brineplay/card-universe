@@ -1,0 +1,298 @@
+'use strict';
+const crypto = require('node:crypto');
+const { HttpError, fromDatabase } = require('./errors');
+const { verifyAccessToken } = require('./tokens');
+const { dispatch } = require('../arena/service.cjs');
+
+const SMALL = 16 * 1024, SAVE = 640 * 1024;
+const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
+
+function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }) {
+  const routes = [];
+  const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
+
+  // ---- helpers -----------------------------------------------------------
+  const playerClaims = t => ({ sub: t.sub, email: t.email || null, email_verified: t.email_verified === true });
+  const need = (cond, msg = 'Invalid request.') => { if (!cond) throw new HttpError(400, 'invalid-argument', msg); };
+  const isUuid = s => typeof s === 'string' && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(s);
+  const asPlayer = (ctx, fn) => db.player(playerClaims(ctx.token), fn);
+  const configOut = r => r ? { daily: r.daily, weekly: r.weekly, rewardPercent: r.reward_percent, announcement: r.announcement, updatedAt: new Date(r.updated_at).getTime() } : {};
+  const ua = req => String(req.headers['user-agent'] || '').slice(0, 256);
+
+  // ---- accounts (replaces Firebase Auth) -----------------------------------
+  on('GET', '/v1/auth/config', 'none', () => ({
+    google: !!(cfg.google.clientId && cfg.google.clientSecret && cfg.google.redirectUri),
+    googleClientId: cfg.google.clientId || null, googleRedirectUri: cfg.google.redirectUri || null,
+    minPasswordLength: cfg.auth.minPasswordLength,
+  }));
+  on('POST', '/v1/auth/signup', 'none', ctx => auth.signUp(ctx.body, ctx.ip, ua(ctx.req)));
+  on('POST', '/v1/auth/signin', 'none', ctx => auth.signIn(ctx.body, ctx.ip, ua(ctx.req)));
+  on('POST', '/v1/auth/google', 'none', ctx => auth.signInWithGoogle(ctx.body, ctx.ip, ua(ctx.req)));
+  on('POST', '/v1/auth/refresh', 'none', ctx => auth.refresh(ctx.body, ua(ctx.req)));
+  on('POST', '/v1/auth/signout', 'none', ctx => auth.signOut(ctx.body));
+  on('POST', '/v1/auth/verify/send', 'user', ctx => auth.sendVerification(ctx.token.sub));
+  on('POST', '/v1/auth/verify/confirm', 'none', ctx => auth.confirmVerification(ctx.body));
+  on('POST', '/v1/auth/reset/send', 'none', ctx => auth.sendPasswordReset(ctx.body, ctx.ip));
+  on('POST', '/v1/auth/reset/confirm', 'none', ctx => auth.confirmPasswordReset(ctx.body, ctx.ip));
+  on('GET', '/v1/auth/me', 'user', ctx => auth.me(ctx.token.sub));
+
+  // ---- public game policy (publicConfig/game) ------------------------------
+  on('GET', '/v1/config', 'none', () => db.anon(c => c.query(
+    'select daily, weekly, reward_percent, announcement, updated_at from cu.public_config where id = $1', ['game'])
+    .then(r => configOut(r.rows[0]))));
+  on('PUT', '/v1/config', 'verified', ctx => {
+    const b = ctx.body;
+    need(['relaxed', 'balanced', 'challenge'].includes(b.daily) && ['relaxed', 'balanced', 'challenge'].includes(b.weekly)
+      && [75, 100, 125, 150].includes(b.rewardPercent) && typeof b.announcement === 'string' && b.announcement.length <= 240, 'Invalid settings.');
+    return asPlayer(ctx, c => c.query(
+      `insert into cu.public_config(id, daily, weekly, reward_percent, announcement) values ('game', $1, $2, $3, $4)
+       on conflict (id) do update set daily = excluded.daily, weekly = excluded.weekly,
+         reward_percent = excluded.reward_percent, announcement = excluded.announcement
+       returning daily, weekly, reward_percent, announcement, updated_at`,
+      [b.daily, b.weekly, b.rewardPercent, b.announcement]).then(r => configOut(r.rows[0])));
+  });
+
+  // ---- cloud save (players/{uid}) -----------------------------------------
+  on('GET', '/v1/save', 'verified', ctx => asPlayer(ctx, c => c.query(
+    'select items, revision, saved_at from cu.player_saves where uid = cu.uid()').then(r => {
+    const row = r.rows[0];
+    return row ? { exists: true, version: 1, items: row.items, revision: Number(row.revision), savedAt: new Date(row.saved_at).getTime() } : { exists: false };
+  })));
+  on('PUT', '/v1/save', 'verified', async ctx => {
+    const { items, expectedRevision } = ctx.body;
+    need(Array.isArray(items) && items.length <= 250, 'Invalid save.');
+    need(expectedRevision === null || Number.isSafeInteger(expectedRevision), 'Invalid save revision.');
+    const row = await asPlayer(ctx, c => expectedRevision === null
+      ? c.query('insert into cu.player_saves(uid, items) values (cu.uid(), $1::jsonb) returning revision, saved_at', [JSON.stringify(items)]).then(r => r.rows[0])
+      : c.query('update cu.player_saves set items = $1::jsonb where uid = cu.uid() and revision = $2 returning revision, saved_at', [JSON.stringify(items), expectedRevision]).then(r => r.rows[0]))
+      .catch(e => { if (e.code === '23505') return null; throw e; });
+    if (!row) throw new HttpError(409, 'cu/conflict', 'The cloud save changed on another device.');
+    return { revision: Number(row.revision), savedAt: new Date(row.saved_at).getTime() };
+  }, SAVE);
+  // Only the changed keys, for saves sent while the page closes (browsers cap
+  // those requests at 64 KB). Same compare-and-swap rule as PUT.
+  on('POST', '/v1/save/patch', 'verified', async ctx => {
+    const { set, remove, expectedRevision } = ctx.body;
+    need(Array.isArray(set) && set.length <= 250 && set.every(x => x && typeof x.k === 'string' && typeof x.v === 'string')
+      && Array.isArray(remove) && remove.length <= 250 && remove.every(k => typeof k === 'string')
+      && Number.isSafeInteger(expectedRevision), 'Invalid save.');
+    const row = await asPlayer(ctx, async c => {
+      const cur = (await c.query('select items, revision from cu.player_saves where uid = cu.uid() for update')).rows[0];
+      if (!cur || Number(cur.revision) !== expectedRevision) return null;
+      const items = new Map(cur.items.map(x => [x.k, x.v]));
+      for (const k of remove) items.delete(k);
+      for (const x of set) items.set(x.k, x.v);
+      const next = [...items].map(([k, v]) => ({ k, v })).sort((a, b) => a.k.localeCompare(b.k));
+      return (await c.query('update cu.player_saves set items = $1::jsonb where uid = cu.uid() and revision = $2 returning revision, saved_at',
+        [JSON.stringify(next), expectedRevision])).rows[0];
+    });
+    if (!row) throw new HttpError(409, 'cu/conflict', 'The cloud save changed on another device.');
+    return { revision: Number(row.revision), savedAt: new Date(row.saved_at).getTime() };
+  }, SAVE);
+
+  // ---- anonymous statistics (statsDays, statsVisitors) ---------------------
+  // Writes are anonymous and counted per IP in memory; reads are admin-only.
+  // Moving to the new address: the old page uploads this device's storage once and
+  // the new page takes it (db/migrations/009_handoff.sql). No sign-in needed.
+  const handoffHits = new Map();
+  setInterval(() => handoffHits.clear(), 10 * 60 * 1000).unref();
+  const handoffLimit = ctx => {
+    const n = (handoffHits.get(ctx.ip) || 0) + 1; handoffHits.set(ctx.ip, n);
+    if (n > 60) throw new HttpError(429, 'resource-exhausted', 'Too many requests. Try again in a few minutes.');
+  };
+  on('POST', '/v1/handoff', 'none', async ctx => {
+    handoffLimit(ctx);
+    const { items } = ctx.body;
+    need(Array.isArray(items) && items.length > 0 && items.length <= 500, 'Invalid progress.');
+    const id = await db.anon(c => c.query('select cu.handoff_put($1::jsonb) as id', [JSON.stringify(items)])).then(r => r.rows[0].id);
+    return { id };
+  }, 2200 * 1024);
+  on('POST', '/v1/handoff/take', 'none', async ctx => {
+    handoffLimit(ctx);
+    const { id } = ctx.body;
+    need(typeof id === 'string' && /^[0-9a-f]{64}$/.test(id), 'Invalid link.');
+    const items = await db.anon(c => c.query('select cu.handoff_take($1) as items', [id])).then(r => r.rows[0].items);
+    if (!items) throw new HttpError(404, 'cu/expired', 'This move link was already used or has expired.');
+    return { items };
+  });
+  const statsHits = new Map();
+  setInterval(() => statsHits.clear(), 10 * 60 * 1000).unref();
+  const DAY_ADD = { views: 'views', visits: 'visits', visitors: 'visitors', newVisitors: 'new_visitors', matches: 'matches', wins: 'wins' };
+  on('POST', '/v1/stats', 'none', async ctx => {
+    const n = (statsHits.get(ctx.ip) || 0) + 1; statsHits.set(ctx.ip, n);
+    if (n > 600) throw new HttpError(429, 'resource-exhausted', 'Too many statistics requests.');
+    const { kind, id, add = {}, bump = {}, set = {}, stamp = [] } = ctx.body;
+    const obj = x => x && typeof x === 'object' && !Array.isArray(x);
+    need((kind === 'statsDays' || kind === 'statsVisitors') && typeof id === 'string' && id.length <= 20
+      && obj(add) && obj(bump) && obj(set) && Array.isArray(stamp) && stamp.length <= 2
+      && Object.values(add).every(v => v === 0 || v === 1), 'Invalid statistics.');
+    const addDb = {};
+    for (const [k, v] of Object.entries(add)) {
+      const col = kind === 'statsDays' ? DAY_ADD[k] : k;
+      need(col, 'Invalid statistics.');
+      if (v) addDb[col] = v;
+    }
+    await db.anon(c => c.query('select cu.stats_record($1, $2, $3::jsonb, $4::jsonb, $5::jsonb, $6::text[])',
+      [kind, id, JSON.stringify(addDb), JSON.stringify(bump), JSON.stringify(set), stamp]));
+    return { ok: true };
+  });
+  const adminOnly = async c => {
+    if (!(await c.query('select cu.is_admin() as a')).rows[0].a) throw new HttpError(403, 'permission-denied', 'Administrator only.');
+  };
+  const visitorOut = r => ({ id: r.id, name: r.name, account: r.account, page: r.page, playing: r.playing, tz: r.tz, lang: r.lang,
+    device: r.device, app: r.app, coins: Number(r.coins), views: Number(r.views), visits: Number(r.visits), days: Number(r.days),
+    matches: Number(r.matches), seen: r.seen ? new Date(r.seen).getTime() : 0, first: r.first ? new Date(r.first).getTime() : 0 });
+  on('GET', '/v1/stats/live', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const since = Math.min(Math.max(Number(new URL(ctx.req.url, 'http://x').searchParams.get('ms')) || 180000, 10000), 86400000);
+    const r = await c.query("select * from cu.stats_visitors where seen >= now() - make_interval(secs => $1::float8 / 1000) order by seen desc limit 300", [since]);
+    return { rows: r.rows.map(visitorOut) };
+  }));
+  on('GET', '/v1/stats/recent', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const r = await c.query('select * from cu.stats_visitors where seen is not null order by seen desc limit 100');
+    return { rows: r.rows.map(visitorOut) };
+  }));
+  on('GET', '/v1/stats/totals', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const m = Number(new URL(ctx.req.url, 'http://x').searchParams.get('midnight'));
+    need(Number.isFinite(m) && m > 0, 'Invalid date.');
+    return (await c.query('select cu.stats_totals($1) as t', [new Date(m).toISOString()])).rows[0].t;
+  }));
+  on('GET', '/v1/stats/days', 'verified', ctx => asPlayer(ctx, async c => {
+    await adminOnly(c);
+    const from = new URL(ctx.req.url, 'http://x').searchParams.get('from') || '';
+    need(/^\d{4}-\d{2}-\d{2}$/.test(from), 'Invalid date.');
+    const r = await c.query("select *, to_char(day, 'YYYY-MM-DD') as id from cu.stats_days where day >= $1::date order by day limit 400", [from]);
+    return { rows: r.rows.map(d => ({ ...d.maps, id: d.id, views: Number(d.views), visits: Number(d.visits),
+      visitors: Number(d.visitors), newVisitors: Number(d.new_visitors), matches: Number(d.matches), wins: Number(d.wins) })) };
+  }));
+
+  // ---- party coin gifts (partyGiftLinks, coinGifts) -------------------------
+  on('POST', '/v1/gift-links', 'verified', async ctx => {
+    const { room, seat, name } = ctx.body;
+    need(typeof room === 'string' && /^\d{8}$/.test(room) && typeof seat === 'string' && seat.length >= 1 && seat.length <= 128, 'Invalid party.');
+    const id = crypto.randomUUID();
+    await asPlayer(ctx, c => c.query('insert into cu.party_gift_links(id, uid, room, seat, name) values ($1, cu.uid(), $2, $3, $4)',
+      [id, room, seat, String(name ?? '').slice(0, 24)]));
+    return { id };
+  });
+  on('GET', '/v1/gift-links/([0-9a-f-]{36})', 'verified', ctx => asPlayer(ctx, c => c.query(
+    'select to_ref, room, seat, name from cu.gift_link_get($1::uuid)', [ctx.params[0]]).then(r => {
+    const x = r.rows[0]; return { uid: x.to_ref, room: x.room, seat: x.seat, name: x.name };
+  })));
+  on('POST', '/v1/gifts', 'verified', ctx => {
+    const b = ctx.body;
+    need(Number.isSafeInteger(b.amount) && isUuid(b.link) && typeof b.id === 'string' && b.id.length <= 200 && typeof b.to === 'string' && b.to.length <= 64
+      && typeof b.room === 'string' && typeof b.seat === 'string' && b.seat.length <= 128 && Number.isSafeInteger(b.expectedRevision), 'Invalid gift.');
+    return asPlayer(ctx, c => c.query('select cu.gift_send($1, $2, $3, $4, $5::uuid, $6, $7, $8, $9) as r',
+      [b.id, b.to, b.amount, b.mode, b.link, b.room, b.seat, String(b.name ?? 'Player').slice(0, 24), b.expectedRevision]).then(r => r.rows[0].r));
+  });
+  on('GET', '/v1/gifts/pending', 'verified', ctx => asPlayer(ctx, c => c.query(
+    'select id from cu.coin_gifts where to_uid = cu.uid() and claimed_at is null order by created_at limit 10').then(r => ({ ids: r.rows.map(x => x.id) }))));
+  on('POST', '/v1/gifts/([^/]{1,200})/claim', 'verified', ctx => {
+    need(Number.isSafeInteger(ctx.body.expectedRevision), 'Invalid save revision.');
+    return asPlayer(ctx, c => c.query('select cu.gift_claim($1, $2) as r', [decodeURIComponent(ctx.params[0]), ctx.body.expectedRevision])
+      .then(r => r.rows[0].r || { claimed: false }));
+  });
+  on('GET', '/v1/gifts/([^/]{1,200})', 'verified', ctx => asPlayer(ctx, c => c.query(
+    'select amount, mode, created_at, claimed_at from cu.coin_gifts where id = $1 and from_uid = cu.uid()', [decodeURIComponent(ctx.params[0])]).then(r => {
+    const g = r.rows[0];
+    return g ? { exists: true, amount: g.amount, mode: g.mode, createdAt: new Date(g.created_at).getTime(), claimed: !!g.claimed_at } : { exists: false };
+  })));
+
+  // ---- Arena (replaces the 'arena' callable Cloud Function) ----------------
+  on('POST', '/v1/arena', 'verified', async ctx => {
+    const { op, data = {} } = ctx.body;
+    if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 4000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
+    try { return await dispatch(arenaStore, ctx.token.sub, op, data, now()); }
+    catch (e) {
+      if (ARENA_ERRORS[e.code]) throw new HttpError(ARENA_ERRORS[e.code], e.code, e.message);
+      console.error('Arena operation failed', op, e);
+      throw new HttpError(500, 'internal', 'Arena could not save this action. Try again.');
+    }
+  });
+  const ownDoc = (sql, params) => ctx => asPlayer(ctx, c => c.query(sql, params(ctx)).then(r => ({ exists: !!r.rows[0], data: r.rows[0]?.data ?? null })));
+  on('GET', '/v1/arena/me', 'verified', ownDoc('select data from cu.online_players where uid = cu.uid()', () => []));
+  on('GET', '/v1/arena/views/([0-9a-f-]{36})', 'verified', ownDoc('select data from cu.online_player_views where uid = cu.uid() and match_id = $1', ctx => [ctx.params[0]]));
+  on('GET', '/v1/arena/scores/(\\d{4}-\\d{2})', 'verified', ownDoc('select data from cu.online_season_scores where uid = cu.uid() and season = $1', ctx => [ctx.params[0]]));
+  on('GET', '/v1/arena/history', 'verified', ctx => asPlayer(ctx, c => c.query(
+    'select data from cu.online_history where uid = cu.uid() order by at desc limit 30').then(r => ({ rows: r.rows.map(x => x.data) }))));
+
+  // ---- realtime --------------------------------------------------------------
+  on('GET', '/v1/events', 'verified', ctx => { events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin }); return undefined; });
+
+  on('GET', '/v1/health', 'none', () => db.anon(c => c.query('select 1')).then(() => ({ ok: true })));
+
+  // ---- dispatcher ------------------------------------------------------------
+  function clientIp(req) {
+    if (cfg.trustProxy) { const f = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim(); if (f) return f.slice(0, 64); }
+    return String(req.socket.remoteAddress || 'unknown').slice(0, 64);
+  }
+
+  function readBody(req, limit) {
+    return new Promise((resolve, reject) => {
+      let size = 0; const chunks = [];
+      req.on('data', ch => { size += ch.length; if (size > limit) { reject(new HttpError(413, 'cu/too-large', 'Request is too large.')); req.destroy(); } else chunks.push(ch); });
+      req.on('end', () => {
+        if (!size) return resolve({});
+        try { const v = JSON.parse(Buffer.concat(chunks).toString('utf8')); resolve(v && typeof v === 'object' && !Array.isArray(v) ? v : {}); }
+        catch { reject(new HttpError(400, 'invalid-argument', 'Invalid JSON.')); }
+      });
+      req.on('error', reject);
+    });
+  }
+
+  function send(res, status, body, origin) {
+    const headers = { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', 'referrer-policy': 'no-referrer' };
+    if (origin) Object.assign(headers, { 'access-control-allow-origin': origin, vary: 'Origin' });
+    res.writeHead(status, headers);
+    res.end(body === undefined ? '' : JSON.stringify(body));
+  }
+
+  return async function handle(req, res) {
+    // The API is never meant for search engines.
+    res.setHeader('x-robots-tag', 'noindex, nofollow');
+    if (req.method === 'GET' && req.url === '/robots.txt') {
+      res.writeHead(200, { 'content-type': 'text/plain; charset=utf-8' });
+      return res.end('User-agent: *\nAllow: /\n'); // crawlers must reach the noindex header
+    }
+    const reqOrigin = req.headers.origin;
+    const origin = reqOrigin && cfg.allowedOrigins.includes(reqOrigin) ? reqOrigin : null;
+    if (reqOrigin && !origin) return send(res, 403, { code: 'permission-denied', message: 'Origin not allowed.' });
+    if (req.method === 'OPTIONS') {
+      res.writeHead(204, { 'access-control-allow-origin': origin || '', 'access-control-allow-methods': 'GET, POST, PUT', 'access-control-allow-headers': 'authorization, content-type', 'access-control-max-age': '600', vary: 'Origin' });
+      return res.end();
+    }
+    const url = new URL(req.url, 'http://local');
+    const r = routes.find(x => x.method === req.method && x.re.test(url.pathname));
+    if (!r) return send(res, 404, { code: 'not-found', message: 'Not found.' }, origin);
+    try {
+      const ctx = { req, res, origin, ip: clientIp(req), params: r.re.exec(url.pathname).slice(1), body: {} };
+      if (r.access !== 'none') {
+        const m = /^Bearer (.+)$/.exec(req.headers.authorization || '');
+        ctx.token = m && verifyAccessToken(m[1], { secret: cfg.auth.jwtSecret, issuer: cfg.auth.issuer, audience: cfg.auth.audience, now: now() });
+        if (!ctx.token) throw new HttpError(401, 'unauthenticated', 'Sign in first.');
+        if (r.access === 'verified' && ctx.token.email_verified !== true) throw new HttpError(403, 'auth/unverified', 'Verify your email first.');
+      }
+      if (req.method !== 'GET') {
+        if (!/^application\/json\b/.test(req.headers['content-type'] || '')) throw new HttpError(415, 'invalid-argument', 'Send JSON.');
+        ctx.body = await readBody(req, r.limit);
+      }
+      const out = await r.handler(ctx);
+      if (out !== undefined) send(res, 200, out, origin);
+    } catch (e) {
+      const h = e instanceof HttpError ? e : fromDatabase(e) || mapPg(e);
+      if (!h) { console.error(e); return send(res, 500, { code: 'internal', message: 'Something went wrong. Try again.' }, origin); }
+      send(res, h.status, { code: h.code, message: h.message, ...(h.extra || {}) }, origin);
+    }
+  };
+}
+
+function mapPg(e) {
+  if (!e || typeof e.code !== 'string') return null;
+  if (e.code === '23514' || e.code === '22P02' || e.code === '22023' || e.code === '23502') return new HttpError(400, 'invalid-argument', 'Invalid request.');
+  return null;
+}
+
+module.exports = { createApp };

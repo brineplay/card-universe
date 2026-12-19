@@ -1,5 +1,5 @@
 // Card Universe anonymous usage statistics.
-// Counts page views, visits, visitors and matches into the game's own Firestore,
+// Counts page views, visits, visitors and matches on the game's own account server,
 // and keeps a small "last seen" record per device for the admin Statistics page.
 // No email address, IP address or cookie is stored. The region is the device's time zone.
 // Players can switch it off in Settings (stored in localStorage 'cu-stats-optout').
@@ -51,34 +51,28 @@ function profileName(){try{return clean(JSON.parse(ls.get('cu-profile')||'{}').n
 function coins(){try{const n=window.CUEconomy?.state?.().coins;return Number.isSafeInteger(n)&&n>=0?n:0}catch(e){return 0}}
 
 const vid=optedOut()?null:visitorId();
-let sdk=null,lastBeat=0,lastInput=Date.now(),current='',beatTimer=0,sending=Promise.resolve();
+let lastBeat=0,lastInput=Date.now(),current='',beatTimer=0,sending=Promise.resolve();
 
-async function connection(){
- if(sdk)return sdk;
- try{const s=await window.CUCloud?.connection;if(s?.F&&s.db){sdk=s;return s}}catch(e){}
- return null;
+function endpoint(){
+ const url=String(window.CARD_UNIVERSE_API?.url||'').trim().replace(/\/+$/,'');
+ return /^https?:\/\//.test(url)?url+'/v1/stats':'';
 }
-// The only function that talks to the database. To move statistics to another backend, replace this one.
+// The only function that talks to the server (POST /v1/stats on the account server, no sign-in needed).
 //  kind: 'statsDays' (id = UTC date) or 'statsVisitors' (id = this device's random id)
-//  add:   counters to raise, {views:1}
-//  bump:  one map entry to raise by one per map, {pages:'party'} (the rules also need its name in k)
+//  add:   counters to raise by one, {views:1}
+//  bump:  one map entry to raise by one per map, {pages:'party'}
 //  set:   plain fields to overwrite
 //  stamp: fields to set to the server's time
 // Rejects when offline or refused; callers ignore that, so the game never waits on statistics.
 async function record(kind,id,{add={},bump={},set={},stamp=[]}={}){
- const s=await connection();if(!s)throw Object.assign(Error('Statistics offline'),{code:'unavailable'});
- const F=s.F,d={...set};
- for(const [k,n] of Object.entries(add))if(n)d[k]=F.increment(n);
- const maps=Object.entries(bump);if(maps.length){d.k={};for(const [m,k] of maps){d[m]={[k]:F.increment(1)};d.k[m]=k}}
- for(const k of stamp)d[k]=F.serverTimestamp();
- await F.setDoc(F.doc(s.db,kind,id),d,{merge:true});
+ const url=endpoint();if(!url)throw Object.assign(Error('Statistics offline'),{code:'unavailable'});
+ const r=await fetch(url,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({kind,id,add,bump,set,stamp}),keepalive:true,cache:'no-store',credentials:'omit'});
+ if(!r.ok)throw Object.assign(Error('Statistics refused'),{code:r.status===400?'invalid-argument':'unavailable'});
 }
 async function visitor(add={}){
  const u=window.CUCloud?.user,isNew=ls.get(NEW)==='1';
  const set={page,playing:current,tz:key(zone(),48),lang:language(),device:device(),app:!!installed(),name:profileName(),coins:coins(),account:!!(u&&u.emailVerified)};
- try{await record('statsVisitors',vid,{add,set,stamp:isNew?['seen','first']:['seen']})}
- // A missing record (never created, or removed by the admin) must be created with 'first'; an existing one must not change it.
- catch(e){if(e?.code==='permission-denied'){if(isNew)ls.del(NEW);else ls.set(NEW,'1')}throw e}
+ await record('statsVisitors',vid,{add,set,stamp:isNew?['seen','first']:['seen']});
  if(isNew)ls.del(NEW);
 }
 const day=(add,bump)=>record('statsDays',today(),{add,bump});
@@ -99,7 +93,7 @@ function pageView(){
    ls.set(LAST,String(now));lastBeat=now;
    await day(add,bump);
    if(firstToday)ls.set(DAYK,date);
-  }catch(e){/* Offline or rules not published yet: nothing is lost from the game. */}
+  }catch(e){/* Offline or no server configured: nothing is lost from the game. */}
  });
 }
 function heartbeat(force=false){

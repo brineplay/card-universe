@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) settings. The site itself is plain static files; this
+# only keeps the server code, its tests and tooling out of the published site.
+exclude:
+  - backend
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

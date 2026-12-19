@@ -15,8 +15,7 @@ function hint(){
  $('count').textContent=$('announcement').value.length+' / 240';
 }
 function fill(v){let a={...defaults,...v};for(let k of ['daily','weekly','rewardPercent']){form.elements[k].value=String(a[k]);if(!form.elements[k].value)form.elements[k].value=String(defaults[k])}$('announcement').value=typeof a.announcement==='string'?a.announcement.slice(0,240):'';hint()}
-function ref(){return sdk.F.doc(sdk.db,'publicConfig','game')}
-async function load(g=epoch){const snap=await sdk.F.getDocFromServer(ref());if(g!==epoch||!authorized)return;fill(snap.exists()?snap.data():defaults);status('Published settings loaded.')}
+async function load(g=epoch){const data=await sdk.api.getConfig();if(g!==epoch||!authorized)return;fill(data&&Object.keys(data).length?data:defaults);status('Published settings loaded.')}
 function personalReady(){return authorized&&!busy&&['saved','pending'].includes(CUCloud.state.kind)}
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
 function renderMyQuests(){
@@ -28,7 +27,7 @@ function renderMyQuests(){
  const note=$('personalSync');
  if(note){
   const k=CUCloud.state.kind;
-  note.textContent=k==='conflict'?'Device and cloud saves differ. Resolve the conflict in Account first.':k==='denied'?'Cloud access denied. Publish Firestore rules and verify your account.':k==='offline'?'Cloud unavailable. Reconnect and wait for account sync.':busy||k==='saving'?'Saving or checking your account…':ready?'Ready to save to your account.':'Checking account synchronization…';
+  note.textContent=k==='conflict'?'Device and cloud saves differ. Resolve the conflict in Account first.':k==='denied'?'Cloud access denied. Verify your account.':k==='offline'?'Cloud unavailable. Reconnect and wait for account sync.':busy||k==='saving'?'Saving or checking your account…':ready?'Ready to save to your account.':'Checking account synchronization…';
  }
  function row(parent,label,progress,reward,done,op){
   const r=el('div',undefined,'admin-q-row'),copy=el('div');
@@ -71,7 +70,7 @@ $('coinForm').onsubmit=e=>{
 };
 document.querySelectorAll('[data-amount]').forEach(b=>b.onclick=()=>{$('coinAmount').value=b.dataset.amount});
 async function identity(u){
- let g=++epoch;gate('Checking administrator…','Verifying Firebase identity.');setBusy(false);status('');
+ let g=++epoch;gate('Checking administrator…','Verifying your account.');setBusy(false);status('');
  if(!u){gate('Sign in required','Sign in with the authorized Google account.');return}
  try{
   let token=await sdk.A.getIdTokenResult(u,true);if(g!==epoch)return;
@@ -88,9 +87,9 @@ form.onsubmit=async e=>{
  e.preventDefault();if(!authorized||busy)return;let g=epoch;setBusy(true);
  try{
   let v={daily:form.elements.daily.value,weekly:form.elements.weekly.value,rewardPercent:Number(form.elements.rewardPercent.value),announcement:$('announcement').value.trim()};
-  await sdk.F.setDoc(ref(),{...v,updatedAt:sdk.F.serverTimestamp()});if(g!==epoch)return;
+  await sdk.api.putConfig(v);if(g!==epoch)return;
   localStorage.setItem('cu-public-policy-v1',JSON.stringify({checked:Date.now(),data:v}));status('Published successfully. Players receive new settings on their next refresh (up to 15 minutes cache). Quest changes take effect on the next reset.');
- }catch(e){if(g===epoch)status(e.code==='permission-denied'?'Permission denied. Publish the included v5.5 Firestore rules and verify this account.':e.message)}
+ }catch(e){if(g===epoch)status(e.code==='permission-denied'?'Permission denied. This account is not listed as an administrator on the server.':e.message)}
  finally{if(g===epoch)setBusy(false)}
 };
 window.addEventListener('cu-cloud-status',renderMyQuests);
