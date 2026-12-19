@@ -41,21 +41,32 @@ function serve() {
   });
 }
 
+let oldDir, oldUrl;
 test.before(async () => {
   database = await freshDatabase();
   const port = await new Promise(r => { const s = http.createServer().listen(0, () => { const p = s.address().port; s.close(() => r(p)); }); });
   siteUrl = `http://127.0.0.1:${port}/`;
-  api = await startApi(database, { env: { ALLOWED_ORIGINS: siteUrl.slice(0, -1), SITE_URL: siteUrl, ...FB } });
+  // The game's old address (like brineplay.github.io/card-universe/): another origin, in a subfolder.
+  oldUrl = `http://localhost:${port}/card-universe/`;
+  api = await startApi(database, { env: { ALLOWED_ORIGINS: siteUrl.slice(0, -1) + ',' + `http://localhost:${port}`, SITE_URL: siteUrl, ...FB } });
   copySite(api.base);
+  oldDir = fs.mkdtempSync(path.join(os.tmpdir(), 'cu-old-'));
+  fs.cpSync(dir, oldDir, { recursive: true });
+  fs.writeFileSync(path.join(oldDir, 'account-config.js'), `window.CARD_UNIVERSE_API=${JSON.stringify({ url: api.base, home: siteUrl })};`);
   site = null;
   await new Promise(r => { site = http.createServer((req, res) => {
-    const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-    const file = path.join(dir, p.endsWith('/') ? p + 'index.html' : p);
-    if (!file.startsWith(dir) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end(); }
+    let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    let root = dir;
+    if (String(req.headers.host).startsWith('localhost')) {
+      if (!p.startsWith('/card-universe/')) { res.writeHead(404); return res.end(); }
+      p = p.slice('/card-universe'.length); root = oldDir;
+    }
+    const file = path.join(root, p.endsWith('/') ? p + 'index.html' : p);
+    if (!file.startsWith(root) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); return res.end(); }
     res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' });
     fs.createReadStream(file).pipe(res);
   }).listen(port, '127.0.0.1', r); });
-  browser = await chromium.launch();
+  browser = await chromium.launch({ args: ['--host-resolver-rules=MAP localhost 127.0.0.1'] });
 });
 test.after(async () => {
   await browser?.close();
@@ -63,6 +74,7 @@ test.after(async () => {
   await api.close();
   await database.drop();
   fs.rmSync(dir, { recursive: true, force: true });
+  fs.rmSync(oldDir, { recursive: true, force: true });
 });
 
 async function device() {
@@ -338,6 +350,43 @@ test('a player coming from the Firebase version keeps progress made after their 
   assert.ok(owned.includes('deck-gold'), 'purchases are kept');
   assert.deepEqual(d.errors, []);
   await d.ctx.close();
+});
+
+test('moving to the new address: a guest keeps their progress, and a browser that already plays there keeps its own', async () => {
+  const d = await device();
+  // Progress on the old address, put in place before any page script runs.
+  await d.ctx.addInitScript(() => {
+    if (location.host.startsWith('localhost') && !sessionStorage.getItem('seeded')) {
+      sessionStorage.setItem('seeded', '1');
+      localStorage.setItem('cu-economy-v1', JSON.stringify({ version: 1, coins: 777, owned: ['deck-gold'] }));
+      localStorage.setItem('cu-profile', JSON.stringify({ name: 'Old Guest' }));
+      localStorage.setItem('card-universe-app-language', 'ru');
+    }
+  });
+  await d.page.goto(oldUrl + 'club.html?tab=shop');
+  await d.page.waitForURL(u => u.href.startsWith(siteUrl + 'club.html?tab=shop') && !u.hash.includes('cu-move'), { timeout: 20000 });
+  await d.page.waitForFunction(() => window.CUEconomy?.state?.().coins === 777, null, { timeout: 15000 });
+  assert.equal(await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-profile')).name), 'Old Guest');
+  assert.equal(await d.page.evaluate(() => localStorage.getItem('card-universe-app-language')), 'ru');
+  assert.ok(await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-economy-v1')).owned.includes('deck-gold')));
+  assert.equal((await adminQuery(database.adminUrl, 'select count(*)::int n from cu.handoffs')).rows[0].n, 0, 'the move code was used up');
+
+  // The same browser, with progress on both addresses: the new address keeps its own, the old one becomes a recovery copy.
+  await d.page.evaluate(() => { const e = JSON.parse(localStorage.getItem('cu-economy-v1')); e.coins = 900; localStorage.setItem('cu-economy-v1', JSON.stringify(e)); });
+  const old = await d.ctx.newPage();
+  await old.goto(oldUrl + 'index.html');
+  await old.waitForURL(u => u.href.startsWith(siteUrl + 'index.html') && !u.hash.includes('cu-move'), { timeout: 20000 });
+  await old.waitForFunction(() => window.CUEconomy?.state?.().coins === 900, null, { timeout: 15000 });
+  const rec = await old.evaluate(() => JSON.parse(localStorage.getItem('cu-cloud-recovery-v1') || '[]'));
+  assert.ok(rec.some(x => x.reason === 'moved-from-old-address' && x.items.some(i => i.k === 'cu-economy-v1' && JSON.parse(i.v).coins === 777)), JSON.stringify(rec).slice(0, 300));
+  assert.equal(await old.evaluate(() => localStorage.getItem('cu-moved-pending-v1')), null);
+
+  // Someone with nothing saved on the old address is simply sent on, keeping the page and hash.
+  const fresh = await device();
+  await fresh.page.goto(oldUrl + 'account.html#reset=abc');
+  await fresh.page.waitForURL(siteUrl + 'account.html#reset=abc', { timeout: 15000 });
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close(); await fresh.ctx.close();
 });
 
 test('Arena: two accounts are matched, each sees only their own hand, and a move goes through', async () => {

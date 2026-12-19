@@ -92,6 +92,29 @@ function createApp({ cfg, db, auth, arenaStore, events, now = () => Date.now() }
 
   // ---- anonymous statistics (statsDays, statsVisitors) ---------------------
   // Writes are anonymous and counted per IP in memory; reads are admin-only.
+  // Moving to the new address: the old page uploads this device's storage once and
+  // the new page takes it (db/migrations/009_handoff.sql). No sign-in needed.
+  const handoffHits = new Map();
+  setInterval(() => handoffHits.clear(), 10 * 60 * 1000).unref();
+  const handoffLimit = ctx => {
+    const n = (handoffHits.get(ctx.ip) || 0) + 1; handoffHits.set(ctx.ip, n);
+    if (n > 60) throw new HttpError(429, 'resource-exhausted', 'Too many requests. Try again in a few minutes.');
+  };
+  on('POST', '/v1/handoff', 'none', async ctx => {
+    handoffLimit(ctx);
+    const { items } = ctx.body;
+    need(Array.isArray(items) && items.length > 0 && items.length <= 500, 'Invalid progress.');
+    const id = await db.anon(c => c.query('select cu.handoff_put($1::jsonb) as id', [JSON.stringify(items)])).then(r => r.rows[0].id);
+    return { id };
+  }, 2200 * 1024);
+  on('POST', '/v1/handoff/take', 'none', async ctx => {
+    handoffLimit(ctx);
+    const { id } = ctx.body;
+    need(typeof id === 'string' && /^[0-9a-f]{64}$/.test(id), 'Invalid link.');
+    const items = await db.anon(c => c.query('select cu.handoff_take($1) as items', [id])).then(r => r.rows[0].items);
+    if (!items) throw new HttpError(404, 'cu/expired', 'This move link was already used or has expired.');
+    return { items };
+  });
   const statsHits = new Map();
   setInterval(() => statsHits.clear(), 10 * 60 * 1000).unref();
   const DAY_ADD = { views: 'views', visits: 'visits', visitors: 'visitors', newVisitors: 'new_visitors', matches: 'matches', wins: 'wins' };

@@ -34,6 +34,14 @@ function backup(items,owner,reason,extra){
  try{localStorage.setItem(RECOVERY,JSON.stringify(list))}
  catch(e){let err=Error('Could not keep a local recovery copy. Free browser storage and sync again.');err.code='cu/recovery';throw err}
 }
+// Progress moved from the game's old address into a browser that already had
+// progress here (move-home.js) is kept as a recovery copy, never mixed in.
+(()=>{try{const raw=localStorage.getItem('cu-moved-pending-v1');if(!raw)return;const p=JSON.parse(raw),all=Array.isArray(p?.items)?p.items:[];
+ const items=all.filter(x=>x&&typeof x.k==='string'&&typeof x.v==='string'&&allowed(x.k)).sort((x,y)=>x.k.localeCompare(y.k));
+ let owner='guest';try{owner=JSON.parse(all.find(x=>x?.k===META)?.v||'null')?.uid||'guest'}catch(_){}
+ if(items.length&&valid(items))backup(items,owner,'moved-from-old-address');
+ if(!items.length||recoveries().some(x=>x.reason==='moved-from-old-address'&&canonical(x.items)===canonical(items)))localStorage.removeItem('cu-moved-pending-v1');
+}catch(_){}})();
 let rewardBusy=false,rewardPhase='',cancelBackgroundRead=null;
 let sdk=null,user=null,working=false,ready=false,state={kind:'loading'},generation=0,initial=true,needsPull=true,unsub=null,listening=false,scheduled=null,applying=false,lastCheck=0;
 function emit(kind,detail=''){if(state.kind===kind&&state.detail===detail)return;state={kind,detail};window.dispatchEvent(new CustomEvent('cu-cloud-status',{detail:state}))}

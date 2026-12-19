@@ -96,9 +96,10 @@ The same copy runs from a computer: `FIREBASE_SERVICE_ACCOUNT="$(cat key.json)" 
 ### 5. Switch
 
 1. `FIREBASE_SYNC=follow` on the API; check the first report.
-2. Set `SITE_URL` to the live site (`https://brineplay.github.io/card-universe/`), put the API address in `account-config.js` (`window.CARD_UNIVERSE_API = { "url": "https://…" }`) and publish the site. The service worker cache version is `uno-universe-v6.2.0`, so installed apps load the new code on their next visit.
-3. Players sign in once. A device that still holds progress made after its last Firebase save keeps it: the save format and the sync record are unchanged, so it is merged like any other device.
-4. After a day or two, check the last report, then set `FIREBASE_SYNC=off` and remove `FIREBASE_SERVICE_ACCOUNT`. Keep the Firebase project as a backup until players have been checked.
+2. The game moves to its own address, carduniverse.app, served by the Railway `web` service (`www` redirects to it); the API is api.carduniverse.app. On the API set `SITE_URL=https://carduniverse.app/`; on `web` set `CU_API_URL=https://api.carduniverse.app`.
+3. Merge to `main`, which publishes GitHub Pages with `account-config.js` naming `home: "https://carduniverse.app/"`. From then on every page on the old address runs `move-home.js` first: it uploads that browser's saved data once (`POST /v1/handoff`, one-time code, one hour) and opens the same page on carduniverse.app, which takes the data before the game starts. A guest keeps their progress without signing in. A browser that already has progress on the new address keeps it, and the moved data becomes a recovery copy. If the API cannot be reached, the old address keeps working and tries again on the next visit.
+4. Players sign in once. A device that still holds progress made after its last Firebase save keeps it: the save format and the sync record are unchanged, so it is merged like any other device.
+5. After a day or two, check the last report, then set `FIREBASE_SYNC=off` and remove `FIREBASE_SERVICE_ACCOUNT`. Keep the Firebase project as a backup until players have been checked.
 
 ## Known limits
 

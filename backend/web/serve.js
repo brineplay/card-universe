@@ -37,6 +37,11 @@ function send(res, status, type, body, extra = {}) {
 
 const server = http.createServer((req, res) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'text/plain', 'Method not allowed');
+  // www.example.com -> example.com, keeping the path, so players have one address (and one set of saved data).
+  const host = String(req.headers.host || '').toLowerCase();
+  if (/^www\.[a-z0-9.-]+$/.test(host) && !host.endsWith('.railway.app')) {
+    return send(res, 301, 'text/plain', 'Moved', { location: 'https://' + host.slice(4) + req.url, 'cache-control': 'public, max-age=3600' });
+  }
   let p;
   try { p = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch { return send(res, 400, 'text/plain', 'Bad request'); }
   // No Disallow: crawlers must be able to fetch pages to see the noindex.
