@@ -12,6 +12,7 @@ async function init(){
  if(observerAttached)return;
  if(!s){waiting();return}
  ({A,F,auth,db}=s);observerAttached=true;
+ Promise.resolve(A.googleAvailable?A.googleAvailable():false).then(on=>{show('google',!!on);show('googleOr',!!on)});
  A.onAuthStateChanged(auth,u=>{sessionKnown=true;user=u;show('retryConnection',false);draw();status(u?T('Signed in.','Вход выполнен.'):T('Sign in to access your cloud profile.','Войдите в аккаунт.'))});
  runAction()
 }

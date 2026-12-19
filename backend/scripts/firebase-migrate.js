@@ -101,8 +101,14 @@ async function firebaseSync({ adminUrl, serviceAccount, mode = 'check', fetch = 
   try {
     const c = new Client({ connectionString: adminUrl });
     await c.connect();
-    try { await c.query('insert into cu_meta.firebase_sync_runs(mode, report) values ($1, $2::jsonb)', [mode, JSON.stringify(report)]); }
-    finally { await c.end(); }
+    try {
+      // How many accounts can open the admin pages (a count, never the addresses).
+      if (mode === 'import') {
+        const r = await c.query('select count(*)::int as n from cu_auth.users u join cu.admins a on a.email = u.email');
+        report.adminAccounts = r.rows[0].n;
+      }
+      await c.query('insert into cu_meta.firebase_sync_runs(mode, report) values ($1, $2::jsonb)', [mode, JSON.stringify(report)]);
+    } finally { await c.end(); }
   } catch (_) { /* the log line below still has the report */ }
   log('[firebase-sync] ' + JSON.stringify(report));
   return report;
