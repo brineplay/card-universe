@@ -1,3 +1,11 @@
+CARD UNIVERSE 6.4.1 — ARENA TAB AND RANK ORDER
+
+INSTALL: merge into main, then deploy the web and api services. No database change and no new settings.
+
+CHANGES (requested by Restik):
+- Arena has its own tab in the centre of the bottom bar, shown as a raised gold button between UNO and Party on every page. On the Arena page it is highlighted, and Party is no longer highlighted there.
+- Rank divisions count up: Bronze I is the lowest and Bronze III the highest, then Silver I to III, Gold I to III, Platinum I to III and Diamond I to III. Points per division are unchanged, and nobody's points change.
+
 CARD UNIVERSE 6.4.0 — ARENA CHAT AND CURRENT MATCHES
 
 INSTALL: merge into main. Railway deploys the api and web services from main, and the api's pre-deploy step (node db/migrate.js) adds the chat table and its realtime notices (db/migrations/011_arena_live.sql). No new settings.

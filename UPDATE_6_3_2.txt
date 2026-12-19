@@ -7,7 +7,7 @@ Arena was played by 16 simulated players in Europe (Prague, London, Berlin, Madr
 
 ARENA (reported by Restik):
 - Players are shown by their profile name instead of "Player D88EDC". The name also appears in match history, friend lists and the leaderboard. Players without a profile name still get the short code name.
-- Ranks have divisions: Bronze III, II, I, then Silver, Gold, Platinum and Diamond, each with III, II and I. The progress bar shows the next division. Before, a player below 1,000 points saw "Next rank · Bronze" while already Bronze.
+- Ranks have divisions: Bronze I, II, III, then Silver, Gold, Platinum and Diamond, each with I, II and III (I is the lowest; changed in 6.4.1). The progress bar shows the next division. Before, a player below 1,000 points saw "Next rank · Bronze" while already Bronze.
 - Your hand is sorted: Durak by value with trumps last, UNO by color then number, Go Fish by value, other games by suit then value.
 - With the original card deck, red suits (hearts and diamonds) are red and UNO cards keep their color on the cards you can play. Before, playable cards turned black and white.
 
