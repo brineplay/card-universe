@@ -1,4 +1,4 @@
-CARD UNIVERSE 6.6.0 — UI STYLES AND BUNDLES IN THE SHOP
+CARD UNIVERSE 6.6.1 — UI STYLES AND BUNDLES IN THE SHOP
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from this branch). When it looks right, merge into main and Railway deploys the web service. No database change and no new settings.
 
