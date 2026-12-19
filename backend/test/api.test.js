@@ -124,6 +124,15 @@ test('the API asks search engines not to index it', async () => {
   assert.equal(miss.headers.get('x-robots-tag'), 'noindex, nofollow');
 });
 
+test('opening the API address or its favicon is not logged as a 404', async () => {
+  const root = await fetch(api.base + '/');
+  assert.equal(root.status, 200);
+  assert.equal((await root.json()).ok, true);
+  const icon = await fetch(api.base + '/favicon.ico');
+  assert.equal(icon.status, 204);
+  assert.equal((await fetch(api.base + '/nope')).status, 404);
+});
+
 test('cloud save patch: only changed keys, same compare-and-swap rule', async () => {
   const u = await verifiedUser(api, 'patch@example.test'), t = u.accessToken;
   const pref = v => ({ k: 'card-motion-mode', v });

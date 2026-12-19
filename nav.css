@@ -42,3 +42,13 @@
 
 /* 6.1.2: keep the hero tagline clear of the card art on phones */
 @media(max-width:520px){.cu-hero-content p{max-width:78%;text-shadow:0 1px 6px #0b1d15}}
+
+/* 6.2.1: phone fixes from the full device check */
+/* Long email addresses wrap instead of pushing the whole page sideways (account, admin). */
+#identity,#who,#cuAccountState{overflow-wrap:anywhere;min-width:0}
+/* iPhone Safari zooms into any text box under 16px when it is tapped and stays zoomed. */
+@media (pointer:coarse){input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea{font-size:16px!important}}
+/* Controls that were smaller than a fingertip. */
+.pk-back{display:inline-flex;align-items:center;min-height:40px}
+.ar-soft{display:inline-block;padding:10px 4px}
+@media (pointer:coarse){#resetScore,.reset-score{min-height:32px!important;padding-inline:10px!important}#settings{min-width:40px}}

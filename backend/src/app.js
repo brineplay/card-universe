@@ -284,6 +284,12 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, events, now = () => Da
       res.writeHead(200, { 'content-type': 'text/plain; charset=utf-8' });
       return res.end('User-agent: *\nAllow: /\n'); // crawlers must reach the noindex header
     }
+    // Browsers and uptime checks that open the API's own address get a short answer instead of a 404.
+    if ((req.method === 'GET' || req.method === 'HEAD') && (req.url === '/' || req.url === '/favicon.ico')) {
+      if (req.url === '/favicon.ico') { res.writeHead(204, { 'cache-control': 'public, max-age=86400' }); return res.end(); }
+      res.writeHead(200, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' });
+      return res.end(req.method === 'HEAD' ? undefined : '{"service":"Card Universe API","ok":true}');
+    }
     const reqOrigin = req.headers.origin;
     const origin = reqOrigin && cfg.allowedOrigins.includes(reqOrigin) ? reqOrigin : null;
     if (reqOrigin && !origin) return send(res, 403, { code: 'permission-denied', message: 'Origin not allowed.' });

@@ -33,3 +33,11 @@ body.cu-coach-app{color:#f4f3e9;background:radial-gradient(ellipse at 50% 0,#224
 @media(max-width:680px){.playing .coach-bubble-card{position:sticky;top:6px;z-index:20;background:#14291f;padding:6px;border-radius:14px;box-shadow:0 3px 14px #0006}.playing .coach-bubble-card .cu-coach-portrait{width:46px;height:46px}.playing .coach-dialogue{padding:9px}.playing .coach-dialogue p{font-size:14px;line-height:1.43}.playing .coach-grid{gap:8px;margin-top:8px}.coach-options{grid-template-columns:repeat(auto-fit,minmax(105px,1fr))}}
 .coach-solitaire-hint{outline:3px solid #f9d47b!important;outline-offset:3px!important;box-shadow:0 0 13px #efc668aa!important;z-index:3}.coach-solo-bar{flex-wrap:wrap}.coach-solo-bar .cu-coach-link{flex:1}
 .coach-glossary{margin-top:12px;border-top:1px solid #45634f;padding-top:8px}.coach-glossary summary{cursor:pointer;font-weight:700;color:#e8d39d}.coach-glossary p{font-size:13px;color:#d5e1d3;margin:6px 0}
+
+/* 6.2.1: phones held upright keep your hand and choices at the bottom of the screen during practice. */
+@media (max-width:700px) and (orientation:portrait){
+.coach-hand-dock{position:sticky;bottom:0;z-index:30;margin:12px -8px 0;padding:8px 10px calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,#152a20,#0c1813);border:1px solid #f0d49838;border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -12px 28px #000a}
+.cu-dock-visible .coach-hand-dock{bottom:calc(var(--cu-nav-height,70px) + env(safe-area-inset-bottom,0px))}
+.coach-hand-dock h3{margin:0 0 6px}
+.coach-hand-dock .coach-options:empty{display:none}
+}

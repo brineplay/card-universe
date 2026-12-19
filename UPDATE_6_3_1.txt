@@ -1,0 +1,16 @@
+CARD UNIVERSE 6.3.1 — PHONE CHECK FIXES
+
+INSTALL: merge into main. Railway deploys the web and api services from main. No database change and no new settings.
+
+WHAT WAS CHECKED:
+Every screen and every game mode (8 card games, 11 UNO editions, 7 party games, poker, solitaire, Coach Max lessons, friend games, Arena, shop, quests, profile, settings, account, admin, statistics) on iPhone SE, iPhone 15, iPhone 15 Pro Max (Safari engine), Galaxy S24, Galaxy S9+, Pixel 7 (Chrome engine), phones held sideways and desktop Chrome and Safari, against a local copy of the Railway setup (API and PostgreSQL 18). Sign-up, email verification, sign-in, wrong password, password reset, sign-out, guest progress carried into a new account, a purchase saved when the page is left at once, admin coins, announcements and statistics were run on an iPhone. No script errors were found on any screen.
+
+PHONES:
+- Your hand and the action buttons now stay at the bottom of the screen in every game when a phone is held upright, and a new game scrolls the table into view. Before, the hand started below the screen in every game, so players scrolled down to see their cards and up to see the table on each turn. Desktop, tablets and phones held sideways are unchanged.
+- Long email addresses on the Account and Admin pages wrap onto a second line. Before, they pushed the whole page sideways and cut off the bottom menu.
+- Tapping a text box (email, password, names, room code, search) no longer zooms the page in on iPhone.
+- Larger touch areas for the poker "Cards" back link, "Reset score", the UNO settings button and the Arena "Private parties still work" link.
+
+SITE AND SERVER:
+- The game has a favicon (browser tab icon). Browsers asked for /favicon.ico on every visit and got "not found".
+- Opening the API address itself, or its favicon, answers instead of logging "not found".
