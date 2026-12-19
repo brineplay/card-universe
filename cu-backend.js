@@ -397,6 +397,8 @@ const api = {
   arena: (op, data) => call('POST', '/v1/arena', { op, data }),
   arenaHistory: () => call('GET', '/v1/arena/history'),
   arenaChat: (room, text) => call('POST', '/v1/arena/chat/' + encodeURIComponent(room), { text }),
+  findPlayers: q => call('GET', '/v1/arena/players?q=' + encodeURIComponent(q)),
+  sendMessage: (tag, text) => call('POST', '/v1/dm/' + encodeURIComponent(tag), { text }),
 };
 
 // ---------------------------------------------------------------------------

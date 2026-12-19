@@ -1,3 +1,27 @@
+CARD UNIVERSE 6.5.0 — FRIEND INVITE LINKS, FINDING PLAYERS AND PRIVATE MESSAGES
+
+INSTALL: merge into main. Railway deploys the api and web services from main, and the api's pre-deploy step (node db/migrate.js) adds the new tables and their realtime notices (db/migrations/012_friends_messages.sql). No new settings.
+
+FRIENDS (requested by Restik):
+- Invite a friend: Arena > Friends shows your invite link, a QR code of it and a short 6-character code. Share link opens the phone's share sheet (or copies the link), Copy link copies it.
+- The other person only opens the link or scans the QR code, then taps Accept. They don't type anything. If they are not signed in yet, the invitation waits until they sign in and come back to Arena.
+- The short code works too: type it in "Have a code?" (a pasted link also works there).
+- The link and code last 7 days. New link replaces them, and the old ones stop working.
+- Find players: search by profile name, then Message or Add friend. Add friend sends a request they accept, as before. If they already asked you, it accepts their request.
+- The 12-character friend code still works and still sends a request.
+
+PRIVATE MESSAGES (requested by Restik):
+- New Messages tab with a count of unread messages. Search a name to start a conversation, or tap Message next to a friend, a friend request, or ✉️ next to someone in Arena chat.
+- Messages arrive live. A conversation shows whether you are friends and has Add friend (or Accept) and Block.
+- Same safety rules as Arena chat: no links, email addresses, social accounts or phone numbers, swear words masked, one message a second. Players can start conversations with at most 30 new people a day (friends don't count). Messages are kept for 30 days.
+- "Who can message me": Everyone (the default) or Friends only.
+- Block: removes them from your friends, drops their requests and invitations, and stops their messages and friend requests. They are not told. Blocked players are listed under Friends > Blocked players, with Unblock.
+
+SERVER:
+- New Arena operations: friendLink, friendLinkInfo, acceptFriendLink, block, unblock, dmSetting; friendRequest also takes a player tag.
+- /v1/arena/players?q=<name> (search, 30 a minute), /v1/dm (conversations), /v1/dm/<tag> (read a conversation, which marks it read, and send).
+- Players are addressed by the public tag Arena chat already used, never by account id or email. Wrong invite codes are limited to 20 an hour per player.
+
 CARD UNIVERSE 6.4.1 — ARENA TAB AND RANK ORDER
 
 INSTALL: merge into main, then deploy the web and api services. No database change and no new settings.
