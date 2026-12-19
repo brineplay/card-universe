@@ -19,3 +19,14 @@
 @media(hover:hover) and (pointer:fine){#hand[data-hand-layout=fan]>.card.legal:hover,#friendHand[data-hand-layout=fan]>.fcard.legal:hover{z-index:1000;transform:translateY(-6px)!important}}
 @media(max-width:365px){.hand-layout-bar{gap:4px}.hand-layout-bar button{padding-inline:6px;gap:3px}.hand-layout-bar svg{width:13px;height:13px}.hand-layout-bar .hand-layout-options{gap:1px}.hand-layout-bar{letter-spacing:0}}
 #hand[data-hand-layout]~.hand-hint{display:none!important}
+
+/* 6.2.1: phones held upright keep the hand and its buttons at the bottom of the screen (hand-layout.js groups them). */
+@media (max-width:700px) and (orientation:portrait){
+.cu-hand-dock{position:sticky;bottom:0;z-index:30;margin:10px -6px 0;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,#152a20,#0c1813);border:1px solid #f0d49838;border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -12px 28px #000a}
+.cu-dock-visible .cu-hand-dock{bottom:calc(var(--cu-nav-height,70px) + env(safe-area-inset-bottom,0px))}
+.cu-hand-dock>.hand-heading,.cu-hand-dock>.hand-head{margin:0 0 6px!important}
+.cu-hand-dock>.actions,.cu-hand-dock>#choices{margin-top:8px;margin-bottom:0}
+.cu-hand-dock>.actions:empty,.cu-hand-dock>#choices:empty{display:none}
+.cu-hand-dock+.activity,.cu-hand-dock~details{margin-top:14px}
+}
+@media (max-width:700px) and (orientation:portrait){.cu-hand-docked .party-app .chat-open{bottom:calc(var(--cu-hand-dock-h,0px) + 12px)}.cu-hand-docked .party-app .reaction-dock{bottom:calc(var(--cu-hand-dock-h,0px) + 86px)}.cu-hand-docked .cu-coach-notice{bottom:calc(var(--cu-hand-dock-h,0px) + 12px)}}
