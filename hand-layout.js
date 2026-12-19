@@ -15,9 +15,9 @@ function dock(){if(!hand||!bar)return;const parent=hand.parentElement;if(!parent
 const items=Array.from(parent.children).filter(e=>e===hand||e.matches('.hand-heading,.hand-head,.hand-hint,#choices,.actions'));if(items.length<2)return;
 const d=document.createElement('div');d.className='cu-hand-dock';items[0].before(d);d.append(...items);d.before(bar);bar.after(note);
 const root=document.documentElement,board=parent.querySelector(':scope>.cu-table-surface,:scope>.party-board,:scope>.board');let shown=false;
-const sync=()=>{const h=phone.matches&&parent.offsetHeight?d.offsetHeight:0;root.style.setProperty('--cu-hand-dock-h',h+'px');root.classList.toggle('cu-hand-docked',h>0);
+const sync=()=>{const top=d.getBoundingClientRect().top,h=phone.matches&&parent.offsetHeight&&top>innerHeight*.35&&top<innerHeight?Math.round(innerHeight-top):0;root.style.setProperty('--cu-hand-dock-h',h+'px');root.classList.toggle('cu-hand-docked',h>0);
  const now=parent.offsetHeight>0;if(now&&!shown&&phone.matches&&board){const top=board.getBoundingClientRect().top+scrollY-8;if(scrollY<top)requestAnimationFrame(()=>window.scrollTo({top,behavior:'smooth'}))}shown=now};
 if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(sync);ro.observe(d);ro.observe(parent)}else window.addEventListener('resize',sync);
-phone.addEventListener&&phone.addEventListener('change',sync);sync()}
+let raf=0;window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;sync()})},{passive:true});window.addEventListener('resize',sync);phone.addEventListener&&phone.addEventListener('change',sync);sync()}
 window.addEventListener('cu-cloud-applied',()=>{let m=localStorage.getItem(KEY);mode=valid.includes(m)?m:'row';refresh()});window.CardHand={refresh,select,get:()=>mode};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();

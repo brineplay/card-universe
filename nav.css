@@ -51,4 +51,4 @@
 /* Controls that were smaller than a fingertip. */
 .pk-back{display:inline-flex;align-items:center;min-height:40px}
 .ar-soft{display:inline-block;padding:10px 4px}
-@media (pointer:coarse){.reset-score{min-height:32px!important;padding-inline:10px!important}#settings{min-width:40px}}
+@media (pointer:coarse){#resetScore,.reset-score{min-height:32px!important;padding-inline:10px!important}#settings{min-width:40px}}
