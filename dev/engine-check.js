@@ -17,3 +17,5 @@ console.log('exercises',total,'fails',fails.length);
 let games=0,errs=[],limits=0;const cards=s=>JSON.stringify(s).length;
 for(const [id] of E.catalog)for(let n=2;n<=6;n++){if(!E.compatible(id,n))continue;for(let t=0;t<6;t++){try{let s=E.create(id,n),g=0;while(s.phase!=='end'&&g++<20000){const a=E.botAction(s,s.actor);if(!a||!E.apply(s,s.actor,a)){errs.push(id+'/'+n+' stuck rev '+s.rev);break}}if(s.reason==='round limit')limits++;games++}catch(e){errs.push(id+'/'+n+' '+e.message)}}}
 console.log('bot games',games,'round-limit draws',limits,'errors',errs.length,errs.slice(0,5));
+// Coach Max practice drills: every answer legal and best by exact search or seeded playouts (dev/coach-drills-verify.cjs).
+{const V=require('./coach-drills-verify.cjs'),c=V.load(ROOT),r=V.verifyAll(c),bad=r.filter(x=>!x.ok),tags=Object.keys(c.CUMastery.TAGS).filter(t=>r.filter(x=>x.ok&&x.tag===t).length<2);console.log('practice drills',r.length,'verified',r.length-bad.length,'tags with <2 drills',tags.length,bad.length?JSON.stringify(bad.map(x=>[x.id,x.problems])):'');if(bad.length||tags.length)process.exitCode=1}
