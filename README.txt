@@ -1,3 +1,26 @@
+CARD UNIVERSE 6.8.0 — EASIER NAVIGATION AND A FIRST-TIME APP TOUR
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). When it looks right, merge into main. No database change and no new settings.
+
+EASIER NAVIGATION (requested by Restik):
+- Bottom bar: five tabs instead of seven: Home, Play, Arena (the big middle button), Quests and Profile. Quests shows a red number when a quest reward is ready to claim.
+- Play: every game page (card games, UNO, poker, lessons, play with friends) has a bar at the top that jumps between Card games, UNO, Poker, Solitaire, With friends and Learn.
+- Phones: tapping a game opens its match setup as a sheet from the bottom (opponents, variant, Start) instead of scrolling down below the game list. Swipe it down, tap outside or tap ✕ to close it. Desktop keeps the setup beside the list.
+- Shorter pages on phones:
+  - Home: one "Play" grid with every game (Card games, UNO, Arena, Poker, Solitaire, Learn); a smaller banner; the daily reward folds up once claimed.
+  - Card games and UNO: compact game list without the big banner.
+  - Quests: Daily, Weekly and Endless tabs instead of one long page. A finished quest shows Claim, an unfinished one shows Play.
+  - Arena: all nine sections fit in a grid at the top (no sideways scrolling), with a smaller season card.
+  - Poker and lessons: smaller headers and a tighter lesson list.
+
+APP TOUR:
+- The first time a player opens the game, a short guided tour points out each part of the app: the Play grid, the Play tab and its game bar, playing with friends, Arena, daily rewards, quests, coins, the club (shop, avatar, inventory) and the profile. "Not now" or "Skip tour" closes it.
+- Seen once is seen everywhere: the tour is remembered on the device (it stays even after signing out) and in the save, so it follows the account to other devices.
+- Profile > Settings > App tour shows it again.
+
+FILES: app-ux.js and app-ux.css (bottom bar layout, game bar, setup sheet, compact phone layouts), tour.js and tour.css (the app tour). nav.js has the new tabs and the quest badge; club.js adds the quest tabs; economy.js and cloud-sync.js remember the tour in the save; daily-reward files are now cached for offline play.
+
+
 CARD UNIVERSE 6.7.0 — DAILY REWARDS, ARENA SEASONS, PRIVATE TABLES, WEEKEND TOURNAMENTS, PROFILES AND REACTIONS
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from this branch). When it looks right, merge into main. Railway deploys the api and web services from main, and the api's pre-deploy step (node db/migrate.js) applies db/migrations/013_rewards_rooms.sql (server-paid rewards, private tables). Staging also sets ARENA_TEST_MODE=1 on the api, which adds test buttons for seasons and weekend tournaments. Never set ARENA_TEST_MODE on production.

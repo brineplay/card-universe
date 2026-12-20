@@ -408,6 +408,10 @@ function claim(period,id){return claimRewardLocal({type:'quest',period,id}).ok}
 // builds a streak; the reward grows over a 7-day cycle (day 7 is the big one),
 // then the cycle starts again while the streak keeps counting. Missing a day
 // resets the streak to day 1.
+// 6.8 App tour: remembered in the save (so it follows the account) as well as
+// on the device (tour.js keeps its own device flag that sign-out never clears).
+function tourDone(s=read()){return !!(s&&s.tour&&typeof s.tour.done==='string')}
+function markTour(){const s=state();if(tourDone(s))return;s.tour={v:1,done:new Date().toISOString()};write(s)}
 const LOGIN_REWARDS=[50,75,100,125,150,200,400];
 function loginInfo(s=state()){
  const today=day(),yesterday=new Date(Date.parse(today+'T00:00:00Z')-86400000).toISOString().slice(0,10),l=s.login&&typeof s.login==='object'?s.login:{};
@@ -450,7 +454,7 @@ function bundleMissing(s,b){return b.items.filter(i=>byId[i]&&!owns(s,i))}
 function bundlePrice(s,b){return Math.round(bundleMissing(s,b).reduce((n,i)=>n+byId[i].price,0)*BUNDLE_OFF/10)*10}
 function buyBundle(bid){let s=state(),b=bundles.find(x=>x.id===bid);if(!b)return false;let missing=bundleMissing(s,b),price=bundlePrice(s,b);if(s.coins<price)return false;let oldOwned={};for(const i of missing){const m='owned:'+byId[i].kind;if(!(m in oldOwned))oldOwned[m]=achValue(s,m)}s.coins-=price;for(const i of missing)s.owned.push(i);Object.assign(s.equip,b.equip);const a=missing.length?achEvent(s,{kind:'purchase',oldOwned}):null;write(s);if(a)achNotify(a);return true}
 function equip(kind,id){let s=state();if(id!=='original'&&!owns(s,(kind==='back'?'deck':kind)+':'+id))return false;if(!['deck','back','table','frame','ui'].includes(kind))return false;s.equip[kind]=id;write(s);return true}function saveAvatar(a){let s=state();for(let k of Object.keys(parts))if(!owns(s,'part:'+k+':'+a[k]))return false;s.avatar={...a};write(s);return true}function questText(q){let name=q.game?' '+pretty(q.game):'';return q.metric==='matchesOrWin'?T('Finish '+q.target+' matches or win 1','Завершите '+q.target+' игр или выиграйте 1'):q.metric==='matches'?T('Finish '+q.target+name+(q.target===1?' match':' matches'),'Завершите '+q.target+' игр'+name):q.metric==='wins'?T('Win '+q.target+(q.target===1?' match':' matches'),'Выиграйте '+q.target+' игр'):T('Play '+q.target+' different game types','Сыграйте в '+q.target+' разных игр')}
-window.CUEconomy={loginInfo,LOGIN_REWARDS,Achievements,prepareRewardClaim,claimRewardLocal,recoverRewardReceipts,notifyReward:achNotify,KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,read,state,owns,buy,equip,uiStyles,bundles,bundlePrice,bundleMissing,buyBundle,saveAvatar,record,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange};})();
+window.CUEconomy={tourDone,markTour,loginInfo,LOGIN_REWARDS,Achievements,prepareRewardClaim,claimRewardLocal,recoverRewardReceipts,notifyReward:achNotify,KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,read,state,owns,buy,equip,uiStyles,bundles,bundlePrice,bundleMissing,buyBundle,saveAvatar,record,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange};})();
 
 // Ask the browser once to keep this site's storage, so saved progress is not cleared when the device runs low on space.
 (()=>{try{if(!navigator.storage?.persist||localStorage.getItem('cu-storage-persist'))return;const ask=()=>{try{if(localStorage.getItem('cu-storage-persist'))return;localStorage.setItem('cu-storage-persist','1');navigator.storage.persisted().then(p=>p||navigator.storage.persist()).catch(()=>{})}catch(_){}};window.addEventListener('cu-economy-change',ask,{once:true})}catch(_){}})();
