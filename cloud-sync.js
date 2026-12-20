@@ -104,7 +104,7 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  if(la?.counts&&ra?.counts&&typeof ra.counts==='object'){
   const bc=ba?.counts||{};
   for(const k of Object.keys(la.counts)){
-   if(k==='winStreak'||k.startsWith('streak:')||k==='activeDays'||k==='puzzleStreak')ra.counts[k]=Math.max(mergeNum(ra.counts[k]),mergeNum(la.counts[k]));
+   if(k==='winStreak'||k.startsWith('streak:')||k==='activeDays'||k==='puzzleStreak'||k.startsWith('club'))ra.counts[k]=Math.max(mergeNum(ra.counts[k]),mergeNum(la.counts[k]));
    else ra.counts[k]=mergeAdd(ra.counts[k],la.counts[k],bc[k]);
   }
   if(typeof la.lastDay==='string'&&(!ra.lastDay||la.lastDay>ra.lastDay))ra.lastDay=la.lastDay;

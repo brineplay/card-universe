@@ -163,7 +163,7 @@ for(const [metric,targets,name,rn,icon] of [['passLevels',[1,5,10,20,35,50,75,10
 const clubSet=achSet('clubs','journey','🛡️','Club spirit','Дух клуба',[{metric:'clubQuest',target:5},{metric:'clubQuest',target:15},{metric:'clubPodium',target:1}]);
 for(const [metric,targets,name,rn,icon] of [['clubJoin',[1],'Team player','Командный игрок','🤝'],['clubQuest',[1,5,15,30,60,100],'Club quest hero','Герой клуба','⚑'],['clubPodium',[1,3,10],'Club podium','Клуб на пьедестале','🏆']])achBatch(clubSet,metric,targets,name,rn,icon);
 const ACH_IDS=Object.fromEntries(ACH_BADGES.map(b=>[b.id,b])),ACH_SET_IDS=Object.fromEntries(ACH_SETS.map(x=>[x.id,x]));
-const ACH_JOINED=new Set(['puzzleSolve','puzzleExpert','puzzleClean','passComplete','clubJoin','clubQuest','clubPodium','matches','wins','winStreak','activeDays','dailyClaim','weeklyClaim','chainComplete',...ACH_SKILLS.map(a=>a[0]),...ACH_GROUPS.flatMap(a=>['match:'+a[0],'win:'+a[0],'streak:'+a[0]])]);
+const ACH_JOINED=new Set(['puzzleSolve','puzzleExpert','puzzleClean','passComplete','matches','wins','winStreak','activeDays','dailyClaim','weeklyClaim','chainComplete',...ACH_SKILLS.map(a=>a[0]),...ACH_GROUPS.flatMap(a=>['match:'+a[0],'win:'+a[0],'streak:'+a[0]])]);
 function achNumber(n){return Number.isSafeInteger(n)&&n>=0?Math.min(n,1000000000):0}
 function achIncrement(a,metric,n=1){a.counts[metric]=achNumber(a.counts[metric])+n}
 function achRound(a,e){
