@@ -73,7 +73,7 @@ function drawGame(){
  if(done){
   if(mode==='practice'&&!practiceRecorded){practiceRecorded=true;W.practice(t);refreshWallet()}
   let r=$('pkResult');r.replaceChildren(el('h2','',v.winners.includes(0)?'Hand won!':'Hand complete'),el('p','pk-result-line',mode==='chips'?'Returned to wallet: ◉ '+fmt(t.stacks[0]):'Practice chips: ◉ '+fmt(t.stacks[0])),el('p','',v.ranks?.[0]?('Your best hand: '+P.names[v.ranks[0][0]]):'You can review the rules before your next hand.'));
-  let buttons=el('div','pk-result-actions');buttons.append(button('Lobby',()=>showTab('play')),button(mode==='practice'?'New practice hand':'Choose next table',()=>{if(mode==='practice')free(false);else showTab('play')},'pk-gold'));r.append(buttons);if(mode==='practice'&&!t.lesson&&window.CUCoachAnalyzer){CUCoachAnalyzer.end({won:v.winners.includes(0)});CUCoachAnalyzer.offer(buttons)}
+  let buttons=el('div','pk-result-actions');buttons.append(button('Lobby',()=>showTab('play')),button(mode==='practice'?'New practice hand':'Choose next table',()=>{if(mode==='practice')free(false);else showTab('play')},'pk-gold'));r.append(buttons);{let tear=el('div','cu-tear-slot');r.append(tear);window.CUCosmetics?.tearAce?.(tear)}if(mode==='practice'&&!t.lesson&&window.CUCoachAnalyzer){CUCoachAnalyzer.end({won:v.winners.includes(0)});CUCoachAnalyzer.offer(buttons)}
  }
 }
 $('pkAbandon').onclick=async()=>{let w=W.wallet();if(!w.active||!confirm('Fold and leave this hand? Unused chips return to your poker wallet.'))return;await save({action:'leave',tableId:w.active.id,rev:w.active.table.rev})};
