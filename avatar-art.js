@@ -1,4 +1,4 @@
-/* Card Universe portrait renderer (7.2 lifelike pass).
+/* Card Universe portrait renderer (7.1.2 lifelike pass).
    One SVG per avatar, drawn like a studio portrait: a soft key light from the upper left, warm shadows,
    blurred background, eyes with lids and irises, strand-by-strand hair and brows, and fabric shading.
    The catalog is unchanged: every part index keeps its meaning, so every avatar players own or bought still
