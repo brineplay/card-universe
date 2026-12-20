@@ -14,6 +14,7 @@ ASSETS.push('./home-hub.js?v=711','./home-hub.css?v=711');
 ASSETS.push('./puzzles.html','./puzzles.css?v=711','./puzzles.js?v=711','./puzzle-solver.js?v=711','./puzzle-coach.js?v=711','./puzzle-bank.js?v=711');
 ASSETS.push('./clubs.html','./clubs.js?v=711','./clubs.css?v=711','./club-emblem.js?v=711','./admin-clubs.js?v=711');
 ASSETS.push('./review.html','./review.js?v=711','./review.css?v=711','./coach-analyzer.js?v=711');
+ASSETS.push('./ace-tear.js?v=711','./ace-tear.css?v=711');
 ASSETS.push('./coach-hints.js?v=711','./coach-adapt.js?v=711','./coach-drills.js?v=711','./coach-academy.js?v=711','./coach-academy.css?v=711');
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
