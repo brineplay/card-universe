@@ -70,11 +70,15 @@
     } catch (e) {}
     return x;
   }
-  // On pages that load the engine, a game is available only when its module registered.
+  // On pages that load the game modules, a game is available only when its module registered.
+  // Pages that load the engine for other reasons (the library uses it for the classic bots) but
+  // no game modules still list every game, since its tile only links to the game page.
   function available(id) {
     if (!META.has(id)) return false;
     const E = root.PartyEngine;
-    if (E && typeof E.register === "function") return !!(E.module && E.module(id));
+    if (E && typeof E.register === "function" && E.module) {
+      for (const k of META.keys()) if (E.module(k)) return !!E.module(id);
+    }
     return true;
   }
   function list(opts = {}) {
