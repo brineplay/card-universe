@@ -1,0 +1,595 @@
+@ru
+1409	После дикой карты выберите зелёный — у вас две зелёные карты для следующих ходов.
+1410	Выбирайте цели обдуманно. Держите несколько карт одного цвета для «Накопления». Обычные действия «Пропуск», «Реверс», «Возьми две» и «Дикая карта» тоже действуют.
+1411	Выберите дикую карту «Вместе», чтобы связать себя и Макса.
+1412	Выберите подходящее действие, которое дважды запускает автомат для следующего игрока.
+1413	Выберите дикую карту, которая заставляет конкретного игрока взять две карты.
+1414	Соберите больше всех комплектов из четырёх карт одного достоинства.
+1415	Считайте картинки внимательно: в отличие от блэкджека, король даёт только четыре. Туз может стать из 11 единицей, чтобы не было перебора.
+1416	Считайте картинки по-русски
+1417	Тёмная сторона: возьми пять
+1418	«Возьми пять» тёмной стороны совпадает с текущим цветом и заставляет следующего игрока взять пять карт.
+1419	Объявите марьяж
+1420	Отбейтесь, не тратя козырь
+1421	Сбросить 8♣
+1422	Сбросить 9♣
+1423	Сбросьте карту
+1424	Сбросьте весь цвет
+1425	«Сбросить все» убирает карты подходящего цвета; «Пропустить всех» даёт ещё один ход. «Дикий реверс +4» меняет направление, «Цветная рулетка» заставляет брать до выбранного цвета. Следите за числом карт и берегите сильные карты добора для защиты.
+1426	Сброс для напарника
+1427	Колода делится между игроками. Каждый открывает верхнюю карту; старшая забирает банк. Туз — старший.
+1428	Взятие / автомат
+1429	Возьмите карту из колоды. Если она подходит, можно сыграть её или пропустить; иначе ход переходит дальше.
+1430	Действие «Возьми одну»
+1431	Взять неизвестную карту из колоды
+1432	Берите, когда ничего не подходит
+1433	«Вместе» связывает двух игроков: следующий добор любого из них делится, затем связь пропадает.
+1434	Каждая черва — 1 очко, дама пик — 13. На первой взятке по возможности избегайте штрафных карт. Если взять все 26 очков, остальные игроки получат по 26 (выстрел в луну).
+1435	Наберите больше всех очков за раунд в этом быстром варианте на троих.
+1436	Пустой столбец
+1437	Избавьтесь от пяти карт в упрощённой версии.
+1438	Избавьтесь от пяти карт в этой компактной версии.
+1439	Избавьтесь от карт раньше соперников. Эта цифровая версия имитирует автомат.
+1440	Избавьтесь от карт, выкладывая наборы и последовательности.
+1441	Избавьтесь от карт, используя гибкие совпадения по цвету.
+1442	Первым избавьтесь от карт, чтобы выиграть раунд.
+1443	Избавьтесь от карт первым или останьтесь последним невыбывшим игроком.
+1444	Избавьтесь от карт в быстрой версии только с одиночными картами.
+1445	Избавьтесь от карт в этом цифровом варианте 101.
+1446	Штрафы складываются равными или большими; 25 карт — и вы выбываете. 7 меняет руки, 0 передаёт руки по кругу, «Сбросить все» убирает цвет, «Пропустить всех» даёт ещё ход. «Дикий обмен», «Цель +2» и «Пропуск двух» добавляют хаоса.
+1447	Даже младший козырь бьёт некозырного туза. Старшая карта другой масти его не побьёт.
+1448	Все карты дикие; избавьтесь от карт.
+1449	Продолжите ряд масти
+1450	Продолжите масть вверх или вниз ровно на одно достоинство. Пас — только если нет хода. Последний игрок с картами проигрывает.
+1451	Заполните пустой столбец
+1452	Закончите раунд с наименьшим числом штрафных очков.
+1453	Завершите комплект
+1454	Побеждает тот, у кого первым не осталось карт.
+1455	Начало первой взятки
+1456	По пять карт каждому в общей тренировке. Совпадайте достоинством или мастью со сбросом.
+1457	По пять карт каждому. Совпадайте цветом, числом или символом; в маленькой колоде меньше чисел.
+1458	По пять карт каждому. Используйте совпадения по цвету и числу; значений чисел меньше.
+1459	«Флип» переворачивает все руки, колоду и сброс на другую сторону. Светлая сторона: «Возьми одну»; тёмная: «Возьми пять», «Пропустить всех» и «Дикая цветная рулетка». Дикие карты выбирают цвет, когда нужно.
+1460	Ходите в масть и не берите взятку
+1461	Ходите в масть, даже если есть козырь
+1462	Базы собираются от туза до короля одной масти. В раскладке карты кладутся по убыванию с чередованием цветов; можно переносить целую упорядоченную открытую последовательность. Пустой столбец заполняет только король или последовательность с короля.
+1463	В одиночной версии четыре игрока; общие игры поддерживают четыре или шесть. Напарники сидят друг напротив друга. Совпадайте цветом, числом или символом.
+1464	Четыре игрока, по 13 карт. Сидящие напротив — напарники. Перед игрой заказывают 0–13 взяток. По возможности ходите в масть; пики — козыри.
+1465	Четыре игрока, по 13 карт. Первым ходит двойка треф. По возможности ходите в масть; взятку берёт старшая карта масти хода. С червей нельзя ходить, пока они не «сломаны», если только у вас не одни червы.
+1466	Наберите как можно ближе к 21, не переходя. Только очки — без денег и ставок.
+1467	Подойдите ближе всех к 21 без перебора в этом многопользовательском варианте только на очки.
+1468	Избавьтесь от карт, выстраивая ряды мастей.
+1469	Избавьтесь от карт; последний игрок с картами проигрывает.
+1470	Избавьтесь от карт, называя достоинство — честно или блефуя.
+1471	Зелёная 2
+1472	Зелёная 3
+1473	Зелёная 3 · красная флекс
+1474	База червей
+1475	Помогите напарнику
+1476	Закрытая карта 1
+1477	Закрытая карта 2
+1478	Закрытая карта 3
+1479	Самое старшее уже сыгранное достоинство
+1480	«Ещё» — взять карту, «Хватит» — оставить сумму. Игроки сравнивают очки; при ничьей побеждает 21 с двух первых карт. Если перебор у всех — ничья.
+1481	«Ещё» — взять карту; «Хватит» — сохранить сумму. Больше 21 — перебор. Раунд выигрывает ближайшая сумма без перебора.
+1482	«Удар дважды» дважды запускает имитацию автомата для цели. «Дикая атака» запускает его; «Сбросить все» убирает карты подходящего цвета. «Пропуск» и «Реверс» влияют на очерёдность.
+1483	«Удар дважды» дважды запускает имитацию автомата. В тренировке число карт случайно.
+1484	Я атаковал 8♥. Червы не козыри; козыри — пики. Какая карта бьёт её той же мастью?
+1485	Я атаковал 9♦. Вы ещё не отбивались. Переведите атаку вместо того, чтобы покрывать.
+1486	Я сыграл красную 4. Какое подходящее действие переворачивает все карты на другую сторону?
+1487	Если у игрока есть такие карты, заберите все и спрашивайте снова. Иначе возьмите из колоды; если взятая карта совпала с запросом — продолжайте, иначе ходит следующий. Четыре карты одного достоинства убираются как комплект.
+1488	Цвет красный. Какое действие заставит Макса взять одну карту и пропустить ход?
+1489	Цвет красный. Какая карта заставит Макса пропустить следующий ход?
+1490	Это первая взятка, и у вас 2♣. Начните раунд с неё.
+1491	J♦ ровно на одно достоинство выше 10♦. Можно также продолжить вниз картой 8♦.
+1492	Держите дикую карту, пока не понадобится сменить цвет. В одиночной игре говорите UNO; в тренировке это делается автоматически.
+1493	Берегите восьмёрку на случай неудобной масти. Выбирайте масть, которой у вас несколько.
+1494	Берегите силу для карты, которую иначе не сыграть. Обычный ход по цвету заряд не тратит.
+1495	Выложите правильную последовательность
+1496	Ходите A♦
+1497	Ходите K♥ и объявите марьяж
+1498	Ходите Q♥ без объявления
+1499	Если после первой взятки пойти с короля или дамы как с марьяжа, червы становятся козырями и дают 100 очков.
+1500	Младшие карты помогают не брать ненужные взятки. В этом быстром варианте нет начальной передачи карт.
+1501	Скажите правду
+1502	Совпадите или смените масть
+1503	Совпадите с текущим цветом или числом
+1504	Макс заявляет шестёрку. Все четыре шестёрки у вас в руке. Что делать?
+1505	Карты Макса закрыты. Можно выбрать любую; ни одна не известна заранее. Нажмите на закрытую карту.
+1506	У Макса всего две карты. Какое действие пропустит Макса вместо обычного хода?
+1507	Макс пошёл 10♣. У вас 3♣, K♣ и Q♠. Какая карта в масть и младше хода?
+1508	Макс пошёл J♥. Червей у вас нет. Сыграйте пику, чтобы попробовать взять взятку.
+1509	Макс пошёл J♥. У вас 2♥, K♠, 9♣. Какую нужно сыграть?
+1510	Возьмите не меньше взяток, чем общий заказ команды.
+1511	Выложить 4♥ 5♥ 6♥
+1512	Выложить 4♥ 5♥ 9♣
+1513	Выкладывайте три карты одного достоинства или три подряд одной масти; добавляйте подходящие карты к выложенным комбинациям. Незаконченный ход завершите сбросом одной карты.
+1514	нет тёмной карты
+1515	Переложите все 52 карты на четыре базы по мастям.
+1516	В уроке нет козыря
+1517	За раз кладётся одна карта рубашкой вверх. Заявляемое достоинство идёт по кругу от 2 до туза.
+1518	Пустой столбец может заполнить только король или правильная стопка, начинающаяся с короля.
+1519	Открывая девятку, вы получаете больше вариантов; следите за заблокированными достоинствами и играйте карты, которые освобождают вашу руку.
+1520	Продержитесь дольше соперников или избавьтесь от карт в этом особом сборном варианте.
+1521	«Сброс напарника» убирает карту подходящего цвета из руки напарника, если она есть. Это помогает всей команде.
+1522	Пас без объявления
+1523	Пас — единственный возможный ответ. Когда все остальные спасуют, предыдущий ведущий начинает новую серию.
+1524	Вытяните одну закрытую карту у следующего игрока. Если получилась пара того же цвета и достоинства, обе карты уходят; иначе оставьте её.
+1525	Розовая 3
+1526	Обычная дикая карта
+@uk
+1409	Після дикої карти виберіть зелений — у вас дві зелені карти для наступних ходів.
+1410	Вибирайте цілі обдумано. Тримайте кілька карт одного кольору для «Накопичення». Звичайні дії «Пропуск», «Реверс», «Візьми дві» та «Дика карта» теж діють.
+1411	Виберіть дику карту «Разом», щоб пов'язати себе й Макса.
+1412	Виберіть відповідну дію, яка двічі запускає автомат для наступного гравця.
+1413	Виберіть дику карту, яка змушує конкретного гравця взяти дві карти.
+1414	Зберіть найбільше комплектів із чотирьох карт одного значення.
+1415	Рахуйте фігури уважно: на відміну від блекджеку, король дає лише чотири. Туз може стати з 11 одиницею, щоб не було перебору.
+1416	Рахуйте фігури по-російськи
+1417	Темний бік: візьми п'ять
+1418	«Візьми п'ять» темного боку збігається з поточним кольором і змушує наступного гравця взяти п'ять карт.
+1419	Оголосіть мар'яж
+1420	Відбийтеся, не витрачаючи козир
+1421	Скинути 8♣
+1422	Скинути 9♣
+1423	Скиньте карту
+1424	Скиньте весь колір
+1425	«Скинути все» прибирає карти відповідного кольору; «Пропустити всіх» дає ще один хід. «Дикий реверс +4» змінює напрямок, «Кольорова рулетка» змушує брати до вибраного кольору. Стежте за кількістю карт і бережіть сильні карти добору для захисту.
+1426	Скидання для напарника
+1427	Колода ділиться між гравцями. Кожен відкриває верхню карту; найстарша забирає банк. Туз — найстарший.
+1428	Добір / автомат
+1429	Візьміть карту з колоди. Якщо вона підходить, можна зіграти її або пропустити; інакше хід переходить далі.
+1430	Дія «Візьми одну»
+1431	Взяти невідому карту з колоди
+1432	Беріть, коли нічого не підходить
+1433	«Разом» пов'язує двох гравців: наступний добір будь-кого з них ділиться, потім зв'язок зникає.
+1434	Кожна чирва — 1 очко, дама пік — 13. На першій взятці за можливості уникайте штрафних карт. Якщо взяти всі 26 очок, інші гравці отримають по 26 (постріл у місяць).
+1435	Наберіть найбільше очок за раунд у цьому швидкому варіанті на трьох.
+1436	Порожній стовпець
+1437	Позбудьтеся п'яти карт у спрощеній версії.
+1438	Позбудьтеся п'яти карт у цій компактній версії.
+1439	Позбудьтеся карт раніше за суперників. Ця цифрова версія імітує автомат.
+1440	Позбудьтеся карт, викладаючи набори й послідовності.
+1441	Позбудьтеся карт, використовуючи гнучкі збіги за кольором.
+1442	Першим позбудьтеся карт, щоб виграти раунд.
+1443	Позбудьтеся карт першим або залишіться останнім гравцем, який не вибув.
+1444	Позбудьтеся карт у швидкій версії лише з одиночними картами.
+1445	Позбудьтеся карт у цьому цифровому варіанті 101.
+1446	Штрафи складаються рівними або більшими; 25 карт — і ви вибуваєте. 7 міняє руки, 0 передає руки по колу, «Скинути все» прибирає колір, «Пропустити всіх» дає ще хід. «Дикий обмін», «Ціль +2» і «Пропуск двох» додають хаосу.
+1447	Навіть молодший козир б'є некозирного туза. Старша карта іншої масті його не поб'є.
+1448	Усі карти дикі; позбудьтеся карт.
+1449	Продовжте ряд масті
+1450	Продовжте масть угору або вниз рівно на одне значення. Пас — лише якщо немає ходу. Останній гравець із картами програє.
+1451	Заповніть порожній стовпець
+1452	Завершіть раунд із найменшою кількістю штрафних очок.
+1453	Завершіть комплект
+1454	Перемагає той, у кого першим не залишилося карт.
+1455	Початок першої взятки
+1456	По п'ять карт кожному в спільному тренуванні. Збігайтеся значенням або мастю зі скиданням.
+1457	По п'ять карт кожному. Збігайтеся кольором, числом або символом; у маленькій колоді менше чисел.
+1458	По п'ять карт кожному. Використовуйте збіги за кольором і числом; значень чисел менше.
+1459	«Фліп» перевертає всі руки, колоду і скидання на інший бік. Світлий бік: «Візьми одну»; темний: «Візьми п'ять», «Пропустити всіх» і «Дика кольорова рулетка». Дикі карти вибирають колір, коли потрібно.
+1460	Ходіть у масть і не беріть взятку
+1461	Ходіть у масть, навіть якщо є козир
+1462	Бази збираються від туза до короля однієї масті. У розкладці карти кладуться за спаданням із чергуванням кольорів; можна переносити цілу впорядковану відкриту послідовність. Порожній стовпець заповнює лише король або послідовність із короля.
+1463	В одиночній версії чотири гравці; спільні ігри підтримують чотири або шість. Напарники сидять один навпроти одного. Збігайтеся кольором, числом або символом.
+1464	Чотири гравці, по 13 карт. Ті, хто сидить навпроти, — напарники. Перед грою замовляють 0–13 взяток. За можливості ходіть у масть; піки — козирі.
+1465	Чотири гравці, по 13 карт. Першою ходить двійка треф. За можливості ходіть у масть; взятку бере найстарша карта масті ходу. Із чирви не можна ходити, поки її не «зламано», якщо тільки у вас не сама чирва.
+1466	Наберіть якомога ближче до 21, не перевищуючи. Лише очки — без грошей і ставок.
+1467	Підійдіть найближче до 21 без перебору в цьому багатокористувацькому варіанті лише на очки.
+1468	Позбудьтеся карт, вибудовуючи ряди мастей.
+1469	Позбудьтеся карт; останній гравець із картами програє.
+1470	Позбудьтеся карт, називаючи значення — чесно або блефуючи.
+1471	Зелена 2
+1472	Зелена 3
+1473	Зелена 3 · червона флекс
+1474	База чирви
+1475	Допоможіть напарнику
+1476	Закрита карта 1
+1477	Закрита карта 2
+1478	Закрита карта 3
+1479	Найстарше вже зігране значення
+1480	«Ще» — взяти карту, «Досить» — залишити суму. Гравці порівнюють очки; за нічиєї перемагає 21 із двох перших карт. Якщо перебір у всіх — нічия.
+1481	«Ще» — взяти карту; «Досить» — зберегти суму. Більше 21 — перебір. Раунд виграє найближча сума без перебору.
+1482	«Удар двічі» двічі запускає імітацію автомата для цілі. «Дика атака» запускає його; «Скинути все» прибирає карти відповідного кольору. «Пропуск» і «Реверс» впливають на черговість.
+1483	«Удар двічі» двічі запускає імітацію автомата. У тренуванні кількість карт випадкова.
+1484	Я атакував 8♥. Чирва не козир; козирі — піки. Яка карта б'є її тією самою мастю?
+1485	Я атакував 9♦. Ви ще не відбивалися. Переведіть атаку замість того, щоб покривати.
+1486	Я зіграв червону 4. Яка відповідна дія перевертає всі карти на інший бік?
+1487	Якщо в гравця є такі карти, заберіть усі й питайте знову. Інакше візьміть із колоди; якщо взята карта збіглася із запитом — продовжуйте, інакше ходить наступний. Чотири карти одного значення прибираються як комплект.
+1488	Колір червоний. Яка дія змусить Макса взяти одну карту й пропустити хід?
+1489	Колір червоний. Яка карта змусить Макса пропустити наступний хід?
+1490	Це перша взятка, і у вас 2♣. Почніть раунд із неї.
+1491	J♦ рівно на одне значення вища за 10♦. Можна також продовжити вниз картою 8♦.
+1492	Тримайте дику карту, поки не знадобиться змінити колір. В одиночній грі кажіть UNO; у тренуванні це робиться автоматично.
+1493	Бережіть вісімку на випадок незручної масті. Вибирайте масть, якої у вас кілька.
+1494	Бережіть силу для карти, яку інакше не зіграти. Звичайний хід за кольором заряд не витрачає.
+1495	Викладіть правильну послідовність
+1496	Ходіть A♦
+1497	Ходіть K♥ і оголосіть мар'яж
+1498	Ходіть Q♥ без оголошення
+1499	Якщо після першої взятки піти з короля або дами як із мар'яжу, чирва стає козирем і дає 100 очок.
+1500	Молодші карти допомагають не брати непотрібні взятки. У цьому швидкому варіанті немає початкової передачі карт.
+1501	Скажіть правду
+1502	Збіжіться або змініть масть
+1503	Збіжіться з поточним кольором або числом
+1504	Макс заявляє шістку. Усі чотири шістки у вас у руці. Що робити?
+1505	Карти Макса закриті. Можна вибрати будь-яку; жодна не відома заздалегідь. Натисніть на закриту карту.
+1506	У Макса лише дві карти. Яка дія пропустить Макса замість звичайного ходу?
+1507	Макс пішов 10♣. У вас 3♣, K♣ і Q♠. Яка карта в масть і молодша за хід?
+1508	Макс пішов J♥. Чирви у вас немає. Зіграйте піку, щоб спробувати взяти взятку.
+1509	Макс пішов J♥. У вас 2♥, K♠, 9♣. Яку потрібно зіграти?
+1510	Візьміть не менше взяток, ніж спільне замовлення команди.
+1511	Викласти 4♥ 5♥ 6♥
+1512	Викласти 4♥ 5♥ 9♣
+1513	Викладайте три карти одного значення або три поспіль однієї масті; додавайте відповідні карти до викладених комбінацій. Незавершений хід закінчіть скиданням однієї карти.
+1514	немає темної карти
+1515	Перекладіть усі 52 карти на чотири бази за мастями.
+1516	В уроці немає козиря
+1517	За раз кладеться одна карта сорочкою догори. Заявлене значення йде по колу від 2 до туза.
+1518	Порожній стовпець може заповнити лише король або правильний стос, що починається з короля.
+1519	Відкриваючи дев'ятку, ви отримуєте більше варіантів; стежте за заблокованими значеннями і грайте карти, які звільняють вашу руку.
+1520	Протримайтеся довше за суперників або позбудьтеся карт у цьому особливому збірному варіанті.
+1521	«Скидання напарника» прибирає карту відповідного кольору з руки напарника, якщо вона є. Це допомагає всій команді.
+1522	Пас без оголошення
+1523	Пас — єдина можлива відповідь. Коли всі інші спасують, попередній ведучий починає нову серію.
+1524	Витягніть одну закриту карту в наступного гравця. Якщо вийшла пара того самого кольору і значення, обидві карти зникають; інакше залиште її.
+1525	Рожева 3
+1526	Звичайна дика карта
+@es
+1409	Elige verde después de jugar el comodín; tienes dos cartas verdes para seguir.
+1410	Elige objetivos con cuidado. Guarda varias cartas de un color para Acumular. Las acciones normales de Salto, Reversa, Roba Dos y Comodín también se aplican.
+1411	Elige el comodín Juntos para enlazarte con Max.
+1412	Elige la acción coincidente que activa el lanzador dos veces para el siguiente jugador.
+1413	Elige el comodín que obliga a un jugador concreto a robar dos cartas.
+1414	Reúne más grupos de cuatro cartas del mismo valor que nadie.
+1415	Cuenta las figuras con cuidado; a diferencia del Blackjack, un rey suma solo cuatro. Los ases pueden bajar de 11 a 1 para no pasarte.
+1416	Cuenta las figuras al estilo ruso
+1417	Lado oscuro: roba cinco
+1418	Roba Cinco del lado oscuro coincide con el color activo y hace que el siguiente jugador robe cinco cartas.
+1419	Declara un matrimonio
+1420	Defiende sin gastar un triunfo
+1421	Descartar 8♣
+1422	Descartar 9♣
+1423	Descarta una carta
+1424	Descarta un color entero
+1425	Descartar Todo elimina el color coincidente; Saltar a Todos te da otro turno. Comodín Reversa +4 cambia el sentido y Ruleta de Colores hace robar hasta el color elegido. Controla el tamaño de tu mano y guarda cartas de robo fuertes para defenderte.
+1426	Descarta para tu compañero
+1427	Reparte la baraja entre los jugadores. Cada uno descubre su carta superior; el valor más alto gana el bote. El as es alto.
+1428	Robo / lanzador
+1429	Roba del mazo. Si es jugable puedes jugarla o pasar; si no, el turno pasa.
+1430	Acción Roba Uno
+1431	Robar del mazo sin ver
+1432	Roba cuando nada coincide
+1433	Juntos enlaza a dos jugadores; el siguiente robo de cualquiera de ellos se comparte y luego el enlace termina.
+1434	Cada corazón vale 1 punto, la reina de picas 13. En la primera baza evita las cartas de penalización si puedes. Si te llevas los 26 puntos, los demás reciben 26 (disparar a la luna).
+1435	Consigue más puntos de ronda en esta variante rápida para tres jugadores.
+1436	Columna vacía
+1437	Vacía tu mano de cinco cartas en la edición simplificada.
+1438	Vacía tu mano de cinco cartas en esta edición compacta.
+1439	Vacía tu mano antes que tus rivales. Esta versión digital simula el lanzador.
+1440	Vacía tu mano formando grupos y escaleras.
+1441	Vacía tu mano usando coincidencias de color flexibles.
+1442	Sé el primero en vaciar tu mano para ganar la ronda.
+1443	Vacía tu mano primero o sé el último jugador sin eliminar.
+1444	Vacía tu mano en la versión rápida solo de cartas sueltas.
+1445	Vacía tu mano en esta variante digital de 101.
+1446	Las penalizaciones iguales o mayores se acumulan; con 25 cartas quedas eliminado. El 7 cambia manos, el 0 las rota, Descartar Todo quita un color y Saltar a Todos da otro turno. Comodín Intercambio, Objetivo +2 y Saltar Dos añaden caos.
+1447	Incluso un triunfo bajo gana a un as que no es triunfo. Una carta alta de otro palo no puede superarlo.
+1448	Todas las cartas son comodines; vacía tu mano.
+1449	Amplía una fila de palo
+1450	Amplía un palo existente hacia arriba o hacia abajo exactamente un valor. Pasa solo si no tienes jugada válida. El último jugador con cartas pierde.
+1451	Llena una columna vacía
+1452	Termina la ronda con la menor cantidad de puntos de penalización.
+1453	Completa tu grupo
+1454	Gana el primer jugador que se queda sin cartas.
+1455	Salida de la primera baza
+1456	Cinco cartas para cada uno en la práctica compartida. Iguala el valor o el palo del descarte.
+1457	Cinco cartas para cada uno. Iguala color, número o símbolo; la baraja pequeña tiene menos números.
+1458	Cinco cartas para cada uno. Usa colores y números coincidentes; hay menos valores numéricos.
+1459	Voltear cambia todas las manos, el mazo y el descarte al otro lado. Lado claro: Roba Uno; lado oscuro: Roba Cinco, Saltar a Todos y Comodín Ruleta de Colores. Los comodines eligen color cuando corresponde.
+1460	Sigue el palo y evita llevarte la baza
+1461	Sigue el palo aunque tengas triunfo
+1462	Las fundaciones se forman del As al Rey en el mismo palo. El tablero baja de uno en uno alternando colores; puedes mover una secuencia ordenada boca arriba completa. Solo un Rey o una secuencia que empiece por Rey llena una columna vacía.
+1463	Cuatro jugadores en la edición individual; las partidas compartidas admiten cuatro o seis. Los compañeros se sientan enfrente. Iguala color, número o símbolo.
+1464	Cuatro jugadores, 13 cartas cada uno. Los asientos opuestos son compañeros. Se apuestan 0–13 bazas antes de jugar. Sigue el palo si puedes; las picas son triunfo.
+1465	Cuatro jugadores, 13 cartas cada uno. Sale primero el dos de tréboles. Sigue el palo de salida si puedes; gana la carta más alta de ese palo. No se puede salir con corazones hasta que se rompan, salvo que solo tengas corazones.
+1466	Acércate lo más posible a 21 sin pasarte. Solo puntos; sin dinero ni apuestas.
+1467	Acércate más a 21 sin pasarte en esta variante casera multijugador solo con puntos.
+1468	Deshazte de tus cartas formando filas por palo.
+1469	Deshazte de tus cartas; el último jugador con cartas pierde.
+1470	Deshazte de tu mano declarando valores, con la verdad o con un farol.
+1471	2 verde
+1472	3 verde
+1473	3 verde · flex rojo
+1474	Fundación de corazones
+1475	Ayuda a tu compañero
+1476	Carta oculta 1
+1477	Carta oculta 2
+1478	Carta oculta 3
+1479	Valor más alto ya jugado
+1480	Pide para robar, plántate para mantener tu total. Los jugadores comparan puntos; un 21 con las dos primeras cartas desempata. Si todos se pasan, es empate.
+1481	Pide para tomar una carta; plántate para mantener tu total. Si pasas de 21, te pasas. Gana la ronda el total más cercano sin pasarse.
+1482	Golpe Doble activa el lanzador simulado dos veces para el objetivo. Comodín Ataque lo activa; Descartar Todo quita las cartas del color coincidente. Salto y Reversa afectan a los turnos.
+1483	Golpe Doble activa dos veces el lanzador simulado. En la práctica el número de cartas es aleatorio.
+1484	Ataqué con 8♥. Los corazones no son triunfo; las picas sí. ¿Qué carta la supera con el mismo palo?
+1485	Ataqué con 9♦. Aún no has defendido. Transfiérelo en lugar de cubrirlo.
+1486	Jugué un 4 rojo. ¿Qué acción coincidente voltea todas las cartas al otro lado?
+1487	Si lo tienen, toma todas las cartas iguales y vuelve a pedir. Si no, roba del mazo; si coincide con lo que pediste, sigue; si no, juega el siguiente. Cuatro de un valor se retiran como grupo.
+1488	Es rojo. ¿Qué acción hace que Max robe una carta y pierda el turno?
+1489	Es rojo. ¿Qué carta hace que Max pierda el siguiente turno?
+1490	Es la primera baza y tienes el 2♣. Empieza la ronda con él.
+1491	La J♦ está exactamente un valor por encima del 10♦. También podrías ampliar hacia abajo con el 8♦.
+1492	Guarda un comodín hasta que necesites cambiar de color. Di UNO en individual; la práctica lo canta automáticamente.
+1493	Guarda un ocho para un palo malo. Elige un palo del que tengas varias.
+1494	Guarda tu poder para una carta que de otro modo no podrías jugar. Jugar por color normal no gasta la carga.
+1495	Baja una escalera válida
+1496	Salir con A♦
+1497	Salir con K♥ y declarar matrimonio
+1498	Salir con Q♥ sin declarar
+1499	Salir con el rey o la reina como matrimonio después de la primera baza convierte los corazones en triunfo y da 100 puntos.
+1500	Las cartas bajas ayudan a no ganar bazas no deseadas. Esta variante rápida no tiene pase inicial de cartas.
+1501	Haz una declaración verdadera
+1502	Iguala o cambia de palo
+1503	Iguala el color o el número activo
+1504	Max dice que es un seis. Tienes los cuatro seises en tu mano. ¿Qué deberías hacer?
+1505	Max tiene la mano oculta. Puedes elegir cualquier carta; ninguna es segura. Toca una posición oculta.
+1506	Max tiene solo dos cartas. ¿Qué acción salta a Max en lugar de darle un turno normal?
+1507	Max salió con 10♣. Tienes 3♣, K♣ y Q♠. ¿Cuál sigue el palo y es menor que la salida?
+1508	Max salió con J♥. No tienes corazones. Juega una pica para intentar ganar la baza.
+1509	Max salió con J♥. Tienes 2♥, K♠, 9♣. ¿Cuál debes jugar?
+1510	Iguala o supera la apuesta de bazas combinada de tu equipo.
+1511	Bajar 4♥ 5♥ 6♥
+1512	Bajar 4♥ 5♥ 9♣
+1513	Baja tres cartas del mismo valor o tres consecutivas del mismo palo; añade cartas a combinaciones ya bajadas. Termina un turno inacabado descartando una carta.
+1514	falta la carta oscura
+1515	Mueve las 52 cartas a cuatro fundaciones por palo.
+1516	Sin triunfo para la lección
+1517	Se juega una carta boca abajo cada vez. El valor declarado va rotando del 2 al As.
+1518	Solo un Rey o una pila válida que empiece por Rey puede llenar una columna vacía.
+1519	Abrir un nueve crea más opciones; vigila los valores bloqueados y juega cartas que liberen tu mano.
+1520	Aguanta más que tus rivales o vacía tu mano en esta variante de colección personalizada.
+1521	Descarte del Compañero quita una carta del color coincidente de la mano de tu compañero si la tiene. Ayuda a todo el equipo.
+1522	Pasar sin cantar
+1523	Pasar es la única respuesta válida. Cuando todos los demás pasan, el último que salió empieza una nueva secuencia.
+1524	Toma una carta oculta del siguiente jugador. Si forma una pareja del mismo color y valor, ambas desaparecen; si no, te la quedas.
+1525	3 rosa
+1526	Comodín simple
+@pt
+1409	Escolha verde depois de jogar o Coringa; você tem duas cartas verdes para seguir.
+1410	Escolha os alvos com cuidado. Guarde várias cartas de uma cor para Acumular. As ações normais de Pular, Inverter, Compra Dois e Coringa também valem.
+1411	Escolha o coringa Juntos para ligar você e o Max.
+1412	Escolha a ação correspondente que aciona o lançador duas vezes para o próximo jogador.
+1413	Escolha o Coringa que faz um jogador específico comprar duas cartas.
+1414	Junte o maior número de conjuntos de quatro cartas do mesmo valor.
+1415	Conte as figuras com cuidado; ao contrário do Blackjack, um rei soma só quatro. Ases podem cair de 11 para 1 para não estourar.
+1416	Conte as figuras no estilo russo
+1417	Lado escuro: compra cinco
+1418	O Compra Cinco do lado escuro combina com a cor ativa e faz o próximo jogador comprar cinco cartas.
+1419	Declare um casamento
+1420	Defenda sem gastar um trunfo
+1421	Descartar 8♣
+1422	Descartar 9♣
+1423	Descarte uma carta
+1424	Descarte uma cor inteira
+1425	Descartar Tudo remove a cor correspondente; Pular Todos dá outra vez. Coringa Inverter +4 inverte o sentido, e Roleta de Cores faz comprar até a cor escolhida. Controle o tamanho da mão e guarde cartas de compra fortes para se defender.
+1426	Descarte para seu parceiro
+1427	Divida o baralho entre os jogadores. Cada um revela a carta de cima; o maior valor leva o pote. O ás é alto.
+1428	Compra / lançador
+1429	Compre do monte. Se der para jogar, você pode jogá-la ou passar; senão, a vez passa.
+1430	Ação Compra Um
+1431	Comprar do monte sem ver
+1432	Compre quando nada combina
+1433	Juntos liga dois jogadores; a próxima compra de qualquer um deles é dividida, e então a ligação termina.
+1434	Cada copas vale 1 ponto, a dama de espadas 13. Na primeira vaza, evite cartas de penalidade se puder. Quem leva todos os 26 pontos faz os outros receberem 26 (atirar na lua).
+1435	Faça mais pontos na rodada nesta variante rápida para três jogadores.
+1436	Coluna vazia
+1437	Esvazie sua mão de cinco cartas na edição simplificada.
+1438	Esvazie sua mão de cinco cartas nesta edição compacta.
+1439	Esvazie a mão antes dos adversários. Esta versão digital simula o lançador.
+1440	Esvazie a mão formando trincas e sequências.
+1441	Esvazie a mão usando combinações de cor flexíveis.
+1442	Seja o primeiro a esvaziar a mão para vencer a rodada.
+1443	Esvazie a mão primeiro ou seja o último jogador não eliminado.
+1444	Esvazie a mão na versão rápida só com cartas avulsas.
+1445	Esvazie a mão nesta variante digital de 101.
+1446	Penalidades iguais ou maiores se acumulam; 25 cartas eliminam você. O 7 troca mãos, o 0 gira as mãos, Descartar Tudo limpa uma cor e Pular Todos dá outra vez. Coringa Troca, Alvo +2 e Pular Dois trazem caos.
+1447	Até um trunfo baixo vence um ás que não é trunfo. Uma carta alta de outro naipe não pode vencê-lo.
+1448	Todas as cartas são coringas; esvazie a mão.
+1449	Estenda uma fileira de naipe
+1450	Estenda um naipe existente para cima ou para baixo exatamente um valor. Passe só se não houver jogada válida. O último jogador com cartas perde.
+1451	Preencha uma coluna vazia
+1452	Termine a rodada com menos pontos de penalidade.
+1453	Complete seu conjunto
+1454	Vence o primeiro jogador sem cartas.
+1455	Abertura da primeira vaza
+1456	Cinco cartas para cada um no treino compartilhado. Combine o valor ou o naipe do descarte.
+1457	Cinco cartas para cada um. Combine cor, número ou símbolo; o baralho menor tem menos números.
+1458	Cinco cartas para cada um. Use cores e números correspondentes; há menos valores numéricos.
+1459	Virar troca todas as mãos, o monte e o descarte para o outro lado. Lado claro: Compra Um; lado escuro: Compra Cinco, Pular Todos e Coringa Roleta de Cores. Os coringas escolhem a cor quando cabível.
+1460	Siga o naipe e evite levar a vaza
+1461	Siga o naipe mesmo tendo trunfo
+1462	As fundações vão do Ás ao Rei, no mesmo naipe. A mesa desce um valor por vez, alternando cores; mova uma sequência ordenada virada para cima inteira. Só um Rei ou uma sequência iniciada por Rei preenche uma coluna vazia.
+1463	Quatro jogadores na edição solo; partidas compartilhadas aceitam quatro ou seis. Os parceiros ficam frente a frente. Combine cor, número ou símbolo.
+1464	Quatro jogadores, 13 cartas cada. Os lugares opostos são parceiros. Aposte de 0 a 13 vazas antes de jogar. Siga o naipe se puder; espadas são trunfo.
+1465	Quatro jogadores, 13 cartas cada. O dois de paus sai primeiro. Siga o naipe de saída se puder; a carta mais alta desse naipe vence. Não se pode sair com copas até serem quebradas, a menos que você só tenha copas.
+1466	Chegue o mais perto possível de 21 sem passar. Só pontos; sem dinheiro nem apostas.
+1467	Chegue mais perto de 21 sem estourar nesta variante caseira multijogador só com pontos.
+1468	Livre-se das cartas formando fileiras por naipe.
+1469	Livre-se das cartas; o último jogador com cartas perde.
+1470	Livre-se da mão declarando valores, com verdade ou blefe.
+1471	2 verde
+1472	3 verde
+1473	3 verde · flex vermelho
+1474	Fundação de copas
+1475	Ajude seu parceiro
+1476	Carta oculta 1
+1477	Carta oculta 2
+1478	Carta oculta 3
+1479	Maior valor já jogado
+1480	Peça para comprar, pare para manter seu total. Os jogadores comparam pontos; um 21 com as duas primeiras cartas desempata. Se todos estourarem, é empate.
+1481	Peça para pegar uma carta; pare para manter seu total. Passou de 21, estourou. O total mais próximo sem estourar vence a rodada.
+1482	Golpe Duplo aciona o lançador simulado duas vezes para o alvo. Coringa Ataque o aciona; Descartar Tudo remove as cartas da cor correspondente. Pular e Inverter afetam a ordem.
+1483	Golpe Duplo aciona duas vezes o lançador simulado. No treino, o número de cartas é aleatório.
+1484	Ataquei com 8♥. Copas não é trunfo; espadas é. Qual carta a vence usando o mesmo naipe?
+1485	Ataquei com 9♦. Você ainda não defendeu. Transfira em vez de cobrir.
+1486	Joguei um 4 vermelho. Qual ação correspondente vira todas as cartas para o outro lado?
+1487	Se o jogador tiver, pegue todas as cartas iguais e peça de novo. Senão, compre do monte; se a compra combinar com o pedido, continue; senão, o próximo joga. Quatro de um valor saem como conjunto.
+1488	É vermelho. Qual ação faz o Max comprar uma carta e perder a vez?
+1489	É vermelho. Qual carta faz o Max perder a próxima vez?
+1490	É a primeira vaza e você tem o 2♣. Comece a rodada com ele.
+1491	O J♦ está exatamente um valor acima do 10♦. Você também poderia estender para baixo com o 8♦.
+1492	Guarde um Coringa até precisar mudar de cor. Diga UNO no solo; o treino diz automaticamente.
+1493	Guarde um oito para um naipe ruim. Escolha um naipe do qual você tenha várias.
+1494	Guarde seu poder para uma carta que não daria para jogar. Uma jogada de cor normal não gasta a carga.
+1495	Baixe uma sequência válida
+1496	Sair com A♦
+1497	Sair com K♥ e declarar casamento
+1498	Sair com Q♥ sem declarar
+1499	Sair com o rei ou a dama como casamento depois da primeira vaza torna copas o trunfo e rende 100 pontos.
+1500	Cartas baixas ajudam a evitar vazas indesejadas. Esta variante rápida não tem passagem inicial de cartas.
+1501	Faça uma declaração verdadeira
+1502	Combine ou mude o naipe
+1503	Combine a cor ou o número ativo
+1504	Max diz que é um seis. Os quatro seis estão na sua mão. O que você deve fazer?
+1505	A mão do Max está oculta. Você pode escolher qualquer carta; nenhuma é garantida. Toque numa posição oculta.
+1506	Max tem só duas cartas. Qual ação pula o Max em vez de dar a ele uma vez normal?
+1507	Max saiu com 10♣. Você tem 3♣, K♣ e Q♠. Qual segue o naipe e é menor que a saída?
+1508	Max saiu com J♥. Você não tem copas. Jogue uma espada para tentar ganhar a vaza.
+1509	Max saiu com J♥. Você tem 2♥, K♠, 9♣. Qual você deve jogar?
+1510	Iguale ou supere a aposta combinada de vazas da sua equipe.
+1511	Baixar 4♥ 5♥ 6♥
+1512	Baixar 4♥ 5♥ 9♣
+1513	Baixe três cartas do mesmo valor ou três seguidas do mesmo naipe; acrescente cartas a jogos já baixados. Termine uma vez inacabada descartando uma carta.
+1514	falta a carta escura
+1515	Leve as 52 cartas para quatro fundações por naipe.
+1516	Sem trunfo nesta lição
+1517	Uma carta é jogada virada para baixo por vez. O valor declarado gira do 2 ao Ás.
+1518	Só um Rei ou uma pilha válida que comece com Rei pode preencher uma coluna vazia.
+1519	Abrir um nove cria mais opções; observe os valores bloqueados e jogue cartas que liberem sua mão.
+1520	Resista mais que os adversários ou esvazie a mão nesta variante de coleção personalizada.
+1521	Descarte do Parceiro remove uma carta da cor correspondente da mão do seu parceiro, se houver. Isso ajuda toda a equipe.
+1522	Passar sem declarar
+1523	Passar é a única resposta válida. Quando todos os outros passam, quem saiu por último começa uma nova sequência.
+1524	Pegue uma carta oculta do próximo jogador. Se formar um par da mesma cor e valor, as duas somem; senão, fique com ela.
+1525	3 rosa
+1526	Coringa simples
+@fr
+1409	Choisissez vert après avoir joué le joker ; vous avez deux cartes vertes pour la suite.
+1410	Choisissez vos cibles avec soin. Gardez plusieurs cartes d’une couleur pour Empiler. Les actions normales Passe, Inversion, +2 et Joker s’appliquent aussi.
+1411	Choisissez le joker Ensemble pour vous lier à Max.
+1412	Choisissez l’action correspondante qui déclenche deux fois le lanceur pour le joueur suivant.
+1413	Choisissez le joker qui fait piocher deux cartes à un joueur précis.
+1414	Réunissez le plus de familles de quatre cartes de même valeur.
+1415	Comptez les figures attentivement ; contrairement au Blackjack, un roi ne vaut que quatre. Les as peuvent passer de 11 à 1 pour éviter de dépasser.
+1416	Comptez les figures à la russe
+1417	Face sombre : +5
+1418	Le +5 de la face sombre correspond à la couleur active et fait piocher cinq cartes au joueur suivant.
+1419	Annoncez un mariage
+1420	Défendez sans gaspiller d’atout
+1421	Défausser 8♣
+1422	Défausser 9♣
+1423	Défaussez une carte
+1424	Défaussez une couleur entière
+1425	Tout défausser retire la couleur correspondante ; Passer tout le monde donne un autre tour. Joker Inversion +4 change le sens, Roulette des couleurs fait piocher jusqu’à la couleur choisie. Gérez la taille de votre main et gardez des cartes de pioche fortes pour vous défendre.
+1426	Défaussez pour votre partenaire
+1427	Le jeu est partagé entre les joueurs. Chacun retourne sa carte du dessus ; la plus haute remporte le pot. L’as est fort.
+1428	Pioche / lanceur
+1429	Piochez dans la pioche. Si la carte est jouable, vous pouvez la jouer ou passer ; sinon, le tour passe.
+1430	Action +1
+1431	Piocher une carte inconnue
+1432	Piochez quand rien ne correspond
+1433	Ensemble lie deux joueurs ; la prochaine pioche de l’un ou l’autre est partagée, puis le lien prend fin.
+1434	Chaque cœur vaut 1 point, la dame de pique 13. Au premier pli, évitez les cartes de pénalité si possible. Prendre les 26 points fait recevoir 26 aux autres joueurs (grand chelem).
+1435	Marquez le plus de points dans la manche dans cette variante rapide à trois joueurs.
+1436	Colonne vide
+1437	Videz votre main de cinq cartes dans l’édition simplifiée.
+1438	Videz votre main de cinq cartes dans cette édition compacte.
+1439	Videz votre main avant vos adversaires. Cette version numérique simule le lanceur.
+1440	Videz votre main en posant des brelans et des suites.
+1441	Videz votre main grâce à des correspondances de couleur souples.
+1442	Soyez le premier à vider votre main pour gagner la manche.
+1443	Videz votre main en premier, ou soyez le dernier joueur non éliminé.
+1444	Videz votre main dans la version rapide à cartes simples uniquement.
+1445	Videz votre main dans cette variante numérique du 101.
+1446	Les pénalités égales ou supérieures s’empilent ; à 25 cartes, vous êtes éliminé. Le 7 échange les mains, le 0 les fait tourner, Tout défausser retire une couleur, Passer tout le monde donne un autre tour. Joker Échange, Cible +2 et Passer deux ajoutent du chaos.
+1447	Même un petit atout bat un as non atout. Une carte haute d’une autre couleur ne peut pas le battre.
+1448	Toutes les cartes sont des jokers ; videz votre main.
+1449	Prolongez une rangée de couleur
+1450	Prolongez une couleur existante vers le haut ou vers le bas d’exactement un rang. Passez seulement si vous n’avez aucun coup valide. Le dernier joueur avec des cartes perd.
+1451	Remplissez une colonne vide
+1452	Terminez une manche avec le moins de points de pénalité.
+1453	Terminez votre famille
+1454	Le premier joueur sans cartes gagne.
+1455	Ouverture du premier pli
+1456	Cinq cartes chacun en entraînement partagé. Jouez la même valeur ou couleur que la défausse.
+1457	Cinq cartes chacun. Jouez la même couleur, le même chiffre ou symbole ; le petit jeu a moins de chiffres.
+1458	Cinq cartes chacun. Utilisez couleurs et chiffres correspondants ; il y a moins de valeurs.
+1459	Flip retourne toutes les mains, la pioche et la défausse sur l’autre face. Face claire : +1 ; face sombre : +5, Passer tout le monde et Joker Roulette des couleurs. Les jokers choisissent la couleur quand c’est possible.
+1460	Fournissez et évitez de prendre le pli
+1461	Fournissez même si vous avez de l’atout
+1462	Les fondations se montent de l’As au Roi dans la même couleur. Le tableau descend d’un rang en alternant les couleurs ; déplacez une suite ordonnée visible entière. Seul un Roi ou une suite commençant par un Roi remplit une colonne vide.
+1463	Quatre joueurs en édition solo ; les parties partagées en acceptent quatre ou six. Les partenaires sont face à face. Jouez la même couleur, le même chiffre ou symbole.
+1464	Quatre joueurs, 13 cartes chacun. Les places opposées sont partenaires. Annoncez 0 à 13 plis avant de jouer. Fournissez si possible ; pique est atout.
+1465	Quatre joueurs, 13 cartes chacun. Le deux de trèfle ouvre. Fournissez à la couleur demandée si possible ; la plus haute carte de cette couleur gagne. On ne peut pas entamer à cœur avant qu’il soit ouvert, sauf si vous n’avez que des cœurs.
+1466	Approchez-vous le plus possible de 21 sans dépasser. Seulement des points ; ni argent ni mises.
+1467	Approchez-vous le plus de 21 sans dépasser dans cette variante maison multijoueur sans mises.
+1468	Débarrassez-vous de vos cartes en formant des rangées par couleur.
+1469	Débarrassez-vous de vos cartes ; le dernier joueur qui en a perd.
+1470	Videz votre main en annonçant des valeurs, honnêtement ou en bluffant.
+1471	2 vert
+1472	3 vert
+1473	3 vert · flex rouge
+1474	Fondation de cœur
+1475	Aidez votre coéquipier
+1476	Carte cachée 1
+1477	Carte cachée 2
+1478	Carte cachée 3
+1479	Plus haut rang déjà joué
+1480	Tirez pour piocher, restez pour garder votre total. Les joueurs comparent leurs points ; un 21 avec les deux premières cartes départage. Si tout le monde dépasse, c’est une égalité.
+1481	Tirez pour prendre une carte ; restez pour garder votre total. Au-delà de 21, vous sautez. Le total le plus proche sans dépasser gagne la manche.
+1482	Double coup déclenche deux fois le lanceur simulé pour la cible. Joker Attaque le déclenche ; Tout défausser retire les cartes de la couleur correspondante. Passe et Inversion agissent sur les tours.
+1483	Double coup déclenche deux fois le lanceur simulé. Le nombre de cartes est aléatoire à l’entraînement.
+1484	J’ai attaqué avec 8♥. Cœur n’est pas atout ; pique l’est. Quelle carte la bat dans la même couleur ?
+1485	J’ai attaqué avec 9♦. Vous n’avez pas encore défendu. Transférez-la au lieu de la couvrir.
+1486	J’ai joué un 4 rouge. Quelle action correspondante retourne toutes les cartes sur l’autre face ?
+1487	S’il les a, prenez toutes les cartes correspondantes et redemandez. Sinon, piochez ; si la carte piochée correspond à votre demande, continuez, sinon c’est au joueur suivant. Quatre cartes de même valeur sont retirées comme une famille.
+1488	C’est rouge. Quelle action fait piocher une carte à Max et lui fait passer son tour ?
+1489	C’est rouge. Quelle carte fait passer le prochain tour à Max ?
+1490	C’est le premier pli et vous avez le 2♣. Commencez la manche avec.
+1491	Le J♦ est exactement un rang au-dessus du 10♦. Vous pourriez aussi prolonger vers le bas avec le 8♦.
+1492	Gardez un joker jusqu’à devoir changer de couleur. Dites UNO en solo ; l’entraînement l’annonce automatiquement.
+1493	Gardez un huit pour une mauvaise couleur. Choisissez une couleur dont vous avez plusieurs cartes.
+1494	Gardez votre pouvoir pour une carte autrement injouable. Un coup de couleur normal ne consomme pas la charge.
+1495	Posez une suite valide
+1496	Entamer avec A♦
+1497	Entamer avec K♥ et annoncer un mariage
+1498	Entamer avec Q♥ sans annoncer
+1499	Entamer le roi ou la dame comme mariage après le premier pli fait de cœur l’atout et rapporte 100 points.
+1500	Les petites cartes aident à éviter les plis indésirables. Cette variante rapide n’a pas d’échange de cartes au départ.
+1501	Faites une annonce honnête
+1502	Suivez ou changez de couleur
+1503	Jouez la couleur ou le chiffre actif
+1504	Max annonce un six. Les quatre six sont visibles dans votre main. Que devez-vous faire ?
+1505	La main de Max est cachée. Vous pouvez choisir n’importe quelle carte ; aucune n’est connue d’avance. Touchez une position cachée.
+1506	Max n’a que deux cartes. Quelle action fait passer le tour de Max au lieu de lui laisser un tour normal ?
+1507	Max a entamé avec 10♣. Vous avez 3♣, K♣ et Q♠. Laquelle fournit et est plus basse que l’entame ?
+1508	Max a entamé avec J♥. Vous n’avez pas de cœur. Jouez un pique pour tenter de remporter le pli.
+1509	Max a entamé avec J♥. Vous avez 2♥, K♠, 9♣. Laquelle devez-vous jouer ?
+1510	Atteignez ou dépassez l’annonce de plis combinée de votre équipe.
+1511	Poser 4♥ 5♥ 6♥
+1512	Poser 4♥ 5♥ 9♣
+1513	Posez trois cartes de même valeur ou trois cartes consécutives d’une même couleur ; ajoutez des cartes aux combinaisons déjà posées. Terminez un tour inachevé en défaussant une carte.
+1514	carte sombre manquante
+1515	Placez les 52 cartes sur quatre fondations par couleur.
+1516	Pas d’atout pour la leçon
+1517	Une carte est jouée face cachée à la fois. Le rang annoncé tourne du 2 à l’As.
+1518	Seul un Roi ou une pile valide commençant par un Roi peut remplir une colonne vide.
+1519	Ouvrir un neuf crée plus de choix ; surveillez les rangs bloqués et jouez les cartes qui libèrent votre main.
+1520	Tenez plus longtemps que vos adversaires ou videz votre main dans cette variante de collection personnalisée.
+1521	Défausse du partenaire retire une carte de la couleur correspondante de la main de votre partenaire si possible. Cela aide toute l’équipe.
+1522	Passer sans annoncer
+1523	Passer est la seule réponse possible. Quand tous les autres ont passé, le meneur précédent lance une nouvelle séquence.
+1524	Prenez une carte cachée au joueur suivant. Si elle forme une paire de même couleur et valeur, les deux disparaissent ; sinon, gardez-la.
+1525	3 rose
+1526	Joker simple

@@ -1,0 +1,1493 @@
+@ru
+1	↻ Повторить подключение
+2	👥 Примите приглашение в друзья на Арене →
+4	Card Universe · Аккаунт
+5	Придумайте новый пароль
+6	Подключить облачные аккаунты
+14	Новый пароль
+16	Инструкция для владельца
+20	Повторите новый пароль
+22	Сохранить новый пароль
+24	Нужна настройка
+32	Владелец сайта должен сначала подключить сервер аккаунтов Card Universe. До тех пор можно играть как гость, а профиль сохраняется на этом устройстве.
+33	Играть офлайн как гость можно всегда. Для входа и облачных сохранений нужен интернет. Аккаунт остаётся в системе на этом устройстве, пока вы не выйдете или браузер не удалит сохранённый сеанс. После входа виден только прогресс этого аккаунта, а после выхода начинается новый гостевой профиль; всё, что было на устройстве раньше, сохраняется как резервная копия, которую можно скачать здесь.
+37	Подтверждённый аккаунт сам загружает и сохраняет прогресс на всех устройствах. Изменения проверяются каждые 10 секунд. Живые матчи и чат не сохраняются.
+39	☁ Синхронизировано на всех устройствах
+41	Аккаунт создан. Проверьте почту, чтобы подтвердить его.
+42	Аккаунт синхронизирован.
+44	Изменения сохранятся автоматически
+45	Выберите пароль понадёжнее.
+46	Доступ к облаку закрыт. Сначала подтвердите почту.
+47	Облачный прогресс загружен.
+48	Не удалось выполнить запрос.
+49	Не удалось выполнить запрос. {0}
+51	Доступ к базе данных закрыт. Проверьте правила безопасности и подтверждение почты.
+53	Если для этой почты есть аккаунт, проверьте входящие — там инструкция по сбросу.
+54	последнее использование
+56	Облачного сохранения пока нет.
+58	Ещё не подтверждено. Сначала откройте ссылку из письма.
+59	Нет сети или сервис недоступен. Локальный прогресс сохранён; повторим, когда появится связь.
+64	Игра как гость
+65	Загрузка не завершена. Смотрите статус облака.
+68	Удалить ключ доступа «{0}
+69	Удалить ключ доступа «{0}»? Входить с ним больше не получится.
+74	Синхронизация ещё не завершена. Смотрите статус облака.
+75	Синхронизация приостановлена, чтобы защитить ваш прогресс. Прочитайте сообщение ниже и попробуйте снова.
+79	Ссылка устарела или уже использована. Запросите новую.
+81	Этот способ входа пока не включён.
+82	Письмо для подтверждения отправлено.
+88	Браузер заблокировал окно входа. Разрешите всплывающие окна для этого сайта или войдите по почте.
+92	Сначала подтвердите почту.
+93	Аккаунт с этой почтой уже есть. Войдите или сбросьте пароль.
+94	Неверная почта или пароль.
+95	Введите правильный адрес почты.
+96	Для безопасности один раз сбросьте пароль. Ваш прогресс в сохранности.
+97	Эта почта привязана к другому аккаунту Google.
+98	Слишком много попыток. Подождите несколько минут и попробуйте снова.
+99	Войдите снова.
+100	Этот аккаунт отключён.
+102	Ошибка сети. Проверьте подключение.
+104	Окно входа закрыто. Попробуйте снова или войдите по почте.
+124	В процессе
+147	Открыто
+155	Все
+162	⚖️ Сбалансированно
+163	✅ Мои открытые задания
+164	🌿 Спокойно
+165	🎯 Баланс заданий
+166	📣 Объявление на главной
+167	🔥 Вызов
+168	🪙 Мои монеты
+169	🪙 Множитель наград за задания
+170	🛠️ Инструменты админа в матче
+171	Добавить монеты
+172	Добавить монеты только на ваш аккаунт администратора.
+173	АДМИНИСТРАТОР
+174	Количество (1–1 000 000)
+175	Касается новых заданий. Текущие задания и полученные награды не меняются.
+176	Card Universe · Админ
+177	Мгновенно выполнить активное задание и получить награду. За выполненное задание нельзя получить награду дважды. Бесконечная цепочка открывает по одному уровню.
+178	Сложность ежедневных
+179	Создайте обычную онлайн-комнату. Во время матча ваш подтверждённый аккаунт администратора может видеть чужие карты или брать карты из колоды. Использование инструмента помечает только этот раунд как изменённый — без побед, заданий и наград. Никакого особого режима или экрана подтверждения.
+180	Управляйте своими монетами и заданиями, общим балансом заданий и объявлениями.
+181	Сообщение для всех игроков (оставьте пустым, чтобы убрать)
+182	Новое обновление, событие или сообщение…
+183	Открыть комнату
+184	Открыть статистику
+185	Личные изменения админа сохраняются в вашем аккаунте. Общие настройки защищены сервером аккаунтов: публиковать их могут только подтверждённые администраторы. Нужно подключение к интернету.
+@uk
+0	← Налаштування
+1	↻ Повторити підключення
+2	👥 Прийміть запрошення в друзі на Арені →
+3	Додати ключ доступу
+4	Card Universe · Акаунт
+5	Придумайте новий пароль
+6	Підключити хмарні акаунти
+7	Продовжити з Google
+8	Створити акаунт
+9	Завантажити резервну копію
+10	Пошта
+11	Face ID, відбиток пальця або блокування екрана пристрою. Пароль не потрібен.
+12	Я підтвердив пошту
+13	Зберігайте прогрес, відкриті карти й налаштування, коли переходите на інший пристрій.
+14	Новий пароль
+15	Або увійдіть через пошту й пароль.
+16	Інструкція для власника
+17	Ключі доступу
+18	Пароль
+19	Завантажити прогрес із хмари
+20	Повторіть новий пароль
+21	Скинути пароль
+22	Зберегти новий пароль
+23	Надіслати лист підтвердження
+24	Потрібне налаштування
+25	Увійти
+26	Увійдіть або створіть акаунт
+27	Увійти з ключем доступу
+28	Входьте з Face ID, відбитком пальця або блокуванням екрана замість пароля. Ключі доступу, збережені у Зв’язці ключів iCloud, Менеджері паролів Google чи іншому менеджері паролів, працюють на всіх ваших пристроях.
+29	Вийти
+30	Ви увійшли
+31	Синхронізувати
+32	Власник сайту має спершу підключити сервер акаунтів Card Universe. Доти можна грати як гість, а профіль зберігається на цьому пристрої.
+33	Грати офлайн як гість можна завжди. Для входу й хмарних збережень потрібен інтернет. Акаунт залишається в системі на цьому пристрої, доки ви не вийдете або браузер не видалить збережений сеанс. Після входу видно лише прогрес цього акаунта, а після виходу починається новий гостьовий профіль; усе, що було на пристрої раніше, зберігається як резервна копія, яку можна завантажити тут.
+34	Ваш акаунт
+35	Відновлюємо збережений вхід…
+36	Мова
+37	Підтверджений акаунт сам завантажує й зберігає прогрес на всіх пристроях. Зміни перевіряються кожні 10 секунд. Живі матчі й чат не зберігаються.
+39	☁ Синхронізовано на всіх пристроях
+40	Попередню локальну копію збережено для вашого акаунта. Завантажте її про всяк випадок; хмарне збереження лишається активним.
+41	Акаунт створено. Перевірте пошту, щоб підтвердити його.
+42	Акаунт синхронізовано.
+43	Додано
+44	Зміни збережуться автоматично
+45	Оберіть надійніший пароль.
+46	Доступ до хмари закрито. Спершу підтвердьте пошту.
+47	Хмарний прогрес завантажено.
+48	Не вдалося виконати запит.
+49	Не вдалося виконати запит. {0}
+50	Поки не вдалося підключитися. Збережений вхід не скинуто. Спробуйте, коли будете онлайн.
+51	Доступ до бази даних закрито. Перевірте правила безпеки й підтвердження пошти.
+52	Пошту підтверджено. Хмарні збереження увімкнено.
+53	Якщо для цієї пошти є акаунт, перевірте вхідні — там інструкція для скидання.
+54	останнє використання
+55	Завантажуємо ваші ключі доступу…
+56	Хмарного збереження ще немає.
+57	Ключів доступу ще немає. Додайте ключ на кожному пристрої, де граєте, або один раз, якщо менеджер паролів його синхронізує.
+58	Ще не підтверджено. Спершу відкрийте посилання з листа.
+59	Немає мережі або сервіс недоступний. Локальний прогрес збережено; повторимо, коли з’явиться зв’язок.
+60	Ключ доступу додано. Наступного разу входьте з Face ID, відбитком пальця або блокуванням екрана.
+61	Вхід із ключем доступу скасовано.
+62	Вхід із ключем доступу скасовано. Якщо на цьому пристрої ще немає ключа, увійдіть через пошту й додайте його в розділі «Ключі доступу».
+63	Пароль змінено. Увійдіть із новим паролем.
+64	Гра як гість
+65	Завантаження не завершено. Перегляньте статус хмари.
+66	Завантажити найновіший хмарний прогрес? Інші несинхронізовані локальні дані буде збережено як резервну копію.
+68	Видалити ключ доступу «{0}
+69	Видалити ключ доступу «{0}»? Входити з ним більше не вийде.
+70	Увійдіть, щоб відкрити хмарний профіль.
+71	Ви увійшли з ключем доступу.
+72	Ви вийшли. Нещодавній прогрес, який не дійшов до хмари, лишається на цьому пристрої й повернеться, коли ви знову увійдете.
+73	Ви вийшли. Ваш прогрес збережено в акаунті; на цьому пристрої починається новий гостьовий профіль.
+74	Синхронізацію ще не завершено. Перегляньте статус хмари.
+75	Синхронізацію призупинено, щоб захистити ваш прогрес. Прочитайте повідомлення нижче й спробуйте ще раз.
+76	Запит ключа доступу застарів. Спробуйте ще раз.
+77	Паролі не збігаються.
+78	Цей браузер не підтримує ключі доступу. Оновіть його або увійдіть через пошту.
+79	Посилання застаріло або вже використане. Запросіть нове.
+80	Цей ключ доступу більше не прив’язаний до акаунта. Увійдіть через пошту, а потім додайте новий.
+81	Цей спосіб входу ще не ввімкнено.
+82	Лист підтвердження надіслано.
+83	Підтвердьте пошту, перш ніж додавати ключ доступу.
+84	Підтвердьте пошту, щоб користуватися хмарними збереженнями.
+85	Підтвердьте пошту, щоб додати ключ доступу.
+86	У вас максимальна кількість ключів доступу. Спершу видаліть один.
+87	Ваш акаунт синхронізується автоматично.
+88	Браузер заблокував вікно входу. Дозвольте спливні вікна для цього сайту або увійдіть через пошту.
+89	Видалити
+90	Підключення…
+91	Збереження…
+92	Спершу підтвердьте пошту.
+93	Акаунт із цією поштою вже існує. Увійдіть або скиньте пароль.
+94	Неправильна пошта або пароль.
+95	Введіть правильну адресу пошти.
+96	З міркувань безпеки один раз скиньте пароль. Ваш прогрес у безпеці.
+97	Ця пошта прив’язана до іншого акаунта Google.
+98	Забагато спроб. Зачекайте кілька хвилин і спробуйте знову.
+99	Увійдіть знову.
+100	Цей акаунт вимкнено.
+101	Не вдалося використати цей ключ доступу. Спробуйте ще раз або увійдіть через пошту.
+102	Помилка мережі. Перевірте підключення.
+103	Ключі доступу працюють лише на сайті Card Universe.
+104	Вікно входу закрито. Спробуйте ще раз або увійдіть через пошту.
+105	На цьому пристрої вже є ключ доступу для вашого акаунта.
+107	☁ Нагороди акаунта синхронізовано
+108	☁ Підключення до акаунта…
+109	Акаунт офлайн. Підключіться знову, щоб отримати хмарні нагороди.
+110	Шафа досягнень
+111	Усі колекції
+112	значків залишилось
+113	Отримати всі нагороди за досягнення
+114	Отримати всі готові нагороди
+115	Отримати нагороду й відкрити завдання
+116	Нагорода за колекцію
+117	Колекції
+118	колекцій завершено
+119	колекцій завершено
+120	Виконано
+121	Завершуйте колекції досягнень, щоб відкрити ці завдання.
+122	Не вдалося зберегти нагороду.
+123	До завдання
+124	У процесі
+125	Немає відповідних колекцій. Спробуйте інший пошук або фільтр.
+126	У цьому фільтрі поки нічого немає.
+127	Прогрес
+128	Ланцюжок завдань виконано
+129	Ланцюжки завдань відкрито
+130	Нагорода в черзі · завершуємо попереднє збереження…
+131	Нагорода недоступна. Оновіть сторінку й спробуйте знову.
+132	нагород отримано
+133	Нагороди отримано
+134	Нагороди готові
+135	нагород готові до отримання
+136	Нагороди зберігаються на цьому пристрої
+137	Збережено в хмарному акаунті
+138	Зберігаємо нагороду у вашому акаунті…
+139	Пошук колекцій
+140	нагорода за набір
+141	Особливі ланцюжки завдань
+142	Особливі завдання відкрито!
+143	Відкрийте всі значки цього набору, щоб отримати бонусний ланцюжок завдань із 3 етапів.
+144	Переглянути особливі завдання
+146	Отримати нагороду
+147	Відкрито
+148	Грати
+149	Отримано
+150	Виконано
+155	Усі
+156	Закрито
+157	Етап
+158	Готово
+161	Збережено на цьому пристрої
+162	⚖️ Збалансовано
+163	✅ Мої відкриті завдання
+164	🌿 Спокійно
+165	🎯 Баланс завдань
+166	📣 Оголошення на головній
+167	🔥 Виклик
+168	🪙 Мої монети
+169	🪙 Множник нагород за завдання
+170	🛠️ Інструменти адміна в матчі
+171	Додати монети
+172	Додати монети лише на ваш акаунт адміністратора.
+173	АДМІНІСТРАТОР
+174	Кількість (1–1 000 000)
+175	Стосується нових завдань. Поточні завдання й отримані нагороди не змінюються.
+176	Card Universe · Адмін
+177	Миттєво виконати активне завдання й отримати нагороду. За виконане завдання не можна отримати нагороду двічі. Нескінченний ланцюжок відкриває по одному рівню.
+178	Складність щоденних
+179	Створіть звичайну онлайн-кімнату. Під час матчу ваш підтверджений акаунт адміністратора може бачити чужі карти або брати карти з колоди. Використання інструмента позначає лише цей раунд як змінений — без перемог, завдань і нагород. Жодного особливого режиму чи екрана підтвердження.
+180	Керуйте своїми монетами й завданнями, загальним балансом завдань і оголошеннями.
+181	Повідомлення для всіх гравців (залиште порожнім, щоб прибрати)
+182	Нове оновлення, подія чи повідомлення…
+183	Відкрити кімнату
+184	Відкрити статистику
+185	Особисті зміни адміна зберігаються у вашому акаунті. Загальні налаштування захищені сервером акаунтів: публікувати їх можуть лише підтверджені адміністратори. Потрібне підключення до інтернету.
+@es
+0	← Ajustes
+1	↻ Reintentar conexión
+2	👥 Acepta tu invitación de amistad en la Arena →
+3	Añadir llave de acceso
+4	Card Universe · Cuenta
+5	Elige una contraseña nueva
+6	Conectar cuentas en la nube
+7	Continuar con Google
+8	Crear cuenta
+9	Descargar copia local
+10	Correo
+11	Face ID, huella o el bloqueo de pantalla de tu dispositivo. Sin contraseña.
+12	Ya verifiqué mi correo
+13	Conserva tu progreso, cartas desbloqueadas y ajustes al cambiar de dispositivo.
+14	Contraseña nueva
+15	O usa tu correo y contraseña.
+16	Instrucciones para el propietario
+17	Llaves de acceso
+18	Contraseña
+19	Recargar progreso de la nube
+20	Repite la contraseña nueva
+21	Restablecer contraseña
+22	Guardar contraseña nueva
+23	Enviar correo de verificación
+24	Configuración necesaria
+25	Iniciar sesión
+26	Inicia sesión o crea una cuenta
+27	Entrar con llave de acceso
+28	Entra con Face ID, tu huella o el bloqueo de pantalla en lugar de una contraseña. Las llaves de acceso guardadas en el Llavero de iCloud, el Gestor de contraseñas de Google u otro gestor funcionan en todos tus dispositivos.
+29	Cerrar sesión
+30	Sesión iniciada
+31	Sincronizar ahora
+32	El propietario del sitio debe conectar primero el servidor de cuentas de Card Universe. Mientras tanto puedes jugar como invitado y tu perfil se guarda en este dispositivo.
+33	Siempre puedes jugar sin conexión como invitado. Iniciar sesión y guardar en la nube requieren internet. Tu cuenta sigue abierta en este dispositivo salvo que cierres sesión o el navegador borre la sesión guardada. Al iniciar sesión solo ves el progreso de esa cuenta, y al cerrarla empieza un perfil de invitado nuevo; lo que había antes en el dispositivo se guarda como copia de recuperación que puedes descargar aquí.
+34	Tu cuenta
+35	Restaurando tu sesión guardada…
+36	Idioma
+37	Tu cuenta verificada carga y guarda el progreso automáticamente en todos tus dispositivos. Los cambios se comprueban cada 10 segundos. Las partidas en vivo y el chat no se guardan.
+39	☁ Sincronizado entre dispositivos
+40	Se guardó una copia local anterior de tu cuenta. Descárgala por seguridad; el guardado en la nube sigue activo.
+41	Cuenta creada. Revisa tu correo para verificarla.
+42	La cuenta está sincronizada.
+43	Añadida
+44	Los cambios se guardarán automáticamente
+45	Elige una contraseña más segura.
+46	Acceso a la nube denegado. Verifica primero tu correo.
+47	Progreso de la nube recargado.
+48	No se pudo completar la solicitud.
+49	No se pudo completar la solicitud. {0}
+50	Aún no se pudo conectar. Tu sesión guardada no se ha borrado. Inténtalo de nuevo cuando tengas conexión.
+51	Acceso a la base de datos denegado. Revisa las reglas de seguridad y la verificación del correo.
+52	Correo verificado. El guardado en la nube está activo.
+53	Si este correo tiene una cuenta, revisa tu bandeja de entrada para restablecerla.
+54	último uso
+55	Cargando tus llaves de acceso…
+56	Aún no hay guardado en la nube.
+57	Aún no tienes llaves de acceso. Añade una en cada dispositivo donde juegues, o una sola vez si tu gestor de contraseñas la sincroniza.
+58	Aún no está verificado. Abre primero el enlace de tu correo.
+59	Sin conexión o servicio no disponible. El progreso local se conserva; lo reintentaremos cuando haya conexión.
+60	Llave de acceso añadida. La próxima vez entra con Face ID, tu huella o el bloqueo de pantalla.
+61	Se canceló el inicio con llave de acceso.
+62	Se canceló el inicio con llave de acceso. Si este dispositivo aún no tiene una, entra con tu correo y añádela en Llaves de acceso.
+63	Contraseña cambiada. Entra con tu nueva contraseña.
+64	Jugando como invitado
+65	La recarga no terminó. Mira el estado de la nube.
+66	¿Recargar el progreso más reciente de la nube? Los datos locales distintos sin sincronizar se guardarán como copia de recuperación.
+68	¿Eliminar la llave de acceso «{0}
+69	¿Eliminar la llave de acceso «{0}»? Ya no podrás entrar con ella.
+70	Inicia sesión para acceder a tu perfil en la nube.
+71	Sesión iniciada con tu llave de acceso.
+72	Sesión cerrada. El progreso reciente que no llegó a la nube se queda en este dispositivo y volverá cuando entres de nuevo.
+73	Sesión cerrada. Tu progreso está guardado en tu cuenta; este dispositivo empieza un perfil de invitado nuevo.
+74	La sincronización aún no terminó. Mira el estado de la nube.
+75	Sincronización en pausa para proteger tu progreso. Lee el mensaje de abajo e inténtalo de nuevo.
+76	La solicitud de llave de acceso caducó. Inténtalo de nuevo.
+77	Las contraseñas no coinciden.
+78	Este navegador no admite llaves de acceso. Actualízalo o entra con tu correo.
+79	Este enlace caducó o ya se usó. Pide uno nuevo.
+80	Esta llave de acceso ya no está vinculada a una cuenta. Entra con tu correo y añade una nueva.
+81	Este método de inicio de sesión aún no está activo.
+82	Correo de verificación enviado.
+83	Verifica tu correo antes de añadir una llave de acceso.
+84	Verifica tu correo antes de usar el guardado en la nube.
+85	Verifica tu correo para añadir una llave de acceso.
+86	Tienes el máximo de llaves de acceso. Elimina una primero.
+87	Tu cuenta se sincroniza automáticamente.
+88	Tu navegador bloqueó la ventana de inicio de sesión. Permite ventanas emergentes para este sitio o usa el correo.
+89	Eliminar
+90	Conectando…
+91	Guardando…
+92	Verifica primero tu correo.
+93	Ya existe una cuenta con este correo. Inicia sesión o restablece la contraseña.
+94	Correo o contraseña incorrectos.
+95	Escribe un correo válido.
+96	Por seguridad, restablece tu contraseña una vez para continuar. Tu progreso está a salvo.
+97	Este correo está vinculado a otra cuenta de Google.
+98	Demasiados intentos. Espera unos minutos y vuelve a intentarlo.
+99	Vuelve a iniciar sesión.
+100	Esta cuenta está desactivada.
+101	No se pudo usar esta llave de acceso. Inténtalo de nuevo o entra con tu correo.
+102	Error de red. Revisa tu conexión.
+103	Las llaves de acceso solo funcionan en el sitio web de Card Universe.
+104	Se cerró la ventana de inicio de sesión. Inténtalo de nuevo o usa el correo.
+105	Este dispositivo ya tiene una llave de acceso para tu cuenta.
+107	☁ Premios de la cuenta sincronizados
+108	☁ Conectando con la cuenta…
+109	La cuenta está sin conexión. Vuelve a conectarte para reclamar premios de la nube.
+110	Vitrina de logros
+111	Todas las colecciones
+112	insignias restantes
+113	Reclamar todos los premios de logros
+114	Reclamar todos los premios listos
+115	Reclamar premio y desbloquear misiones
+116	Premio de colección
+117	Colecciones
+118	colecciones completadas
+119	colecciones terminadas
+120	Completado
+121	Completa colecciones de logros para desbloquear estas misiones.
+122	No se pudo guardar el premio.
+123	Ir a la misión
+124	En curso
+125	No hay colecciones que coincidan. Prueba otra búsqueda o filtro.
+126	Aún no hay nada en este filtro.
+127	Progreso
+128	Serie de misiones completada
+129	Series de misiones desbloqueadas
+130	Premio en cola · terminando el guardado anterior…
+131	Premio no disponible. Actualiza e inténtalo de nuevo.
+132	premios reclamados
+133	Premios reclamados
+134	Premios listos
+135	premios listos para reclamar
+136	Los premios se guardan en este dispositivo
+137	Guardado en la cuenta en la nube
+138	Guardando el premio en tu cuenta…
+139	Buscar colecciones
+140	premio del conjunto
+141	Series de misiones especiales
+142	¡Misiones especiales desbloqueadas!
+143	Desbloquea todas las insignias de este conjunto para abrir una serie de misiones extra de 3 etapas.
+144	Ver misiones especiales
+146	Reclamar premio
+147	Desbloqueado
+148	Jugar
+149	Reclamado
+150	Completado
+155	Todo
+156	Bloqueado
+157	Etapa
+158	Listo
+161	Guardado en este dispositivo
+162	⚖️ Equilibrado
+163	✅ Mis misiones desbloqueadas
+164	🌿 Relajado
+165	🎯 Equilibrio de misiones
+166	📣 Anuncio en inicio
+167	🔥 Desafío
+168	🪙 Mis monedas
+169	🪙 Multiplicador de premios de misiones
+170	🛠️ Herramientas de admin en partida
+171	Añadir monedas
+172	Añade monedas solo a tu cuenta de administrador.
+173	ADMINISTRADOR
+174	Cantidad (1–1.000.000)
+175	Se aplica a las misiones nuevas. Las misiones actuales y los premios reclamados no cambian.
+176	Card Universe · Admin
+177	Completa al instante una misión activa y recoge su premio. Una misión completada no se puede premiar dos veces. La cadena infinita desbloquea un nivel cada vez.
+178	Dificultad diaria
+179	Crea una sala en línea normal. Durante una partida, tu cuenta de administrador verificada puede ver otras manos o tomar cartas del mazo. Usar una herramienta marca solo esa ronda como modificada, sin victorias, misiones ni premios registrados. Sin modo especial ni pantalla de aprobación.
+180	Gestiona tus monedas y misiones, el equilibrio global de misiones y los anuncios.
+181	Mensaje para todos los jugadores (déjalo vacío para quitarlo)
+182	Nueva actualización, evento o mensaje…
+183	Abrir sala
+184	Abrir estadísticas
+185	Los cambios personales de admin se guardan en tu cuenta. Los ajustes globales están protegidos por el servidor de cuentas: solo los administradores verificados pueden publicarlos. Se necesita conexión a internet.
+@pt
+0	← Configurações
+1	↻ Tentar conectar de novo
+2	👥 Aceite seu convite de amizade na Arena →
+3	Adicionar chave de acesso
+4	Card Universe · Conta
+5	Escolha uma nova senha
+6	Conectar contas na nuvem
+7	Continuar com Google
+8	Criar conta
+9	Baixar cópia local
+10	E-mail
+11	Face ID, digital ou o bloqueio de tela do aparelho. Sem senha.
+12	Já confirmei meu e-mail
+13	Mantenha seu progresso, cartas desbloqueadas e configurações ao trocar de aparelho.
+14	Nova senha
+15	Ou use seu e-mail e senha.
+16	Instruções para o dono
+17	Chaves de acesso
+18	Senha
+19	Recarregar progresso da nuvem
+20	Repita a nova senha
+21	Redefinir senha
+22	Salvar nova senha
+23	Enviar e-mail de confirmação
+24	Configuração necessária
+25	Entrar
+26	Entre ou crie uma conta
+27	Entrar com chave de acesso
+28	Entre com Face ID, sua digital ou o bloqueio de tela em vez de uma senha. Chaves de acesso salvas nas Chaves do iCloud, no Gerenciador de Senhas do Google ou em outro gerenciador funcionam em todos os seus aparelhos.
+29	Sair
+30	Conectado
+31	Sincronizar agora
+32	O dono do site precisa primeiro conectar o servidor de contas do Card Universe. Até lá, você pode jogar como convidado e seu perfil fica salvo neste aparelho.
+33	Você sempre pode jogar offline como convidado. Entrar e salvar na nuvem exigem internet. Sua conta continua conectada neste aparelho até você sair ou o navegador apagar a sessão salva. Ao entrar, você vê só o progresso dessa conta; ao sair, começa um novo perfil de convidado. O que havia antes no aparelho fica guardado como cópia de recuperação que você pode baixar aqui.
+34	Sua conta
+35	Restaurando seu login salvo…
+36	Idioma
+37	Sua conta confirmada carrega e salva o progresso automaticamente em todos os aparelhos. As mudanças são verificadas a cada 10 segundos. Partidas ao vivo e chat não são salvos.
+39	☁ Sincronizado entre aparelhos
+40	Uma cópia local anterior foi guardada para sua conta. Baixe-a por segurança; o salvamento na nuvem continua ativo.
+41	Conta criada. Confira seu e-mail para confirmá-la.
+42	A conta está sincronizada.
+43	Adicionada
+44	As mudanças serão salvas automaticamente
+45	Escolha uma senha mais forte.
+46	Acesso à nuvem negado. Confirme seu e-mail primeiro.
+47	Progresso da nuvem recarregado.
+48	Não foi possível concluir o pedido.
+49	Não foi possível concluir o pedido. {0}
+50	Ainda não foi possível conectar. Seu login salvo não foi apagado. Tente de novo quando estiver online.
+51	Acesso ao banco de dados negado. Verifique as regras de segurança e a confirmação do e-mail.
+52	E-mail confirmado. O salvamento na nuvem está ativo.
+53	Se este e-mail tiver uma conta, confira sua caixa de entrada para redefinir a senha.
+54	último uso
+55	Carregando suas chaves de acesso…
+56	Ainda não há salvamento na nuvem.
+57	Você ainda não tem chaves de acesso. Adicione uma em cada aparelho em que joga, ou só uma vez se seu gerenciador de senhas a sincronizar.
+58	Ainda não confirmado. Abra primeiro o link do seu e-mail.
+59	Offline ou serviço indisponível. O progresso local está guardado; vamos tentar de novo quando houver conexão.
+60	Chave de acesso adicionada. Da próxima vez, entre com Face ID, sua digital ou o bloqueio de tela.
+61	O login com chave de acesso foi cancelado.
+62	O login com chave de acesso foi cancelado. Se este aparelho ainda não tem uma, entre com seu e-mail e adicione-a em Chaves de acesso.
+63	Senha alterada. Entre com sua nova senha.
+64	Jogando como convidado
+65	A recarga não terminou. Veja o status da nuvem.
+66	Recarregar o progresso mais recente da nuvem? Dados locais diferentes e não sincronizados serão guardados como cópia de recuperação.
+68	Remover a chave de acesso “{0}
+69	Remover a chave de acesso “{0}”? Você não poderá mais entrar com ela.
+70	Entre para acessar seu perfil na nuvem.
+71	Você entrou com sua chave de acesso.
+72	Você saiu. O progresso recente que não chegou à nuvem fica neste aparelho e volta quando você entrar de novo.
+73	Você saiu. Seu progresso está salvo na sua conta; este aparelho começa um novo perfil de convidado.
+74	A sincronização ainda não terminou. Veja o status da nuvem.
+75	Sincronização pausada para proteger seu progresso. Leia a mensagem abaixo e tente de novo.
+76	O pedido de chave de acesso expirou. Tente de novo.
+77	As senhas não coincidem.
+78	Este navegador não aceita chaves de acesso. Atualize-o ou entre com seu e-mail.
+79	Este link expirou ou já foi usado. Peça um novo.
+80	Esta chave de acesso não está mais ligada a uma conta. Entre com seu e-mail e adicione uma nova.
+81	Este método de login ainda não está ativo.
+82	E-mail de confirmação enviado.
+83	Confirme seu e-mail antes de adicionar uma chave de acesso.
+84	Confirme seu e-mail antes de usar o salvamento na nuvem.
+85	Confirme seu e-mail para adicionar uma chave de acesso.
+86	Você já tem o máximo de chaves de acesso. Remova uma primeiro.
+87	Sua conta sincroniza automaticamente.
+88	Seu navegador bloqueou a janela de login. Permita pop-ups para este site ou use o e-mail.
+89	Remover
+90	Conectando…
+91	Salvando…
+92	Confirme seu e-mail primeiro.
+93	Já existe uma conta com este e-mail. Entre ou redefina a senha.
+94	E-mail ou senha incorretos.
+95	Digite um e-mail válido.
+96	Por segurança, redefina sua senha uma vez para continuar. Seu progresso está seguro.
+97	Este e-mail está ligado a outra conta Google.
+98	Tentativas demais. Espere alguns minutos e tente de novo.
+99	Entre novamente.
+100	Esta conta está desativada.
+101	Não foi possível usar esta chave de acesso. Tente de novo ou entre com seu e-mail.
+102	Erro de rede. Verifique sua conexão.
+103	As chaves de acesso só funcionam no site do Card Universe.
+104	A janela de login foi fechada. Tente de novo ou use o e-mail.
+105	Este aparelho já tem uma chave de acesso para sua conta.
+107	☁ Recompensas da conta sincronizadas
+108	☁ Conectando à conta…
+109	A conta está offline. Reconecte para resgatar recompensas da nuvem.
+110	Galeria de conquistas
+111	Todas as coleções
+112	emblemas restantes
+113	Resgatar todas as recompensas de conquistas
+114	Resgatar todas as recompensas prontas
+115	Resgatar recompensa e desbloquear missões
+116	Recompensa da coleção
+117	Coleções
+118	coleções concluídas
+119	coleções terminadas
+120	Concluído
+121	Conclua coleções de conquistas para desbloquear estas missões.
+122	Não foi possível salvar a recompensa.
+123	Ir para a missão
+124	Em andamento
+125	Nenhuma coleção encontrada. Tente outra busca ou filtro.
+126	Ainda não há nada neste filtro.
+127	Progresso
+128	Série de missões concluída
+129	Séries de missões desbloqueadas
+130	Recompensa na fila · terminando o salvamento anterior…
+131	Recompensa indisponível. Atualize e tente de novo.
+132	recompensas resgatadas
+133	Recompensas resgatadas
+134	Recompensas prontas
+135	recompensas prontas para resgatar
+136	As recompensas ficam salvas neste aparelho
+137	Salvo na conta na nuvem
+138	Salvando a recompensa na sua conta…
+139	Buscar coleções
+140	recompensa do conjunto
+141	Séries de missões especiais
+142	Missões especiais desbloqueadas!
+143	Desbloqueie todos os emblemas deste conjunto para abrir uma série bônus de missões com 3 etapas.
+144	Ver missões especiais
+146	Resgatar recompensa
+147	Desbloqueado
+148	Jogar
+149	Resgatado
+150	Concluído
+155	Tudo
+156	Bloqueado
+157	Etapa
+158	Pronto
+161	Salvo neste aparelho
+162	⚖️ Equilibrado
+163	✅ Minhas missões desbloqueadas
+164	🌿 Tranquilo
+165	🎯 Equilíbrio das missões
+166	📣 Aviso na tela inicial
+167	🔥 Desafio
+168	🪙 Minhas moedas
+169	🪙 Multiplicador de recompensas das missões
+170	🛠️ Ferramentas de admin na partida
+171	Adicionar moedas
+172	Adicione moedas apenas à sua conta de administrador.
+173	ADMINISTRADOR
+174	Quantidade (1–1.000.000)
+175	Vale para missões novas. Missões atuais e recompensas já resgatadas não mudam.
+176	Card Universe · Admin
+177	Conclua uma missão ativa na hora e receba a recompensa. Uma missão concluída não pode ser recompensada duas vezes. A cadeia infinita libera um nível por vez.
+178	Dificuldade diária
+179	Crie uma sala online normal. Durante a partida, sua conta de administrador confirmada pode ver outras mãos ou pegar cartas do baralho. Usar uma ferramenta marca só aquela rodada como modificada, sem vitórias, missões ou recompensas registradas. Sem modo especial nem tela de aprovação.
+180	Gerencie suas moedas e missões, o equilíbrio geral das missões e os avisos.
+181	Mensagem para todos os jogadores (deixe em branco para remover)
+182	Nova atualização, evento ou mensagem…
+183	Abrir sala
+184	Abrir estatísticas
+185	As mudanças pessoais de admin ficam salvas na sua conta. As configurações gerais são protegidas pelo servidor de contas: só administradores confirmados podem publicá-las. É preciso estar online.
+@fr
+0	← Réglages
+1	↻ Réessayer la connexion
+2	👥 Acceptez votre invitation d’ami dans l’Arène →
+3	Ajouter une clé d’accès
+4	Card Universe · Compte
+5	Choisissez un nouveau mot de passe
+6	Connecter des comptes cloud
+7	Continuer avec Google
+8	Créer un compte
+9	Télécharger la copie locale
+10	E-mail
+11	Face ID, empreinte digitale ou verrouillage d’écran de votre appareil. Sans mot de passe.
+12	J’ai vérifié mon e-mail
+13	Gardez votre progression, vos cartes débloquées et vos réglages quand vous changez d’appareil.
+14	Nouveau mot de passe
+15	Ou utilisez votre e-mail et votre mot de passe.
+16	Instructions pour le propriétaire
+17	Clés d’accès
+18	Mot de passe
+19	Recharger la progression du cloud
+20	Répétez le nouveau mot de passe
+21	Réinitialiser le mot de passe
+22	Enregistrer le nouveau mot de passe
+23	Envoyer l’e-mail de vérification
+24	Configuration requise
+25	Se connecter
+26	Connectez-vous ou créez un compte
+27	Se connecter avec une clé d’accès
+28	Connectez-vous avec Face ID, votre empreinte ou le verrouillage d’écran au lieu d’un mot de passe. Les clés d’accès enregistrées dans le trousseau iCloud, le Gestionnaire de mots de passe de Google ou un autre gestionnaire fonctionnent sur tous vos appareils.
+29	Se déconnecter
+30	Connecté
+31	Synchroniser
+32	Le propriétaire du site doit d’abord connecter le serveur de comptes Card Universe. En attendant, vous pouvez jouer en invité et votre profil est enregistré sur cet appareil.
+33	Vous pouvez toujours jouer hors ligne en invité. La connexion et les sauvegardes cloud nécessitent internet. Votre compte reste connecté sur cet appareil sauf si vous vous déconnectez ou si le navigateur efface la session enregistrée. Une fois connecté, vous ne voyez que la progression de ce compte ; à la déconnexion, un nouveau profil invité commence. Ce qui se trouvait déjà sur l’appareil est gardé comme copie de secours, téléchargeable ici.
+34	Votre compte
+35	Restauration de votre connexion…
+36	Langue
+37	Votre compte vérifié charge et enregistre automatiquement la progression sur tous vos appareils. Les changements sont vérifiés toutes les 10 secondes. Les parties en direct et le chat ne sont pas enregistrés.
+39	☁ Synchronisé sur tous les appareils
+40	Une ancienne copie locale a été conservée pour votre compte. Téléchargez-la par précaution ; la sauvegarde cloud reste active.
+41	Compte créé. Consultez vos e-mails pour le vérifier.
+42	Le compte est synchronisé.
+43	Ajoutée
+44	Les changements seront enregistrés automatiquement
+45	Choisissez un mot de passe plus solide.
+46	Accès au cloud refusé. Vérifiez d’abord votre e-mail.
+47	Progression du cloud rechargée.
+48	Impossible de terminer la demande.
+49	Impossible de terminer la demande. {0}
+50	Connexion impossible pour l’instant. Votre connexion enregistrée n’a pas été effacée. Réessayez une fois en ligne.
+51	Accès à la base de données refusé. Vérifiez les règles de sécurité et la vérification de l’e-mail.
+52	E-mail vérifié. Les sauvegardes cloud sont actives.
+53	Si un compte existe pour cet e-mail, consultez votre boîte de réception pour le réinitialiser.
+54	dernière utilisation
+55	Chargement de vos clés d’accès…
+56	Pas encore de sauvegarde cloud.
+57	Pas encore de clé d’accès. Ajoutez-en une sur chaque appareil où vous jouez, ou une seule fois si votre gestionnaire de mots de passe la synchronise.
+58	Pas encore vérifié. Ouvrez d’abord le lien reçu par e-mail.
+59	Hors ligne ou service indisponible. La progression locale est conservée ; nouvel essai dès le retour en ligne.
+60	Clé d’accès ajoutée. La prochaine fois, connectez-vous avec Face ID, votre empreinte ou le verrouillage d’écran.
+61	La connexion par clé d’accès a été annulée.
+62	La connexion par clé d’accès a été annulée. Si cet appareil n’a pas encore de clé, connectez-vous avec votre e-mail et ajoutez-en une dans Clés d’accès.
+63	Mot de passe modifié. Connectez-vous avec le nouveau mot de passe.
+64	Vous jouez en invité
+65	Rechargement incomplet. Voir l’état du cloud.
+66	Recharger la dernière progression du cloud ? Les données locales différentes non synchronisées seront gardées comme copie de secours.
+68	Supprimer la clé d’accès « {0}
+69	Supprimer la clé d’accès « {0} » ? Vous ne pourrez plus vous connecter avec.
+70	Connectez-vous pour accéder à votre profil cloud.
+71	Connecté avec votre clé d’accès.
+72	Déconnecté. La progression récente qui n’a pas atteint le cloud reste sur cet appareil et reviendra à votre prochaine connexion.
+73	Déconnecté. Votre progression est enregistrée dans votre compte ; cet appareil démarre un nouveau profil invité.
+74	Synchronisation pas encore terminée. Voir l’état du cloud.
+75	Synchronisation suspendue pour protéger votre progression. Lisez le message ci-dessous et réessayez.
+76	La demande de clé d’accès a expiré. Réessayez.
+77	Les mots de passe ne correspondent pas.
+78	Ce navigateur ne prend pas en charge les clés d’accès. Mettez-le à jour ou connectez-vous avec votre e-mail.
+79	Ce lien a expiré ou a déjà été utilisé. Demandez-en un nouveau.
+80	Cette clé d’accès n’est plus liée à un compte. Connectez-vous avec votre e-mail, puis ajoutez-en une nouvelle.
+81	Cette méthode de connexion n’est pas encore activée.
+82	E-mail de vérification envoyé.
+83	Vérifiez votre e-mail avant d’ajouter une clé d’accès.
+84	Vérifiez votre e-mail avant d’utiliser les sauvegardes cloud.
+85	Vérifiez votre e-mail pour ajouter une clé d’accès.
+86	Vous avez le nombre maximal de clés d’accès. Supprimez-en une d’abord.
+87	Votre compte se synchronise automatiquement.
+88	Votre navigateur a bloqué la fenêtre de connexion. Autorisez les fenêtres pop-up pour ce site ou utilisez l’e-mail.
+89	Supprimer
+90	Connexion…
+91	Enregistrement…
+92	Vérifiez d’abord votre e-mail.
+93	Un compte existe déjà pour cet e-mail. Connectez-vous ou réinitialisez le mot de passe.
+94	E-mail ou mot de passe incorrect.
+95	Saisissez une adresse e-mail valide.
+96	Par sécurité, réinitialisez votre mot de passe une fois pour continuer. Votre progression est en sécurité.
+97	Cet e-mail est lié à un autre compte Google.
+98	Trop de tentatives. Attendez quelques minutes et réessayez.
+99	Reconnectez-vous.
+100	Ce compte est désactivé.
+101	Impossible d’utiliser cette clé d’accès. Réessayez ou connectez-vous avec votre e-mail.
+102	Erreur réseau. Vérifiez votre connexion.
+103	Les clés d’accès ne fonctionnent que sur le site Card Universe.
+104	Fenêtre de connexion fermée. Réessayez ou utilisez l’e-mail.
+105	Cet appareil a déjà une clé d’accès pour votre compte.
+107	☁ Récompenses du compte synchronisées
+108	☁ Connexion au compte…
+109	Le compte est hors ligne. Reconnectez-vous pour réclamer les récompenses cloud.
+110	Vitrine des succès
+111	Toutes les collections
+112	badges restants
+113	Réclamer toutes les récompenses de succès
+114	Réclamer toutes les récompenses prêtes
+115	Réclamer la récompense et débloquer les quêtes
+116	Récompense de collection
+117	Collections
+118	collections terminées
+119	collections terminées
+120	Terminé
+121	Terminez des collections de succès pour débloquer ces quêtes.
+122	Impossible d’enregistrer la récompense.
+123	Aller à la quête
+124	En cours
+125	Aucune collection correspondante. Essayez une autre recherche ou un autre filtre.
+126	Rien dans ce filtre pour l’instant.
+127	Progression
+128	Série de quêtes terminée
+129	Séries de quêtes débloquées
+130	Récompense en attente · fin de la sauvegarde précédente…
+131	Récompense indisponible. Actualisez et réessayez.
+132	récompenses réclamées
+133	Récompenses réclamées
+134	Récompenses prêtes
+135	récompenses à réclamer
+136	Les récompenses sont enregistrées sur cet appareil
+137	Enregistré dans le compte cloud
+138	Enregistrement de la récompense dans votre compte…
+139	Rechercher des collections
+140	récompense de série
+141	Séries de quêtes spéciales
+142	Quêtes spéciales débloquées !
+143	Débloquez tous les badges de cette série pour ouvrir une série de quêtes bonus en 3 étapes.
+144	Voir les quêtes spéciales
+146	Réclamer la récompense
+147	Débloqué
+148	Jouer
+149	Réclamé
+150	Terminé
+155	Tout
+156	Verrouillé
+157	Étape
+158	Prêt
+161	Enregistré sur cet appareil
+162	⚖️ Équilibré
+163	✅ Mes quêtes débloquées
+164	🌿 Détendu
+165	🎯 Équilibre des quêtes
+166	📣 Annonce d’accueil
+167	🔥 Défi
+168	🪙 Mes pièces
+169	🪙 Multiplicateur des récompenses de quête
+170	🛠️ Outils d’admin en partie
+171	Ajouter des pièces
+172	Ajoutez des pièces uniquement à votre compte administrateur.
+173	ADMINISTRATEUR
+174	Montant (1–1 000 000)
+175	S’applique aux nouvelles quêtes. Les quêtes en cours et les récompenses déjà réclamées ne changent pas.
+176	Card Universe · Admin
+177	Terminez instantanément une quête active et récupérez sa récompense. Une quête terminée ne peut pas être récompensée deux fois. La chaîne infinie débloque un niveau à la fois.
+178	Difficulté quotidienne
+179	Créez un salon en ligne normal. Pendant une partie, votre compte administrateur vérifié peut voir les autres mains ou prendre des cartes dans la pioche. Utiliser un outil marque seulement cette manche comme modifiée, sans victoire, quête ni récompense enregistrée. Aucun mode spécial ni écran d’approbation.
+180	Gérez vos pièces et quêtes, l’équilibre global des quêtes et les annonces.
+181	Message pour tous les joueurs (laisser vide pour le retirer)
+182	Nouvelle mise à jour, événement ou message…
+183	Ouvrir un salon
+184	Ouvrir les statistiques
+185	Les changements d’admin personnels sont enregistrés dans votre compte. Les réglages globaux sont protégés par le serveur de comptes : seuls les administrateurs vérifiés peuvent les publier. Une connexion internet est nécessaire.
+@de
+0	← Einstellungen
+1	↻ Verbindung erneut versuchen
+2	👥 Nimm deine Freundschaftseinladung in der Arena an →
+3	Passkey hinzufügen
+4	Card Universe · Konto
+5	Neues Passwort wählen
+6	Cloud-Konten verbinden
+7	Weiter mit Google
+8	Konto erstellen
+9	Lokale Sicherung herunterladen
+10	E-Mail
+11	Face ID, Fingerabdruck oder die Bildschirmsperre deines Geräts. Kein Passwort nötig.
+12	Ich habe meine E-Mail bestätigt
+13	Behalte Fortschritt, freigeschaltete Karten und Einstellungen, wenn du das Gerät wechselst.
+14	Neues Passwort
+15	Oder nutze E-Mail und Passwort.
+16	Anleitung für den Betreiber
+17	Passkeys
+18	Passwort
+19	Cloud-Fortschritt neu laden
+20	Neues Passwort wiederholen
+21	Passwort zurücksetzen
+22	Neues Passwort speichern
+23	Bestätigungs-E-Mail senden
+24	Einrichtung nötig
+25	Anmelden
+26	Anmelden oder Konto erstellen
+27	Mit Passkey anmelden
+28	Melde dich mit Face ID, deinem Fingerabdruck oder der Bildschirmsperre statt mit einem Passwort an. Passkeys aus dem iCloud-Schlüsselbund, dem Google Passwortmanager oder einem anderen Passwortmanager funktionieren auf all deinen Geräten.
+29	Abmelden
+30	Angemeldet
+31	Jetzt synchronisieren
+32	Der Betreiber der Website muss zuerst den Card-Universe-Kontoserver verbinden. Bis dahin kannst du als Gast spielen, und dein Profil wird auf diesem Gerät gespeichert.
+33	Als Gast kannst du jederzeit offline spielen. Anmelden und Cloud-Speicherstände brauchen Internet. Dein Konto bleibt auf diesem Gerät angemeldet, bis du dich abmeldest oder der Browser die gespeicherte Sitzung löscht. Nach der Anmeldung siehst du nur den Fortschritt dieses Kontos, nach der Abmeldung beginnt ein neues Gastprofil. Was vorher auf dem Gerät war, bleibt als Sicherungskopie erhalten, die du hier herunterladen kannst.
+34	Dein Konto
+35	Gespeicherte Anmeldung wird wiederhergestellt…
+36	Sprache
+37	Dein bestätigtes Konto lädt und speichert den Fortschritt automatisch auf allen Geräten. Änderungen werden alle 10 Sekunden geprüft. Live-Partien und Chat werden nicht gespeichert.
+39	☁ Auf allen Geräten synchronisiert
+40	Eine frühere lokale Kopie wurde für dein Konto aufbewahrt. Lade sie zur Sicherheit herunter; der Cloud-Speicherstand bleibt aktiv.
+41	Konto erstellt. Bestätige es über den Link in deiner E-Mail.
+42	Konto ist synchronisiert.
+43	Hinzugefügt
+44	Änderungen werden automatisch gespeichert
+45	Wähle ein stärkeres Passwort.
+46	Cloud-Zugriff verweigert. Bestätige zuerst deine E-Mail.
+47	Cloud-Fortschritt neu geladen.
+48	Die Anfrage konnte nicht abgeschlossen werden.
+49	Die Anfrage konnte nicht abgeschlossen werden. {0}
+50	Noch keine Verbindung möglich. Deine gespeicherte Anmeldung wurde nicht gelöscht. Versuche es erneut, wenn du online bist.
+51	Datenbankzugriff verweigert. Prüfe die Sicherheitsregeln und die E-Mail-Bestätigung.
+52	E-Mail bestätigt. Cloud-Speicherung ist aktiv.
+53	Falls es für diese E-Mail ein Konto gibt, findest du die Anleitung zum Zurücksetzen in deinem Posteingang.
+54	zuletzt verwendet
+55	Deine Passkeys werden geladen…
+56	Noch kein Cloud-Speicherstand.
+57	Noch keine Passkeys. Füge auf jedem Gerät, auf dem du spielst, einen hinzu – oder nur einmal, wenn dein Passwortmanager ihn synchronisiert.
+58	Noch nicht bestätigt. Öffne zuerst den Link aus deiner E-Mail.
+59	Offline oder Dienst nicht verfügbar. Der lokale Fortschritt bleibt erhalten; neuer Versuch, sobald du online bist.
+60	Passkey hinzugefügt. Melde dich nächstes Mal mit Face ID, Fingerabdruck oder Bildschirmsperre an.
+61	Die Passkey-Anmeldung wurde abgebrochen.
+62	Die Passkey-Anmeldung wurde abgebrochen. Wenn dieses Gerät noch keinen Passkey hat, melde dich mit deiner E-Mail an und füge unter „Passkeys“ einen hinzu.
+63	Passwort geändert. Melde dich mit dem neuen Passwort an.
+64	Du spielst als Gast
+65	Neu laden nicht abgeschlossen. Siehe Cloud-Status.
+66	Den neuesten Cloud-Fortschritt laden? Abweichende, nicht synchronisierte lokale Daten bleiben als Sicherungskopie erhalten.
+68	Passkey „{0}
+69	Passkey „{0}“ entfernen? Du kannst dich dann nicht mehr damit anmelden.
+70	Melde dich an, um dein Cloud-Profil zu öffnen.
+71	Mit deinem Passkey angemeldet.
+72	Abgemeldet. Neuer Fortschritt, der die Cloud nicht erreicht hat, bleibt auf diesem Gerät und kommt bei der nächsten Anmeldung zurück.
+73	Abgemeldet. Dein Fortschritt ist in deinem Konto gespeichert; dieses Gerät startet ein neues Gastprofil.
+74	Synchronisierung noch nicht abgeschlossen. Siehe Cloud-Status.
+75	Synchronisierung pausiert, um deinen Fortschritt zu schützen. Lies die Nachricht unten und versuche es erneut.
+76	Die Passkey-Anfrage ist abgelaufen. Versuche es erneut.
+77	Die Passwörter stimmen nicht überein.
+78	Dieser Browser unterstützt keine Passkeys. Aktualisiere ihn oder melde dich mit deiner E-Mail an.
+79	Dieser Link ist abgelaufen oder wurde schon verwendet. Fordere einen neuen an.
+80	Dieser Passkey ist mit keinem Konto mehr verknüpft. Melde dich mit deiner E-Mail an und füge einen neuen hinzu.
+81	Diese Anmeldemethode ist noch nicht aktiviert.
+82	Bestätigungs-E-Mail gesendet.
+83	Bestätige deine E-Mail, bevor du einen Passkey hinzufügst.
+84	Bestätige deine E-Mail, bevor du Cloud-Speicherung nutzt.
+85	Bestätige deine E-Mail, um einen Passkey hinzuzufügen.
+86	Du hast die maximale Anzahl an Passkeys. Entferne zuerst einen.
+87	Dein Konto synchronisiert sich automatisch.
+88	Dein Browser hat das Anmeldefenster blockiert. Erlaube Pop-ups für diese Seite oder nutze die E-Mail.
+89	Entfernen
+90	Verbinde…
+91	Speichern…
+92	Bestätige zuerst deine E-Mail.
+93	Für diese E-Mail gibt es schon ein Konto. Melde dich an oder setze das Passwort zurück.
+94	E-Mail oder Passwort ist falsch.
+95	Gib eine gültige E-Mail-Adresse ein.
+96	Setze aus Sicherheitsgründen einmal dein Passwort zurück. Dein Fortschritt ist sicher.
+97	Diese E-Mail ist mit einem anderen Google-Konto verknüpft.
+98	Zu viele Versuche. Warte ein paar Minuten und versuche es erneut.
+99	Bitte melde dich erneut an.
+100	Dieses Konto ist deaktiviert.
+101	Dieser Passkey konnte nicht verwendet werden. Versuche es erneut oder melde dich mit deiner E-Mail an.
+102	Netzwerkfehler. Prüfe deine Verbindung.
+103	Passkeys funktionieren nur auf der Card-Universe-Website.
+104	Anmeldefenster geschlossen. Versuche es erneut oder nutze die E-Mail.
+105	Dieses Gerät hat schon einen Passkey für dein Konto.
+107	☁ Kontobelohnungen synchronisiert
+108	☁ Verbinde mit dem Konto…
+109	Konto ist offline. Verbinde dich erneut, um Cloud-Belohnungen abzuholen.
+110	Erfolgsvitrine
+111	Alle Sammlungen
+112	Abzeichen übrig
+113	Alle Erfolgsbelohnungen abholen
+114	Alle bereiten Belohnungen abholen
+115	Belohnung abholen und Aufgaben freischalten
+116	Sammlungsbelohnung
+117	Sammlungen
+118	Sammlungen abgeschlossen
+119	Sammlungen fertig
+120	Erledigt
+121	Schließe Erfolgssammlungen ab, um diese Aufgaben freizuschalten.
+122	Belohnung konnte nicht gespeichert werden.
+123	Zur Aufgabe
+124	Läuft
+125	Keine passenden Sammlungen. Versuche eine andere Suche oder einen anderen Filter.
+126	In diesem Filter ist noch nichts.
+127	Fortschritt
+128	Aufgabenreihe abgeschlossen
+129	Aufgabenreihen freigeschaltet
+130	Belohnung in Warteschlange · vorheriges Speichern wird abgeschlossen…
+131	Belohnung nicht verfügbar. Lade neu und versuche es erneut.
+132	Belohnungen abgeholt
+133	Belohnungen abgeholt
+134	Belohnungen bereit
+135	Belohnungen zum Abholen bereit
+136	Belohnungen werden auf diesem Gerät gespeichert
+137	Im Cloud-Konto gespeichert
+138	Belohnung wird in deinem Konto gespeichert…
+139	Sammlungen durchsuchen
+140	Set-Belohnung
+141	Besondere Aufgabenreihen
+142	Besondere Aufgaben freigeschaltet!
+143	Schalte alle Abzeichen dieses Sets frei, um eine Bonus-Aufgabenreihe mit 3 Stufen zu öffnen.
+144	Besondere Aufgaben ansehen
+146	Belohnung abholen
+147	Freigeschaltet
+148	Spielen
+149	Abgeholt
+150	Erledigt
+155	Alle
+156	Gesperrt
+157	Stufe
+158	Bereit
+161	Auf diesem Gerät gespeichert
+162	⚖️ Ausgewogen
+163	✅ Meine freigeschalteten Aufgaben
+164	🌿 Entspannt
+165	🎯 Aufgaben-Balance
+166	📣 Ankündigung auf der Startseite
+167	🔥 Herausforderung
+168	🪙 Meine Münzen
+169	🪙 Multiplikator für Aufgabenbelohnungen
+170	🛠️ Admin-Werkzeuge im Spiel
+171	Münzen hinzufügen
+172	Füge Münzen nur deinem eigenen Administratorkonto hinzu.
+173	ADMINISTRATOR
+174	Betrag (1–1.000.000)
+175	Gilt für neu erstellte Aufgaben. Bestehende Aufgaben und abgeholte Belohnungen ändern sich nicht.
+176	Card Universe · Admin
+177	Schließe eine aktive Aufgabe sofort ab und hole ihre Belohnung. Erledigte Aufgaben werden nicht doppelt belohnt. Die endlose Kette schaltet jeweils nur eine Stufe frei.
+178	Tägliche Schwierigkeit
+179	Eröffne einen normalen Online-Raum. Während einer Partie kann dein bestätigtes Administratorkonto andere Hände sehen oder Karten vom Stapel nehmen. Ein Werkzeug markiert nur diese Runde als verändert – ohne gezählte Siege, Aufgaben oder Belohnungen. Kein Sondermodus und kein Bestätigungsfenster.
+180	Verwalte deine Münzen und Aufgaben, die globale Aufgaben-Balance und Ankündigungen.
+181	Nachricht für alle Spieler (leer lassen zum Entfernen)
+182	Neues Update, Event oder Nachricht…
+183	Raum öffnen
+184	Statistik öffnen
+185	Persönliche Admin-Änderungen werden in deinem Konto gespeichert. Globale Einstellungen schützt der Kontoserver: Nur bestätigte Administratoren können sie veröffentlichen. Eine Internetverbindung ist nötig.
+@it
+0	← Impostazioni
+1	↻ Riprova la connessione
+2	👥 Accetta l’invito di amicizia nell’Arena →
+3	Aggiungi passkey
+4	Card Universe · Account
+5	Scegli una nuova password
+6	Collega account cloud
+7	Continua con Google
+8	Crea account
+9	Scarica la copia locale
+10	Email
+11	Face ID, impronta o blocco schermo del dispositivo. Nessuna password.
+12	Ho verificato la mia email
+13	Conserva progressi, carte sbloccate e impostazioni quando cambi dispositivo.
+14	Nuova password
+15	Oppure usa email e password.
+16	Istruzioni per il proprietario
+17	Passkey
+18	Password
+19	Ricarica i progressi dal cloud
+20	Ripeti la nuova password
+21	Reimposta password
+22	Salva la nuova password
+23	Invia email di verifica
+24	Configurazione necessaria
+25	Accedi
+26	Accedi o crea un account
+27	Accedi con passkey
+28	Accedi con Face ID, impronta o blocco schermo invece della password. Le passkey salvate nel Portachiavi iCloud, nel Gestore password di Google o in un altro gestore funzionano su tutti i tuoi dispositivi.
+29	Esci
+30	Accesso effettuato
+31	Sincronizza ora
+32	Il proprietario del sito deve prima collegare il server account di Card Universe. Nel frattempo puoi giocare come ospite e il profilo resta salvato su questo dispositivo.
+33	Puoi sempre giocare offline come ospite. Accesso e salvataggi cloud richiedono internet. Il tuo account resta connesso su questo dispositivo finché non esci o il browser elimina la sessione salvata. Dopo l’accesso vedi solo i progressi di quell’account; uscendo inizia un nuovo profilo ospite. Ciò che c’era prima sul dispositivo resta come copia di recupero che puoi scaricare qui.
+34	Il tuo account
+35	Ripristino dell’accesso salvato…
+36	Lingua
+37	Il tuo account verificato carica e salva i progressi automaticamente su tutti i dispositivi. Le modifiche vengono controllate ogni 10 secondi. Partite dal vivo e chat non vengono salvate.
+39	☁ Sincronizzato su tutti i dispositivi
+40	È stata conservata una copia locale precedente per il tuo account. Scaricala per sicurezza; il salvataggio cloud resta attivo.
+41	Account creato. Controlla l’email per verificarlo.
+42	L’account è sincronizzato.
+43	Aggiunta
+44	Le modifiche verranno salvate automaticamente
+45	Scegli una password più sicura.
+46	Accesso al cloud negato. Verifica prima la tua email.
+47	Progressi del cloud ricaricati.
+48	Impossibile completare la richiesta.
+49	Impossibile completare la richiesta. {0}
+50	Connessione non ancora riuscita. L’accesso salvato non è stato cancellato. Riprova quando sei online.
+51	Accesso al database negato. Controlla le regole di sicurezza e la verifica dell’email.
+52	Email verificata. I salvataggi cloud sono attivi.
+53	Se questa email ha un account, controlla la posta in arrivo per le istruzioni di reimpostazione.
+54	ultimo utilizzo
+55	Caricamento delle tue passkey…
+56	Ancora nessun salvataggio cloud.
+57	Ancora nessuna passkey. Aggiungine una su ogni dispositivo in cui giochi, oppure una volta sola se il tuo gestore password la sincronizza.
+58	Non ancora verificato. Apri prima il link nella tua email.
+59	Offline o servizio non disponibile. I progressi locali sono conservati; riproveremo appena torni online.
+60	Passkey aggiunta. La prossima volta accedi con Face ID, impronta o blocco schermo.
+61	Accesso con passkey annullato.
+62	Accesso con passkey annullato. Se questo dispositivo non ha ancora una passkey, accedi con l’email e aggiungila in Passkey.
+63	Password cambiata. Accedi con la nuova password.
+64	Stai giocando come ospite
+65	Ricarica non completata. Vedi lo stato del cloud.
+66	Ricaricare i progressi più recenti dal cloud? I dati locali diversi non sincronizzati verranno conservati come copia di recupero.
+68	Rimuovere la passkey “{0}
+69	Rimuovere la passkey “{0}”? Non potrai più accedere con essa.
+70	Accedi per aprire il tuo profilo cloud.
+71	Accesso effettuato con la passkey.
+72	Disconnesso. I progressi recenti non arrivati al cloud restano su questo dispositivo e tornano al prossimo accesso.
+73	Disconnesso. I tuoi progressi sono salvati nell’account; questo dispositivo inizia un nuovo profilo ospite.
+74	Sincronizzazione non ancora completata. Vedi lo stato del cloud.
+75	Sincronizzazione in pausa per proteggere i tuoi progressi. Leggi il messaggio qui sotto e riprova.
+76	La richiesta di passkey è scaduta. Riprova.
+77	Le password non coincidono.
+78	Questo browser non supporta le passkey. Aggiornalo o accedi con la tua email.
+79	Questo link è scaduto o è già stato usato. Richiedine uno nuovo.
+80	Questa passkey non è più collegata a un account. Accedi con l’email, poi aggiungine una nuova.
+81	Questo metodo di accesso non è ancora attivo.
+82	Email di verifica inviata.
+83	Verifica la tua email prima di aggiungere una passkey.
+84	Verifica la tua email prima di usare i salvataggi cloud.
+85	Verifica la tua email per aggiungere una passkey.
+86	Hai già il numero massimo di passkey. Rimuovine una prima.
+87	Il tuo account si sincronizza automaticamente.
+88	Il browser ha bloccato la finestra di accesso. Consenti i pop-up per questo sito o usa l’email.
+89	Rimuovi
+90	Connessione…
+91	Salvataggio…
+92	Verifica prima la tua email.
+93	Esiste già un account con questa email. Accedi o reimposta la password.
+94	Email o password errate.
+95	Inserisci un indirizzo email valido.
+96	Per sicurezza, reimposta la password una volta per continuare. I tuoi progressi sono al sicuro.
+97	Questa email è collegata a un altro account Google.
+98	Troppi tentativi. Attendi qualche minuto e riprova.
+99	Accedi di nuovo.
+100	Questo account è disattivato.
+101	Impossibile usare questa passkey. Riprova o accedi con la tua email.
+102	Errore di rete. Controlla la connessione.
+103	Le passkey funzionano solo sul sito di Card Universe.
+104	Finestra di accesso chiusa. Riprova o usa l’email.
+105	Questo dispositivo ha già una passkey per il tuo account.
+107	☁ Premi dell’account sincronizzati
+108	☁ Connessione all’account…
+109	L’account è offline. Riconnettiti per riscattare i premi cloud.
+110	Bacheca dei traguardi
+111	Tutte le collezioni
+112	distintivi mancanti
+113	Riscatta tutti i premi dei traguardi
+114	Riscatta tutti i premi pronti
+115	Riscatta il premio e sblocca le missioni
+116	Premio collezione
+117	Collezioni
+118	collezioni completate
+119	collezioni finite
+120	Completato
+121	Completa le collezioni di traguardi per sbloccare queste missioni.
+122	Impossibile salvare il premio.
+123	Vai alla missione
+124	In corso
+125	Nessuna collezione trovata. Prova un’altra ricerca o un altro filtro.
+126	Ancora niente in questo filtro.
+127	Progressi
+128	Serie di missioni completata
+129	Serie di missioni sbloccate
+130	Premio in coda · completamento del salvataggio precedente…
+131	Premio non disponibile. Aggiorna e riprova.
+132	premi riscattati
+133	Premi riscattati
+134	Premi pronti
+135	premi pronti da riscattare
+136	I premi vengono salvati su questo dispositivo
+137	Salvato nell’account cloud
+138	Salvataggio del premio nel tuo account…
+139	Cerca collezioni
+140	premio del set
+141	Serie di missioni speciali
+142	Missioni speciali sbloccate!
+143	Sblocca tutti i distintivi di questo set per aprire una serie di missioni bonus in 3 fasi.
+144	Vedi le missioni speciali
+146	Riscatta premio
+147	Sbloccato
+148	Gioca
+149	Riscattato
+150	Completato
+155	Tutti
+156	Bloccato
+157	Fase
+158	Pronto
+161	Salvato su questo dispositivo
+162	⚖️ Bilanciato
+163	✅ Le mie missioni sbloccate
+164	🌿 Rilassato
+165	🎯 Bilanciamento missioni
+166	📣 Annuncio in home
+167	🔥 Sfida
+168	🪙 Le mie monete
+169	🪙 Moltiplicatore premi missioni
+170	🛠️ Strumenti admin in partita
+171	Aggiungi monete
+172	Aggiungi monete solo al tuo account amministratore.
+173	AMMINISTRATORE
+174	Quantità (1–1.000.000)
+175	Vale per le nuove missioni. Le missioni attuali e i premi già riscattati non cambiano.
+176	Card Universe · Admin
+177	Completa subito una missione attiva e riscuoti il premio. Una missione completata non può essere premiata due volte. La catena infinita sblocca un livello alla volta.
+178	Difficoltà giornaliera
+179	Apri una normale stanza online. Durante una partita, il tuo account amministratore verificato può vedere le altre mani o prendere carte dal mazzo. Usare uno strumento segna come modificato solo quel round, senza vittorie, missioni o premi registrati. Nessuna modalità speciale né schermata di approvazione.
+180	Gestisci monete e missioni, il bilanciamento globale delle missioni e gli annunci.
+181	Messaggio per tutti i giocatori (lascia vuoto per rimuoverlo)
+182	Nuovo aggiornamento, evento o messaggio…
+183	Apri stanza
+184	Apri statistiche
+185	Le modifiche personali da admin si salvano nel tuo account. Le impostazioni globali sono protette dal server account: solo gli amministratori verificati possono pubblicarle. Serve una connessione a internet.
+@pl
+0	← Ustawienia
+1	↻ Połącz ponownie
+2	👥 Przyjmij zaproszenie do znajomych na Arenie →
+3	Dodaj klucz dostępu
+4	Card Universe · Konto
+5	Wybierz nowe hasło
+6	Połącz konta w chmurze
+7	Kontynuuj z Google
+8	Utwórz konto
+9	Pobierz kopię lokalną
+10	E-mail
+11	Face ID, odcisk palca lub blokada ekranu urządzenia. Bez hasła.
+12	Potwierdziłem e-mail
+13	Zachowaj postępy, odblokowane karty i ustawienia przy zmianie urządzenia.
+14	Nowe hasło
+15	Albo użyj e-maila i hasła.
+16	Instrukcja dla właściciela
+17	Klucze dostępu
+18	Hasło
+19	Wczytaj postępy z chmury
+20	Powtórz nowe hasło
+21	Zresetuj hasło
+22	Zapisz nowe hasło
+23	Wyślij e-mail weryfikacyjny
+24	Wymagana konfiguracja
+25	Zaloguj się
+26	Zaloguj się lub utwórz konto
+27	Zaloguj się kluczem dostępu
+28	Loguj się przez Face ID, odcisk palca lub blokadę ekranu zamiast hasła. Klucze dostępu zapisane w Pęku kluczy iCloud, Menedżerze haseł Google lub innym menedżerze działają na wszystkich twoich urządzeniach.
+29	Wyloguj się
+30	Zalogowano
+31	Synchronizuj teraz
+32	Właściciel strony musi najpierw podłączyć serwer kont Card Universe. Do tego czasu możesz grać jako gość, a profil zapisuje się na tym urządzeniu.
+33	Jako gość zawsze możesz grać offline. Logowanie i zapisy w chmurze wymagają internetu. Konto pozostaje zalogowane na tym urządzeniu, dopóki się nie wylogujesz albo przeglądarka nie usunie zapisanej sesji. Po zalogowaniu widzisz tylko postępy tego konta, a po wylogowaniu zaczyna się nowy profil gościa. To, co było wcześniej na urządzeniu, zostaje jako kopia zapasowa do pobrania tutaj.
+34	Twoje konto
+35	Przywracanie zapisanego logowania…
+36	Język
+37	Zweryfikowane konto samo wczytuje i zapisuje postępy na wszystkich urządzeniach. Zmiany są sprawdzane co 10 sekund. Mecze na żywo i czat nie są zapisywane.
+39	☁ Zsynchronizowano na wszystkich urządzeniach
+40	Zachowano wcześniejszą lokalną kopię twojego konta. Pobierz ją na wszelki wypadek; zapis w chmurze pozostaje aktywny.
+41	Konto utworzone. Sprawdź e-mail, aby je potwierdzić.
+42	Konto jest zsynchronizowane.
+43	Dodano
+44	Zmiany zapiszą się automatycznie
+45	Wybierz silniejsze hasło.
+46	Brak dostępu do chmury. Najpierw potwierdź e-mail.
+47	Wczytano postępy z chmury.
+48	Nie udało się wykonać żądania.
+49	Nie udało się wykonać żądania. {0}
+50	Na razie nie udało się połączyć. Zapisane logowanie nie zostało usunięte. Spróbuj ponownie, gdy będziesz online.
+51	Brak dostępu do bazy danych. Sprawdź reguły bezpieczeństwa i weryfikację e-maila.
+52	E-mail potwierdzony. Zapisy w chmurze są włączone.
+53	Jeśli ten e-mail ma konto, sprawdź skrzynkę – znajdziesz tam instrukcję resetu.
+54	ostatnio użyty
+55	Wczytywanie kluczy dostępu…
+56	Brak jeszcze zapisu w chmurze.
+57	Nie masz jeszcze kluczy dostępu. Dodaj klucz na każdym urządzeniu, na którym grasz, albo raz, jeśli menedżer haseł go synchronizuje.
+58	Jeszcze niepotwierdzone. Najpierw otwórz link z e-maila.
+59	Brak sieci lub usługa niedostępna. Lokalne postępy są zachowane; spróbujemy ponownie po odzyskaniu połączenia.
+60	Dodano klucz dostępu. Następnym razem zaloguj się przez Face ID, odcisk palca lub blokadę ekranu.
+61	Logowanie kluczem dostępu anulowano.
+62	Logowanie kluczem dostępu anulowano. Jeśli to urządzenie nie ma jeszcze klucza, zaloguj się e-mailem i dodaj go w sekcji Klucze dostępu.
+63	Hasło zmienione. Zaloguj się nowym hasłem.
+64	Grasz jako gość
+65	Wczytywanie nie zakończyło się. Zobacz stan chmury.
+66	Wczytać najnowsze postępy z chmury? Inne, niezsynchronizowane dane lokalne zostaną zachowane jako kopia zapasowa.
+68	Usunąć klucz dostępu „{0}
+69	Usunąć klucz dostępu „{0}”? Nie będzie można się nim już logować.
+70	Zaloguj się, aby otworzyć profil w chmurze.
+71	Zalogowano kluczem dostępu.
+72	Wylogowano. Ostatnie postępy, które nie dotarły do chmury, zostają na tym urządzeniu i wrócą po ponownym zalogowaniu.
+73	Wylogowano. Postępy są zapisane na koncie; na tym urządzeniu zaczyna się nowy profil gościa.
+74	Synchronizacja jeszcze się nie zakończyła. Zobacz stan chmury.
+75	Synchronizacja wstrzymana, aby chronić twoje postępy. Przeczytaj komunikat poniżej i spróbuj ponownie.
+76	Żądanie klucza dostępu wygasło. Spróbuj ponownie.
+77	Hasła nie są takie same.
+78	Ta przeglądarka nie obsługuje kluczy dostępu. Zaktualizuj ją lub zaloguj się e-mailem.
+79	Link wygasł lub został już użyty. Poproś o nowy.
+80	Ten klucz dostępu nie jest już powiązany z kontem. Zaloguj się e-mailem i dodaj nowy.
+81	Ta metoda logowania nie jest jeszcze włączona.
+82	Wysłano e-mail weryfikacyjny.
+83	Potwierdź e-mail przed dodaniem klucza dostępu.
+84	Potwierdź e-mail przed użyciem zapisów w chmurze.
+85	Potwierdź e-mail, aby dodać klucz dostępu.
+86	Masz maksymalną liczbę kluczy dostępu. Najpierw usuń jeden.
+87	Twoje konto synchronizuje się automatycznie.
+88	Przeglądarka zablokowała okno logowania. Zezwól na wyskakujące okna dla tej strony lub użyj e-maila.
+89	Usuń
+90	Łączenie…
+91	Zapisywanie…
+92	Najpierw potwierdź e-mail.
+93	Konto z tym e-mailem już istnieje. Zaloguj się lub zresetuj hasło.
+94	Nieprawidłowy e-mail lub hasło.
+95	Wpisz poprawny adres e-mail.
+96	Ze względów bezpieczeństwa zresetuj raz hasło, aby kontynuować. Twoje postępy są bezpieczne.
+97	Ten e-mail jest powiązany z innym kontem Google.
+98	Zbyt wiele prób. Odczekaj kilka minut i spróbuj ponownie.
+99	Zaloguj się ponownie.
+100	To konto jest wyłączone.
+101	Nie udało się użyć tego klucza dostępu. Spróbuj ponownie lub zaloguj się e-mailem.
+102	Błąd sieci. Sprawdź połączenie.
+103	Klucze dostępu działają tylko na stronie Card Universe.
+104	Okno logowania zamknięte. Spróbuj ponownie lub użyj e-maila.
+105	To urządzenie ma już klucz dostępu do twojego konta.
+107	☁ Nagrody konta zsynchronizowane
+108	☁ Łączenie z kontem…
+109	Konto jest offline. Połącz się ponownie, aby odebrać nagrody z chmury.
+110	Gablota osiągnięć
+111	Wszystkie kolekcje
+112	odznak zostało
+113	Odbierz wszystkie nagrody za osiągnięcia
+114	Odbierz wszystkie gotowe nagrody
+115	Odbierz nagrodę i odblokuj zadania
+116	Nagroda za kolekcję
+117	Kolekcje
+118	ukończonych kolekcji
+119	ukończonych kolekcji
+120	Ukończone
+121	Ukończ kolekcje osiągnięć, aby odblokować te zadania.
+122	Nie udało się zapisać nagrody.
+123	Przejdź do zadania
+124	W toku
+125	Brak pasujących kolekcji. Spróbuj innego wyszukiwania lub filtra.
+126	W tym filtrze jeszcze nic nie ma.
+127	Postęp
+128	Seria zadań ukończona
+129	Odblokowane serie zadań
+130	Nagroda w kolejce · kończymy poprzedni zapis…
+131	Nagroda niedostępna. Odśwież i spróbuj ponownie.
+132	odebranych nagród
+133	Odebrane nagrody
+134	Nagrody gotowe
+135	nagród do odebrania
+136	Nagrody zapisują się na tym urządzeniu
+137	Zapisano na koncie w chmurze
+138	Zapisywanie nagrody na koncie…
+139	Szukaj kolekcji
+140	nagroda za zestaw
+141	Specjalne serie zadań
+142	Odblokowano specjalne zadania!
+143	Odblokuj wszystkie odznaki tego zestawu, aby otworzyć bonusową serię zadań z 3 etapami.
+144	Zobacz specjalne zadania
+146	Odbierz nagrodę
+147	Odblokowane
+148	Graj
+149	Odebrano
+150	Ukończone
+155	Wszystkie
+156	Zablokowane
+157	Etap
+158	Gotowe
+161	Zapisano na tym urządzeniu
+162	⚖️ Zrównoważony
+163	✅ Moje odblokowane zadania
+164	🌿 Spokojny
+165	🎯 Balans zadań
+166	📣 Ogłoszenie na stronie głównej
+167	🔥 Wyzwanie
+168	🪙 Moje monety
+169	🪙 Mnożnik nagród za zadania
+170	🛠️ Narzędzia admina w meczu
+171	Dodaj monety
+172	Dodaj monety tylko do swojego konta administratora.
+173	ADMINISTRATOR
+174	Kwota (1–1 000 000)
+175	Dotyczy nowych zadań. Bieżące zadania i odebrane nagrody się nie zmieniają.
+176	Card Universe · Admin
+177	Natychmiast ukończ aktywne zadanie i odbierz nagrodę. Ukończonego zadania nie można nagrodzić dwa razy. Nieskończony łańcuch odblokowuje jeden poziom naraz.
+178	Trudność dzienna
+179	Otwórz zwykły pokój online. Podczas meczu twoje zweryfikowane konto administratora może widzieć karty innych graczy lub brać karty z talii. Użycie narzędzia oznacza tylko tę rundę jako zmienioną, bez zapisanych zwycięstw, zadań i nagród. Bez specjalnego trybu i ekranu zatwierdzania.
+180	Zarządzaj swoimi monetami i zadaniami, globalnym balansem zadań i ogłoszeniami.
+181	Wiadomość dla wszystkich graczy (zostaw puste, aby usunąć)
+182	Nowa aktualizacja, wydarzenie lub wiadomość…
+183	Otwórz pokój
+184	Otwórz statystyki
+185	Osobiste zmiany admina zapisują się na twoim koncie. Ustawienia globalne chroni serwer kont: publikować je mogą tylko zweryfikowani administratorzy. Wymagane połączenie z internetem.
+@cs
+0	← Nastavení
+1	↻ Zkusit znovu připojit
+2	👥 Přijměte pozvánku do přátel v Aréně →
+3	Přidat přístupový klíč
+4	Card Universe · Účet
+5	Zvolte nové heslo
+6	Propojit cloudové účty
+7	Pokračovat přes Google
+8	Vytvořit účet
+9	Stáhnout místní zálohu
+10	E-mail
+11	Face ID, otisk prstu nebo zámek obrazovky zařízení. Bez hesla.
+12	E-mail jsem ověřil
+13	Zachovejte si postup, odemčené karty a nastavení při změně zařízení.
+14	Nové heslo
+15	Nebo použijte e-mail a heslo.
+16	Návod pro provozovatele
+17	Přístupové klíče
+18	Heslo
+19	Znovu načíst postup z cloudu
+20	Zopakujte nové heslo
+21	Obnovit heslo
+22	Uložit nové heslo
+23	Odeslat ověřovací e-mail
+24	Je potřeba nastavení
+25	Přihlásit se
+26	Přihlaste se nebo vytvořte účet
+27	Přihlásit se přístupovým klíčem
+28	Přihlašujte se přes Face ID, otisk prstu nebo zámek obrazovky místo hesla. Přístupové klíče uložené v Klíčence iCloud, Správci hesel Google nebo jiném správci hesel fungují na všech vašich zařízeních.
+29	Odhlásit se
+30	Přihlášeno
+31	Synchronizovat
+32	Provozovatel webu musí nejdřív připojit server účtů Card Universe. Do té doby můžete hrát jako host a profil se ukládá v tomto zařízení.
+33	Jako host můžete vždy hrát offline. Přihlášení a cloudové uložení potřebují internet. Účet zůstává v tomto zařízení přihlášený, dokud se neodhlásíte nebo prohlížeč nesmaže uloženou relaci. Po přihlášení vidíte jen postup tohoto účtu, po odhlášení začíná nový profil hosta. Co bylo v zařízení dřív, zůstane jako záloha, kterou si můžete stáhnout zde.
+34	Váš účet
+35	Obnovujeme uložené přihlášení…
+36	Jazyk
+37	Ověřený účet sám načítá a ukládá postup na všech zařízeních. Změny se kontrolují každých 10 sekund. Živé zápasy a chat se neukládají.
+39	☁ Synchronizováno na všech zařízeních
+40	Pro váš účet byla zachována starší místní kopie. Stáhněte si ji pro jistotu; cloudové uložení zůstává aktivní.
+41	Účet vytvořen. Potvrďte ho odkazem v e-mailu.
+42	Účet je synchronizovaný.
+43	Přidáno
+44	Změny se uloží automaticky
+45	Zvolte silnější heslo.
+46	Přístup ke cloudu zamítnut. Nejdřív ověřte e-mail.
+47	Postup z cloudu znovu načten.
+48	Požadavek se nepodařilo dokončit.
+49	Požadavek se nepodařilo dokončit. {0}
+50	Zatím se nepodařilo připojit. Uložené přihlášení nebylo smazáno. Zkuste to znovu, až budete online.
+51	Přístup k databázi zamítnut. Zkontrolujte bezpečnostní pravidla a ověření e-mailu.
+52	E-mail ověřen. Cloudové ukládání je zapnuté.
+53	Pokud k tomuto e-mailu existuje účet, najdete pokyny k obnovení ve schránce.
+54	naposledy použito
+55	Načítáme vaše přístupové klíče…
+56	Zatím žádné cloudové uložení.
+57	Zatím nemáte přístupové klíče. Přidejte klíč na každém zařízení, kde hrajete, nebo jen jednou, pokud ho správce hesel synchronizuje.
+58	Zatím neověřeno. Nejdřív otevřete odkaz z e-mailu.
+59	Offline nebo služba nedostupná. Místní postup zůstává; zkusíme to znovu, až budete online.
+60	Přístupový klíč přidán. Příště se přihlaste přes Face ID, otisk prstu nebo zámek obrazovky.
+61	Přihlášení přístupovým klíčem bylo zrušeno.
+62	Přihlášení přístupovým klíčem bylo zrušeno. Pokud toto zařízení ještě klíč nemá, přihlaste se e-mailem a přidejte ho v sekci Přístupové klíče.
+63	Heslo změněno. Přihlaste se novým heslem.
+64	Hrajete jako host
+65	Načtení nebylo dokončeno. Podívejte se na stav cloudu.
+66	Načíst nejnovější postup z cloudu? Odlišná nesynchronizovaná místní data zůstanou jako záloha.
+68	Odebrat přístupový klíč „{0}
+69	Odebrat přístupový klíč „{0}“? Už se s ním nebudete moct přihlásit.
+70	Přihlaste se a otevřete svůj cloudový profil.
+71	Přihlášeno přístupovým klíčem.
+72	Odhlášeno. Nedávný postup, který se nedostal do cloudu, zůstává v tomto zařízení a vrátí se při dalším přihlášení.
+73	Odhlášeno. Postup je uložený ve vašem účtu; toto zařízení začíná nový profil hosta.
+74	Synchronizace ještě není hotová. Podívejte se na stav cloudu.
+75	Synchronizace pozastavena kvůli ochraně vašeho postupu. Přečtěte si zprávu níže a zkuste to znovu.
+76	Žádost o přístupový klíč vypršela. Zkuste to znovu.
+77	Hesla se neshodují.
+78	Tento prohlížeč nepodporuje přístupové klíče. Aktualizujte ho nebo se přihlaste e-mailem.
+79	Odkaz vypršel nebo už byl použit. Vyžádejte si nový.
+80	Tento přístupový klíč už není propojený s účtem. Přihlaste se e-mailem a přidejte nový.
+81	Tento způsob přihlášení zatím není zapnutý.
+82	Ověřovací e-mail odeslán.
+83	Před přidáním přístupového klíče ověřte e-mail.
+84	Před použitím cloudového ukládání ověřte e-mail.
+85	Ověřte e-mail a přidejte přístupový klíč.
+86	Máte maximální počet přístupových klíčů. Nejdřív jeden odeberte.
+87	Váš účet se synchronizuje automaticky.
+88	Prohlížeč zablokoval přihlašovací okno. Povolte vyskakovací okna pro tento web nebo použijte e-mail.
+89	Odebrat
+90	Připojování…
+91	Ukládání…
+92	Nejdřív ověřte e-mail.
+93	Účet s tímto e-mailem už existuje. Přihlaste se nebo obnovte heslo.
+94	Nesprávný e-mail nebo heslo.
+95	Zadejte platnou e-mailovou adresu.
+96	Z bezpečnostních důvodů jednou obnovte heslo. Váš postup je v bezpečí.
+97	Tento e-mail je propojený s jiným účtem Google.
+98	Příliš mnoho pokusů. Počkejte pár minut a zkuste to znovu.
+99	Přihlaste se znovu.
+100	Tento účet je deaktivovaný.
+101	Tento přístupový klíč nešlo použít. Zkuste to znovu nebo se přihlaste e-mailem.
+102	Chyba sítě. Zkontrolujte připojení.
+103	Přístupové klíče fungují jen na webu Card Universe.
+104	Přihlašovací okno bylo zavřeno. Zkuste to znovu nebo použijte e-mail.
+105	Toto zařízení už má přístupový klíč k vašemu účtu.
+107	☁ Odměny účtu synchronizovány
+108	☁ Připojování k účtu…
+109	Účet je offline. Připojte se znovu a vyzvedněte si cloudové odměny.
+110	Vitrína úspěchů
+111	Všechny sbírky
+112	odznaků zbývá
+113	Vyzvednout všechny odměny za úspěchy
+114	Vyzvednout všechny připravené odměny
+115	Vyzvednout odměnu a odemknout úkoly
+116	Odměna za sbírku
+117	Sbírky
+118	sbírek dokončeno
+119	sbírek dokončeno
+120	Hotovo
+121	Dokončete sbírky úspěchů a odemkněte tyto úkoly.
+122	Odměnu se nepodařilo uložit.
+123	Přejít na úkol
+124	Probíhá
+125	Žádné odpovídající sbírky. Zkuste jiné hledání nebo filtr.
+126	V tomto filtru zatím nic není.
+127	Postup
+128	Řada úkolů dokončena
+129	Odemčené řady úkolů
+130	Odměna ve frontě · dokončujeme předchozí uložení…
+131	Odměna není dostupná. Obnovte stránku a zkuste to znovu.
+132	odměn vyzvednuto
+133	Vyzvednuté odměny
+134	Odměny připraveny
+135	odměn k vyzvednutí
+136	Odměny se ukládají v tomto zařízení
+137	Uloženo v cloudovém účtu
+138	Ukládáme odměnu do vašeho účtu…
+139	Hledat sbírky
+140	odměna za sadu
+141	Speciální řady úkolů
+142	Speciální úkoly odemčeny!
+143	Odemkněte všechny odznaky v této sadě a otevře se bonusová řada úkolů se 3 fázemi.
+144	Zobrazit speciální úkoly
+146	Vyzvednout odměnu
+147	Odemčeno
+148	Hrát
+149	Vyzvednuto
+150	Hotovo
+155	Vše
+156	Zamčeno
+157	Fáze
+158	Připraveno
+161	Uloženo v tomto zařízení
+162	⚖️ Vyvážené
+163	✅ Moje odemčené úkoly
+164	🌿 Pohodové
+165	🎯 Vyvážení úkolů
+166	📣 Oznámení na úvodní stránce
+167	🔥 Výzva
+168	🪙 Moje mince
+169	🪙 Násobitel odměn za úkoly
+170	🛠️ Admin nástroje v zápase
+171	Přidat mince
+172	Přidat mince jen na váš administrátorský účet.
+173	ADMINISTRÁTOR
+174	Částka (1–1 000 000)
+175	Platí pro nově vytvořené úkoly. Stávající úkoly a vyzvednuté odměny se nemění.
+176	Card Universe · Admin
+177	Okamžitě dokončit aktivní úkol a vyzvednout odměnu. Dokončený úkol nelze odměnit dvakrát. Nekonečný řetězec odemyká vždy jen jednu úroveň.
+178	Denní obtížnost
+179	Založte běžnou online místnost. Během zápasu může váš ověřený administrátorský účet vidět karty ostatních nebo brát karty z balíčku. Použití nástroje označí jen toto kolo jako upravené, bez započítaných výher, úkolů a odměn. Žádný zvláštní režim ani schvalovací obrazovka.
+180	Spravujte své mince a úkoly, celkové vyvážení úkolů a oznámení.
+181	Zpráva pro všechny hráče (nechte prázdné pro odstranění)
+182	Nová aktualizace, událost nebo zpráva…
+183	Otevřít místnost
+184	Otevřít statistiky
+185	Osobní změny admina se ukládají do vašeho účtu. Globální nastavení chrání server účtů: zveřejnit je mohou jen ověření administrátoři. Je potřeba připojení k internetu.

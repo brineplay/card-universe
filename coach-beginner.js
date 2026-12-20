@@ -48,10 +48,12 @@ const words=[
  [/consecutive/gi,'next to each other in order'],[/active color/gi,'color to match'],[/legal/gi,'allowed'],[/non-trump/gi,'ordinary'],[/ascending/gi,'going up'],[/descending/gi,'going down']
 ];
 function simple(t){
+ // Translated languages use the original lesson text, which the language packs translate in plain words.
+ if(root.CardLocales&&root.CardLocales.get&&root.CardLocales.get()!=='en')return String(t);
  t=String(t).replace(/non-trump/gi,'ordinary').replace(/higher trump/gi,'higher card with the stronger symbol').replace(/low trump/gi,'low card with the stronger symbol').replace(/a trump(?! card)/gi,'a card with the stronger symbol').replace(/trump(s)? beats?/gi,'a card with the stronger symbol beats');
  // Keep special card names recognizable on their buttons.
  const saved=[];t=t.replace(/Discard All|Partner Discard|Power Flip|Draw Two|Draw Four|Wild Draw Four|Skip Everyone|Color Roulette|Drawn Together|Pile Up|Point Taken|Wild Reverse/gi,m=>{saved.push(m);return '¤'+(saved.length-1)+'¤'});
- for(const [a,b] of words)t=t.replace(a,b);
+ for(const [a,b] of words)t=t.replace(new RegExp('\\b(?:'+a.source+')\\b',a.flags),b);
  return t.replace(/¤(\d+)¤/g,(_,n)=>saved[n]).replace(/a ordinary/gi,'an ordinary').replace(/the stronger symbol cards/gi,'cards with the stronger symbol')
 }
 function specialWhy(t){return ({

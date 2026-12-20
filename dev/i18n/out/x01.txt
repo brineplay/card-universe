@@ -1,0 +1,680 @@
+#Tap {0}.
+ru	Нажмите {0}.
+uk	Натисніть {0}.
+es	Toca {0}.
+pt	Toque em {0}.
+fr	Touchez {0}.
+de	Tippe auf {0}.
+it	Tocca {0}.
+pl	Dotknij {0}.
+cs	Klepni na {0}.
+#Tap {0} to put it face down.
+ru	Нажмите {0}, чтобы положить её рубашкой вверх.
+uk	Натисніть {0}, щоб покласти її сорочкою вгору.
+es	Toca {0} para ponerla boca abajo.
+pt	Toque em {0} para colocá-la virada para baixo.
+fr	Touchez {0} pour la poser face cachée.
+de	Tippe auf {0}, um sie verdeckt hinzulegen.
+it	Tocca {0} per metterla coperta.
+pl	Dotknij {0}, aby położyć ją zakrytą.
+cs	Klepni na {0} a polož ji lícem dolů.
+#You are saying it is {0}.
+ru	Вы заявляете, что это {0}.
+uk	Ви заявляєте, що це {0}.
+es	Dices que es {0}.
+pt	Você diz que é {0}.
+fr	Vous annoncez que c’est {0}.
+de	Du sagst, es ist {0}.
+it	Dichiari che è {0}.
+pl	Mówisz, że to {0}.
+cs	Tvrdíš, že je to {0}.
+#You are telling the truth.
+ru	Вы говорите правду.
+uk	Ви кажете правду.
+es	Estás diciendo la verdad.
+pt	Você está dizendo a verdade.
+fr	Vous dites la vérité.
+de	Du sagst die Wahrheit.
+it	Stai dicendo la verità.
+pl	Mówisz prawdę.
+cs	Říkáš pravdu.
+#It is a different card; Max may check what you said.
+ru	Это другая карта; Макс может проверить ваши слова.
+uk	Це інша карта; Макс може перевірити ваші слова.
+es	Es otra carta; Max puede comprobar lo que dijiste.
+pt	É outra carta; o Max pode conferir o que você disse.
+fr	C’est une autre carte ; Max peut vérifier ce que vous avez dit.
+de	Es ist eine andere Karte; Max kann prüfen, was du gesagt hast.
+it	È una carta diversa; Max può controllare ciò che hai detto.
+pl	To inna karta; Max może sprawdzić, co powiedziałeś.
+cs	Je to jiná karta; Max může zkontrolovat, co jsi řekl.
+#Tap {0} to put it down and finish your turn.
+ru	Нажмите {0}, чтобы сбросить её и закончить ход.
+uk	Натисніть {0}, щоб скинути її й завершити хід.
+es	Toca {0} para soltarla y terminar tu turno.
+pt	Toque em {0} para descartá-la e terminar sua vez.
+fr	Touchez {0} pour la poser et finir votre tour.
+de	Tippe auf {0}, um sie abzulegen und deinen Zug zu beenden.
+it	Tocca {0} per scartarla e finire il turno.
+pl	Dotknij {0}, aby ją odłożyć i zakończyć turę.
+cs	Klepni na {0}, odhoď ji a ukonči tah.
+#Keep the cards that can form a group.
+ru	Оставляйте карты, из которых можно собрать группу.
+uk	Залишайте карти, з яких можна скласти групу.
+es	Guarda las cartas que pueden formar un grupo.
+pt	Guarde as cartas que podem formar um grupo.
+fr	Gardez les cartes qui peuvent former un groupe.
+de	Behalte die Karten, die eine Gruppe bilden können.
+it	Tieni le carte che possono formare un gruppo.
+pl	Zatrzymaj karty, które mogą utworzyć grupę.
+cs	Nech si karty, které mohou vytvořit skupinu.
+#The first card is {0}.
+ru	Первая карта — {0}.
+uk	Перша карта — {0}.
+es	La primera carta es {0}.
+pt	A primeira carta é {0}.
+fr	La première carte est {0}.
+de	Die erste Karte ist {0}.
+it	La prima carta è {0}.
+pl	Pierwsza karta to {0}.
+cs	První karta je {0}.
+#If you have that symbol, you must play it.
+ru	Если у вас есть эта масть, нужно сыграть её.
+uk	Якщо у вас є ця масть, треба зіграти її.
+es	Si tienes ese palo, debes jugarlo.
+pt	Se você tem esse naipe, precisa jogá-lo.
+fr	Si vous avez cette couleur, vous devez la jouer.
+de	Wenn du diese Farbe hast, musst du sie spielen.
+it	Se hai quel seme, devi giocarlo.
+pl	Jeśli masz ten kolor, musisz go zagrać.
+cs	Pokud máš tuto barvu, musíš ji zahrát.
+#You are starting a set of played cards; the others will play one each.
+ru	Вы начинаете взятку; остальные положат по одной карте.
+uk	Ви починаєте взяток; інші покладуть по одній карті.
+es	Empiezas una baza; los demás jugarán una carta cada uno.
+pt	Você começa uma vaza; os outros jogarão uma carta cada.
+fr	Vous commencez un pli ; les autres joueront une carte chacun.
+de	Du eröffnest einen Stich; die anderen spielen je eine Karte.
+it	Apri una presa; gli altri giocheranno una carta ciascuno.
+pl	Zaczynasz lewę; pozostali zagrają po jednej karcie.
+cs	Začínáš štych; ostatní zahrají každý jednu kartu.
+#Try not to win hearts or the Queen of spades.
+ru	Старайтесь не брать червы и даму пик.
+uk	Намагайтеся не брати чирви й даму пік.
+es	Intenta no ganar corazones ni la Reina de picas.
+pt	Tente não ganhar copas nem a Dama de espadas.
+fr	Essayez de ne pas remporter de cœurs ni la Dame de pique.
+de	Versuche, keine Herzen und nicht die Pik-Dame zu bekommen.
+it	Cerca di non prendere cuori né la Donna di picche.
+pl	Staraj się nie brać kierów ani damy pik.
+cs	Snaž se nebrat srdce ani pikovou dámu.
+#Spades can beat other symbols when you have no matching card.
+ru	Пики бьют другие масти, когда у вас нет карты нужной масти.
+uk	Піки б’ють інші масті, коли у вас немає карти потрібної масті.
+es	Las picas ganan a otros palos cuando no tienes carta del palo.
+pt	Espadas vencem outros naipes quando você não tem carta do naipe.
+fr	Les piques battent les autres couleurs quand vous n’avez pas la couleur demandée.
+de	Pik schlägt andere Farben, wenn du keine passende Karte hast.
+it	Le picche battono gli altri semi quando non hai carte del seme.
+pl	Piki biją inne kolory, gdy nie masz karty do koloru.
+cs	Piky přebíjejí ostatní barvy, když nemáš kartu do barvy.
+#Higher cards can help you collect points.
+ru	Старшие карты помогают набирать очки.
+uk	Старші карти допомагають набирати очки.
+es	Las cartas altas te ayudan a sumar puntos.
+pt	Cartas altas ajudam você a somar pontos.
+fr	Les cartes hautes vous aident à marquer des points.
+de	Höhere Karten helfen dir, Punkte zu sammeln.
+it	Le carte alte ti aiutano a fare punti.
+pl	Wyższe karty pomagają zbierać punkty.
+cs	Vyšší karty ti pomohou sbírat body.
+#Tap {0} to put it on the table.
+ru	Нажмите {0}, чтобы положить её на стол.
+uk	Натисніть {0}, щоб покласти її на стіл.
+es	Toca {0} para ponerla en la mesa.
+pt	Toque em {0} para colocá-la na mesa.
+fr	Touchez {0} pour la poser sur la table.
+de	Tippe auf {0}, um sie auf den Tisch zu legen.
+it	Tocca {0} per metterla sul tavolo.
+pl	Dotknij {0}, aby położyć ją na stole.
+cs	Klepni na {0} a polož ji na stůl.
+#Tap {0} to attack.
+ru	Нажмите {0}, чтобы атаковать.
+uk	Натисніть {0}, щоб атакувати.
+es	Toca {0} para atacar.
+pt	Toque em {0} para atacar.
+fr	Touchez {0} pour attaquer.
+de	Tippe auf {0}, um anzugreifen.
+it	Tocca {0} per attaccare.
+pl	Dotknij {0}, aby zaatakować.
+cs	Klepni na {0} a zaútoč.
+#It has the same number or letter as a card already on the table.
+ru	У неё то же число или буква, что у карты на столе.
+uk	У неї те саме число чи літера, що й у карти на столі.
+es	Tiene el mismo número o letra que una carta que ya está en la mesa.
+pt	Tem o mesmo número ou letra de uma carta que já está na mesa.
+fr	Elle a le même chiffre ou la même lettre qu’une carte déjà sur la table.
+de	Sie hat dieselbe Zahl oder denselben Buchstaben wie eine Karte auf dem Tisch.
+it	Ha lo stesso numero o lettera di una carta già sul tavolo.
+pl	Ma tę samą liczbę lub literę co karta na stole.
+cs	Má stejné číslo nebo písmeno jako karta na stole.
+#Max must cover it with a higher card of the same symbol, or a card with the stronger symbol (trump).
+ru	Макс должен покрыть её старшей картой той же масти или картой козырной масти.
+uk	Макс має покрити її старшою картою тієї ж масті або картою козирної масті.
+es	Max debe cubrirla con una carta más alta del mismo palo o con una carta del palo más fuerte (triunfo).
+pt	O Max precisa cobri-la com uma carta maior do mesmo naipe ou com uma carta do naipe mais forte (trunfo).
+fr	Max doit la couvrir avec une carte plus forte de la même couleur ou une carte de la couleur la plus forte (atout).
+de	Max muss sie mit einer höheren Karte derselben Farbe oder einer Karte der stärkeren Farbe (Trumpf) decken.
+it	Max deve coprirla con una carta più alta dello stesso seme o con una carta del seme più forte (briscola).
+pl	Max musi ją pokryć wyższą kartą tego samego koloru albo kartą silniejszego koloru (atutem).
+cs	Max ji musí přebít vyšší kartou stejné barvy nebo kartou silnější barvy (trumfem).
+#Tap {0} to cover {1}.
+ru	Нажмите {0}, чтобы покрыть {1}.
+uk	Натисніть {0}, щоб покрити {1}.
+es	Toca {0} para cubrir {1}.
+pt	Toque em {0} para cobrir {1}.
+fr	Touchez {0} pour couvrir {1}.
+de	Tippe auf {0}, um {1} zu decken.
+it	Tocca {0} per coprire {1}.
+pl	Dotknij {0}, aby pokryć {1}.
+cs	Klepni na {0} a přebij {1}.
+#It has the same symbol and is higher.
+ru	Она той же масти и старше.
+uk	Вона тієї ж масті й старша.
+es	Es del mismo palo y más alta.
+pt	É do mesmo naipe e maior.
+fr	Elle est de la même couleur et plus forte.
+de	Sie hat dieselbe Farbe und ist höher.
+it	È dello stesso seme ed è più alta.
+pl	Ma ten sam kolor i jest wyższa.
+cs	Má stejnou barvu a je vyšší.
+#{0} is the stronger symbol (called trump), so it beats a different symbol.
+ru	{0} — козырная масть, поэтому она бьёт другую масть.
+uk	{0} — козирна масть, тому вона б’є іншу масть.
+es	{0} es el palo más fuerte (triunfo), así que gana a otro palo.
+pt	{0} é o naipe mais forte (trunfo), então vence outro naipe.
+fr	{0} est la couleur la plus forte (atout), elle bat donc une autre couleur.
+de	{0} ist die stärkere Farbe (Trumpf) und schlägt daher eine andere Farbe.
+it	{0} è il seme più forte (briscola), quindi batte un altro seme.
+pl	{0} to silniejszy kolor (atut), więc bije inny kolor.
+cs	{0} je silnější barva (trumf), takže přebije jinou barvu.
+#That is how you defend.
+ru	Так вы защищаетесь.
+uk	Так ви захищаєтеся.
+es	Así es como te defiendes.
+pt	É assim que você se defende.
+fr	C’est ainsi que vous vous défendez.
+de	So verteidigst du dich.
+it	Ecco come ti difendi.
+pl	Tak się bronisz.
+cs	Takhle se bráníš.
+#Its number or letter matches an attack.
+ru	Её число или буква совпадает с атакующей картой.
+uk	Її число чи літера збігається з атакувальною картою.
+es	Su número o letra coincide con un ataque.
+pt	Seu número ou letra combina com um ataque.
+fr	Son chiffre ou sa lettre correspond à une attaque.
+de	Ihre Zahl oder ihr Buchstabe passt zu einem Angriff.
+it	Il suo numero o lettera corrisponde a un attacco.
+pl	Jej liczba lub litera pasuje do ataku.
+cs	Její číslo nebo písmeno odpovídá útoku.
+#You pass the job of covering the cards to {0}.
+ru	Вы передаёте защиту игроку {0}.
+uk	Ви передаєте захист гравцю {0}.
+es	Pasas a {0} la tarea de cubrir las cartas.
+pt	Você passa para {0} a tarefa de cobrir as cartas.
+fr	Vous confiez à {0} la tâche de couvrir les cartes.
+de	Du gibst die Aufgabe, die Karten zu decken, an {0} weiter.
+it	Passi a {0} il compito di coprire le carte.
+pl	Przekazujesz obronę graczowi {0}.
+cs	Předáváš úkol přebíjet karty hráči {0}.
+#Tap Take table cards.
+ru	Нажмите «Взять карты со стола».
+uk	Натисніть «Взяти карти зі столу».
+es	Toca Recoger las cartas de la mesa.
+pt	Toque em Pegar as cartas da mesa.
+fr	Touchez Ramasser les cartes de la table.
+de	Tippe auf „Karten vom Tisch aufnehmen“.
+it	Tocca Prendi le carte dal tavolo.
+pl	Dotknij Weź karty ze stołu.
+cs	Klepni na Vzít karty ze stolu.
+#You pick them all up instead of covering them.
+ru	Вы забираете их все вместо того, чтобы покрыть.
+uk	Ви забираєте їх усі замість того, щоб покрити.
+es	Las recoges todas en lugar de cubrirlas.
+pt	Você pega todas em vez de cobri-las.
+fr	Vous les ramassez toutes au lieu de les couvrir.
+de	Du nimmst alle auf, statt sie zu decken.
+it	Le raccogli tutte invece di coprirle.
+pl	Bierzesz je wszystkie zamiast je pokryć.
+cs	Vezmeš si je všechny místo přebíjení.
+#Try to get rid of them again later.
+ru	Постарайтесь потом снова от них избавиться.
+uk	Спробуйте згодом знову їх позбутися.
+es	Intenta deshacerte de ellas más tarde.
+pt	Tente se livrar delas depois.
+fr	Essayez de vous en débarrasser plus tard.
+de	Versuche, sie später wieder loszuwerden.
+it	Cerca di liberartene più tardi.
+pl	Spróbuj się ich później pozbyć.
+cs	Zkus se jich později zase zbavit.
+#Tap Pass.
+ru	Нажмите «Пас».
+uk	Натисніть «Пас».
+es	Toca Pasar.
+pt	Toque em Passar.
+fr	Touchez Passer.
+de	Tippe auf „Passen“.
+it	Tocca Passa.
+pl	Dotknij Pas.
+cs	Klepni na Pas.
+#This ends your part of the turn.
+ru	Так вы завершаете свою часть хода.
+uk	Так ви завершуєте свою частину ходу.
+es	Así terminas tu parte del turno.
+pt	Isso encerra sua parte da vez.
+fr	Cela termine votre partie du tour.
+de	Damit beendest du deinen Teil des Zuges.
+it	Così finisci la tua parte del turno.
+pl	To kończy twoją część tury.
+cs	Tím končíš svou část tahu.
+#If every attack was covered, the cards leave the table.
+ru	Если все атаки покрыты, карты уходят со стола.
+uk	Якщо всі атаки покрито, карти йдуть зі столу.
+es	Si todos los ataques se cubrieron, las cartas salen de la mesa.
+pt	Se todos os ataques foram cobertos, as cartas saem da mesa.
+fr	Si chaque attaque a été couverte, les cartes quittent la table.
+de	Wenn jeder Angriff gedeckt wurde, verlassen die Karten den Tisch.
+it	Se ogni attacco è stato coperto, le carte lasciano il tavolo.
+pl	Jeśli każdy atak został pokryty, karty schodzą ze stołu.
+cs	Pokud byl každý útok přebit, karty odchází ze stolu.
+#Tap Pick up {0} cards.
+ru	Нажмите «Взять {0} карт».
+uk	Натисніть «Взяти {0} карт».
+es	Toca Recoger {0} cartas.
+pt	Toque em Pegar {0} cartas.
+fr	Touchez Ramasser {0} cartes.
+de	Tippe auf „{0} Karten aufnehmen“.
+it	Tocca Raccogli {0} carte.
+pl	Dotknij Weź {0} kart.
+cs	Klepni na Vzít {0} karet.
+#The special cards played before your turn require this.
+ru	Этого требуют особые карты, сыгранные перед вашим ходом.
+uk	Цього вимагають особливі карти, зіграні перед вашим ходом.
+es	Las cartas especiales jugadas antes de tu turno lo exigen.
+pt	As cartas especiais jogadas antes da sua vez exigem isso.
+fr	Les cartes spéciales jouées avant votre tour l’exigent.
+de	Die vor deinem Zug gespielten Sonderkarten verlangen das.
+it	Lo richiedono le carte speciali giocate prima del tuo turno.
+pl	Wymagają tego karty specjalne zagrane przed twoją turą.
+cs	Vyžadují to speciální karty zahrané před tvým tahem.
+#Tap Draw a card to pick one up from the face-down pile.
+ru	Нажмите «Взять карту», чтобы взять одну из закрытой стопки.
+uk	Натисніть «Взяти карту», щоб узяти одну із закритого стосу.
+es	Toca Robar una carta para tomar una del montón boca abajo.
+pt	Toque em Comprar uma carta para pegar uma da pilha virada para baixo.
+fr	Touchez Piocher une carte pour en prendre une dans la pile face cachée.
+de	Tippe auf „Karte ziehen“, um eine vom verdeckten Stapel zu nehmen.
+it	Tocca Pesca una carta per prenderne una dal mazzo coperto.
+pl	Dotknij Dobierz kartę, aby wziąć jedną z zakrytego stosu.
+cs	Klepni na Líznout kartu a vezmi si jednu z hromádky lícem dolů.
+#You must take a card at the start of a turn.
+ru	В начале хода нужно взять карту.
+uk	На початку ходу треба взяти карту.
+es	Debes tomar una carta al empezar el turno.
+pt	Você precisa pegar uma carta no início da vez.
+fr	Vous devez prendre une carte au début du tour.
+de	Zu Beginn des Zuges musst du eine Karte nehmen.
+it	All’inizio del turno devi prendere una carta.
+pl	Na początku tury musisz wziąć kartę.
+cs	Na začátku tahu si musíš vzít kartu.
+#Check whether the new card can be played.
+ru	Проверьте, можно ли сыграть новую карту.
+uk	Перевірте, чи можна зіграти нову карту.
+es	Comprueba si puedes jugar la carta nueva.
+pt	Veja se a carta nova pode ser jogada.
+fr	Vérifiez si la nouvelle carte peut être jouée.
+de	Prüfe, ob die neue Karte gespielt werden kann.
+it	Controlla se la nuova carta si può giocare.
+pl	Sprawdź, czy nową kartę można zagrać.
+cs	Zkontroluj, jestli novou kartu můžeš zahrát.
+#Take the last card put down, {0}.
+ru	Возьмите последнюю сброшенную карту: {0}.
+uk	Візьміть останню скинуту карту: {0}.
+es	Toma la última carta descartada, {0}.
+pt	Pegue a última carta descartada, {0}.
+fr	Prenez la dernière carte posée, {0}.
+de	Nimm die zuletzt abgelegte Karte, {0}.
+it	Prendi l’ultima carta scartata, {0}.
+pl	Weź ostatnią odrzuconą kartę, {0}.
+cs	Vezmi poslední odhozenou kartu, {0}.
+#It may help make a group.
+ru	Она может помочь собрать группу.
+uk	Вона може допомогти скласти групу.
+es	Puede ayudarte a formar un grupo.
+pt	Ela pode ajudar a formar um grupo.
+fr	Elle peut aider à former un groupe.
+de	Sie kann helfen, eine Gruppe zu bilden.
+it	Può aiutarti a formare un gruppo.
+pl	Może pomóc utworzyć grupę.
+cs	Může pomoct vytvořit skupinu.
+#You have {0} points.
+ru	У вас {0} очк.
+uk	У вас {0} очк.
+es	Tienes {0} puntos.
+pt	Você tem {0} pontos.
+fr	Vous avez {0} points.
+de	Du hast {0} Punkte.
+it	Hai {0} punti.
+pl	Masz {0} pkt.
+cs	Máš {0} bodů.
+#Tap Draw one more card.
+ru	Нажмите «Взять ещё одну карту».
+uk	Натисніть «Взяти ще одну карту».
+es	Toca Robar una carta más.
+pt	Toque em Comprar mais uma carta.
+fr	Touchez Piocher une carte de plus.
+de	Tippe auf „Noch eine Karte ziehen“.
+it	Tocca Pesca un’altra carta.
+pl	Dotknij Dobierz jeszcze jedną kartę.
+cs	Klepni na Líznout ještě jednu kartu.
+#Aim for 21, but more than 21 loses.
+ru	Стремитесь к 21, но больше 21 — проигрыш.
+uk	Прагніть до 21, але більше 21 — програш.
+es	Apunta a 21, pero más de 21 pierde.
+pt	Mire em 21, mas mais de 21 perde.
+fr	Visez 21, mais au-delà de 21 vous perdez.
+de	Ziel ist 21, aber mehr als 21 verliert.
+it	Punta a 21, ma oltre 21 si perde.
+pl	Celuj w 21, ale ponad 21 przegrywa.
+cs	Miř na 21, ale víc než 21 prohrává.
+#Tap Keep my cards.
+ru	Нажмите «Оставить карты».
+uk	Натисніть «Залишити карти».
+es	Toca Quedarme con mis cartas.
+pt	Toque em Ficar com minhas cartas.
+fr	Touchez Garder mes cartes.
+de	Tippe auf „Meine Karten behalten“.
+it	Tocca Tieni le mie carte.
+pl	Dotknij Zostaw moje karty.
+cs	Klepni na Ponechat karty.
+#Taking another card could take you over 21.
+ru	Ещё одна карта может дать больше 21.
+uk	Ще одна карта може дати більше ніж 21.
+es	Otra carta podría pasarte de 21.
+pt	Outra carta pode passar de 21.
+fr	Une carte de plus pourrait vous faire dépasser 21.
+de	Eine weitere Karte könnte dich über 21 bringen.
+it	Un’altra carta potrebbe portarti oltre 21.
+pl	Kolejna karta może dać ponad 21.
+cs	Další karta by tě mohla dostat přes 21.
+#Ask {0} for {1}s.
+ru	Попросите у игрока {0} карты «{1}».
+uk	Попросіть у гравця {0} карти «{1}».
+es	Pide a {0} cartas de {1}.
+pt	Peça a {0} cartas de {1}.
+fr	Demandez à {0} ses {1}.
+de	Frag {0} nach {1}.
+it	Chiedi a {0} le carte {1}.
+pl	Poproś gracza {0} o karty {1}.
+cs	Požádej hráče {0} o karty {1}.
+#If they have one, they give it to you.
+ru	Если такая есть, игрок отдаст её вам.
+uk	Якщо така є, гравець віддасть її вам.
+es	Si tiene alguna, te la da.
+pt	Se tiver, ele dá para você.
+fr	S’il en a une, il vous la donne.
+de	Wenn er eine hat, gibt er sie dir.
+it	Se ne ha una, te la dà.
+pl	Jeśli ją ma, odda ci ją.
+cs	Pokud ji má, dá ti ji.
+#Four of the same number or letter make a group.
+ru	Четыре карты с одинаковым числом или буквой — это группа.
+uk	Чотири карти з однаковим числом чи літерою — це група.
+es	Cuatro del mismo número o letra forman un grupo.
+pt	Quatro do mesmo número ou letra formam um grupo.
+fr	Quatre cartes de même chiffre ou lettre forment un groupe.
+de	Vier mit derselben Zahl oder demselben Buchstaben bilden eine Gruppe.
+it	Quattro carte con lo stesso numero o lettera formano un gruppo.
+pl	Cztery karty z tą samą liczbą lub literą tworzą grupę.
+cs	Čtyři karty se stejným číslem nebo písmenem tvoří skupinu.
+#Tap Turn over a card.
+ru	Нажмите «Перевернуть карту».
+uk	Натисніть «Перевернути карту».
+es	Toca Dar vuelta a una carta.
+pt	Toque em Virar uma carta.
+fr	Touchez Retourner une carte.
+de	Tippe auf „Eine Karte umdrehen“.
+it	Tocca Gira una carta.
+pl	Dotknij Odwróć kartę.
+cs	Klepni na Otočit kartu.
+#Everyone turns one over; the higher card wins.
+ru	Все переворачивают по одной; старшая карта побеждает.
+uk	Усі перевертають по одній; старша карта перемагає.
+es	Todos dan vuelta una; gana la carta más alta.
+pt	Todos viram uma; a carta maior vence.
+fr	Chacun en retourne une ; la plus forte gagne.
+de	Alle drehen eine um; die höhere Karte gewinnt.
+it	Tutti ne girano una; vince la carta più alta.
+pl	Każdy odwraca jedną; wyższa karta wygrywa.
+cs	Každý otočí jednu; vyšší karta vyhrává.
+#If the numbers tie, more cards are turned over.
+ru	При равенстве переворачиваются ещё карты.
+uk	У разі рівності перевертаються ще карти.
+es	Si hay empate, se dan vuelta más cartas.
+pt	Se houver empate, mais cartas são viradas.
+fr	En cas d’égalité, d’autres cartes sont retournées.
+de	Bei Gleichstand werden weitere Karten umgedreht.
+it	In caso di parità si girano altre carte.
+pl	Przy remisie odwraca się kolejne karty.
+cs	Při shodě se otáčejí další karty.
+#Tap hidden card {0}.
+ru	Нажмите на закрытую карту {0}.
+uk	Натисніть на закриту карту {0}.
+es	Toca la carta oculta {0}.
+pt	Toque na carta oculta {0}.
+fr	Touchez la carte cachée {0}.
+de	Tippe auf die verdeckte Karte {0}.
+it	Tocca la carta coperta {0}.
+pl	Dotknij zakrytej karty {0}.
+cs	Klepni na skrytou kartu {0}.
+#You cannot see it before choosing.
+ru	Вы не видите её до выбора.
+uk	Ви не бачите її до вибору.
+es	No puedes verla antes de elegirla.
+pt	Você não pode vê-la antes de escolher.
+fr	Vous ne pouvez pas la voir avant de choisir.
+de	Du kannst sie vor der Wahl nicht sehen.
+it	Non puoi vederla prima di sceglierla.
+pl	Nie widzisz jej przed wyborem.
+cs	Před výběrem ji nevidíš.
+#If it forms a pair, both cards disappear.
+ru	Если получится пара, обе карты исчезнут.
+uk	Якщо утвориться пара, обидві карти зникнуть.
+es	Si forma pareja, ambas cartas desaparecen.
+pt	Se formar um par, as duas cartas somem.
+fr	Si elle forme une paire, les deux cartes disparaissent.
+de	Bildet sie ein Paar, verschwinden beide Karten.
+it	Se forma una coppia, entrambe le carte spariscono.
+pl	Jeśli utworzy parę, obie karty znikną.
+cs	Pokud vytvoří pár, obě karty zmizí.
+#This is your promise of how many sets of cards your team can win.
+ru	Это ваш заказ: сколько взяток возьмёт ваша команда.
+uk	Це ваше замовлення: скільки взятків візьме ваша команда.
+es	Es tu promesa de cuántas bazas puede ganar tu equipo.
+pt	É a sua promessa de quantas vazas sua equipe pode ganhar.
+fr	C’est votre contrat : le nombre de plis que votre équipe peut gagner.
+de	Das ist deine Ansage, wie viele Stiche dein Team gewinnen kann.
+it	È la tua promessa di quante prese può vincere la tua squadra.
+pl	To twoja deklaracja, ile lew może wziąć twoja drużyna.
+cs	To je tvůj slib, kolik štychů tvůj tým získá.
+#This is your promise of how many points you can collect.
+ru	Это ваш заказ: сколько очков вы наберёте.
+uk	Це ваше замовлення: скільки очок ви наберете.
+es	Es tu promesa de cuántos puntos puedes conseguir.
+pt	É a sua promessa de quantos pontos você pode somar.
+fr	C’est votre contrat : le nombre de points que vous pouvez marquer.
+de	Das ist deine Ansage, wie viele Punkte du sammeln kannst.
+it	È la tua promessa di quanti punti puoi fare.
+pl	To twoja deklaracja, ile punktów zdobędziesz.
+cs	To je tvůj slib, kolik bodů získáš.
+#Give {0} to {1}.
+ru	Отдайте {0} игроку {1}.
+uk	Віддайте {0} гравцю {1}.
+es	Da {0} a {1}.
+pt	Dê {0} a {1}.
+fr	Donnez {0} à {1}.
+de	Gib {0} an {1}.
+it	Dai {0} a {1}.
+pl	Daj {0} graczowi {1}.
+cs	Dej {0} hráči {1}.
+#Play {0} and announce your matching King and Queen.
+ru	Сыграйте {0} и объявите пару короля и дамы одной масти.
+uk	Зіграйте {0} та оголосіть пару короля й дами однієї масті.
+es	Juega {0} y anuncia tu Rey y Reina del mismo palo.
+pt	Jogue {0} e anuncie seu Rei e Dama do mesmo naipe.
+fr	Jouez {0} et annoncez votre Roi et votre Dame de même couleur.
+de	Spiele {0} und sage dein passendes König-Dame-Paar an.
+it	Gioca {0} e dichiara il tuo Re e la tua Donna dello stesso seme.
+pl	Zagraj {0} i zgłoś parę króla i damy w jednym kolorze.
+cs	Zahraj {0} a ohlas krále a dámu stejné barvy.
+#This earns extra points and makes their symbol stronger.
+ru	Это даёт дополнительные очки и делает их масть козырной.
+uk	Це дає додаткові очки й робить їхню масть козирною.
+es	Da puntos extra y hace más fuerte su palo.
+pt	Isso dá pontos extras e deixa o naipe deles mais forte.
+fr	Cela rapporte des points en plus et rend leur couleur plus forte.
+de	Das bringt Extrapunkte und macht ihre Farbe stärker.
+it	Ti dà punti extra e rende il loro seme più forte.
+pl	Daje to dodatkowe punkty i wzmacnia ich kolor.
+cs	Získáš body navíc a jejich barva zesílí.
+#Choose {0}.
+ru	Выберите {0}.
+uk	Оберіть {0}.
+es	Elige {0}.
+pt	Escolha {0}.
+fr	Choisissez {0}.
+de	Wähle {0}.
+it	Scegli {0}.
+pl	Wybierz {0}.
+cs	Vyber {0}.
+#Cards will be drawn until that color appears.
+ru	Карты будут браться, пока не выпадет этот цвет.
+uk	Карти братимуться, доки не випаде цей колір.
+es	Se robarán cartas hasta que aparezca ese color.
+pt	Cartas serão compradas até essa cor aparecer.
+fr	Des cartes seront piochées jusqu’à ce que cette couleur apparaisse.
+de	Es werden Karten gezogen, bis diese Farbe erscheint.
+it	Si pescheranno carte finché non compare quel colore.
+pl	Karty będą dobierane, aż pojawi się ten kolor.
+cs	Karty se budou lízat, dokud se neobjeví tato barva.
+#Tap Check the card.
+ru	Нажмите «Проверить карту».
+uk	Натисніть «Перевірити карту».
+es	Toca Comprobar la carta.
+pt	Toque em Conferir a carta.
+fr	Touchez Vérifier la carte.
+de	Tippe auf „Karte prüfen“.
+it	Tocca Controlla la carta.
+pl	Dotknij Sprawdź kartę.
+cs	Klepni na Zkontrolovat kartu.
+#If Max did not tell the truth, Max takes the pile.
+ru	Если Макс соврал, он забирает стопку.
+uk	Якщо Макс збрехав, він забирає стос.
+es	Si Max no dijo la verdad, Max se lleva el montón.
+pt	Se o Max não disse a verdade, ele pega a pilha.
+fr	Si Max n’a pas dit la vérité, Max prend la pile.
+de	Hat Max nicht die Wahrheit gesagt, nimmt Max den Stapel.
+it	Se Max non ha detto la verità, Max prende la pila.
+pl	Jeśli Max skłamał, Max bierze stos.
+cs	Pokud Max nemluvil pravdu, bere si hromádku Max.
+#If Max was truthful, you take it.
+ru	Если Макс сказал правду, стопку забираете вы.
+uk	Якщо Макс сказав правду, стос забираєте ви.
+es	Si Max dijo la verdad, te lo llevas tú.
+pt	Se o Max disse a verdade, você pega.
+fr	Si Max a dit vrai, c’est vous qui la prenez.
+de	Hat Max die Wahrheit gesagt, nimmst du ihn.
+it	Se Max ha detto la verità, la prendi tu.
+pl	Jeśli Max mówił prawdę, bierzesz go ty.
+cs	Pokud Max mluvil pravdu, bereš si ji ty.
+#Tap Believe Max.
+ru	Нажмите «Поверить Максу».
+uk	Натисніть «Повірити Максу».
+es	Toca Creer a Max.
+pt	Toque em Acreditar no Max.
+fr	Touchez Croire Max.
+de	Tippe auf „Max glauben“.
+it	Tocca Credi a Max.
+pl	Dotknij Uwierz Maxowi.
+cs	Klepni na Věřit Maxovi.
+#The face-down card stays hidden and play moves on to the next number or letter.
+ru	Закрытая карта остаётся скрытой, и игра переходит к следующему числу или букве.
+uk	Закрита карта лишається прихованою, і гра переходить до наступного числа чи літери.
+es	La carta boca abajo sigue oculta y el juego pasa al siguiente número o letra.
+pt	A carta virada para baixo continua oculta e o jogo passa para o próximo número ou letra.
+fr	La carte face cachée reste cachée et le jeu passe au chiffre ou à la lettre suivante.
+de	Die verdeckte Karte bleibt verborgen und es geht mit der nächsten Zahl oder dem nächsten Buchstaben weiter.
+it	La carta coperta resta nascosta e il gioco passa al numero o alla lettera successiva.
+pl	Zakryta karta pozostaje ukryta, a gra przechodzi do następnej liczby lub litery.
+cs	Karta lícem dolů zůstane skrytá a hra pokračuje dalším číslem nebo písmenem.
+#Put these three together: {0}.
+ru	Положите вместе эти три карты: {0}.
+uk	Покладіть разом ці три карти: {0}.
+es	Junta estas tres: {0}.
+pt	Junte estas três: {0}.
+fr	Réunissez ces trois cartes : {0}.
+de	Lege diese drei zusammen: {0}.
+it	Metti insieme queste tre: {0}.
+pl	Połóż razem te trzy: {0}.
+cs	Dej tyto tři dohromady: {0}.
+#They match by number or letter, or follow one another with the same symbol.
+ru	У них одинаковое число или буква, либо они идут подряд в одной масти.
+uk	У них однакове число чи літера, або вони йдуть поспіль в одній масті.
+es	Coinciden en número o letra, o van seguidas del mismo palo.
+pt	Combinam no número ou letra, ou seguem em sequência do mesmo naipe.
+fr	Elles ont le même chiffre ou la même lettre, ou se suivent dans la même couleur.
+de	Sie haben dieselbe Zahl oder denselben Buchstaben oder folgen in derselben Farbe aufeinander.
+it	Hanno lo stesso numero o lettera, oppure sono in sequenza dello stesso seme.
+pl	Mają tę samą liczbę lub literę albo idą po kolei w tym samym kolorze.
+cs	Mají stejné číslo nebo písmeno, nebo jdou po sobě ve stejné barvě.
+#Add {0} to the group already on the table.
+ru	Добавьте {0} к группе, которая уже на столе.
+uk	Додайте {0} до групи, яка вже на столі.
+es	Añade {0} al grupo que ya está en la mesa.
+pt	Adicione {0} ao grupo que já está na mesa.
+fr	Ajoutez {0} au groupe déjà sur la table.
+de	Lege {0} an die Gruppe auf dem Tisch an.
+it	Aggiungi {0} al gruppo già sul tavolo.
+pl	Dołóż {0} do grupy, która już leży na stole.
+cs	Přilož {0} ke skupině, která už je na stole.
+#It fits with those cards and leaves your hand.
+ru	Она подходит к этим картам и уходит из вашей руки.
+uk	Вона пасує до цих карт і йде з вашої руки.
+es	Encaja con esas cartas y sale de tu mano.
+pt	Ela combina com essas cartas e sai da sua mão.
+fr	Elle va avec ces cartes et quitte votre main.
+de	Sie passt zu diesen Karten und verlässt deine Hand.
+it	Si abbina a quelle carte e lascia la tua mano.
+pl	Pasuje do tych kart i opuszcza twoją rękę.
+cs	Hodí se k těm kartám a odejde z tvé ruky.
+#Follow the highlighted button to continue.
+ru	Чтобы продолжить, нажмите выделенную кнопку.
+uk	Щоб продовжити, натисніть виділену кнопку.
+es	Sigue el botón resaltado para continuar.
+pt	Siga o botão destacado para continuar.
+fr	Suivez le bouton en surbrillance pour continuer.
+de	Folge der markierten Taste, um weiterzumachen.
+it	Segui il pulsante evidenziato per continuare.
+pl	Naciśnij podświetlony przycisk, aby kontynuować.
+cs	Pokračuj zvýrazněným tlačítkem.
+#Watch how the table changes.
+ru	Смотрите, как меняется стол.
+uk	Дивіться, як змінюється стіл.
+es	Mira cómo cambia la mesa.
+pt	Veja como a mesa muda.
+fr	Regardez comment la table change.
+de	Sieh, wie sich der Tisch verändert.
+it	Guarda come cambia il tavolo.
+pl	Zobacz, jak zmienia się stół.
+cs	Sleduj, jak se stůl mění.

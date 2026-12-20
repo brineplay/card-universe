@@ -1,0 +1,752 @@
+#♠ Play with a friend
+uk	♠ Грати з другом
+es	♠ Jugar con un amigo
+pt	♠ Jogar com um amigo
+fr	♠ Jouer avec un ami
+de	♠ Mit einem Freund spielen
+it	♠ Gioca con un amico
+pl	♠ Graj ze znajomym
+cs	♠ Hrát s kamarádem
+#Same device or two devices
+uk	На одному або двох пристроях
+es	En el mismo dispositivo o en dos
+pt	No mesmo dispositivo ou em dois
+fr	Sur le même appareil ou sur deux
+de	Auf einem Gerät oder auf zwei
+it	Sullo stesso dispositivo o su due
+pl	Na jednym lub dwóch urządzeniach
+cs	Na jednom nebo dvou zařízeních
+#Play your hand.
+uk	Зіграйте свою роздачу.
+es	Juega tu mano.
+pt	Jogue a sua mão.
+fr	Jouez votre main.
+de	Spiel deine Hand.
+it	Gioca la tua mano.
+pl	Zagraj swoją rękę.
+cs	Zahraj svou ruku.
+#From UNO chaos to the classic Russian card battle. One app, endless rematches.
+uk	Від хаосу UNO до класичних російських карткових битв. Один застосунок, нескінченні реванші.
+es	Del caos de UNO a la clásica batalla de cartas rusa. Una app, revanchas sin fin.
+pt	Do caos do UNO à clássica batalha de cartas russa. Uma app, revanches sem fim.
+fr	Du chaos d’UNO à la bataille de cartes russe classique. Une appli, des revanches sans fin.
+de	Vom UNO-Chaos bis zur klassischen russischen Kartenschlacht. Eine App, endlose Revanchen.
+it	Dal caos di UNO alla classica battaglia di carte russa. Un’app, rivincite infinite.
+pl	Od chaosu UNO po klasyczną rosyjską bitwę karcianą. Jedna aplikacja, niekończące się rewanże.
+cs	Od chaosu UNO po klasickou ruskou karetní bitvu. Jedna aplikace, nekonečné odvety.
+#All 11 existing editions
+uk	Усі 11 версій UNO
+es	Las 11 ediciones existentes
+pt	Todas as 11 edições existentes
+fr	Les 11 éditions existantes
+de	Alle 11 vorhandenen Editionen
+it	Tutte le 11 edizioni esistenti
+pl	Wszystkie 11 istniejących edycji
+cs	Všech 11 existujících edic
+#Higher card wins · 1 bot
+uk	Старша карта перемагає · 1 бот
+es	Gana la carta más alta · 1 bot
+pt	Ganha a carta mais alta · 1 bot
+fr	La carte la plus haute gagne · 1 bot
+de	Höhere Karte gewinnt · 1 Bot
+it	Vince la carta più alta · 1 bot
+pl	Wygrywa wyższa karta · 1 bot
+cs	Vyšší karta vyhrává · 1 bot
+#Match complete.
+uk	Партію завершено.
+es	Partida terminada.
+pt	Partida terminada.
+fr	Partie terminée.
+de	Partie beendet.
+it	Partita conclusa.
+pl	Partia zakończona.
+cs	Partie skončila.
+#Throw in matching ranks or pass.
+uk	Підкиньте карти тієї ж вартості або пасуйте.
+es	Añade cartas del mismo valor o pasa.
+pt	Junte cartas do mesmo valor ou passe.
+fr	Ajoutez des cartes de même valeur ou passez.
+de	Lege Karten gleichen Werts nach oder passe.
+it	Aggiungi carte dello stesso valore o passa.
+pl	Dorzuć karty tej samej wartości albo pasuj.
+cs	Přihoď karty stejné hodnoty, nebo pasuj.
+#Draw — both ran out during war!
+uk	Нічия — в обох скінчилися карти під час війни!
+es	¡Empate: a los dos se les acabaron las cartas en la guerra!
+pt	Empate — os dois ficaram sem cartas durante a guerra!
+fr	Égalité — plus de cartes des deux côtés pendant la bataille !
+de	Unentschieden – beiden gingen im Krieg die Karten aus!
+it	Pareggio: carte finite a entrambi durante la guerra!
+pl	Remis — obu skończyły się karty podczas wojny!
+cs	Remíza — oběma došly karty během války!
+#James wins!
+uk	Іван переміг!
+#Dealer
+uk	Дилер
+es	Crupier
+pt	Dealer
+fr	Croupier
+de	Geber
+it	Mazziere
+pl	Krupier
+cs	Krupiér
+#Dealer ·
+uk	Дилер ·
+es	Crupier ·
+fr	Croupier ·
+de	Geber ·
+it	Mazziere ·
+pl	Krupier ·
+cs	Krupiér ·
+#Dealer wins!
+uk	Дилер переміг!
+es	¡Gana el crupier!
+pt	O dealer ganha!
+fr	Le croupier gagne !
+de	Der Geber gewinnt!
+it	Vince il mazziere!
+pl	Krupier wygrywa!
+cs	Krupiér vyhrává!
+#Bust — dealer wins!
+uk	Перебір — дилер переміг!
+es	Te pasaste: ¡gana el crupier!
+pt	Estourou — o dealer ganha!
+fr	Dépassé — le croupier gagne !
+de	Überkauft – der Geber gewinnt!
+it	Sballato: vince il mazziere!
+pl	Fura — krupier wygrywa!
+cs	Přetáhl jsi — krupiér vyhrává!
+#Draw — equal totals!
+uk	Нічия — рівні очки!
+es	¡Empate: mismos puntos!
+pt	Empate — totais iguais!
+fr	Égalité — même total !
+de	Unentschieden – gleiche Summe!
+it	Pareggio: stesso totale!
+pl	Remis — równa suma!
+cs	Remíza — stejný součet!
+#Dealer is drawing…
+uk	Дилер добирає карти…
+es	El crupier roba…
+pt	O dealer está a tirar cartas…
+fr	Le croupier tire…
+de	Der Geber zieht…
+it	Il mazziere pesca…
+pl	Krupier dobiera…
+cs	Krupiér líže…
+#← All card games
+uk	← Усі карткові ігри
+es	← Todos los juegos de cartas
+pt	← Todos os jogos de cartas
+fr	← Tous les jeux de cartes
+de	← Alle Kartenspiele
+it	← Tutti i giochi di carte
+pl	← Wszystkie gry karciane
+cs	← Všechny karetní hry
+#Pick your universe.
+uk	Оберіть свою гру.
+es	Elige tu universo.
+pt	Escolha o seu universo.
+fr	Choisissez votre univers.
+de	Wähle dein Universum.
+it	Scegli il tuo universo.
+pl	Wybierz swój wszechświat.
+cs	Vyber si svůj vesmír.
+#Eleven editions. Three rivals. Endless rematches.
+uk	Одинадцять версій. Три суперники. Нескінченні реванші.
+es	Once ediciones. Tres rivales. Revanchas sin fin.
+pt	Onze edições. Três rivais. Revanches sem fim.
+fr	Onze éditions. Trois rivaux. Des revanches sans fin.
+de	Elf Editionen. Drei Gegner. Endlose Revanchen.
+it	Undici edizioni. Tre rivali. Rivincite infinite.
+pl	Jedenaście edycji. Trzech rywali. Niekończące się rewanże.
+cs	Jedenáct edic. Tři soupeři. Nekonečné odvety.
+#Stack. Attack. Eliminate.
+uk	Складайте штрафи. Атакуйте. Вибивайте.
+es	Acumula. Ataca. Elimina.
+pt	Acumule. Ataque. Elimine.
+fr	Cumulez. Attaquez. Éliminez.
+de	Stapeln. Angreifen. Ausschalten.
+it	Accumula. Attacca. Elimina.
+pl	Kumuluj. Atakuj. Eliminuj.
+cs	Sčítej. Útoč. Vyřazuj.
+#Instant
+uk	Миттєво
+es	Instantáneo
+pt	Instantâneo
+fr	Instantané
+de	Sofort
+it	Istantaneo
+pl	Natychmiast
+cs	Okamžitě
+#Sound on
+uk	Звук увімкнено
+es	Sonido activado
+pt	Som ligado
+fr	Son activé
+de	Ton an
+it	Audio attivo
+pl	Dźwięk włączony
+cs	Zvuk zapnutý
+#Sound off
+uk	Звук вимкнено
+es	Sonido desactivado
+pt	Som desligado
+fr	Son coupé
+de	Ton aus
+it	Audio disattivato
+pl	Dźwięk wyłączony
+cs	Zvuk vypnutý
+#RED
+uk	ЧЕРВОНИЙ
+es	ROJO
+pt	VERMELHO
+fr	ROUGE
+de	ROT
+it	ROSSO
+pl	CZERWONY
+cs	ČERVENÁ
+#YELLOW
+uk	ЖОВТИЙ
+es	AMARILLO
+pt	AMARELO
+fr	JAUNE
+de	GELB
+it	GIALLO
+pl	ŻÓŁTY
+cs	ŽLUTÁ
+#BLUE
+uk	СИНІЙ
+es	AZUL
+pt	AZUL
+fr	BLEU
+de	BLAU
+it	BLU
+pl	NIEBIESKI
+cs	MODRÁ
+#GREEN
+uk	ЗЕЛЕНИЙ
+es	VERDE
+pt	VERDE
+fr	VERT
+de	GRÜN
+it	VERDE
+pl	ZIELONY
+cs	ZELENÁ
+#PINK
+uk	РОЖЕВИЙ
+es	ROSA
+pt	ROSA
+fr	ROSE
+de	PINK
+it	ROSA
+pl	RÓŻOWY
+cs	RŮŽOVÁ
+#TEAL
+uk	БІРЮЗОВИЙ
+es	TURQUESA
+pt	TURQUESA
+fr	TURQUOISE
+de	PETROL
+it	TURCHESE
+pl	MORSKI
+cs	TYRKYSOVÁ
+#ORANGE
+uk	ПОМАРАНЧЕВИЙ
+es	NARANJA
+pt	LARANJA
+fr	ORANGE
+de	ORANGE
+it	ARANCIONE
+pl	POMARAŃCZOWY
+cs	ORANŽOVÁ
+#PURPLE
+uk	ФІОЛЕТОВИЙ
+es	MORADO
+pt	ROXO
+fr	VIOLET
+de	LILA
+it	VIOLA
+pl	FIOLETOWY
+cs	FIALOVÁ
+#25 = knockout
+uk	25 = вибування
+es	25 = eliminación
+pt	25 = eliminação
+fr	25 = élimination
+de	25 = raus
+it	25 = eliminazione
+pl	25 = eliminacja
+cs	25 = vyřazení
+#Open the game using a normal Safari web address. On a Mac, unzip the UNO package and run
+uk	Відкрийте гру за звичайною веб-адресою в Safari. На Mac розпакуйте пакет UNO і запустіть
+es	Abre el juego con una dirección web normal en Safari. En un Mac, descomprime el paquete UNO y ejecuta
+pt	Abra o jogo com um endereço web normal no Safari. Num Mac, descompacte o pacote UNO e execute
+fr	Ouvrez le jeu avec une adresse web normale dans Safari. Sur Mac, décompressez le paquet UNO et lancez
+de	Öffne das Spiel über eine normale Webadresse in Safari. Entpacke auf dem Mac das UNO-Paket und führe
+it	Apri il gioco con un normale indirizzo web in Safari. Su Mac, decomprimi il pacchetto UNO ed esegui
+pl	Otwórz grę pod zwykłym adresem w Safari. Na Macu rozpakuj pakiet UNO i uruchom
+cs	Otevři hru přes běžnou webovou adresu v Safari. Na Macu rozbal balíček UNO a spusť
+#to get a local address for your phone, or open the Mac app directly.
+uk	щоб отримати локальну адресу для телефона, або відкрийте застосунок для Mac.
+es	para obtener una dirección local para tu móvil, o abre directamente la app de Mac.
+pt	para obter um endereço local para o telemóvel, ou abra diretamente a app do Mac.
+fr	pour obtenir une adresse locale pour votre téléphone, ou ouvrez directement l’appli Mac.
+de	aus, um eine lokale Adresse für dein Handy zu bekommen, oder öffne direkt die Mac-App.
+it	per ottenere un indirizzo locale per il telefono, oppure apri direttamente l’app per Mac.
+pl	aby uzyskać lokalny adres dla telefonu, albo otwórz bezpośrednio aplikację na Maca.
+cs	a získej místní adresu pro telefon, nebo rovnou otevři aplikaci pro Mac.
+#Offline ready
+uk	Готово до гри офлайн
+es	Listo sin conexión
+pt	Pronto offline
+fr	Prêt hors ligne
+de	Offline bereit
+it	Pronto offline
+pl	Gotowe offline
+cs	Připraveno offline
+#Offline setup failed.
+uk	Не вдалося підготувати гру офлайн.
+es	No se pudo preparar el modo sin conexión.
+pt	Não foi possível preparar o modo offline.
+fr	Échec de la préparation hors ligne.
+de	Offline-Einrichtung fehlgeschlagen.
+it	Preparazione offline non riuscita.
+pl	Nie udało się przygotować trybu offline.
+cs	Příprava offline se nezdařila.
+#Rounds:
+uk	Партій:
+es	Rondas:
+pt	Rondas:
+fr	Manches :
+de	Runden:
+it	Round:
+pl	Rundy:
+cs	Kola:
+#Draws:
+uk	Нічиїх:
+es	Empates:
+pt	Empates:
+fr	Égalités :
+de	Unentschieden:
+it	Pareggi:
+pl	Remisy:
+cs	Remízy:
+#JAMES
+uk	ІВАН
+#MICHAEL
+uk	ДМИТРО
+#ALEX
+uk	СЕРГІЙ
+#Michael
+uk	Дмитро
+#Combined (Throw-in + Transfer)
+uk	Змішаний (підкидний + перевідний)
+es	Combinado (añadir + pasar)
+pt	Combinado (juntar + passar)
+fr	Combiné (ajout + transfert)
+de	Kombiniert (Nachlegen + Weitergeben)
+it	Combinato (aggiunta + passaggio)
+pl	Łączony (dorzucany + przekazywany)
+cs	Kombinovaný (přihazovací + přehazovací)
+#Throw-in, Transfer or Combined · 1–3 bots
+uk	Підкидний, перевідний або змішаний · 1–3 боти
+es	Añadir, pasar o combinado · 1–3 bots
+pt	Juntar, passar ou combinado · 1–3 bots
+fr	Ajout, transfert ou combiné · 1–3 bots
+de	Nachlegen, Weitergeben oder kombiniert · 1–3 Bots
+it	Aggiunta, passaggio o combinato · 1–3 bot
+pl	Dorzucany, przekazywany lub łączony · 1–3 boty
+cs	Přihazovací, přehazovací nebo kombinovaný · 1–3 boti
+#Motion: on
+ru	Анимация: вкл.
+uk	Анімація: увімк.
+es	Animación: activada
+pt	Animação: ligada
+fr	Animation : activée
+de	Animation: an
+it	Animazione: attiva
+pl	Animacja: włączona
+cs	Animace: zapnuté
+#Motion: reduced
+ru	Анимация: меньше
+uk	Анімація: менше
+es	Animación: reducida
+pt	Animação: reduzida
+fr	Animation : réduite
+de	Animation: reduziert
+it	Animazione: ridotta
+pl	Animacja: ograniczona
+cs	Animace: omezené
+#SKIP!
+uk	ПРОПУСК!
+es	¡SALTO!
+pt	SALTA!
+fr	PASSE !
+de	AUSSETZEN!
+it	SALTA!
+pl	STOP!
+cs	STOP!
+#21 game modes
+uk	21 ігровий режим
+es	21 modos de juego
+pt	21 modos de jogo
+fr	21 modes de jeu
+de	21 Spielmodi
+it	21 modalità di gioco
+pl	21 trybów gry
+cs	21 herních režimů
+#20 game modes
+uk	20 ігрових режимів
+es	20 modos de juego
+pt	20 modos de jogo
+fr	20 modes de jeu
+de	20 Spielmodi
+it	20 modalità di gioco
+pl	20 trybów gry
+cs	20 herních režimů
+#31 game modes
+uk	31 ігровий режим
+es	31 modos de juego
+pt	31 modos de jogo
+fr	31 modes de jeu
+de	31 Spielmodi
+it	31 modalità di gioco
+pl	31 trybów gry
+cs	31 herních režimů
+#Use the hosted Card Universe website instead of opening a downloaded HTML file in a preview.
+uk	Відкрийте сайт Card Universe замість попереднього перегляду завантаженого HTML-файлу.
+es	Usa la web de Card Universe en lugar de abrir un archivo HTML descargado en una vista previa.
+pt	Use o site do Card Universe em vez de abrir um ficheiro HTML transferido numa pré-visualização.
+fr	Utilisez le site Card Universe au lieu d’ouvrir un fichier HTML téléchargé dans un aperçu.
+de	Nutze die Card-Universe-Website, statt eine heruntergeladene HTML-Datei in einer Vorschau zu öffnen.
+it	Usa il sito di Card Universe invece di aprire un file HTML scaricato in anteprima.
+pl	Użyj strony Card Universe zamiast otwierać pobrany plik HTML w podglądzie.
+cs	Použij web Card Universe místo otevírání staženého HTML souboru v náhledu.
+#♠ Solitaire
+uk	♠ Пасьянс
+es	♠ Solitario
+pt	♠ Paciência
+fr	♠ Solitaire
+de	♠ Solitär
+it	♠ Solitario
+pl	♠ Pasjans
+cs	♠ Solitér
+#7 new games · Party / bots
+uk	7 нових ігор · Компанія / боти
+es	7 juegos nuevos · Fiesta / bots
+pt	7 jogos novos · Festa / bots
+fr	7 nouveaux jeux · Soirée / bots
+de	7 neue Spiele · Party / Bots
+it	7 nuovi giochi · Festa / bot
+pl	7 nowych gier · Impreza / boty
+cs	7 nových her · Párty / boti
+#Achievement progress
+uk	Прогрес досягнень
+es	Progreso de logros
+pt	Progresso das conquistas
+fr	Progression des succès
+de	Erfolgsfortschritt
+it	Progressi degli obiettivi
+pl	Postęp osiągnięć
+cs	Postup v úspěších
+#Save to account
+uk	Зберегти в акаунт
+es	Guardar en la cuenta
+pt	Guardar na conta
+fr	Enregistrer dans le compte
+de	Im Konto speichern
+it	Salva nell’account
+pl	Zapisz na koncie
+cs	Uložit do účtu
+#Restore from account
+uk	Відновити з акаунта
+es	Restaurar desde la cuenta
+pt	Restaurar a partir da conta
+fr	Restaurer depuis le compte
+de	Aus dem Konto wiederherstellen
+it	Ripristina dall’account
+pl	Przywróć z konta
+cs	Obnovit z účtu
+#Checking account availability…
+uk	Перевірка акаунта…
+es	Comprobando la cuenta…
+pt	A verificar a conta…
+fr	Vérification du compte…
+de	Konto wird geprüft…
+it	Verifica dell’account…
+pl	Sprawdzanie konta…
+cs	Kontrola účtu…
+#Local profile ·
+uk	Локальний профіль ·
+es	Perfil local ·
+pt	Perfil local ·
+fr	Profil local ·
+de	Lokales Profil ·
+it	Profilo locale ·
+pl	Profil lokalny ·
+cs	Místní profil ·
+#Inventory & appearance
+uk	Колекція та оформлення
+es	Inventario y apariencia
+pt	Inventário e aparência
+fr	Inventaire et apparence
+de	Inventar & Aussehen
+it	Inventario e aspetto
+pl	Ekwipunek i wygląd
+cs	Inventář a vzhled
+#Equip cards, tables and frames
+uk	Оберіть карти, столи та рамки
+es	Equipa cartas, mesas y marcos
+pt	Equipe cartas, mesas e molduras
+fr	Équipez cartes, tables et cadres
+de	Karten, Tische und Rahmen ausrüsten
+it	Equipaggia carte, tavoli e cornici
+pl	Wybierz karty, stoły i ramki
+cs	Vybav karty, stoly a rámečky
+#Display name, statistics & achievements
+uk	Ім’я, статистика та досягнення
+es	Nombre, estadísticas y logros
+pt	Nome, estatísticas e conquistas
+fr	Pseudo, statistiques et succès
+de	Anzeigename, Statistiken & Erfolge
+it	Nome, statistiche e obiettivi
+pl	Nazwa, statystyki i osiągnięcia
+cs	Jméno, statistiky a úspěchy
+#Durak
+uk	Дурень
+es	Durak
+pt	Durak
+fr	Durak
+de	Durak
+it	Durak
+pl	Dureń
+cs	Durak
+#Blackjack
+uk	Блекджек
+#Akulina
+uk	Акуліна
+#Casual
+uk	Легко
+es	Fácil
+pt	Fácil
+fr	Facile
+de	Locker
+it	Facile
+pl	Łatwy
+cs	Lehká
+#Normal
+uk	Середньо
+es	Normal
+pt	Normal
+fr	Normal
+de	Normal
+it	Normale
+pl	Normalny
+cs	Normální
+#Expert
+uk	Складно
+es	Experto
+pt	Especialista
+fr	Expert
+de	Experte
+it	Esperto
+pl	Ekspert
+cs	Expert
+#Avatar
+uk	Аватар
+es	Avatar
+pt	Avatar
+fr	Avatar
+de	Avatar
+it	Avatar
+pl	Awatar
+cs	Avatar
+#← Menu
+uk	← Меню
+es	← Menú
+pt	← Menu
+fr	← Menu
+de	← Menü
+it	← Menu
+pl	← Menu
+cs	← Menu
+#Flip
+uk	Переворот
+es	Flip
+pt	Flip
+fr	Flip
+de	Flip
+it	Flip
+pl	Flip
+cs	Flip
+#Solitaire
+uk	Пасьянс
+es	Solitario
+pt	Paciência
+fr	Solitaire
+de	Solitär
+it	Solitario
+pl	Pasjans
+cs	Solitér
+#Animations
+uk	Анімація
+es	Animaciones
+pt	Animações
+fr	Animations
+de	Animationen
+it	Animazioni
+pl	Animacje
+cs	Animace
+#Collection
+uk	Колекція
+es	Colección
+pt	Coleção
+fr	Collection
+de	Sammlung
+it	Collezione
+pl	Kolekcja
+cs	Sbírka
+#Go Fish
+uk	Риболовля
+es	Pesca
+pt	Pesca
+fr	Pêche
+de	Angeln
+it	Pesca
+pl	Piotruś rybak
+cs	Rybičky
+#Passkeys
+uk	Ключі доступу
+es	Llaves de acceso
+pt	Chaves de acesso
+fr	Clés d’accès
+de	Passkeys
+it	Passkey
+pl	Klucze dostępu
+cs	Přístupové klíče
+#Shop
+uk	Магазин
+es	Tienda
+pt	Loja
+fr	Boutique
+de	Shop
+it	Negozio
+pl	Sklep
+cs	Obchod
+#Email
+uk	Електронна пошта
+es	Correo electrónico
+pt	E-mail
+fr	E-mail
+de	E-Mail
+it	Email
+pl	E-mail
+cs	E-mail
+#Password
+uk	Пароль
+es	Contraseña
+pt	Palavra-passe
+fr	Mot de passe
+de	Passwort
+it	Password
+pl	Hasło
+cs	Heslo
+#Account
+uk	Акаунт
+es	Cuenta
+pt	Conta
+fr	Compte
+de	Konto
+it	Account
+pl	Konto
+cs	Účet
+#← Home
+uk	← Головна
+es	← Inicio
+pt	← Início
+fr	← Accueil
+de	← Start
+it	← Home
+pl	← Start
+cs	← Domů
+#Your table. Your friends.
+ru	Ваш стол. Ваши друзья.
+uk	Ваш стіл. Ваші друзі.
+es	Tu mesa. Tus amigos.
+pt	A sua mesa. Os seus amigos.
+fr	Votre table. Vos amis.
+de	Dein Tisch. Deine Freunde.
+it	Il tuo tavolo. I tuoi amici.
+pl	Twój stół. Twoi znajomi.
+cs	Tvůj stůl. Tví přátelé.
+#achievements
+ru	достижений
+uk	досягнень
+es	logros
+pt	conquistas
+fr	succès
+de	Erfolge
+it	obiettivi
+pl	osiągnięć
+cs	úspěchů
+#the pool grows with every player (150 coins each, at least 1,000)
+ru	банк растёт с каждым игроком (по 150 монет, минимум 1 000)
+uk	банк зростає з кожним гравцем (по 150 монет, щонайменше 1 000)
+es	el bote crece con cada jugador (150 monedas cada uno, mínimo 1.000)
+pt	o prémio cresce com cada jogador (150 moedas cada, no mínimo 1.000)
+fr	la cagnotte grandit à chaque joueur (150 pièces chacun, au moins 1 000)
+de	der Pott wächst mit jedem Spieler (je 150 Münzen, mindestens 1.000)
+it	il montepremi cresce con ogni giocatore (150 monete a testa, almeno 1.000)
+pl	pula rośnie z każdym graczem (po 150 monet, co najmniej 1000)
+cs	bank roste s každým hráčem (po 150 mincích, nejméně 1 000)
+#Diamond Arena table
+ru	Стол «Алмазная арена»
+uk	Стіл «Діамантова арена»
+es	Mesa Arena de Diamante
+pt	Mesa Arena de Diamante
+fr	Table Arène de diamant
+de	Tisch „Diamant-Arena“
+it	Tavolo Arena di diamante
+pl	Stół Diamentowa Arena
+cs	Stůl Diamantová aréna
+#Platinum Arena table
+ru	Стол «Платиновая арена»
+uk	Стіл «Платинова арена»
+es	Mesa Arena de Platino
+pt	Mesa Arena de Platina
+fr	Table Arène de platine
+de	Tisch „Platin-Arena“
+it	Tavolo Arena di platino
+pl	Stół Platynowa Arena
+cs	Stůl Platinová aréna
+#Gold season badge
+ru	Значок «Золотой сезон»
+uk	Значок «Золотий сезон»
+es	Insignia Temporada de oro
+pt	Emblema Temporada de ouro
+fr	Badge Saison or
+de	Abzeichen „Gold-Saison“
+it	Badge Stagione d’oro
+pl	Odznaka Złoty sezon
+cs	Odznak Zlatá sezóna
+#Platinum season badge
+ru	Значок «Платиновый сезон»
+uk	Значок «Платиновий сезон»
+es	Insignia Temporada de platino
+pt	Emblema Temporada de platina
+fr	Badge Saison platine
+de	Abzeichen „Platin-Saison“
+it	Badge Stagione di platino
+pl	Odznaka Platynowy sezon
+cs	Odznak Platinová sezóna
+#Diamond season badge
+ru	Значок «Алмазный сезон»
+uk	Значок «Діамантовий сезон»
+es	Insignia Temporada de diamante
+pt	Emblema Temporada de diamante
+fr	Badge Saison diamant
+de	Abzeichen „Diamant-Saison“
+it	Badge Stagione di diamante
+pl	Odznaka Diamentowy sezon
+cs	Odznak Diamantová sezóna

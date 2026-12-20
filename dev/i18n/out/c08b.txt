@@ -1,0 +1,468 @@
+@de
+1527	6♥ spielen
+1528	9♣ spielen
+1529	9♣ zum Weitergeben spielen
+1530	K♦ spielen
+1531	Spiele eine Karte höher als der aktuelle Rang oder passe. Wenn alle anderen passen, beginnt der zuletzt Spielende eine neue Folge.
+1532	Spiele starke Aktionskarten im richtigen Moment. Ein erzwungener Tausch kann dir mehr Karten bringen; achte auf die Handgröße der Gegner.
+1533	Fingerzeig startet eine Abstimmung; jeder zeigt auf einen anderen Spieler und zieht dann so viele Karten, wie er Stimmen erhält. Stapeln beginnt einen Farbstapel; wer ihn nimmt, bekommt alle darauf gelegten Karten. Gemeinsam verbindet zwei Spieler: Zieht einer von beiden das nächste Mal, zieht der andere gleich viele, dann endet die Verbindung.
+1534	Fingerzeig startet eine Abstimmung. Jeder zeigt auf einen anderen Spieler; dann erhält jeder so viele Karten, wie Stimmen gegen ihn abgegeben wurden.
+1535	Kraft schaltet deine Ladung um; jetzt kann wieder eine gültige Karte in Zweitfarbe genutzt werden.
+1536	Damen wählen eine Farbe. Die Sechs lässt den Nächsten eine ziehen, die Sieben zwei, das Ass setzt aus. Ziehe, wenn du nicht spielen kannst.
+1537	Kraft aufladen
+1538	Rote +1
+1539	Rote +2
+1540	Rote 2
+1541	Rote 7 → Max
+1542	Rotes Alles abwerfen
+1543	Rotes Alles abwerfen entfernt die gespielte Karte und alle anderen roten Karten aus deiner Hand.
+1544	Rotes Zieh Eins ist erlaubt und verhängt eine Strafkarte.
+1545	Roter Flip
+1546	Roter Flip wechselt die aktive Seite für den ganzen Tisch.
+1547	Roter Doppelschlag
+1548	Roter Partner-Abwurf
+1549	Roter Fingerzeig
+1550	Rote Kraft
+1551	Rotes Aussetzen
+1552	Rotes Aussetzen passt zur Farbe und lässt Max aussetzen. Zu zweit bist du sofort wieder dran.
+1553	Roter Teamtausch
+1554	Merke dir, welche Ränge erfragt oder verneint werden. Frage nach Rängen, von denen du schon mehrere hast.
+1555	Decke verdeckte Karten auf, wann immer möglich. Lege sichere Asse auf die Ablagestapel; lass nützliche niedrige Karten im Tableau, solange sie gebraucht werden.
+1556	Nächste Karte aufdecken
+1557	Decke die oberste Karte auf. Danach deckt Max auf; die höhere Karte gewinnt den Pott.
+1558	Oberste Karte aufdecken
+1559	Spare eine 2, um die Kontrolle zurückzugewinnen; spiele niedrige Karten, bevor die Folge zu hoch wird.
+1560	Spare Alles abwerfen, bis du mehrere passende Karten hast. In einer echten Trainingsrunde ist der Kartenwerfer zufällig; genaue Ziehmengen kannst du nicht vorhersagen.
+1561	Sieben Karten pro Person zu zweit, fünf bei mehr Spielern im gemeinsamen Spiel. Frag einen Gegner nach einem Rang, den du hast.
+1562	Sieben Karten pro Person in dieser schnellen Runde. Beginne jeden Zug mit Ziehen vom Stapel oder der obersten Ablagekarte.
+1563	Sieben Karten pro Person, normale Regeln plus Ohne-Gnade-Strafen. Ziehe, bis du spielen kannst, wenn du feststeckst.
+1564	Sieben Karten pro Person; lege Farbe, Zahl oder Aktion. Am besten mit mehreren Spielern.
+1565	Sieben Karten pro Person; lege Farbe, Zahl oder Symbol. Kannst du nicht spielen, ziehe, bis du eine spielbare Karte findest.
+1566	Sieben Karten pro Person. Jede Karte darf gespielt werden; keine Farbübereinstimmung nötig.
+1567	Sieben Karten pro Person. Karten haben eine helle und eine dunkle Seite. Lege aktive Farbe, Rang oder Aktion der aktuellen Seite.
+1568	Sieben Karten pro Person. Lege aktive Farbe, Zahl oder Symbol. Joker wählen die nächste Farbe. Ziehe eine Karte, wenn du nicht spielen kannst oder willst; spiele sie, wenn erlaubt, sonst passe.
+1569	Sieben Karten pro Person. Manche Zahlenkarten haben eine zweite Farbe; mit aktiver Kraft darfst du sie in der Zweitfarbe spielen.
+1570	Sieben Karten; lege Farbe, Zahl oder Aktion. Beim Ziehen kann der Kartenwerfer null oder mehrere Karten geben.
+1571	Sieben tauscht Hände
+1572	Sieben Tableau-Spalten mit einer bis sieben Karten, die letzte offen; der Rest liegt im Stapel. Ziehe je eine Karte auf den Abwurf; ist der Stapel leer, wird neu gemischt.
+1573	Sechs Karten pro Person, 36-Karten-Deck. Der niedrigste Trumpf beginnt. Schlage mit einer höheren Karte derselben Farbe oder einem Trumpf.
+1574	Aussetzen lässt den nächsten Zug ausfallen; Richtungswechsel dreht die Richtung (zu zweit: aussetzen); Zieh Zwei lässt den Nächsten zwei ziehen und aussetzen. Joker Zieh Vier erfordert, dass du keine Karte der aktiven Farbe hast. Klassisch wird nicht gestapelt.
+1575	Aussetzen, Richtungswechsel, Zieh Zwei und Joker funktionieren wie im Grundspiel. Joker Zieh Vier erfordert, dass du keine Karte der aktuellen Farbe hast. Kein Stapeln.
+1576	Aussetzen, Richtungswechsel, Zieh Zwei, Zieh Eins und Joker helfen dir, Züge oder Farben zu wechseln. In dieser Ausgabe gibt es kein Joker Zieh Vier.
+1577	Pik darf erst ausgespielt werden, wenn es gebrochen ist, außer alle deine Karten sind Pik. Der höchste Trumpf gewinnt; sonst die höchste Karte der ausgespielten Farbe. Ein erfülltes Teamgebot bringt 10 pro angesagtem Stich plus Überstiche; ein verfehltes kostet 10 pro Stich.
+1578	Eine Ziehstrafe stapeln
+1579	Staple gleich hohe oder stärkere Ziehstrafen oder nimm die gesamte angesammelte Strafe. Bei 25 Karten scheidet ein Spieler aus. 7 tauscht Hände; 0 lässt alle Hände rotieren.
+1580	Die stärkere Strafe stapeln
+1581	Bei 17 stehen bleiben
+1582	Bei 20 stehen bleiben
+1583	Bei einer starken Summe stehen bleiben
+1584	Beginne mit einer normalen Übereinstimmung und probiere dann eine Aktion. Rufe im Solo bei einer Karte UNO; im Training geschieht das automatisch.
+1585	Beginne mit der Karo-Neun
+1586	Tableau
+1587	6♥ vom Ablagestapel nehmen
+1588	Nimm eine sichtbare Ablagekarte, wenn sie eine Kombination vervollständigt. Behalte zusammenhängende Ränge und wirf keine Karten ab, die Gegnern helfen.
+1589	Den Angriff aufnehmen
+1590	Die sichtbare Ablagekarte nehmen
+1591	Mit der sichtbaren 6♥ kannst du sofort 4–5–6 in Herz auslegen.
+1592	Ziel +2 → Max
+1593	Ziel +2 → Max, blau
+1594	Ziel +2 gibt dem gewählten Spieler zwei Karten, und es geht mit der gewählten Farbe weiter.
+1595	Mit Ziel +2 wählst du einen Spieler; das ist etwas anderes als ein normales Zieh Zwei für den nächsten Spieler.
+1596	Einen Gegner anvisieren
+1597	Gezieltes Ziehen
+1598	Türkise +5
+1599	Türkise 2
+1600	Teamtausch tauscht eine Karte mit deinem Teampartner. Ihr müsst beide eure Hand leeren.
+1601	Teamtausch tauscht eine Karte mit deinem Partner; Partner-Abwurf entfernt eine Karte der passenden Farbe aus seiner Hand. Leert ein Partner seine Hand, gibt der andere ihm nach Möglichkeit die Hälfte seiner Karten, abgerundet.
+1602	Die rote Zweitfarbe macht die grüne 3 spielbar und verbraucht deine Ladung.
+1603	Der Bieter muss seinen Kontrakt erfüllen, sonst verliert er den Gebotswert. Das ist ein schnelles Spiel, nicht die volle kumulative Partie mit Fass-Regeln.
+1604	Die Ansage ist SECHS. Welche verdeckte Karte macht deine Ansage wahr?
+1605	Aktiv ist die dunkle Seite, oben liegt eine türkise 4. Wähle das türkise Zieh Fünf.
+1606	In der Karo-Reihe liegen 9♦ und 10♦. Wähle die nächsthöhere Karo-Karte.
+1607	Der erste Stich ist schon vorbei. Du spielst aus und hast K♥ und Q♥ auf der Hand. Sag die Herz-Hochzeit an.
+1608	Der Herz-Ablagestapel ist leer. Welche Karte beginnt ihn?
+1609	Der nächste Spieler glaubt oder zweifelt an. War die Karte gelogen, nimmt der Ansager den Stapel; war sie wahr, nimmt ihn der Zweifler. Wer nach der Auflösung zuerst keine Karten mehr hat, gewinnt.
+1610	Die Kreuz-Dame wird aus dem 36-Karten-Deck entfernt. Verteile den Rest. Paare gleichen Rangs und gleicher Farbe verschwinden automatisch.
+1611	Der Tisch ist leer. Welche Karte muss die erste Reihe eröffnen?
+1612	Oben liegt 7♥. Spiele eine Acht, um zu Pik zu wechseln.
+1613	Oben liegt 8♥. Wähle eine Sieben derselben Farbe, damit Max zwei zieht.
+1614	Oben liegt 8♥. Du hast zwei Kreuz. Wünsche dir mit deiner Dame Kreuz.
+1615	Oben liegt eine rote 4. Wähle eine Karte mit gleicher Zahl, aber anderer Farbe.
+1616	Oben liegt 7♥, und keine deiner Karten passt in Rang oder Farbe, und du hast keine Acht. Was kannst du tun?
+1617	Bei Krieg wählt man keinen Rang. Decke auf, statt eine Karte zu wählen; ein sehr langes Training kann unentschieden enden.
+1618	Drei bis sechs Spieler. 3 ist am niedrigsten, dann 4…Ass, und 2 ist am höchsten.
+1619	Trainingskarte nicht verfügbar:
+1620	Trainingskarte nicht verfügbar: {0}
+1621	Trainingskarte nicht verfügbar: {0} {1}
+1622	Den Angriff weitergeben
+1623	Trumpf schlägt Nicht-Trumpf
+1624	Stechen, wenn du die Farbe nicht hast
+1625	Den Stapel umdrehen
+1626	Die Kreuz-Zwei muss zuerst ausgespielt werden, auch wenn du stärkere Karten hast.
+1627	Zwei Asse zu Beginn
+1628	Zwei Asse zu Beginn sind in dieser Variante eine besondere 21. Bleib stehen.
+1629	Nutze vor der Verteidigung sowohl das Zuwerfen gleicher Ränge als auch das Weitergeben; Weitergeben erfordert ungeschlagene Angriffskarten gleichen Rangs und genug Karten beim nächsten Verteidiger.
+1630	Wechsle mit Damen zu einer Farbe, die du hast; spare Sonderkarten, um den nächsten Zug zu steuern.
+1631	Die Kartenwerfer-Karte nutzen
+1632	Nutze die passende Karte, die eine Gruppenabstimmung startet.
+1633	Nutze den Joker Ziel +2, um Max zu wählen und Blau zu wünschen.
+1634	Nutze, was du über bereits gehaltene oder gespielte Ränge weißt. Eine wahre Ansage kann durch richtiges Anzweifeln nicht bestraft werden.
+1635	Deine Zweitfarbe nutzen
+1636	Die Zweitfarbe zu nutzen verbraucht deine Kraft. Kraft schaltet deine eigene Ladung um; Kraft für alle schaltet sie bei allen um. Normale Übereinstimmungen und Aktionen gelten weiter.
+1637	Joker → Blau
+1638	Joker → Grün
+1639	Joker +10 → Blau
+1640	Joker +10 ist mindestens so stark wie +6, also steigt die Gesamtzahl auf 16.
+1641	Joker +4 → Grün
+1642	Joker +6 addiert sechs zu den vorhandenen vier, also zehn. Eine +2 ist zu schwach.
+@it
+1527	Gioca 6♥
+1528	Gioca 9♣
+1529	Gioca 9♣ per passare
+1530	Gioca K♦
+1531	Gioca una carta più alta del valore attuale o passa. Quando tutti gli altri passano, l’ultimo che ha giocato inizia una nuova sequenza.
+1532	Gioca le carte azione potenti al momento giusto. Uno scambio forzato può lasciarti più carte; osserva quante carte hanno gli avversari.
+1533	Puntato avvia una votazione; ogni giocatore indica un altro e poi pesca tante carte quanti voti riceve. Accumula avvia un mucchio per colore; chi lo prende raccoglie le carte messe sopra. Insieme collega due giocatori: la prossima volta che uno pesca, l’altro pesca lo stesso numero, poi il collegamento finisce.
+1534	Puntato avvia una votazione. Ogni giocatore indica un altro giocatore; poi ognuno riceve tante carte quanti voti contro di lui.
+1535	Potere attiva o disattiva la tua carica; ora puoi riusare una carta valida di colore alternativo.
+1536	Le regine scelgono un seme. Il sei fa pescare una carta al successivo, il sette due, l’asso salta. Pesca se non puoi giocare.
+1537	Ricarica il potere
+1538	+1 rosso
+1539	+2 rosso
+1540	2 rosso
+1541	7 rosso → Max
+1542	Scarta tutto rosso
+1543	Scarta tutto rosso toglie la carta giocata e tutte le altre carte rosse dalla tua mano.
+1544	Pesca Uno rosso è valido e applica la penalità di una carta.
+1545	Flip rosso
+1546	Il Flip rosso cambia il lato attivo per tutto il tavolo.
+1547	Colpo doppio rosso
+1548	Scarto del compagno rosso
+1549	Puntato rosso
+1550	Potere rosso
+1551	Salta rosso
+1552	Salta rosso abbina il colore e salta Max. In due giocatori, hai subito un altro turno.
+1553	Scambio di squadra rosso
+1554	Ricorda i valori che gli altri chiedono o negano. Chiedi valori di cui hai già diverse carte.
+1555	Scopri le carte coperte appena puoi. Sposta gli assi sicuri sulle fondazioni; lascia sul tavolo le carte basse utili finché servono.
+1556	Scopri la carta successiva
+1557	Scopri la carta in cima. Poi la scopre Max; la carta più alta vince il piatto.
+1558	Scopri la carta in cima
+1559	Tieni un 2 per riprendere il controllo; usa le carte basse prima che la sequenza salga troppo.
+1560	Tieni uno Scarta tutto finché non hai diverse carte corrispondenti. In un vero allenamento il lanciacarte è casuale; non puoi prevedere le pescate esatte.
+1561	Sette carte a testa in due, cinque con più giocatori nella partita condivisa. Chiedi a un avversario un valore che hai.
+1562	Sette carte a testa in questo round veloce. Inizia ogni turno pescando dal mazzo o la carta in cima agli scarti.
+1563	Sette carte a testa, abbinamenti normali più penalità Senza Pietà. Se sei bloccato, pesca finché puoi giocare.
+1564	Sette carte a testa; abbina colore, numero o azione. Meglio con più giocatori.
+1565	Sette carte a testa; abbina colore, numero o simbolo. Se non puoi giocare, pesca finché trovi una carta giocabile.
+1566	Sette carte a testa. Si può giocare qualsiasi carta; non serve abbinare il colore.
+1567	Sette carte a testa. Le carte hanno un lato chiaro e uno scuro. Abbina colore, valore o azione attivi del lato corrente.
+1568	Sette carte a testa. Abbina colore, numero o simbolo attivo. I jolly scelgono il colore successivo. Pesca una carta se non puoi o non vuoi giocare; gioca la carta pescata se valida, altrimenti passa.
+1569	Sette carte a testa. Alcune carte numeriche hanno un secondo colore; con il potere attivo puoi giocarle con il colore alternativo.
+1570	Sette carte; abbina colore, numero o azione. Quando peschi, il lanciacarte può darti zero o più carte.
+1571	Il sette scambia le mani
+1572	Sette colonne sul tavolo con da una a sette carte, l’ultima scoperta; il resto nel mazzo. Gira una carta alla volta negli scarti; ricicla quando il mazzo finisce.
+1573	Sei carte a testa, mazzo da 36. Inizia la briscola più bassa. Batti con una carta più alta dello stesso seme o con una briscola.
+1574	Salta fa perdere il turno successivo; Cambio giro inverte il senso (in due: salta); Pesca Due fa pescare due carte al successivo che salta il turno. Il Jolly Pesca Quattro richiede di non avere carte del colore attivo. Il classico non accumula.
+1575	Salta, Cambio giro, Pesca Due e jolly funzionano come nel gioco base. Il Jolly Pesca Quattro richiede di non avere carte del colore attuale. Niente accumulo.
+1576	Salta, Cambio giro, Pesca Due, Pesca Uno e jolly ti aiutano a cambiare turni o colori. In questa edizione non c’è il Jolly Pesca Quattro.
+1577	Non si può uscire a picche finché non sono state aperte, a meno che tutte le tue carte siano picche. Vince la briscola più alta; altrimenti la carta più alta del seme d’uscita. Una dichiarazione di squadra riuscita vale 10 per presa dichiarata più quelle extra; se fallita, si perdono 10 per presa.
+1578	Accumula una penalità di pesca
+1579	Accumula penalità uguali o più forti, oppure prendi tutta la penalità accumulata. Con 25 carte un giocatore è eliminato. Il 7 scambia le mani; lo 0 fa ruotare le mani di tutti.
+1580	Accumula la penalità più forte
+1581	Stai a 17
+1582	Stai a 20
+1583	Fermati su un buon totale
+1584	Inizia con un abbinamento normale, poi prova un’azione. Nel singolo di’ UNO con una carta; l’allenamento lo dice automaticamente.
+1585	Inizia con il nove di quadri
+1586	Tavolo
+1587	Prendi 6♥ dagli scarti
+1588	Prendi uno scarto visibile quando completa una combinazione. Tieni valori collegati ed evita di scartare carte utili agli avversari.
+1589	Prendi l’attacco
+1590	Prendi lo scarto visibile
+1591	Prendere il 6♥ visibile ti permette di calare subito 4–5–6 di cuori.
+1592	Bersaglio +2 → Max
+1593	Bersaglio +2 → Max, blu
+1594	Bersaglio +2 dà due carte al giocatore scelto e si continua con il colore scelto.
+1595	Bersaglio +2 ti fa scegliere un giocatore; è diverso da un normale Pesca Due rivolto al giocatore successivo.
+1596	Scegli un avversario
+1597	Pescata mirata
+1598	+5 turchese
+1599	2 turchese
+1600	Scambio di squadra scambia una carta con il tuo compagno. Dovete svuotare la mano entrambi.
+1601	Scambio di squadra scambia una carta con il tuo compagno; Scarto del compagno toglie una carta del colore corrispondente dalla sua mano. Quando un compagno svuota la mano, l’altro gli passa metà delle sue carte, arrotondando per difetto, se possibile.
+1602	Il colore rosso alternativo rende valido il 3 verde e consuma la tua carica.
+1603	Chi dichiara deve rispettare il contratto o perde il valore della dichiarazione. È una smazzata veloce, non la partita completa cumulativa con le regole del barile.
+1604	La dichiarazione è SEI. Quale carta coperta rende vera la tua dichiarazione?
+1605	Il lato attivo è quello scuro e in cima c’è un 4 turchese. Scegli Pesca Cinque turchese.
+1606	La fila di quadri ha 9♦ e 10♦. Scegli il quadri successivo più alto.
+1607	La prima presa è già finita. Esci tu e hai K♥ e Q♥ in mano. Dichiara il matrimonio di cuori.
+1608	La fondazione di cuori è vuota. Quale carta la inizia?
+1609	Il giocatore successivo accetta o sfida. Se la carta era una bugia, chi ha dichiarato prende il mucchio; se era vera, lo prende chi ha sfidato. Vince il primo a svuotare la mano dopo la verifica.
+1610	La regina di fiori viene tolta dal mazzo da 36 carte. Distribuisci il resto. Le coppie dello stesso valore e colore spariscono automaticamente.
+1611	Il tavolo è vuoto. Quale carta deve aprire la prima fila?
+1612	In cima c’è 7♥. Gioca un otto per passare a picche.
+1613	In cima c’è 8♥. Scegli un sette dello stesso seme per far pescare due carte a Max.
+1614	In cima c’è 8♥. Hai due fiori. Usa la regina per chiamare fiori.
+1615	In cima c’è un 4 rosso. Scegli una carta con lo stesso numero ma non lo stesso colore.
+1616	In cima c’è 7♥ e nessuna tua carta corrisponde per valore o seme, né hai un otto. Cosa puoi fare?
+1617	In Guerra non si sceglie il valore. Scopri invece di scegliere una carta; un allenamento molto lungo può finire in pareggio.
+1618	Da tre a sei giocatori. Il 3 è il più basso, poi 4…Asso, e il 2 è il più alto.
+1619	Carta di allenamento non disponibile:
+1620	Carta di allenamento non disponibile: {0}
+1621	Carta di allenamento non disponibile: {0} {1}
+1622	Passa l’attacco
+1623	La briscola batte le altre carte
+1624	Taglia con la briscola quando non hai il seme
+1625	Gira il mazzo
+1626	Il due di fiori è la prima uscita obbligatoria, anche se hai carte più forti.
+1627	Due assi iniziali
+1628	Due assi iniziali sono un 21 speciale in questa variante. Stai.
+1629	Prima di difendere usa sia l’aggiunta di carte dello stesso valore sia il passaggio; il passaggio richiede attacchi non battuti dello stesso valore e abbastanza carte nella mano del difensore successivo.
+1630	Usa le regine per passare a un seme che hai; tieni le carte speciali per controllare il turno successivo.
+1631	Usa la carta del lanciacarte
+1632	Usa la carta corrispondente che avvia una votazione di gruppo.
+1633	Usa il jolly Bersaglio +2 per scegliere Max e chiamare blu.
+1634	Usa ciò che sai dei valori già in mano o giocati. Una dichiarazione vera non può essere punita da una sfida corretta.
+1635	Usa il colore alternativo
+1636	Usare il colore alternativo consuma il tuo potere. Potere attiva la tua carica; Potere per tutti la attiva a tutti. Gli abbinamenti e le azioni normali restano validi.
+1637	Jolly → blu
+1638	Jolly → verde
+1639	Jolly +10 → blu
+1640	Jolly +10 è forte almeno quanto +6, quindi il totale combinato diventa 16.
+1641	Jolly +4 → verde
+1642	Jolly +6 aggiunge sei ai quattro esistenti, per un totale di dieci. Un +2 è troppo poco.
+@pl
+1527	Zagraj 6♥
+1528	Zagraj 9♣
+1529	Zagraj 9♣, aby przekazać
+1530	Zagraj K♦
+1531	Zagraj jedną kartę wyższą niż bieżąca wartość albo spasuj. Gdy wszyscy inni spasują, ostatni grający zaczyna nową sekwencję.
+1532	Zagrywaj mocne karty akcji w odpowiednich chwilach. Wymuszona zamiana może zostawić cię z większą liczbą kart; obserwuj, ile kart mają rywale.
+1533	Wskazany rozpoczyna głosowanie; każdy wskazuje innego gracza, a potem dobiera tyle kart, ile dostał głosów. Dokładanie zaczyna stos według koloru; kto go weźmie, zbiera położone na nim karty. Razem łączy dwóch graczy: gdy następnym razem któryś dobiera, drugi dobiera tyle samo, potem połączenie znika.
+1534	Wskazany rozpoczyna głosowanie. Każdy gracz wskazuje innego; potem każdy dostaje tyle kart, ile głosów oddano przeciw niemu.
+1535	Moc przełącza twój ładunek; teraz znów możesz użyć pasującej karty w drugim kolorze.
+1536	Damy wybierają kolor. Szóstka każe następnemu dobrać jedną, siódemka dwie, as pomija. Dobierz, jeśli nie możesz zagrać.
+1537	Naładuj moc
+1538	Czerwona +1
+1539	Czerwona +2
+1540	Czerwona 2
+1541	Czerwona 7 → Max
+1542	Czerwona Odrzuć wszystko
+1543	Czerwona Odrzuć wszystko usuwa zagraną kartę i wszystkie pozostałe czerwone karty z twojej ręki.
+1544	Czerwona Weź Jedną jest dozwolona i nakłada karę jednej karty.
+1545	Czerwony Odwrót
+1546	Czerwony Odwrót zmienia aktywną stronę dla całego stołu.
+1547	Czerwony Podwójny cios
+1548	Czerwony Odrzut partnera
+1549	Czerwony Wskazany
+1550	Czerwona Moc
+1551	Czerwony Stop
+1552	Czerwony Stop pasuje kolorem i pomija Maxa. Przy dwóch graczach od razu masz kolejną turę.
+1553	Czerwona Wymiana w drużynie
+1554	Zapamiętuj wartości, o które inni pytają lub których nie mają. Pytaj o wartości, których masz już kilka.
+1555	Odkrywaj zakryte karty, kiedy tylko możesz. Przenoś bezpieczne asy na stosy bazowe; zostawiaj przydatne niskie karty w kolumnach, dopóki są potrzebne.
+1556	Odkryj następną kartę
+1557	Odkryj wierzchnią kartę. Potem odkrywa Max; wyższa karta zgarnia pulę.
+1558	Odkryj wierzchnią kartę
+1559	Zachowaj 2, aby odzyskać kontrolę; zagrywaj niskie karty, zanim sekwencja urośnie za wysoko.
+1560	Zachowaj Odrzuć wszystko, aż zbierzesz kilka pasujących kart. W prawdziwym treningu wynik wyrzutni jest losowy; nie przewidzisz dokładnej liczby dobranych kart.
+1561	Po siedem kart przy dwóch graczach, po pięć przy większej liczbie we wspólnej grze. Zapytaj rywala o wartość, którą masz.
+1562	Po siedem kart w tej szybkiej rundzie. Każdą turę zacznij od dobrania z talii lub wierzchniej karty ze stosu.
+1563	Po siedem kart, zwykłe dopasowania plus kary Bez Litości. Gdy utkniesz, dobieraj, aż będziesz mógł zagrać.
+1564	Po siedem kart; dopasuj kolor, cyfrę lub akcję. Najlepiej z kilkoma graczami.
+1565	Po siedem kart; dopasuj kolor, cyfrę lub symbol. Gdy nie możesz zagrać, dobieraj, aż znajdziesz grywalną kartę.
+1566	Po siedem kart. Można zagrać dowolną kartę; nie trzeba dopasowywać koloru.
+1567	Po siedem kart. Karty mają jasną i ciemną stronę. Dopasuj aktywny kolor, wartość lub akcję na bieżącej stronie.
+1568	Po siedem kart. Dopasuj aktywny kolor, cyfrę lub symbol. Dzikie karty wybierają następny kolor. Dobierz jedną, gdy nie możesz lub nie chcesz grać; zagraj dobraną kartę, jeśli to dozwolone, albo spasuj.
+1569	Po siedem kart. Niektóre karty z cyframi mają drugi kolor; z aktywną mocą możesz zagrać je w drugim kolorze.
+1570	Siedem kart; dopasuj kolor, cyfrę lub akcję. Przy dobieraniu wyrzutnia może dać zero lub kilka kart.
+1571	Siódemka zamienia ręce
+1572	Siedem kolumn z jedną do siedmiu kart, ostatnia odkryta; reszta kart w talii. Odkładaj po jednej karcie na stos; gdy talia się skończy, przełóż stos.
+1573	Po sześć kart, talia 36 kart. Zaczyna najniższy atut. Bij wyższą kartą tego samego koloru lub atutem.
+1574	Stop pomija następną turę; Zmiana kierunku odwraca kierunek (przy dwóch graczach: pomija); Weź Dwie każe następnemu dobrać dwie i stracić turę. Dzika Weź Cztery wymaga, byś nie miał karty aktywnego koloru. W klasyce kary się nie sumują.
+1575	Stop, Zmiana kierunku, Weź Dwie i dzikie karty działają jak w podstawowej grze. Dzika Weź Cztery wymaga braku karty bieżącego koloru. Bez sumowania.
+1576	Stop, Zmiana kierunku, Weź Dwie, Weź Jedną i dzikie karty pomagają zmieniać kolejkę lub kolor. W tej edycji nie ma Dzikiej Weź Cztery.
+1577	Nie można wyjść w piki, dopóki nie zostaną przełamane, chyba że wszystkie twoje karty to piki. Wygrywa najwyższy atut; w przeciwnym razie najwyższa karta koloru wyjścia. Spełniona deklaracja drużyny daje 10 za każdą zadeklarowaną lewę plus nadwyżki; niespełniona odbiera 10 za każdą.
+1578	Dołóż karę dobierania
+1579	Dokładaj równe lub silniejsze kary albo weź całą zebraną karę. Przy 25 kartach gracz odpada. 7 zamienia ręce; 0 obraca ręce wszystkich.
+1580	Dołóż silniejszą karę
+1581	Stop przy 17
+1582	Stop przy 20
+1583	Zatrzymaj się na mocnej sumie
+1584	Zacznij od zwykłego dopasowania, potem spróbuj akcji. W solo mów UNO przy jednej karcie; trening robi to automatycznie.
+1585	Zacznij od dziewiątki karo
+1586	Kolumny
+1587	Weź 6♥ ze stosu
+1588	Bierz widoczną kartę ze stosu, gdy uzupełnia układ. Trzymaj sąsiednie wartości i nie odrzucaj kart, które pomogą rywalom.
+1589	Weź atak
+1590	Weź widoczną kartę ze stosu
+1591	Wzięcie widocznej 6♥ pozwala od razu wyłożyć 4–5–6 kier.
+1592	Cel +2 → Max
+1593	Cel +2 → Max, niebieski
+1594	Cel +2 daje wybranemu graczowi dwie karty, a gra toczy się dalej w wybranym kolorze.
+1595	Cel +2 pozwala wybrać gracza; to coś innego niż zwykłe Weź Dwie skierowane do następnego gracza.
+1596	Wybierz rywala
+1597	Celowane dobieranie
+1598	Turkusowa +5
+1599	Turkusowa 2
+1600	Wymiana w drużynie zamienia jedną kartę z partnerem. Obaj musicie opróżnić ręce.
+1601	Wymiana w drużynie zamienia jedną kartę z partnerem; Odrzut partnera usuwa kartę pasującego koloru z jego ręki. Gdy partner opróżni rękę, drugi oddaje mu w miarę możliwości połowę swoich kart, zaokrągloną w dół.
+1602	Drugi kolor czerwony sprawia, że zielona 3 jest dozwolona, i zużywa twój ładunek.
+1603	Licytujący musi wypełnić kontrakt, inaczej traci wartość licytacji. To jedno szybkie rozdanie, a nie pełna gra kumulatywna z zasadami beczki.
+1604	Deklaracja to SZÓSTKA. Która zakryta karta sprawi, że deklaracja będzie prawdziwa?
+1605	Aktywna jest ciemna strona, na wierzchu turkusowa 4. Wybierz turkusowe Weź Pięć.
+1606	W rzędzie karo leżą 9♦ i 10♦. Wybierz następne, wyższe karo.
+1607	Pierwsza lewa już się skończyła. Wychodzisz i masz w ręce K♥ i Q♥. Zgłoś meldunek kierowy.
+1608	Stos bazowy kierów jest pusty. Która karta go zaczyna?
+1609	Następny gracz akceptuje lub sprawdza. Jeśli karta była kłamstwem, deklarujący bierze stos; jeśli prawdą — bierze go sprawdzający. Wygrywa pierwszy, kto po rozstrzygnięciu nie ma kart.
+1610	Dama trefl zostaje usunięta z talii 36 kart. Rozdaj resztę. Pary tej samej wartości i koloru znikają automatycznie.
+1611	Stół jest pusty. Która karta musi otworzyć pierwszy rząd?
+1612	Na wierzchu jest 7♥. Zagraj ósemkę, aby zmienić na piki.
+1613	Na wierzchu jest 8♥. Wybierz siódemkę tego samego koloru, aby Max dobrał dwie.
+1614	Na wierzchu jest 8♥. Masz dwa trefle. Użyj damy, aby zażądać trefli.
+1615	Na wierzchu jest czerwona 4. Wybierz kartę pasującą cyfrą, ale nie kolorem.
+1616	Na wierzchu jest 7♥ i żadna twoja karta nie pasuje wartością ani kolorem, nie masz też ósemki. Co możesz zrobić?
+1617	W Wojnie nie wybiera się wartości. Odkrywaj zamiast wybierać kartę; bardzo długi trening może skończyć się remisem.
+1618	Od trzech do sześciu graczy. 3 jest najniższa, potem 4…as, a 2 jest najwyższa.
+1619	Karta treningowa niedostępna:
+1620	Karta treningowa niedostępna: {0}
+1621	Karta treningowa niedostępna: {0} {1}
+1622	Przekaż atak
+1623	Atut bije nieatut
+1624	Przebij atutem, gdy nie masz koloru
+1625	Odwróć talię
+1626	Dwójka trefl to obowiązkowe pierwsze wyjście, nawet jeśli masz silniejsze karty.
+1627	Dwa asy na start
+1628	Dwa asy na start to w tym wariancie specjalne 21. Stop.
+1629	Przed obroną używaj zarówno dorzucania kart tej samej wartości, jak i przekazywania; przekazanie wymaga niepobitych kart ataku tej samej wartości i dość kart u następnego obrońcy.
+1630	Damami zmieniaj kolor na taki, który masz; karty specjalne zachowaj, by kontrolować następną turę.
+1631	Użyj karty wyrzutni
+1632	Użyj pasującej karty, która rozpoczyna głosowanie grupy.
+1633	Użyj dzikiej Cel +2, aby wybrać Maxa i zażądać niebieskiego.
+1634	Wykorzystaj to, co wiesz o wartościach już trzymanych lub zagranych. Prawdziwej deklaracji nie da się ukarać trafnym sprawdzeniem.
+1635	Użyj drugiego koloru
+1636	Użycie drugiego koloru zużywa moc. Moc przełącza twój ładunek; Moc dla wszystkich przełącza go wszystkim. Zwykłe dopasowania i akcje nadal działają.
+1637	Dzika → niebieski
+1638	Dzika → zielony
+1639	Dzika +10 → niebieski
+1640	Dzika +10 jest co najmniej tak silna jak +6, więc łączna suma rośnie do 16.
+1641	Dzika +4 → zielony
+1642	Dzika +6 dodaje sześć do istniejących czterech, razem dziesięć. +2 to za mało.
+@cs
+1527	Zahrát 6♥
+1528	Zahrát 9♣
+1529	Zahrát 9♣ a předat
+1530	Zahrát K♦
+1531	Zahraj jednu kartu vyšší než aktuální hodnota, nebo pasuj. Když všichni ostatní pasují, poslední, kdo hrál, začne novou řadu.
+1532	Silné akční karty hraj ve vhodných chvílích. Vynucená výměna ti může nechat víc karet; sleduj, kolik karet mají soupeři.
+1533	Ukázáno spustí hlasování; každý ukáže na jiného hráče a pak si vezme tolik karet, kolik dostal hlasů. Vrstvení začne hromádku podle barvy; kdo ji vezme, získá karty na ni položené. Spolu propojí dva hráče: až si jeden z nich příště bere, druhý si vezme stejně, pak propojení skončí.
+1534	Ukázáno spustí hlasování. Každý hráč ukáže na jiného; pak každý dostane tolik karet, kolik hlasů bylo proti němu.
+1535	Síla přepne tvůj náboj; teď můžeš znovu použít platnou kartu v náhradní barvě.
+1536	Dámy volí barvu. Šestka donutí dalšího vzít jednu, sedmička dvě, eso přeskakuje. Když nemůžeš hrát, ber.
+1537	Dobij sílu
+1538	Červená +1
+1539	Červená +2
+1540	Červená 2
+1541	Červená 7 → Max
+1542	Červená Odhodit vše
+1543	Červená Odhodit vše odstraní zahranou kartu a všechny ostatní červené karty z tvé ruky.
+1544	Červená Ber jednu je platná a uplatní trest jedné karty.
+1545	Červené Otočení
+1546	Červené Otočení změní aktivní stranu pro celý stůl.
+1547	Červený Dvojitý úder
+1548	Červený Odhoz spoluhráče
+1549	Červené Ukázáno
+1550	Červená Síla
+1551	Červený Stop
+1552	Červený Stop odpovídá barvou a přeskočí Maxe. Ve dvou hráčích jsi hned znovu na tahu.
+1553	Červená Výměna v týmu
+1554	Pamatuj si hodnoty, na které se ostatní ptají nebo které nemají. Ptej se na hodnoty, kterých už máš několik.
+1555	Skryté karty odkrývej, kdykoli můžeš. Bezpečná esa přesouvej na základny; užitečné nízké karty nech ve sloupcích, dokud jsou potřeba.
+1556	Odkryj další kartu
+1557	Odkryj vrchní kartu. Pak odkryje Max; vyšší karta bere bank.
+1558	Odkrýt vrchní kartu
+1559	Šetři si dvojku, abys získal zpět kontrolu; nízké karty zahraj dřív, než řada vystoupá moc vysoko.
+1560	Odhodit vše si nech, dokud nemáš několik odpovídajících karet. Ve skutečném tréninku je výsledek vystřelovače náhodný; přesné braní nepředpovíš.
+1561	Ve dvou každý sedm karet, při více hráčích ve sdílené hře pět. Zeptej se soupeře na hodnotu, kterou máš.
+1562	V tomto rychlém kole každý sedm karet. Každý tah začni braním z balíčku nebo vrchní karty odhozu.
+1563	Každý sedm karet, běžné shody plus tresty Bez Slitování. Když nemůžeš hrát, ber, dokud nebudeš moct.
+1564	Každý sedm karet; shoduj barvu, číslo nebo akci. Nejlepší s více hráči.
+1565	Každý sedm karet; shoduj barvu, číslo nebo symbol. Když nemůžeš hrát, ber, dokud nenajdeš hratelnou kartu.
+1566	Každý sedm karet. Hrát se dá jakákoli karta; shoda barvy není potřeba.
+1567	Každý sedm karet. Karty mají světlou a tmavou stranu. Shoduj aktivní barvu, hodnotu nebo akci na aktuální straně.
+1568	Každý sedm karet. Shoduj aktivní barvu, číslo nebo symbol. Žolíci volí další barvu. Když nemůžeš nebo nechceš hrát, vezmi si jednu; vzatou kartu zahraj, pokud to jde, jinak pasuj.
+1569	Každý sedm karet. Některé číselné karty mají druhou barvu; s aktivní silou je můžeš zahrát v náhradní barvě.
+1570	Sedm karet; shoduj barvu, číslo nebo akci. Při braní může vystřelovač dát nula nebo několik karet.
+1571	Sedmička mění ruce
+1572	Sedm sloupců s jednou až sedmi kartami, poslední lícem nahoru; zbytek karet v balíčku. Otáčej po jedné kartě do odhozu; když balíček dojde, otoč odhoz.
+1573	Každý šest karet, balíček 36 karet. Začíná nejnižší trumf. Přebíjej vyšší kartou stejné barvy nebo trumfem.
+1574	Stop přeskočí další tah; Otočka změní směr (ve dvou: přeskočí); Ber dvě donutí dalšího vzít dvě a vynechat tah. Žolík Ber čtyři vyžaduje, abys neměl kartu aktivní barvy. Klasika nesčítá.
+1575	Stop, Otočka, Ber dvě a žolíci fungují jako v základní hře. Žolík Ber čtyři vyžaduje, abys neměl kartu aktuální barvy. Bez sčítání.
+1576	Stop, Otočka, Ber dvě, Ber jednu a žolíci ti pomáhají měnit tahy nebo barvy. V této edici není Žolík Ber čtyři.
+1577	Piky nelze vynést, dokud nejsou „zlomené“, pokud nejsou všechny tvé karty piky. Vyhrává nejvyšší trumf; jinak nejvyšší karta vynesené barvy. Splněné hlášení týmu dává 10 za každý hlášený štych plus přebytky; nesplněné bere 10 za každý.
+1578	Navrstvi trest braní
+1579	Vrstvi stejné nebo silnější tresty, nebo vezmi celý nashromážděný trest. Při 25 kartách hráč vypadává. 7 mění ruce; 0 posune ruce všech dokola.
+1580	Navrstvi silnější trest
+1581	Stát na 17
+1582	Stát na 20
+1583	Zůstaň stát na silném součtu
+1584	Začni běžnou shodou, pak zkus akci. V sólu řekni UNO při jedné kartě; trénink to řekne automaticky.
+1585	Začni károvou devítkou
+1586	Sloupce
+1587	Vzít 6♥ z odhozu
+1588	Vezmi viditelnou kartu z odhozu, když dokončí kombinaci. Drž navazující hodnoty a neodhazuj karty, které pomohou soupeřům.
+1589	Vzít útok
+1590	Vzít viditelnou kartu z odhozu
+1591	Vzetím viditelné 6♥ můžeš hned vyložit srdcovou 4–5–6.
+1592	Cíl +2 → Max
+1593	Cíl +2 → Max, modrá
+1594	Cíl +2 dá vybranému hráči dvě karty a hra pokračuje zvolenou barvou.
+1595	Cíl +2 ti umožní zvolit hráče; je to něco jiného než běžné Ber dvě mířené na dalšího hráče.
+1596	Zamiř na soupeře
+1597	Cílené braní
+1598	Tyrkysová +5
+1599	Tyrkysová 2
+1600	Výměna v týmu vymění jednu kartu se spoluhráčem. Oba musíte vyprázdnit ruce.
+1601	Výměna v týmu vymění jednu kartu se spoluhráčem; Odhoz spoluhráče odstraní kartu odpovídající barvy z jeho ruky. Když spoluhráč vyprázdní ruku, druhý mu podle možnosti dá polovinu svých karet, zaokrouhleno dolů.
+1602	Náhradní červená barva udělá zelenou 3 platnou a spotřebuje tvůj náboj.
+1603	Kdo dražil, musí splnit závazek, jinak ztratí hodnotu dražby. Je to jedno rychlé rozdání, ne celá kumulativní hra s pravidly sudu.
+1604	Tvrzení zní ŠESTKA. Která karta lícem dolů udělá tvé tvrzení pravdivým?
+1605	Aktuální strana je tmavá a nahoře je tyrkysová 4. Zvol tyrkysové Ber pět.
+1606	V kárové řadě leží 9♦ a 10♦. Zvol další vyšší káro.
+1607	První štych už skončil. Vynášíš a máš v ruce K♥ a Q♥. Ohlas srdcový mariáš.
+1608	Srdcová základna je prázdná. Která karta ji začíná?
+1609	Další hráč přijme, nebo zpochybní. Pokud karta byla lež, hromádku bere ten, kdo tvrdil; pokud pravda, bere ji zpochybňující. Vyhrává první prázdná ruka po vyhodnocení.
+1610	Z balíčku 36 karet se odebere křížová dáma. Rozdej zbytek. Páry stejné hodnoty a barvy automaticky zmizí.
+1611	Stůl je prázdný. Která karta musí otevřít první řadu?
+1612	Nahoře je 7♥. Zahraj osmičku a přepni na piky.
+1613	Nahoře je 8♥. Vyber sedmičku stejné barvy, aby si Max vzal dvě.
+1614	Nahoře je 8♥. Máš dva kříže. Dámou si řekni o kříže.
+1615	Nahoře je červená 4. Vyber kartu se stejným číslem, ale jinou barvou.
+1616	Nahoře je 7♥ a žádná tvá karta neodpovídá hodnotou ani barvou a nemáš osmičku. Co můžeš udělat?
+1617	Ve Válce se hodnota nevolí. Odkrývej místo vybírání karty; velmi dlouhý trénink může skončit remízou.
+1618	Tři až šest hráčů. 3 je nejnižší, pak 4…eso a 2 je nejvyšší.
+1619	Tréninková karta není dostupná:
+1620	Tréninková karta není dostupná: {0}
+1621	Tréninková karta není dostupná: {0} {1}
+1622	Předej útok
+1623	Trumf přebije netrumf
+1624	Trumfuj, když nemáš barvu
+1625	Otoč balíček
+1626	Křížová dvojka je povinný první výnos, i když máš silnější karty.
+1627	Dvě esa na začátku
+1628	Dvě esa na začátku jsou v této variantě zvláštní 21. Stůj.
+1629	Před obranou využij přihazování stejných hodnot i předávání; předání vyžaduje nepřebité útočné karty stejné hodnoty a dost karet v ruce dalšího obránce.
+1630	Dámami měň barvu na tu, kterou máš; speciální karty šetři na ovládnutí dalšího tahu.
+1631	Použij kartu vystřelovače
+1632	Použij odpovídající kartu, která spustí skupinové hlasování.
+1633	Použij žolíka Cíl +2, vyber Maxe a řekni si o modrou.
+1634	Využij, co víš o hodnotách, které už někdo má nebo byly zahrány. Pravdivé tvrzení nelze potrestat správným zpochybněním.
+1635	Použij náhradní barvu
+1636	Použití náhradní barvy spotřebuje sílu. Síla přepne tvůj náboj; Síla pro všechny přepne náboj všem. Běžné shody a akce platí dál.
+1637	Žolík → modrá
+1638	Žolík → zelená
+1639	Žolík +10 → modrá
+1640	Žolík +10 je aspoň tak silný jako +6, takže celkový součet stoupne na 16.
+1641	Žolík +4 → zelená
+1642	Žolík +6 přidá šest k existujícím čtyřem, celkem deset. +2 je málo.

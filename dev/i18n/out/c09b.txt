@@ -1,0 +1,976 @@
+@de
+1643	Joker +6, wähle Blau
+1644	Einschränkung für Joker Zieh Vier
+1645	Joker Gemeinsam → Max, blau
+1646	Joker-Richtungswechsel
+1647	Joker-Aussetzen
+1648	Joker-Aussetzen lässt Max einen Zug aussetzen. In dieser Ausgabe ist jede Karte ohne Farbübereinstimmung erlaubt.
+1649	Joker-Aussetzen, Richtungswechsel, Zwei aussetzen und Zieh Zwei/Vier ändern Züge oder Hände; Ziel +2 wählt einen Spieler, und Hände tauschen tauscht mit einem Gegner.
+1650	Joker-Tausch
+1651	Gewinne alle Karten, indem du Kämpfe gewinnst.
+1652	Du und dein gegenübersitzender Partner seid ein Team. Spiele eine passende Karte, die eine Karte mit deinem Partner tauscht.
+1653	Du bist in der Eröffnungs-Reizrunde. Versuche das kleinste gültige Gebot von 100.
+1654	Du darfst nur nach einem Rang fragen, den du auf der Hand hast. Mehr Siebenen helfen, einen Satz zu bilden.
+1655	Du kannst deinem Partner helfen, passende rote Karten abzuwerfen. Wähle den roten Partner-Abwurf.
+1656	Du kannst keine Karte aus deinem verdeckten Stapel wählen. Was ist der einzige gültige Zug?
+1657	Du kannst nicht wissen, welche verdeckte Karte welche ist. Wähle eine beliebige; ihre Position ist kein sicherer Hinweis.
+1658	Du hast eine rote 7 und viele Karten. Spiele die Sieben, um mit Max zu tauschen.
+1659	Du hast schon gezogen. Lege die drei aufeinanderfolgenden Herzkarten aus.
+1660	Du hast gerade deine vorletzte Karte gespielt. Nur die blaue 2 ist übrig. Was solltest du in einem normalen Solo-UNO-Spiel drücken, bevor dich jemand erwischt?
+1661	Du hast eine rote 2, und die aktive Farbe ist Rot. Welcher Joker ist erlaubt?
+1662	Du hast zwei grüne Karten. Wechsle die aktive Farbe mit deinem Joker auf Grün.
+1663	Du hast zwei Siebenen. Frag Max nach Siebenen, um auf vier gleiche hinzuarbeiten.
+1664	Du hast 4♥ und 5♥. Oben auf dem Ablagestapel liegt 6♥. Nimm sie, um eine Folge zu vervollständigen.
+1665	Du hast A♠ und 6♥ (weiche 17). In diesem berechneten Beispiel ist die nächste Stapelkarte 4♦. Versuche, 21 zu erreichen.
+1666	Du hast K♠ und Q♥. Deine Summe ist 20. Was vermeidet jedes Risiko, dich mit einer weiteren Karte zu überkaufen?
+1667	Du hast K♠, Q♥ und 10♦. Das sind 17 Punkte. Zieh, um 21 zu erreichen; die nächste vorgesehene Karte ist ein König.
+1668	Du hast drei Damen. Frag Max nach der vierten Dame, um einen Satz zu vervollständigen; in diesem berechneten Spiel hat Max sie.
+1669	Du hast drei rote Karten, darunter Alles abwerfen. Wirf deine roten Karten zusammen ab.
+1670	Du musst Herz bedienen, wenn du Herz hast. Du darfst nicht stechen, solange du bedienen kannst.
+1671	Du hast eine gültige verdeckte Karte gewählt. Passt sie in Rang und Farbe zu einer Karte auf deiner Hand, wird das Paar automatisch entfernt.
+1672	Deine berechnete Starthand ist A♠ und A♥. Beim Russischen Einundzwanzig zählen zwei Start-Asse als 21. Was sichert das?
+1673	Deine grüne 3 hat auch eine rote Zweitfarbe. Kraft ist an. Spiele die grüne 3 mit ihrer roten Seite.
+1674	Deine Kraft ist aus. Spiele die passende Kraft-Karte, um sie wieder einzuschalten.
+1675	Karte
+1676	Stehen
+1677	Anzweifeln
+1678	Ziehen
+1679	Zieh 4
+1680	Zieh 6
+1681	Eine Karte ziehen
+1682	Fingerzeig
+1688	Kartenrückseite
+1701	Google-Anmeldung fehlgeschlagen
+1706	Passkey-Anfrage fehlgeschlagen.
+1707	Passkey-Anfrage abgebrochen.
+1708	Passkey-Anfrage wurde abgebrochen oder ist abgelaufen.
+1709	Passkey-Anfrage wurde abgebrochen.
+1713	Dieses Gerät oder dieser Browser kann keine Passkeys verwenden.
+1714	Melde dich zuerst an.
+1715	Die Google-Anmeldung ist nicht aktiviert.
+1716	+{0} Münzen! Bis morgen.
+1717	7-Tage-Belohnungszyklus
+1718	Hol sie dir jeden Tag in Folge ab: Die Belohnung wächst bis Tag 7. Verpasst du einen Tag, geht es wieder bei Tag 1 los.
+1719	Wird abgeholt…
+1720	Münzen! Bis morgen.
+1721	Komm morgen wieder, um deine Serie zu halten. Tag 7 bringt am meisten.
+1722	Abholen gerade nicht möglich. Versuche es erneut.
+1723	Tag
+1724	Tage in Folge
+1725	Nächste in
+1726	Starte heute eine Serie
+1727	Tägliche Belohnung
+1728	{0}-Meisterschaft
+1729	Accessoires
+1730	Aktionskarten-Künstler
+1731	Afro
+1732	Bernstein
+1733	Kantig
+1734	Kantig
+1735	Jedes Spiel · Eine Niederlage oder ein Unentschieden setzt nur dieses Ziel zurück.
+1736	Jedes Spiel · Siege und Niederlagen zählen
+1737	Geschwungen
+1738	Arena-Saisonbelohnung · Diamant-Rang
+1739	Arena-Saisonbelohnung · Platin-Rang
+1740	Kastanienrot
+1741	Polarlicht-Prisma
+1742	Avatar-Kurator
+1743	Hintergrund
+1744	Beanie
+1745	{0} schlagen
+1746	Schlage {0} Karten in Durak
+1747	Schönheitsfleck
+1748	Schwarz
+1749	Schwarzes Leder
+1750	Schwarzes Metall
+1751	Blazer
+1752	Blond
+1753	Blau
+1754	Blauschwarz
+1755	Blauer Filz
+1756	Bob
+1757	Verrückte Achten gegen Bots · Spiele eine Acht und wähle eine Farbe.
+1758	Durak gegen Bots · Jede erfolgreich gedeckte Angriffskarte zählt.
+1759	Go Fish gegen Bots · Sammle während des Spiels vier Karten desselben Rangs.
+1760	UNO gegen Bots · Aussetzen, Richtungswechsel, Joker, Ziehkarten und andere Nicht-Zahlenkarten zählen.
+1761	Zöpfe
+1762	Breit
+1763	Braun
+1764	Dutt
+1765	Burgunderrot
+1766	Burgunderroter Filz
+1767	Kurzhaarschnitt
+1768	Kappe
+1769	Kohlefaser
+1770	Kartenkalender
+1771	Kartenmeister
+1772	Kartenkönnen
+1773	Strickjacke
+1774	Karten in Durak
+1775	Karten auf Solitär-Ablagestapel
+1776	Himmlisch
+1777	Gliederkette
+1778	Champion
+1779	Anthrazit
+1780	Kastanienbraun
+1781	Klassisches Casino
+1782	Glatt rasiert
+1783	Kleidung
+1784	Das Münzguthaben überschreitet das unterstützte Limit.
+1785	Münzen gutgeschrieben
+1786	Abholen
+1787	{0} abholen
+1788	Sammle {0} Vierersätze in Go Fish
+1789	Sammle {n} vollständige Sätze aus vier gleichen Karten in Go Fish gegen Bots.
+1790	erledigt · Nächstes:
+1791	Kupfer
+1792	Kosmisch
+1793	Krone
+1794	Lockig
+1795	Mittelscheitel
+1796	Cyber-Anzug
+1797	Tägliche Hingabe
+1798	Dunkelblond
+1799	Dunkelbraun
+1800	Dunkler Marmor
+1801	Dunkle Walnuss
+1802	Deck-Kurator
+1803	Dunkel
+1804	Jeansjacke
+1805	Diamant-Arena
+1806	verschiedene Spieltypen
+1807	Hemd
+1808	Jede unterschiedliche Spielfamilie zählt einmal; Varianten zählen als eine.
+1809	Schließe {n} tägliche Aufgaben ab und hol dir die Belohnung.
+1810	Schließe {n} wöchentliche Aufgaben ab und hol dir die Belohnung.
+1811	Ohrringe
+1812	Ebenholz
+1813	Smaragd
+1814	Smaragd-Casino
+1815	Endlos-Entdecker
+1816	Endlos-Level
+1817	Endlos-Level {0}
+1818	Endlos-Level {0} abgeschlossen
+1819	Augenfarbe
+1820	Augenbrauen
+1821	Eyeliner
+1822	Gesichtsdetails
+1823	Gesichtsform
+1824	Gesichtsbehaarung
+1825	Fade
+1826	Hell
+1827	Fein
+1828	Beende
+1829	Beende {0}
+1830	Beende {0} Partien. Jedes Ergebnis zählt.
+1831	Beende {0}
+1832	Beende {0} Partien oder gewinne 1
+1833	Beende {0}{1}
+1834	Beende {0}{1}{2}
+1835	Beende {n}
+1836	Schließe {n} Endlos-Aufgabenlevel im Spiel ab.
+1837	Beende {n} Partien in einem beliebigen Spiel. Siege und Niederlagen zählen.
+1838	Beende eine Partie an {n} verschiedenen UTC-Tagen. Die Tage müssen nicht aufeinanderfolgen.
+1839	Feuer
+1840	Erstes Spiel
+1841	Erster Sieg
+1842	Fünf Siege
+1843	Ablagestapel-Baumeister
+1844	Vierersätze in Go Fish
+1845	Rahmen-Kurator
+1846	Sommersprossen
+1847	Frostsilber
+1848	Voll
+1849	Vollbart
+1850	Galaxie
+1851	Spielmeisterschaft
+1852	Brille
+1853	Spitzbart
+1854	Goldener Luxus
+1855	Golden
+1856	Grau
+1857	Grün
+1858	Grüner Filz
+1859	Haarfarbe
+1860	Frisur
+1861	Haselnuss
+1862	Stirnband
+1863	Kopfhörer
+1864	Herz
+1865	Honigeiche
+1866	Kapuzenpulli
+1867	Eis
+1868	Eisblau
+1869	Ungültige Admin-Aktion.
+1870	Ungültige Aufgabenkategorie.
+1871	Elfenbein
+1872	Jacke
+1873	Lavendel
+1874	Lederjacke
+1875	Legende
+1876	Level {0}
+1877	Level {0} abgeschlossen · Nächstes:
+1878	Leichtes Make-up
+1879	Lippen
+1880	Lang
+1881	Marmor
+1882	Partien in Folge
+1883	Partien in Folge. Andere Spiele unterbrechen diese Serie nicht.
+1884	Partien oder gewinne 1
+1885	Partien. Jedes Ergebnis zählt.
+1886	Mattschwarz
+1887	Mitternachts-Denim
+1888	Berge
+1889	Lege {0} Karten auf Solitär-Ablagestapel
+1890	Schnurrbart
+1891	Schmal
+1892	Natürlich
+1893	Marineblau
+1894	Neon
+1895	Neon-Cyber
+1896	Keine
+1897	Nase
+1898	Ozean
+1899	Oliv
+1900	Glückssträhne
+1901	Kleidungsfarbe
+1902	Oval
+1903	Besitze {n} kostenpflichtige Avatar-Anpassungen.
+1904	Besitze {n} kostenpflichtige Kartenstile.
+1905	Besitze {n} kostenpflichtige Profilrahmen.
+1906	Besitze {n} kostenpflichtige Tischtexturen.
+1907	Geduldiger Sieger
+1908	Anhänger
+1909	Lege in Solitär {n} neue Karten auf die Ablagestapel.
+@it
+1643	Jolly +6, scegli blu
+1644	Restrizione del Jolly Pesca Quattro
+1645	Jolly Insieme → Max, blu
+1646	Jolly Cambio giro
+1647	Jolly Salta
+1648	Il Jolly Salta fa saltare un turno a Max. In questa edizione ogni carta è valida senza abbinare il colore.
+1649	Jolly Salta, Cambio giro, Salta due e Pesca Due/Quattro cambiano turni o mani; Bersaglio +2 sceglie un giocatore e Scambia mani scambia con un avversario.
+1650	Jolly Scambio
+1651	Vinci tutte le carte vincendo le battaglie.
+1652	Tu e il compagno di fronte siete una squadra. Gioca una carta corrispondente che scambia una carta con il tuo compagno.
+1653	Sei alla fase di dichiarazione iniziale. Prova la dichiarazione minima valida di 100.
+1654	Puoi chiedere solo un valore che hai in mano. Avere più sette aiuta a formare un gruppo.
+1655	Puoi aiutare il tuo compagno a scartare carte rosse corrispondenti. Scegli lo Scarto del compagno rosso.
+1656	Non puoi scegliere una carta dal tuo mucchio coperto. Qual è l’unica mossa valida?
+1657	Non puoi sapere quale carta coperta sia quale. Scegline una qualsiasi; la posizione non è un indizio sicuro.
+1658	Hai un 7 rosso e molte carte. Gioca il sette per scambiare la mano con Max.
+1659	Hai già pescato. Cala i tre cuori consecutivi.
+1660	Hai appena giocato la penultima carta. Ti resta solo il 2 blu. In una normale partita UNO singola, cosa dovresti premere prima che qualcuno ti scopra?
+1661	Hai un 2 rosso e il colore attivo è rosso. Quale jolly è valido?
+1662	Hai due carte verdi. Cambia il colore attivo in verde con il tuo jolly.
+1663	Hai due sette. Chiedi i sette a Max per arrivare a quattro uguali.
+1664	Hai 4♥ e 5♥. In cima agli scarti c’è 6♥. Pescalo per completare una scala.
+1665	Hai A♠ e 6♥ (17 morbido). In questo esempio calcolato la prossima carta del mazzo è 4♦. Prova a fare 21.
+1666	Hai K♠ e Q♥. Il totale è 20. Cosa evita ogni rischio di sballare con un’altra carta?
+1667	Hai K♠, Q♥ e 10♦. Sono 17 punti. Chiedi carta per provare a fare 21; la prossima carta prevista è un re.
+1668	Hai tre regine. Chiedi a Max la quarta regina per completare un gruppo; in questa smazzata calcolata Max ce l’ha.
+1669	Hai tre carte rosse, tra cui Scarta tutto. Scarta insieme le tue carte rosse.
+1670	Devi rispondere a cuori se hai un cuore. Non puoi tagliare finché puoi rispondere al seme.
+1671	Hai scelto una carta coperta valida. Se corrisponde per valore e colore a una carta della tua mano, la coppia viene rimossa automaticamente.
+1672	La tua mano iniziale calcolata è A♠ e A♥. Nel Ventuno russo, due assi iniziali valgono 21. Cosa la conserva?
+1673	Il tuo 3 verde ha anche un colore alternativo rosso. Il potere è attivo. Gioca il 3 verde usando il lato rosso.
+1674	Il tuo potere è disattivato. Gioca la carta Potere corrispondente per riattivarlo.
+1675	Carta
+1676	Stai
+1677	Sfida
+1678	Pesca
+1679	Pesca 4
+1680	Pesca 6
+1681	Pesca una carta
+1682	Puntato
+1688	Dorso della carta
+1701	Accesso con Google non riuscito
+1706	Richiesta della passkey non riuscita.
+1707	Richiesta della passkey interrotta.
+1708	La richiesta della passkey è stata annullata o è scaduta.
+1709	La richiesta della passkey è stata annullata.
+1713	Questo dispositivo o browser non può usare le passkey.
+1714	Accedi prima.
+1715	L’accesso con Google non è attivo.
+1716	+{0} monete! A domani.
+1717	Ciclo di premi di 7 giorni
+1718	Riscatta ogni giorno di fila: il premio cresce fino al giorno 7. Se salti un giorno, ricominci dal giorno 1.
+1719	Riscatto…
+1720	monete! A domani.
+1721	Torna domani per mantenere la serie. Il giorno 7 paga di più.
+1722	Impossibile riscattare ora. Riprova.
+1723	Giorno
+1724	giorni di fila
+1725	Prossimo tra
+1726	Inizia una serie oggi
+1727	Premio giornaliero
+1728	Maestria in {0}
+1729	Accessori
+1730	Artista delle carte azione
+1731	Afro
+1732	Ambra
+1733	Angolate
+1734	Spigoloso
+1735	Qualsiasi gioco · Una sconfitta o un pareggio azzera solo questo obiettivo.
+1736	Qualsiasi gioco · Contano vittorie e sconfitte
+1737	Arcuate
+1738	Premio stagionale dell’Arena · grado Diamante
+1739	Premio stagionale dell’Arena · grado Platino
+1740	Ramato
+1741	Prisma Aurora
+1742	Curatore di avatar
+1743	Sfondo
+1744	Berretto
+1745	Batti {0}
+1746	Batti {0} carte a Durak
+1747	Neo
+1748	Nero
+1749	Pelle nera
+1750	Metallo nero
+1751	Blazer
+1752	Biondo
+1753	Blu
+1754	Nero bluastro
+1755	Panno blu
+1756	Caschetto
+1757	Otto matti con bot · Gioca un otto e scegli un seme.
+1758	Durak con bot · Conta ogni carta d’attacco coperta con successo.
+1759	Go Fish con bot · Raccogli quattro carte dello stesso valore durante la partita.
+1760	UNO con bot · Contano Salta, Cambio giro, Jolly, carte pesca e altre carte non numeriche.
+1761	Trecce
+1762	Largo
+1763	Castano
+1764	Chignon
+1765	Bordeaux
+1766	Panno bordeaux
+1767	Rasato
+1768	Cappellino
+1769	Fibra di carbonio
+1770	Calendario delle carte
+1771	Maestro delle carte
+1772	Abilità con le carte
+1773	Cardigan
+1774	carte a Durak
+1775	carte sulle fondazioni del Solitario
+1776	Celestiale
+1777	Collana a catena
+1778	Campione
+1779	Antracite
+1780	Castano ramato
+1781	Casinò classico
+1782	Rasato
+1783	Abbigliamento
+1784	Il saldo monete supera il limite consentito.
+1785	Monete accreditate
+1786	Riscatta
+1787	Riscatta {0}
+1788	Raccogli {0} gruppi da quattro carte a Go Fish
+1789	Raccogli {n} gruppi completi di quattro carte uguali a Go Fish con bot.
+1790	completato · Prossimo:
+1791	Rame
+1792	Cosmico
+1793	Corona
+1794	Ricci
+1795	Tendina
+1796	Tuta cyber
+1797	Costanza quotidiana
+1798	Biondo scuro
+1799	Castano scuro
+1800	Marmo scuro
+1801	Noce scuro
+1802	Curatore di mazzi
+1803	Scuro
+1804	Giacca di jeans
+1805	Arena Diamante
+1806	tipi di gioco diversi
+1807	Camicia elegante
+1808	Ogni famiglia di giochi diversa conta una volta; le varianti contano come una.
+1809	Completa e riscatta {n} missioni giornaliere.
+1810	Completa e riscatta {n} missioni settimanali.
+1811	Orecchini
+1812	Ebano
+1813	Smeraldo
+1814	Casinò smeraldo
+1815	Esploratore infinito
+1816	Livello infinito
+1817	Livello infinito {0}
+1818	Livello infinito {0} completato
+1819	Colore degli occhi
+1820	Sopracciglia
+1821	Eyeliner
+1822	Dettagli del viso
+1823	Forma del viso
+1824	Peli del viso
+1825	Sfumatura
+1826	Chiaro
+1827	Sottili
+1828	Completa
+1829	Completa {0}
+1830	Completa {0} partite. Qualsiasi risultato conta.
+1831	Completa {0}
+1832	Completa {0} partite o vincine 1
+1833	Completa {0}{1}
+1834	Completa {0}{1}{2}
+1835	Completa {n}
+1836	Completa {n} livelli di missioni infinite giocando.
+1837	Completa {n} partite in qualsiasi gioco. Contano vittorie e sconfitte.
+1838	Completa una partita in {n} date UTC diverse. I giorni non devono essere consecutivi.
+1839	Fuoco
+1840	Prima partita
+1841	Prima vittoria
+1842	Cinque vittorie
+1843	Costruttore di fondazioni
+1844	gruppi da quattro carte a Go Fish
+1845	Curatore di cornici
+1846	Lentiggini
+1847	Argento brinato
+1848	Carnose
+1849	Barba folta
+1850	Galassia
+1851	Maestria nei giochi
+1852	Occhiali
+1853	Pizzetto
+1854	Lusso dorato
+1855	Dorato
+1856	Grigio
+1857	Verde
+1858	Panno verde
+1859	Colore dei capelli
+1860	Acconciatura
+1861	Nocciola
+1862	Fascia
+1863	Cuffie
+1864	Cuore
+1865	Rovere miele
+1866	Felpa con cappuccio
+1867	Ghiaccio
+1868	Azzurro ghiaccio
+1869	Azione amministratore non valida.
+1870	Categoria di missione non valida.
+1871	Avorio
+1872	Giacca
+1873	Lavanda
+1874	Giacca di pelle
+1875	Leggenda
+1876	Livello {0}
+1877	Livello {0} completato · Prossimo:
+1878	Trucco leggero
+1879	Labbra
+1880	Lunghi
+1881	Marmo
+1882	partite di fila
+1883	partite di fila. Giocare ad altri giochi non interrompe la serie.
+1884	partite o vincine 1
+1885	partite. Qualsiasi risultato conta.
+1886	Nero opaco
+1887	Denim mezzanotte
+1888	Montagne
+1889	Sposta {0} carte sulle fondazioni del Solitario
+1890	Baffi
+1891	Stretto
+1892	Naturale
+1893	Blu navy
+1894	Neon
+1895	Neon cyber
+1896	Nessuno
+1897	Naso
+1898	Oceano
+1899	Oliva
+1900	In serie positiva
+1901	Colore dell’abito
+1902	Ovale
+1903	Possiedi {n} personalizzazioni avatar a pagamento.
+1904	Possiedi {n} stili di carte a pagamento.
+1905	Possiedi {n} cornici profilo a pagamento.
+1906	Possiedi {n} texture del tavolo a pagamento.
+1907	Vincitore paziente
+1908	Ciondolo
+1909	Metti {n} nuove carte sulle fondazioni del Solitario.
+@pl
+1643	Dzika +6, wybierz niebieski
+1644	Ograniczenie Dzikiej Weź Cztery
+1645	Dzika Razem → Max, niebieski
+1646	Dzika Zmiana kierunku
+1647	Dziki Stop
+1648	Dziki Stop sprawia, że Max traci turę. W tej edycji każda karta jest dozwolona bez dopasowania koloru.
+1649	Dziki Stop, Zmiana kierunku, Pomiń dwóch i Weź Dwie/Cztery zmieniają kolejkę lub ręce; Cel +2 wybiera gracza, a Zamiana rąk wymienia karty z rywalem.
+1650	Dzika Zamiana
+1651	Zdobądź wszystkie karty, wygrywając bitwy.
+1652	Ty i partner naprzeciwko jesteście drużyną. Zagraj pasującą kartę, która wymienia jedną kartę z partnerem.
+1653	Trwa licytacja otwierająca. Spróbuj minimalnej dozwolonej oferty 100.
+1654	Możesz pytać tylko o wartość, którą masz w ręce. Więcej siódemek pomaga zebrać komplet.
+1655	Możesz pomóc partnerowi odrzucić pasujące czerwone karty. Wybierz czerwony Odrzut partnera.
+1656	Nie możesz wybrać karty ze swojego zakrytego stosu. Jaki jest jedyny dozwolony ruch?
+1657	Nie wiesz, która zakryta karta jest która. Wybierz dowolną; jej pozycja nie jest pewną wskazówką.
+1658	Masz czerwoną 7 i dużo kart. Zagraj siódemkę, aby zamienić się ręką z Maxem.
+1659	Już dobrałeś. Wyłóż trzy kolejne kiery.
+1660	Właśnie zagrałeś przedostatnią kartę. Została tylko niebieska 2. Co nacisnąć w zwykłej grze UNO solo, zanim ktoś cię złapie?
+1661	Masz czerwoną 2, a aktywny kolor to czerwony. Która dzika karta jest dozwolona?
+1662	Masz dwie zielone karty. Zmień aktywny kolor na zielony dziką kartą.
+1663	Masz dwie siódemki. Zapytaj Maxa o siódemki, aby zebrać cztery takie same.
+1664	Masz 4♥ i 5♥. Na wierzchu stosu leży 6♥. Weź ją, aby dokończyć sekwens.
+1665	Masz A♠ i 6♥ (miękkie 17). W tym wyliczonym przykładzie następna karta z talii to 4♦. Spróbuj zrobić 21.
+1666	Masz K♠ i Q♥. Twoja suma to 20. Co eliminuje ryzyko przekroczenia przy kolejnej karcie?
+1667	Masz K♠, Q♥ i 10♦. To 17 punktów. Dobierz, aby spróbować dojść do 21; następna zaplanowana karta to król.
+1668	Masz trzy damy. Zapytaj Maxa o czwartą damę, aby dokończyć komplet; w tym wyliczonym rozdaniu Max ją ma.
+1669	Masz trzy czerwone karty, w tym Odrzuć wszystko. Odrzuć czerwone karty naraz.
+1670	Musisz dołożyć kiera, jeśli go masz. Nie możesz przebijać atutem, dopóki możesz dołożyć do koloru.
+1671	Wybrałeś dozwoloną zakrytą kartę. Jeśli pasuje wartością i kolorem do karty w twojej ręce, para zostaje usunięta automatycznie.
+1672	Twoja wyliczona ręka startowa to A♠ i A♥. W Rosyjskim oczku dwa asy na start liczą się jako 21. Co to zachowa?
+1673	Twoja zielona 3 ma też drugi, czerwony kolor. Moc jest włączona. Zagraj zieloną 3 jej czerwoną stroną.
+1674	Twoja moc jest wyłączona. Zagraj pasującą kartę Moc, aby ją znów włączyć.
+1675	Dobierz
+1676	Stop
+1677	Sprawdź
+1678	Dobierz
+1679	Weź 4
+1680	Weź 6
+1681	Dobierz kartę
+1682	Wskazany
+1688	Rewers karty
+1701	Logowanie przez Google nie powiodło się
+1706	Żądanie klucza dostępu nie powiodło się.
+1707	Żądanie klucza dostępu zostało zatrzymane.
+1708	Żądanie klucza dostępu zostało anulowane lub wygasło.
+1709	Żądanie klucza dostępu zostało anulowane.
+1713	To urządzenie lub przeglądarka nie obsługuje kluczy dostępu.
+1714	Najpierw się zaloguj.
+1715	Logowanie przez Google nie jest włączone.
+1716	+{0} monet! Do jutra.
+1717	7-dniowy cykl nagród
+1718	Odbieraj codziennie bez przerwy: nagroda rośnie do 7. dnia. Opuszczony dzień oznacza start od dnia 1.
+1719	Odbieranie…
+1720	monet! Do jutra.
+1721	Wróć jutro, aby utrzymać serię. Dzień 7 daje najwięcej.
+1722	Nie udało się teraz odebrać. Spróbuj ponownie.
+1723	Dzień
+1724	dni z rzędu
+1725	Następna za
+1726	Zacznij serię dziś
+1727	Nagroda dzienna
+1728	Mistrzostwo: {0}
+1729	Akcesoria
+1730	Artysta kart akcji
+1731	Afro
+1732	Bursztynowy
+1733	Kanciaste
+1734	Kanciasta
+1735	Dowolna gra · Przegrana lub remis resetuje tylko ten cel.
+1736	Dowolna gra · Liczą się wygrane i przegrane
+1737	Łukowate
+1738	Nagroda sezonu Areny · ranga Diament
+1739	Nagroda sezonu Areny · ranga Platyna
+1740	Kasztanoworudy
+1741	Pryzmat zorzy
+1742	Kurator awatarów
+1743	Tło
+1744	Czapka beanie
+1745	Pobij {0}
+1746	Pobij {0} kart w Durniu
+1747	Pieprzyk
+1748	Czarny
+1749	Czarna skóra
+1750	Czarny metal
+1751	Marynarka
+1752	Blond
+1753	Niebieski
+1754	Granatowoczarny
+1755	Niebieskie sukno
+1756	Bob
+1757	Szalone ósemki z botami · Zagraj ósemkę i wybierz kolor.
+1758	Dureń z botami · Liczy się każda skutecznie pokryta karta ataku.
+1759	Piotruś z botami · Zbierz w trakcie gry cztery karty tej samej wartości.
+1760	UNO z botami · Liczą się Stop, Zmiana kierunku, dzikie karty, karty dobierania i inne karty bez cyfr.
+1761	Warkocze
+1762	Szeroka
+1763	Brązowy
+1764	Kok
+1765	Bordowy
+1766	Bordowe sukno
+1767	Na jeża
+1768	Czapka z daszkiem
+1769	Włókno węglowe
+1770	Kalendarz kart
+1771	Mistrz kart
+1772	Umiejętności karciane
+1773	Kardigan
+1774	kart w Durniu
+1775	kart na stosy bazowe w Pasjansie
+1776	Niebiański
+1777	Łańcuszek
+1778	Mistrz
+1779	Grafitowy
+1780	Kasztanowy
+1781	Klasyczne kasyno
+1782	Gładko ogolony
+1783	Ubranie
+1784	Saldo monet przekracza dopuszczalny limit.
+1785	Przyznano monety
+1786	Odbierz
+1787	Odbierz {0}
+1788	Zbierz {0} kompletów po cztery karty w Piotrusiu
+1789	Zbierz {n} pełnych kompletów czterech jednakowych kart w Piotrusiu z botami.
+1790	ukończono · Następny:
+1791	Miedziany
+1792	Kosmiczny
+1793	Korona
+1794	Kręcone
+1795	Kurtyna
+1796	Strój cyber
+1797	Codzienne zaangażowanie
+1798	Ciemny blond
+1799	Ciemny brąz
+1800	Ciemny marmur
+1801	Ciemny orzech
+1802	Kurator talii
+1803	Ciemny
+1804	Kurtka dżinsowa
+1805	Diamentowa Arena
+1806	różnych typów gier
+1807	Koszula wizytowa
+1808	Każda inna rodzina gier liczy się raz; warianty liczą się jako jedna.
+1809	Zdobądź i odbierz {n} zadań dziennych.
+1810	Zdobądź i odbierz {n} zadań tygodniowych.
+1811	Kolczyki
+1812	Heban
+1813	Szmaragdowy
+1814	Szmaragdowe kasyno
+1815	Nieskończony odkrywca
+1816	Poziom nieskończony
+1817	Poziom nieskończony {0}
+1818	Ukończono poziom nieskończony {0}
+1819	Kolor oczu
+1820	Brwi
+1821	Eyeliner
+1822	Szczegóły twarzy
+1823	Kształt twarzy
+1824	Zarost
+1825	Fade
+1826	Jasna
+1827	Cienkie
+1828	Ukończ
+1829	Ukończ {0}
+1830	Ukończ {0} meczów. Liczy się każdy wynik.
+1831	Ukończ {0}
+1832	Ukończ {0} meczów lub wygraj 1
+1833	Ukończ {0}{1}
+1834	Ukończ {0}{1}{2}
+1835	Ukończ {n}
+1836	Ukończ {n} poziomów nieskończonych zadań, grając.
+1837	Ukończ {n} meczów w dowolnej grze. Liczą się wygrane i przegrane.
+1838	Ukończ mecz w {n} różnych dniach UTC. Dni nie muszą być kolejne.
+1839	Ogień
+1840	Pierwsza gra
+1841	Pierwsza wygrana
+1842	Pięć wygranych
+1843	Budowniczy stosów
+1844	kompletów po cztery karty w Piotrusiu
+1845	Kurator ramek
+1846	Piegi
+1847	Szronione srebro
+1848	Pełne
+1849	Pełna broda
+1850	Galaktyka
+1851	Mistrzostwo w grach
+1852	Okulary
+1853	Kozia bródka
+1854	Złoty luksus
+1855	Złocisty
+1856	Siwy
+1857	Zielony
+1858	Zielone sukno
+1859	Kolor włosów
+1860	Fryzura
+1861	Orzechowy
+1862	Opaska
+1863	Słuchawki
+1864	Serce
+1865	Miodowy dąb
+1866	Bluza z kapturem
+1867	Lód
+1868	Lodowy błękit
+1869	Nieprawidłowa akcja administratora.
+1870	Nieprawidłowa kategoria zadań.
+1871	Kość słoniowa
+1872	Kurtka
+1873	Lawendowy
+1874	Skórzana kurtka
+1875	Legenda
+1876	Poziom {0}
+1877	Ukończono poziom {0} · Następny:
+1878	Lekki makijaż
+1879	Usta
+1880	Długie
+1881	Marmur
+1882	meczów z rzędu
+1883	meczów z rzędu. Granie w inne gry nie przerywa tej serii.
+1884	meczów lub wygraj 1
+1885	meczów. Liczy się każdy wynik.
+1886	Matowa czerń
+1887	Nocny dżins
+1888	Góry
+1889	Przenieś {0} kart na stosy bazowe w Pasjansie
+1890	Wąsy
+1891	Wąska
+1892	Naturalny
+1893	Granatowy
+1894	Neon
+1895	Neonowy cyber
+1896	Brak
+1897	Nos
+1898	Ocean
+1899	Oliwkowy
+1900	Dobra passa
+1901	Kolor stroju
+1902	Owalna
+1903	Posiadaj {n} płatnych elementów awatara.
+1904	Posiadaj {n} płatnych stylów kart.
+1905	Posiadaj {n} płatnych ramek profilu.
+1906	Posiadaj {n} płatnych tekstur stołu.
+1907	Cierpliwy zwycięzca
+1908	Wisiorek
+1909	Połóż {n} nowych kart na stosach bazowych w Pasjansie.
+@cs
+1643	Žolík +6, zvol modrou
+1644	Omezení žolíka Ber čtyři
+1645	Žolík Spolu → Max, modrá
+1646	Žolík Otočka
+1647	Žolík Stop
+1648	Žolík Stop donutí Maxe vynechat tah. V této edici je každá karta platná bez shody barvy.
+1649	Žolík Stop, Otočka, Přeskočit dva a Ber dvě/čtyři mění tahy nebo ruce; Cíl +2 vybírá hráče a Výměna rukou mění karty se soupeřem.
+1650	Žolík výměna
+1651	Získej všechny karty vítězstvím v bitvách.
+1652	Ty a spoluhráč naproti jste tým. Zahraj odpovídající kartu, která vymění jednu kartu se spoluhráčem.
+1653	Jsi v úvodní dražbě. Zkus nejnižší platnou nabídku 100.
+1654	Ptát se můžeš jen na hodnotu, kterou máš v ruce. Víc sedmiček pomůže složit sadu.
+1655	Můžeš pomoci spoluhráči odhodit odpovídající červené karty. Zvol červený Odhoz spoluhráče.
+1656	Ze své skryté hromádky si kartu vybrat nemůžeš. Jaký je jediný platný tah?
+1657	Nemůžeš vědět, která skrytá karta je která. Vyber kteroukoli; její pozici neber jako jistou nápovědu.
+1658	Máš červenou 7 a hodně karet. Zahraj sedmičku a vyměň si ruku s Maxem.
+1659	Už sis vzal. Vylož tři po sobě jdoucí srdce.
+1660	Právě jsi zahrál předposlední kartu. Zbyla jen modrá 2. Co máš v běžné sólové hře UNO zmáčknout, než tě někdo chytí?
+1661	Máš červenou 2 a aktivní barva je červená. Který žolík je platný?
+1662	Máš dvě zelené karty. Žolíkem změň aktivní barvu na zelenou.
+1663	Máš dvě sedmičky. Zeptej se Maxe na sedmičky a směřuj ke čtyřem stejným.
+1664	Máš 4♥ a 5♥. Nahoře v odhozu je 6♥. Vezmi ji a dokonči postupku.
+1665	Máš A♠ a 6♥ (měkkých 17). V tomto spočítaném příkladu je další kartou balíčku 4♦. Zkus dosáhnout 21.
+1666	Máš K♠ a Q♥. Tvůj součet je 20. Co vyloučí riziko přetažení při další kartě?
+1667	Máš K♠, Q♥ a 10♦. To je 17 bodů. Ber a zkus dosáhnout 21; další připravená karta je král.
+1668	Máš tři dámy. Zeptej se Maxe na čtvrtou dámu a dokonči sadu; v tomto spočítaném rozdání ji Max má.
+1669	Máš tři červené karty včetně Odhodit vše. Odhoď červené karty najednou.
+1670	Když máš srdce, musíš přiznat srdce. Trumfovat nesmíš, dokud můžeš přiznat barvu.
+1671	Vybral jsi platnou skrytou kartu. Pokud odpovídá hodnotou a barvou kartě v ruce, pár se automaticky odstraní.
+1672	Tvá spočítaná úvodní ruka je A♠ a A♥. V Ruském oku se dvě úvodní esa počítají jako 21. Co to zachová?
+1673	Tvá zelená 3 má i náhradní červenou barvu. Síla je zapnutá. Zahraj zelenou 3 její červenou stranou.
+1674	Tvá síla je vypnutá. Zahraj odpovídající kartu Síla a znovu ji zapni.
+1675	Ber
+1676	Stůj
+1677	Zpochybnit
+1678	Vzít
+1679	Ber 4
+1680	Ber 6
+1681	Vzít kartu
+1682	Ukázáno
+1688	Rub karet
+1701	Přihlášení přes Google selhalo
+1706	Žádost o přístupový klíč selhala.
+1707	Žádost o přístupový klíč byla zastavena.
+1708	Žádost o přístupový klíč byla zrušena nebo vypršela.
+1709	Žádost o přístupový klíč byla zrušena.
+1713	Toto zařízení nebo prohlížeč nemůže používat přístupové klíče.
+1714	Nejdřív se přihlas.
+1715	Přihlášení přes Google není zapnuté.
+1716	+{0} mincí! Zítra na viděnou.
+1717	7denní cyklus odměn
+1718	Vyzvedávej každý den po sobě: odměna roste až do 7. dne. Když den vynecháš, začínáš znovu od 1. dne.
+1719	Vyzvedávám…
+1720	mincí! Zítra na viděnou.
+1721	Vrať se zítra a udrž sérii. 7. den dává nejvíc.
+1722	Teď to nešlo vyzvednout. Zkus to znovu.
+1723	Den
+1724	dní v řadě
+1725	Další za
+1726	Začni sérii ještě dnes
+1727	Denní odměna
+1728	Mistrovství: {0}
+1729	Doplňky
+1730	Umělec akčních karet
+1731	Afro
+1732	Jantarová
+1733	Hranaté
+1734	Hranatý
+1735	Jakákoli hra · Prohra nebo remíza vynuluje jen tento cíl.
+1736	Jakákoli hra · Počítají se výhry i prohry
+1737	Klenuté
+1738	Sezónní odměna Arény · hodnost Diamant
+1739	Sezónní odměna Arény · hodnost Platina
+1740	Kaštanově rezavá
+1741	Polární prizma
+1742	Sběratel avatarů
+1743	Pozadí
+1744	Kulich
+1745	Přebij {0}
+1746	Přebij {0} karet v Duraku
+1747	Pihy krásy
+1748	Černá
+1749	Černá kůže
+1750	Černý kov
+1751	Sako
+1752	Blond
+1753	Modrá
+1754	Modročerná
+1755	Modré sukno
+1756	Mikádo
+1757	Bláznivé osmičky s boty · Zahraj osmičku a zvol barvu.
+1758	Durak s boty · Počítá se každá úspěšně krytá útočná karta.
+1759	Rybičky s boty · Během hry nasbírej čtyři karty stejné hodnoty.
+1760	UNO s boty · Počítají se Stop, Otočka, žolíci, karty na braní a další nečíselné karty.
+1761	Copánky
+1762	Široký
+1763	Hnědá
+1764	Drdol
+1765	Vínová
+1766	Vínové sukno
+1767	Na ježka
+1768	Kšiltovka
+1769	Uhlíkové vlákno
+1770	Karetní kalendář
+1771	Mistr karet
+1772	Karetní dovednosti
+1773	Kardigan
+1774	karet v Duraku
+1775	karet na základny Solitéru
+1776	Nebeský
+1777	Řetízek
+1778	Šampion
+1779	Antracitová
+1780	Kaštanová
+1781	Klasické kasino
+1782	Hladce oholený
+1783	Oblečení
+1784	Zůstatek mincí překračuje podporovaný limit.
+1785	Mince připsány
+1786	Vyzvednout
+1787	Vyzvednout {0}
+1788	Nasbírej {0} čtveřic v Rybičkách
+1789	Nasbírej {n} kompletních sad čtyř stejných karet v Rybičkách s boty.
+1790	splněno · Další:
+1791	Měděná
+1792	Kosmický
+1793	Koruna
+1794	Kudrnaté
+1795	Pěšinka uprostřed
+1796	Kyber oblek
+1797	Denní nasazení
+1798	Tmavá blond
+1799	Tmavě hnědá
+1800	Tmavý mramor
+1801	Tmavý ořech
+1802	Sběratel balíčků
+1803	Tmavý
+1804	Džínová bunda
+1805	Diamantová Aréna
+1806	různých typů her
+1807	Košile
+1808	Každá jiná rodina her se počítá jednou; varianty se počítají jako jedna.
+1809	Získej a vyzvedni {n} denních úkolů.
+1810	Získej a vyzvedni {n} týdenních úkolů.
+1811	Náušnice
+1812	Eben
+1813	Smaragdová
+1814	Smaragdové kasino
+1815	Nekonečný průzkumník
+1816	Nekonečná úroveň
+1817	Nekonečná úroveň {0}
+1818	Nekonečná úroveň {0} splněna
+1819	Barva očí
+1820	Obočí
+1821	Oční linky
+1822	Detaily obličeje
+1823	Tvar obličeje
+1824	Vousy
+1825	Fade
+1826	Světlá
+1827	Tenké
+1828	Dokonči
+1829	Dokonči {0}
+1830	Dokonči {0} zápasů. Počítá se jakýkoli výsledek.
+1831	Dokonči {0}
+1832	Dokonči {0} zápasů nebo 1 vyhraj
+1833	Dokonči {0}{1}
+1834	Dokonči {0}{1}{2}
+1835	Dokonči {n}
+1836	Během hraní dokonči {n} úrovní nekonečných úkolů.
+1837	Dokonči {n} zápasů v jakékoli hře. Počítají se výhry i prohry.
+1838	Dokonči zápas v {n} různých dnech podle UTC. Dny nemusí jít po sobě.
+1839	Oheň
+1840	První hra
+1841	První výhra
+1842	Pět výher
+1843	Stavitel základen
+1844	čtveřic v Rybičkách
+1845	Sběratel rámečků
+1846	Pihy
+1847	Ojíněné stříbro
+1848	Plné
+1849	Plnovous
+1850	Galaxie
+1851	Mistrovství ve hrách
+1852	Brýle
+1853	Bradka
+1854	Zlatý luxus
+1855	Zlatavá
+1856	Šedá
+1857	Zelená
+1858	Zelené sukno
+1859	Barva vlasů
+1860	Účes
+1861	Oříšková
+1862	Čelenka
+1863	Sluchátka
+1864	Srdce
+1865	Medový dub
+1866	Mikina s kapucí
+1867	Led
+1868	Ledově modrá
+1869	Neplatná akce správce.
+1870	Neplatná kategorie úkolů.
+1871	Slonová kost
+1872	Bunda
+1873	Levandulová
+1874	Kožená bunda
+1875	Legenda
+1876	Úroveň {0}
+1877	Úroveň {0} splněna · Další:
+1878	Lehký make-up
+1879	Rty
+1880	Dlouhé
+1881	Mramor
+1882	zápasů v řadě
+1883	zápasů v řadě. Hraní jiných her sérii nepřeruší.
+1884	zápasů nebo 1 vyhraj
+1885	zápasů. Počítá se jakýkoli výsledek.
+1886	Matná černá
+1887	Půlnoční denim
+1888	Hory
+1889	Přesuň {0} karet na základny Solitéru
+1890	Knír
+1891	Úzký
+1892	Přirozená
+1893	Námořnická modrá
+1894	Neon
+1895	Neonový kyber
+1896	Žádné
+1897	Nos
+1898	Oceán
+1899	Olivová
+1900	Ve formě
+1901	Barva oblečení
+1902	Oválný
+1903	Vlastni {n} placených úprav avatara.
+1904	Vlastni {n} placených stylů karet.
+1905	Vlastni {n} placených rámečků profilu.
+1906	Vlastni {n} placených textur stolu.
+1907	Trpělivý vítěz
+1908	Přívěsek
+1909	Polož v Solitéru {n} nových karet na základny.

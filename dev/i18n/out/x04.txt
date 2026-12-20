@@ -1,0 +1,60 @@
+#Pair {0}
+ru	Пара {0}
+uk	Пара {0}
+es	Pareja {0}
+pt	Par {0}
+fr	Paire {0}
+de	Paar {0}
+it	Coppia {0}
+pl	Para {0}
+cs	Pár {0}
+#36 cards. 6–10 count face value, J=2, Q=3, K=4, Ace=11 or 1; two opening Aces count as 21.
+ru	36 карт. 6–10 считаются по номиналу, J=2, Q=3, K=4, туз = 11 или 1; два туза на старте дают 21.
+uk	36 карт. 6–10 рахуються за номіналом, J=2, Q=3, K=4, туз = 11 або 1; два тузи на старті дають 21.
+es	36 cartas. Del 6 al 10 valen su número, J=2, Q=3, K=4, As=11 o 1; dos Ases iniciales cuentan como 21.
+pt	36 cartas. Do 6 ao 10 valem o número, J=2, Q=3, K=4, Ás=11 ou 1; dois Ases iniciais valem 21.
+fr	36 cartes. Du 6 au 10, la valeur faciale ; V=2, D=3, R=4, As=11 ou 1 ; deux As d’entrée valent 21.
+de	36 Karten. 6–10 zählen ihren Wert, J=2, Q=3, K=4, Ass=11 oder 1; zwei Asse zu Beginn zählen 21.
+it	36 carte. Dal 6 al 10 valgono il loro numero, J=2, Q=3, K=4, Asso=11 o 1; due Assi iniziali valgono 21.
+pl	36 kart. 6–10 liczą się według wartości, J=2, Q=3, K=4, as=11 lub 1; dwa asy na start dają 21.
+cs	36 karet. 6–10 se počítají podle hodnoty, J=2, Q=3, K=4, eso=11 nebo 1; dvě esa na začátku dávají 21.
+#52 cards. Number cards are face value; J, Q, K=10; Ace=1 or 11.
+ru	52 карты. Карты с числами — по номиналу; J, Q, K = 10; туз = 1 или 11.
+uk	52 карти. Карти з числами — за номіналом; J, Q, K = 10; туз = 1 або 11.
+es	52 cartas. Las cartas numéricas valen su número; J, Q, K=10; As=1 u 11.
+pt	52 cartas. Cartas numéricas valem o número; J, Q, K=10; Ás=1 ou 11.
+fr	52 cartes. Les cartes numérotées valent leur chiffre ; V, D, R=10 ; As=1 ou 11.
+de	52 Karten. Zahlenkarten zählen ihren Wert; J, Q, K=10; Ass=1 oder 11.
+it	52 carte. Le carte numeriche valgono il loro numero; J, Q, K=10; Asso=1 o 11.
+pl	52 karty. Karty z liczbami liczą się według wartości; J, Q, K=10; as=1 lub 11.
+cs	52 karet. Číselné karty mají svou hodnotu; J, Q, K=10; eso=1 nebo 11.
+#Follow suit; trump when void if available. Trick order A,10,K,Q,J,9. Card points A=11,10=10,K=4,Q=3,J=2,9=0. After the first trick, lead a matching king/queen marriage to set trump and earn bonus: hearts 100, diamonds 80, clubs 60, spades 40.
+ru	Ходите в масть; если её нет — козырем, если он есть. Старшинство во взятке: A, 10, K, Q, J, 9. Очки карт: A=11, 10=10, K=4, Q=3, J=2, 9=0. После первой взятки зайдите с пары короля и дамы одной масти (марьяж), чтобы назначить козырь и получить бонус: червы 100, бубны 80, трефы 60, пики 40.
+uk	Ходіть у масть; якщо її немає — козирем, якщо він є. Старшинство у взятку: A, 10, K, Q, J, 9. Очки карт: A=11, 10=10, K=4, Q=3, J=2, 9=0. Після першого взятку зайдіть із пари короля й дами однієї масті (шлюб), щоб призначити козир і отримати бонус: чирви 100, бубни 80, трефи 60, піки 40.
+es	Sigue el palo; si no tienes, usa triunfo si puedes. Orden en la baza: A,10,K,Q,J,9. Puntos: A=11,10=10,K=4,Q=3,J=2,9=0. Tras la primera baza, sal con un matrimonio rey/reina del mismo palo para fijar el triunfo y ganar un bonus: corazones 100, diamantes 80, tréboles 60, picas 40.
+pt	Siga o naipe; se não tiver, use trunfo se puder. Ordem na vaza: A,10,K,Q,J,9. Pontos: A=11,10=10,K=4,Q=3,J=2,9=0. Após a primeira vaza, saia com um casamento rei/dama do mesmo naipe para definir o trunfo e ganhar bônus: copas 100, ouros 80, paus 60, espadas 40.
+fr	Fournissez la couleur ; sinon coupez si possible. Ordre dans le pli : A,10,R,D,V,9. Points : A=11,10=10,R=4,D=3,V=2,9=0. Après le premier pli, entamez avec un mariage roi/dame de même couleur pour fixer l’atout et gagner un bonus : cœur 100, carreau 80, trèfle 60, pique 40.
+de	Farbe bedienen; sonst nach Möglichkeit trumpfen. Stichfolge A,10,K,Q,J,9. Kartenpunkte A=11,10=10,K=4,Q=3,J=2,9=0. Nach dem ersten Stich mit einem König-Dame-Paar ausspielen, um Trumpf festzulegen und einen Bonus zu bekommen: Herz 100, Karo 80, Kreuz 60, Pik 40.
+it	Rispondi al seme; se non ce l’hai, gioca briscola se puoi. Ordine nella presa: A,10,K,Q,J,9. Punti: A=11,10=10,K=4,Q=3,J=2,9=0. Dopo la prima presa, apri con un matrimonio re/donna dello stesso seme per fissare la briscola e ottenere un bonus: cuori 100, quadri 80, fiori 60, picche 40.
+pl	Dokładaj do koloru; jeśli nie masz, atutuj, gdy możesz. Kolejność w lewie: A,10,K,Q,J,9. Punkty: A=11,10=10,K=4,Q=3,J=2,9=0. Po pierwszej lewie wyjdź meldunkiem króla i damy w jednym kolorze, by ustalić atut i zdobyć premię: kier 100, karo 80, trefl 60, pik 40.
+cs	Přiznávej barvu; když nemůžeš, trumfuj, pokud to jde. Pořadí ve štychu: A,10,K,Q,J,9. Body karet: A=11,10=10,K=4,Q=3,J=2,9=0. Po prvním štychu vynes mariáš krále a dámy stejné barvy, tím určíš trumf a získáš bonus: srdce 100, káry 80, kříže 60, piky 40.
+#K=4, Q=3, 10=10. The training draw adds four for 21. In normal play the next card is unknown.
+ru	K=4, Q=3, 10=10. В тренировке следующая карта даёт четыре, итого 21. В обычной игре следующая карта неизвестна.
+uk	K=4, Q=3, 10=10. У тренуванні наступна карта дає чотири, разом 21. У звичайній грі наступна карта невідома.
+es	K=4, Q=3, 10=10. En la práctica, la carta robada suma cuatro para 21. En una partida normal, la siguiente carta es desconocida.
+pt	K=4, Q=3, 10=10. No treino, a carta comprada soma quatro para 21. No jogo normal, a próxima carta é desconhecida.
+fr	R=4, D=3, 10=10. À l’entraînement, la carte piochée ajoute quatre pour faire 21. En jeu normal, la carte suivante est inconnue.
+de	K=4, Q=3, 10=10. Im Training bringt die gezogene Karte vier für 21. Im normalen Spiel ist die nächste Karte unbekannt.
+it	K=4, Q=3, 10=10. In allenamento la carta pescata aggiunge quattro per fare 21. Nel gioco normale la carta successiva è sconosciuta.
+pl	K=4, Q=3, 10=10. W treningu dobrana karta dodaje cztery do 21. W zwykłej grze następna karta jest nieznana.
+cs	K=4, Q=3, 10=10. V tréninku líznutá karta přidá čtyři na 21. V normální hře je další karta neznámá.
+#Ace counts as 11 plus 6 plus 4 = 21. In a real deal, the next card is not known; the Ace can count as 1 if needed.
+ru	Туз считается как 11, плюс 6 и 4 = 21. В реальной раздаче следующая карта неизвестна; при необходимости туз считается как 1.
+uk	Туз рахується як 11, плюс 6 і 4 = 21. У реальній роздачі наступна карта невідома; за потреби туз рахується як 1.
+es	El As cuenta 11, más 6 y 4 = 21. En un reparto real, la siguiente carta no se conoce; el As puede contar 1 si hace falta.
+pt	O Ás vale 11, mais 6 e 4 = 21. Numa mão real, a próxima carta não é conhecida; o Ás pode valer 1 se precisar.
+fr	L’As compte 11, plus 6 plus 4 = 21. Dans une vraie donne, la carte suivante est inconnue ; l’As peut compter 1 si besoin.
+de	Das Ass zählt 11, plus 6 plus 4 = 21. In einer echten Runde ist die nächste Karte unbekannt; das Ass kann bei Bedarf 1 zählen.
+it	L’Asso vale 11, più 6 più 4 = 21. In una smazzata vera la carta successiva non è nota; l’Asso può valere 1 se serve.
+pl	As liczy się jako 11, plus 6 plus 4 = 21. W prawdziwym rozdaniu następna karta jest nieznana; as może liczyć się jako 1, jeśli trzeba.
+cs	Eso se počítá jako 11, plus 6 plus 4 = 21. Ve skutečném rozdání další karta není známa; eso se v případě potřeby počítá jako 1.

@@ -1,0 +1,1487 @@
+@ru
+908	Сохранение аккаунта превышает допустимый размер.
+909	Идёт сохранение аккаунта. Подождите немного и попробуйте снова.
+910	Доступ администратора запрещён.
+911	На другом устройстве другой прогресс. Дождитесь автоматической синхронизации и попробуйте снова.
+912	Награда Арены
+914	Доступ к облаку закрыт. Проверьте подтверждение аккаунта.
+915	Прогресс в облаке и на устройстве различается. Сначала синхронизируйте в разделе «Аккаунт».
+916	Связь с облаком прервалась. Награда не подтверждена. Оставайтесь онлайн и повторите; сохранённая награда не будет выплачена дважды.
+917	Чтение из облака идёт слишком долго. Переподключаемся автоматически.
+918	Идёт сохранение в облако. Попробуйте через мгновение.
+919	монет от
+920	Не удалось подключиться к подаркам монет.
+921	Не удалось сохранить локальную резервную копию. Освободите место в браузере и синхронизируйте снова.
+922	Не удалось сохранить награду. Попробуйте, когда будет связь.
+923	Введите целое число монет от 1 до 1 000 000.
+924	Нет прав на подарки. Подтвердите почту.
+925	Запрос подарка принадлежит другому аккаунту.
+926	Неверное облачное сохранение.
+927	Неверное удалённое сохранение.
+928	Локальный прогресс сохранится, пока не вернётся интернет.
+929	Локальное сохранение превышает допустимый размер.
+931	новых столов
+933	Сначала откройте страницу покера.
+934	Доступ запрещён. Подтвердите этот аккаунт.
+935	Награда уже получена или недоступна.
+936	Сохранение награды превышает лимит размера аккаунта.
+937	Награда сохранена в аккаунт, который вы использовали.
+938	Награда сохранена в ваш аккаунт. Локальная синхронизация её восстановит.
+939	Сохранено в аккаунт администратора. Войдите снова, чтобы увидеть обновлённый прогресс.
+940	Сохранено в ваш аккаунт, но локальная синхронизация не удалась. Восстановите в разделе «Аккаунт».
+941	Сохранено в ваш аккаунт, но во время сохранения это устройство изменилось. Аккаунт сам синхронизируется с этим устройством; при необходимости сохранится резервная копия.
+942	Сначала войдите с подтверждённой почтой.
+943	Войдите с подтверждённой почтой, чтобы дарить монеты.
+944	Войдите с подтверждённой почтой, чтобы получать монеты.
+945	Войдите в подтверждённый аккаунт администратора.
+946	Аккаунт изменился до отправки награды.
+947	Облачное сохранение отсутствует. Локальный прогресс сохранён.
+948	Эта ссылка на подарок не подходит к выбранному игроку.
+949	Этот игрок не привязал подтверждённый аккаунт.
+950	Ссылка на подарок этого игрока устарела.
+952	Обновите Card Universe, прежде чем получать награды.
+953	Обновите приложение до последней версии.
+954	Подтвердите аккаунт, прежде чем получать облачные награды.
+955	Дождитесь окончания синхронизации аккаунта и попробуйте снова.
+956	Ваш аккаунт изменился на другом устройстве. Попробуйте после синхронизации.
+957	Ваш аккаунт несколько раз изменился на другом устройстве. Повторная награда не выплачена. Попробуйте снова.
+958	Ваш аккаунт изменился. Подарок будет отправлен повторно.
+959	Аккаунт не готов. Откройте раздел «Аккаунт», чтобы переподключиться.
+960	Аккаунт ещё подключается. Дождитесь облачного сохранения и попробуйте снова.
+961	Аккаунт ещё синхронизируется.
+962	Сохранение аккаунта не готово. Откройте раздел «Аккаунт», чтобы проверить синхронизацию.
+963	Облачный прогресс нужно согласовать. Проверьте раздел «Аккаунт» перед получением.
+964	🏆 Сезонные задания Арены →
+965	Card Universe · Ваш клуб
+967	Ваш клуб
+969	Набор «{0}»
+971	♣ Столы
+972	🃏 Карты
+973	🎁 Наборы
+974	🎨 Стили
+975	💎 Рамки
+976	🔄 Рубашки
+1010	Премиум
+1019	Стиль интерфейса
+1040	. Карты будут сниматься, пока не выпадет этот цвет.
+1049	{0} — более сильная масть (козырь), поэтому она бьёт другую масть.
+1050	0 передаёт карты всех следующему игроку.
+1051	2 бьёт любую другую карту в этой игре.
+1052	7 меняет руку с другим игроком.
+1053	9 начинает новый ряд этой масти.
+1054	карта более сильной масти
+1055	карта более сильной масти бьёт
+1056	скрытая карта
+1057	Дикая карта позволяет выбрать цвет, который все должны класть дальше.
+1058	Добавьте {0} к группе на столе. Она подходит к этим картам и уходит из вашей руки.
+1059	В этой версии все карты — дикие.
+1060	обычную
+1061	и объявите своих короля и даму одной масти. Это даёт дополнительные очки и делает их масть сильнее.
+1062	Станьте первым, у кого не осталось карт. Кладите карту того же цвета, числа или картинки, что и карта на столе. Особая карта может изменить ход игры.
+1063	столбцы карт
+1064	масть карты
+1065	масти карт
+1066	карты более сильной масти
+1067	карт. Этого требуют особые карты, сыгранные до вашего хода.
+1068	Поменять силу всех
+1069	Проверьте, можно ли сыграть новую карту.
+1070	Выберите {0}, чтобы дальше все клали этот цвет.
+1071	Выберите {0}.
+1072	Выберите {0}. Карты будут сниматься, пока не выпадет этот цвет.
+1073	Выберите, кто возьмёт две
+1074	Выберите, кто получит голос. Каждый голос — дополнительные карты.
+1075	цвет совпадает со столом.
+1076	Цветовая рулетка
+1077	цвет для совпадения
+1078	Взять пять (+5)
+1079	Взять четыре (+4)
+1080	Взять одну (+1)
+1081	колода
+1082	Взять шесть (+6)
+1083	Взять десять (+10)
+1084	Взять две (+2)
+1085	Все остальные пропускают ход, и вы ходите снова.
+1086	Все переворачивают карты. На обратной стороне другие цвета и действия.
+1087	Нажимайте подсвеченную кнопку, чтобы продолжить. Смотрите, как меняется стол.
+1088	Наберите как можно ближе к 21, не перебрав. Числовые карты дают своё число; валет 2, дама 3, король 4, туз 11 или 1. Постарайтесь обойти Макса.
+1089	Наберите как можно ближе к 21 очку, не перебрав. Валет, дама и король дают 10; туз — 1 или 11. Числовые карты дают своё число. Играем на очки, а не на деньги.
+1090	Избавьтесь от всех карт раньше остальных. Некоторые карты заставляют соперников брать кучу карт!
+1091	Избавьтесь от карт раньше других. Особые карты меняют руки, пропускают игроков или заставляют брать карты.
+1092	Избавляйтесь от карт, кладя карту старше. В этой игре 2 — самая старшая карта.
+1093	Избавляйтесь от карт, выкладывая группы из трёх одинаковых чисел или трёх карт по порядку одной масти.
+@uk
+908	Збереження акаунта перевищує допустимий розмір.
+909	Триває збереження акаунта. Зачекайте трохи й спробуйте знову.
+910	Доступ адміністратора заборонено.
+911	На іншому пристрої інший прогрес. Дочекайтеся автоматичної синхронізації й спробуйте знову.
+912	Нагорода Арени
+914	Доступ до хмари закрито. Перевірте підтвердження акаунта.
+915	Прогрес у хмарі й на пристрої різниться. Спершу синхронізуйте в розділі «Акаунт».
+916	Зв’язок із хмарою перервався. Нагороду не підтверджено. Залишайтеся онлайн і повторіть; збережену нагороду не буде виплачено двічі.
+917	Читання з хмари триває задовго. Перепідключаємося автоматично.
+918	Триває збереження в хмару. Спробуйте за мить.
+919	монет від
+920	Не вдалося підключитися до подарунків монет.
+921	Не вдалося зберегти локальну резервну копію. Звільніть місце в браузері й синхронізуйте знову.
+922	Не вдалося зберегти нагороду. Спробуйте, коли буде зв’язок.
+923	Введіть ціле число монет від 1 до 1 000 000.
+924	Немає прав на подарунки. Підтвердьте пошту.
+925	Запит подарунка належить іншому акаунту.
+926	Неправильне хмарне збереження.
+927	Неправильне віддалене збереження.
+928	Локальний прогрес збережеться, доки не повернеться інтернет.
+929	Локальне збереження перевищує допустимий розмір.
+931	нових столів
+933	Спершу відкрийте сторінку покеру.
+934	Доступ заборонено. Підтвердьте цей акаунт.
+935	Нагороду вже отримано або вона недоступна.
+936	Збереження нагороди перевищує ліміт розміру акаунта.
+937	Нагороду збережено в акаунт, яким ви користувалися.
+938	Нагороду збережено у ваш акаунт. Локальна синхронізація її відновить.
+939	Збережено в акаунт адміністратора. Увійдіть знову, щоб побачити оновлений прогрес.
+940	Збережено у ваш акаунт, але локальна синхронізація не вдалася. Відновіть у розділі «Акаунт».
+941	Збережено у ваш акаунт, але під час збереження цей пристрій змінився. Акаунт сам синхронізується з цим пристроєм; за потреби збережеться резервна копія.
+942	Спершу увійдіть із підтвердженою поштою.
+943	Увійдіть із підтвердженою поштою, щоб дарувати монети.
+944	Увійдіть із підтвердженою поштою, щоб отримувати монети.
+945	Увійдіть у підтверджений акаунт адміністратора.
+946	Акаунт змінився до надсилання нагороди.
+947	Хмарне збереження відсутнє. Локальний прогрес збережено.
+948	Це посилання на подарунок не підходить до вибраного гравця.
+949	Цей гравець не прив’язав підтверджений акаунт.
+950	Посилання на подарунок цього гравця застаріло.
+952	Оновіть Card Universe, перш ніж отримувати нагороди.
+953	Оновіть застосунок до останньої версії.
+954	Підтвердьте акаунт, перш ніж отримувати хмарні нагороди.
+955	Дочекайтеся завершення синхронізації акаунта й спробуйте знову.
+956	Ваш акаунт змінився на іншому пристрої. Спробуйте після синхронізації.
+957	Ваш акаунт кілька разів змінився на іншому пристрої. Повторну нагороду не виплачено. Спробуйте знову.
+958	Ваш акаунт змінився. Подарунок буде надіслано повторно.
+959	Акаунт не готовий. Відкрийте розділ «Акаунт», щоб перепідключитися.
+960	Акаунт ще підключається. Дочекайтеся хмарного збереження й спробуйте знову.
+961	Акаунт ще синхронізується.
+962	Збереження акаунта не готове. Відкрийте розділ «Акаунт», щоб перевірити синхронізацію.
+963	Хмарний прогрес потрібно узгодити. Перевірте розділ «Акаунт» перед отриманням.
+964	🏆 Сезонні завдання Арени →
+965	Card Universe · Ваш клуб
+966	Купити
+967	Ваш клуб
+968	. Усе з набору ввімкнено.
+969	Набір «{0}»
+970	◉ Магазин фішок
+971	♣ Столи
+972	🃏 Карти
+973	🎁 Набори
+974	🎨 Стилі
+975	💎 Рамки
+976	🔄 Сорочки
+977	Застосувати аватар
+978	Автонагорода
+979	Аватар збережено
+980	Набір відкрито!
+981	Купити ·
+982	Купити набір ·
+983	Карти + стіл + стиль
+984	Зароблено монет
+985	Виконайте всі щоденні завдання й отримайте +50 монет.
+986	Оформлення й монети зберігаються на цьому пристрої та синхронізуються з підтвердженим акаунтом через автозбереження. Щоденні й щотижневі скидання — за UTC.
+987	оформлень відкрито
+988	Створити аватар →
+989	Щоденні завдання
+990	Кожен набір містить дизайн карт, відповідний стіл і стиль інтерфейсу на 30% дешевше. За те, що вже є, платити не треба.
+991	Заробляйте під час гри
+992	Заробляйте монети, відкривайте стилі й обирайте улюблене. Без справжніх грошей.
+993	НЕСКІНЧЕННІ ЗАВДАННЯ
+994	Увімкнути все
+995	Вибрано ✓
+996	Завершити матч: +10 монет · Перемога: +25 монет. Щоденні цілі перетинаються; перемога не обов’язкова. Щотижневі цілі залежать від нещодавньої активності.
+997	Рамки →
+998	Безкоштовно
+999	Попередній перегляд
+1000	Твій стиль
+1001	Ніколи не скидається. Виконайте ціль, щоб автоматично отримати монети й відкрити наступне завдання. Щоденні й щотижневі завдання окремо.
+1002	Наступний рівень
+1003	У цьому фільтрі немає варіантів.
+1004	Недостатньо монет
+1005	Звичайні карти
+1006	Є в колекції
+1008	Зіграти →
+1009	Грайте у своєму темпі. Один матч може зараховуватися в кілька завдань.
+1010	Преміум
+1011	Прогрес завдань
+1012	Серія завдань
+1013	Типи завдань
+1014	Випадково
+1015	Скинути
+1016	Скидання через
+1017	Нагорода недоступна. Спробуйте знову.
+1018	Зберігаємо нагороду…
+1019	Стиль інтерфейсу
+1020	Відкрити назавжди за
+1021	Відкрито!
+1022	Звичайний дизайн
+1023	Щотижневі завдання
+1024	У вас уже все з цього набору. Увімкнути все?
+1025	Отримати
+1026	Звичайний
+1027	Рівень
+1028	Колекція
+1029	Магазин
+1032	Збережено в хмарі
+1033	Досягнення
+1034	Створити аватар
+1035	Збережено
+1036	Щоденні
+1037	Нескінченні
+1038	готові до отримання
+1039	Щотижневі
+1040	. Карти будуть зніматися, доки не випаде цей колір.
+1049	{0} — сильніша масть (козир), тому вона б’є іншу масть.
+1050	0 передає карти всіх наступному гравцю.
+1051	2 б’є будь-яку іншу карту в цій грі.
+1052	7 міняє руку з іншим гравцем.
+1053	9 починає новий ряд цієї масті.
+1054	карта сильнішої масті
+1055	карта сильнішої масті б’є
+1056	прихована карта
+1057	Дика карта дає змогу вибрати колір, який усі мають класти далі.
+1058	Додайте {0} до групи на столі. Вона пасує до цих карт і йде з вашої руки.
+1059	У цій версії всі карти дикі.
+1060	звичайну
+1061	і оголосіть своїх короля й даму однієї масті. Це дає додаткові очки й робить їхню масть сильнішою.
+1062	Станьте першим, у кого не лишилося карт. Кладіть карту того ж кольору, числа або картинки, що й карта на столі. Особлива карта може змінити хід гри.
+1063	стовпці карт
+1064	масть карти
+1065	масті карт
+1066	карти сильнішої масті
+1067	карт. Цього вимагають особливі карти, зіграні перед вашим ходом.
+1068	Змінити силу всіх
+1069	Перевірте, чи можна зіграти нову карту.
+1070	Виберіть {0}, щоб далі всі клали цей колір.
+1071	Виберіть {0}.
+1072	Виберіть {0}. Карти будуть зніматися, доки не випаде цей колір.
+1073	Виберіть, хто візьме дві
+1074	Виберіть, хто отримає голос. Кожен голос — додаткові карти.
+1075	колір збігається зі столом.
+1076	Кольорова рулетка
+1077	колір для збігу
+1078	Взяти п’ять (+5)
+1079	Взяти чотири (+4)
+1080	Взяти одну (+1)
+1081	колода
+1082	Взяти шість (+6)
+1083	Взяти десять (+10)
+1084	Взяти дві (+2)
+1085	Усі інші пропускають хід, і ви ходите знову.
+1086	Усі перевертають карти. На звороті інші кольори й дії.
+1087	Натискайте підсвічену кнопку, щоб продовжити. Дивіться, як змінюється стіл.
+1088	Наберіть якомога ближче до 21, не перебравши. Числові карти дають своє число; валет 2, дама 3, король 4, туз 11 або 1. Спробуйте обійти Макса.
+1089	Наберіть якомога ближче до 21 очка, не перебравши. Валет, дама й король дають 10; туз — 1 або 11. Числові карти дають своє число. Граємо на очки, а не на гроші.
+1090	Позбудьтеся всіх карт раніше за інших. Деякі карти змушують суперників брати купу карт!
+1091	Позбудьтеся карт раніше за інших. Особливі карти міняють руки, пропускають гравців або змушують брати карти.
+1092	Позбувайтеся карт, кладучи старшу карту. У цій грі 2 — найстарша карта.
+1093	Позбувайтеся карт, викладаючи групи з трьох однакових чисел або трьох карт поспіль однієї масті.
+@es
+908	El guardado de la cuenta supera el tamaño permitido.
+909	Guardando la cuenta. Espera un momento e inténtalo de nuevo.
+910	Acceso de administrador denegado.
+911	Otro dispositivo tiene un progreso distinto. Espera a la sincronización automática e inténtalo de nuevo.
+912	Premio de la Arena
+914	Acceso a la nube denegado. Revisa la verificación en Cuenta.
+915	El progreso de la nube y del dispositivo no coincide. Sincroniza en Cuenta antes de dar nada.
+916	Conexión con la nube interrumpida. Premio no confirmado. Sigue en línea y reintenta; un premio guardado no se pagará dos veces.
+917	La lectura de la nube tarda demasiado. Reconectando automáticamente.
+918	Guardando en la nube. Inténtalo en un momento.
+919	monedas de
+920	No se pudo conectar con el regalo de monedas.
+921	No se pudo guardar una copia local de recuperación. Libera espacio del navegador y sincroniza de nuevo.
+922	No se pudo guardar el premio. Inténtalo cuando tengas conexión.
+923	Escribe una cantidad entera de monedas de 1 a 1.000.000.
+924	Sin permiso para regalar. Verifica tu correo.
+925	La solicitud de regalo pertenece a otra cuenta.
+926	Guardado en la nube no válido.
+927	Guardado remoto no válido.
+928	El progreso local se conserva hasta que vuelva internet.
+929	El guardado local supera el tamaño permitido.
+931	mesas nuevas
+933	Abre primero la página de Póker.
+934	Permiso denegado. Verifica esta cuenta.
+935	Premio ya reclamado o no disponible.
+936	El guardado del premio supera el límite de tamaño de la cuenta.
+937	Premio guardado en la cuenta que estabas usando.
+938	Premio guardado en tu cuenta. La sincronización local lo recuperará.
+939	Guardado en la cuenta de administrador. Vuelve a iniciar sesión para ver el progreso actualizado.
+940	Guardado en tu cuenta, pero la sincronización local falló. Restaura desde Cuenta.
+941	Guardado en tu cuenta, pero este dispositivo cambió durante el guardado. Tu cuenta se sincronizará con este dispositivo automáticamente; si hace falta se guarda una copia de recuperación.
+942	Inicia sesión primero con un correo verificado.
+943	Inicia sesión con un correo verificado para regalar monedas.
+944	Inicia sesión con un correo verificado para recibir monedas.
+945	Inicia sesión con la cuenta de administrador verificada.
+946	La cuenta cambió antes de enviar el premio.
+947	Falta el guardado en la nube. El progreso local se conserva.
+948	Este enlace de regalo no corresponde al jugador elegido.
+949	Este jugador no ha vinculado una cuenta verificada.
+950	El enlace de regalo de este jugador caducó.
+952	Actualiza Card Universe antes de reclamar premios.
+953	Actualiza la app a la última versión.
+954	Verifica tu cuenta antes de reclamar premios de la nube.
+955	Espera a que tu cuenta termine de sincronizar e inténtalo de nuevo.
+956	Tu cuenta cambió en otro dispositivo. Inténtalo tras la sincronización.
+957	Tu cuenta cambió varias veces en otro dispositivo. No se pagó ningún premio duplicado. Inténtalo de nuevo.
+958	Tu cuenta cambió. El regalo se reintentará.
+959	Tu cuenta no está lista. Abre Cuenta para reconectar.
+960	Tu cuenta aún se está conectando. Espera al guardado en la nube e inténtalo de nuevo.
+961	Tu cuenta aún se está sincronizando.
+962	El guardado de tu cuenta no está listo. Abre Cuenta para revisar la sincronización.
+963	Tu progreso en la nube necesita conciliarse. Revisa Cuenta antes de reclamar.
+964	🏆 Misiones de temporada de la Arena →
+965	Card Universe · Tu club
+966	Comprar
+967	Tu club
+968	. Todo lo del paquete está activado.
+969	Paquete {0}
+970	◉ Tienda de fichas de póker
+971	♣ Mesas
+972	🃏 Cartas
+973	🎁 Paquetes
+974	🎨 Estilos
+975	💎 Marcos
+976	🔄 Reversos
+977	Aplicar avatar
+978	Premio automático
+979	Avatar guardado
+980	¡Paquete desbloqueado!
+981	Comprar ·
+982	Comprar paquete ·
+983	Cartas + mesa + estilo
+984	Monedas ganadas
+985	Completa todas las misiones diarias y gana +50 monedas.
+986	Los cosméticos y las monedas se guardan en este dispositivo y se sincronizan con tu cuenta verificada mediante el guardado automático. Los reinicios diarios y semanales usan UTC.
+987	personalizaciones desbloqueadas
+988	Personalizar avatar →
+989	Misiones diarias
+990	Cada paquete tiene un diseño de cartas, su mesa a juego y su estilo de interfaz, un 30% más barato. No pagas de nuevo lo que ya tienes.
+991	Gana mientras juegas
+992	Gana monedas, desbloquea estilos y equipa tus favoritos. Sin compras con dinero real.
+993	MISIONES INFINITAS
+994	Equipar todo
+995	Equipado ✓
+996	Terminar una partida: +10 monedas · Ganar: +25 monedas. Los objetivos diarios se solapan; ganar es opcional. Los semanales usan tu actividad reciente.
+997	Marcos →
+998	Gratis
+999	Vista previa
+1000	Hazlo tuyo
+1001	Nunca se reinicia. Cumple el objetivo para cobrar monedas automáticamente y desbloquear el siguiente reto. Las misiones diarias y semanales van aparte.
+1002	Siguiente nivel
+1003	No hay opciones en este filtro.
+1004	No tienes suficientes monedas
+1005	Baraja original
+1006	En tu colección
+1008	Jugar →
+1009	Juega a tu ritmo. Una misma partida puede contar para varias misiones.
+1010	Premium
+1011	Progreso de misiones
+1012	Racha de misiones
+1013	Tipos de misión
+1014	Aleatorio
+1015	Restablecer
+1016	Se reinicia en
+1017	Premio no disponible. Inténtalo de nuevo.
+1018	Guardando premio…
+1019	Estilo de interfaz
+1020	Desbloquear para siempre por
+1021	¡Desbloqueado!
+1022	Usar diseño original
+1023	Misiones semanales
+1024	Ya tienes todo lo de este paquete. ¿Activarlo todo?
+1025	Reclamar
+1026	Original
+1027	Nivel
+1028	Inventario
+1029	Tienda
+1032	Guardado en la nube
+1033	Logros
+1034	Creador de avatar
+1035	Guardado
+1036	Diarias
+1037	Infinitas
+1038	listos para reclamar
+1039	Semanales
+1040	. Se robarán cartas hasta que salga ese color.
+1049	{0} es el palo más fuerte (el triunfo), así que gana a otro palo.
+1050	Un 0 pasa las cartas de todos al siguiente jugador.
+1051	Un 2 gana a cualquier otra carta en este juego.
+1052	Un 7 cambia la mano con otro jugador.
+1053	Un 9 empieza una fila nueva de ese palo.
+1054	una carta del palo más fuerte
+1055	una carta del palo más fuerte gana a
+1056	una carta oculta
+1057	Un comodín te deja elegir el color que todos deben seguir.
+1058	Añade {0} al grupo que ya está en la mesa. Encaja con esas cartas y sale de tu mano.
+1059	En esta versión todas las cartas son comodines.
+1060	una carta normal
+1061	y anuncia tu rey y tu reina del mismo palo. Da puntos extra y hace más fuerte ese palo.
+1062	Sé el primero en quedarte sin cartas. Pon una carta del mismo color, número o dibujo que la de la mesa. Una carta especial puede cambiar lo que pasa después.
+1063	columnas de cartas
+1064	palo de la carta
+1065	palos de las cartas
+1066	cartas del palo más fuerte
+1067	cartas. Lo exigen las cartas especiales jugadas antes de tu turno.
+1068	Cambiar el poder de todos
+1069	Comprueba si la carta nueva se puede jugar.
+1070	Elige {0} para que todos sigan ese color.
+1071	Elige {0}.
+1072	Elige {0}. Se robarán cartas hasta que salga ese color.
+1073	Elige a quién roba dos
+1074	Elige quién recibe un voto. Cada voto son cartas extra.
+1075	el color coincide con la mesa.
+1076	Ruleta de colores
+1077	color a seguir
+1078	Roba cinco (+5)
+1079	Roba cuatro (+4)
+1080	Roba una (+1)
+1081	mazo de robo
+1082	Roba seis (+6)
+1083	Roba diez (+10)
+1084	Roba dos (+2)
+1085	Todos los demás pierden el turno, así que vuelves a jugar.
+1086	Todos dan la vuelta a sus cartas. El otro lado tiene colores y acciones distintos.
+1087	Sigue el botón resaltado para continuar. Mira cómo cambia la mesa.
+1088	Acércate lo más posible a 21 sin pasarte. Las cartas numéricas suman su número; la sota suma 2, la reina 3, el rey 4 y el as 11 o 1. Intenta superar a Max.
+1089	Acércate lo más posible a 21 puntos sin pasarte. Sota, reina y rey suman 10; el as 1 u 11. Las cartas numéricas suman su número. Jugamos por puntos, no por dinero.
+1090	Quédate sin cartas antes que nadie. ¡Algunas cartas hacen que los rivales roben muchísimas!
+1091	Quédate sin cartas antes que los demás. Las cartas especiales cambian manos, saltan jugadores o les hacen robar.
+1092	Deshazte de tus cartas jugando una más alta. En este juego el 2 es la carta más alta.
+1093	Deshazte de tus cartas bajando grupos de tres números iguales o tres cartas seguidas del mismo palo.
+@pt
+908	O salvamento da conta passa do tamanho permitido.
+909	Salvando a conta. Espere um pouco e tente de novo.
+910	Acesso de administrador negado.
+911	Outro aparelho tem um progresso diferente. Aguarde a sincronização automática e tente de novo.
+912	Recompensa da Arena
+914	Acesso à nuvem negado. Verifique a confirmação em Conta.
+915	O progresso da nuvem e do aparelho é diferente. Sincronize em Conta antes de conceder algo.
+916	Conexão com a nuvem interrompida. Recompensa não confirmada. Fique online e tente de novo; uma recompensa salva não será paga duas vezes.
+917	A leitura da nuvem está demorando demais. Reconectando automaticamente.
+918	Salvando na nuvem. Tente de novo em instantes.
+919	moedas de
+920	Não foi possível conectar ao envio de moedas.
+921	Não foi possível guardar uma cópia local de recuperação. Libere espaço no navegador e sincronize de novo.
+922	Não foi possível salvar a recompensa. Tente quando estiver conectado.
+923	Digite um valor inteiro de moedas de 1 a 1.000.000.
+924	Sem permissão para presentear. Confirme seu e-mail.
+925	O pedido de presente pertence a outra conta.
+926	Salvamento na nuvem inválido.
+927	Salvamento remoto inválido.
+928	O progresso local fica guardado até a internet voltar.
+929	O salvamento local passa do tamanho permitido.
+931	mesas novas
+933	Abra a página de Pôquer primeiro.
+934	Permissão negada. Confirme esta conta.
+935	Recompensa já resgatada ou indisponível.
+936	O salvamento da recompensa passa do limite de tamanho da conta.
+937	Recompensa salva na conta que você estava usando.
+938	Recompensa salva na sua conta. A sincronização local vai recuperá-la.
+939	Salvo na conta de administrador. Entre de novo para ver o progresso atualizado.
+940	Salvo na sua conta, mas a sincronização local falhou. Restaure em Conta.
+941	Salvo na sua conta, mas este aparelho mudou durante o salvamento. Sua conta vai sincronizar com este aparelho automaticamente; se precisar, uma cópia de recuperação é guardada.
+942	Entre primeiro com um e-mail confirmado.
+943	Entre com um e-mail confirmado para presentear moedas.
+944	Entre com um e-mail confirmado para receber moedas.
+945	Entre com a conta de administrador confirmada.
+946	A conta mudou antes de a recompensa ser enviada.
+947	Falta o salvamento na nuvem. O progresso local está guardado.
+948	Este link de presente não corresponde ao jogador escolhido.
+949	Este jogador não vinculou uma conta confirmada.
+950	O link de presente deste jogador expirou.
+952	Atualize o Card Universe antes de resgatar recompensas.
+953	Atualize o app para a versão mais recente.
+954	Confirme sua conta antes de resgatar recompensas da nuvem.
+955	Espere sua conta terminar de sincronizar e tente de novo.
+956	Sua conta mudou em outro aparelho. Tente depois da sincronização.
+957	Sua conta mudou várias vezes em outro aparelho. Nenhuma recompensa duplicada foi paga. Tente de novo.
+958	Sua conta mudou. O presente será reenviado.
+959	Sua conta não está pronta. Abra Conta para reconectar.
+960	Sua conta ainda está conectando. Aguarde o salvamento na nuvem e tente de novo.
+961	Sua conta ainda está sincronizando.
+962	O salvamento da sua conta não está pronto. Abra Conta para verificar a sincronização.
+963	Seu progresso na nuvem precisa ser conciliado. Verifique Conta antes de resgatar.
+964	🏆 Missões de temporada da Arena →
+965	Card Universe · Seu clube
+966	Comprar
+967	Seu clube
+968	. Tudo do pacote está ativado.
+969	Pacote {0}
+970	◉ Loja de fichas de pôquer
+971	♣ Mesas
+972	🃏 Cartas
+973	🎁 Pacotes
+974	🎨 Estilos
+975	💎 Molduras
+976	🔄 Versos
+977	Aplicar avatar
+978	Recompensa automática
+979	Avatar salvo
+980	Pacote desbloqueado!
+981	Comprar ·
+982	Comprar pacote ·
+983	Cartas + mesa + estilo
+984	Moedas ganhas
+985	Conclua todas as missões diárias e ganhe +50 moedas.
+986	Cosméticos e moedas ficam salvos neste aparelho e sincronizam com sua conta confirmada pelo salvamento automático. Os reinícios diários e semanais usam UTC.
+987	personalizações desbloqueadas
+988	Personalizar avatar →
+989	Missões diárias
+990	Cada pacote tem um design de cartas, a mesa combinando e o estilo de interface, 30% mais barato. Você não paga de novo pelo que já tem.
+991	Ganhe enquanto joga
+992	Ganhe moedas, desbloqueie estilos e equipe seus favoritos. Sem compras com dinheiro real.
+993	MISSÕES INFINITAS
+994	Equipar tudo
+995	Equipado ✓
+996	Terminar uma partida: +10 moedas · Vencer: +25 moedas. As metas diárias se sobrepõem; vencer é opcional. As semanais usam sua atividade recente.
+997	Molduras →
+998	Grátis
+999	Prévia
+1000	Do seu jeito
+1001	Nunca reinicia. Cumpra a meta para receber moedas automaticamente e liberar o próximo desafio. As missões diárias e semanais são separadas.
+1002	Próximo nível
+1003	Nenhuma opção neste filtro.
+1004	Moedas insuficientes
+1005	Baralho original
+1006	Na coleção
+1008	Jogar →
+1009	Jogue no seu ritmo. A mesma partida pode valer para várias missões.
+1010	Premium
+1011	Progresso das missões
+1012	Sequência de missões
+1013	Tipos de missão
+1014	Aleatório
+1015	Redefinir
+1016	Reinicia em
+1017	Recompensa indisponível. Tente de novo.
+1018	Salvando recompensa…
+1019	Estilo de interface
+1020	Desbloquear para sempre por
+1021	Desbloqueado!
+1022	Usar design original
+1023	Missões semanais
+1024	Você já tem tudo deste pacote. Ativar tudo?
+1025	Resgatar
+1026	Original
+1027	Nível
+1028	Inventário
+1029	Loja
+1032	Salvo na nuvem
+1033	Conquistas
+1034	Criador de avatar
+1035	Salvo
+1036	Diárias
+1037	Infinitas
+1038	prontas para resgatar
+1039	Semanais
+1040	. Serão compradas cartas até aparecer essa cor.
+1049	{0} é o naipe mais forte (o trunfo), então vence outro naipe.
+1050	Um 0 passa as cartas de todos para o próximo jogador.
+1051	Um 2 vence qualquer outra carta neste jogo.
+1052	Um 7 troca a mão com outro jogador.
+1053	Um 9 começa uma nova fileira daquele naipe.
+1054	uma carta do naipe mais forte
+1055	uma carta do naipe mais forte vence
+1056	uma carta escondida
+1057	Um coringa deixa você escolher a cor que todos devem seguir.
+1058	Adicione {0} ao grupo que já está na mesa. Ela combina com essas cartas e sai da sua mão.
+1059	Nesta versão todas as cartas são coringas.
+1060	uma carta comum
+1061	e anuncie seu rei e sua dama do mesmo naipe. Isso dá pontos extras e deixa esse naipe mais forte.
+1062	Seja o primeiro a ficar sem cartas. Jogue uma carta com a mesma cor, número ou figura da carta na mesa. Uma carta especial pode mudar o que acontece depois.
+1063	colunas de cartas
+1064	naipe da carta
+1065	naipes das cartas
+1066	cartas do naipe mais forte
+1067	cartas. As cartas especiais jogadas antes da sua vez exigem isso.
+1068	Mudar o poder de todos
+1069	Veja se a carta nova pode ser jogada.
+1070	Escolha {0} para que todos sigam essa cor.
+1071	Escolha {0}.
+1072	Escolha {0}. Serão compradas cartas até aparecer essa cor.
+1073	Escolha quem compra duas
+1074	Escolha quem recebe um voto. Cada voto vale cartas extras.
+1075	a cor combina com a mesa.
+1076	Roleta de cores
+1077	cor a seguir
+1078	Compre cinco (+5)
+1079	Compre quatro (+4)
+1080	Compre uma (+1)
+1081	monte de compra
+1082	Compre seis (+6)
+1083	Compre dez (+10)
+1084	Compre duas (+2)
+1085	Todos os outros perdem a vez, então você joga de novo.
+1086	Todos viram as cartas. O outro lado tem cores e ações diferentes.
+1087	Siga o botão destacado para continuar. Veja como a mesa muda.
+1088	Chegue o mais perto possível de 21 sem passar. Cartas numéricas valem seu número; valete vale 2, dama 3, rei 4 e ás 11 ou 1. Tente superar o Max.
+1089	Chegue o mais perto possível de 21 pontos sem passar. Valete, dama e rei valem 10; o ás vale 1 ou 11. Cartas numéricas valem seu número. Jogamos por pontos, não por dinheiro.
+1090	Livre-se de todas as cartas antes de todo mundo. Algumas cartas fazem os adversários comprarem um monte!
+1091	Livre-se das cartas antes dos outros. Cartas especiais trocam mãos, pulam jogadores ou fazem comprar cartas.
+1092	Livre-se das cartas jogando uma carta maior. Neste jogo o 2 é a carta mais alta.
+1093	Livre-se das cartas baixando grupos de três números iguais ou três cartas em sequência do mesmo naipe.
+@fr
+908	La sauvegarde du compte dépasse la taille autorisée.
+909	Enregistrement du compte en cours. Patientez un instant et réessayez.
+910	Accès administrateur refusé.
+911	Un autre appareil a une progression différente. Attendez la synchronisation automatique et réessayez.
+912	Récompense d’Arène
+914	Accès au cloud refusé. Vérifiez la validation dans Compte.
+915	La progression du cloud et de l’appareil diffère. Synchronisez dans Compte avant d’accorder quoi que ce soit.
+916	Connexion au cloud interrompue. Récompense non confirmée. Restez en ligne et réessayez ; une récompense enregistrée ne sera pas payée deux fois.
+917	La lecture du cloud prend trop de temps. Reconnexion automatique.
+918	Enregistrement cloud en cours. Réessayez dans un instant.
+919	pièces de
+920	Impossible de se connecter à l’envoi de pièces.
+921	Impossible de garder une copie de secours locale. Libérez de l’espace dans le navigateur et resynchronisez.
+922	Impossible d’enregistrer la récompense. Réessayez une fois connecté.
+923	Saisissez un nombre entier de pièces de 1 à 1 000 000.
+924	Envoi de cadeaux refusé. Vérifiez votre e-mail.
+925	La demande de cadeau appartient à un autre compte.
+926	Sauvegarde cloud invalide.
+927	Sauvegarde distante invalide.
+928	La progression locale est conservée jusqu’au retour d’internet.
+929	La sauvegarde locale dépasse la taille autorisée.
+931	nouvelles tables
+933	Ouvrez d’abord la page Poker.
+934	Permission refusée. Vérifiez ce compte.
+935	Récompense déjà réclamée ou indisponible.
+936	La sauvegarde de la récompense dépasse la limite de taille du compte.
+937	Récompense enregistrée sur le compte que vous utilisiez.
+938	Récompense enregistrée dans votre compte. La synchronisation locale la récupérera.
+939	Enregistré dans le compte administrateur. Reconnectez-vous pour voir la progression à jour.
+940	Enregistré dans votre compte, mais la synchronisation locale a échoué. Restaurez depuis Compte.
+941	Enregistré dans votre compte, mais cet appareil a changé pendant l’enregistrement. Votre compte se synchronisera automatiquement avec cet appareil ; une copie de secours est gardée si besoin.
+942	Connectez-vous d’abord avec un e-mail vérifié.
+943	Connectez-vous avec un e-mail vérifié pour offrir des pièces.
+944	Connectez-vous avec un e-mail vérifié pour recevoir des pièces.
+945	Connectez-vous avec le compte administrateur vérifié.
+946	Le compte a changé avant l’envoi de la récompense.
+947	La sauvegarde cloud est introuvable. La progression locale est conservée.
+948	Ce lien de cadeau ne correspond pas au joueur choisi.
+949	Ce joueur n’a pas lié de compte vérifié.
+950	Le lien de cadeau de ce joueur a expiré.
+952	Mettez à jour Card Universe avant de réclamer des récompenses.
+953	Mettez l’app à jour vers la dernière version.
+954	Vérifiez votre compte avant de réclamer des récompenses cloud.
+955	Attendez la fin de la synchronisation du compte, puis réessayez.
+956	Votre compte a changé sur un autre appareil. Réessayez après la synchronisation.
+957	Votre compte a changé plusieurs fois sur un autre appareil. Aucune récompense en double n’a été versée. Réessayez.
+958	Votre compte a changé. Le cadeau sera renvoyé.
+959	Votre compte n’est pas prêt. Ouvrez Compte pour vous reconnecter.
+960	Votre compte est encore en connexion. Attendez la sauvegarde cloud, puis réessayez.
+961	Votre compte est encore en synchronisation.
+962	La sauvegarde de votre compte n’est pas prête. Ouvrez Compte pour vérifier la synchronisation.
+963	Votre progression cloud doit être réconciliée. Vérifiez Compte avant de réclamer.
+964	🏆 Missions de saison de l’Arène →
+965	Card Universe · Votre club
+966	Acheter
+967	Votre club
+968	. Tout le pack est activé.
+969	Pack {0}
+970	◉ Boutique de jetons de poker
+971	♣ Tables
+972	🃏 Cartes
+973	🎁 Packs
+974	🎨 Styles
+975	💎 Cadres
+976	🔄 Dos
+977	Appliquer l’avatar
+978	Récompense auto
+979	Avatar enregistré
+980	Pack débloqué !
+981	Acheter ·
+982	Acheter le pack ·
+983	Cartes + table + style
+984	Pièces gagnées
+985	Terminez toutes les quêtes du jour pour +50 pièces.
+986	Les cosmétiques et les pièces sont enregistrés sur cet appareil et synchronisés avec votre compte vérifié par la sauvegarde automatique. Les réinitialisations quotidiennes et hebdomadaires suivent l’heure UTC.
+987	personnalisations débloquées
+988	Personnaliser l’avatar →
+989	Quêtes du jour
+990	Chaque pack contient un design de cartes, la table assortie et son style d’interface, 30 % moins cher. Ce que vous possédez déjà n’est pas facturé.
+991	Gagnez en jouant
+992	Gagnez des pièces, débloquez des styles et équipez vos favoris. Aucun achat avec de l’argent réel.
+993	QUÊTES INFINIES
+994	Tout équiper
+995	Équipé ✓
+996	Finir une partie : +10 pièces · Gagner : +25 pièces. Les objectifs quotidiens se recoupent ; gagner est facultatif. Les objectifs hebdomadaires suivent l’activité récente.
+997	Cadres →
+998	Gratuit
+999	Aperçu
+1000	À votre style
+1001	Ne se réinitialise jamais. Atteignez l’objectif pour récupérer des pièces automatiquement et débloquer le défi suivant. Les quêtes quotidiennes et hebdomadaires restent séparées.
+1002	Niveau suivant
+1003	Aucune option dans ce filtre.
+1004	Pas assez de pièces
+1005	Jeu d’origine
+1006	Possédé
+1008	Jouer →
+1009	Jouez à votre rythme. Une même partie peut compter pour plusieurs quêtes.
+1010	Premium
+1011	Progression des quêtes
+1012	Série de quêtes
+1013	Types de quêtes
+1014	Aléatoire
+1015	Réinitialiser
+1016	Réinitialisation dans
+1017	Récompense indisponible. Réessayez.
+1018	Enregistrement de la récompense…
+1019	Style d’interface
+1020	Débloquer définitivement pour
+1021	Débloqué !
+1022	Utiliser le design d’origine
+1023	Quêtes de la semaine
+1024	Vous possédez déjà tout ce pack. Tout activer ?
+1025	Réclamer
+1026	D’origine
+1027	Niveau
+1028	Inventaire
+1029	Boutique
+1032	Enregistré dans le cloud
+1033	Succès
+1034	Créateur d’avatar
+1035	Enregistré
+1036	Quotidiennes
+1037	Infinies
+1038	à réclamer
+1039	Hebdomadaires
+1040	. On pioche jusqu’à ce que cette couleur apparaisse.
+1049	{0} est la couleur la plus forte (l’atout), elle bat donc une autre couleur.
+1050	Un 0 fait passer les cartes de tout le monde au joueur suivant.
+1051	Un 2 bat toutes les autres cartes dans ce jeu.
+1052	Un 7 échange votre main avec un autre joueur.
+1053	Un 9 commence une nouvelle rangée pour cette couleur.
+1054	une carte de la couleur la plus forte
+1055	une carte de la couleur la plus forte bat
+1056	une carte cachée
+1057	Un joker vous laisse choisir la couleur que tout le monde doit suivre.
+1058	Ajoutez {0} au groupe déjà sur la table. Elle va avec ces cartes et quitte votre main.
+1059	Dans cette version, toutes les cartes sont des jokers.
+1060	une carte ordinaire
+1061	et annoncez votre roi et votre dame de la même couleur. Cela rapporte des points en plus et rend leur couleur plus forte.
+1062	Soyez le premier à ne plus avoir de cartes. Posez une carte de même couleur, chiffre ou image que celle sur la table. Une carte spéciale peut changer la suite.
+1063	colonnes de cartes
+1064	couleur de carte
+1065	couleurs de cartes
+1066	cartes de la couleur la plus forte
+1067	cartes. Les cartes spéciales jouées avant votre tour l’exigent.
+1068	Changer la force de tous
+1069	Vérifiez si la nouvelle carte peut être jouée.
+1070	Choisissez {0} pour que tout le monde suive cette couleur.
+1071	Choisissez {0}.
+1072	Choisissez {0}. On pioche jusqu’à ce que cette couleur apparaisse.
+1073	Choisissez qui pioche deux cartes
+1074	Choisissez qui reçoit un vote. Chaque vote vaut des cartes en plus.
+1075	la couleur correspond à la table.
+1076	Roulette des couleurs
+1077	couleur à suivre
+1078	Piocher cinq (+5)
+1079	Piocher quatre (+4)
+1080	Piocher une (+1)
+1081	pioche
+1082	Piocher six (+6)
+1083	Piocher dix (+10)
+1084	Piocher deux (+2)
+1085	Tous les autres passent leur tour, vous rejouez.
+1086	Tout le monde retourne ses cartes. L’autre face a d’autres couleurs et actions.
+1087	Suivez le bouton en surbrillance pour continuer. Regardez comment la table change.
+1088	Approchez-vous le plus possible de 21 sans dépasser. Les cartes numérotées valent leur chiffre ; le valet vaut 2, la dame 3, le roi 4 et l’as 11 ou 1. Essayez de battre Max.
+1089	Approchez-vous le plus possible de 21 points sans dépasser. Valet, dame et roi valent 10 ; l’as 1 ou 11. Les cartes numérotées valent leur chiffre. On joue pour des points, pas pour de l’argent.
+1090	Débarrassez-vous de toutes vos cartes avant les autres. Certaines cartes font piocher des tas de cartes aux adversaires !
+1091	Débarrassez-vous de vos cartes avant les autres. Les cartes spéciales échangent des mains, font passer des joueurs ou les font piocher.
+1092	Débarrassez-vous de vos cartes en jouant plus fort. Dans ce jeu, le 2 est la carte la plus forte.
+1093	Débarrassez-vous de vos cartes en posant des groupes de trois valeurs identiques ou trois cartes qui se suivent dans la même couleur.
+@de
+908	Der Kontospeicherstand überschreitet die erlaubte Größe.
+909	Konto wird gespeichert. Warte kurz und versuche es erneut.
+910	Administratorzugriff verweigert.
+911	Ein anderes Gerät hat einen anderen Fortschritt. Warte auf die automatische Synchronisierung und versuche es erneut.
+912	Arena-Belohnung
+914	Cloud-Zugriff verweigert. Prüfe die Bestätigung unter „Konto“.
+915	Cloud- und Gerätefortschritt unterscheiden sich. Synchronisiere unter „Konto“, bevor du etwas vergibst.
+916	Cloud-Verbindung unterbrochen. Belohnung nicht bestätigt. Bleib online und versuche es erneut; eine gespeicherte Belohnung wird nicht doppelt ausgezahlt.
+917	Das Lesen aus der Cloud dauert zu lange. Verbinde automatisch neu.
+918	Cloud-Speicherung läuft. Versuche es gleich noch einmal.
+919	Münzen von
+920	Verbindung zum Münzgeschenk nicht möglich.
+921	Lokale Sicherungskopie konnte nicht behalten werden. Gib Browserspeicher frei und synchronisiere erneut.
+922	Belohnung konnte nicht gespeichert werden. Versuche es, wenn du verbunden bist.
+923	Gib eine ganze Münzanzahl von 1 bis 1.000.000 ein.
+924	Keine Berechtigung zum Schenken. Bestätige deine E-Mail.
+925	Die Geschenkanfrage gehört zu einem anderen Konto.
+926	Ungültiger Cloud-Speicherstand.
+927	Ungültiger entfernter Speicherstand.
+928	Der lokale Fortschritt bleibt erhalten, bis das Internet zurück ist.
+929	Der lokale Speicherstand überschreitet die erlaubte Größe.
+931	neue Tische
+933	Öffne zuerst die Poker-Seite.
+934	Keine Berechtigung. Bestätige dieses Konto.
+935	Belohnung schon abgeholt oder nicht verfügbar.
+936	Die Belohnung überschreitet das Größenlimit des Kontos.
+937	Belohnung im Konto gespeichert, das du benutzt hast.
+938	Belohnung in deinem Konto gespeichert. Die lokale Synchronisierung stellt sie wieder her.
+939	Im Administratorkonto gespeichert. Melde dich wieder an, um den aktuellen Fortschritt zu sehen.
+940	In deinem Konto gespeichert, aber die lokale Synchronisierung ist fehlgeschlagen. Stelle sie unter „Konto“ wieder her.
+941	In deinem Konto gespeichert, aber dieses Gerät hat sich beim Speichern geändert. Dein Konto synchronisiert sich automatisch mit diesem Gerät; bei Bedarf bleibt eine Sicherungskopie erhalten.
+942	Melde dich zuerst mit einer bestätigten E-Mail an.
+943	Melde dich mit einer bestätigten E-Mail an, um Münzen zu verschenken.
+944	Melde dich mit einer bestätigten E-Mail an, um Münzen zu erhalten.
+945	Melde dich mit dem bestätigten Administratorkonto an.
+946	Das Konto hat sich geändert, bevor die Belohnung gesendet wurde.
+947	Der Cloud-Speicherstand fehlt. Der lokale Fortschritt bleibt erhalten.
+948	Dieser Geschenklink passt nicht zum gewählten Spieler.
+949	Dieser Spieler hat kein bestätigtes Konto verknüpft.
+950	Der Geschenklink dieses Spielers ist abgelaufen.
+952	Aktualisiere Card Universe, bevor du Belohnungen abholst.
+953	Aktualisiere die App auf die neueste Version.
+954	Bestätige dein Konto, bevor du Cloud-Belohnungen abholst.
+955	Warte, bis dein Konto fertig synchronisiert ist, und versuche es erneut.
+956	Dein Konto wurde auf einem anderen Gerät geändert. Versuche es nach der Synchronisierung erneut.
+957	Dein Konto wurde mehrfach auf einem anderen Gerät geändert. Es wurde keine doppelte Belohnung gezahlt. Bitte versuche es erneut.
+958	Dein Konto hat sich geändert. Das Geschenk wird erneut versucht.
+959	Dein Konto ist nicht bereit. Öffne „Konto“, um neu zu verbinden.
+960	Dein Konto verbindet sich noch. Warte auf die Cloud-Speicherung und versuche es erneut.
+961	Dein Konto synchronisiert noch.
+962	Dein Kontospeicherstand ist nicht bereit. Öffne „Konto“, um die Synchronisierung zu prüfen.
+963	Dein Cloud-Fortschritt muss abgeglichen werden. Prüfe „Konto“, bevor du abholst.
+964	🏆 Saisonaufgaben der Arena →
+965	Card Universe · Dein Club
+966	Kaufen
+967	Dein Club
+968	. Alles aus dem Paket ist aktiviert.
+969	Paket {0}
+970	◉ Poker-Chip-Shop
+971	♣ Tische
+972	🃏 Karten
+973	🎁 Pakete
+974	🎨 Stile
+975	💎 Rahmen
+976	🔄 Rückseiten
+977	Avatar übernehmen
+978	Auto-Belohnung
+979	Avatar gespeichert
+980	Paket freigeschaltet!
+981	Kaufen ·
+982	Paket kaufen ·
+983	Karten + Tisch + Stil
+984	Verdiente Münzen
+985	Erledige alle Tagesaufgaben für +50 Münzen.
+986	Kosmetik und Münzen werden auf diesem Gerät gespeichert und per Auto-Speichern mit deinem bestätigten Konto synchronisiert. Tägliche und wöchentliche Resets nutzen UTC.
+987	Anpassungen freigeschaltet
+988	Avatar gestalten →
+989	Tagesaufgaben
+990	Jedes Paket enthält ein Kartendesign, den passenden Tisch und seinen Oberflächenstil – 30 % günstiger. Was du schon besitzt, wird nicht erneut berechnet.
+991	Verdiene beim Spielen
+992	Verdiene Münzen, schalte Stile frei und lege deine Favoriten an. Keine Echtgeldkäufe.
+993	ENDLOSE AUFGABEN
+994	Alles anlegen
+995	Angelegt ✓
+996	Partie beenden: +10 Münzen · Sieg: +25 Münzen. Tagesziele überschneiden sich; ein Sieg ist optional. Wochenziele richten sich nach der letzten Aktivität.
+997	Rahmen →
+998	Gratis
+999	Live-Vorschau
+1000	Mach es zu deinem
+1001	Wird nie zurückgesetzt. Erfülle das Ziel, um automatisch Münzen zu bekommen und die nächste Herausforderung freizuschalten. Tages- und Wochenaufgaben bleiben getrennt.
+1002	Nächste Stufe
+1003	Keine Optionen in diesem Filter.
+1004	Nicht genug Münzen
+1005	Originaldeck
+1006	Im Besitz
+1008	Spielen →
+1009	Spiel in deinem Tempo. Dieselbe Partie kann für mehrere Aufgaben zählen.
+1010	Premium
+1011	Aufgabenfortschritt
+1012	Aufgabenserie
+1013	Aufgabenarten
+1014	Zufällig
+1015	Zurücksetzen
+1016	Zurückgesetzt in
+1017	Belohnung nicht verfügbar. Versuche es erneut.
+1018	Belohnung wird gespeichert…
+1019	Oberflächenstil
+1020	Dauerhaft freischalten für
+1021	Freigeschaltet!
+1022	Originaldesign verwenden
+1023	Wochenaufgaben
+1024	Du besitzt schon alles aus diesem Paket. Alles aktivieren?
+1025	Abholen
+1026	Original
+1027	Stufe
+1028	Inventar
+1029	Shop
+1032	In der Cloud gespeichert
+1033	Erfolge
+1034	Avatar-Editor
+1035	Gespeichert
+1036	Täglich
+1037	Endlos
+1038	bereit zum Abholen
+1039	Wöchentlich
+1040	. Es wird gezogen, bis diese Farbe erscheint.
+1049	{0} ist die stärkere Farbe (Trumpf) und sticht deshalb eine andere Farbe.
+1050	Eine 0 gibt die Karten aller an den nächsten Spieler weiter.
+1051	Eine 2 schlägt in diesem Spiel jede andere Karte.
+1052	Eine 7 tauscht die Hand mit einem anderen Spieler.
+1053	Eine 9 beginnt eine neue Reihe dieser Farbe.
+1054	eine Karte der stärkeren Farbe
+1055	eine Karte der stärkeren Farbe sticht
+1056	eine verdeckte Karte
+1057	Mit einer Joker-Karte wählst du, welche Farbe alle als Nächstes bedienen müssen.
+1058	Leg {0} an die Gruppe auf dem Tisch an. Sie passt zu diesen Karten und verlässt deine Hand.
+1059	In dieser Version sind alle Karten Joker.
+1060	eine gewöhnliche
+1061	und melde König und Dame derselben Farbe. Das bringt Extrapunkte und macht ihre Farbe stärker.
+1062	Sei als Erster ohne Karten. Leg eine Karte mit gleicher Farbe, Zahl oder gleichem Bild wie die Karte auf dem Tisch. Eine Sonderkarte kann ändern, was als Nächstes passiert.
+1063	Kartenspalten
+1064	Kartenfarbe
+1065	Kartenfarben
+1066	Karten der stärkeren Farbe
+1067	Karten. Das verlangen die Sonderkarten, die vor deinem Zug gespielt wurden.
+1068	Stärke aller ändern
+1069	Prüfe, ob die neue Karte gespielt werden kann.
+1070	Wähle {0}, damit alle als Nächstes diese Farbe bedienen.
+1071	Wähle {0}.
+1072	Wähle {0}. Es wird gezogen, bis diese Farbe erscheint.
+1073	Wähle, wer zwei zieht
+1074	Wähle, wer eine Stimme bekommt. Jede Stimme bedeutet Extrakarten.
+1075	Farbe passt zum Tisch.
+1076	Farbroulette
+1077	zu bedienende Farbe
+1078	Fünf ziehen (+5)
+1079	Vier ziehen (+4)
+1080	Eine ziehen (+1)
+1081	Nachziehstapel
+1082	Sechs ziehen (+6)
+1083	Zehn ziehen (+10)
+1084	Zwei ziehen (+2)
+1085	Alle anderen setzen aus, also bist du nochmal dran.
+1086	Alle drehen ihre Karten um. Die andere Seite hat andere Farben und Aktionen.
+1087	Folge dem hervorgehobenen Knopf, um weiterzumachen. Sieh, wie sich der Tisch verändert.
+1088	Komm so nah wie möglich an 21, ohne drüber zu gehen. Zahlenkarten zählen ihre Zahl; Bube 2, Dame 3, König 4, Ass 11 oder 1. Versuch, Max zu schlagen.
+1089	Komm so nah wie möglich an 21 Punkte, ohne drüber zu gehen. Bube, Dame und König zählen 10; das Ass 1 oder 11. Zahlenkarten zählen ihre Zahl. Wir spielen um Punkte, nicht um Geld.
+1090	Werde alle deine Karten vor allen anderen los. Manche Karten lassen Gegner jede Menge Karten ziehen!
+1091	Werde deine Karten vor den anderen los. Sonderkarten tauschen Hände, lassen Spieler aussetzen oder Karten ziehen.
+1092	Werde deine Karten los, indem du eine höhere Karte legst. In diesem Spiel ist die 2 die höchste Karte.
+1093	Werde deine Karten los, indem du Gruppen aus drei gleichen Zahlen oder drei aufeinanderfolgenden Karten derselben Farbe auslegst.
+@it
+908	Il salvataggio dell’account supera la dimensione consentita.
+909	Salvataggio dell’account in corso. Aspetta un momento e riprova.
+910	Accesso amministratore negato.
+911	Un altro dispositivo ha progressi diversi. Attendi la sincronizzazione automatica e riprova.
+912	Premio Arena
+914	Accesso al cloud negato. Controlla la verifica in Account.
+915	I progressi del cloud e del dispositivo sono diversi. Sincronizza in Account prima di assegnare qualcosa.
+916	Connessione al cloud interrotta. Premio non confermato. Resta online e riprova; un premio salvato non verrà pagato due volte.
+917	La lettura dal cloud richiede troppo tempo. Riconnessione automatica.
+918	Salvataggio nel cloud in corso. Riprova tra un attimo.
+919	monete da
+920	Impossibile collegarsi al regalo di monete.
+921	Impossibile conservare una copia di recupero locale. Libera spazio nel browser e sincronizza di nuovo.
+922	Impossibile salvare il premio. Riprova quando sei connesso.
+923	Inserisci un numero intero di monete da 1 a 1.000.000.
+924	Permessi per i regali negati. Verifica la tua email.
+925	La richiesta di regalo appartiene a un altro account.
+926	Salvataggio cloud non valido.
+927	Salvataggio remoto non valido.
+928	I progressi locali restano finché torna internet.
+929	Il salvataggio locale supera la dimensione consentita.
+931	nuovi tavoli
+933	Apri prima la pagina del Poker.
+934	Permesso negato. Verifica questo account.
+935	Premio già riscattato o non disponibile.
+936	Il salvataggio del premio supera il limite di dimensione dell’account.
+937	Premio salvato nell’account che stavi usando.
+938	Premio salvato nel tuo account. La sincronizzazione locale lo recupererà.
+939	Salvato nell’account amministratore. Accedi di nuovo per vedere i progressi aggiornati.
+940	Salvato nel tuo account, ma la sincronizzazione locale non è riuscita. Ripristina da Account.
+941	Salvato nel tuo account, ma questo dispositivo è cambiato durante il salvataggio. L’account si sincronizzerà automaticamente con questo dispositivo; se serve viene conservata una copia di recupero.
+942	Accedi prima con un’email verificata.
+943	Accedi con un’email verificata per regalare monete.
+944	Accedi con un’email verificata per ricevere monete.
+945	Accedi con l’account amministratore verificato.
+946	L’account è cambiato prima dell’invio del premio.
+947	Il salvataggio cloud manca. I progressi locali sono conservati.
+948	Questo link regalo non corrisponde al giocatore scelto.
+949	Questo giocatore non ha collegato un account verificato.
+950	Il link regalo di questo giocatore è scaduto.
+952	Aggiorna Card Universe prima di riscattare i premi.
+953	Aggiorna l’app all’ultima versione.
+954	Verifica il tuo account prima di riscattare premi cloud.
+955	Attendi che l’account finisca di sincronizzarsi, poi riprova.
+956	Il tuo account è cambiato su un altro dispositivo. Riprova dopo la sincronizzazione.
+957	Il tuo account è cambiato più volte su un altro dispositivo. Nessun premio doppio è stato pagato. Riprova.
+958	Il tuo account è cambiato. Il regalo verrà ritentato.
+959	Il tuo account non è pronto. Apri Account per riconnetterti.
+960	Il tuo account si sta ancora connettendo. Attendi il salvataggio cloud, poi riprova.
+961	Il tuo account si sta ancora sincronizzando.
+962	Il salvataggio dell’account non è pronto. Apri Account per controllare la sincronizzazione.
+963	I tuoi progressi cloud vanno riconciliati. Controlla Account prima di riscattare.
+964	🏆 Missioni stagionali dell’Arena →
+965	Card Universe · Il tuo club
+966	Compra
+967	Il tuo club
+968	. Tutto il pacchetto è attivato.
+969	Pacchetto {0}
+970	◉ Negozio fiches del poker
+971	♣ Tavoli
+972	🃏 Carte
+973	🎁 Pacchetti
+974	🎨 Stili
+975	💎 Cornici
+976	🔄 Dorsi
+977	Applica avatar
+978	Premio automatico
+979	Avatar salvato
+980	Pacchetto sbloccato!
+981	Compra ·
+982	Compra pacchetto ·
+983	Carte + tavolo + stile
+984	Monete guadagnate
+985	Completa tutte le missioni giornaliere per +50 monete.
+986	Oggetti estetici e monete si salvano su questo dispositivo e si sincronizzano con il tuo account verificato tramite il salvataggio automatico. Gli azzeramenti giornalieri e settimanali usano l’ora UTC.
+987	personalizzazioni sbloccate
+988	Personalizza avatar →
+989	Missioni giornaliere
+990	Ogni pacchetto ha un design di carte, il tavolo abbinato e il suo stile di interfaccia, con il 30% di sconto. Ciò che possiedi già non si paga di nuovo.
+991	Guadagna giocando
+992	Guadagna monete, sblocca stili ed equipaggia i preferiti. Nessun acquisto con soldi veri.
+993	MISSIONI INFINITE
+994	Equipaggia tutto
+995	Equipaggiato ✓
+996	Finisci una partita: +10 monete · Vittoria: +25 monete. Gli obiettivi giornalieri si sovrappongono; vincere è facoltativo. Gli obiettivi settimanali usano l’attività recente.
+997	Cornici →
+998	Gratis
+999	Anteprima dal vivo
+1000	Rendilo tuo
+1001	Non si azzera mai. Completa l’obiettivo per riscuotere monete automaticamente e sbloccare la sfida successiva. Missioni giornaliere e settimanali restano separate.
+1002	Livello successivo
+1003	Nessuna opzione in questo filtro.
+1004	Monete insufficienti
+1005	Mazzo originale
+1006	Posseduto
+1008	Gioca →
+1009	Gioca con calma. La stessa partita può valere per più missioni.
+1010	Premium
+1011	Progressi missioni
+1012	Serie di missioni
+1013	Tipi di missione
+1014	Casuale
+1015	Reimposta
+1016	Si azzera tra
+1017	Premio non disponibile. Riprova.
+1018	Salvataggio premio…
+1019	Stile interfaccia
+1020	Sblocca per sempre a
+1021	Sbloccato!
+1022	Usa design originale
+1023	Missioni settimanali
+1024	Possiedi già tutto di questo pacchetto. Attivare tutto?
+1025	Riscatta
+1026	Originale
+1027	Livello
+1028	Inventario
+1029	Negozio
+1032	Salvato nel cloud
+1033	Traguardi
+1034	Crea avatar
+1035	Salvato
+1036	Giornaliere
+1037	Infinite
+1038	pronti da riscattare
+1039	Settimanali
+1040	. Si pescano carte finché non esce quel colore.
+1049	{0} è il seme più forte (briscola), quindi batte un altro seme.
+1050	Uno 0 passa le carte di tutti al giocatore successivo.
+1051	Un 2 batte qualsiasi altra carta in questo gioco.
+1052	Un 7 scambia la mano con un altro giocatore.
+1053	Un 9 apre una nuova fila per quel seme.
+1054	una carta del seme più forte
+1055	una carta del seme più forte batte
+1056	una carta nascosta
+1057	Un jolly ti fa scegliere il colore che tutti devono seguire.
+1058	Aggiungi {0} al gruppo già sul tavolo. Si abbina a quelle carte e lascia la tua mano.
+1059	In questa versione tutte le carte sono jolly.
+1060	una carta normale
+1061	e dichiara re e regina dello stesso seme. Valgono punti extra e rendono il loro seme più forte.
+1062	Sii il primo a restare senza carte. Gioca una carta dello stesso colore, numero o figura di quella sul tavolo. Una carta speciale può cambiare cosa succede dopo.
+1063	colonne di carte
+1064	seme della carta
+1065	semi delle carte
+1066	carte del seme più forte
+1067	carte. Lo richiedono le carte speciali giocate prima del tuo turno.
+1068	Cambia la forza di tutti
+1069	Controlla se la nuova carta si può giocare.
+1070	Scegli {0} così tutti seguono quel colore.
+1071	Scegli {0}.
+1072	Scegli {0}. Si pescano carte finché non esce quel colore.
+1073	Scegli chi pesca due carte
+1074	Scegli chi riceve un voto. Ogni voto vale carte extra.
+1075	il colore corrisponde al tavolo.
+1076	Roulette dei colori
+1077	colore da seguire
+1078	Pesca cinque (+5)
+1079	Pesca quattro (+4)
+1080	Pesca una (+1)
+1081	mazzo di pesca
+1082	Pesca sei (+6)
+1083	Pesca dieci (+10)
+1084	Pesca due (+2)
+1085	Tutti gli altri saltano il turno, quindi giochi di nuovo.
+1086	Tutti girano le carte. L’altro lato ha colori e azioni diversi.
+1087	Segui il pulsante evidenziato per continuare. Guarda come cambia il tavolo.
+1088	Avvicinati il più possibile a 21 senza sballare. Le carte numeriche valgono il loro numero; il fante 2, la regina 3, il re 4, l’asso 11 o 1. Prova a battere Max.
+1089	Avvicinati il più possibile a 21 punti senza sballare. Fante, regina e re valgono 10; l’asso 1 o 11. Le carte numeriche valgono il loro numero. Si gioca a punti, non a soldi.
+1090	Liberati di tutte le carte prima degli altri. Alcune carte fanno pescare un sacco di carte agli avversari!
+1091	Liberati delle carte prima degli altri. Le carte speciali scambiano le mani, saltano giocatori o li fanno pescare.
+1092	Liberati delle carte giocandone una più alta. In questo gioco il 2 è la carta più alta.
+1093	Liberati delle carte calando gruppi di tre numeri uguali o tre carte in fila dello stesso seme.
+@pl
+908	Zapis konta przekracza dozwolony rozmiar.
+909	Trwa zapis konta. Poczekaj chwilę i spróbuj ponownie.
+910	Brak dostępu administratora.
+911	Inne urządzenie ma inne postępy. Poczekaj na automatyczną synchronizację i spróbuj ponownie.
+912	Nagroda Areny
+914	Brak dostępu do chmury. Sprawdź weryfikację w sekcji Konto.
+915	Postępy w chmurze i na urządzeniu się różnią. Zsynchronizuj w sekcji Konto, zanim coś przyznasz.
+916	Połączenie z chmurą przerwane. Nagroda niepotwierdzona. Pozostań online i spróbuj ponownie; zapisana nagroda nie zostanie wypłacona dwa razy.
+917	Odczyt z chmury trwa za długo. Łączymy ponownie automatycznie.
+918	Trwa zapis w chmurze. Spróbuj za chwilę.
+919	monet od
+920	Nie udało się połączyć z przekazywaniem monet.
+921	Nie udało się zachować lokalnej kopii zapasowej. Zwolnij miejsce w przeglądarce i zsynchronizuj ponownie.
+922	Nie udało się zapisać nagrody. Spróbuj, gdy będziesz połączony.
+923	Wpisz całkowitą liczbę monet od 1 do 1 000 000.
+924	Brak uprawnień do prezentów. Potwierdź e-mail.
+925	Prośba o prezent należy do innego konta.
+926	Nieprawidłowy zapis w chmurze.
+927	Nieprawidłowy zapis zdalny.
+928	Lokalne postępy zostaną zachowane do powrotu internetu.
+929	Zapis lokalny przekracza dozwolony rozmiar.
+931	nowych stołów
+933	Najpierw otwórz stronę pokera.
+934	Brak uprawnień. Zweryfikuj to konto.
+935	Nagroda już odebrana lub niedostępna.
+936	Zapis nagrody przekracza limit rozmiaru konta.
+937	Nagroda zapisana na koncie, którego używałeś.
+938	Nagroda zapisana na twoim koncie. Lokalna synchronizacja ją odzyska.
+939	Zapisano na koncie administratora. Zaloguj się ponownie, aby zobaczyć aktualne postępy.
+940	Zapisano na twoim koncie, ale lokalna synchronizacja się nie powiodła. Przywróć w sekcji Konto.
+941	Zapisano na twoim koncie, ale to urządzenie zmieniło się podczas zapisu. Konto samo zsynchronizuje się z tym urządzeniem; w razie potrzeby zostanie kopia zapasowa.
+942	Najpierw zaloguj się zweryfikowanym e-mailem.
+943	Zaloguj się zweryfikowanym e-mailem, aby dawać monety.
+944	Zaloguj się zweryfikowanym e-mailem, aby otrzymywać monety.
+945	Zaloguj się na zweryfikowane konto administratora.
+946	Konto zmieniło się przed wysłaniem nagrody.
+947	Brak zapisu w chmurze. Lokalne postępy są zachowane.
+948	Ten link do prezentu nie pasuje do wybranego gracza.
+949	Ten gracz nie powiązał zweryfikowanego konta.
+950	Link do prezentu tego gracza wygasł.
+952	Zaktualizuj Card Universe przed odbieraniem nagród.
+953	Zaktualizuj aplikację do najnowszej wersji.
+954	Zweryfikuj konto przed odbieraniem nagród z chmury.
+955	Poczekaj, aż konto skończy synchronizację, i spróbuj ponownie.
+956	Twoje konto zmieniło się na innym urządzeniu. Spróbuj po synchronizacji.
+957	Twoje konto zmieniło się kilka razy na innym urządzeniu. Nie wypłacono podwójnej nagrody. Spróbuj ponownie.
+958	Twoje konto się zmieniło. Prezent zostanie wysłany ponownie.
+959	Konto nie jest gotowe. Otwórz sekcję Konto, aby połączyć ponownie.
+960	Konto wciąż się łączy. Poczekaj na zapis w chmurze i spróbuj ponownie.
+961	Konto wciąż się synchronizuje.
+962	Zapis konta nie jest gotowy. Otwórz sekcję Konto, aby sprawdzić synchronizację.
+963	Postępy w chmurze wymagają uzgodnienia. Sprawdź sekcję Konto przed odebraniem.
+964	🏆 Sezonowe zadania Areny →
+965	Card Universe · Twój klub
+966	Kup
+967	Twój klub
+968	. Wszystko z zestawu jest włączone.
+969	Zestaw {0}
+970	◉ Sklep z żetonami do pokera
+971	♣ Stoły
+972	🃏 Karty
+973	🎁 Zestawy
+974	🎨 Style
+975	💎 Ramki
+976	🔄 Rewersy
+977	Zastosuj awatar
+978	Automatyczna nagroda
+979	Awatar zapisany
+980	Zestaw odblokowany!
+981	Kup ·
+982	Kup zestaw ·
+983	Karty + stół + styl
+984	Zdobyte monety
+985	Ukończ wszystkie zadania dzienne, aby dostać +50 monet.
+986	Wygląd i monety zapisują się na tym urządzeniu i synchronizują z twoim zweryfikowanym kontem przez autozapis. Resety dzienne i tygodniowe są według UTC.
+987	odblokowanych personalizacji
+988	Dostosuj awatar →
+989	Zadania dzienne
+990	Każdy zestaw ma wzór kart, pasujący stół i styl interfejsu, 30% taniej. Za to, co już masz, nie płacisz ponownie.
+991	Zarabiaj, grając
+992	Zarabiaj monety, odblokowuj style i zakładaj ulubione. Bez zakupów za prawdziwe pieniądze.
+993	NIESKOŃCZONE ZADANIA
+994	Załóż wszystko
+995	Założone ✓
+996	Ukończ mecz: +10 monet · Wygrana: +25 monet. Cele dzienne się pokrywają; wygrana nie jest wymagana. Cele tygodniowe zależą od ostatniej aktywności.
+997	Ramki →
+998	Za darmo
+999	Podgląd na żywo
+1000	Po swojemu
+1001	Nigdy się nie resetuje. Osiągnij cel, aby automatycznie zebrać monety i odblokować kolejne wyzwanie. Zadania dzienne i tygodniowe są osobno.
+1002	Następny poziom
+1003	Brak opcji w tym filtrze.
+1004	Za mało monet
+1005	Oryginalna talia
+1006	W kolekcji
+1008	Zagraj →
+1009	Graj we własnym tempie. Ten sam mecz może liczyć się do kilku zadań.
+1010	Premium
+1011	Postęp zadań
+1012	Seria zadań
+1013	Rodzaje zadań
+1014	Losuj
+1015	Resetuj
+1016	Reset za
+1017	Nagroda niedostępna. Spróbuj ponownie.
+1018	Zapisywanie nagrody…
+1019	Styl interfejsu
+1020	Odblokuj na zawsze za
+1021	Odblokowano!
+1022	Użyj oryginalnego wzoru
+1023	Zadania tygodniowe
+1024	Masz już wszystko z tego zestawu. Włączyć wszystko?
+1025	Odbierz
+1026	Oryginalny
+1027	Poziom
+1028	Kolekcja
+1029	Sklep
+1032	Zapisano w chmurze
+1033	Osiągnięcia
+1034	Kreator awatara
+1035	Zapisano
+1036	Dzienne
+1037	Nieskończone
+1038	do odebrania
+1039	Tygodniowe
+1040	. Karty będą dobierane, aż pojawi się ten kolor.
+1049	{0} to silniejszy kolor (atut), więc bije inny kolor.
+1050	0 przekazuje karty wszystkich następnemu graczowi.
+1051	2 bije każdą inną kartę w tej grze.
+1052	7 zamienia rękę z innym graczem.
+1053	9 zaczyna nowy rząd w tym kolorze.
+1054	karta silniejszego koloru
+1055	karta silniejszego koloru bije
+1056	ukryta karta
+1057	Dzika karta pozwala wybrać kolor, do którego wszyscy muszą dokładać.
+1058	Dołóż {0} do grupy na stole. Pasuje do tych kart i opuszcza twoją rękę.
+1059	W tej wersji wszystkie karty są dzikie.
+1060	zwykłą
+1061	i zgłoś swojego króla i damę w tym samym kolorze. Daje to dodatkowe punkty i wzmacnia ich kolor.
+1062	Bądź pierwszy bez kart. Połóż kartę w tym samym kolorze, z tą samą liczbą lub obrazkiem co karta na stole. Karta specjalna może zmienić dalszy przebieg.
+1063	kolumny kart
+1064	kolor karty
+1065	kolory kart
+1066	karty silniejszego koloru
+1067	kart. Wymagają tego karty specjalne zagrane przed twoją turą.
+1068	Zmień siłę wszystkich
+1069	Sprawdź, czy nową kartę można zagrać.
+1070	Wybierz {0}, aby wszyscy dokładali ten kolor.
+1071	Wybierz {0}.
+1072	Wybierz {0}. Karty będą dobierane, aż pojawi się ten kolor.
+1073	Wybierz, kto dobiera dwie
+1074	Wybierz, kto dostaje głos. Każdy głos to dodatkowe karty.
+1075	kolor pasuje do stołu.
+1076	Ruletka kolorów
+1077	kolor do dopasowania
+1078	Dobierz pięć (+5)
+1079	Dobierz cztery (+4)
+1080	Dobierz jedną (+1)
+1081	stos do dobierania
+1082	Dobierz sześć (+6)
+1083	Dobierz dziesięć (+10)
+1084	Dobierz dwie (+2)
+1085	Wszyscy pozostali tracą turę, więc grasz ponownie.
+1086	Wszyscy odwracają karty. Druga strona ma inne kolory i akcje.
+1087	Dotykaj podświetlonego przycisku, aby kontynuować. Patrz, jak zmienia się stół.
+1088	Zbliż się jak najbardziej do 21, nie przekraczając. Karty z liczbami dają swoją liczbę; walet 2, dama 3, król 4, as 11 lub 1. Spróbuj pokonać Maxa.
+1089	Zbliż się jak najbardziej do 21 punktów, nie przekraczając. Walet, dama i król dają 10; as 1 lub 11. Karty z liczbami dają swoją liczbę. Gramy o punkty, nie o pieniądze.
+1090	Pozbądź się wszystkich kart przed innymi. Niektóre karty zmuszają rywali do dobrania mnóstwa kart!
+1091	Pozbądź się kart przed innymi. Karty specjalne zamieniają ręce, pomijają graczy lub każą im dobierać.
+1092	Pozbywaj się kart, zagrywając wyższą. W tej grze 2 to najwyższa karta.
+1093	Pozbywaj się kart, wykładając grupy trzech takich samych liczb lub trzech kart po kolei w jednym kolorze.
+@cs
+908	Uložení účtu překračuje povolenou velikost.
+909	Ukládáme účet. Chvíli počkejte a zkuste to znovu.
+910	Přístup administrátora odepřen.
+911	Jiné zařízení má jiný postup. Počkejte na automatickou synchronizaci a zkuste to znovu.
+912	Odměna z Arény
+914	Přístup ke cloudu zamítnut. Zkontrolujte ověření v sekci Účet.
+915	Postup v cloudu a v zařízení se liší. Než cokoli udělíte, synchronizujte v sekci Účet.
+916	Spojení s cloudem se přerušilo. Odměna nebyla potvrzena. Zůstaňte online a zkuste to znovu; uložená odměna se nevyplatí dvakrát.
+917	Čtení z cloudu trvá příliš dlouho. Automaticky se znovu připojujeme.
+918	Probíhá ukládání do cloudu. Zkuste to za chvíli.
+919	mincí od
+920	Nepodařilo se připojit k darování mincí.
+921	Místní zálohu se nepodařilo uchovat. Uvolněte místo v prohlížeči a synchronizujte znovu.
+922	Odměnu se nepodařilo uložit. Zkuste to, až budete připojeni.
+923	Zadejte celý počet mincí od 1 do 1 000 000.
+924	Darování není povoleno. Ověřte e-mail.
+925	Žádost o dar patří jinému účtu.
+926	Neplatné cloudové uložení.
+927	Neplatné vzdálené uložení.
+928	Místní postup zůstane uložený, dokud se nevrátí internet.
+929	Místní uložení překračuje povolenou velikost.
+931	nových stolů
+933	Nejdřív otevřete stránku Pokeru.
+934	Přístup odepřen. Ověřte tento účet.
+935	Odměna už byla vyzvednuta nebo není dostupná.
+936	Uložení odměny překračuje limit velikosti účtu.
+937	Odměna uložena do účtu, který jste používali.
+938	Odměna uložena do vašeho účtu. Místní synchronizace ji obnoví.
+939	Uloženo do administrátorského účtu. Přihlaste se znovu a uvidíte aktuální postup.
+940	Uloženo do vašeho účtu, ale místní synchronizace selhala. Obnovte ji v sekci Účet.
+941	Uloženo do vašeho účtu, ale toto zařízení se během ukládání změnilo. Účet se s tímto zařízením synchronizuje automaticky; v případě potřeby zůstane záloha.
+942	Nejdřív se přihlaste ověřeným e-mailem.
+943	Pro darování mincí se přihlaste ověřeným e-mailem.
+944	Pro přijímání mincí se přihlaste ověřeným e-mailem.
+945	Přihlaste se ověřeným administrátorským účtem.
+946	Účet se změnil před odesláním odměny.
+947	Cloudové uložení chybí. Místní postup zůstává.
+948	Tento odkaz na dar neodpovídá vybranému hráči.
+949	Tento hráč nepropojil ověřený účet.
+950	Odkaz na dar tohoto hráče vypršel.
+952	Před vyzvedáváním odměn aktualizujte Card Universe.
+953	Aktualizujte aplikaci na nejnovější verzi.
+954	Před vyzvedáváním cloudových odměn ověřte účet.
+955	Počkejte, až se účet dosynchronizuje, a zkuste to znovu.
+956	Váš účet se změnil na jiném zařízení. Zkuste to po synchronizaci.
+957	Váš účet se několikrát změnil na jiném zařízení. Žádná dvojitá odměna nebyla vyplacena. Zkuste to znovu.
+958	Váš účet se změnil. Dar zkusíme odeslat znovu.
+959	Účet není připravený. Otevřete sekci Účet a připojte se znovu.
+960	Účet se ještě připojuje. Počkejte na cloudové uložení a zkuste to znovu.
+961	Účet se ještě synchronizuje.
+962	Uložení účtu není připravené. Otevřete sekci Účet a zkontrolujte synchronizaci.
+963	Cloudový postup je třeba sladit. Před vyzvednutím zkontrolujte sekci Účet.
+964	🏆 Sezónní úkoly Arény →
+965	Card Universe · Váš klub
+966	Koupit
+967	Váš klub
+968	. Vše ze sady je zapnuté.
+969	Sada {0}
+970	◉ Obchod s pokerovými žetony
+971	♣ Stoly
+972	🃏 Karty
+973	🎁 Sady
+974	🎨 Styly
+975	💎 Rámečky
+976	🔄 Rubové strany
+977	Použít avatar
+978	Automatická odměna
+979	Avatar uložen
+980	Sada odemčena!
+981	Koupit ·
+982	Koupit sadu ·
+983	Karty + stůl + styl
+984	Získané mince
+985	Splňte všechny denní úkoly a získejte +50 mincí.
+986	Vzhled a mince se ukládají v tomto zařízení a synchronizují s vaším ověřeným účtem přes automatické ukládání. Denní a týdenní resety se řídí časem UTC.
+987	odemčených úprav
+988	Upravit avatar →
+989	Denní úkoly
+990	Každá sada obsahuje design karet, odpovídající stůl a styl rozhraní o 30 % levněji. Za to, co už máte, znovu neplatíte.
+991	Vydělávejte hraním
+992	Vydělávejte mince, odemykejte styly a nasazujte oblíbené. Žádné nákupy za skutečné peníze.
+993	NEKONEČNÉ ÚKOLY
+994	Nasadit vše
+995	Nasazeno ✓
+996	Dohrát zápas: +10 mincí · Výhra: +25 mincí. Denní cíle se překrývají; výhra není nutná. Týdenní cíle vycházejí z nedávné aktivity.
+997	Rámečky →
+998	Zdarma
+999	Živý náhled
+1000	Podle vás
+1001	Nikdy se neresetuje. Splňte cíl, automaticky získáte mince a odemknete další výzvu. Denní a týdenní úkoly zůstávají zvlášť.
+1002	Další úroveň
+1003	V tomto filtru nejsou žádné možnosti.
+1004	Nedostatek mincí
+1005	Původní balíček
+1006	Vlastníte
+1008	Zahrát si →
+1009	Hrajte svým tempem. Jeden zápas se může počítat do více úkolů.
+1010	Prémiové
+1011	Postup úkolů
+1012	Série úkolů
+1013	Typy úkolů
+1014	Náhodně
+1015	Obnovit
+1016	Reset za
+1017	Odměna není dostupná. Zkuste to znovu.
+1018	Ukládáme odměnu…
+1019	Styl rozhraní
+1020	Odemknout natrvalo za
+1021	Odemčeno!
+1022	Použít původní design
+1023	Týdenní úkoly
+1024	Všechno z této sady už máte. Zapnout vše?
+1025	Vyzvednout
+1026	Původní
+1027	Úroveň
+1028	Sbírka
+1029	Obchod
+1032	Uloženo v cloudu
+1033	Úspěchy
+1034	Tvorba avataru
+1035	Uloženo
+1036	Denní
+1037	Nekonečné
+1038	k vyzvednutí
+1039	Týdenní
+1040	. Lízá se, dokud nepadne tato barva.
+1049	{0} je silnější barva (trumf), takže přebije jinou barvu.
+1050	0 předá karty všech dalšímu hráči.
+1051	2 přebije v této hře každou jinou kartu.
+1052	7 vymění ruku s jiným hráčem.
+1053	9 začíná novou řadu této barvy.
+1054	karta silnější barvy
+1055	karta silnější barvy přebije
+1056	skrytá karta
+1057	Divoká karta vám dovolí zvolit barvu, kterou musí ostatní dál přikládat.
+1058	Přiložte {0} ke skupině na stole. Hodí se k těm kartám a odejde vám z ruky.
+1059	V této verzi jsou všechny karty divoké.
+1060	obyčejnou
+1061	a ohlaste krále a dámu stejné barvy. Dostanete body navíc a jejich barva zesílí.
+1062	Buďte první bez karet. Přikládejte kartu se stejnou barvou, číslem nebo obrázkem jako karta na stole. Speciální karta může změnit, co bude dál.
+1063	sloupce karet
+1064	barva karty
+1065	barvy karet
+1066	karty silnější barvy
+1067	karet. Vyžadují to speciální karty zahrané před vaším tahem.
+1068	Změnit sílu všech
+1069	Zkontrolujte, jestli jde novou kartu zahrát.
+1070	Zvolte {0}, aby všichni dál přikládali tuto barvu.
+1071	Zvolte {0}.
+1072	Zvolte {0}. Lízá se, dokud nepadne tato barva.
+1073	Vyberte, kdo si lízne dvě
+1074	Vyberte, kdo dostane hlas. Každý hlas znamená karty navíc.
+1075	barva odpovídá stolu.
+1076	Barevná ruleta
+1077	barva k přiložení
+1078	Lízni pět (+5)
+1079	Lízni čtyři (+4)
+1080	Lízni jednu (+1)
+1081	dobírací balíček
+1082	Lízni šest (+6)
+1083	Lízni deset (+10)
+1084	Lízni dvě (+2)
+1085	Všichni ostatní stojí, takže hrajete znovu.
+1086	Všichni otočí karty. Druhá strana má jiné barvy a akce.
+1087	Pokračujte zvýrazněným tlačítkem. Sledujte, jak se stůl mění.
+1088	Dostaňte se co nejblíž k 21 a nepřetáhněte. Číselné karty mají svou hodnotu; kluk 2, dáma 3, král 4, eso 11 nebo 1. Zkuste porazit Maxe.
+1089	Dostaňte se co nejblíž k 21 bodům a nepřetáhněte. Kluk, dáma a král mají 10; eso 1 nebo 11. Číselné karty mají svou hodnotu. Hrajeme o body, ne o peníze.
+1090	Zbavte se všech karet dřív než ostatní. Některé karty nutí soupeře brát spoustu karet!
+1091	Zbavte se karet dřív než ostatní. Speciální karty mění ruce, přeskakují hráče nebo je nutí brát karty.
+1092	Zbavujte se karet zahráním vyšší karty. V této hře je 2 nejvyšší karta.
+1093	Zbavujte se karet vykládáním skupin tří stejných čísel nebo tří karet po sobě stejné barvy.

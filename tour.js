@@ -7,7 +7,7 @@ const doc=document,html=doc.documentElement,$=s=>doc.querySelector(s);
 const KEY='cu-app-tour-v1';
 const E=()=>window.CUEconomy;
 const ru=()=>(window.CardLocales?.get?.()||html.lang||'en')==='ru';
-const T=(en,r)=>ru()?r:en;
+const T=(en,r)=>ru()?r:(window.CardLocales?CardLocales.t(en):en);
 const deviceSeen=()=>{try{return !!localStorage.getItem(KEY)}catch(e){return false}};
 const accountSeen=()=>{try{return !!E()?.tourDone?.()}catch(e){return false}};
 function remember(){try{localStorage.setItem(KEY,JSON.stringify({v:1,done:new Date().toISOString()}))}catch(e){}try{E()?.markTour?.()}catch(e){}}

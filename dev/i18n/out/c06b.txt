@@ -1,0 +1,608 @@
+@de
+1251	Zwei verbundene Spieler können sich zusätzliche Karten teilen.
+1252	Zwei weitere Züge werden übersprungen.
+1253	Werde alle Karten los. Wer am Ende noch Karten hat, verliert. Ich zeige dir, wie man angreift, verteidigt und passt.
+1254	Werde alle Karten los. Du kannst passende Karten zu einem Angriff legen oder den Angriff an jemand anderen weitergeben.
+1255	Werde alle Karten los. Du kannst einen Angriff auch an die nächste Person weitergeben, indem du eine Karte mit derselben Zahl oder demselben Buchstaben legst.
+1256	Joker können ohne passende Farbe gespielt werden.
+1257	Spiel mit deinem Teampartner. Schätze, wie viele Stiche dein Team gewinnt, und versuche, mindestens so viele zu holen.
+1258	Du eröffnest einen Stich; die anderen spielen je eine Karte.
+1259	Du sagst die Wahrheit.
+1260	Du kannst sie spielen, um zu beginnen oder die zuletzt gespielte Karte zu schlagen. Höhere Karten schlagen niedrigere.
+1261	Zieh Vier darfst du nur spielen, wenn du keine Karte der geforderten Farbe hast.
+1262	Du tauschst Karten mit deinem Partner.
+1263	Du tauschst deine Karten mit dem gewählten Spieler.
+1264	Du hast
+1265	Du hast {0}
+1266	Du hast {0} Punkte. Tippe auf Noch eine Karte ziehen. Ziel ist 21, aber über 21 verliert.
+1267	Du hast {0} Punkte. Tippe auf Meine Karten behalten. Eine weitere Karte könnte dich über 21 bringen.
+1268	Zu Beginn eines Zuges musst du eine Karte ziehen.
+1269	Dein Partner kann Karten dieser Farbe loswerden.
+1270	Zwei Spieler verbinden
+1271	{0} spielen
+1272	Partner-Abwurf
+1273	Stapeln
+1274	Teamtausch
+1275	Fragen
+1276	Wählen
+1277	Alles abwerfen
+1278	Doppelschlag
+1279	Alle aussetzen
+1280	Zwei aussetzen
+1281	Hände tauschen
+1282	Flip
+1283	Richtungswechsel
+1284	Aussetzen
+1285	Joker
+1287	{0} von
+1288	{0} von {1}
+1289	Ass
+1290	Bube
+1291	König
+1292	Dame
+1293	{0} fragen
+1294	{0} fragen nach
+1295	{0} nach {1} fragen
+1296	{0} wählen
+1297	Geben
+1298	{0} geben
+1299	Kartengruppe
+1300	? Wir spielen gemeinsam eine echte Partie. Folge meinen markierten Zügen, und ich erkläre jeden in einfachen Worten.
+1301	🎓 Lerne mit Coach Max
+1302	Schließen
+1303	Durak · Kombiniert
+1304	Zum ersten Mal bei
+1305	Zum ersten Mal bei {0}
+1306	Zum ersten Mal bei {0}? Wir spielen gemeinsam eine echte Partie. Folge meinen markierten Zügen, und ich erkläre jeden in einfachen Worten.
+1307	Hallo, ich bin Max!
+1308	Neues Spiel? Coach Max hilft dir.
+1309	Jetzt spielen
+1310	Tutorial starten
+1311	Klondike-Solitär
+1314	Krieg
+1315	Schummeln
+1316	Hearts
+1317	Präsident
+1318	Pik
+1319	Russisches Einundzwanzig
+1320	Durak · Zuwerfen
+1321	Durak · Weitergeben
+1322	UNO Ohne Gnade
+1323	Totales Chaos
+1324	UNO Alles Joker!
+1325	UNO Attack
+1330	UNO Party!
+1331	UNO Teams
+1332	Coach Max
+1333	Die 10 schlägt die 9 und spart dein Ass und deinen zweitstärksten Rang für später.
+1334	10♥ ist höher als 8♥. Ein Pik ginge auch, aber Trumpf aufzuheben ist meist besser.
+1335	24 Karten, 9 bis Ass; sieben pro Person und drei im Talon. Gereizt wird in Fünferschritten ab 100; wer gewinnt, nimmt den Talon und gibt jedem Gegner eine Karte.
+1336	Die 3♣ bedient Kreuz und schlägt die 10♣ nicht. Du musst bedienen, wenn du kannst.
+1337	36 Karten, fünf pro Person im gemeinsamen Training. Lege Farbe oder Wert der obersten Karte.
+1338	36 Karten, 6 bis Ass; sechs pro Person. Der niedrigste Trumpf greift zuerst an. Eine höhere Karte derselben Farbe schlägt einen Angriff; ein Trumpf schlägt eine andere Farbe. Nur ein höherer Trumpf schlägt einen Trumpf.
+1339	Das 36-Karten-Deck wird an alle verteilt. Die Karo-Neun eröffnet. Jede andere Farbe beginnt bei ihrer Neun.
+1340	36-Karten-Deck, sechs pro Person; der niedrigste Trumpf beginnt. Verteidigt wird mit höheren Karten derselben Farbe oder einem Trumpf.
+1341	4♥, 5♥ und 6♥ sind eine Folge in einer Farbe. Danach kannst du abwerfen, wenn du noch Karten hast.
+1342	Die 6♥ ist wirklich eine Sechs. Wenn du angezweifelt wirst, nimmt der Zweifler den Stapel.
+1343	Die 7♣ ist einen Rang niedriger und hat die andere Farbe.
+1344	Die 7♥ passt zu Herz und verhängt +2 Strafkarten. Max muss außerdem aussetzen.
+1345	Die 8♣ ist ein Joker und kann Pik wählen. Jetzt hast du einen gültigen Pik-Zug danach.
+1346	Die 9♣ passt zum Angriffswert und gibt den Angriff an den nächsten Spieler weiter, der genug Karten hat.
+1347	Die 9♦ ist die Pflicht-Eröffnungskarte. Danach dürfen andere Neunen ihre Farbe eröffnen.
+1348	Eine +4-Strafe wartet. Lege eine Karte mit gleicher oder höherer Strafe, statt Karten zu ziehen.
+1349	Eine +6-Strafe wartet. Welche Karte kann sie auf +16 erhöhen?
+1350	Die 2 ist der höchste Rang. Du hast keinen höheren Zug. Passe.
+1351	Eine 7 löst einen Tausch ganzer Hände aus. Wähle den Spieler mit weniger Karten.
+1352	Oben liegt eine 9. Spiele deine niedrigste Karte, die höher als 9 ist.
+1353	Eine Spalte ist leer. Welche Karte kann dorthin?
+1354	Eine fünfte Sechs kann es in diesem Deck nicht geben. Zweifle an, und der Lügner nimmt den Stapel.
+1355	Ein normaler Joker geht immer. Joker Zieh Vier ist nicht erlaubt, solange du eine Karte der aktiven Farbe hast.
+1356	Eine Dame darf jede Farbe wählen; Kreuz hilft dir in den nächsten Zügen.
+1357	Eine rote 8♥ liegt offen im Tableau. Welche Karte kannst du darauf legen?
+1358	Weiche Hand
+1359	Eine weiche Summe enthält ein Ass, das als 11 zählt und zu 1 werden kann. Bei 20 stehen zu bleiben vermeidet riskantes Ziehen. In dieser Variante gibt es keine Einsätze, kein Splitten, kein Verdoppeln und keine Casino-Dealer-Regeln.
+1360	Ein Pik sticht eine andere ausgespielte Farbe, wenn du nicht bedienen kannst. K♠ ist höher als 3♠.
+1361	Ein Gleichstand startet einen Kampf zwischen den gleichauf liegenden Spielern. In dieser digitalen Version legen sie wenn möglich weitere verdeckte Karten und decken erneut auf; können sie nicht weitermachen, teilen sich die übrigen den Pott.
+1362	Das A♥ beginnt den Herz-Ablagestapel. Ablagestapel steigen in derselben Farbe.
+1363	Nach erfolgreicher Verteidigung greift der Verteidiger als Nächstes an; wer aufnimmt, setzt den nächsten Angriff aus. Fülle auf sechs auf, solange der Stapel reicht. Spare hohe Trümpfe für schwere Verteidigungen.
+1364	Nach erfolgreicher Verteidigung greifst du als Nächstes an. Nimmst du auf, setzt du den nächsten Angriff aus. Fülle auf sechs auf, solange Karten da sind. Behalte gleiche Werte zum Weitergeben.
+1365	Nach erfolgreicher Verteidigung greifst du an; aufnehmen lässt dich den nächsten Angriff aussetzen. Fülle auf sechs auf. Spare Trümpfe und denke ans Weitergeben, bevor du deckst.
+1366	Alle Karten sind Joker
+1367	Alle vier Damen werden als Satz abgelegt. Nach einer erfolgreichen Frage darfst du weiterfragen.
+1368	Abwechselnde Farben absteigend
+1369	Ein Karo-Ass greift an. Welche Karte kann verteidigen?
+1370	Jede Acht darf eine neue Farbe wählen. Kannst du nicht spielen, ziehe; eine passende gezogene Karte darf gespielt oder gepasst werden.
+1371	Strafe der Sieben anwenden
+1372	Nach Zweien fragen
+1373	Nach Sechsen fragen
+1374	Nach Siebenen fragen
+1375	Frage nach einem Rang, den du hast
+1376	Nach Königen fragen
+1377	Nach Damen fragen
+1378	Greife zu Beginn mit einer beliebigen Karte an. Liegen Karten auf dem Tisch, wirf gleiche Werte zu. Angriffe sind auf die Startkartenzahl des Verteidigers begrenzt; nachdem er aufgenommen hat, erlaubt dieses gemeinsame Training weitere passende Karten. Passe zum Beenden.
+1379	Sei nicht der letzte Spieler mit Karten.
+1380	Sei nicht der letzte Spieler mit der ungepaarten Pik-Dame.
+1381	Gib dir selbst keine große Hand. Achte auf die Ziehsummen und spare hohe Strafkarten.
+1382	Werde als Erster deine Hand los, um die Runde zu gewinnen.
+1383	Schlage den aktuellen Rang
+1384	Mit J♦ schlagen
+1385	Bevor du eine Karte verteidigst, kannst du einen Angriff weitergeben, indem du denselben Wert legst, wenn der nächste Spieler genug Karten für den neuen Angriff hat.
+1386	100 bieten
+1387	90 bieten
+1388	Bieten oder passen
+1389	Reize vorsichtig mit starken Assen und hohen Piks. Diese schnelle Variante hat keine besonderen Boni für Null oder Überstiche.
+1390	Gebote steigen in Fünf-Punkte-Schritten. Nach gewonnener Auktion nimm den Talon und gib jedem Gegner eine Karte.
+1391	Blaue 3
+1392	Blaue 4
+1393	Die blaue 4 passt zur Zahl. Die rote 2 passt auch zur Farbe, aber die blaue 4 ändert die aktive Farbe auf Blau.
+1394	Blaue 6
+1395	Beide Bildkarten zählen 10. Stehen behält 20; Ziehen ist erlaubt, aber riskant.
+1396	Beide Partner müssen ihre Hand leeren, damit das Team gewinnt.
+1397	Ablagestapel aufbauen
+1398	Bei einer Karte UNO rufen
+1399	Rufe im Solo-Spiel UNO bei einer Karte; vergisst du es, kann das zwei Karten kosten. Im gemeinsamen Training wird UNO automatisch gerufen. Wähle beim Joker eine Farbe, die du oft hast.
+1400	Rufe im Solo UNO bei einer Karte; im gemeinsamen Training geschieht das automatisch. Suche vor dem Umdrehen eine starke Karte; die anderen Kartenseiten sind anders.
+1401	Rufe UNO, wenn du nur noch eine Karte hast. Im Solo-Spiel kann Vergessen zwei Karten kosten; unser gemeinsames Training ruft es automatisch.
+1402	UNO rufen!
+1403	Unmögliche Ansage anzweifeln
+1404	Farbe mit einer Dame wechseln
+1405	Verdeckte Karte wählen
+1406	Joker-Farbe wählen
+1407	Ein Ass vom Stapel wählen
+1408	Wähle Farben, die deinem Team helfen, nicht nur dir. Behalte die Kartenzahl deines Partners im Blick.
+@it
+1251	Due giocatori collegati possono dividersi le carte in più.
+1252	Altri due turni vengono saltati.
+1253	Liberati di tutte le carte. Chi resta con carte alla fine perde. Ti mostrerò come attaccare, difendere e passare.
+1254	Liberati di tutte le carte. Puoi aggiungere carte uguali a un attacco o passarlo a qualcun altro.
+1255	Liberati di tutte le carte. Puoi anche passare un attacco alla persona successiva giocando una carta con lo stesso numero o lettera.
+1256	I jolly si possono giocare senza abbinare il colore.
+1257	Gioca con il tuo compagno. Indovina quante prese vincerà la tua squadra e cerca di vincerne almeno altrettante.
+1258	Stai iniziando una presa; gli altri giocheranno una carta ciascuno.
+1259	Stai dicendo la verità.
+1260	Puoi giocarla per iniziare o per battere l’ultima carta giocata. Le carte alte battono quelle basse.
+1261	Puoi usare Pesca Quattro solo se non hai carte del colore da abbinare.
+1262	Scambi carte con il tuo compagno.
+1263	Scambi le tue carte con il giocatore scelto.
+1264	Hai
+1265	Hai {0}
+1266	Hai {0} punti. Tocca Pesca un’altra carta. Punta a 21, ma oltre 21 perdi.
+1267	Hai {0} punti. Tocca Tieni le mie carte. Un’altra carta potrebbe portarti oltre 21.
+1268	Devi pescare una carta all’inizio del turno.
+1269	Il tuo compagno può liberarsi delle carte di questo colore.
+1270	Collega due giocatori
+1271	Gioca {0}
+1272	Scarto del compagno
+1273	Accumula
+1274	Scambio di squadra
+1275	Chiedi
+1276	Scegli
+1277	Scarta tutto
+1278	Colpo doppio
+1279	Salta tutti
+1280	Salta due
+1281	Scambia mani
+1283	Cambio giro
+1284	Salta
+1285	Jolly
+1287	{0} di
+1288	{0} di {1}
+1289	Asso
+1290	Fante
+1291	Re
+1292	Regina
+1293	Chiedi a {0}
+1294	Chiedi a {0}
+1295	Chiedi {1} a {0}
+1296	Scegli {0}
+1297	Dai
+1298	Dai {0}
+1299	gruppo di carte
+1300	? Giocheremo insieme una vera partita. Segui le mie mosse evidenziate e ti spiegherò ognuna con parole semplici.
+1301	🎓 Impara con il coach Max
+1302	Chiudi
+1303	Durak · Combinato
+1304	Prima volta in
+1305	Prima volta in {0}
+1306	Prima volta in {0}? Giocheremo insieme una vera partita. Segui le mie mosse evidenziate e ti spiegherò ognuna con parole semplici.
+1307	Ciao, sono Max!
+1308	Nuovo gioco? Il coach Max può aiutarti.
+1309	Gioca ora
+1310	Avvia tutorial
+1311	Solitario Klondike
+1314	Guerra
+1315	Dubito
+1316	Cuori
+1317	Presidente
+1318	Picche
+1319	Ventuno russo
+1320	Durak · Aggiunta
+1321	Durak · Passaggio
+1322	UNO Senza Pietà
+1323	Caos totale
+1324	UNO Tutti Jolly!
+1325	UNO Attacco
+1330	UNO Festa!
+1331	UNO Squadre
+1332	Coach Max
+1333	Il 10 batte il 9 e conserva il tuo asso e il tuo secondo valore più forte per dopo.
+1334	10♥ è più alto di 8♥. Andrebbe bene anche una picca, ma di solito conviene tenere la briscola per dopo.
+1335	24 carte, dal 9 all’Asso; sette a testa e tre nel monte. Si dichiara a passi di cinque partendo da 100; chi vince prende il monte e dà una carta a ogni avversario.
+1336	Il 3♣ risponde a fiori e non batte il 10♣. Devi rispondere al seme quando puoi.
+1337	36 carte, cinque a testa nell’allenamento condiviso. Abbina il seme o il valore della carta in cima.
+1338	36 carte, dal 6 all’Asso; sei a testa. Attacca per prima la briscola più bassa. Una carta più alta dello stesso seme batte un attacco; una briscola batte un altro seme. Solo una briscola più alta batte una briscola.
+1339	Il mazzo da 36 carte viene distribuito a tutti. Apre il nove di quadri. Ogni altro seme parte dal suo nove.
+1340	Mazzo da 36 carte, sei a testa; inizia la briscola più bassa. Si difende con carte più alte dello stesso seme o con una briscola.
+1341	4♥, 5♥ e 6♥ sono una scala dello stesso seme. Poi puoi scartare se hai ancora carte.
+1342	Il 6♥ è davvero un sei, quindi se vieni sfidato, chi sfida prende il mucchio.
+1343	Il 7♣ è di un valore più basso e del colore opposto.
+1344	Il 7♥ abbina cuori e applica la penalità +2. Anche Max salta il turno.
+1345	L’8♣ è jolly e può scegliere picche. Ora hai una picca valida da giocare dopo.
+1346	Il 9♣ abbina il valore dell’attacco e lo passa al giocatore successivo, che ha abbastanza carte.
+1347	Il 9♦ è la carta d’apertura obbligatoria. Dopo di lui, gli altri nove possono aprire il loro seme.
+1348	C’è una penalità di +4 in attesa. Accumula una carta con penalità uguale o maggiore invece di pescare.
+1349	C’è una penalità di +6 in attesa. Quale carta può portarla a +16?
+1350	Il 2 è il valore più alto. Non hai mosse più alte. Passa.
+1351	Un 7 fa scambiare le mani intere. Scegli il giocatore con meno carte.
+1352	In cima c’è un 9. Gioca la carta più bassa della tua mano che sia più alta di 9.
+1353	Una colonna è vuota. Quale carta può andarci?
+1354	In questo mazzo non può esistere un quinto sei. Sfida, e il bugiardo prende il mucchio.
+1355	Un jolly normale si può giocare sempre. Il Jolly Pesca Quattro non è valido finché hai una carta del colore attivo.
+1356	Una regina può scegliere qualsiasi seme; i fiori ti aiutano nei prossimi turni.
+1357	Un 8♥ rosso è scoperto sul tavolo. Quale carta puoi metterci sopra?
+1358	Mano morbida
+1359	Un totale morbido contiene un Asso contato 11 che può diventare 1. Fermarsi a 20 evita una pescata rischiosa. In questa variante non ci sono puntate, divisioni, raddoppi né regole del banco del casinò.
+1360	Una picca taglia un’uscita di altro seme quando non puoi rispondere. K♠ è più alto di 3♠.
+1361	Un pareggio avvia una battaglia tra i giocatori in parità. In questa versione digitale, quei giocatori mettono altre carte coperte quando possibile e rivelano di nuovo; se non possono continuare, i rimanenti in parità si dividono il piatto.
+1362	L’A♥ inizia la fondazione di cuori. Le fondazioni salgono nello stesso seme.
+1363	Dopo una difesa riuscita, il difensore attacca per primo; chi raccoglie salta il prossimo attacco. Ripesca fino a sei finché c’è mazzo. Tieni le briscole alte per le difese difficili.
+1364	Dopo una difesa riuscita, attacchi tu. Se raccogli, salti il prossimo attacco. Ripesca fino a sei finché ci sono carte. Tieni valori uguali per i passaggi.
+1365	Dopo una difesa riuscita attacchi tu; raccogliere ti fa saltare il prossimo attacco. Ripesca fino a sei. Conserva le briscole e valuta il passaggio prima di coprire.
+1366	Tutte le carte sono jolly
+1367	Le quattro regine vengono tolte come gruppo. Dopo una richiesta riuscita puoi continuare a chiedere.
+1368	Alterna i colori in ordine decrescente
+1369	Attacca un asso di quadri. Quale carta può difendere?
+1370	Qualsiasi otto può scegliere un nuovo seme. Se non puoi giocare, pesca; una carta pescata valida può essere giocata o passata.
+1371	Applica la penalità del sette
+1372	Chiedi i 2
+1373	Chiedi i 6
+1374	Chiedi i 7
+1375	Chiedi un valore che hai
+1376	Chiedi i re
+1377	Chiedi le regine
+1378	Attacca con qualsiasi carta per iniziare. Quando ci sono carte sul tavolo, aggiungi valori uguali. Limita gli attacchi al numero iniziale di carte del difensore; dopo che ha raccolto, questo allenamento condiviso consente altre carte uguali. Passa per finire.
+1379	Evita di essere l’ultimo giocatore con carte.
+1380	Evita di essere l’ultimo giocatore con la regina di picche spaiata.
+1381	Evita di darti una mano grande. Controlla i totali da pescare e conserva le penalità alte.
+1382	Sii il primo a svuotare la mano per vincere il round.
+1383	Batti il valore attuale
+1384	Difendi con J♦
+1385	Prima di difendere qualsiasi carta, puoi passare un attacco aggiungendo lo stesso valore, se il giocatore successivo ha abbastanza carte per coprire il nuovo attacco.
+1386	Dichiara 100
+1387	Dichiara 90
+1388	Dichiara o passa
+1389	Dichiara con cautela con assi forti e picche alte. Questa variante veloce non ha bonus speciali per zero o prese in più.
+1390	Le dichiarazioni salgono di cinque punti alla volta. Vinta l’asta, prendi il monte e dai una carta a ogni avversario.
+1391	3 blu
+1392	4 blu
+1393	Il 4 blu abbina il numero. Anche il 2 rosso abbina il colore, ma il 4 blu cambia il colore attivo in blu.
+1394	6 blu
+1395	Entrambe le figure valgono 10. Stare tiene 20; chiedere carta è consentito ma rischioso.
+1396	Entrambi i compagni devono svuotare la mano perché la squadra vinca.
+1397	Costruisci le fondazioni
+1398	Di’ UNO con una carta
+1399	Nel gioco singolo di’ UNO quando ti resta una carta; dimenticarlo può costarti due carte. Nell’allenamento condiviso UNO viene detto automaticamente. Per il jolly scegli un colore che hai spesso.
+1400	Nel singolo di’ UNO con una carta; l’allenamento condiviso lo dice automaticamente. Cerca una carta forte prima di girare; l’altro lato delle carte è diverso.
+1401	Di’ UNO quando ti resta una carta. In una partita singola dimenticarlo può costarti due carte; il nostro allenamento condiviso lo dice automaticamente.
+1402	Di’ UNO!
+1403	Sfida un’affermazione impossibile
+1404	Cambia seme con una regina
+1405	Scegli una carta coperta
+1406	Scegli un colore per il jolly
+1407	Scegli un asso dal mucchio
+1408	Scegli colori che aiutino la tua squadra, non solo te. Tieni d’occhio quante carte ha il tuo compagno.
+@pl
+1251	Dwóch połączonych graczy może dzielić się dodatkowymi kartami.
+1252	Dwie kolejne tury są pomijane.
+1253	Pozbądź się wszystkich kart. Kto na końcu zostanie z kartami, przegrywa. Pokażę ci, jak atakować, bronić się i pasować.
+1254	Pozbądź się wszystkich kart. Możesz dorzucać pasujące karty do ataku albo przekazać atak komuś innemu.
+1255	Pozbądź się wszystkich kart. Możesz też przekazać atak następnej osobie, kładąc kartę z tą samą cyfrą lub literą.
+1256	Dzikie karty można zagrać bez dopasowania koloru.
+1257	Graj ze swoim partnerem. Zgadnij, ile lew zdobędzie twoja drużyna, i postaraj się zdobyć co najmniej tyle.
+1258	Zaczynasz lewę; pozostali zagrają po jednej karcie.
+1259	Mówisz prawdę.
+1260	Możesz ją zagrać, aby zacząć lub przebić ostatnią zagraną kartę. Wyższe karty biją niższe.
+1261	Weź Cztery możesz zagrać tylko wtedy, gdy nie masz karty wymaganego koloru.
+1262	Wymieniasz się kartami z partnerem.
+1263	Wymieniasz się kartami z wybranym graczem.
+1264	Masz
+1265	Masz {0}
+1266	Masz {0} pkt. Stuknij Dobierz jeszcze jedną kartę. Celem jest 21, ale ponad 21 przegrywa.
+1267	Masz {0} pkt. Stuknij Zostaw moje karty. Kolejna karta może dać ponad 21.
+1268	Na początku tury musisz dobrać kartę.
+1269	Twój partner może pozbyć się kart tego koloru.
+1270	Połącz dwóch graczy
+1271	Zagraj {0}
+1272	Odrzut partnera
+1273	Dokładanie
+1274	Wymiana w drużynie
+1275	Zapytaj
+1276	Wybierz
+1277	Odrzuć wszystko
+1278	Podwójny cios
+1279	Pomiń wszystkich
+1280	Pomiń dwóch
+1281	Zamiana rąk
+1282	Odwrót
+1283	Zmiana kierunku
+1284	Stop
+1285	Dzika karta
+1287	{0} –
+1288	{0} {1}
+1289	As
+1290	Walet
+1291	Król
+1292	Dama
+1293	Zapytaj {0}
+1294	Zapytaj {0} o
+1295	Zapytaj {0} o {1}
+1296	Wybierz {0}
+1297	Daj
+1298	Daj {0}
+1299	grupa kart
+1300	? Zagramy razem prawdziwą partię. Wykonuj moje podświetlone ruchy, a ja wyjaśnię każdy prostymi słowami.
+1301	🎓 Ucz się z trenerem Maxem
+1302	Zamknij
+1303	Dureń · Łączony
+1304	Pierwszy raz w
+1305	Pierwszy raz w {0}
+1306	Pierwszy raz w {0}? Zagramy razem prawdziwą partię. Wykonuj moje podświetlone ruchy, a ja wyjaśnię każdy prostymi słowami.
+1307	Cześć, jestem Max!
+1308	Nowa gra? Trener Max pomoże.
+1309	Graj teraz
+1310	Rozpocznij samouczek
+1311	Pasjans Klondike
+1312	Akulina
+1314	Wojna
+1315	Oszust
+1316	Kierki
+1317	Prezydent
+1318	Piki
+1319	Rosyjskie oczko
+1320	Dureń · Dorzucany
+1321	Dureń · Przekazywany
+1322	UNO Bez Litości
+1323	Totalny chaos
+1324	UNO Wszystko Dzikie!
+1325	UNO Atak
+1330	UNO Impreza!
+1331	UNO Drużyny
+1332	Trener Max
+1333	10 bije 9 i zostawia twojego asa i drugą najsilniejszą kartę na później.
+1334	10♥ jest wyższa niż 8♥. Pik też by zadziałał, ale atuty zwykle lepiej zachować na później.
+1335	24 karty, od 9 do asa; po siedem dla każdego i trzy w musiku. Licytacja co pięć od 100; zwycięzca bierze musik i daje po karcie każdemu przeciwnikowi.
+1336	3♣ dokłada do trefli i nie bije 10♣. Musisz dokładać do koloru, jeśli możesz.
+1337	36 kart, po pięć dla każdego we wspólnym treningu. Dopasuj kolor lub wartość wierzchniej karty.
+1338	36 kart, od 6 do asa; po sześć dla każdego. Najniższy atut atakuje pierwszy. Wyższa karta tego samego koloru bije atak; atut bije inny kolor. Atut bije tylko wyższy atut.
+1339	Talia 36 kart jest rozdawana wszystkim. Otwiera dziewiątka karo. Każdy inny kolor zaczyna się od swojej dziewiątki.
+1340	Talia 36 kart, po sześć dla każdego; zaczyna najniższy atut. Broni się wyższymi kartami tego samego koloru lub atutem.
+1341	4♥, 5♥ i 6♥ to sekwens w jednym kolorze. Potem możesz odrzucić, jeśli wciąż masz karty.
+1342	6♥ to naprawdę szóstka, więc jeśli ktoś cię sprawdzi, to on zabiera stos.
+1343	7♣ jest o jedną wartość niżej i w przeciwnym kolorze.
+1344	7♥ pasuje do kierów i nakłada karę +2. Max traci też turę.
+1345	8♣ jest dzika i może wybrać piki. Teraz masz dozwolony pik na następny ruch.
+1346	9♣ pasuje do wartości ataku i przekazuje go następnemu graczowi, który ma dość kart.
+1347	9♦ to obowiązkowa karta otwierająca. Po niej inne dziewiątki mogą otworzyć swój kolor.
+1348	Czeka kara +4. Dołóż kartę z równą lub wyższą karą zamiast dobierać.
+1349	Czeka kara +6. Która karta podniesie ją do +16?
+1350	2 to najwyższa wartość. Nie masz wyższego ruchu. Pasuj.
+1351	7 powoduje zamianę całych rąk. Wybierz gracza z mniejszą liczbą kart.
+1352	Na wierzchu jest 9. Zagraj najniższą kartę z ręki, która jest wyższa niż 9.
+1353	Kolumna jest pusta. Którą kartę można tam przenieść?
+1354	W tej talii nie może być piątej szóstki. Sprawdź, a kłamca zabierze stos.
+1355	Zwykłą dziką kartę można zagrać zawsze. Dzikiej Weź Cztery nie wolno, dopóki masz kartę aktywnego koloru.
+1356	Dama może wybrać dowolny kolor; trefle pomogą w kolejnych turach.
+1357	Czerwona 8♥ leży odkryta w kolumnach. Którą kartę możesz na nią położyć?
+1358	Miękka ręka
+1359	Miękka suma zawiera asa liczonego jako 11, który może stać się 1. Zatrzymanie się na 20 pozwala uniknąć ryzykownego dobierania. W tym wariancie nie ma zakładów, dzielenia, podwajania ani kasynowych zasad krupiera.
+1360	Pik przebija wyjście w innym kolorze, gdy nie możesz dołożyć do koloru. K♠ jest wyższy niż 3♠.
+1361	Remis rozpoczyna bitwę między remisującymi graczami. W tej cyfrowej wersji kładą oni dodatkowe zakryte karty, jeśli mogą, i znów odkrywają; jeśli nie mogą kontynuować, pozostali remisujący dzielą pulę.
+1362	A♥ zaczyna stos bazowy kierów. Stosy bazowe rosną w jednym kolorze.
+1363	Po udanej obronie broniący atakuje jako następny; kto bierze, pomija następny atak. Dobieraj do sześciu, dopóki jest talia. Zachowaj wysokie atuty na trudną obronę.
+1364	Po udanej obronie atakujesz jako następny. Jeśli bierzesz, pomijasz następny atak. Dobieraj do sześciu, dopóki są karty. Zachowuj karty tej samej wartości do przekazania.
+1365	Po udanej obronie atakujesz następny; branie oznacza pominięcie następnego ataku. Dobieraj do sześciu. Oszczędzaj atuty i rozważ przekazanie, zanim pokryjesz.
+1366	Wszystkie karty są dzikie
+1367	Wszystkie cztery damy odchodzą jako komplet. Po udanej prośbie możesz pytać dalej.
+1368	Naprzemienne kolory malejąco
+1369	Atakuje as karo. Która karta może się obronić?
+1370	Każda ósemka może wybrać nowy kolor. Jeśli nie możesz zagrać, dobierz; pasującą dobraną kartę możesz zagrać albo spasować.
+1371	Zastosuj karę siódemki
+1372	Zapytaj o dwójki
+1373	Zapytaj o szóstki
+1374	Zapytaj o siódemki
+1375	Pytaj o wartość, którą masz
+1376	Zapytaj o króle
+1377	Zapytaj o damy
+1378	Zaatakuj dowolną kartą na początek. Gdy na stole są karty, dorzucaj te same wartości. Atak jest ograniczony do początkowej liczby kart obrońcy; po tym, jak weźmie, ten wspólny trening pozwala dorzucić więcej. Spasuj, aby zakończyć.
+1379	Nie zostań ostatnim graczem z kartami.
+1380	Nie zostań ostatnim graczem z damą pik bez pary.
+1381	Nie dawaj sobie dużej ręki. Pilnuj sumy do dobrania i oszczędzaj wysokie kary.
+1382	Jako pierwszy opróżnij rękę, aby wygrać rundę.
+1383	Przebij bieżącą wartość
+1384	Pobij J♦
+1385	Zanim obronisz jakąkolwiek kartę, możesz przekazać atak, dokładając tę samą wartość, jeśli następny gracz ma dość kart, by pokryć nowy atak.
+1386	Licytuj 100
+1387	Licytuj 90
+1388	Licytuj lub pasuj
+1389	Licytuj ostrożnie z mocnymi asami i wysokimi pikami. Ten szybki wariant nie ma specjalnych premii za zero ani nadwyżki lew.
+1390	Licytacja rośnie co pięć punktów. Po wygraniu licytacji weź musik i daj po karcie każdemu przeciwnikowi.
+1391	Niebieska 3
+1392	Niebieska 4
+1393	Niebieska 4 pasuje cyfrą. Czerwona 2 też pasuje kolorem, ale niebieska 4 zmienia aktywny kolor na niebieski.
+1394	Niebieska 6
+1395	Obie figury są warte 10. Stop zachowuje 20; dobieranie jest dozwolone, ale ryzykowne.
+1396	Obaj partnerzy muszą opróżnić ręce, żeby drużyna wygrała.
+1397	Buduj stosy bazowe
+1398	Powiedz UNO przy jednej karcie
+1399	W grze solo mów UNO przy jednej karcie; jeśli zapomnisz, możesz dostać dwie karty. We wspólnym treningu UNO jest mówione automatycznie. Dla dzikiej karty wybieraj kolor, którego masz dużo.
+1400	W solo mów UNO przy jednej karcie; wspólny trening robi to automatycznie. Przed odwróceniem szukaj mocnej karty; druga strona kart jest inna.
+1401	Powiedz UNO, gdy zostanie ci jedna karta. W grze solo zapomnienie może kosztować dwie karty; nasz wspólny trening mówi to automatycznie.
+1402	Powiedz UNO!
+1403	Zakwestionuj niemożliwą deklarację
+1404	Zmień kolor damą
+1405	Wybierz zakrytą kartę
+1406	Wybierz kolor dzikiej karty
+1407	Wybierz asa ze stosu
+1408	Wybieraj kolory, które pomagają drużynie, a nie tylko tobie. Pamiętaj, ile kart ma twój partner.
+@cs
+1251	Dva propojení hráči si mohou dělit karty navíc.
+1252	Další dva tahy se přeskočí.
+1253	Zbav se všech karet. Kdo na konci zůstane s kartami, prohrává. Ukážu ti, jak útočit, bránit se a pasovat.
+1254	Zbav se všech karet. Můžeš přidávat odpovídající karty k útoku nebo útok předat někomu jinému.
+1255	Zbav se všech karet. Útok můžeš také předat dalšímu hráči tak, že položíš kartu se stejným číslem nebo písmenem.
+1256	Žolíky lze hrát bez shody barvy.
+1257	Hraj se svým spoluhráčem. Odhadni, kolik štychů tvůj tým získá, a snaž se získat aspoň tolik.
+1258	Začínáš štych; ostatní zahrají každý jednu kartu.
+1259	Mluvíš pravdu.
+1260	Můžeš ji zahrát na začátek nebo k přebití poslední zahrané karty. Vyšší karty bijí nižší.
+1261	Ber čtyři můžeš použít, jen když nemáš kartu požadované barvy.
+1262	Vyměníš si karty se spoluhráčem.
+1263	Vyměníš si karty s vybraným hráčem.
+1264	Máš
+1265	Máš {0}
+1266	Máš {0} bodů. Klepni na Vzít ještě jednu kartu. Cílem je 21, ale přes 21 prohráváš.
+1267	Máš {0} bodů. Klepni na Ponechat karty. Další karta by tě mohla dostat přes 21.
+1268	Na začátku tahu si musíš vzít kartu.
+1269	Tvůj spoluhráč se může zbavit karet této barvy.
+1270	Propojit dva hráče
+1271	Zahrát {0}
+1272	Odhoz spoluhráče
+1273	Vrstvení
+1274	Výměna v týmu
+1275	Zeptat se
+1276	Vybrat
+1277	Odhodit vše
+1278	Dvojitý úder
+1279	Přeskočit všechny
+1280	Přeskočit dva
+1281	Výměna rukou
+1282	Otočení
+1283	Otočka
+1284	Stop
+1285	Žolík
+1287	{0} –
+1288	{0} {1}
+1289	Eso
+1290	Kluk
+1291	Král
+1292	Dáma
+1293	Zeptat se {0}
+1294	Zeptat se {0} na
+1295	Zeptat se {0} na {1}
+1296	Vybrat {0}
+1297	Dát
+1298	Dát {0}
+1299	skupina karet
+1300	? Zahrajeme si spolu skutečnou hru. Dělej moje zvýrazněné tahy a já každý vysvětlím jednoduchými slovy.
+1301	🎓 Uč se s trenérem Maxem
+1302	Zavřít
+1303	Durak · Kombinovaný
+1304	Poprvé ve hře
+1305	Poprvé v {0}
+1306	Poprvé v {0}? Zahrajeme si spolu skutečnou hru. Dělej moje zvýrazněné tahy a já každý vysvětlím jednoduchými slovy.
+1307	Ahoj, jsem Max!
+1308	Nová hra? Trenér Max pomůže.
+1309	Hrát teď
+1310	Spustit výuku
+1311	Solitér Klondike
+1314	Válka
+1315	Lhář
+1316	Srdce
+1317	Prezident
+1318	Piky
+1319	Ruské oko
+1320	Durak · Přihazování
+1321	Durak · Předávání
+1322	UNO Bez Slitování
+1323	Totální chaos
+1324	UNO Všechno Žolík!
+1325	UNO Útok
+1330	UNO Párty!
+1331	UNO Týmy
+1332	Trenér Max
+1333	10 přebije 9 a nechá ti eso a druhou nejsilnější hodnotu na později.
+1334	10♥ je vyšší než 8♥. Fungoval by i pik, ale trumfy je obvykle lepší šetřit.
+1335	24 karet, od 9 po eso; každý sedm a tři v talonu. Draží se po pěti od 100; vítěz si vezme talon a dá každému soupeři jednu kartu.
+1336	3♣ přiznává kříže a nepřebije 10♣. Když můžeš, musíš přiznat barvu.
+1337	36 karet, každý pět ve sdíleném tréninku. Shoduj barvu nebo hodnotu vrchní karty.
+1338	36 karet, od 6 po eso; každý šest. Nejnižší trumf útočí první. Vyšší karta stejné barvy přebije útok; trumf přebije jinou barvu. Trumf přebije jen vyšší trumf.
+1339	Balíček 36 karet se rozdá všem. Otevírá kárová devítka. Každá další barva začíná svou devítkou.
+1340	Balíček 36 karet, každý šest; začíná nejnižší trumf. Brání se vyšší kartou stejné barvy nebo trumfem.
+1341	4♥, 5♥ a 6♥ jsou postupka v jedné barvě. Pak můžeš odhodit, pokud ještě máš karty.
+1342	6♥ je opravdu šestka, takže když tě někdo zpochybní, ten vezme hromádku.
+1343	7♣ je o jednu hodnotu nižší a v opačné barvě.
+1344	7♥ odpovídá srdcím a uplatní trest +2. Max také vynechá tah.
+1345	8♣ je žolík a může zvolit piky. Teď máš platný pik na další tah.
+1346	9♣ odpovídá hodnotě útoku a předá ho dalšímu hráči, který má dost karet.
+1347	9♦ je povinná úvodní karta. Po ní mohou ostatní devítky otevřít svou barvu.
+1348	Čeká trest +4. Polož kartu se stejným nebo vyšším trestem místo braní karet.
+1349	Čeká trest +6. Která karta ho zvýší na +16?
+1350	Dvojka je nejvyšší hodnota. Nemáš vyšší tah. Pasuj.
+1351	Sedmička způsobí výměnu celých rukou. Vyber hráče s menším počtem karet.
+1352	Nahoře je devítka. Zahraj svou nejnižší kartu vyšší než 9.
+1353	Sloupec je prázdný. Která karta tam může jít?
+1354	Pátá šestka v tomto balíčku existovat nemůže. Zpochybni to a lhář vezme hromádku.
+1355	Obyčejného žolíka lze hrát kdykoli. Žolík Ber čtyři není povolen, dokud máš kartu aktivní barvy.
+1356	Dáma může zvolit libovolnou barvu; kříže ti pomohou v dalších tazích.
+1357	Červená 8♥ leží lícem nahoru ve sloupcích. Kterou kartu na ni můžeš položit?
+1358	Měkká ruka
+1359	Měkký součet obsahuje eso počítané za 11, které se může změnit na 1. Zastavit na 20 znamená vyhnout se riskantnímu braní. V této variantě nejsou sázky, dělení, zdvojení ani kasinová pravidla krupiéra.
+1360	Pik přebije výnos jiné barvy, když nemůžeš přiznat barvu. K♠ je vyšší než 3♠.
+1361	Remíza spustí bitvu mezi remizujícími hráči. V této digitální verzi tito hráči podle možnosti přidají další skryté karty a znovu odkryjí; pokud nemohou pokračovat, o bank se podělí zbývající remizující.
+1362	A♥ začíná srdcovou základnu. Základny rostou ve stejné barvě.
+1363	Po úspěšné obraně útočí další na řadě obránce; kdo bere, vynechá příští útok. Doplňuj do šesti, dokud je balíček. Vysoké trumfy si šetři na těžkou obranu.
+1364	Po úspěšné obraně útočíš ty. Když bereš, vynecháš příští útok. Doplňuj do šesti, dokud jsou karty. Drž karty stejné hodnoty na předání.
+1365	Po úspěšné obraně útočíš ty; braní znamená vynechat příští útok. Doplňuj do šesti. Šetři trumfy a zvaž předání, než začneš krýt.
+1366	Všechny karty jsou žolíci
+1367	Všechny čtyři dámy jsou odloženy jako sada. Po úspěšné otázce se můžeš ptát dál.
+1368	Střídej barvy sestupně
+1369	Útočí kárové eso. Kterou kartou se ubránit?
+1370	Každá osmička může zvolit novou barvu. Když nemůžeš hrát, vezmi si; hratelnou vzatou kartu můžeš zahrát nebo pasovat.
+1371	Uplatnit trest sedmičky
+1372	Zeptat se na dvojky
+1373	Zeptat se na šestky
+1374	Zeptat se na sedmičky
+1375	Ptej se na hodnotu, kterou máš
+1376	Zeptat se na krále
+1377	Zeptat se na dámy
+1378	Začni útok libovolnou kartou. Když jsou karty na stole, přihazuj stejné hodnoty. Útok je omezen počátečním počtem karet obránce; když bere, tento sdílený trénink dovolí přihodit další. Pasuj pro ukončení.
+1379	Nezůstaň poslední s kartami.
+1380	Nezůstaň poslední s nespárovanou pikovou dámou.
+1381	Nedávej si velkou ruku. Hlídej součty k braní a šetři vysoké tresty.
+1382	Zbav se karet první a vyhraj kolo.
+1383	Přebij aktuální hodnotu
+1384	Přebít J♦
+1385	Než se ubráníš jakékoli kartě, můžeš útok předat přidáním stejné hodnoty, pokud má další hráč dost karet na pokrytí nového útoku.
+1386	Dražit 100
+1387	Dražit 90
+1388	Dražit nebo pasovat
+1389	S silnými esy a vysokými piky draž opatrně. Tato rychlá varianta nemá zvláštní bonusy za nulu ani přebytečné štychy.
+1390	Dražba roste po pěti bodech. Po vyhrané dražbě si vezmi talon a dej každému soupeři jednu kartu.
+1391	Modrá 3
+1392	Modrá 4
+1393	Modrá 4 odpovídá číslem. Červená 2 odpovídá barvou, ale modrá 4 změní aktivní barvu na modrou.
+1394	Modrá 6
+1395	Obě figury mají hodnotu 10. Stát drží 20; brát je povoleno, ale riskantní.
+1396	Aby tým vyhrál, musí oba spoluhráči vyprázdnit ruku.
+1397	Stav základny
+1398	Řekni UNO při jedné kartě
+1399	V sólové hře řekni UNO, když ti zbude jedna karta; když zapomeneš, můžeš dostat dvě karty. Ve sdíleném tréninku se UNO říká automaticky. Pro žolíka vyber barvu, kterou máš často.
+1400	V sólu řekni UNO při jedné kartě; sdílený trénink to řekne automaticky. Před otočením hledej silnou kartu; druhé strany karet jsou jiné.
+1401	Řekni UNO, když ti zbude jedna karta. V sólové hře může zapomenutí stát dvě karty; náš sdílený trénink to řekne automaticky.
+1402	Řekni UNO!
+1403	Zpochybni nemožné tvrzení
+1404	Změň barvu dámou
+1405	Vyber skrytou kartu
+1406	Vyber barvu žolíka
+1407	Vyber eso z hromádky
+1408	Vybírej barvy, které pomáhají týmu, ne jen tobě. Sleduj, kolik karet má tvůj spoluhráč.

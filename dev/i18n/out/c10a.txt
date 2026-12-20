@@ -1,0 +1,1144 @@
+@ru
+1910	Платиновая Арена
+1911	Сыграйте в {0} разных типов игр
+1912	Сыграйте {0} карт действий UNO
+1913	Сыграйте {0} диких восьмёрок в «Безумных восьмёрках»
+1914	Сыграйте {n} карт действий UNO (не числовых) в UNO с ботами.
+1915	Сыграйте {n} диких восьмёрок и выберите масть в «Безумных восьмёрках» с ботами.
+1916	Поло
+1917	Хвост
+1918	Фарфоровый
+1919	Фиолетовый
+1920	Вехи заданий
+1921	Насыщенная бронза
+1922	Розовый
+1923	Розовое золото
+1924	Румянец
+1925	Круглые очки
+1926	Округлые
+1927	Королевский
+1928	Королевский камзол
+1929	Королевский сапфир
+1930	Королевский бархат
+1931	Деревенская гравировка
+1932	Песочный
+1933	Бритая голова
+1934	Короткие
+1935	Короткая борода
+1936	Боковой пробор
+1937	Тон кожи
+1938	Небо
+1939	Сланцевый
+1940	Сланцевый камень
+1941	Зачёс назад
+1942	Мягкие
+1943	Лёгкая улыбка
+1945	Шипы
+1946	Квадратное
+1947	Архитектор стопок
+1948	Щетина
+1949	Студийный серый
+1950	Гвоздики
+1951	Хранилище стилей
+1952	Успешно отбейте {n} атакующих карт в «Дураке» с ботами.
+1953	Смена масти
+1954	Солнечные очки
+1955	Закат
+1956	Свитер
+1957	Футболка
+1958	Куратор столов
+1959	Завсегдатай стола
+1960	Путешественник по столам
+1961	Загорелый
+1962	Бирюзовый
+1963	Десять игр
+1964	Это бесконечное задание больше не активно. Обновите список.
+1965	Период заданий сбросился. Обновите список.
+1966	Густые
+1967	Тонкие
+1968	Это задание недоступно или награда уже получена.
+1969	Эта награда недоступна или уже получена.
+1970	Сегодняшняя награда уже получена. Возвращайтесь завтра.
+1971	Водолазка
+1972	Непробиваемая защита
+1973	карт действий UNO
+1974	Вздёрнутый
+1975	Хранилище побед
+1976	Фиалковый
+1977	Тёплая слоновая кость
+1978	Тёплый песочный
+1979	Волнистые
+1980	Недельная мудрость
+1981	Белый мрамор
+1982	Широкий
+1983	диких восьмёрок в «Безумных восьмёрках»
+1984	Выиграйте
+1985	Выиграйте {0}
+1986	Выиграйте {0} матчей подряд. Игры в другие игры не прерывают серию.
+1987	Выиграйте {0} матчей.
+1988	Выиграйте {0}
+1989	Выиграйте {0} матчей подряд
+1990	Выиграйте {0}{1}
+1991	Выиграйте {n}
+1992	Выиграйте {n} матчей подряд. Поражение или ничья сбрасывает текущую серию.
+1993	Выиграйте {n} матчей в любой игре.
+1994	Победа в
+1995	Победа в {0}
+1996	Победите в {0} разных типах игр
+1999	Победная серия
+2000	Дерево
+2001	Ваш путь
+2004	Каре
+2005	Стрит
+2010	Ход
+2011	Ход {0}
+2012	Игрок 2
+2013	Игрок 1
+2014	Дурак · Друзья
+2015	Приватное соединение · без аккаунта
+2016	Дурак с друзьями
+2017	Создать матч
+2018	Присоединиться к другу
+2019	Передавайте телефон · офлайн
+2020	ЛИЧНЫЕ КАРТЫ
+2021	Код комнаты
+2022	Два устройства
+2023	Два живых игрока. Ваши любимые правила «Дурака».
+2024	Безлимитное подкидывание при взятии
+2030	Скопировать код
+2032	Показать мои карты
+2034	CARD UNIVERSE / МУЛЬТИПЛЕЕР
+2035	. Нажимайте, только когда никто другой не видит ваши карты.
+2037	{0} побеждает! {1}
+2038	{0} побеждает! {1} — дурак.
+2041	36 карт, от шестёрки до туза. Каждому раздаётся по шесть. Первым атакует младший козырь. Атаку бьют старшей картой той же масти или козырем против некозырной. Подкидывать можно только достоинства, которые есть на столе. Предел атаки равен числу карт у защищающегося в начале, а не шести. Если включено, при взятии предела нет. Перевод позволяет вернуть непобитую атаку того же достоинства сопернику, если у него хватает карт. Добор до шести, первым — атакующий. Когда колода кончилась, побеждает тот, кто первым избавился от карт после розыгрыша атаки; если закончили оба — ничья.
+2042	Отменить соединение
+2043	Выберите ход
+2051	Побить выбранную карту
+2052	Побить выбранную карту{0}
+2061	Создатель получает 8-значный код комнаты. Друг вводит его, чтобы присоединиться. Для соединения нужен интернет; лучше всего в одной Wi-Fi-сети. Бесплатная связь через PeerJS, без аккаунта.
+2062	Присоединиться к матчу
+2066	Передайте устройство
+2067	Передайте устройство игроку {0}
+2068	Передайте устройство игроку {0}. Нажимайте, только когда никто другой не видит ваши карты.
+2069	Игрок {0}{1}
+2070	Приватное прямое соединение
+2077	Ждём {0}…
+2079	Ваш код комнаты
+2080	{0} побеждает!
+2090	побеждает!
+2099	Ваше имя
+2107	{0} · ПАС
+2108	{0} • игроков: {1}
+2109	{0} спрашивает
+2110	{0} спрашивает у {1}
+2111	{0} спрашивает у {1}
+2112	{0} спрашивает у {1}: {2}
+2113	{0} атакует картой
+2114	{0} атакует: {1}
+2115	{0} атакует: {1}{2}
+2116	{0} атакует: {1}{2}.
+2117	{0} бьёт картой
+2118	{0} бьёт: {1}
+2119	{0} бьёт: {1}{2}
+2120	{0} бьёт: {1}{2}.
+2121	Комплектов: {0}
+2122	Осталось карт: {0}
+2123	{0} решает взять.
+2124	{0} собирает комплект:
+2125	{0} собирает комплект: {1}
+2126	{0} берёт карту.
+2127	{0} берёт закрытую карту.
+2128	{0} закончил!
+2129	{0} отдаёт
+2130	{0} отдаёт {1}
+2131	{0} отдаёт карт: {1}.
+2132	Дама пик у игрока {0} — вы спаслись!
+2133	{0} подкидывает карты перед взятием…
+2134	{0} спрашивает…
+2135	{0} атакует
+2136	{0} атакует игрока {1}
+2137	{0} атакует игрока {1}…
+2138	{0} выбирает…
+2139	{0} отбивается…
+2140	{0} — дурак, а вы спаслись!
+2141	{0} проигрывает — вы спаслись!
+2142	{0} сыграл {1}{2}
+2143	{0} сыграл {1}{2}.
+2144	Игроков: {0}
+2145	Правила: {0}
+2146	{0} успешно отбился.
+2147	{0} берёт
+2148	{0} берёт {1}
+2149	{0} берёт карт: {1}.
+2150	{0} переводит на
+2151	{0} переводит на игрока {1}
+2152	{0} переводит на игрока {1}.
+2153	{0} ВЫИГРЫВАЕТ СПОР
+2154	{0} выигрывает спор.
+2155	{0}{1} игроков ·
+2156	{0}{1} игроков · {2}
+2157	{0}{1} игроков · {2}{3}
+2158	{0}{1}{2} комплектов!
+2161	36 карт, от шестёрки до туза. Каждому раздаётся по шесть. Первым атакует младший козырь. Старшая карта той же масти или козырь бьёт некозырную карту; козырь бьёт только старший козырь. Атакующие могут подкидывать карты достоинств, которые есть на столе, в пределах числа карт у защищающегося в начале, даже если это больше шести. Если защищающийся отбил всё и атакующие спасовали, стол уходит в отбой, а защищающийся атакует следующим. Если защищающийся берёт, остальные атакующие могут подкинуть карты тех же достоинств, прежде чем он заберёт стол; затем атакует следующий игрок. При включённом «Безлимитном подкидывании при взятии» (домашнее правило по умолчанию) после решения взять ограничения по числу карт нет. Подкидывать можно только достоинства, уже лежащие на столе. Выключите эту настройку, чтобы при взятии сохранялся предел по числу стартовых карт. Добор до шести начиная с первого атакующего по часовой стрелке, последним — защищавшийся. Когда колода кончилась, игроки без карт выходят; последний с картами проигрывает. Переводной режим позволяет подкидывать и переводить непобитую атаку того же достоинства дальше, если у следующего игрока хватает карт. Когда остаётся двое, можно перевести обратно атакующему на тех же условиях. В приложении подкидывают все остальные игроки, а обмена козыря нет.
+2162	52 карты. Картинки стоят 10, туз — 1 или 11. Берите или остановитесь против 1–3 соперников. Боты останавливаются на любых 17. Побеждает наибольшая сумма не больше 21; блэкджек из двух карт бьёт обычные 21. Равные лучшие руки или перебор у всех — ничья. Это многопользовательский вариант только на очки, без ставок, сплитов, удвоения и страховки.
+@uk
+1910	Платинова Арена
+1911	Зіграйте в {0} різних типів ігор
+1912	Зіграйте {0} карт дій UNO
+1913	Зіграйте {0} диких вісімок у «Шалених вісімках»
+1914	Зіграйте {n} карт дій UNO (не числових) в UNO з ботами.
+1915	Зіграйте {n} диких вісімок і виберіть масть у «Шалених вісімках» з ботами.
+1916	Поло
+1917	Хвіст
+1918	Порцеляновий
+1919	Фіолетовий
+1920	Віхи завдань
+1921	Насичена бронза
+1922	Рожевий
+1923	Рожеве золото
+1924	Рум'янець
+1925	Круглі окуляри
+1926	Заокруглені
+1927	Королівський
+1928	Королівський камзол
+1929	Королівський сапфір
+1930	Королівський оксамит
+1931	Сільське гравіювання
+1932	Пісочний
+1933	Поголена голова
+1934	Коротке
+1935	Коротка борода
+1936	Боковий проділ
+1937	Тон шкіри
+1938	Небо
+1939	Сланцевий
+1940	Сланцевий камінь
+1941	Зачіс назад
+1942	М'які
+1943	Легка усмішка
+1944	Пасьянс · Рахується кожна нова карта на базі, навіть до перемоги.
+1945	Шипи
+1946	Квадратне
+1947	Архітектор стосів
+1948	Щетина
+1949	Студійний сірий
+1950	Гвоздики
+1951	Сховище стилів
+1952	Успішно відбийте {n} атакувальних карт у «Дурні» з ботами.
+1953	Зміна масті
+1954	Сонцезахисні окуляри
+1955	Захід сонця
+1956	Светр
+1957	Футболка
+1958	Куратор столів
+1959	Завсідник столу
+1960	Мандрівник столами
+1961	Засмаглий
+1962	Бірюзовий
+1963	Десять ігор
+1964	Це нескінченне завдання більше не активне. Оновіть список.
+1965	Період завдань скинувся. Оновіть список.
+1966	Густі
+1967	Тонкі
+1968	Це завдання недоступне або нагороду вже отримано.
+1969	Ця нагорода недоступна або її вже отримано.
+1970	Сьогоднішню нагороду вже отримано. Поверніться завтра.
+1971	Водолазка
+1972	Непробивний захист
+1973	карт дій UNO
+1974	Кирпатий
+1975	Сховище перемог
+1976	Фіалковий
+1977	Тепла слонова кістка
+1978	Теплий пісочний
+1979	Хвилясте
+1980	Тижнева мудрість
+1981	Білий мармур
+1982	Широкий
+1983	диких вісімок у «Шалених вісімках»
+1984	Виграйте
+1985	Виграйте {0}
+1986	Виграйте {0} матчів поспіль. Ігри в інші ігри не переривають серію.
+1987	Виграйте {0} матчів.
+1988	Виграйте {0}
+1989	Виграйте {0} матчів поспіль
+1990	Виграйте {0}{1}
+1991	Виграйте {n}
+1992	Виграйте {n} матчів поспіль. Поразка чи нічия скидає поточну серію.
+1993	Виграйте {n} матчів у будь-якій грі.
+1994	Перемога в
+1995	Перемога в {0}
+1996	Переможіть у {0} різних типах ігор
+1997	Перемагайте в будь-якій грі, наодинці чи в компанії.
+1998	Переможіть хоча б раз у кожній із кількох різних родин ігор.
+1999	Переможна серія
+2000	Дерево
+2001	Ваш шлях
+2002	Побити
+2003	Дурень
+2004	Каре
+2005	Стріт
+2006	Колекція
+2007	Ліс
+2008	Опівніч
+2009	Рубін
+2010	Хід
+2011	Хід {0}
+2012	Гравець 2
+2013	Гравець 1
+2014	Дурень · Друзі
+2015	Приватне з'єднання · без акаунта
+2016	Дурень із друзями
+2017	Створити матч
+2018	Приєднатися до друга
+2019	Передавайте телефон · офлайн
+2020	ОСОБИСТІ КАРТИ
+2021	Код кімнати
+2022	Два пристрої
+2023	Двоє живих гравців. Ваші улюблені правила «Дурня».
+2024	Безлімітне підкидання під час взяття
+2025	Вийти з матчу
+2026	Підкинути
+2027	Варіант «Дурня»
+2029	← Усі ігри
+2030	Скопіювати код
+2031	Той самий пристрій
+2032	Показати мої карти
+2033	Почати матч
+2034	CARD UNIVERSE / МУЛЬТИПЛЕЄР
+2035	. Натискайте, лише коли ніхто інший не бачить ваші карти.
+2037	{0} перемагає! {1}
+2038	{0} перемагає! {1} — дурень.
+2039	● Пряме з'єднання з другом
+2040	✓ Побито
+2041	36 карт, від шістки до туза. Кожному роздається по шість. Першим атакує молодший козир. Атаку б'ють старшою картою тієї самої масті або козирем проти некозирної. Підкидати можна лише значення, які є на столі. Межа атаки дорівнює кількості карт у захисника на початку, а не шести. Якщо ввімкнено, під час взяття межі немає. Переведення дозволяє повернути непобиту атаку того самого значення супернику, якщо в нього досить карт. Добір до шести, першим — той, хто атакує. Коли колода скінчилася, перемагає той, хто першим позбувся карт після розіграшу атаки; якщо закінчили обидва — нічия.
+2042	Скасувати з'єднання
+2043	Виберіть хід
+2044	Код скопійовано
+2045	Підключення… Тримайте обидва пристрої на цій сторінці.
+2046	З'єднання закрито. Вийдіть і підключіться знову, щоб почати новий матч.
+2047	Не вдалося підключитися. Перевірте інтернет або спробуйте ту саму Wi-Fi-мережу.
+2049	Не вдалося завантажити сервіс з'єднання. Перевірте підключення до інтернету.
+2050	Створюємо вашу кімнату…
+2051	Побити вибрану карту
+2052	Побити вибрану карту{0}
+2053	Від'єднано
+2054	Нічия — обидва закінчили!
+2055	Дурень ·
+2056	Введіть 8-значний код кімнати друга.
+2060	Створити приватний матч
+2061	Творець отримує 8-значний код кімнати. Друг вводить його, щоб приєднатися. Для з'єднання потрібен інтернет; найкраще в одній Wi-Fi-мережі. Безкоштовний зв'язок через PeerJS, без акаунта.
+2062	Приєднатися до матчу
+2063	Приєднатися до друга
+2064	Офлайн · приватна передача
+2065	Суперник бере. Підкиньте карти того самого значення, потім завершіть.
+2066	Передайте пристрій
+2067	Передайте пристрій гравцю {0}
+2068	Передайте пристрій гравцю {0}. Натискайте, лише коли ніхто інший не бачить ваші карти.
+2069	Гравець {0}{1}
+2070	Приватне пряме з'єднання
+2071	Не вдалося створити кімнату. Скасуйте й спробуйте ще раз.
+2072	Кімнату не знайдено. Перевірте код і переконайтеся, що творець ще онлайн.
+2073	Виділіть і скопіюйте код вручну.
+2074	Надішліть цей 8-значний код другові. Не закривайте сторінку, поки він приєднується.
+2075	Їхній хід
+2076	Підкиньте карту того самого значення або завершіть атаку.
+2077	Чекаємо {0}…
+2078	Чекаємо, поки творець почне наступний раунд
+2079	Ваш код кімнати
+2080	{0} перемагає!
+2081	Атаки
+2082	Комбінований
+2083	Відбивайтеся тут
+2084	Готово — забрати карти
+2085	Відкрита атака
+2086	Готові до атаки
+2087	Колода
+2088	Бере
+2089	Очікування
+2090	перемагає!
+2091	Ваша атака — зіграйте будь-яку карту.
+2092	Грати ще
+2093	Пас / готово
+2094	Взяти карти
+2095	Козир
+2096	Усі ігри
+2097	Вийти з цього матчу?
+2098	ВАШІ КАРТИ
+2099	Ваше ім'я
+2107	{0} · ПАС
+2108	{0} • гравців: {1}
+2109	{0} питає
+2110	{0} питає в {1}
+2111	{0} питає в {1}
+2112	{0} питає в {1}: {2}
+2113	{0} атакує картою
+2114	{0} атакує: {1}
+2115	{0} атакує: {1}{2}
+2116	{0} атакує: {1}{2}.
+2117	{0} б'є картою
+2118	{0} б'є: {1}
+2119	{0} б'є: {1}{2}
+2120	{0} б'є: {1}{2}.
+2121	Комплектів: {0}
+2122	Залишилося карт: {0}
+2123	{0} вирішує взяти.
+2124	{0} збирає комплект:
+2125	{0} збирає комплект: {1}
+2126	{0} бере карту.
+2127	{0} бере закриту карту.
+2128	{0} закінчив!
+2129	{0} віддає
+2130	{0} віддає {1}
+2131	{0} віддає карт: {1}.
+2132	Дама пік у гравця {0} — ви врятувалися!
+2133	{0} підкидає карти перед взяттям…
+2134	{0} питає…
+2135	{0} атакує
+2136	{0} атакує гравця {1}
+2137	{0} атакує гравця {1}…
+2138	{0} вибирає…
+2139	{0} відбивається…
+2140	{0} — дурень, а ви врятувалися!
+2141	{0} програє — ви врятувалися!
+2142	{0} зіграв {1}{2}
+2143	{0} зіграв {1}{2}.
+2144	Гравців: {0}
+2145	Правила: {0}
+2146	{0} успішно відбився.
+2147	{0} бере
+2148	{0} бере {1}
+2149	{0} бере карт: {1}.
+2150	{0} переводить на
+2151	{0} переводить на гравця {1}
+2152	{0} переводить на гравця {1}.
+2153	{0} ВИГРАЄ СУПЕРЕЧКУ
+2154	{0} виграє суперечку.
+2155	{0}{1} гравців ·
+2156	{0}{1} гравців · {2}
+2157	{0}{1} гравців · {2}{3}
+2158	{0}{1}{2} комплектів!
+2159	✓ Готово до офлайну
+2161	36 карт, від шістки до туза. Кожному роздається по шість. Першим атакує молодший козир. Старша карта тієї самої масті або козир б'є некозирну карту; козир б'є лише старший козир. Ті, хто атакує, можуть підкидати карти значень, які є на столі, у межах кількості карт у захисника на початку, навіть якщо це більше шести. Якщо захисник відбив усе і ті, хто атакує, спасували, стіл іде у відбій, а захисник атакує наступним. Якщо захисник бере, інші можуть підкинути карти тих самих значень, перш ніж він забере стіл; потім атакує наступний гравець. З увімкненим «Безлімітним підкиданням під час взяття» (домашнє правило за замовчуванням) після рішення взяти обмеження за кількістю карт немає. Підкидати можна лише значення, що вже лежать на столі. Вимкніть це налаштування, щоб під час взяття зберігалася межа за кількістю стартових карт. Добір до шести, починаючи з першого атакувальника за годинниковою стрілкою, останнім — захисник. Коли колода скінчилася, гравці без карт виходять; останній із картами програє. Перекидний режим дозволяє підкидати й переводити непобиту атаку того самого значення далі, якщо в наступного гравця досить карт. Коли залишається двоє, можна перевести назад атакувальнику на тих самих умовах. У застосунку підкидають усі інші гравці, а обміну козиря немає.
+2162	52 карти. Фігури коштують 10, туз — 1 або 11. Беріть або зупиніться проти 1–3 суперників. Боти зупиняються на будь-яких 17. Перемагає найбільша сума не більше 21; блекджек із двох карт б'є звичайні 21. Рівні найкращі руки або перебір у всіх — нічия. Це багатокористувацький варіант лише на очки, без ставок, сплітів, подвоєння і страховки.
+@es
+1910	Arena Platino
+1911	Juega a {0} tipos de juego distintos
+1912	Juega {0} cartas de acción de UNO
+1913	Juega {0} ochos comodín en Ochos locos
+1914	Juega {n} cartas de acción de UNO (no numéricas) en UNO con bots.
+1915	Juega {n} ochos comodín y elige palo en Ochos locos con bots.
+1916	Polo
+1917	Coleta
+1918	Porcelana
+1919	Morado
+1920	Hitos de misiones
+1921	Bronce intenso
+1922	Rosa
+1923	Oro rosa
+1924	Mejillas sonrosadas
+1925	Gafas redondas
+1926	Redondeadas
+1927	Real
+1928	Abrigo real
+1929	Zafiro real
+1930	Terciopelo real
+1931	Grabado rústico
+1932	Arena
+1933	Rapado al cero
+1934	Corto
+1935	Barba corta
+1936	Raya al lado
+1937	Tono de piel
+1938	Cielo
+1939	Pizarra
+1940	Piedra pizarra
+1941	Peinado hacia atrás
+1942	Suaves
+1943	Sonrisa suave
+1944	Solitario · Cuenta cada carta nueva colocada en una fundación, incluso antes de ganar.
+1945	De punta
+1946	Cuadrada
+1947	Arquitecto de pilas
+1948	Barba de pocos días
+1949	Gris de estudio
+1950	Pendientes de botón
+1951	Bóveda de estilos
+1952	Supera con éxito {n} cartas de ataque en Durak con bots.
+1953	Cambiador de palo
+1954	Gafas de sol
+1955	Atardecer
+1956	Jersey
+1957	Camiseta
+1958	Coleccionista de mesas
+1959	Habitual de la mesa
+1960	Viajero de mesas
+1961	Bronceado
+1962	Turquesa
+1963	Diez partidas
+1964	Esa misión infinita ya no está activa. Actualiza la lista.
+1965	El periodo de misiones se ha reiniciado. Actualiza la lista.
+1966	Gruesas
+1967	Finas
+1968	Esta misión no está disponible o ya se reclamó.
+1969	Esta recompensa no está disponible o ya se reclamó.
+1970	La recompensa de hoy ya está reclamada. Vuelve mañana.
+1971	Cuello alto
+1972	Defensa inquebrantable
+1973	cartas de acción de UNO
+1974	Respingona
+1975	Bóveda de victorias
+1976	Violeta
+1977	Marfil cálido
+1978	Arena cálida
+1979	Ondulado
+1980	Sabiduría semanal
+1981	Mármol blanco
+1982	Ancha
+1983	ochos comodín en Ochos locos
+1984	Gana
+1985	Gana {0}
+1986	Gana {0} partidas seguidas. Jugar a otros juegos no rompe esta racha.
+1987	Gana {0} partidas.
+1988	Gana {0}
+1989	Gana {0} partidas seguidas
+1990	Gana {0}{1}
+1991	Gana {n}
+1992	Gana {n} partidas seguidas. Una derrota o empate reinicia la racha actual.
+1993	Gana {n} partidas en cualquier juego.
+1994	Gana en
+1995	Gana en {0}
+1996	Gana en {0} tipos de juego distintos
+1997	Gana en cualquier juego, solo o en grupo.
+1998	Gana una vez en cada una de varias familias de juegos distintas.
+1999	Racha ganadora
+2000	Madera
+2001	Tu trayectoria
+2002	Superar
+2003	Durak
+2004	Póquer
+2005	Escalera
+2006	Colección
+2007	Bosque
+2008	Medianoche
+2009	Rubí
+2010	Mover
+2011	Mover {0}
+2012	Jugador 2
+2013	Jugador 1
+2014	Durak · Amigos
+2015	Conexión privada · sin cuenta
+2016	Durak con amigos
+2017	Crear partida
+2018	Unirse a un amigo
+2019	Pasa el teléfono · sin conexión
+2020	MANO PRIVADA
+2021	Código de sala
+2022	Dos dispositivos
+2023	Dos jugadores reales. Tus reglas favoritas de Durak.
+2024	Añadidos ilimitados al recoger
+2025	Salir de la partida
+2026	Añadir
+2027	Variante de Durak
+2029	← Todos los juegos
+2030	Copiar código
+2031	Mismo dispositivo
+2032	Mostrar mis cartas
+2033	Empezar partida
+2034	CARD UNIVERSE / MULTIJUGADOR
+2035	. Toca solo cuando nadie más pueda ver tu mano.
+2037	¡{0} gana! {1}
+2038	¡{0} gana! {1} es el Durak.
+2039	● Conectado directamente con tu amigo
+2040	✓ Superada
+2041	36 cartas, del seis al as. Seis para cada uno. Ataca primero el triunfo más bajo. Supera un ataque con una carta mayor del mismo palo, o con un triunfo contra una que no lo es. Solo se añaden valores que ya estén en la mesa. El límite de ataque es el tamaño inicial de la mano del defensor, no seis. Al recoger el límite es ilimitado si está activado. Transferir permite devolver al rival un ataque sin cubrir del mismo valor si tiene cartas suficientes. Se rellena hasta seis, primero el atacante. Cuando el mazo se acaba, gana el primero en terminar tras resolver un ataque; si terminan ambos, es empate.
+2042	Cancelar conexión
+2043	Elige tu jugada
+2044	Código copiado
+2045	Conectando… Mantén ambos dispositivos en esta página.
+2046	Conexión cerrada. Sal y vuelve a conectar para empezar otra partida.
+2047	La conexión falló. Revisa internet o prueba con la misma Wi-Fi.
+2049	No se pudo cargar el servicio de conexión. Revisa tu conexión a internet.
+2050	Creando tu sala…
+2051	Defender la carta seleccionada
+2052	Defender la carta seleccionada{0}
+2053	Desconectado
+2054	Empate: ¡ambos terminaron!
+2055	Durak ·
+2056	Introduce el código de sala de 8 dígitos de tu amigo.
+2060	Crear una partida privada
+2061	El anfitrión crea un código de sala de 8 dígitos. Tu amigo lo introduce para unirse. Hace falta internet para conectar; funciona mejor en la misma Wi-Fi. Señalización PeerJS gratuita, sin cuenta.
+2062	Unirse a la partida
+2063	Únete a tu amigo
+2064	Sin conexión · pase privado
+2065	El rival recoge. Añade valores iguales y luego termina.
+2066	Pasa el dispositivo a
+2067	Pasa el dispositivo a {0}
+2068	Pasa el dispositivo a {0}. Toca solo cuando nadie más pueda ver tu mano.
+2069	Jugador {0}{1}
+2070	Conexión privada directa
+2071	No se pudo crear la sala. Cancela e inténtalo de nuevo.
+2072	Sala no encontrada. Revisa el código y asegúrate de que el anfitrión sigue conectado.
+2073	Selecciona y copia el código manualmente.
+2074	Envía este código de 8 dígitos a tu amigo. Mantén esta página abierta mientras se une.
+2075	Su turno
+2076	Añade un valor igual o termina el ataque.
+2077	Esperando a {0}…
+2078	Esperando a que el anfitrión empiece la siguiente ronda
+2079	Tu código de sala
+2080	¡{0} gana!
+2081	Ataques
+2082	Combinado
+2083	Defiende aquí
+2084	Hecho: recoger cartas
+2085	Ataque abierto
+2086	Listo para el ataque
+2087	Mazo
+2088	Recogiendo
+2089	Esperando
+2090	¡gana!
+2091	Tu ataque: juega cualquier carta.
+2092	Jugar de nuevo
+2093	Pasar / hecho
+2094	Recoger cartas
+2095	Triunfo
+2096	Todos los juegos
+2097	¿Salir de esta partida?
+2098	TU MANO
+2099	Tu nombre
+2107	{0} · PASA
+2108	{0} • {1} jugadores
+2109	{0} pide
+2110	{0} pide a {1}
+2111	{0} pide a {1}
+2112	{0} pide {2} a {1}
+2113	{0} ataca con
+2114	{0} ataca con {1}
+2115	{0} ataca con {1}{2}
+2116	{0} ataca con {1}{2}.
+2117	{0} supera con
+2118	{0} supera con {1}
+2119	{0} supera con {1}{2}
+2120	{0} supera con {1}{2}.
+2121	{0} grupos
+2122	Quedan {0} cartas
+2123	{0} decide recoger.
+2124	{0} completó un grupo de
+2125	{0} completó un grupo de {1}
+2126	{0} roba una carta.
+2127	{0} roba una carta oculta.
+2128	¡{0} terminó!
+2129	{0} da
+2130	{0} da {1}
+2131	{0} da {1} carta(s).
+2132	¡{0} tiene la reina de picas y tú te salvaste!
+2133	{0} añade cartas antes de recoger…
+2134	{0} está pidiendo…
+2135	{0} ataca
+2136	{0} ataca a {1}
+2137	{0} ataca a {1}…
+2138	{0} está eligiendo…
+2139	{0} se defiende…
+2140	¡{0} es el Durak y tú te salvaste!
+2141	¡{0} pierde y tú te salvaste!
+2142	{0} jugó {1}{2}
+2143	{0} jugó {1}{2}.
+2144	{0} jugadores
+2145	Reglas de {0}
+2146	{0} se defendió con éxito.
+2147	{0} recoge
+2148	{0} recoge {1}
+2149	{0} recoge {1} cartas.
+2150	{0} transfiere a
+2151	{0} transfiere a {1}
+2152	{0} transfiere a {1}.
+2153	{0} GANA LA BATALLA
+2154	{0} gana la batalla.
+2155	{0}{1} jugadores ·
+2156	{0}{1} jugadores · {2}
+2157	{0}{1} jugadores · {2}{3}
+2158	¡{0}{1}{2} grupos!
+2159	✓ Listo sin conexión
+2161	36 cartas, del seis al as. Cada jugador recibe seis. Ataca primero el triunfo más bajo. Una carta mayor del mismo palo o un triunfo supera a una carta que no es triunfo; solo un triunfo mayor supera a un triunfo. Los atacantes pueden añadir cartas de valores que estén en la mesa, hasta el tamaño inicial de la mano del defensor, aunque sea más de seis. Si el defensor lo supera todo y los atacantes pasan, la mesa se descarta y el defensor ataca después. Si el defensor recoge, los demás atacantes pueden añadir valores iguales antes de que recoja la mesa; después ataca el siguiente jugador. Con Añadidos ilimitados al recoger activado (regla de la casa por defecto), no hay límite de cartas tras decidir recoger. Solo pueden añadirse valores que ya estén en la mesa. Desactiva este ajuste para mantener el límite del tamaño inicial de la mano al recoger. Se rellena hasta seis desde el atacante original en sentido horario, y el defensor final al último. Cuando el mazo se acaba, quienes vacían la mano salen; el último con cartas pierde. El modo transferir permite añadir y pasar un ataque sin cubrir del mismo valor al siguiente, si tiene cartas suficientes. Con dos jugadores, puedes devolverlo al atacante en las mismas condiciones. Esta app permite añadir a todos los demás jugadores y no tiene cambio opcional de triunfo.
+2162	52 cartas. Las figuras valen 10 y los ases 1 u 11. Pide o plántate contra 1–3 rivales. Los bots se plantan en cualquier 17. Gana el total más alto sin pasar de 21; un blackjack de dos cartas gana a un 21 normal. Las mejores manos iguales o que todos se pasen son empate. Es una variante casera multijugador solo de puntos, sin apuestas, divisiones, doblar ni seguro.
+@pt
+1910	Arena Platina
+1911	Jogue {0} tipos de jogo diferentes
+1912	Jogue {0} cartas de ação de UNO
+1913	Jogue {0} oitos coringa em Oitos malucos
+1914	Jogue {n} cartas de ação de UNO (não numéricas) no UNO com bots.
+1915	Jogue {n} oitos coringa e escolha um naipe em Oitos malucos com bots.
+1916	Polo
+1917	Rabo de cavalo
+1918	Porcelana
+1919	Roxo
+1920	Marcos das missões
+1921	Bronze intenso
+1922	Rosa
+1923	Ouro rosé
+1924	Bochechas rosadas
+1925	Óculos redondos
+1926	Arredondadas
+1927	Real
+1928	Casaco real
+1929	Safira real
+1930	Veludo real
+1931	Gravura rústica
+1932	Areia
+1933	Raspado
+1934	Curto
+1935	Barba curta
+1936	Repartido de lado
+1937	Tom de pele
+1938	Céu
+1939	Ardósia
+1940	Pedra ardósia
+1941	Penteado para trás
+1942	Suaves
+1943	Sorriso suave
+1944	Paciência · Cada nova carta colocada numa fundação conta, mesmo antes de vencer.
+1945	Espetado
+1946	Quadrado
+1947	Arquiteto de pilhas
+1948	Barba por fazer
+1949	Cinza de estúdio
+1950	Brincos de pino
+1951	Cofre de estilos
+1952	Vença com sucesso {n} cartas de ataque no Durak com bots.
+1953	Troca-naipe
+1954	Óculos de sol
+1955	Pôr do sol
+1956	Suéter
+1957	Camiseta
+1958	Colecionador de mesas
+1959	Frequentador da mesa
+1960	Viajante das mesas
+1961	Bronzeado
+1962	Turquesa
+1963	Dez jogos
+1964	Essa missão infinita não está mais ativa. Atualize a lista.
+1965	O período de missões foi reiniciado. Atualize a lista.
+1966	Grossas
+1967	Finas
+1968	Esta missão não está disponível ou já foi resgatada.
+1969	Esta recompensa não está disponível ou já foi resgatada.
+1970	A recompensa de hoje já foi resgatada. Volte amanhã.
+1971	Gola alta
+1972	Defesa inquebrável
+1973	cartas de ação de UNO
+1974	Arrebitado
+1975	Cofre de vitórias
+1976	Violeta
+1977	Marfim quente
+1978	Areia quente
+1979	Ondulado
+1980	Sabedoria semanal
+1981	Mármore branco
+1982	Largo
+1983	oitos coringa em Oitos malucos
+1984	Vença
+1985	Vença {0}
+1986	Vença {0} partidas seguidas. Jogar outros jogos não quebra esta sequência.
+1987	Vença {0} partidas.
+1988	Vença {0}
+1989	Vença {0} partidas seguidas
+1990	Vença {0}{1}
+1991	Vença {n}
+1992	Vença {n} partidas seguidas. Uma derrota ou empate reinicia a sequência atual.
+1993	Vença {n} partidas em qualquer jogo.
+1994	Vença em
+1995	Vença em {0}
+1996	Vença em {0} tipos de jogo diferentes
+1997	Vença em qualquer jogo, sozinho ou em grupo.
+1998	Vença uma vez em cada uma de várias famílias de jogos diferentes.
+1999	Sequência vitoriosa
+2000	Madeira
+2001	Sua jornada
+2002	Vencer
+2003	Durak
+2004	Quadra
+2005	Sequência
+2006	Coleção
+2007	Floresta
+2008	Meia-noite
+2009	Rubi
+2010	Mover
+2011	Mover {0}
+2012	Jogador 2
+2013	Jogador 1
+2014	Durak · Amigos
+2015	Conexão privada · sem conta
+2016	Durak com amigos
+2017	Criar partida
+2018	Entrar com um amigo
+2019	Passe o celular · offline
+2020	MÃO PRIVADA
+2021	Código da sala
+2022	Dois dispositivos
+2023	Dois jogadores reais. Suas regras favoritas de Durak.
+2024	Lançamentos ilimitados ao pegar
+2025	Sair da partida
+2026	Lançar
+2027	Variante de Durak
+2029	← Todos os jogos
+2030	Copiar código
+2031	Mesmo dispositivo
+2032	Mostrar minhas cartas
+2033	Iniciar partida
+2034	CARD UNIVERSE / MULTIJOGADOR
+2035	. Toque só quando ninguém mais puder ver sua mão.
+2037	{0} venceu! {1}
+2038	{0} venceu! {1} é o Durak.
+2039	● Conectado diretamente ao seu amigo
+2040	✓ Vencida
+2041	36 cartas, do seis ao ás. Seis para cada um. O trunfo mais baixo ataca primeiro. Vença um ataque com uma carta maior do mesmo naipe, ou com um trunfo contra uma carta que não é trunfo. Só se lançam valores que estão na mesa. O limite de ataque é o tamanho inicial da mão do defensor, não seis. Ao pegar, o limite é ilimitado se ativado. Transferir permite devolver ao adversário um ataque não coberto do mesmo valor se ele tiver cartas suficientes. Complete até seis, o atacante primeiro. Quando o monte acaba, vence o primeiro a terminar após resolver um ataque; se ambos terminarem, é empate.
+2042	Cancelar conexão
+2043	Escolha sua jogada
+2044	Código copiado
+2045	Conectando… Mantenha os dois dispositivos nesta página.
+2046	Conexão encerrada. Saia e reconecte para começar outra partida.
+2047	A conexão falhou. Verifique a internet ou tente a mesma rede Wi-Fi.
+2049	Não foi possível carregar o serviço de conexão. Verifique sua internet.
+2050	Criando sua sala…
+2051	Defender a carta selecionada
+2052	Defender a carta selecionada{0}
+2053	Desconectado
+2054	Empate — os dois terminaram!
+2055	Durak ·
+2056	Digite o código de sala de 8 dígitos do seu amigo.
+2060	Criar uma partida privada
+2061	O anfitrião cria um código de sala de 8 dígitos. Seu amigo o digita para entrar. É preciso internet para conectar; a mesma rede Wi-Fi funciona melhor. Sinalização PeerJS gratuita, sem conta.
+2062	Entrar na partida
+2063	Entre com seu amigo
+2064	Offline · troca privada
+2065	O adversário está pegando. Lance valores iguais e depois termine.
+2066	Passe o dispositivo para
+2067	Passe o dispositivo para {0}
+2068	Passe o dispositivo para {0}. Toque só quando ninguém mais puder ver sua mão.
+2069	Jogador {0}{1}
+2070	Conexão direta privada
+2071	Não foi possível criar a sala. Cancele e tente de novo.
+2072	Sala não encontrada. Confira o código e se o anfitrião ainda está online.
+2073	Selecione e copie o código manualmente.
+2074	Envie este código de 8 dígitos ao seu amigo. Mantenha esta página aberta enquanto ele entra.
+2075	Vez dele
+2076	Lance um valor igual ou termine o ataque.
+2077	Aguardando {0}…
+2078	Aguardando o anfitrião iniciar a próxima rodada
+2079	Seu código de sala
+2080	{0} venceu!
+2081	Ataques
+2082	Combinado
+2083	Defenda aqui
+2084	Pronto — pegar cartas
+2085	Ataque aberto
+2086	Pronto para o ataque
+2087	Monte
+2088	Pegando
+2089	Aguardando
+2090	venceu!
+2091	Seu ataque — jogue qualquer carta.
+2092	Jogar de novo
+2093	Passar / pronto
+2094	Pegar cartas
+2095	Trunfo
+2096	Todos os jogos
+2097	Sair desta partida?
+2098	SUA MÃO
+2099	Seu nome
+2107	{0} · PASSA
+2108	{0} • {1} jogadores
+2109	{0} pede
+2110	{0} pede a {1}
+2111	{0} pede a {1}
+2112	{0} pede {2} a {1}
+2113	{0} ataca com
+2114	{0} ataca com {1}
+2115	{0} ataca com {1}{2}
+2116	{0} ataca com {1}{2}.
+2117	{0} vence com
+2118	{0} vence com {1}
+2119	{0} vence com {1}{2}
+2120	{0} vence com {1}{2}.
+2121	{0} conjuntos
+2122	Restam {0} cartas
+2123	{0} decide pegar.
+2124	{0} completou um conjunto de
+2125	{0} completou um conjunto de {1}
+2126	{0} compra uma carta.
+2127	{0} compra uma carta oculta.
+2128	{0} terminou!
+2129	{0} dá
+2130	{0} dá {1}
+2131	{0} dá {1} carta(s).
+2132	{0} está com a dama de espadas — você se salvou!
+2133	{0} está lançando cartas antes de pegar…
+2134	{0} está pedindo…
+2135	{0} está atacando
+2136	{0} está atacando {1}
+2137	{0} está atacando {1}…
+2138	{0} está escolhendo…
+2139	{0} está defendendo…
+2140	{0} é o Durak — você se salvou!
+2141	{0} perdeu — você se salvou!
+2142	{0} jogou {1}{2}
+2143	{0} jogou {1}{2}.
+2144	{0} jogadores
+2145	Regras de {0}
+2146	{0} defendeu com sucesso.
+2147	{0} pega
+2148	{0} pega {1}
+2149	{0} pega {1} cartas.
+2150	{0} transfere para
+2151	{0} transfere para {1}
+2152	{0} transfere para {1}.
+2153	{0} VENCE A BATALHA
+2154	{0} vence a batalha.
+2155	{0}{1} jogadores ·
+2156	{0}{1} jogadores · {2}
+2157	{0}{1} jogadores · {2}{3}
+2158	{0}{1}{2} conjuntos!
+2159	✓ Pronto para offline
+2161	36 cartas, do seis ao ás. Cada jogador recebe seis. O trunfo mais baixo ataca primeiro. Uma carta maior do mesmo naipe ou um trunfo vence uma carta que não é trunfo; só um trunfo maior vence um trunfo. Os atacantes podem lançar cartas de valores que estão na mesa, até o tamanho inicial da mão do defensor, mesmo que seja mais de seis. Se o defensor vencer tudo e os atacantes passarem, a mesa é descartada e o defensor ataca em seguida. Se o defensor pegar, os outros atacantes podem lançar valores iguais antes que ele recolha a mesa; depois o próximo jogador ataca. Com Lançamentos ilimitados ao pegar ativado (regra da casa padrão), não há limite numérico depois que o defensor decide pegar. Só valores já na mesa podem ser lançados. Desative esta opção para manter o limite do tamanho inicial da mão ao pegar. Complete até seis a partir do atacante original em sentido horário, o defensor final por último. Quando o monte acaba, quem esvazia a mão sai; o último com cartas perde. O modo transferir permite lançar e passar adiante um ataque não coberto do mesmo valor, se o próximo jogador tiver cartas suficientes. Com dois jogadores restantes, você pode devolver ao atacante nas mesmas condições. Este app permite lançamentos de todos os outros jogadores e não tem troca opcional de trunfo.
+2162	52 cartas. Figuras valem 10, ases 1 ou 11. Peça ou pare contra 1–3 adversários. Os bots param em qualquer 17. Vence o maior total sem passar de 21; um blackjack de duas cartas vence um 21 comum. Melhores mãos iguais ou todos estourados é empate. É uma variante caseira multijogador só de pontos, sem apostas, divisões, dobrar ou seguro.
+@fr
+1910	Arène Platine
+1911	Jouez à {0} types de jeux différents
+1912	Jouez {0} cartes action UNO
+1913	Jouez {0} huit joker au Huit américain
+1914	Jouez {n} cartes action UNO (pas des cartes chiffrées) en UNO contre bots.
+1915	Jouez {n} huit joker et choisissez une couleur au Huit américain contre bots.
+1916	Polo
+1917	Queue de cheval
+1918	Porcelaine
+1919	Violet
+1920	Étapes des quêtes
+1921	Bronze profond
+1922	Rose
+1923	Or rose
+1924	Joues rosées
+1925	Lunettes rondes
+1926	Arrondis
+1927	Royal
+1928	Manteau royal
+1929	Saphir royal
+1930	Velours royal
+1931	Gravure rustique
+1932	Sable
+1933	Crâne rasé
+1934	Courts
+1935	Barbe courte
+1936	Raie sur le côté
+1937	Teint
+1938	Ciel
+1939	Ardoise
+1940	Pierre d’ardoise
+1941	Plaqués en arrière
+1942	Doux
+1943	Léger sourire
+1944	Solitaire · Chaque nouvelle carte posée sur une fondation compte, même avant la victoire.
+1945	En pointes
+1946	Carré
+1947	Architecte de piles
+1948	Barbe de trois jours
+1949	Gris studio
+1950	Clous d’oreilles
+1951	Coffre de styles
+1952	Battez avec succès {n} cartes d’attaque au Durak contre bots.
+1953	Changeur de couleur
+1954	Lunettes de soleil
+1955	Coucher de soleil
+1956	Pull
+1957	T-shirt
+1958	Collectionneur de tables
+1959	Habitué de la table
+1960	Voyageur des tables
+1961	Hâlé
+1962	Turquoise
+1963	Dix parties
+1964	Cette quête infinie n’est plus active. Actualisez la liste.
+1965	La période des quêtes a été réinitialisée. Actualisez la liste.
+1966	Épais
+1967	Fins
+1968	Cette quête n’est pas disponible ou a déjà été récupérée.
+1969	Cette récompense n’est pas disponible ou a déjà été récupérée.
+1970	La récompense du jour est déjà récupérée. Revenez demain.
+1971	Col roulé
+1972	Défense inébranlable
+1973	cartes action UNO
+1974	Retroussé
+1975	Coffre des victoires
+1976	Violet clair
+1977	Ivoire chaud
+1978	Sable chaud
+1979	Ondulés
+1980	Sagesse hebdomadaire
+1981	Marbre blanc
+1982	Large
+1983	huit joker au Huit américain
+1984	Gagnez
+1985	Gagnez {0}
+1986	Gagnez {0} parties d’affilée. Jouer à d’autres jeux ne casse pas cette série.
+1987	Gagnez {0} parties.
+1988	Gagnez {0}
+1989	Gagnez {0} parties d’affilée
+1990	Gagnez {0}{1}
+1991	Gagnez {n}
+1992	Gagnez {n} parties d’affilée. Une défaite ou une égalité réinitialise la série en cours.
+1993	Gagnez {n} parties dans n’importe quel jeu.
+1994	Gagnez en
+1995	Gagnez en {0}
+1996	Gagnez dans {0} types de jeux différents
+1997	Gagnez dans n’importe quel jeu, en solo ou en groupe.
+1998	Gagnez une fois dans chacune de plusieurs familles de jeux différentes.
+1999	Série gagnante
+2000	Bois
+2001	Votre parcours
+2002	Battre
+2003	Durak
+2004	Carré
+2005	Quinte
+2006	Collection
+2007	Forêt
+2008	Minuit
+2009	Rubis
+2010	Déplacer
+2011	Déplacer {0}
+2012	Joueur 2
+2013	Joueur 1
+2014	Durak · Amis
+2015	Connexion privée · sans compte
+2016	Durak entre amis
+2017	Héberger une partie
+2018	Rejoindre un ami
+2019	Passez le téléphone · hors ligne
+2020	MAIN PRIVÉE
+2021	Code du salon
+2022	Deux appareils
+2023	Deux vrais joueurs. Vos règles de Durak préférées.
+2024	Ajouts illimités au ramassage
+2025	Quitter la partie
+2026	Ajouter
+2027	Variante de Durak
+2029	← Tous les jeux
+2030	Copier le code
+2031	Même appareil
+2032	Afficher mes cartes
+2033	Lancer la partie
+2034	CARD UNIVERSE / MULTIJOUEUR
+2035	. Touchez seulement quand personne d’autre ne peut voir votre main.
+2037	{0} gagne ! {1}
+2038	{0} gagne ! {1} est le Durak.
+2039	● Connecté directement à votre ami
+2040	✓ Battue
+2041	36 cartes, du six à l’as. Six cartes chacun. Le plus petit atout attaque en premier. Battez une attaque avec une carte plus haute de la même couleur, ou un atout contre une carte non atout. N’ajoutez que des valeurs présentes sur la table. La limite d’attaque égale le nombre de cartes de départ du défenseur, pas six. Pendant le ramassage, la limite est illimitée si l’option est activée. Le transfert permet de renvoyer à l’adversaire une attaque non battue de même valeur s’il a assez de cartes. Complétez à six, l’attaquant d’abord. Une fois la pioche vide, le premier à finir après la résolution d’une attaque gagne ; si les deux finissent, c’est une égalité.
+2042	Annuler la connexion
+2043	Choisissez votre coup
+2044	Code copié
+2045	Connexion… Gardez les deux appareils sur cette page.
+2046	Connexion fermée. Quittez et reconnectez-vous pour lancer une nouvelle partie.
+2047	La connexion a échoué. Vérifiez internet ou essayez le même Wi-Fi.
+2049	Impossible de charger le service de connexion. Vérifiez votre connexion internet.
+2050	Création de votre salon…
+2051	Défendre la carte sélectionnée
+2052	Défendre la carte sélectionnée{0}
+2053	Déconnecté
+2054	Égalité — les deux ont fini !
+2055	Durak ·
+2056	Saisissez le code de salon à 8 chiffres de votre ami.
+2060	Héberger une partie privée
+2061	L’hôte crée un code de salon à 8 chiffres. Votre ami le saisit pour rejoindre. Internet est nécessaire pour se connecter ; le même Wi-Fi fonctionne mieux. Signalisation PeerJS gratuite, sans compte.
+2062	Rejoindre la partie
+2063	Rejoignez votre ami
+2064	Hors ligne · passage privé
+2065	L’adversaire ramasse. Ajoutez des valeurs identiques, puis terminez.
+2066	Passez l’appareil à
+2067	Passez l’appareil à {0}
+2068	Passez l’appareil à {0}. Touchez seulement quand personne d’autre ne peut voir votre main.
+2069	Joueur {0}{1}
+2070	Connexion directe privée
+2071	Impossible de créer le salon. Annulez et réessayez.
+2072	Salon introuvable. Vérifiez le code et assurez-vous que l’hôte est toujours en ligne.
+2073	Sélectionnez et copiez le code manuellement.
+2074	Envoyez ce code à 8 chiffres à votre ami. Gardez cette page ouverte pendant qu’il rejoint.
+2075	Son tour
+2076	Ajoutez une valeur identique ou terminez l’attaque.
+2077	En attente de {0}…
+2078	En attente du lancement de la manche suivante par l’hôte
+2079	Votre code de salon
+2080	{0} gagne !
+2081	Attaques
+2082	Combiné
+2083	Défendez ici
+2084	Terminé — ramasser les cartes
+2085	Attaque ouverte
+2086	Prêt pour l’attaque
+2087	Pioche
+2088	Ramasse
+2089	En attente
+2090	gagne !
+2091	Votre attaque — jouez n’importe quelle carte.
+2092	Rejouer
+2093	Passer / terminé
+2094	Ramasser les cartes
+2095	Atout
+2096	Tous les jeux
+2097	Quitter cette partie ?
+2098	VOTRE MAIN
+2099	Votre nom
+2107	{0} · PASSE
+2108	{0} • {1} joueurs
+2109	{0} demande
+2110	{0} demande à {1}
+2111	{0} demande à {1}
+2112	{0} demande {2} à {1}
+2113	{0} attaque avec
+2114	{0} attaque avec {1}
+2115	{0} attaque avec {1}{2}
+2116	{0} attaque avec {1}{2}.
+2117	{0} bat avec
+2118	{0} bat avec {1}
+2119	{0} bat avec {1}{2}
+2120	{0} bat avec {1}{2}.
+2121	{0} familles
+2122	{0} cartes restantes
+2123	{0} choisit de ramasser.
+2124	{0} a complété une famille de
+2125	{0} a complété une famille de {1}
+2126	{0} pioche une carte.
+2127	{0} pioche une carte cachée.
+2128	{0} a fini !
+2129	{0} donne
+2130	{0} donne {1}
+2131	{0} donne {1} carte(s).
+2132	{0} a la dame de pique — vous êtes sauvé !
+2133	{0} ajoute des cartes avant le ramassage…
+2134	{0} demande…
+2135	{0} attaque
+2136	{0} attaque {1}
+2137	{0} attaque {1}…
+2138	{0} choisit…
+2139	{0} défend…
+2140	{0} est le Durak — vous êtes sauvé !
+2141	{0} perd — vous êtes sauvé !
+2142	{0} a joué {1}{2}
+2143	{0} a joué {1}{2}.
+2144	{0} joueurs
+2145	Règles : {0}
+2146	{0} a défendu avec succès.
+2147	{0} ramasse
+2148	{0} ramasse {1}
+2149	{0} ramasse {1} cartes.
+2150	{0} transfère à
+2151	{0} transfère à {1}
+2152	{0} transfère à {1}.
+2153	{0} GAGNE LA BATAILLE
+2154	{0} gagne la bataille.
+2155	{0}{1} joueurs ·
+2156	{0}{1} joueurs · {2}
+2157	{0}{1} joueurs · {2}{3}
+2158	{0}{1}{2} familles !
+2159	✓ Prêt hors ligne
+2161	36 cartes, du six à l’as. Chaque joueur en reçoit six. Le plus petit atout attaque en premier. Une carte plus haute de même couleur ou un atout bat une carte non atout ; seul un atout plus fort bat un atout. Les attaquants peuvent ajouter des cartes dont la valeur est sur la table, jusqu’au nombre de cartes de départ du défenseur, même s’il dépasse six. Si le défenseur bat tout et que les attaquants passent, la table est défaussée ; le défenseur attaque ensuite. Si le défenseur ramasse, les autres attaquants peuvent ajouter des valeurs identiques avant qu’il ne ramasse la table, puis le joueur suivant attaque. Avec Ajouts illimités au ramassage activé (règle maison par défaut), il n’y a plus de limite de nombre après que le défenseur a choisi de ramasser. Seules les valeurs déjà sur la table peuvent être ajoutées. Désactivez ce réglage pour conserver la limite de la main de départ pendant le ramassage. Complétez à six à partir de l’attaquant initial dans le sens horaire, le défenseur final en dernier. Quand la pioche est vide, les joueurs qui vident leur main sortent ; le dernier avec des cartes perd. Le mode transfert permet d’ajouter et de faire passer une attaque non battue de même valeur au suivant, s’il a assez de cartes. À deux joueurs restants, vous pouvez la renvoyer à l’attaquant aux mêmes conditions. Cette app autorise les ajouts de tous les autres joueurs et n’a pas d’échange d’atout optionnel.
+2162	52 cartes. Les figures valent 10, les as 1 ou 11. Tirez ou restez contre 1 à 3 adversaires. Les bots restent sur tous les 17. Le total le plus haut sans dépasser 21 gagne ; un blackjack à deux cartes bat un 21 ordinaire. Des meilleures mains égales ou tout le monde au-delà de 21 donnent une égalité. Variante maison multijoueur à points uniquement, sans mises, séparation, doublement ni assurance.

@@ -1,3 +1,19 @@
+CARD UNIVERSE 6.9.0 — THE WHOLE GAME IN ALL 10 LANGUAGES
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). No database change and no new settings. Asset versions are bumped (?v=690) so phones that already opened 6.8.x get the new files.
+
+TRANSLATION (requested by Restik):
+- Every part of the app now switches language, not just English and Russian: English, Russian, Ukrainian, Spanish, Portuguese, French, German, Italian, Polish and Czech.
+- About 3,500 lines per language, including the "hidden" text: pop-ups, confirm boxes, error messages, Coach Max hints and lessons, bot and table status messages, quests, shop items, achievements, Arena (seasons, cups, rewards), poker, solitaire, account and sign-in, the app tour, and the admin and stats pages.
+- How it works: locales.js loads one language file (lang/<code>.js) and translates the page as it changes, including pop-ups. Player names and chat are never translated.
+- Language files are saved for offline play once opened.
+- Emails sent by the account server stay in English.
+- Translation tools and source files are in dev/i18n/ (see dev/i18n/README.txt) for adding or fixing lines later.
+
+ALSO FIXED:
+- English Coach Max hints no longer garble words (for example "avoid" became "aout of that symbol").
+
+
 CARD UNIVERSE 6.8.1 — SCREEN FIXES AFTER A FULL UI CHECK
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). No database change and no new settings. Asset versions are bumped (?v=681) so phones that already opened 6.8.0 get the new files.

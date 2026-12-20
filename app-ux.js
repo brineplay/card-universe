@@ -8,7 +8,7 @@
 const doc=document,html=doc.documentElement,$=id=>doc.getElementById(id);
 const page=location.pathname.split('/').pop()||'index.html',query=new URLSearchParams(location.search),solo=query.get('solo')==='1';
 const ru=()=>(window.CardLocales?.get?.()||html.lang||'en')==='ru';
-const T=(en,r)=>ru()?r:en;
+const T=(en,r)=>ru()?r:(window.CardLocales?CardLocales.t(en):en);
 html.classList.add('cu-ux');
 const visible=e=>!!e&&!e.hidden&&e.style.display!=='none'&&!e.closest('[hidden]');
 
@@ -31,7 +31,7 @@ function refreshSwitcher(){
  const dock=$('cuBottomNav');let show=!dock||!dock.hidden;
  if(page==='party.html')show=show&&!solo&&visible($('entry'));
  if(switcher.hidden===show)switcher.hidden=!show;
- for(const a of switcher.children){const l=ru()?a.dataset.ru:a.dataset.en,t=a.querySelector('.cu-ps-label');if(t.textContent!==l)t.textContent=l}
+ for(const a of switcher.children){const l=ru()?a.dataset.ru:(window.CardLocales?CardLocales.t(a.dataset.en):a.dataset.en),t=a.querySelector('.cu-ps-label');if(t.textContent!==l)t.textContent=l}
 }
 
 // ---- Match setup as a bottom sheet on phones ----------------------------
@@ -69,7 +69,7 @@ function arenaTabs(){
 }
 
 // Elements with both data-en and data-ru show the text for the chosen language.
-function bilingual(){for(const e of doc.querySelectorAll('[data-en][data-ru]')){if(e.closest('.cu-play-switch'))continue;const t=ru()?e.dataset.ru:e.dataset.en;if(e.textContent!==t)e.textContent=t}}
+function bilingual(){for(const e of doc.querySelectorAll('[data-en][data-ru]')){if(e.closest('.cu-play-switch'))continue;const t=ru()?e.dataset.ru:(window.CardLocales?CardLocales.t(e.dataset.en):e.dataset.en);if(e.textContent!==t)e.textContent=t}}
 function init(){bilingual();window.addEventListener('app-language',bilingual);buildSwitcher();setupSheet();arenaTabs();
  const dock=$('cuBottomNav');const mo=new MutationObserver(refreshSwitcher);if(dock)mo.observe(dock,{attributes:true,attributeFilter:['hidden']});
  if(page==='party.html'){const e=$('entry');if(e)mo.observe(e,{attributes:true,attributeFilter:['hidden','style']})}

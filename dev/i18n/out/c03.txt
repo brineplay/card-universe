@@ -1,0 +1,2081 @@
+@ru
+666	Очки рейтинга сбрасываются до 1 000 первого числа каждого месяца. По окончании сезона вы получаете награду за итоговый ранг (сыграйте хотя бы одну рейтинговую дуэль). До конца: {0}
+667	Очки рейтинга сбрасываются до 1 000 первого числа каждого месяца. По окончании сезона вы получаете награду за итоговый ранг (сыграйте хотя бы одну рейтинговую дуэль). До конца: {0}{1}
+669	Очки рейтинга сбрасываются до 1 000 первого числа каждого месяца. По окончании сезона вы получаете награду за итоговый ранг (сыграйте хотя бы одну рейтинговую дуэль). До конца: {0}{1} · {2}
+670	Очки рейтинга сбрасываются до 1 000 первого числа каждого месяца. По окончании сезона вы получаете награду за итоговый ранг (сыграйте хотя бы одну рейтинговую дуэль). До конца: {0}{1} · {2}.
+671	рейтинговых побед
+672	Рейтинговые победы
+673	Реакция: {0}
+674	Записаться
+675	Удалить {0}
+676	Удалить {0} из друзей?
+677	Запрос отправлен
+678	Продолжайте с тем же аккаунтом на любом устройстве.
+679	Посмотрите завершённый стол.
+680	награда получена
+681	награда уже в пути:
+682	Награды за итоговый ранг
+683	Раунд {0}{1}
+684	Раунд окончен
+685	Напишите что-нибудь приятное…
+686	Поиск ·
+687	Поиск · {0}
+689	Поиск · {0} / {1}
+690	Поиск · {0} / {1} игроков
+691	Поиск…
+692	Сезон
+693	Сезон {0}
+694	СЕЗОН {0}
+695	Чемпион сезона
+696	Выбрать
+697	Выбрать {0}
+698	Выберите подсвеченную карту, чтобы увидеть её ходы.
+699	Полуфинал
+700	Полуфиналы
+701	Набор
+702	Набор {0}{1}
+703	Укажите имя в профиле, чтобы другие могли найти вас.
+704	Наборы: {0}
+706	Наборы: {0} – {1}
+707	Поделитесь ссылкой-приглашением или найдите игрока выше.
+708	Войдите с подтверждённой почтой или аккаунтом Google, чтобы играть онлайн.
+709	Войдите с подтверждённой почтой или аккаунтом Google, затем вернитесь сюда, чтобы принять приглашение в друзья.
+710	Серебро I
+711	Серебро II
+712	Серебро III
+713	Начать игру ·
+714	Начать игру · {0}
+715	Начать игру · {0} игроков
+716	Начинайте с девятки бубен. Стройте ряды от девяток вверх и вниз: на одно достоинство выше или ниже в той же масти. Пасуйте, если нечем ходить.
+717	Запуск…
+718	Старт
+719	Старт {0}
+720	Приглашение за стол отправлено. Ваш стол ждёт во вкладке «Играть».
+721	Ссылка на стол скопирована. Отправьте её друзьям.
+722	Забрать карты
+723	Десять столов
+724	Этот стол закрыт или код неверный.
+725	Этот стол закрыт.
+726	Этот стол закрытый или больше недоступен.
+727	Это ваше собственное приглашение. Отправьте его другу.
+728	Второй полуфинал ещё идёт. Загляните позже.
+729	фонд растёт с каждым игроком (по 150 монет, минимум 1 000)
+730	Стол закроется после часа без активности.
+731	Стол готов.
+732	Срок приглашения истёк. Попросите у друга новое.
+733	Ссылка-приглашение устарела или заменена. Попросите у друга новую.
+734	Пробная награда этого месяца получена.
+735	Сезон заканчивается
+736	Сезон заканчивается {0}
+737	Сезон заканчивается {0} по вашему времени. Очки рейтинга снова станут 1 000.
+738	Подкидной дурак
+739	большой палец вверх
+740	для игры
+741	чтобы начать игру.
+742	за ваш стол
+743	ТУРНИР
+744	Сетка турнира обновлена
+745	Турнир начался. Ваш первый матч откроется сам.
+746	Турниры сейчас недоступны.
+747	Переводной дурак
+748	Козырь: {0}
+749	Разблокировать
+750	Показать всех
+751	Смотреть
+752	Смотреть {0}
+753	Профиль игрока {0}
+754	Смотреть сетку
+755	Ждём, когда {0} начнёт игру.
+756	Ждём соперника
+757	Ждём игроков…
+758	Ждём следующего хода
+759	Ждём следующего соперника. Ваш матч откроется здесь сам.
+760	Хочет дружить с вами
+761	Наблюдение
+762	Наблюдение ·
+763	Наблюдение · {0}
+764	Наблюдение · {0}{1}
+765	Чемпион выходных
+766	Турнир выходного дня
+767	Победы в выходные
+768	к началу.
+769	Выиграйте 5 онлайн-матчей
+770	Выиграйте кубок на четверых
+771	Процент побед
+772	Действует до
+773	Действует до {0}
+774	Действует до {0}. Любой, у кого он есть, может добавить вас, поэтому делитесь им только со знакомыми.
+775	Напишите сообщение…
+776	Вы и
+777	Вы и {0}
+778	Вы и {0} уже друзья.
+779	Вы и {0} теперь друзья.
+780	Теперь вы друзья.
+781	Вы хозяин стола. Начинайте, когда все сядут.
+782	Вы наблюдаете. Карты в руках игроков скрыты.
+783	В прошлом сезоне вы не сыграли рейтинговую дуэль, поэтому награды нет.
+784	Вы заняли
+785	Вы заняли {0}
+786	Вы заняли {0} и выиграли
+787	Вы заняли {0} и выиграли {1}
+788	Вы заняли {0} и выиграли {1} монет.
+789	Вы заняли {0}. Монеты и предметы уже в вашем аккаунте.
+790	Вы проходите в следующий раунд
+791	Вы никого не заблокировали.
+792	Вы пригласили
+793	Вы пригласили {0}
+794	Вы пригласили {0} за свой стол
+795	Вы присоединились
+796	Вы присоединились: {0}
+797	Вы сели за стол игрока {0}. Игру начинает хозяин.
+798	Вы сели за стол. Игру начинает хозяин.
+799	Теперь вы
+800	Вы открыли ссылку на стол
+801	Вы записаны. Будьте на Арене в
+802	Вы записаны. Будьте на Арене в {0}
+803	Вы записаны. Будьте на Арене в {0} к началу.
+804	Здесь появятся ваши завершённые онлайн-матчи.
+805	Ваш код друга:
+806	Ваш код друга: {0}
+807	Ваш матч открывается…
+808	Ваш онлайн-матч
+809	Ваша награда: {0}
+810	Ваш стол
+811	Стол заполнен. Сначала добавьте место.
+812	Ваш стол открыт. Пригласите друзей ниже или поделитесь ссылкой.
+813	Ваше время вышло · завершить матч
+814	по вашему времени. Очки рейтинга снова станут 1 000.
+815	и {0}
+823	Рамми
+829	Алмаз
+830	Первые шаги
+831	Золото
+832	Платина
+833	Серебро
+836	Выйти
+838	Ждём {0}
+839	Войти
+841	{0} карт{1}
+844	игроков ·
+845	Колода: {0}
+846	{0|one:# карта|few:# карты|many:# карт|other:# карты}
+847	Card Universe
+852	{0} · {1|one:# карта|few:# карты|many:# карт|other:# карты}
+856	Ваш ход ·
+857	Ваш ход · {0}
+859	Матчи
+860	Смотреть
+861	Свой аватар
+863	Арена не смогла сохранить это действие. Попробуйте снова.
+865	Слишком большой запрос.
+866	Что-то пошло не так. Попробуйте снова.
+867	Облачное сохранение изменилось на другом устройстве.
+868	Эта ссылка уже использована или устарела.
+869	Слишком много запросов. Попробуйте через несколько минут.
+870	Слишком много поисков. Подождите минуту.
+871	Слишком много запросов статистики.
+872	Выберите реакцию.
+873	Не так быстро! Подождите немного перед следующей реакцией.
+874	Неверная комната чата.
+875	В чате нельзя делиться ссылками, почтой и соцсетями.
+876	Сообщение может быть не длиннее {0} символов.
+877	Реагировать могут только игроки за этим столом.
+878	В чате нельзя делиться номерами телефонов.
+879	Чат этого стола закрытый.
+880	Сначала напишите сообщение.
+881	Вы отправляете сообщения слишком быстро. Подождите немного.
+882	Выберите пароль минимум из {0} символов.
+883	Ссылка для сброса устарела или уже использована. Запросите новую.
+884	Ссылка для подтверждения устарела или уже использована. Отправьте новую из раздела «Аккаунт».
+885	Сегодня вы написали многим новым игрокам. Попробуйте завтра или напишите друзьям.
+886	Такая запись уже существует.
+887	Вход через Google недоступен. Попробуйте снова.
+888	У аккаунта может быть до {0} ключей доступа. Сначала удалите один.
+889	Ключи доступа на этом сервере не включены.
+890	Не удалось добавить этот ключ доступа. Попробуйте снова.
+891	Этот ключ доступа уже добавлен.
+892	Этот ключ доступа больше не привязан к аккаунту Card Universe. Войдите по почте.
+893	Запрос ключа доступа устарел. Попробуйте снова.
+894	Этот ключ доступа уже удалён.
+895	{0} новых столов
+896	🏆 {0}: +{1} монет
+897	🏆 {0}: +{1} монет{2}
+898	🪙 +{0} монет от
+899	🪙 +{0} монет от {1}
+903	новый стол
+904	игрок комнаты
+905	Предыдущая запись в облако не завершилась. Новая награда не отправлена. Переподключитесь и попробуйте снова.
+906	Запрос награды уже выполняется.
+907	Подключение к аккаунту занимает больше времени, чем обычно. Сохранённый вход не сброшен.
+@uk
+666	Очки рейтингу скидаються до 1 000 першого числа кожного місяця. Після сезону ви отримуєте нагороду за підсумковий ранг (зіграйте хоча б одну рейтингову дуель). До кінця: {0}
+667	Очки рейтингу скидаються до 1 000 першого числа кожного місяця. Після сезону ви отримуєте нагороду за підсумковий ранг (зіграйте хоча б одну рейтингову дуель). До кінця: {0}{1}
+669	Очки рейтингу скидаються до 1 000 першого числа кожного місяця. Після сезону ви отримуєте нагороду за підсумковий ранг (зіграйте хоча б одну рейтингову дуель). До кінця: {0}{1} · {2}
+670	Очки рейтингу скидаються до 1 000 першого числа кожного місяця. Після сезону ви отримуєте нагороду за підсумковий ранг (зіграйте хоча б одну рейтингову дуель). До кінця: {0}{1} · {2}.
+671	рейтингових перемог
+672	Рейтингові перемоги
+673	Реакція: {0}
+674	Записатися
+675	Видалити {0}
+676	Видалити {0} із друзів?
+677	Запит надіслано
+678	Продовжуйте з тим самим акаунтом на будь-якому пристрої.
+679	Перегляньте завершений стіл.
+680	нагороду отримано
+681	нагорода вже в дорозі:
+682	Нагороди за підсумковий ранг
+683	Раунд {0}{1}
+684	Раунд завершено
+685	Напишіть щось приємне…
+686	Пошук ·
+687	Пошук · {0}
+689	Пошук · {0} / {1}
+690	Пошук · {0} / {1} гравців
+691	Пошук…
+692	Сезон
+693	Сезон {0}
+694	СЕЗОН {0}
+695	Чемпіон сезону
+696	Вибрати
+697	Вибрати {0}
+698	Виберіть підсвічену карту, щоб побачити її ходи.
+699	Півфінал
+700	Півфінали
+701	Набір
+702	Набір {0}{1}
+703	Вкажіть ім’я в профілі, щоб інші могли вас знайти.
+704	Набори: {0}
+706	Набори: {0} – {1}
+707	Поділіться посиланням-запрошенням або знайдіть гравця вище.
+708	Увійдіть із підтвердженою поштою або акаунтом Google, щоб грати онлайн.
+709	Увійдіть із підтвердженою поштою або акаунтом Google, потім поверніться сюди, щоб прийняти запрошення в друзі.
+710	Срібло I
+711	Срібло II
+712	Срібло III
+713	Почати гру ·
+714	Почати гру · {0}
+715	Почати гру · {0} гравців
+716	Починайте з дев’ятки бубон. Будуйте ряди від дев’яток угору й униз: на один номінал вище чи нижче в тій самій масті. Пасуйте, якщо нічим ходити.
+717	Запуск…
+718	Старт
+719	Старт {0}
+720	Запрошення до столу надіслано. Ваш стіл чекає на вкладці «Грати».
+721	Посилання на стіл скопійовано. Надішліть його друзям.
+722	Забрати карти
+723	Десять столів
+724	Цей стіл закрито або код неправильний.
+725	Цей стіл закрито.
+726	Цей стіл закритий або більше недоступний.
+727	Це ваше власне запрошення. Надішліть його другові.
+728	Другий півфінал ще триває. Загляньте пізніше.
+729	фонд росте з кожним гравцем (по 150 монет, щонайменше 1 000)
+730	Стіл закриється після години без активності.
+731	Стіл готовий.
+732	Термін запрошення минув. Попросіть у друга нове.
+733	Посилання-запрошення застаріло або замінене. Попросіть у друга нове.
+734	Пробну нагороду цього місяця отримано.
+735	Сезон закінчується
+736	Сезон закінчується {0}
+737	Сезон закінчується {0} за вашим часом. Очки рейтингу знову стануть 1 000.
+738	Підкидний дурень
+739	великий палець угору
+740	для гри
+741	щоб почати гру.
+742	до вашого столу
+743	ТУРНІР
+744	Сітку турніру оновлено
+745	Турнір почався. Ваш перший матч відкриється сам.
+746	Турніри зараз недоступні.
+747	Перевідний дурень
+748	Козир: {0}
+749	Розблокувати
+750	Показати всіх
+751	Дивитися
+752	Дивитися {0}
+753	Профіль гравця {0}
+754	Дивитися сітку
+755	Чекаємо, доки {0} почне гру.
+756	Чекаємо на суперника
+757	Чекаємо на гравців…
+758	Чекаємо наступного ходу
+759	Чекаємо наступного суперника. Ваш матч відкриється тут сам.
+760	Хоче дружити з вами
+761	Перегляд
+762	Перегляд ·
+763	Перегляд · {0}
+764	Перегляд · {0}{1}
+765	Чемпіон вихідних
+766	Турнір вихідного дня
+767	Перемоги у вихідні
+768	до початку.
+769	Виграйте 5 онлайн-матчів
+770	Виграйте кубок на чотирьох
+771	Відсоток перемог
+772	Діє до
+773	Діє до {0}
+774	Діє до {0}. Будь-хто, у кого він є, може вас додати, тож діліться ним лише зі знайомими.
+775	Напишіть повідомлення…
+776	Ви і
+777	Ви і {0}
+778	Ви і {0} вже друзі.
+779	Ви і {0} тепер друзі.
+780	Тепер ви друзі.
+781	Ви господар столу. Починайте, коли всі сядуть.
+782	Ви спостерігаєте. Карти в руках гравців приховані.
+783	Минулого сезону ви не зіграли рейтингову дуель, тож нагороди немає.
+784	Ви посіли
+785	Ви посіли {0}
+786	Ви посіли {0} і виграли
+787	Ви посіли {0} і виграли {1}
+788	Ви посіли {0} і виграли {1} монет.
+789	Ви посіли {0}. Монети й предмети вже у вашому акаунті.
+790	Ви проходите в наступний раунд
+791	Ви нікого не заблокували.
+792	Ви запросили
+793	Ви запросили {0}
+794	Ви запросили {0} до свого столу
+795	Ви приєдналися
+796	Ви приєдналися: {0}
+797	Ви сіли за стіл гравця {0}. Гру починає господар.
+798	Ви сіли за стіл. Гру починає господар.
+799	Тепер ви
+800	Ви відкрили посилання на стіл
+801	Ви записані. Будьте на Арені о
+802	Ви записані. Будьте на Арені о {0}
+803	Ви записані. Будьте на Арені о {0} до початку.
+804	Тут з’являться ваші завершені онлайн-матчі.
+805	Ваш код друга:
+806	Ваш код друга: {0}
+807	Ваш матч відкривається…
+808	Ваш онлайн-матч
+809	Ваша нагорода: {0}
+810	Ваш стіл
+811	Стіл заповнений. Спершу додайте місце.
+812	Ваш стіл відкритий. Запросіть друзів нижче або поділіться посиланням.
+813	Ваш час вийшов · завершити матч
+814	за вашим часом. Очки рейтингу знову стануть 1 000.
+815	і {0}
+816	Гравець
+817	Вибрати
+818	Вибрано
+819	Атака
+820	Шалені вісімки
+821	Дев’ятка
+822	Риболовля
+823	Ремі
+824	Класичний UNO
+825	Скинути
+826	Пас
+827	Ви
+829	Діамант
+830	Перші кроки
+831	Золото
+832	Платина
+833	Срібло
+834	Раунд
+835	Перевести
+836	Вийти
+837	Нічиї
+838	Чекаємо {0}
+839	Увійти
+840	Чекаємо
+841	{0} карт{1}
+842	Взяти карту
+843	Завершено
+844	гравців ·
+845	Колода: {0}
+846	{0|one:# карта|few:# карти|many:# карт|other:# карти}
+847	Card Universe
+848	Господар
+849	Повідомлення
+850	Надіслати
+851	(ви)
+852	{0} · {1|one:# карта|few:# карти|many:# карт|other:# карти}
+853	Приховати
+854	Вільне місце
+855	Раунд завершено
+856	Ваш хід ·
+857	Ваш хід · {0}
+858	Перемоги
+859	Матчі
+860	Дивитися
+861	Власний аватар
+863	Арена не змогла зберегти цю дію. Спробуйте знову.
+865	Завеликий запит.
+866	Щось пішло не так. Спробуйте знову.
+867	Хмарне збереження змінилося на іншому пристрої.
+868	Це посилання вже використане або застаріле.
+869	Забагато запитів. Спробуйте за кілька хвилин.
+870	Забагато пошуків. Зачекайте хвилину.
+871	Забагато запитів статистики.
+872	Оберіть реакцію.
+873	Не так швидко! Зачекайте трохи перед наступною реакцією.
+874	Неправильна кімната чату.
+875	У чаті не можна ділитися посиланнями, поштою й соцмережами.
+876	Повідомлення може мати щонайбільше {0} символів.
+877	Реагувати можуть лише гравці за цим столом.
+878	У чаті не можна ділитися номерами телефонів.
+879	Чат цього столу закритий.
+880	Спершу напишіть повідомлення.
+881	Ви надсилаєте повідомлення надто швидко. Зачекайте трохи.
+882	Оберіть пароль щонайменше з {0} символів.
+883	Посилання для скидання застаріло або вже використане. Запросіть нове.
+884	Посилання для підтвердження застаріло або вже використане. Надішліть нове з розділу «Акаунт».
+885	Сьогодні ви написали багатьом новим гравцям. Спробуйте завтра або напишіть друзям.
+886	Такий запис уже існує.
+887	Вхід через Google недоступний. Спробуйте знову.
+888	В акаунта може бути до {0} ключів доступу. Спершу видаліть один.
+889	Ключі доступу на цьому сервері не ввімкнено.
+890	Не вдалося додати цей ключ доступу. Спробуйте знову.
+891	Цей ключ доступу вже додано.
+892	Цей ключ доступу більше не прив’язаний до акаунта Card Universe. Увійдіть через пошту.
+893	Запит ключа доступу застарів. Спробуйте знову.
+894	Цей ключ доступу вже видалено.
+895	{0} нових столів
+896	🏆 {0}: +{1} монет
+897	🏆 {0}: +{1} монет{2}
+898	🪙 +{0} монет від
+899	🪙 +{0} монет від {1}
+903	новий стіл
+904	гравець кімнати
+905	Попередній запис у хмару не завершився. Нову нагороду не надіслано. Перепідключіться й спробуйте знову.
+906	Запит нагороди вже виконується.
+907	Підключення до акаунта триває довше, ніж зазвичай. Збережений вхід не скинуто.
+@es
+666	Los puntos de rango vuelven a 1.000 el día 1 de cada mes. Al terminar la temporada recibes un premio según tu rango final (juega al menos un duelo clasificatorio). Termina en {0}
+667	Los puntos de rango vuelven a 1.000 el día 1 de cada mes. Al terminar la temporada recibes un premio según tu rango final (juega al menos un duelo clasificatorio). Termina en {0}{1}
+669	Los puntos de rango vuelven a 1.000 el día 1 de cada mes. Al terminar la temporada recibes un premio según tu rango final (juega al menos un duelo clasificatorio). Termina en {0}{1} · {2}
+670	Los puntos de rango vuelven a 1.000 el día 1 de cada mes. Al terminar la temporada recibes un premio según tu rango final (juega al menos un duelo clasificatorio). Termina en {0}{1} · {2}.
+671	victorias clasificatorias
+672	Victorias clasificatorias
+673	Reaccionar: {0}
+674	Inscribirse
+675	Eliminar a {0}
+676	¿Eliminar a {0} de tus amigos?
+677	Solicitud enviada
+678	Continúa con la misma cuenta en cualquier dispositivo.
+679	Revisa tu mesa terminada.
+680	premio reclamado
+681	premio en camino:
+682	Premios según el rango final
+683	Ronda {0}{1}
+684	Ronda terminada
+685	Di algo bonito…
+686	Buscando ·
+687	Buscando · {0}
+689	Buscando · {0} / {1}
+690	Buscando · {0} / {1} jugadores
+691	Buscando…
+692	Temporada
+693	Temporada {0}
+694	TEMPORADA {0}
+695	Campeón de temporada
+696	Elegir
+697	Elegir {0}
+698	Elige una carta resaltada para ver sus jugadas.
+699	Semifinal
+700	Semifinales
+701	Grupo
+702	Grupo {0}{1}
+703	Pon un nombre de perfil para que otros puedan encontrarte.
+704	Grupos: {0}
+706	Grupos: {0} – {1}
+707	Comparte tu enlace de invitación o busca un jugador arriba.
+708	Inicia sesión con un correo verificado o una cuenta de Google para jugar en línea.
+709	Inicia sesión con un correo verificado o una cuenta de Google y vuelve aquí para aceptar la invitación de amistad.
+710	Plata I
+711	Plata II
+712	Plata III
+713	Empezar partida ·
+714	Empezar partida · {0}
+715	Empezar partida · {0} jugadores
+716	Empieza con el nueve de diamantes. Forma filas a partir de los nueves, un valor más alto o más bajo del mismo palo. Pasa si no puedes jugar.
+717	Empezando…
+718	Empieza
+719	Empieza {0}
+720	Invitación a la mesa enviada. Tu mesa te espera en Jugar.
+721	Enlace de la mesa copiado. Envíalo a tus amigos.
+722	Llevarse el montón
+723	Diez mesas
+724	Esa mesa se cerró o el código es incorrecto.
+725	Esa mesa se cerró.
+726	Esa mesa es privada o ya no está disponible.
+727	Esa es tu propia invitación. Envíasela a un amigo.
+728	La otra semifinal sigue en curso. Vuelve a mirar más tarde.
+729	el bote crece con cada jugador (150 monedas cada uno, mínimo 1.000)
+730	La mesa se cierra tras una hora sin actividad.
+731	La mesa está lista.
+732	Esta invitación caducó. Pide una nueva a tu amigo.
+733	Este enlace de invitación caducó o fue sustituido. Pide uno nuevo a tu amigo.
+734	El premio de prueba de este mes ya está reclamado.
+735	Esta temporada termina
+736	Esta temporada termina {0}
+737	Esta temporada termina {0} en tu hora. Los puntos de rango vuelven a 1.000.
+738	Durak de añadir
+739	pulgar arriba
+740	para jugar
+741	para empezar la partida.
+742	a tu mesa
+743	TORNEO
+744	Cuadro del torneo actualizado
+745	El torneo empezó. Tu primera partida se abre sola.
+746	Los torneos no están disponibles ahora.
+747	Durak de transferir
+748	Triunfo: {0}
+749	Desbloquear
+750	Mostrar a todos
+751	Ver
+752	Ver {0}
+753	Ver el perfil de {0}
+754	Ver el cuadro
+755	Esperando a que {0} empiece la partida.
+756	Esperando rival
+757	Esperando jugadores…
+758	Esperando la siguiente jugada
+759	Esperando a tu próximo rival. Tu partida se abre aquí sola.
+760	Quiere ser tu amigo
+761	Mirando
+762	Mirando ·
+763	Mirando · {0}
+764	Mirando · {0}{1}
+765	Campeón del fin de semana
+766	Torneo de fin de semana
+767	Victorias de fin de semana
+768	cuando empiece.
+769	Gana 5 partidas en línea
+770	Gana una copa de cuatro
+771	Porcentaje de victorias
+772	Válido hasta
+773	Válido hasta {0}
+774	Válido hasta {0}. Cualquiera que lo tenga puede añadirte, así que compártelo solo con gente que conozcas.
+775	Escribe un mensaje…
+776	Tú y
+777	Tú y {0}
+778	Tú y {0} ya sois amigos.
+779	Tú y {0} ahora sois amigos.
+780	Ahora sois amigos.
+781	Eres el anfitrión. Empieza cuando todos estén sentados.
+782	Estás mirando. Las cartas de los jugadores siguen ocultas.
+783	No jugaste ningún duelo clasificatorio la temporada pasada, así que no hay premio que reclamar.
+784	Terminaste
+785	Terminaste {0}
+786	Terminaste {0} y ganaste
+787	Terminaste {0} y ganaste {1}
+788	Terminaste {0} y ganaste {1} monedas.
+789	Terminaste {0}. Las monedas y objetos ya están en tu cuenta.
+790	Pasas a la siguiente ronda
+791	No has bloqueado a nadie.
+792	Invitaste a
+793	Invitaste a {0}
+794	Invitaste a {0} a tu mesa
+795	Te uniste
+796	Te uniste a {0}
+797	Te uniste a la mesa de {0}. El anfitrión empieza la partida.
+798	Te uniste a la mesa. El anfitrión empieza la partida.
+799	Ahora tú
+800	Abriste un enlace de mesa
+801	Estás inscrito. Estate en la Arena a las
+802	Estás inscrito. Estate en la Arena a las {0}
+803	Estás inscrito. Estate en la Arena a las {0} cuando empiece.
+804	Aquí aparecerán tus partidas en línea terminadas.
+805	Tu código de amigo:
+806	Tu código de amigo: {0}
+807	Abriendo tu partida…
+808	Tu partida en línea
+809	Tu premio: {0}
+810	Tu mesa
+811	Tu mesa está llena. Añade un asiento primero.
+812	Tu mesa está abierta. Invita a amigos abajo o comparte el enlace.
+813	Se te acabó el tiempo · terminar la partida
+814	en tu hora. Los puntos de rango vuelven a 1.000.
+815	y {0}
+816	Jugador
+817	Equipar
+818	Equipado
+819	Atacar
+820	Ochos locos
+821	Nueve
+822	Pesca
+823	Rummy
+824	UNO clásico
+825	Descartar
+826	Pasar
+827	Tú
+829	Diamante
+830	Primeros pasos
+831	Oro
+832	Platino
+833	Plata
+834	Ronda
+835	Transferir
+836	Salir
+837	Empates
+838	Esperando a {0}
+839	Entrar
+840	Esperando a
+841	{0} cartas{1}
+842	Robar carta
+843	Terminado
+844	jugadores ·
+845	Mazo: {0}
+846	{0|one:# carta|other:# cartas}
+847	Card Universe
+848	Anfitrión
+849	Mensaje
+850	Enviar
+851	(tú)
+852	{0} · {1|one:# carta|other:# cartas}
+853	Silenciar
+854	Asiento libre
+855	Ronda completa
+856	Tu turno ·
+857	Tu turno · {0}
+858	Victorias
+859	Partidas
+860	Mirar
+861	Avatar personalizado
+863	La Arena no pudo guardar esta acción. Inténtalo de nuevo.
+865	La solicitud es demasiado grande.
+866	Algo salió mal. Inténtalo de nuevo.
+867	El guardado en la nube cambió en otro dispositivo.
+868	Este enlace ya se usó o caducó.
+869	Demasiadas solicitudes. Inténtalo en unos minutos.
+870	Demasiadas búsquedas. Espera un minuto.
+871	Demasiadas solicitudes de estadísticas.
+872	Elige una reacción.
+873	¡Tranquilo! Espera un momento antes de reaccionar otra vez.
+874	Sala de chat no válida.
+875	No se pueden compartir enlaces, correos ni redes sociales en el chat.
+876	Los mensajes pueden tener hasta {0} caracteres.
+877	Solo los jugadores de esta mesa pueden reaccionar.
+878	No se pueden compartir números de teléfono en el chat.
+879	El chat de esta mesa es privado.
+880	Escribe un mensaje primero.
+881	Estás enviando mensajes demasiado rápido. Espera un momento.
+882	Elige una contraseña de al menos {0} caracteres.
+883	Este enlace para restablecer caducó o ya se usó. Pide uno nuevo.
+884	Este enlace de verificación caducó o ya se usó. Envía uno nuevo desde Cuenta.
+885	Hoy has escrito a muchos jugadores nuevos. Inténtalo mañana o escribe a tus amigos.
+886	Este registro ya existe.
+887	El inicio de sesión con Google no está disponible. Inténtalo de nuevo.
+888	Una cuenta puede tener hasta {0} llaves de acceso. Elimina una primero.
+889	Las llaves de acceso no están activas en este servidor.
+890	No se pudo añadir esta llave de acceso. Inténtalo de nuevo.
+891	Esta llave de acceso ya está añadida.
+892	Esta llave de acceso ya no está vinculada a una cuenta de Card Universe. Entra con tu correo.
+893	La solicitud de llave de acceso caducó. Inténtalo de nuevo.
+894	Esta llave de acceso ya se eliminó.
+895	{0} mesas nuevas
+896	🏆 {0}: +{1} monedas
+897	🏆 {0}: +{1} monedas{2}
+898	🪙 +{0} monedas de
+899	🪙 +{0} monedas de {1}
+903	una mesa nueva
+904	un jugador de la sala
+905	Una escritura anterior en la nube no terminó. No se envió ningún premio nuevo. Vuelve a conectarte e inténtalo de nuevo.
+906	Ya hay una solicitud de premio en curso.
+907	La conexión con la cuenta está tardando más de lo normal. Tu sesión guardada no se ha borrado.
+@pt
+666	Os pontos de ranking voltam a 1.000 no dia 1º de cada mês. Quando a temporada termina, você ganha uma recompensa pelo nível final (jogue pelo menos um duelo ranqueado). Termina em {0}
+667	Os pontos de ranking voltam a 1.000 no dia 1º de cada mês. Quando a temporada termina, você ganha uma recompensa pelo nível final (jogue pelo menos um duelo ranqueado). Termina em {0}{1}
+669	Os pontos de ranking voltam a 1.000 no dia 1º de cada mês. Quando a temporada termina, você ganha uma recompensa pelo nível final (jogue pelo menos um duelo ranqueado). Termina em {0}{1} · {2}
+670	Os pontos de ranking voltam a 1.000 no dia 1º de cada mês. Quando a temporada termina, você ganha uma recompensa pelo nível final (jogue pelo menos um duelo ranqueado). Termina em {0}{1} · {2}.
+671	vitórias ranqueadas
+672	Vitórias ranqueadas
+673	Reagir: {0}
+674	Inscrever-se
+675	Remover {0}
+676	Remover {0} dos seus amigos?
+677	Pedido enviado
+678	Continue com a mesma conta em qualquer aparelho.
+679	Veja sua mesa concluída.
+680	recompensa resgatada
+681	recompensa a caminho:
+682	Recompensas pelo nível final
+683	Rodada {0}{1}
+684	Rodada encerrada
+685	Diga algo legal…
+686	Procurando ·
+687	Procurando · {0}
+689	Procurando · {0} / {1}
+690	Procurando · {0} / {1} jogadores
+691	Procurando…
+692	Temporada
+693	Temporada {0}
+694	TEMPORADA {0}
+695	Campeão da temporada
+696	Selecionar
+697	Selecionar {0}
+698	Selecione uma carta destacada para ver as jogadas dela.
+699	Semifinal
+700	Semifinais
+701	Jogo
+702	Jogo {0}{1}
+703	Defina um nome de perfil para que os outros encontrem você.
+704	Jogos: {0}
+706	Jogos: {0} – {1}
+707	Compartilhe seu link de convite ou busque um jogador acima.
+708	Entre com um e-mail confirmado ou conta Google para jogar online.
+709	Entre com um e-mail confirmado ou conta Google e volte aqui para aceitar o convite de amizade.
+710	Prata I
+711	Prata II
+712	Prata III
+713	Começar jogo ·
+714	Começar jogo · {0}
+715	Começar jogo · {0} jogadores
+716	Comece com o nove de ouros. Monte fileiras a partir dos noves, um valor acima ou abaixo no mesmo naipe. Passe se não puder jogar.
+717	Começando…
+718	Começa
+719	Começa {0}
+720	Convite para a mesa enviado. Sua mesa está esperando em Jogar.
+721	Link da mesa copiado. Envie para seus amigos.
+722	Pegar a pilha
+723	Dez mesas
+724	Essa mesa foi fechada ou o código está errado.
+725	Essa mesa foi fechada.
+726	Essa mesa é privada ou não está mais disponível.
+727	Esse é o seu próprio convite. Envie para um amigo.
+728	A outra semifinal ainda está em andamento. Confira mais tarde.
+729	o prêmio cresce com cada jogador (150 moedas cada, no mínimo 1.000)
+730	A mesa fecha após uma hora sem atividade.
+731	A mesa está pronta.
+732	Este convite expirou. Peça um novo ao seu amigo.
+733	Este link de convite expirou ou foi substituído. Peça um novo ao seu amigo.
+734	A recompensa de prévia deste mês já foi resgatada.
+735	Esta temporada termina
+736	Esta temporada termina {0}
+737	Esta temporada termina {0} no seu horário. Os pontos de ranking voltam a 1.000.
+738	Durak de adicionar
+739	joinha
+740	para jogar
+741	para começar o jogo.
+742	para sua mesa
+743	TORNEIO
+744	Chave do torneio atualizada
+745	O torneio começou. Sua primeira partida abre sozinha.
+746	Os torneios estão indisponíveis agora.
+747	Durak de transferir
+748	Trunfo: {0}
+749	Desbloquear
+750	Mostrar todos
+751	Ver
+752	Ver {0}
+753	Ver o perfil de {0}
+754	Ver chave
+755	Esperando {0} começar o jogo.
+756	Esperando adversário
+757	Esperando jogadores…
+758	Esperando a próxima jogada
+759	Esperando seu próximo adversário. Sua partida abre aqui sozinha.
+760	Quer ser seu amigo
+761	Assistindo
+762	Assistindo ·
+763	Assistindo · {0}
+764	Assistindo · {0}{1}
+765	Campeão do fim de semana
+766	Torneio de fim de semana
+767	Vitórias de fim de semana
+768	quando começar.
+769	Vença 5 partidas online
+770	Vença uma copa de quatro
+771	Taxa de vitórias
+772	Vale até
+773	Vale até {0}
+774	Vale até {0}. Qualquer pessoa com ele pode adicionar você, então compartilhe só com quem você conhece.
+775	Escreva uma mensagem…
+776	Você e
+777	Você e {0}
+778	Você e {0} já são amigos.
+779	Você e {0} agora são amigos.
+780	Agora vocês são amigos.
+781	Você é o anfitrião. Comece quando todos estiverem sentados.
+782	Você está assistindo. As cartas nas mãos dos jogadores ficam ocultas.
+783	Você não jogou um duelo ranqueado na temporada passada, então não há recompensa para resgatar.
+784	Você terminou
+785	Você terminou {0}
+786	Você terminou {0} e ganhou
+787	Você terminou {0} e ganhou {1}
+788	Você terminou {0} e ganhou {1} moedas.
+789	Você terminou {0}. Moedas e itens já estão na sua conta.
+790	Você passa para a próxima rodada
+791	Você não bloqueou ninguém.
+792	Você convidou
+793	Você convidou {0}
+794	Você convidou {0} para sua mesa
+795	Você entrou
+796	Você entrou em {0}
+797	Você entrou na mesa de {0}. O anfitrião começa o jogo.
+798	Você entrou na mesa. O anfitrião começa o jogo.
+799	Agora você
+800	Você abriu um link de mesa
+801	Você está inscrito. Esteja na Arena às
+802	Você está inscrito. Esteja na Arena às {0}
+803	Você está inscrito. Esteja na Arena às {0} quando começar.
+804	Suas partidas online concluídas aparecerão aqui.
+805	Seu código de amigo:
+806	Seu código de amigo: {0}
+807	Abrindo sua partida…
+808	Sua partida online
+809	Sua recompensa: {0}
+810	Sua mesa
+811	Sua mesa está cheia. Adicione um lugar primeiro.
+812	Sua mesa está aberta. Convide amigos abaixo ou compartilhe o link.
+813	Seu tempo acabou · encerrar a partida
+814	no seu horário. Os pontos de ranking voltam a 1.000.
+815	e {0}
+816	Jogador
+817	Equipar
+818	Equipado
+819	Atacar
+820	Oitos malucos
+821	Nove
+822	Vai pescar
+823	Rummy
+824	UNO clássico
+825	Descartar
+826	Passar
+827	Você
+829	Diamante
+830	Primeiros passos
+831	Ouro
+832	Platina
+833	Prata
+834	Rodada
+835	Transferir
+836	Sair
+837	Empates
+838	Esperando {0}
+839	Entrar
+840	Esperando
+841	{0} cartas{1}
+842	Comprar carta
+843	Concluído
+844	jogadores ·
+845	Monte: {0}
+846	{0|one:# carta|other:# cartas}
+847	Card Universe
+848	Anfitrião
+849	Mensagem
+850	Enviar
+851	(você)
+852	{0} · {1|one:# carta|other:# cartas}
+853	Silenciar
+854	Lugar livre
+855	Rodada completa
+856	Sua vez ·
+857	Sua vez · {0}
+858	Vitórias
+859	Partidas
+860	Assistir
+861	Avatar personalizado
+863	A Arena não conseguiu salvar esta ação. Tente de novo.
+865	O pedido é grande demais.
+866	Algo deu errado. Tente de novo.
+867	O salvamento na nuvem mudou em outro aparelho.
+868	Este link já foi usado ou expirou.
+869	Pedidos demais. Tente de novo em alguns minutos.
+870	Buscas demais. Espere um minuto.
+871	Pedidos de estatísticas demais.
+872	Escolha uma reação.
+873	Calma! Espere um pouco antes de reagir de novo.
+874	Sala de chat inválida.
+875	Não é possível compartilhar links, e-mails e redes sociais no chat.
+876	As mensagens podem ter até {0} caracteres.
+877	Só os jogadores desta mesa podem reagir.
+878	Não é possível compartilhar números de telefone no chat.
+879	O chat desta mesa é privado.
+880	Escreva uma mensagem primeiro.
+881	Você está enviando mensagens rápido demais. Espere um pouco.
+882	Escolha uma senha com pelo menos {0} caracteres.
+883	Este link de redefinição expirou ou já foi usado. Peça um novo.
+884	Este link de confirmação expirou ou já foi usado. Envie um novo em Conta.
+885	Você enviou mensagens para muitos jogadores novos hoje. Tente amanhã ou fale com seus amigos.
+886	Este registro já existe.
+887	O login com Google está indisponível. Tente de novo.
+888	Uma conta pode ter até {0} chaves de acesso. Remova uma primeiro.
+889	As chaves de acesso não estão ativas neste servidor.
+890	Não foi possível adicionar esta chave de acesso. Tente de novo.
+891	Esta chave de acesso já foi adicionada.
+892	Esta chave de acesso não está mais ligada a uma conta do Card Universe. Entre com seu e-mail.
+893	O pedido de chave de acesso expirou. Tente de novo.
+894	Esta chave de acesso já foi removida.
+895	{0} mesas novas
+896	🏆 {0}: +{1} moedas
+897	🏆 {0}: +{1} moedas{2}
+898	🪙 +{0} moedas de
+899	🪙 +{0} moedas de {1}
+903	uma mesa nova
+904	um jogador da sala
+905	Uma gravação anterior na nuvem não terminou. Nenhuma recompensa nova foi enviada. Reconecte e tente de novo.
+906	Já há um pedido de recompensa em andamento.
+907	A conexão com a conta está demorando mais que o normal. Seu login salvo não foi apagado.
+@fr
+666	Les points de rang repartent à 1 000 le 1er de chaque mois. À la fin de la saison, vous recevez une récompense selon votre rang final (jouez au moins un duel classé). Fin dans {0}
+667	Les points de rang repartent à 1 000 le 1er de chaque mois. À la fin de la saison, vous recevez une récompense selon votre rang final (jouez au moins un duel classé). Fin dans {0}{1}
+669	Les points de rang repartent à 1 000 le 1er de chaque mois. À la fin de la saison, vous recevez une récompense selon votre rang final (jouez au moins un duel classé). Fin dans {0}{1} · {2}
+670	Les points de rang repartent à 1 000 le 1er de chaque mois. À la fin de la saison, vous recevez une récompense selon votre rang final (jouez au moins un duel classé). Fin dans {0}{1} · {2}.
+671	victoires classées
+672	Victoires classées
+673	Réagir : {0}
+674	S’inscrire
+675	Retirer {0}
+676	Retirer {0} de vos amis ?
+677	Demande envoyée
+678	Reprenez avec le même compte sur n’importe quel appareil.
+679	Revoir votre table terminée.
+680	récompense réclamée
+681	récompense en route :
+682	Récompenses selon le rang final
+683	Manche {0}{1}
+684	Manche terminée
+685	Dites quelque chose de sympa…
+686	Recherche ·
+687	Recherche · {0}
+689	Recherche · {0} / {1}
+690	Recherche · {0} / {1} joueurs
+691	Recherche…
+692	Saison
+693	Saison {0}
+694	SAISON {0}
+695	Champion de la saison
+696	Choisir
+697	Choisir {0}
+698	Choisissez une carte en surbrillance pour voir ses coups.
+699	Demi-finale
+700	Demi-finales
+701	Famille
+702	Famille {0}{1}
+703	Choisissez un nom de profil pour qu’on puisse vous trouver.
+704	Familles : {0}
+706	Familles : {0} – {1}
+707	Partagez votre lien d’invitation ou cherchez un joueur ci-dessus.
+708	Connectez-vous avec un e-mail vérifié ou un compte Google pour jouer en ligne.
+709	Connectez-vous avec un e-mail vérifié ou un compte Google, puis revenez ici pour accepter l’invitation d’ami.
+710	Argent I
+711	Argent II
+712	Argent III
+713	Lancer la partie ·
+714	Lancer la partie · {0}
+715	Lancer la partie · {0} joueurs
+716	Commencez par le neuf de carreau. Construisez des rangées à partir des neuf, une valeur au-dessus ou en dessous dans la même couleur. Passez si vous ne pouvez pas jouer.
+717	Démarrage…
+718	Début
+719	Début {0}
+720	Invitation à la table envoyée. Votre table vous attend dans Jouer.
+721	Lien de la table copié. Envoyez-le à vos amis.
+722	Ramasser
+723	Dix tables
+724	Cette table est fermée ou le code est incorrect.
+725	Cette table est fermée.
+726	Cette table est privée ou n’est plus disponible.
+727	C’est votre propre invitation. Envoyez-la à un ami.
+728	L’autre demi-finale est encore en cours. Revenez plus tard.
+729	la cagnotte grandit avec chaque joueur (150 pièces chacun, au moins 1 000)
+730	La table se ferme après une heure sans activité.
+731	La table est prête.
+732	Cette invitation a expiré. Demandez-en une nouvelle à votre ami.
+733	Ce lien d’invitation a expiré ou a été remplacé. Demandez-en un nouveau à votre ami.
+734	La récompense d’aperçu de ce mois est réclamée.
+735	Cette saison se termine
+736	Cette saison se termine {0}
+737	Cette saison se termine {0}, heure locale. Les points de rang repartent à 1 000.
+738	Durak classique
+739	pouce levé
+740	pour jouer
+741	pour lancer la partie.
+742	à votre table
+743	TOURNOI
+744	Tableau du tournoi mis à jour
+745	Le tournoi a commencé. Votre premier match s’ouvre tout seul.
+746	Les tournois sont indisponibles pour le moment.
+747	Durak à transfert
+748	Atout : {0}
+749	Débloquer
+750	Tout réafficher
+751	Voir
+752	Voir {0}
+753	Voir le profil de {0}
+754	Voir le tableau
+755	En attente que {0} lance la partie.
+756	En attente d’un adversaire
+757	En attente de joueurs…
+758	En attente du prochain coup
+759	En attente de votre prochain adversaire. Votre match s’ouvre ici tout seul.
+760	Veut être votre ami
+761	Spectateur
+762	Spectateur ·
+763	Spectateur · {0}
+764	Spectateur · {0}{1}
+765	Champion du week-end
+766	Tournoi du week-end
+767	Victoires du week-end
+768	au début.
+769	Gagnez 5 matchs en ligne
+770	Gagnez une coupe à quatre
+771	Taux de victoire
+772	Valable jusqu’au
+773	Valable jusqu’au {0}
+774	Valable jusqu’au {0}. Toute personne qui l’a peut vous ajouter, ne le partagez qu’avec des gens que vous connaissez.
+775	Écrivez un message…
+776	Vous et
+777	Vous et {0}
+778	Vous et {0} êtes déjà amis.
+779	Vous et {0} êtes maintenant amis.
+780	Vous êtes maintenant amis.
+781	Vous êtes l’hôte. Lancez quand tout le monde est assis.
+782	Vous regardez. Les cartes en main des joueurs restent cachées.
+783	Vous n’avez pas joué de duel classé la saison dernière, il n’y a donc pas de récompense.
+784	Vous avez fini
+785	Vous avez fini {0}
+786	Vous avez fini {0} et gagné
+787	Vous avez fini {0} et gagné {1}
+788	Vous avez fini {0} et gagné {1} pièces.
+789	Vous avez fini {0}. Les pièces et objets sont dans votre compte.
+790	Vous passez au tour suivant
+791	Vous n’avez bloqué personne.
+792	Vous avez invité
+793	Vous avez invité {0}
+794	Vous avez invité {0} à votre table
+795	Vous avez rejoint
+796	Vous avez rejoint {0}
+797	Vous avez rejoint la table de {0}. L’hôte lance la partie.
+798	Vous avez rejoint la table. L’hôte lance la partie.
+799	Maintenant, vous
+800	Vous avez ouvert un lien de table
+801	Vous êtes inscrit. Soyez dans l’Arène à
+802	Vous êtes inscrit. Soyez dans l’Arène à {0}
+803	Vous êtes inscrit. Soyez dans l’Arène à {0} au début.
+804	Vos matchs en ligne terminés apparaîtront ici.
+805	Votre code ami :
+806	Votre code ami : {0}
+807	Ouverture de votre match…
+808	Votre match en ligne
+809	Votre récompense : {0}
+810	Votre table
+811	Votre table est pleine. Ajoutez d’abord une place.
+812	Votre table est ouverte. Invitez des amis ci-dessous ou partagez le lien.
+813	Votre temps est écoulé · terminer le match
+814	heure locale. Les points de rang repartent à 1 000.
+815	et {0}
+816	Joueur
+817	Équiper
+818	Équipé
+819	Attaquer
+820	Huit américain
+821	Neuf
+822	Pêche
+823	Rami
+824	UNO classique
+825	Défausser
+826	Passer
+827	Vous
+829	Diamant
+830	Premiers pas
+831	Or
+832	Platine
+833	Argent
+834	Manche
+835	Transférer
+836	Quitter
+837	Égalités
+838	En attente de {0}
+839	Entrer
+840	En attente de
+841	{0} cartes{1}
+842	Piocher
+843	Terminé
+844	joueurs ·
+845	Pioche : {0}
+846	{0|one:# carte|other:# cartes}
+847	Card Universe
+848	Hôte
+849	Message
+850	Envoyer
+851	(vous)
+852	{0} · {1|one:# carte|other:# cartes}
+853	Masquer
+854	Place libre
+855	Manche terminée
+856	Votre tour ·
+857	Votre tour · {0}
+858	Victoires
+859	Matchs
+860	Regarder
+861	Avatar personnalisé
+863	L’Arène n’a pas pu enregistrer cette action. Réessayez.
+865	Requête trop volumineuse.
+866	Un problème est survenu. Réessayez.
+867	La sauvegarde cloud a changé sur un autre appareil.
+868	Ce lien a déjà été utilisé ou a expiré.
+869	Trop de requêtes. Réessayez dans quelques minutes.
+870	Trop de recherches. Attendez une minute.
+871	Trop de requêtes de statistiques.
+872	Choisissez une réaction.
+873	Doucement ! Attendez un instant avant de réagir à nouveau.
+874	Salon de chat invalide.
+875	Les liens, e-mails et réseaux sociaux ne peuvent pas être partagés dans le chat.
+876	Les messages peuvent compter jusqu’à {0} caractères.
+877	Seuls les joueurs de cette table peuvent réagir.
+878	Les numéros de téléphone ne peuvent pas être partagés dans le chat.
+879	Le chat de cette table est privé.
+880	Écrivez d’abord un message.
+881	Vous envoyez des messages trop vite. Attendez un instant.
+882	Choisissez un mot de passe d’au moins {0} caractères.
+883	Ce lien de réinitialisation a expiré ou a déjà servi. Demandez-en un nouveau.
+884	Ce lien de vérification a expiré ou a déjà servi. Renvoyez-en un depuis Compte.
+885	Vous avez écrit à beaucoup de nouveaux joueurs aujourd’hui. Réessayez demain ou écrivez à vos amis.
+886	Cet enregistrement existe déjà.
+887	La connexion Google est indisponible. Réessayez.
+888	Un compte peut avoir jusqu’à {0} clés d’accès. Supprimez-en une d’abord.
+889	Les clés d’accès ne sont pas activées sur ce serveur.
+890	Impossible d’ajouter cette clé d’accès. Réessayez.
+891	Cette clé d’accès est déjà ajoutée.
+892	Cette clé d’accès n’est plus liée à un compte Card Universe. Connectez-vous avec votre e-mail.
+893	La demande de clé d’accès a expiré. Réessayez.
+894	Cette clé d’accès a déjà été supprimée.
+895	{0} nouvelles tables
+896	🏆 {0} : +{1} pièces
+897	🏆 {0} : +{1} pièces{2}
+898	🪙 +{0} pièces de
+899	🪙 +{0} pièces de {1}
+903	une nouvelle table
+904	un joueur du salon
+905	Une écriture précédente dans le cloud n’est pas terminée. Aucune nouvelle récompense n’a été envoyée. Reconnectez-vous et réessayez.
+906	Une demande de récompense est déjà en cours.
+907	La connexion au compte prend plus de temps que prévu. Votre connexion enregistrée n’a pas été effacée.
+@de
+666	Rangpunkte starten am 1. jedes Monats wieder bei 1.000. Am Saisonende bekommst du eine Belohnung für deinen Endrang (spiele mindestens ein Ranglistenduell). Endet in {0}
+667	Rangpunkte starten am 1. jedes Monats wieder bei 1.000. Am Saisonende bekommst du eine Belohnung für deinen Endrang (spiele mindestens ein Ranglistenduell). Endet in {0}{1}
+669	Rangpunkte starten am 1. jedes Monats wieder bei 1.000. Am Saisonende bekommst du eine Belohnung für deinen Endrang (spiele mindestens ein Ranglistenduell). Endet in {0}{1} · {2}
+670	Rangpunkte starten am 1. jedes Monats wieder bei 1.000. Am Saisonende bekommst du eine Belohnung für deinen Endrang (spiele mindestens ein Ranglistenduell). Endet in {0}{1} · {2}.
+671	Ranglistensiege
+672	Ranglistensiege
+673	Reagieren: {0}
+674	Anmelden
+675	{0} entfernen
+676	{0} aus deinen Freunden entfernen?
+677	Anfrage gesendet
+678	Mach mit demselben Konto auf jedem Gerät weiter.
+679	Sieh dir deinen beendeten Tisch an.
+680	Belohnung abgeholt
+681	Belohnung unterwegs:
+682	Belohnungen nach Endrang
+683	Runde {0}{1}
+684	Runde beendet
+685	Sag etwas Nettes…
+686	Suche ·
+687	Suche · {0}
+689	Suche · {0} / {1}
+690	Suche · {0} / {1} Spieler
+691	Suche…
+692	Saison
+693	Saison {0}
+694	SAISON {0}
+695	Saisonsieger
+696	Auswählen
+697	{0} auswählen
+698	Wähle eine hervorgehobene Karte, um ihre Züge zu sehen.
+699	Halbfinale
+700	Halbfinals
+701	Satz
+702	Satz {0}{1}
+703	Leg einen Profilnamen fest, damit andere dich finden.
+704	Sätze: {0}
+706	Sätze: {0} – {1}
+707	Teile deinen Einladungslink oder suche oben nach einem Spieler.
+708	Melde dich mit einer bestätigten E-Mail oder einem Google-Konto an, um online zu spielen.
+709	Melde dich mit einer bestätigten E-Mail oder einem Google-Konto an und komm dann hierher zurück, um die Freundschaftseinladung anzunehmen.
+710	Silber I
+711	Silber II
+712	Silber III
+713	Spiel starten ·
+714	Spiel starten · {0}
+715	Spiel starten · {0} Spieler
+716	Beginne mit der Karo-Neun. Baue Reihen von den Neunen aus nach außen, jeweils einen Wert höher oder niedriger in derselben Farbe. Passe, wenn du nicht legen kannst.
+717	Startet…
+718	Beginnt
+719	Beginnt {0}
+720	Tischeinladung gesendet. Dein Tisch wartet unter „Spielen“.
+721	Tischlink kopiert. Schick ihn deinen Freunden.
+722	Stapel nehmen
+723	Zehn Tische
+724	Dieser Tisch ist geschlossen oder der Code ist falsch.
+725	Dieser Tisch ist geschlossen.
+726	Dieser Tisch ist privat oder nicht mehr verfügbar.
+727	Das ist deine eigene Einladung. Schick sie einem Freund.
+728	Das andere Halbfinale läuft noch. Schau später noch mal.
+729	der Pool wächst mit jedem Spieler (je 150 Münzen, mindestens 1.000)
+730	Der Tisch schließt nach einer Stunde ohne Aktivität.
+731	Der Tisch ist bereit.
+732	Diese Einladung ist abgelaufen. Bitte deinen Freund um eine neue.
+733	Dieser Einladungslink ist abgelaufen oder wurde ersetzt. Bitte deinen Freund um einen neuen.
+734	Die Vorschau-Belohnung dieses Monats ist abgeholt.
+735	Diese Saison endet
+736	Diese Saison endet {0}
+737	Diese Saison endet {0} deiner Zeit. Rangpunkte starten wieder bei 1.000.
+738	Einwurf-Durak
+739	Daumen hoch
+740	zu spielen
+741	um das Spiel zu starten.
+742	an deinen Tisch
+743	TURNIER
+744	Turnierbaum aktualisiert
+745	Das Turnier hat begonnen. Deine erste Partie öffnet sich von selbst.
+746	Turniere sind gerade nicht verfügbar.
+747	Schiebe-Durak
+748	Trumpf: {0}
+749	Freigeben
+750	Alle wieder anzeigen
+751	Ansehen
+752	{0} ansehen
+753	Profil von {0} ansehen
+754	Turnierbaum ansehen
+755	Warte darauf, dass {0} das Spiel startet.
+756	Warte auf Gegner
+757	Warte auf Spieler…
+758	Warte auf den nächsten Zug
+759	Warte auf deinen nächsten Gegner. Deine Partie öffnet sich hier von selbst.
+760	Möchte mit dir befreundet sein
+761	Zuschauen
+762	Zuschauen ·
+763	Zuschauen · {0}
+764	Zuschauen · {0}{1}
+765	Wochenendsieger
+766	Wochenendturnier
+767	Wochenendsiege
+768	zum Start.
+769	Gewinne 5 Online-Partien
+770	Gewinne einen Viererpokal
+771	Siegquote
+772	Gültig bis
+773	Gültig bis {0}
+774	Gültig bis {0}. Jeder, der ihn hat, kann dich hinzufügen – teile ihn nur mit Leuten, die du kennst.
+775	Schreib eine Nachricht…
+776	Du und
+777	Du und {0}
+778	Du und {0} seid schon befreundet.
+779	Du und {0} seid jetzt befreundet.
+780	Ihr seid jetzt befreundet.
+781	Du bist Gastgeber. Starte, wenn alle sitzen.
+782	Du schaust zu. Die Handkarten der Spieler bleiben verdeckt.
+783	Du hast letzte Saison kein Ranglistenduell gespielt, daher gibt es keine Belohnung.
+784	Du hast abgeschlossen auf
+785	Du hast auf {0} abgeschlossen
+786	Du hast auf {0} abgeschlossen und gewonnen
+787	Du hast auf {0} abgeschlossen und {1} gewonnen
+788	Du hast auf {0} abgeschlossen und {1} Münzen gewonnen.
+789	Du hast auf {0} abgeschlossen. Münzen und Gegenstände sind in deinem Konto.
+790	Du kommst in die nächste Runde
+791	Du hast niemanden blockiert.
+792	Du hast eingeladen
+793	Du hast {0} eingeladen
+794	Du hast {0} an deinen Tisch eingeladen
+795	Du bist beigetreten
+796	Du bist {0} beigetreten
+797	Du sitzt an {0}s Tisch. Der Gastgeber startet das Spiel.
+798	Du sitzt am Tisch. Der Gastgeber startet das Spiel.
+799	Jetzt du
+800	Du hast einen Tischlink geöffnet
+801	Du bist angemeldet. Sei in der Arena um
+802	Du bist angemeldet. Sei in der Arena um {0}
+803	Du bist angemeldet. Sei zum Start um {0} in der Arena.
+804	Deine beendeten Online-Partien erscheinen hier.
+805	Dein Freundescode:
+806	Dein Freundescode: {0}
+807	Deine Partie wird geöffnet…
+808	Deine Online-Partie
+809	Deine Belohnung: {0}
+810	Dein Tisch
+811	Dein Tisch ist voll. Füge zuerst einen Platz hinzu.
+812	Dein Tisch ist offen. Lade unten Freunde ein oder teile den Link.
+813	Deine Zeit ist abgelaufen · Partie beenden
+814	deiner Zeit. Rangpunkte starten wieder bei 1.000.
+815	und {0}
+816	Spieler
+817	Anlegen
+818	Angelegt
+819	Angreifen
+820	Verrückte Achten
+821	Neuner
+822	Go Fish
+823	Rommé
+824	Klassisches UNO
+825	Abwerfen
+826	Passen
+827	Du
+829	Diamant
+830	Erste Schritte
+831	Gold
+832	Platin
+833	Silber
+834	Runde
+835	Weiterschieben
+836	Verlassen
+837	Unentschieden
+838	Warte auf {0}
+839	Betreten
+840	Warte auf
+841	{0} Karten{1}
+842	Karte ziehen
+843	Beendet
+844	Spieler ·
+845	Talon: {0}
+846	{0|one:# Karte|other:# Karten}
+847	Card Universe
+848	Gastgeber
+849	Nachricht
+850	Senden
+851	(du)
+852	{0} · {1|one:# Karte|other:# Karten}
+853	Stummschalten
+854	Freier Platz
+855	Runde beendet
+856	Du bist dran ·
+857	Du bist dran · {0}
+858	Siege
+859	Partien
+860	Zuschauen
+861	Eigener Avatar
+863	Die Arena konnte diese Aktion nicht speichern. Versuche es erneut.
+865	Anfrage ist zu groß.
+866	Etwas ist schiefgelaufen. Versuche es erneut.
+867	Der Cloud-Speicherstand wurde auf einem anderen Gerät geändert.
+868	Dieser Link wurde schon verwendet oder ist abgelaufen.
+869	Zu viele Anfragen. Versuche es in ein paar Minuten erneut.
+870	Zu viele Suchen. Warte eine Minute.
+871	Zu viele Statistikanfragen.
+872	Wähle eine Reaktion.
+873	Langsam! Warte kurz, bevor du wieder reagierst.
+874	Ungültiger Chatraum.
+875	Links, E-Mails und Social-Media-Konten dürfen im Chat nicht geteilt werden.
+876	Nachrichten dürfen bis zu {0} Zeichen lang sein.
+877	Nur Spieler an diesem Tisch können reagieren.
+878	Telefonnummern dürfen im Chat nicht geteilt werden.
+879	Der Chat dieses Tisches ist privat.
+880	Schreib zuerst eine Nachricht.
+881	Du sendest Nachrichten zu schnell. Warte kurz.
+882	Wähle ein Passwort mit mindestens {0} Zeichen.
+883	Dieser Link zum Zurücksetzen ist abgelaufen oder wurde schon verwendet. Fordere einen neuen an.
+884	Dieser Bestätigungslink ist abgelaufen oder wurde schon verwendet. Sende unter „Konto“ einen neuen.
+885	Du hast heute vielen neuen Spielern geschrieben. Versuche es morgen oder schreib deinen Freunden.
+886	Dieser Eintrag existiert schon.
+887	Die Google-Anmeldung ist nicht verfügbar. Versuche es erneut.
+888	Ein Konto kann bis zu {0} Passkeys haben. Entferne zuerst einen.
+889	Passkeys sind auf diesem Server nicht aktiviert.
+890	Dieser Passkey konnte nicht hinzugefügt werden. Versuche es erneut.
+891	Dieser Passkey ist schon hinzugefügt.
+892	Dieser Passkey ist mit keinem Card-Universe-Konto mehr verknüpft. Melde dich mit deiner E-Mail an.
+893	Die Passkey-Anfrage ist abgelaufen. Versuche es erneut.
+894	Dieser Passkey wurde schon entfernt.
+895	{0} neue Tische
+896	🏆 {0}: +{1} Münzen
+897	🏆 {0}: +{1} Münzen{2}
+898	🪙 +{0} Münzen von
+899	🪙 +{0} Münzen von {1}
+903	ein neuer Tisch
+904	ein Spieler aus dem Raum
+905	Ein vorheriger Cloud-Schreibvorgang ist nicht abgeschlossen. Es wurde keine neue Belohnung gesendet. Verbinde dich erneut und versuche es noch einmal.
+906	Eine Belohnungsanfrage läuft bereits.
+907	Die Kontoverbindung dauert länger als erwartet. Deine gespeicherte Anmeldung wurde nicht gelöscht.
+@it
+666	I punti classifica ripartono da 1.000 il 1° di ogni mese. A fine stagione ricevi un premio per il grado finale (gioca almeno un duello classificato). Termina tra {0}
+667	I punti classifica ripartono da 1.000 il 1° di ogni mese. A fine stagione ricevi un premio per il grado finale (gioca almeno un duello classificato). Termina tra {0}{1}
+669	I punti classifica ripartono da 1.000 il 1° di ogni mese. A fine stagione ricevi un premio per il grado finale (gioca almeno un duello classificato). Termina tra {0}{1} · {2}
+670	I punti classifica ripartono da 1.000 il 1° di ogni mese. A fine stagione ricevi un premio per il grado finale (gioca almeno un duello classificato). Termina tra {0}{1} · {2}.
+671	vittorie classificate
+672	Vittorie classificate
+673	Reagisci: {0}
+674	Iscriviti
+675	Rimuovi {0}
+676	Rimuovere {0} dai tuoi amici?
+677	Richiesta inviata
+678	Riprendi con lo stesso account su qualsiasi dispositivo.
+679	Rivedi il tuo tavolo concluso.
+680	premio riscattato
+681	premio in arrivo:
+682	Premi per grado finale
+683	Round {0}{1}
+684	Round terminato
+685	Scrivi qualcosa di carino…
+686	Ricerca ·
+687	Ricerca · {0}
+689	Ricerca · {0} / {1}
+690	Ricerca · {0} / {1} giocatori
+691	Ricerca…
+692	Stagione
+693	Stagione {0}
+694	STAGIONE {0}
+695	Campione di stagione
+696	Seleziona
+697	Seleziona {0}
+698	Seleziona una carta evidenziata per vedere le sue mosse.
+699	Semifinale
+700	Semifinali
+701	Gruppo
+702	Gruppo {0}{1}
+703	Imposta un nome profilo così gli altri ti trovano.
+704	Gruppi: {0}
+706	Gruppi: {0} – {1}
+707	Condividi il tuo link di invito o cerca un giocatore qui sopra.
+708	Accedi con un’email verificata o un account Google per giocare online.
+709	Accedi con un’email verificata o un account Google, poi torna qui per accettare l’invito di amicizia.
+710	Argento I
+711	Argento II
+712	Argento III
+713	Inizia partita ·
+714	Inizia partita · {0}
+715	Inizia partita · {0} giocatori
+716	Inizia con il nove di quadri. Costruisci file partendo dai nove, un valore più alto o più basso dello stesso seme. Passa se non puoi giocare.
+717	Avvio…
+718	Inizia
+719	Inizia {0}
+720	Invito al tavolo inviato. Il tuo tavolo ti aspetta in Gioca.
+721	Link del tavolo copiato. Mandalo ai tuoi amici.
+722	Prendi il mucchio
+723	Dieci tavoli
+724	Quel tavolo è chiuso o il codice è sbagliato.
+725	Quel tavolo è chiuso.
+726	Quel tavolo è privato o non è più disponibile.
+727	Questo è il tuo invito. Mandalo a un amico.
+728	L’altra semifinale è ancora in corso. Ricontrolla più tardi.
+729	il montepremi cresce con ogni giocatore (150 monete ciascuno, almeno 1.000)
+730	Il tavolo si chiude dopo un’ora senza attività.
+731	Il tavolo è pronto.
+732	Questo invito è scaduto. Chiedine uno nuovo al tuo amico.
+733	Questo link di invito è scaduto o è stato sostituito. Chiedine uno nuovo al tuo amico.
+734	Il premio di anteprima di questo mese è stato riscattato.
+735	Questa stagione termina
+736	Questa stagione termina {0}
+737	Questa stagione termina {0} (ora locale). I punti classifica ripartono da 1.000.
+738	Durak con aggiunte
+739	pollice in su
+740	da giocare
+741	per iniziare la partita.
+742	al tuo tavolo
+743	TORNEO
+744	Tabellone del torneo aggiornato
+745	Il torneo è iniziato. La tua prima partita si apre da sola.
+746	I tornei non sono disponibili ora.
+747	Durak con passaggio
+748	Briscola: {0}
+749	Sblocca
+750	Riattiva tutti
+751	Guarda
+752	Guarda {0}
+753	Vedi il profilo di {0}
+754	Vedi il tabellone
+755	In attesa che {0} inizi la partita.
+756	In attesa di un avversario
+757	In attesa di giocatori…
+758	In attesa della prossima mossa
+759	In attesa del prossimo avversario. La tua partita si apre qui da sola.
+760	Vuole essere tuo amico
+761	Spettatore
+762	Spettatore ·
+763	Spettatore · {0}
+764	Spettatore · {0}{1}
+765	Campione del weekend
+766	Torneo del weekend
+767	Vittorie del weekend
+768	all’inizio.
+769	Vinci 5 partite online
+770	Vinci una coppa a quattro
+771	Percentuale di vittorie
+772	Valido fino al
+773	Valido fino al {0}
+774	Valido fino al {0}. Chiunque lo abbia può aggiungerti, quindi condividilo solo con chi conosci.
+775	Scrivi un messaggio…
+776	Tu e
+777	Tu e {0}
+778	Tu e {0} siete già amici.
+779	Tu e {0} ora siete amici.
+780	Ora siete amici.
+781	Sei l’host. Inizia quando sono tutti seduti.
+782	Stai guardando. Le carte in mano ai giocatori restano nascoste.
+783	Non hai giocato duelli classificati la scorsa stagione, quindi non c’è nessun premio.
+784	Hai chiuso
+785	Hai chiuso {0}
+786	Hai chiuso {0} e vinto
+787	Hai chiuso {0} e vinto {1}
+788	Hai chiuso {0} e vinto {1} monete.
+789	Hai chiuso {0}. Monete e oggetti sono nel tuo account.
+790	Passi al turno successivo
+791	Non hai bloccato nessuno.
+792	Hai invitato
+793	Hai invitato {0}
+794	Hai invitato {0} al tuo tavolo
+795	Ti sei unito
+796	Ti sei unito a {0}
+797	Ti sei seduto al tavolo di {0}. L’host inizia la partita.
+798	Ti sei seduto al tavolo. L’host inizia la partita.
+799	Ora tu
+800	Hai aperto un link al tavolo
+801	Sei iscritto. Sii nell’Arena alle
+802	Sei iscritto. Sii nell’Arena alle {0}
+803	Sei iscritto. Sii nell’Arena alle {0} quando inizia.
+804	Qui compariranno le tue partite online concluse.
+805	Il tuo codice amico:
+806	Il tuo codice amico: {0}
+807	Apertura della partita…
+808	La tua partita online
+809	Il tuo premio: {0}
+810	Il tuo tavolo
+811	Il tuo tavolo è pieno. Aggiungi prima un posto.
+812	Il tuo tavolo è aperto. Invita amici qui sotto o condividi il link.
+813	Il tuo tempo è scaduto · termina la partita
+814	(ora locale). I punti classifica ripartono da 1.000.
+815	e {0}
+816	Giocatore
+817	Equipaggia
+818	Equipaggiato
+819	Attacca
+820	Otto matti
+821	Nove
+822	Go Fish
+823	Ramino
+824	UNO classico
+825	Scarta
+826	Passa
+827	Tu
+829	Diamante
+830	Primi passi
+831	Oro
+832	Platino
+833	Argento
+834	Round
+835	Passa l’attacco
+836	Esci
+837	Pareggi
+838	In attesa di {0}
+839	Entra
+840	In attesa di
+841	{0} carte{1}
+842	Pesca carta
+843	Finito
+844	giocatori ·
+845	Mazzo: {0}
+846	{0|one:# carta|other:# carte}
+847	Card Universe
+848	Host
+849	Messaggio
+850	Invia
+851	(tu)
+852	{0} · {1|one:# carta|other:# carte}
+853	Silenzia
+854	Posto libero
+855	Round completato
+856	Tocca a te ·
+857	Tocca a te · {0}
+858	Vittorie
+859	Partite
+860	Guarda
+861	Avatar personalizzato
+863	L’Arena non è riuscita a salvare questa azione. Riprova.
+865	Richiesta troppo grande.
+866	Qualcosa è andato storto. Riprova.
+867	Il salvataggio cloud è cambiato su un altro dispositivo.
+868	Questo link è già stato usato o è scaduto.
+869	Troppe richieste. Riprova tra qualche minuto.
+870	Troppe ricerche. Aspetta un minuto.
+871	Troppe richieste di statistiche.
+872	Scegli una reazione.
+873	Calma! Aspetta un momento prima di reagire di nuovo.
+874	Stanza chat non valida.
+875	Nella chat non si possono condividere link, email o account social.
+876	I messaggi possono avere al massimo {0} caratteri.
+877	Solo i giocatori di questo tavolo possono reagire.
+878	Nella chat non si possono condividere numeri di telefono.
+879	La chat di questo tavolo è privata.
+880	Scrivi prima un messaggio.
+881	Stai inviando messaggi troppo velocemente. Aspetta un momento.
+882	Scegli una password di almeno {0} caratteri.
+883	Questo link di reimpostazione è scaduto o è già stato usato. Richiedine uno nuovo.
+884	Questo link di verifica è scaduto o è già stato usato. Inviane uno nuovo da Account.
+885	Oggi hai scritto a molti nuovi giocatori. Riprova domani o scrivi ai tuoi amici.
+886	Questo record esiste già.
+887	L’accesso con Google non è disponibile. Riprova.
+888	Un account può avere fino a {0} passkey. Rimuovine una prima.
+889	Le passkey non sono attive su questo server.
+890	Impossibile aggiungere questa passkey. Riprova.
+891	Questa passkey è già stata aggiunta.
+892	Questa passkey non è più collegata a un account Card Universe. Accedi con la tua email.
+893	La richiesta di passkey è scaduta. Riprova.
+894	Questa passkey è già stata rimossa.
+895	{0} nuovi tavoli
+896	🏆 {0}: +{1} monete
+897	🏆 {0}: +{1} monete{2}
+898	🪙 +{0} monete da
+899	🪙 +{0} monete da {1}
+903	un nuovo tavolo
+904	un giocatore della stanza
+905	Una scrittura precedente nel cloud non è terminata. Nessun nuovo premio è stato inviato. Riconnettiti e riprova.
+906	Una richiesta di premio è già in corso.
+907	La connessione all’account richiede più tempo del previsto. L’accesso salvato non è stato cancellato.
+@pl
+666	Punkty rankingowe wracają do 1000 pierwszego dnia każdego miesiąca. Po sezonie dostajesz nagrodę za końcową rangę (zagraj przynajmniej jeden pojedynek rankingowy). Koniec za {0}
+667	Punkty rankingowe wracają do 1000 pierwszego dnia każdego miesiąca. Po sezonie dostajesz nagrodę za końcową rangę (zagraj przynajmniej jeden pojedynek rankingowy). Koniec za {0}{1}
+669	Punkty rankingowe wracają do 1000 pierwszego dnia każdego miesiąca. Po sezonie dostajesz nagrodę za końcową rangę (zagraj przynajmniej jeden pojedynek rankingowy). Koniec za {0}{1} · {2}
+670	Punkty rankingowe wracają do 1000 pierwszego dnia każdego miesiąca. Po sezonie dostajesz nagrodę za końcową rangę (zagraj przynajmniej jeden pojedynek rankingowy). Koniec za {0}{1} · {2}.
+671	wygranych rankingowych
+672	Wygrane rankingowe
+673	Reakcja: {0}
+674	Zapisz się
+675	Usuń {0}
+676	Usunąć {0} ze znajomych?
+677	Prośba wysłana
+678	Kontynuuj na tym samym koncie na dowolnym urządzeniu.
+679	Zobacz swój zakończony stół.
+680	nagroda odebrana
+681	nagroda w drodze:
+682	Nagrody za końcową rangę
+683	Runda {0}{1}
+684	Runda zakończona
+685	Napisz coś miłego…
+686	Szukanie ·
+687	Szukanie · {0}
+689	Szukanie · {0} / {1}
+690	Szukanie · {0} / {1} graczy
+691	Szukanie…
+692	Sezon
+693	Sezon {0}
+694	SEZON {0}
+695	Mistrz sezonu
+696	Wybierz
+697	Wybierz {0}
+698	Wybierz podświetloną kartę, aby zobaczyć jej ruchy.
+699	Półfinał
+700	Półfinały
+701	Komplet
+702	Komplet {0}{1}
+703	Ustaw nazwę profilu, aby inni mogli cię znaleźć.
+704	Komplety: {0}
+706	Komplety: {0} – {1}
+707	Udostępnij link z zaproszeniem albo wyszukaj gracza powyżej.
+708	Zaloguj się zweryfikowanym e-mailem lub kontem Google, aby grać online.
+709	Zaloguj się zweryfikowanym e-mailem lub kontem Google, a potem wróć tu, aby przyjąć zaproszenie do znajomych.
+710	Srebro I
+711	Srebro II
+712	Srebro III
+713	Rozpocznij grę ·
+714	Rozpocznij grę · {0}
+715	Rozpocznij grę · {0} graczy
+716	Zacznij od dziewiątki karo. Buduj rzędy od dziewiątek w górę i w dół, o jedną wartość wyżej lub niżej w tym samym kolorze. Pasuj, jeśli nie możesz zagrać.
+717	Uruchamianie…
+718	Start
+719	Start {0}
+720	Zaproszenie do stołu wysłane. Twój stół czeka w zakładce Graj.
+721	Link do stołu skopiowany. Wyślij go znajomym.
+722	Zabierz stos
+723	Dziesięć stołów
+724	Ten stół jest zamknięty albo kod jest błędny.
+725	Ten stół jest zamknięty.
+726	Ten stół jest prywatny lub niedostępny.
+727	To twoje własne zaproszenie. Wyślij je znajomemu.
+728	Drugi półfinał wciąż trwa. Sprawdź później.
+729	pula rośnie z każdym graczem (po 150 monet, co najmniej 1000)
+730	Stół zamyka się po godzinie bez aktywności.
+731	Stół jest gotowy.
+732	To zaproszenie wygasło. Poproś znajomego o nowe.
+733	Ten link z zaproszeniem wygasł lub został zastąpiony. Poproś znajomego o nowy.
+734	Podglądowa nagroda tego miesiąca została odebrana.
+735	Ten sezon kończy się
+736	Ten sezon kończy się {0}
+737	Ten sezon kończy się {0} twojego czasu. Punkty rankingowe wracają do 1000.
+738	Durak z dokładaniem
+739	kciuk w górę
+740	do gry
+741	aby rozpocząć grę.
+742	do twojego stołu
+743	TURNIEJ
+744	Drabinka turnieju zaktualizowana
+745	Turniej się zaczął. Twój pierwszy mecz otworzy się sam.
+746	Turnieje są teraz niedostępne.
+747	Durak z przerzucaniem
+748	Atut: {0}
+749	Odblokuj
+750	Odcisz wszystkich
+751	Zobacz
+752	Zobacz {0}
+753	Zobacz profil gracza {0}
+754	Zobacz drabinkę
+755	Czekamy, aż {0} rozpocznie grę.
+756	Czekamy na rywala
+757	Czekamy na graczy…
+758	Czekamy na następny ruch
+759	Czekamy na twojego następnego rywala. Twój mecz otworzy się tu sam.
+760	Chce zostać twoim znajomym
+761	Oglądanie
+762	Oglądanie ·
+763	Oglądanie · {0}
+764	Oglądanie · {0}{1}
+765	Mistrz weekendu
+766	Turniej weekendowy
+767	Wygrane weekendy
+768	na start.
+769	Wygraj 5 meczów online
+770	Wygraj puchar dla czterech
+771	Procent wygranych
+772	Ważny do
+773	Ważny do {0}
+774	Ważny do {0}. Każdy, kto go ma, może cię dodać, więc udostępniaj go tylko znajomym.
+775	Napisz wiadomość…
+776	Ty i
+777	Ty i {0}
+778	Ty i {0} jesteście już znajomymi.
+779	Ty i {0} jesteście teraz znajomymi.
+780	Jesteście teraz znajomymi.
+781	Jesteś gospodarzem. Zacznij, gdy wszyscy usiądą.
+782	Oglądasz. Karty w rękach graczy pozostają ukryte.
+783	W poprzednim sezonie nie zagrałeś pojedynku rankingowego, więc nie ma nagrody do odebrania.
+784	Zająłeś
+785	Zająłeś {0}
+786	Zająłeś {0} i wygrałeś
+787	Zająłeś {0} i wygrałeś {1}
+788	Zająłeś {0} i wygrałeś {1} monet.
+789	Zająłeś {0}. Monety i przedmioty są na twoim koncie.
+790	Przechodzisz do następnej rundy
+791	Nikogo nie zablokowałeś.
+792	Zaprosiłeś
+793	Zaprosiłeś {0}
+794	Zaprosiłeś {0} do swojego stołu
+795	Dołączyłeś
+796	Dołączyłeś: {0}
+797	Dołączyłeś do stołu gracza {0}. Grę rozpoczyna gospodarz.
+798	Dołączyłeś do stołu. Grę rozpoczyna gospodarz.
+799	Teraz ty
+800	Otworzyłeś link do stołu
+801	Jesteś zapisany. Bądź na Arenie o
+802	Jesteś zapisany. Bądź na Arenie o {0}
+803	Jesteś zapisany. Bądź na Arenie o {0} na start.
+804	Tu pojawią się twoje zakończone mecze online.
+805	Twój kod znajomego:
+806	Twój kod znajomego: {0}
+807	Otwieramy twój mecz…
+808	Twój mecz online
+809	Twoja nagroda: {0}
+810	Twój stół
+811	Twój stół jest pełny. Najpierw dodaj miejsce.
+812	Twój stół jest otwarty. Zaproś znajomych poniżej albo udostępnij link.
+813	Twój czas minął · zakończ mecz
+814	twojego czasu. Punkty rankingowe wracają do 1000.
+815	i {0}
+816	Gracz
+817	Załóż
+818	Założone
+819	Atakuj
+820	Szalone ósemki
+821	Dziewiątka
+822	Piotruś
+823	Remik
+824	Klasyczne UNO
+825	Odrzuć
+826	Pas
+827	Ty
+829	Diament
+830	Pierwsze kroki
+831	Złoto
+832	Platyna
+833	Srebro
+834	Runda
+835	Przerzuć
+836	Wyjdź
+837	Remisy
+838	Czekamy na {0}
+839	Wejdź
+840	Czekamy na
+841	{0} kart{1}
+842	Dobierz kartę
+843	Zakończone
+844	graczy ·
+845	Talia: {0}
+846	{0|one:# karta|few:# karty|many:# kart|other:# karty}
+847	Card Universe
+848	Gospodarz
+849	Wiadomość
+850	Wyślij
+851	(ty)
+852	{0} · {1|one:# karta|few:# karty|many:# kart|other:# karty}
+853	Wycisz
+854	Wolne miejsce
+855	Runda zakończona
+856	Twój ruch ·
+857	Twój ruch · {0}
+858	Wygrane
+859	Mecze
+860	Oglądaj
+861	Własny awatar
+863	Arena nie mogła zapisać tej akcji. Spróbuj ponownie.
+865	Żądanie jest za duże.
+866	Coś poszło nie tak. Spróbuj ponownie.
+867	Zapis w chmurze zmienił się na innym urządzeniu.
+868	Ten link został już użyty lub wygasł.
+869	Zbyt wiele żądań. Spróbuj za kilka minut.
+870	Zbyt wiele wyszukiwań. Odczekaj minutę.
+871	Zbyt wiele żądań statystyk.
+872	Wybierz reakcję.
+873	Spokojnie! Poczekaj chwilę przed kolejną reakcją.
+874	Nieprawidłowy pokój czatu.
+875	Na czacie nie można udostępniać linków, e-maili ani kont społecznościowych.
+876	Wiadomości mogą mieć maksymalnie {0} znaków.
+877	Reagować mogą tylko gracze przy tym stole.
+878	Na czacie nie można udostępniać numerów telefonu.
+879	Czat tego stołu jest prywatny.
+880	Najpierw napisz wiadomość.
+881	Wysyłasz wiadomości za szybko. Poczekaj chwilę.
+882	Wybierz hasło o długości co najmniej {0} znaków.
+883	Ten link do resetu wygasł lub został już użyty. Poproś o nowy.
+884	Ten link weryfikacyjny wygasł lub został już użyty. Wyślij nowy z sekcji Konto.
+885	Dziś napisałeś do wielu nowych graczy. Spróbuj jutro albo napisz do znajomych.
+886	Ten wpis już istnieje.
+887	Logowanie przez Google jest niedostępne. Spróbuj ponownie.
+888	Konto może mieć maksymalnie {0} kluczy dostępu. Najpierw usuń jeden.
+889	Klucze dostępu nie są włączone na tym serwerze.
+890	Nie udało się dodać tego klucza dostępu. Spróbuj ponownie.
+891	Ten klucz dostępu jest już dodany.
+892	Ten klucz dostępu nie jest już powiązany z kontem Card Universe. Zaloguj się e-mailem.
+893	Żądanie klucza dostępu wygasło. Spróbuj ponownie.
+894	Ten klucz dostępu został już usunięty.
+895	{0} nowych stołów
+896	🏆 {0}: +{1} monet
+897	🏆 {0}: +{1} monet{2}
+898	🪙 +{0} monet od
+899	🪙 +{0} monet od {1}
+903	nowy stół
+904	gracz z pokoju
+905	Poprzedni zapis w chmurze się nie zakończył. Nie wysłano nowej nagrody. Połącz się ponownie i spróbuj jeszcze raz.
+906	Żądanie nagrody już trwa.
+907	Łączenie z kontem trwa dłużej niż zwykle. Zapisane logowanie nie zostało usunięte.
+@cs
+666	Body žebříčku se 1. dne každého měsíce vracejí na 1 000. Na konci sezóny dostanete odměnu podle konečné hodnosti (odehrajte aspoň jeden hodnocený souboj). Končí za {0}
+667	Body žebříčku se 1. dne každého měsíce vracejí na 1 000. Na konci sezóny dostanete odměnu podle konečné hodnosti (odehrajte aspoň jeden hodnocený souboj). Končí za {0}{1}
+669	Body žebříčku se 1. dne každého měsíce vracejí na 1 000. Na konci sezóny dostanete odměnu podle konečné hodnosti (odehrajte aspoň jeden hodnocený souboj). Končí za {0}{1} · {2}
+670	Body žebříčku se 1. dne každého měsíce vracejí na 1 000. Na konci sezóny dostanete odměnu podle konečné hodnosti (odehrajte aspoň jeden hodnocený souboj). Končí za {0}{1} · {2}.
+671	hodnocených výher
+672	Hodnocené výhry
+673	Reagovat: {0}
+674	Přihlásit se
+675	Odebrat {0}
+676	Odebrat {0} z přátel?
+677	Žádost odeslána
+678	Pokračujte se stejným účtem na jakémkoli zařízení.
+679	Prohlédněte si dokončený stůl.
+680	odměna vyzvednuta
+681	odměna je na cestě:
+682	Odměny podle konečné hodnosti
+683	Kolo {0}{1}
+684	Kolo skončilo
+685	Napište něco hezkého…
+686	Hledáme ·
+687	Hledáme · {0}
+689	Hledáme · {0} / {1}
+690	Hledáme · {0} / {1} hráčů
+691	Hledáme…
+692	Sezóna
+693	Sezóna {0}
+694	SEZÓNA {0}
+695	Šampion sezóny
+696	Vybrat
+697	Vybrat {0}
+698	Vyberte zvýrazněnou kartu a uvidíte její tahy.
+699	Semifinále
+700	Semifinále
+701	Sada
+702	Sada {0}{1}
+703	Nastavte si jméno v profilu, aby vás ostatní našli.
+704	Sady: {0}
+706	Sady: {0} – {1}
+707	Sdílejte odkaz s pozvánkou nebo najděte hráče výše.
+708	Pro hraní online se přihlaste ověřeným e-mailem nebo účtem Google.
+709	Přihlaste se ověřeným e-mailem nebo účtem Google a vraťte se sem přijmout pozvánku do přátel.
+710	Stříbro I
+711	Stříbro II
+712	Stříbro III
+713	Začít hru ·
+714	Začít hru · {0}
+715	Začít hru · {0} hráčů
+716	Začněte károvou devítkou. Stavte řady od devítek oběma směry, o jednu hodnotu výš nebo níž ve stejné barvě. Když nemůžete hrát, pasujte.
+717	Spouštění…
+718	Začíná
+719	Začíná {0}
+720	Pozvánka ke stolu odeslána. Váš stůl čeká na kartě Hrát.
+721	Odkaz na stůl zkopírován. Pošlete ho přátelům.
+722	Vzít hromádku
+723	Deset stolů
+724	Tento stůl je zavřený nebo je kód špatně.
+725	Tento stůl je zavřený.
+726	Tento stůl je soukromý nebo už není dostupný.
+727	To je vaše vlastní pozvánka. Pošlete ji příteli.
+728	Druhé semifinále ještě probíhá. Podívejte se později.
+729	bank roste s každým hráčem (150 mincí za hráče, aspoň 1 000)
+730	Stůl se zavře po hodině bez aktivity.
+731	Stůl je připravený.
+732	Pozvánka vypršela. Řekněte si příteli o novou.
+733	Odkaz s pozvánkou vypršel nebo byl nahrazen. Řekněte si příteli o nový.
+734	Ukázková odměna tohoto měsíce je vyzvednuta.
+735	Tato sezóna končí
+736	Tato sezóna končí {0}
+737	Tato sezóna končí {0} vašeho času. Body žebříčku začnou znovu na 1 000.
+738	Přihazovací durak
+739	palec nahoru
+740	na hraní
+741	pro začátek hry.
+742	k vašemu stolu
+743	TURNAJ
+744	Pavouk turnaje aktualizován
+745	Turnaj začal. Váš první zápas se otevře sám.
+746	Turnaje teď nejsou dostupné.
+747	Přesouvací durak
+748	Trumf: {0}
+749	Odblokovat
+750	Zrušit všechna ztlumení
+751	Zobrazit
+752	Zobrazit {0}
+753	Zobrazit profil hráče {0}
+754	Zobrazit pavouka
+755	Čekáme, až {0} začne hru.
+756	Čekáme na soupeře
+757	Čekáme na hráče…
+758	Čekáme na další tah
+759	Čekáme na dalšího soupeře. Váš zápas se tu otevře sám.
+760	Chce být vaším přítelem
+761	Sledujete
+762	Sledujete ·
+763	Sledujete · {0}
+764	Sledujete · {0}{1}
+765	Víkendový šampion
+766	Víkendový turnaj
+767	Víkendové výhry
+768	na začátek.
+769	Vyhrajte 5 online zápasů
+770	Vyhrajte pohár pro čtyři
+771	Úspěšnost
+772	Platí do
+773	Platí do {0}
+774	Platí do {0}. Kdokoli ho má, vás může přidat, takže ho sdílejte jen se známými.
+775	Napište zprávu…
+776	Vy a
+777	Vy a {0}
+778	Vy a {0} už jste přátelé.
+779	Vy a {0} jste teď přátelé.
+780	Teď jste přátelé.
+781	Jste hostitel. Začněte, až budou všichni sedět.
+782	Sledujete. Karty v rukou hráčů zůstávají skryté.
+783	Minulou sezónu jste neodehráli hodnocený souboj, takže není co vyzvednout.
+784	Skončili jste
+785	Skončili jste {0}
+786	Skončili jste {0} a vyhráli
+787	Skončili jste {0} a vyhráli {1}
+788	Skončili jste {0} a vyhráli {1} mincí.
+789	Skončili jste {0}. Mince a předměty jsou ve vašem účtu.
+790	Postupujete do dalšího kola
+791	Nikoho jste nezablokovali.
+792	Pozvali jste
+793	Pozvali jste {0}
+794	Pozvali jste {0} ke svému stolu
+795	Připojili jste se
+796	Připojili jste se: {0}
+797	Přisedli jste ke stolu hráče {0}. Hru spouští hostitel.
+798	Přisedli jste ke stolu. Hru spouští hostitel.
+799	Teď vy
+800	Otevřeli jste odkaz na stůl
+801	Jste přihlášeni. Buďte v Aréně v
+802	Jste přihlášeni. Buďte v Aréně v {0}
+803	Jste přihlášeni. Buďte v Aréně v {0} při startu.
+804	Tady se objeví vaše dokončené online zápasy.
+805	Váš kód přítele:
+806	Váš kód přítele: {0}
+807	Otevíráme váš zápas…
+808	Váš online zápas
+809	Vaše odměna: {0}
+810	Váš stůl
+811	Váš stůl je plný. Nejdřív přidejte místo.
+812	Váš stůl je otevřený. Pozvěte přátele níže nebo sdílejte odkaz.
+813	Váš čas vypršel · ukončit zápas
+814	vašeho času. Body žebříčku začnou znovu na 1 000.
+815	a {0}
+816	Hráč
+817	Nasadit
+818	Nasazeno
+819	Útok
+820	Bláznivé osmičky
+821	Devítka
+822	Rybičky
+823	Žolíky
+824	Klasické UNO
+825	Odhodit
+826	Pas
+827	Vy
+829	Diamant
+830	První kroky
+831	Zlato
+832	Platina
+833	Stříbro
+834	Kolo
+835	Přesunout
+836	Odejít
+837	Remízy
+838	Čekáme na {0}
+839	Vstoupit
+840	Čekáme na
+841	{0} karet{1}
+842	Líznout kartu
+843	Dokončeno
+844	hráčů ·
+845	Balíček: {0}
+846	{0|one:# karta|few:# karty|many:# karet|other:# karet}
+847	Card Universe
+848	Hostitel
+849	Zpráva
+850	Odeslat
+851	(vy)
+852	{0} · {1|one:# karta|few:# karty|many:# karet|other:# karet}
+853	Ztlumit
+854	Volné místo
+855	Kolo dokončeno
+856	Jste na tahu ·
+857	Jste na tahu · {0}
+858	Výhry
+859	Zápasy
+860	Sledovat
+861	Vlastní avatar
+863	Aréna nemohla uložit tuto akci. Zkuste to znovu.
+865	Požadavek je příliš velký.
+866	Něco se pokazilo. Zkuste to znovu.
+867	Cloudové uložení se změnilo na jiném zařízení.
+868	Tento odkaz už byl použit nebo vypršel.
+869	Příliš mnoho požadavků. Zkuste to za pár minut.
+870	Příliš mnoho hledání. Počkejte minutu.
+871	Příliš mnoho požadavků na statistiky.
+872	Vyberte reakci.
+873	Pomalu! Počkejte chvíli, než znovu zareagujete.
+874	Neplatná místnost chatu.
+875	Odkazy, e-maily a sociální sítě nelze v chatu sdílet.
+876	Zprávy mohou mít nejvýš {0} znaků.
+877	Reagovat mohou jen hráči u tohoto stolu.
+878	Telefonní čísla nelze v chatu sdílet.
+879	Chat tohoto stolu je soukromý.
+880	Nejdřív napište zprávu.
+881	Posíláte zprávy příliš rychle. Chvíli počkejte.
+882	Zvolte heslo aspoň o {0} znacích.
+883	Odkaz pro obnovení vypršel nebo už byl použit. Vyžádejte si nový.
+884	Ověřovací odkaz vypršel nebo už byl použit. Pošlete si nový v sekci Účet.
+885	Dnes jste napsali mnoha novým hráčům. Zkuste to zítra nebo napište přátelům.
+886	Tento záznam už existuje.
+887	Přihlášení přes Google není dostupné. Zkuste to znovu.
+888	Účet může mít nejvýš {0} přístupových klíčů. Nejdřív jeden odeberte.
+889	Přístupové klíče nejsou na tomto serveru zapnuté.
+890	Tento přístupový klíč se nepodařilo přidat. Zkuste to znovu.
+891	Tento přístupový klíč už je přidaný.
+892	Tento přístupový klíč už není propojený s účtem Card Universe. Přihlaste se e-mailem.
+893	Žádost o přístupový klíč vypršela. Zkuste to znovu.
+894	Tento přístupový klíč už byl odebrán.
+895	{0} nových stolů
+896	🏆 {0}: +{1} mincí
+897	🏆 {0}: +{1} mincí{2}
+898	🪙 +{0} mincí od
+899	🪙 +{0} mincí od {1}
+903	nový stůl
+904	hráč z místnosti
+905	Předchozí zápis do cloudu se nedokončil. Žádná nová odměna nebyla odeslána. Připojte se znovu a zkuste to ještě jednou.
+906	Žádost o odměnu už probíhá.
+907	Připojení k účtu trvá déle než obvykle. Uložené přihlášení nebylo smazáno.

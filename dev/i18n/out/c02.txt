@@ -1,0 +1,1989 @@
+@ru
+435	{0} непрочитанных
+438	+ {0} значок
+439	+{0} очков рейтинга
+440	✓ Сезон
+441	✓ Сезон {0}
+442	✓ Награда за сезон {0} получена
+443	✓ Вы участвуете
+444	🏆 Награда за {0} уже в пути:
+445	🏆 Награда за {0} уже в пути: {1}
+446	🏆 Награда за {0} уже в пути: {1} монет
+447	🏆 Награда за {0} уже в пути: {1} монет{2}
+448	🏆 Награда за {0} уже в пути: {1} монет{2}. Новые столы выбирайте в Клубе › Коллекция.
+449	🏆 {0} победил
+450	🏆 Победитель:
+451	🏆 Победитель: {0}
+452	🏆 Победитель: {0}{1}
+453	🏆 Вы победили!
+454	🔒 {0} приглашает вас за стол
+455	🔒 Закрытый стол {0}
+456	🤝 Ничья
+457	🧪 Начать сейчас (тестовый сайт)
+458	🧪 Только тестовый сайт
+459	Друг
+460	Примите, чтобы добавить друг друга. Тогда сможете переписываться и играть дружеские матчи.
+461	Активно: {0}
+462	Добавить в друзья
+463	Добавьте друзей во вкладке «Друзья» или поделитесь ссылкой на стол.
+464	Добавить к набору
+465	Все ваши друзья уже за столом.
+466	и выиграл
+467	Теперь вам может написать любой на Арене.
+471	уже друзья.
+472	теперь друзья.
+473	Аккаунт Арены пока недоступен. Попробуйте переподключиться.
+474	Арена сейчас недоступна. Убедитесь, что вошли с подтверждённой почтой, и попробуйте снова.
+475	Арена никогда не показывает вашу почту.
+476	Сервер Арены сейчас недоступен. Проверьте интернет и попробуйте позже. Другие игры и сохранённый прогресс работают.
+477	Просите карту, чтобы собрать четыре одинаковых.
+478	Просите номинал или букву, которая уже есть у вас. Если у соперника есть такие карты, вы их забираете. Соберите четыре карты одного номинала — это набор. Побеждает тот, у кого больше наборов.
+479	Попросить карту
+480	Атакуйте картой. Защитник бьёт её старшей картой той же масти или козырем. Подкидывайте карты того же достоинства. Если защитник не может отбиться, он забирает карты. Избавьтесь от карт, когда колода закончится.
+481	Атакуйте картами одного достоинства. Защищайтесь старшей картой той же масти или козырем либо переводите до того, как отбиваться. Последний игрок с картами проигрывает.
+482	Значки
+483	Заблокировать
+484	Заблокировать {0}
+485	Заблокировать {0}? Он не сможет писать вам и отправлять запросы в друзья и будет удалён из ваших друзей.
+486	Заблокирован
+487	Бронза I
+488	Бронза II
+489	Бронза III
+490	По играм
+491	Отменён · записалось меньше 4 игроков
+492	Не может писать вам и отправлять запросы
+493	Сейчас не удаётся связаться с аккаунтом. Проверьте интернет и попробуйте снова.
+494	Сначала отмените другой поиск.
+495	Сообщение в чат
+496	Сообщения чата
+497	выберите допустимый ход
+498	Выберите допустимый ход.
+499	Выберите цвет
+500	Получить сейчас
+501	Получите награду за этот месяц сейчас, как будто сезон закончился:
+502	Получите награду за этот месяц сейчас, как будто сезон закончился: {0}
+504	Получите награду за этот месяц сейчас, как будто сезон закончился: {0} · {1}
+505	Комбинированный дурак
+506	Выполняйте сезонные миссии, чтобы открыть эмблемы.
+507	Подключаемся к соревновательному серверу…
+508	Не удалось прочитать матч. Переподключитесь к аккаунту.
+509	Не удалось прочитать этот стол. Попробуйте снова.
+510	Кубок
+511	Сетка кубка обновлена
+512	Чемпион кубка
+513	Победы в кубках
+514	Дневной лимит соперника · рейтинг не меняется
+515	Отклонить
+516	Отбиться
+517	отбить атаку
+518	Отбивайтесь старшей картой той же масти или козырем. До защиты можно перевести атаку картой того же достоинства. Избавьтесь от карт, когда колода закончится.
+519	Алмазный стол Арены
+520	Алмаз I
+521	Алмаз II
+522	Алмаз III
+523	Алмазный сезон
+524	Сброс
+525	Сброс: {0}
+526	Возьмите карту из колоды или из сброса. Выкладывайте наборы из трёх карт одного достоинства или трёх подряд одной масти. Можно добавлять к наборам на столе. Сбросьте карту, чтобы закончить ход. Первым избавьтесь от карт.
+527	Взять из сброса
+528	Штраф: взять {0}
+529	Введите 6-значный код приглашения, 12-значный код друга или ссылку-приглашение.
+530	Введите 6-значный код стола или ссылку на стол.
+531	Любимая игра: {0}
+532	Любимая игра: {0} {1}
+533	Финал
+534	финалистов прошли
+535	Найти
+536	Найти: {0}
+537	Найти матч: {0}
+538	Ищем игроков ·
+539	Ищем игроков · {0}
+540	Сыграйте 10 онлайн-матчей
+541	Сыграйте 3 онлайн-матча
+542	Сначала закончите текущий матч.
+543	Друг
+544	Код друга скопирован.
+545	Запрос в друзья
+546	Запрос в друзья отправлен
+548	Запрос в друзья отправлен: {0}
+549	Запрос в друзья отправлен: {0}.
+550	Запрос в друзья отправлен.
+552	Игра началась! Открываем ваш стол…
+553	GG
+554	Золото I
+555	Золото II
+556	Золото III
+557	Золотой сезон
+558	хорошая игра
+559	Высший достигнутый ранг
+560	в полуфинале
+562	Приглашение отправлено: {0}
+563	Приглашение отправлено: {0}. Ваш стол ждёт во вкладке «Играть».
+564	Пригласить
+565	Код приглашения не найден. Проверьте его или попросите у друга новый.
+566	Ссылка-приглашение скопирована.
+567	Ссылка-приглашение скопирована. Вставьте её в сообщение другу.
+568	Пригласить за стол
+569	приглашает вас за закрытый стол
+570	приглашает вас за закрытый стол
+571	приглашает вас за стол
+572	предлагает дружбу
+573	предлагает дружбу на Арене Card Universe.
+574	отбивается
+575	ждёт соперника
+576	Вступить в кубок
+577	Вступить в кубок на четверых
+578	Сесть за стол
+579	Записались ·
+580	Записались · {0}
+582	Записались · {0} / {1}
+583	Записались · {0} / {1} игроков
+584	не закрывайте Арену
+585	Раунд на выбывание
+586	Результат последнего матча
+587	Выложить набор
+588	Покинуть матч? Это будет засчитано как поражение.
+589	Покинуть стол?
+590	Загружаем чат…
+591	Загружаем переписки…
+592	Загружаем текущие матчи…
+593	Загружаем сообщения…
+594	Загружаем профиль…
+595	Загружаем таблицу…
+596	Загружаем стол…
+597	Загружаем вашу статистику…
+598	Загрузка…
+599	Поражения
+600	Создать новую ссылку-приглашение? Старая ссылка, QR-код и код перестанут работать.
+601	Создаём ссылку-приглашение…
+602	Матч найден! Открываем ваш стол…
+603	Кладите карту той же масти или достоинства. Дамы выбирают масть, шестёрка — взять одну, семёрка — взять две, туз пропускает ход. Первым избавившийся от карт побеждает.
+604	Кладите карту того же цвета, числа или символа. Дикая карта меняет активный цвет. Берите карту, когда нужно. На Арене UNO объявляется автоматически, когда остаётся одна карта. Первым избавившийся от карт побеждает.
+605	Кладите карту того же достоинства или масти. Восьмёрка может сменить масть. Если нечем ходить — берите. Первым избавьтесь от карт.
+606	Написать {0}
+607	Скрыть {0}
+608	скрытый игрок
+609	скрытых игроков
+610	Мой матч
+611	Новая ссылка-приглашение создана. Старая ссылка, QR-код и код больше не работают.
+612	Следующий ранг ·
+613	Следующий ранг · {0}
+615	Следующий ранг · {0} · {1}
+616	Следующий ранг · {0} · {1} очков
+617	Значков пока нет.
+618	За этим столом пока нет сообщений.
+619	Сообщений пока нет. Поздоровайтесь!
+620	Сообщений пока нет. Найдите игрока выше или нажмите «Написать» рядом с другом.
+621	Онлайн-матчей пока нет.
+622	Нет ожидающих запросов.
+623	Игроки не найдены. Ищите имя из их профиля; они должны хотя бы раз открыть Арену.
+624	Сейчас нет открытых столов с игрой.
+625	Рейтинговых результатов пока нет.
+626	Турнир не запланирован.
+627	Сейчас никто не ждёт. Начните поиск во вкладке «Играть», и ваш стол появится здесь для других.
+628	Пока не друг
+629	Офлайн · ждём подключения
+630	к паре
+631	к паре {0}{1}
+632	к набору
+633	к набору {0}{1}
+634	Онлайн-запрос не удался. Попробуйте снова.
+635	Теперь вам могут писать только друзья.
+636	Открыть
+637	Открыть переписку с
+638	Открыть переписку с {0}
+639	Открыть переписку с {0}{1}
+640	Открыть мой матч
+641	У соперника кончилось время · заберите победу
+642	Вас находят как
+643	Вас находят как {0}
+644	Вас находят как {0} {1}
+645	Вас находят как {0} {1}.
+646	Пара
+647	Пара {0}{1}
+648	Платиновый стол Арены
+649	Платина I
+650	Платина II
+651	Платина III
+652	Платиновый сезон
+653	Сыграйте 5 рейтинговых дуэлей
+654	Сыграйте рейтинговую дуэль в этом месяце, чтобы увидеть награду сезона.
+655	Сыграно
+656	сыграно ·
+657	Закрытый стол
+658	Закрытый стол ·
+659	Закрытый стол · {0}
+660	Закрытый стол · {0}{1}
+661	призовой фонд
+662	Четвертьфиналы
+663	очков рейтинга
+664	Претендент рейтинга
+665	Очки рейтинга сбрасываются до 1 000 первого числа каждого месяца. По окончании сезона вы получаете награду за итоговый ранг (сыграйте хотя бы одну рейтинговую дуэль). До конца
+@uk
+435	{0} непрочитаних
+438	+ {0} значок
+439	+{0} очок рейтингу
+440	✓ Сезон
+441	✓ Сезон {0}
+442	✓ Нагороду за сезон {0} отримано
+443	✓ Ви берете участь
+444	🏆 Нагорода за {0} уже в дорозі:
+445	🏆 Нагорода за {0} уже в дорозі: {1}
+446	🏆 Нагорода за {0} уже в дорозі: {1} монет
+447	🏆 Нагорода за {0} уже в дорозі: {1} монет{2}
+448	🏆 Нагорода за {0} уже в дорозі: {1} монет{2}. Нові столи обирайте в Клубі › Колекція.
+449	🏆 {0} переміг
+450	🏆 Переможець:
+451	🏆 Переможець: {0}
+452	🏆 Переможець: {0}{1}
+453	🏆 Ви перемогли!
+454	🔒 {0} запрошує вас до столу
+455	🔒 Закритий стіл {0}
+456	🤝 Нічия
+457	🧪 Почати зараз (тестовий сайт)
+458	🧪 Лише тестовий сайт
+459	Друг
+460	Прийміть, щоб додати одне одного. Тоді зможете листуватися й грати дружні матчі.
+461	Активно: {0}
+462	Додати в друзі
+463	Додайте друзів на вкладці «Друзі» або поділіться посиланням на стіл.
+464	Додати до набору
+465	Усі ваші друзі вже за столом.
+466	і виграв
+467	Тепер вам може написати будь-хто на Арені.
+471	вже друзі.
+472	тепер друзі.
+473	Акаунт Арени ще недоступний. Спробуйте перепідключитися.
+474	Арена зараз недоступна. Переконайтеся, що увійшли з підтвердженою поштою, і спробуйте знову.
+475	Арена ніколи не показує вашу пошту.
+476	Сервер Арени зараз недоступний. Перевірте інтернет і спробуйте пізніше. Інші ігри й збережений прогрес працюють.
+477	Просіть карту, щоб зібрати чотири однакові.
+478	Просіть номінал або літеру, яка вже є у вас. Якщо в суперника є такі карти, ви їх забираєте. Зберіть чотири карти одного номіналу — це набір. Перемагає той, у кого більше наборів.
+479	Попросити карту
+480	Атакуйте картою. Захисник б’є її старшою картою тієї ж масті або козирем. Підкидайте карти того ж номіналу. Якщо захисник не може відбитися, він забирає карти. Позбудьтеся карт, коли колода скінчиться.
+481	Атакуйте картами одного номіналу. Захищайтеся старшою картою тієї ж масті або козирем чи переводьте до того, як відбиватися. Останній гравець із картами програє.
+482	Значки
+483	Заблокувати
+484	Заблокувати {0}
+485	Заблокувати {0}? Він не зможе писати вам і надсилати запити в друзі та буде видалений із ваших друзів.
+486	Заблоковано
+487	Бронза I
+488	Бронза II
+489	Бронза III
+490	За іграми
+491	Скасовано · записалося менше 4 гравців
+492	Не може писати вам і надсилати запити
+493	Зараз не вдається зв’язатися з акаунтом. Перевірте інтернет і спробуйте знову.
+494	Спершу скасуйте інший пошук.
+495	Повідомлення в чат
+496	Повідомлення чату
+497	оберіть дозволений хід
+498	Оберіть дозволений хід.
+499	Оберіть колір
+500	Отримати зараз
+501	Отримайте нагороду за цей місяць зараз, ніби сезон закінчився:
+502	Отримайте нагороду за цей місяць зараз, ніби сезон закінчився: {0}
+504	Отримайте нагороду за цей місяць зараз, ніби сезон закінчився: {0} · {1}
+505	Комбінований дурень
+506	Виконуйте сезонні місії, щоб відкрити емблеми.
+507	Підключаємося до змагального сервера…
+508	Не вдалося прочитати матч. Перепідключіться до акаунта.
+509	Не вдалося прочитати цей стіл. Спробуйте знову.
+510	Кубок
+511	Сітку кубка оновлено
+512	Чемпіон кубка
+513	Перемоги в кубках
+514	Денний ліміт суперника · рейтинг не змінюється
+515	Відхилити
+516	Відбитися
+517	відбити атаку
+518	Відбивайтеся старшою картою тієї ж масті або козирем. До захисту можна перевести атаку картою того ж номіналу. Позбудьтеся карт, коли колода скінчиться.
+519	Діамантовий стіл Арени
+520	Діамант I
+521	Діамант II
+522	Діамант III
+523	Діамантовий сезон
+524	Скидання
+525	Скидання: {0}
+526	Візьміть карту з колоди або зі скидання. Викладайте набори з трьох карт одного номіналу або трьох поспіль однієї масті. Можна додавати до наборів на столі. Скиньте карту, щоб завершити хід. Першим позбудьтеся карт.
+527	Взяти зі скидання
+528	Штраф: взяти {0}
+529	Введіть 6-значний код запрошення, 12-значний код друга або посилання-запрошення.
+530	Введіть 6-значний код столу або посилання на стіл.
+531	Улюблена гра: {0}
+532	Улюблена гра: {0} {1}
+533	Фінал
+534	фіналістів пройшли
+535	Знайти
+536	Знайти: {0}
+537	Знайти матч: {0}
+538	Шукаємо гравців ·
+539	Шукаємо гравців · {0}
+540	Зіграйте 10 онлайн-матчів
+541	Зіграйте 3 онлайн-матчі
+542	Спершу завершіть поточний матч.
+543	Друг
+544	Код друга скопійовано.
+545	Запит у друзі
+546	Запит у друзі надіслано
+548	Запит у друзі надіслано: {0}
+549	Запит у друзі надіслано: {0}.
+550	Запит у друзі надіслано.
+552	Гра почалася! Відкриваємо ваш стіл…
+553	GG
+554	Золото I
+555	Золото II
+556	Золото III
+557	Золотий сезон
+558	гарна гра
+559	Найвищий досягнутий ранг
+560	у півфіналі
+562	Запрошення надіслано: {0}
+563	Запрошення надіслано: {0}. Ваш стіл чекає на вкладці «Грати».
+564	Запросити
+565	Код запрошення не знайдено. Перевірте його або попросіть у друга новий.
+566	Посилання-запрошення скопійовано.
+567	Посилання-запрошення скопійовано. Вставте його в повідомлення другові.
+568	Запросити до столу
+569	запрошує вас до закритого столу
+570	запрошує вас до закритого столу
+571	запрошує вас до столу
+572	пропонує дружбу
+573	пропонує дружбу на Арені Card Universe.
+574	відбивається
+575	чекає на суперника
+576	Вступити в кубок
+577	Вступити в кубок на чотирьох
+578	Сісти за стіл
+579	Записалися ·
+580	Записалися · {0}
+582	Записалися · {0} / {1}
+583	Записалися · {0} / {1} гравців
+584	не закривайте Арену
+585	Раунд на вибування
+586	Результат останнього матчу
+587	Викласти набір
+588	Покинути матч? Це зарахується як поразка.
+589	Покинути стіл?
+590	Завантажуємо чат…
+591	Завантажуємо розмови…
+592	Завантажуємо поточні матчі…
+593	Завантажуємо повідомлення…
+594	Завантажуємо профіль…
+595	Завантажуємо таблицю…
+596	Завантажуємо стіл…
+597	Завантажуємо вашу статистику…
+598	Завантаження…
+599	Поразки
+600	Створити нове посилання-запрошення? Старе посилання, QR-код і код перестануть працювати.
+601	Створюємо посилання-запрошення…
+602	Матч знайдено! Відкриваємо ваш стіл…
+603	Кладіть карту тієї ж масті або номіналу. Дами обирають масть, шістка — взяти одну, сімка — взяти дві, туз пропускає хід. Хто першим позбудеться карт, перемагає.
+604	Кладіть карту того ж кольору, числа чи символу. Дика карта змінює активний колір. Беріть карту, коли треба. На Арені UNO оголошується автоматично, коли лишається одна карта. Хто першим позбудеться карт, перемагає.
+605	Кладіть карту того ж номіналу або масті. Вісімка може змінити масть. Якщо нічим ходити — беріть. Першим позбудьтеся карт.
+606	Написати {0}
+607	Приховати {0}
+608	прихований гравець
+609	прихованих гравців
+610	Мій матч
+611	Нове посилання-запрошення створено. Старе посилання, QR-код і код більше не працюють.
+612	Наступний ранг ·
+613	Наступний ранг · {0}
+615	Наступний ранг · {0} · {1}
+616	Наступний ранг · {0} · {1} очок
+617	Значків поки немає.
+618	За цим столом поки немає повідомлень.
+619	Повідомлень поки немає. Привітайтеся!
+620	Повідомлень поки немає. Знайдіть гравця вище або натисніть «Написати» біля друга.
+621	Онлайн-матчів поки немає.
+622	Немає запитів, що очікують.
+623	Гравців не знайдено. Шукайте ім’я з їхнього профілю; вони мають хоч раз відкрити Арену.
+624	Зараз немає відкритих столів із грою.
+625	Рейтингових результатів поки немає.
+626	Турнір не заплановано.
+627	Зараз ніхто не чекає. Почніть пошук на вкладці «Грати», і ваш стіл з’явиться тут для інших.
+628	Ще не друг
+629	Офлайн · чекаємо підключення
+630	до пари
+631	до пари {0}{1}
+632	до набору
+633	до набору {0}{1}
+634	Онлайн-запит не вдався. Спробуйте знову.
+635	Тепер вам можуть писати лише друзі.
+636	Відкрити
+637	Відкрити розмову з
+638	Відкрити розмову з {0}
+639	Відкрити розмову з {0}{1}
+640	Відкрити мій матч
+641	У суперника скінчився час · заберіть перемогу
+642	Вас знаходять як
+643	Вас знаходять як {0}
+644	Вас знаходять як {0} {1}
+645	Вас знаходять як {0} {1}.
+646	Пара
+647	Пара {0}{1}
+648	Платиновий стіл Арени
+649	Платина I
+650	Платина II
+651	Платина III
+652	Платиновий сезон
+653	Зіграйте 5 рейтингових дуелей
+654	Зіграйте рейтингову дуель цього місяця, щоб побачити нагороду сезону.
+655	Зіграно
+656	зіграно ·
+657	Закритий стіл
+658	Закритий стіл ·
+659	Закритий стіл · {0}
+660	Закритий стіл · {0}{1}
+661	призовий фонд
+662	Чвертьфінали
+663	очок рейтингу
+664	Претендент рейтингу
+665	Очки рейтингу скидаються до 1 000 першого числа кожного місяця. Після сезону ви отримуєте нагороду за підсумковий ранг (зіграйте хоча б одну рейтингову дуель). До кінця
+@es
+435	{0} sin leer
+438	+ {0} insignia
+439	+{0} puntos de rango
+440	✓ Temporada
+441	✓ Temporada {0}
+442	✓ Premio de la temporada {0} reclamado
+443	✓ Estás dentro
+444	🏆 Tu premio de {0} va en camino:
+445	🏆 Tu premio de {0} va en camino: {1}
+446	🏆 Tu premio de {0} va en camino: {1} monedas
+447	🏆 Tu premio de {0} va en camino: {1} monedas{2}
+448	🏆 Tu premio de {0} va en camino: {1} monedas{2}. Equipa las mesas nuevas en Club › Inventario.
+449	🏆 {0} ganó
+450	🏆 Ganador:
+451	🏆 Ganador: {0}
+452	🏆 Ganador: {0}{1}
+453	🏆 ¡Ganaste!
+454	🔒 {0} te invitó a una mesa
+455	🔒 Mesa privada {0}
+456	🤝 Empate
+457	🧪 Empezar ya (sitio de prueba)
+458	🧪 Solo sitio de prueba
+459	Un amigo
+460	Acepta para añadiros. Después podréis escribiros y jugar partidas entre amigos.
+461	Activo: {0}
+462	Añadir amigo
+463	Añade amigos en la pestaña Amigos o comparte el enlace de la mesa.
+464	Añadir al grupo
+465	Todos tus amigos ya están sentados.
+466	y ganó
+467	Ahora cualquiera en la Arena puede escribirte.
+471	ya son amigos.
+472	ahora son amigos.
+473	La cuenta de la Arena aún no está disponible. Intenta reconectar.
+474	La Arena no está disponible ahora. Asegúrate de haber iniciado sesión con un correo verificado e inténtalo de nuevo.
+475	La Arena nunca muestra tu correo.
+476	El servidor de la Arena no está disponible ahora. Revisa tu internet e inténtalo más tarde. Tus otros juegos y el progreso guardado siguen funcionando.
+477	Pide una carta para reunir cuatro iguales.
+478	Pide un número o letra que ya tengas. Si el otro jugador tiene cartas de ese valor, te las llevas. Reúne cuatro de un valor para formar un grupo. Gana quien tenga más grupos.
+479	Pedir carta
+480	Ataca con una carta. El defensor la cubre con una carta más alta del mismo palo o con un triunfo. Añade cartas del mismo valor. Si el defensor no puede cubrirlas, se lleva el montón. Vacía tu mano cuando se acabe el mazo.
+481	Ataca con cartas del mismo valor. Defiende con una carta más alta del mismo palo o un triunfo, o transfiere antes de cubrir. El último jugador con cartas pierde.
+482	Insignias
+483	Bloquear
+484	Bloquear a {0}
+485	¿Bloquear a {0}? No podrá escribirte ni enviarte solicitudes de amistad, y se eliminará de tus amigos.
+486	Bloqueado
+487	Bronce I
+488	Bronce II
+489	Bronce III
+490	Por juego
+491	Cancelado · se apuntaron menos de 4 jugadores
+492	No puede escribirte ni enviarte solicitudes
+493	No se puede contactar con tu cuenta ahora. Revisa tu internet e inténtalo de nuevo.
+494	Cancela primero tu otra búsqueda.
+495	Mensaje de chat
+496	Mensajes de chat
+497	elige una jugada válida
+498	Elige una jugada válida.
+499	Elige color
+500	Reclamar ahora
+501	Reclama ya el premio de este mes como si la temporada hubiera terminado:
+502	Reclama ya el premio de este mes como si la temporada hubiera terminado: {0}
+504	Reclama ya el premio de este mes como si la temporada hubiera terminado: {0} · {1}
+505	Durak combinado
+506	Completa misiones de temporada para desbloquear emblemas.
+507	Conectando con el servidor competitivo…
+508	No se pudo leer la partida. Vuelve a conectar tu cuenta.
+509	No se pudo leer esta mesa. Inténtalo de nuevo.
+510	Copa
+511	Cuadro de la copa actualizado
+512	Campeón de la copa
+513	Copas ganadas
+514	Límite diario de rival · sin cambio de rango
+515	Rechazar
+516	Defender
+517	defenderse del ataque
+518	Defiende con una carta más alta del mismo palo o un triunfo. Antes de defender puedes transferir el ataque con una carta del mismo valor. Vacía tu mano cuando se acabe el mazo.
+519	Mesa de Arena Diamante
+520	Diamante I
+521	Diamante II
+522	Diamante III
+523	Temporada Diamante
+524	Descarte
+525	Descarte: {0}
+526	Roba una carta del mazo o del descarte. Baja grupos de tres cartas del mismo valor o tres seguidas del mismo palo. Puedes añadir a los grupos de la mesa. Descarta para terminar tu turno. Vacía tu mano primero.
+527	Robar del descarte
+528	Penalización: robar {0}
+529	Escribe un código de invitación de 6 caracteres, un código de amigo de 12 o un enlace de invitación.
+530	Escribe el código de mesa de 6 caracteres o el enlace de la mesa.
+531	Juego favorito: {0}
+532	Juego favorito: {0} {1}
+533	Final
+534	finalistas clasificados
+535	Buscar
+536	Buscar {0}
+537	Buscar partida de {0}
+538	Buscando jugadores ·
+539	Buscando jugadores · {0}
+540	Termina 10 partidas en línea
+541	Termina 3 partidas en línea
+542	Termina primero tu partida actual.
+543	Amigo
+544	Código de amigo copiado.
+545	Solicitud de amistad
+546	Solicitud de amistad enviada
+548	Solicitud de amistad enviada a {0}
+549	Solicitud de amistad enviada a {0}.
+550	Solicitud de amistad enviada.
+552	¡A jugar! Abriendo tu mesa…
+553	GG
+554	Oro I
+555	Oro II
+556	Oro III
+557	Temporada Oro
+558	buena partida
+559	Rango más alto alcanzado
+560	en semifinales
+562	Invitación enviada a {0}
+563	Invitación enviada a {0}. Tu mesa te espera en Jugar.
+564	Invitar
+565	Código de invitación no encontrado. Revísalo o pide uno nuevo a tu amigo.
+566	Enlace de invitación copiado.
+567	Enlace de invitación copiado. Pégalo en un mensaje a tu amigo.
+568	Invitar a la mesa
+569	te invitó a una mesa privada
+570	te invitó a una mesa privada
+571	te invitó a una mesa
+572	quiere ser tu amigo
+573	quiere ser tu amigo en la Arena de Card Universe.
+574	se está defendiendo
+575	espera rival
+576	Unirse a la copa
+577	Unirse a la copa de cuatro
+578	Unirse a la mesa
+579	Inscritos ·
+580	Inscritos · {0}
+582	Inscritos · {0} / {1}
+583	Inscritos · {0} / {1} jugadores
+584	mantén la Arena abierta
+585	Ronda eliminatoria
+586	Resultado de la última partida
+587	Bajar grupo
+588	¿Abandonar esta partida? Contará como derrota.
+589	¿Salir de esta mesa?
+590	Cargando chat…
+591	Cargando conversaciones…
+592	Cargando partidas actuales…
+593	Cargando mensajes…
+594	Cargando perfil…
+595	Cargando clasificación…
+596	Cargando mesa…
+597	Cargando tu historial…
+598	Cargando…
+599	Derrotas
+600	¿Crear un enlace de invitación nuevo? El enlace, el código QR y el código antiguos dejarán de funcionar.
+601	Creando tu enlace de invitación…
+602	¡Partida encontrada! Abriendo tu mesa…
+603	Juega el mismo palo o número. Las reinas eligen palo, el seis hace robar una, el siete dos, el as salta turno. Gana quien vacíe antes su mano.
+604	Juega una carta del mismo color, número o símbolo que la de arriba. Un comodín cambia el color activo. Roba cuando haga falta. En la Arena, UNO se canta solo cuando queda una carta. Gana quien vacíe antes su mano.
+605	Juega una carta del mismo número o palo que la de arriba. Un ocho puede cambiar el palo. Roba si no puedes jugar. Vacía tu mano primero.
+606	Escribir a {0}
+607	Silenciar a {0}
+608	jugador silenciado
+609	jugadores silenciados
+610	Mi partida
+611	Nuevo enlace de invitación creado. El enlace, el código QR y el código antiguos ya no funcionan.
+612	Siguiente rango ·
+613	Siguiente rango · {0}
+615	Siguiente rango · {0} · {1}
+616	Siguiente rango · {0} · {1} puntos
+617	Aún no tienes insignias.
+618	Aún no hay mensajes en esta mesa.
+619	Aún no hay mensajes. ¡Saluda!
+620	Aún no hay mensajes. Busca un jugador arriba o toca Escribir junto a un amigo.
+621	Aún no hay partidas en línea.
+622	No hay solicitudes pendientes.
+623	No se encontraron jugadores. Busca el nombre que usan en su perfil; tienen que haber abierto la Arena al menos una vez.
+624	Ahora no hay mesas públicas jugando.
+625	Aún no hay resultados clasificatorios.
+626	No hay torneo programado.
+627	Nadie espera ahora. Empieza una búsqueda en Jugar y tu mesa aparecerá aquí para que otros se unan.
+628	Aún no es amigo
+629	Sin conexión · esperando conexión
+630	en la pareja
+631	en la pareja {0}{1}
+632	en el grupo
+633	en el grupo {0}{1}
+634	La solicitud en línea falló. Inténtalo de nuevo.
+635	Ahora solo tus amigos pueden escribirte.
+636	Abrir
+637	Abrir conversación con
+638	Abrir conversación con {0}
+639	Abrir conversación con {0}{1}
+640	Abrir mi partida
+641	Al rival se le acabó el tiempo · reclama la victoria
+642	Te encuentran como
+643	Te encuentran como {0}
+644	Te encuentran como {0} {1}
+645	Te encuentran como {0} {1}.
+646	Pareja
+647	Pareja {0}{1}
+648	Mesa de Arena Platino
+649	Platino I
+650	Platino II
+651	Platino III
+652	Temporada Platino
+653	Juega 5 duelos clasificatorios
+654	Juega un duelo clasificatorio este mes para ver un premio de temporada.
+655	Jugadas
+656	jugadas ·
+657	Mesa privada
+658	Mesa privada ·
+659	Mesa privada · {0}
+660	Mesa privada · {0}{1}
+661	bote de premios
+662	Cuartos de final
+663	puntos de rango
+664	Aspirante clasificado
+665	Los puntos de rango vuelven a 1.000 el día 1 de cada mes. Al terminar la temporada recibes un premio según tu rango final (juega al menos un duelo clasificatorio). Termina en
+@pt
+435	{0} não lidas
+438	+ {0} emblema
+439	+{0} pontos de ranking
+440	✓ Temporada
+441	✓ Temporada {0}
+442	✓ Recompensa da temporada {0} resgatada
+443	✓ Você está dentro
+444	🏆 Recompensa de {0} a caminho:
+445	🏆 Recompensa de {0} a caminho: {1}
+446	🏆 Recompensa de {0} a caminho: {1} moedas
+447	🏆 Recompensa de {0} a caminho: {1} moedas{2}
+448	🏆 Recompensa de {0} a caminho: {1} moedas{2}. Equipe as mesas novas em Clube › Inventário.
+449	🏆 {0} venceu
+450	🏆 Vencedor:
+451	🏆 Vencedor: {0}
+452	🏆 Vencedor: {0}{1}
+453	🏆 Você venceu!
+454	🔒 {0} convidou você para uma mesa
+455	🔒 Mesa privada {0}
+456	🤝 Empate
+457	🧪 Começar agora (site de teste)
+458	🧪 Só no site de teste
+459	Um amigo
+460	Aceite para se adicionarem. Depois vocês podem trocar mensagens e jogar partidas entre amigos.
+461	Ativo: {0}
+462	Adicionar amigo
+463	Adicione amigos na aba Amigos ou compartilhe o link da mesa.
+464	Adicionar ao jogo
+465	Todos os seus amigos já estão sentados.
+466	e venceu
+467	Agora qualquer pessoa na Arena pode enviar mensagens para você.
+471	já são amigos.
+472	agora são amigos.
+473	A conta da Arena ainda não está disponível. Tente reconectar.
+474	A Arena não está disponível agora. Confira se entrou com um e-mail confirmado e tente de novo.
+475	A Arena nunca mostra seu e-mail.
+476	O servidor da Arena está indisponível agora. Verifique sua internet e tente mais tarde. Seus outros jogos e o progresso salvo continuam funcionando.
+477	Peça uma carta para juntar quatro iguais.
+478	Peça um número ou letra que você já tem. Se o outro jogador tiver cartas desse valor, você fica com elas. Junte quatro de um valor para formar um jogo. Vence quem tiver mais jogos.
+479	Pedir carta
+480	Ataque com uma carta. O defensor a cobre com uma carta maior do mesmo naipe ou um trunfo. Adicione cartas de mesmo valor. Se o defensor não conseguir cobrir, ele pega a pilha. Esvazie a mão quando o monte acabar.
+481	Ataque com cartas de mesmo valor. Defenda com uma carta maior do mesmo naipe ou um trunfo, ou transfira antes de cobrir. O último jogador com cartas perde.
+482	Emblemas
+483	Bloquear
+484	Bloquear {0}
+485	Bloquear {0}? Essa pessoa não poderá enviar mensagens nem pedidos de amizade e será removida dos seus amigos.
+486	Bloqueado
+487	Bronze I
+488	Bronze II
+489	Bronze III
+490	Por jogo
+491	Cancelado · menos de 4 jogadores inscritos
+492	Não pode enviar mensagens nem pedidos para você
+493	Não foi possível acessar sua conta agora. Verifique sua internet e tente de novo.
+494	Cancele primeiro sua outra busca.
+495	Mensagem de chat
+496	Mensagens do chat
+497	escolha uma jogada válida
+498	Escolha uma jogada válida.
+499	Escolha a cor
+500	Resgatar agora
+501	Resgate agora a recompensa deste mês como se a temporada tivesse acabado:
+502	Resgate agora a recompensa deste mês como se a temporada tivesse acabado: {0}
+504	Resgate agora a recompensa deste mês como se a temporada tivesse acabado: {0} · {1}
+505	Durak combinado
+506	Conclua missões da temporada para desbloquear emblemas.
+507	Conectando ao servidor competitivo…
+508	Não foi possível ler a partida. Reconecte sua conta.
+509	Não foi possível ler esta mesa. Tente de novo.
+510	Copa
+511	Chave da copa atualizada
+512	Campeão da copa
+513	Copas vencidas
+514	Limite diário de adversário · sem mudança de ranking
+515	Recusar
+516	Defender
+517	defender o ataque
+518	Defenda com uma carta maior do mesmo naipe ou um trunfo. Antes de defender, você pode transferir o ataque com uma carta de mesmo valor. Esvazie a mão quando o monte acabar.
+519	Mesa de Arena Diamante
+520	Diamante I
+521	Diamante II
+522	Diamante III
+523	Temporada Diamante
+524	Descarte
+525	Descarte: {0}
+526	Compre uma carta do monte ou do descarte. Baixe jogos de três cartas de mesmo valor ou três seguidas do mesmo naipe. Você pode adicionar a jogos já na mesa. Descarte para terminar a vez. Esvazie a mão primeiro.
+527	Comprar do descarte
+528	Penalidade: comprar {0}
+529	Digite um código de convite de 6 caracteres, um código de amigo de 12 ou um link de convite.
+530	Digite o código de mesa de 6 caracteres ou o link da mesa.
+531	Jogo favorito: {0}
+532	Jogo favorito: {0} {1}
+533	Final
+534	finalistas classificados
+535	Buscar
+536	Buscar {0}
+537	Buscar partida de {0}
+538	Procurando jogadores ·
+539	Procurando jogadores · {0}
+540	Termine 10 partidas online
+541	Termine 3 partidas online
+542	Termine sua partida atual primeiro.
+543	Amigo
+544	Código de amigo copiado.
+545	Pedido de amizade
+546	Pedido de amizade enviado
+548	Pedido de amizade enviado para {0}
+549	Pedido de amizade enviado para {0}.
+550	Pedido de amizade enviado.
+552	Começou! Abrindo sua mesa…
+553	GG
+554	Ouro I
+555	Ouro II
+556	Ouro III
+557	Temporada Ouro
+558	bom jogo
+559	Maior nível alcançado
+560	nas semifinais
+562	Convite enviado para {0}
+563	Convite enviado para {0}. Sua mesa está esperando em Jogar.
+564	Convidar
+565	Código de convite não encontrado. Confira ou peça um novo ao seu amigo.
+566	Link de convite copiado.
+567	Link de convite copiado. Cole em uma mensagem para seu amigo.
+568	Convidar para a mesa
+569	convidou você para uma mesa privada
+570	convidou você para uma mesa privada
+571	convidou você para uma mesa
+572	quer ser seu amigo
+573	quer ser seu amigo na Arena do Card Universe.
+574	está se defendendo
+575	espera um adversário
+576	Entrar na copa
+577	Entrar na copa de quatro
+578	Entrar na mesa
+579	Inscritos ·
+580	Inscritos · {0}
+582	Inscritos · {0} / {1}
+583	Inscritos · {0} / {1} jogadores
+584	mantenha a Arena aberta
+585	Rodada eliminatória
+586	Resultado da última partida
+587	Baixar jogo
+588	Sair desta partida? Vai contar como derrota.
+589	Sair desta mesa?
+590	Carregando chat…
+591	Carregando conversas…
+592	Carregando partidas atuais…
+593	Carregando mensagens…
+594	Carregando perfil…
+595	Carregando classificação…
+596	Carregando mesa…
+597	Carregando seu histórico…
+598	Carregando…
+599	Derrotas
+600	Criar um novo link de convite? O link, o QR code e o código antigos vão parar de funcionar.
+601	Criando seu link de convite…
+602	Partida encontrada! Abrindo sua mesa…
+603	Jogue o mesmo naipe ou número. Damas escolhem o naipe, o seis faz comprar uma, o sete duas, o ás pula a vez. Vence quem esvaziar a mão primeiro.
+604	Jogue uma carta com a mesma cor, número ou símbolo da carta de cima. Um coringa muda a cor ativa. Compre quando precisar. Na Arena, o UNO é chamado sozinho quando sobra uma carta. Vence quem esvaziar a mão primeiro.
+605	Jogue uma carta com o mesmo número ou naipe da carta de cima. Um oito pode mudar o naipe. Compre se não puder jogar. Esvazie a mão primeiro.
+606	Mensagem para {0}
+607	Silenciar {0}
+608	jogador silenciado
+609	jogadores silenciados
+610	Minha partida
+611	Novo link de convite criado. O link, o QR code e o código antigos não funcionam mais.
+612	Próximo nível ·
+613	Próximo nível · {0}
+615	Próximo nível · {0} · {1}
+616	Próximo nível · {0} · {1} pontos
+617	Nenhum emblema ainda.
+618	Ainda não há mensagens nesta mesa.
+619	Ainda não há mensagens. Diga oi!
+620	Ainda não há mensagens. Busque um jogador acima ou toque em Mensagem ao lado de um amigo.
+621	Nenhuma partida online ainda.
+622	Nenhum pedido pendente.
+623	Nenhum jogador encontrado. Busque o nome que usam no perfil; eles precisam ter aberto a Arena uma vez.
+624	Nenhuma mesa pública jogando agora.
+625	Nenhum resultado ranqueado ainda.
+626	Nenhum torneio agendado.
+627	Ninguém está esperando agora. Comece uma busca em Jogar e sua mesa aparece aqui para outros entrarem.
+628	Ainda não é amigo
+629	Offline · aguardando conexão
+630	no par
+631	no par {0}{1}
+632	no jogo
+633	no jogo {0}{1}
+634	O pedido online falhou. Tente de novo.
+635	Agora só seus amigos podem enviar mensagens para você.
+636	Abrir
+637	Abrir conversa com
+638	Abrir conversa com {0}
+639	Abrir conversa com {0}{1}
+640	Abrir minha partida
+641	O tempo do adversário acabou · resgate a vitória
+642	Os outros encontram você como
+643	Os outros encontram você como {0}
+644	Os outros encontram você como {0} {1}
+645	Os outros encontram você como {0} {1}.
+646	Par
+647	Par {0}{1}
+648	Mesa de Arena Platina
+649	Platina I
+650	Platina II
+651	Platina III
+652	Temporada Platina
+653	Jogue 5 duelos ranqueados
+654	Jogue um duelo ranqueado este mês para ver uma recompensa da temporada.
+655	Jogadas
+656	jogadas ·
+657	Mesa privada
+658	Mesa privada ·
+659	Mesa privada · {0}
+660	Mesa privada · {0}{1}
+661	prêmio total
+662	Quartas de final
+663	pontos de ranking
+664	Candidato ranqueado
+665	Os pontos de ranking voltam a 1.000 no dia 1º de cada mês. Quando a temporada termina, você ganha uma recompensa pelo nível final (jogue pelo menos um duelo ranqueado). Termina em
+@fr
+435	{0} non lus
+438	+ {0} badge
+439	+{0} points de rang
+440	✓ Saison
+441	✓ Saison {0}
+442	✓ Récompense de la saison {0} réclamée
+443	✓ Vous êtes inscrit
+444	🏆 Récompense {0} en route :
+445	🏆 Récompense {0} en route : {1}
+446	🏆 Récompense {0} en route : {1} pièces
+447	🏆 Récompense {0} en route : {1} pièces{2}
+448	🏆 Récompense {0} en route : {1} pièces{2}. Équipez les nouvelles tables dans Club › Inventaire.
+449	🏆 {0} a gagné
+450	🏆 Vainqueur :
+451	🏆 Vainqueur : {0}
+452	🏆 Vainqueur : {0}{1}
+453	🏆 Vous avez gagné !
+454	🔒 {0} vous invite à une table
+455	🔒 Table privée {0}
+456	🤝 Égalité
+457	🧪 Commencer maintenant (site de test)
+458	🧪 Site de test uniquement
+459	Un ami
+460	Acceptez pour vous ajouter mutuellement. Vous pourrez alors vous écrire et jouer des parties entre amis.
+461	Actif : {0}
+462	Ajouter un ami
+463	Ajoutez des amis dans l’onglet Amis ou partagez le lien de la table.
+464	Ajouter à la série
+465	Tous vos amis sont déjà assis.
+466	et a gagné
+467	Tout le monde dans l’Arène peut maintenant vous écrire.
+471	sont déjà amis.
+472	sont maintenant amis.
+473	Le compte Arène n’est pas encore disponible. Essayez de vous reconnecter.
+474	L’Arène n’est pas disponible pour le moment. Vérifiez que vous êtes connecté avec un e-mail vérifié, puis réessayez.
+475	L’Arène ne montre jamais votre e-mail.
+476	Serveur de l’Arène indisponible pour le moment. Vérifiez votre connexion et réessayez plus tard. Vos autres jeux et votre progression restent utilisables.
+477	Demandez une carte pour réunir un carré.
+478	Demandez une valeur ou une figure que vous avez déjà. Si l’autre joueur a des cartes de cette valeur, vous les prenez. Réunissez quatre cartes d’une valeur pour former une famille. Le plus de familles gagne.
+479	Demander une carte
+480	Attaquez avec une carte. Le défenseur la bat avec une carte plus forte de la même couleur ou un atout. Ajoutez des cartes de même valeur. S’il ne peut pas les battre, il ramasse le tas. Videz votre main quand la pioche est épuisée.
+481	Attaquez avec des cartes de même valeur. Défendez avec une carte plus forte de la même couleur ou un atout, ou transférez avant de battre. Le dernier joueur avec des cartes perd.
+482	Badges
+483	Bloquer
+484	Bloquer {0}
+485	Bloquer {0} ? Il ne pourra plus vous écrire ni vous envoyer de demande d’ami, et sera retiré de vos amis.
+486	Bloqué
+487	Bronze I
+488	Bronze II
+489	Bronze III
+490	Par jeu
+491	Annulé · moins de 4 joueurs inscrits
+492	Ne peut pas vous écrire ni vous envoyer de demandes
+493	Impossible de joindre votre compte pour le moment. Vérifiez votre connexion et réessayez.
+494	Annulez d’abord votre autre recherche.
+495	Message de chat
+496	Messages du chat
+497	choisissez un coup valide
+498	Choisissez un coup valide.
+499	Choisir la couleur
+500	Réclamer maintenant
+501	Réclamez dès maintenant la récompense du mois comme si la saison était finie :
+502	Réclamez dès maintenant la récompense du mois comme si la saison était finie : {0}
+504	Réclamez dès maintenant la récompense du mois comme si la saison était finie : {0} · {1}
+505	Durak combiné
+506	Terminez des missions de saison pour débloquer des emblèmes.
+507	Connexion au serveur compétitif…
+508	Impossible de lire le match. Reconnectez votre compte.
+509	Impossible de lire cette table. Réessayez.
+510	Coupe
+511	Tableau de la coupe mis à jour
+512	Champion de la coupe
+513	Coupes gagnées
+514	Limite quotidienne contre cet adversaire · pas de changement de rang
+515	Refuser
+516	Défendre
+517	défendre l’attaque
+518	Défendez avec une carte plus forte de la même couleur ou un atout. Avant de défendre, vous pouvez transférer l’attaque avec une carte de même valeur. Videz votre main quand la pioche est épuisée.
+519	Table d’Arène Diamant
+520	Diamant I
+521	Diamant II
+522	Diamant III
+523	Saison Diamant
+524	Défausse
+525	Défausse : {0}
+526	Piochez une carte dans la pioche ou la défausse. Posez des combinaisons de trois cartes de même valeur ou trois cartes qui se suivent dans une couleur. Vous pouvez compléter les combinaisons sur la table. Défaussez pour finir votre tour. Videz votre main en premier.
+527	Prendre la défausse
+528	Pénalité : piocher {0}
+529	Saisissez un code d’invitation à 6 caractères, un code ami à 12 caractères ou un lien d’invitation.
+530	Saisissez le code de table à 6 caractères ou le lien de la table.
+531	Jeu préféré : {0}
+532	Jeu préféré : {0} {1}
+533	Finale
+534	finalistes qualifiés
+535	Trouver
+536	Trouver {0}
+537	Trouver un match de {0}
+538	Recherche de joueurs ·
+539	Recherche de joueurs · {0}
+540	Terminez 10 matchs en ligne
+541	Terminez 3 matchs en ligne
+542	Terminez d’abord votre match en cours.
+543	Ami
+544	Code ami copié.
+545	Demande d’ami
+546	Demande d’ami envoyée
+548	Demande d’ami envoyée à {0}
+549	Demande d’ami envoyée à {0}.
+550	Demande d’ami envoyée.
+552	C’est parti ! Ouverture de votre table…
+553	GG
+554	Or I
+555	Or II
+556	Or III
+557	Saison Or
+558	bien joué
+559	Rang le plus élevé atteint
+560	en demi-finale
+562	Invitation envoyée à {0}
+563	Invitation envoyée à {0}. Votre table vous attend dans Jouer.
+564	Inviter
+565	Code d’invitation introuvable. Vérifiez-le ou demandez-en un nouveau à votre ami.
+566	Lien d’invitation copié.
+567	Lien d’invitation copié. Collez-le dans un message à votre ami.
+568	Inviter à la table
+569	vous invite à une table privée
+570	vous invite à une table privée
+571	vous invite à une table
+572	vous propose d’être amis
+573	vous propose d’être amis dans l’Arène de Card Universe.
+574	se défend
+575	attend un adversaire
+576	Rejoindre la coupe
+577	Rejoindre la coupe à quatre
+578	Rejoindre la table
+579	Inscrits ·
+580	Inscrits · {0}
+582	Inscrits · {0} / {1}
+583	Inscrits · {0} / {1} joueurs
+584	gardez l’Arène ouverte
+585	Tour à élimination
+586	Résultat du dernier match
+587	Poser la combinaison
+588	Quitter ce match ? Il comptera comme une défaite.
+589	Quitter cette table ?
+590	Chargement du chat…
+591	Chargement des conversations…
+592	Chargement des matchs en cours…
+593	Chargement des messages…
+594	Chargement du profil…
+595	Chargement du classement…
+596	Chargement de la table…
+597	Chargement de votre historique…
+598	Chargement…
+599	Défaites
+600	Créer un nouveau lien d’invitation ? L’ancien lien, le QR code et le code ne fonctionneront plus.
+601	Création de votre lien d’invitation…
+602	Match trouvé ! Ouverture de votre table…
+603	Jouez la même couleur ou la même valeur. Les dames choisissent la couleur, le six fait piocher une carte, le sept deux, l’as fait passer le tour. Le premier à vider sa main gagne.
+604	Jouez une carte de même couleur, chiffre ou symbole que celle du dessus. Un joker change la couleur active. Piochez si nécessaire. Dans l’Arène, UNO est annoncé automatiquement quand il reste une carte. Le premier à vider sa main gagne.
+605	Jouez une carte de même valeur ou couleur que celle du dessus. Un huit peut changer la couleur. Piochez si vous ne pouvez pas jouer. Videz votre main en premier.
+606	Écrire à {0}
+607	Masquer {0}
+608	joueur masqué
+609	joueurs masqués
+610	Mon match
+611	Nouveau lien d’invitation créé. L’ancien lien, le QR code et le code ne fonctionnent plus.
+612	Rang suivant ·
+613	Rang suivant · {0}
+615	Rang suivant · {0} · {1}
+616	Rang suivant · {0} · {1} points
+617	Pas encore de badge.
+618	Pas encore de message à cette table.
+619	Pas encore de message. Dites bonjour !
+620	Pas encore de message. Cherchez un joueur ci-dessus ou touchez Écrire à côté d’un ami.
+621	Pas encore de match en ligne.
+622	Aucune demande en attente.
+623	Aucun joueur trouvé. Cherchez le nom de leur profil ; ils doivent avoir ouvert l’Arène au moins une fois.
+624	Aucune table publique en jeu pour le moment.
+625	Pas encore de résultat classé.
+626	Aucun tournoi prévu.
+627	Personne n’attend pour l’instant. Lancez une recherche dans Jouer et votre table apparaîtra ici pour que d’autres vous rejoignent.
+628	Pas encore ami
+629	Hors ligne · en attente de connexion
+630	sur la paire
+631	sur la paire {0}{1}
+632	sur la combinaison
+633	sur la combinaison {0}{1}
+634	La requête en ligne a échoué. Réessayez.
+635	Seuls vos amis peuvent maintenant vous écrire.
+636	Ouvrir
+637	Ouvrir la conversation avec
+638	Ouvrir la conversation avec {0}
+639	Ouvrir la conversation avec {0}{1}
+640	Ouvrir mon match
+641	L’adversaire n’a plus de temps · réclamez la victoire
+642	Les autres vous trouvent sous le nom
+643	Les autres vous trouvent sous le nom {0}
+644	Les autres vous trouvent sous le nom {0} {1}
+645	Les autres vous trouvent sous le nom {0} {1}.
+646	Paire
+647	Paire {0}{1}
+648	Table d’Arène Platine
+649	Platine I
+650	Platine II
+651	Platine III
+652	Saison Platine
+653	Jouez 5 duels classés
+654	Jouez un duel classé ce mois-ci pour voir une récompense de saison.
+655	Jouées
+656	jouées ·
+657	Table privée
+658	Table privée ·
+659	Table privée · {0}
+660	Table privée · {0}{1}
+661	cagnotte
+662	Quarts de finale
+663	points de rang
+664	Prétendant classé
+665	Les points de rang repartent à 1 000 le 1er de chaque mois. À la fin de la saison, vous recevez une récompense selon votre rang final (jouez au moins un duel classé). Fin dans
+@de
+435	{0} ungelesen
+438	+ {0} Abzeichen
+439	+{0} Rangpunkte
+440	✓ Saison
+441	✓ Saison {0}
+442	✓ Belohnung der Saison {0} abgeholt
+443	✓ Du bist dabei
+444	🏆 {0}-Belohnung ist unterwegs:
+445	🏆 {0}-Belohnung ist unterwegs: {1}
+446	🏆 {0}-Belohnung ist unterwegs: {1} Münzen
+447	🏆 {0}-Belohnung ist unterwegs: {1} Münzen{2}
+448	🏆 {0}-Belohnung ist unterwegs: {1} Münzen{2}. Neue Tische legst du unter Club › Inventar an.
+449	🏆 {0} hat gewonnen
+450	🏆 Sieger:
+451	🏆 Sieger: {0}
+452	🏆 Sieger: {0}{1}
+453	🏆 Du hast gewonnen!
+454	🔒 {0} lädt dich an einen Tisch ein
+455	🔒 Privater Tisch {0}
+456	🤝 Unentschieden
+457	🧪 Jetzt starten (Testseite)
+458	🧪 Nur Testseite
+459	Ein Freund
+460	Annehmen, um euch gegenseitig hinzuzufügen. Dann könnt ihr euch schreiben und Freundschaftspartien spielen.
+461	Aktiv: {0}
+462	Freund hinzufügen
+463	Füge Freunde im Tab „Freunde“ hinzu oder teile den Tischlink.
+464	Zum Satz hinzufügen
+465	Alle deine Freunde sitzen schon.
+466	und gewonnen
+467	Jetzt kann dir jeder in der Arena schreiben.
+471	sind schon befreundet.
+472	sind jetzt befreundet.
+473	Das Arena-Konto ist noch nicht verfügbar. Versuche, dich neu zu verbinden.
+474	Die Arena ist gerade nicht verfügbar. Melde dich mit einer bestätigten E-Mail an und versuche es erneut.
+475	Die Arena zeigt nie deine E-Mail-Adresse.
+476	Der Arena-Server ist gerade nicht erreichbar. Prüfe dein Internet und versuche es später erneut. Deine anderen Spiele und dein gespeicherter Fortschritt funktionieren weiter.
+477	Frag nach einer Karte, um ein Quartett zu sammeln.
+478	Frag nach einem Wert oder Buchstaben, den du schon hast. Hat der andere Spieler Karten dieses Werts, bekommst du sie. Sammle vier eines Werts für ein Quartett. Die meisten Quartette gewinnen.
+479	Nach Karte fragen
+480	Greif mit einer Karte an. Der Verteidiger sticht sie mit einer höheren Karte derselben Farbe oder einem Trumpf. Leg Karten mit gleichem Wert nach. Kann der Verteidiger nicht stechen, nimmt er den Stapel. Leere deine Hand, wenn der Talon aufgebraucht ist.
+481	Greif mit gleichen Kartenwerten an. Verteidige mit einer höheren Karte derselben Farbe oder einem Trumpf, oder schieb weiter, bevor du stichst. Wer zuletzt Karten hat, verliert.
+482	Abzeichen
+483	Blockieren
+484	{0} blockieren
+485	{0} blockieren? Diese Person kann dir dann nicht mehr schreiben oder Freundschaftsanfragen senden und wird aus deinen Freunden entfernt.
+486	Blockiert
+487	Bronze I
+488	Bronze II
+489	Bronze III
+490	Nach Spiel
+491	Abgesagt · weniger als 4 Spieler angemeldet
+492	Kann dir nicht schreiben oder Anfragen senden
+493	Dein Konto ist gerade nicht erreichbar. Prüfe dein Internet und versuche es erneut.
+494	Brich zuerst deine andere Suche ab.
+495	Chatnachricht
+496	Chatnachrichten
+497	wähle einen gültigen Zug
+498	Wähle einen gültigen Zug.
+499	Farbe wählen
+500	Jetzt abholen
+501	Hol dir die Belohnung dieses Monats jetzt, als wäre die Saison vorbei:
+502	Hol dir die Belohnung dieses Monats jetzt, als wäre die Saison vorbei: {0}
+504	Hol dir die Belohnung dieses Monats jetzt, als wäre die Saison vorbei: {0} · {1}
+505	Kombinierter Durak
+506	Erfülle Saisonmissionen, um Embleme freizuschalten.
+507	Verbinde mit dem Wettkampfserver…
+508	Partie konnte nicht gelesen werden. Verbinde dein Konto neu.
+509	Dieser Tisch konnte nicht gelesen werden. Versuche es erneut.
+510	Pokal
+511	Pokalbaum aktualisiert
+512	Pokalsieger
+513	Pokalsiege
+514	Tageslimit gegen diesen Gegner · keine Rangänderung
+515	Ablehnen
+516	Verteidigen
+517	den Angriff abwehren
+518	Verteidige mit einer höheren Karte derselben Farbe oder einem Trumpf. Vor dem Verteidigen kannst du den Angriff mit einer Karte gleichen Werts weiterschieben. Leere deine Hand, wenn der Talon aufgebraucht ist.
+519	Diamant-Arenatisch
+520	Diamant I
+521	Diamant II
+522	Diamant III
+523	Diamant-Saison
+524	Ablagestapel
+525	Ablage: {0}
+526	Zieh eine Karte vom Talon oder Ablagestapel. Leg Sätze aus drei gleichen Werten oder drei aufeinanderfolgenden Karten einer Farbe aus. Du kannst an ausliegende Sätze anlegen. Wirf ab, um deinen Zug zu beenden. Leere zuerst deine Hand.
+527	Von der Ablage ziehen
+528	Strafe: {0} ziehen
+529	Gib einen 6-stelligen Einladungscode, einen 12-stelligen Freundescode oder einen Einladungslink ein.
+530	Gib den 6-stelligen Tischcode oder den Tischlink ein.
+531	Lieblingsspiel: {0}
+532	Lieblingsspiel: {0} {1}
+533	Finale
+534	Finalisten qualifiziert
+535	Suchen
+536	{0} suchen
+537	{0}-Partie suchen
+538	Suche Spieler ·
+539	Suche Spieler · {0}
+540	Beende 10 Online-Partien
+541	Beende 3 Online-Partien
+542	Beende zuerst deine aktuelle Partie.
+543	Freund
+544	Freundescode kopiert.
+545	Freundschaftsanfrage
+546	Freundschaftsanfrage gesendet
+548	Freundschaftsanfrage an {0} gesendet
+549	Freundschaftsanfrage an {0} gesendet.
+550	Freundschaftsanfrage gesendet.
+552	Los geht’s! Dein Tisch wird geöffnet…
+553	GG
+554	Gold I
+555	Gold II
+556	Gold III
+557	Gold-Saison
+558	gutes Spiel
+559	Höchster erreichter Rang
+560	im Halbfinale
+562	Einladung an {0} gesendet
+563	Einladung an {0} gesendet. Dein Tisch wartet unter „Spielen“.
+564	Einladen
+565	Einladungscode nicht gefunden. Prüfe ihn oder bitte deinen Freund um einen neuen.
+566	Einladungslink kopiert.
+567	Einladungslink kopiert. Füge ihn in eine Nachricht an deinen Freund ein.
+568	An den Tisch einladen
+569	lädt dich an einen privaten Tisch ein
+570	lädt dich an einen privaten Tisch ein
+571	lädt dich an einen Tisch ein
+572	möchte mit dir befreundet sein
+573	möchte in der Card-Universe-Arena mit dir befreundet sein.
+574	verteidigt sich
+575	wartet auf einen Gegner
+576	Pokal beitreten
+577	Viererpokal beitreten
+578	Tisch beitreten
+579	Angemeldet ·
+580	Angemeldet · {0}
+582	Angemeldet · {0} / {1}
+583	Angemeldet · {0} / {1} Spieler
+584	lass die Arena offen
+585	K.-o.-Runde
+586	Ergebnis der letzten Partie
+587	Satz auslegen
+588	Diese Partie verlassen? Sie zählt als Niederlage.
+589	Diesen Tisch verlassen?
+590	Chat wird geladen…
+591	Unterhaltungen werden geladen…
+592	Laufende Partien werden geladen…
+593	Nachrichten werden geladen…
+594	Profil wird geladen…
+595	Wertung wird geladen…
+596	Tisch wird geladen…
+597	Deine Bilanz wird geladen…
+598	Lädt…
+599	Niederlagen
+600	Neuen Einladungslink erstellen? Alter Link, QR-Code und Code funktionieren dann nicht mehr.
+601	Einladungslink wird erstellt…
+602	Partie gefunden! Dein Tisch wird geöffnet…
+603	Leg dieselbe Farbe oder denselben Wert. Damen wählen die Farbe, die Sechs lässt eine ziehen, die Sieben zwei, das Ass setzt aus. Wer zuerst keine Karten mehr hat, gewinnt.
+604	Leg eine Karte mit gleicher Farbe, Zahl oder gleichem Symbol wie die oberste. Eine Joker-Karte ändert die aktive Farbe. Zieh, wenn nötig. In der Arena wird UNO automatisch gerufen, wenn eine Karte übrig ist. Wer zuerst keine Karten mehr hat, gewinnt.
+605	Leg eine Karte mit gleichem Wert oder gleicher Farbe wie die oberste. Eine Acht kann die Farbe wechseln. Zieh, wenn du nicht legen kannst. Leere zuerst deine Hand.
+606	{0} schreiben
+607	{0} stummschalten
+608	stummgeschalteter Spieler
+609	stummgeschaltete Spieler
+610	Meine Partie
+611	Neuer Einladungslink erstellt. Alter Link, QR-Code und Code funktionieren nicht mehr.
+612	Nächster Rang ·
+613	Nächster Rang · {0}
+615	Nächster Rang · {0} · {1}
+616	Nächster Rang · {0} · {1} Punkte
+617	Noch keine Abzeichen.
+618	An diesem Tisch gibt es noch keine Nachrichten.
+619	Noch keine Nachrichten. Sag Hallo!
+620	Noch keine Nachrichten. Suche oben einen Spieler oder tippe neben einem Freund auf „Schreiben“.
+621	Noch keine Online-Partien.
+622	Keine offenen Anfragen.
+623	Keine Spieler gefunden. Suche den Namen aus ihrem Profil; sie müssen die Arena einmal geöffnet haben.
+624	Gerade spielt kein öffentlicher Tisch.
+625	Noch keine Ranglistenergebnisse.
+626	Kein Turnier geplant.
+627	Gerade wartet niemand. Starte eine Suche unter „Spielen“, dann erscheint dein Tisch hier für andere.
+628	Noch kein Freund
+629	Offline · warte auf Verbindung
+630	an Paar
+631	an Paar {0}{1}
+632	an Satz
+633	an Satz {0}{1}
+634	Online-Anfrage fehlgeschlagen. Versuche es erneut.
+635	Jetzt können dir nur deine Freunde schreiben.
+636	Öffnen
+637	Unterhaltung öffnen mit
+638	Unterhaltung mit {0} öffnen
+639	Unterhaltung mit {0}{1} öffnen
+640	Meine Partie öffnen
+641	Gegner hat keine Zeit mehr · hol dir den Sieg
+642	Andere finden dich als
+643	Andere finden dich als {0}
+644	Andere finden dich als {0} {1}
+645	Andere finden dich als {0} {1}.
+646	Paar
+647	Paar {0}{1}
+648	Platin-Arenatisch
+649	Platin I
+650	Platin II
+651	Platin III
+652	Platin-Saison
+653	Spiele 5 Ranglistenduelle
+654	Spiele diesen Monat ein Ranglistenduell, um eine Saisonbelohnung zu sehen.
+655	Gespielt
+656	gespielt ·
+657	Privater Tisch
+658	Privater Tisch ·
+659	Privater Tisch · {0}
+660	Privater Tisch · {0}{1}
+661	Preispool
+662	Viertelfinale
+663	Rangpunkte
+664	Ranglistenanwärter
+665	Rangpunkte starten am 1. jedes Monats wieder bei 1.000. Am Saisonende bekommst du eine Belohnung für deinen Endrang (spiele mindestens ein Ranglistenduell). Endet in
+@it
+435	{0} non letti
+438	+ {0} distintivo
+439	+{0} punti classifica
+440	✓ Stagione
+441	✓ Stagione {0}
+442	✓ Premio della stagione {0} riscattato
+443	✓ Sei iscritto
+444	🏆 Premio {0} in arrivo:
+445	🏆 Premio {0} in arrivo: {1}
+446	🏆 Premio {0} in arrivo: {1} monete
+447	🏆 Premio {0} in arrivo: {1} monete{2}
+448	🏆 Premio {0} in arrivo: {1} monete{2}. Equipaggia i nuovi tavoli in Club › Inventario.
+449	🏆 {0} ha vinto
+450	🏆 Vincitore:
+451	🏆 Vincitore: {0}
+452	🏆 Vincitore: {0}{1}
+453	🏆 Hai vinto!
+454	🔒 {0} ti ha invitato a un tavolo
+455	🔒 Tavolo privato {0}
+456	🤝 Pareggio
+457	🧪 Inizia ora (sito di prova)
+458	🧪 Solo sito di prova
+459	Un amico
+460	Accetta per aggiungervi a vicenda. Poi potrete scrivervi e giocare partite tra amici.
+461	Attivo: {0}
+462	Aggiungi amico
+463	Aggiungi amici nella scheda Amici o condividi il link del tavolo.
+464	Aggiungi al gruppo
+465	Tutti i tuoi amici sono già seduti.
+466	e ha vinto
+467	Ora chiunque nell’Arena può scriverti.
+471	sono già amici.
+472	ora sono amici.
+473	L’account Arena non è ancora disponibile. Prova a riconnetterti.
+474	L’Arena non è disponibile ora. Assicurati di aver effettuato l’accesso con un’email verificata e riprova.
+475	L’Arena non mostra mai la tua email.
+476	Il server dell’Arena non è disponibile ora. Controlla la connessione e riprova più tardi. Gli altri giochi e i progressi salvati funzionano comunque.
+477	Chiedi una carta per raccogliere un poker.
+478	Chiedi un numero o una lettera che hai già. Se l’altro giocatore ha carte di quel valore, le prendi tu. Raccogli quattro carte di un valore per fare un gruppo. Vince chi ha più gruppi.
+479	Chiedi carta
+480	Attacca con una carta. Il difensore la batte con una carta più alta dello stesso seme o con una briscola. Aggiungi carte dello stesso valore. Se il difensore non riesce a batterle, prende il mucchio. Svuota la mano quando il mazzo finisce.
+481	Attacca con carte dello stesso valore. Difenditi con una carta più alta dello stesso seme o una briscola, oppure passa l’attacco prima di batterla. L’ultimo giocatore con carte perde.
+482	Distintivi
+483	Blocca
+484	Blocca {0}
+485	Bloccare {0}? Non potrà scriverti né inviarti richieste di amicizia e verrà rimosso dai tuoi amici.
+486	Bloccato
+487	Bronzo I
+488	Bronzo II
+489	Bronzo III
+490	Per gioco
+491	Annullato · meno di 4 giocatori iscritti
+492	Non può scriverti né inviarti richieste
+493	Impossibile raggiungere il tuo account ora. Controlla la connessione e riprova.
+494	Annulla prima l’altra ricerca.
+495	Messaggio in chat
+496	Messaggi della chat
+497	scegli una mossa valida
+498	Scegli una mossa valida.
+499	Scegli il colore
+500	Riscatta ora
+501	Riscatta ora il premio di questo mese come se la stagione fosse finita:
+502	Riscatta ora il premio di questo mese come se la stagione fosse finita: {0}
+504	Riscatta ora il premio di questo mese come se la stagione fosse finita: {0} · {1}
+505	Durak combinato
+506	Completa le missioni stagionali per sbloccare gli emblemi.
+507	Connessione al server competitivo…
+508	Impossibile leggere la partita. Riconnetti il tuo account.
+509	Impossibile leggere questo tavolo. Riprova.
+510	Coppa
+511	Tabellone della coppa aggiornato
+512	Campione della coppa
+513	Coppe vinte
+514	Limite giornaliero contro l’avversario · nessun cambio di classifica
+515	Rifiuta
+516	Difenditi
+517	difendersi dall’attacco
+518	Difenditi con una carta più alta dello stesso seme o una briscola. Prima di difenderti puoi passare l’attacco con una carta dello stesso valore. Svuota la mano quando il mazzo finisce.
+519	Tavolo Arena Diamante
+520	Diamante I
+521	Diamante II
+522	Diamante III
+523	Stagione Diamante
+524	Scarti
+525	Scarti: {0}
+526	Pesca una carta dal mazzo o dagli scarti. Cala combinazioni di tre carte dello stesso valore o tre consecutive dello stesso seme. Puoi attaccare alle combinazioni già sul tavolo. Scarta per finire il turno. Svuota la mano per primo.
+527	Pesca dagli scarti
+528	Penalità: pesca {0}
+529	Inserisci un codice invito di 6 caratteri, un codice amico di 12 caratteri o un link di invito.
+530	Inserisci il codice tavolo di 6 caratteri o il link del tavolo.
+531	Gioco preferito: {0}
+532	Gioco preferito: {0} {1}
+533	Finale
+534	finalisti qualificati
+535	Trova
+536	Trova {0}
+537	Trova una partita di {0}
+538	Ricerca giocatori ·
+539	Ricerca giocatori · {0}
+540	Completa 10 partite online
+541	Completa 3 partite online
+542	Prima termina la partita in corso.
+543	Amico
+544	Codice amico copiato.
+545	Richiesta di amicizia
+546	Richiesta di amicizia inviata
+548	Richiesta di amicizia inviata a {0}
+549	Richiesta di amicizia inviata a {0}.
+550	Richiesta di amicizia inviata.
+552	Si gioca! Apertura del tuo tavolo…
+553	GG
+554	Oro I
+555	Oro II
+556	Oro III
+557	Stagione Oro
+558	bella partita
+559	Grado più alto raggiunto
+560	in semifinale
+562	Invito inviato a {0}
+563	Invito inviato a {0}. Il tuo tavolo ti aspetta in Gioca.
+564	Invita
+565	Codice invito non trovato. Controllalo o chiedine uno nuovo al tuo amico.
+566	Link di invito copiato.
+567	Link di invito copiato. Incollalo in un messaggio al tuo amico.
+568	Invita al tavolo
+569	ti ha invitato a un tavolo privato
+570	ti ha invitato a un tavolo privato
+571	ti ha invitato a un tavolo
+572	vuole essere tuo amico
+573	vuole essere tuo amico nell’Arena di Card Universe.
+574	si sta difendendo
+575	aspetta un avversario
+576	Entra nella coppa
+577	Entra nella coppa a quattro
+578	Siediti al tavolo
+579	Iscritti ·
+580	Iscritti · {0}
+582	Iscritti · {0} / {1}
+583	Iscritti · {0} / {1} giocatori
+584	tieni aperta l’Arena
+585	Turno a eliminazione
+586	Risultato dell’ultima partita
+587	Cala combinazione
+588	Abbandonare la partita? Conterà come sconfitta.
+589	Lasciare questo tavolo?
+590	Caricamento chat…
+591	Caricamento conversazioni…
+592	Caricamento partite in corso…
+593	Caricamento messaggi…
+594	Caricamento profilo…
+595	Caricamento classifica…
+596	Caricamento tavolo…
+597	Caricamento del tuo storico…
+598	Caricamento…
+599	Sconfitte
+600	Creare un nuovo link di invito? Il vecchio link, il codice QR e il codice smetteranno di funzionare.
+601	Creazione del link di invito…
+602	Partita trovata! Apertura del tuo tavolo…
+603	Gioca lo stesso seme o valore. Le regine scelgono il seme, il sei fa pescare una carta, il sette due, l’asso salta il turno. Vince chi svuota per primo la mano.
+604	Gioca una carta dello stesso colore, numero o simbolo di quella in cima. Un jolly cambia il colore attivo. Pesca quando serve. Nell’Arena UNO viene dichiarato automaticamente quando resta una carta. Vince chi svuota per primo la mano.
+605	Gioca una carta dello stesso valore o seme di quella in cima. Un otto può cambiare il seme. Pesca se non puoi giocare. Svuota la mano per primo.
+606	Scrivi a {0}
+607	Silenzia {0}
+608	giocatore silenziato
+609	giocatori silenziati
+610	La mia partita
+611	Nuovo link di invito creato. Il vecchio link, il codice QR e il codice non funzionano più.
+612	Prossimo grado ·
+613	Prossimo grado · {0}
+615	Prossimo grado · {0} · {1}
+616	Prossimo grado · {0} · {1} punti
+617	Ancora nessun distintivo.
+618	Ancora nessun messaggio a questo tavolo.
+619	Ancora nessun messaggio. Saluta!
+620	Ancora nessun messaggio. Cerca un giocatore qui sopra o tocca Scrivi accanto a un amico.
+621	Ancora nessuna partita online.
+622	Nessuna richiesta in sospeso.
+623	Nessun giocatore trovato. Cerca il nome che usano nel profilo; devono aver aperto l’Arena almeno una volta.
+624	Nessun tavolo pubblico in gioco ora.
+625	Ancora nessun risultato in classifica.
+626	Nessun torneo in programma.
+627	Nessuno aspetta ora. Avvia una ricerca in Gioca e il tuo tavolo comparirà qui per gli altri.
+628	Non ancora amico
+629	Offline · in attesa di connessione
+630	sulla coppia
+631	sulla coppia {0}{1}
+632	sulla combinazione
+633	sulla combinazione {0}{1}
+634	Richiesta online non riuscita. Riprova.
+635	Ora solo i tuoi amici possono scriverti.
+636	Apri
+637	Apri la conversazione con
+638	Apri la conversazione con {0}
+639	Apri la conversazione con {0}{1}
+640	Apri la mia partita
+641	L’avversario ha finito il tempo · riscatta la vittoria
+642	Gli altri ti trovano come
+643	Gli altri ti trovano come {0}
+644	Gli altri ti trovano come {0} {1}
+645	Gli altri ti trovano come {0} {1}.
+646	Coppia
+647	Coppia {0}{1}
+648	Tavolo Arena Platino
+649	Platino I
+650	Platino II
+651	Platino III
+652	Stagione Platino
+653	Gioca 5 duelli classificati
+654	Gioca un duello classificato questo mese per vedere un premio stagionale.
+655	Giocate
+656	giocate ·
+657	Tavolo privato
+658	Tavolo privato ·
+659	Tavolo privato · {0}
+660	Tavolo privato · {0}{1}
+661	montepremi
+662	Quarti di finale
+663	punti classifica
+664	Sfidante in classifica
+665	I punti classifica ripartono da 1.000 il 1° di ogni mese. A fine stagione ricevi un premio per il grado finale (gioca almeno un duello classificato). Termina tra
+@pl
+435	{0} nieprzeczytanych
+438	+ {0} odznaka
+439	+{0} pkt rankingowych
+440	✓ Sezon
+441	✓ Sezon {0}
+442	✓ Nagroda za sezon {0} odebrana
+443	✓ Bierzesz udział
+444	🏆 Nagroda {0} w drodze:
+445	🏆 Nagroda {0} w drodze: {1}
+446	🏆 Nagroda {0} w drodze: {1} monet
+447	🏆 Nagroda {0} w drodze: {1} monet{2}
+448	🏆 Nagroda {0} w drodze: {1} monet{2}. Nowe stoły wybierzesz w Klubie › Kolekcja.
+449	🏆 {0} wygrał
+450	🏆 Zwycięzca:
+451	🏆 Zwycięzca: {0}
+452	🏆 Zwycięzca: {0}{1}
+453	🏆 Wygrywasz!
+454	🔒 {0} zaprasza cię do stołu
+455	🔒 Prywatny stół {0}
+456	🤝 Remis
+457	🧪 Zacznij teraz (strona testowa)
+458	🧪 Tylko strona testowa
+459	Znajomy
+460	Zaakceptuj, aby dodać się nawzajem. Potem możecie pisać do siebie i grać mecze towarzyskie.
+461	Aktywne: {0}
+462	Dodaj znajomego
+463	Dodaj znajomych w zakładce Znajomi albo udostępnij link do stołu.
+464	Dodaj do układu
+465	Wszyscy twoi znajomi już siedzą.
+466	i wygrał
+467	Teraz każdy na Arenie może do ciebie pisać.
+471	są już znajomymi.
+472	są teraz znajomymi.
+473	Konto Areny nie jest jeszcze dostępne. Spróbuj połączyć się ponownie.
+474	Arena jest teraz niedostępna. Upewnij się, że logujesz się zweryfikowanym e-mailem, i spróbuj ponownie.
+475	Arena nigdy nie pokazuje twojego e-maila.
+476	Serwer Areny jest teraz niedostępny. Sprawdź internet i spróbuj później. Inne gry i zapisane postępy nadal działają.
+477	Poproś o kartę, aby zebrać czwórkę.
+478	Poproś o wartość lub figurę, którą już masz. Jeśli drugi gracz ma karty tej wartości, zabierasz je. Zbierz cztery karty jednej wartości, aby utworzyć komplet. Wygrywa ten, kto ma najwięcej kompletów.
+479	Poproś o kartę
+480	Atakuj kartą. Obrońca bije ją wyższą kartą w tym samym kolorze lub atutem. Dokładaj karty o tej samej wartości. Jeśli obrońca nie może pobić, zabiera stos. Pozbądź się kart, gdy skończy się talia.
+481	Atakuj kartami o tej samej wartości. Broń się wyższą kartą w tym samym kolorze lub atutem albo przerzuć atak przed biciem. Przegrywa ostatni gracz z kartami.
+482	Odznaki
+483	Zablokuj
+484	Zablokuj {0}
+485	Zablokować {0}? Nie będzie mógł do ciebie pisać ani wysyłać zaproszeń i zostanie usunięty ze znajomych.
+486	Zablokowany
+487	Brąz I
+488	Brąz II
+489	Brąz III
+490	Według gier
+491	Odwołany · zapisało się mniej niż 4 graczy
+492	Nie może do ciebie pisać ani wysyłać próśb
+493	Nie można teraz połączyć się z kontem. Sprawdź internet i spróbuj ponownie.
+494	Najpierw anuluj inne wyszukiwanie.
+495	Wiadomość na czacie
+496	Wiadomości czatu
+497	wybierz dozwolony ruch
+498	Wybierz dozwolony ruch.
+499	Wybierz kolor
+500	Odbierz teraz
+501	Odbierz nagrodę za ten miesiąc teraz, jakby sezon się skończył:
+502	Odbierz nagrodę za ten miesiąc teraz, jakby sezon się skończył: {0}
+504	Odbierz nagrodę za ten miesiąc teraz, jakby sezon się skończył: {0} · {1}
+505	Durak łączony
+506	Wykonuj misje sezonowe, aby odblokować emblematy.
+507	Łączenie z serwerem rankingowym…
+508	Nie udało się odczytać meczu. Połącz konto ponownie.
+509	Nie udało się odczytać tego stołu. Spróbuj ponownie.
+510	Puchar
+511	Drabinka pucharu zaktualizowana
+512	Mistrz pucharu
+513	Wygrane puchary
+514	Dzienny limit z rywalem · bez zmiany rankingu
+515	Odrzuć
+516	Broń się
+517	obronić się przed atakiem
+518	Broń się wyższą kartą w tym samym kolorze lub atutem. Przed obroną możesz przerzucić atak kartą o tej samej wartości. Pozbądź się kart, gdy skończy się talia.
+519	Diamentowy stół Areny
+520	Diament I
+521	Diament II
+522	Diament III
+523	Sezon Diamentowy
+524	Stos odrzuconych
+525	Odrzucone: {0}
+526	Dobierz kartę z talii lub stosu odrzuconych. Wykładaj układy z trzech kart tej samej wartości lub trzech po kolei w jednym kolorze. Możesz dokładać do układów na stole. Odrzuć kartę, aby zakończyć turę. Pozbądź się kart jako pierwszy.
+527	Dobierz z odrzuconych
+528	Kara: dobierz {0}
+529	Wpisz 6-znakowy kod zaproszenia, 12-znakowy kod znajomego albo link z zaproszeniem.
+530	Wpisz 6-znakowy kod stołu albo link do stołu.
+531	Ulubiona gra: {0}
+532	Ulubiona gra: {0} {1}
+533	Finał
+534	finalistów awansowało
+535	Znajdź
+536	Znajdź {0}
+537	Znajdź mecz: {0}
+538	Szukanie graczy ·
+539	Szukanie graczy · {0}
+540	Ukończ 10 meczów online
+541	Ukończ 3 mecze online
+542	Najpierw dokończ bieżący mecz.
+543	Znajomy
+544	Kod znajomego skopiowany.
+545	Zaproszenie do znajomych
+546	Zaproszenie do znajomych wysłane
+548	Zaproszenie do znajomych wysłane do {0}
+549	Zaproszenie do znajomych wysłane do {0}.
+550	Zaproszenie do znajomych wysłane.
+552	Gramy! Otwieramy twój stół…
+553	GG
+554	Złoto I
+555	Złoto II
+556	Złoto III
+557	Sezon Złoty
+558	dobra gra
+559	Najwyższa osiągnięta ranga
+560	w półfinale
+562	Zaproszenie wysłane do {0}
+563	Zaproszenie wysłane do {0}. Twój stół czeka w zakładce Graj.
+564	Zaproś
+565	Nie znaleziono kodu zaproszenia. Sprawdź go albo poproś znajomego o nowy.
+566	Link z zaproszeniem skopiowany.
+567	Link z zaproszeniem skopiowany. Wklej go w wiadomości do znajomego.
+568	Zaproś do stołu
+569	zaprasza cię do prywatnego stołu
+570	zaprasza cię do prywatnego stołu
+571	zaprasza cię do stołu
+572	zaprasza cię do znajomych
+573	zaprasza cię do znajomych na Arenie Card Universe.
+574	się broni
+575	czeka na rywala
+576	Dołącz do pucharu
+577	Dołącz do pucharu dla czterech
+578	Dołącz do stołu
+579	Zapisani ·
+580	Zapisani · {0}
+582	Zapisani · {0} / {1}
+583	Zapisani · {0} / {1} graczy
+584	nie zamykaj Areny
+585	Runda pucharowa
+586	Wynik ostatniego meczu
+587	Wyłóż układ
+588	Opuścić ten mecz? Zostanie policzony jako porażka.
+589	Opuścić ten stół?
+590	Wczytywanie czatu…
+591	Wczytywanie rozmów…
+592	Wczytywanie bieżących meczów…
+593	Wczytywanie wiadomości…
+594	Wczytywanie profilu…
+595	Wczytywanie tabeli…
+596	Wczytywanie stołu…
+597	Wczytywanie twojego bilansu…
+598	Wczytywanie…
+599	Porażki
+600	Utworzyć nowy link z zaproszeniem? Stary link, kod QR i kod przestaną działać.
+601	Tworzenie linku z zaproszeniem…
+602	Mecz znaleziony! Otwieramy twój stół…
+603	Dokładaj kartę w tym samym kolorze lub o tej samej wartości. Damy wybierają kolor, szóstka każe dobrać jedną, siódemka dwie, as pomija turę. Wygrywa ten, kto pierwszy pozbędzie się kart.
+604	Dokładaj kartę w tym samym kolorze, z tą samą liczbą lub symbolem co karta na wierzchu. Dzika karta zmienia aktywny kolor. Dobieraj, gdy trzeba. Na Arenie UNO jest ogłaszane automatycznie, gdy zostaje jedna karta. Wygrywa ten, kto pierwszy pozbędzie się kart.
+605	Dokładaj kartę o tej samej wartości lub w tym samym kolorze co karta na wierzchu. Ósemka może zmienić kolor. Dobierz, jeśli nie możesz zagrać. Pozbądź się kart jako pierwszy.
+606	Napisz do {0}
+607	Wycisz {0}
+608	wyciszony gracz
+609	wyciszonych graczy
+610	Mój mecz
+611	Utworzono nowy link z zaproszeniem. Stary link, kod QR i kod już nie działają.
+612	Następna ranga ·
+613	Następna ranga · {0}
+615	Następna ranga · {0} · {1}
+616	Następna ranga · {0} · {1} pkt
+617	Jeszcze brak odznak.
+618	Przy tym stole nie ma jeszcze wiadomości.
+619	Jeszcze brak wiadomości. Przywitaj się!
+620	Jeszcze brak wiadomości. Wyszukaj gracza powyżej albo dotknij Napisz obok znajomego.
+621	Jeszcze brak meczów online.
+622	Brak oczekujących próśb.
+623	Nie znaleziono graczy. Szukaj nazwy z ich profilu; muszą choć raz otworzyć Arenę.
+624	Teraz nie gra żaden publiczny stół.
+625	Jeszcze brak wyników rankingowych.
+626	Brak zaplanowanego turnieju.
+627	Teraz nikt nie czeka. Zacznij wyszukiwanie w zakładce Graj, a twój stół pojawi się tu dla innych.
+628	Jeszcze nie znajomy
+629	Offline · czekamy na połączenie
+630	do pary
+631	do pary {0}{1}
+632	do układu
+633	do układu {0}{1}
+634	Żądanie online nie powiodło się. Spróbuj ponownie.
+635	Teraz mogą do ciebie pisać tylko znajomi.
+636	Otwórz
+637	Otwórz rozmowę z
+638	Otwórz rozmowę z {0}
+639	Otwórz rozmowę z {0}{1}
+640	Otwórz mój mecz
+641	Rywalowi skończył się czas · odbierz zwycięstwo
+642	Inni znajdują cię jako
+643	Inni znajdują cię jako {0}
+644	Inni znajdują cię jako {0} {1}
+645	Inni znajdują cię jako {0} {1}.
+646	Para
+647	Para {0}{1}
+648	Platynowy stół Areny
+649	Platyna I
+650	Platyna II
+651	Platyna III
+652	Sezon Platynowy
+653	Zagraj 5 pojedynków rankingowych
+654	Zagraj w tym miesiącu pojedynek rankingowy, aby zobaczyć nagrodę sezonu.
+655	Rozegrane
+656	rozegrane ·
+657	Prywatny stół
+658	Prywatny stół ·
+659	Prywatny stół · {0}
+660	Prywatny stół · {0}{1}
+661	pula nagród
+662	Ćwierćfinały
+663	pkt rankingowych
+664	Pretendent rankingowy
+665	Punkty rankingowe wracają do 1000 pierwszego dnia każdego miesiąca. Po sezonie dostajesz nagrodę za końcową rangę (zagraj przynajmniej jeden pojedynek rankingowy). Koniec za
+@cs
+435	{0} nepřečtených
+438	+ {0} odznak
+439	+{0} bodů žebříčku
+440	✓ Sezóna
+441	✓ Sezóna {0}
+442	✓ Odměna za sezónu {0} vyzvednuta
+443	✓ Jste přihlášeni
+444	🏆 Odměna {0} je na cestě:
+445	🏆 Odměna {0} je na cestě: {1}
+446	🏆 Odměna {0} je na cestě: {1} mincí
+447	🏆 Odměna {0} je na cestě: {1} mincí{2}
+448	🏆 Odměna {0} je na cestě: {1} mincí{2}. Nové stoly si nasaďte v Klubu › Sbírka.
+449	🏆 {0} vyhrál
+450	🏆 Vítěz:
+451	🏆 Vítěz: {0}
+452	🏆 Vítěz: {0}{1}
+453	🏆 Vyhráli jste!
+454	🔒 {0} vás zve ke stolu
+455	🔒 Soukromý stůl {0}
+456	🤝 Remíza
+457	🧪 Začít hned (testovací web)
+458	🧪 Jen testovací web
+459	Přítel
+460	Přijměte a přidejte se navzájem. Pak si můžete psát a hrát přátelské zápasy.
+461	Aktivní: {0}
+462	Přidat přítele
+463	Přidejte přátele na kartě Přátelé nebo sdílejte odkaz na stůl.
+464	Přidat k sestavě
+465	Všichni vaši přátelé už sedí.
+466	a vyhrál
+467	Teď vám může psát kdokoli v Aréně.
+471	už jsou přátelé.
+472	jsou teď přátelé.
+473	Účet Arény zatím není dostupný. Zkuste se znovu připojit.
+474	Aréna teď není dostupná. Ujistěte se, že jste přihlášeni s ověřeným e-mailem, a zkuste to znovu.
+475	Aréna nikdy neukazuje váš e-mail.
+476	Server Arény teď není dostupný. Zkontrolujte internet a zkuste to později. Ostatní hry a uložený postup fungují dál.
+477	Řekněte si o kartu a sbírejte čtveřici.
+478	Řekněte si o hodnotu nebo písmeno, které už máte. Pokud má druhý hráč karty této hodnoty, dostanete je. Čtyři karty jedné hodnoty tvoří sadu. Vyhrává ten, kdo má nejvíc sad.
+479	Říct si o kartu
+480	Zaútočte kartou. Obránce ji přebije vyšší kartou stejné barvy nebo trumfem. Přihazujte karty stejné hodnoty. Pokud obránce nepřebije, bere hromádku. Zbavte se karet, až dojde balíček.
+481	Útočte kartami stejné hodnoty. Braňte se vyšší kartou stejné barvy nebo trumfem, nebo útok před přebitím přesuňte. Poslední hráč s kartami prohrává.
+482	Odznaky
+483	Blokovat
+484	Blokovat {0}
+485	Blokovat {0}? Nebude vám moct psát ani posílat žádosti o přátelství a bude odebrán z vašich přátel.
+486	Blokován
+487	Bronz I
+488	Bronz II
+489	Bronz III
+490	Podle her
+491	Zrušeno · přihlásili se méně než 4 hráči
+492	Nemůže vám psát ani posílat žádosti
+493	Teď se nedaří spojit s vaším účtem. Zkontrolujte internet a zkuste to znovu.
+494	Nejdřív zrušte druhé hledání.
+495	Zpráva do chatu
+496	Zprávy chatu
+497	vyberte povolený tah
+498	Vyberte povolený tah.
+499	Vyberte barvu
+500	Vyzvednout hned
+501	Vyzvedněte si odměnu za tento měsíc hned, jako by sezóna skončila:
+502	Vyzvedněte si odměnu za tento měsíc hned, jako by sezóna skončila: {0}
+504	Vyzvedněte si odměnu za tento měsíc hned, jako by sezóna skončila: {0} · {1}
+505	Kombinovaný durak
+506	Plňte sezónní mise a odemkněte emblémy.
+507	Připojování k soutěžnímu serveru…
+508	Zápas se nepodařilo načíst. Znovu připojte účet.
+509	Stůl se nepodařilo načíst. Zkuste to znovu.
+510	Pohár
+511	Pavouk poháru aktualizován
+512	Vítěz poháru
+513	Výhry v poháru
+514	Denní limit se soupeřem · bez změny žebříčku
+515	Odmítnout
+516	Bránit se
+517	ubránit útok
+518	Braňte se vyšší kartou stejné barvy nebo trumfem. Před obranou můžete útok přesunout kartou stejné hodnoty. Zbavte se karet, až dojde balíček.
+519	Diamantový stůl Arény
+520	Diamant I
+521	Diamant II
+522	Diamant III
+523	Diamantová sezóna
+524	Odhazovací balíček
+525	Odhoz: {0}
+526	Lízněte si kartu z balíčku nebo z odhazovacího balíčku. Vykládejte sestavy tří karet stejné hodnoty nebo tří po sobě jdoucích karet jedné barvy. K sestavám na stole můžete přikládat. Tah ukončíte odhozením. Zbavte se karet jako první.
+527	Líznout z odhozu
+528	Trest: líznout {0}
+529	Zadejte 6místný kód pozvánky, 12místný kód přítele nebo odkaz s pozvánkou.
+530	Zadejte 6místný kód stolu nebo odkaz na stůl.
+531	Oblíbená hra: {0}
+532	Oblíbená hra: {0} {1}
+533	Finále
+534	finalistů postoupilo
+535	Najít
+536	Najít {0}
+537	Najít zápas: {0}
+538	Hledáme hráče ·
+539	Hledáme hráče · {0}
+540	Odehrajte 10 online zápasů
+541	Odehrajte 3 online zápasy
+542	Nejdřív dohrajte aktuální zápas.
+543	Přítel
+544	Kód přítele zkopírován.
+545	Žádost o přátelství
+546	Žádost o přátelství odeslána
+548	Žádost o přátelství odeslána: {0}
+549	Žádost o přátelství odeslána: {0}.
+550	Žádost o přátelství odeslána.
+552	Hraje se! Otevíráme váš stůl…
+553	GG
+554	Zlato I
+555	Zlato II
+556	Zlato III
+557	Zlatá sezóna
+558	dobrá hra
+559	Nejvyšší dosažená hodnost
+560	v semifinále
+562	Pozvánka odeslána: {0}
+563	Pozvánka odeslána: {0}. Váš stůl čeká na kartě Hrát.
+564	Pozvat
+565	Kód pozvánky nenalezen. Zkontrolujte ho nebo si řekněte příteli o nový.
+566	Odkaz s pozvánkou zkopírován.
+567	Odkaz s pozvánkou zkopírován. Vložte ho do zprávy příteli.
+568	Pozvat ke stolu
+569	vás zve k soukromému stolu
+570	vás zve k soukromému stolu
+571	vás zve ke stolu
+572	vás žádá o přátelství
+573	vás žádá o přátelství v Aréně Card Universe.
+574	se brání
+575	čeká na soupeře
+576	Připojit se k poháru
+577	Připojit se k poháru pro čtyři
+578	Přisednout ke stolu
+579	Přihlášeno ·
+580	Přihlášeno · {0}
+582	Přihlášeno · {0} / {1}
+583	Přihlášeno · {0} / {1} hráčů
+584	nechte Arénu otevřenou
+585	Vyřazovací kolo
+586	Výsledek posledního zápasu
+587	Vyložit sestavu
+588	Opustit zápas? Bude se počítat jako prohra.
+589	Opustit tento stůl?
+590	Načítáme chat…
+591	Načítáme konverzace…
+592	Načítáme probíhající zápasy…
+593	Načítáme zprávy…
+594	Načítáme profil…
+595	Načítáme pořadí…
+596	Načítáme stůl…
+597	Načítáme vaši bilanci…
+598	Načítání…
+599	Prohry
+600	Vytvořit nový odkaz s pozvánkou? Starý odkaz, QR kód i kód přestanou fungovat.
+601	Vytváříme odkaz s pozvánkou…
+602	Zápas nalezen! Otevíráme váš stůl…
+603	Přikládejte kartu stejné barvy nebo hodnoty. Dámy volí barvu, šestka bere jednu, sedmička dvě, eso zastaví. Vyhrává, kdo se první zbaví karet.
+604	Přikládejte kartu se stejnou barvou, číslem nebo symbolem jako vrchní karta. Divoká karta mění aktivní barvu. Lízejte, když je třeba. V Aréně se UNO hlásí automaticky, když zbývá jedna karta. Vyhrává, kdo se první zbaví karet.
+605	Přikládejte kartu stejné hodnoty nebo barvy jako vrchní karta. Osmička může změnit barvu. Když nemůžete hrát, lízněte si. Zbavte se karet jako první.
+606	Napsat {0}
+607	Ztlumit {0}
+608	ztlumený hráč
+609	ztlumení hráči
+610	Můj zápas
+611	Nový odkaz s pozvánkou vytvořen. Starý odkaz, QR kód i kód už nefungují.
+612	Další hodnost ·
+613	Další hodnost · {0}
+615	Další hodnost · {0} · {1}
+616	Další hodnost · {0} · {1} bodů
+617	Zatím žádné odznaky.
+618	U tohoto stolu zatím nejsou žádné zprávy.
+619	Zatím žádné zprávy. Pozdravte!
+620	Zatím žádné zprávy. Najděte hráče výše nebo klepněte na Napsat u přítele.
+621	Zatím žádné online zápasy.
+622	Žádné čekající žádosti.
+623	Žádní hráči nenalezeni. Hledejte jméno z jejich profilu; musí aspoň jednou otevřít Arénu.
+624	Teď se u žádného veřejného stolu nehraje.
+625	Zatím žádné hodnocené výsledky.
+626	Žádný turnaj není naplánován.
+627	Teď nikdo nečeká. Spusťte hledání na kartě Hrát a váš stůl se tu objeví pro ostatní.
+628	Zatím není přítel
+629	Offline · čekáme na připojení
+630	k páru
+631	k páru {0}{1}
+632	k sestavě
+633	k sestavě {0}{1}
+634	Online požadavek selhal. Zkuste to znovu.
+635	Teď vám mohou psát jen přátelé.
+636	Otevřít
+637	Otevřít konverzaci s
+638	Otevřít konverzaci s {0}
+639	Otevřít konverzaci s {0}{1}
+640	Otevřít můj zápas
+641	Soupeři došel čas · vyzvedněte si výhru
+642	Ostatní vás najdou jako
+643	Ostatní vás najdou jako {0}
+644	Ostatní vás najdou jako {0} {1}
+645	Ostatní vás najdou jako {0} {1}.
+646	Pár
+647	Pár {0}{1}
+648	Platinový stůl Arény
+649	Platina I
+650	Platina II
+651	Platina III
+652	Platinová sezóna
+653	Odehrajte 5 hodnocených soubojů
+654	Odehrajte tento měsíc hodnocený souboj a uvidíte sezónní odměnu.
+655	Odehráno
+656	odehráno ·
+657	Soukromý stůl
+658	Soukromý stůl ·
+659	Soukromý stůl · {0}
+660	Soukromý stůl · {0}{1}
+661	výherní bank
+662	Čtvrtfinále
+663	bodů žebříčku
+664	Hodnocený vyzyvatel
+665	Body žebříčku se 1. dne každého měsíce vracejí na 1 000. Na konci sezóny dostanete odměnu podle konečné hodnosti (odehrajte aspoň jeden hodnocený souboj). Končí za
