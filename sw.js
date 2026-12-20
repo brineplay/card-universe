@@ -19,7 +19,6 @@ ASSETS.push('./clubs.html','./clubs.js?v=715','./clubs.css?v=715','./club-emblem
 ASSETS.push('./review.html','./review.js?v=715','./review.css?v=715','./coach-analyzer.js?v=715');
 ASSETS.push('./ace-tear.js?v=715','./ace-tear.css?v=715');
 ASSETS.push('./coach-hints.js?v=715','./coach-adapt.js?v=715','./coach-drills.js?v=715','./coach-academy.js?v=715','./coach-academy.css?v=715');
-ASSETS.push('./locales.js?v=715','./reminders.js?v=715');
 ASSETS.push('./party-games/cribbage.js?v=715','./party-games/cribbage-ui.js?v=715','./party-games/speed.js?v=715','./party-games/speed-ui.js?v=715'); // Cribbage, Speed (7.2)
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
