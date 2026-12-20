@@ -52,7 +52,10 @@ const ARENA_GROUP = g => (String(g).startsWith('durak') ? 'durak' : g === 'class
 // Games a finished match may count for: the game groups the app records (economy.js record() → group()).
 // Add every new game here when it ships.
 const GAMES = new Set(['durak', 'uno', 'eights', 'fish', 'war', 'ochko', 'blackjack', 'nine', 'akulina', 'thousand', 'solitaire', 'cheat',
-  'president', 'hearts', 'spades', 'rummy', '101', 'poker-holdem', 'poker-draw']);
+  'president', 'hearts', 'spades', 'rummy', '101', 'poker-holdem', 'poker-draw',
+  // 7.2 registry games (games-meta.js ids). Listed explicitly, so a match can only count for a game that exists.
+  // QUEST_GAMES above stays as it is: weekly club quests are picked by hash and must not move mid-week.
+  'gin', 'cribbage', 'speed', 'euchre', 'canasta', 'bridge', 'ratscrew', 'pinochle']);
 const UNO_MODES = new Set(['classic', 'mercy', 'flip', 'wild', 'attack', 'flex', 'go', 'junior', 'party', 'teams', 'chaos']);
 const gameOf = g => {
   if (typeof g !== 'string' || !/^[a-z0-9-]{1,20}$/.test(g)) return null;

@@ -1,0 +1,1740 @@
+#Gin Rummy
+ru	Джин рамми
+uk	Джин рамі
+es	Gin Rummy
+pt	Gin Rummy
+fr	Gin rami
+de	Gin Rommé
+it	Gin Rummy
+pl	Gin remik
+cs	Gin rummy
+#Melds, deadwood and the knock
+ru	Комбинации, остаток и стук
+uk	Комбінації, залишок і стук
+es	Combinaciones, cartas sueltas y cierre
+pt	Combinações, cartas mortas e batida
+fr	Combinaisons, cartes mortes et frappe
+de	Kombinationen, Restpunkte und Klopfen
+it	Combinazioni, punti morti e bussata
+pl	Układy, martwe punkty i pukanie
+cs	Kombinace, mrtvé body a zaklepání
+#New games
+ru	Новые игры
+uk	Нові ігри
+es	Juegos nuevos
+pt	Jogos novos
+fr	Nouveaux jeux
+de	Neue Spiele
+it	Nuovi giochi
+pl	Nowe gry
+cs	Nové hry
+#Goal
+ru	Цель
+uk	Мета
+es	Objetivo
+pt	Objetivo
+fr	But du jeu
+de	Ziel
+it	Obiettivo
+pl	Cel
+cs	Cíl
+#The deal
+ru	Раздача
+uk	Роздача
+es	El reparto
+pt	A distribuição
+fr	La donne
+de	Das Geben
+it	La distribuzione
+pl	Rozdanie
+cs	Rozdání
+#Melds and deadwood
+ru	Комбинации и остаток
+uk	Комбінації та залишок
+es	Combinaciones y cartas sueltas
+pt	Combinações e cartas mortas
+fr	Combinaisons et cartes mortes
+de	Kombinationen und Restpunkte
+it	Combinazioni e punti morti
+pl	Układy i martwe punkty
+cs	Kombinace a mrtvé body
+#Knock and gin
+ru	Стук и джин
+uk	Стук і джин
+es	Cerrar y gin
+pt	Bater e gin
+fr	Frapper et gin
+de	Klopfen und Gin
+it	Bussare e gin
+pl	Pukanie i gin
+cs	Zaklepání a gin
+#Laying off
+ru	Подкладывание
+uk	Підкладання
+es	Colocar cartas
+pt	Encaixar cartas
+fr	Se défausser sur les combinaisons
+de	Anlegen
+it	Attaccare le carte
+pl	Dokładanie
+cs	Přikládání
+#Scoring
+ru	Подсчёт
+uk	Підрахунок
+es	Puntuación
+pt	Pontuação
+fr	Décompte
+de	Wertung
+it	Punteggio
+pl	Punktacja
+cs	Bodování
+#End of the game
+ru	Конец игры
+uk	Кінець гри
+es	Fin de la partida
+pt	Fim do jogo
+fr	Fin de la partie
+de	Spielende
+it	Fine della partita
+pl	Koniec gry
+cs	Konec hry
+#House rules
+ru	Правила этой версии
+uk	Правила цієї версії
+es	Reglas de esta versión
+pt	Regras desta versão
+fr	Règles de cette version
+de	Regeln dieser Version
+it	Regole di questa versione
+pl	Zasady tej wersji
+cs	Pravidla této verze
+#Be the first to reach 100 points over several hands. Win a hand by knocking with less deadwood than your opponent, or by going gin.
+ru	Первым наберите 100 очков за несколько раздач. Раздачу выигрывает тот, кто постучал с меньшим остатком, чем у соперника, или собрал джин.
+uk	Першим наберіть 100 очок за кілька роздач. Роздачу виграє той, хто постукав із меншим залишком, ніж у суперника, або зібрав джин.
+es	Sé el primero en llegar a 100 puntos a lo largo de varias manos. Ganas una mano cerrando con menos puntos sueltos que tu rival o haciendo gin.
+pt	Seja o primeiro a chegar a 100 pontos ao longo de várias mãos. Você vence uma mão batendo com menos pontos mortos que o adversário ou fazendo gin.
+fr	Soyez le premier à atteindre 100 points en plusieurs manches. Vous gagnez une manche en frappant avec moins de points morts que votre adversaire, ou en faisant gin.
+de	Erreiche als Erster 100 Punkte über mehrere Runden. Du gewinnst eine Runde, wenn du mit weniger Restpunkten als dein Gegner klopfst oder Gin machst.
+it	Sii il primo a raggiungere 100 punti in più mani. Vinci una mano bussando con meno punti morti dell'avversario oppure facendo gin.
+pl	Jako pierwszy zdobądź 100 punktów w kilku rozdaniach. Rozdanie wygrywasz, pukając z mniejszą liczbą martwych punktów niż przeciwnik albo robiąc gin.
+cs	Jako první dosáhni 100 bodů během několika her. Hru vyhraješ, když zaklepeš s méně mrtvými body než soupeř, nebo když uděláš gin.
+#Two players, 52 cards, ten cards each. The next card is turned up to start the discard pile. The non-dealer may take it or pass, then the dealer; if both pass, the non-dealer draws from the stock.
+ru	Два игрока, 52 карты, по десять карт. Следующая карта открывается и начинает сброс. Сначала её может взять не сдающий, затем сдающий; если оба отказались, не сдающий берёт из колоды.
+uk	Двоє гравців, 52 карти, по десять карт. Наступна карта відкривається й починає скид. Спершу її може взяти той, хто не роздавав, потім той, хто роздавав; якщо обидва відмовилися, той, хто не роздавав, бере з колоди.
+es	Dos jugadores, 52 cartas, diez para cada uno. La siguiente carta se pone boca arriba para empezar el descarte. Primero puede cogerla quien no reparte y luego quien reparte; si los dos pasan, quien no reparte roba del mazo.
+pt	Dois jogadores, 52 cartas, dez para cada um. A carta seguinte é virada para começar o descarte. Primeiro quem não deu as cartas pode pegá-la, depois quem deu; se os dois passarem, quem não deu compra do monte.
+fr	Deux joueurs, 52 cartes, dix chacun. La carte suivante est retournée pour commencer la défausse. Le non-donneur peut la prendre ou passer, puis le donneur ; si les deux passent, le non-donneur pioche.
+de	Zwei Spieler, 52 Karten, je zehn Karten. Die nächste Karte wird aufgedeckt und beginnt den Ablagestapel. Zuerst darf der Nicht-Geber sie nehmen oder passen, dann der Geber; passen beide, zieht der Nicht-Geber vom Stapel.
+it	Due giocatori, 52 carte, dieci a testa. La carta successiva viene scoperta e inizia la pila degli scarti. Prima può prenderla chi non ha distribuito, poi il mazziere; se passano entrambi, chi non ha distribuito pesca dal mazzo.
+pl	Dwóch graczy, 52 karty, po dziesięć kart. Następna karta zostaje odkryta i zaczyna stos odrzuconych. Najpierw może ją wziąć gracz, który nie rozdawał, potem rozdający; jeśli obaj spasują, nierozdający dobiera z talii.
+cs	Dva hráči, 52 karet, každý deset. Další karta se otočí a začne odhazovací balíček. Nejdřív si ji může vzít ten, kdo nerozdával, pak rozdávající; když oba odmítnou, nerozdávající si lízne z balíčku.
+#Draw the top card of the stock or the top discard, then discard one card. You may not throw back the discard you just took.
+ru	Возьмите верхнюю карту колоды или верхнюю карту сброса, затем сбросьте одну карту. Только что взятую из сброса карту сбросить нельзя.
+uk	Візьміть верхню карту колоди або верхню карту скиду, потім скиньте одну карту. Щойно взяту зі скиду карту скинути не можна.
+es	Roba la carta superior del mazo o la del descarte y luego descarta una carta. No puedes descartar la carta que acabas de coger del descarte.
+pt	Compre a carta de cima do monte ou do descarte e depois descarte uma carta. Você não pode descartar a carta que acabou de pegar do descarte.
+fr	Piochez la carte du dessus de la pioche ou de la défausse, puis défaussez une carte. Vous ne pouvez pas rejeter la carte que vous venez de prendre dans la défausse.
+de	Ziehe die oberste Karte vom Stapel oder vom Ablagestapel und lege dann eine Karte ab. Die gerade vom Ablagestapel genommene Karte darfst du nicht wieder ablegen.
+it	Pesca la prima carta del mazzo o degli scarti, poi scarta una carta. Non puoi riscartare la carta appena presa dagli scarti.
+pl	Dobierz wierzchnią kartę z talii albo ze stosu odrzuconych, a potem odrzuć jedną kartę. Nie możesz odrzucić karty, którą właśnie wziąłeś ze stosu.
+cs	Lízni si vrchní kartu z balíčku nebo z odhazovacího balíčku a pak jednu kartu odhoď. Kartu, kterou sis právě vzal z odhazovacího balíčku, nesmíš hned odhodit.
+#A meld is a set of three or four cards of one rank, or a run of three or more cards of one suit in order. Ace is low: A-2-3 is a run, K-A-2 is not. Cards outside melds are deadwood: Ace 1, number cards their value, J Q K 10. The game always arranges your melds for the lowest deadwood.
+ru	Комбинация — три или четыре карты одного ранга или три и более карты одной масти подряд. Туз младший: A-2-3 — ряд, K-A-2 — нет. Карты вне комбинаций — остаток: туз 1, числовые по номиналу, валет, дама, король по 10. Игра сама раскладывает комбинации с наименьшим остатком.
+uk	Комбінація — три або чотири карти одного рангу або три й більше карти однієї масті поспіль. Туз молодший: A-2-3 — ряд, K-A-2 — ні. Карти поза комбінаціями — залишок: туз 1, числові за номіналом, J Q K по 10. Гра сама розкладає комбінації з найменшим залишком.
+es	Una combinación es un trío o póquer de cartas del mismo valor, o una escalera de tres o más cartas seguidas del mismo palo. El as es bajo: A-2-3 es escalera, K-A-2 no. Las cartas fuera de combinaciones son cartas sueltas: el as vale 1, las numéricas su valor, J Q K 10. El juego siempre ordena tus combinaciones para dejar el mínimo de puntos sueltos.
+pt	Uma combinação é uma trinca ou quadra do mesmo valor, ou uma sequência de três ou mais cartas seguidas do mesmo naipe. O ás é baixo: A-2-3 é sequência, K-A-2 não. Cartas fora das combinações são cartas mortas: ás vale 1, as numéricas seu valor, J Q K 10. O jogo sempre organiza suas combinações para o mínimo de pontos mortos.
+fr	Une combinaison est un brelan ou un carré de même rang, ou une suite d'au moins trois cartes de la même couleur. L'as est bas : A-2-3 est une suite, K-A-2 non. Les cartes hors combinaison sont des cartes mortes : as 1, cartes numérotées leur valeur, J Q K 10. Le jeu range toujours vos combinaisons pour avoir le moins de points morts.
+de	Eine Kombination ist ein Satz aus drei oder vier Karten gleichen Rangs oder eine Folge aus drei oder mehr Karten einer Farbe. Das Ass ist niedrig: A-2-3 ist eine Folge, K-A-2 nicht. Karten außerhalb von Kombinationen sind Restpunkte: Ass 1, Zahlenkarten ihr Wert, B D K 10. Das Spiel ordnet deine Kombinationen immer so, dass die Restpunkte am niedrigsten sind.
+it	Una combinazione è un tris o un poker di carte dello stesso valore, oppure una scala di tre o più carte consecutive dello stesso seme. L'asso è basso: A-2-3 è una scala, K-A-2 no. Le carte fuori dalle combinazioni sono punti morti: asso 1, carte numeriche il loro valore, J Q K 10. Il gioco dispone sempre le tue combinazioni per avere meno punti morti.
+pl	Układ to trzy lub cztery karty tej samej wartości albo co najmniej trzy kolejne karty w jednym kolorze. As jest niski: A-2-3 to sekwens, K-A-2 nie. Karty poza układami to martwe punkty: as 1, blotki według wartości, J Q K po 10. Gra zawsze układa karty tak, by martwych punktów było jak najmniej.
+cs	Kombinace je trojice nebo čtveřice karet stejné hodnoty, nebo postupka tří a více karet jedné barvy. Eso je nízké: A-2-3 je postupka, K-A-2 ne. Karty mimo kombinace jsou mrtvé body: eso 1, číselné karty svou hodnotu, J Q K 10. Hra ti kombinace vždy uspořádá tak, aby mrtvých bodů bylo co nejméně.
+#When your deadwood after discarding is 10 or less, you may knock to end the hand. With no deadwood at all you go gin.
+ru	Если после сброса остаток не больше 10, можно постучать и закончить раздачу. Без остатка вообще — это джин.
+uk	Якщо після скидання залишок не більший за 10, можна постукати й закінчити роздачу. Без залишку взагалі — це джин.
+es	Si tras descartar te quedan 10 puntos sueltos o menos, puedes cerrar y terminar la mano. Sin ninguna carta suelta haces gin.
+pt	Se depois de descartar você tiver 10 pontos mortos ou menos, pode bater e encerrar a mão. Sem nenhuma carta morta você faz gin.
+fr	Si après votre défausse il vous reste 10 points morts ou moins, vous pouvez frapper pour finir la manche. Sans aucun point mort, vous faites gin.
+de	Hast du nach dem Ablegen 10 Restpunkte oder weniger, darfst du klopfen und die Runde beenden. Ganz ohne Restpunkte machst du Gin.
+it	Se dopo lo scarto hai 10 punti morti o meno, puoi bussare e chiudere la mano. Senza punti morti fai gin.
+pl	Jeśli po odrzuceniu masz 10 martwych punktów lub mniej, możesz zapukać i zakończyć rozdanie. Bez żadnych martwych punktów robisz gin.
+cs	Když máš po odhození 10 mrtvých bodů nebo méně, můžeš zaklepat a ukončit hru. Úplně bez mrtvých bodů děláš gin.
+#After a knock the opponent may add cards to the knocker's melds to lower their own deadwood. Nobody may lay off on gin.
+ru	После стука соперник может доложить свои карты к комбинациям стучавшего, чтобы уменьшить свой остаток. К джину докладывать нельзя.
+uk	Після стуку суперник може докласти свої карти до комбінацій того, хто стукав, щоб зменшити свій залишок. До джину докладати не можна.
+es	Tras un cierre, el rival puede colocar cartas en las combinaciones de quien cerró para reducir sus puntos sueltos. Nadie puede colocar cartas sobre un gin.
+pt	Depois de uma batida, o adversário pode encaixar cartas nas combinações de quem bateu para reduzir seus pontos mortos. Ninguém pode encaixar cartas num gin.
+fr	Après une frappe, l'adversaire peut poser des cartes sur les combinaisons de celui qui a frappé pour réduire ses points morts. Personne ne peut poser sur un gin.
+de	Nach einem Klopfen darf der Gegner Karten an die Kombinationen des Klopfenden anlegen, um seine Restpunkte zu senken. An ein Gin darf niemand anlegen.
+it	Dopo una bussata l'avversario può attaccare carte alle combinazioni di chi ha bussato per ridurre i propri punti morti. Nessuno può attaccare a un gin.
+pl	Po zapukaniu przeciwnik może dołożyć karty do układów pukającego, by zmniejszyć swoje martwe punkty. Do ginu nie można dokładać.
+cs	Po zaklepání může soupeř přiložit karty ke kombinacím toho, kdo zaklepal, a snížit si tak mrtvé body. K ginu přikládat nelze.
+#Knock: the knocker scores the difference in deadwood. Undercut: if the opponent's deadwood is equal or lower, the opponent scores the difference plus 25. Gin: 25 plus the opponent's deadwood.
+ru	Стук: стучавший получает разницу остатков. Подрез: если у соперника остаток такой же или меньше, соперник получает разницу и ещё 25. Джин: 25 плюс остаток соперника.
+uk	Стук: той, хто стукав, отримує різницю залишків. Підріз: якщо в суперника залишок такий самий або менший, суперник отримує різницю і ще 25. Джин: 25 плюс залишок суперника.
+es	Cierre: quien cierra suma la diferencia de puntos sueltos. Contragolpe: si el rival tiene los mismos puntos sueltos o menos, el rival suma la diferencia más 25. Gin: 25 más los puntos sueltos del rival.
+pt	Batida: quem bate marca a diferença de pontos mortos. Contra-batida: se o adversário tiver os mesmos pontos mortos ou menos, ele marca a diferença mais 25. Gin: 25 mais os pontos mortos do adversário.
+fr	Frappe : celui qui frappe marque la différence de points morts. Contre : si l'adversaire a autant de points morts ou moins, il marque la différence plus 25. Gin : 25 plus les points morts de l'adversaire.
+de	Klopfen: Der Klopfende erhält die Differenz der Restpunkte. Unterbieten: Hat der Gegner gleich viele oder weniger Restpunkte, erhält er die Differenz plus 25. Gin: 25 plus die Restpunkte des Gegners.
+it	Bussata: chi bussa segna la differenza dei punti morti. Sottotaglio: se l'avversario ha punti morti uguali o inferiori, segna lui la differenza più 25. Gin: 25 più i punti morti dell'avversario.
+pl	Pukanie: pukający dostaje różnicę martwych punktów. Podcięcie: jeśli przeciwnik ma tyle samo martwych punktów lub mniej, to on dostaje różnicę plus 25. Gin: 25 plus martwe punkty przeciwnika.
+cs	Zaklepání: kdo zaklepal, získá rozdíl mrtvých bodů. Podseknutí: má-li soupeř stejně nebo méně mrtvých bodů, získá rozdíl plus 25 on. Gin: 25 plus soupeřovy mrtvé body.
+#The first to 100 points wins. Each hand won adds a box worth 25, and the winner gets a game bonus of 100, or 200 if the opponent scored nothing.
+ru	Побеждает первый, кто набрал 100 очков. Каждая выигранная раздача добавляет 25 очков бонуса, победитель получает ещё 100, или 200, если соперник не набрал ни одного очка.
+uk	Перемагає перший, хто набрав 100 очок. Кожна виграна роздача додає 25 очок бонусу, переможець отримує ще 100, або 200, якщо суперник не набрав жодного очка.
+es	Gana el primero en llegar a 100 puntos. Cada mano ganada suma 25 puntos extra, y el ganador recibe un bonus de partida de 100, o de 200 si el rival no sumó nada.
+pt	Vence o primeiro a chegar a 100 pontos. Cada mão vencida vale 25 pontos extras, e o vencedor ganha um bônus de jogo de 100, ou 200 se o adversário não marcou nada.
+fr	Le premier à 100 points gagne. Chaque manche gagnée rapporte 25 points de plus, et le vainqueur reçoit un bonus de partie de 100, ou 200 si l'adversaire n'a rien marqué.
+de	Wer zuerst 100 Punkte hat, gewinnt. Jede gewonnene Runde bringt 25 Extrapunkte, und der Sieger erhält einen Spielbonus von 100, oder 200, wenn der Gegner keinen Punkt hat.
+it	Vince il primo che arriva a 100 punti. Ogni mano vinta vale 25 punti extra e il vincitore riceve un bonus partita di 100, o 200 se l'avversario non ha segnato nulla.
+pl	Wygrywa ten, kto pierwszy zdobędzie 100 punktów. Każde wygrane rozdanie daje 25 punktów premii, a zwycięzca dostaje premię za grę 100, albo 200, jeśli przeciwnik nic nie zdobył.
+cs	Vyhrává ten, kdo první dosáhne 100 bodů. Každá vyhraná hra přidá 25 bodů navíc a vítěz dostane bonus za partii 100, nebo 200, pokud soupeř nezískal nic.
+#The deal alternates between hands. If the stock is down to two cards and nobody knocked, the hand is void and the same dealer deals again. No Big Gin bonus.
+ru	Сдача переходит по очереди. Если в колоде осталось две карты, а стука не было, раздача отменяется и тот же игрок сдаёт заново. Без бонуса «большой джин».
+uk	Роздача переходить по черзі. Якщо в колоді лишилося дві карти, а стуку не було, роздача скасовується й той самий гравець роздає знову. Без бонусу «великий джин».
+es	El reparto se alterna entre manos. Si en el mazo quedan dos cartas y nadie ha cerrado, la mano se anula y vuelve a repartir el mismo jugador. Sin bonus de Big Gin.
+pt	A distribuição alterna entre as mãos. Se restarem duas cartas no monte e ninguém tiver batido, a mão é anulada e o mesmo jogador distribui de novo. Sem bônus de Big Gin.
+fr	La donne alterne d'une manche à l'autre. S'il reste deux cartes dans la pioche et que personne n'a frappé, la manche est annulée et le même donneur redistribue. Pas de bonus Big Gin.
+de	Der Geber wechselt jede Runde. Sind nur noch zwei Karten im Stapel und niemand hat geklopft, ist die Runde ungültig und derselbe Spieler gibt neu. Kein Big-Gin-Bonus.
+it	La distribuzione si alterna a ogni mano. Se nel mazzo restano due carte e nessuno ha bussato, la mano è nulla e lo stesso mazziere ridistribuisce. Niente bonus Big Gin.
+pl	Rozdający zmienia się co rozdanie. Jeśli w talii zostały dwie karty, a nikt nie zapukał, rozdanie jest nieważne i ten sam gracz rozdaje ponownie. Bez premii Big Gin.
+cs	Rozdávající se po každé hře střídá. Když v balíčku zbývají dvě karty a nikdo nezaklepal, hra je neplatná a tentýž hráč rozdává znovu. Bez bonusu Big Gin.
+#Gin!
+ru	Джин!
+uk	Джин!
+es	¡Gin!
+pt	Gin!
+fr	Gin !
+de	Gin!
+it	Gin!
+pl	Gin!
+cs	Gin!
+#Undercut artist
+ru	Мастер подреза
+uk	Майстер підрізу
+es	Maestro del contragolpe
+pt	Mestre da contra-batida
+fr	Roi du contre
+de	Meister des Unterbietens
+it	Maestro del sottotaglio
+pl	Mistrz podcięcia
+cs	Mistr podseknutí
+#Go gin {n} times in Gin Rummy.
+ru	Соберите джин {n} раз в Джин рамми.
+uk	Зберіть джин {n} разів у Джин рамі.
+es	Haz gin {n} veces en Gin Rummy.
+pt	Faça gin {n} vezes no Gin Rummy.
+fr	Faites gin {n} fois au Gin rami.
+de	Mache {n}-mal Gin im Gin Rommé.
+it	Fai gin {n} volte a Gin Rummy.
+pl	Zrób gin {n} razy w Gin remiku.
+cs	Udělej gin {n}krát v Gin rummy.
+#Undercut a knock {n} times in Gin Rummy.
+ru	Подрежьте стук {n} раз в Джин рамми.
+uk	Підріжте стук {n} разів у Джин рамі.
+es	Haz un contragolpe a un cierre {n} veces en Gin Rummy.
+pt	Faça contra-batida {n} vezes no Gin Rummy.
+fr	Contrez une frappe {n} fois au Gin rami.
+de	Unterbiete {n}-mal ein Klopfen im Gin Rommé.
+it	Fai sottotaglio a una bussata {n} volte a Gin Rummy.
+pl	Podetnij pukanie {n} razy w Gin remiku.
+cs	Podsekni zaklepání {n}krát v Gin rummy.
+#Hand 1
+ru	Раздача 1
+uk	Роздача 1
+es	Mano 1
+pt	Mão 1
+fr	Manche 1
+de	Hand 1
+it	Mano 1
+pl	Rozdanie 1
+cs	Hra 1
+#Stock: 31
+ru	Колода: 31
+uk	Колода: 31
+es	Mazo: 31
+pt	Monte: 31
+fr	Pioche : 31
+de	Stapel: 31
+it	Mazzo: 31
+pl	Talia: 31
+cs	Balíček: 31
+#Stock 31
+ru	Колода 31
+uk	Колода 31
+es	Mazo 31
+pt	Monte 31
+fr	Pioche 31
+de	Stapel 31
+it	Mazzo 31
+pl	Talia 31
+cs	Balíček 31
+#Game to 100
+ru	Игра до 100
+uk	Гра до 100
+es	Partida a 100
+pt	Jogo até 100
+fr	Partie en 100
+de	Spiel bis 100
+it	Partita a 100
+pl	Gra do 100
+cs	Hra do 100
+#Match over
+ru	Матч окончен
+uk	Матч закінчено
+es	Partida terminada
+pt	Partida encerrada
+fr	Partie terminée
+de	Partie beendet
+it	Partita finita
+pl	Mecz zakończony
+cs	Partie skončila
+#Hand over
+ru	Раздача окончена
+uk	Роздачу закінчено
+es	Mano terminada
+pt	Mão encerrada
+fr	Manche terminée
+de	Runde beendet
+it	Mano finita
+pl	Rozdanie zakończone
+cs	Hra skončila
+#Next hand when you are ready
+ru	Следующая — когда будете готовы
+uk	Наступна — коли будете готові
+es	Siguiente mano cuando estés listo
+pt	Próxima mão quando estiver pronto
+fr	Manche suivante quand vous êtes prêt
+de	Nächste Runde, wenn du bereit bist
+it	Prossima mano quando sei pronto
+pl	Następne rozdanie, gdy będziesz gotowy
+cs	Další hra, až budeš připraven
+#Waiting for {0} to lay off
+ru	Ждём, пока {0} подложит карты
+uk	Чекаємо, поки {0} підкладе карти
+es	Esperando a que {0} coloque cartas
+pt	Esperando {0} encaixar cartas
+fr	En attente que {0} pose ses cartes
+de	Warte, bis {0} angelegt hat
+it	In attesa che {0} attacchi le carte
+pl	Czekamy, aż {0} dołoży karty
+cs	Čeká se, až {0} přiloží karty
+#Take the upcard or pass
+ru	Возьмите открытую карту или пасуйте
+uk	Візьміть відкриту карту або пасуйте
+es	Coge la carta descubierta o pasa
+pt	Pegue a carta virada ou passe
+fr	Prenez la carte retournée ou passez
+de	Nimm die aufgedeckte Karte oder passe
+it	Prendi la carta scoperta o passa
+pl	Weź odkrytą kartę albo spasuj
+cs	Vezmi si otočenou kartu, nebo pasuj
+#Draw from the stock
+ru	Возьмите карту из колоды
+uk	Візьміть карту з колоди
+es	Roba del mazo
+pt	Compre do monte
+fr	Piochez
+de	Ziehe vom Stapel
+it	Pesca dal mazzo
+pl	Dobierz z talii
+cs	Lízni si z balíčku
+#Draw from the stock or take the discard
+ru	Возьмите карту из колоды или из сброса
+uk	Візьміть карту з колоди або зі скиду
+es	Roba del mazo o coge el descarte
+pt	Compre do monte ou pegue o descarte
+fr	Piochez ou prenez la défausse
+de	Ziehe vom Stapel oder nimm die abgelegte Karte
+it	Pesca dal mazzo o prendi lo scarto
+pl	Dobierz z talii albo weź odrzuconą kartę
+cs	Lízni si z balíčku, nebo vezmi odhozenou kartu
+#Discard a card — you can knock
+ru	Сбросьте карту — можно постучать
+uk	Скиньте карту — можна постукати
+es	Descarta una carta: puedes cerrar
+pt	Descarte uma carta: você pode bater
+fr	Défaussez une carte : vous pouvez frapper
+de	Lege eine Karte ab – du kannst klopfen
+it	Scarta una carta: puoi bussare
+pl	Odrzuć kartę – możesz zapukać
+cs	Odhoď kartu – můžeš zaklepat
+#Tap a card, then discard it
+ru	Выберите карту и сбросьте её
+uk	Виберіть карту й скиньте її
+es	Toca una carta y descártala
+pt	Toque numa carta e descarte-a
+fr	Touchez une carte, puis défaussez-la
+de	Tippe auf eine Karte und lege sie ab
+it	Tocca una carta e scartala
+pl	Dotknij karty i ją odrzuć
+cs	Klepni na kartu a odhoď ji
+#{0} knocked · lay off your cards, then tap Done
+ru	{0} постучал · подложите карты и нажмите «Готово»
+uk	{0} постукав · підкладіть карти й натисніть «Готово»
+es	{0} ha cerrado · coloca tus cartas y toca Hecho
+pt	{0} bateu · encaixe suas cartas e toque em Pronto
+fr	{0} a frappé · posez vos cartes, puis touchez Terminé
+de	{0} hat geklopft · lege deine Karten an und tippe auf Fertig
+it	{0} ha bussato · attacca le tue carte, poi tocca Fatto
+pl	{0} zapukał · dołóż karty i dotknij Gotowe
+cs	{0} zaklepal · přilož karty a klepni na Hotovo
+#{0} knocked
+ru	{0} постучал
+uk	{0} постукав
+es	{0} ha cerrado
+pt	{0} bateu
+fr	{0} a frappé
+de	{0} hat geklopft
+it	{0} ha bussato
+pl	{0} zapukał
+cs	{0} zaklepal
+#lay off your cards, then tap Done
+ru	подложите карты и нажмите «Готово»
+uk	підкладіть карти й натисніть «Готово»
+es	coloca tus cartas y toca Hecho
+pt	encaixe suas cartas e toque em Pronto
+fr	posez vos cartes, puis touchez Terminé
+de	lege deine Karten an und tippe auf Fertig
+it	attacca le tue carte, poi tocca Fatto
+pl	dołóż karty i dotknij Gotowe
+cs	přilož karty a klepni na Hotovo
+#Hands won: 0
+ru	Выиграно раздач: 0
+uk	Виграно роздач: 0
+es	Manos ganadas: 0
+pt	Mãos vencidas: 0
+fr	Manches gagnées : 0
+de	Gewonnene Runden: 0
+it	Mani vinte: 0
+pl	Wygrane rozdania: 0
+cs	Vyhrané hry: 0
+#deadwood 9
+ru	остаток 9
+uk	залишок 9
+es	puntos sueltos 9
+pt	pontos mortos 9
+fr	points morts 9
+de	Restpunkte 9
+it	punti morti 9
+pl	martwe punkty 9
+cs	mrtvé body 9
+#Tap a card in your hand that fits a meld.
+ru	Выберите карту, которая подходит к комбинации.
+uk	Виберіть карту, яка підходить до комбінації.
+es	Toca una carta de tu mano que encaje en una combinación.
+pt	Toque numa carta da sua mão que encaixe numa combinação.
+fr	Touchez une carte de votre main qui va sur une combinaison.
+de	Tippe auf eine Karte in deiner Hand, die an eine Kombination passt.
+it	Tocca una carta della tua mano che si attacca a una combinazione.
+pl	Dotknij karty z ręki, która pasuje do układu.
+cs	Klepni na kartu v ruce, která pasuje ke kombinaci.
+#Tap a glowing meld to lay off.
+ru	Нажмите на подсвеченную комбинацию.
+uk	Натисніть на підсвічену комбінацію.
+es	Toca una combinación iluminada para colocarla.
+pt	Toque numa combinação destacada para encaixar.
+fr	Touchez une combinaison en surbrillance pour y poser la carte.
+de	Tippe auf eine leuchtende Kombination, um anzulegen.
+it	Tocca una combinazione illuminata per attaccare.
+pl	Dotknij podświetlonego układu, aby dołożyć.
+cs	Klepni na zvýrazněnou kombinaci a přilož kartu.
+#That card does not fit any meld.
+ru	Эта карта не подходит ни к одной комбинации.
+uk	Ця карта не підходить до жодної комбінації.
+es	Esa carta no encaja en ninguna combinación.
+pt	Essa carta não encaixa em nenhuma combinação.
+fr	Cette carte ne va sur aucune combinaison.
+de	Diese Karte passt an keine Kombination.
+it	Quella carta non si attacca a nessuna combinazione.
+pl	Ta karta nie pasuje do żadnego układu.
+cs	Tahle karta nepasuje k žádné kombinaci.
+#Take {0}
+ru	Взять {0}
+uk	Взяти {0}
+es	Coger {0}
+pt	Pegar {0}
+fr	Prendre {0}
+de	{0} nehmen
+it	Prendi {0}
+pl	Weź {0}
+cs	Vzít {0}
+#Upcard
+ru	Открытая карта
+uk	Відкрита карта
+es	Carta descubierta
+pt	Carta virada
+fr	Carte retournée
+de	Aufgedeckte Karte
+it	Carta scoperta
+pl	Odkryta karta
+cs	Otočená karta
+#{0} holds (took from the discard):
+ru	{0} держит (взял из сброса):
+uk	{0} тримає (взяв зі скиду):
+es	{0} tiene (cogidas del descarte):
+pt	{0} tem (pegas do descarte):
+fr	{0} détient (prises dans la défausse) :
+de	{0} hält (vom Ablagestapel genommen):
+it	{0} ha (prese dagli scarti):
+pl	{0} ma (wzięte ze stosu odrzuconych):
+cs	{0} drží (vzato z odhozených):
+#Only two cards were left in the stock. Nobody scores; the same dealer deals again.
+ru	В колоде осталось две карты. Очков нет, сдаёт тот же игрок.
+uk	У колоді лишилося дві карти. Очок немає, роздає той самий гравець.
+es	Solo quedaban dos cartas en el mazo. Nadie puntúa; vuelve a repartir el mismo jugador.
+pt	Só restavam duas cartas no monte. Ninguém pontua; o mesmo jogador distribui de novo.
+fr	Il ne restait que deux cartes dans la pioche. Personne ne marque ; le même donneur redistribue.
+de	Im Stapel waren nur noch zwei Karten. Niemand punktet; derselbe Spieler gibt neu.
+it	Nel mazzo restavano solo due carte. Nessuno segna; lo stesso mazziere ridistribuisce.
+pl	W talii zostały tylko dwie karty. Nikt nie punktuje; ten sam gracz rozdaje ponownie.
+cs	V balíčku zbyly jen dvě karty. Nikdo neboduje; tentýž hráč rozdává znovu.
+#You score {0} points
+ru	Вы получаете {0|one:# очко|few:# очка|many:# очков|other:# очка}
+uk	Ви отримуєте {0|one:# очко|few:# очки|many:# очок|other:# очка}
+es	Sumas {0} puntos
+pt	Você marca {0} pontos
+fr	Vous marquez {0} points
+de	Du erhältst {0} Punkte
+it	Segni {0} punti
+pl	Zdobywasz {0|one:# punkt|few:# punkty|many:# punktów|other:# punktu}
+cs	Získáváš {0|one:# bod|few:# body|many:# bodů|other:# bodu}
+#{0} scores {1} points
+ru	{0} получает {1|one:# очко|few:# очка|many:# очков|other:# очка}
+uk	{0} отримує {1|one:# очко|few:# очки|many:# очок|other:# очка}
+es	{0} suma {1} puntos
+pt	{0} marca {1} pontos
+fr	{0} marque {1} points
+de	{0} erhält {1} Punkte
+it	{0} segna {1} punti
+pl	{0} zdobywa {1|one:# punkt|few:# punkty|many:# punktów|other:# punktu}
+cs	{0} získává {1|one:# bod|few:# body|many:# bodů|other:# bodu}
+#knocked
+ru	стучал
+uk	стукав
+es	cerró
+pt	bateu
+fr	a frappé
+de	hat geklopft
+it	ha bussato
+pl	pukał
+cs	zaklepal
+#defended
+ru	защищался
+uk	захищався
+es	defendió
+pt	defendeu
+fr	a défendu
+de	hat verteidigt
+it	ha difeso
+pl	bronił się
+cs	bránil se
+#Gold-edged cards were laid off.
+ru	Карты с золотой рамкой были подложены.
+uk	Карти із золотою рамкою були підкладені.
+es	Las cartas con borde dorado se colocaron en combinaciones.
+pt	As cartas com borda dourada foram encaixadas.
+fr	Les cartes à bord doré ont été posées.
+de	Karten mit Goldrand wurden angelegt.
+it	Le carte con il bordo dorato sono state attaccate.
+pl	Karty ze złotą ramką zostały dołożone.
+cs	Karty se zlatým okrajem byly přiloženy.
+#Both hands are shown in the summary above.
+ru	Обе руки показаны в итогах выше.
+uk	Обидві руки показано в підсумках вище.
+es	Las dos manos se muestran en el resumen de arriba.
+pt	As duas mãos aparecem no resumo acima.
+fr	Les deux mains sont affichées dans le résumé ci-dessus.
+de	Beide Hände siehst du oben in der Zusammenfassung.
+it	Entrambe le mani sono mostrate nel riepilogo qui sopra.
+pl	Obie ręce widać w podsumowaniu powyżej.
+cs	Obě ruce jsou vidět v souhrnu nahoře.
+#Deadwood 76
+ru	Остаток 76
+uk	Залишок 76
+es	Sueltas 76
+pt	Mortas 76
+fr	Points morts 76
+de	Rest 76
+it	Punti morti 76
+pl	Martwe 76
+cs	Mrtvé body 76
+#Melds 0
+ru	Комбинации 0
+uk	Комбінації 0
+es	Combinaciones 0
+pt	Combinações 0
+fr	Combinaisons 0
+de	Kombis 0
+it	Combinazioni 0
+pl	Układy 0
+cs	Kombinace 0
+#Gin is on!
+ru	Можно джин!
+uk	Можна джин!
+es	¡Puedes hacer gin!
+pt	Dá para fazer gin!
+fr	Gin possible !
+de	Gin ist möglich!
+it	Puoi fare gin!
+pl	Możesz zrobić gin!
+cs	Můžeš udělat gin!
+#You can knock
+ru	Можно стучать
+uk	Можна стукати
+es	Puedes cerrar
+pt	Você pode bater
+fr	Vous pouvez frapper
+de	Du kannst klopfen
+it	Puoi bussare
+pl	Możesz zapukać
+cs	Můžeš zaklepat
+#Taken from the discard: you cannot throw it back this turn.
+ru	Взята из сброса: её нельзя сбросить в этот ход.
+uk	Взята зі скиду: її не можна скинути цього ходу.
+es	Cogida del descarte: no puedes descartarla en este turno.
+pt	Pega do descarte: você não pode descartá-la neste turno.
+fr	Prise dans la défausse : vous ne pouvez pas la rejeter ce tour-ci.
+de	Vom Ablagestapel genommen: Du darfst sie in diesem Zug nicht wieder ablegen.
+it	Presa dagli scarti: non puoi riscartarla in questo turno.
+pl	Wzięta ze stosu: nie możesz jej odrzucić w tej turze.
+cs	Vzato z odhozených: v tomto tahu ji nesmíš odhodit.
+#After this discard: deadwood 71
+ru	После сброса: остаток 71
+uk	Після скидання: залишок 71
+es	Tras este descarte: 71 puntos sueltos
+pt	Depois deste descarte: 71 pontos mortos
+fr	Après cette défausse : 71 points morts
+de	Nach dieser Ablage: 71 Restpunkte
+it	Dopo questo scarto: 71 punti morti
+pl	Po tym odrzuceniu: 71 martwych punktów
+cs	Po tomto odhození: 71 mrtvých bodů
+#Next hand ▶
+ru	Следующая раздача ▶
+uk	Наступна роздача ▶
+es	Siguiente mano ▶
+pt	Próxima mão ▶
+fr	Manche suivante ▶
+de	Nächste Runde ▶
+it	Mano successiva ▶
+pl	Następne rozdanie ▶
+cs	Další hra ▶
+#Tap a card in your hand to choose it.
+ru	Нажмите на карту в руке, чтобы выбрать её.
+uk	Натисніть на карту в руці, щоб вибрати її.
+es	Toca una carta de tu mano para elegirla.
+pt	Toque numa carta da sua mão para escolhê-la.
+fr	Touchez une carte de votre main pour la choisir.
+de	Tippe auf eine Karte in deiner Hand, um sie zu wählen.
+it	Tocca una carta della tua mano per sceglierla.
+pl	Dotknij karty w ręce, aby ją wybrać.
+cs	Klepni na kartu v ruce a vyber ji.
+#Gin! ✨ discard {0}
+ru	Джин! ✨ сбросить {0}
+uk	Джин! ✨ скинути {0}
+es	¡Gin! ✨ descartar {0}
+pt	Gin! ✨ descartar {0}
+fr	Gin ! ✨ défausser {0}
+de	Gin! ✨ {0} ablegen
+it	Gin! ✨ scarta {0}
+pl	Gin! ✨ odrzuć {0}
+cs	Gin! ✨ odhodit {0}
+#Knock · discard {0} ({1})
+ru	Постучать · сбросить {0} ({1})
+uk	Постукати · скинути {0} ({1})
+es	Cerrar · descartar {0} ({1})
+pt	Bater · descartar {0} ({1})
+fr	Frapper · défausser {0} ({1})
+de	Klopfen · {0} ablegen ({1})
+it	Bussa · scarta {0} ({1})
+pl	Zapukaj · odrzuć {0} ({1})
+cs	Zaklepat · odhodit {0} ({1})
+#discard {0} ({1})
+ru	сбросить {0} ({1})
+uk	скинути {0} ({1})
+es	descartar {0} ({1})
+pt	descartar {0} ({1})
+fr	défausser {0} ({1})
+de	{0} ablegen ({1})
+it	scarta {0} ({1})
+pl	odrzuć {0} ({1})
+cs	odhodit {0} ({1})
+#Discard {0}
+ru	Сбросить {0}
+uk	Скинути {0}
+es	Descartar {0}
+pt	Descartar {0}
+fr	Défausser {0}
+de	{0} ablegen
+it	Scarta {0}
+pl	Odrzuć {0}
+cs	Odhodit {0}
+#Lay off on meld 1
+ru	Подложить к комбинации 1
+uk	Підкласти до комбінації 1
+es	Colocar en la combinación 1
+pt	Encaixar na combinação 1
+fr	Poser sur la combinaison 1
+de	An Kombination 1 anlegen
+it	Attacca alla combinazione 1
+pl	Dołóż do układu 1
+cs	Přiložit ke kombinaci 1
+#Done laying off
+ru	Готово
+uk	Готово
+es	Hecho
+pt	Pronto
+fr	Terminé
+de	Fertig
+it	Fatto
+pl	Gotowe
+cs	Hotovo
+#The match is a draw
+ru	Матч закончился вничью
+uk	Матч завершився внічию
+es	La partida termina en empate
+pt	A partida terminou empatada
+fr	La partie se termine par une égalité
+de	Die Partie endet unentschieden
+it	La partita finisce in parità
+pl	Mecz zakończył się remisem
+cs	Partie skončila remízou
+#You win the match!
+ru	Вы выиграли матч!
+uk	Ви виграли матч!
+es	¡Ganas la partida!
+pt	Você venceu a partida!
+fr	Vous gagnez la partie !
+de	Du gewinnst die Partie!
+it	Hai vinto la partita!
+pl	Wygrywasz mecz!
+cs	Vyhrál jsi partii!
+#{0} wins the match
+ru	{0} выигрывает матч
+uk	{0} виграє матч
+es	{0} gana la partida
+pt	{0} vence a partida
+fr	{0} gagne la partie
+de	{0} gewinnt die Partie
+it	{0} vince la partita
+pl	{0} wygrywa mecz
+cs	{0} vyhrává partii
+#Shutout! The game bonus is doubled.
+ru	Всухую! Бонус за игру удвоен.
+uk	Усуху! Бонус за гру подвоєно.
+es	¡Blanqueo! El bonus de partida se duplica.
+pt	Pontuação zerada! O bônus de jogo dobra.
+fr	Blanchissage ! Le bonus de partie est doublé.
+de	Zu null! Der Spielbonus wird verdoppelt.
+it	Cappotto! Il bonus partita raddoppia.
+pl	Do zera! Premia za grę jest podwojona.
+cs	Bez bodu! Bonus za partii se zdvojnásobuje.
+#Hands won × 25
+ru	Раздачи × 25
+uk	Роздачі × 25
+es	Manos ganadas × 25
+pt	Mãos vencidas × 25
+fr	Manches gagnées × 25
+de	Gewonnene Runden × 25
+it	Mani vinte × 25
+pl	Wygrane rozdania × 25
+cs	Vyhrané hry × 25
+#Game bonus
+ru	Бонус за игру
+uk	Бонус за гру
+es	Bonus de partida
+pt	Bônus de jogo
+fr	Bonus de partie
+de	Spielbonus
+it	Bonus partita
+pl	Premia za grę
+cs	Bonus za partii
+#Knock
+ru	Стук
+uk	Стук
+es	Cierre
+pt	Batida
+fr	Frappe
+de	Klopfen
+it	Bussata
+pl	Pukanie
+cs	Zaklepání
+#Undercut!
+ru	Подрез!
+uk	Підріз!
+es	¡Contragolpe!
+pt	Contra-batida!
+fr	Contre !
+de	Unterboten!
+it	Sottotaglio!
+pl	Podcięcie!
+cs	Podseknutí!
+#Void hand
+ru	Раздача отменена
+uk	Роздачу скасовано
+es	Mano nula
+pt	Mão anulada
+fr	Manche annulée
+de	Ungültige Runde
+it	Mano nulla
+pl	Rozdanie nieważne
+cs	Neplatná hra
+#Bot level
+ru	Уровень ботов
+uk	Рівень ботів
+es	Nivel de los bots
+pt	Nível dos bots
+fr	Niveau des bots
+de	Bot-Stufe
+it	Livello dei bot
+pl	Poziom botów
+cs	Úroveň botů
+#Adaptive
+ru	Адаптивный
+uk	Адаптивний
+es	Adaptativo
+pt	Adaptativo
+fr	Adaptatif
+de	Anpassend
+it	Adattivo
+pl	Adaptacyjny
+cs	Přizpůsobivá
+#Adaptive follows your recent results.
+ru	Адаптивный уровень подстраивается под ваши последние результаты.
+uk	Адаптивний рівень підлаштовується під ваші останні результати.
+es	El nivel adaptativo sigue tus resultados recientes.
+pt	O nível adaptativo acompanha seus resultados recentes.
+fr	Le niveau adaptatif suit vos résultats récents.
+de	Die anpassende Stufe richtet sich nach deinen letzten Ergebnissen.
+it	Il livello adattivo segue i tuoi risultati recenti.
+pl	Poziom adaptacyjny dopasowuje się do twoich ostatnich wyników.
+cs	Přizpůsobivá úroveň se řídí tvými posledními výsledky.
+#Applies to: {0}
+ru	Действует в играх: {0}
+uk	Діє в іграх: {0}
+es	Se aplica a: {0}
+pt	Vale para: {0}
+fr	S'applique à : {0}
+de	Gilt für: {0}
+it	Vale per: {0}
+pl	Dotyczy: {0}
+cs	Platí pro: {0}
+#Cautious
+ru	Осторожный
+uk	Обережний
+es	Prudente
+pt	Cauteloso
+fr	Prudent
+de	Vorsichtig
+it	Prudente
+pl	Ostrożny
+cs	Opatrný
+#Bold
+ru	Смелый
+uk	Сміливий
+es	Atrevido
+pt	Ousado
+fr	Audacieux
+de	Mutig
+it	Audace
+pl	Śmiały
+cs	Odvážný
+#Tricky
+ru	Хитрый
+uk	Хитрий
+es	Astuto
+pt	Astuto
+fr	Rusé
+de	Gerissen
+it	Astuto
+pl	Przebiegły
+cs	Mazaný
+#Steady
+ru	Уравновешенный
+uk	Врівноважений
+es	Sereno
+pt	Constante
+fr	Posé
+de	Besonnen
+it	Costante
+pl	Opanowany
+cs	Vyrovnaný
+#Plays it safe and takes few risks.
+ru	Играет надёжно и почти не рискует.
+uk	Грає надійно й майже не ризикує.
+es	Juega sobre seguro y arriesga poco.
+pt	Joga no seguro e arrisca pouco.
+fr	Joue la sécurité et prend peu de risques.
+de	Spielt auf Nummer sicher und riskiert wenig.
+it	Gioca sul sicuro e rischia poco.
+pl	Gra bezpiecznie i rzadko ryzykuje.
+cs	Hraje na jistotu a riskuje málo.
+#Goes for the big win.
+ru	Играет на крупную победу.
+uk	Грає на велику перемогу.
+es	Va a por la gran victoria.
+pt	Busca a grande vitória.
+fr	Vise la grosse victoire.
+de	Geht auf den großen Sieg.
+it	Punta alla grande vittoria.
+pl	Celuje w wielką wygraną.
+cs	Jde po velké výhře.
+#Sets traps and hides plans.
+ru	Ставит ловушки и скрывает планы.
+uk	Ставить пастки й приховує плани.
+es	Tiende trampas y oculta sus planes.
+pt	Arma armadilhas e esconde os planos.
+fr	Tend des pièges et cache ses plans.
+de	Stellt Fallen und verbirgt seine Pläne.
+it	Tende trappole e nasconde i piani.
+pl	Zastawia pułapki i ukrywa plany.
+cs	Klade pasti a skrývá plány.
+#Calm, balanced and hard to rattle.
+ru	Спокойный, ровный, его трудно выбить из колеи.
+uk	Спокійний, урівноважений, його важко вибити з колії.
+es	Tranquilo, equilibrado y difícil de alterar.
+pt	Calmo, equilibrado e difícil de abalar.
+fr	Calme, équilibré et difficile à déstabiliser.
+de	Ruhig, ausgeglichen und schwer aus der Fassung zu bringen.
+it	Calmo, equilibrato e difficile da innervosire.
+pl	Spokojny, zrównoważony i trudno go wytrącić z równowagi.
+cs	Klidný, vyrovnaný a těžko ho něco rozhodí.
+#Discard pile
+ru	Сброс
+uk	Скид
+es	Pila de descarte
+pt	Pilha de descarte
+fr	Défausse
+de	Ablagestapel
+it	Pila degli scarti
+pl	Stos odrzuconych
+cs	Odhazovací balíček
+#Discard a card
+ru	Сбросить карту
+uk	Скинути карту
+es	Descartar una carta
+pt	Descartar uma carta
+fr	Défausser une carte
+de	Eine Karte ablegen
+it	Scarta una carta
+pl	Odrzuć kartę
+cs	Odhodit kartu
+#Take {0} from the discard pile
+ru	Взять {0} из сброса
+uk	Взяти {0} зі скиду
+es	Coger {0} del descarte
+pt	Pegar {0} do descarte
+fr	Prendre {0} dans la défausse
+de	{0} vom Ablagestapel nehmen
+it	Prendi {0} dagli scarti
+pl	Weź {0} ze stosu odrzuconych
+cs	Vzít {0} z odhozených
+#Knock, discarding {0}
+ru	Постучать, сбросив {0}
+uk	Постукати, скинувши {0}
+es	Cerrar descartando {0}
+pt	Bater descartando {0}
+fr	Frapper en défaussant {0}
+de	Klopfen und {0} ablegen
+it	Bussa scartando {0}
+pl	Zapukaj, odrzucając {0}
+cs	Zaklepat a odhodit {0}
+#Go gin, discarding {0}
+ru	Джин, сбросив {0}
+uk	Джин, скинувши {0}
+es	Hacer gin descartando {0}
+pt	Fazer gin descartando {0}
+fr	Faire gin en défaussant {0}
+de	Gin machen und {0} ablegen
+it	Fai gin scartando {0}
+pl	Zrób gin, odrzucając {0}
+cs	Udělat gin a odhodit {0}
+#Lay off {0} on meld {1}
+ru	Подложить {0} к комбинации {1}
+uk	Підкласти {0} до комбінації {1}
+es	Colocar {0} en la combinación {1}
+pt	Encaixar {0} na combinação {1}
+fr	Poser {0} sur la combinaison {1}
+de	{0} an Kombination {1} anlegen
+it	Attacca {0} alla combinazione {1}
+pl	Dołóż {0} do układu {1}
+cs	Přiložit {0} ke kombinaci {1}
+#Next hand
+ru	Следующая раздача
+uk	Наступна роздача
+es	Siguiente mano
+pt	Próxima mão
+fr	Manche suivante
+de	Nächste Runde
+it	Mano successiva
+pl	Następne rozdanie
+cs	Další hra
+#Cards to draw: 31
+ru	Карт в колоде: 31
+uk	Карт у колоді: 31
+es	Cartas por robar: 31
+pt	Cartas para comprar: 31
+fr	Cartes à piocher : 31
+de	Karten zum Ziehen: 31
+it	Carte da pescare: 31
+pl	Karty do dobrania: 31
+cs	Karet k líznutí: 31
+#Your deadwood: 62
+ru	Ваш остаток: 62
+uk	Ваш залишок: 62
+es	Tus puntos sueltos: 62
+pt	Seus pontos mortos: 62
+fr	Vos points morts : 62
+de	Deine Restpunkte: 62
+it	I tuoi punti morti: 62
+pl	Twoje martwe punkty: 62
+cs	Tvoje mrtvé body: 62
+#Your melds: 0
+ru	Ваши комбинации: 0
+uk	Ваші комбінації: 0
+es	Tus combinaciones: 0
+pt	Suas combinações: 0
+fr	Vos combinaisons : 0
+de	Deine Kombinationen: 0
+it	Le tue combinazioni: 0
+pl	Twoje układy: 0
+cs	Tvoje kombinace: 0
+#Max's meld 1
+ru	Комбинация Макса 1
+uk	Комбінація Макса 1
+es	Combinación de Max 1
+pt	Combinação de Max 1
+fr	Combinaison de Max 1
+de	Max' Kombination 1
+it	Combinazione di Max 1
+pl	Układ Maxa 1
+cs	Maxova kombinace 1
+#Your meld 1
+ru	Ваша комбинация 1
+uk	Ваша комбінація 1
+es	Tu combinación 1
+pt	Sua combinação 1
+fr	Votre combinaison 1
+de	Deine Kombination 1
+it	La tua combinazione 1
+pl	Twój układ 1
+cs	Tvoje kombinace 1
+#Max holds (taken from the discard)
+ru	У Макса (взяты из сброса)
+uk	У Макса (взято зі скиду)
+es	Max tiene (cogidas del descarte)
+pt	Max tem (pegas do descarte)
+fr	Max détient (prises dans la défausse)
+de	Max hält (vom Ablagestapel genommen)
+it	Max ha (prese dagli scarti)
+pl	Max ma (wzięte ze stosu odrzuconych)
+cs	Max drží (vzato z odhozených)
+#Take the {0}. It joins cards you already hold in a meld, so your deadwood goes down.
+ru	Возьмите {0}. Она складывается в комбинацию с вашими картами, и остаток уменьшается.
+uk	Візьміть {0}. Вона складається в комбінацію з вашими картами, і залишок зменшується.
+es	Coge el {0}. Forma una combinación con cartas que ya tienes, así que tus puntos sueltos bajan.
+pt	Pegue o {0}. Ele forma uma combinação com cartas que você já tem, então seus pontos mortos diminuem.
+fr	Prenez le {0}. Il forme une combinaison avec des cartes que vous avez déjà, donc vos points morts baissent.
+de	Nimm die {0}. Sie bildet mit Karten in deiner Hand eine Kombination, also sinken deine Restpunkte.
+it	Prendi il {0}. Forma una combinazione con carte che hai già, quindi i tuoi punti morti scendono.
+pl	Weź {0}. Tworzy układ z kartami, które już masz, więc martwych punktów jest mniej.
+cs	Vezmi si {0}. Tvoří kombinaci s kartami, které už máš, takže mrtvých bodů ubude.
+#Draw from the stock. The {0} does not fit with your cards, and taking it would show Max what you collect.
+ru	Берите из колоды. {0} не подходит к вашим картам, а если взять её, Макс поймёт, что вы собираете.
+uk	Беріть із колоди. {0} не підходить до ваших карт, а якщо взяти її, Макс зрозуміє, що ви збираєте.
+es	Roba del mazo. El {0} no encaja con tus cartas y cogerlo le enseñaría a Max lo que reúnes.
+pt	Compre do monte. O {0} não combina com suas cartas, e pegá-lo mostraria a Max o que você está juntando.
+fr	Piochez. Le {0} ne va pas avec vos cartes, et le prendre montrerait à Max ce que vous collectionnez.
+de	Ziehe vom Stapel. Die {0} passt nicht zu deinen Karten, und wenn du sie nimmst, sieht Max, was du sammelst.
+it	Pesca dal mazzo. Il {0} non si abbina alle tue carte e prenderlo mostrerebbe a Max cosa stai raccogliendo.
+pl	Dobierz z talii. {0} nie pasuje do twoich kart, a wzięcie jej pokazałoby Maxowi, co zbierasz.
+cs	Lízni si z balíčku. {0} se k tvým kartám nehodí a kdybys ji vzal, Max by viděl, co sbíráš.
+#Pass. The {0} does not join a meld in your hand.
+ru	Пас. {0} не складывается в комбинацию с вашими картами.
+uk	Пас. {0} не складається в комбінацію з вашими картами.
+es	Pasa. El {0} no forma combinación con tu mano.
+pt	Passe. O {0} não forma combinação com a sua mão.
+fr	Passez. Le {0} ne forme pas de combinaison avec votre main.
+de	Passe. Die {0} bildet mit deiner Hand keine Kombination.
+it	Passa. Il {0} non forma combinazioni con la tua mano.
+pl	Spasuj. {0} nie tworzy układu z twoją ręką.
+cs	Pasuj. {0} s tvou rukou netvoří kombinaci.
+#Throw away the {0}. It is not part of a meld and it costs {1} points. Your deadwood becomes {2}.
+ru	Сбросьте {0}. Она не входит в комбинацию и стоит {1} очк. Остаток станет {2}.
+uk	Скиньте {0}. Вона не входить до комбінації й коштує {1} оч. Залишок стане {2}.
+es	Descarta el {0}. No forma parte de ninguna combinación y vale {1} puntos. Tus puntos sueltos quedan en {2}.
+pt	Descarte o {0}. Ele não faz parte de uma combinação e vale {1} pontos. Seus pontos mortos ficam em {2}.
+fr	Défaussez le {0}. Il ne fait partie d'aucune combinaison et coûte {1} points. Vos points morts passent à {2}.
+de	Wirf die {0} ab. Sie gehört zu keiner Kombination und kostet {1} Punkte. Deine Restpunkte sind dann {2}.
+it	Scarta il {0}. Non fa parte di una combinazione e costa {1} punti. I tuoi punti morti diventano {2}.
+pl	Odrzuć {0}. Nie należy do układu i kosztuje {1} pkt. Martwe punkty spadną do {2}.
+cs	Odhoď {0}. Nepatří do kombinace a stojí {1} b. Mrtvé body budou {2}.
+#Knock and discard the {0}. Your deadwood is then {1}, which is 10 or less, so you can end the hand before Max improves.
+ru	Постучите и сбросьте {0}. Остаток будет {1} — это 10 или меньше, так что можно закончить раздачу, пока Макс не улучшил руку.
+uk	Постукайте й скиньте {0}. Залишок буде {1} — це 10 або менше, тож можна закінчити роздачу, поки Макс не покращив руку.
+es	Cierra y descarta el {0}. Te quedan {1} puntos sueltos, 10 o menos, así que puedes terminar la mano antes de que Max mejore.
+pt	Bata e descarte o {0}. Seus pontos mortos ficam em {1}, 10 ou menos, então você pode encerrar a mão antes que Max melhore.
+fr	Frappez et défaussez le {0}. Il vous reste {1} points morts, 10 ou moins, vous pouvez donc finir la manche avant que Max s'améliore.
+de	Klopfe und lege die {0} ab. Deine Restpunkte sind dann {1}, also 10 oder weniger – du beendest die Runde, bevor Max besser wird.
+it	Bussa e scarta il {0}. I tuoi punti morti diventano {1}, cioè 10 o meno, quindi puoi chiudere la mano prima che Max migliori.
+pl	Zapukaj i odrzuć {0}. Zostanie ci {1} martwych punktów, czyli 10 lub mniej, więc możesz zakończyć rozdanie, zanim Max się poprawi.
+cs	Zaklepej a odhoď {0}. Mrtvých bodů pak budeš mít {1}, tedy 10 nebo méně, takže můžeš hru ukončit dřív, než se Max zlepší.
+#Go gin: discard the {0} and every other card is in a meld. Gin earns 25 extra points and Max cannot lay off.
+ru	Джин: сбросьте {0}, и все остальные карты в комбинациях. Джин даёт 25 очков сверху, и Макс не сможет подложить карты.
+uk	Джин: скиньте {0}, і всі інші карти в комбінаціях. Джин дає 25 очок зверху, і Макс не зможе підкласти карти.
+es	Haz gin: descarta el {0} y todas las demás cartas quedan en combinaciones. El gin da 25 puntos extra y Max no puede colocar cartas.
+pt	Faça gin: descarte o {0} e todas as outras cartas ficam em combinações. O gin vale 25 pontos extras e Max não pode encaixar cartas.
+fr	Faites gin : défaussez le {0} et toutes les autres cartes sont en combinaison. Le gin rapporte 25 points de plus et Max ne peut rien poser.
+de	Mach Gin: Lege die {0} ab, dann liegt jede andere Karte in einer Kombination. Gin bringt 25 Extrapunkte, und Max kann nicht anlegen.
+it	Fai gin: scarta il {0} e tutte le altre carte sono in combinazione. Il gin vale 25 punti extra e Max non può attaccare.
+pl	Zrób gin: odrzuć {0}, a wszystkie pozostałe karty są w układach. Gin daje 25 punktów premii, a Max nie może dokładać.
+cs	Udělej gin: odhoď {0} a všechny ostatní karty jsou v kombinacích. Gin dává 25 bodů navíc a Max nemůže přikládat.
+#Lay off the {0} on Max's meld. It fits there, so it no longer counts against you.
+ru	Подложите {0} к комбинации Макса. Она туда подходит и больше не считается против вас.
+uk	Підкладіть {0} до комбінації Макса. Вона туди підходить і більше не рахується проти вас.
+es	Coloca el {0} en la combinación de Max. Encaja ahí, así que ya no cuenta en tu contra.
+pt	Encaixe o {0} na combinação de Max. Ele cabe ali, então não conta mais contra você.
+fr	Posez le {0} sur la combinaison de Max. Il y va, donc il ne compte plus contre vous.
+de	Lege die {0} an Max' Kombination an. Sie passt dort, also zählt sie nicht mehr gegen dich.
+it	Attacca il {0} alla combinazione di Max. Ci sta, quindi non conta più contro di te.
+pl	Dołóż {0} do układu Maxa. Pasuje tam, więc nie liczy się już przeciwko tobie.
+cs	Přilož {0} k Maxově kombinaci. Pasuje tam, takže se ti už nepočítá.
+#None of your other cards fit on Max's melds. Tap Done to score the hand.
+ru	Остальные ваши карты к комбинациям Макса не подходят. Нажмите «Готово», чтобы подсчитать раздачу.
+uk	Інші ваші карти до комбінацій Макса не підходять. Натисніть «Готово», щоб підрахувати роздачу.
+es	Ninguna de tus otras cartas encaja en las combinaciones de Max. Toca Hecho para puntuar la mano.
+pt	Nenhuma das suas outras cartas encaixa nas combinações de Max. Toque em Pronto para pontuar a mão.
+fr	Aucune autre de vos cartes ne va sur les combinaisons de Max. Touchez Terminé pour compter la manche.
+de	Keine deiner anderen Karten passt an Max' Kombinationen. Tippe auf Fertig, um die Runde zu werten.
+it	Nessun'altra tua carta si attacca alle combinazioni di Max. Tocca Fatto per contare la mano.
+pl	Żadna z pozostałych kart nie pasuje do układów Maxa. Dotknij Gotowe, aby podliczyć rozdanie.
+cs	Žádná z tvých dalších karet se k Maxovým kombinacím nehodí. Klepni na Hotovo a sečti hru.
+#Start the next hand.
+ru	Начните следующую раздачу.
+uk	Почніть наступну роздачу.
+es	Empieza la siguiente mano.
+pt	Comece a próxima mão.
+fr	Commencez la manche suivante.
+de	Starte die nächste Runde.
+it	Inizia la mano successiva.
+pl	Zacznij następne rozdanie.
+cs	Začni další hru.
+#Count your deadwood: the points of the cards that are not in a meld.
+ru	Посчитайте остаток: очки карт, которые не входят в комбинации.
+uk	Порахуйте залишок: очки карт, які не входять до комбінацій.
+es	Cuenta tus puntos sueltos: los puntos de las cartas que no están en una combinación.
+pt	Conte seus pontos mortos: os pontos das cartas que não estão numa combinação.
+fr	Comptez vos points morts : les points des cartes qui ne sont pas en combinaison.
+de	Zähle deine Restpunkte: die Punkte der Karten, die in keiner Kombination liegen.
+it	Conta i tuoi punti morti: i punti delle carte che non sono in una combinazione.
+pl	Policz martwe punkty: punkty kart, które nie są w układzie.
+cs	Spočítej si mrtvé body: body karet, které nejsou v kombinaci.
+#Look at the top card of the discard pile. Does it make a set or a run with cards you hold?
+ru	Посмотрите на верхнюю карту сброса. Складывается ли она в набор или ряд с вашими картами?
+uk	Подивіться на верхню карту скиду. Чи складається вона в набір або ряд із вашими картами?
+es	Mira la carta superior del descarte. ¿Forma un trío o una escalera con tus cartas?
+pt	Olhe a carta de cima do descarte. Ela forma uma trinca ou sequência com suas cartas?
+fr	Regardez la carte du dessus de la défausse. Forme-t-elle un brelan ou une suite avec vos cartes ?
+de	Sieh dir die oberste Karte des Ablagestapels an. Bildet sie mit deinen Karten einen Satz oder eine Folge?
+it	Guarda la prima carta degli scarti. Forma un tris o una scala con le tue carte?
+pl	Spójrz na wierzchnią kartę stosu odrzuconych. Czy tworzy z twoimi kartami komplet albo sekwens?
+cs	Podívej se na vrchní kartu odhozených. Tvoří s tvými kartami trojici nebo postupku?
+#Count your deadwood after a discard. Is it 10 or less?
+ru	Посчитайте остаток после сброса. Он 10 или меньше?
+uk	Порахуйте залишок після скидання. Він 10 або менше?
+es	Cuenta tus puntos sueltos tras descartar. ¿Son 10 o menos?
+pt	Conte seus pontos mortos depois do descarte. São 10 ou menos?
+fr	Comptez vos points morts après la défausse. Est-ce 10 ou moins ?
+de	Zähle deine Restpunkte nach dem Ablegen. Sind es 10 oder weniger?
+it	Conta i punti morti dopo lo scarto. Sono 10 o meno?
+pl	Policz martwe punkty po odrzuceniu. Czy jest ich 10 lub mniej?
+cs	Spočítej mrtvé body po odhození. Je to 10 nebo méně?
+#Can you discard a card and have every other card in a meld?
+ru	Можно ли сбросить карту так, чтобы все остальные были в комбинациях?
+uk	Чи можна скинути карту так, щоб усі інші були в комбінаціях?
+es	¿Puedes descartar una carta y tener todas las demás en combinaciones?
+pt	Você consegue descartar uma carta e ficar com todas as outras em combinações?
+fr	Pouvez-vous défausser une carte et avoir toutes les autres en combinaison ?
+de	Kannst du eine Karte ablegen, sodass alle anderen in Kombinationen liegen?
+it	Puoi scartare una carta e avere tutte le altre in combinazione?
+pl	Czy możesz odrzucić kartę tak, by wszystkie pozostałe były w układach?
+cs	Můžeš odhodit kartu tak, aby všechny ostatní byly v kombinacích?
+#Look at Max's melds. Does one of your loose cards extend a set or a run?
+ru	Посмотрите на комбинации Макса. Продолжает ли какая-нибудь ваша лишняя карта набор или ряд?
+uk	Подивіться на комбінації Макса. Чи продовжує якась ваша зайва карта набір або ряд?
+es	Mira las combinaciones de Max. ¿Alguna de tus cartas sueltas amplía un trío o una escalera?
+pt	Olhe as combinações de Max. Alguma carta solta sua aumenta uma trinca ou sequência?
+fr	Regardez les combinaisons de Max. Une de vos cartes isolées prolonge-t-elle un brelan ou une suite ?
+de	Sieh dir Max' Kombinationen an. Verlängert eine deiner losen Karten einen Satz oder eine Folge?
+it	Guarda le combinazioni di Max. Una delle tue carte sciolte allunga un tris o una scala?
+pl	Spójrz na układy Maxa. Czy któraś z twoich luźnych kart przedłuża komplet albo sekwens?
+cs	Podívej se na Maxovy kombinace. Prodlužuje některá tvoje volná karta trojici nebo postupku?
+#Keep your melds together. Which loose card costs you the most points?
+ru	Не разбивайте комбинации. Какая лишняя карта стоит вам больше всего очков?
+uk	Не розбивайте комбінації. Яка зайва карта коштує вам найбільше очок?
+es	Mantén tus combinaciones. ¿Qué carta suelta te cuesta más puntos?
+pt	Mantenha suas combinações. Qual carta solta custa mais pontos?
+fr	Gardez vos combinaisons. Quelle carte isolée vous coûte le plus de points ?
+de	Halte deine Kombinationen zusammen. Welche lose Karte kostet dich die meisten Punkte?
+it	Tieni unite le combinazioni. Quale carta sciolta ti costa più punti?
+pl	Nie rozbijaj układów. Która luźna karta kosztuje cię najwięcej punktów?
+cs	Drž kombinace pohromadě. Která volná karta tě stojí nejvíc bodů?
+#You could have knocked here: your deadwood was low enough.
+ru	Здесь можно было постучать: остаток был достаточно мал.
+uk	Тут можна було постукати: залишок був достатньо малий.
+es	Aquí podías cerrar: tus puntos sueltos eran bastante bajos.
+pt	Aqui você podia bater: seus pontos mortos eram baixos o suficiente.
+fr	Vous pouviez frapper ici : vos points morts étaient assez bas.
+de	Hier hättest du klopfen können: Deine Restpunkte waren niedrig genug.
+it	Qui potevi bussare: i tuoi punti morti erano abbastanza bassi.
+pl	Tu można było zapukać: martwych punktów było wystarczająco mało.
+cs	Tady jsi mohl zaklepat: mrtvých bodů jsi měl dost málo.
+#You had gin! Every card but one was in a meld.
+ru	У вас был джин! Все карты, кроме одной, были в комбинациях.
+uk	У вас був джин! Усі карти, крім однієї, були в комбінаціях.
+es	¡Tenías gin! Todas las cartas menos una estaban en combinaciones.
+pt	Você tinha gin! Todas as cartas menos uma estavam em combinações.
+fr	Vous aviez gin ! Toutes les cartes sauf une étaient en combinaison.
+de	Du hattest Gin! Alle Karten bis auf eine lagen in Kombinationen.
+it	Avevi gin! Tutte le carte tranne una erano in combinazione.
+pl	Miałeś gin! Wszystkie karty poza jedną były w układach.
+cs	Měl jsi gin! Všechny karty kromě jedné byly v kombinacích.
+#Throwing the {0} keeps more deadwood than throwing the {1}.
+ru	Если сбросить {0}, остаток будет больше, чем если сбросить {1}.
+uk	Якщо скинути {0}, залишок буде більшим, ніж якщо скинути {1}.
+es	Descartar el {0} deja más puntos sueltos que descartar el {1}.
+pt	Descartar o {0} deixa mais pontos mortos que descartar o {1}.
+fr	Défausser le {0} laisse plus de points morts que défausser le {1}.
+de	Wenn du die {0} ablegst, bleiben mehr Restpunkte als bei der {1}.
+it	Scartare il {0} lascia più punti morti che scartare il {1}.
+pl	Odrzucenie {0} zostawia więcej martwych punktów niż odrzucenie {1}.
+cs	Odhození {0} nechá víc mrtvých bodů než odhození {1}.
+#The discard would have joined a meld in your hand.
+ru	Карта из сброса сложилась бы в комбинацию с вашими картами.
+uk	Карта зі скиду склалася б у комбінацію з вашими картами.
+es	La carta del descarte habría formado una combinación con tu mano.
+pt	A carta do descarte teria formado uma combinação com sua mão.
+fr	La carte de la défausse aurait formé une combinaison avec votre main.
+de	Die abgelegte Karte hätte mit deiner Hand eine Kombination gebildet.
+it	La carta degli scarti avrebbe formato una combinazione con la tua mano.
+pl	Karta ze stosu utworzyłaby układ z twoją ręką.
+cs	Odhozená karta by s tvou rukou vytvořila kombinaci.
+#One of your cards still fitted on Max's melds.
+ru	Одна из ваших карт ещё подходила к комбинациям Макса.
+uk	Одна з ваших карт ще підходила до комбінацій Макса.
+es	Una de tus cartas todavía encajaba en las combinaciones de Max.
+pt	Uma das suas cartas ainda encaixava nas combinações de Max.
+fr	Une de vos cartes allait encore sur les combinaisons de Max.
+de	Eine deiner Karten passte noch an Max' Kombinationen.
+it	Una delle tue carte si attaccava ancora alle combinazioni di Max.
+pl	Jedna z twoich kart wciąż pasowała do układów Maxa.
+cs	Jedna z tvých karet se ještě hodila k Maxovým kombinacím.
+#Reach 100 points before your opponent. You win a hand by knocking with less deadwood than your opponent, or by going gin.
+ru	Наберите 100 очков раньше соперника. Раздачу выигрывает тот, кто постучал с меньшим остатком, чем у соперника, или собрал джин.
+uk	Наберіть 100 очок раніше за суперника. Роздачу виграє той, хто постукав із меншим залишком, ніж у суперника, або зібрав джин.
+es	Llega a 100 puntos antes que tu rival. Ganas una mano cerrando con menos puntos sueltos que tu rival o haciendo gin.
+pt	Chegue a 100 pontos antes do adversário. Você vence uma mão batendo com menos pontos mortos que o adversário ou fazendo gin.
+fr	Atteignez 100 points avant votre adversaire. Vous gagnez une manche en frappant avec moins de points morts que lui, ou en faisant gin.
+de	Erreiche 100 Punkte vor deinem Gegner. Du gewinnst eine Runde, wenn du mit weniger Restpunkten als er klopfst oder Gin machst.
+it	Arriva a 100 punti prima dell'avversario. Vinci una mano bussando con meno punti morti dell'avversario oppure facendo gin.
+pl	Zdobądź 100 punktów przed przeciwnikiem. Rozdanie wygrywasz, pukając z mniejszą liczbą martwych punktów niż on albo robiąc gin.
+cs	Dosáhni 100 bodů dřív než soupeř. Hru vyhraješ, když zaklepeš s méně mrtvými body než soupeř, nebo když uděláš gin.
+#52 cards, ten each. A meld is three or four cards of one rank, or three or more cards in a row of one suit. Ace is low. Cards outside melds are deadwood: Ace 1, number cards their value, J, Q and K 10.
+ru	52 карты, по десять каждому. Комбинация — три или четыре карты одного ранга или три и более карты одной масти подряд. Туз младший. Карты вне комбинаций — остаток: туз 1, числовые по номиналу, J, Q и K по 10.
+uk	52 карти, по десять кожному. Комбінація — три або чотири карти одного рангу або три й більше карти однієї масті поспіль. Туз молодший. Карти поза комбінаціями — залишок: туз 1, числові за номіналом, J, Q і K по 10.
+es	52 cartas, diez para cada uno. Una combinación son tres o cuatro cartas del mismo valor, o tres o más cartas seguidas del mismo palo. El as es bajo. Las cartas fuera de combinaciones son sueltas: as 1, numéricas su valor, J, Q y K 10.
+pt	52 cartas, dez para cada um. Uma combinação são três ou quatro cartas do mesmo valor, ou três ou mais cartas seguidas do mesmo naipe. O ás é baixo. Cartas fora das combinações são mortas: ás 1, numéricas seu valor, J, Q e K 10.
+fr	52 cartes, dix chacun. Une combinaison, c'est trois ou quatre cartes de même rang, ou au moins trois cartes qui se suivent dans la même couleur. L'as est bas. Les cartes hors combinaison sont mortes : as 1, cartes numérotées leur valeur, J, Q et K 10.
+de	52 Karten, je zehn. Eine Kombination sind drei oder vier Karten gleichen Rangs oder mindestens drei aufeinanderfolgende Karten einer Farbe. Das Ass ist niedrig. Karten außerhalb von Kombinationen sind Restpunkte: Ass 1, Zahlenkarten ihr Wert, B, D und K 10.
+it	52 carte, dieci a testa. Una combinazione sono tre o quattro carte dello stesso valore, o tre o più carte consecutive dello stesso seme. L'asso è basso. Le carte fuori combinazione sono punti morti: asso 1, carte numeriche il loro valore, J, Q e K 10.
+pl	52 karty, po dziesięć. Układ to trzy lub cztery karty tej samej wartości albo co najmniej trzy kolejne karty w jednym kolorze. As jest niski. Karty poza układami to martwe punkty: as 1, blotki według wartości, J, Q i K po 10.
+cs	52 karet, každý deset. Kombinace jsou tři nebo čtyři karty stejné hodnoty, nebo aspoň tři karty jedné barvy za sebou. Eso je nízké. Karty mimo kombinace jsou mrtvé body: eso 1, číselné karty svou hodnotu, J, Q a K 10.
+#Each turn draw one card, from the stock or the top of the discard pile, then discard one. With 10 or less deadwood you may knock; with none you go gin. After a knock the other player lays off cards on the knocker's melds.
+ru	Каждый ход берите одну карту из колоды или сверху сброса, затем сбросьте одну. С остатком 10 или меньше можно постучать, без остатка — джин. После стука другой игрок подкладывает карты к комбинациям стучавшего.
+uk	Кожен хід беріть одну карту з колоди або згори скиду, потім скиньте одну. Із залишком 10 або менше можна постукати, без залишку — джин. Після стуку інший гравець підкладає карти до комбінацій того, хто стукав.
+es	En cada turno roba una carta del mazo o del descarte y luego descarta una. Con 10 puntos sueltos o menos puedes cerrar; sin ninguno haces gin. Tras un cierre, el otro jugador coloca cartas en las combinaciones de quien cerró.
+pt	A cada turno compre uma carta do monte ou do descarte e depois descarte uma. Com 10 pontos mortos ou menos você pode bater; sem nenhum, faz gin. Depois de uma batida, o outro jogador encaixa cartas nas combinações de quem bateu.
+fr	À chaque tour, piochez une carte dans la pioche ou sur la défausse, puis défaussez-en une. Avec 10 points morts ou moins, vous pouvez frapper ; sans aucun, vous faites gin. Après une frappe, l'autre joueur pose des cartes sur les combinaisons de celui qui a frappé.
+de	Ziehe in jedem Zug eine Karte vom Stapel oder vom Ablagestapel und lege dann eine ab. Mit 10 oder weniger Restpunkten darfst du klopfen, ohne Restpunkte machst du Gin. Nach einem Klopfen legt der andere Spieler Karten an die Kombinationen des Klopfenden an.
+it	A ogni turno pesca una carta dal mazzo o dagli scarti, poi scartane una. Con 10 punti morti o meno puoi bussare; senza punti morti fai gin. Dopo una bussata l'altro giocatore attacca carte alle combinazioni di chi ha bussato.
+pl	W każdej turze dobierz kartę z talii albo z wierzchu stosu odrzuconych, a potem odrzuć jedną. Z 10 martwymi punktami lub mniej możesz zapukać, bez żadnych robisz gin. Po zapukaniu drugi gracz dokłada karty do układów pukającego.
+cs	V každém tahu si lízni kartu z balíčku nebo z vršku odhozených a pak jednu odhoď. S 10 mrtvými body nebo méně můžeš zaklepat, bez nich děláš gin. Po zaklepání druhý hráč přikládá karty ke kombinacím toho, kdo zaklepal.
+#Throw away high unmatched cards early. Watch which cards your opponent picks up and do not feed them. Knock as soon as your deadwood is low, unless you are close to gin.
+ru	Избавляйтесь от старших лишних карт пораньше. Следите, какие карты берёт соперник, и не подкармливайте его. Стучите, как только остаток стал маленьким, если только джин не совсем близко.
+uk	Позбувайтеся старших зайвих карт якомога раніше. Стежте, які карти бере суперник, і не підгодовуйте його. Стукайте, щойно залишок став малим, якщо тільки джин не зовсім близько.
+es	Descarta pronto las cartas altas sueltas. Fíjate en qué cartas coge tu rival y no se las des. Cierra en cuanto tengas pocos puntos sueltos, salvo que estés cerca del gin.
+pt	Descarte cedo as cartas altas soltas. Observe quais cartas o adversário pega e não as entregue. Bata assim que tiver poucos pontos mortos, a não ser que esteja perto do gin.
+fr	Débarrassez-vous tôt des hautes cartes isolées. Regardez quelles cartes votre adversaire ramasse et ne les lui donnez pas. Frappez dès que vos points morts sont bas, sauf si vous êtes près du gin.
+de	Wirf hohe lose Karten früh ab. Achte darauf, welche Karten dein Gegner aufnimmt, und füttere ihn nicht. Klopfe, sobald deine Restpunkte niedrig sind, außer du bist nah am Gin.
+it	Scarta presto le carte alte sciolte. Guarda quali carte prende l'avversario e non dargliele. Bussa appena i punti morti sono bassi, a meno che tu non sia vicino al gin.
+pl	Wcześnie pozbywaj się wysokich luźnych kart. Patrz, jakie karty bierze przeciwnik, i nie podsuwaj mu ich. Pukaj, gdy tylko martwych punktów jest mało, chyba że gin jest blisko.
+cs	Vysoké volné karty odhazuj brzy. Sleduj, které karty soupeř bere, a nedávej mu je. Zaklepej, jakmile máš málo mrtvých bodů, pokud nejsi blízko ginu.
+#Win hands by knocking with low deadwood or by going gin, and reach 100 points first.
+ru	Выигрывайте раздачи стуком с малым остатком или джином и первым наберите 100 очков.
+uk	Вигравайте роздачі стуком із малим залишком або джином і першим наберіть 100 очок.
+es	Gana manos cerrando con pocos puntos sueltos o haciendo gin, y llega primero a 100 puntos.
+pt	Vença mãos batendo com poucos pontos mortos ou fazendo gin, e chegue primeiro a 100 pontos.
+fr	Gagnez des manches en frappant avec peu de points morts ou en faisant gin, et atteignez 100 points le premier.
+de	Gewinne Runden durch Klopfen mit wenigen Restpunkten oder durch Gin und erreiche als Erster 100 Punkte.
+it	Vinci le mani bussando con pochi punti morti o facendo gin, e arriva per primo a 100 punti.
+pl	Wygrywaj rozdania, pukając z małą liczbą martwych punktów albo robiąc gin, i pierwszy zdobądź 100 punktów.
+cs	Vyhrávej hry zaklepáním s málo mrtvými body nebo ginem a jako první dosáhni 100 bodů.
+#Gin with {0}
+ru	Джин с {0}
+uk	Джин з {0}
+es	Gin con {0}
+pt	Gin com {0}
+fr	Gin avec {0}
+de	Gin mit {0}
+it	Gin con {0}
+pl	Gin z {0}
+cs	Gin s {0}
+#Discard {0} and keep playing
+ru	Сбросить {0} и играть дальше
+uk	Скинути {0} і грати далі
+es	Descartar {0} y seguir jugando
+pt	Descartar {0} e continuar jogando
+fr	Défausser {0} et continuer
+de	{0} ablegen und weiterspielen
+it	Scarta {0} e continua a giocare
+pl	Odrzuć {0} i graj dalej
+cs	Odhodit {0} a hrát dál
+#Lay off {0} on the run
+ru	Подложить {0} к ряду
+uk	Підкласти {0} до ряду
+es	Colocar {0} en la escalera
+pt	Encaixar {0} na sequência
+fr	Poser {0} sur la suite
+de	{0} an die Folge anlegen
+it	Attacca {0} alla scala
+pl	Dołóż {0} do sekwensu
+cs	Přiložit {0} k postupce
+#Done: keep {0}
+ru	Готово: оставить {0}
+uk	Готово: залишити {0}
+es	Hecho: quedarme el {0}
+pt	Pronto: ficar com o {0}
+fr	Terminé : garder le {0}
+de	Fertig: {0} behalten
+it	Fatto: tengo il {0}
+pl	Gotowe: zatrzymaj {0}
+cs	Hotovo: nechat si {0}
+#Take the upcard or pass
+ru	Возьмите открытую карту или пасуйте
+uk	Візьміть відкриту карту або пасуйте
+es	Coge la carta descubierta o pasa
+pt	Pegue a carta virada ou passe
+fr	Prenez la carte retournée ou passez
+de	Nimm die aufgedeckte Karte oder passe
+it	Prendi la carta scoperta o passa
+pl	Weź odkrytą kartę albo spasuj
+cs	Vezmi si otočenou kartu, nebo pasuj
+#The deal is done and the upcard is 7♥. You hold 7♣ and 7♦. Take the upcard or pass?
+ru	Карты сданы, открытая карта — 7♥. У вас 7♣ и 7♦. Взять открытую карту или пасовать?
+uk	Карти роздано, відкрита карта — 7♥. У вас 7♣ і 7♦. Взяти відкриту карту чи пасувати?
+es	Ya se ha repartido y la carta descubierta es el 7♥. Tienes el 7♣ y el 7♦. ¿Coges la carta o pasas?
+pt	As cartas foram distribuídas e a carta virada é o 7♥. Você tem 7♣ e 7♦. Pegar a carta ou passar?
+fr	La donne est faite et la carte retournée est le 7♥. Vous avez le 7♣ et le 7♦. Prendre la carte ou passer ?
+de	Die Karten sind gegeben, aufgedeckt liegt die 7♥. Du hast 7♣ und 7♦. Nimmst du die Karte oder passt du?
+it	Le carte sono distribuite e la carta scoperta è il 7♥. Hai 7♣ e 7♦. Prendi la carta o passi?
+pl	Karty rozdane, odkryta karta to 7♥. Masz 7♣ i 7♦. Bierzesz odkrytą kartę czy pasujesz?
+cs	Rozdáno, otočená karta je 7♥. Držíš 7♣ a 7♦. Vezmeš si otočenou kartu, nebo pasuješ?
+#7♥ makes a set with 7♣ and 7♦, so taking it turns three loose cards into a meld.
+ru	7♥ вместе с 7♣ и 7♦ даёт набор: взяв её, вы превращаете три лишние карты в комбинацию.
+uk	7♥ разом із 7♣ і 7♦ дає набір: узявши її, ви перетворюєте три зайві карти на комбінацію.
+es	El 7♥ forma un trío con el 7♣ y el 7♦, así que cogerlo convierte tres cartas sueltas en una combinación.
+pt	O 7♥ forma uma trinca com 7♣ e 7♦, então pegá-lo transforma três cartas soltas numa combinação.
+fr	Le 7♥ forme un brelan avec le 7♣ et le 7♦ : le prendre transforme trois cartes isolées en combinaison.
+de	Die 7♥ bildet mit 7♣ und 7♦ einen Satz, also werden aus drei losen Karten eine Kombination.
+it	Il 7♥ fa tris con 7♣ e 7♦, quindi prenderlo trasforma tre carte sciolte in una combinazione.
+pl	7♥ tworzy komplet z 7♣ i 7♦, więc wzięcie jej zamienia trzy luźne karty w układ.
+cs	7♥ tvoří se 7♣ a 7♦ trojici, takže z tří volných karet vznikne kombinace.
+#Draw or take the discard
+ru	Колода или сброс
+uk	Колода чи скид
+es	Robar o coger el descarte
+pt	Comprar ou pegar o descarte
+fr	Piocher ou prendre la défausse
+de	Ziehen oder die abgelegte Karte nehmen
+it	Pescare o prendere lo scarto
+pl	Dobrać czy wziąć odrzuconą kartę
+cs	Líznout, nebo vzít odhozenou kartu
+#You hold 5♠ 6♠ and the discard pile shows 4♠. Take the 4♠ or draw from the stock?
+ru	У вас 5♠ 6♠, а наверху сброса 4♠. Взять 4♠ или карту из колоды?
+uk	У вас 5♠ 6♠, а згори скиду 4♠. Взяти 4♠ чи карту з колоди?
+es	Tienes 5♠ 6♠ y en el descarte está el 4♠. ¿Coges el 4♠ o robas del mazo?
+pt	Você tem 5♠ 6♠ e o descarte mostra 4♠. Pegar o 4♠ ou comprar do monte?
+fr	Vous avez 5♠ 6♠ et la défausse montre le 4♠. Prendre le 4♠ ou piocher ?
+de	Du hast 5♠ 6♠, auf dem Ablagestapel liegt die 4♠. Nimmst du die 4♠ oder ziehst du vom Stapel?
+it	Hai 5♠ 6♠ e negli scarti c'è il 4♠. Prendi il 4♠ o peschi dal mazzo?
+pl	Masz 5♠ 6♠, a na stosie odrzuconych leży 4♠. Bierzesz 4♠ czy dobierasz z talii?
+cs	Držíš 5♠ 6♠ a na odhozených leží 4♠. Vezmeš 4♠, nebo si lízneš z balíčku?
+#4♠ completes the run 4♠ 5♠ 6♠. A card that finishes a meld is worth taking from the discard pile.
+ru	4♠ завершает ряд 4♠ 5♠ 6♠. Карту, которая завершает комбинацию, стоит брать из сброса.
+uk	4♠ завершує ряд 4♠ 5♠ 6♠. Карту, яка завершує комбінацію, варто брати зі скиду.
+es	El 4♠ completa la escalera 4♠ 5♠ 6♠. Una carta que completa una combinación merece la pena cogerla del descarte.
+pt	O 4♠ completa a sequência 4♠ 5♠ 6♠. Uma carta que fecha uma combinação vale a pena pegar do descarte.
+fr	Le 4♠ complète la suite 4♠ 5♠ 6♠. Une carte qui termine une combinaison vaut la peine d'être prise dans la défausse.
+de	Die 4♠ vervollständigt die Folge 4♠ 5♠ 6♠. Eine Karte, die eine Kombination fertig macht, lohnt sich vom Ablagestapel.
+it	Il 4♠ completa la scala 4♠ 5♠ 6♠. Una carta che chiude una combinazione conviene prenderla dagli scarti.
+pl	4♠ kończy sekwens 4♠ 5♠ 6♠. Kartę, która domyka układ, warto wziąć ze stosu odrzuconych.
+cs	4♠ dokončí postupku 4♠ 5♠ 6♠. Kartu, která dokončí kombinaci, se vyplatí vzít z odhozených.
+#Throw your highest loose card
+ru	Сбросьте самую старшую лишнюю карту
+uk	Скиньте найстаршу зайву карту
+es	Descarta tu carta suelta más alta
+pt	Descarte sua carta solta mais alta
+fr	Défaussez votre plus haute carte isolée
+de	Wirf deine höchste lose Karte ab
+it	Scarta la tua carta sciolta più alta
+pl	Odrzuć najwyższą luźną kartę
+cs	Odhoď svou nejvyšší volnou kartu
+#You have two melds and five loose cards: K♣, 9♦, 3♥, 2♠ and A♣. Which card should you discard?
+ru	У вас две комбинации и пять лишних карт: K♣, 9♦, 3♥, 2♠ и A♣. Какую карту сбросить?
+uk	У вас дві комбінації та п'ять зайвих карт: K♣, 9♦, 3♥, 2♠ і A♣. Яку карту скинути?
+es	Tienes dos combinaciones y cinco cartas sueltas: K♣, 9♦, 3♥, 2♠ y A♣. ¿Qué carta descartas?
+pt	Você tem duas combinações e cinco cartas soltas: K♣, 9♦, 3♥, 2♠ e A♣. Qual carta descartar?
+fr	Vous avez deux combinaisons et cinq cartes isolées : K♣, 9♦, 3♥, 2♠ et A♣. Quelle carte défausser ?
+de	Du hast zwei Kombinationen und fünf lose Karten: K♣, 9♦, 3♥, 2♠ und A♣. Welche Karte legst du ab?
+it	Hai due combinazioni e cinque carte sciolte: K♣, 9♦, 3♥, 2♠ e A♣. Quale carta scarti?
+pl	Masz dwa układy i pięć luźnych kart: K♣, 9♦, 3♥, 2♠ i A♣. Którą kartę odrzucić?
+cs	Máš dvě kombinace a pět volných karet: K♣, 9♦, 3♥, 2♠ a A♣. Kterou kartu odhodíš?
+#K♣ is not in a meld and costs 10 points, the most of your loose cards. Throwing it lowers your deadwood the most.
+ru	K♣ не входит в комбинацию и стоит 10 очков — больше всех ваших лишних карт. Её сброс сильнее всего уменьшает остаток.
+uk	K♣ не входить до комбінації й коштує 10 очок — найбільше з ваших зайвих карт. Її скидання найсильніше зменшує залишок.
+es	El K♣ no está en ninguna combinación y vale 10 puntos, lo máximo de tus cartas sueltas. Descartarlo es lo que más reduce tus puntos sueltos.
+pt	O K♣ não está numa combinação e vale 10 pontos, o máximo das suas cartas soltas. Descartá-lo é o que mais reduz seus pontos mortos.
+fr	Le K♣ n'est dans aucune combinaison et coûte 10 points, le plus de vos cartes isolées. Le défausser réduit le plus vos points morts.
+de	K♣ liegt in keiner Kombination und kostet 10 Punkte, am meisten von deinen losen Karten. Sie abzulegen senkt deine Restpunkte am stärksten.
+it	Il K♣ non è in una combinazione e costa 10 punti, il massimo tra le tue carte sciolte. Scartarlo riduce di più i tuoi punti morti.
+pl	K♣ nie jest w układzie i kosztuje 10 punktów, najwięcej z twoich luźnych kart. Jej odrzucenie najbardziej zmniejsza martwe punkty.
+cs	K♣ není v kombinaci a stojí 10 bodů, nejvíc z tvých volných karet. Jejím odhozením mrtvé body klesnou nejvíc.
+#Knock with 10 or less
+ru	Стучите при 10 или меньше
+uk	Стукайте при 10 або менше
+es	Cierra con 10 o menos
+pt	Bata com 10 ou menos
+fr	Frappez à 10 ou moins
+de	Klopfe bei 10 oder weniger
+it	Bussa con 10 o meno
+pl	Pukaj przy 10 lub mniej
+cs	Zaklepej při 10 nebo méně
+#After you discard K♦ your loose cards are 3♣, 2♥ and A♠: 6 points. What is the strongest move?
+ru	После сброса K♦ у вас остаются лишние 3♣, 2♥ и A♠: 6 очков. Какой ход сильнее всего?
+uk	Після скидання K♦ у вас лишаються зайві 3♣, 2♥ і A♠: 6 очок. Який хід найсильніший?
+es	Tras descartar el K♦, tus cartas sueltas son 3♣, 2♥ y A♠: 6 puntos. ¿Cuál es la mejor jugada?
+pt	Depois de descartar o K♦, suas cartas soltas são 3♣, 2♥ e A♠: 6 pontos. Qual é a jogada mais forte?
+fr	Après avoir défaussé le K♦, vos cartes isolées sont 3♣, 2♥ et A♠ : 6 points. Quel est le meilleur coup ?
+de	Nachdem du K♦ abgelegt hast, sind deine losen Karten 3♣, 2♥ und A♠: 6 Punkte. Was ist der stärkste Zug?
+it	Dopo aver scartato il K♦ le tue carte sciolte sono 3♣, 2♥ e A♠: 6 punti. Qual è la mossa migliore?
+pl	Po odrzuceniu K♦ luźne karty to 3♣, 2♥ i A♠: 6 punktów. Jaki ruch jest najmocniejszy?
+cs	Po odhození K♦ máš volné karty 3♣, 2♥ a A♠: 6 bodů. Jaký tah je nejsilnější?
+#With 6 deadwood (10 or less) you may knock: discard K♦ face down and end the hand while Max still holds many points.
+ru	С остатком 6 (10 или меньше) можно постучать: сбросьте K♦ рубашкой вверх и закончите раздачу, пока у Макса ещё много очков.
+uk	Із залишком 6 (10 або менше) можна постукати: скиньте K♦ сорочкою догори й закінчіть роздачу, поки в Макса ще багато очок.
+es	Con 6 puntos sueltos (10 o menos) puedes cerrar: descarta el K♦ boca abajo y termina la mano mientras Max aún tiene muchos puntos.
+pt	Com 6 pontos mortos (10 ou menos) você pode bater: descarte o K♦ virado para baixo e encerre a mão enquanto Max ainda tem muitos pontos.
+fr	Avec 6 points morts (10 ou moins), vous pouvez frapper : défaussez le K♦ face cachée et finissez la manche tant que Max a encore beaucoup de points.
+de	Mit 6 Restpunkten (10 oder weniger) darfst du klopfen: Lege K♦ verdeckt ab und beende die Runde, solange Max noch viele Punkte hält.
+it	Con 6 punti morti (10 o meno) puoi bussare: scarta il K♦ coperto e chiudi la mano mentre Max ha ancora molti punti.
+pl	Mając 6 martwych punktów (10 lub mniej), możesz zapukać: odrzuć K♦ grzbietem do góry i zakończ rozdanie, póki Max ma jeszcze dużo punktów.
+cs	S 6 mrtvými body (10 nebo méně) můžeš zaklepat: odhoď K♦ lícem dolů a ukonči hru, dokud má Max ještě hodně bodů.
+#Go gin
+ru	Соберите джин
+uk	Зберіть джин
+es	Haz gin
+pt	Faça gin
+fr	Faites gin
+de	Mach Gin
+it	Fai gin
+pl	Zrób gin
+cs	Udělej gin
+#Discard 8♣ and every other card is in a meld. What do you do?
+ru	Сбросьте 8♣ — и все остальные карты в комбинациях. Что вы сделаете?
+uk	Скиньте 8♣ — і всі інші карти в комбінаціях. Що ви зробите?
+es	Descarta el 8♣ y todas las demás cartas quedan en combinaciones. ¿Qué haces?
+pt	Descarte o 8♣ e todas as outras cartas ficam em combinações. O que você faz?
+fr	Défaussez le 8♣ et toutes les autres cartes sont en combinaison. Que faites-vous ?
+de	Leg die 8♣ ab, und jede andere Karte liegt in einer Kombination. Was tust du?
+it	Scarta l'8♣ e tutte le altre carte sono in combinazione. Che cosa fai?
+pl	Odrzuć 8♣, a wszystkie pozostałe karty są w układach. Co robisz?
+cs	Odhoď 8♣ a všechny ostatní karty jsou v kombinacích. Co uděláš?
+#No deadwood at all is gin. Gin scores 25 extra points plus Max's deadwood, and Max cannot lay off.
+ru	Совсем без остатка — это джин. Джин приносит 25 очков сверху плюс остаток Макса, и Макс не может подкладывать карты.
+uk	Зовсім без залишку — це джин. Джин приносить 25 очок зверху плюс залишок Макса, і Макс не може підкладати карти.
+es	No tener ninguna carta suelta es gin. El gin suma 25 puntos extra más los puntos sueltos de Max, y Max no puede colocar cartas.
+pt	Nenhuma carta morta é gin. O gin vale 25 pontos extras mais os pontos mortos de Max, e Max não pode encaixar cartas.
+fr	Aucun point mort, c'est gin. Le gin rapporte 25 points de plus, plus les points morts de Max, et Max ne peut rien poser.
+de	Gar keine Restpunkte ist Gin. Gin bringt 25 Extrapunkte plus Max' Restpunkte, und Max kann nicht anlegen.
+it	Nessun punto morto è gin. Il gin vale 25 punti extra più i punti morti di Max, e Max non può attaccare.
+pl	Brak martwych punktów to gin. Gin daje 25 punktów premii plus martwe punkty Maxa, a Max nie może dokładać.
+cs	Žádné mrtvé body znamenají gin. Gin přináší 25 bodů navíc plus Maxovy mrtvé body a Max nemůže přikládat.
+#Lay off after a knock
+ru	Подкладывание после стука
+uk	Підкладання після стуку
+es	Colocar cartas tras un cierre
+pt	Encaixar cartas depois de uma batida
+fr	Poser après une frappe
+de	Anlegen nach dem Klopfen
+it	Attaccare dopo una bussata
+pl	Dokładanie po zapukaniu
+cs	Přikládání po zaklepání
+#Max knocked with the run 5♥ 6♥ 7♥ among his melds. You hold 8♥. What should you do with it?
+ru	Макс постучал, среди его комбинаций есть ряд 5♥ 6♥ 7♥. У вас 8♥. Что с ней сделать?
+uk	Макс постукав, серед його комбінацій є ряд 5♥ 6♥ 7♥. У вас 8♥. Що з нею зробити?
+es	Max ha cerrado con la escalera 5♥ 6♥ 7♥ entre sus combinaciones. Tienes el 8♥. ¿Qué haces con él?
+pt	Max bateu com a sequência 5♥ 6♥ 7♥ entre suas combinações. Você tem o 8♥. O que fazer com ele?
+fr	Max a frappé avec la suite 5♥ 6♥ 7♥ parmi ses combinaisons. Vous avez le 8♥. Qu'en faites-vous ?
+de	Max hat geklopft, unter seinen Kombinationen ist die Folge 5♥ 6♥ 7♥. Du hast die 8♥. Was machst du damit?
+it	Max ha bussato con la scala 5♥ 6♥ 7♥ tra le sue combinazioni. Hai l'8♥. Che cosa ne fai?
+pl	Max zapukał, a wśród jego układów jest sekwens 5♥ 6♥ 7♥. Masz 8♥. Co z nią zrobisz?
+cs	Max zaklepal a mezi jeho kombinacemi je postupka 5♥ 6♥ 7♥. Držíš 8♥. Co s ní uděláš?
+#8♥ extends Max's run 5♥ 6♥ 7♥. Laying it off removes 8 points from your deadwood.
+ru	8♥ продолжает ряд Макса 5♥ 6♥ 7♥. Подложив её, вы убираете 8 очков из остатка.
+uk	8♥ продовжує ряд Макса 5♥ 6♥ 7♥. Підклавши її, ви прибираєте 8 очок із залишку.
+es	El 8♥ amplía la escalera de Max 5♥ 6♥ 7♥. Colocarlo te quita 8 puntos sueltos.
+pt	O 8♥ aumenta a sequência de Max 5♥ 6♥ 7♥. Encaixá-lo tira 8 pontos dos seus pontos mortos.
+fr	Le 8♥ prolonge la suite 5♥ 6♥ 7♥ de Max. Le poser retire 8 points de vos points morts.
+de	Die 8♥ verlängert Max' Folge 5♥ 6♥ 7♥. Wenn du sie anlegst, fallen 8 Restpunkte weg.
+it	L'8♥ allunga la scala di Max 5♥ 6♥ 7♥. Attaccarlo toglie 8 punti dai tuoi punti morti.
+pl	8♥ przedłuża sekwens Maxa 5♥ 6♥ 7♥. Dołożenie jej zdejmuje 8 martwych punktów.
+cs	8♥ prodlužuje Maxovu postupku 5♥ 6♥ 7♥. Přiložením ti zmizí 8 mrtvých bodů.
+#You hold two melds and five loose cards: K♥, 9♠, 6♥, 2♦ and A♥. Which card do you discard?
+ru	У вас две комбинации и пять лишних карт: K♥, 9♠, 6♥, 2♦ и A♥. Какую карту сбросите?
+uk	У вас дві комбінації та п'ять зайвих карт: K♥, 9♠, 6♥, 2♦ і A♥. Яку карту скинете?
+es	Tienes dos combinaciones y cinco cartas sueltas: K♥, 9♠, 6♥, 2♦ y A♥. ¿Qué carta descartas?
+pt	Você tem duas combinações e cinco cartas soltas: K♥, 9♠, 6♥, 2♦ e A♥. Qual carta você descarta?
+fr	Vous avez deux combinaisons et cinq cartes isolées : K♥, 9♠, 6♥, 2♦ et A♥. Quelle carte défaussez-vous ?
+de	Du hast zwei Kombinationen und fünf lose Karten: K♥, 9♠, 6♥, 2♦ und A♥. Welche Karte legst du ab?
+it	Hai due combinazioni e cinque carte sciolte: K♥, 9♠, 6♥, 2♦ e A♥. Quale carta scarti?
+pl	Masz dwa układy i pięć luźnych kart: K♥, 9♠, 6♥, 2♦ i A♥. Którą kartę odrzucasz?
+cs	Máš dvě kombinace a pět volných karet: K♥, 9♠, 6♥, 2♦ a A♥. Kterou kartu odhodíš?
+#K♥ is the loose card that costs the most. Throwing it cuts your deadwood by 10 and brings a knock closer.
+ru	K♥ — самая дорогая лишняя карта. Её сброс уменьшает остаток на 10 и приближает стук.
+uk	K♥ — найдорожча зайва карта. Її скидання зменшує залишок на 10 і наближає стук.
+es	El K♥ es la carta suelta que más cuesta. Descartarlo baja tus puntos sueltos en 10 y acerca el cierre.
+pt	O K♥ é a carta solta que mais custa. Descartá-lo corta 10 dos seus pontos mortos e aproxima a batida.
+fr	Le K♥ est la carte isolée qui coûte le plus. La défausser réduit vos points morts de 10 et rapproche la frappe.
+de	K♥ ist die teuerste lose Karte. Sie abzulegen senkt deine Restpunkte um 10 und bringt das Klopfen näher.
+it	Il K♥ è la carta sciolta che costa di più. Scartarlo taglia 10 punti morti e avvicina la bussata.
+pl	K♥ to najdroższa luźna karta. Jej odrzucenie zmniejsza martwe punkty o 10 i przybliża pukanie.
+cs	K♥ je nejdražší volná karta. Jejím odhozením ubude 10 mrtvých bodů a zaklepání se přiblíží.
+#Your run 7♦ 8♦ 9♦ 10♦ is complete. Which card do you discard: K♠, 10♦ or J♣?
+ru	Ваш ряд 7♦ 8♦ 9♦ 10♦ готов. Какую карту сбросите: K♠, 10♦ или J♣?
+uk	Ваш ряд 7♦ 8♦ 9♦ 10♦ готовий. Яку карту скинете: K♠, 10♦ чи J♣?
+es	Tu escalera 7♦ 8♦ 9♦ 10♦ está completa. ¿Qué carta descartas: K♠, 10♦ o J♣?
+pt	Sua sequência 7♦ 8♦ 9♦ 10♦ está completa. Qual carta você descarta: K♠, 10♦ ou J♣?
+fr	Votre suite 7♦ 8♦ 9♦ 10♦ est complète. Quelle carte défaussez-vous : K♠, 10♦ ou J♣ ?
+de	Deine Folge 7♦ 8♦ 9♦ 10♦ ist komplett. Welche Karte legst du ab: K♠, 10♦ oder J♣?
+it	La tua scala 7♦ 8♦ 9♦ 10♦ è completa. Quale carta scarti: K♠, 10♦ o J♣?
+pl	Twój sekwens 7♦ 8♦ 9♦ 10♦ jest gotowy. Którą kartę odrzucasz: K♠, 10♦ czy J♣?
+cs	Tvoje postupka 7♦ 8♦ 9♦ 10♦ je hotová. Kterou kartu odhodíš: K♠, 10♦, nebo J♣?
+#Keep the run together and throw K♠, the highest loose card. Breaking the run or the pair of jacks leaves more deadwood.
+ru	Не разбивайте ряд и сбросьте K♠ — самую старшую лишнюю карту. Если разбить ряд или пару валетов, остаток будет больше.
+uk	Не розбивайте ряд і скиньте K♠ — найстаршу зайву карту. Якщо розбити ряд або пару валетів, залишок буде більшим.
+es	Mantén la escalera y descarta el K♠, la carta suelta más alta. Romper la escalera o la pareja de jotas deja más puntos sueltos.
+pt	Mantenha a sequência e descarte o K♠, a carta solta mais alta. Quebrar a sequência ou o par de valetes deixa mais pontos mortos.
+fr	Gardez la suite et défaussez le K♠, la plus haute carte isolée. Casser la suite ou la paire de valets laisse plus de points morts.
+de	Halte die Folge zusammen und wirf K♠ ab, die höchste lose Karte. Die Folge oder das Buben-Paar zu brechen lässt mehr Restpunkte übrig.
+it	Tieni unita la scala e scarta il K♠, la carta sciolta più alta. Rompere la scala o la coppia di fanti lascia più punti morti.
+pl	Nie rozbijaj sekwensu i odrzuć K♠, najwyższą luźną kartę. Rozbicie sekwensu albo pary waletów zostawia więcej martwych punktów.
+cs	Nech postupku pohromadě a odhoď K♠, nejvyšší volnou kartu. Rozbitím postupky nebo dvojice kluků ti zůstane víc mrtvých bodů.
+#Discarding K♠ leaves every other card in a meld. Discarding 4♣ lets you knock with 10. Which is better?
+ru	Если сбросить K♠, все остальные карты будут в комбинациях. Если сбросить 4♣, можно постучать с 10. Что лучше?
+uk	Якщо скинути K♠, усі інші карти будуть у комбінаціях. Якщо скинути 4♣, можна постукати з 10. Що краще?
+es	Si descartas el K♠, todas las demás cartas quedan en combinaciones. Si descartas el 4♣, puedes cerrar con 10. ¿Qué es mejor?
+pt	Descartar o K♠ deixa todas as outras cartas em combinações. Descartar o 4♣ permite bater com 10. O que é melhor?
+fr	Défausser le K♠ laisse toutes les autres cartes en combinaison. Défausser le 4♣ vous permet de frapper à 10. Qu'est-ce qui est mieux ?
+de	Legst du K♠ ab, liegt jede andere Karte in einer Kombination. Legst du 4♣ ab, kannst du mit 10 klopfen. Was ist besser?
+it	Scartando il K♠ tutte le altre carte restano in combinazione. Scartando il 4♣ puoi bussare con 10. Che cosa è meglio?
+pl	Odrzucenie K♠ zostawia wszystkie pozostałe karty w układach. Odrzucenie 4♣ pozwala zapukać z 10. Co jest lepsze?
+cs	Odhozením K♠ budou všechny ostatní karty v kombinacích. Odhozením 4♣ můžeš zaklepat s 10. Co je lepší?
+#Gin can never be undercut and scores 25 extra. A knock with 10 deadwood can lose to an undercut.
+ru	Джин нельзя подрезать, и он даёт 25 очков сверху. Стук с остатком 10 может проиграть подрезу.
+uk	Джин не можна підрізати, і він дає 25 очок зверху. Стук із залишком 10 може програти підрізу.
+es	El gin nunca recibe contragolpe y suma 25 extra. Un cierre con 10 puntos sueltos puede perder por contragolpe.
+pt	O gin nunca sofre contra-batida e vale 25 extras. Uma batida com 10 pontos mortos pode perder para uma contra-batida.
+fr	Le gin ne peut jamais être contré et rapporte 25 de plus. Une frappe à 10 points morts peut perdre sur un contre.
+de	Gin kann nie unterboten werden und bringt 25 extra. Ein Klopfen mit 10 Restpunkten kann gegen ein Unterbieten verlieren.
+it	Il gin non può mai subire sottotaglio e vale 25 extra. Una bussata con 10 punti morti può perdere per sottotaglio.
+pl	Ginu nie da się podciąć i daje 25 punktów premii. Pukanie z 10 martwymi punktami może przegrać przez podcięcie.
+cs	Gin nejde podseknout a přináší 25 bodů navíc. Zaklepání s 10 mrtvými body může prohrát kvůli podseknutí.
+#Only 3 cards are left in the stock. Discard K♣ and only A♥ is outside your melds. Knock now, or keep playing for gin?
+ru	В колоде осталось 3 карты. Если сбросить K♣, вне комбинаций останется только A♥. Стучать сейчас или играть на джин?
+uk	У колоді лишилося 3 карти. Якщо скинути K♣, поза комбінаціями лишиться тільки A♥. Стукати зараз чи грати на джин?
+es	Solo quedan 3 cartas en el mazo. Descarta el K♣ y solo el A♥ queda fuera de tus combinaciones. ¿Cierras ya o sigues buscando gin?
+pt	Restam só 3 cartas no monte. Descarte o K♣ e só o A♥ fica fora das combinações. Bater agora ou continuar pelo gin?
+fr	Il ne reste que 3 cartes dans la pioche. Défaussez le K♣ et seul l'A♥ reste hors combinaison. Frapper maintenant ou jouer pour le gin ?
+de	Im Stapel sind nur noch 3 Karten. Legst du K♣ ab, liegt nur noch A♥ außerhalb deiner Kombinationen. Jetzt klopfen oder auf Gin spielen?
+it	Nel mazzo restano solo 3 carte. Scarta il K♣ e solo l'A♥ resta fuori dalle combinazioni. Bussi ora o continui per il gin?
+pl	W talii zostały tylko 3 karty. Odrzuć K♣, a poza układami zostanie tylko A♥. Pukasz teraz czy grasz dalej o gin?
+cs	V balíčku zbývají jen 3 karty. Odhoď K♣ a mimo kombinace zůstane jen A♥. Zaklepeš hned, nebo budeš hrát na gin?
+#You will not draw again: after Max's turn only two cards are left and the hand is void. Knock now with 1 deadwood and take the points.
+ru	Больше вы карту не возьмёте: после хода Макса останется две карты, и раздача будет отменена. Стучите сейчас с остатком 1 и забирайте очки.
+uk	Більше ви карту не візьмете: після ходу Макса лишиться дві карти, і роздачу буде скасовано. Стукайте зараз із залишком 1 і забирайте очки.
+es	No volverás a robar: tras el turno de Max solo quedan dos cartas y la mano se anula. Cierra ya con 1 punto suelto y llévate los puntos.
+pt	Você não vai comprar de novo: depois do turno de Max restam só duas cartas e a mão é anulada. Bata agora com 1 ponto morto e leve os pontos.
+fr	Vous ne piocherez plus : après le tour de Max il ne reste que deux cartes et la manche est annulée. Frappez maintenant avec 1 point mort et prenez les points.
+de	Du ziehst nicht mehr: Nach Max' Zug sind nur noch zwei Karten übrig und die Runde ist ungültig. Klopfe jetzt mit 1 Restpunkt und hol dir die Punkte.
+it	Non pescherai più: dopo il turno di Max restano solo due carte e la mano è nulla. Bussa ora con 1 punto morto e prendi i punti.
+pl	Już nie dobierzesz: po turze Maxa zostaną dwie karty i rozdanie będzie nieważne. Zapukaj teraz z 1 martwym punktem i weź punkty.
+cs	Už si nelízneš: po Maxově tahu zbudou jen dvě karty a hra bude neplatná. Zaklepej teď s 1 mrtvým bodem a vezmi si body.
+#The discard pile shows 9♣. You hold 9♥ and 9♠. Take the 9♣ or draw from the stock?
+ru	Наверху сброса 9♣. У вас 9♥ и 9♠. Взять 9♣ или карту из колоды?
+uk	Згори скиду 9♣. У вас 9♥ і 9♠. Взяти 9♣ чи карту з колоди?
+es	En el descarte está el 9♣. Tienes el 9♥ y el 9♠. ¿Coges el 9♣ o robas del mazo?
+pt	O descarte mostra 9♣. Você tem 9♥ e 9♠. Pegar o 9♣ ou comprar do monte?
+fr	La défausse montre le 9♣. Vous avez le 9♥ et le 9♠. Prendre le 9♣ ou piocher ?
+de	Auf dem Ablagestapel liegt die 9♣. Du hast 9♥ und 9♠. Nimmst du die 9♣ oder ziehst du vom Stapel?
+it	Negli scarti c'è il 9♣. Hai 9♥ e 9♠. Prendi il 9♣ o peschi dal mazzo?
+pl	Na stosie odrzuconych leży 9♣. Masz 9♥ i 9♠. Bierzesz 9♣ czy dobierasz z talii?
+cs	Na odhozených leží 9♣. Držíš 9♥ a 9♠. Vezmeš 9♣, nebo si lízneš z balíčku?
+#9♣ completes a set of nines at once. A card from the stock only helps you sometimes.
+ru	9♣ сразу завершает набор девяток. Карта из колоды помогает лишь иногда.
+uk	9♣ одразу завершує набір дев'яток. Карта з колоди допомагає лише іноді.
+es	El 9♣ completa al instante un trío de nueves. Una carta del mazo solo te ayuda a veces.
+pt	O 9♣ completa na hora uma trinca de noves. Uma carta do monte só ajuda às vezes.
+fr	Le 9♣ complète tout de suite un brelan de neuf. Une carte de la pioche ne vous aide que parfois.
+de	Die 9♣ macht sofort einen Satz Neunen fertig. Eine Karte vom Stapel hilft dir nur manchmal.
+it	Il 9♣ completa subito un tris di nove. Una carta dal mazzo ti aiuta solo a volte.
+pl	9♣ od razu domyka komplet dziewiątek. Karta z talii pomaga tylko czasem.
+cs	9♣ hned dokončí trojici devítek. Karta z balíčku pomůže jen někdy.
+#Cutting deadwood
+ru	Сокращение остатка
+uk	Скорочення залишку
+es	Reducir cartas sueltas
+pt	Reduzir cartas mortas
+fr	Réduire les points morts
+de	Restpunkte senken
+it	Ridurre i punti morti
+pl	Zmniejszanie martwych punktów
+cs	Snižování mrtvých bodů
+#Throw away high cards that are not in a meld, and keep your melds together.
+ru	Сбрасывайте старшие карты вне комбинаций и не разбивайте комбинации.
+uk	Скидайте старші карти поза комбінаціями й не розбивайте комбінації.
+es	Descarta las cartas altas que no están en combinaciones y mantén tus combinaciones.
+pt	Descarte as cartas altas fora das combinações e mantenha suas combinações.
+fr	Défaussez les hautes cartes hors combinaison et gardez vos combinaisons.
+de	Wirf hohe Karten ab, die in keiner Kombination liegen, und halte deine Kombinationen zusammen.
+it	Scarta le carte alte fuori dalle combinazioni e tieni unite le combinazioni.
+pl	Odrzucaj wysokie karty spoza układów i nie rozbijaj układów.
+cs	Odhazuj vysoké karty mimo kombinace a kombinace drž pohromadě.
+#Knocking at the right time
+ru	Стук вовремя
+uk	Стук вчасно
+es	Cerrar en el momento justo
+pt	Bater na hora certa
+fr	Frapper au bon moment
+de	Im richtigen Moment klopfen
+it	Bussare al momento giusto
+pl	Pukanie we właściwym momencie
+cs	Zaklepat ve správnou chvíli
+#Knock as soon as your deadwood is low enough, unless gin is one card away. Gin cannot be undercut.
+ru	Стучите, как только остаток достаточно мал, если только до джина не одна карта. Джин нельзя подрезать.
+uk	Стукайте, щойно залишок достатньо малий, якщо тільки до джину не одна карта. Джин не можна підрізати.
+es	Cierra en cuanto tus puntos sueltos sean bastante bajos, salvo que te falte una carta para el gin. Al gin no se le puede hacer contragolpe.
+pt	Bata assim que seus pontos mortos forem baixos o bastante, a não ser que falte uma carta para o gin. O gin não sofre contra-batida.
+fr	Frappez dès que vos points morts sont assez bas, sauf si le gin est à une carte. Le gin ne peut pas être contré.
+de	Klopfe, sobald deine Restpunkte niedrig genug sind, außer Gin ist nur eine Karte entfernt. Gin kann nicht unterboten werden.
+it	Bussa appena i punti morti sono abbastanza bassi, a meno che il gin non sia a una carta. Il gin non può subire sottotaglio.
+pl	Pukaj, gdy tylko martwych punktów jest dość mało, chyba że do ginu brakuje jednej karty. Ginu nie da się podciąć.
+cs	Zaklepej, jakmile máš dost málo mrtvých bodů, pokud ti do ginu nechybí jedna karta. Gin nejde podseknout.
+#Add up the cards that are not in a meld. Throw the one that costs the most, and never break a finished meld.
+ru	Сложите очки карт вне комбинаций. Сбросьте самую дорогую и никогда не разбивайте готовую комбинацию.
+uk	Додайте очки карт поза комбінаціями. Скиньте найдорожчу й ніколи не розбивайте готову комбінацію.
+es	Suma las cartas que no están en combinaciones. Descarta la que más cuesta y nunca rompas una combinación hecha.
+pt	Some as cartas que não estão em combinações. Descarte a que mais custa e nunca quebre uma combinação pronta.
+fr	Additionnez les cartes hors combinaison. Défaussez celle qui coûte le plus et ne cassez jamais une combinaison terminée.
+de	Zähle die Karten außerhalb von Kombinationen zusammen. Wirf die teuerste ab und brich nie eine fertige Kombination.
+it	Somma le carte fuori dalle combinazioni. Scarta quella che costa di più e non rompere mai una combinazione fatta.
+pl	Zsumuj karty spoza układów. Odrzuć najdroższą i nigdy nie rozbijaj gotowego układu.
+cs	Sečti karty mimo kombinace. Odhoď tu nejdražší a nikdy nerozbíjej hotovou kombinaci.
+#Count your deadwood after the discard. 10 or less: knock now. 0: that is gin, which is even better.
+ru	Посчитайте остаток после сброса. 10 или меньше — стучите. 0 — это джин, ещё лучше.
+uk	Порахуйте залишок після скидання. 10 або менше — стукайте. 0 — це джин, ще краще.
+es	Cuenta tus puntos sueltos tras el descarte. 10 o menos: cierra ya. 0: eso es gin, todavía mejor.
+pt	Conte seus pontos mortos depois do descarte. 10 ou menos: bata já. 0: isso é gin, melhor ainda.
+fr	Comptez vos points morts après la défausse. 10 ou moins : frappez. 0 : c'est gin, encore mieux.
+de	Zähle deine Restpunkte nach dem Ablegen. 10 oder weniger: jetzt klopfen. 0: Das ist Gin, noch besser.
+it	Conta i punti morti dopo lo scarto. 10 o meno: bussa subito. 0: è gin, ancora meglio.
+pl	Policz martwe punkty po odrzuceniu. 10 lub mniej: pukaj. 0: to gin, jeszcze lepiej.
+cs	Spočítej mrtvé body po odhození. 10 nebo méně: zaklepej. 0: to je gin, ještě lepší.
+#discard the {0}
+ru	сбросить {0}
+uk	скинути {0}
+es	descartar el {0}
+pt	descartar o {0}
+fr	défausser le {0}
+de	die {0} ablegen
+it	scartare il {0}
+pl	odrzucić {0}
+cs	odhodit {0}
+#knock and discard the {0}
+ru	постучать и сбросить {0}
+uk	постукати й скинути {0}
+es	cerrar y descartar el {0}
+pt	bater e descartar o {0}
+fr	frapper et défausser le {0}
+de	klopfen und die {0} ablegen
+it	bussare e scartare il {0}
+pl	zapukać i odrzucić {0}
+cs	zaklepat a odhodit {0}
+#go gin and discard the {0}
+ru	собрать джин и сбросить {0}
+uk	зібрати джин і скинути {0}
+es	hacer gin y descartar el {0}
+pt	fazer gin e descartar o {0}
+fr	faire gin et défausser le {0}
+de	Gin machen und die {0} ablegen
+it	fare gin e scartare il {0}
+pl	zrobić gin i odrzucić {0}
+cs	udělat gin a odhodit {0}
+#finish laying off
+ru	закончить подкладывание
+uk	закінчити підкладання
+es	terminar de colocar cartas
+pt	terminar de encaixar cartas
+fr	finir de poser
+de	das Anlegen beenden
+it	finire di attaccare
+pl	zakończyć dokładanie
+cs	dokončit přikládání
+#start the next hand
+ru	начать следующую раздачу
+uk	почати наступну роздачу
+es	empezar la siguiente mano
+pt	começar a próxima mão
+fr	commencer la manche suivante
+de	die nächste Runde starten
+it	iniziare la mano successiva
+pl	zacząć następne rozdanie
+cs	začít další hru
+#Points
+ru	Очки
+uk	Очки
+es	Puntos
+pt	Pontos
+fr	Points
+de	Punkte
+it	Punti
+pl	Punkty
+cs	Body
+#Total
+ru	Итого
+uk	Разом
+es	Total
+pt	Total
+fr	Total
+de	Gesamt
+it	Totale
+pl	Razem
+cs	Celkem
+#Opponent took from the discard
+ru	Соперник взял из сброса
+uk	Суперник узяв зі скиду
+es	El rival cogió del descarte
+pt	O adversário pegou do descarte
+fr	L'adversaire a pris dans la défausse
+de	Gegner nahm vom Ablagestapel
+it	L'avversario ha preso dagli scarti
+pl	Przeciwnik wziął ze stosu odrzuconych
+cs	Soupeř vzal z odhozených

@@ -34,7 +34,26 @@
   };
   const clone = (x) => JSON.parse(JSON.stringify(x));
   const isObj = (x) => x && typeof x === "object" && !Array.isArray(x);
-  const plugins = {};
+  // 7.2 game modules carry their review rules (module.analyzer) and register on first use, so a module loaded
+  // before or after this file, in a page, the worker or Node, is reviewed the same way.
+  const modEngine = () => {
+    if (root.PartyEngine) return root.PartyEngine;
+    try {
+      return typeof require === "function" ? (root.PartyEngine = require("./party-engine.js")) : null;
+    } catch (e) {
+      return null;
+    }
+  };
+  const plugins = new Proxy({}, {
+    get(t, k) {
+      if (typeof k === "string" && !(k in t)) {
+        const E = modEngine(), M = E && E.module && E.module(k);
+        if (M && M.analyzer) t[k] = Object.assign({}, M.analyzer);
+      }
+      return t[k];
+    },
+  });
+  if (root.CUGames && root.CUGames.all) for (const m of root.CUGames.all()) if (!NAMES[m.id]) NAMES[m.id] = m.name;
   const engine = (id) =>
     plugins[id]?.engine ||
     root.PartyEngine ||
@@ -409,6 +428,10 @@
     if (a.type === "beat") d.c2 = code(view.pairs?.[a.pair]?.a);
     if (a.type === "meld") d.cs = [a.id, a.b, a.c].map((i) => code(cardOf(view, i)));
     if (a.type === "drawDiscard") d.c = code(view.top?.at(-1));
+    if (a.type === "take" && view.kind !== "durak" && view.top?.length) {
+      d.k = "drawDiscard";
+      d.c = code(view.top.at(-1));
+    }
     if (a.color) d.x = a.color;
     if (a.rank !== undefined) d.x = a.rank;
     if (a.bid !== undefined) d.x = a.bid;
@@ -480,7 +503,7 @@
       if (Array.isArray(v.points)) info.push(["points", v.points[v.seat]]);
       // Unknown future games: any other list of face-up cards in the view.
       for (const [k, val] of Object.entries(v))
-        if (!used.has(k) && Array.isArray(val) && val.length && val.every(isCard)) add(k, val.slice(-6));
+        if (!used.has(k) && Array.isArray(val) && val.length && val.every(isCard)) add((plugins[v.id] && plugins[v.id].labels && plugins[v.id].labels[k]) || k, val.slice(-6));
     }
     if (v.stock) info.push(["stock", v.stock]);
     const o = (v.counts || []).map((n, i) => [i, n]).filter(([i]) => i !== v.seat);
@@ -822,7 +845,7 @@
         L = Math.max(4, rollout(E, s, STEP_CAP));
       }
       const avgC = graded.reduce((n, d) => n + Math.min(8, d.n), 0) / Math.max(1, graded.length);
-      const K = Math.max(4, Math.min(opts.maxSamples || 32, Math.floor((opts.budget || BUDGET) / Math.max(1, graded.length * avgC * L))));
+      const K = Math.max(4, Math.min(opts.maxSamples || plugin.maxSamples || 32, Math.floor((opts.budget || BUDGET) / Math.max(1, graded.length * avgC * L))));
       const counter = { steps: 0, done: 0 },
         total = graded.length * K;
       const moves = [];
@@ -1109,6 +1132,16 @@
         return fill0("put down {0}, {1} and {2}", ...(d.cs || []).map(cardName));
       case "layoff":
         return fill0("add the {0} to a group on the table", c);
+      case "discard":
+        return fill0("discard the {0}", c);
+      case "knock":
+        return fill0("knock and discard the {0}", c);
+      case "gin":
+        return fill0("go gin and discard the {0}", c);
+      case "done":
+        return "finish laying off";
+      case "next":
+        return "start the next hand";
       case "roulette":
         return fill0("choose {0}", suitName(d.x));
       case "point":
@@ -1407,6 +1440,11 @@
     const v = (root.location.search.match(/[?&]v=([^&]+)/) || [])[1];
     const q = v ? "?v=" + v : "";
     importScripts("poker-engine.js" + q, "party-engine.js" + q, "coach-mastery.js" + q);
+    // 7.2 game modules: the registry names the engine files (bots.js first).
+    try {
+      importScripts("games-meta.js" + q);
+      if (root.CUGames) importScripts(...root.CUGames.files("engine").map((f) => f + q));
+    } catch (e) {}
     root.onmessage = (e) => {
       const m = e.data || {};
       if (m.type !== "analyze") return;
