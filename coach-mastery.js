@@ -40,6 +40,10 @@
     // Added with Gin Rummy (7.2).
     "deadwood": { title: "Cutting deadwood", tip: "Throw away high cards that are not in a meld, and keep your melds together.", games: ["gin"] },
     "knock-timing": { title: "Knocking at the right time", tip: "Knock as soon as your deadwood is low enough, unless gin is one card away. Gin cannot be undercut.", games: ["gin"] },
+    // Added with Cribbage and Speed (7.2).
+    "crib-discard": { title: "Choosing cards for the crib", tip: "Keep the four cards that score together. Give your own crib fives and pairs, and give the dealer's crib cards that do not work together.", games: ["cribbage"] },
+    "pegging": { title: "Scoring in the play", tip: "Make 15 and 31, pair the last card, and avoid leaving the count at 5 or 21 for your opponent.", games: ["cribbage"] },
+    "speed-chains": { title: "Chaining cards in Speed", tip: "Play the card that lets your next card follow, and keep both piles open for your hand.", games: ["speed"] },
     "bid-accuracy": { title: "Bidding well", tip: "Count your sure winners before you bid.", games: ["spades", "thousand"] },
     "tempo": { title: "Making progress every turn", tip: "Prefer moves that bring you closer to winning, not only safe ones.", games: [] },
     // Added for post-match reviews (7.1): Solitaire checks and Poker.
