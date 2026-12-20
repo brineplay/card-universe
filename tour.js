@@ -1,7 +1,7 @@
 // Card Universe 6.8: first-time app tour on the home page.
 // Shows once per player: it is remembered on this device (a key that signing in
 // or out never clears) and in the save, so it follows the account to other
-// devices. Profile > Settings > App tour opens it again (index.html?tour=1).
+// devices. Menu > App tour opens it again (index.html?tour=1).
 (()=>{'use strict';
 const doc=document,html=doc.documentElement,$=s=>doc.querySelector(s);
 const KEY='cu-app-tour-v1';
@@ -16,6 +16,7 @@ function syncSeen(){const d=deviceSeen(),a=accountSeen();if(d&&!a)try{E()?.markT
 
 const STEPS=[
  {title:['Welcome to Card Universe!','Добро пожаловать в Card Universe!'],text:['Card games, UNO, poker and online play, all in one app. Take a one-minute tour?','Карточные игры, UNO, покер и игра онлайн в одном приложении. Пройти короткую экскурсию?'],welcome:true},
+ {sel:'#cuQuick',title:['Shortcuts','Быстрый доступ'],text:['Today’s puzzles, the season pass, clubs, Coach Max and the shop are one tap away at the top of Home.','Головоломки дня, сезонный пропуск, клубы, тренер Макс и магазин — в одно касание вверху главной.']},
  {sel:'.cu-launch',title:['Play anything','Играйте во что угодно'],text:['Every game is here: 18 card games, 11 UNO editions, Poker, Solitaire and lessons with Coach Max. You play against friendly bots.','Здесь все игры: 18 карточных игр, 11 версий UNO, покер, косынка и уроки с Максом. Вы играете против ботов.']},
  {sel:'#cuBottomNav [data-tab=play]',title:['The Play tab','Вкладка «Играть»'],text:['Play always brings you back to the games. On every game page, the bar at the top jumps between card games, UNO, poker, solitaire, friends and lessons. Tap a game and its setup slides up: pick opponents and press Start.','«Играть» всегда возвращает к играм. На страницах игр полоска сверху переключает карты, UNO, покер, косынку, игру с друзьями и уроки. Нажмите на игру, и снизу появятся настройки: выберите соперников и нажмите «Старт».']},
  {sel:'.cu-hero-button',title:['Play with friends','Играйте с друзьями'],text:['Make a party room and share its code, or pass one phone around the table.','Создайте комнату и поделитесь кодом или играйте по очереди на одном телефоне.']},
@@ -24,8 +25,8 @@ const STEPS=[
  {sel:'#cuBottomNav [data-tab=quests]',title:['Quests','Задания'],text:['Daily, weekly and endless quests pay coins for playing. A red number here means a reward is ready to claim.','Ежедневные, недельные и бесконечные задания приносят монеты за игру. Красное число здесь значит, что награду можно забрать.']},
  {sel:'.cu-wallet-pill',title:['Your coins','Ваши монеты'],text:['Earn coins by playing, finishing quests and claiming daily rewards. Tap here to open the Shop.','Монеты дают за игры, задания и ежедневные награды. Нажмите сюда, чтобы открыть магазин.']},
  {sel:'.cu-home-club',title:['Your club','Ваш клуб'],text:['Spend coins in the Shop on card designs, tables and UI styles, build your avatar, and see everything you own in Inventory.','Тратьте монеты в магазине на колоды, столы и стили, создайте аватар и смотрите свои вещи в коллекции.']},
- {sel:'#cuBottomNav [data-tab=profile]',title:['Profile and settings','Профиль и настройки'],text:['Your stats, achievements and settings. Sign in under Account to keep your progress in the cloud and play on any device.','Ваша статистика, достижения и настройки. Войдите в аккаунт, чтобы прогресс сохранялся в облаке и был на любом устройстве.']},
- {title:['You’re all set!','Всё готово!'],text:['Have fun! You can see this tour again any time in Profile › Settings › App tour.','Удачной игры! Экскурсию можно открыть снова: Профиль › Настройки › Экскурсия.'],last:true}
+ {sel:'#cuBottomNav [data-tab=menu]',title:['Menu: everything in one place','Меню: всё в одном месте'],text:['Every page is in the Menu: all games, the season pass, clubs, Coach Max, your profile, the shop, settings and language. Sign in under Account to keep your progress in the cloud.','В меню есть всё: все игры, сезонный пропуск, клубы, тренер Макс, профиль, магазин, настройки и язык. Войдите в аккаунт, чтобы прогресс сохранялся в облаке.']},
+ {title:['You’re all set!','Всё готово!'],text:['Have fun! You can see this tour again any time in Menu › App tour.','Удачной игры! Экскурсию можно открыть снова: Меню › Экскурсия.'],last:true}
 ];
 
 let root,hole,card,steps=[],i=0,open=false,lastFocus=null;

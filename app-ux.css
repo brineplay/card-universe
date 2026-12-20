@@ -137,3 +137,26 @@
 
 /* club: chip shop link is inline, keep it from overlapping the category tabs */
 body.club a.club-btn{display:inline-block;margin:2px 0 10px}
+
+/* ---- 7.1 Home on phones: a shorter banner so quick access, the season and the games show early ---- */
+@media (max-width:759px){
+html.cu-ux .cu-dashboard .cu-home-header{margin-bottom:12px!important;padding-bottom:10px!important}
+html.cu-ux .cu-home-hero{padding:14px 16px!important;margin-bottom:12px!important}
+html.cu-ux .cu-home-hero h1{font-size:23px!important;margin:0 0 10px!important}
+html.cu-ux .cu-home-hero p{display:none!important}
+html.cu-ux .cu-hero-content{max-width:64%!important}
+html.cu-ux .cu-hero-deck{transform:scale(.56)!important;transform-origin:right center}
+html.cu-ux .cu-hero-button{box-sizing:border-box;min-height:44px!important;height:auto!important;padding:10px 14px!important;line-height:1.2!important}
+/* Games first, then the season: the quick row above already reaches the pass, puzzles and clubs. */
+html.cu-ux main.cu-dashboard{display:flex;flex-direction:column}
+html.cu-ux main.cu-dashboard>*{flex:0 0 auto;min-width:0}
+html.cu-ux main.cu-dashboard>#cuSeasonHub{order:1}
+html.cu-ux main.cu-dashboard>#cuSeasonHub .cu-hub-grid{margin-bottom:16px}
+html.cu-ux main.cu-dashboard>.cu-launch~.cu-heading-row,html.cu-ux main.cu-dashboard>.cu-home-club,html.cu-ux main.cu-dashboard>#cuAdminTile{order:2}
+html.cu-ux .cu-launch{gap:8px!important}
+}
+/* 7.1 Long languages: the puzzle banner chips wrap instead of widening the page (German streak chip). */
+.pz-hero-copy{min-width:0}
+.pz-hero .pz-chip{white-space:normal;max-width:100%}
+/* 7.1 Daily reward on narrow phones: "Day 4" stays on one line in every language. */
+@media (max-width:420px){html.cu-ux .cu-daily-days small{white-space:nowrap;letter-spacing:-.3px}}

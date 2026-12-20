@@ -339,3 +339,19 @@ html[data-ui-style] body #handover{background:var(--ui-bg)!important}
 .bundle-item .bundle-price s{opacity:.6;margin-right:2px}
 .bundle-item .bundle-price b{color:inherit}
 dialog .bundle-art{height:150px}
+
+/* 7.1 Menu sheet and Home quick access follow the equipped style. */
+html[data-ui-style] body .cu-menu-sheet{background:var(--ui-surface);border-color:var(--ui-line-2);color:var(--ui-text);font-family:var(--ui-font)}
+html[data-ui-style] body .cu-menu-backdrop{background:var(--ui-scrim)}
+html[data-ui-style] body .cu-menu-bar h2{color:var(--ui-text);font-family:var(--ui-head-font)}
+html[data-ui-style] body .cu-menu-grip{background:var(--ui-line-3)}
+html[data-ui-style] body .cu-menu-group h3{color:var(--ui-accent);font-family:var(--ui-font)}
+html[data-ui-style] body .cu-menu .cu-menu-tile,html[data-ui-style] body .cu-quick-item{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r)!important;color:var(--ui-text)!important;box-shadow:none!important}
+html[data-ui-style] body .cu-menu .cu-menu-tile[aria-current=page]{border-color:var(--ui-accent)!important;box-shadow:inset 0 0 0 1px var(--ui-accent)!important}
+html[data-ui-style] body .cu-menu-ico{background:var(--ui-accent-soft);border-color:var(--ui-line-2);color:var(--ui-accent-hi);border-radius:var(--ui-r-sm)}
+html[data-ui-style] body .cu-menu-label,html[data-ui-style] body .cu-menu-who strong,html[data-ui-style] body .cu-quick-item strong{font-family:var(--ui-font)}
+html[data-ui-style] body .cu-menu-profile,html[data-ui-style] body .cu-menu-coins{background:var(--ui-surface-2);border-color:var(--ui-line-2);color:var(--ui-text)!important;border-radius:var(--ui-r-lg)}
+html[data-ui-style] body .cu-menu-coins{color:var(--ui-accent-hi)!important;border-color:var(--ui-accent-line)}
+html[data-ui-style] body .cu-menu-who small{color:var(--ui-muted)}
+html[data-ui-style] body .cu-menu .cu-menu-langs button[aria-pressed=true]{background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important;border-color:var(--ui-accent)!important}
+html[data-ui-style] body .cu-nav-item[aria-expanded=true]{background:var(--ui-accent-soft);box-shadow:none}

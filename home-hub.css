@@ -27,3 +27,18 @@ html[data-card-motion=reduced] .cu-hub-card{transition:none}
 html[data-ui-style] .cu-hub-card:not(.cu-hub-pass){background:var(--ui-surface);border-color:var(--ui-line);border-radius:var(--ui-r-lg,18px);font-family:var(--ui-font,inherit)}
 html[data-ui-style] .cu-hub-card:hover{border-color:var(--ui-accent-line,var(--ui-accent))}
 html[data-ui-style] .cu-hub-meta{color:var(--ui-muted)}
+
+/* 7.1 Quick access under the Home header (phones): puzzles, season pass, clubs, Coach Max, shop. */
+.cu-quick{display:none}
+@media(max-width:759px){
+.cu-quick{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:-4px 0 12px}
+.cu-quick-item{position:relative;min-width:0;min-height:66px;padding:8px 2px 7px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;border-radius:15px;border:1px solid #47604e;background:linear-gradient(180deg,#22372c,#1a2b22);color:#f3ecd9!important;text-decoration:none!important;text-align:center;-webkit-tap-highlight-color:transparent}
+.cu-quick-item:active{transform:scale(.97)}
+.cu-quick-ico{font-size:22px;line-height:26px;height:26px}
+.cu-quick-item strong{max-width:100%;font:700 11px/1.15 system-ui,-apple-system,sans-serif;letter-spacing:-.15px;overflow-wrap:normal;-webkit-hyphens:auto;hyphens:auto;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.cu-quick-item strong.cu-fit{font-size:9.5px;letter-spacing:-.35px}
+.cu-quick-badge{position:absolute;top:3px;right:3px;min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:#e5484d;color:#fff;font:800 10px/17px system-ui,-apple-system,sans-serif;text-align:center;box-shadow:0 0 0 2px #17261e}
+.cu-quick-badge[hidden]{display:none}
+.cu-quick-badge.soft{background:#f0d498;color:#1b2a20}
+.cu-quick-badge.ok{background:#4cc38a;color:#06130f}
+}
