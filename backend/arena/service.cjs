@@ -78,6 +78,8 @@ async function finalize(tx,m,state,now){
   if(p.active===m.id)p.active=null;p.lastMatch=m.id;
   tx.set(path.p(u),p);tx.set(path.s(m.season,u),s);if(rated)tx.set('onlineSeasons/'+m.season+'/ranked/'+u,s);
   tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:players.map((x,j)=>j===i?null:m.names?.[j]||aliasFor(x)).filter(Boolean).join(', '),points:delta,at:now,reason:m.result.reason,stage:m.stage||null});
+  // 7.0: a finished Arena match counts for the player's club quests (not friend matches).
+  if(m.mode!=='friend')await require('../clubs/service.cjs').creditArena(tx,u,m.game,outcome==='win',m.id,now);
  }
  writeViews(tx,m);
  if(m.weekend){await weekendResult(tx,m,winner===null?null:players[winner],now);return}

@@ -11,6 +11,7 @@ ASSETS.push('./stats.html','./stats.css?v=6100','./stats.js?v=6100','./stats-adm
 ASSETS.push('./locales.js?v=6100','./reminders.js?v=6100');
 ASSETS.push('./ui-style.js?v=6100','./ui-styles.css?v=6100','./inter-latin.woff2','./inter-cyrillic.woff2');
 ASSETS.push('./puzzles.html','./puzzles.css?v=6100','./puzzles.js?v=6100','./puzzle-solver.js?v=6100','./puzzle-coach.js?v=6100','./puzzle-bank.js?v=6100');
+ASSETS.push('./clubs.html','./clubs.js?v=6100','./clubs.css?v=6100','./club-emblem.js?v=6100','./admin-clubs.js?v=6100');
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).

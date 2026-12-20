@@ -1,0 +1,3359 @@
+#Open account
+ru	Открыть аккаунт
+uk	Відкрити акаунт
+es	Abrir cuenta
+pt	Abrir conta
+fr	Ouvrir le compte
+de	Konto öffnen
+it	Apri account
+pl	Otwórz konto
+cs	Otevřít účet
+#Top level
+ru	Высший уровень
+uk	Найвищий рівень
+es	Nivel máximo
+pt	Nível máximo
+fr	Niveau maximal
+de	Höchste Stufe
+it	Livello massimo
+pl	Najwyższy poziom
+cs	Nejvyšší úroveň
+#Open club
+ru	Открытый клуб
+uk	Відкритий клуб
+es	Club abierto
+pt	Clube aberto
+fr	Club ouvert
+de	Offener Club
+it	Club aperto
+pl	Klub otwarty
+cs	Otevřený klub
+#Private club
+ru	Закрытый клуб
+uk	Закритий клуб
+es	Club privado
+pt	Clube privado
+fr	Club privé
+de	Privater Club
+it	Club privato
+pl	Klub prywatny
+cs	Soukromý klub
+#members
+ru	участников
+uk	учасників
+es	miembros
+pt	membros
+fr	membres
+de	Mitglieder
+it	membri
+pl	członków
+cs	členů
+#XP this week
+ru	XP за неделю
+uk	XP за тиждень
+es	XP esta semana
+pt	XP nesta semana
+fr	XP cette semaine
+de	XP diese Woche
+it	XP questa settimana
+pl	XP w tym tygodniu
+cs	XP tento týden
+#quests done
+ru	заданий выполнено
+uk	завдань виконано
+es	misiones completadas
+pt	missões concluídas
+fr	quêtes terminées
+de	Aufgaben erledigt
+it	missioni completate
+pl	ukończonych zadań
+cs	splněných úkolů
+#Prize claimed
+ru	Приз получен
+uk	Приз отримано
+es	Premio cobrado
+pt	Prêmio resgatado
+fr	Prix récupéré
+de	Preis abgeholt
+it	Premio riscattato
+pl	Nagroda odebrana
+cs	Cena vyzvednuta
+#Claim {0} coins
+ru	Забрать {0} монет
+uk	Забрати {0} монет
+es	Cobrar {0} monedas
+pt	Resgatar {0} moedas
+fr	Récupérer {0} pièces
+de	{0} Münzen abholen
+it	Riscatta {0} monete
+pl	Odbierz {0} monet
+cs	Vyzvednout {0} mincí
+#Last week’s podium
+ru	Пьедестал прошлой недели
+uk	П’єдестал минулого тижня
+es	Podio de la semana pasada
+pt	Pódio da semana passada
+fr	Podium de la semaine dernière
+de	Podest der letzten Woche
+it	Podio della settimana scorsa
+pl	Podium z zeszłego tygodnia
+cs	Stupně vítězů minulého týdne
+#Prize on its way: +{0} coins
+ru	Приз уже в пути: +{0} монет
+uk	Приз уже в дорозі: +{0} монет
+es	Premio en camino: +{0} monedas
+pt	Prêmio a caminho: +{0} moedas
+fr	Prix en route : +{0} pièces
+de	Preis unterwegs: +{0} Münzen
+it	Premio in arrivo: +{0} monete
+pl	Nagroda w drodze: +{0} monet
+cs	Cena je na cestě: +{0} mincí
+#WEEKLY COMPETITION
+ru	НЕДЕЛЬНОЕ СОРЕВНОВАНИЕ
+uk	ТИЖНЕВЕ ЗМАГАННЯ
+es	COMPETICIÓN SEMANAL
+pt	COMPETIÇÃO SEMANAL
+fr	COMPÉTITION HEBDOMADAIRE
+de	WOCHENWETTBEWERB
+it	SFIDA SETTIMANALE
+pl	RYWALIZACJA TYGODNIA
+cs	TÝDENNÍ SOUTĚŽ
+#PLAYER CLUBS
+ru	КЛУБЫ ИГРОКОВ
+uk	КЛУБИ ГРАВЦІВ
+es	CLUBES DE JUGADORES
+pt	CLUBES DE JOGADORES
+fr	CLUBS DE JOUEURS
+de	SPIELERCLUBS
+it	CLUB DI GIOCATORI
+pl	KLUBY GRACZY
+cs	KLUBY HRÁČŮ
+#Ends in {0}
+ru	Закончится через {0}
+uk	Завершиться через {0}
+es	Termina en {0}
+pt	Termina em {0}
+fr	Se termine dans {0}
+de	Endet in {0}
+it	Termina tra {0}
+pl	Koniec za {0}
+cs	Končí za {0}
+#Every match, puzzle and quest earns club XP. The top 3 clubs of the week win coins for every member.
+ru	Каждый матч, задача и задание приносят клубу XP. Три лучших клуба недели получают монеты для каждого участника.
+uk	Кожен матч, задача й завдання приносять клубу XP. Три найкращі клуби тижня отримують монети для кожного учасника.
+es	Cada partida, puzle y misión da XP al club. Los 3 mejores clubes de la semana ganan monedas para cada miembro.
+pt	Cada partida, desafio e missão dá XP ao clube. Os 3 melhores clubes da semana ganham moedas para cada membro.
+fr	Chaque partie, puzzle et quête rapporte de l’XP au club. Les 3 meilleurs clubs de la semaine gagnent des pièces pour chaque membre.
+de	Jedes Spiel, jedes Rätsel und jede Aufgabe bringt dem Club XP. Die 3 besten Clubs der Woche gewinnen Münzen für jedes Mitglied.
+it	Ogni partita, rompicapo e missione dà XP al club. I 3 migliori club della settimana vincono monete per ogni membro.
+pl	Każdy mecz, łamigłówka i zadanie dają klubowi XP. 3 najlepsze kluby tygodnia wygrywają monety dla każdego członka.
+cs	Každá hra, hádanka i úkol přinese klubu XP. 3 nejlepší kluby týdne vyhrají mince pro každého člena.
+#See the ranking
+ru	Смотреть рейтинг
+uk	Переглянути рейтинг
+es	Ver la clasificación
+pt	Ver a classificação
+fr	Voir le classement
+de	Rangliste ansehen
+it	Vedi la classifica
+pl	Zobacz ranking
+cs	Zobrazit žebříček
+#Club achievements
+ru	Достижения клуба
+uk	Досягнення клубу
+es	Logros del club
+pt	Conquistas do clube
+fr	Succès du club
+de	Club-Erfolge
+it	Obiettivi del club
+pl	Osiągnięcia klubu
+cs	Úspěchy klubu
+#Level rewards
+ru	Награды за уровни
+uk	Нагороди за рівні
+es	Recompensas por nivel
+pt	Recompensas por nível
+fr	Récompenses de niveau
+de	Stufenbelohnungen
+it	Ricompense di livello
+pl	Nagrody za poziomy
+cs	Odměny za úrovně
+#Every level adds 2 member slots, up to 30.
+ru	Каждый уровень добавляет 2 места, максимум 30.
+uk	Кожен рівень додає 2 місця, максимум 30.
+es	Cada nivel añade 2 plazas, hasta 30.
+pt	Cada nível adiciona 2 vagas, até 30.
+fr	Chaque niveau ajoute 2 places, jusqu’à 30.
+de	Jede Stufe bringt 2 Plätze mehr, bis 30.
+it	Ogni livello aggiunge 2 posti, fino a 30.
+pl	Każdy poziom dodaje 2 miejsca, maksymalnie 30.
+cs	Každá úroveň přidá 2 místa, nejvýše 30.
+#Edit club
+ru	Изменить клуб
+uk	Змінити клуб
+es	Editar club
+pt	Editar clube
+fr	Modifier le club
+de	Club bearbeiten
+it	Modifica club
+pl	Edytuj klub
+cs	Upravit klub
+#Edit description
+ru	Изменить описание
+uk	Змінити опис
+es	Editar descripción
+pt	Editar descrição
+fr	Modifier la description
+de	Beschreibung bearbeiten
+it	Modifica descrizione
+pl	Edytuj opis
+cs	Upravit popis
+#Report club
+ru	Пожаловаться на клуб
+uk	Поскаржитися на клуб
+es	Denunciar club
+pt	Denunciar clube
+fr	Signaler le club
+de	Club melden
+it	Segnala club
+pl	Zgłoś klub
+cs	Nahlásit klub
+#Close club
+ru	Закрыть клуб
+uk	Закрити клуб
+es	Cerrar club
+pt	Fechar clube
+fr	Fermer le club
+de	Club schließen
+it	Chiudi club
+pl	Zamknij klub
+cs	Zrušit klub
+#Leave club
+ru	Покинуть клуб
+uk	Покинути клуб
+es	Salir del club
+pt	Sair do clube
+fr	Quitter le club
+de	Club verlassen
+it	Lascia il club
+pl	Opuść klub
+cs	Opustit klub
+#To leave, first make another member the owner in Members.
+ru	Чтобы уйти, сначала сделайте другого участника владельцем во вкладке «Участники».
+uk	Щоб піти, спершу зробіть іншого учасника власником у вкладці «Учасники».
+es	Para salir, primero haz propietario a otro miembro en Miembros.
+pt	Para sair, primeiro torne outro membro o dono em Membros.
+fr	Pour partir, nommez d’abord un autre membre propriétaire dans Membres.
+de	Um zu gehen, mach zuerst ein anderes Mitglied unter „Mitglieder“ zum Besitzer.
+it	Per uscire, prima rendi proprietario un altro membro in Membri.
+pl	Aby odejść, najpierw ustaw innego członka jako właściciela w zakładce Członkowie.
+cs	Než odejdete, udělejte v sekci Členové vlastníkem jiného člena.
+#Everyone leaves the club and its name becomes free. This can’t be undone.
+ru	Все участники покинут клуб, а его название освободится. Это нельзя отменить.
+uk	Усі учасники покинуть клуб, а його назва звільниться. Це не можна скасувати.
+es	Todos salen del club y su nombre queda libre. No se puede deshacer.
+pt	Todos saem do clube e o nome fica livre. Isso não pode ser desfeito.
+fr	Tout le monde quitte le club et son nom redevient libre. C’est définitif.
+de	Alle verlassen den Club und der Name wird frei. Das lässt sich nicht rückgängig machen.
+it	Tutti lasciano il club e il nome torna libero. Non si può annullare.
+pl	Wszyscy opuszczą klub, a jego nazwa się zwolni. Tego nie da się cofnąć.
+cs	Všichni klub opustí a jeho název se uvolní. Nelze to vrátit.
+#Type the club name to confirm
+ru	Введите название клуба для подтверждения
+uk	Введіть назву клубу для підтвердження
+es	Escribe el nombre del club para confirmar
+pt	Digite o nome do clube para confirmar
+fr	Saisissez le nom du club pour confirmer
+de	Gib zur Bestätigung den Clubnamen ein
+it	Scrivi il nome del club per confermare
+pl	Wpisz nazwę klubu, aby potwierdzić
+cs	Pro potvrzení napište název klubu
+#Claim {0}
+ru	Забрать {0}
+uk	Забрати {0}
+es	Cobrar {0}
+pt	Resgatar {0}
+fr	Récupérer {0}
+de	{0} abholen
+it	Riscatta {0}
+pl	Odbierz {0}
+cs	Vyzvednout {0}
+#Help with the next one to earn its reward
+ru	Помогите со следующим, чтобы получить награду
+uk	Допоможіть із наступним, щоб отримати нагороду
+es	Ayuda con la siguiente para ganar su recompensa
+pt	Ajude na próxima para ganhar a recompensa
+fr	Aidez pour la suivante pour gagner sa récompense
+de	Hilf bei der nächsten mit, um die Belohnung zu bekommen
+it	Aiuta con la prossima per ottenere la ricompensa
+pl	Pomóż przy następnym, aby zdobyć nagrodę
+cs	Pomozte s dalším a získáte odměnu
+#You: {0}
+ru	Вы: {0}
+uk	Ви: {0}
+es	Tú: {0}
+pt	Você: {0}
+fr	Vous : {0}
+de	Du: {0}
+it	Tu: {0}
+pl	Ty: {0}
+cs	Vy: {0}
+#Helpers: {0}
+ru	Помогали: {0}
+uk	Допомагали: {0}
+es	Ayudantes: {0}
+pt	Ajudantes: {0}
+fr	Participants : {0}
+de	Helfer: {0}
+it	Aiutanti: {0}
+pl	Pomocnicy: {0}
+cs	Pomocníci: {0}
+#Daily club quests
+ru	Ежедневные задания клуба
+uk	Щоденні завдання клубу
+es	Misiones diarias del club
+pt	Missões diárias do clube
+fr	Quêtes quotidiennes du club
+de	Tägliche Clubaufgaben
+it	Missioni giornaliere del club
+pl	Dzienne zadania klubu
+cs	Denní úkoly klubu
+#New in {0}
+ru	Новые через {0}
+uk	Нові через {0}
+es	Nuevas en {0}
+pt	Novas em {0}
+fr	Nouvelles dans {0}
+de	Neu in {0}
+it	Nuove tra {0}
+pl	Nowe za {0}
+cs	Nové za {0}
+#Weekly club quests
+ru	Еженедельные задания клуба
+uk	Щотижневі завдання клубу
+es	Misiones semanales del club
+pt	Missões semanais do clube
+fr	Quêtes hebdomadaires du club
+de	Wöchentliche Clubaufgaben
+it	Missioni settimanali del club
+pl	Tygodniowe zadania klubu
+cs	Týdenní úkoly klubu
+#How it works
+ru	Как это работает
+uk	Як це працює
+es	Cómo funciona
+pt	Como funciona
+fr	Comment ça marche
+de	So funktioniert’s
+it	Come funziona
+pl	Jak to działa
+cs	Jak to funguje
+#Your finished matches and solved daily puzzles count for the whole club, in every game mode. Arena matches count automatically.
+ru	Ваши сыгранные матчи и решённые ежедневные задачи засчитываются всему клубу в любом режиме. Матчи Арены засчитываются автоматически.
+uk	Ваші зіграні матчі та розв’язані щоденні задачі зараховуються всьому клубу в будь-якому режимі. Матчі Арени зараховуються автоматично.
+es	Tus partidas terminadas y puzles diarios resueltos cuentan para todo el club, en cualquier modo. Las partidas de la Arena cuentan automáticamente.
+pt	Suas partidas concluídas e desafios diários resolvidos contam para todo o clube, em qualquer modo. As partidas da Arena contam automaticamente.
+fr	Vos parties terminées et puzzles du jour résolus comptent pour tout le club, dans chaque mode. Les parties d’Arène comptent automatiquement.
+de	Deine beendeten Spiele und gelösten Tagesrätsel zählen für den ganzen Club, in jedem Modus. Arena-Spiele zählen automatisch.
+it	Le tue partite finite e i rompicapi giornalieri risolti contano per tutto il club, in ogni modalità. Le partite dell’Arena contano in automatico.
+pl	Twoje ukończone mecze i rozwiązane łamigłówki dnia liczą się dla całego klubu w każdym trybie. Mecze na Arenie liczą się automatycznie.
+cs	Vaše dohrané hry a vyřešené denní hádanky se počítají celému klubu v každém režimu. Hry v Aréně se počítají automaticky.
+#Everyone who helped before a quest was finished can claim its coins once.
+ru	Каждый, кто помог до выполнения задания, может один раз забрать его монеты.
+uk	Кожен, хто допоміг до виконання завдання, може один раз забрати його монети.
+es	Quien haya ayudado antes de completar una misión puede cobrar sus monedas una vez.
+pt	Quem ajudou antes de a missão ser concluída pode resgatar as moedas uma vez.
+fr	Chaque personne ayant aidé avant la fin d’une quête peut récupérer ses pièces une fois.
+de	Wer vor dem Abschluss einer Aufgabe geholfen hat, kann ihre Münzen einmal abholen.
+it	Chi ha aiutato prima del completamento di una missione può riscattarne le monete una volta.
+pl	Każdy, kto pomógł przed ukończeniem zadania, może raz odebrać jego monety.
+cs	Každý, kdo pomohl před splněním úkolu, si může jednou vyzvednout jeho mince.
+#Fair play: each player adds at most {0} matches, {1} wins and {2} puzzles a day. War wins don’t count as wins.
+ru	Честная игра: каждый игрок добавляет не больше {0} матчей, {1} побед и {2} задач в день. Победы в «Войне» не считаются победами.
+uk	Чесна гра: кожен гравець додає не більше {0} матчів, {1} перемог і {2} задач на день. Перемоги у «Війні» не вважаються перемогами.
+es	Juego limpio: cada jugador suma como máximo {0} partidas, {1} victorias y {2} puzles al día. Las victorias en Guerra no cuentan.
+pt	Jogo limpo: cada jogador soma no máximo {0} partidas, {1} vitórias e {2} desafios por dia. Vitórias em Guerra não contam.
+fr	Fair-play : chaque joueur ajoute au plus {0} parties, {1} victoires et {2} puzzles par jour. Les victoires à la Bataille ne comptent pas.
+de	Fair Play: Jeder Spieler bringt höchstens {0} Spiele, {1} Siege und {2} Rätsel pro Tag ein. Siege in „Krieg“ zählen nicht.
+it	Fair play: ogni giocatore aggiunge al massimo {0} partite, {1} vittorie e {2} rompicapi al giorno. Le vittorie a Guerra non contano.
+pl	Uczciwa gra: każdy gracz dodaje dziennie najwyżej {0} meczów, {1} zwycięstw i {2} łamigłówek. Wygrane w Wojnie się nie liczą.
+cs	Férová hra: každý hráč přidá denně nejvýše {0} her, {1} výher a {2} hádanek. Výhry ve Válce se nepočítají.
+#Play a match
+ru	Сыграть матч
+uk	Зіграти матч
+es	Jugar una partida
+pt	Jogar uma partida
+fr	Jouer une partie
+de	Ein Spiel spielen
+it	Gioca una partita
+pl	Zagraj mecz
+cs	Zahrát si hru
+#Reward on its way: +{0} coins
+ru	Награда уже в пути: +{0} монет
+uk	Нагорода вже в дорозі: +{0} монет
+es	Recompensa en camino: +{0} monedas
+pt	Recompensa a caminho: +{0} moedas
+fr	Récompense en route : +{0} pièces
+de	Belohnung unterwegs: +{0} Münzen
+it	Ricompensa in arrivo: +{0} monete
+pl	Nagroda w drodze: +{0} monet
+cs	Odměna je na cestě: +{0} mincí
+#A club leader muted you for {0}.
+ru	Лидер клуба запретил вам писать на {0}.
+uk	Лідер клубу заборонив вам писати на {0}.
+es	Un líder del club te silenció durante {0}.
+pt	Um líder do clube silenciou você por {0}.
+fr	Un responsable du club vous a rendu muet pour {0}.
+de	Eine Clubleitung hat dich für {0} stummgeschaltet.
+it	Un leader del club ti ha silenziato per {0}.
+pl	Lider klubu wyciszył cię na {0}.
+cs	Vedení klubu vás ztlumilo na {0}.
+#Message options
+ru	Действия с сообщением
+uk	Дії з повідомленням
+es	Opciones del mensaje
+pt	Opções da mensagem
+fr	Options du message
+de	Nachrichtenoptionen
+it	Opzioni messaggio
+pl	Opcje wiadomości
+cs	Možnosti zprávy
+#No messages yet. Say hello to your club!
+ru	Сообщений пока нет. Поздоровайтесь с клубом!
+uk	Повідомлень поки немає. Привітайтеся з клубом!
+es	Aún no hay mensajes. ¡Saluda a tu club!
+pt	Ainda não há mensagens. Diga olá ao seu clube!
+fr	Pas encore de messages. Dites bonjour à votre club !
+de	Noch keine Nachrichten. Sag deinem Club Hallo!
+it	Ancora nessun messaggio. Saluta il tuo club!
+pl	Brak wiadomości. Przywitaj się z klubem!
+cs	Zatím žádné zprávy. Pozdravte svůj klub!
+#Block {0}? You won’t see their club messages or invitations, and they can’t message you in the Arena.
+ru	Заблокировать {0}? Вы не будете видеть его сообщения и приглашения в клубе, а он не сможет писать вам на Арене.
+uk	Заблокувати {0}? Ви не бачитимете його повідомлень і запрошень у клубі, а він не зможе писати вам на Арені.
+es	¿Bloquear a {0}? No verás sus mensajes ni invitaciones de club, y no podrá escribirte en la Arena.
+pt	Bloquear {0}? Você não verá as mensagens nem os convites de clube dessa pessoa, e ela não poderá falar com você na Arena.
+fr	Bloquer {0} ? Vous ne verrez plus ses messages ni ses invitations de club, et cette personne ne pourra plus vous écrire dans l’Arène.
+de	{0} blockieren? Du siehst keine Clubnachrichten oder Einladungen mehr von dieser Person, und sie kann dir in der Arena nicht schreiben.
+it	Bloccare {0}? Non vedrai i suoi messaggi o inviti del club e non potrà scriverti nell’Arena.
+pl	Zablokować {0}? Nie zobaczysz jego wiadomości ani zaproszeń klubowych, a on nie napisze do ciebie na Arenie.
+cs	Zablokovat {0}? Neuvidíte jeho zprávy ani pozvánky do klubu a nebude vám moci psát v Aréně.
+#Player blocked.
+ru	Игрок заблокирован.
+uk	Гравця заблоковано.
+es	Jugador bloqueado.
+pt	Jogador bloqueado.
+fr	Joueur bloqué.
+de	Spieler blockiert.
+it	Giocatore bloccato.
+pl	Gracz zablokowany.
+cs	Hráč zablokován.
+#Mute in club chat
+ru	Запретить писать в чат клуба
+uk	Заборонити писати в чат клубу
+es	Silenciar en el chat del club
+pt	Silenciar no chat do clube
+fr	Rendre muet dans le chat du club
+de	Im Clubchat stummschalten
+it	Silenzia nella chat del club
+pl	Wycisz na czacie klubu
+cs	Ztlumit v chatu klubu
+#Report
+ru	Пожаловаться
+uk	Поскаржитися
+es	Denunciar
+pt	Denunciar
+fr	Signaler
+de	Melden
+it	Segnala
+pl	Zgłoś
+cs	Nahlásit
+#What is wrong?
+ru	Что не так?
+uk	Що не так?
+es	¿Qué pasa?
+pt	O que há de errado?
+fr	Quel est le problème ?
+de	Was ist das Problem?
+it	Qual è il problema?
+pl	Co jest nie tak?
+cs	Co je špatně?
+#Anything else we should know? (optional)
+ru	Что-то ещё, что нам стоит знать? (необязательно)
+uk	Щось іще, що нам варто знати? (необов’язково)
+es	¿Algo más que debamos saber? (opcional)
+pt	Algo mais que devemos saber? (opcional)
+fr	Autre chose à nous dire ? (facultatif)
+de	Sonst noch etwas, das wir wissen sollten? (optional)
+it	Altro che dovremmo sapere? (facoltativo)
+pl	Coś jeszcze, o czym powinniśmy wiedzieć? (opcjonalnie)
+cs	Ještě něco, co bychom měli vědět? (nepovinné)
+#Reports are private. Our moderators review them and can rename or close clubs and remove messages.
+ru	Жалобы анонимны. Наши модераторы проверяют их и могут переименовать или закрыть клуб и удалить сообщения.
+uk	Скарги анонімні. Наші модератори перевіряють їх і можуть перейменувати чи закрити клуб і видалити повідомлення.
+es	Las denuncias son privadas. Nuestros moderadores las revisan y pueden renombrar o cerrar clubes y borrar mensajes.
+pt	As denúncias são privadas. Nossos moderadores as analisam e podem renomear ou fechar clubes e apagar mensagens.
+fr	Les signalements sont privés. Nos modérateurs les examinent et peuvent renommer ou fermer des clubs et supprimer des messages.
+de	Meldungen sind privat. Unsere Moderatoren prüfen sie und können Clubs umbenennen oder schließen und Nachrichten entfernen.
+it	Le segnalazioni sono private. I nostri moderatori le esaminano e possono rinominare o chiudere i club e rimuovere messaggi.
+pl	Zgłoszenia są prywatne. Nasi moderatorzy je sprawdzają i mogą zmienić nazwę klubu, zamknąć go lub usunąć wiadomości.
+cs	Hlášení jsou soukromá. Naši moderátoři je posoudí a mohou klub přejmenovat či zrušit a odstranit zprávy.
+#Send report
+ru	Отправить жалобу
+uk	Надіслати скаргу
+es	Enviar denuncia
+pt	Enviar denúncia
+fr	Envoyer le signalement
+de	Meldung senden
+it	Invia segnalazione
+pl	Wyślij zgłoszenie
+cs	Odeslat hlášení
+#Join requests
+ru	Заявки на вступление
+uk	Заявки на вступ
+es	Solicitudes para unirse
+pt	Pedidos de entrada
+fr	Demandes d’adhésion
+de	Beitrittsanfragen
+it	Richieste di adesione
+pl	Prośby o dołączenie
+cs	Žádosti o vstup
+#Invite players
+ru	Пригласить игроков
+uk	Запросити гравців
+es	Invitar jugadores
+pt	Convidar jogadores
+fr	Inviter des joueurs
+de	Spieler einladen
+it	Invita giocatori
+pl	Zaproś graczy
+cs	Pozvat hráče
+#Invite Arena friends
+ru	Пригласить друзей с Арены
+uk	Запросити друзів з Арени
+es	Invitar amigos de la Arena
+pt	Convidar amigos da Arena
+fr	Inviter des amis de l’Arène
+de	Arena-Freunde einladen
+it	Invita amici dell’Arena
+pl	Zaproś znajomych z Areny
+cs	Pozvat přátele z Arény
+#Open invitations
+ru	Активные приглашения
+uk	Активні запрошення
+es	Invitaciones pendientes
+pt	Convites pendentes
+fr	Invitations en attente
+de	Offene Einladungen
+it	Inviti in sospeso
+pl	Oczekujące zaproszenia
+cs	Nevyřízené pozvánky
+#{0} left
+ru	осталось {0}
+uk	залишилося {0}
+es	quedan {0}
+pt	faltam {0}
+fr	encore {0}
+de	noch {0}
+it	restano {0}
+pl	zostało {0}
+cs	zbývá {0}
+#you
+ru	вы
+uk	ви
+es	tú
+pt	você
+fr	vous
+de	du
+it	tu
+pl	ty
+cs	vy
+#Member options
+ru	Действия с участником
+uk	Дії з учасником
+es	Opciones del miembro
+pt	Opções do membro
+fr	Options du membre
+de	Mitgliedsoptionen
+it	Opzioni membro
+pl	Opcje członka
+cs	Možnosti člena
+#Banned players
+ru	Заблокированные игроки
+uk	Заблоковані гравці
+es	Jugadores expulsados
+pt	Jogadores banidos
+fr	Joueurs bannis
+de	Gesperrte Spieler
+it	Giocatori banditi
+pl	Zbanowani gracze
+cs	Vyloučení hráči
+#Unban
+ru	Разблокировать
+uk	Розблокувати
+es	Readmitir
+pt	Desbanir
+fr	Lever le bannissement
+de	Sperre aufheben
+it	Revoca il ban
+pl	Odbanuj
+cs	Zrušit vyloučení
+#Members
+ru	Участники
+uk	Учасники
+es	Miembros
+pt	Membros
+fr	Membres
+de	Mitglieder
+it	Membri
+pl	Członkowie
+cs	Členové
+#Type at least 2 letters of a name.
+ru	Введите хотя бы 2 буквы имени.
+uk	Введіть щонайменше 2 літери імені.
+es	Escribe al menos 2 letras del nombre.
+pt	Digite pelo menos 2 letras do nome.
+fr	Saisissez au moins 2 lettres du nom.
+de	Gib mindestens 2 Buchstaben des Namens ein.
+it	Scrivi almeno 2 lettere del nome.
+pl	Wpisz co najmniej 2 litery nazwy.
+cs	Napište aspoň 2 písmena jména.
+#In a club
+ru	Уже в клубе
+uk	Уже в клубі
+es	En un club
+pt	Em um clube
+fr	Dans un club
+de	In einem Club
+it	In un club
+pl	W klubie
+cs	V klubu
+#Member
+ru	Участник
+uk	Учасник
+es	Miembro
+pt	Membro
+fr	Membre
+de	Mitglied
+it	Membro
+pl	Członek
+cs	Člen
+#Invited
+ru	Приглашён
+uk	Запрошено
+es	Invitado
+pt	Convidado
+fr	Invité
+de	Eingeladen
+it	Invitato
+pl	Zaproszony
+cs	Pozván
+#Make {0} the owner? You become a moderator.
+ru	Сделать {0} владельцем? Вы станете модератором.
+uk	Зробити {0} власником? Ви станете модератором.
+es	¿Hacer a {0} propietario? Pasarás a ser moderador.
+pt	Tornar {0} o dono? Você vira moderador.
+fr	Nommer {0} propriétaire ? Vous deviendrez modérateur.
+de	{0} zum Besitzer machen? Du wirst Moderator.
+it	Rendere {0} proprietario? Diventerai moderatore.
+pl	Ustawić {0} jako właściciela? Zostaniesz moderatorem.
+cs	Udělat z {0} vlastníka? Vy se stanete moderátorem.
+#Remove {0} from the club?
+ru	Исключить {0} из клуба?
+uk	Виключити {0} з клубу?
+es	¿Quitar a {0} del club?
+pt	Remover {0} do clube?
+fr	Retirer {0} du club ?
+de	{0} aus dem Club entfernen?
+it	Rimuovere {0} dal club?
+pl	Usunąć {0} z klubu?
+cs	Odebrat {0} z klubu?
+#Ban {0}? They are removed and can’t join again until unbanned.
+ru	Заблокировать {0}? Игрок будет исключён и не сможет вернуться, пока его не разблокируют.
+uk	Заблокувати {0}? Гравця буде виключено, і він не зможе повернутися, доки його не розблокують.
+es	¿Expulsar a {0}? Saldrá del club y no podrá volver hasta que lo readmitas.
+pt	Banir {0}? A pessoa sai do clube e não poderá voltar até ser desbanida.
+fr	Bannir {0} ? Cette personne est retirée et ne pourra pas revenir tant que le bannissement n’est pas levé.
+de	{0} sperren? Die Person wird entfernt und kann erst nach Aufhebung der Sperre wieder beitreten.
+it	Bandire {0}? Verrà rimosso e non potrà rientrare finché il ban non sarà revocato.
+pl	Zbanować {0}? Zostanie usunięty i nie dołączy ponownie, dopóki nie zdejmiesz bana.
+cs	Vyloučit {0}? Bude odebrán a nebude se moci vrátit, dokud vyloučení nezrušíte.
+#Club ranking
+ru	Рейтинг клубов
+uk	Рейтинг клубів
+es	Clasificación de clubes
+pt	Classificação de clubes
+fr	Classement des clubs
+de	Club-Rangliste
+it	Classifica dei club
+pl	Ranking klubów
+cs	Žebříček klubů
+#Week ends in {0}
+ru	Неделя закончится через {0}
+uk	Тиждень завершиться через {0}
+es	La semana termina en {0}
+pt	A semana termina em {0}
+fr	La semaine se termine dans {0}
+de	Woche endet in {0}
+it	La settimana termina tra {0}
+pl	Tydzień kończy się za {0}
+cs	Týden končí za {0}
+#This week
+ru	Эта неделя
+uk	Цей тиждень
+es	Esta semana
+pt	Esta semana
+fr	Cette semaine
+de	Diese Woche
+it	Questa settimana
+pl	Ten tydzień
+cs	Tento týden
+#All time
+ru	За всё время
+uk	За весь час
+es	Histórico
+pt	Geral
+fr	Depuis toujours
+de	Allzeit
+it	Di sempre
+pl	Wszech czasów
+cs	Celkově
+#Weekly ranking by XP earned since Monday 00:00 UTC. Top 50 clubs.
+ru	Недельный рейтинг по XP с понедельника 00:00 UTC. Топ-50 клубов.
+uk	Тижневий рейтинг за XP з понеділка 00:00 UTC. Топ-50 клубів.
+es	Clasificación semanal por XP ganada desde el lunes a las 00:00 UTC. Los 50 mejores clubes.
+pt	Classificação semanal por XP ganho desde segunda 00:00 UTC. Os 50 melhores clubes.
+fr	Classement hebdomadaire selon l’XP gagnée depuis lundi 00:00 UTC. Les 50 meilleurs clubs.
+de	Wochenrangliste nach XP seit Montag 00:00 UTC. Die besten 50 Clubs.
+it	Classifica settimanale per XP guadagnati da lunedì alle 00:00 UTC. I migliori 50 club.
+pl	Ranking tygodniowy według XP zdobytych od poniedziałku 00:00 UTC. 50 najlepszych klubów.
+cs	Týdenní žebříček podle XP získaných od pondělí 00:00 UTC. 50 nejlepších klubů.
+#Approval needed
+ru	Нужно одобрение
+uk	Потрібне схвалення
+es	Requiere aprobación
+pt	Requer aprovação
+fr	Validation requise
+de	Zustimmung nötig
+it	Serve approvazione
+pl	Wymaga akceptacji
+cs	Nutné schválení
+#Invitations
+ru	Приглашения
+uk	Запрошення
+es	Invitaciones
+pt	Convites
+fr	Invitations
+de	Einladungen
+it	Inviti
+pl	Zaproszenia
+cs	Pozvánky
+#Invited by
+ru	Пригласил(а)
+uk	Запросив(-ла)
+es	Invitación de
+pt	Convidado por
+fr	Invité par
+de	Eingeladen von
+it	Invitato da
+pl	Zaprasza
+cs	Pozval(a)
+#Leave your club to accept an invitation.
+ru	Чтобы принять приглашение, покиньте свой клуб.
+uk	Щоб прийняти запрошення, покиньте свій клуб.
+es	Sal de tu club para aceptar una invitación.
+pt	Saia do seu clube para aceitar um convite.
+fr	Quittez votre club pour accepter une invitation.
+de	Verlass deinen Club, um eine Einladung anzunehmen.
+it	Lascia il tuo club per accettare un invito.
+pl	Opuść swój klub, aby przyjąć zaproszenie.
+cs	Chcete-li přijmout pozvánku, opusťte svůj klub.
+#Waiting for an answer
+ru	Ждём ответа
+uk	Чекаємо на відповідь
+es	Esperando respuesta
+pt	Aguardando resposta
+fr	En attente de réponse
+de	Warte auf Antwort
+it	In attesa di risposta
+pl	Czeka na odpowiedź
+cs	Čeká na odpověď
+#Start your own club
+ru	Создайте свой клуб
+uk	Створіть свій клуб
+es	Crea tu propio club
+pt	Crie seu próprio clube
+fr	Créez votre club
+de	Gründe deinen eigenen Club
+it	Fonda il tuo club
+pl	Załóż własny klub
+cs	Založte vlastní klub
+#Pick a name, an emblem and colours. Invite friends and lead the club to the top.
+ru	Выберите название, эмблему и цвета. Приглашайте друзей и выведите клуб на вершину.
+uk	Оберіть назву, емблему та кольори. Запрошуйте друзів і виведіть клуб на вершину.
+es	Elige nombre, emblema y colores. Invita a tus amigos y lleva el club a lo más alto.
+pt	Escolha nome, emblema e cores. Convide amigos e leve o clube ao topo.
+fr	Choisissez un nom, un emblème et des couleurs. Invitez vos amis et menez le club au sommet.
+de	Wähle Namen, Wappen und Farben. Lade Freunde ein und bring den Club an die Spitze.
+it	Scegli nome, stemma e colori. Invita gli amici e porta il club in vetta.
+pl	Wybierz nazwę, herb i kolory. Zaproś znajomych i poprowadź klub na szczyt.
+cs	Vyberte název, znak a barvy. Pozvěte přátele a doveďte klub na vrchol.
+#Create a club
+ru	Создать клуб
+uk	Створити клуб
+es	Crear un club
+pt	Criar um clube
+fr	Créer un club
+de	Club gründen
+it	Crea un club
+pl	Załóż klub
+cs	Založit klub
+#No clubs match. Try another name, or create your own!
+ru	Клубы не найдены. Попробуйте другое название или создайте свой!
+uk	Клубів не знайдено. Спробуйте іншу назву або створіть свій!
+es	Ningún club coincide. Prueba otro nombre o crea el tuyo.
+pt	Nenhum clube encontrado. Tente outro nome ou crie o seu!
+fr	Aucun club trouvé. Essayez un autre nom ou créez le vôtre !
+de	Kein Club gefunden. Versuch einen anderen Namen oder gründe deinen eigenen!
+it	Nessun club trovato. Prova un altro nome o creane uno tuo!
+pl	Brak pasujących klubów. Spróbuj innej nazwy albo załóż własny!
+cs	Žádný klub neodpovídá. Zkuste jiný název nebo založte vlastní!
+#Find a club
+ru	Найти клуб
+uk	Знайти клуб
+es	Buscar un club
+pt	Encontrar um clube
+fr	Trouver un club
+de	Club finden
+it	Trova un club
+pl	Znajdź klub
+cs	Najít klub
+#All clubs
+ru	Все клубы
+uk	Усі клуби
+es	Todos los clubes
+pt	Todos os clubes
+fr	Tous les clubs
+de	Alle Clubs
+it	Tutti i club
+pl	Wszystkie kluby
+cs	Všechny kluby
+#Open to join
+ru	Открыт для всех
+uk	Відкритий для всіх
+es	Abierto a todos
+pt	Aberto a todos
+fr	Ouvert à tous
+de	Für alle offen
+it	Aperto a tutti
+pl	Otwarty dla wszystkich
+cs	Otevřený všem
+#This is your club
+ru	Это ваш клуб
+uk	Це ваш клуб
+es	Este es tu club
+pt	Este é o seu clube
+fr	C’est votre club
+de	Das ist dein Club
+it	Questo è il tuo club
+pl	To twój klub
+cs	Toto je váš klub
+#You can’t join this club.
+ru	Вы не можете вступить в этот клуб.
+uk	Ви не можете вступити до цього клубу.
+es	No puedes unirte a este club.
+pt	Você não pode entrar neste clube.
+fr	Vous ne pouvez pas rejoindre ce club.
+de	Du kannst diesem Club nicht beitreten.
+it	Non puoi unirti a questo club.
+pl	Nie możesz dołączyć do tego klubu.
+cs	Do tohoto klubu nemůžete vstoupit.
+#Leave your club to join another one.
+ru	Чтобы вступить в другой клуб, покиньте свой.
+uk	Щоб вступити до іншого клубу, покиньте свій.
+es	Sal de tu club para unirte a otro.
+pt	Saia do seu clube para entrar em outro.
+fr	Quittez votre club pour en rejoindre un autre.
+de	Verlass deinen Club, um einem anderen beizutreten.
+it	Lascia il tuo club per unirti a un altro.
+pl	Opuść swój klub, aby dołączyć do innego.
+cs	Chcete-li vstoupit do jiného klubu, opusťte svůj.
+#Accept invitation
+ru	Принять приглашение
+uk	Прийняти запрошення
+es	Aceptar invitación
+pt	Aceitar convite
+fr	Accepter l’invitation
+de	Einladung annehmen
+it	Accetta invito
+pl	Przyjmij zaproszenie
+cs	Přijmout pozvánku
+#Request sent. The club’s leaders will answer soon.
+ru	Заявка отправлена. Лидеры клуба скоро ответят.
+uk	Заявку надіслано. Лідери клубу скоро дадуть відповідь.
+es	Solicitud enviada. Los líderes del club responderán pronto.
+pt	Pedido enviado. Os líderes do clube vão responder em breve.
+fr	Demande envoyée. Les responsables du club répondront bientôt.
+de	Anfrage gesendet. Die Clubleitung antwortet bald.
+it	Richiesta inviata. I leader del club risponderanno presto.
+pl	Prośba wysłana. Liderzy klubu wkrótce odpowiedzą.
+cs	Žádost odeslána. Vedení klubu brzy odpoví.
+#This club is full.
+ru	Клуб заполнен.
+uk	Клуб заповнений.
+es	Este club está lleno.
+pt	Este clube está cheio.
+fr	Ce club est complet.
+de	Dieser Club ist voll.
+it	Questo club è al completo.
+pl	Ten klub jest pełny.
+cs	Tento klub je plný.
+#Join club
+ru	Вступить
+uk	Вступити
+es	Unirse al club
+pt	Entrar no clube
+fr	Rejoindre le club
+de	Club beitreten
+it	Unisciti al club
+pl	Dołącz do klubu
+cs	Vstoupit do klubu
+#Ask to join
+ru	Подать заявку
+uk	Подати заявку
+es	Pedir unirse
+pt	Pedir para entrar
+fr	Demander à rejoindre
+de	Beitritt anfragen
+it	Chiedi di unirti
+pl	Poproś o dołączenie
+cs	Požádat o vstup
+#Description
+ru	Описание
+uk	Опис
+es	Descripción
+pt	Descrição
+fr	Description
+de	Beschreibung
+it	Descrizione
+pl	Opis
+cs	Popis
+#Save
+ru	Сохранить
+uk	Зберегти
+es	Guardar
+pt	Salvar
+fr	Enregistrer
+de	Speichern
+it	Salva
+pl	Zapisz
+cs	Uložit
+#Club name
+ru	Название клуба
+uk	Назва клубу
+es	Nombre del club
+pt	Nome do clube
+fr	Nom du club
+de	Clubname
+it	Nome del club
+pl	Nazwa klubu
+cs	Název klubu
+#3 to 24 letters
+ru	От 3 до 24 символов
+uk	Від 3 до 24 символів
+es	De 3 a 24 caracteres
+pt	De 3 a 24 caracteres
+fr	De 3 à 24 caractères
+de	3 bis 24 Zeichen
+it	Da 3 a 24 caratteri
+pl	Od 3 do 24 znaków
+cs	3 až 24 znaků
+#What is your club about?
+ru	О чём ваш клуб?
+uk	Про що ваш клуб?
+es	¿De qué trata tu club?
+pt	Sobre o que é o seu clube?
+fr	De quoi parle votre club ?
+de	Worum geht es in deinem Club?
+it	Di cosa parla il tuo club?
+pl	O czym jest twój klub?
+cs	O čem je váš klub?
+#Who can join
+ru	Кто может вступить
+uk	Хто може вступити
+es	Quién puede unirse
+pt	Quem pode entrar
+fr	Qui peut rejoindre
+de	Wer beitreten kann
+it	Chi può unirsi
+pl	Kto może dołączyć
+cs	Kdo může vstoupit
+#With approval
+ru	С одобрением
+uk	Зі схваленням
+es	Con aprobación
+pt	Com aprovação
+fr	Sur validation
+de	Mit Zustimmung
+it	Con approvazione
+pl	Za akceptacją
+cs	Se schválením
+#Emblem
+ru	Эмблема
+uk	Емблема
+es	Emblema
+pt	Emblema
+fr	Emblème
+de	Wappen
+it	Stemma
+pl	Herb
+cs	Znak
+#Shield colour
+ru	Цвет щита
+uk	Колір щита
+es	Color del escudo
+pt	Cor do escudo
+fr	Couleur du blason
+de	Schildfarbe
+it	Colore dello scudo
+pl	Kolor tarczy
+cs	Barva štítu
+#Emblem colour
+ru	Цвет эмблемы
+uk	Колір емблеми
+es	Color del emblema
+pt	Cor do emblema
+fr	Couleur de l’emblème
+de	Wappenfarbe
+it	Colore dello stemma
+pl	Kolor herbu
+cs	Barva znaku
+#More emblems and colours unlock as your club levels up. Names and descriptions must be friendly: no links or contact details.
+ru	Новые эмблемы и цвета открываются с ростом уровня клуба. Названия и описания должны быть дружелюбными: без ссылок и контактов.
+uk	Нові емблеми й кольори відкриваються зі зростанням рівня клубу. Назви та описи мають бути дружніми: без посилань і контактів.
+es	Se desbloquean más emblemas y colores al subir de nivel el club. Los nombres y descripciones deben ser amables: sin enlaces ni datos de contacto.
+pt	Mais emblemas e cores são liberados conforme o clube sobe de nível. Nomes e descrições devem ser amigáveis: sem links nem contatos.
+fr	D’autres emblèmes et couleurs se débloquent quand votre club monte de niveau. Noms et descriptions doivent rester aimables : pas de liens ni de coordonnées.
+de	Weitere Wappen und Farben werden mit steigender Clubstufe freigeschaltet. Namen und Beschreibungen müssen freundlich sein: keine Links oder Kontaktdaten.
+it	Altri stemmi e colori si sbloccano man mano che il club sale di livello. Nomi e descrizioni devono essere amichevoli: niente link o contatti.
+pl	Kolejne herby i kolory odblokowują się wraz z poziomem klubu. Nazwy i opisy muszą być przyjazne: bez linków i danych kontaktowych.
+cs	Další znaky a barvy se odemykají s úrovní klubu. Názvy a popisy musí být přátelské: žádné odkazy ani kontakty.
+#Save changes
+ru	Сохранить изменения
+uk	Зберегти зміни
+es	Guardar cambios
+pt	Salvar alterações
+fr	Enregistrer les modifications
+de	Änderungen speichern
+it	Salva modifiche
+pl	Zapisz zmiany
+cs	Uložit změny
+#Create club
+ru	Создать клуб
+uk	Створити клуб
+es	Crear club
+pt	Criar clube
+fr	Créer le club
+de	Club gründen
+it	Crea club
+pl	Załóż klub
+cs	Založit klub
+#Club names are 3 to 24 characters long.
+ru	Название клуба — от 3 до 24 символов.
+uk	Назва клубу — від 3 до 24 символів.
+es	El nombre del club debe tener de 3 a 24 caracteres.
+pt	O nome do clube deve ter de 3 a 24 caracteres.
+fr	Le nom du club doit comporter de 3 à 24 caractères.
+de	Clubnamen haben 3 bis 24 Zeichen.
+it	Il nome del club deve avere da 3 a 24 caratteri.
+pl	Nazwa klubu musi mieć od 3 do 24 znaków.
+cs	Název klubu musí mít 3 až 24 znaků.
+#Owner
+ru	Владелец
+uk	Власник
+es	Propietario
+pt	Dono
+fr	Propriétaire
+de	Besitzer
+it	Proprietario
+pl	Właściciel
+cs	Vlastník
+#Moderator
+ru	Модератор
+uk	Модератор
+es	Moderador
+pt	Moderador
+fr	Modérateur
+de	Moderator
+it	Moderatore
+pl	Moderator
+cs	Moderátor
+#Rising club
+ru	Растущий клуб
+uk	Зростаючий клуб
+es	Club en ascenso
+pt	Clube em ascensão
+fr	Club montant
+de	Aufstrebender Club
+it	Club emergente
+pl	Wschodzący klub
+cs	Stoupající klub
+#Reach club level 5
+ru	Достигните 5-го уровня клуба
+uk	Досягніть 5-го рівня клубу
+es	Alcanza el nivel 5 del club
+pt	Alcance o nível 5 do clube
+fr	Atteindre le niveau 5 du club
+de	Erreiche Clubstufe 5
+it	Raggiungi il livello 5 del club
+pl	Osiągnij 5. poziom klubu
+cs	Dosáhněte úrovně klubu 5
+#Famous club
+ru	Известный клуб
+uk	Відомий клуб
+es	Club famoso
+pt	Clube famoso
+fr	Club célèbre
+de	Berühmter Club
+it	Club famoso
+pl	Słynny klub
+cs	Slavný klub
+#Legendary club
+ru	Легендарный клуб
+uk	Легендарний клуб
+es	Club legendario
+pt	Clube lendário
+fr	Club légendaire
+de	Legendärer Club
+it	Club leggendario
+pl	Legendarny klub
+cs	Legendární klub
+#Quest crew
+ru	Команда заданий
+uk	Команда завдань
+es	Equipo de misiones
+pt	Equipe de missões
+fr	Équipe de quêtes
+de	Aufgaben-Crew
+it	Squadra delle missioni
+pl	Ekipa zadań
+cs	Úkolová parta
+#Complete 10 club quests
+ru	Выполните 10 заданий клуба
+uk	Виконайте 10 завдань клубу
+es	Completa 10 misiones del club
+pt	Conclua 10 missões do clube
+fr	Terminer 10 quêtes du club
+de	Schließe 10 Clubaufgaben ab
+it	Completa 10 missioni del club
+pl	Ukończ 10 zadań klubu
+cs	Splňte 10 úkolů klubu
+#Quest masters
+ru	Мастера заданий
+uk	Майстри завдань
+es	Maestros de misiones
+pt	Mestres das missões
+fr	Maîtres des quêtes
+de	Aufgabenmeister
+it	Maestri delle missioni
+pl	Mistrzowie zadań
+cs	Mistři úkolů
+#Quest legends
+ru	Легенды заданий
+uk	Легенди завдань
+es	Leyendas de las misiones
+pt	Lendas das missões
+fr	Légendes des quêtes
+de	Aufgabenlegenden
+it	Leggende delle missioni
+pl	Legendy zadań
+cs	Legendy úkolů
+#Hundred hands
+ru	Сотня раздач
+uk	Сотня роздач
+es	Cien manos
+pt	Cem mãos
+fr	Cent donnes
+de	Hundert Runden
+it	Cento mani
+pl	Sto rozdań
+cs	Sto rozdání
+#Members finish 100 matches
+ru	Участники сыграют 100 матчей
+uk	Учасники зіграють 100 матчів
+es	Los miembros terminan 100 partidas
+pt	Os membros concluem 100 partidas
+fr	Les membres terminent 100 parties
+de	Mitglieder beenden 100 Spiele
+it	I membri finiscono 100 partite
+pl	Członkowie kończą 100 meczów
+cs	Členové dohrají 100 her
+#Thousand tables
+ru	Тысяча столов
+uk	Тисяча столів
+es	Mil mesas
+pt	Mil mesas
+fr	Mille tables
+de	Tausend Tische
+it	Mille tavoli
+pl	Tysiąc stołów
+cs	Tisíc stolů
+#Card dynasty
+ru	Карточная династия
+uk	Карткова династія
+es	Dinastía de cartas
+pt	Dinastia das cartas
+fr	Dynastie des cartes
+de	Kartendynastie
+it	Dinastia delle carte
+pl	Karciana dynastia
+cs	Karetní dynastie
+#Puzzle club
+ru	Клуб головоломок
+uk	Клуб головоломок
+es	Club de puzles
+pt	Clube de desafios
+fr	Club de puzzles
+de	Rätselclub
+it	Club dei rompicapi
+pl	Klub łamigłówek
+cs	Klub hádanek
+#Members solve 50 daily puzzles
+ru	Участники решат 50 ежедневных задач
+uk	Учасники розв’яжуть 50 щоденних задач
+es	Los miembros resuelven 50 puzles diarios
+pt	Os membros resolvem 50 desafios diários
+fr	Les membres résolvent 50 puzzles du jour
+de	Mitglieder lösen 50 Tagesrätsel
+it	I membri risolvono 50 rompicapi giornalieri
+pl	Członkowie rozwiązują 50 łamigłówek dnia
+cs	Členové vyřeší 50 denních hádanek
+#Full roster
+ru	Полный состав
+uk	Повний склад
+es	Plantilla completa
+pt	Elenco completo
+fr	Effectif complet
+de	Volle Besetzung
+it	Rosa al completo
+pl	Pełny skład
+cs	Plná sestava
+#Have 30 members
+ru	Наберите 30 участников
+uk	Наберіть 30 учасників
+es	Ten 30 miembros
+pt	Tenha 30 membros
+fr	Avoir 30 membres
+de	Habt 30 Mitglieder
+it	Arriva a 30 membri
+pl	Zbierz 30 członków
+cs	Mějte 30 členů
+#On the podium
+ru	На пьедестале
+uk	На п’єдесталі
+es	En el podio
+pt	No pódio
+fr	Sur le podium
+de	Auf dem Podest
+it	Sul podio
+pl	Na podium
+cs	Na stupních vítězů
+#Finish a weekly competition in the top 3
+ru	Займите место в тройке лучших в недельном соревновании
+uk	Посядьте місце в трійці найкращих у тижневому змаганні
+es	Termina una competición semanal entre los 3 primeros
+pt	Termine uma competição semanal entre os 3 primeiros
+fr	Finir une compétition hebdomadaire dans le top 3
+de	Beende einen Wochenwettbewerb unter den besten 3
+it	Chiudi una sfida settimanale tra i primi 3
+pl	Zakończ rywalizację tygodnia w pierwszej trójce
+cs	Skončete v týdenní soutěži mezi 3 nejlepšími
+#Champions
+ru	Чемпионы
+uk	Чемпіони
+es	Campeones
+pt	Campeões
+fr	Champions
+de	Champions
+it	Campioni
+pl	Mistrzowie
+cs	Šampioni
+#Win a weekly competition
+ru	Выиграйте недельное соревнование
+uk	Виграйте тижневе змагання
+es	Gana una competición semanal
+pt	Vença uma competição semanal
+fr	Gagner une compétition hebdomadaire
+de	Gewinne einen Wochenwettbewerb
+it	Vinci una sfida settimanale
+pl	Wygraj rywalizację tygodnia
+cs	Vyhrajte týdenní soutěž
+#Finish {0} matches together
+ru	Сыграйте вместе матчей: {0}
+uk	Зіграйте разом матчів: {0}
+es	Terminad {0} partidas en equipo
+pt	Concluam {0} partidas juntos
+fr	Terminez {0} parties ensemble
+de	Beendet gemeinsam {0} Spiele
+it	Finite insieme {0} partite
+pl	Ukończcie razem {0} meczów
+cs	Dohrajte společně {0} her
+#Win {0} matches together
+ru	Выиграйте вместе матчей: {0}
+uk	Виграйте разом матчів: {0}
+es	Ganad {0} partidas en equipo
+pt	Vençam {0} partidas juntos
+fr	Gagnez {0} parties ensemble
+de	Gewinnt gemeinsam {0} Spiele
+it	Vincete insieme {0} partite
+pl	Wygrajcie razem {0} meczów
+cs	Vyhrajte společně {0} her
+#Solve {0} daily puzzles together
+ru	Решите вместе ежедневных задач: {0}
+uk	Розв’яжіть разом щоденних задач: {0}
+es	Resolved {0} puzles diarios en equipo
+pt	Resolvam {0} desafios diários juntos
+fr	Résolvez {0} puzzles du jour ensemble
+de	Löst gemeinsam {0} Tagesrätsel
+it	Risolvete insieme {0} rompicapi giornalieri
+pl	Rozwiążcie razem {0} łamigłówek dnia
+cs	Vyřešte společně {0} denních hádanek
+#Play {0} different games together
+ru	Сыграйте вместе в разные игры: {0}
+uk	Зіграйте разом у різні ігри: {0}
+es	Jugad {0} juegos distintos en equipo
+pt	Joguem {0} jogos diferentes juntos
+fr	Jouez à {0} jeux différents ensemble
+de	Spielt gemeinsam {0} verschiedene Spiele
+it	Giocate insieme a {0} giochi diversi
+pl	Zagrajcie razem w {0} różne gry
+cs	Zahrajte si společně {0} různé hry
+#Finish {0} Arena matches together
+ru	Сыграйте вместе матчей на Арене: {0}
+uk	Зіграйте разом матчів на Арені: {0}
+es	Terminad {0} partidas de la Arena en equipo
+pt	Concluam {0} partidas da Arena juntos
+fr	Terminez {0} parties d’Arène ensemble
+de	Beendet gemeinsam {0} Arena-Spiele
+it	Finite insieme {0} partite dell’Arena
+pl	Ukończcie razem {0} meczów na Arenie
+cs	Dohrajte společně {0} her v Aréně
+#Offensive name or words
+ru	Оскорбительное имя или слова
+uk	Образливе ім’я чи слова
+es	Nombre o palabras ofensivas
+pt	Nome ou palavras ofensivas
+fr	Nom ou propos offensants
+de	Beleidigender Name oder Worte
+it	Nome o parole offensive
+pl	Obraźliwa nazwa lub słowa
+cs	Urážlivé jméno nebo slova
+#Spam or advertising
+ru	Спам или реклама
+uk	Спам або реклама
+es	Spam o publicidad
+pt	Spam ou publicidade
+fr	Spam ou publicité
+de	Spam oder Werbung
+it	Spam o pubblicità
+pl	Spam lub reklama
+cs	Spam nebo reklama
+#Cheating
+ru	Жульничество
+uk	Шахрайство
+es	Trampas
+pt	Trapaça
+fr	Triche
+de	Betrug
+it	Imbrogli
+pl	Oszukiwanie
+cs	Podvádění
+#Bullying or harassment
+ru	Травля или домогательства
+uk	Цькування чи переслідування
+es	Acoso
+pt	Assédio ou intimidação
+fr	Harcèlement
+de	Mobbing oder Belästigung
+it	Bullismo o molestie
+pl	Nękanie
+cs	Šikana nebo obtěžování
+#Something else
+ru	Другое
+uk	Інше
+es	Otra cosa
+pt	Outra coisa
+fr	Autre chose
+de	Etwas anderes
+it	Altro
+pl	Coś innego
+cs	Něco jiného
+#Room for 12 members
+ru	Мест: 12
+uk	Місць: 12
+es	Plazas para 12 miembros
+pt	Vagas para 12 membros
+fr	Place pour 12 membres
+de	Platz für 12 Mitglieder
+it	Posti per 12 membri
+pl	Miejsce dla 12 członków
+cs	Místo pro 12 členů
+#3 new colours
+ru	3 новых цвета
+uk	3 нові кольори
+es	3 colores nuevos
+pt	3 cores novas
+fr	3 nouvelles couleurs
+de	3 neue Farben
+it	3 nuovi colori
+pl	3 nowe kolory
+cs	3 nové barvy
+#4 new emblems
+ru	4 новые эмблемы
+uk	4 нові емблеми
+es	4 emblemas nuevos
+pt	4 emblemas novos
+fr	4 nouveaux emblèmes
+de	4 neue Wappen
+it	4 nuovi stemmi
+pl	4 nowe herby
+cs	4 nové znaky
+#bronze frame
+ru	бронзовая рамка
+uk	бронзова рамка
+es	marco de bronce
+pt	moldura de bronze
+fr	cadre bronze
+de	Bronzerahmen
+it	cornice di bronzo
+pl	brązowa ramka
+cs	bronzový rámeček
+#gold frame
+ru	золотая рамка
+uk	золота рамка
+es	marco dorado
+pt	moldura dourada
+fr	cadre or
+de	Goldrahmen
+it	cornice d’oro
+pl	złota ramka
+cs	zlatý rámeček
+#Platinum frame
+ru	Платиновая рамка
+uk	Платинова рамка
+es	Marco de platino
+pt	Moldura de platina
+fr	Cadre platine
+de	Platinrahmen
+it	Cornice di platino
+pl	Platynowa ramka
+cs	Platinový rámeček
+#Animated mythic frame
+ru	Анимированная мифическая рамка
+uk	Анімована міфічна рамка
+es	Marco mítico animado
+pt	Moldura mítica animada
+fr	Cadre mythique animé
+de	Animierter mythischer Rahmen
+it	Cornice mitica animata
+pl	Animowana mityczna ramka
+cs	Animovaný mýtický rámeček
+#10 minutes
+ru	10 минут
+uk	10 хвилин
+es	10 minutos
+pt	10 minutos
+fr	10 minutes
+de	10 Minuten
+it	10 minuti
+pl	10 minut
+cs	10 minut
+#1 hour
+ru	1 час
+uk	1 година
+es	1 hora
+pt	1 hora
+fr	1 heure
+de	1 Stunde
+it	1 ora
+pl	1 godzina
+cs	1 hodina
+#1 day
+ru	1 день
+uk	1 день
+es	1 día
+pt	1 dia
+fr	1 jour
+de	1 Tag
+it	1 giorno
+pl	1 dzień
+cs	1 den
+#Closed club
+ru	Закрытый клуб
+uk	Закритий клуб
+es	Club cerrado
+pt	Clube fechado
+fr	Club fermé
+de	Geschlossener Club
+it	Club chiuso
+pl	Zamknięty klub
+cs	Zrušený klub
+#{0} members
+ru	Участников: {0}
+uk	Учасників: {0}
+es	{0} miembros
+pt	{0} membros
+fr	{0} membres
+de	{0} Mitglieder
+it	{0} membri
+pl	Członków: {0}
+cs	Členů: {0}
+#Note
+ru	Комментарий
+uk	Коментар
+es	Nota
+pt	Observação
+fr	Remarque
+de	Notiz
+it	Nota
+pl	Uwaga
+cs	Poznámka
+#Could not load reports.
+ru	Не удалось загрузить жалобы.
+uk	Не вдалося завантажити скарги.
+es	No se pudieron cargar las denuncias.
+pt	Não foi possível carregar as denúncias.
+fr	Impossible de charger les signalements.
+de	Meldungen konnten nicht geladen werden.
+it	Impossibile caricare le segnalazioni.
+pl	Nie udało się wczytać zgłoszeń.
+cs	Hlášení se nepodařilo načíst.
+#New club name (3–24 characters)
+ru	Новое название клуба (3–24 символа)
+uk	Нова назва клубу (3–24 символи)
+es	Nuevo nombre del club (3–24 caracteres)
+pt	Novo nome do clube (3–24 caracteres)
+fr	Nouveau nom du club (3 à 24 caractères)
+de	Neuer Clubname (3–24 Zeichen)
+it	Nuovo nome del club (3–24 caratteri)
+pl	Nowa nazwa klubu (3–24 znaki)
+cs	Nový název klubu (3–24 znaků)
+#Close this club for everyone? Members keep their own rewards.
+ru	Закрыть клуб для всех? Участники сохранят свои награды.
+uk	Закрити клуб для всіх? Учасники збережуть свої нагороди.
+es	¿Cerrar este club para todos? Los miembros conservan sus recompensas.
+pt	Fechar este clube para todos? Os membros mantêm as próprias recompensas.
+fr	Fermer ce club pour tout le monde ? Les membres gardent leurs récompenses.
+de	Diesen Club für alle schließen? Die Mitglieder behalten ihre Belohnungen.
+it	Chiudere questo club per tutti? I membri conservano le proprie ricompense.
+pl	Zamknąć ten klub dla wszystkich? Członkowie zachowają swoje nagrody.
+cs	Zrušit tento klub pro všechny? Členové si ponechají své odměny.
+#Remove this player from the club?
+ru	Исключить этого игрока из клуба?
+uk	Виключити цього гравця з клубу?
+es	¿Quitar a este jugador del club?
+pt	Remover este jogador do clube?
+fr	Retirer ce joueur du club ?
+de	Diesen Spieler aus dem Club entfernen?
+it	Rimuovere questo giocatore dal club?
+pl	Usunąć tego gracza z klubu?
+cs	Odebrat tohoto hráče z klubu?
+#Could not save. Try again.
+ru	Не удалось сохранить. Попробуйте ещё раз.
+uk	Не вдалося зберегти. Спробуйте ще раз.
+es	No se pudo guardar. Inténtalo de nuevo.
+pt	Não foi possível salvar. Tente novamente.
+fr	Échec de l’enregistrement. Réessayez.
+de	Speichern fehlgeschlagen. Versuch es erneut.
+it	Impossibile salvare. Riprova.
+pl	Nie udało się zapisać. Spróbuj ponownie.
+cs	Uložení se nezdařilo. Zkuste to znovu.
+#Clubs
+ru	Клубы
+uk	Клуби
+es	Clubes
+pt	Clubes
+fr	Clubs
+de	Clubs
+it	Club
+pl	Kluby
+cs	Kluby
+#Play together in a club
+ru	Играйте вместе в клубе
+uk	Грайте разом у клубі
+es	Jugad juntos en un club
+pt	Jogue junto em um clube
+fr	Jouez ensemble dans un club
+de	Spielt zusammen in einem Club
+it	Giocate insieme in un club
+pl	Grajcie razem w klubie
+cs	Hrajte společně v klubu
+#Team up with up to 30 players, finish shared quests and climb the weekly club ranking.
+ru	Объединитесь с 30 игроками, выполняйте общие задания и поднимайтесь в недельном рейтинге клубов.
+uk	Об’єднайтеся з 30 гравцями, виконуйте спільні завдання та піднімайтеся в тижневому рейтингу клубів.
+es	Únete a hasta 30 jugadores, completad misiones compartidas y subid en la clasificación semanal de clubes.
+pt	Junte-se a até 30 jogadores, concluam missões em conjunto e subam na classificação semanal de clubes.
+fr	Faites équipe avec jusqu’à 30 joueurs, terminez des quêtes partagées et grimpez au classement hebdomadaire des clubs.
+de	Tu dich mit bis zu 30 Spielern zusammen, erledigt gemeinsame Aufgaben und klettert in der wöchentlichen Club-Rangliste.
+it	Unisciti a fino a 30 giocatori, completate missioni condivise e scalate la classifica settimanale dei club.
+pl	Połącz siły z maksymalnie 30 graczami, wykonujcie wspólne zadania i pnijcie się w tygodniowym rankingu klubów.
+cs	Spojte se až s 30 hráči, plňte společné úkoly a stoupejte v týdenním žebříčku klubů.
+#Shared daily and weekly quests with coin rewards
+ru	Общие ежедневные и еженедельные задания с наградами в монетах
+uk	Спільні щоденні та щотижневі завдання з нагородами в монетах
+es	Misiones diarias y semanales compartidas con monedas de recompensa
+pt	Missões diárias e semanais em conjunto com recompensas em moedas
+fr	Quêtes quotidiennes et hebdomadaires partagées, récompensées en pièces
+de	Gemeinsame Tages- und Wochenaufgaben mit Münzbelohnungen
+it	Missioni giornaliere e settimanali condivise con monete in premio
+pl	Wspólne zadania dzienne i tygodniowe z nagrodami w monetach
+cs	Společné denní a týdenní úkoly s odměnami v mincích
+#Your own name, emblem and colours
+ru	Своё название, эмблема и цвета
+uk	Власна назва, емблема та кольори
+es	Tu propio nombre, emblema y colores
+pt	Seu próprio nome, emblema e cores
+fr	Votre nom, votre emblème et vos couleurs
+de	Eigener Name, eigenes Wappen und eigene Farben
+it	Nome, stemma e colori tutti tuoi
+pl	Własna nazwa, herb i kolory
+cs	Vlastní název, znak a barvy
+#Weekly club competition with prizes for the top 3
+ru	Недельное соревнование клубов с призами для тройки лучших
+uk	Тижневе змагання клубів із призами для трійки найкращих
+es	Competición semanal de clubes con premios para los 3 mejores
+pt	Competição semanal de clubes com prêmios para os 3 melhores
+fr	Compétition hebdomadaire des clubs avec des prix pour le top 3
+de	Wöchentlicher Clubwettbewerb mit Preisen für die besten 3
+it	Sfida settimanale tra club con premi per i primi 3
+pl	Tygodniowa rywalizacja klubów z nagrodami dla pierwszej trójki
+cs	Týdenní soutěž klubů s cenami pro 3 nejlepší
+#Club chat with leaders who keep it friendly
+ru	Чат клуба, где лидеры следят за порядком
+uk	Чат клубу, де лідери стежать за порядком
+es	Chat del club con líderes que mantienen el buen ambiente
+pt	Chat do clube com líderes que mantêm o clima amigável
+fr	Un chat de club où les responsables veillent à la bonne ambiance
+de	Clubchat, in dem die Leitung für einen freundlichen Ton sorgt
+it	Chat del club con leader che la mantengono amichevole
+pl	Czat klubu, w którym liderzy dbają o miłą atmosferę
+cs	Klubový chat, kde vedení dbá na přátelský tón
+#Sign in to join a club
+ru	Войдите, чтобы вступить в клуб
+uk	Увійдіть, щоб вступити до клубу
+es	Inicia sesión para unirte a un club
+pt	Entre para participar de um clube
+fr	Connectez-vous pour rejoindre un club
+de	Melde dich an, um einem Club beizutreten
+it	Accedi per unirti a un club
+pl	Zaloguj się, aby dołączyć do klubu
+cs	Přihlaste se a vstupte do klubu
+#Chat
+es	Chat
+pt	Chat
+fr	Chat
+de	Chat
+it	Chat
+cs	Chat
+#Club chat
+ru	Чат клуба
+uk	Чат клубу
+es	Chat del club
+pt	Chat do clube
+fr	Chat du club
+de	Clubchat
+it	Chat del club
+pl	Czat klubu
+cs	Chat klubu
+#Be kind. Links, emails and phone numbers can’t be sent. Messages are kept for 2 days.
+ru	Будьте вежливы. Ссылки, адреса почты и номера телефонов отправить нельзя. Сообщения хранятся 2 дня.
+uk	Будьте ввічливі. Посилання, адреси пошти й номери телефонів надіслати не можна. Повідомлення зберігаються 2 дні.
+es	Sé amable. No se pueden enviar enlaces, correos ni teléfonos. Los mensajes se guardan 2 días.
+pt	Seja gentil. Não é possível enviar links, e-mails nem telefones. As mensagens ficam guardadas por 2 dias.
+fr	Restez aimable. Les liens, e-mails et numéros de téléphone ne peuvent pas être envoyés. Les messages sont conservés 2 jours.
+de	Sei freundlich. Links, E-Mail-Adressen und Telefonnummern können nicht gesendet werden. Nachrichten werden 2 Tage aufbewahrt.
+it	Sii gentile. Non si possono inviare link, email o numeri di telefono. I messaggi restano per 2 giorni.
+pl	Bądź miły. Nie można wysyłać linków, e-maili ani numerów telefonu. Wiadomości są przechowywane 2 dni.
+cs	Buďte milí. Odkazy, e-maily a telefonní čísla nelze posílat. Zprávy se uchovávají 2 dny.
+#Club sections
+ru	Разделы клуба
+uk	Розділи клубу
+es	Secciones del club
+pt	Seções do clube
+fr	Sections du club
+de	Clubbereiche
+it	Sezioni del club
+pl	Sekcje klubu
+cs	Sekce klubu
+#Write to your club…
+ru	Напишите клубу…
+uk	Напишіть клубу…
+es	Escribe a tu club…
+pt	Escreva para o seu clube…
+fr	Écrivez à votre club…
+de	Schreib deinem Club…
+it	Scrivi al tuo club…
+pl	Napisz do klubu…
+cs	Napište klubu…
+#Level {0}
+de	Stufe {0}
+#Clubs need the Card Universe account server.
+ru	Для клубов нужен сервер аккаунтов Card Universe.
+uk	Для клубів потрібен сервер акаунтів Card Universe.
+es	Los clubes necesitan el servidor de cuentas de Card Universe.
+pt	Os clubes precisam do servidor de contas do Card Universe.
+fr	Les clubs nécessitent le serveur de comptes Card Universe.
+de	Clubs brauchen den Kontoserver von Card Universe.
+it	I club richiedono il server account di Card Universe.
+pl	Kluby wymagają serwera kont Card Universe.
+cs	Kluby potřebují server účtů Card Universe.
+#Sign in with a verified account to create or join a club.
+ru	Войдите в подтверждённый аккаунт, чтобы создать клуб или вступить в него.
+uk	Увійдіть у підтверджений акаунт, щоб створити клуб або вступити до нього.
+es	Inicia sesión con una cuenta verificada para crear un club o unirte a uno.
+pt	Entre com uma conta verificada para criar ou entrar em um clube.
+fr	Connectez-vous avec un compte vérifié pour créer ou rejoindre un club.
+de	Melde dich mit einem bestätigten Konto an, um einen Club zu gründen oder beizutreten.
+it	Accedi con un account verificato per creare un club o unirti a uno.
+pl	Zaloguj się na zweryfikowane konto, aby założyć klub lub do niego dołączyć.
+cs	Přihlaste se ověřeným účtem a založte klub nebo do něj vstupte.
+#Verify your email to use clubs. Open the link we sent you, then come back.
+ru	Подтвердите почту, чтобы пользоваться клубами. Откройте ссылку из письма и вернитесь сюда.
+uk	Підтвердьте пошту, щоб користуватися клубами. Відкрийте посилання з листа й поверніться сюди.
+es	Verifica tu correo para usar los clubes. Abre el enlace que te enviamos y vuelve.
+pt	Confirme seu e-mail para usar os clubes. Abra o link que enviamos e volte.
+fr	Vérifiez votre e-mail pour utiliser les clubs. Ouvrez le lien envoyé, puis revenez.
+de	Bestätige deine E-Mail, um Clubs zu nutzen. Öffne den Link, den wir dir geschickt haben, und komm dann zurück.
+it	Verifica la tua email per usare i club. Apri il link che ti abbiamo inviato, poi torna qui.
+pl	Potwierdź e-mail, aby korzystać z klubów. Otwórz wysłany link i wróć tutaj.
+cs	Pro kluby ověřte svůj e-mail. Otevřete odkaz, který jsme vám poslali, a vraťte se.
+#Close the club? You are its only member.
+ru	Закрыть клуб? Вы его единственный участник.
+uk	Закрити клуб? Ви його єдиний учасник.
+es	¿Cerrar el club? Eres su único miembro.
+pt	Fechar o clube? Você é o único membro.
+fr	Fermer le club ? Vous en êtes le seul membre.
+de	Club schließen? Du bist das einzige Mitglied.
+it	Chiudere il club? Sei l’unico membro.
+pl	Zamknąć klub? Jesteś jego jedynym członkiem.
+cs	Zrušit klub? Jste jeho jediný člen.
+#Leave this club? Your quest rewards that are ready stay claimable only while you are a member.
+ru	Покинуть клуб? Готовые награды за задания можно забрать, только пока вы в клубе.
+uk	Покинути клуб? Готові нагороди за завдання можна забрати, лише поки ви в клубі.
+es	¿Salir de este club? Las recompensas de misiones listas solo se pueden cobrar mientras seas miembro.
+pt	Sair deste clube? As recompensas de missões prontas só podem ser resgatadas enquanto você for membro.
+fr	Quitter ce club ? Les récompenses de quêtes prêtes ne peuvent être récupérées que tant que vous êtes membre.
+de	Club verlassen? Bereite Aufgabenbelohnungen kannst du nur als Mitglied abholen.
+it	Lasciare il club? Le ricompense delle missioni pronte si possono riscattare solo finché sei membro.
+pl	Opuścić klub? Gotowe nagrody za zadania można odebrać tylko jako członek.
+cs	Opustit klub? Připravené odměny za úkoly si můžete vyzvednout jen jako člen.
+#You left the club.
+ru	Вы покинули клуб.
+uk	Ви покинули клуб.
+es	Has salido del club.
+pt	Você saiu do clube.
+fr	Vous avez quitté le club.
+de	Du hast den Club verlassen.
+it	Hai lasciato il club.
+pl	Opuściłeś klub.
+cs	Opustili jste klub.
+#The club was closed.
+ru	Клуб закрыт.
+uk	Клуб закрито.
+es	El club se ha cerrado.
+pt	O clube foi fechado.
+fr	Le club a été fermé.
+de	Der Club wurde geschlossen.
+it	Il club è stato chiuso.
+pl	Klub został zamknięty.
+cs	Klub byl zrušen.
+#Delete message
+ru	Удалить сообщение
+uk	Видалити повідомлення
+es	Borrar mensaje
+pt	Apagar mensagem
+fr	Supprimer le message
+de	Nachricht löschen
+it	Elimina messaggio
+pl	Usuń wiadomość
+cs	Smazat zprávu
+#Message deleted.
+ru	Сообщение удалено.
+uk	Повідомлення видалено.
+es	Mensaje borrado.
+pt	Mensagem apagada.
+fr	Message supprimé.
+de	Nachricht gelöscht.
+it	Messaggio eliminato.
+pl	Wiadomość usunięta.
+cs	Zpráva smazána.
+#Report message
+ru	Пожаловаться на сообщение
+uk	Поскаржитися на повідомлення
+es	Denunciar mensaje
+pt	Denunciar mensagem
+fr	Signaler le message
+de	Nachricht melden
+it	Segnala messaggio
+pl	Zgłoś wiadomość
+cs	Nahlásit zprávu
+#Block player
+ru	Заблокировать игрока
+uk	Заблокувати гравця
+es	Bloquear jugador
+pt	Bloquear jogador
+fr	Bloquer le joueur
+de	Spieler blockieren
+it	Blocca giocatore
+pl	Zablokuj gracza
+cs	Zablokovat hráče
+#Member muted.
+ru	Участнику запрещено писать.
+uk	Учасникові заборонено писати.
+es	Miembro silenciado.
+pt	Membro silenciado.
+fr	Membre rendu muet.
+de	Mitglied stummgeschaltet.
+it	Membro silenziato.
+pl	Członek wyciszony.
+cs	Člen ztlumen.
+#Member can chat again.
+ru	Участник снова может писать.
+uk	Учасник знову може писати.
+es	El miembro puede volver a escribir.
+pt	O membro pode conversar de novo.
+fr	Le membre peut de nouveau écrire.
+de	Das Mitglied kann wieder schreiben.
+it	Il membro può di nuovo scrivere.
+pl	Członek znów może pisać.
+cs	Člen může znovu psát.
+#You already reported this. Thank you.
+ru	Вы уже пожаловались на это. Спасибо.
+uk	Ви вже поскаржилися на це. Дякуємо.
+es	Ya lo denunciaste. Gracias.
+pt	Você já denunciou isso. Obrigado.
+fr	Vous l’avez déjà signalé. Merci.
+de	Du hast das bereits gemeldet. Danke.
+it	L’hai già segnalato. Grazie.
+pl	To zostało już przez ciebie zgłoszone. Dziękujemy.
+cs	Už jste to nahlásili. Děkujeme.
+#Thank you. Our moderators will take a look.
+ru	Спасибо. Наши модераторы всё проверят.
+uk	Дякуємо. Наші модератори все перевірять.
+es	Gracias. Nuestros moderadores lo revisarán.
+pt	Obrigado. Nossos moderadores vão analisar.
+fr	Merci. Nos modérateurs vont examiner cela.
+de	Danke. Unsere Moderatoren sehen sich das an.
+it	Grazie. I nostri moderatori daranno un’occhiata.
+pl	Dziękujemy. Nasi moderatorzy to sprawdzą.
+cs	Děkujeme. Naši moderátoři se na to podívají.
+#Welcome to the club!
+ru	Добро пожаловать в клуб!
+uk	Ласкаво просимо до клубу!
+es	¡Bienvenido al club!
+pt	Boas-vindas ao clube!
+fr	Bienvenue au club !
+de	Willkommen im Club!
+it	Benvenuto nel club!
+pl	Witaj w klubie!
+cs	Vítejte v klubu!
+#This player already joined another club.
+ru	Этот игрок уже вступил в другой клуб.
+uk	Цей гравець уже вступив до іншого клубу.
+es	Este jugador ya se unió a otro club.
+pt	Este jogador já entrou em outro clube.
+fr	Ce joueur a déjà rejoint un autre club.
+de	Dieser Spieler ist schon einem anderen Club beigetreten.
+it	Questo giocatore è già entrato in un altro club.
+pl	Ten gracz dołączył już do innego klubu.
+cs	Tento hráč už vstoupil do jiného klubu.
+#Request declined.
+ru	Заявка отклонена.
+uk	Заявку відхилено.
+es	Solicitud rechazada.
+pt	Pedido recusado.
+fr	Demande refusée.
+de	Anfrage abgelehnt.
+it	Richiesta rifiutata.
+pl	Prośba odrzucona.
+cs	Žádost zamítnuta.
+#Invitation cancelled.
+ru	Приглашение отменено.
+uk	Запрошення скасовано.
+es	Invitación cancelada.
+pt	Convite cancelado.
+fr	Invitation annulée.
+de	Einladung zurückgezogen.
+it	Invito annullato.
+pl	Zaproszenie anulowane.
+cs	Pozvánka zrušena.
+#Player unbanned.
+ru	Игрок разблокирован.
+uk	Гравця розблоковано.
+es	Jugador readmitido.
+pt	Jogador desbanido.
+fr	Bannissement levé.
+de	Sperre aufgehoben.
+it	Ban revocato.
+pl	Ban zdjęty.
+cs	Vyloučení zrušeno.
+#No Arena friends yet. Add friends in Arena › Friends.
+ru	Друзей на Арене пока нет. Добавьте их в разделе Арена › Друзья.
+uk	Друзів на Арені поки немає. Додайте їх у розділі Арена › Друзі.
+es	Aún no tienes amigos en la Arena. Añádelos en Arena › Amigos.
+pt	Ainda não há amigos na Arena. Adicione em Arena › Amigos.
+fr	Pas encore d’amis dans l’Arène. Ajoutez-en dans Arène › Amis.
+de	Noch keine Arena-Freunde. Füge welche unter Arena › Freunde hinzu.
+it	Ancora nessun amico nell’Arena. Aggiungili in Arena › Amici.
+pl	Brak znajomych na Arenie. Dodaj ich w Arena › Znajomi.
+cs	Zatím nemáte přátele v Aréně. Přidejte je v Aréna › Přátelé.
+#No players found.
+ru	Игроки не найдены.
+uk	Гравців не знайдено.
+es	No se encontraron jugadores.
+pt	Nenhum jogador encontrado.
+fr	Aucun joueur trouvé.
+de	Keine Spieler gefunden.
+it	Nessun giocatore trovato.
+pl	Nie znaleziono graczy.
+cs	Žádní hráči nenalezeni.
+#Invitation sent.
+ru	Приглашение отправлено.
+uk	Запрошення надіслано.
+es	Invitación enviada.
+pt	Convite enviado.
+fr	Invitation envoyée.
+de	Einladung gesendet.
+it	Invito inviato.
+pl	Zaproszenie wysłane.
+cs	Pozvánka odeslána.
+#Make moderator
+ru	Сделать модератором
+uk	Зробити модератором
+es	Hacer moderador
+pt	Tornar moderador
+fr	Nommer modérateur
+de	Zum Moderator machen
+it	Rendi moderatore
+pl	Ustaw jako moderatora
+cs	Udělat moderátorem
+#Role changed.
+ru	Роль изменена.
+uk	Роль змінено.
+es	Rol cambiado.
+pt	Função alterada.
+fr	Rôle modifié.
+de	Rolle geändert.
+it	Ruolo cambiato.
+pl	Rola zmieniona.
+cs	Role změněna.
+#Make member
+ru	Сделать участником
+uk	Зробити учасником
+es	Hacer miembro
+pt	Tornar membro
+fr	Rétrograder en membre
+de	Zum Mitglied machen
+it	Rendi membro
+pl	Ustaw jako członka
+cs	Udělat členem
+#Make owner
+ru	Сделать владельцем
+uk	Зробити власником
+es	Hacer propietario
+pt	Tornar dono
+fr	Nommer propriétaire
+de	Zum Besitzer machen
+it	Rendi proprietario
+pl	Ustaw jako właściciela
+cs	Udělat vlastníkem
+#The club has a new owner.
+ru	У клуба новый владелец.
+uk	У клубу новий власник.
+es	El club tiene un nuevo propietario.
+pt	O clube tem um novo dono.
+fr	Le club a un nouveau propriétaire.
+de	Der Club hat einen neuen Besitzer.
+it	Il club ha un nuovo proprietario.
+pl	Klub ma nowego właściciela.
+cs	Klub má nového vlastníka.
+#Remove from club
+ru	Исключить из клуба
+uk	Виключити з клубу
+es	Quitar del club
+pt	Remover do clube
+fr	Retirer du club
+de	Aus dem Club entfernen
+it	Rimuovi dal club
+pl	Usuń z klubu
+cs	Odebrat z klubu
+#Member removed.
+ru	Участник исключён.
+uk	Учасника виключено.
+es	Miembro eliminado.
+pt	Membro removido.
+fr	Membre retiré.
+de	Mitglied entfernt.
+it	Membro rimosso.
+pl	Członek usunięty.
+cs	Člen odebrán.
+#Report player
+ru	Пожаловаться на игрока
+uk	Поскаржитися на гравця
+es	Denunciar jugador
+pt	Denunciar jogador
+fr	Signaler le joueur
+de	Spieler melden
+it	Segnala giocatore
+pl	Zgłoś gracza
+cs	Nahlásit hráče
+#No club has earned XP this week yet. Be the first!
+ru	На этой неделе ещё ни один клуб не заработал XP. Будьте первыми!
+uk	Цього тижня ще жоден клуб не заробив XP. Будьте першими!
+es	Ningún club ha ganado XP esta semana. ¡Sé el primero!
+pt	Nenhum clube ganhou XP nesta semana. Seja o primeiro!
+fr	Aucun club n’a encore gagné d’XP cette semaine. Soyez les premiers !
+de	Diese Woche hat noch kein Club XP verdient. Sei der Erste!
+it	Nessun club ha ancora guadagnato XP questa settimana. Sii il primo!
+pl	W tym tygodniu żaden klub nie zdobył jeszcze XP. Bądź pierwszy!
+cs	Tento týden zatím žádný klub nezískal XP. Buďte první!
+#No clubs yet.
+ru	Клубов пока нет.
+uk	Клубів поки немає.
+es	Aún no hay clubes.
+pt	Ainda não há clubes.
+fr	Pas encore de clubs.
+de	Noch keine Clubs.
+it	Ancora nessun club.
+pl	Brak klubów.
+cs	Zatím žádné kluby.
+#Welcome to your new club!
+ru	Добро пожаловать в ваш новый клуб!
+uk	Ласкаво просимо до вашого нового клубу!
+es	¡Bienvenido a tu nuevo club!
+pt	Boas-vindas ao seu novo clube!
+fr	Bienvenue dans votre nouveau club !
+de	Willkommen in deinem neuen Club!
+it	Benvenuto nel tuo nuovo club!
+pl	Witaj w nowym klubie!
+cs	Vítejte ve svém novém klubu!
+#This club no longer exists.
+ru	Этого клуба больше нет.
+uk	Цього клубу більше немає.
+es	Este club ya no existe.
+pt	Este clube não existe mais.
+fr	Ce club n’existe plus.
+de	Diesen Club gibt es nicht mehr.
+it	Questo club non esiste più.
+pl	Ten klub już nie istnieje.
+cs	Tento klub už neexistuje.
+#Invitation declined.
+ru	Приглашение отклонено.
+uk	Запрошення відхилено.
+es	Invitación rechazada.
+pt	Convite recusado.
+fr	Invitation refusée.
+de	Einladung abgelehnt.
+it	Invito rifiutato.
+pl	Zaproszenie odrzucone.
+cs	Pozvánka odmítnuta.
+#Request cancelled.
+ru	Заявка отозвана.
+uk	Заявку відкликано.
+es	Solicitud cancelada.
+pt	Pedido cancelado.
+fr	Demande annulée.
+de	Anfrage zurückgezogen.
+it	Richiesta annullata.
+pl	Prośba anulowana.
+cs	Žádost zrušena.
+#Done.
+ru	Готово.
+uk	Готово.
+es	Hecho.
+pt	Pronto.
+fr	C’est fait.
+de	Erledigt.
+it	Fatto.
+pl	Gotowe.
+cs	Hotovo.
+#Saved.
+ru	Сохранено.
+uk	Збережено.
+es	Guardado.
+pt	Salvo.
+fr	Enregistré.
+de	Gespeichert.
+it	Salvato.
+pl	Zapisano.
+cs	Uloženo.
+#Your club is ready! Invite your friends.
+ru	Ваш клуб готов! Пригласите друзей.
+uk	Ваш клуб готовий! Запросіть друзів.
+es	¡Tu club está listo! Invita a tus amigos.
+pt	Seu clube está pronto! Convide seus amigos.
+fr	Votre club est prêt ! Invitez vos amis.
+de	Dein Club ist bereit! Lade deine Freunde ein.
+it	Il tuo club è pronto! Invita i tuoi amici.
+pl	Twój klub jest gotowy! Zaproś znajomych.
+cs	Váš klub je připraven! Pozvěte přátele.
+#Club
+ru	Клуб
+uk	Клуб
+es	Club
+pt	Clube
+fr	Club
+de	Club
+it	Club
+pl	Klub
+cs	Klub
+#Dismissed
+ru	Отклонено
+uk	Відхилено
+es	Descartada
+pt	Descartada
+fr	Classé sans suite
+de	Verworfen
+it	Archiviata
+pl	Odrzucone
+cs	Zamítnuto
+#Description cleared
+ru	Описание удалено
+uk	Опис видалено
+es	Descripción borrada
+pt	Descrição apagada
+fr	Description effacée
+de	Beschreibung gelöscht
+it	Descrizione cancellata
+pl	Opis usunięty
+cs	Popis smazán
+#Renamed
+ru	Переименован
+uk	Перейменовано
+es	Renombrado
+pt	Renomeado
+fr	Renommé
+de	Umbenannt
+it	Rinominato
+pl	Zmieniono nazwę
+cs	Přejmenováno
+#Message removed
+ru	Сообщение удалено
+uk	Повідомлення видалено
+es	Mensaje eliminado
+pt	Mensagem removida
+fr	Message supprimé
+de	Nachricht entfernt
+it	Messaggio rimosso
+pl	Wiadomość usunięta
+cs	Zpráva odstraněna
+#Club closed
+ru	Клуб закрыт
+uk	Клуб закрито
+es	Club cerrado
+pt	Clube fechado
+fr	Club fermé
+de	Club geschlossen
+it	Club chiuso
+pl	Klub zamknięty
+cs	Klub zrušen
+#No open reports.
+ru	Открытых жалоб нет.
+uk	Відкритих скарг немає.
+es	No hay denuncias abiertas.
+pt	Não há denúncias abertas.
+fr	Aucun signalement ouvert.
+de	Keine offenen Meldungen.
+it	Nessuna segnalazione aperta.
+pl	Brak otwartych zgłoszeń.
+cs	Žádná otevřená hlášení.
+#No closed reports yet.
+ru	Закрытых жалоб пока нет.
+uk	Закритих скарг поки немає.
+es	Aún no hay denuncias cerradas.
+pt	Ainda não há denúncias encerradas.
+fr	Pas encore de signalements clos.
+de	Noch keine geschlossenen Meldungen.
+it	Ancora nessuna segnalazione chiusa.
+pl	Brak zamkniętych zgłoszeń.
+cs	Zatím žádná uzavřená hlášení.
+#Closed
+ru	Закрытые
+uk	Закриті
+es	Cerradas
+pt	Encerradas
+fr	Clos
+de	Geschlossen
+it	Chiuse
+pl	Zamknięte
+cs	Uzavřená
+#Reload
+ru	Обновить
+uk	Оновити
+es	Recargar
+pt	Recarregar
+fr	Recharger
+de	Neu laden
+it	Ricarica
+pl	Odśwież
+cs	Znovu načíst
+#Remove message
+ru	Удалить сообщение
+uk	Видалити повідомлення
+es	Eliminar mensaje
+pt	Remover mensagem
+fr	Supprimer le message
+de	Nachricht entfernen
+it	Rimuovi messaggio
+pl	Usuń wiadomość
+cs	Odstranit zprávu
+#Remove member
+ru	Исключить участника
+uk	Виключити учасника
+es	Quitar miembro
+pt	Remover membro
+fr	Retirer le membre
+de	Mitglied entfernen
+it	Rimuovi membro
+pl	Usuń członka
+cs	Odebrat člena
+#Clear description
+ru	Удалить описание
+uk	Видалити опис
+es	Borrar descripción
+pt	Apagar descrição
+fr	Effacer la description
+de	Beschreibung löschen
+it	Cancella descrizione
+pl	Usuń opis
+cs	Smazat popis
+#Rename club
+ru	Переименовать клуб
+uk	Перейменувати клуб
+es	Renombrar club
+pt	Renomear clube
+fr	Renommer le club
+de	Club umbenennen
+it	Rinomina club
+pl	Zmień nazwę klubu
+cs	Přejmenovat klub
+#Club reports
+ru	Жалобы на клубы
+uk	Скарги на клуби
+es	Denuncias de clubes
+pt	Denúncias de clubes
+fr	Signalements de clubs
+de	Club-Meldungen
+it	Segnalazioni dei club
+pl	Zgłoszenia klubów
+cs	Hlášení klubů
+#Reports from players about clubs, members and club chat messages. Closing a report also closes other open reports about the same thing.
+ru	Жалобы игроков на клубы, участников и сообщения в чатах клубов. Закрытие жалобы закрывает и другие открытые жалобы на то же самое.
+uk	Скарги гравців на клуби, учасників і повідомлення в чатах клубів. Закриття скарги закриває й інші відкриті скарги на те саме.
+es	Denuncias de jugadores sobre clubes, miembros y mensajes del chat del club. Al cerrar una denuncia también se cierran las demás abiertas sobre lo mismo.
+pt	Denúncias de jogadores sobre clubes, membros e mensagens do chat do clube. Encerrar uma denúncia também encerra as outras abertas sobre o mesmo assunto.
+fr	Signalements des joueurs sur les clubs, les membres et les messages du chat. Clore un signalement clôt aussi les autres signalements ouverts sur le même sujet.
+de	Meldungen von Spielern zu Clubs, Mitgliedern und Clubchat-Nachrichten. Wird eine Meldung geschlossen, schließen sich auch andere offene Meldungen zur selben Sache.
+it	Segnalazioni dei giocatori su club, membri e messaggi della chat del club. Chiudere una segnalazione chiude anche le altre aperte sulla stessa cosa.
+pl	Zgłoszenia graczy dotyczące klubów, członków i wiadomości na czacie klubu. Zamknięcie zgłoszenia zamyka też inne otwarte zgłoszenia w tej samej sprawie.
+cs	Hlášení hráčů o klubech, členech a zprávách v klubovém chatu. Uzavření hlášení uzavře i další otevřená hlášení o téže věci.
+#Club level 1
+ru	Уровень клуба 1
+uk	Рівень клубу 1
+es	Nivel de club 1
+pt	Nível do clube 1
+fr	Club niveau 1
+de	Clubstufe 1
+it	Livello club 1
+pl	Poziom klubu 1
+cs	Úroveň klubu 1
+#Club quest
+ru	Задание клуба
+uk	Завдання клубу
+es	Misión del club
+pt	Missão do clube
+fr	Quête de club
+de	Clubaufgabe
+it	Missione del club
+pl	Zadanie klubu
+cs	Úkol klubu
+#Club podium #1
+ru	Пьедестал клубов #1
+uk	П’єдестал клубів #1
+es	Podio de clubes n.º 1
+pt	Pódio de clubes nº 1
+fr	Podium des clubs n° 1
+de	Club-Podest Nr. 1
+it	Podio dei club n. 1
+pl	Podium klubów nr 1
+cs	Stupně vítězů klubů č. 1
+#a new item
+ru	новый предмет
+uk	новий предмет
+es	un objeto nuevo
+pt	um item novo
+fr	un nouvel objet
+de	ein neuer Gegenstand
+it	un nuovo oggetto
+pl	nowy przedmiot
+cs	nový předmět
+#{0} new items
+ru	новых предметов: {0}
+uk	нових предметів: {0}
+es	{0} objetos nuevos
+pt	{0} itens novos
+fr	{0} nouveaux objets
+de	{0} neue Gegenstände
+it	{0} nuovi oggetti
+pl	nowe przedmioty: {0}
+cs	nové předměty: {0}
+#This emblem unlocks at club level 5.
+ru	Эта эмблема откроется на 5-м уровне клуба.
+uk	Ця емблема відкриється на 5-му рівні клубу.
+es	Este emblema se desbloquea en el nivel 5 del club.
+pt	Este emblema é liberado no nível 5 do clube.
+fr	Cet emblème se débloque au niveau 5 du club.
+de	Dieses Wappen wird ab Clubstufe 5 freigeschaltet.
+it	Questo stemma si sblocca al livello 5 del club.
+pl	Ten herb odblokuje się na 5. poziomie klubu.
+cs	Tento znak se odemkne na úrovni klubu 5.
+#This colour unlocks at club level 3.
+ru	Этот цвет откроется на 3-м уровне клуба.
+uk	Цей колір відкриється на 3-му рівні клубу.
+es	Este color se desbloquea en el nivel 3 del club.
+pt	Esta cor é liberada no nível 3 do clube.
+fr	Cette couleur se débloque au niveau 3 du club.
+de	Diese Farbe wird ab Clubstufe 3 freigeschaltet.
+it	Questo colore si sblocca al livello 3 del club.
+pl	Ten kolor odblokuje się na 3. poziomie klubu.
+cs	Tato barva se odemkne na úrovni klubu 3.
+#Choose a different club name.
+ru	Выберите другое название клуба.
+uk	Оберіть іншу назву клубу.
+es	Elige otro nombre para el club.
+pt	Escolha outro nome para o clube.
+fr	Choisissez un autre nom de club.
+de	Wähle einen anderen Clubnamen.
+it	Scegli un altro nome per il club.
+pl	Wybierz inną nazwę klubu.
+cs	Zvolte jiný název klubu.
+#Descriptions can be up to 160 characters.
+ru	Описание — не больше 160 символов.
+uk	Опис — не більше 160 символів.
+es	La descripción puede tener hasta 160 caracteres.
+pt	A descrição pode ter até 160 caracteres.
+fr	La description peut compter jusqu’à 160 caractères.
+de	Beschreibungen dürfen bis zu 160 Zeichen lang sein.
+it	La descrizione può avere fino a 160 caratteri.
+pl	Opis może mieć do 160 znaków.
+cs	Popis může mít nejvýše 160 znaků.
+#Please wait a moment.
+ru	Подождите немного.
+uk	Зачекайте трохи.
+es	Espera un momento.
+pt	Aguarde um momento.
+fr	Patientez un instant.
+de	Bitte warte einen Moment.
+it	Attendi un momento.
+pl	Poczekaj chwilę.
+cs	Chvíli počkejte.
+#Choose an emblem.
+ru	Выберите эмблему.
+uk	Оберіть емблему.
+es	Elige un emblema.
+pt	Escolha um emblema.
+fr	Choisissez un emblème.
+de	Wähle ein Wappen.
+it	Scegli uno stemma.
+pl	Wybierz herb.
+cs	Vyberte znak.
+#Choose two colours.
+ru	Выберите два цвета.
+uk	Оберіть два кольори.
+es	Elige dos colores.
+pt	Escolha duas cores.
+fr	Choisissez deux couleurs.
+de	Wähle zwei Farben.
+it	Scegli due colori.
+pl	Wybierz dwa kolory.
+cs	Vyberte dvě barvy.
+#You are not in a club.
+ru	Вы не состоите в клубе.
+uk	Ви не перебуваєте в клубі.
+es	No estás en ningún club.
+pt	Você não está em um clube.
+fr	Vous n’êtes dans aucun club.
+de	Du bist in keinem Club.
+it	Non sei in un club.
+pl	Nie należysz do klubu.
+cs	Nejste v žádném klubu.
+#Too many results at once.
+ru	Слишком много событий сразу.
+uk	Забагато подій одразу.
+es	Demasiados resultados a la vez.
+pt	Resultados demais de uma vez.
+fr	Trop de résultats à la fois.
+de	Zu viele Ergebnisse auf einmal.
+it	Troppi risultati in una volta.
+pl	Za dużo wyników naraz.
+cs	Příliš mnoho výsledků najednou.
+#Leave your club before you create a new one.
+ru	Покиньте свой клуб, прежде чем создавать новый.
+uk	Покиньте свій клуб, перш ніж створювати новий.
+es	Sal de tu club antes de crear uno nuevo.
+pt	Saia do seu clube antes de criar um novo.
+fr	Quittez votre club avant d’en créer un nouveau.
+de	Verlass deinen Club, bevor du einen neuen gründest.
+it	Lascia il tuo club prima di crearne uno nuovo.
+pl	Opuść swój klub, zanim założysz nowy.
+cs	Než založíte nový klub, opusťte svůj.
+#You created a club a moment ago. Try again in a few minutes.
+ru	Вы только что создали клуб. Попробуйте через несколько минут.
+uk	Ви щойно створили клуб. Спробуйте за кілька хвилин.
+es	Acabas de crear un club. Inténtalo de nuevo en unos minutos.
+pt	Você acabou de criar um clube. Tente de novo em alguns minutos.
+fr	Vous venez de créer un club. Réessayez dans quelques minutes.
+de	Du hast gerade erst einen Club gegründet. Versuch es in ein paar Minuten erneut.
+it	Hai appena creato un club. Riprova tra qualche minuto.
+pl	Przed chwilą założyłeś klub. Spróbuj za kilka minut.
+cs	Klub jste založili před chvílí. Zkuste to za pár minut.
+#A club with this name already exists.
+ru	Клуб с таким названием уже есть.
+uk	Клуб із такою назвою вже існує.
+es	Ya existe un club con este nombre.
+pt	Já existe um clube com este nome.
+fr	Un club porte déjà ce nom.
+de	Es gibt schon einen Club mit diesem Namen.
+it	Esiste già un club con questo nome.
+pl	Klub o tej nazwie już istnieje.
+cs	Klub s tímto názvem už existuje.
+#Leave your club before you join another one.
+ru	Покиньте свой клуб, прежде чем вступать в другой.
+uk	Покиньте свій клуб, перш ніж вступати до іншого.
+es	Sal de tu club antes de unirte a otro.
+pt	Saia do seu clube antes de entrar em outro.
+fr	Quittez votre club avant d’en rejoindre un autre.
+de	Verlass deinen Club, bevor du einem anderen beitrittst.
+it	Lascia il tuo club prima di unirti a un altro.
+pl	Opuść swój klub, zanim dołączysz do innego.
+cs	Než vstoupíte do jiného klubu, opusťte svůj.
+#You already asked to join. The club’s leaders will answer soon.
+ru	Вы уже подали заявку. Лидеры клуба скоро ответят.
+uk	Ви вже подали заявку. Лідери клубу скоро дадуть відповідь.
+es	Ya pediste unirte. Los líderes del club responderán pronto.
+pt	Você já pediu para entrar. Os líderes do clube vão responder em breve.
+fr	Vous avez déjà demandé à rejoindre. Les responsables du club répondront bientôt.
+de	Du hast schon eine Anfrage gestellt. Die Clubleitung antwortet bald.
+it	Hai già chiesto di unirti. I leader del club risponderanno presto.
+pl	Już poprosiłeś o dołączenie. Liderzy klubu wkrótce odpowiedzą.
+cs	O vstup už jste požádali. Vedení klubu brzy odpoví.
+#You can ask to join up to 5 clubs at a time.
+ru	Можно подать заявки сразу не больше чем в 5 клубов.
+uk	Можна подати заявки одночасно не більше ніж до 5 клубів.
+es	Puedes pedir unirte a 5 clubes como máximo a la vez.
+pt	Você pode pedir para entrar em até 5 clubes ao mesmo tempo.
+fr	Vous pouvez demander à rejoindre jusqu’à 5 clubs à la fois.
+de	Du kannst bei bis zu 5 Clubs gleichzeitig anfragen.
+it	Puoi chiedere di unirti a 5 club al massimo alla volta.
+pl	Możesz jednocześnie prosić o dołączenie do maksymalnie 5 klubów.
+cs	Požádat o vstup můžete najednou nejvýše do 5 klubů.
+#This club has too many requests right now. Try again later.
+ru	У клуба сейчас слишком много заявок. Попробуйте позже.
+uk	У клубу зараз забагато заявок. Спробуйте пізніше.
+es	Este club tiene demasiadas solicitudes ahora. Inténtalo más tarde.
+pt	Este clube tem pedidos demais agora. Tente mais tarde.
+fr	Ce club a trop de demandes pour le moment. Réessayez plus tard.
+de	Dieser Club hat gerade zu viele Anfragen. Versuch es später erneut.
+it	Questo club ha troppe richieste al momento. Riprova più tardi.
+pl	Ten klub ma teraz za dużo próśb. Spróbuj później.
+cs	Tento klub má teď příliš mnoho žádostí. Zkuste to později.
+#This invitation has expired.
+ru	Срок приглашения истёк.
+uk	Термін дії запрошення минув.
+es	Esta invitación ha caducado.
+pt	Este convite expirou.
+fr	Cette invitation a expiré.
+de	Diese Einladung ist abgelaufen.
+it	Questo invito è scaduto.
+pl	To zaproszenie wygasło.
+cs	Platnost pozvánky vypršela.
+#This competition has no prize to claim now.
+ru	Сейчас за это соревнование нечего забирать.
+uk	Зараз за це змагання нічого забирати.
+es	Esta competición no tiene premio que cobrar ahora.
+pt	Esta competição não tem prêmio para resgatar agora.
+fr	Cette compétition n’a aucun prix à récupérer pour le moment.
+de	Für diesen Wettbewerb gibt es gerade keinen Preis abzuholen.
+it	Questa sfida non ha premi da riscattare ora.
+pl	W tej rywalizacji nie ma teraz nagrody do odebrania.
+cs	V této soutěži teď není co vyzvednout.
+#Results are not ready yet. Try again in a moment.
+ru	Итоги ещё не готовы. Попробуйте чуть позже.
+uk	Підсумки ще не готові. Спробуйте трохи згодом.
+es	Los resultados aún no están listos. Inténtalo en un momento.
+pt	Os resultados ainda não estão prontos. Tente em instantes.
+fr	Les résultats ne sont pas encore prêts. Réessayez dans un instant.
+de	Die Ergebnisse sind noch nicht fertig. Versuch es gleich noch einmal.
+it	I risultati non sono ancora pronti. Riprova tra poco.
+pl	Wyniki nie są jeszcze gotowe. Spróbuj za chwilę.
+cs	Výsledky ještě nejsou hotové. Zkuste to za chvíli.
+#Only members of the top 3 clubs win a prize.
+ru	Приз получают только участники трёх лучших клубов.
+uk	Приз отримують лише учасники трьох найкращих клубів.
+es	Solo los miembros de los 3 mejores clubes ganan premio.
+pt	Só os membros dos 3 melhores clubes ganham prêmio.
+fr	Seuls les membres des 3 meilleurs clubs gagnent un prix.
+de	Nur Mitglieder der besten 3 Clubs gewinnen einen Preis.
+it	Solo i membri dei primi 3 club vincono un premio.
+pl	Nagrodę dostają tylko członkowie 3 najlepszych klubów.
+cs	Cenu vyhrají jen členové 3 nejlepších klubů.
+#That’s you.
+ru	Это вы.
+uk	Це ви.
+es	Ese eres tú.
+pt	Esse é você.
+fr	C’est vous.
+de	Das bist du.
+it	Sei tu.
+pl	To ty.
+cs	To jste vy.
+#Quest not found.
+ru	Задание не найдено.
+uk	Завдання не знайдено.
+es	No se encontró la misión.
+pt	Missão não encontrada.
+fr	Quête introuvable.
+de	Aufgabe nicht gefunden.
+it	Missione non trovata.
+pl	Nie znaleziono zadania.
+cs	Úkol nenalezen.
+#The club has not finished this quest yet.
+ru	Клуб ещё не выполнил это задание.
+uk	Клуб ще не виконав це завдання.
+es	El club aún no ha completado esta misión.
+pt	O clube ainda não concluiu esta missão.
+fr	Le club n’a pas encore terminé cette quête.
+de	Der Club hat diese Aufgabe noch nicht geschafft.
+it	Il club non ha ancora completato questa missione.
+pl	Klub nie ukończył jeszcze tego zadania.
+cs	Klub tento úkol ještě nesplnil.
+#Help with this quest to earn its reward.
+ru	Помогите с этим заданием, чтобы получить награду.
+uk	Допоможіть із цим завданням, щоб отримати нагороду.
+es	Ayuda con esta misión para ganar su recompensa.
+pt	Ajude nesta missão para ganhar a recompensa.
+fr	Aidez à cette quête pour gagner sa récompense.
+de	Hilf bei dieser Aufgabe mit, um die Belohnung zu bekommen.
+it	Aiuta in questa missione per ottenere la ricompensa.
+pl	Pomóż w tym zadaniu, aby zdobyć nagrodę.
+cs	Pomozte s tímto úkolem a získáte odměnu.
+#Already claimed.
+ru	Уже получено.
+uk	Уже отримано.
+es	Ya cobrado.
+pt	Já resgatado.
+fr	Déjà récupéré.
+de	Bereits abgeholt.
+it	Già riscattato.
+pl	Już odebrano.
+cs	Už vyzvednuto.
+#Give the club to another member before you leave.
+ru	Передайте клуб другому участнику, прежде чем уйти.
+uk	Передайте клуб іншому учасникові, перш ніж піти.
+es	Cede el club a otro miembro antes de salir.
+pt	Passe o clube para outro membro antes de sair.
+fr	Confiez le club à un autre membre avant de partir.
+de	Übergib den Club an ein anderes Mitglied, bevor du gehst.
+it	Cedi il club a un altro membro prima di uscire.
+pl	Przekaż klub innemu członkowi, zanim odejdziesz.
+cs	Než odejdete, předejte klub jinému členovi.
+#Only the owner can close the club.
+ru	Закрыть клуб может только владелец.
+uk	Закрити клуб може лише власник.
+es	Solo el propietario puede cerrar el club.
+pt	Só o dono pode fechar o clube.
+fr	Seul le propriétaire peut fermer le club.
+de	Nur der Besitzer kann den Club schließen.
+it	Solo il proprietario può chiudere il club.
+pl	Tylko właściciel może zamknąć klub.
+cs	Klub může zrušit jen vlastník.
+#Only the club’s leaders can change it.
+ru	Изменять это могут только лидеры клуба.
+uk	Змінювати це можуть лише лідери клубу.
+es	Solo los líderes del club pueden cambiarlo.
+pt	Só os líderes do clube podem alterar isso.
+fr	Seuls les responsables du club peuvent le modifier.
+de	Nur die Clubleitung kann das ändern.
+it	Solo i leader del club possono modificarlo.
+pl	Tylko liderzy klubu mogą to zmienić.
+cs	Změnit to může jen vedení klubu.
+#Only the club’s leaders can invite players.
+ru	Приглашать игроков могут только лидеры клуба.
+uk	Запрошувати гравців можуть лише лідери клубу.
+es	Solo los líderes del club pueden invitar jugadores.
+pt	Só os líderes do clube podem convidar jogadores.
+fr	Seuls les responsables du club peuvent inviter des joueurs.
+de	Nur die Clubleitung kann Spieler einladen.
+it	Solo i leader del club possono invitare giocatori.
+pl	Tylko liderzy klubu mogą zapraszać graczy.
+cs	Hráče může zvát jen vedení klubu.
+#This player is banned from the club. Unban them first.
+ru	Этот игрок заблокирован в клубе. Сначала разблокируйте его.
+uk	Цього гравця заблоковано в клубі. Спершу розблокуйте його.
+es	Este jugador está expulsado del club. Readmítelo primero.
+pt	Este jogador está banido do clube. Desbana-o primeiro.
+fr	Ce joueur est banni du club. Levez d’abord le bannissement.
+de	Dieser Spieler ist im Club gesperrt. Heb zuerst die Sperre auf.
+it	Questo giocatore è bandito dal club. Revoca prima il ban.
+pl	Ten gracz ma bana w klubie. Najpierw go zdejmij.
+cs	Tento hráč je z klubu vyloučen. Nejdřív vyloučení zrušte.
+#Already a member.
+ru	Уже участник.
+uk	Уже учасник.
+es	Ya es miembro.
+pt	Já é membro.
+fr	Déjà membre.
+de	Bereits Mitglied.
+it	È già membro.
+pl	Już jest członkiem.
+cs	Už je členem.
+#Too many open invitations. Cancel some first.
+ru	Слишком много активных приглашений. Сначала отмените часть.
+uk	Забагато активних запрошень. Спершу скасуйте частину.
+es	Demasiadas invitaciones pendientes. Cancela algunas primero.
+pt	Convites pendentes demais. Cancele alguns primeiro.
+fr	Trop d’invitations en attente. Annulez-en d’abord quelques-unes.
+de	Zu viele offene Einladungen. Zieh zuerst einige zurück.
+it	Troppi inviti in sospeso. Annullane prima qualcuno.
+pl	Za dużo oczekujących zaproszeń. Najpierw anuluj część.
+cs	Příliš mnoho nevyřízených pozvánek. Nejdřív některé zrušte.
+#Only the club’s leaders can do that.
+ru	Это могут делать только лидеры клуба.
+uk	Це можуть робити лише лідери клубу.
+es	Solo los líderes del club pueden hacerlo.
+pt	Só os líderes do clube podem fazer isso.
+fr	Seuls les responsables du club peuvent le faire.
+de	Nur die Clubleitung kann das tun.
+it	Solo i leader del club possono farlo.
+pl	Tylko liderzy klubu mogą to zrobić.
+cs	To může udělat jen vedení klubu.
+#Only the club’s leaders can answer requests.
+ru	Отвечать на заявки могут только лидеры клуба.
+uk	Відповідати на заявки можуть лише лідери клубу.
+es	Solo los líderes del club pueden responder solicitudes.
+pt	Só os líderes do clube podem responder pedidos.
+fr	Seuls les responsables du club peuvent répondre aux demandes.
+de	Nur die Clubleitung kann Anfragen beantworten.
+it	Solo i leader del club possono rispondere alle richieste.
+pl	Tylko liderzy klubu mogą odpowiadać na prośby.
+cs	Na žádosti může odpovídat jen vedení klubu.
+#This request has expired.
+ru	Срок заявки истёк.
+uk	Термін заявки минув.
+es	Esta solicitud ha caducado.
+pt	Este pedido expirou.
+fr	Cette demande a expiré.
+de	Diese Anfrage ist abgelaufen.
+it	Questa richiesta è scaduta.
+pl	Ta prośba wygasła.
+cs	Platnost žádosti vypršela.
+#Only the club’s leaders can remove members.
+ru	Исключать участников могут только лидеры клуба.
+uk	Виключати учасників можуть лише лідери клубу.
+es	Solo los líderes del club pueden quitar miembros.
+pt	Só os líderes do clube podem remover membros.
+fr	Seuls les responsables du club peuvent retirer des membres.
+de	Nur die Clubleitung kann Mitglieder entfernen.
+it	Solo i leader del club possono rimuovere membri.
+pl	Tylko liderzy klubu mogą usuwać członków.
+cs	Členy může odebírat jen vedení klubu.
+#The ban list is full.
+ru	Список заблокированных заполнен.
+uk	Список заблокованих заповнений.
+es	La lista de expulsados está llena.
+pt	A lista de banidos está cheia.
+fr	La liste des bannis est pleine.
+de	Die Sperrliste ist voll.
+it	La lista dei ban è piena.
+pl	Lista banów jest pełna.
+cs	Seznam vyloučených je plný.
+#Only the owner can change roles.
+ru	Менять роли может только владелец.
+uk	Змінювати ролі може лише власник.
+es	Solo el propietario puede cambiar los roles.
+pt	Só o dono pode mudar funções.
+fr	Seul le propriétaire peut changer les rôles.
+de	Nur der Besitzer kann Rollen ändern.
+it	Solo il proprietario può cambiare i ruoli.
+pl	Tylko właściciel może zmieniać role.
+cs	Role může měnit jen vlastník.
+#Not a member.
+ru	Не участник клуба.
+uk	Не учасник клубу.
+es	No es miembro.
+pt	Não é membro.
+fr	Pas membre du club.
+de	Kein Mitglied.
+it	Non è membro.
+pl	Nie jest członkiem.
+cs	Není členem.
+#Only the owner can give the club away.
+ru	Передать клуб может только владелец.
+uk	Передати клуб може лише власник.
+es	Solo el propietario puede ceder el club.
+pt	Só o dono pode passar o clube.
+fr	Seul le propriétaire peut céder le club.
+de	Nur der Besitzer kann den Club übergeben.
+it	Solo il proprietario può cedere il club.
+pl	Tylko właściciel może przekazać klub.
+cs	Klub může předat jen vlastník.
+#Only the club’s leaders can mute members.
+ru	Запрещать писать могут только лидеры клуба.
+uk	Забороняти писати можуть лише лідери клубу.
+es	Solo los líderes del club pueden silenciar miembros.
+pt	Só os líderes do clube podem silenciar membros.
+fr	Seuls les responsables du club peuvent rendre muets des membres.
+de	Nur die Clubleitung kann Mitglieder stummschalten.
+it	Solo i leader del club possono silenziare i membri.
+pl	Tylko liderzy klubu mogą wyciszać członków.
+cs	Členy může ztlumit jen vedení klubu.
+#Choose how long.
+ru	Выберите срок.
+uk	Оберіть термін.
+es	Elige cuánto tiempo.
+pt	Escolha por quanto tempo.
+fr	Choisissez la durée.
+de	Wähle die Dauer.
+it	Scegli per quanto tempo.
+pl	Wybierz, na jak długo.
+cs	Vyberte, na jak dlouho.
+#Unknown request.
+ru	Неизвестный запрос.
+uk	Невідомий запит.
+es	Solicitud desconocida.
+pt	Solicitação desconhecida.
+fr	Requête inconnue.
+de	Unbekannte Anfrage.
+it	Richiesta sconosciuta.
+pl	Nieznane żądanie.
+cs	Neznámý požadavek.
+#Join a club to use its chat.
+ru	Вступите в клуб, чтобы пользоваться его чатом.
+uk	Вступіть до клубу, щоб користуватися його чатом.
+es	Únete a un club para usar su chat.
+pt	Entre em um clube para usar o chat.
+fr	Rejoignez un club pour utiliser son chat.
+de	Tritt einem Club bei, um seinen Chat zu nutzen.
+it	Unisciti a un club per usarne la chat.
+pl	Dołącz do klubu, aby korzystać z jego czatu.
+cs	Chcete-li používat chat, vstupte do klubu.
+#A club leader muted you for a while.
+ru	Лидер клуба временно запретил вам писать.
+uk	Лідер клубу тимчасово заборонив вам писати.
+es	Un líder del club te silenció por un tiempo.
+pt	Um líder do clube silenciou você por um tempo.
+fr	Un responsable du club vous a rendu muet pour un moment.
+de	Eine Clubleitung hat dich vorübergehend stummgeschaltet.
+it	Un leader del club ti ha silenziato per un po’.
+pl	Lider klubu tymczasowo cię wyciszył.
+cs	Vedení klubu vás na chvíli ztlumilo.
+#Message not found.
+ru	Сообщение не найдено.
+uk	Повідомлення не знайдено.
+es	No se encontró el mensaje.
+pt	Mensagem não encontrada.
+fr	Message introuvable.
+de	Nachricht nicht gefunden.
+it	Messaggio non trovato.
+pl	Nie znaleziono wiadomości.
+cs	Zpráva nenalezena.
+#Only the club’s leaders can delete messages.
+ru	Удалять сообщения могут только лидеры клуба.
+uk	Видаляти повідомлення можуть лише лідери клубу.
+es	Solo los líderes del club pueden borrar mensajes.
+pt	Só os líderes do clube podem apagar mensagens.
+fr	Seuls les responsables du club peuvent supprimer des messages.
+de	Nur die Clubleitung kann Nachrichten löschen.
+it	Solo i leader del club possono eliminare messaggi.
+pl	Tylko liderzy klubu mogą usuwać wiadomości.
+cs	Zprávy může mazat jen vedení klubu.
+#Choose a reason.
+ru	Выберите причину.
+uk	Оберіть причину.
+es	Elige un motivo.
+pt	Escolha um motivo.
+fr	Choisissez un motif.
+de	Wähle einen Grund.
+it	Scegli un motivo.
+pl	Wybierz powód.
+cs	Vyberte důvod.
+#You sent many reports today. Thank you — we’ll review them.
+ru	Сегодня вы отправили много жалоб. Спасибо — мы их рассмотрим.
+uk	Сьогодні ви надіслали багато скарг. Дякуємо — ми їх розглянемо.
+es	Hoy has enviado muchas denuncias. Gracias, las revisaremos.
+pt	Você enviou muitas denúncias hoje. Obrigado — vamos analisá-las.
+fr	Vous avez envoyé beaucoup de signalements aujourd’hui. Merci, nous allons les examiner.
+de	Du hast heute viele Meldungen gesendet. Danke – wir prüfen sie.
+it	Oggi hai inviato molte segnalazioni. Grazie, le esamineremo.
+pl	Wysłałeś dziś wiele zgłoszeń. Dziękujemy — sprawdzimy je.
+cs	Dnes jste poslali hodně hlášení. Děkujeme, projdeme je.
+#Player not found.
+ru	Игрок не найден.
+uk	Гравця не знайдено.
+es	No se encontró al jugador.
+pt	Jogador não encontrado.
+fr	Joueur introuvable.
+de	Spieler nicht gefunden.
+it	Giocatore non trovato.
+pl	Nie znaleziono gracza.
+cs	Hráč nenalezen.
+#Only members can report chat messages.
+ru	Жаловаться на сообщения чата могут только участники.
+uk	Скаржитися на повідомлення чату можуть лише учасники.
+es	Solo los miembros pueden denunciar mensajes del chat.
+pt	Só membros podem denunciar mensagens do chat.
+fr	Seuls les membres peuvent signaler des messages du chat.
+de	Nur Mitglieder können Chatnachrichten melden.
+it	Solo i membri possono segnalare i messaggi della chat.
+pl	Tylko członkowie mogą zgłaszać wiadomości z czatu.
+cs	Zprávy v chatu mohou nahlásit jen členové.
+#That’s your own message.
+ru	Это ваше собственное сообщение.
+uk	Це ваше власне повідомлення.
+es	Es tu propio mensaje.
+pt	Essa é a sua própria mensagem.
+fr	C’est votre propre message.
+de	Das ist deine eigene Nachricht.
+it	È un tuo messaggio.
+pl	To twoja własna wiadomość.
+cs	To je vaše vlastní zpráva.
+#Report not found.
+ru	Жалоба не найдена.
+uk	Скаргу не знайдено.
+es	No se encontró la denuncia.
+pt	Denúncia não encontrada.
+fr	Signalement introuvable.
+de	Meldung nicht gefunden.
+it	Segnalazione non trovata.
+pl	Nie znaleziono zgłoszenia.
+cs	Hlášení nenalezeno.
+#This player is no longer in the club.
+ru	Этого игрока уже нет в клубе.
+uk	Цього гравця вже немає в клубі.
+es	Este jugador ya no está en el club.
+pt	Este jogador não está mais no clube.
+fr	Ce joueur n’est plus dans le club.
+de	Dieser Spieler ist nicht mehr im Club.
+it	Questo giocatore non è più nel club.
+pl	Tego gracza nie ma już w klubie.
+cs	Tento hráč už v klubu není.
+#This report is not about a message.
+ru	Эта жалоба не на сообщение.
+uk	Ця скарга не на повідомлення.
+es	Esta denuncia no trata de un mensaje.
+pt	Esta denúncia não é sobre uma mensagem.
+fr	Ce signalement ne concerne pas un message.
+de	Diese Meldung betrifft keine Nachricht.
+it	Questa segnalazione non riguarda un messaggio.
+pl	To zgłoszenie nie dotyczy wiadomości.
+cs	Toto hlášení se netýká zprávy.
+#Use letters, numbers and spaces in the club name.
+ru	В названии клуба используйте буквы, цифры и пробелы.
+uk	У назві клубу використовуйте літери, цифри й пробіли.
+es	Usa letras, números y espacios en el nombre del club.
+pt	Use letras, números e espaços no nome do clube.
+fr	Utilisez des lettres, des chiffres et des espaces dans le nom du club.
+de	Verwende im Clubnamen Buchstaben, Zahlen und Leerzeichen.
+it	Usa lettere, numeri e spazi nel nome del club.
+pl	W nazwie klubu używaj liter, cyfr i spacji.
+cs	V názvu klubu používejte písmena, číslice a mezery.
+#Invalid description.
+ru	Недопустимое описание.
+uk	Неприпустимий опис.
+es	Descripción no válida.
+pt	Descrição inválida.
+fr	Description non valide.
+de	Ungültige Beschreibung.
+it	Descrizione non valida.
+pl	Nieprawidłowy opis.
+cs	Neplatný popis.
+#Club not found.
+ru	Клуб не найден.
+uk	Клуб не знайдено.
+es	No se encontró el club.
+pt	Clube não encontrado.
+fr	Club introuvable.
+de	Club nicht gefunden.
+it	Club non trovato.
+pl	Nie znaleziono klubu.
+cs	Klub nenalezen.
+#Choose who can join.
+ru	Выберите, кто может вступать.
+uk	Оберіть, хто може вступати.
+es	Elige quién puede unirse.
+pt	Escolha quem pode entrar.
+fr	Choisissez qui peut rejoindre.
+de	Wähle, wer beitreten kann.
+it	Scegli chi può unirsi.
+pl	Wybierz, kto może dołączyć.
+cs	Vyberte, kdo může vstoupit.
+#Invalid request.
+ru	Неверный запрос.
+uk	Неправильний запит.
+es	Solicitud no válida.
+pt	Solicitação inválida.
+fr	Requête non valide.
+de	Ungültige Anfrage.
+it	Richiesta non valida.
+pl	Nieprawidłowe żądanie.
+cs	Neplatný požadavek.
+#Invalid quest.
+ru	Неверное задание.
+uk	Неправильне завдання.
+es	Misión no válida.
+pt	Missão inválida.
+fr	Quête non valide.
+de	Ungültige Aufgabe.
+it	Missione non valida.
+pl	Nieprawidłowe zadanie.
+cs	Neplatný úkol.
+#Type the club name to confirm.
+ru	Введите название клуба для подтверждения.
+uk	Введіть назву клубу для підтвердження.
+es	Escribe el nombre del club para confirmar.
+pt	Digite o nome do clube para confirmar.
+fr	Saisissez le nom du club pour confirmer.
+de	Gib zur Bestätigung den Clubnamen ein.
+it	Scrivi il nome del club per confermare.
+pl	Wpisz nazwę klubu, aby potwierdzić.
+cs	Pro potvrzení napište název klubu.
+#Moderators can change the description only.
+ru	Модераторы могут менять только описание.
+uk	Модератори можуть змінювати лише опис.
+es	Los moderadores solo pueden cambiar la descripción.
+pt	Moderadores só podem mudar a descrição.
+fr	Les modérateurs ne peuvent modifier que la description.
+de	Moderatoren können nur die Beschreibung ändern.
+it	I moderatori possono cambiare solo la descrizione.
+pl	Moderatorzy mogą zmieniać tylko opis.
+cs	Moderátoři mohou měnit jen popis.
+#You can’t remove this member.
+ru	Вы не можете исключить этого участника.
+uk	Ви не можете виключити цього учасника.
+es	No puedes quitar a este miembro.
+pt	Você não pode remover este membro.
+fr	Vous ne pouvez pas retirer ce membre.
+de	Du kannst dieses Mitglied nicht entfernen.
+it	Non puoi rimuovere questo membro.
+pl	Nie możesz usunąć tego członka.
+cs	Tohoto člena nemůžete odebrat.
+#Choose a role.
+ru	Выберите роль.
+uk	Оберіть роль.
+es	Elige un rol.
+pt	Escolha uma função.
+fr	Choisissez un rôle.
+de	Wähle eine Rolle.
+it	Scegli un ruolo.
+pl	Wybierz rolę.
+cs	Vyberte roli.
+#A club can have up to 6 moderators.
+ru	В клубе может быть не больше 6 модераторов.
+uk	У клубі може бути не більше 6 модераторів.
+es	Un club puede tener hasta 6 moderadores.
+pt	Um clube pode ter até 6 moderadores.
+fr	Un club peut avoir jusqu’à 6 modérateurs.
+de	Ein Club kann bis zu 6 Moderatoren haben.
+it	Un club può avere fino a 6 moderatori.
+pl	Klub może mieć do 6 moderatorów.
+cs	Klub může mít nejvýše 6 moderátorů.
+#You can’t mute this member.
+ru	Вы не можете запретить писать этому участнику.
+uk	Ви не можете заборонити писати цьому учасникові.
+es	No puedes silenciar a este miembro.
+pt	Você não pode silenciar este membro.
+fr	Vous ne pouvez pas rendre ce membre muet.
+de	Du kannst dieses Mitglied nicht stummschalten.
+it	Non puoi silenziare questo membro.
+pl	Nie możesz wyciszyć tego członka.
+cs	Tohoto člena nemůžete ztlumit.
+#Choose what to report.
+ru	Выберите, на что пожаловаться.
+uk	Оберіть, на що поскаржитися.
+es	Elige qué denunciar.
+pt	Escolha o que denunciar.
+fr	Choisissez ce que vous signalez.
+de	Wähle, was du melden willst.
+it	Scegli cosa segnalare.
+pl	Wybierz, co chcesz zgłosić.
+cs	Vyberte, co chcete nahlásit.
+#Choose an action.
+ru	Выберите действие.
+uk	Оберіть дію.
+es	Elige una acción.
+pt	Escolha uma ação.
+fr	Choisissez une action.
+de	Wähle eine Aktion.
+it	Scegli un’azione.
+pl	Wybierz działanie.
+cs	Vyberte akci.
+#Rename or close the club instead; the owner can’t be removed.
+ru	Владельца нельзя исключить — переименуйте или закройте клуб.
+uk	Власника не можна виключити — перейменуйте або закрийте клуб.
+es	Al propietario no se le puede quitar; renombra o cierra el club.
+pt	O dono não pode ser removido; renomeie ou feche o clube.
+fr	Le propriétaire ne peut pas être retiré ; renommez ou fermez plutôt le club.
+de	Der Besitzer kann nicht entfernt werden; benenne den Club stattdessen um oder schließe ihn.
+it	Il proprietario non può essere rimosso; rinomina o chiudi il club.
+pl	Właściciela nie można usunąć; zmień nazwę klubu albo go zamknij.
+cs	Vlastníka nelze odebrat; klub raději přejmenujte nebo zrušte.
+#Crimson
+ru	Багряный
+uk	Багряний
+es	Carmesí
+pt	Carmesim
+fr	Cramoisi
+de	Karmesin
+it	Cremisi
+pl	Karmazynowy
+cs	Karmínová
+#Sapphire
+ru	Сапфировый
+uk	Сапфіровий
+es	Zafiro
+pt	Safira
+fr	Saphir
+de	Saphir
+it	Zaffiro
+pl	Szafirowy
+cs	Safírová
+#Jade
+ru	Нефритовый
+uk	Нефритовий
+es	Jade
+pt	Jade
+fr	Jade
+de	Jade
+it	Giada
+pl	Jadeitowy
+cs	Nefritová
+#Obsidian
+ru	Обсидиан
+uk	Обсидіан
+es	Obsidiana
+pt	Obsidiana
+fr	Obsidienne
+de	Obsidian
+it	Ossidiana
+pl	Obsydian
+cs	Obsidián
+#Aurora
+ru	Северное сияние
+uk	Полярне сяйво
+es	Aurora
+pt	Aurora
+fr	Aurore
+de	Polarlicht
+it	Aurora
+pl	Zorza
+cs	Polární záře
+#Spade
+ru	Пика
+uk	Піка
+es	Pica
+pt	Espada
+fr	Pique
+de	Pik
+it	Picche
+pl	Pik
+cs	Piky
+#Star
+ru	Звезда
+uk	Зірка
+es	Estrella
+pt	Estrela
+fr	Étoile
+de	Stern
+it	Stella
+pl	Gwiazda
+cs	Hvězda
+#Lightning
+ru	Молния
+uk	Блискавка
+es	Rayo
+pt	Raio
+fr	Éclair
+de	Blitz
+it	Fulmine
+pl	Błyskawica
+cs	Blesk
+#Flame
+ru	Пламя
+uk	Полум’я
+es	Llama
+pt	Chama
+fr	Flamme
+de	Flamme
+it	Fiamma
+pl	Płomień
+cs	Plamen
+#Moon
+ru	Луна
+uk	Місяць
+es	Luna
+pt	Lua
+fr	Lune
+de	Mond
+it	Luna
+pl	Księżyc
+cs	Měsíc
+#Sun
+ru	Солнце
+uk	Сонце
+es	Sol
+pt	Sol
+fr	Soleil
+de	Sonne
+it	Sole
+pl	Słońce
+cs	Slunce
+#Key
+ru	Ключ
+uk	Ключ
+es	Llave
+pt	Chave
+fr	Clé
+de	Schlüssel
+it	Chiave
+pl	Klucz
+cs	Klíč
+#Tower
+ru	Башня
+uk	Вежа
+es	Torre
+pt	Torre
+fr	Tour
+de	Turm
+it	Torre
+pl	Wieża
+cs	Věž
+#Crossed swords
+ru	Скрещённые мечи
+uk	Схрещені мечі
+es	Espadas cruzadas
+pt	Espadas cruzadas
+fr	Épées croisées
+de	Gekreuzte Schwerter
+it	Spade incrociate
+pl	Skrzyżowane miecze
+cs	Zkřížené meče
+#Laurel
+ru	Лавр
+uk	Лавр
+es	Laurel
+pt	Louro
+fr	Laurier
+de	Lorbeer
+it	Alloro
+pl	Laur
+cs	Vavřín
+#Mountain
+ru	Гора
+uk	Гора
+es	Montaña
+pt	Montanha
+fr	Montagne
+de	Berg
+it	Montagna
+pl	Góra
+cs	Hora
+#Wave
+ru	Волна
+uk	Хвиля
+es	Ola
+pt	Onda
+fr	Vague
+de	Welle
+it	Onda
+pl	Fala
+cs	Vlna
+#Leaf
+ru	Лист
+uk	Листок
+es	Hoja
+pt	Folha
+fr	Feuille
+de	Blatt
+it	Foglia
+pl	Liść
+cs	List
+#Eye
+ru	Глаз
+uk	Око
+es	Ojo
+pt	Olho
+fr	Œil
+de	Auge
+it	Occhio
+pl	Oko
+cs	Oko
+#Dice
+ru	Кости
+uk	Кості
+es	Dados
+pt	Dados
+fr	Dés
+de	Würfel
+it	Dadi
+pl	Kości
+cs	Kostky
+#Jester
+ru	Шут
+uk	Блазень
+es	Bufón
+pt	Bobo da corte
+fr	Bouffon
+de	Narr
+it	Giullare
+pl	Błazen
+cs	Šašek
+#Poker chip
+ru	Фишка
+uk	Фішка
+es	Ficha de póker
+pt	Ficha de pôquer
+fr	Jeton de poker
+de	Pokerchip
+it	Fiche da poker
+pl	Żeton
+cs	Žeton
+#Rocket
+ru	Ракета
+uk	Ракета
+es	Cohete
+pt	Foguete
+fr	Fusée
+de	Rakete
+it	Razzo
+pl	Rakieta
+cs	Raketa
+#Compass
+ru	Компас
+uk	Компас
+es	Brújula
+pt	Bússola
+fr	Boussole
+de	Kompass
+it	Bussola
+pl	Kompas
+cs	Kompas
+#Hourglass
+ru	Песочные часы
+uk	Пісочний годинник
+es	Reloj de arena
+pt	Ampulheta
+fr	Sablier
+de	Sanduhr
+it	Clessidra
+pl	Klepsydra
+cs	Přesýpací hodiny
+#Phoenix
+ru	Феникс
+uk	Фенікс
+es	Fénix
+pt	Fênix
+fr	Phénix
+de	Phönix
+it	Fenice
+pl	Feniks
+cs	Fénix
+#Gem
+ru	Самоцвет
+uk	Самоцвіт
+es	Gema
+pt	Gema
+fr	Gemme
+de	Edelstein
+it	Gemma
+pl	Klejnot
+cs	Drahokam
+#Trident
+ru	Трезубец
+uk	Тризуб
+es	Tridente
+pt	Tridente
+fr	Trident
+de	Dreizack
+it	Tridente
+pl	Trójząb
+cs	Trojzubec
+#Royal spade
+ru	Королевская пика
+uk	Королівська піка
+es	Pica real
+pt	Espada real
+fr	Pique royal
+de	Königspik
+it	Picche reale
+pl	Królewski pik
+cs	Královské piky
+#Card fan
+ru	Веер карт
+uk	Віяло карт
+es	Abanico de cartas
+pt	Leque de cartas
+fr	Éventail de cartes
+de	Kartenfächer
+it	Ventaglio di carte
+pl	Wachlarz kart
+cs	Vějíř karet
+#Twin crowns
+ru	Две короны
+uk	Дві корони
+es	Coronas gemelas
+pt	Coroas gêmeas
+fr	Couronnes jumelles
+de	Zwillingskronen
+it	Corone gemelle
+pl	Bliźniacze korony
+cs	Dvojité koruny
+#Comet
+ru	Комета
+uk	Комета
+es	Cometa
+pt	Cometa
+fr	Comète
+de	Komet
+it	Cometa
+pl	Kometa
+cs	Kometa
+#Filter
+ru	Фильтр
+uk	Фільтр
+es	Filtro
+pt	Filtro
+fr	Filtre
+de	Filter
+it	Filtro
+pl	Filtr
+cs	Filtr
+#Ban from club
+ru	Заблокировать в клубе
+uk	Заблокувати в клубі
+es	Expulsar del club
+pt	Banir do clube
+fr	Bannir du club
+de	Aus dem Club sperren
+it	Bandisci dal club
+pl	Zbanuj w klubie
+cs	Vyloučit z klubu
+#Player banned.
+ru	Игрок заблокирован в клубе.
+uk	Гравця заблоковано в клубі.
+es	Jugador expulsado.
+pt	Jogador banido.
+fr	Joueur banni.
+de	Spieler gesperrt.
+it	Giocatore bandito.
+pl	Gracz zbanowany.
+cs	Hráč vyloučen.
