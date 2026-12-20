@@ -72,7 +72,7 @@ test('weekend cup reminder 10 minutes before, once per cup; dead subscriptions a
   await api.app.push.tick(sat - 8 * 60000);
   assert.deepEqual(outbox.map(m => m.endpoint).sort(), [sub('player').endpoint]);
   assert.equal(outbox[0].title, 'Скоро кубок выходного дня');
-  assert.match(outbox[0].url, /arena\.html$/);
+  assert.match(outbox[0].url, /arena\.html#weekend$/);
   await api.app.push.tick(sat - 4 * 60000);
   assert.equal(outbox.length, 1, 'once per cup');
   // The guest's subscription answered 410 Gone, so it was dropped.

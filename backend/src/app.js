@@ -29,17 +29,36 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, 
     minPasswordLength: cfg.auth.minPasswordLength,
     passkeys: !!cfg.passkeys.enabled,
   }));
-  // ---- reminders (Web Push) ------------------------------------------------
-  // A device turns reminders on or off. Signed-in devices are linked to the
-  // account, so the daily reminder is skipped once today's reward is claimed.
+  // ---- notifications (Web Push) -------------------------------------------------
+  // A device turns notifications on or off. Signed-in devices are linked to the
+  // account: the daily reminder is skipped once today's reward is claimed, and
+  // messages, friend requests, invitations and club news reach the account's devices.
   on('GET', '/v1/push/key', 'none', () => ({ enabled: !!(push && push.enabled), publicKey: push && push.enabled ? push.publicKey : null }));
   on('POST', '/v1/push/subscribe', 'optional', async ctx => {
     if (!push || !push.enabled) throw new HttpError(400, 'failed-precondition', 'Reminders are not available.');
     const b = ctx.body || {}, s = b.subscription || {}, k = s.keys || {};
     need(typeof s.endpoint === 'string' && typeof k.p256dh === 'string' && typeof k.auth === 'string', 'Invalid push subscription.');
-    const args = [s.endpoint, k.p256dh, k.auth, typeof b.lang === 'string' ? b.lang.slice(0, 2) : 'en', Number.isInteger(b.tz) ? b.tz : 0, b.daily !== false, b.weekend !== false];
-    const sql = 'select cu.push_save($1, $2, $3, $4, $5, $6, $7)';
+    // 7.2: the device's notification types (messages, friends, challenges, club,
+    // quests, season); older app versions send none and keep what they had. A device
+    // that signed out says so (signedOut), which removes its link to the account.
+    need(b.topics === undefined || (Array.isArray(b.topics) && b.topics.length <= 10 && b.topics.every(t => typeof t === 'string' && t.length <= 20)), 'Invalid notification types.');
+    const args = [s.endpoint, k.p256dh, k.auth, typeof b.lang === 'string' ? b.lang.slice(0, 2) : 'en', Number.isInteger(b.tz) ? b.tz : 0, b.daily !== false, b.weekend !== false,
+      b.topics === undefined ? null : b.topics, !ctx.token && b.signedOut === true];
+    const sql = 'select cu.push_save($1, $2, $3, $4, $5, $6, $7, $8::text[], $9)';
     if (ctx.token) await asPlayer(ctx, c => c.query(sql, args)); else await db.anon(c => c.query(sql, args));
+    return { ok: true };
+  });
+  // "Send a test notification" in Settings: to this device only, once a minute.
+  const pushTests = new Map();
+  setInterval(() => pushTests.clear(), 60 * 1000).unref();
+  on('POST', '/v1/push/test', 'none', async ctx => {
+    if (!push || !push.enabled) throw new HttpError(400, 'failed-precondition', 'Notifications are not available.');
+    need(typeof ctx.body.endpoint === 'string' && ctx.body.endpoint.length <= 1000);
+    const k = 'e:' + ctx.body.endpoint, ip = 'i:' + ctx.ip;
+    if (pushTests.has(k) || (pushTests.get(ip) || 0) >= 10) throw new HttpError(429, 'resource-exhausted', 'Wait a minute before sending another test.');
+    pushTests.set(k, 1); pushTests.set(ip, (pushTests.get(ip) || 0) + 1);
+    const sent = await push.test(ctx.body.endpoint, typeof ctx.body.lang === 'string' ? ctx.body.lang.slice(0, 2) : null);
+    if (!sent) throw new HttpError(404, 'not-found', 'Turn notifications on first.');
     return { ok: true };
   });
   on('POST', '/v1/push/unsubscribe', 'none', async ctx => {
