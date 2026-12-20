@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bridge preview (dev only)</title>
+<link rel="stylesheet" href="../../bridge.css">
+<style>body{margin:0;background:#0d1512;color:#f4f4f9;font:15px system-ui,-apple-system,sans-serif}main{padding:max(10px,env(safe-area-inset-top)) 8px 20px}</style>
+</head><body><main id="table"></main>
+<script src="../../bridge-engine.js"></script><script src="../../bridge-table.js"></script>
+<script>
+// Dev preview: ?deals=1|4|8&level=casual|normal|expert&seed=1
+const q=new URLSearchParams(location.search);
+window.table=CUBridgeTable.mount(document.getElementById('table'),{deals:+q.get('deals')||4,level:q.get('level')||'normal',seed:q.has('seed')?+q.get('seed'):undefined,onEnd:r=>{window.lastResult=r;console.log('end',JSON.stringify(r))},onExit:()=>console.log('exit')});
+</script></body></html>

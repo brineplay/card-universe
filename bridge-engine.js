@@ -1332,7 +1332,7 @@
     }
     const cands = distinctCandidates(s, hand, options);
     if (cands.length === 1) return cands[0];
-    const worlds = level === "hard" ? 40 : 18;
+    const worlds = level === "hard" ? 60 : 24;
     const info = infer(s.auction);
     const score = new Map(cands.map((c) => [c.id, 0]));
     const mySide = side(seat);
@@ -1359,6 +1359,25 @@
     if (s.phase === "auction") return chooseCall(s, p);
     const c = choosePlay(s);
     return { type: "play", id: c.id };
+  }
+
+  /* What a call shows in the bots' system (for the "what does this bid mean?" help on the table). */
+  function explain(auction, i) {
+    const x = auction[i];
+    if (!x) return null;
+    const before = auction.slice(0, i);
+    const ctx = context(before, x.p);
+    const m = meaning(ctx, x.call, infer(before));
+    const out = { min: m.min ?? null, max: m.max ?? null, len: {}, bal: !!m.bal, aces: m.aces ?? null, asksAces: !!m.asked, artificial: false };
+    if (m.len) for (const k in m.len) if (m.len[k] > 0) out.len[SUIT_OF[k]] = m.len[k];
+    if (ctx.situation === "open" && x.call.type === "bid" && x.call.level === 2 && x.call.strain === "C") out.artificial = true;
+    if (ctx.situation === "respond2C" && x.call.type === "bid" && x.call.level === 2 && x.call.strain === "D") out.artificial = true;
+    if (ctx.situation === "blackwoodReply") out.artificial = true;
+    if (x.call.type === "double") out.takeout = ctx.situation === "overcall";
+    return out;
+  }
+  function hcp(h) {
+    return features(h).hcp;
   }
 
   /* Seeded training helpers: replay a deal with given hands (puzzles, tests). */
@@ -1389,6 +1408,8 @@
     vulnerabilityFor,
     auctionOver,
     sortHand,
+    explain,
+    hcp,
   };
   root.BridgeEngine = api;
   if (typeof module !== "undefined") module.exports = api;
