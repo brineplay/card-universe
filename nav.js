@@ -101,5 +101,5 @@ function closeMenu(restore=true,now=false){if(!menu||menu.hidden)return;menu.cla
 window.CUMenu={open:openMenu,close:closeMenu,info:menuInfo};
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
-if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=712';s.async=true;doc.head.append(s)}
+if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=713';s.async=true;doc.head.append(s)}
 })();
