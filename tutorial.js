@@ -285,7 +285,7 @@ function renderPractice(){
  for(let p=1;p<v.n;p++){let e=el('div','coach-seat'+(v.actor===p?' active':''));if(p===1){let im=el('img');im.src='./coach-max.png';im.alt='';e.append(im)}let t=el('span','',nameOf(p)+(v.kind==='uno'&&id==='teams'&&v.partner?.seat===p?' · Partner':''));t.append(el('small','',v.counts[p]+' cards'));e.append(t);$('opponents').append(e)}
  board(v,$('practiceBoard'));$('practiceStatus').textContent=promptFor(v);$('history').textContent=log.join('\n');
  let hand=$('practiceHand'),options=$('practiceOptions');hand.replaceChildren();options.replaceChildren();$('hintBtn').disabled=v.actor!==0||v.phase==='end'||practiceFinished;if(!guided)$('hintBtn').textContent=hintStage===0?'💡 Hint':hintStage===1?'💡 Show me the card':hintStage===2?'💡 Explain why':'💡 Hint again';
- const actions=v.legal,rec=guided?guideAction(v):hint?(hintAction&&actions.find(x=>equalAction(x,hintAction)))||recommend(v):null,matchCard=(a,c)=>a.id===c.id||a.type==='meld'&&(a.b===c.id||a.c===c.id);
+ const actions=v.legal,rec=guided?guideAction(v):hint?(hintAction&&actions.find(x=>equalAction(x,hintAction)))||recommend(v):null,matchCard=(a,c)=>a.id===c.id||a.type==='discard'&&a.pair===c.id||a.type==='meld'&&(a.b===c.id||a.c===c.id);
  $('guideMeta').hidden=!guided;$('guideAuto').hidden=!guided;$('guideAuto').disabled=!rec||v.actor!==0||practiceFinished;
  if(guided){$('guideCount').textContent='Move '+Math.min(guideIndex+1,route.steps.length)+' of '+route.steps.length;$('guideProgress').value=Math.round(guideIndex/route.steps.length*100)}
  if(guided&&rec?.id!=null&&selected===null&&actions.filter(a=>a.id===rec.id).length>1)selected=rec.id;

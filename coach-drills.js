@@ -47,6 +47,9 @@
     "draw-choice": "Keep the cards that already work together, like pairs. Swap the single cards that do not help.",
     deadwood: "Add up the cards that are not in a meld. Throw the one that costs the most, and never break a finished meld.",
     "knock-timing": "Count your deadwood after the discard. 10 or less: knock now. 0: that is gin, which is even better.",
+    "crib-discard": "Count what the four cards you keep score together: fifteens, pairs and runs. Then think whose crib gets the other two.",
+    pegging: "Add your card to the count. 15 or 31 scores 2, and so does a pair with the last card. Avoid leaving 5 or 21.",
+    "speed-chains": "Before you play, look one card ahead: pick the play that lets another card from your hand follow.",
   };
   // ---------- building positions ----------
   // spec: { opp: {seat: [cards]}, oppCount: n | {seat:n}, trick: [[seat, card]...], played: [cards],
