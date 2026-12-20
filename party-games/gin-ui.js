@@ -155,7 +155,7 @@
           ctx.card(top, canTake ? { onClick: (e) => (ctx.react(e), ctx.doMove({ type: "take" })), legal: true, title: T("Take ", "Взять ") + label(top) } : {}),
         );
       else disc.append(ctx.el("div", "gin-empty"));
-      disc.append(ctx.el("small", "", v.phase === "offer" ? T("Upcard", "Открытая карта") : T("Discard", "Сброс")));
+      disc.append(ctx.el("small", "", v.phase === "offer" ? T("Upcard", "Открытая карта") : T("Discard pile", "Сброс")));
       piles.append(stock, disc);
       out.push(piles);
       if (v.oppKnown && v.oppKnown.length) {
