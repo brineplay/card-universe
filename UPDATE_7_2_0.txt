@@ -1,0 +1,24 @@
+CARD UNIVERSE 7.2.0 — EIGHT NEW GAMES AND SMARTER BOTS
+
+INSTALL: web-only release on top of 7.1.5. No database migrations, no new server settings, no paid services. Asset versions are bumped (?v=720) and the language packs carry the new text (language pack version 720). New files: games-meta.js, party-games/*.js (the game modules, their tables and the shared bot framework); all of them are in the service-worker cache list.
+
+NEW GAMES (each with full rules, a rules page, a Coach Max course with lessons and practice drills, match review, bots at Casual / Normal / Expert / Adaptive with personalities, solo play, online rooms where bots fill empty seats, stats, achievements, quests and your card, back and table cosmetics, in all 10 languages):
+- Gin Rummy (2 players): draw, discard, knock or gin, layoffs, undercuts, match to 100.
+- Cribbage (2 or 3 players): the crib, the cut, pegging, the show, his heels and nobs, skunks, peg board to 121.
+- Speed (2 players, real time): play one up or one down, K-A-2 wraps, flip the side piles together when both are stuck.
+- Euchre (4 players, partners): bowers, order up, going alone, stick the dealer, game to 10.
+- Canasta (2 to 4 players, partners at 4): wild cards, red and black threes, the frozen pile, first-meld minimums, natural and mixed canastas, match to 5,000.
+- Contract Bridge (4 players, partners): full auction with doubles and redoubles, dummy play, duplicate scoring with Chicago vulnerability over four deals; the bidding box explains every bot call.
+- Egyptian Ratscrew (2 to 4 players, real time): face-card challenges, slap doubles and sandwiches, wrong slaps cost a card. Keyboard on desktop, big tap targets on phones.
+- Pinochle (4 players, partners): auction from 250, trump, passing four cards to your partner, the full meld table, game to 1,500.
+
+SMARTER BOTS FOR THE GAMES YOU ALREADY HAVE:
+- Durak, UNO (all modes), Crazy Eights, 101, Go Fish, Twenty-One, Blackjack, Nines, Cheat, President, Hearts, Spades and Thousand get new bots with four levels: Casual makes human-like slips, Normal plays solid strategy, Expert thinks ahead, and Adaptive starts from your Coach Max level and moves up or down with your results.
+- Each bot has a personality (Cautious, Bold, Tricky or Steady) shown on its seat.
+- Bots only see what a player in their seat would see. The Arena has no bots, so ranked play is unchanged.
+
+OTHER:
+- The library and home now count 26 game modes.
+- Fixed: the offline cache listed one file twice, which could stop the app from installing for offline play in Chrome.
+
+CHECKED (twice): every new game's rules and scoring tests, thousands of bot matches per game with no errors, hidden cards never visible to the other side, full solo matches on phone and desktop, Coach Max lessons and practice for every game, online rooms with people and bots, all 92 practice drills, the existing games, saves from 6.10 to 7.1.5, every page on phone and desktop.
