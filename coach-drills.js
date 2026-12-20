@@ -45,6 +45,8 @@
     "pot-odds": "Compare what you must add with what you can win. A weak hand that rarely wins is not worth the chips.",
     "value-bet": "When your hand is very strong, add chips. A bigger pot means a bigger win.",
     "draw-choice": "Keep the cards that already work together, like pairs. Swap the single cards that do not help.",
+    deadwood: "Add up the cards that are not in a meld. Throw the one that costs the most, and never break a finished meld.",
+    "knock-timing": "Count your deadwood after the discard. 10 or less: knock now. 0: that is gin, which is even better.",
   };
   // ---------- building positions ----------
   // spec: { opp: {seat: [cards]}, oppCount: n | {seat:n}, trick: [[seat, card]...], played: [cards],
@@ -555,6 +557,11 @@
   }
 
   // ---------- registry ----------
+  // 7.2 game modules: drills come with the module (module.coach.drills), in the same format.
+  for (const [id] of E.catalog) {
+    const M = E.module && E.module(id);
+    if (M && M.coach && M.coach.drills) for (const d of M.coach.drills({ option: (label, type, card = null, extra = {}) => ({ label, type, card, ...extra }), C })) drills.push(d);
+  }
   const byId = Object.fromEntries(drills.map((d) => [d.id, d]));
   const TAGS = () => root.CUMastery?.TAGS || {};
   const forTag = (tag) => drills.filter((d) => d.tag === tag);

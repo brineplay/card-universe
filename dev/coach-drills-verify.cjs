@@ -21,10 +21,15 @@
 "use strict";
 const fs = require("fs"), vm = require("vm"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-function load(root = ROOT, files = ["poker-engine.js", "party-engine.js", "coach-lessons.js", "coach-beginner.js", "coach-mastery.js", "coach-drills.js"]) {
+// 7.2 game modules (games-meta.js registry: bots.js + every engine file) load right after party-engine.js.
+const GAME_FILES = ["games-meta.js", ...require(path.join(ROOT, "games-meta.js")).files("engine")];
+function load(root = ROOT, files = ["poker-engine.js", "party-engine.js", ...GAME_FILES, "coach-lessons.js", "coach-beginner.js", "coach-mastery.js", "coach-drills.js"]) {
   const ctx = { console, Math, JSON, Date, crypto: require("crypto").webcrypto };
   ctx.window = ctx; ctx.globalThis = ctx; ctx.self = ctx;
   vm.createContext(ctx);
+  // Pages that load party-engine.js also load the registry and the game modules (party.html, tutorial.html).
+  const at = files.indexOf("party-engine.js");
+  if (at >= 0 && !files.some((f) => GAME_FILES.includes(f))) files = [...files.slice(0, at + 1), ...GAME_FILES, ...files.slice(at + 1)];
   for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx, { filename: f });
   return ctx;
 }
@@ -38,6 +43,7 @@ function value(s) {
   if (s.id === "hearts") metric = -s.points[0];
   else if (s.id === "spades") metric = s.points[0] + s.points[2];
   else if (s.id === "thousand") metric = s.points[0] - Math.max(...s.points.slice(1));
+  else if (s.id === "gin" && s.result && s.result.winner !== null && s.result.winner !== undefined) metric = s.result.winner === 0 ? s.result.points : -s.result.points;
   return { win, metric };
 }
 const score = (v) => v.win * 1000 + v.metric;
@@ -84,7 +90,8 @@ function determinize(s, r, known) {
   for (let i = cards.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [cards[i], cards[j]] = [cards[j], cards[i]]; }
   slots.forEach(([a, i], k) => (a[i] = cards[k]));
 }
-function rollouts(E, s0, actions, known, n = 240) {
+// measure "points": average points margin of the deal (value().metric) instead of the share of deals won.
+function rollouts(E, s0, actions, known, n = 240, measure = "win") {
   const sum = actions.map(() => 0);
   for (let k = 0; k < n; k++) {
     actions.forEach((a, i) => {
@@ -97,7 +104,7 @@ function rollouts(E, s0, actions, known, n = 240) {
         const p = s.actor, b = E.trainingBot(s, p) || E.legal(s, p)[0];
         if (!b || !E.trainingApply(s, p, b)) throw Error("stuck at rev " + s.rev);
       }
-      sum[i] += value(s).win;
+      sum[i] += measure === "points" ? value(s).metric : value(s).win;
     });
   }
   return sum.map((x) => x / n);
@@ -327,12 +334,14 @@ function verify(ctx, d, opts = {}) {
     } else {
       const known = (d.known || []).map(([p, q]) => s.h[p].find((c) => Object.entries(q).every(([k, v]) => c[k] === v)));
       if (known.some((c) => !c)) fail("known card missing");
-      const rates = rollouts(E, s, legalIdx.map((i) => L.legalOption(s, d.options[i])), known, opts.n || 600);
+      const pts = d.measure === "points", eps = pts ? 0.5 : 0.02;
+      const rates = rollouts(E, s, legalIdx.map((i) => L.legalOption(s, d.options[i])), known, opts.n || 600, pts ? "points" : "win");
       const vals = Object.fromEntries(legalIdx.map((i, k) => [i, +rates[k].toFixed(3)]));
       out.values = vals;
+      if (pts) out.mode = "points";
       const g = vals[d.good];
-      if (others.some((i) => vals[i] > g + 0.02)) fail("another option wins more often " + JSON.stringify(vals));
-      if (!others.some((i) => vals[i] < g - 0.02)) fail("answer does not win clearly more often than any other option " + JSON.stringify(vals));
+      if (others.some((i) => vals[i] > g + eps)) fail("another option " + (pts ? "scores more points" : "wins more often") + " " + JSON.stringify(vals));
+      if (!others.some((i) => vals[i] < g - eps)) fail("answer does not " + (pts ? "score clearly more" : "win clearly more often") + " than any other option " + JSON.stringify(vals));
     }
   } catch (e) { fail(d.check + ": " + e.message); }
   return out;

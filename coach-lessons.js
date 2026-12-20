@@ -4,10 +4,12 @@
 const E=root.PartyEngine,SU=['♠','♥','♦','♣'],R=['2','3','4','5','6','7','8','9','10','J','Q','K','A'];
 const entries=Object.fromEntries(E.catalog.map(([id,name,ru])=>[id,{id,name,ru}]));
 entries.solitaire={id:'solitaire',name:'Klondike Solitaire',ru:'Косынка'};
-const count=id=>id==='thousand'||id==='president'?3:['hearts','spades','teams'].includes(id)?4:2;
+// 7.2 game modules bring their own Coach Max content: module.coach = {seats, topics, goal, prepare(s), lessons(K), drills(K), recommend, why, nudge, judge}.
+const modCoach=id=>E.module&&E.module(id)&&E.module(id).coach||null;
+const count=id=>modCoach(id)?.seats||(id==='thousand'||id==='president'?3:['hearts','spades','teams'].includes(id)?4:2);
 const C=(r,s)=>({r:String(r),s}),U=(c,t)=>({c,t:String(t)});
 const is=(c,q)=>Object.entries(q).every(([k,v])=>v&&typeof v==='object'?c[k]&&is(c[k],v):c[k]===v);
-function make(id,seed=2026){return E.create(id,count(id),seed)}
+function make(id,seed=2026){const s=E.create(id,count(id),seed);modCoach(id)?.prepare?.(s);return s}
 // Cards are taken from the actual game deck, without duplicate physical card IDs.
 function rig(id,opt={}){
  let s=make(id,opt.seed||2026),pool=[...s.deck,...s.h.flat(),...s.discard,...(s.kitty||[])];
@@ -157,6 +159,7 @@ function checkLesson(id,x,i,state){
  if(x.solitaire)return i===x.good;
  const a=legalOption(state,x.options[i]);return !!a&&(x.good<0||x.good===i);
 }
-root.CUCoachLessons={entries,exercises,count,make,rig,cardAction,legalOption,checkLesson,C,U};
+for(const id in entries){const M=modCoach(id);if(M){entries[id].topics=M.topics;exercises[id]=M.lessons({q,option,make,C,U})}}
+root.CUCoachLessons={entries,exercises,count,make,rig,cardAction,legalOption,checkLesson,C,U,modCoach};
 if(typeof module!=='undefined')module.exports=root.CUCoachLessons;
 })(typeof window==='undefined'?globalThis:window);

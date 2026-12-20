@@ -33,10 +33,13 @@
     "defence-cost": { title: "Defending efficiently", tip: "Beat an attack with the smallest card that works, and avoid using trumps on low cards.", games: ["durak-throw", "durak-transfer", "durak-combined", "akulina"] },
     "take-or-defend": { title: "When to take the cards", tip: "Sometimes taking cards now is cheaper than giving away your best cards.", games: ["durak-throw", "durak-transfer", "durak-combined", "akulina"] },
     "attack-choice": { title: "Choosing an attack", tip: "Attack with low cards and with ranks you hold more than once.", games: ["durak-throw", "durak-transfer", "durak-combined"] },
-    "card-memory": { title: "Remembering cards", tip: "Use the cards that have already been played to guess what is still out there.", games: ["fish", "hearts", "spades", "thousand", "cheat", "rummy"] },
+    "card-memory": { title: "Remembering cards", tip: "Use the cards that have already been played to guess what is still out there.", games: ["fish", "hearts", "spades", "thousand", "cheat", "rummy", "gin"] },
     "ask-choice": { title: "Asking smart questions", tip: "Ask for ranks you hold most, and for cards someone recently asked for.", games: ["fish"] },
     "bluff-call": { title: "Calling bluffs", tip: "Call when the claim is impossible or very unlikely from the cards you hold.", games: ["cheat"] },
-    "meld-timing": { title: "Laying down sets", tip: "Lay down sets and runs before you get caught with many points in your hand.", games: ["rummy"] },
+    "meld-timing": { title: "Laying down sets", tip: "Lay down sets and runs before you get caught with many points in your hand.", games: ["rummy", "gin"] },
+    // Added with Gin Rummy (7.2).
+    "deadwood": { title: "Cutting deadwood", tip: "Throw away high cards that are not in a meld, and keep your melds together.", games: ["gin"] },
+    "knock-timing": { title: "Knocking at the right time", tip: "Knock as soon as your deadwood is low enough, unless gin is one card away. Gin cannot be undercut.", games: ["gin"] },
     "bid-accuracy": { title: "Bidding well", tip: "Count your sure winners before you bid.", games: ["spades", "thousand"] },
     "tempo": { title: "Making progress every turn", tip: "Prefer moves that bring you closer to winning, not only safe ones.", games: [] },
     // Added for post-match reviews (7.1): Solitaire checks and Poker.
