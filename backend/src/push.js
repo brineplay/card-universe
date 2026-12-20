@@ -81,7 +81,22 @@ function createPush({ cfg, db, sender = null, log = console }) {
   }
   function stop() { if (timer) clearInterval(timer); timer = null; }
 
-  return { enabled, publicKey: keys.publicKey || null, tick, start, stop, message };
+  // 7.3: one notification to one player's devices (a friend's challenge). build(lang) -> {title, body, url, tag}.
+  async function toUser(uid, build) {
+    if (!enabled) return 0;
+    const rows = (await db.arena(c => c.query('select * from cu.push_for_user($1)', [uid]))).rows;
+    let sent = 0;
+    for (const r of rows) {
+      try { await send({ endpoint: r.endpoint, keys: { p256dh: r.p256dh, auth: r.auth } }, JSON.stringify(build(r.lang))); sent++; }
+      catch (e) {
+        if (e && (e.statusCode === 404 || e.statusCode === 410)) await db.arena(c => c.query('select cu.push_drop($1)', [r.endpoint])).catch(() => {});
+        else log.error('[push] send failed:', e && (e.statusCode || e.message));
+      }
+    }
+    return sent;
+  }
+
+  return { enabled, publicKey: keys.publicKey || null, tick, start, stop, message, toUser };
 }
 
 module.exports = { createPush, PUSH_TEXTS: TEXTS };

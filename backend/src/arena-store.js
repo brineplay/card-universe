@@ -31,6 +31,9 @@ const ROUTES = [
   [/^clubMembers\/([^/]+)$/, 'club_members', ['uid'], true],
   [/^clubDays\/([^/]+)\/([^/]+)$/, 'club_days', ['uid', 'day'], false],
   [/^clubWeeks\/([^/]+)$/, 'club_weeks', ['id'], false],
+  // 7.3 social: finished-match replays and their share links (arena/social.cjs, db/migrations/018_social.sql)
+  [/^onlineReplays\/([^/]+)\/([^/]+)$/, 'arena_replays', ['uid', 'match_id'], false],
+  [/^replayShares\/([^/]+)$/, 'replay_shares', ['id'], false],
 ];
 
 function route(path) {
