@@ -25,11 +25,12 @@
     KEEP = 400,
     GRACE = 15 * 60000,
     DATE = /^\d{4}-\d{2}-\d{2}$/;
-  // Server-corrected clock: puzzles.js hands over cu-backend's api.now when the account connection is ready.
+  // Server-corrected clock on every page (CUEconomy.now: cu-backend's api.now once the account connection is
+  // ready), so a device clock set ahead can't open or pay tomorrow's puzzles; puzzles.js may also hand one over.
   let clock = null;
   const now = () => {
     try {
-      const t = clock ? clock() : Date.now();
+      const t = clock ? clock() : E.now ? E.now() : Date.now();
       return Number.isFinite(t) ? t : Date.now();
     } catch (_) {
       return Date.now();

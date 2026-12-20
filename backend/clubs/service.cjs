@@ -49,6 +49,16 @@ const PODIUM_COINS = [600, 400, 250], PODIUM_XP = [500, 300, 150];
 const MUTES = [0, 10, 60, 1440];
 const REASONS = ['offensive', 'spam', 'cheating', 'harassment', 'other'];
 const ARENA_GROUP = g => (String(g).startsWith('durak') ? 'durak' : g === 'classic' ? 'uno' : String(g));
+// Games a finished match may count for: the game groups the app records (economy.js record() → group()).
+// Add every new game here when it ships.
+const GAMES = new Set(['durak', 'uno', 'eights', 'fish', 'war', 'ochko', 'blackjack', 'nine', 'akulina', 'thousand', 'solitaire', 'cheat',
+  'president', 'hearts', 'spades', 'rummy', '101', 'poker-holdem', 'poker-draw']);
+const UNO_MODES = new Set(['classic', 'mercy', 'flip', 'wild', 'attack', 'flex', 'go', 'junior', 'party', 'teams', 'chaos']);
+const gameOf = g => {
+  if (typeof g !== 'string' || !/^[a-z0-9-]{1,20}$/.test(g)) return null;
+  const x = g.startsWith('durak') ? 'durak' : UNO_MODES.has(g) ? 'uno' : g;
+  return GAMES.has(x) ? x : null;
+};
 
 const path = {
   club: id => 'clubs/' + id,
@@ -119,6 +129,12 @@ async function member(tx, u, d, now) {
   }
   return m;
 }
+// Background checks (an empty 'contribute', 'sync') have their own limit so they never block a player's action.
+const PROBE_GAP = 3000;
+function probe(m, now) {
+  check(now - (m.lastProbe || 0) >= PROBE_GAP, 'Please wait a moment.', 'resource-exhausted');
+  m.lastProbe = now;
+}
 function touch(m, now) {
   check(now - (m.lastSocial || 0) >= 650, 'Please wait a moment.', 'resource-exhausted');
   m.lastSocial = now;
@@ -149,7 +165,8 @@ function roll(c, now) {
   if (c.quests.day?.id !== today) c.quests.day = { id: today, list: quests('day', today, c.id, n) };
   if (c.quests.week?.id !== wk) c.quests.week = { id: wk, list: quests('week', wk, c.id, n) };
   if (!c.week || c.week.id !== wk) {
-    if (c.week && c.week.xp > 0) c.lastWeek = { id: c.week.id, xp: c.week.xp, members: c.members.map(x => x.uid) };
+    // The podium prize goes to the members who earned club XP that week (addXp keeps each member's week XP).
+    if (c.week && c.week.xp > 0) c.lastWeek = { id: c.week.id, xp: c.week.xp, members: c.members.filter(x => x.wk?.id === c.week.id && x.wk.xp > 0).map(x => x.uid) };
     c.week = { id: wk, xp: 0 };
   }
   c.muted = Object.fromEntries(Object.entries(c.muted || {}).filter(([, until]) => until > now));
@@ -275,12 +292,25 @@ async function list(store, u, q, filter, now) {
   const rows = await store.searchClubs({ q: query, open: filter === 'open' }, 30);
   return { rows: rows.map(c => { roll(c, now); return summary(c, now); }) };
 }
+// The rankings are the same for everyone: kept for a few seconds per API instance, so players opening the
+// Ranks tab at once cost one set of queries. Only the player's own club is read per request.
+const BOARD_TTL = 10000, boardCache = new WeakMap();
 async function board(store, u, now) {
   const wk = weekOf(now), prev = prevWeekOf(now);
-  await settleWeek(store, prev, now);
-  const [all, week, last, m] = await Promise.all([store.topClubs(50), store.weekClubs(wk, 50), store.read(path.week(prev)), store.read(path.mem(u))]);
-  const row = c => ({ id: c.id, name: c.name, emblem: c.emblem, colors: c.colors, level: c.level || levelOf(c.xp || 0), xp: c.xp || 0, weekXp: c.week?.id === wk ? c.week.xp : 0, count: c.members.length });
-  return { week: wk, weekEnds: weekEnds(now), mine: m?.club || null, all: all.map(row), weekly: week.map(row), last: last ? { week: prev, top: last.top } : null };
+  let hit = boardCache.get(store);
+  if (!hit || hit.wk !== wk || now - hit.at >= BOARD_TTL || now < hit.at) {
+    await settleWeek(store, prev, now);
+    const [all, week, last] = await Promise.all([store.topClubs(50), store.weekClubs(wk, 50), store.read(path.week(prev))]);
+    hit = { wk, at: now, all: all.map(row), weekly: week.map(row), last: last ? { week: prev, top: last.top } : null };
+    boardCache.set(store, hit);
+  }
+  const m = await store.read(path.mem(u));
+  return { week: wk, weekEnds: weekEnds(now), mine: m?.club || null, all: hit.all, weekly: hit.weekly, last: hit.last };
+  function row(c) {
+    // The store returns only these fields (count = number of members), not whole club documents.
+    return { id: c.id, name: c.name, emblem: c.emblem, colors: c.colors, level: c.level || levelOf(c.xp || 0), xp: c.xp || 0, weekXp: c.week?.id === wk ? c.week.xp : 0,
+      count: Number.isInteger(c.count) ? c.count : (c.members || []).length };
+  }
 }
 async function people(store, u, q) {
   const query = cleanName(q).toLowerCase();
@@ -421,11 +451,12 @@ function credit(c, u, ev, day, today, thisWeek, now) {
 async function contribute(tx, u, m, d, now) {
   const evs = Array.isArray(d.e) ? d.e : [];
   check(evs.length <= 80, 'Too many results at once.', 'invalid-argument');
+  // Every call writes the member document: a batch every 15 s at most, an empty check every few seconds.
+  if (evs.length) { check(now - (m.lastContribute || 0) >= 15000, 'Please wait a moment.', 'resource-exhausted'); m.lastContribute = now; }
+  else probe(m, now);
   if (!m.club) return { counted: 0, club: null };
   const c = await tx.get(path.club(m.club));
   if (!active(c) || !c.members.some(x => x.uid === u)) return { counted: 0, club: null };
-  check(now - (m.lastContribute || 0) >= 15000 || evs.length === 0, 'Please wait a moment.', 'resource-exhausted');
-  m.lastContribute = now;
   roll(c, now);
   const today = dayOf(now), yesterday = dayOf(now - 86400000), thisWeek = weekOf(now), joinedDay = dayOf(m.joined || 0);
   const days = {};
@@ -434,7 +465,7 @@ async function contribute(tx, u, m, d, now) {
     if (!e || typeof e !== 'object') continue;
     const id = typeof e.i === 'string' && e.i.length >= 3 && e.i.length <= 100 ? e.i : null;
     const k = e.k === 'p' ? 'p' : e.k === 'm' ? 'm' : null;
-    const g = typeof e.g === 'string' && /^[a-z0-9-]{1,20}$/.test(e.g) ? e.g : k === 'p' ? 'puzzle' : null;
+    const g = k === 'p' ? 'puzzle' : gameOf(e.g);
     const day = typeof e.d === 'string' && DAY_RE.test(e.d) ? e.d : null;
     if (!id || !k || !g || !day || (day !== today && day !== yesterday) || day < joinedDay) continue;
     const doc = days[day] || (days[day] = (await tx.get(path.day(u, day))) || { ids: [], m: 0, w: 0, p: 0 });
@@ -481,7 +512,7 @@ async function dispatch(store, u, op, d = {}, now = Date.now()) {
     const m = await member(tx, u, d, now);
     const save = () => tx.set(path.mem(u), m);
     if (op === 'contribute') { const r = await contribute(tx, u, m, d, now); save(); return { ...r, stats: m.stats }; }
-    if (op === 'sync') { save(); return { club: m.club, stats: m.stats }; }
+    if (op === 'sync') { probe(m, now); save(); return { club: m.club, stats: m.stats }; }
     touch(m, now);
     if (op === 'create') {
       check(!m.club, 'Leave your club before you create a new one.');
@@ -554,7 +585,7 @@ async function dispatch(store, u, op, d = {}, now = Date.now()) {
       const r = await tx.get(path.week(week));
       check(r, 'Results are not ready yet. Try again in a moment.');
       const mine = r.top.find(t => (r.members[t.id] || []).includes(u));
-      check(mine, 'Only members of the top 3 clubs win a prize.');
+      check(mine, 'Only members who earned club XP for a top 3 club that week win a prize.');
       check(!m.claimed.includes('p:' + week), 'Already claimed.');
       const coins = PODIUM_COINS[mine.place - 1];
       tx.reward(u, coins, [], 'Club podium #' + mine.place, 'club-podium:' + week + ':' + mine.id + ':' + u);
@@ -705,7 +736,10 @@ async function dispatch(store, u, op, d = {}, now = Date.now()) {
       check(owner, 'Only the owner can give the club away.', 'permission-denied');
       const t = await target(), x = c.members.find(y => y.uid === t);
       check(x, 'Not a member.');
-      x.role = 'owner'; mine.role = 'moderator'; c.owner = t; m.role = 'moderator';
+      // The old owner becomes a moderator, or a member when the club already has its 6 moderators.
+      x.role = 'owner'; // a moderator who becomes the owner frees a moderator place first
+      const role = c.members.filter(y => y.role === 'moderator').length < MAX_MODS ? 'moderator' : 'member';
+      mine.role = role; c.owner = t; m.role = role;
       const tm = await tx.get(path.mem(t));
       if (tm) { tm.role = 'owner'; tx.set(path.mem(t), tm); }
       return done();
@@ -840,5 +874,5 @@ async function adminAction(store, admin, id, d, now) {
 module.exports = {
   dispatch, home, view, list, board, people, badgeFor, chatList, chatPost, chatDelete, report, adminReports, adminAction,
   creditArena, settleWeek, publicView, memberView, roll, quests, levelOf, slotsFor, tagFor, dayOf, weekOf, prevWeekOf, weekEnds,
-  path, LEVELS, CAPS, XP, MAX_MEMBERS, EMBLEMS, COLORS, EMBLEM_LEVEL, COLOR_LEVEL, PODIUM_COINS, PODIUM_XP, REASONS, NO_DECISION,
+  path, LEVELS, CAPS, XP, GAMES, gameOf, MAX_MEMBERS, MAX_MODS, EMBLEMS, COLORS, EMBLEM_LEVEL, COLOR_LEVEL, PODIUM_COINS, PODIUM_XP, REASONS, NO_DECISION,
 };

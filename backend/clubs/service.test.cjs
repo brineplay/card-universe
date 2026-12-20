@@ -190,7 +190,8 @@ test('quest rewards: contributors only, paid once, once per quest per player eve
   const id = await club(s, 'a', 'Claimers');
   await s.run('b', 'join', { id });
   await s.run('c', 'join', { id });
-  await s.run('a', 'contribute', { e: Array.from({ length: 8 }, (_, i) => ev('solo:a' + i)) });
+  // akulina is never a quest's game, so d3 (a game, a puzzle or a variety quest) stays open whatever the club id
+  await s.run('a', 'contribute', { e: Array.from({ length: 8 }, (_, i) => ev('solo:a' + i, 'akulina')) });
   let c = await s.st.read(path.club(id)); const d1 = c.quests.day.list.find(q => q.id === 'd1');
   assert.ok(d1.done);
   await assert.rejects(s.run('c', 'claimQuest', { period: 'day', id: 'd1' }), /Help with this quest/);
@@ -212,12 +213,18 @@ test('arena matches count server-side (not friend matches), weekly competition a
   const ids = [];
   for (const [o, n] of [['o1', 'Gold Club'], ['o2', 'Silver Club'], ['o3', 'Bronze Club'], ['o4', 'Fourth Club']]) ids.push(await club(s, o, n));
   await s.run('fan', 'join', { id: ids[0] });
+  await s.run('idle', 'join', { id: ids[0] }); // a member who never plays for the club that week
+  await s.st.transaction(tx => creditArena(tx, 'fan', 'uno', false, 'm-fan', s.at()));
   await s.st.transaction(tx => creditArena(tx, 'o1', 'durak-throw', true, 'm-1', s.at()));
   await s.st.transaction(tx => creditArena(tx, 'o1', 'durak-throw', true, 'm-1', s.at()));
   let c = await s.st.read(path.club(ids[0]));
-  assert.equal(c.stats.matches, 1); assert.equal(c.stats.wins, 1);
-  // different XP this week
-  const give = async (i, n) => { const x = await s.st.read(path.club(ids[i])); x.xp += n; x.week.xp += n; await s.st.transaction(async tx => tx.set(path.club(x.id), x)); };
+  assert.equal(c.stats.matches, 2); assert.equal(c.stats.wins, 1);
+  // different XP this week (earned by each club's owner)
+  const give = async (i, n) => {
+    const x = await s.st.read(path.club(ids[i])); x.xp += n; x.week.xp += n;
+    const o = x.members.find(y => y.role === 'owner'); o.wk = { id: x.week.id, xp: (o.wk?.id === x.week.id ? o.wk.xp : 0) + n };
+    await s.st.transaction(async tx => tx.set(path.club(x.id), x));
+  };
   await give(0, 900); await give(1, 600); await give(2, 300); await give(3, 100);
   const b = await board(s.st, 'o1', s.at());
   assert.deepEqual(b.weekly.map(x => x.name), ['Gold Club', 'Silver Club', 'Bronze Club', 'Fourth Club']);
@@ -230,6 +237,8 @@ test('arena matches count server-side (not friend matches), weekly competition a
   assert.equal(r.coins, S.PODIUM_COINS[0]);
   await assert.rejects(s.run('fan', 'claimPodium', { week: '2026-12-14' }), /Already claimed/);
   await assert.rejects(s.run('late', 'claimPodium', { week: '2026-12-14' }), /top 3/);
+  await assert.rejects(s.run('idle', 'claimPodium', { week: '2026-12-14' }), /earned club XP/);
+  assert.equal((await s.home('idle')).podium.place, 0, 'no prize shown to a member who did not play');
   await assert.rejects(s.run('o4', 'claimPodium', { week: '2026-12-14' }), /top 3/);
   const r3 = await s.run('o3', 'claimPodium', { week: '2026-12-14' });
   assert.equal(r3.coins, S.PODIUM_COINS[2]);
@@ -329,4 +338,63 @@ test('levels and quests are deterministic and sized for the club', () => {
   assert.ok(S.quests('week', '2026-12-14', 'x', 30)[0].target <= 300);
   assert.equal(S.weekOf(Date.UTC(2026, 11, 20, 23)), '2026-12-14');
   assert.equal(S.prevWeekOf(Date.UTC(2026, 11, 21, 0)), '2026-12-14');
+});
+
+// ---- 7.0 review fixes ------------------------------------------------------------------------------
+test('transfer: the old owner becomes a member when the club already has 6 moderators', async () => {
+  const s = setup();
+  const id = await club(s, 'boss', 'Many Mods');
+  const c = await s.st.read(path.club(id)); c.xp = 99999; c.level = 20; await s.st.transaction(async tx => tx.set(path.club(id), c));
+  for (let i = 1; i <= 8; i++) await s.run('p' + i, 'join', { id });
+  for (let i = 1; i <= 6; i++) await s.run('boss', 'role', { tag: tagFor('p' + i), role: 'moderator' });
+  await assert.rejects(s.run('boss', 'role', { tag: tagFor('p7'), role: 'moderator' }), /up to 6/);
+  // to a plain member: 6 moderators stay, so the old owner becomes a member
+  await s.run('boss', 'transfer', { tag: tagFor('p7') });
+  let x = await s.st.read(path.club(id));
+  assert.equal(x.members.filter(y => y.role === 'moderator').length, 6);
+  assert.equal(x.members.find(y => y.uid === 'boss').role, 'member');
+  assert.equal((await s.st.read(path.mem('boss'))).role, 'member');
+  assert.equal(x.owner, 'p7');
+  // to a moderator: that place is freed, so the old owner becomes a moderator
+  await s.run('p7', 'transfer', { tag: tagFor('p1') });
+  x = await s.st.read(path.club(id));
+  assert.equal(x.members.filter(y => y.role === 'moderator').length, 6);
+  assert.equal(x.members.find(y => y.uid === 'p7').role, 'moderator');
+  assert.equal(x.members.find(y => y.uid === 'p1').role, 'owner');
+});
+
+test('sync and empty contributions are rate-limited; only real game ids count', async () => {
+  const s = setup();
+  await s.run('a', 'sync', {});
+  await assert.rejects(s.run('a', 'sync', {}, 500), /wait/);
+  await s.run('a', 'sync', {}, 3000);
+  // empty contributions, in a club or not
+  await s.run('n', 'contribute', { e: [] });
+  await assert.rejects(s.run('n', 'contribute', { e: [] }, 500), /wait/);
+  const id = await club(s, 'a', 'Real Games');
+  await s.run('a', 'contribute', { e: [] }, 3000);
+  await assert.rejects(s.run('a', 'contribute', { e: [] }, 100), /wait/);
+  // a background check never blocks a player's action
+  await s.run('a', 'edit', { desc: 'Still fine' }, 700);
+  // made-up games are ignored; variants count for their game
+  const r = await s.run('a', 'contribute', { e: [ev('x:1', 'notagame'), ev('x:2', 'durak-transfer'), ev('x:3', 'mercy'), ev('x:4', 'poker-holdem'), ev('x:5', 'Durak')] }, 3000);
+  assert.equal(r.counted, 3);
+  assert.equal(S.gameOf('uno-classic'), null); assert.equal(S.gameOf('classic'), 'uno'); assert.equal(S.gameOf('101'), '101');
+  const c = await s.st.read(path.club(id));
+  assert.equal(c.stats.matches, 3);
+});
+
+test('board: small rows only, cached briefly, the own club always fresh', async () => {
+  const s = setup();
+  const id = await club(s, 'a', 'Board Club');
+  const b = await board(s.st, 'a', s.at());
+  assert.equal(b.mine, id);
+  assert.deepEqual(Object.keys(b.all[0]).sort(), ['colors', 'count', 'emblem', 'id', 'level', 'name', 'weekXp', 'xp']);
+  assert.equal(b.all[0].count, 1);
+  // a club made a moment later shows up once the short cache expires
+  await club(s, 'z', 'Later Club');
+  assert.equal((await board(s.st, 'z', s.at())).all.length, 1);
+  assert.ok((await board(s.st, 'z', s.at())).mine, 'own club is read per request');
+  s.skip(11000);
+  assert.equal((await board(s.st, 'z', s.at())).all.length, 2);
 });

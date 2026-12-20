@@ -298,6 +298,7 @@ test('cloud merge: a device that was offline across the season boundary', () => 
   E.fire(R, { kind: 'match', game: 'durak', won: true, date: '2027-02-28', id: 'r2' });
   R.pass.claimed = [1];
   const items = (s) => [{ k: E.KEY, v: JSON.stringify(s) }];
+  w.setNow(D('2027-03-02T10:00:00Z')); // the merge runs now (a merge never adopts a season later than its clock)
   const m = JSON.parse(M(JSON.stringify(items(base)), items(L), items(R)).find((x) => x.k === E.KEY).v).pass;
   assert.strictEqual(m.season, 2); assert.strictEqual(m.xp, 25);
   assert.strictEqual(m.past['1'].xp, 440 + 40 + 80, 'both devices\' season-1 XP kept');

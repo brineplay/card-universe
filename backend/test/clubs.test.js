@@ -155,3 +155,38 @@ test('concurrent contributions from two members are all counted', async () => {
   const c = (await get(a.accessToken, '/v1/clubs/home')).body.data.club;
   assert.equal(c.stats.matches, 20);
 });
+
+// 7.0.1: a removed member stops getting the club's realtime notices (migration 016 + src/events.js).
+test('realtime: a kicked member no longer receives the club topic', async () => {
+  await adminQuery(database.adminUrl, 'truncate ' + CLUB_TABLES.map(x => 'cu.' + x).join(', '));
+  const made = await club(ann.accessToken, 'create', { name: 'Kick Club', desc: '', emblem: 2, colors: [1, 2], public: true, me: 'Ann' });
+  const id = made.body.id;
+  assert.equal((await club(ben.accessToken, 'join', { id, me: 'Ben' })).status, 200);
+  const events = [], ctrl = new AbortController();
+  const res = await fetch(api.base + '/v1/events?topics=' + encodeURIComponent('club:' + id), { headers: { authorization: 'Bearer ' + ben.accessToken }, signal: ctrl.signal });
+  assert.equal(res.status, 200);
+  (async () => { const r = res.body.getReader(); let buf = ''; try { for (;;) { const { value, done } = await r.read(); if (done) break; buf += Buffer.from(value).toString(); let i; while ((i = buf.indexOf('\n\n')) >= 0) { const chunk = buf.slice(0, i); buf = buf.slice(i + 2); const ev = /event: (\w+)/.exec(chunk)?.[1], data = /data: (.*)/.exec(chunk)?.[1]; if (ev) events.push({ ev, data: data ? JSON.parse(data) : null }); } } } catch {} })();
+  const waitFor = async (fn, ms = 3000) => { const end = Date.now() + ms; while (Date.now() < end) { if (fn()) return true; await pause(25); } return false; };
+  const clubNotices = () => events.filter(e => e.data && e.data.t === 'club' && e.data.id === id).length;
+  try {
+    assert.ok(await waitFor(() => events.some(e => e.ev === 'ready')));
+    await pause(700);
+    assert.equal((await club(ann.accessToken, 'edit', { desc: 'One' })).status, 200);
+    assert.ok(await waitFor(() => clubNotices() >= 1), 'a member gets the club notice');
+    const ben0 = (await get(ann.accessToken, '/v1/clubs/home')).body.data.club.members.find(x => x.name === 'Ben');
+    await pause(700);
+    assert.equal((await club(ann.accessToken, 'kick', { tag: ben0.tag })).status, 200);
+    assert.ok(await waitFor(() => events.some(e => e.data && e.data.t === 'club' && e.data.id === null)), 'Ben is told his club changed');
+    const before = clubNotices();
+    await pause(700);
+    assert.equal((await club(ann.accessToken, 'edit', { desc: 'Two' })).status, 200);
+    await pause(600);
+    assert.equal(clubNotices(), before, 'no more notices of the old club');
+    assert.ok(!events.some(e => e.data && 'club' in e.data), 'the club id of a player notice is not sent');
+    // rejoining before the stream reopens brings the club's notices back on the same stream
+    assert.equal((await club(ben.accessToken, 'join', { id, me: 'Ben' })).status, 200);
+    await pause(700);
+    assert.equal((await club(ann.accessToken, 'edit', { desc: 'Three' })).status, 200);
+    assert.ok(await waitFor(() => clubNotices() > before), 'notices again after rejoining');
+  } finally { ctrl.abort(); }
+});

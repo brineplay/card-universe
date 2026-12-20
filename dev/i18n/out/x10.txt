@@ -140,3 +140,25 @@ de	Aufgaben & Sammlung
 it	Missioni e collezione
 pl	Zadania i kolekcja
 cs	Úkoly a sbírka
+
+#Every match, puzzle and quest earns club XP. The top 3 clubs of the week win coins for every member who earned club XP that week.
+ru	Каждый матч, задача и задание приносят клубу XP. Три лучших клуба недели получают монеты для каждого участника, который заработал клубу XP на этой неделе.
+uk	Кожен матч, задача й завдання приносять клубу XP. Три найкращі клуби тижня отримують монети для кожного учасника, який заробив клубу XP цього тижня.
+es	Cada partida, puzle y misión da XP al club. Los 3 mejores clubes de la semana ganan monedas para cada miembro que ganó XP para el club esa semana.
+pt	Cada partida, desafio e missão dá XP ao clube. Os 3 melhores clubes da semana ganham moedas para cada membro que ganhou XP para o clube naquela semana.
+fr	Chaque partie, puzzle et quête rapporte de l’XP au club. Les 3 meilleurs clubs de la semaine gagnent des pièces pour chaque membre qui a gagné de l’XP pour le club cette semaine-là.
+de	Jedes Spiel, jedes Rätsel und jede Aufgabe bringt dem Club XP. Die 3 besten Clubs der Woche gewinnen Münzen für jedes Mitglied, das in dieser Woche Club-XP verdient hat.
+it	Ogni partita, rompicapo e missione dà XP al club. I 3 migliori club della settimana vincono monete per ogni membro che ha guadagnato XP per il club in quella settimana.
+pl	Każdy mecz, łamigłówka i zadanie dają klubowi XP. 3 najlepsze kluby tygodnia wygrywają monety dla każdego członka, który zdobył XP dla klubu w tym tygodniu.
+cs	Každá hra, hádanka i úkol přinese klubu XP. 3 nejlepší kluby týdne vyhrají mince pro každého člena, který ten týden získal klubu XP.
+
+#Only members who earned club XP for a top 3 club that week win a prize.
+ru	Приз получают только участники трёх лучших клубов, которые заработали клубу XP на той неделе.
+uk	Приз отримують лише учасники трьох найкращих клубів, які заробили клубу XP того тижня.
+es	Solo ganan premio los miembros que ganaron XP para uno de los 3 mejores clubes esa semana.
+pt	Só ganham prêmio os membros que ganharam XP para um dos 3 melhores clubes naquela semana.
+fr	Seuls les membres qui ont gagné de l’XP pour l’un des 3 meilleurs clubs cette semaine-là gagnent un prix.
+de	Nur Mitglieder, die in dieser Woche XP für einen der besten 3 Clubs verdient haben, gewinnen einen Preis.
+it	Vincono un premio solo i membri che hanno guadagnato XP per uno dei primi 3 club in quella settimana.
+pl	Nagrodę dostają tylko członkowie, którzy w tym tygodniu zdobyli XP dla jednego z 3 najlepszych klubów.
+cs	Cenu vyhrají jen členové, kteří ten týden získali XP pro jeden ze 3 nejlepších klubů.

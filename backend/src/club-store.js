@@ -8,6 +8,9 @@ const crypto = require('node:crypto');
 const KEEP_HOURS = 48;
 const lim = (n, max) => Math.min(Math.max(1, n | 0), max);
 const likeOf = q => String(q).replace(/[\\%_]/g, '\\$&');
+const BOARD_ROW = `jsonb_build_object('id', id, 'name', data -> 'name', 'emblem', data -> 'emblem', 'colors', data -> 'colors',
+  'level', data -> 'level', 'xp', xp, 'week', jsonb_build_object('id', week_id, 'xp', week_xp),
+  'count', case when jsonb_typeof(data -> 'members') = 'array' then jsonb_array_length(data -> 'members') else 0 end)`;
 const chatOut = r => ({ id: Number(r.id), uid: r.uid, name: r.name, tag: r.tag, text: r.body, at: new Date(r.at).getTime() });
 
 function createClubStore(db, arenaStore) {
@@ -16,8 +19,9 @@ function createClubStore(db, arenaStore) {
     read: arenaStore.read,
     transaction: arenaStore.transaction,
 
-    topClubs: n => rows('select data from cu.clubs where active order by xp desc, id limit $1', [lim(n, 50)]).then(r => r.map(x => x.data)),
-    weekClubs: (week, n) => rows('select data from cu.clubs where active and week_id = $1 and week_xp > 0 order by week_xp desc, id limit $2',
+    // Leaderboard rows carry only what the ranking shows (not whole club documents with members and quests).
+    topClubs: n => rows(`select ${BOARD_ROW} as data from cu.clubs where active order by xp desc, id limit $1`, [lim(n, 50)]).then(r => r.map(x => x.data)),
+    weekClubs: (week, n) => rows(`select ${BOARD_ROW} as data from cu.clubs where active and week_id = $1 and week_xp > 0 order by week_xp desc, id limit $2`,
       [week, lim(n, 50)]).then(r => r.map(x => x.data)),
     // Final standings of a finished week: clubs that have not rolled over yet
     // still hold that week in week_*, the others in prev_week_*.

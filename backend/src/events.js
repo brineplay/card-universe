@@ -26,6 +26,9 @@ function createEventHub(connectionString, { log = console.error } = {}) {
       }
       const set = streams.get(p.u);
       if (!set) return;
+      // A player's club notice names their club (migration 016): a player who left or was removed stops
+      // receiving the old club's notices at once.
+      if (p.t === 'club' && typeof p.club === 'string') for (const res of set) dropClubTopics(res, p.club);
       for (const res of set) res.write(line);
     });
     client.on('error', e => { log('event feed error', e.message); reconnect(); });
@@ -55,6 +58,7 @@ function createEventHub(connectionString, { log = console.error } = {}) {
     });
     res.write('retry: 3000\nevent: ready\ndata: {}\n\n');
     res.cuTopics = new Set(topics);
+    res.cuClubs = topics.filter(t => t.startsWith('club:'));
     set.add(res); streams.set(uid, set);
     const ping = setInterval(() => res.write(': ping\n\n'), 25000);
     const until = setTimeout(() => res.end('event: expired\ndata: {}\n\n'), Math.max(1000, expiresAt - Date.now()));
@@ -70,4 +74,11 @@ function createEventHub(connectionString, { log = console.error } = {}) {
   };
 }
 
-module.exports = { createEventHub };
+// Keep only the stream's club topic of the player's current club (club '' = none). A topic the stream opened
+// with comes back if the player rejoins that club before the stream reopens.
+function dropClubTopics(res, club) {
+  if (!res.cuTopics) return;
+  for (const t of res.cuClubs || []) if (t === 'club:' + club) res.cuTopics.add(t); else res.cuTopics.delete(t);
+}
+
+module.exports = { createEventHub, dropClubTopics };

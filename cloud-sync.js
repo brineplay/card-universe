@@ -99,6 +99,8 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  m.owned=[...new Set([...mergeArr(r.owned),...mergeArr(l.owned).filter(id=>!baseOwned.has(id))])];
  if(l.equip&&b.equip){m.equip={...(r.equip||{})};for(const k of Object.keys(l.equip))if(l.equip[k]!==b.equip[k])m.equip[k]=l.equip[k]}
  if(JSON.stringify(l.avatar)!==JSON.stringify(b.avatar))m.avatar=l.avatar;
+ // 7.0 avatarKeep (economy.js keepAccessory) follows the avatar it belongs to.
+ if(JSON.stringify(l.avatarKeep)!==JSON.stringify(b.avatarKeep)){if(l.avatarKeep===undefined)delete m.avatarKeep;else m.avatarKeep=l.avatarKeep}
  // Achievement progress: counters add up, best streaks keep the higher one.
  const la=l.achievements,ba=b.achievements,ra=m.achievements;
  if(la?.counts&&ra?.counts&&typeof ra.counts==='object'){
@@ -109,6 +111,19 @@ function mergeEconomy(bRaw,lRaw,rRaw){
   }
   if(typeof la.lastDay==='string'&&(!ra.lastDay||la.lastDay>ra.lastDay))ra.lastDay=la.lastDay;
  }
+ // Claimed badges and collection stages only ever grow: a claim on either device stays claimed (an older app
+ // may also have dropped the ones it does not know), and a collection keeps the higher stage.
+ const higher=(to,from)=>{if(!from||typeof from!=='object'||Array.isArray(from))return;for(const [id,v] of Object.entries(from)){const o=to[id];if(v&&typeof v==='object'&&Number.isSafeInteger(v.stage)&&(!o||typeof o!=='object'||!Number.isSafeInteger(o.stage)||v.stage>o.stage||v.stage===o.stage&&mergeNum(v.progress)>mergeNum(o.progress)))to[id]={...v}}};
+ const obj=(x,k)=>x[k]&&typeof x[k]==='object'&&!Array.isArray(x[k])?x[k]:(x[k]={});
+ if(la&&typeof la==='object'){
+  if(!ra||typeof ra!=='object')m.achievements=JSON.parse(JSON.stringify(la));
+  else{ra.claimed=[...new Set([...mergeArr(ra.claimed),...mergeArr(la.claimed)])];higher(obj(ra,'collections'),la.collections)}
+ }
+ const lr=l.rewardReceipts,rr=m.rewardReceipts;
+ if(lr&&lr.schema===1&&rr&&typeof rr==='object'&&rr.schema===1){
+  rr.badges=[...new Set([...mergeArr(rr.badges),...mergeArr(lr.badges)])];higher(obj(rr,'collections'),lr.collections);
+  if(lr.ext&&typeof lr.ext==='object'){const re=obj(rr,'ext');re.badges=[...new Set([...mergeArr(re.badges),...mergeArr(lr.ext.badges)])];higher(obj(re,'collections'),lr.ext.collections)}
+ }else if(lr&&lr.schema===1&&!rr)m.rewardReceipts=JSON.parse(JSON.stringify(lr));
  // Daily login reward: keep the most recent claim (the coins already merged above).
  if(l.login&&typeof l.login==='object'&&typeof l.login.last==='string'&&(!m.login||!(m.login.last>=l.login.last)))m.login=l.login;
  // App tour: once seen on any device, it stays seen.
@@ -155,8 +170,10 @@ function mergePass(bq,lq,rq){
  const view=q=>{const o={};for(const [k,v] of Object.entries(obj(q.past)))if(/^\d{1,4}$/.test(k)&&v&&typeof v==='object')o[k]=v;o[q.season]={xp:q.xp,done:q.done,claimed:q.claimed};return o};
  const vb=B?view(B):{},vl=view(lq),vr=view(rq),season=Math.max(lq.season,rq.season),seasons={};
  for(const k of new Set([...Object.keys(vl),...Object.keys(vr)])){
-  const x=vl[k],y=vr[k],z=vb[k];
-  seasons[k]={xp:x&&y?mergeAdd(y.xp,x.xp,z?z.xp:0):mergeNum((x||y).xp),done:unite(y&&y.done,x&&x.done).filter(v=>typeof v==='string'),claimed:unite(y&&y.claimed,x&&x.claimed).filter(Number.isSafeInteger).sort((p,q)=>p-q)};
+  const x=vl[k],y=vr[k],z=vb[k],one=x||y;
+  // A season the base had but one side no longer has was folded into another season there (see below): only
+  // what the other side added since the base is still new.
+  seasons[k]={xp:x&&y?mergeAdd(y.xp,x.xp,z?z.xp:0):z?Math.max(0,mergeNum(one.xp)-mergeNum(z.xp)):mergeNum(one.xp),done:x&&y||!z?unite(y&&y.done,x&&x.done).filter(v=>typeof v==='string'):mergeArr(one.done).filter(v=>typeof v==='string'&&!mergeArr(z.done).includes(v)),claimed:unite(y&&y.claimed,x&&x.claimed).filter(Number.isSafeInteger).sort((p,q)=>p-q)};
  }
  const cur=seasons[season]||{xp:0,done:[],claimed:[]};delete seasons[season];
  const L=lq.season===season?lq:null,R=rq.season===season?rq:null,S=B&&B.season===season?B:null;
@@ -173,7 +190,10 @@ function mergePass(bq,lq,rq){
  }
  const keys=Object.keys(out.past).map(Number).sort((p,q)=>q-p).slice(0,24).sort((p,q)=>p-q);
  out.past=Object.fromEntries(keys.map(k=>[k,out.past[k]]));
- return out;
+ // Never adopt a season later than the clock allows (a device whose clock ran ahead): fold it back into the
+ // current season by the server-corrected clock (pass-core.js).
+ const P=window.CUPass;
+ return P&&typeof P.fold==='function'?P.fold(out)||out:out;
 }
 function mergeProfile(bRaw,lRaw,rRaw){
  const b=bRaw===undefined?{}:mergeJSON(bRaw),l=mergeJSON(lRaw),r=mergeJSON(rRaw);

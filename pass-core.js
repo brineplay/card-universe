@@ -41,7 +41,8 @@
   /* ---------------------------------------------------------------- time and seasons */
   const DAY = 86400000, MAX = 50, GRACE = 7 * DAY, ACC_BASE = 40;
   const S1 = Date.UTC(2026, 11, 21), S2 = Date.UTC(2027, 2, 1);
-  let clock = () => Date.now();
+  // Server-corrected clock on every page (CUEconomy.now, see economy.js); pass.js may also hand one over.
+  let clock = () => (E.now ? E.now() : Date.now());
   const now = () => { const t = Number(clock()); return Number.isFinite(t) ? t : Date.now(); };
   function seasonAt(t) {
     if (t < S1) return 0;
@@ -251,11 +252,34 @@
     q.past = Object.fromEntries(keep.sort((a, b) => a - b).map((k) => [k, past[k]]));
     return q;
   }
+  // A save never holds a season later than the clock allows. A device whose clock ran ahead may have moved it
+  // into a later season (and synced that to the cloud); fold() puts every such season back into the current
+  // one: its XP (with the XP of its finished challenges) is added, its claimed levels stay claimed (they were
+  // paid) and its items stay owned. A clock up to an hour ahead is tolerated at a season boundary.
+  const SKEW = 3600000;
+  const capOf = (t) => Math.max(1, seasonAt(t), seasonAt(t + SKEW));
+  function fold(q, t) {
+    const n = Math.max(1, seasonAt(t)), into = isObj(q.past[n]) ? q.past[n] : { xp: 0, done: [], claimed: [] };
+    let xp = num(into.xp);
+    const claimed = new Set(levels(into.claimed));
+    const later = [[q.season, q], ...Object.entries(q.past).map(([k, e]) => [+k, e])].filter(([k]) => k > n);
+    for (const [k, e] of later) { xp += totalOf(k, e); for (const L of levels(e.claimed)) claimed.add(L); }
+    const past = Object.fromEntries(Object.entries(q.past).filter(([k]) => +k < n));
+    const out = clean({ ...fresh(n, past), xp: Math.min(xp, Number.MAX_SAFE_INTEGER), done: words(into.done, 32), claimed: [...claimed], day: q.day, log: q.log });
+    return out;
+  }
+  // For the cloud merge (cloud-sync.js mergePass): the slice with any season later than the clock folded back.
+  function foldSlice(q, t = now()) {
+    if (!isObj(q) || !Number.isSafeInteger(q.season) || q.season <= capOf(t)) return q;
+    const c = clean(JSON.parse(JSON.stringify(q)));
+    return c ? fold(c, t) : q;
+  }
   // Make s.pass valid and current: a new season moves the old one into past.
   function ensure(s, t = now()) {
     const n = seasonAt(t);
     let q = clean(s.pass);
     if (!q) q = fresh(n);
+    else if (q.season > capOf(t)) q = fold(q, t);
     else if (n > q.season) {
       const past = { ...q.past };
       if (q.season > 0 && (q.xp || q.done.length || q.claimed.length)) past[q.season] = { xp: q.xp, done: q.done, claimed: q.claimed };
@@ -305,7 +329,7 @@
   function hook(s, ev) {
     if (!ev || !['match', 'quest', 'login', 'puzzle'].includes(ev.kind)) return null;
     const t = now();
-    if (!seasonAt(t)) return null;
+    if (!seasonAt(t)) { if (isObj(s.pass) && Number.isSafeInteger(s.pass.season) && s.pass.season > capOf(t)) ensure(s, t); return null; }
     const q = ensure(s, t), before = levelOf(totalOf(q.season, q));
     let x = 0;
     if (ev.kind === 'match') x = matchXp(q, { ...ev, game: String(ev.game || ''), date: ev.date || dayId(t) }, dayId(t));
@@ -715,7 +739,7 @@
 
   window.CUPassArt = { has, sprite, table, frame, banner, hero, title, titleHtml, accessory, preview, theme, motif };
   window.CUPass = {
-    MAX, XP, GRACE, RARITIES, ACC_BASE, need, levelOf, seasonAt, startOf, endOf, theme, rewards, register, registerFor, info, ensure, hook, claim: claimOp,
+    MAX, XP, GRACE, RARITIES, ACC_BASE, need, levelOf, seasonAt, startOf, endOf, theme, rewards, register, registerFor, info, ensure, fold: foldSlice, hook, claim: claimOp,
     claimHandler: claim, challengeText, gameName, nameOf, itemId, seasonOfId, now,
     setClock(fn) { if (typeof fn === 'function') clock = fn; },
   };

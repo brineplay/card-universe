@@ -220,7 +220,7 @@
       return `<li class="cl-ach ${a.done ? 'done' : ''}" title="${esc(t(desc))}"><b>${icon}</b><span><strong>${t(name)}</strong><small>${t(desc)}</small><i class="cl-mini"><i style="width:${pct}%"></i></i></span></li>`; }).join('');
     const perks = PERKS.map(([l, text]) => `<li class="${c.level >= l ? 'done' : ''}"><b>${fmt('Level {0}', l)}</b><span>${t(text)}</span></li>`).join('');
     const mod = c.role === 'owner' || c.role === 'moderator';
-    p.innerHTML = `<div class="cl-card cl-compete"><div><span class="cl-overline">${t('WEEKLY COMPETITION')}</span><h3>${fmt('Ends in {0}', left(ends))}</h3><p class="cl-muted">${t('Every match, puzzle and quest earns club XP. The top 3 clubs of the week win coins for every member.')}</p></div>
+    p.innerHTML = `<div class="cl-card cl-compete"><div><span class="cl-overline">${t('WEEKLY COMPETITION')}</span><h3>${fmt('Ends in {0}', left(ends))}</h3><p class="cl-muted">${t('Every match, puzzle and quest earns club XP. The top 3 clubs of the week win coins for every member who earned club XP that week.')}</p></div>
       <div class="cl-compete-xp"><b>${num(c.weekXp)}</b><small>XP</small></div><button class="cl-btn" data-go="ranks">${t('See the ranking')} →</button></div>
       ${podiumCard()}
       <div class="cl-card"><h3>${t('Club achievements')}</h3><ul class="cl-achs">${ach}</ul></div>
