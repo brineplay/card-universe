@@ -1,3 +1,31 @@
+CARD UNIVERSE 7.1.4 — PHONE NOTIFICATIONS FOR MESSAGES, FRIENDS, CHALLENGES, CLUBS AND NEW QUESTS
+
+INSTALL: database migration 017_push_social.sql runs with the usual pre-deploy step (node db/migrate.js) and must be applied before the new api starts. It uses the same API settings as the 6.10 reminders (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, optional VAPID_SUBJECT); keep the same keys, or every saved notification stops until players turn it on again. No paid services and no Firebase: Web Push goes through Apple's and Google's own free push services. Asset versions are bumped (?v=714) and the language packs are rebuilt.
+
+NOTIFICATIONS (requested by Restik):
+- Messages: when someone sends you a private message that you haven't read 20 seconds later. Several messages in a row make one notification ("3 new messages"), and a tap opens that conversation. Never from a player you blocked.
+- Friend requests: a new request (if it is still open), and when someone accepts yours.
+- Game invitations: when a friend invites you to a game or to their private table, while the invitation is still open.
+- Club: when a clubmate finishes a club quest ("Claim your 40 coins" if you helped), when a club invites you, when someone asks to join your club (owners and moderators), and when your request to join is accepted.
+- New quests: once a day between noon and 10 PM on your clock, when new daily quests are ready (and weekly quests on Mondays). Skipped if you already claimed today's daily reward.
+- Season pass: when a new season starts, and about 3 days before the season ends.
+- The daily reward and weekend Arena cup reminders are unchanged.
+- Notifications are written in the player's app language (all 10 languages) and open the right page when tapped. On Android a new card-suit badge shows in the status bar.
+
+SETTINGS → NOTIFICATIONS:
+- A "Turn on" button, then an On/Off switch for each type in two groups (People and Game), and "Send a test notification".
+- Guests get the Game types; messages, friends, invitations and club need a signed-in account with a verified email.
+- Signing out unlinks the device from the account, so a shared phone stops getting the previous player's messages.
+
+A FRIENDLY PROMPT:
+- On Home, Arena and Clubs a short card explains what notifications are for before the phone asks for permission. It never shows on a player's first day (unless signed in) or during the app tour, waits two weeks after "Not now", stops after three tries, and never shows once notifications are on or blocked.
+
+IPHONE AND IPAD:
+- Apple only allows notifications for web apps added to the Home Screen (iOS 16.4 or later). In Safari the prompt shows a 3-step guide (Share → Add to Home Screen → open it from there and turn notifications on), and Settings explains it too. Android works straight from Chrome.
+
+CHECKED: 115 API tests (6 new for notifications), a new phone end-to-end test (Settings, the prompt in German, the iPhone guide, a message notification opening its conversation), the clubs end-to-end test, and every page on phone and desktop sizes.
+
+
 CARD UNIVERSE 7.1.1 — FIXES BEFORE THE 7.0/7.1 RELEASE
 
 INSTALL: web-only fix release on top of 7.1.0. No database migrations, no new settings. Asset versions are bumped (?v=711) so phones replace files cached by 7.1.0.
