@@ -3,12 +3,13 @@ const crypto = require('node:crypto');
 const { HttpError, fromDatabase } = require('./errors');
 const { verifyAccessToken } = require('./tokens');
 const { googleOn } = require('./config');
+const { pickLang } = require('./mail-texts');
 const { dispatch, liveList, spectate, findPlayers, profile } = require('../arena/service.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessages, events, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessages, events, push = null, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -27,7 +28,26 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
     minPasswordLength: cfg.auth.minPasswordLength,
     passkeys: !!cfg.passkeys.enabled,
   }));
-  on('POST', '/v1/auth/signup', 'none', ctx => auth.signUp(ctx.body, ctx.ip, ua(ctx.req)));
+  // ---- reminders (Web Push) ------------------------------------------------
+  // A device turns reminders on or off. Signed-in devices are linked to the
+  // account, so the daily reminder is skipped once today's reward is claimed.
+  on('GET', '/v1/push/key', 'none', () => ({ enabled: !!(push && push.enabled), publicKey: push && push.enabled ? push.publicKey : null }));
+  on('POST', '/v1/push/subscribe', 'optional', async ctx => {
+    if (!push || !push.enabled) throw new HttpError(400, 'failed-precondition', 'Reminders are not available.');
+    const b = ctx.body || {}, s = b.subscription || {}, k = s.keys || {};
+    need(typeof s.endpoint === 'string' && typeof k.p256dh === 'string' && typeof k.auth === 'string', 'Invalid push subscription.');
+    const args = [s.endpoint, k.p256dh, k.auth, typeof b.lang === 'string' ? b.lang.slice(0, 2) : 'en', Number.isInteger(b.tz) ? b.tz : 0, b.daily !== false, b.weekend !== false];
+    const sql = 'select cu.push_save($1, $2, $3, $4, $5, $6, $7)';
+    if (ctx.token) await asPlayer(ctx, c => c.query(sql, args)); else await db.anon(c => c.query(sql, args));
+    return { ok: true };
+  });
+  on('POST', '/v1/push/unsubscribe', 'none', async ctx => {
+    need(typeof ctx.body.endpoint === 'string' && ctx.body.endpoint.length <= 1000);
+    await db.anon(c => c.query('select cu.push_delete($1)', [ctx.body.endpoint]));
+    return { ok: true };
+  });
+
+  on('POST', '/v1/auth/signup', 'none', ctx => auth.signUp(ctx.body, ctx.ip, ua(ctx.req), pickLang(ctx.req)));
   on('POST', '/v1/auth/signin', 'none', ctx => auth.signIn(ctx.body, ctx.ip, ua(ctx.req)));
   on('POST', '/v1/auth/google', 'none', ctx => {
     if (!googleOn(cfg.google)) throw new HttpError(400, 'auth/operation-not-allowed', 'Google sign-in is not enabled.');
@@ -35,9 +55,9 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
   });
   on('POST', '/v1/auth/refresh', 'none', ctx => auth.refresh(ctx.body, ua(ctx.req)));
   on('POST', '/v1/auth/signout', 'none', ctx => auth.signOut(ctx.body));
-  on('POST', '/v1/auth/verify/send', 'user', ctx => auth.sendVerification(ctx.token.sub));
+  on('POST', '/v1/auth/verify/send', 'user', ctx => auth.sendVerification(ctx.token.sub, pickLang(ctx.req)));
   on('POST', '/v1/auth/verify/confirm', 'none', ctx => auth.confirmVerification(ctx.body));
-  on('POST', '/v1/auth/reset/send', 'none', ctx => auth.sendPasswordReset(ctx.body, ctx.ip));
+  on('POST', '/v1/auth/reset/send', 'none', ctx => auth.sendPasswordReset(ctx.body, ctx.ip, pickLang(ctx.req)));
   on('POST', '/v1/auth/reset/confirm', 'none', ctx => auth.confirmPasswordReset(ctx.body, ctx.ip));
   on('GET', '/v1/auth/me', 'user', ctx => auth.me(ctx.token.sub));
 
@@ -48,7 +68,7 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
   on('POST', '/v1/auth/passkeys/signin/options', 'none', ctx => passkeys.signInOptions(ctx.ip));
   on('POST', '/v1/auth/passkeys/signin', 'none', ctx => passkeys.signIn(ctx.body, ctx.ip, ua(ctx.req)), PASSKEY_BODY);
   on('POST', '/v1/auth/passkeys/register/options', 'verified', ctx => passkeys.registrationOptions(ctx.token.sub));
-  on('POST', '/v1/auth/passkeys/register', 'verified', ctx => passkeys.register(ctx.token.sub, ctx.body, ua(ctx.req)), PASSKEY_BODY);
+  on('POST', '/v1/auth/passkeys/register', 'verified', ctx => passkeys.register(ctx.token.sub, ctx.body, ua(ctx.req), pickLang(ctx.req)), PASSKEY_BODY);
   on('GET', '/v1/auth/passkeys', 'user', ctx => passkeys.list(ctx.token.sub));
   on('POST', '/v1/auth/passkeys/([0-9a-f-]{36})/remove', 'user', ctx => { need(isUuid(ctx.params[0]), 'Invalid passkey.'); return passkeys.remove(ctx.token.sub, ctx.params[0]); });
 
@@ -338,7 +358,7 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
     const origin = reqOrigin && cfg.allowedOrigins.includes(reqOrigin) ? reqOrigin : null;
     if (reqOrigin && !origin) return send(res, 403, { code: 'permission-denied', message: 'Origin not allowed.' });
     if (req.method === 'OPTIONS') {
-      res.writeHead(204, { 'access-control-allow-origin': origin || '', 'access-control-allow-methods': 'GET, POST, PUT', 'access-control-allow-headers': 'authorization, content-type', 'access-control-max-age': '600', vary: 'Origin' });
+      res.writeHead(204, { 'access-control-allow-origin': origin || '', 'access-control-allow-methods': 'GET, POST, PUT', 'access-control-allow-headers': 'authorization, content-type, x-cu-lang', 'access-control-max-age': '600', vary: 'Origin' });
       return res.end();
     }
     const url = new URL(req.url, 'http://local');
@@ -346,7 +366,10 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
     if (!r) return send(res, 404, { code: 'not-found', message: 'Not found.' }, origin);
     try {
       const ctx = { req, res, origin, ip: clientIp(req), params: r.re.exec(url.pathname).slice(1), body: {} };
-      if (r.access !== 'none') {
+      if (r.access === 'optional') {
+        const m = /^Bearer (.+)$/.exec(req.headers.authorization || '');
+        ctx.token = (m && verifyAccessToken(m[1], { secret: cfg.auth.jwtSecret, issuer: cfg.auth.issuer, audience: cfg.auth.audience, now: now() })) || null;
+      } else if (r.access !== 'none') {
         const m = /^Bearer (.+)$/.exec(req.headers.authorization || '');
         ctx.token = m && verifyAccessToken(m[1], { secret: cfg.auth.jwtSecret, issuer: cfg.auth.issuer, audience: cfg.auth.audience, now: now() });
         if (!ctx.token) throw new HttpError(401, 'unauthenticated', 'Sign in first.');

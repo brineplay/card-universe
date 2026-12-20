@@ -1,0 +1,1916 @@
+@ru
+186	Опубликовать настройки
+187	Быстрые суммы монет
+188	Загрузить опубликованные настройки
+189	Сложность еженедельных
+190	Кто сейчас онлайн и играет, игроки, визиты, страницы, игры, регионы и устройства.
+191	Проверяем администратора…
+193	CARD UNIVERSE
+195	🛡️ Панель админа
+197	📊 Статистика
+198	Открыть аккаунт →
+199	Войдите в свой разрешённый подтверждённый аккаунт.
+201	♾️ Бесконечные · Уровень
+202	♾️ Бесконечные · Уровень {0}
+203	✓ {0} · +{1} монет · Аккаунт сохранён.
+204	🏆 Еженедельные задания
+205	📅 Ежедневные задания
+206	14 матчей · 6 побед · 4 вида игр
+207	6 матчей · 2 победы · 3 вида игр
+208	8–10 матчей · 3–4 победы · 3 вида игр, по недавней активности
+211	Добавить {0} монет игроку {1}?
+212	Админке нужен интернет. Повторим, когда появится связь.
+213	Проверяем синхронизацию аккаунта…
+214	Доступ к облаку закрыт. Подтвердите аккаунт.
+215	Облако недоступно. Подключитесь и дождитесь синхронизации аккаунта.
+219	Выполнить + получить
+222	Выполнить это задание и получить {0} монет?
+223	Выполнить это задание и получить {0} монет? {1}
+224	Выполнено ✓
+225	Не удалось подтвердить сохранение. Проверьте аккаунт перед повтором. {0}
+226	Сохранения на устройстве и в облаке различаются. Сначала решите конфликт в аккаунте.
+227	Сыграйте 1 матч в любимую игру, всего {0} матчей и всего {1} матчей или одну победу. Цели пересекаются.
+229	Не удалось загрузить общие настройки: {0}
+230	Доступ запрещён. Этот аккаунт не указан на сервере как администратор.
+231	Опубликованные настройки загружены.
+232	Опубликовано. Игроки получат новые настройки при следующем обновлении (кэш до 15 минут). Изменения заданий вступят в силу при следующем сбросе.
+233	Готово к сохранению в аккаунт.
+234	Сохраняем или проверяем аккаунт…
+235	Сохраняем в аккаунт администратора…
+236	Добавить
+237	Не удалось подтвердить сохранение. Проверьте аккаунт перед повтором.
+239	Добавить {0}
+241	Доступ запрещён
+242	Не удаётся проверить администратора
+243	Проверьте подключение и войдите снова.
+244	Нет подключения
+245	Нужно войти
+246	Войдите через разрешённый аккаунт Google.
+247	Этот аккаунт не является подтверждённым администратором.
+248	Проверяем ваш аккаунт.
+254	С друзьями
+258	UNO
+259	Уроки
+261	Покер
+265	← Арена
+266	⚔️ Играть
+267	✉️ Сообщения
+268	🎯 Сезон
+269	🏆 Рейтинг
+270	👥 Друзья
+271	💬 Чат
+272	💬 Чат стола
+273	📜 История
+274	📺 Сейчас
+275	🗓️ Выходные
+276	1 на 1 · поднимайтесь в месячном рейтинге
+277	1 000 очков рейтинга
+278	2 игрока
+279	6 или 12 символов
+280	Примите, чтобы добавить друг друга в друзья.
+281	Арена · Card Universe
+282	Чат Арены
+283	Разделы Арены
+284	Назад на Арену
+285	Назад к сообщениям
+286	Назад к столу
+287	Заблокированные игроки
+288	Общайтесь со всеми на Арене. Будьте вежливы. Ссылки, почту и номера телефонов отправлять нельзя. Нажмите 🔇 рядом с сообщением, чтобы скрыть этого игрока на этом устройстве.
+289	Проверяем сохранённый вход и онлайн-сервис.
+290	Играйте онлайн-матчи, чтобы открыть постоянные эмблемы Арены. Монеты магазина не тратятся.
+291	Переписки
+292	Копировать
+293	Копировать ссылку
+294	Текущие матчи
+295	Коллекция эмблем
+296	Каждую субботу и воскресенье начинается турнир на выбывание в одной избранной игре. Участие бесплатное, призы в монетах платит Card Universe: победитель получает половину призового фонда, финалист — четверть, а каждый проигравший полуфиналист — восьмую часть. Будьте на Арене к началу: игрок, который не успевает сходить, проигрывает матч.
+297	Все
+298	Найти матч
+299	Найти одного игрока · без изменения рейтинга
+300	Найти игроков
+301	Ищем игроков…
+302	Кубок на четверых
+303	Приглашение в друзья
+304	Только друзья
+305	Общий
+306	Есть код?
+307	Есть код стола?
+308	Приглашения используют игру, выбранную во вкладке «Играть».
+309	Код приглашения, код друга или ссылка
+310	Пригласить друзей
+311	Присоединяйтесь к игроку, который ждёт соперника, или смотрите стол, где уже играют. Зрители никогда не видят чужих карт. Матчи с друзьями остаются закрытыми.
+312	Последние 30 матчей
+313	Покинуть матч (поражение)
+314	Покинуть стол
+315	Матч готов
+316	Тип матча
+317	Написать игроку
+318	Мои друзья
+319	Новая ссылка
+320	Следующий ранг · Серебро
+321	Без взносов и ставок. В соревновательных играх ходы проверяет сервер. Из очереди можно выйти в любой момент.
+322	Онлайн-игра
+323	Открыть стол
+324	Открыть стол
+325	Открытые столы
+326	Или назовите им этот код
+327	Вас находят по имени в профиле. Арена никогда не показывает вашу почту.
+328	Сыграйте в выбранную игру с 2–4 друзьями. Пригласите их отсюда, из «Друзей» или из «Сообщений». Очки рейтинга не меняются.
+329	Имя игрока
+330	Личные чаты с другими игроками. Найдите имя, чтобы начать. Ссылки, почту и номера телефонов отправлять нельзя, ругательства скрываются, а сообщения удаляются через 30 дней.
+331	Закрытые комнаты всё ещё работают
+332	ЗАКРЫТЫЙ СТОЛ
+333	QR-код вашей ссылки-приглашения
+334	Быстрые реакции
+335	Запросы и приглашения
+336	Завершить просроченный ход
+337	Поиск
+338	Найти игрока по имени
+339	Поиск по имени игрока
+340	Таблица сезона
+341	Миссии сезона
+342	Места
+343	Отправьте ссылку или дайте отсканировать QR-код. Человек станет вашим другом, как только откроет её и нажмёт «Принять». Код вводить не нужно.
+344	Поделиться ссылкой
+345	Начать игру
+346	Стол
+347	Код стола
+348	Код стола или ссылка
+349	Второй полуфинал ещё идёт.
+350	Они получат приглашение на Арене. Пригласить можно и из переписки в «Сообщениях» кнопкой «Пригласить за стол».
+351	Попробовать снова
+352	Два полуфинала и большой финал
+353	Турниры выходного дня
+354	Кто может мне писать
+355	Ваш код друга · отправляет запрос, который они примут
+356	🔒 Закрытый стол
+357	Посмотреть сетку
+358	Подключаемся к аккаунту…
+359	Войти
+360	Сообщения
+361	Сейчас играют
+362	Быстрый матч
+363	Рейтинговая дуэль
+364	СЕЗОН
+365	Ждём финала
+366	Принять
+367	Бронза
+368	Не сейчас
+372	Арена
+374	Пригласить друга
+375	Выберите игру
+381	Обновить
+394	[table:{0}] Присоединяйтесь к моему закрытому столу ·
+395	[table:{0}] Присоединяйтесь к моему закрытому столу · {1}
+397	{0} · {1} / {2} рейтинговых побед
+398	{0} · {1} карт{2}
+399	{0} · {1} финалистов прошли
+401	{0} · код {1}
+402	{0} · не закрывайте Арену
+403	{0} (вы)
+404	{0} / {1} игроков
+406	{0} / {1} игроков · {2}
+407	{0} / {1} игроков{2}
+409	{0} / {1} игроков{2} · {3}
+410	{0} Арена никогда не показывает вашу почту.
+411	{0|one:# монета|few:# монеты|many:# монет|other:# монеты}
+412	{0} монет{1}
+413	{0} монет{1}{2}
+414	{0}: приглашение
+416	{0} приглашает вас за закрытый стол: {1}
+417	{0} приглашает вас за закрытый стол {1} в Card Universe.
+418	{0} приглашает вас за закрытый стол
+419	{0} предлагает дружбу
+420	{0} предлагает дружбу на Арене Card Universe.
+421	{0} заблокирован.
+422	{0} ждёт соперника
+424	{0} сыграл · {1}
+425	{0} сыграно · {1} побед
+426	{0} очков рейтинга
+427	{0} · Сезон
+428	{0} · Сезон {1}
+430	{0} · Сезон {1} завершён: {2}
+431	{0} мест
+432	{0} Стол закроется после часа без активности.
+433	{0} — для игры
+434	ТУРНИР {0}
+@uk
+186	Опублікувати налаштування
+187	Швидкі суми монет
+188	Завантажити опубліковані налаштування
+189	Складність щотижневих
+190	Хто зараз онлайн і грає, гравці, візити, сторінки, ігри, регіони й пристрої.
+191	Перевіряємо адміністратора…
+192	Головна
+193	CARD UNIVERSE
+194	Завдання
+195	🛡️ Панель адміна
+196	Акаунт
+197	📊 Статистика
+198	Відкрити акаунт →
+199	Увійдіть у свій дозволений підтверджений акаунт.
+201	♾️ Нескінченні · Рівень
+202	♾️ Нескінченні · Рівень {0}
+203	✓ {0} · +{1} монет · Акаунт збережено.
+204	🏆 Щотижневі завдання
+205	📅 Щоденні завдання
+206	14 матчів · 6 перемог · 4 види ігор
+207	6 матчів · 2 перемоги · 3 види ігор
+208	8–10 матчів · 3–4 перемоги · 3 види ігор, за нещодавньою активністю
+211	Додати {0} монет гравцю {1}?
+212	Адмінці потрібен інтернет. Повторимо, коли з’явиться зв’язок.
+213	Перевіряємо синхронізацію акаунта…
+214	Доступ до хмари закрито. Підтвердьте акаунт.
+215	Хмара недоступна. Підключіться й дочекайтеся синхронізації акаунта.
+219	Виконати + отримати
+222	Виконати це завдання й отримати {0} монет?
+223	Виконати це завдання й отримати {0} монет? {1}
+224	Виконано ✓
+225	Не вдалося підтвердити збереження. Перевірте акаунт перед повтором. {0}
+226	Збереження на пристрої й у хмарі різняться. Спершу розв’яжіть конфлікт в акаунті.
+227	Зіграйте 1 матч в улюблену гру, всього {0} матчів і всього {1} матчів або одну перемогу. Цілі перетинаються.
+229	Не вдалося завантажити загальні налаштування: {0}
+230	Доступ заборонено. Цей акаунт не вказано на сервері як адміністратора.
+231	Опубліковані налаштування завантажено.
+232	Опубліковано. Гравці отримають нові налаштування при наступному оновленні (кеш до 15 хвилин). Зміни завдань наберуть чинності після наступного скидання.
+233	Готово до збереження в акаунт.
+234	Зберігаємо або перевіряємо акаунт…
+235	Зберігаємо в акаунт адміністратора…
+236	Додати
+237	Не вдалося підтвердити збереження. Перевірте акаунт перед повтором.
+239	Додати {0}
+240	Введіть ціле число від 1 до 1 000 000.
+241	Доступ заборонено
+242	Не вдається перевірити адміністратора
+243	Перевірте підключення й увійдіть знову.
+244	Немає підключення
+245	Потрібно увійти
+246	Увійдіть через дозволений акаунт Google.
+247	Цей акаунт не є підтвердженим адміністратором.
+248	Перевіряємо ваш акаунт.
+252	Закрити налаштування матчу
+253	Торкніться гри, щоб налаштувати матч.
+254	З друзями
+257	Пасьянс
+258	UNO
+259	Уроки
+260	Карткові ігри
+261	Покер
+262	Ігри
+265	← Арена
+266	⚔️ Грати
+267	✉️ Повідомлення
+268	🎯 Сезон
+269	🏆 Рейтинг
+270	👥 Друзі
+271	💬 Чат
+272	💬 Чат столу
+273	📜 Історія
+274	📺 Наживо
+275	🗓️ Вихідні
+276	1 на 1 · піднімайтеся в місячному рейтингу
+277	1 000 очок рейтингу
+278	2 гравці
+279	6 або 12 символів
+280	Прийміть, щоб додати одне одного в друзі.
+281	Арена · Card Universe
+282	Чат Арени
+283	Розділи Арени
+284	Назад на Арену
+285	Назад до повідомлень
+286	Назад до столу
+287	Заблоковані гравці
+288	Спілкуйтеся з усіма на Арені. Будьте ввічливі. Посилання, пошту й номери телефонів надсилати не можна. Натисніть 🔇 біля повідомлення, щоб приховати цього гравця на цьому пристрої.
+289	Перевіряємо збережений вхід і онлайн-сервіс.
+290	Грайте онлайн-матчі, щоб відкрити постійні емблеми Арени. Монети магазину не витрачаються.
+291	Розмови
+292	Копіювати
+293	Копіювати посилання
+294	Поточні матчі
+295	Колекція емблем
+296	Щосуботи й щонеділі починається турнір на вибування в одній обраній грі. Участь безкоштовна, призи в монетах платить Card Universe: переможець отримує половину призового фонду, фіналіст — чверть, а кожен півфіналіст, що програв, — восьму частину. Будьте на Арені на початку: гравець, який не встигає зробити хід, програє матч.
+297	Усі
+298	Знайти матч
+299	Знайти одного гравця · без зміни рейтингу
+300	Знайти гравців
+301	Шукаємо гравців…
+302	Кубок на чотирьох
+303	Запрошення в друзі
+304	Лише друзі
+305	Загальний
+306	Маєте код?
+307	Маєте код столу?
+308	Запрошення використовують гру, вибрану на вкладці «Грати».
+309	Код запрошення, код друга або посилання
+310	Запросити друзів
+311	Приєднайтеся до гравця, який чекає на суперника, або дивіться стіл, де вже грають. Глядачі ніколи не бачать чужих карт. Матчі з друзями лишаються закритими.
+312	Останні 30 матчів
+313	Покинути матч (поразка)
+314	Покинути стіл
+315	Матч готовий
+316	Тип матчу
+317	Написати гравцю
+318	Мої друзі
+319	Нове посилання
+320	Наступний ранг · Срібло
+321	Без внесків і ставок. У змагальних іграх ходи перевіряє сервер. Вийти з черги можна будь-коли.
+322	Онлайн-гра
+323	Відкрити стіл
+324	Відкрити стіл
+325	Відкриті столи
+326	Або назвіть їм цей код
+327	Вас знаходять за іменем у профілі. Арена ніколи не показує вашу пошту.
+328	Зіграйте у вибрану гру з 2–4 друзями. Запросіть їх звідси, з «Друзів» або з «Повідомлень». Очки рейтингу не змінюються.
+329	Ім’я гравця
+330	Особисті чати з іншими гравцями. Знайдіть ім’я, щоб почати. Посилання, пошту й номери телефонів надсилати не можна, лайка приховується, а повідомлення видаляються через 30 днів.
+331	Закриті кімнати й далі працюють
+332	ЗАКРИТИЙ СТІЛ
+333	QR-код вашого посилання-запрошення
+334	Швидкі реакції
+335	Запити й запрошення
+336	Завершити прострочений хід
+337	Пошук
+338	Знайти гравця за іменем
+339	Пошук за іменем гравця
+340	Таблиця сезону
+341	Місії сезону
+342	Місця
+343	Надішліть посилання або дайте відсканувати QR-код. Людина стане вашим другом, щойно відкриє його й натисне «Прийняти». Код вводити не треба.
+344	Поділитися посиланням
+345	Почати гру
+346	Стіл
+347	Код столу
+348	Код столу або посилання
+349	Другий півфінал ще триває.
+350	Вони отримають запрошення на Арені. Запросити можна й із розмови в «Повідомленнях» кнопкою «Запросити до столу».
+351	Спробувати знову
+352	Два півфінали й великий фінал
+353	Турніри вихідного дня
+354	Хто може мені писати
+355	Ваш код друга · надсилає запит, який вони приймуть
+356	🔒 Закритий стіл
+357	Переглянути сітку
+358	Підключаємося до акаунта…
+359	Приєднатися
+360	Повідомлення
+361	Зараз грають
+362	Швидкий матч
+363	Рейтингова дуель
+364	СЕЗОН
+365	Чекаємо фіналу
+366	Прийняти
+367	Бронза
+368	Не зараз
+369	Скасувати
+370	Профіль
+371	Правила
+372	Арена
+373	Закрити
+374	Запросити друга
+375	Оберіть гру
+376	3 гравці
+377	4 гравці
+378	Акаунт і хмарне збереження
+379	Друзі
+380	Онлайн-статистика
+381	Оновити
+382	Гра
+394	[table:{0}] Приєднуйтеся до мого закритого столу ·
+395	[table:{0}] Приєднуйтеся до мого закритого столу · {1}
+397	{0} · {1} / {2} рейтингових перемог
+398	{0} · {1} карт{2}
+399	{0} · {1} фіналістів пройшли
+401	{0} · код {1}
+402	{0} · не закривайте Арену
+403	{0} (ви)
+404	{0} / {1} гравців
+406	{0} / {1} гравців · {2}
+407	{0} / {1} гравців{2}
+409	{0} / {1} гравців{2} · {3}
+410	{0} Арена ніколи не показує вашу пошту.
+411	{0|one:# монета|few:# монети|many:# монет|other:# монети}
+412	{0} монет{1}
+413	{0} монет{1}{2}
+414	{0}: запрошення
+416	{0} запрошує вас до закритого столу: {1}
+417	{0} запрошує вас до закритого столу {1} у Card Universe.
+418	{0} запрошує вас до закритого столу
+419	{0} пропонує дружбу
+420	{0} пропонує дружбу на Арені Card Universe.
+421	{0} заблоковано.
+422	{0} чекає на суперника
+424	{0} зіграв · {1}
+425	{0} зіграно · {1} перемог
+426	{0} очок рейтингу
+427	{0} · Сезон
+428	{0} · Сезон {1}
+430	{0} · Сезон {1} завершено: {2}
+431	{0} місць
+432	{0} Стіл закриється після години без активності.
+433	{0} — для гри
+434	ТУРНІР {0}
+@es
+186	Publicar ajustes
+187	Cantidades rápidas de monedas
+188	Recargar ajustes publicados
+189	Dificultad semanal
+190	Quién está en línea y jugando ahora, jugadores, visitas, páginas, juegos, regiones y dispositivos.
+191	Comprobando administrador…
+192	Inicio
+193	CARD UNIVERSE
+194	Misiones
+195	🛡️ Panel de admin
+196	Cuenta
+197	📊 Estadísticas
+198	Abrir cuenta →
+199	Inicia sesión con tu cuenta autorizada y verificada.
+201	♾️ Infinitas · Nivel
+202	♾️ Infinitas · Nivel {0}
+203	✓ {0} · +{1} monedas · Cuenta guardada.
+204	🏆 Misiones semanales
+205	📅 Misiones diarias
+206	14 partidas · 6 victorias · 4 tipos de juego
+207	6 partidas · 2 victorias · 3 tipos de juego
+208	8–10 partidas · 3–4 victorias · 3 tipos de juego, según la actividad reciente
+211	¿Añadir {0} monedas a {1}?
+212	El panel de admin necesita internet. Se reintentará al volver la conexión.
+213	Comprobando la sincronización de la cuenta…
+214	Acceso a la nube denegado. Verifica tu cuenta.
+215	Nube no disponible. Vuelve a conectarte y espera la sincronización.
+219	Completar + cobrar
+222	¿Completar esta misión y cobrar {0} monedas?
+223	¿Completar esta misión y cobrar {0} monedas? {1}
+224	Completada ✓
+225	No se pudo confirmar el guardado. Revisa la cuenta antes de reintentar. {0}
+226	Los datos del dispositivo y de la nube no coinciden. Resuelve primero el conflicto en Cuenta.
+227	Juega 1 partida de tu juego favorito, {0} partidas en total y {1} partidas en total o una victoria. Los objetivos se solapan.
+229	No se pudieron cargar los ajustes globales: {0}
+230	Permiso denegado. Esta cuenta no figura como administradora en el servidor.
+231	Ajustes publicados cargados.
+232	Publicado. Los jugadores reciben los nuevos ajustes al actualizar (caché de hasta 15 minutos). Los cambios de misiones se aplican en el siguiente reinicio.
+233	Listo para guardar en tu cuenta.
+234	Guardando o comprobando tu cuenta…
+235	Guardando en tu cuenta de administrador…
+236	Añadir
+237	No se pudo confirmar el guardado. Revisa la cuenta antes de reintentar.
+239	Añadir {0}
+240	Escribe un número entero de 1 a 1.000.000.
+241	Acceso denegado
+242	No se puede verificar al administrador
+243	Revisa tu conexión y vuelve a iniciar sesión.
+244	Sin conexión
+245	Inicio de sesión necesario
+246	Inicia sesión con la cuenta de Google autorizada.
+247	Esta cuenta no es la del administrador verificado.
+248	Verificando tu cuenta.
+252	Cerrar ajustes de partida
+253	Toca un juego para preparar tu partida.
+254	Con amigos
+257	Solitario
+258	UNO
+259	Aprender
+260	Juegos de cartas
+261	Póker
+262	Juegos
+265	← Arena
+266	⚔️ Jugar
+267	✉️ Mensajes
+268	🎯 Temporada
+269	🏆 Rangos
+270	👥 Amigos
+271	💬 Chat
+272	💬 Chat de la mesa
+273	📜 Historial
+274	📺 En vivo
+275	🗓️ Fin de semana
+276	1 contra 1 · sube en la clasificación mensual
+277	1.000 puntos de rango
+278	2 jugadores
+279	6 o 12 caracteres
+280	Acepta para ser amigos.
+281	Arena · Card Universe
+282	Chat de la Arena
+283	Secciones de la Arena
+284	Volver a la Arena
+285	Volver a los mensajes
+286	Volver a la mesa
+287	Jugadores bloqueados
+288	Chatea con todos en la Arena. Sé amable. No se pueden enviar enlaces, correos ni teléfonos. Toca 🔇 junto a un mensaje para silenciar a ese jugador en este dispositivo.
+289	Comprobando tu sesión guardada y el servicio en línea.
+290	Juega partidas en línea para desbloquear emblemas permanentes de la Arena. No usan monedas de la tienda.
+291	Conversaciones
+292	Copiar
+293	Copiar enlace
+294	Partidas actuales
+295	Colección de emblemas
+296	Cada sábado y domingo empieza un torneo eliminatorio de un juego destacado. Entrada gratis y premios en monedas pagados por Card Universe: el ganador recibe la mitad del bote, el subcampeón una cuarta parte y cada semifinalista eliminado una octava parte. Estate en la Arena cuando empiece: quien no juega a tiempo pierde su partida.
+297	Todos
+298	Buscar partida
+299	Buscar un jugador · sin cambios de rango
+300	Buscar jugadores
+301	Buscando jugadores…
+302	Copa de cuatro jugadores
+303	Invitación de amistad
+304	Solo amigos
+305	Global
+306	¿Tienes un código?
+307	¿Tienes un código de mesa?
+308	Las invitaciones usan el juego elegido en la pestaña Jugar.
+309	Código de invitación, de amigo o enlace
+310	Invitar amigos
+311	Únete a un jugador que espera rival o mira una mesa que ya está jugando. Los espectadores nunca ven las cartas de nadie. Las partidas entre amigos son privadas.
+312	Últimas 30 partidas
+313	Abandonar partida (derrota)
+314	Salir de la mesa
+315	Partida lista
+316	Tipo de partida
+317	Escribir a un jugador
+318	Mis amigos
+319	Nuevo enlace
+320	Siguiente rango · Plata
+321	Sin cuotas ni apuestas. Los juegos competitivos usan jugadas comprobadas por el servidor. Puedes salir de la cola en cualquier momento.
+322	Juego en línea
+323	Abrir una mesa
+324	Abrir mesa
+325	Mesas abiertas
+326	O dile este código
+327	Te encuentran por tu nombre de perfil. La Arena nunca muestra tu correo.
+328	Juega al juego elegido con 2 a 4 amigos. Invítalos desde aquí, desde Amigos o desde Mensajes. Los puntos de rango no cambian.
+329	Nombre del jugador
+330	Chats privados con otros jugadores. Busca un nombre para empezar. No se pueden enviar enlaces, correos ni teléfonos, las palabrotas se ocultan y los mensajes se borran a los 30 días.
+331	Las salas privadas siguen funcionando
+332	MESA PRIVADA
+333	Código QR de tu enlace de invitación
+334	Reacciones rápidas
+335	Solicitudes e invitaciones
+336	Resolver turno caducado
+337	Buscar
+338	Busca el nombre de un jugador
+339	Buscar por nombre de jugador
+340	Clasificación de la temporada
+341	Misiones de temporada
+342	Asientos
+343	Envía tu enlace o deja que escaneen el código QR. Serán tus amigos en cuanto lo abran y toquen Aceptar. Sin códigos que escribir.
+344	Compartir enlace
+345	Empezar partida
+346	Mesa
+347	Código de mesa
+348	Código de mesa o enlace
+349	La otra semifinal está en curso.
+350	Recibirán una invitación en la Arena. También puedes invitar a cualquiera desde una conversación de Mensajes con «Invitar a la mesa».
+351	Reintentar
+352	Dos semifinales y una gran final
+353	Torneos de fin de semana
+354	Quién puede escribirme
+355	Tu código de amigo · envía una solicitud que deben aceptar
+356	🔒 Mesa privada
+357	Ver el cuadro
+358	Conectando con tu cuenta…
+359	Unirse
+360	Mensajes
+361	Jugando ahora
+362	Partida rápida
+363	Duelo clasificatorio
+364	TEMPORADA
+365	Esperando la final
+366	Aceptar
+367	Bronce
+368	Ahora no
+369	Cancelar
+370	Perfil
+371	Reglas
+372	Arena
+373	Cerrar
+374	Invitar a un amigo
+375	Elige un juego
+376	3 jugadores
+377	4 jugadores
+378	Cuenta y guardado en la nube
+379	Amigos
+380	Historial en línea
+381	Actualizar
+382	Juego
+394	[table:{0}] Únete a mi mesa privada ·
+395	[table:{0}] Únete a mi mesa privada · {1}
+397	{0} · {1} / {2} victorias clasificatorias
+398	{0} · {1} cartas{2}
+399	{0} · {1} finalistas clasificados
+401	{0} · código {1}
+402	{0} · mantén la Arena abierta
+403	{0} (tú)
+404	{0} / {1} jugadores
+406	{0} / {1} jugadores · {2}
+407	{0} / {1} jugadores{2}
+409	{0} / {1} jugadores{2} · {3}
+410	{0} La Arena nunca muestra tu correo.
+411	{0|one:# moneda|other:# monedas}
+412	{0} monedas{1}
+413	{0} monedas{1}{2}
+414	Invitación de {0}
+416	{0} te invitó a una mesa privada de {1}
+417	{0} te invitó a una mesa privada de {1} en Card Universe.
+418	{0} te invitó a una mesa privada
+419	{0} quiere ser tu amigo
+420	{0} quiere ser tu amigo en la Arena de Card Universe.
+421	{0} está bloqueado.
+422	{0} espera rival
+424	{0} jugadas · {1}
+425	{0} jugadas · {1} ganadas
+426	{0} puntos de rango
+427	Temporada de {0}
+428	Temporada de {0} {1}
+430	Temporada de {0} {1} terminada: {2}
+431	{0} asientos
+432	{0} La mesa se cierra tras una hora sin actividad.
+433	{0} para jugar
+434	TORNEO DE {0}
+@pt
+186	Publicar configurações
+187	Valores rápidos de moedas
+188	Recarregar configurações publicadas
+189	Dificuldade semanal
+190	Quem está online e jogando agora, jogadores, visitas, páginas, jogos, regiões e aparelhos.
+191	Verificando administrador…
+192	Início
+193	CARD UNIVERSE
+194	Missões
+195	🛡️ Painel de admin
+196	Conta
+197	📊 Estatísticas
+198	Abrir conta →
+199	Entre com sua conta autorizada e confirmada.
+201	♾️ Infinitas · Nível
+202	♾️ Infinitas · Nível {0}
+203	✓ {0} · +{1} moedas · Conta salva.
+204	🏆 Missões semanais
+205	📅 Missões diárias
+206	14 partidas · 6 vitórias · 4 tipos de jogo
+207	6 partidas · 2 vitórias · 3 tipos de jogo
+208	8–10 partidas · 3–4 vitórias · 3 tipos de jogo, com base na atividade recente
+211	Adicionar {0} moedas a {1}?
+212	O painel de admin precisa de internet. Vamos tentar de novo quando houver conexão.
+213	Verificando a sincronização da conta…
+214	Acesso à nuvem negado. Confirme sua conta.
+215	Nuvem indisponível. Reconecte e aguarde a sincronização.
+219	Concluir + receber
+222	Concluir esta missão e receber {0} moedas?
+223	Concluir esta missão e receber {0} moedas? {1}
+224	Concluída ✓
+225	Não foi possível confirmar o salvamento. Confira a conta antes de tentar de novo. {0}
+226	Os dados do aparelho e da nuvem são diferentes. Resolva o conflito em Conta primeiro.
+227	Jogue 1 partida do seu jogo favorito, {0} partidas no total e {1} partidas no total ou uma vitória. As metas se sobrepõem.
+229	Não foi possível carregar as configurações gerais: {0}
+230	Permissão negada. Esta conta não está registrada como administradora no servidor.
+231	Configurações publicadas carregadas.
+232	Publicado. Os jogadores recebem as novas configurações na próxima atualização (cache de até 15 minutos). Mudanças nas missões valem a partir do próximo reinício.
+233	Pronto para salvar na sua conta.
+234	Salvando ou verificando sua conta…
+235	Salvando na sua conta de administrador…
+236	Adicionar
+237	Não foi possível confirmar o salvamento. Confira a conta antes de tentar de novo.
+239	Adicionar {0}
+240	Digite um número inteiro de 1 a 1.000.000.
+241	Acesso negado
+242	Não foi possível verificar o administrador
+243	Verifique sua conexão e entre de novo.
+244	Sem conexão
+245	É preciso entrar
+246	Entre com a conta Google autorizada.
+247	Esta conta não é a do administrador confirmado.
+248	Verificando sua conta.
+252	Fechar configuração da partida
+253	Toque em um jogo para preparar sua partida.
+254	Com amigos
+257	Paciência
+258	UNO
+259	Aprender
+260	Jogos de cartas
+261	Pôquer
+262	Jogos
+265	← Arena
+266	⚔️ Jogar
+267	✉️ Mensagens
+268	🎯 Temporada
+269	🏆 Ranking
+270	👥 Amigos
+271	💬 Chat
+272	💬 Chat da mesa
+273	📜 Histórico
+274	📺 Ao vivo
+275	🗓️ Fim de semana
+276	1 contra 1 · suba no ranking mensal
+277	1.000 pontos de ranking
+278	2 jogadores
+279	6 ou 12 caracteres
+280	Aceite para virarem amigos.
+281	Arena · Card Universe
+282	Chat da Arena
+283	Seções da Arena
+284	Voltar à Arena
+285	Voltar às mensagens
+286	Voltar à mesa
+287	Jogadores bloqueados
+288	Converse com todos na Arena. Seja gentil. Não é possível enviar links, e-mails nem telefones. Toque em 🔇 ao lado de uma mensagem para silenciar esse jogador neste aparelho.
+289	Verificando seu login salvo e o serviço online.
+290	Jogue partidas online para desbloquear emblemas permanentes da Arena. Eles não usam moedas da loja.
+291	Conversas
+292	Copiar
+293	Copiar link
+294	Partidas atuais
+295	Coleção de emblemas
+296	Todo sábado e domingo começa um torneio eliminatório de um jogo em destaque. Entrada grátis e prêmios em moedas pagos pelo Card Universe: o campeão leva metade do prêmio, o vice um quarto e cada semifinalista eliminado um oitavo. Esteja na Arena quando começar: quem não joga a tempo perde a partida.
+297	Todos
+298	Encontrar partida
+299	Encontrar um jogador · sem mudança de ranking
+300	Encontrar jogadores
+301	Procurando jogadores…
+302	Copa de quatro jogadores
+303	Convite de amizade
+304	Só amigos
+305	Global
+306	Tem um código?
+307	Tem um código de mesa?
+308	Os convites usam o jogo escolhido na aba Jogar.
+309	Código de convite, de amigo ou link
+310	Convidar amigos
+311	Entre na partida de um jogador que espera adversário ou assista a uma mesa em andamento. Espectadores nunca veem as cartas de ninguém. Partidas entre amigos ficam privadas.
+312	Últimas 30 partidas
+313	Sair da partida (derrota)
+314	Sair da mesa
+315	Partida pronta
+316	Tipo de partida
+317	Enviar mensagem a um jogador
+318	Meus amigos
+319	Novo link
+320	Próximo nível · Prata
+321	Sem taxas nem apostas. Jogos competitivos usam jogadas verificadas pelo servidor. Você pode sair da fila a qualquer momento.
+322	Jogo online
+323	Abrir uma mesa
+324	Abrir mesa
+325	Mesas abertas
+326	Ou diga este código
+327	Os outros encontram você pelo nome do perfil. A Arena nunca mostra seu e-mail.
+328	Jogue o jogo escolhido com 2 a 4 amigos. Convide-os daqui, de Amigos ou de Mensagens. Os pontos de ranking não mudam.
+329	Nome do jogador
+330	Conversas privadas com outros jogadores. Busque um nome para começar. Não é possível enviar links, e-mails nem telefones, palavrões ficam ocultos e as mensagens são apagadas após 30 dias.
+331	Salas privadas continuam funcionando
+332	MESA PRIVADA
+333	QR code do seu link de convite
+334	Reações rápidas
+335	Pedidos e convites
+336	Resolver vez expirada
+337	Buscar
+338	Busque o nome de um jogador
+339	Buscar pelo nome do jogador
+340	Ranking da temporada
+341	Missões da temporada
+342	Lugares
+343	Envie seu link ou deixe escanearem o QR code. Vocês viram amigos assim que a pessoa abrir e tocar em Aceitar. Sem código para digitar.
+344	Compartilhar link
+345	Começar jogo
+346	Mesa
+347	Código da mesa
+348	Código da mesa ou link
+349	A outra semifinal está em andamento.
+350	Eles recebem um convite na Arena. Você também pode convidar qualquer pessoa de uma conversa em Mensagens com “Convidar para a mesa”.
+351	Tentar de novo
+352	Duas semifinais e uma grande final
+353	Torneios de fim de semana
+354	Quem pode me enviar mensagens
+355	Seu código de amigo · envia um pedido que a pessoa aceita
+356	🔒 Mesa privada
+357	Ver chave
+358	Conectando à sua conta…
+359	Entrar
+360	Mensagens
+361	Jogando agora
+362	Partida rápida
+363	Duelo ranqueado
+364	TEMPORADA
+365	Aguardando a final
+366	Aceitar
+367	Bronze
+368	Agora não
+369	Cancelar
+370	Perfil
+371	Regras
+372	Arena
+373	Fechar
+374	Convidar um amigo
+375	Escolha um jogo
+376	3 jogadores
+377	4 jogadores
+378	Conta e salvamento na nuvem
+379	Amigos
+380	Histórico online
+381	Atualizar
+382	Jogo
+394	[table:{0}] Entre na minha mesa privada ·
+395	[table:{0}] Entre na minha mesa privada · {1}
+397	{0} · {1} / {2} vitórias ranqueadas
+398	{0} · {1} cartas{2}
+399	{0} · {1} finalistas classificados
+401	{0} · código {1}
+402	{0} · mantenha a Arena aberta
+403	{0} (você)
+404	{0} / {1} jogadores
+406	{0} / {1} jogadores · {2}
+407	{0} / {1} jogadores{2}
+409	{0} / {1} jogadores{2} · {3}
+410	{0} A Arena nunca mostra seu e-mail.
+411	{0|one:# moeda|other:# moedas}
+412	{0} moedas{1}
+413	{0} moedas{1}{2}
+414	Convite de {0}
+416	{0} convidou você para uma mesa privada de {1}
+417	{0} convidou você para uma mesa privada de {1} no Card Universe.
+418	{0} convidou você para uma mesa privada
+419	{0} quer ser seu amigo
+420	{0} quer ser seu amigo na Arena do Card Universe.
+421	{0} está bloqueado.
+422	{0} espera um adversário
+424	{0} jogadas · {1}
+425	{0} jogadas · {1} vencidas
+426	{0} pontos de ranking
+427	Temporada de {0}
+428	Temporada de {0} {1}
+430	Temporada de {0} {1} encerrada: {2}
+431	{0} lugares
+432	{0} A mesa fecha após uma hora sem atividade.
+433	{0} para jogar
+434	TORNEIO DE {0}
+@fr
+186	Publier les réglages
+187	Montants rapides de pièces
+188	Recharger les réglages publiés
+189	Difficulté hebdomadaire
+190	Qui est en ligne et joue en ce moment, joueurs, visites, pages, jeux, régions et appareils.
+191	Vérification de l’administrateur…
+192	Accueil
+193	CARD UNIVERSE
+194	Quêtes
+195	🛡️ Panneau admin
+196	Compte
+197	📊 Statistiques
+198	Ouvrir le compte →
+199	Connectez-vous avec votre compte autorisé et vérifié.
+201	♾️ Infinies · Niveau
+202	♾️ Infinies · Niveau {0}
+203	✓ {0} · +{1} pièces · Compte enregistré.
+204	🏆 Quêtes hebdomadaires
+205	📅 Quêtes quotidiennes
+206	14 parties · 6 victoires · 4 types de jeu
+207	6 parties · 2 victoires · 3 types de jeu
+208	8–10 parties · 3–4 victoires · 3 types de jeu, selon l’activité récente
+211	Ajouter {0} pièces à {1} ?
+212	L’admin nécessite une connexion internet. Nouvel essai dès le retour en ligne.
+213	Vérification de la synchronisation du compte…
+214	Accès au cloud refusé. Vérifiez votre compte.
+215	Cloud indisponible. Reconnectez-vous et attendez la synchronisation.
+219	Terminer + récupérer
+222	Terminer cette quête et récupérer {0} pièces ?
+223	Terminer cette quête et récupérer {0} pièces ? {1}
+224	Terminée ✓
+225	Impossible de confirmer l’enregistrement. Vérifiez le compte avant de réessayer. {0}
+226	Les sauvegardes de l’appareil et du cloud diffèrent. Réglez d’abord le conflit dans Compte.
+227	Jouez 1 partie de votre jeu préféré, {0} parties au total et {1} parties au total ou une victoire. Les objectifs se chevauchent.
+229	Impossible de charger les réglages globaux : {0}
+230	Permission refusée. Ce compte n’est pas déclaré administrateur sur le serveur.
+231	Réglages publiés chargés.
+232	Publié. Les joueurs reçoivent les nouveaux réglages au prochain rafraîchissement (cache jusqu’à 15 minutes). Les changements de quêtes s’appliquent à la prochaine réinitialisation.
+233	Prêt à enregistrer dans votre compte.
+234	Enregistrement ou vérification du compte…
+235	Enregistrement dans votre compte administrateur…
+236	Ajouter
+237	Impossible de confirmer l’enregistrement. Vérifiez le compte avant de réessayer.
+239	Ajouter {0}
+240	Saisissez un nombre entier de 1 à 1 000 000.
+241	Accès refusé
+242	Impossible de vérifier l’administrateur
+243	Vérifiez votre connexion et reconnectez-vous.
+244	Connexion indisponible
+245	Connexion requise
+246	Connectez-vous avec le compte Google autorisé.
+247	Ce compte n’est pas l’administrateur vérifié.
+248	Vérification de votre compte.
+252	Fermer la configuration de la partie
+253	Touchez un jeu pour préparer votre partie.
+254	Entre amis
+257	Solitaire
+258	UNO
+259	Apprendre
+260	Jeux de cartes
+261	Poker
+262	Jeux
+265	← Arène
+266	⚔️ Jouer
+267	✉️ Messages
+268	🎯 Saison
+269	🏆 Rangs
+270	👥 Amis
+271	💬 Chat
+272	💬 Chat de table
+273	📜 Historique
+274	📺 En direct
+275	🗓️ Week-end
+276	1 contre 1 · grimpez dans le classement mensuel
+277	1 000 points de rang
+278	2 joueurs
+279	6 ou 12 caractères
+280	Acceptez pour devenir amis.
+281	Arène · Card Universe
+282	Chat de l’Arène
+283	Sections de l’Arène
+284	Retour à l’Arène
+285	Retour aux messages
+286	Retour à la table
+287	Joueurs bloqués
+288	Discutez avec tout le monde dans l’Arène. Soyez courtois. Les liens, e-mails et numéros de téléphone ne peuvent pas être envoyés. Touchez 🔇 à côté d’un message pour masquer ce joueur sur cet appareil.
+289	Vérification de votre connexion enregistrée et du service en ligne.
+290	Jouez des parties en ligne pour débloquer des emblèmes d’Arène permanents. Ils n’utilisent pas les pièces de la boutique.
+291	Conversations
+292	Copier
+293	Copier le lien
+294	Parties en cours
+295	Collection d’emblèmes
+296	Chaque samedi et dimanche, un tournoi à élimination directe démarre sur un jeu à l’honneur. Inscription gratuite, prix en pièces payés par Card Universe : le vainqueur reçoit la moitié de la cagnotte, le finaliste un quart et chaque demi-finaliste éliminé un huitième. Soyez dans l’Arène au départ : un joueur qui ne joue pas à temps perd son match.
+297	Tout le monde
+298	Trouver un match
+299	Trouver un joueur · sans changement de rang
+300	Trouver des joueurs
+301	Recherche de joueurs…
+302	Coupe à quatre joueurs
+303	Invitation d’ami
+304	Amis uniquement
+305	Global
+306	Vous avez un code ?
+307	Vous avez un code de table ?
+308	Les invitations utilisent le jeu choisi dans l’onglet Jouer.
+309	Code d’invitation, code ami ou lien
+310	Inviter des amis
+311	Rejoignez un joueur qui attend un adversaire ou regardez une table déjà en jeu. Les spectateurs ne voient jamais les cartes. Les parties entre amis restent privées.
+312	30 derniers matchs
+313	Quitter le match (forfait)
+314	Quitter la table
+315	Match prêt
+316	Type de match
+317	Écrire à un joueur
+318	Mes amis
+319	Nouveau lien
+320	Rang suivant · Argent
+321	Pas de frais ni de mises. Les jeux compétitifs utilisent des coups vérifiés par le serveur. Vous pouvez quitter la file à tout moment.
+322	Jeu en ligne
+323	Ouvrir une table
+324	Ouvrir la table
+325	Tables ouvertes
+326	Ou donnez-leur ce code
+327	Les autres vous trouvent par votre nom de profil. L’Arène ne montre jamais votre e-mail.
+328	Jouez au jeu choisi avec 2 à 4 amis. Invitez-les d’ici, depuis Amis ou depuis Messages. Aucun point de rang ne change.
+329	Nom du joueur
+330	Discussions privées avec d’autres joueurs. Cherchez un nom pour commencer. Les liens, e-mails et numéros de téléphone ne peuvent pas être envoyés, les gros mots sont masqués et les messages sont supprimés après 30 jours.
+331	Les salons privés fonctionnent toujours
+332	TABLE PRIVÉE
+333	QR code de votre lien d’invitation
+334	Réactions rapides
+335	Demandes et invitations
+336	Résoudre le tour expiré
+337	Rechercher
+338	Chercher un nom de joueur
+339	Rechercher par nom de joueur
+340	Classement de la saison
+341	Missions de saison
+342	Places
+343	Envoyez votre lien ou faites scanner le QR code. Ils deviennent vos amis dès qu’ils l’ouvrent et touchent Accepter. Aucun code à saisir.
+344	Partager le lien
+345	Lancer la partie
+346	Table
+347	Code de table
+348	Code de table ou lien
+349	L’autre demi-finale est en cours.
+350	Ils reçoivent une invitation dans l’Arène. Vous pouvez aussi inviter n’importe qui depuis une conversation dans Messages avec « Inviter à la table ».
+351	Réessayer
+352	Deux demi-finales et une grande finale
+353	Tournois du week-end
+354	Qui peut m’écrire
+355	Votre code ami · envoie une demande à accepter
+356	🔒 Table privée
+357	Voir le tableau
+358	Connexion à votre compte…
+359	Rejoindre
+360	Messages
+361	En jeu
+362	Partie rapide
+363	Duel classé
+364	SAISON
+365	En attente de la finale
+366	Accepter
+367	Bronze
+368	Pas maintenant
+369	Annuler
+370	Profil
+371	Règles
+372	Arène
+373	Fermer
+374	Inviter un ami
+375	Choisissez un jeu
+376	3 joueurs
+377	4 joueurs
+378	Compte et sauvegarde cloud
+379	Amis
+380	Historique en ligne
+381	Actualiser
+382	Jeu
+394	[table:{0}] Rejoignez ma table privée ·
+395	[table:{0}] Rejoignez ma table privée · {1}
+397	{0} · {1} / {2} victoires classées
+398	{0} · {1} cartes{2}
+399	{0} · {1} finalistes qualifiés
+401	{0} · code {1}
+402	{0} · gardez l’Arène ouverte
+403	{0} (vous)
+404	{0} / {1} joueurs
+406	{0} / {1} joueurs · {2}
+407	{0} / {1} joueurs{2}
+409	{0} / {1} joueurs{2} · {3}
+410	{0} L’Arène ne montre jamais votre e-mail.
+411	{0|one:# pièce|other:# pièces}
+412	{0} pièces{1}
+413	{0} pièces{1}{2}
+414	Invitation de {0}
+416	{0} vous invite à une table privée de {1}
+417	{0} vous invite à une table privée de {1} dans Card Universe.
+418	{0} vous invite à une table privée
+419	{0} vous propose d’être amis
+420	{0} vous propose d’être amis dans l’Arène de Card Universe.
+421	{0} est bloqué.
+422	{0} attend un adversaire
+424	{0} jouées · {1}
+425	{0} jouées · {1} gagnées
+426	{0} points de rang
+427	Saison {0}
+428	Saison {0} {1}
+430	Saison {0} {1} terminée : {2}
+431	{0} places
+432	{0} La table se ferme après une heure sans activité.
+433	{0} pour jouer
+434	TOURNOI {0}
+@de
+186	Einstellungen veröffentlichen
+187	Schnelle Münzbeträge
+188	Veröffentlichte Einstellungen neu laden
+189	Wöchentliche Schwierigkeit
+190	Wer gerade online ist und spielt, Spieler, Besuche, Seiten, Spiele, Regionen und Geräte.
+191	Administrator wird geprüft…
+192	Start
+193	CARD UNIVERSE
+194	Aufgaben
+195	🛡️ Admin-Bereich
+196	Konto
+197	📊 Statistik
+198	Konto öffnen →
+199	Melde dich mit deinem berechtigten, bestätigten Konto an.
+201	♾️ Endlos · Stufe
+202	♾️ Endlos · Stufe {0}
+203	✓ {0} · +{1} Münzen · Konto gespeichert.
+204	🏆 Wochenaufgaben
+205	📅 Tagesaufgaben
+206	14 Partien · 6 Siege · 4 Spielarten
+207	6 Partien · 2 Siege · 3 Spielarten
+208	8–10 Partien · 3–4 Siege · 3 Spielarten, je nach letzter Aktivität
+211	{0} Münzen an {1} geben?
+212	Der Admin-Bereich braucht Internet. Neuer Versuch, sobald du online bist.
+213	Kontosynchronisierung wird geprüft…
+214	Cloud-Zugriff verweigert. Bestätige dein Konto.
+215	Cloud nicht verfügbar. Verbinde dich erneut und warte auf die Synchronisierung.
+219	Erledigen + abholen
+222	Diese Aufgabe erledigen und {0} Münzen abholen?
+223	Diese Aufgabe erledigen und {0} Münzen abholen? {1}
+224	Erledigt ✓
+225	Speichern konnte nicht bestätigt werden. Prüfe das Konto, bevor du es erneut versuchst. {0}
+226	Gerät und Cloud haben unterschiedliche Speicherstände. Löse den Konflikt zuerst unter Konto.
+227	Spiele 1 Partie deines Lieblingsspiels, insgesamt {0} Partien und insgesamt {1} Partien oder einen Sieg. Die Ziele überschneiden sich.
+229	Globale Einstellungen konnten nicht geladen werden: {0}
+230	Keine Berechtigung. Dieses Konto ist auf dem Server nicht als Administrator eingetragen.
+231	Veröffentlichte Einstellungen geladen.
+232	Veröffentlicht. Spieler erhalten die neuen Einstellungen beim nächsten Neuladen (Cache bis zu 15 Minuten). Aufgabenänderungen gelten ab dem nächsten Zurücksetzen.
+233	Bereit zum Speichern in deinem Konto.
+234	Konto wird gespeichert oder geprüft…
+235	Speichern im Administratorkonto…
+236	Hinzufügen
+237	Speichern konnte nicht bestätigt werden. Prüfe das Konto, bevor du es erneut versuchst.
+239	{0} hinzufügen
+240	Gib eine ganze Zahl von 1 bis 1.000.000 ein.
+241	Zugriff verweigert
+242	Administrator kann nicht bestätigt werden
+243	Prüfe deine Verbindung und melde dich erneut an.
+244	Keine Verbindung
+245	Anmeldung nötig
+246	Melde dich mit dem berechtigten Google-Konto an.
+247	Dieses Konto ist nicht der bestätigte Administrator.
+248	Dein Konto wird geprüft.
+252	Spieleinstellungen schließen
+253	Tippe auf ein Spiel, um deine Partie einzurichten.
+254	Mit Freunden
+257	Solitär
+258	UNO
+259	Lernen
+260	Kartenspiele
+261	Poker
+262	Spiele
+265	← Arena
+266	⚔️ Spielen
+267	✉️ Nachrichten
+268	🎯 Saison
+269	🏆 Ränge
+270	👥 Freunde
+271	💬 Chat
+272	💬 Tisch-Chat
+273	📜 Verlauf
+274	📺 Live
+275	🗓️ Wochenende
+276	1 gegen 1 · steig in der Monatswertung auf
+277	1.000 Rangpunkte
+278	2 Spieler
+279	6 oder 12 Zeichen
+280	Annehmen, um Freunde zu werden.
+281	Arena · Card Universe
+282	Arena-Chat
+283	Arena-Bereiche
+284	Zurück zur Arena
+285	Zurück zu den Nachrichten
+286	Zurück zum Tisch
+287	Blockierte Spieler
+288	Chatte mit allen in der Arena. Sei freundlich. Links, E-Mails und Telefonnummern können nicht gesendet werden. Tippe auf 🔇 neben einer Nachricht, um diesen Spieler auf diesem Gerät stummzuschalten.
+289	Gespeicherte Anmeldung und Online-Dienst werden geprüft.
+290	Spiele Online-Partien, um dauerhafte Arena-Embleme freizuschalten. Sie kosten keine Shop-Münzen.
+291	Unterhaltungen
+292	Kopieren
+293	Link kopieren
+294	Laufende Partien
+295	Emblemsammlung
+296	Jeden Samstag und Sonntag startet ein K.-o.-Turnier für ein ausgewähltes Spiel. Teilnahme kostenlos, Münzpreise zahlt Card Universe: Der Sieger erhält die Hälfte des Preispools, der Zweite ein Viertel und jeder ausgeschiedene Halbfinalist ein Achtel. Sei beim Start in der Arena: Wer nicht rechtzeitig zieht, verliert seine Partie.
+297	Alle
+298	Partie suchen
+299	Einen Spieler finden · ohne Rangänderung
+300	Spieler finden
+301	Suche Spieler…
+302	Viererpokal
+303	Freundschaftseinladung
+304	Nur Freunde
+305	Global
+306	Hast du einen Code?
+307	Hast du einen Tischcode?
+308	Einladungen nutzen das im Tab „Spielen“ gewählte Spiel.
+309	Einladungscode, Freundescode oder Link
+310	Freunde einladen
+311	Tritt einem Spieler bei, der auf einen Gegner wartet, oder schau an einem Tisch zu, an dem schon gespielt wird. Zuschauer sehen nie die Karten anderer. Partien unter Freunden bleiben privat.
+312	Letzte 30 Partien
+313	Partie verlassen (Aufgabe)
+314	Tisch verlassen
+315	Partie bereit
+316	Partieart
+317	Spieler anschreiben
+318	Meine Freunde
+319	Neuer Link
+320	Nächster Rang · Silber
+321	Keine Gebühren oder Einsätze. Wettkampfspiele nutzen vom Server geprüfte Züge. Du kannst die Warteschlange jederzeit verlassen.
+322	Online spielen
+323	Tisch eröffnen
+324	Tisch eröffnen
+325	Offene Tische
+326	Oder sag ihnen diesen Code
+327	Andere finden dich über deinen Profilnamen. Die Arena zeigt nie deine E-Mail-Adresse.
+328	Spiele das gewählte Spiel mit 2 bis 4 Freunden. Lade sie von hier, aus „Freunde“ oder aus „Nachrichten“ ein. Rangpunkte ändern sich nicht.
+329	Spielername
+330	Private Chats mit anderen Spielern. Suche einen Namen, um zu beginnen. Links, E-Mails und Telefonnummern können nicht gesendet werden, Schimpfwörter werden ausgeblendet und Nachrichten nach 30 Tagen gelöscht.
+331	Private Räume funktionieren weiterhin
+332	PRIVATER TISCH
+333	QR-Code für deinen Einladungslink
+334	Schnelle Reaktionen
+335	Anfragen und Einladungen
+336	Abgelaufenen Zug auflösen
+337	Suchen
+338	Spielernamen suchen
+339	Nach Spielernamen suchen
+340	Saisonrangliste
+341	Saisonmissionen
+342	Plätze
+343	Schick deinen Link oder lass den QR-Code scannen. Ihr seid Freunde, sobald der Link geöffnet und „Annehmen“ getippt wird. Kein Code zum Eintippen.
+344	Link teilen
+345	Spiel starten
+346	Tisch
+347	Tischcode
+348	Tischcode oder Link
+349	Das andere Halbfinale läuft noch.
+350	Sie erhalten eine Einladung in der Arena. Du kannst auch jeden aus einer Unterhaltung in „Nachrichten“ mit „An den Tisch einladen“ einladen.
+351	Erneut versuchen
+352	Zwei Halbfinals und ein großes Finale
+353	Wochenendturniere
+354	Wer mir schreiben darf
+355	Dein Freundescode · sendet eine Anfrage, die angenommen werden muss
+356	🔒 Privater Tisch
+357	Turnierbaum ansehen
+358	Verbinde mit deinem Konto…
+359	Beitreten
+360	Nachrichten
+361	Spielen gerade
+362	Schnelle Partie
+363	Ranglistenduell
+364	SAISON
+365	Warte auf das Finale
+366	Annehmen
+367	Bronze
+368	Nicht jetzt
+369	Abbrechen
+370	Profil
+371	Regeln
+372	Arena
+373	Schließen
+374	Freund einladen
+375	Spiel auswählen
+376	3 Spieler
+377	4 Spieler
+378	Konto und Cloud-Speicherung
+379	Freunde
+380	Online-Bilanz
+381	Aktualisieren
+382	Spiel
+394	[table:{0}] Komm an meinen privaten Tisch ·
+395	[table:{0}] Komm an meinen privaten Tisch · {1}
+397	{0} · {1} / {2} Ranglistensiege
+398	{0} · {1} Karten{2}
+399	{0} · {1} Finalisten qualifiziert
+401	{0} · Code {1}
+402	{0} · lass die Arena offen
+403	{0} (du)
+404	{0} / {1} Spieler
+406	{0} / {1} Spieler · {2}
+407	{0} / {1} Spieler{2}
+409	{0} / {1} Spieler{2} · {3}
+410	{0} Die Arena zeigt nie deine E-Mail-Adresse.
+411	{0|one:# Münze|other:# Münzen}
+412	{0} Münzen{1}
+413	{0} Münzen{1}{2}
+414	Einladung von {0}
+416	{0} lädt dich an einen privaten {1}-Tisch ein
+417	{0} lädt dich in Card Universe an einen privaten {1}-Tisch ein.
+418	{0} lädt dich an einen privaten Tisch ein
+419	{0} möchte mit dir befreundet sein
+420	{0} möchte in der Card-Universe-Arena mit dir befreundet sein.
+421	{0} ist blockiert.
+422	{0} wartet auf einen Gegner
+424	{0} gespielt · {1}
+425	{0} gespielt · {1} gewonnen
+426	{0} Rangpunkte
+427	{0}-Saison
+428	{0}-Saison {1}
+430	{0}-Saison {1} beendet: {2}
+431	{0} Plätze
+432	{0} Der Tisch schließt nach einer Stunde ohne Aktivität.
+433	{0} zu spielen
+434	{0}-TURNIER
+@it
+186	Pubblica impostazioni
+187	Importi rapidi di monete
+188	Ricarica impostazioni pubblicate
+189	Difficoltà settimanale
+190	Chi è online e sta giocando ora, giocatori, visite, pagine, giochi, regioni e dispositivi.
+191	Verifica dell’amministratore…
+192	Home
+193	CARD UNIVERSE
+194	Missioni
+195	🛡️ Pannello admin
+196	Account
+197	📊 Statistiche
+198	Apri account →
+199	Accedi con il tuo account autorizzato e verificato.
+201	♾️ Infinite · Livello
+202	♾️ Infinite · Livello {0}
+203	✓ {0} · +{1} monete · Account salvato.
+204	🏆 Missioni settimanali
+205	📅 Missioni giornaliere
+206	14 partite · 6 vittorie · 4 tipi di gioco
+207	6 partite · 2 vittorie · 3 tipi di gioco
+208	8–10 partite · 3–4 vittorie · 3 tipi di gioco, in base all’attività recente
+211	Aggiungere {0} monete a {1}?
+212	Il pannello admin richiede internet. Riproveremo quando torni online.
+213	Verifica della sincronizzazione dell’account…
+214	Accesso al cloud negato. Verifica il tuo account.
+215	Cloud non disponibile. Riconnettiti e attendi la sincronizzazione.
+219	Completa + riscuoti
+222	Completare questa missione e riscuotere {0} monete?
+223	Completare questa missione e riscuotere {0} monete? {1}
+224	Completata ✓
+225	Impossibile confermare il salvataggio. Controlla l’account prima di riprovare. {0}
+226	I salvataggi del dispositivo e del cloud sono diversi. Risolvi prima il conflitto in Account.
+227	Gioca 1 partita al tuo gioco preferito, {0} partite in totale e {1} partite in totale o una vittoria. Gli obiettivi si sovrappongono.
+229	Impossibile caricare le impostazioni globali: {0}
+230	Permesso negato. Questo account non risulta amministratore sul server.
+231	Impostazioni pubblicate caricate.
+232	Pubblicato. I giocatori ricevono le nuove impostazioni al prossimo aggiornamento (cache fino a 15 minuti). Le modifiche alle missioni valgono dal prossimo azzeramento.
+233	Pronto per salvare nel tuo account.
+234	Salvataggio o verifica dell’account…
+235	Salvataggio nell’account amministratore…
+236	Aggiungi
+237	Impossibile confermare il salvataggio. Controlla l’account prima di riprovare.
+239	Aggiungi {0}
+240	Inserisci un numero intero da 1 a 1.000.000.
+241	Accesso negato
+242	Impossibile verificare l’amministratore
+243	Controlla la connessione e accedi di nuovo.
+244	Connessione non disponibile
+245	Accesso richiesto
+246	Accedi con l’account Google autorizzato.
+247	Questo account non è l’amministratore verificato.
+248	Verifica del tuo account.
+252	Chiudi impostazioni partita
+253	Tocca un gioco per preparare la partita.
+254	Con amici
+257	Solitario
+258	UNO
+259	Impara
+260	Giochi di carte
+261	Poker
+262	Giochi
+265	← Arena
+266	⚔️ Gioca
+267	✉️ Messaggi
+268	🎯 Stagione
+269	🏆 Classifiche
+270	👥 Amici
+271	💬 Chat
+272	💬 Chat del tavolo
+273	📜 Cronologia
+274	📺 Dal vivo
+275	🗓️ Weekend
+276	1 contro 1 · scala la classifica mensile
+277	1.000 punti classifica
+278	2 giocatori
+279	6 o 12 caratteri
+280	Accetta per diventare amici.
+281	Arena · Card Universe
+282	Chat dell’Arena
+283	Sezioni dell’Arena
+284	Torna all’Arena
+285	Torna ai messaggi
+286	Torna al tavolo
+287	Giocatori bloccati
+288	Chatta con tutti nell’Arena. Sii gentile. Non si possono inviare link, email o numeri di telefono. Tocca 🔇 accanto a un messaggio per silenziare quel giocatore su questo dispositivo.
+289	Verifica dell’accesso salvato e del servizio online.
+290	Gioca partite online per sbloccare emblemi permanenti dell’Arena. Non usano monete del negozio.
+291	Conversazioni
+292	Copia
+293	Copia link
+294	Partite in corso
+295	Collezione di emblemi
+296	Ogni sabato e domenica parte un torneo a eliminazione diretta su un gioco in evidenza. Iscrizione gratuita, premi in monete pagati da Card Universe: il vincitore riceve metà del montepremi, il secondo un quarto e ogni semifinalista eliminato un ottavo. Sii nell’Arena all’inizio: chi non gioca in tempo perde la partita.
+297	Tutti
+298	Trova una partita
+299	Trova un giocatore · nessun cambio di classifica
+300	Trova giocatori
+301	Ricerca giocatori…
+302	Coppa a quattro
+303	Invito di amicizia
+304	Solo amici
+305	Globale
+306	Hai un codice?
+307	Hai un codice tavolo?
+308	Gli inviti usano il gioco scelto nella scheda Gioca.
+309	Codice invito, codice amico o link
+310	Invita amici
+311	Unisciti a un giocatore che aspetta un avversario o guarda un tavolo già in gioco. Gli spettatori non vedono mai le carte. Le partite tra amici restano private.
+312	Ultime 30 partite
+313	Abbandona la partita (sconfitta)
+314	Lascia il tavolo
+315	Partita pronta
+316	Tipo di partita
+317	Scrivi a un giocatore
+318	I miei amici
+319	Nuovo link
+320	Prossimo grado · Argento
+321	Nessuna quota né scommessa. I giochi competitivi usano mosse verificate dal server. Puoi lasciare la coda in qualsiasi momento.
+322	Gioco online
+323	Apri un tavolo
+324	Apri tavolo
+325	Tavoli aperti
+326	Oppure di’ loro questo codice
+327	Gli altri ti trovano con il nome del profilo. L’Arena non mostra mai la tua email.
+328	Gioca al gioco scelto con 2–4 amici. Invitali da qui, da Amici o da Messaggi. I punti classifica non cambiano.
+329	Nome giocatore
+330	Chat private con altri giocatori. Cerca un nome per iniziare. Non si possono inviare link, email o numeri di telefono, le parolacce vengono nascoste e i messaggi si cancellano dopo 30 giorni.
+331	Le stanze private funzionano ancora
+332	TAVOLO PRIVATO
+333	Codice QR del tuo link di invito
+334	Reazioni rapide
+335	Richieste e inviti
+336	Risolvi il turno scaduto
+337	Cerca
+338	Cerca il nome di un giocatore
+339	Cerca per nome giocatore
+340	Classifica della stagione
+341	Missioni stagionali
+342	Posti
+343	Invia il tuo link o fai scansionare il codice QR. Diventate amici appena lo aprono e toccano Accetta. Nessun codice da digitare.
+344	Condividi link
+345	Inizia partita
+346	Tavolo
+347	Codice tavolo
+348	Codice tavolo o link
+349	L’altra semifinale è in corso.
+350	Riceveranno un invito nell’Arena. Puoi invitare chiunque anche da una conversazione in Messaggi con «Invita al tavolo».
+351	Riprova
+352	Due semifinali e una finalissima
+353	Tornei del weekend
+354	Chi può scrivermi
+355	Il tuo codice amico · invia una richiesta da accettare
+356	🔒 Tavolo privato
+357	Vedi il tabellone
+358	Connessione al tuo account…
+359	Unisciti
+360	Messaggi
+361	In gioco ora
+362	Partita rapida
+363	Duello classificato
+364	STAGIONE
+365	In attesa della finale
+366	Accetta
+367	Bronzo
+368	Non ora
+369	Annulla
+370	Profilo
+371	Regole
+372	Arena
+373	Chiudi
+374	Invita un amico
+375	Scegli un gioco
+376	3 giocatori
+377	4 giocatori
+378	Account e salvataggio cloud
+379	Amici
+380	Storico online
+381	Aggiorna
+382	Gioco
+394	[table:{0}] Unisciti al mio tavolo privato ·
+395	[table:{0}] Unisciti al mio tavolo privato · {1}
+397	{0} · {1} / {2} vittorie classificate
+398	{0} · {1} carte{2}
+399	{0} · {1} finalisti qualificati
+401	{0} · codice {1}
+402	{0} · tieni aperta l’Arena
+403	{0} (tu)
+404	{0} / {1} giocatori
+406	{0} / {1} giocatori · {2}
+407	{0} / {1} giocatori{2}
+409	{0} / {1} giocatori{2} · {3}
+410	{0} L’Arena non mostra mai la tua email.
+411	{0|one:# moneta|other:# monete}
+412	{0} monete{1}
+413	{0} monete{1}{2}
+414	Invito di {0}
+416	{0} ti ha invitato a un tavolo privato di {1}
+417	{0} ti ha invitato a un tavolo privato di {1} su Card Universe.
+418	{0} ti ha invitato a un tavolo privato
+419	{0} vuole essere tuo amico
+420	{0} vuole essere tuo amico nell’Arena di Card Universe.
+421	{0} è bloccato.
+422	{0} aspetta un avversario
+424	{0} giocate · {1}
+425	{0} giocate · {1} vinte
+426	{0} punti classifica
+427	Stagione {0}
+428	Stagione {0} {1}
+430	Stagione {0} {1} terminata: {2}
+431	{0} posti
+432	{0} Il tavolo si chiude dopo un’ora senza attività.
+433	{0} da giocare
+434	TORNEO DI {0}
+@pl
+186	Opublikuj ustawienia
+187	Szybkie kwoty monet
+188	Wczytaj opublikowane ustawienia
+189	Trudność tygodniowa
+190	Kto jest teraz online i gra, gracze, wizyty, strony, gry, regiony i urządzenia.
+191	Sprawdzanie administratora…
+192	Start
+193	CARD UNIVERSE
+194	Zadania
+195	🛡️ Panel admina
+196	Konto
+197	📊 Statystyki
+198	Otwórz konto →
+199	Zaloguj się na swoje uprawnione, zweryfikowane konto.
+201	♾️ Nieskończone · Poziom
+202	♾️ Nieskończone · Poziom {0}
+203	✓ {0} · +{1} monet · Konto zapisane.
+204	🏆 Zadania tygodniowe
+205	📅 Zadania dzienne
+206	14 meczów · 6 zwycięstw · 4 rodzaje gier
+207	6 meczów · 2 zwycięstwa · 3 rodzaje gier
+208	8–10 meczów · 3–4 zwycięstwa · 3 rodzaje gier, według ostatniej aktywności
+211	Dodać {0} monet graczowi {1}?
+212	Panel admina wymaga internetu. Spróbujemy ponownie po odzyskaniu połączenia.
+213	Sprawdzanie synchronizacji konta…
+214	Brak dostępu do chmury. Zweryfikuj konto.
+215	Chmura niedostępna. Połącz się ponownie i poczekaj na synchronizację.
+219	Ukończ + odbierz
+222	Ukończyć to zadanie i odebrać {0} monet?
+223	Ukończyć to zadanie i odebrać {0} monet? {1}
+224	Ukończone ✓
+225	Nie udało się potwierdzić zapisu. Sprawdź konto przed ponowną próbą. {0}
+226	Zapisy na urządzeniu i w chmurze się różnią. Najpierw rozwiąż konflikt w sekcji Konto.
+227	Zagraj 1 mecz w ulubioną grę, łącznie {0} meczów i łącznie {1} meczów albo jedno zwycięstwo. Cele się pokrywają.
+229	Nie udało się wczytać ustawień globalnych: {0}
+230	Brak uprawnień. To konto nie jest zapisane na serwerze jako administrator.
+231	Wczytano opublikowane ustawienia.
+232	Opublikowano. Gracze dostaną nowe ustawienia przy następnym odświeżeniu (pamięć podręczna do 15 minut). Zmiany zadań zaczną działać po następnym resecie.
+233	Gotowe do zapisu na koncie.
+234	Zapisywanie lub sprawdzanie konta…
+235	Zapisywanie na koncie administratora…
+236	Dodaj
+237	Nie udało się potwierdzić zapisu. Sprawdź konto przed ponowną próbą.
+239	Dodaj {0}
+240	Wpisz liczbę całkowitą od 1 do 1 000 000.
+241	Brak dostępu
+242	Nie można zweryfikować administratora
+243	Sprawdź połączenie i zaloguj się ponownie.
+244	Brak połączenia
+245	Wymagane logowanie
+246	Zaloguj się na uprawnione konto Google.
+247	To konto nie jest zweryfikowanym administratorem.
+248	Weryfikacja konta.
+252	Zamknij ustawienia meczu
+253	Dotknij gry, aby przygotować mecz.
+254	Ze znajomymi
+257	Pasjans
+258	UNO
+259	Nauka
+260	Gry karciane
+261	Poker
+262	Gry
+265	← Arena
+266	⚔️ Graj
+267	✉️ Wiadomości
+268	🎯 Sezon
+269	🏆 Rankingi
+270	👥 Znajomi
+271	💬 Czat
+272	💬 Czat stołu
+273	📜 Historia
+274	📺 Na żywo
+275	🗓️ Weekend
+276	1 na 1 · wspinaj się w miesięcznym rankingu
+277	1 000 punktów rankingowych
+278	2 graczy
+279	6 lub 12 znaków
+280	Zaakceptuj, aby zostać znajomymi.
+281	Arena · Card Universe
+282	Czat Areny
+283	Sekcje Areny
+284	Wróć na Arenę
+285	Wróć do wiadomości
+286	Wróć do stołu
+287	Zablokowani gracze
+288	Rozmawiaj ze wszystkimi na Arenie. Bądź miły. Nie można wysyłać linków, e-maili ani numerów telefonu. Dotknij 🔇 obok wiadomości, aby wyciszyć tego gracza na tym urządzeniu.
+289	Sprawdzanie zapisanego logowania i usługi online.
+290	Graj mecze online, aby odblokować stałe emblematy Areny. Nie zużywają monet ze sklepu.
+291	Rozmowy
+292	Kopiuj
+293	Kopiuj link
+294	Bieżące mecze
+295	Kolekcja emblematów
+296	W każdą sobotę i niedzielę zaczyna się turniej pucharowy w jednej wybranej grze. Udział bezpłatny, nagrody w monetach płaci Card Universe: zwycięzca dostaje połowę puli, finalista ćwierć, a każdy pokonany półfinalista jedną ósmą. Bądź na Arenie na starcie: gracz, który nie wykona ruchu na czas, przegrywa mecz.
+297	Wszyscy
+298	Znajdź mecz
+299	Znajdź jednego gracza · bez zmiany rankingu
+300	Znajdź graczy
+301	Szukanie graczy…
+302	Puchar dla czterech
+303	Zaproszenie do znajomych
+304	Tylko znajomi
+305	Ogólny
+306	Masz kod?
+307	Masz kod stołu?
+308	Zaproszenia używają gry wybranej w zakładce Graj.
+309	Kod zaproszenia, kod znajomego lub link
+310	Zaproś znajomych
+311	Dołącz do gracza, który czeka na rywala, albo oglądaj stół, przy którym już się gra. Widzowie nigdy nie widzą kart graczy. Mecze ze znajomymi pozostają prywatne.
+312	Ostatnie 30 meczów
+313	Opuść mecz (walkower)
+314	Opuść stół
+315	Mecz gotowy
+316	Rodzaj meczu
+317	Napisz do gracza
+318	Moi znajomi
+319	Nowy link
+320	Następna ranga · Srebro
+321	Bez opłat i zakładów. W grach rankingowych ruchy sprawdza serwer. Kolejkę możesz opuścić w każdej chwili.
+322	Gra online
+323	Otwórz stół
+324	Otwórz stół
+325	Otwarte stoły
+326	Albo podaj im ten kod
+327	Inni znajdują cię po nazwie profilu. Arena nigdy nie pokazuje twojego e-maila.
+328	Zagraj w wybraną grę z 2–4 znajomymi. Zaproś ich stąd, ze Znajomych albo z Wiadomości. Punkty rankingowe się nie zmieniają.
+329	Nazwa gracza
+330	Prywatne czaty z innymi graczami. Wyszukaj nazwę, aby zacząć. Nie można wysyłać linków, e-maili ani numerów telefonu, przekleństwa są ukrywane, a wiadomości znikają po 30 dniach.
+331	Prywatne pokoje nadal działają
+332	PRYWATNY STÓŁ
+333	Kod QR twojego linku z zaproszeniem
+334	Szybkie reakcje
+335	Prośby i zaproszenia
+336	Rozstrzygnij przeterminowany ruch
+337	Szukaj
+338	Wyszukaj nazwę gracza
+339	Szukaj po nazwie gracza
+340	Ranking sezonu
+341	Misje sezonu
+342	Miejsca
+343	Wyślij link albo pozwól zeskanować kod QR. Zostaniecie znajomymi, gdy tylko go otworzą i dotkną Akceptuj. Bez wpisywania kodu.
+344	Udostępnij link
+345	Rozpocznij grę
+346	Stół
+347	Kod stołu
+348	Kod stołu lub link
+349	Drugi półfinał wciąż trwa.
+350	Dostaną zaproszenie na Arenie. Możesz też zaprosić kogokolwiek z rozmowy w Wiadomościach przyciskiem „Zaproś do stołu”.
+351	Spróbuj ponownie
+352	Dwa półfinały i wielki finał
+353	Turnieje weekendowe
+354	Kto może do mnie pisać
+355	Twój kod znajomego · wysyła prośbę do akceptacji
+356	🔒 Prywatny stół
+357	Zobacz drabinkę
+358	Łączenie z kontem…
+359	Dołącz
+360	Wiadomości
+361	Teraz grają
+362	Szybki mecz
+363	Pojedynek rankingowy
+364	SEZON
+365	Czekamy na finał
+366	Akceptuj
+367	Brąz
+368	Nie teraz
+369	Anuluj
+370	Profil
+371	Zasady
+372	Arena
+373	Zamknij
+374	Zaproś znajomego
+375	Wybierz grę
+376	3 graczy
+377	4 graczy
+378	Konto i zapis w chmurze
+379	Znajomi
+380	Bilans online
+381	Odśwież
+382	Gra
+394	[table:{0}] Dołącz do mojego prywatnego stołu ·
+395	[table:{0}] Dołącz do mojego prywatnego stołu · {1}
+397	{0} · {1} / {2} wygranych rankingowych
+398	{0} · {1} kart{2}
+399	{0} · {1} finalistów awansowało
+401	{0} · kod {1}
+402	{0} · nie zamykaj Areny
+403	{0} (ty)
+404	{0} / {1} graczy
+406	{0} / {1} graczy · {2}
+407	{0} / {1} graczy{2}
+409	{0} / {1} graczy{2} · {3}
+410	{0} Arena nigdy nie pokazuje twojego e-maila.
+411	{0|one:# moneta|few:# monety|many:# monet|other:# monety}
+412	{0} monet{1}
+413	{0} monet{1}{2}
+414	Zaproszenie od {0}
+416	{0} zaprasza cię do prywatnego stołu: {1}
+417	{0} zaprasza cię do prywatnego stołu {1} w Card Universe.
+418	{0} zaprasza cię do prywatnego stołu
+419	{0} zaprasza cię do znajomych
+420	{0} zaprasza cię do znajomych na Arenie Card Universe.
+421	{0} jest zablokowany.
+422	{0} czeka na rywala
+424	{0} rozegranych · {1}
+425	{0} rozegranych · {1} wygranych
+426	{0} punktów rankingowych
+427	Sezon {0}
+428	Sezon {0} {1}
+430	Sezon {0} {1} zakończony: {2}
+431	{0} miejsc
+432	{0} Stół zamyka się po godzinie bez aktywności.
+433	{0} do gry
+434	TURNIEJ {0}
+@cs
+186	Zveřejnit nastavení
+187	Rychlé částky mincí
+188	Znovu načíst zveřejněné nastavení
+189	Týdenní obtížnost
+190	Kdo je právě online a hraje, hráči, návštěvy, stránky, hry, regiony a zařízení.
+191	Ověřujeme administrátora…
+192	Domů
+193	CARD UNIVERSE
+194	Úkoly
+195	🛡️ Admin panel
+196	Účet
+197	📊 Statistiky
+198	Otevřít účet →
+199	Přihlaste se svým oprávněným ověřeným účtem.
+201	♾️ Nekonečné · Úroveň
+202	♾️ Nekonečné · Úroveň {0}
+203	✓ {0} · +{1} mincí · Účet uložen.
+204	🏆 Týdenní úkoly
+205	📅 Denní úkoly
+206	14 zápasů · 6 výher · 4 druhy her
+207	6 zápasů · 2 výhry · 3 druhy her
+208	8–10 zápasů · 3–4 výhry · 3 druhy her podle nedávné aktivity
+211	Přidat {0} mincí hráči {1}?
+212	Admin potřebuje internet. Zkusíme to znovu, až budete online.
+213	Ověřujeme synchronizaci účtu…
+214	Přístup ke cloudu zamítnut. Ověřte účet.
+215	Cloud není dostupný. Připojte se znovu a počkejte na synchronizaci.
+219	Dokončit + vyzvednout
+222	Dokončit tento úkol a vyzvednout {0} mincí?
+223	Dokončit tento úkol a vyzvednout {0} mincí? {1}
+224	Dokončeno ✓
+225	Uložení se nepodařilo potvrdit. Před dalším pokusem zkontrolujte účet. {0}
+226	Uložení v zařízení a v cloudu se liší. Nejdřív vyřešte konflikt v sekci Účet.
+227	Odehrajte 1 zápas oblíbené hry, celkem {0} zápasů a celkem {1} zápasů nebo jednu výhru. Cíle se překrývají.
+229	Globální nastavení se nepodařilo načíst: {0}
+230	Přístup odepřen. Tento účet není na serveru uveden jako administrátor.
+231	Zveřejněné nastavení načteno.
+232	Zveřejněno. Hráči dostanou nové nastavení při dalším obnovení (mezipaměť až 15 minut). Změny úkolů platí od dalšího resetu.
+233	Připraveno k uložení do účtu.
+234	Ukládáme nebo ověřujeme účet…
+235	Ukládáme do administrátorského účtu…
+236	Přidat
+237	Uložení se nepodařilo potvrdit. Před dalším pokusem zkontrolujte účet.
+239	Přidat {0}
+240	Zadejte celé číslo od 1 do 1 000 000.
+241	Přístup odepřen
+242	Administrátora nelze ověřit
+243	Zkontrolujte připojení a přihlaste se znovu.
+244	Připojení není dostupné
+245	Je potřeba přihlášení
+246	Přihlaste se oprávněným účtem Google.
+247	Tento účet není ověřeným administrátorem.
+248	Ověřujeme váš účet.
+252	Zavřít nastavení zápasu
+253	Klepněte na hru a nastavte si zápas.
+254	S přáteli
+257	Solitér
+258	UNO
+259	Učení
+260	Karetní hry
+261	Poker
+262	Hry
+265	← Aréna
+266	⚔️ Hrát
+267	✉️ Zprávy
+268	🎯 Sezóna
+269	🏆 Žebříčky
+270	👥 Přátelé
+271	💬 Chat
+272	💬 Chat u stolu
+273	📜 Historie
+274	📺 Živě
+275	🗓️ Víkend
+276	1 na 1 · stoupejte v měsíčním žebříčku
+277	1 000 bodů žebříčku
+278	2 hráči
+279	6 nebo 12 znaků
+280	Přijměte a budete přátelé.
+281	Aréna · Card Universe
+282	Chat Arény
+283	Sekce Arény
+284	Zpět do Arény
+285	Zpět na zprávy
+286	Zpět ke stolu
+287	Blokovaní hráči
+288	Chatujte se všemi v Aréně. Buďte milí. Odkazy, e-maily a telefonní čísla nelze posílat. Klepnutím na 🔇 u zprávy ztlumíte hráče v tomto zařízení.
+289	Ověřujeme uložené přihlášení a online službu.
+290	Hrajte online zápasy a odemkněte trvalé emblémy Arény. Nestojí mince z obchodu.
+291	Konverzace
+292	Kopírovat
+293	Kopírovat odkaz
+294	Probíhající zápasy
+295	Sbírka emblémů
+296	Každou sobotu a neděli začíná vyřazovací turnaj v jedné vybrané hře. Účast zdarma, výhry v mincích platí Card Universe: vítěz dostane polovinu banku, druhý čtvrtinu a každý poražený semifinalista osminu. Buďte v Aréně při startu: hráč, který netáhne včas, prohrává zápas.
+297	Všichni
+298	Najít zápas
+299	Najít jednoho hráče · bez změny žebříčku
+300	Najít hráče
+301	Hledáme hráče…
+302	Pohár pro čtyři
+303	Pozvánka do přátel
+304	Jen přátelé
+305	Celkový
+306	Máte kód?
+307	Máte kód stolu?
+308	Pozvánky používají hru vybranou na kartě Hrát.
+309	Kód pozvánky, kód přítele nebo odkaz
+310	Pozvat přátele
+311	Přidejte se k hráči, který čeká na soupeře, nebo sledujte stůl, kde se už hraje. Diváci nikdy nevidí cizí karty. Zápasy s přáteli zůstávají soukromé.
+312	Posledních 30 zápasů
+313	Opustit zápas (prohra)
+314	Opustit stůl
+315	Zápas připraven
+316	Typ zápasu
+317	Napsat hráči
+318	Moji přátelé
+319	Nový odkaz
+320	Další hodnost · Stříbro
+321	Žádné poplatky ani sázky. Soutěžní hry používají tahy ověřené serverem. Frontu můžete kdykoli opustit.
+322	Online hra
+323	Otevřít stůl
+324	Otevřít stůl
+325	Otevřené stoly
+326	Nebo jim řekněte tento kód
+327	Ostatní vás najdou podle jména v profilu. Aréna nikdy neukazuje váš e-mail.
+328	Zahrajte si vybranou hru se 2–4 přáteli. Pozvěte je odsud, z Přátel nebo ze Zpráv. Body žebříčku se nemění.
+329	Jméno hráče
+330	Soukromé chaty s ostatními hráči. Vyhledejte jméno a začněte. Odkazy, e-maily a telefonní čísla nelze posílat, sprostá slova se skrývají a zprávy se po 30 dnech mažou.
+331	Soukromé místnosti fungují dál
+332	SOUKROMÝ STŮL
+333	QR kód vašeho odkazu s pozvánkou
+334	Rychlé reakce
+335	Žádosti a pozvánky
+336	Vyřešit propadlý tah
+337	Hledat
+338	Hledat jméno hráče
+339	Hledat podle jména hráče
+340	Žebříček sezóny
+341	Mise sezóny
+342	Místa
+343	Pošlete odkaz nebo nechte naskenovat QR kód. Stanete se přáteli, jakmile ho otevřou a klepnou na Přijmout. Žádný kód k opisování.
+344	Sdílet odkaz
+345	Začít hru
+346	Stůl
+347	Kód stolu
+348	Kód stolu nebo odkaz
+349	Druhé semifinále ještě probíhá.
+350	Dostanou pozvánku v Aréně. Pozvat můžete kohokoli i z konverzace ve Zprávách tlačítkem „Pozvat ke stolu“.
+351	Zkusit znovu
+352	Dvě semifinále a velké finále
+353	Víkendové turnaje
+354	Kdo mi může psát
+355	Váš kód přítele · pošle žádost k přijetí
+356	🔒 Soukromý stůl
+357	Zobrazit pavouka
+358	Připojování k účtu…
+359	Připojit se
+360	Zprávy
+361	Právě hrají
+362	Rychlý zápas
+363	Hodnocený souboj
+364	SEZÓNA
+365	Čekáme na finále
+366	Přijmout
+367	Bronz
+368	Teď ne
+369	Zrušit
+370	Profil
+371	Pravidla
+372	Aréna
+373	Zavřít
+374	Pozvat přítele
+375	Vyberte hru
+376	3 hráči
+377	4 hráči
+378	Účet a cloudové uložení
+379	Přátelé
+380	Online bilance
+381	Obnovit
+382	Hra
+394	[table:{0}] Přidej se k mému soukromému stolu ·
+395	[table:{0}] Přidej se k mému soukromému stolu · {1}
+397	{0} · {1} / {2} hodnocených výher
+398	{0} · {1} karet{2}
+399	{0} · {1} finalistů postoupilo
+401	{0} · kód {1}
+402	{0} · nechte Arénu otevřenou
+403	{0} (vy)
+404	{0} / {1} hráčů
+406	{0} / {1} hráčů · {2}
+407	{0} / {1} hráčů{2}
+409	{0} / {1} hráčů{2} · {3}
+410	{0} Aréna nikdy neukazuje váš e-mail.
+411	{0|one:# mince|few:# mince|many:# mincí|other:# mincí}
+412	{0} mincí{1}
+413	{0} mincí{1}{2}
+414	Pozvánka od {0}
+416	{0} vás zve k soukromému stolu: {1}
+417	{0} vás zve k soukromému stolu {1} v Card Universe.
+418	{0} vás zve k soukromému stolu
+419	{0} vás žádá o přátelství
+420	{0} vás žádá o přátelství v Aréně Card Universe.
+421	{0} je zablokován.
+422	{0} čeká na soupeře
+424	{0} odehráno · {1}
+425	{0} odehráno · {1} vyhráno
+426	{0} bodů žebříčku
+427	Sezóna {0}
+428	Sezóna {0} {1}
+430	Sezóna {0} {1} skončila: {2}
+431	{0} míst
+432	{0} Stůl se zavře po hodině bez aktivity.
+433	{0} na hraní
+434	TURNAJ {0}

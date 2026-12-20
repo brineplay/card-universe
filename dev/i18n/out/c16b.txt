@@ -1,0 +1,604 @@
+@de
+3365	UNO erwischen
+3366	ERWISCHT! +2
+3367	Wähle eine Farbe
+3368	Wähle einen verbundenen Spieler
+3369	Wähle eine Edition
+3370	Wähle einen Gegner
+3371	Wähle aus 11 Editionen und spiel gegen Computergegner.
+3372	wählt…
+3373	Klassisch
+3374	Klassische Regeln
+3375	Stapel wird eingesammelt…
+3376	FARBE ·
+3377	FARBE · {0}
+3378	FARBROULETTE!
+3379	Kompaktes Reisespiel
+3380	Regeln vergleichen
+3381	Eigene Mischung
+3382	Eigenes Deck im Reise-Stil, fünf Startkarten. Keine exakte Nachbildung des Handelsprodukts.
+3383	DUNKEL
+3384	DUNKLE SEITE!
+3385	Gib jedem sieben Karten. Lege eine Karte in aktiver Farbe, Zahl oder Aktion oder einen Joker. Zieh eine Karte, wenn du keine spielst. Aussetzen lässt einen Zug aus; Richtungswechsel dreht die Richtung; Zieh Zwei lässt den Nächsten zwei ziehen und aussetzen. Der Joker wählt eine Farbe. Joker Zieh Vier ist nur erlaubt, wenn du keine Karte der aktuellen Farbe hast. Ruf UNO bei einer Karte; wirst du erwischt, kann es zwei kosten. Leere deine Hand, um zu gewinnen. Im Klassik-Modus kein Stapeln.
+3386	Schwierigkeit
+3387	Digitale Anpassung: Ein zufälliger Kartenwerfer ersetzt das normale Ziehen. Doppelschlag löst ihn zweimal aus.
+3388	ABLEGEN
+3389	Alle ablegen
+3390	ALLE ABLEGEN!
+3391	ZIEHEN
+3392	{0} ZIEHEN
+3393	Zieh Fünf
+3394	Zieh Vier
+3395	Zieh Eins
+3396	Eine ziehen; kein Stapeln.
+3397	Zieh Sechs
+3398	Zieh Zehn
+3399	Zieh Zwei
+3400	Ziehen, bis du spielen kannst; gleiche oder höhere Strafen stapeln; mit 25 Karten scheidet ein Spieler aus; 7 tauscht Hände und 0 rotiert die Hände.
+3401	zieht Karten…
+3402	Editionsregeln
+3403	AUSGESCHIEDEN
+3404	Jede Karte ist ein Joker
+3405	Experte
+3406	Von Fans gemachtes Digitalspiel. Manche Editionen sind vereinfacht; offizielle Anzweifel- und Punkteregeln sind nicht umgesetzt.
+3407	Fan-Crossover von No Mercy mit gezielten Angriffen und Zwangstausch.
+3408	Schnell
+3409	Fertig · wartet
+3410	hat alle Karten abgelegt
+3411	FLEX!
+3412	FLIP
+3413	Flip dreht alle Karten zwischen heller und dunkler Seite. Die dunkle Seite bringt Zieh Fünf, Alle aussetzen und Joker Zieh Farbe.
+3414	Zwangstausch
+3415	hat UNO vergessen!
+3416	Spiel-Engine läuft nicht
+3417	Spielfehler: {0}
+3418	Spielfehler: {0} — neu laden oder zum Hauptmenü zurückkehren.
+3419	HANDTAUSCH!
+3420	Kartenwerfer auslösen
+3421	Doppelschlag
+3422	Bleibt diese Meldung sichtbar, blockiert dieser Viewer vielleicht JavaScript. Die Anhangvorschau des iPhone ist kein spielbarer Browser.
+3423	Wenn du schon in einem Browser bist, lade die Seite neu und prüfe, ob JavaScript aktiviert ist.
+3424	Junior-inspiriertes Deck: Zahlen 0–8, Zieh Eins und Standardaktionen.
+3425	ist raus
+3426	KARTENWERFER +
+3427	KARTENWERFER +{0}
+3428	HELL
+3429	HELLE SEITE!
+3430	VERBUNDEN!
+3431	Hauptmenü
+3432	Spieloptionen
+3433	TREFFER! +
+3434	TREFFER! +{0}
+3435	Kein Treffer · Karten ziehen
+3436	Normal
+3437	Die Offline-Installation braucht eine HTTPS-Website.
+3438	Offline-Einrichtung fehlgeschlagen. Öffne diese Seite erneut, wenn du online bist.
+3439	Öffne das Spiel über eine normale Safari-Webadresse. Nutze die gehostete Card-Universe-Website statt einer heruntergeladenen HTML-Datei in einer Vorschau.
+3440	Team-Variante mit offenen Händen: Du und Michael spielt gemeinsam gegen James und Alex. Du siehst Michaels Karten. Bots wählen Farben, um ihren Partnern zu helfen. Beide Teamkollegen müssen fertig werden; wer seine Hand leert, erhält die Hälfte der Karten des Partners, abgerundet. Hat dein Partner nur eine Karte, bleibst du draußen und setzt deine Züge aus. Zieht dein Partner später Karten, teilt er sofort die Hälfte seiner Hand und du bist wieder dabei. Euer Team gewinnt, wenn beide Hände leer sind. Das gedruckte Spiel nutzt verdeckte Hände.
+3441	GEGNER
+3442	GEGNER
+3443	oder höher, oder nimm
+3444	oder passe
+3445	Originales Ablegespiel
+3446	RAUS
+3447	Hände weitergeben
+3448	STAPELN!
+3450	Gezogene Karte spielen
+3451	Gezogene Karte spielen{0}
+3452	Kraft erschöpft
+3453	Kraftwechsel
+3454	KRAFTWECHSEL!
+3455	Offline-Spiel wird vorbereitet…
+3456	Schneller Familienspaß
+3457	Schnell! Ruf UNO!
+3458	neu laden oder zum Hauptmenü zurückkehren.
+3459	RICHTUNGSWECHSEL
+3460	Richtungswechsel Zieh Vier
+3461	RICHTUNGSWECHSEL!
+3462	Riskier den Kartenwerfer
+3463	ROTIEREN
+3464	HÄNDE ROTIEREN!
+3465	ROULETTE
+3466	GLÜCK GEHABT!
+3467	UNO No Mercy
+3468	SEITE
+3469	Vereinfachte Anpassung: Nebenfarben verbrauchen Kraft; Kraftkarten schalten die Verfügbarkeit um.
+3470	AUSSETZEN
+3471	Alle aussetzen
+3472	ALLE AUSSETZEN!
+3473	Zwei aussetzen
+3474	ZWEI AUSSETZEN!
+3475	AUSSETZEN! ·
+3476	AUSSETZEN! · {0}
+3477	Langsam
+3478	Hand sortieren
+3479	Ton
+3480	Ton {0}
+3481	Stapeln +
+3482	Stapeln +{0}
+3483	Stapel +{0} oder höher, oder nimm
+3484	Stapel +{0} oder höher, oder nimm {1}
+3485	GESTAPELT
+3486	Normales Ablegen und Strafen
+3487	Es gelten die Standardregeln, sofern nicht geändert. Ruf UNO bei einer verbleibenden Karte.
+3488	TAUSCH
+3489	Hände tauschen
+3490	Wische die Karten seitlich, um deine ganze Hand zu sehen
+3491	Farben mit Kraft wechseln
+3492	Nimm +
+3493	Nimm +{0}
+3494	GEZIELTES +2
+3495	Gezieltes Zieh Zwei
+3496	TEAMTAUSCH!
+3497	Vollbild umschalten
+3498	Zwei Seiten, doppelter Ärger
+3499	Zwei gegen zwei
+3500	Unbekannter Fehler
+3502	UNO-Spiele
+3505	Nutze die grüne Fenstertaste oder Control-Befehl-F auf deinem Mac für den Vollbildmodus.
+3506	Sehr schnell
+3507	Für einen Spieler stimmen
+3508	Abstimmen, verbinden und stapeln
+3509	Was anders ist
+3510	Joker-Angriff
+3511	GEWINNT
+3512	Du hast keine Karten mehr · dein Teamkollege spielt weiter
+3513	Dein aktuelles Spiel geht verloren.
+3514	DEINE HAND ·
+3515	DEINE HAND · {0}
+3516	DEINE HAND · {0}{1}
+3517	DEIN TEAMKOLLEGE
+3518	Du bist dran · tippe auf eine leuchtende Karte
+@it
+3365	Becca UNO
+3366	BECCATO! +2
+3367	Scegli un colore
+3368	Scegli un giocatore collegato
+3369	Scegli un’edizione
+3370	Scegli un avversario
+3371	Scegli tra 11 edizioni e gioca contro avversari del computer.
+3372	sta scegliendo…
+3373	Classico
+3374	Regole classiche
+3375	Raccolta della pila…
+3376	COLORE ·
+3377	COLORE · {0}
+3378	ROULETTE DEI COLORI!
+3379	Gioco compatto da viaggio
+3380	Confronta le regole
+3381	Mix personalizzato
+3382	Mazzo personalizzato ispirato alla versione da viaggio, cinque carte iniziali. Non è una riproduzione esatta del prodotto in commercio.
+3383	SCURO
+3384	LATO SCURO!
+3385	Distribuisci sette carte. Gioca una carta del colore, numero o simbolo d’azione attivo, oppure un Jolly. Se non giochi, pesca una carta. Salta fa perdere il turno; Cambio giro inverte il senso; Pesca Due fa pescare due carte al successivo e gli fa saltare il turno. Il Jolly sceglie il colore. Il Jolly Pesca Quattro è valido solo se non hai carte del colore attuale. Chiama UNO con una carta; se ti beccano può costarti due carte. Svuota la mano per vincere. Nel Classico non si accumula.
+3386	Difficoltà
+3387	Adattamento digitale: un lanciacarte casuale sostituisce la normale pesca. Doppio colpo lo attiva due volte.
+3388	SCARTA
+3389	Scarta tutto
+3390	SCARTA TUTTO!
+3391	PESCA
+3392	PESCA {0}
+3393	Pesca Cinque
+3394	Pesca Quattro
+3395	Pesca Una
+3396	Pesca una; niente accumulo.
+3397	Pesca Sei
+3398	Pesca Dieci
+3399	Pesca Due
+3400	Pesca finché puoi giocare; accumula penalità uguali o maggiori; con 25 carte un giocatore è eliminato; il 7 scambia le mani e lo 0 le fa ruotare.
+3401	sta pescando carte…
+3402	Regole dell’edizione
+3403	ELIMINATO
+3404	Ogni carta è un jolly
+3405	Esperto
+3406	Gioco digitale creato dai fan. Alcune edizioni sono semplificate; le regole ufficiali di sfida e punteggio non sono implementate.
+3407	Crossover fan di No Mercy con attacchi mirati e scambi forzati.
+3408	Veloce
+3409	Finito · in attesa
+3410	ha finito la mano
+3411	FLEX!
+3412	GIRA
+3413	Gira scambia tutte le carte tra lato chiaro e scuro. Il lato scuro aggiunge Pesca Cinque, Salta tutti e Jolly Pesca Colore.
+3414	Scambio forzato
+3415	ha dimenticato UNO!
+3416	Il motore di gioco non è in esecuzione
+3417	Errore di gioco: {0}
+3418	Errore di gioco: {0} — ricarica o torna al menu principale.
+3419	SCAMBIO DI MANI!
+3420	Attiva il lanciacarte
+3421	Doppio colpo
+3422	Se questo messaggio resta sullo schermo, questo visualizzatore potrebbe bloccare JavaScript. L’anteprima degli allegati di iPhone non è un browser in cui si può giocare.
+3423	Se sei già in un browser, ricarica la pagina e verifica che JavaScript sia attivo.
+3424	Mazzo ispirato a Junior: numeri 0–8, pesca una e azioni standard.
+3425	eliminato
+3426	LANCIACARTE +
+3427	LANCIACARTE +{0}
+3428	CHIARO
+3429	LATO CHIARO!
+3430	COLLEGATI!
+3431	Menu principale
+3432	Opzioni partita
+3433	ABBINATO! +
+3434	ABBINATO! +{0}
+3435	Nessun abbinamento · pesca carte
+3436	Normale
+3437	L’installazione offline richiede un sito HTTPS.
+3438	Configurazione offline non riuscita. Riapri questa pagina quando sei online.
+3439	Apri il gioco con un normale indirizzo web in Safari. Usa il sito di Card Universe invece di aprire un file HTML scaricato in un’anteprima.
+3440	Variante a squadre con mano scoperta: tu e Michael collaborate contro James e Alex. Vedi le carte di Michael. I bot scelgono i colori per aiutare i compagni. Entrambi i compagni devono finire; quando uno svuota la mano, riceve metà delle carte del compagno, arrotondata per difetto. Se il tuo compagno ha una sola carta, resti fuori e salti i turni. Se poi il compagno pesca carte, condivide subito metà della mano e rientri. La squadra vince quando entrambe le mani sono vuote. Il gioco fisico stampato usa mani segrete.
+3441	AVVERSARIO
+3442	AVVERSARI
+3443	o più, oppure prendi
+3444	o passa
+3445	Gioco di abbinamento originale
+3446	FUORI
+3447	Passa le mani
+3448	ACCUMULA!
+3450	Gioca la carta pescata
+3451	Gioca la carta pescata{0}
+3452	Potere esaurito
+3453	Inversione di potere
+3454	INVERSIONE DI POTERE!
+3455	Preparazione del gioco offline…
+3456	Divertimento veloce in famiglia
+3457	Svelto! Chiama UNO!
+3458	ricarica o torna al menu principale.
+3459	CAMBIO GIRO
+3460	Cambio giro Pesca Quattro
+3461	CAMBIO GIRO!
+3462	Rischia il lanciacarte
+3463	RUOTA
+3464	RUOTA LE MANI!
+3465	ROULETTE
+3466	SALVO!
+3467	UNO Senza Pietà
+3468	LATO
+3469	Adattamento semplificato: i colori secondari consumano potere; le carte potere attivano o disattivano la disponibilità.
+3470	SALTA
+3471	Salta tutti
+3472	SALTA TUTTI!
+3473	Salta due
+3474	SALTA DUE!
+3475	SALTA! ·
+3476	SALTA! · {0}
+3477	Lento
+3478	Ordina la mano
+3479	Audio
+3480	Audio {0}
+3481	Accumula +
+3482	Accumula +{0}
+3483	Accumula +{0} o più, oppure prendi
+3484	Accumula +{0} o più, oppure prendi {1}
+3485	ACCUMULATE
+3486	Abbinamenti e penalità standard
+3487	Valgono le regole standard salvo modifiche. Chiama UNO quando ti resta una carta.
+3488	SCAMBIO
+3489	Scambia le mani
+3490	Scorri le carte di lato per vedere tutta la mano
+3491	Cambia colore con il potere
+3492	Prendi +
+3493	Prendi +{0}
+3494	+2 MIRATO
+3495	Pesca Due mirato
+3496	SCAMBIO DI SQUADRA!
+3497	Schermo intero
+3498	Due lati, doppi guai
+3499	Due contro due
+3500	Errore sconosciuto
+3502	Giochi UNO
+3505	Usa il pulsante verde della finestra o Control-Comando-F sul Mac per lo schermo intero.
+3506	Molto veloce
+3507	Vota un giocatore
+3508	Vota, collega e accumula
+3509	Cosa cambia
+3510	Attacco Jolly
+3511	VINCE
+3512	Hai finito le carte · il tuo compagno continua
+3513	La partita in corso andrà persa.
+3514	LA TUA MANO ·
+3515	LA TUA MANO · {0}
+3516	LA TUA MANO · {0}{1}
+3517	IL TUO COMPAGNO
+3518	Tocca a te · tocca una carta luminosa
+@pl
+3365	Przyłap na UNO
+3366	PRZYŁAPANY! +2
+3367	Wybierz kolor
+3368	Wybierz połączonego gracza
+3369	Wybierz edycję
+3370	Wybierz przeciwnika
+3371	Wybierz jedną z 11 edycji i graj z przeciwnikami komputerowymi.
+3372	wybiera…
+3373	Klasyczna
+3374	Zasady klasyczne
+3375	Zbieranie stosu…
+3376	KOLOR ·
+3377	KOLOR · {0}
+3378	RULETKA KOLORÓW!
+3379	Kompaktowa gra podróżna
+3380	Porównaj zasady
+3381	Własna mieszanka
+3382	Własna talia w stylu podróżnym, pięć kart startowych. To nie dokładna kopia wersji sklepowej.
+3383	CIEMNA
+3384	CIEMNA STRONA!
+3385	Rozdaj po siedem kart. Zagraj kartę w aktywnym kolorze, z tą samą liczbą lub akcją albo dziką kartę. Jeśli nie zagrywasz, dobierz jedną. Stop odbiera turę; Zmiana kierunku odwraca kolejność; Weź Dwie każe następnemu dobrać dwie i stracić turę. Dzika karta wybiera kolor. Dzika Weź Cztery jest dozwolona tylko, gdy nie masz karty w bieżącym kolorze. Mów UNO przy jednej karcie; przyłapanie może kosztować dwie. Pozbądź się kart, by wygrać. W wersji klasycznej bez dokładania.
+3386	Poziom trudności
+3387	Wersja cyfrowa: losowa wyrzutnia zastępuje zwykłe dobieranie. Podwójny strzał uruchamia ją dwa razy.
+3388	ODRZUĆ
+3389	Odrzuć wszystko
+3390	ODRZUĆ WSZYSTKO!
+3391	DOBIERZ
+3392	DOBIERZ {0}
+3393	Weź Pięć
+3394	Weź Cztery
+3395	Weź Jedną
+3396	Dobierz jedną; bez dokładania.
+3397	Weź Sześć
+3398	Weź Dziesięć
+3399	Weź Dwie
+3400	Dobieraj, aż możesz zagrać; dokładaj równe lub wyższe kary; przy 25 kartach gracz odpada; 7 zamienia ręce, a 0 przekazuje je w kółko.
+3401	dobiera karty…
+3402	Zasady edycji
+3403	WYELIMINOWANY
+3404	Każda karta jest dzika
+3405	Ekspert
+3406	Gra cyfrowa stworzona przez fanów. Niektóre edycje są uproszczone; oficjalne zasady wyzwań i punktacji nie są zaimplementowane.
+3407	Fanowski crossover No Mercy z celowanymi atakami i wymuszonymi zamianami.
+3408	Szybko
+3409	Skończył · czeka
+3410	pozbył się kart
+3411	FLEX!
+3412	ODWRÓĆ
+3413	Odwrócenie przełącza wszystkie karty między jasną a ciemną stroną. Ciemna strona dodaje Weź Pięć, Stop dla wszystkich i Dziką Dobieraj do koloru.
+3414	Wymuszona zamiana
+3415	zapomniał o UNO!
+3416	Silnik gry nie działa
+3417	Błąd gry: {0}
+3418	Błąd gry: {0} — odśwież lub wróć do menu głównego.
+3419	ZAMIANA RĄK!
+3420	Uruchom wyrzutnię
+3421	Podwójny strzał
+3422	Jeśli ten komunikat nie znika, ta przeglądarka plików może blokować JavaScript. Podgląd załączników na iPhonie nie jest przeglądarką do gry.
+3423	Jeśli jesteś już w przeglądarce, odśwież stronę i sprawdź, czy JavaScript jest włączony.
+3424	Talia w stylu Junior: liczby 0–8, weź jedną i standardowe akcje.
+3425	odpada
+3426	WYRZUTNIA +
+3427	WYRZUTNIA +{0}
+3428	JASNA
+3429	JASNA STRONA!
+3430	POŁĄCZENI!
+3431	Menu główne
+3432	Opcje meczu
+3433	PASUJE! +
+3434	PASUJE! +{0}
+3435	Brak dopasowania · dobierz karty
+3436	Normalna
+3437	Instalacja offline wymaga strony HTTPS.
+3438	Konfiguracja offline nie powiodła się. Otwórz tę stronę ponownie, będąc online.
+3439	Otwórz grę przez zwykły adres w Safari. Użyj strony Card Universe zamiast pobranego pliku HTML otwartego w podglądzie.
+3440	Wariant drużynowy z odkrytymi kartami: ty i Michael gracie przeciwko James i Alex. Widzisz karty Michaela. Boty wybierają kolory, by pomóc partnerom. Obaj partnerzy muszą skończyć; gdy jeden pozbędzie się kart, dostaje połowę kart partnera, zaokrągloną w dół. Jeśli partner ma tylko jedną kartę, czekasz i tracisz tury. Jeśli partner później dobierze karty, od razu oddaje połowę ręki i wracasz. Drużyna wygrywa, gdy obie ręce są puste. Drukowana gra fizyczna używa ukrytych rąk.
+3441	PRZECIWNIK
+3442	PRZECIWNICY
+3443	lub wyżej, albo weź
+3444	lub pasuj
+3445	Oryginalna gra w dopasowywanie
+3446	ODPADA
+3447	Przekaż ręce
+3448	DOKŁADANIE!
+3450	Zagraj dobraną kartę
+3451	Zagraj dobraną kartę{0}
+3452	Moc wyczerpana
+3453	Odwrócenie mocy
+3454	ODWRÓCENIE MOCY!
+3455	Przygotowywanie gry offline…
+3456	Szybka rodzinna zabawa
+3457	Szybko! Powiedz UNO!
+3458	odśwież lub wróć do menu głównego.
+3459	ZMIANA KIERUNKU
+3460	Zmiana kierunku Weź Cztery
+3461	ZMIANA KIERUNKU!
+3462	Zaryzykuj wyrzutnię
+3463	OBRÓĆ
+3464	OBRÓT RĄK!
+3465	RULETKA
+3466	UDAŁO SIĘ!
+3467	UNO Bez Litości
+3468	STRONA
+3469	Uproszczona wersja: kolory dodatkowe zużywają moc; karty mocy przełączają dostępność.
+3470	STOP
+3471	Stop dla wszystkich
+3472	STOP DLA WSZYSTKICH!
+3473	Podwójny stop
+3474	PODWÓJNY STOP!
+3475	STOP! ·
+3476	STOP! · {0}
+3477	Wolno
+3478	Sortuj rękę
+3479	Dźwięk
+3480	Dźwięk {0}
+3481	Dołóż +
+3482	Dołóż +{0}
+3483	Dołóż +{0} lub wyżej, albo weź
+3484	Dołóż +{0} lub wyżej, albo weź {1}
+3485	DOŁOŻONO
+3486	Standardowe dopasowanie i kary
+3487	Obowiązują standardowe zasady, chyba że zmieniono. Powiedz UNO, gdy zostanie ci jedna karta.
+3488	ZAMIANA
+3489	Zamień ręce
+3490	Przesuwaj karty w bok, aby zobaczyć całą rękę
+3491	Zmieniaj kolory dzięki mocy
+3492	Weź +
+3493	Weź +{0}
+3494	CELOWANE +2
+3495	Celowane Weź Dwie
+3496	WYMIANA DRUŻYNOWA!
+3497	Pełny ekran
+3498	Dwie strony, podwójne kłopoty
+3499	Dwóch na dwóch
+3500	Nieznany błąd
+3502	Gry UNO
+3505	Użyj zielonego przycisku okna lub Control-Command-F na Macu, aby włączyć pełny ekran.
+3506	Bardzo szybko
+3507	Zagłosuj na gracza
+3508	Głosuj, łącz i dokładaj
+3509	Co się różni
+3510	Dziki atak
+3511	WYGRYWA
+3512	Skończyły ci się karty · partner gra dalej
+3513	Bieżąca gra zostanie utracona.
+3514	TWOJA RĘKA ·
+3515	TWOJA RĘKA · {0}
+3516	TWOJA RĘKA · {0}{1}
+3517	TWÓJ PARTNER
+3518	Twoja tura · dotknij świecącej karty
+@cs
+3365	Chytit UNO
+3366	CHYCEN! +2
+3367	Vyber barvu
+3368	Vyber propojeného hráče
+3369	Vyber edici
+3370	Vyber soupeře
+3371	Vyber si z 11 edic a hraj proti počítačovým soupeřům.
+3372	vybírá…
+3373	Klasická
+3374	Klasická pravidla
+3375	Sbírání hromádky…
+3376	BARVA ·
+3377	BARVA · {0}
+3378	BAREVNÁ RULETA!
+3379	Kompaktní cestovní hra
+3380	Porovnat pravidla
+3381	Vlastní směs
+3382	Vlastní balíček v cestovním stylu, pět počátečních karet. Není to přesná kopie prodávané verze.
+3383	TEMNÁ
+3384	TEMNÁ STRANA!
+3385	Rozdej sedm karet. Zahraj kartu aktivní barvy, čísla nebo akce, nebo žolíka. Když nehraješ, lízni si jednu. Stop vynechá tah; Otočka obrátí směr; Ber dvě donutí dalšího líznout dvě a vynechat tah. Žolík volí barvu. Žolík Ber čtyři je povolen, jen když nemáš kartu aktuální barvy. Řekni UNO při jedné kartě; když tě chytí, může to stát dvě karty. Zbav se všech karet a vyhraješ. V klasice se nevrství.
+3386	Obtížnost
+3387	Digitální úprava: náhodný vystřelovač nahrazuje běžné líznutí. Dvojitý zásah ho spustí dvakrát.
+3388	ODHOĎ
+3389	Odhodit vše
+3390	ODHODIT VŠE!
+3391	LÍZNI
+3392	LÍZNI {0}
+3393	Ber pět
+3394	Ber čtyři
+3395	Ber jednu
+3396	Lízni jednu; bez vrstvení.
+3397	Ber šest
+3398	Ber deset
+3399	Ber dvě
+3400	Lízej, dokud nemůžeš hrát; vrstvi stejné nebo vyšší tresty; při 25 kartách hráč vypadá; 7 vyměňuje ruce a 0 je posílá dokola.
+3401	líže karty…
+3402	Pravidla edice
+3403	VYŘAZEN
+3404	Každá karta je žolík
+3405	Expert
+3406	Fanouškovská digitální hra. Některé edice jsou zjednodušené; oficiální pravidla zpochybnění a bodování nejsou implementována.
+3407	Fanouškovský crossover No Mercy s cílenými útoky a vynucenými výměnami.
+3408	Rychle
+3409	Hotovo · čeká
+3410	se zbavil karet
+3411	FLEX!
+3412	OTOČ
+3413	Otočení přepíná všechny karty mezi světlou a temnou stranou. Temná strana přidává Ber pět, Stop pro všechny a Žolík lízej barvu.
+3414	Vynucená výměna
+3415	zapomněl na UNO!
+3416	Herní engine neběží
+3417	Chyba hry: {0}
+3418	Chyba hry: {0} — obnov stránku nebo se vrať do hlavní nabídky.
+3419	VÝMĚNA RUKOU!
+3420	Spustit vystřelovač
+3421	Dvojitý zásah
+3422	Pokud tato zpráva nezmizí, prohlížeč souborů možná blokuje JavaScript. Náhled příloh v iPhonu není prohlížeč, ve kterém lze hrát.
+3423	Pokud už jsi v prohlížeči, obnov stránku a zkontroluj, že je zapnutý JavaScript.
+3424	Balíček ve stylu Junior: čísla 0–8, ber jednu a standardní akce.
+3425	vypadl
+3426	VYSTŘELOVAČ +
+3427	VYSTŘELOVAČ +{0}
+3428	SVĚTLÁ
+3429	SVĚTLÁ STRANA!
+3430	PROPOJENI!
+3431	Hlavní nabídka
+3432	Možnosti zápasu
+3433	SHODA! +
+3434	SHODA! +{0}
+3435	Žádná shoda · lízni karty
+3436	Normální
+3437	Instalace offline vyžaduje web s HTTPS.
+3438	Nastavení offline selhalo. Otevři tuto stránku znovu, až budeš online.
+3439	Otevři hru přes běžnou webovou adresu v Safari. Použij web Card Universe místo staženého souboru HTML v náhledu.
+3440	Týmová varianta s otevřenými kartami: ty a Michael hrajete proti James a Alex. Vidíš Michaelovy karty. Boti volí barvy, aby pomohli partnerům. Oba spoluhráči musí dohrát; kdo vyprázdní ruku, dostane polovinu karet spoluhráče, zaokrouhleno dolů. Má-li spoluhráč jen jednu kartu, zůstáváš stranou a vynecháváš tahy. Když spoluhráč později lízne karty, hned rozdělí polovinu ruky a ty se vracíš. Tým vyhrává, když jsou obě ruce prázdné. Tištěná fyzická hra používá skryté ruce.
+3441	SOUPEŘ
+3442	SOUPEŘI
+3443	nebo vyšší, nebo vezmi
+3444	nebo pasuj
+3445	Původní hra na shodu
+3446	VEN
+3447	Předat ruce
+3448	VRSTVENÍ!
+3450	Zahraj líznutou kartu
+3451	Zahraj líznutou kartu{0}
+3452	Síla vyčerpána
+3453	Otočení síly
+3454	OTOČENÍ SÍLY!
+3455	Příprava hry offline…
+3456	Rychlá rodinná zábava
+3457	Rychle! Řekni UNO!
+3458	obnov stránku nebo se vrať do hlavní nabídky.
+3459	OTOČKA
+3460	Otočka Ber čtyři
+3461	OTOČKA!
+3462	Riskni vystřelovač
+3463	ROTACE
+3464	ROTACE RUKOU!
+3465	RULETA
+3466	VYVÁZL!
+3467	UNO Bez slitování
+3468	STRANA
+3469	Zjednodušená úprava: vedlejší barvy spotřebovávají sílu; karty síly přepínají dostupnost.
+3470	STOP
+3471	Stop pro všechny
+3472	STOP PRO VŠECHNY!
+3473	Dvojitý stop
+3474	DVOJITÝ STOP!
+3475	STOP! ·
+3476	STOP! · {0}
+3477	Pomalu
+3478	Seřadit ruku
+3479	Zvuk
+3480	Zvuk {0}
+3481	Navrstvi +
+3482	Navrstvi +{0}
+3483	Navrstvi +{0} nebo vyšší, nebo vezmi
+3484	Navrstvi +{0} nebo vyšší, nebo vezmi {1}
+3485	NAVRSTVENO
+3486	Standardní shoda a tresty
+3487	Platí standardní pravidla, pokud nejsou změněna. Řekni UNO, když ti zbude jedna karta.
+3488	VÝMĚNA
+3489	Vyměnit ruce
+3490	Posouvej karty do strany a uvidíš celou ruku
+3491	Měň barvy pomocí síly
+3492	Vezmi +
+3493	Vezmi +{0}
+3494	CÍLENÉ +2
+3495	Cílené Ber dvě
+3496	TÝMOVÁ VÝMĚNA!
+3497	Celá obrazovka
+3498	Dvě strany, dvojitý průšvih
+3499	Dva na dva
+3500	Neznámá chyba
+3502	Hry UNO
+3505	Pro celou obrazovku použij zelené tlačítko okna nebo Control-Command-F na Macu.
+3506	Velmi rychle
+3507	Hlasuj pro hráče
+3508	Hlasuj, propojuj a vrstvi
+3509	Co je jinak
+3510	Žolíkový útok
+3511	VYHRÁVÁ
+3512	Došly ti karty · spoluhráč pokračuje
+3513	Aktuální hra bude ztracena.
+3514	TVOJE RUKA ·
+3515	TVOJE RUKA · {0}
+3516	TVOJE RUKA · {0}{1}
+3517	TVŮJ SPOLUHRÁČ
+3518	Jsi na tahu · klepni na zářící kartu

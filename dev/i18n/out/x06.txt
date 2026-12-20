@@ -1,0 +1,100 @@
+#Reminders
+ru	Напоминания
+uk	Нагадування
+es	Recordatorios
+pt	Lembretes
+fr	Rappels
+de	Erinnerungen
+it	Promemoria
+pl	Przypomnienia
+cs	Připomínky
+#A reminder at 6 PM when you haven’t claimed it yet
+ru	Напоминание в 18:00, если вы её ещё не забрали
+uk	Нагадування о 18:00, якщо ви її ще не забрали
+es	Un aviso a las 18:00 si aún no la has reclamado
+pt	Um lembrete às 18:00 se ainda não a recebeu
+fr	Un rappel à 18 h si vous ne l’avez pas encore récupérée
+de	Eine Erinnerung um 18 Uhr, wenn du sie noch nicht abgeholt hast
+it	Un promemoria alle 18:00 se non l’hai ancora riscattata
+pl	Przypomnienie o 18:00, jeśli jeszcze jej nie odebrałeś
+cs	Připomínka v 18:00, pokud sis ji ještě nevyzvedl
+#Weekend Arena cup
+ru	Кубок Арены выходного дня
+uk	Кубок Арени вихідного дня
+es	Copa de fin de semana de la Arena
+pt	Taça de fim de semana da Arena
+fr	Coupe du week-end de l’Arène
+de	Wochenend-Cup der Arena
+it	Coppa del weekend dell’Arena
+pl	Weekendowy puchar Areny
+cs	Víkendový pohár Arény
+#10 minutes before the Saturday and Sunday cups
+ru	За 10 минут до кубков в субботу и воскресенье
+uk	За 10 хвилин до кубків у суботу й неділю
+es	10 minutos antes de las copas del sábado y el domingo
+pt	10 minutos antes das taças de sábado e domingo
+fr	10 minutes avant les coupes du samedi et du dimanche
+de	10 Minuten vor den Cups am Samstag und Sonntag
+it	10 minuti prima delle coppe del sabato e della domenica
+pl	10 minut przed sobotnim i niedzielnym pucharem
+cs	10 minut před sobotním a nedělním pohárem
+#On iPhone and iPad, add Card Universe to your Home Screen first (Share → Add to Home Screen), then open it from there and turn reminders on.
+ru	На iPhone и iPad сначала добавьте Card Universe на экран «Домой» (Поделиться → На экран «Домой»), затем откройте его оттуда и включите напоминания.
+uk	На iPhone та iPad спочатку додайте Card Universe на початковий екран (Поділитися → На початковий екран), потім відкрийте його звідти й увімкніть нагадування.
+es	En iPhone y iPad, primero añade Card Universe a tu pantalla de inicio (Compartir → Añadir a pantalla de inicio), ábrelo desde ahí y activa los recordatorios.
+pt	No iPhone e iPad, adicione primeiro o Card Universe ao ecrã principal (Partilhar → Adicionar ao ecrã principal), abra-o a partir daí e ative os lembretes.
+fr	Sur iPhone et iPad, ajoutez d’abord Card Universe à l’écran d’accueil (Partager → Sur l’écran d’accueil), ouvrez-le depuis là, puis activez les rappels.
+de	Füge Card Universe auf iPhone und iPad zuerst zum Home-Bildschirm hinzu (Teilen → Zum Home-Bildschirm), öffne es dort und schalte dann die Erinnerungen ein.
+it	Su iPhone e iPad, aggiungi prima Card Universe alla schermata Home (Condividi → Aggiungi alla schermata Home), aprilo da lì e attiva i promemoria.
+pl	Na iPhonie i iPadzie najpierw dodaj Card Universe do ekranu początkowego (Udostępnij → Do ekranu początkowego), otwórz go stamtąd i włącz przypomnienia.
+cs	Na iPhonu a iPadu nejdřív přidej Card Universe na plochu (Sdílet → Přidat na plochu), otevři ho odtamtud a zapni připomínky.
+#This browser can’t show notifications.
+ru	Этот браузер не умеет показывать уведомления.
+uk	Цей браузер не може показувати сповіщення.
+es	Este navegador no puede mostrar notificaciones.
+pt	Este navegador não consegue mostrar notificações.
+fr	Ce navigateur ne peut pas afficher de notifications.
+de	Dieser Browser kann keine Benachrichtigungen anzeigen.
+it	Questo browser non può mostrare notifiche.
+pl	Ta przeglądarka nie może wyświetlać powiadomień.
+cs	Tento prohlížeč neumí zobrazovat oznámení.
+#Notifications are blocked for Card Universe. Allow them in your browser or phone settings, then try again.
+ru	Уведомления для Card Universe заблокированы. Разрешите их в настройках браузера или телефона и попробуйте снова.
+uk	Сповіщення для Card Universe заблоковано. Дозвольте їх у налаштуваннях браузера або телефона й спробуйте знову.
+es	Las notificaciones de Card Universe están bloqueadas. Permítelas en los ajustes del navegador o del móvil y vuelve a intentarlo.
+pt	As notificações do Card Universe estão bloqueadas. Permita-as nas definições do navegador ou do telemóvel e tente novamente.
+fr	Les notifications de Card Universe sont bloquées. Autorisez-les dans les réglages du navigateur ou du téléphone, puis réessayez.
+de	Benachrichtigungen für Card Universe sind blockiert. Erlaube sie in den Browser- oder Handy-Einstellungen und versuche es erneut.
+it	Le notifiche di Card Universe sono bloccate. Consentile nelle impostazioni del browser o del telefono e riprova.
+pl	Powiadomienia Card Universe są zablokowane. Zezwól na nie w ustawieniach przeglądarki lub telefonu i spróbuj ponownie.
+cs	Oznámení pro Card Universe jsou zablokovaná. Povol je v nastavení prohlížeče nebo telefonu a zkus to znovu.
+#Allow notifications to get reminders.
+ru	Разрешите уведомления, чтобы получать напоминания.
+uk	Дозвольте сповіщення, щоб отримувати нагадування.
+es	Permite las notificaciones para recibir recordatorios.
+pt	Permita as notificações para receber lembretes.
+fr	Autorisez les notifications pour recevoir des rappels.
+de	Erlaube Benachrichtigungen, um Erinnerungen zu bekommen.
+it	Consenti le notifiche per ricevere promemoria.
+pl	Zezwól na powiadomienia, aby dostawać przypomnienia.
+cs	Povol oznámení, abys dostával připomínky.
+#Reminders aren’t available right now.
+ru	Напоминания сейчас недоступны.
+uk	Нагадування зараз недоступні.
+es	Los recordatorios no están disponibles ahora mismo.
+pt	Os lembretes não estão disponíveis neste momento.
+fr	Les rappels ne sont pas disponibles pour le moment.
+de	Erinnerungen sind gerade nicht verfügbar.
+it	I promemoria non sono disponibili al momento.
+pl	Przypomnienia są teraz niedostępne.
+cs	Připomínky teď nejsou k dispozici.
+#Couldn’t turn reminders on. Check your connection and try again.
+ru	Не удалось включить напоминания. Проверьте подключение и попробуйте снова.
+uk	Не вдалося увімкнути нагадування. Перевірте з’єднання й спробуйте знову.
+es	No se pudieron activar los recordatorios. Revisa tu conexión y vuelve a intentarlo.
+pt	Não foi possível ativar os lembretes. Verifique a ligação e tente novamente.
+fr	Impossible d’activer les rappels. Vérifiez votre connexion et réessayez.
+de	Erinnerungen konnten nicht eingeschaltet werden. Prüfe deine Verbindung und versuche es erneut.
+it	Impossibile attivare i promemoria. Controlla la connessione e riprova.
+pl	Nie udało się włączyć przypomnień. Sprawdź połączenie i spróbuj ponownie.
+cs	Připomínky se nepodařilo zapnout. Zkontroluj připojení a zkus to znovu.

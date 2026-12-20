@@ -26,13 +26,15 @@ function learnClock(res, sent) {
 }
 const serverNow = () => Date.now() + clockOffset;
 
+// Account emails are written in the language the player chose in the app.
+function appLang() { try { return (window.CardLocales && window.CardLocales.get()) || localStorage.getItem('card-universe-app-language') || 'en'; } catch (_) { return 'en'; } }
 async function http(method, path, body, token, { keepalive = false } = {}) {
   let res;
   const sent = Date.now();
   try {
     res = await fetch(BASE + path, {
       method, keepalive, cache: 'no-store',
-      headers: { ...(body !== undefined ? { 'content-type': 'application/json' } : {}), ...(token ? { authorization: 'Bearer ' + token } : {}) },
+      headers: { ...(body !== undefined ? { 'content-type': 'application/json' } : {}), ...(token ? { authorization: 'Bearer ' + token } : {}), ...(path.startsWith('/v1/auth/') ? { 'x-cu-lang': appLang() } : {}) },
       body: body !== undefined ? JSON.stringify(body) : undefined,
     });
   } catch (e) { throw authError('unavailable', 'Network error. Check your connection.'); }

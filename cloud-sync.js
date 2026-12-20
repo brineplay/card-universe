@@ -111,6 +111,8 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  }
  // Daily login reward: keep the most recent claim (the coins already merged above).
  if(l.login&&typeof l.login==='object'&&typeof l.login.last==='string'&&(!m.login||!(m.login.last>=l.login.last)))m.login=l.login;
+ // App tour: once seen on any device, it stays seen.
+ if(l.tour&&typeof l.tour.done==='string'&&!(m.tour&&typeof m.tour.done==='string'))m.tour=l.tour;
  // Endless quest: add this device's progress when both are on the same step.
  const lc=l.chain,bc=b.chain,rc=m.chain;
  if(lc&&bc&&rc&&lc.level===bc.level&&rc.level===bc.level&&Number.isSafeInteger(rc.target)){
@@ -555,7 +557,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=670');
+  const B=await import('./cu-backend.js?v=6100');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;

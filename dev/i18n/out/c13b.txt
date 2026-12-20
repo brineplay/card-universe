@@ -1,0 +1,912 @@
+@de
+2631	Dieser Name wird in dieser Party bereits verwendet.
+2632	Der Gastgeber wählt das Spiel.
+2633	Der Gastgeber wählt und startet das nächste Spiel.
+2634	Die Trumpfkarte bleibt unter dem Stapel. Sie ist kein Angriff.
+2635	Einzelnes Geben zu dritt: Reizen in Fünferschritten, der Gewinner nimmt den Skat und gibt jedem Gegner eine Karte. Farbe bedienen, sonst trumpfen. Nach dem ersten Stich König-Dame-Paar ansagen; die höchste Rundenpunktzahl gewinnt. Ohne kumulative Fass-Regeln.
+2636	Zeit abgelaufen
+2637	Zu viele Anfragen. Bitte 2 Sekunden warten.
+2638	Weitergeben an
+2639	Neuverbindung nicht möglich. Tritt mit demselben Code erneut bei.
+2640	Nicht verfügbar
+2641	unter dem Stapel ·
+2642	Ton an
+2643	Jedes dieser Werkzeuge macht die Runde wertungslos.
+2644	Verifizierter Empfänger · An sein gespeichertes Konto gesendet
+2645	ABSTIMMUNG
+2646	Stimmänderungen für 3 Sekunden pausiert. Deine letzte Stimme zählt weiterhin.
+2647	Warten
+2648	Warte, bis alle Spieler verbunden und bereit sind.
+2649	Warte auf den Gastgeber. Versuch es erneut, falls der Zug nicht ankam.
+2650	Warte auf die anderen
+2651	Warte, bis der Gastgeber die nächste Runde wählt.
+2652	Warte, bis der Gastgeber die Spielauswahl öffnet.
+2653	Raum ansehen
+2654	Du kannst nur deinen eigenen Namen ändern.
+2655	Deine Verteidigung: schlagen, weitergeben oder aufnehmen.
+2656	Dein neuer Name gilt nur für diese Party.
+2657	Dein vorheriges Geschenk von
+2658	Dein vorheriges Geschenk von {0}
+2659	Dein vorheriges Geschenk von {0} Münzen wurde gesendet. Du kannst ein weiteres senden.
+2660	Mitgehen
+2661	Schieben
+2662	Aussteigen
+2663	Ausgestiegen
+2664	Mit Bots spielen
+2665	← Spielebibliothek
+2666	Zieh fünf
+2667	Zieh vier
+2668	Zieh eine
+2669	Zieh sechs
+2670	Zieh zehn
+2671	Zieh zwei
+2672	Verdeckte Karte
+2673	Kraftwechsel
+2674	Richtungswechsel +4
+2675	Ziel +2
+2676	Stimme für
+2677	Farbroulette
+2678	Karten ziehen
+2679	Kraft bereit
+2680	Alle anderen sind ausgestiegen
+2681	Fünf Karten erforderlich
+2682	Flush
+2683	Full House
+2684	Höchste Karte
+2685	Ungültiger Bot-Zug.
+2686	Ungültiger Pokertisch.
+2687	Die Pokerrunde konnte nicht fortgesetzt werden.
+2688	Showdown
+2689	Straight Flush
+2690	Drilling
+2691	Zwei Paare
+2692	Ein Paar
+2693	Tausch konnte nicht abgeschlossen werden.
+2694	Diese Hand konnte nicht abgeschlossen werden.
+2695	Aussteigen nicht möglich.
+2696	Ungültige Tischeinstellung.
+2697	Nicht genug Pokerchips. Wähle Übung oder einen kleineren Tisch.
+2698	Setze zuerst deine gespeicherte Hand fort.
+2699	Dieser Zug ist nicht erlaubt.
+2700	Diese Hand hat sich geändert. Setze den zuletzt gespeicherten Tisch fort.
+2701	Warte, bis du dran bist.
+2702	Wähle ein Chip-Paket.
+2703	Ungültige Poker-Anfrage.
+2704	Diese Poker-Anfrage wurde bereits gespeichert.
+2705	Deine Chip-Börse ist voll.
+2706	← Karten
+2707	♠ Texas Hold'em
+2708	♦ Five-Card Draw
+2709	2 private Karten · 5 Gemeinschaftskarten
+2710	5 private Karten · bis zu 3 tauschen
+2711	Beste Hände — stärkste zuerst
+2712	KARTENSPIELE
+2713	Lockeres Poker
+2714	Chip-Poker
+2715	Chip-Shop
+2716	Chips
+2717	Weiter →
+2718	Jeder Spieler erhält fünf private Karten. Nach der ersten Setzrunde kannst du bis zu drei Karten tauschen oder alle behalten. Dann folgt eine letzte Setzrunde.
+2719	Jeder Spieler erhält zwei Karten, die nur er sieht. Fünf Gemeinschaftskarten kommen in Gruppen von drei, einer und einer. Bilde aus beliebigen fünf der sieben Karten deine beste Hand.
+2720	Tausche Shop-Münzen gegen Pokerchips. Chips können nicht zurückgetauscht, übertragen, mit echtem Geld gekauft oder außerhalb dieses Spiels eingelöst werden.
+2721	Aussteigen und Hand verlassen
+2722	Kostenlose Übungschips · keine Guthabenänderung
+2723	Gib die Hand auf; bereits gesetzte Chips bleiben im Pott.
+2724	Geführte Übungshand
+2725	Hold'em nutzt Blinds von 5/10. Draw nutzt ein Ante von 5 Chips. Feste Erhöhungen kosten in frühen Runden 10 Chips und in späteren 20. Gleiche Hände teilen den Pott; All-in-Spieler können nur die Pötte gewinnen, zu denen sie beigetragen haben. Üben ist kostenlos und ändert deine Chip-Börse nie.
+2726	Erhöhe den Einsatz um einen festen Betrag. Bis zu drei Erhöhungen pro Setzrunde.
+2727	Lerne die Hände und spiel in deinem Tempo.
+2728	Bilde die beste Gruppe aus fünf Karten oder sei der Einzige, der nicht ausgestiegen ist. Ein Paar sind zwei Karten mit derselben Zahl oder demselben Buchstaben, etwa zwei Könige.
+2729	Gleiche den aktuellen Einsatz aus, nur mit den Chips, die du hast.
+2730	Züge
+2731	Wähle deinen Tisch.
+2732	Lockeres Poker mit Freunden spielen →
+2733	Poker · Card Universe
+2734	Poker-Bilanz
+2735	POKERRAUM
+2736	Poker-Bereiche
+2737	Übungserfolge
+2738	Erhöhen
+2739	Gespeicherte Chip-Hand fortsetzen
+2740	RUNDENPOTT
+2741	Gespeicherte virtuelle Chip-Börse · Bots
+2742	Shop-Münzen
+2743	Statistiken
+2744	Bleib ohne weitere Chips in der Hand, wenn niemand mehr gesetzt hat als du.
+2745	Tisch-Chips
+2746	Geführte Hand ausprobieren
+2747	Lockeres Poker kannst du immer kostenlos spielen.
+2748	Five-Card Draw
+2749	Kostenlos üben
+2750	Texas Hold'em
+2751	Mit Max lernen
+2756	{0} Chips
+2757	{0} Chips{1}
+2758	◉ {0} Chips
+2759	☁ In der Cloud gespeichert
+2760	✓ Kauf bereits gespeichert. Guthaben wird aktualisiert.
+2761	✓ Gespeichert
+2762	🪙 {0} Münzen
+2763	einen Anteil am Pott!
+2764	Vor den Gemeinschaftskarten
+2765	Setzen
+2766	{0} setzen
+2767	{0} mitgehen
+2768	Geh mit, um drinzubleiben.
+2769	Locker · Übungschips
+2770	Schiebe, um weiterzumachen.
+2771	Gespielte Chip-Hände
+2772	Gewonnene Chip-Hände
+2773	Chip-Poker · gespeicherte Hand
+2774	Chips zum Mitgehen
+2775	Chips mit „Mitgehen“, um in der Hand zu bleiben.
+2776	Nächsten Tisch wählen
+2777	Coach Max · kostenloses Üben
+2778	Speichern fehlgeschlagen. Prüfe deine Verbindung.
+2779	Draw-Entdecker
+2780	Draw-Absolvent
+2781	Tauschen
+2782	{0} tauschen
+2783	{0} Shop-Münzen tauschen gegen
+2784	{0} Shop-Münzen gegen {1} tauschen
+2785	{0} Shop-Münzen gegen {1} Pokerchips tauschen? Dieser Tausch ist endgültig.
+2786	Bis zu 3 Karten tauschen
+2787	Letzte Setzrunde
+2788	Schließe 20 kostenlose Übungshände ab.
+2789	Schließe 5 kostenlose Draw-Hände ab.
+2790	Schließe 5 kostenlose Hold’em-Hände ab.
+2791	Schließe eine Übungshand ab.
+2792	Erste Setzrunde
+2793	Erste Hand
+2794	Flop · 3 Gemeinschaftskarten
+2795	Aussteigen und diese Hand verlassen? Ungenutzte Chips kehren in deine Poker-Börse zurück.
+2796	Super! Deine fünf stärksten Karten haben den Pott gewonnen. Probier allein eine kostenlose Übungsrunde.
+2797	Hand beendet
+2798	Hand gewonnen!
+2799	Hold’em-Entdecker
+2800	Hold’em-Absolvent
+2801	Lobby
+2802	Sieh dir die drei Gemeinschaftskarten an. Du hast jetzt fünf Karten in Folge, alle Pik — ein Straight Flush!
+2803	Sieh dir die drei Gemeinschaftskarten an. Du hast jetzt fünf Karten in Folge, alle Pik — ein Straight Flush! {0}
+2804	Gleiche aus:
+2805	Gleiche {0} aus
+2806	Gleiche die {0} Chips mit „Mitgehen“ aus, um in der Hand zu bleiben.
+2807	Gleiche den Einsatz mit „Mitgehen“ aus.
+2808	Neue Übungshand
+2809	Nicht genug Chips
+2810	Offline · für Synchronisierung neu verbinden
+2813	Spielen mit
+2814	Mit {0} spielen
+2815	Mit {0} Chips spielen
+2816	Pokerchips? Dieser Tausch ist endgültig.
+2817	Übungschips: ◉
+2818	Übungschips: ◉ {0}
+2819	Übungshände
+2820	Übungssiege
+2821	Erhöhen ·
+2822	Erhöhen · {0}
+2823	Ersetzen
+2824	{0} ersetzen
+2825	{0} {1} ersetzen
+2826	Gespeicherte Hand fortsetzen
+2827	Zurück in die Börse: ◉
+2828	Zurück in die Börse: ◉ {0}
+2829	River · 5 Gemeinschaftskarten
+2831	Wird in deiner Poker-Börse gespeichert…
+2832	Shop-Münzen gegen
+2833	Tisch-Schüler
+2834	Tippe eine Karte an, um sie zu tauschen ·
+2835	Tippe eine Karte an, um sie zu tauschen · {0}
+2836	Tippe eine Karte an, um sie zu tauschen · noch {0}
+2837	Tippe auf „Mitgehen“, um den Einsatz auszugleichen.
+2838	Tippe auf „Schieben“, wenn niemand mehr Chips gesetzt hat als du.
+2839	Tippe auf „Schieben“, um weiterzumachen.
+2840	Tippe auf „Schieben“, um die nächste Karte zu sehen.
+2842	Kein Problem! Spielen wir die geführte Hand noch einmal und sehen uns die Karten erneut an.
+2843	Die neue Gemeinschaftskarte steht allen zur Verfügung. Deine fünf stärksten Karten sind immer noch ein Straight Flush.
+2844	Die neue Gemeinschaftskarte steht allen zur Verfügung. Deine fünf stärksten Karten sind immer noch ein Straight Flush. {0}
+2845	Turn · 4 Gemeinschaftskarten
+2846	Zwei private Karten
+2847	Virtuelle Chips
+2848	Gewinne die geführte Five-Card-Draw-Hand.
+2849	Gewinne die geführte Texas-Hold’em-Hand.
+2850	Möchtest du zuerst eine kostenlose geführte Übungshand mit Coach Max?
+2851	Vor deiner nächsten Hand kannst du die Regeln ansehen.
+2852	Du hast ein Ass und einen König derselben Farbe.
+2853	Du hast ein Ass und einen König derselben Farbe. {0}
+2854	Du hast drei Asse und zwei Könige. Das ist ein Full House!
+2855	Du hast drei Asse und zwei Könige. Das ist ein Full House! {0}
+2856	Du hast gewonnen
+2857	Du hast gewonnen{0}
+2858	Deine beste Hand:
+2859	Deine beste Hand: {0}
+2860	Deine Hand: {0}
+2861	Deine drei Asse und zwei Könige ergeben ein Full House. Das ist schon eine starke Hand! Wähle „Meine Karten behalten“, damit du nicht tauschst.
+2862	Du bist dran · {0} Chips zum Mitgehen
+2863	Du bist dran · Schieben oder setzen
+2864	Ausstehende Änderungen
+2865	Cloud-Zugriff verweigert
+@it
+2631	Questo nome è già usato in questa festa.
+2632	L’host sta scegliendo il gioco.
+2633	L’host sceglie e avvia il prossimo gioco.
+2634	La carta di briscola resta sotto il mazzo. Non è un attacco.
+2635	Smazzata unica a tre: dichiarazioni a passi di cinque; il vincitore prende il monte e dà una carta a ogni avversario. Rispondi al seme, gioca briscola se non ce l’hai. Dichiara il matrimonio re/donna dopo la prima presa; vince il punteggio più alto del round. Senza regole cumulative del barile.
+2636	Tempo scaduto
+2637	Troppe richieste. Attendi 2 secondi.
+2638	Passa a
+2639	Impossibile riconnettersi. Rientra con lo stesso codice.
+2640	Non disponibile
+2641	sotto il mazzo ·
+2642	Riattiva audio
+2643	Usare uno di questi strumenti rende il round non classificato.
+2644	Destinatario verificato · Inviato al suo account salvato
+2645	VOTO
+2646	Cambi di voto in pausa per 3 secondi. Il tuo ultimo voto conta ancora.
+2647	Attendi
+2648	In attesa che tutti i giocatori siano connessi e pronti.
+2649	In attesa dell’host. Riprova se la mossa non è arrivata.
+2650	In attesa degli altri
+2651	In attesa che l’host scelga il prossimo round.
+2652	In attesa che l’host apra la scelta del gioco.
+2653	Osservando la stanza
+2654	Puoi cambiare solo il tuo nome.
+2655	La tua difesa: batti, passa o prendi.
+2656	Il nuovo nome vale solo per questa festa.
+2657	Il tuo regalo precedente di
+2658	Il tuo regalo precedente di {0}
+2659	Il tuo regalo precedente di {0} monete è stato inviato. Puoi inviarne un altro.
+2660	Vedi
+2661	Check
+2662	Lascia
+2663	Ha lasciato
+2664	Gioca con i bot
+2665	← Libreria giochi
+2666	Pesca cinque
+2667	Pesca quattro
+2668	Pesca una
+2669	Pesca sei
+2670	Pesca dieci
+2671	Pesca due
+2672	Carta coperta
+2673	Inversione di potere
+2674	Cambio giro +4
+2675	Bersaglio +2
+2676	Vota per
+2677	Roulette dei colori
+2678	Pesca carte
+2679	Potere pronto
+2680	Tutti gli altri hanno lasciato
+2681	Servono cinque carte
+2682	Colore
+2683	Full
+2684	Carta alta
+2685	Mossa del bot non valida.
+2686	Tavolo da poker non valido.
+2687	Il round di poker non è potuto avanzare.
+2688	Showdown
+2689	Scala colore
+2690	Tris
+2691	Doppia coppia
+2692	Coppia
+2693	Impossibile completare il cambio.
+2694	Impossibile completare questa mano.
+2695	Impossibile lasciare.
+2696	Configurazione del tavolo non valida.
+2697	Fiche da poker insufficienti. Scegli l’allenamento o un tavolo più piccolo.
+2698	Riprendi prima la mano salvata.
+2699	Questa mossa non è consentita.
+2700	Questa mano è cambiata. Riprendi l’ultimo tavolo salvato.
+2701	Attendi il tuo turno.
+2702	Scegli un pacchetto di fiche.
+2703	Richiesta di poker non valida.
+2704	Questa richiesta di poker è già stata salvata.
+2705	Il tuo portafoglio di fiche è pieno.
+2706	← Carte
+2707	♠ Texas Hold'em
+2708	♦ Poker a cinque carte
+2709	2 carte private · 5 carte comuni
+2710	5 carte private · cambia fino a 3
+2711	Mani migliori — dalla più forte
+2712	GIOCHI DI CARTE
+2713	Poker amichevole
+2714	Poker con fiche
+2715	Negozio di fiche
+2716	Fiche
+2717	Continua →
+2718	Ogni giocatore riceve cinque carte private. Dopo il primo giro di puntate, cambia fino a tre carte o tienile tutte. Poi c’è un ultimo giro di puntate.
+2719	Ogni giocatore riceve due carte che solo lui vede. Cinque carte comuni arrivano in gruppi di tre, una e una. Usa cinque qualsiasi delle sette carte per formare la mano migliore.
+2720	Scambia le monete del negozio con fiche da poker. Le fiche non possono essere riconvertite, trasferite, acquistate con denaro reale o riscattate per nulla fuori da questo gioco.
+2721	Lascia e abbandona la mano
+2722	Fiche di prova gratuite · nessuna modifica al saldo
+2723	Rinuncia alla mano; le fiche già puntate restano nel piatto.
+2724	Mano di allenamento guidata
+2725	L’Hold'em usa bui di 5/10. Il poker a cinque carte usa un ante di 5 fiche. I rilanci fissi costano 10 fiche nei primi giri e 20 negli ultimi. Le mani uguali dividono il piatto; i giocatori all-in possono vincere solo i piatti a cui hanno contribuito. L’allenamento è gratuito e non modifica mai il tuo portafoglio di fiche.
+2726	Aumenta la puntata di un importo fisso. Fino a tre rilanci per giro di puntate.
+2727	Impara le mani e gioca al tuo ritmo.
+2728	Forma il miglior gruppo di cinque carte, o resta l’unico a non aver lasciato. Una coppia sono due carte con lo stesso numero o lettera, come due re.
+2729	Pareggia la puntata attuale, usando solo le fiche che hai.
+2730	Mosse
+2731	Scegli il tuo tavolo.
+2732	Gioca a poker amichevole con gli amici →
+2733	Poker · Card Universe
+2734	Statistiche poker
+2735	SALA POKER
+2736	Sezioni del poker
+2737	Obiettivi di allenamento
+2738	Rilancia
+2739	Riprendi la mano con fiche salvata
+2740	PIATTO DEL ROUND
+2741	Portafoglio salvato di fiche virtuali · bot
+2742	monete del negozio
+2743	Statistiche
+2744	Resta nella mano senza aggiungere fiche se nessuno ha puntato più di te.
+2745	Fiche al tavolo
+2746	Prova una mano guidata
+2747	Puoi sempre giocare gratis a Poker amichevole.
+2748	Poker a cinque carte
+2749	Allenamento gratuito
+2750	Texas Hold'em
+2751	Impara con Max
+2756	{0} fiche
+2757	{0} fiche{1}
+2758	◉ {0} fiche
+2759	☁ Salvato nel cloud
+2760	✓ Acquisto già salvato. Aggiornamento del saldo.
+2761	✓ Salvato
+2762	🪙 {0} monete
+2763	una parte del piatto!
+2764	Prima delle carte comuni
+2765	Punta
+2766	Punta {0}
+2767	Vedi {0}
+2768	Vedi per restare.
+2769	Amichevole · fiche di prova
+2770	Check per continuare.
+2771	Mani con fiche giocate
+2772	Mani con fiche vinte
+2773	Poker con fiche · mano salvata
+2774	fiche da pareggiare
+2775	fiche con Vedi per restare nella mano.
+2776	Scegli il prossimo tavolo
+2777	Coach Max · allenamento gratuito
+2778	Impossibile salvare. Controlla la connessione.
+2779	Esploratore del cinque carte
+2780	Diplomato del cinque carte
+2781	Cambia
+2782	Cambia {0}
+2783	Scambia {0} monete del negozio per
+2784	Scambia {0} monete del negozio per {1}
+2785	Scambiare {0} monete del negozio per {1} fiche da poker? Lo scambio è definitivo.
+2786	Cambia fino a 3 carte
+2787	Ultimo giro di puntate
+2788	Completa 20 mani di allenamento gratuite.
+2789	Completa 5 mani gratuite a cinque carte.
+2790	Completa 5 mani gratuite di Hold’em.
+2791	Completa una mano di allenamento.
+2792	Primo giro di puntate
+2793	Prima mano
+2794	Flop · 3 carte comuni
+2795	Lasciare e abbandonare questa mano? Le fiche non usate tornano nel tuo portafoglio di poker.
+2796	Ottimo lavoro! Le tue cinque carte migliori hanno vinto il piatto. Prova da solo un round di allenamento gratuito.
+2797	Mano completata
+2798	Mano vinta!
+2799	Esploratore dell’Hold’em
+2800	Diplomato dell’Hold’em
+2801	Lobby
+2802	Guarda le tre carte comuni. Ora hai cinque carte in sequenza, tutte di picche: una scala colore!
+2803	Guarda le tre carte comuni. Ora hai cinque carte in sequenza, tutte di picche: una scala colore! {0}
+2804	Pareggia
+2805	Pareggia {0}
+2806	Pareggia le {0} fiche con Vedi per restare nella mano.
+2807	Pareggia la puntata con Vedi.
+2808	Nuova mano di allenamento
+2809	Fiche insufficienti
+2810	Offline · riconnettiti per sincronizzare
+2813	Gioca con
+2814	Gioca con {0}
+2815	Gioca con {0} fiche
+2816	fiche da poker? Lo scambio è definitivo.
+2817	Fiche di prova: ◉
+2818	Fiche di prova: ◉ {0}
+2819	Mani di allenamento
+2820	Vittorie in allenamento
+2821	Rilancia ·
+2822	Rilancia · {0}
+2823	Sostituisci
+2824	Sostituisci {0}
+2825	Sostituisci {0} {1}
+2826	Riprendi la mano salvata
+2827	Restituite al portafoglio: ◉
+2828	Restituite al portafoglio: ◉ {0}
+2829	River · 5 carte comuni
+2831	Salvataggio nel portafoglio di poker…
+2832	monete del negozio per
+2833	Allievo del tavolo
+2834	Tocca una carta per cambiarla ·
+2835	Tocca una carta per cambiarla · {0}
+2836	Tocca una carta per cambiarla · ne restano {0}
+2837	Tocca Vedi per pareggiare la puntata.
+2838	Tocca Check se nessuno ha aggiunto più fiche di te.
+2839	Tocca Check per continuare.
+2840	Tocca Check per vedere la carta successiva.
+2842	Nessun problema! Rigiochiamo la mano guidata e guardiamo di nuovo le carte.
+2843	La nuova carta comune è disponibile per tutti. Le tue cinque carte migliori sono ancora una scala colore.
+2844	La nuova carta comune è disponibile per tutti. Le tue cinque carte migliori sono ancora una scala colore. {0}
+2845	Turn · 4 carte comuni
+2846	Due carte private
+2847	Fiche virtuali
+2848	Vinci la mano guidata di poker a cinque carte.
+2849	Vinci la mano guidata di Texas Hold’em.
+2850	Vuoi prima una mano di allenamento guidata gratuita con Coach Max?
+2851	Puoi rivedere le regole prima della prossima mano.
+2852	Hai un asso e un re dello stesso seme.
+2853	Hai un asso e un re dello stesso seme. {0}
+2854	Hai tre assi e due re. È un full!
+2855	Hai tre assi e due re. È un full! {0}
+2856	Hai vinto
+2857	Hai vinto{0}
+2858	La tua mano migliore:
+2859	La tua mano migliore: {0}
+2860	La tua mano: {0}
+2861	I tuoi tre assi e due re formano un full. È già una mano forte! Scegli Tieni le mie carte per non cambiarle.
+2862	Tocca a te · {0} fiche da pareggiare
+2863	Tocca a te · Check o punta
+2864	Modifiche in sospeso
+2865	Accesso al cloud negato
+@pl
+2631	To imię jest już używane w tej imprezie.
+2632	Gospodarz wybiera grę.
+2633	Gospodarz wybiera i uruchamia następną grę.
+2634	Karta atutowa leży pod talią. To nie jest atak.
+2635	Jedno rozdanie na trzech: licytacja co pięć, zwycięzca bierze musik i daje po karcie każdemu przeciwnikowi. Dokładaj do koloru, atutuj, jeśli go nie masz. Meldunek króla i damy po pierwszej lewie; wygrywa najwyższy wynik rundy. Bez kumulacyjnych zasad beczki.
+2636	Koniec czasu
+2637	Zbyt wiele żądań. Odczekaj 2 sekundy.
+2638	Przerzuć do
+2639	Nie można połączyć ponownie. Dołącz ponownie z tym samym kodem.
+2640	Niedostępne
+2641	pod talią ·
+2642	Włącz dźwięk
+2643	Użycie któregokolwiek z tych narzędzi sprawia, że runda jest nierankingowa.
+2644	Zweryfikowany odbiorca · Wysłano na jego zapisane konto
+2645	GŁOSOWANIE
+2646	Zmiana głosu wstrzymana na 3 sekundy. Twój ostatni głos nadal się liczy.
+2647	Czekaj
+2648	Czekamy, aż wszyscy gracze będą połączeni i gotowi.
+2649	Czekamy na gospodarza. Spróbuj ponownie, jeśli ruch nie dotarł.
+2650	Czekanie na innych
+2651	Czekamy, aż gospodarz wybierze następną rundę.
+2652	Czekamy, aż gospodarz otworzy wybór gry.
+2653	Oglądanie pokoju
+2654	Możesz zmienić tylko swoje imię.
+2655	Twoja obrona: przebij, przerzuć lub weź.
+2656	Nowe imię obowiązuje tylko w tej imprezie.
+2657	Twój poprzedni prezent:
+2658	Twój poprzedni prezent: {0}
+2659	Twój poprzedni prezent {0} monet został wysłany. Możesz wysłać kolejny.
+2660	Sprawdź
+2661	Czekaj
+2662	Pas
+2663	Spasował
+2664	Graj z botami
+2665	← Biblioteka gier
+2666	Weź pięć
+2667	Weź cztery
+2668	Weź jedną
+2669	Weź sześć
+2670	Weź dziesięć
+2671	Weź dwie
+2672	Zakryta karta
+2673	Odwrócenie mocy
+2674	Zmiana kierunku +4
+2675	Cel +2
+2676	Głos na
+2677	Ruletka kolorów
+2678	Dobierz karty
+2679	Moc gotowa
+2680	Wszyscy pozostali spasowali
+2681	Wymagane pięć kart
+2682	Kolor
+2683	Full
+2684	Wysoka karta
+2685	Nieprawidłowy ruch bota.
+2686	Nieprawidłowy stół pokerowy.
+2687	Nie udało się kontynuować rundy pokera.
+2688	Sprawdzenie
+2689	Poker
+2690	Trójka
+2691	Dwie pary
+2692	Para
+2693	Nie udało się zakończyć wymiany.
+2694	Nie udało się zakończyć tego rozdania.
+2695	Nie udało się spasować.
+2696	Nieprawidłowe ustawienia stołu.
+2697	Za mało żetonów. Wybierz trening lub mniejszy stół.
+2698	Najpierw wznów zapisane rozdanie.
+2699	Ten ruch jest niedozwolony.
+2700	To rozdanie się zmieniło. Wznów ostatni zapisany stół.
+2701	Poczekaj na swoją turę.
+2702	Wybierz pakiet żetonów.
+2703	Nieprawidłowe żądanie pokera.
+2704	To żądanie pokera zostało już zapisane.
+2705	Twój portfel żetonów jest pełny.
+2706	← Karty
+2707	♠ Texas Hold'em
+2708	♦ Poker dobierany
+2709	2 prywatne karty · 5 wspólnych kart
+2710	5 prywatnych kart · wymiana do 3
+2711	Najlepsze układy — od najsilniejszego
+2712	GRY KARCIANE
+2713	Poker towarzyski
+2714	Poker na żetony
+2715	Sklep z żetonami
+2716	Żetony
+2717	Dalej →
+2718	Każdy gracz dostaje pięć prywatnych kart. Po pierwszej rundzie licytacji wymień do trzech kart lub zatrzymaj wszystkie. Potem jest ostatnia runda licytacji.
+2719	Każdy gracz dostaje dwie karty, które widzi tylko on. Pięć wspólnych kart pojawia się w grupach po trzy, jedna i jedna. Użyj dowolnych pięciu z siedmiu kart, by ułożyć najlepszy układ.
+2720	Wymieniaj monety ze sklepu na żetony pokerowe. Żetonów nie można wymienić z powrotem, przekazać, kupić za prawdziwe pieniądze ani wymienić na nic poza tą grą.
+2721	Spasuj i opuść rozdanie
+2722	Darmowe żetony treningowe · saldo bez zmian
+2723	Zrezygnuj z rozdania; postawione już żetony zostają w puli.
+2724	Rozdanie treningowe z przewodnikiem
+2725	Hold'em ma ciemne 5/10. Poker dobierany ma ante 5 żetonów. Stałe podbicia kosztują 10 żetonów we wczesnych rundach i 20 w późniejszych. Równe układy dzielą pulę; gracze all-in mogą wygrać tylko pule, do których się dołożyli. Trening jest darmowy i nigdy nie zmienia twojego portfela żetonów.
+2726	Zwiększ stawkę o stałą kwotę. Do trzech podbić w rundzie licytacji.
+2727	Poznaj układy i graj we własnym tempie.
+2728	Ułóż najlepszą piątkę kart albo bądź jedynym, kto nie spasował. Para to dwie karty z tą samą liczbą lub literą, np. dwa króle.
+2729	Wyrównaj bieżącą stawkę, używając tylko posiadanych żetonów.
+2730	Ruchy
+2731	Wybierz stół.
+2732	Zagraj w pokera towarzyskiego ze znajomymi →
+2733	Poker · Card Universe
+2734	Statystyki pokera
+2735	SALA POKEROWA
+2736	Sekcje pokera
+2737	Osiągnięcia treningowe
+2738	Podbij
+2739	Wznów zapisane rozdanie na żetony
+2740	PULA RUNDY
+2741	Zapisany portfel wirtualnych żetonów · boty
+2742	monet ze sklepu
+2743	Statystyki
+2744	Zostań w rozdaniu bez dokładania żetonów, jeśli nikt nie postawił więcej niż ty.
+2745	Żetony na stole
+2746	Wypróbuj rozdanie z przewodnikiem
+2747	W pokera towarzyskiego zawsze możesz grać za darmo.
+2748	Poker dobierany
+2749	Darmowy trening
+2750	Texas Hold'em
+2751	Ucz się z Maxem
+2756	{0} żetonów
+2757	{0} żetonów{1}
+2758	◉ {0} żetonów
+2759	☁ Zapisano w chmurze
+2760	✓ Zakup już zapisany. Odświeżanie salda.
+2761	✓ Zapisano
+2762	🪙 {0} monet
+2763	część puli!
+2764	Przed kartami wspólnymi
+2765	Postaw
+2766	Postaw {0}
+2767	Sprawdź {0}
+2768	Sprawdź, aby zostać.
+2769	Towarzyski · żetony treningowe
+2770	Czekaj, aby kontynuować.
+2771	Rozegrane rozdania na żetony
+2772	Wygrane rozdania na żetony
+2773	Poker na żetony · zapisane rozdanie
+2774	żetonów do wyrównania
+2775	żetonów przyciskiem Sprawdź, aby zostać w rozdaniu.
+2776	Wybierz następny stół
+2777	Trener Max · darmowy trening
+2778	Nie udało się zapisać. Sprawdź połączenie.
+2779	Odkrywca pokera dobieranego
+2780	Absolwent pokera dobieranego
+2781	Wymień
+2782	Wymień {0}
+2783	Wymień {0} monet ze sklepu na
+2784	Wymień {0} monet ze sklepu na {1}
+2785	Wymienić {0} monet ze sklepu na {1} żetonów pokerowych? Ta wymiana jest trwała.
+2786	Wymień do 3 kart
+2787	Ostatnia runda licytacji
+2788	Rozegraj 20 darmowych rozdań treningowych.
+2789	Rozegraj 5 darmowych rozdań pokera dobieranego.
+2790	Rozegraj 5 darmowych rozdań Hold’em.
+2791	Rozegraj jedno rozdanie treningowe.
+2792	Pierwsza runda licytacji
+2793	Pierwsze rozdanie
+2794	Flop · 3 wspólne karty
+2795	Spasować i opuścić to rozdanie? Niewykorzystane żetony wrócą do portfela pokerowego.
+2796	Świetnie! Twoje pięć najsilniejszych kart wygrało pulę. Spróbuj darmowej rundy treningowej samodzielnie.
+2797	Rozdanie zakończone
+2798	Rozdanie wygrane!
+2799	Odkrywca Hold’em
+2800	Absolwent Hold’em
+2801	Lobby
+2802	Spójrz na trzy wspólne karty. Masz teraz pięć kart po kolei, wszystkie piki — poker!
+2803	Spójrz na trzy wspólne karty. Masz teraz pięć kart po kolei, wszystkie piki — poker! {0}
+2804	Wyrównaj
+2805	Wyrównaj {0}
+2806	Wyrównaj {0} żetonów przyciskiem Sprawdź, aby zostać w rozdaniu.
+2807	Wyrównaj stawkę przyciskiem Sprawdź.
+2808	Nowe rozdanie treningowe
+2809	Za mało żetonów
+2810	Offline · połącz się ponownie, aby zsynchronizować
+2813	Graj z
+2814	Graj z {0}
+2815	Graj z {0} żetonami
+2816	żetonów pokerowych? Ta wymiana jest trwała.
+2817	Żetony treningowe: ◉
+2818	Żetony treningowe: ◉ {0}
+2819	Rozdania treningowe
+2820	Wygrane treningowe
+2821	Podbij ·
+2822	Podbij · {0}
+2823	Zamień
+2824	Zamień {0}
+2825	Zamień {0} {1}
+2826	Wznów zapisane rozdanie
+2827	Zwrócono do portfela: ◉
+2828	Zwrócono do portfela: ◉ {0}
+2829	River · 5 wspólnych kart
+2831	Zapisywanie w portfelu pokerowym…
+2832	monet ze sklepu na
+2833	Uczeń stołu
+2834	Dotknij karty, aby ją wymienić ·
+2835	Dotknij karty, aby ją wymienić · {0}
+2836	Dotknij karty, aby ją wymienić · zostało {0}
+2837	Dotknij Sprawdź, aby wyrównać stawkę.
+2838	Dotknij Czekaj, jeśli nikt nie dołożył więcej żetonów niż ty.
+2839	Dotknij Czekaj, aby kontynuować.
+2840	Dotknij Czekaj, aby zobaczyć następną kartę.
+2842	Nic nie szkodzi! Zagrajmy jeszcze raz rozdanie z przewodnikiem i spójrzmy ponownie na karty.
+2843	Nowa wspólna karta jest dostępna dla wszystkich. Twoje pięć najsilniejszych kart to nadal poker.
+2844	Nowa wspólna karta jest dostępna dla wszystkich. Twoje pięć najsilniejszych kart to nadal poker. {0}
+2845	Turn · 4 wspólne karty
+2846	Dwie prywatne karty
+2847	Wirtualne żetony
+2848	Wygraj rozdanie pokera dobieranego z przewodnikiem.
+2849	Wygraj rozdanie Texas Hold’em z przewodnikiem.
+2850	Chcesz najpierw darmowe rozdanie treningowe z Trenerem Maxem?
+2851	Przed następnym rozdaniem możesz przejrzeć zasady.
+2852	Masz asa i króla w tym samym kolorze.
+2853	Masz asa i króla w tym samym kolorze. {0}
+2854	Masz trzy asy i dwa króle. To full!
+2855	Masz trzy asy i dwa króle. To full! {0}
+2856	Wygrałeś
+2857	Wygrałeś{0}
+2858	Twój najlepszy układ:
+2859	Twój najlepszy układ: {0}
+2860	Twoja ręka: {0}
+2861	Trzy asy i dwa króle dają fulla. To już mocna ręka! Wybierz Zostaw moje karty, żeby ich nie wymieniać.
+2862	Twoja tura · {0} żetonów do wyrównania
+2863	Twoja tura · Czekaj lub postaw
+2864	Oczekujące zmiany
+2865	Odmowa dostępu do chmury
+@cs
+2631	Toto jméno už se v této párty používá.
+2632	Hostitel vybírá hru.
+2633	Hostitel vybere a spustí další hru.
+2634	Trumfová karta zůstává pod balíčkem. Není to útok.
+2635	Jedno rozdání pro tři: dražba po pěti, vítěz si vezme talon a dá každému soupeři jednu kartu. Přiznávej barvu, jinak trumfuj. Po prvním štychu hlas krále a dámy; vyhrává nejvyšší skóre kola. Bez kumulativních pravidel sudu.
+2636	Čas vypršel
+2637	Příliš mnoho požadavků. Počkej 2 sekundy.
+2638	Předat hráči
+2639	Nelze se znovu připojit. Připoj se znovu se stejným kódem.
+2640	Nedostupné
+2641	pod balíčkem ·
+2642	Zapnout zvuk
+2643	Použití kteréhokoli z těchto nástrojů vyřadí kolo z hodnocení.
+2644	Ověřený příjemce · Odesláno na jeho uložený účet
+2645	HLASOVÁNÍ
+2646	Změny hlasu pozastaveny na 3 sekundy. Tvůj poslední hlas stále platí.
+2647	Počkat
+2648	Čekáme, až budou všichni hráči připojeni a připraveni.
+2649	Čekáme na hostitele. Zkus to znovu, pokud tah nedorazil.
+2650	Čekání na ostatní
+2651	Čekáme, až hostitel vybere další kolo.
+2652	Čekáme, až hostitel otevře výběr hry.
+2653	Sledování místnosti
+2654	Můžeš změnit jen své vlastní jméno.
+2655	Tvoje obrana: přebít, předat, nebo vzít.
+2656	Nové jméno platí jen pro tuto párty.
+2657	Tvůj předchozí dárek:
+2658	Tvůj předchozí dárek: {0}
+2659	Tvůj předchozí dárek {0} mincí byl odeslán. Můžeš poslat další.
+2660	Dorovnat
+2661	Čekat
+2662	Složit
+2663	Složil
+2664	Hrát s boty
+2665	← Knihovna her
+2666	Ber pět
+2667	Ber čtyři
+2668	Ber jednu
+2669	Ber šest
+2670	Ber deset
+2671	Ber dvě
+2672	Skrytá karta
+2673	Otočení síly
+2674	Otočka +4
+2675	Cíl +2
+2676	Hlasovat pro
+2677	Barevná ruleta
+2678	Líznout karty
+2679	Síla připravena
+2680	Všichni ostatní složili
+2681	Je potřeba pět karet
+2682	Barva
+2683	Full house
+2684	Nejvyšší karta
+2685	Neplatný tah bota.
+2686	Neplatný pokerový stůl.
+2687	Pokerové kolo nemohlo pokračovat.
+2688	Odhalení karet
+2689	Čistá postupka
+2690	Trojice
+2691	Dva páry
+2692	Pár
+2693	Výměnu se nepodařilo dokončit.
+2694	Tuto handu se nepodařilo dokončit.
+2695	Nepodařilo se složit.
+2696	Neplatné nastavení stolu.
+2697	Nedostatek pokerových žetonů. Vyber trénink nebo menší stůl.
+2698	Nejdřív pokračuj v uložené handě.
+2699	Tento tah není povolen.
+2700	Tato handa se změnila. Pokračuj u posledního uloženého stolu.
+2701	Počkej, až budeš na tahu.
+2702	Vyber balíček žetonů.
+2703	Neplatný pokerový požadavek.
+2704	Tento pokerový požadavek už byl uložen.
+2705	Tvoje peněženka žetonů je plná.
+2706	← Karty
+2707	♠ Texas Hold'em
+2708	♦ Five-Card Draw
+2709	2 soukromé karty · 5 společných karet
+2710	5 soukromých karet · výměna až 3
+2711	Nejlepší kombinace — od nejsilnější
+2712	KARETNÍ HRY
+2713	Přátelský poker
+2714	Poker o žetony
+2715	Obchod se žetony
+2716	Žetony
+2717	Pokračovat →
+2718	Každý hráč dostane pět soukromých karet. Po prvním kole sázek vyměň až tři karty, nebo si je nech všechny. Pak následuje poslední kolo sázek.
+2719	Každý hráč dostane dvě karty, které vidí jen on. Pět společných karet přichází ve skupinách po třech, jedné a jedné. Z libovolných pěti ze sedmi karet sestav nejlepší kombinaci.
+2720	Vyměňuj mince z obchodu za pokerové žetony. Žetony nelze vyměnit zpět, převést, koupit za skutečné peníze ani uplatnit mimo tuto hru.
+2721	Složit a opustit handu
+2722	Tréninkové žetony zdarma · zůstatek se nemění
+2723	Vzdej handu; už vsazené žetony zůstávají v banku.
+2724	Tréninková handa s průvodcem
+2725	Hold'em používá blindy 5/10. Draw používá ante 5 žetonů. Pevná navýšení stojí v raných kolech 10 žetonů a v pozdějších 20. Stejné kombinace dělí bank; hráči all-in mohou vyhrát jen banky, do kterých přispěli. Trénink je zdarma a nikdy nemění tvou peněženku žetonů.
+2726	Zvyš sázku o pevnou částku. Až tři navýšení za kolo sázek.
+2727	Nauč se kombinace a hraj svým tempem.
+2728	Sestav nejlepší pětici karet, nebo buď jediný, kdo nesložil. Pár jsou dvě karty se stejným číslem nebo písmenem, třeba dva králové.
+2729	Dorovnej aktuální sázku jen žetony, které máš.
+2730	Tahy
+2731	Vyber si stůl.
+2732	Hraj přátelský poker s přáteli →
+2733	Poker · Card Universe
+2734	Pokerová bilance
+2735	POKEROVÁ HERNA
+2736	Sekce pokeru
+2737	Tréninkové úspěchy
+2738	Navýšit
+2739	Pokračovat v uložené handě o žetony
+2740	BANK KOLA
+2741	Uložená peněženka virtuálních žetonů · boti
+2742	mincí z obchodu
+2743	Statistiky
+2744	Zůstaň v handě bez přidání žetonů, pokud nikdo nevsadil víc než ty.
+2745	Žetony na stole
+2746	Vyzkoušet handu s průvodcem
+2747	Přátelský poker můžeš vždy hrát zdarma.
+2748	Five-Card Draw
+2749	Trénink zdarma
+2750	Texas Hold'em
+2751	Uč se s Maxem
+2756	{0} žetonů
+2757	{0} žetonů{1}
+2758	◉ {0} žetonů
+2759	☁ Uloženo v cloudu
+2760	✓ Nákup už je uložen. Obnovuji zůstatek.
+2761	✓ Uloženo
+2762	🪙 {0} mincí
+2763	podíl z banku!
+2764	Před společnými kartami
+2765	Vsadit
+2766	Vsadit {0}
+2767	Dorovnat {0}
+2768	Dorovnej, abys zůstal ve hře.
+2769	Přátelský · tréninkové žetony
+2770	Čekej a pokračuj.
+2771	Odehrané handy o žetony
+2772	Vyhrané handy o žetony
+2773	Poker o žetony · uložená handa
+2774	žetonů k dorovnání
+2775	žetonů tlačítkem Dorovnat, abys zůstal v handě.
+2776	Vybrat další stůl
+2777	Trenér Max · trénink zdarma
+2778	Uložení se nezdařilo. Zkontroluj připojení.
+2779	Průzkumník Draw
+2780	Absolvent Draw
+2781	Vyměnit
+2782	Vyměnit {0}
+2783	Vyměnit {0} mincí z obchodu za
+2784	Vyměnit {0} mincí z obchodu za {1}
+2785	Vyměnit {0} mincí z obchodu za {1} pokerových žetonů? Tato výměna je trvalá.
+2786	Vyměň až 3 karty
+2787	Poslední kolo sázek
+2788	Dokonči 20 tréninkových hand zdarma.
+2789	Dokonči 5 hand Draw zdarma.
+2790	Dokonči 5 hand Hold’emu zdarma.
+2791	Dokonči jednu tréninkovou handu.
+2792	První kolo sázek
+2793	První handa
+2794	Flop · 3 společné karty
+2795	Složit a opustit tuto handu? Nepoužité žetony se vrátí do tvé pokerové peněženky.
+2796	Skvělá práce! Tvých pět nejsilnějších karet vyhrálo bank. Zkus si sám trénink zdarma.
+2797	Handa dokončena
+2798	Handa vyhrána!
+2799	Průzkumník Hold’emu
+2800	Absolvent Hold’emu
+2801	Lobby
+2802	Podívej se na tři společné karty. Teď máš pět karet po sobě, všechny piky — čistá postupka!
+2803	Podívej se na tři společné karty. Teď máš pět karet po sobě, všechny piky — čistá postupka! {0}
+2804	Dorovnej
+2805	Dorovnej {0}
+2806	Dorovnej {0} žetonů tlačítkem Dorovnat, abys zůstal v handě.
+2807	Dorovnej sázku tlačítkem Dorovnat.
+2808	Nová tréninková handa
+2809	Nedostatek žetonů
+2810	Offline · připoj se znovu pro synchronizaci
+2813	Hrát s
+2814	Hrát s {0}
+2815	Hrát s {0} žetony
+2816	pokerových žetonů? Tato výměna je trvalá.
+2817	Tréninkové žetony: ◉
+2818	Tréninkové žetony: ◉ {0}
+2819	Tréninkové handy
+2820	Tréninkové výhry
+2821	Navýšit ·
+2822	Navýšit · {0}
+2823	Nahradit
+2824	Nahradit {0}
+2825	Nahradit {0} {1}
+2826	Pokračovat v uložené handě
+2827	Vráceno do peněženky: ◉
+2828	Vráceno do peněženky: ◉ {0}
+2829	River · 5 společných karet
+2831	Ukládání do pokerové peněženky…
+2832	mincí z obchodu za
+2833	Žák u stolu
+2834	Klepni na kartu pro výměnu ·
+2835	Klepni na kartu pro výměnu · {0}
+2836	Klepni na kartu pro výměnu · zbývá {0}
+2837	Klepni na Dorovnat a dorovnej sázku.
+2838	Klepni na Čekat, pokud nikdo nepřidal víc žetonů než ty.
+2839	Klepni na Čekat a pokračuj.
+2840	Klepni na Čekat a uvidíš další kartu.
+2842	To nevadí! Zahrajme si handu s průvodcem znovu a podívejme se na karty.
+2843	Nová společná karta je dostupná všem. Tvých pět nejsilnějších karet je stále čistá postupka.
+2844	Nová společná karta je dostupná všem. Tvých pět nejsilnějších karet je stále čistá postupka. {0}
+2845	Turn · 4 společné karty
+2846	Dvě soukromé karty
+2847	Virtuální žetony
+2848	Vyhraj handu Five-Card Draw s průvodcem.
+2849	Vyhraj handu Texas Hold’em s průvodcem.
+2850	Chceš nejdřív tréninkovou handu zdarma s trenérem Maxem?
+2851	Před další handou si můžeš projít pravidla.
+2852	Máš eso a krále stejné barvy.
+2853	Máš eso a krále stejné barvy. {0}
+2854	Máš tři esa a dva krále. To je full house!
+2855	Máš tři esa a dva krále. To je full house! {0}
+2856	Vyhrál jsi
+2857	Vyhrál jsi{0}
+2858	Tvoje nejlepší kombinace:
+2859	Tvoje nejlepší kombinace: {0}
+2860	Tvoje ruka: {0}
+2861	Tvoje tři esa a dva králové tvoří full house. To už je silná ruka! Vyber Ponechat karty, abys je nevyměnil.
+2862	Jsi na tahu · {0} žetonů k dorovnání
+2863	Jsi na tahu · Čekat, nebo vsadit
+2864	Čekající změny
+2865	Přístup ke cloudu zamítnut

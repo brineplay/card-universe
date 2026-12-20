@@ -1,0 +1,476 @@
+@de
+1409	Wähle nach dem Joker Grün; du hast zwei grüne Karten für die nächsten Züge.
+1410	Wähle Ziele mit Bedacht. Behalte mehrere Karten einer Farbe zum Stapeln. Die normalen Aktionen Aussetzen, Richtungswechsel, Zieh Zwei und Joker gelten ebenfalls.
+1411	Wähle den Joker Gemeinsam, um dich mit Max zu verbinden.
+1412	Wähle die passende Aktion, die den Kartenwerfer für den nächsten Spieler zweimal auslöst.
+1413	Wähle den Joker, der einen bestimmten Spieler zwei Karten ziehen lässt.
+1414	Sammle die meisten Sätze aus vier Karten gleichen Rangs.
+1415	Zähle Bildkarten genau; anders als beim Blackjack zählt ein König nur vier. Asse können von 11 auf 1 fallen, damit du dich nicht überkaufst.
+1416	Russische Bildwerte zählen
+1417	Dunkle Seite: Zieh Fünf
+1418	Zieh Fünf der dunklen Seite passt zur aktiven Farbe und lässt den nächsten Spieler fünf Karten ziehen.
+1419	Eine Hochzeit ansagen
+1420	Verteidigen, ohne einen Trumpf zu verschwenden
+1421	8♣ abwerfen
+1422	9♣ abwerfen
+1423	Eine Karte abwerfen
+1424	Eine ganze Farbe abwerfen
+1425	Alles abwerfen entfernt die passende Farbe; Alle aussetzen gibt dir einen weiteren Zug. Joker Richtungswechsel +4 dreht die Richtung, Farbroulette lässt ziehen, bis die gewählte Farbe kommt. Achte auf deine Kartenzahl und spare starke Ziehkarten zur Verteidigung.
+1426	Für deinen Partner abwerfen
+1427	Das Deck wird unter den Spielern aufgeteilt. Jeder deckt seine oberste Karte auf; der höchste Rang gewinnt den Pott. Das Ass ist hoch.
+1428	Ziehen / Kartenwerfer
+1429	Ziehe vom Stapel. Ist die Karte spielbar, darfst du sie spielen oder passen; sonst geht der Zug weiter.
+1430	Aktion Zieh Eins
+1431	Unbekannte Karte vom Stapel ziehen
+1432	Ziehe, wenn nichts passt
+1433	Gemeinsam verbindet zwei Spieler; das nächste Ziehen eines der beiden wird geteilt, dann endet die Verbindung.
+1434	Jedes Herz zählt 1 Punkt, die Pik-Dame 13. Vermeide im ersten Stich möglichst Strafkarten. Wer alle 26 Punkte holt, lässt stattdessen alle anderen 26 bekommen (Shoot the Moon).
+1435	Hole die meisten Rundenpunkte in dieser schnellen Variante für drei Spieler.
+1436	Leere Spalte
+1437	Werde deine fünf Karten in der vereinfachten Ausgabe los.
+1438	Werde deine fünf Karten in dieser kompakten Ausgabe los.
+1439	Werde deine Hand vor den Gegnern los. Diese digitale Version simuliert den Kartenwerfer.
+1440	Werde deine Hand los, indem du Sätze und Folgen bildest.
+1441	Werde deine Hand mit flexiblen Farbübereinstimmungen los.
+1442	Werde als Erster deine Hand los, um die Runde zu gewinnen.
+1443	Werde als Erster deine Hand los oder bleib als letzter Spieler im Spiel.
+1444	Werde deine Hand in der schnellen Version nur mit Einzelkarten los.
+1445	Werde deine Hand in dieser digitalen 101-Variante los.
+1446	Gleich hohe oder höhere Strafen stapeln sich; bei 25 Karten scheidest du aus. 7 tauscht Hände, 0 lässt Hände rotieren, Alles abwerfen entfernt eine Farbe, Alle aussetzen gibt einen weiteren Zug. Joker-Tausch, Ziel +2 und Zwei aussetzen sorgen für Chaos.
+1447	Selbst ein niedriger Trumpf schlägt ein Nicht-Trumpf-Ass. Eine hohe Karte einer anderen Farbe kann ihn nicht schlagen.
+1448	Jede Karte ist ein Joker; werde deine Hand los.
+1449	Eine Farbreihe verlängern
+1450	Verlängere eine vorhandene Farbe um genau einen Rang nach oben oder unten. Passe nur, wenn kein Zug möglich ist. Der letzte Spieler mit Karten verliert.
+1451	Eine leere Spalte füllen
+1452	Beende eine Runde mit den wenigsten Strafpunkten.
+1453	Vervollständige deinen Satz
+1454	Wer zuerst keine Karten mehr hat, gewinnt.
+1455	Eröffnung des ersten Stichs
+1456	Fünf Karten pro Person im gemeinsamen Training. Lege Rang oder Farbe des Ablagestapels.
+1457	Fünf Karten pro Person. Lege Farbe, Zahl oder Symbol; das kleinere Deck hat weniger Zahlen.
+1458	Fünf Karten pro Person. Nutze passende Farben und Zahlen; es gibt weniger Zahlenwerte.
+1459	Flip dreht alle Hände, den Stapel und den Ablagestapel auf die andere Seite. Helle Seite: Zieh Eins; dunkle Seite: Zieh Fünf, Alle aussetzen und Joker-Farbroulette. Joker wählen die Farbe, wenn nötig.
+1460	Bediene und vermeide den Stich
+1461	Bediene auch mit Trumpf auf der Hand
+1462	Ablagestapel werden vom Ass bis zum König in einer Farbe aufgebaut. Im Tableau wird absteigend mit wechselnden Farben gelegt; verschiebe eine ganze geordnete offene Folge. Nur ein König oder eine Folge ab König füllt eine leere Spalte.
+1463	Vier Spieler in der Solo-Ausgabe; gemeinsame Spiele unterstützen vier oder sechs. Partner sitzen sich gegenüber. Lege Farbe, Zahl oder Symbol.
+1464	Vier Spieler, je 13 Karten. Gegenübersitzende sind Partner. Vor dem Spiel werden 0–13 Stiche angesagt. Bediene, wenn möglich; Pik ist Trumpf.
+1465	Vier Spieler, je 13 Karten. Die Kreuz-Zwei spielt zuerst aus. Bediene die ausgespielte Farbe, wenn möglich; die höchste Karte dieser Farbe gewinnt. Herz darf erst ausgespielt werden, wenn es gebrochen ist, außer du hast nur noch Herz.
+1466	Komm so nah wie möglich an 21, ohne darüber zu gehen. Nur Punkte; kein Geld, keine Einsätze.
+1467	Komm 21 am nächsten, ohne dich zu überkaufen, in dieser Mehrspieler-Hausvariante nur mit Punkten.
+1468	Werde deine Karten los, indem du Farbreihen baust.
+1469	Werde deine Karten los; der letzte Spieler mit Karten verliert.
+1470	Werde deine Hand los, indem du Ränge ansagst – ehrlich oder geblufft.
+1471	Grüne 2
+1472	Grüne 3
+1473	Grüne 3 · rote Flex
+1474	Herz-Ablagestapel
+1475	Hilf deinem Teampartner
+1476	Verdeckte Karte 1
+1477	Verdeckte Karte 2
+1478	Verdeckte Karte 3
+1479	Höchster bereits gespielter Rang
+1480	Ziehe für eine Karte, bleib stehen, um deine Summe zu halten. Die Spieler vergleichen Punkte; eine 21 mit den ersten zwei Karten entscheidet ein Unentschieden. Haben sich alle überkauft, ist es unentschieden.
+1481	Ziehe für eine weitere Karte; bleib stehen, um deine Summe zu halten. Über 21 hast du dich überkauft. Die nächste Summe ohne Überkaufen gewinnt die Runde.
+1482	Doppelschlag löst den simulierten Kartenwerfer zweimal für das Ziel aus. Joker-Attacke löst ihn aus; Alles abwerfen entfernt Karten der passenden Farbe. Aussetzen und Richtungswechsel beeinflussen die Reihenfolge.
+1483	Doppelschlag löst den simulierten Kartenwerfer zweimal aus. Die Kartenzahl ist im Training zufällig.
+1484	Ich habe mit 8♥ angegriffen. Herz ist nicht Trumpf; Pik ist Trumpf. Welche Karte schlägt sie in derselben Farbe?
+1485	Ich habe mit 9♦ angegriffen. Du hast noch nicht verteidigt. Gib den Angriff weiter, statt ihn zu decken.
+1486	Ich habe eine rote 4 gespielt. Welche passende Aktion dreht alle Karten auf die andere Seite?
+1487	Hat er sie, nimm alle passenden Karten und frag erneut. Sonst ziehe vom Stapel; passt die gezogene Karte zu deiner Frage, mach weiter, sonst ist der Nächste dran. Vier Karten eines Rangs werden als Satz abgelegt.
+1488	Es ist Rot. Welche Aktion lässt Max eine Karte ziehen und aussetzen?
+1489	Es ist Rot. Welche Karte lässt Max den nächsten Zug aussetzen?
+1490	Es ist der erste Stich und du hast die 2♣. Beginne die Runde damit.
+1491	Der J♦ liegt genau einen Rang über der 10♦. Du könntest auch mit der 8♦ nach unten verlängern.
+1492	Behalte einen Joker, bis du die Farbe wechseln musst. Rufe im Solo UNO; im Training geschieht das automatisch.
+1493	Spare eine Acht für eine schlechte Farbe. Wähle eine Farbe, von der du mehrere Karten hast.
+1494	Spare deine Kraft für eine sonst unspielbare Karte. Ein normaler Farbzug verbraucht die Ladung nicht.
+1495	Eine gültige Folge auslegen
+1496	A♦ ausspielen
+1497	K♥ ausspielen und Hochzeit ansagen
+1498	Q♥ ohne Ansage ausspielen
+1499	Wer nach dem ersten Stich König oder Dame als Hochzeit ausspielt, macht Herz zu Trumpf und erhält 100 Punkte.
+1500	Niedrige Karten helfen, ungewollte Stiche zu vermeiden. Diese schnelle Variante hat kein anfängliches Kartenweitergeben.
+1501	Eine ehrliche Ansage machen
+1502	Bedienen oder Farbe wechseln
+1503	Aktive Farbe oder Zahl legen
+1504	Max sagt eine Sechs an. Alle vier Sechsen liegen in deiner eigenen Hand. Was solltest du tun?
+1505	Max’ Hand ist verdeckt. Du kannst jede Karte wählen; keine ist sicher bekannt. Tippe auf eine verdeckte Position.
+1506	Max hat nur zwei Karten. Welche Aktion lässt Max aussetzen, statt ihm einen normalen Zug zu geben?
+1507	Max hat 10♣ ausgespielt. Du hast 3♣, K♣ und Q♠. Welche bedient und ist niedriger als die ausgespielte Karte?
+1508	Max hat J♥ ausgespielt. Du hast kein Herz. Spiele ein Pik, um den Stich zu versuchen.
+1509	Max hat J♥ ausgespielt. Du hast 2♥, K♠, 9♣. Welche musst du spielen?
+1510	Erreiche oder übertriff die gemeinsame Stichansage deines Teams.
+1511	4♥ 5♥ 6♥ auslegen
+1512	4♥ 5♥ 9♣ auslegen
+1513	Lege drei gleiche Ränge oder drei aufeinanderfolgende Karten einer Farbe aus; lege passende Karten an vorhandene Kombinationen an. Beende einen unfertigen Zug mit dem Abwerfen einer Karte.
+1514	dunkle Karte fehlt
+1515	Lege alle 52 Karten auf vier Farb-Ablagestapel.
+1516	Kein Trumpf für die Lektion
+1517	Es wird jeweils eine Karte verdeckt gespielt. Der angesagte Rang läuft reihum von 2 bis Ass.
+1518	Nur ein König oder ein gültiger Stapel, der mit einem König beginnt, kann eine leere Spalte füllen.
+1519	Eine Neun zu eröffnen schafft mehr Möglichkeiten; achte auf blockierte Ränge und spiele Karten, die deine Hand freimachen.
+1520	Halte länger durch als die Gegner oder werde deine Hand in dieser eigenen Sammlungsvariante los.
+1521	Partner-Abwurf entfernt eine Karte der passenden Farbe aus der Hand deines Partners, falls vorhanden. Das hilft dem ganzen Team.
+1522	Passen ohne Ansage
+1523	Passen ist die einzige gültige Antwort. Wenn alle anderen passen, beginnt der vorherige Ausspieler eine neue Folge.
+1524	Ziehe eine verdeckte Karte vom nächsten Spieler. Ergibt sie ein Paar gleicher Farbe und gleichen Rangs, verschwinden beide; sonst behalte sie.
+1525	Rosa 3
+1526	Einfacher Joker
+@it
+1409	Scegli il verde dopo aver giocato il jolly; hai due carte verdi da giocare dopo.
+1410	Scegli i bersagli con attenzione. Tieni più carte dello stesso colore per Accumula. Valgono anche le azioni normali Salta, Cambio giro, Pesca Due e Jolly.
+1411	Scegli il jolly Insieme per collegare te e Max.
+1412	Scegli l’azione corrispondente che attiva due volte il lanciacarte per il giocatore successivo.
+1413	Scegli il jolly che fa pescare due carte a un giocatore specifico.
+1414	Raccogli il maggior numero di gruppi di quattro carte dello stesso valore.
+1415	Conta le figure con attenzione; a differenza del Blackjack, un re vale solo quattro. Gli assi possono scendere da 11 a 1 per non sballare.
+1416	Conta le figure alla russa
+1417	Lato scuro: pesca cinque
+1418	Pesca Cinque del lato scuro abbina il colore attivo e fa pescare cinque carte al giocatore successivo.
+1419	Dichiara un matrimonio
+1420	Difendi senza sprecare una briscola
+1421	Scarta 8♣
+1422	Scarta 9♣
+1423	Scarta una carta
+1424	Scarta un intero colore
+1425	Scarta tutto elimina il colore corrispondente; Salta tutti ti dà un altro turno. Jolly Cambio giro +4 inverte il senso, Roulette dei colori fa pescare fino al colore scelto. Gestisci la mano e tieni le carte pesca forti per difenderti.
+1426	Scarta per il tuo compagno
+1427	Il mazzo viene diviso tra i giocatori. Ognuno scopre la carta in cima; il valore più alto vince il piatto. L’asso è alto.
+1428	Pesca / lanciacarte
+1429	Pesca dal mazzo. Se è giocabile puoi giocarla o passare; altrimenti il turno passa.
+1430	Azione Pesca Uno
+1431	Pesca una carta sconosciuta
+1432	Pesca quando niente corrisponde
+1433	Insieme collega due giocatori; la prossima pescata di uno dei due viene condivisa, poi il collegamento finisce.
+1434	Ogni cuore vale 1 punto, la regina di picche 13. Alla prima presa evita le carte di penalità se puoi. Chi prende tutti i 26 punti li fa ricevere agli altri (cappotto).
+1435	Ottieni più punti nel round in questa variante veloce per tre giocatori.
+1436	Colonna vuota
+1437	Svuota la tua mano di cinque carte nell’edizione semplificata.
+1438	Svuota la tua mano di cinque carte in questa edizione compatta.
+1439	Svuota la mano prima degli avversari. Questa versione digitale simula il lanciacarte.
+1440	Svuota la mano formando tris e scale.
+1441	Svuota la mano usando abbinamenti di colore flessibili.
+1442	Sii il primo a svuotare la mano per vincere il round.
+1443	Svuota la mano per primo o sii l’ultimo giocatore non eliminato.
+1444	Svuota la mano nella versione veloce solo con carte singole.
+1445	Svuota la mano in questa variante digitale di 101.
+1446	Le penalità uguali o maggiori si accumulano; con 25 carte sei eliminato. Il 7 scambia le mani, lo 0 le fa ruotare, Scarta tutto elimina un colore, Salta tutti dà un altro turno. Jolly Scambio, Bersaglio +2 e Salta due aggiungono caos.
+1447	Anche una briscola bassa batte un asso non di briscola. Una carta alta di un altro seme non può batterla.
+1448	Ogni carta è un jolly; svuota la mano.
+1449	Allunga una fila di seme
+1450	Allunga un seme esistente verso l’alto o verso il basso di esattamente un valore. Passa solo se non hai mosse valide. L’ultimo giocatore con carte perde.
+1451	Riempi una colonna vuota
+1452	Finisci il round con meno punti di penalità.
+1453	Completa il tuo gruppo
+1454	Vince il primo giocatore senza carte.
+1455	Apertura della prima presa
+1456	Cinque carte a testa nell’allenamento condiviso. Abbina valore o seme dello scarto.
+1457	Cinque carte a testa. Abbina colore, numero o simbolo; il mazzo più piccolo ha meno numeri.
+1458	Cinque carte a testa. Usa colori e numeri corrispondenti; ci sono meno valori numerici.
+1459	Flip gira tutte le mani, il mazzo e gli scarti sull’altro lato. Lato chiaro: Pesca Uno; lato scuro: Pesca Cinque, Salta tutti e Jolly Roulette dei colori. I jolly scelgono il colore quando serve.
+1460	Rispondi al seme ed evita di prendere la presa
+1461	Rispondi al seme anche se hai briscola
+1462	Le fondazioni si costruiscono dall’Asso al Re nello stesso seme. Sul tavolo si scende di un valore alternando i colori; sposta un’intera sequenza ordinata scoperta. Solo un Re o una sequenza che inizia con un Re riempie una colonna vuota.
+1463	Quattro giocatori nell’edizione singola; le partite condivise ne supportano quattro o sei. I compagni siedono uno di fronte all’altro. Abbina colore, numero o simbolo.
+1464	Quattro giocatori, 13 carte a testa. I posti opposti sono compagni. Dichiara da 0 a 13 prese prima di giocare. Rispondi al seme se puoi; le picche sono briscola.
+1465	Quattro giocatori, 13 carte a testa. Esce per primo il due di fiori. Rispondi al seme d’uscita se puoi; vince la carta più alta di quel seme. Non si può uscire a cuori finché non sono stati aperti, a meno che tu non abbia solo cuori.
+1466	Avvicinati il più possibile a 21 senza superarlo. Solo punti; niente soldi né puntate.
+1467	Avvicinati di più a 21 senza sballare in questa variante casalinga multigiocatore solo a punti.
+1468	Liberati delle carte costruendo file per seme.
+1469	Liberati delle carte; l’ultimo giocatore con carte perde.
+1470	Liberati della mano dichiarando valori, con sincerità o bluffando.
+1471	2 verde
+1472	3 verde
+1473	3 verde · flex rosso
+1474	Fondazione di cuori
+1475	Aiuta il tuo compagno
+1476	Carta coperta 1
+1477	Carta coperta 2
+1478	Carta coperta 3
+1479	Valore più alto già giocato
+1480	Carta per pescare, stai per tenere il totale. I giocatori confrontano i punti; un 21 con le prime due carte rompe la parità. Se sballano tutti, è pareggio.
+1481	Carta per prenderne un’altra; stai per tenere il totale. Oltre 21 sballi. Vince il round il totale più vicino senza sballare.
+1482	Colpo doppio attiva due volte il lanciacarte simulato per il bersaglio. Jolly Attacco lo attiva; Scarta tutto elimina le carte del colore corrispondente. Salta e Cambio giro influenzano i turni.
+1483	Colpo doppio attiva due volte il lanciacarte simulato. Nell’allenamento il numero di carte è casuale.
+1484	Ho attaccato con 8♥. I cuori non sono briscola; le picche sì. Quale carta la batte con lo stesso seme?
+1485	Ho attaccato con 9♦. Non hai ancora difeso. Passa l’attacco invece di coprirlo.
+1486	Ho giocato un 4 rosso. Quale azione corrispondente gira tutte le carte sull’altro lato?
+1487	Se le ha, prendi tutte le carte corrispondenti e chiedi di nuovo. Altrimenti pesca dal mazzo; se la carta pescata corrisponde alla richiesta, continua, altrimenti tocca al successivo. Quattro carte dello stesso valore vengono tolte come gruppo.
+1488	È rosso. Quale azione fa pescare una carta a Max e gli fa saltare il turno?
+1489	È rosso. Quale carta fa saltare il prossimo turno a Max?
+1490	È la prima presa e hai il 2♣. Inizia il round con quello.
+1491	Il J♦ è esattamente un valore sopra il 10♦. Potresti anche allungare verso il basso con l’8♦.
+1492	Tieni un jolly finché non devi cambiare colore. Di’ UNO nel singolo; l’allenamento lo dice automaticamente.
+1493	Tieni un otto per un seme scomodo. Scegli un seme di cui hai diverse carte.
+1494	Conserva il potere per una carta altrimenti ingiocabile. Una giocata normale di colore non consuma la carica.
+1495	Cala una scala valida
+1496	Esci con A♦
+1497	Esci con K♥ e dichiara matrimonio
+1498	Esci con Q♥ senza dichiarare
+1499	Uscire con il re o la regina come matrimonio dopo la prima presa rende i cuori briscola e vale 100 punti.
+1500	Le carte basse aiutano a evitare prese indesiderate. Questa variante veloce non prevede il passaggio iniziale di carte.
+1501	Fai una dichiarazione sincera
+1502	Abbina o cambia seme
+1503	Abbina il colore o il numero attivo
+1504	Max dichiara un sei. Tutti e quattro i sei sono nella tua mano. Cosa dovresti fare?
+1505	Max ha la mano coperta. Puoi scegliere qualsiasi carta; nessuna è sicura. Tocca una posizione coperta.
+1506	Max ha solo due carte. Quale azione salta Max invece di dargli un turno normale?
+1507	Max è uscito con 10♣. Hai 3♣, K♣ e Q♠. Quale risponde al seme ed è più bassa?
+1508	Max è uscito con J♥. Non hai cuori. Gioca una picca per provare a vincere la presa.
+1509	Max è uscito con J♥. Hai 2♥, K♠, 9♣. Quale devi giocare?
+1510	Raggiungi o supera la dichiarazione di prese combinata della tua squadra.
+1511	Cala 4♥ 5♥ 6♥
+1512	Cala 4♥ 5♥ 9♣
+1513	Cala tre carte dello stesso valore o tre consecutive dello stesso seme; aggiungi carte alle combinazioni già calate. Termina un turno incompleto scartando una carta.
+1514	carta scura mancante
+1515	Sposta tutte le 52 carte su quattro fondazioni per seme.
+1516	Nessuna briscola per la lezione
+1517	Si gioca una carta coperta alla volta. Il valore dichiarato ruota dal 2 all’Asso.
+1518	Solo un Re o una pila valida che inizia con un Re può riempire una colonna vuota.
+1519	Aprire un nove crea più scelte; osserva i valori bloccati e gioca le carte che liberano la tua mano.
+1520	Resisti più degli avversari o svuota la mano in questa variante di collezione personalizzata.
+1521	Scarto del compagno toglie una carta del colore corrispondente dalla mano del tuo compagno, se c’è. Aiuta tutta la squadra.
+1522	Passa senza dichiarare
+1523	Passare è l’unica risposta valida. Quando tutti gli altri passano, chi ha guidato prima inizia una nuova sequenza.
+1524	Prendi una carta coperta dal giocatore successivo. Se forma una coppia dello stesso colore e valore, spariscono entrambe; altrimenti tienila.
+1525	3 rosa
+1526	Jolly semplice
+@pl
+1409	Po dzikiej karcie wybierz zielony; masz dwie zielone karty na kolejne ruchy.
+1410	Wybieraj cele z rozwagą. Trzymaj kilka kart jednego koloru na Dokładanie. Zwykłe akcje Stop, Zmiana kierunku, Weź Dwie i Dzika karta też działają.
+1411	Wybierz dziką kartę Razem, aby połączyć siebie i Maxa.
+1412	Wybierz pasującą akcję, która dwa razy uruchamia wyrzutnię dla następnego gracza.
+1413	Wybierz dziką kartę, która każe konkretnemu graczowi dobrać dwie karty.
+1414	Zbierz najwięcej kompletów czterech kart tej samej wartości.
+1415	Licz figury uważnie; inaczej niż w Blackjacku król daje tylko cztery. As może spaść z 11 do 1, żeby nie przekroczyć.
+1416	Licz figury po rosyjsku
+1417	Ciemna strona: weź pięć
+1418	Weź Pięć z ciemnej strony pasuje do aktywnego koloru i każe następnemu graczowi dobrać pięć kart.
+1419	Zgłoś meldunek
+1420	Obroń się bez marnowania atutu
+1421	Odrzuć 8♣
+1422	Odrzuć 9♣
+1423	Odrzuć kartę
+1424	Odrzuć cały kolor
+1425	Odrzuć wszystko usuwa pasujący kolor; Pomiń wszystkich daje kolejną turę. Dzika Zmiana kierunku +4 odwraca kierunek, Kolorowa ruletka każe dobierać do wybranego koloru. Pilnuj liczby kart i zachowaj mocne karty dobierania na obronę.
+1426	Odrzuć dla partnera
+1427	Talia jest dzielona między graczy. Każdy odkrywa wierzchnią kartę; najwyższa wartość zgarnia pulę. As jest wysoki.
+1428	Dobieranie / wyrzutnia
+1429	Dobierz z talii. Jeśli karta pasuje, możesz ją zagrać albo spasować; w przeciwnym razie tura przechodzi dalej.
+1430	Akcja Weź Jedną
+1431	Dobierz nieznaną kartę z talii
+1432	Dobieraj, gdy nic nie pasuje
+1433	Razem łączy dwóch graczy; następne dobieranie któregokolwiek z nich jest dzielone, potem połączenie znika.
+1434	Każdy kier to 1 punkt, dama pik 13. W pierwszej lewie unikaj kart karnych, jeśli możesz. Kto zbierze wszystkie 26 punktów, sprawia, że pozostali dostają po 26 (strzał w księżyc).
+1435	Zdobądź najwięcej punktów w rundzie w tym szybkim wariancie dla trzech graczy.
+1436	Pusta kolumna
+1437	Pozbądź się pięciu kart w uproszczonej edycji.
+1438	Pozbądź się pięciu kart w tej kompaktowej edycji.
+1439	Pozbądź się kart przed rywalami. Ta cyfrowa wersja symuluje wyrzutnię.
+1440	Pozbądź się kart, tworząc grupy i sekwensy.
+1441	Pozbądź się kart, korzystając z elastycznego dopasowania kolorów.
+1442	Jako pierwszy pozbądź się kart, aby wygrać rundę.
+1443	Pozbądź się kart jako pierwszy albo bądź ostatnim niewyeliminowanym graczem.
+1444	Pozbądź się kart w szybkiej wersji tylko z pojedynczymi kartami.
+1445	Pozbądź się kart w tym cyfrowym wariancie 101.
+1446	Kary równe lub wyższe się sumują; przy 25 kartach odpadasz. 7 zamienia ręce, 0 obraca ręce, Odrzuć wszystko usuwa kolor, Pomiń wszystkich daje kolejną turę. Dzika Zamiana, Cel +2 i Pomiń dwóch dodają chaosu.
+1447	Nawet niski atut bije nieatutowego asa. Wysoka karta innego koloru go nie pobije.
+1448	Każda karta jest dzika; pozbądź się kart.
+1449	Przedłuż rząd koloru
+1450	Przedłuż istniejący kolor w górę lub w dół o dokładnie jedną wartość. Pasuj tylko, gdy nie masz ruchu. Ostatni gracz z kartami przegrywa.
+1451	Wypełnij pustą kolumnę
+1452	Zakończ rundę z najmniejszą liczbą punktów karnych.
+1453	Dokończ komplet
+1454	Wygrywa pierwszy gracz bez kart.
+1455	Otwarcie pierwszej lewy
+1456	Po pięć kart we wspólnym treningu. Dopasuj wartość lub kolor karty na stosie.
+1457	Po pięć kart. Dopasuj kolor, cyfrę lub symbol; mniejsza talia ma mniej cyfr.
+1458	Po pięć kart. Używaj pasujących kolorów i cyfr; wartości liczbowych jest mniej.
+1459	Odwrót przewraca wszystkie ręce, talię i stos na drugą stronę. Jasna strona: Weź Jedną; ciemna: Weź Pięć, Pomiń wszystkich i Dzika Kolorowa ruletka. Dzikie karty wybierają kolor, gdy trzeba.
+1460	Dokładaj do koloru i unikaj brania lewy
+1461	Dokładaj do koloru nawet z atutem
+1462	Stosy bazowe buduje się od asa do króla w jednym kolorze. W kolumnach kładzie się malejąco, na przemian kolorami; przenoś całą uporządkowaną odkrytą sekwencję. Pustą kolumnę wypełnia tylko król lub sekwencja od króla.
+1463	Czterech graczy w edycji solo; wspólne gry obsługują czterech lub sześciu. Partnerzy siedzą naprzeciw siebie. Dopasuj kolor, cyfrę lub symbol.
+1464	Czterech graczy, po 13 kart. Siedzący naprzeciw są partnerami. Przed grą deklaruje się 0–13 lew. Dokładaj do koloru, jeśli możesz; piki są atutem.
+1465	Czterech graczy, po 13 kart. Pierwsza wychodzi dwójka trefl. Dokładaj do koloru wyjścia, jeśli możesz; wygrywa najwyższa karta tego koloru. Nie można wyjść w kiery, dopóki nie zostaną przełamane, chyba że masz same kiery.
+1466	Zbliż się jak najbardziej do 21, nie przekraczając. Tylko punkty; bez pieniędzy i zakładów.
+1467	Zbliż się najbardziej do 21 bez przekroczenia w tym domowym wariancie wieloosobowym tylko na punkty.
+1468	Pozbądź się kart, budując rzędy kolorów.
+1469	Pozbądź się kart; ostatni gracz z kartami przegrywa.
+1470	Pozbądź się kart, deklarując wartości — zgodnie z prawdą albo blefując.
+1471	Zielona 2
+1472	Zielona 3
+1473	Zielona 3 · czerwona flex
+1474	Stos bazowy kierów
+1475	Pomóż partnerowi
+1476	Zakryta karta 1
+1477	Zakryta karta 2
+1478	Zakryta karta 3
+1479	Najwyższa już zagrana wartość
+1480	Dobierz, aby wziąć kartę, stop, aby zachować sumę. Gracze porównują punkty; 21 z dwóch pierwszych kart rozstrzyga remis. Jeśli wszyscy przekroczą, jest remis.
+1481	Dobierz, aby wziąć kartę; stop, aby zachować sumę. Powyżej 21 przegrywasz. Rundę wygrywa najbliższa suma bez przekroczenia.
+1482	Podwójny cios dwa razy uruchamia symulowaną wyrzutnię dla celu. Dziki Atak ją uruchamia; Odrzuć wszystko usuwa karty pasującego koloru. Stop i Zmiana kierunku wpływają na kolejność.
+1483	Podwójny cios dwa razy uruchamia symulowaną wyrzutnię. W treningu liczba kart jest losowa.
+1484	Zaatakowałem 8♥. Kiery nie są atutem; piki są. Która karta ją bije w tym samym kolorze?
+1485	Zaatakowałem 9♦. Jeszcze się nie broniłeś. Przekaż atak zamiast go kryć.
+1486	Zagrałem czerwoną 4. Która pasująca akcja przewraca wszystkie karty na drugą stronę?
+1487	Jeśli je ma, weź wszystkie pasujące karty i pytaj dalej. W przeciwnym razie dobierz z talii; jeśli dobrana karta pasuje do prośby, kontynuuj, inaczej gra następny. Cztery karty jednej wartości odchodzą jako komplet.
+1488	Jest czerwony. Która akcja każe Maxowi dobrać jedną kartę i stracić turę?
+1489	Jest czerwony. Która karta sprawi, że Max straci następną turę?
+1490	To pierwsza lewa, a ty masz 2♣. Zacznij nią rundę.
+1491	J♦ jest dokładnie o jedną wartość wyżej niż 10♦. Możesz też przedłużyć w dół kartą 8♦.
+1492	Trzymaj dziką kartę, dopóki nie musisz zmienić koloru. W solo mów UNO; trening robi to automatycznie.
+1493	Zachowaj ósemkę na zły kolor. Wybierz kolor, którego masz kilka kart.
+1494	Zachowaj moc na kartę, której inaczej nie da się zagrać. Zwykły ruch kolorem nie zużywa ładunku.
+1495	Wyłóż poprawny sekwens
+1496	Wyjdź A♦
+1497	Wyjdź K♥ i zgłoś meldunek
+1498	Wyjdź Q♥ bez meldunku
+1499	Wyjście królem lub damą jako meldunkiem po pierwszej lewie czyni kiery atutem i daje 100 punktów.
+1500	Niskie karty pomagają uniknąć niechcianych lew. Ten szybki wariant nie ma początkowej wymiany kart.
+1501	Złóż prawdziwą deklarację
+1502	Dopasuj lub zmień kolor
+1503	Dopasuj aktywny kolor lub cyfrę
+1504	Max deklaruje szóstkę. Wszystkie cztery szóstki masz w ręce. Co powinieneś zrobić?
+1505	Karty Maxa są zakryte. Możesz wybrać dowolną; żadna nie jest pewna. Stuknij zakrytą pozycję.
+1506	Max ma tylko dwie karty. Która akcja pominie Maxa zamiast dać mu zwykłą turę?
+1507	Max wyszedł 10♣. Masz 3♣, K♣ i Q♠. Która dokłada do koloru i jest niższa?
+1508	Max wyszedł J♥. Nie masz kierów. Zagraj pika, aby spróbować wziąć lewę.
+1509	Max wyszedł J♥. Masz 2♥, K♠, 9♣. Którą musisz zagrać?
+1510	Osiągnij lub przekrocz łączną deklarację lew swojej drużyny.
+1511	Wyłóż 4♥ 5♥ 6♥
+1512	Wyłóż 4♥ 5♥ 9♣
+1513	Wykładaj trzy karty tej samej wartości lub trzy kolejne w jednym kolorze; dokładaj pasujące karty do wyłożonych układów. Niedokończoną turę zakończ odrzuceniem jednej karty.
+1514	brak ciemnej karty
+1515	Przenieś wszystkie 52 karty na cztery stosy bazowe według kolorów.
+1516	Brak atutu w lekcji
+1517	Za każdym razem gra się jedną kartę zakrytą. Deklarowana wartość krąży od 2 do asa.
+1518	Pustą kolumnę może wypełnić tylko król lub poprawny stos zaczynający się od króla.
+1519	Otwarcie dziewiątki daje więcej możliwości; uważaj na zablokowane wartości i zagrywaj karty, które uwalniają twoją rękę.
+1520	Przetrwaj dłużej niż rywale albo pozbądź się kart w tym własnym wariancie kolekcji.
+1521	Odrzut partnera usuwa kartę pasującego koloru z ręki partnera, jeśli ją ma. To pomaga całej drużynie.
+1522	Pasuj bez deklaracji
+1523	Pas to jedyna dozwolona odpowiedź. Gdy wszyscy inni spasują, poprzedni prowadzący zaczyna nową sekwencję.
+1524	Wyciągnij jedną zakrytą kartę od następnego gracza. Jeśli tworzy parę tego samego koloru i wartości, obie znikają; inaczej ją zatrzymaj.
+1525	Różowa 3
+1526	Zwykła dzika karta
+@cs
+1409	Po žolíkovi zvol zelenou; máš dvě zelené karty na další tahy.
+1410	Cíle vybírej uvážlivě. Drž několik karet jedné barvy pro Vrstvení. Platí i běžné akce Stop, Otočka, Ber dvě a Žolík.
+1411	Zvol žolíka Spolu, abys propojil sebe a Maxe.
+1412	Zvol odpovídající akci, která dvakrát spustí vystřelovač pro dalšího hráče.
+1413	Zvol žolíka, který donutí konkrétního hráče vzít dvě karty.
+1414	Nasbírej nejvíc sad po čtyřech kartách stejné hodnoty.
+1415	Figury počítej pečlivě; na rozdíl od Blackjacku dává král jen čtyři. Eso může klesnout z 11 na 1, abys nepřetáhl.
+1416	Počítej figury po rusku
+1417	Tmavá strana: ber pět
+1418	Ber pět z tmavé strany odpovídá aktivní barvě a donutí dalšího hráče vzít pět karet.
+1419	Ohlas mariáš
+1420	Ubraň se bez plýtvání trumfem
+1421	Odhodit 8♣
+1422	Odhodit 9♣
+1423	Odhoď kartu
+1424	Odhoď celou barvu
+1425	Odhodit vše odstraní odpovídající barvu; Přeskočit všechny dá další tah. Žolík Otočka +4 obrátí směr, Barevná ruleta nutí brát až do zvolené barvy. Hlídej počet karet a šetři silné karty na braní pro obranu.
+1426	Odhoď pro spoluhráče
+1427	Balíček se rozdělí mezi hráče. Každý otočí vrchní kartu; nejvyšší hodnota bere bank. Eso je vysoké.
+1428	Braní / vystřelovač
+1429	Vezmi si z balíčku. Pokud jde zahrát, můžeš ji zahrát nebo pasovat; jinak tah přechází dál.
+1430	Akce Ber jednu
+1431	Vzít neznámou kartu z balíčku
+1432	Ber, když nic nesedí
+1433	Spolu propojí dva hráče; další braní kteréhokoli z nich se dělí a pak propojení skončí.
+1434	Každé srdce je 1 bod, piková dáma 13. V prvním štychu se pokud možno vyhni trestným kartám. Kdo vezme všech 26 bodů, způsobí, že ostatní dostanou 26 (výstřel na Měsíc).
+1435	Získej nejvíc bodů v kole v této rychlé variantě pro tři hráče.
+1436	Prázdný sloupec
+1437	Zbav se pěti karet ve zjednodušené edici.
+1438	Zbav se pěti karet v této kompaktní edici.
+1439	Zbav se karet dřív než soupeři. Tato digitální verze simuluje vystřelovač.
+1440	Zbav se karet skládáním sad a postupek.
+1441	Zbav se karet pomocí pružného shodování barev.
+1442	Zbav se karet první a vyhraj kolo.
+1443	Zbav se karet první, nebo zůstaň posledním nevyřazeným hráčem.
+1444	Zbav se karet v rychlé verzi jen s jednotlivými kartami.
+1445	Zbav se karet v této digitální variantě 101.
+1446	Stejné nebo vyšší tresty se sčítají; při 25 kartách vypadáváš. 7 mění ruce, 0 je posouvá dokola, Odhodit vše odstraní barvu, Přeskočit všechny dá další tah. Žolík výměna, Cíl +2 a Přeskočit dva přidávají chaos.
+1447	I nízký trumf přebije netrumfové eso. Vysoká karta jiné barvy ho přebít nemůže.
+1448	Každá karta je žolík; zbav se karet.
+1449	Prodluž řadu barvy
+1450	Prodluž existující barvu nahoru nebo dolů přesně o jednu hodnotu. Pasuj, jen když nemáš platný tah. Poslední hráč s kartami prohrává.
+1451	Zaplň prázdný sloupec
+1452	Dokonči kolo s co nejméně trestnými body.
+1453	Dokonči svou sadu
+1454	Vyhrává první hráč bez karet.
+1455	Otevření prvního štychu
+1456	Každý pět karet ve sdíleném tréninku. Shoduj hodnotu nebo barvu odhozu.
+1457	Každý pět karet. Shoduj barvu, číslo nebo symbol; menší balíček má méně čísel.
+1458	Každý pět karet. Používej shodné barvy a čísla; číselných hodnot je méně.
+1459	Otočení převrátí všechny ruce, balíček i odhoz na druhou stranu. Světlá strana: Ber jednu; tmavá: Ber pět, Přeskočit všechny a Žolík barevná ruleta. Žolíci volí barvu, když je to potřeba.
+1460	Přiznej barvu a vyhni se braní štychu
+1461	Přiznej barvu, i když máš trumf
+1462	Základny se staví od esa po krále ve stejné barvě. Ve sloupcích se klade sestupně se střídáním barev; přesouvej celou seřazenou odkrytou postupku. Prázdný sloupec zaplní jen král nebo postupka začínající králem.
+1463	V sólové edici čtyři hráči; sdílené hry podporují čtyři nebo šest. Spoluhráči sedí naproti sobě. Shoduj barvu, číslo nebo symbol.
+1464	Čtyři hráči, každý 13 karet. Protější místa jsou spoluhráči. Před hrou se hlásí 0–13 štychů. Přiznávej barvu, když můžeš; piky jsou trumfy.
+1465	Čtyři hráči, každý 13 karet. Jako první vynáší křížová dvojka. Přiznávej vynesenou barvu, když můžeš; vyhrává nejvyšší karta té barvy. Srdce nelze vynést, dokud nejsou „zlomená“, pokud nemáš jen srdce.
+1466	Dostaň se co nejblíž k 21, aniž bys přetáhl. Jen body; žádné peníze ani sázky.
+1467	Dostaň se nejblíž k 21 bez přetažení v této domácí variantě pro více hráčů jen na body.
+1468	Zbav se karet stavěním řad barev.
+1469	Zbav se karet; poslední hráč s kartami prohrává.
+1470	Zbav se karet ohlašováním hodnot — pravdivě nebo blafováním.
+1471	Zelená 2
+1472	Zelená 3
+1473	Zelená 3 · červená flex
+1474	Srdcová základna
+1475	Pomoz spoluhráči
+1476	Skrytá karta 1
+1477	Skrytá karta 2
+1478	Skrytá karta 3
+1479	Nejvyšší už zahraná hodnota
+1480	Ber pro další kartu, stůj pro udržení součtu. Hráči porovnají body; 21 z prvních dvou karet rozhodne remízu. Když přetáhnou všichni, je to remíza.
+1481	Ber pro vzetí karty; stůj pro udržení součtu. Přes 21 jsi přetáhl. Kolo vyhrává nejbližší součet bez přetažení.
+1482	Dvojitý úder dvakrát spustí simulovaný vystřelovač pro cíl. Žolík útok ho spustí; Odhodit vše odstraní karty odpovídající barvy. Stop a Otočka mění pořadí tahů.
+1483	Dvojitý úder dvakrát spustí simulovaný vystřelovač. V tréninku je počet karet náhodný.
+1484	Zaútočil jsem 8♥. Srdce nejsou trumfy; piky ano. Která karta ji přebije stejnou barvou?
+1485	Zaútočil jsem 9♦. Ještě ses nebránil. Předej útok místo krytí.
+1486	Zahrál jsem červenou 4. Která odpovídající akce otočí všechny karty na druhou stranu?
+1487	Pokud je má, vezmi všechny odpovídající karty a ptej se znovu. Jinak si vezmi z balíčku; když vzatá karta odpovídá otázce, pokračuj, jinak hraje další. Čtyři karty jedné hodnoty se odloží jako sada.
+1488	Je červená. Která akce donutí Maxe vzít jednu kartu a vynechat tah?
+1489	Je červená. Která karta donutí Maxe vynechat další tah?
+1490	Je to první štych a máš 2♣. Začni jí kolo.
+1491	J♦ je přesně o jednu hodnotu výš než 10♦. Mohl bys také prodloužit dolů kartou 8♦.
+1492	Drž žolíka, dokud nepotřebuješ změnit barvu. V sólu řekni UNO; trénink to řekne automaticky.
+1493	Šetři osmičku na špatnou barvu. Zvol barvu, které máš několik.
+1494	Šetři sílu na kartu, kterou jinak nejde zahrát. Běžný tah barvou náboj nespotřebuje.
+1495	Vylož platnou postupku
+1496	Vynést A♦
+1497	Vynést K♥ a ohlásit mariáš
+1498	Vynést Q♥ bez ohlášení
+1499	Vynesení krále nebo dámy jako mariáše po prvním štychu udělá ze srdcí trumfy a přinese 100 bodů.
+1500	Nízké karty pomáhají vyhnout se nechtěným štychům. Tato rychlá varianta nemá počáteční předávání karet.
+1501	Řekni pravdu
+1502	Shoduj nebo změň barvu
+1503	Shoduj aktivní barvu nebo číslo
+1504	Max tvrdí šestku. Všechny čtyři šestky máš ve vlastní ruce. Co bys měl udělat?
+1505	Max má skryté karty. Můžeš zvolit kteroukoli; žádná není jistá. Klepni na skrytou pozici.
+1506	Max má jen dvě karty. Která akce Maxe přeskočí místo běžného tahu?
+1507	Max vynesl 10♣. Máš 3♣, K♣ a Q♠. Která přiznává barvu a je nižší?
+1508	Max vynesl J♥. Nemáš srdce. Zahraj pik a zkus vzít štych.
+1509	Max vynesl J♥. Máš 2♥, K♠, 9♣. Kterou musíš zahrát?
+1510	Splň nebo překonej společné hlášení štychů svého týmu.
+1511	Vyložit 4♥ 5♥ 6♥
+1512	Vyložit 4♥ 5♥ 9♣
+1513	Vykládej tři karty stejné hodnoty nebo tři po sobě jdoucí v jedné barvě; přikládej odpovídající karty k vyloženým kombinacím. Nedokončený tah ukonči odhozením jedné karty.
+1514	chybí tmavá karta
+1515	Přesuň všech 52 karet na čtyři základny podle barev.
+1516	V lekci není trumf
+1517	Hraje se vždy jedna karta lícem dolů. Ohlašovaná hodnota se točí od 2 po eso.
+1518	Prázdný sloupec může zaplnit jen král nebo platná hromádka začínající králem.
+1519	Otevření devítky dává víc možností; hlídej zablokované hodnoty a hraj karty, které uvolní tvou ruku.
+1520	Vydrž déle než soupeři, nebo se zbav karet v této vlastní sběratelské variantě.
+1521	Odhoz spoluhráče odstraní kartu odpovídající barvy z ruky spoluhráče, pokud ji má. Pomáhá to celému týmu.
+1522	Pasovat bez hlášení
+1523	Pas je jediná platná odpověď. Když všichni ostatní pasují, předchozí vynášející začne novou řadu.
+1524	Vytáhni jednu skrytou kartu od dalšího hráče. Pokud vytvoří pár stejné barvy a hodnoty, obě zmizí; jinak si ji nech.
+1525	Růžová 3
+1526	Obyčejný žolík

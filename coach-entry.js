@@ -5,7 +5,7 @@ const names={'durak-throw':'Durak · Throw-in','durak-transfer':'Durak · Transf
 function load(){try{const p=JSON.parse(localStorage.getItem(key)||'{}');return p&&typeof p==='object'&&!Array.isArray(p)?p:{}}catch{return {}}}
 function progress(){let c=load().coach||{};return Object.fromEntries(['seen','completed','practiced','guidedWins'].map(k=>[k,Array.isArray(c[k])?[...new Set(c[k].filter(x=>ids.has(x)))]:[]]))}
 function mark(id,field='seen'){if(!ids.has(id))return;let p=load(),c=progress();if(!c[field]||c[field].includes(id))return;c[field].push(id);p.coach=c;try{localStorage.setItem(key,JSON.stringify(p));root.dispatchEvent(new CustomEvent('cu-coach-progress'));root.dispatchEvent(new CustomEvent('cu-economy-change'))}catch{}}
-const ru=()=>document.documentElement.lang==='ru'||root.CardLocales?.get()==='ru',tr=(a,b)=>ru()?b:a;
+const ru=()=>document.documentElement.lang==='ru'||root.CardLocales?.get()==='ru',tr=(a,b)=>ru()?b:(window.CardLocales?CardLocales.t(a):a);
 const name=id=>names[id]||id;
 function href(id){return './tutorial.html'+(ids.has(id)?'?game='+encodeURIComponent(id):'')}
 function link(id,newTab=false){let a=document.createElement('a');a.href=href(id);a.className='cu-coach-link';a.textContent=tr('🎓 Learn with Coach Max','🎓 Урок с тренером Максом');if(newTab){a.target='_blank';a.rel='noopener'}return a}

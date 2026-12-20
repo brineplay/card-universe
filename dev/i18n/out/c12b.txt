@@ -1,0 +1,868 @@
+@de
+2406	Poker · Texas Hold’em (ohne Einsatz)
+2407	Nicht unterstützte Spielerzahl
+2408	Rundenlimit
+2409	⚠️ ADMIN-WERKZEUGE GENUTZT · OHNE WERTUNG
+2410	✎ Name
+2411	🏆 Online-Spieler finden · Arena
+2412	🛠️ Admin-Werkzeuge
+2413	2–6 Spieler · 28 Spielmodi · Ein Raum
+2414	Max. 5 · insgesamt 6 Plätze
+2415	Zu meiner Hand hinzufügen
+2416	Betrag
+2417	Card Universe · Freunde
+2418	Wähle eine Karte
+2419	Karte aus dem Stapel wählen
+2420	Geschenk schließen
+2421	Kostenlose Admin-Gabe
+2422	Von meinem Guthaben
+2423	Spielkategorien
+2424	Spielebibliothek
+2425	Art des Geschenks
+2426	Zuschauermodus verlassen
+2427	In dieser Runde gibt es keine Siege, Aufgaben oder Münzen.
+2428	Anzahl der Bots
+2429	Zufällig
+2430	Reaktionen
+2431	QR-Code der Raumeinladung
+2432	Spieler auswählen
+2433	Münzen senden
+2434	Senden an
+2435	Abstimmen
+2436	Nur zuschauen
+2437	🃏 Wähle eine Karte aus dem Stapel
+2438	👁 Andere Hände ansehen
+2439	🪙 Münzen schenken
+2440	8-stelliger Raumcode
+2441	Zurück zur Lobby
+2442	Meisterschaftsrunden
+2443	Chat
+2444	Spiel wählen →
+2445	Neues Spiel wählen
+2446	Chat schließen
+2447	Computergegner
+2448	Computerspieler
+2449	Lokale Party erstellen
+2450	Online-Party erstellen
+2451	Alle in diesem Raum
+2452	Alle stimmen ab
+2453	Spielauswahl
+2454	Gastgeber wählt
+2455	Einladungs-QR
+2456	Online-Party beitreten
+2457	Raum beitreten
+2458	Bereit melden
+2459	Auswahl des nächsten Spiels
+2460	Spielernamen
+2461	Spieler
+2462	Bereitschaft erforderlich
+2463	Raumchat
+2464	Name speichern
+2465	DIE LOBBY
+2466	Zugtimer
+2467	Nachricht schreiben…
+2468	Deine Party
+2469	← Lobby
+2470	Anzeigename
+2471	Aus
+2473	{0}/{1} abgestimmt · Start, wenn alle abgestimmt haben
+2474	✎ Mein Name
+2475	✎ Namen
+2476	✓ Bereit
+2477	🪙 {0} Münzen gesendet an
+2478	🪙 {0} Münzen an {1} gesendet
+2479	🪙 {0} Münzen an {1} gesendet!
+2480	2–6 Spieler · 29 Spiele · Ein Raum
+2481	3–6 Spieler
+2482	4 oder 6 Spieler
+2483	Ein Geschenk ist ausstehend. Schließe und öffne es erneut, um den Status zu prüfen.
+2484	Ein Spieler hat die Verbindung verloren. Sein Platz bleibt reserviert.
+2485	Eine festgefahrene Runde endet nach 3.000 Zügen unentschieden.
+2486	Lege passende Karten dazu oder passe.
+2487	An Meld anlegen
+2488	Der Admin hat sich eine Karte aus dem Stapel auf die Hand genommen.
+2489	Admin-Gabe: Dein eigenes Guthaben ändert sich nicht.
+2490	Der Admin hat die Stapelauswahl geöffnet.
+2491	Der Admin hat die Ansicht der anderen Hände geöffnet.
+2492	Admin-Werkzeuge erscheinen in Online-Partien.
+2493	Admin-Werkzeuge erfordern, dass alle Spieler Version 5.5.11 oder neuer nutzen. Das normale Spiel ist nicht betroffen.
+2494	Alle aufdecken
+2495	Alle Kräfte
+2496	Frag einen Mitspieler nach einem Rang, den du hast. Sammle vier eines Rangs; die meisten Sätze gewinnen.
+2497	Frag nach einem Rang, den du hast.
+2498	Greife mit gleichen Rängen an, schlage mit höheren Karten derselben Farbe oder mit Trümpfen. Im Weitergabe-Modus darf vor dem Schlagen mit gleichem Rang weitergegeben werden. Die Starthand des Verteidigers begrenzt die Angriffe; nach dem Aufnehmen beliebig viele passende Karten nachlegen. Passen, bis die Runde endet; auf sechs auffüllen. Wer zuletzt Karten hat, verliert.
+2499	Verfügbar in deinem Zug, solange Karten zum Ziehen übrig sind. Manche Spiele haben keinen Ziehstapel.
+2500	Setzen / erhöhen
+2501	Ansage
+2502	Stiche ansagen, Farbe bedienen, Pik ist Trumpf. Gegenübersitzende sind Partner. Das Team erhält 10 pro angesagtem Stich plus Überstiche oder verliert 10 pro verfehlter Ansage. Kurze Runde, ohne Null-Bonus und Überstich-Strafe.
+2503	Bot
+2504	Bot überlegt…
+2505	Beide Spieler brauchen verifizierte Konten und einen erreichbaren Cloud-Server.
+2506	CARD UNIVERSE / SOLO
+2507	Meisterschaft
+2508	Namen ändern
+2509	Chat vorübergehend stummgeschaltet.
+2510	Empfängerkonto wird geprüft…
+2511	Wähle ein Spiel für deine Party.
+2512	Wähle eine verdeckte Karte.
+2513	Wähle einen Spieler zum Umbenennen. Das ändert seinen Namen nur in dieser Party.
+2514	Wähle eine echte Karte aus dem restlichen Stapel.
+2515	Wähle eine Roulettefarbe.
+2516	Wähle deine Gegner und starte sofort. Kein Raumcode nötig.
+2517	Klassische Karten
+2518	Stapelauswahl schließen
+2519	Münzen verfügbar
+2520	Münzen gesendet an
+2521	Münzen wurden gesendet. Du kannst weitere senden.
+2522	Die Münzen werden von deinem Guthaben abgezogen.
+2523	Zeitüberschreitung der Verbindung.
+2525	Raum konnte nicht erstellt werden. Prüfe deine Internetverbindung.
+2526	Raum wird erstellt…
+2530	Stapel ist leer
+2531	Hochzeit ansagen
+2532	Verteidiger
+2533	Digital 101: Bediene Rang oder Farbe; Damen wählen die Farbe, die Sechs zieht eine, die Sieben zieht zwei, das Ass setzt aus. Wer zuerst keine Karten mehr hat, gewinnt.
+2534	Fertig
+2535	1 ziehen
+2536	10 ziehen
+2537	2 ziehen
+2538	5 ziehen
+2539	Ziehe eine verdeckte Karte vom Nachbarn. Gleichfarbige Paare desselben Rangs werden automatisch abgelegt. Meide die Pik-Dame.
+2540	Ziehe vom Stapel oder Ablagestapel, lege drei gleiche Ränge oder Folgen derselben Farbe aus und wirf dann ab. Wer zuerst keine Karten mehr hat, gewinnt. Du darfst an bestehende Melds anlegen.
+2541	Gemeinsam
+2542	Gib einen Namen mit 1 bis 24 Zeichen ein.
+2543	Gib genau acht Ziffern ein.
+2544	Alle stimmen ab. Das Spiel startet nach der letzten Stimme automatisch.
+2545	Karte tauschen
+2546	Farbe bedienen; Herz zählt 1 Punkt, die Pik-Dame 13. Die niedrigste Punktzahl gewinnt; wer alle Strafpunkte holt, gibt allen anderen 26. Kein Kartentausch in dieser kurzen Runde.
+2549	Geschenk wurde nicht bestätigt. Wiederhole dieselbe Anfrage.
+2550	Schenken an
+2551	Gutes Spiel!
+2552	Viel Glück!
+2553	Verdeckt
+2554	Andere Hände ausblenden
+2555	WAHL DES GASTGEBERS
+2556	Karten behalten
+2557	Entfernen
+2558	Link
+2559	LOKALE PARTY
+2560	Bediene Rang oder Farbe. Achten wechseln die Farbe. Zieh, wenn nichts passt; wer zuerst keine Karten mehr hat, gewinnt.
+2561	Spieleinstellungen
+2562	Bediene Farbe, Zahl oder Aktion. Wähle eine Joker-Farbe oder ein Ziel, wenn du gefragt wirst. Die gewählte Edition nutzt das Deck und die digitalen Anpassungen der bestehenden Sammlung. UNO wird in Party-Partien bei einer Karte automatisch gerufen; keine Strafe fürs Erwischen. No Mercy stapelt gleiche oder höhere Strafen, scheidet bei 25 aus und nutzt 7-Tausch und 0-Rotation. Teams teilen die Hälfte der Partnerhand, abgerundet; beide müssen ihre Hände leeren. Teams mit sechs Spielern bestehen aus drei Zweierteams.
+2563	Auslegen
+2564	Mit Karten auslegen
+2565	Nachricht nicht gesendet. Versuch es erneut.
+2566	GEÄNDERTE RUNDE
+2567	Geänderte Runde: keine Belohnungen oder Statistiken.
+2568	Namen können in der Lobby oder zwischen den Runden geändert werden.
+2570	Guter Zug!
+2571	Noch kein Angriff
+2572	Keine Antwort vom Gastgeber. Verbinde dich neu oder bitte den Gastgeber, die App zu aktualisieren.
+2573	Keine Belohnungen oder Statistiken für diese geänderte Runde.
+2574	Nicht genug Münzen.
+2575	Nicht bereit
+2576	Nicht abgestimmt
+2577	Auf dem Tisch
+2578	ONLINE-PARTY
+2579	Online-Dienst konnte nicht geladen werden. Versuch es online erneut.
+2580	Online-Dienst nicht verfügbar.
+2581	Party-Punktetafel
+2582	Reihum auf einem Gerät spielen.
+2583	Gib das Gerät diesem Spieler, bevor seine private Hand angezeigt wird.
+2584	Lege eine verdeckte Karte und behaupte den angezeigten Rang. Der Nächste glaubt oder zweifelt an; der Lügner oder der falsche Zweifler nimmt den Stapel. Wer nach einer Anfechtung zuerst keine Karten mehr hat, gewinnt.
+2585	Stattdessen mit Freunden spielen
+2586	Spielername geändert. Schließe das Geschenk und öffne es erneut.
+2587	Spieler oder Konto geändert. Öffne das Geschenk erneut.
+2588	Bitte warte kurz, bevor du einen Namen erneut änderst.
+2589	Bitte warte kurz, bevor du ein weiteres Geschenk sendest.
+2590	Bitte warte, bevor du eine weitere Reaktion oder Nachricht sendest.
+2591	Fingerzeig
+2592	Fingerzeig: Stimme für einen Spieler ab.
+2593	Kraft genutzt
+2594	Übungschips
+2595	Bereit?
+2596	Neu verbinden
+2597	Verbindung wird wiederhergestellt… Dein Platz bleibt reserviert.
+2598	Bot entfernen
+2599	Spieler entfernen?
+2600	Wiederholte Nachricht blockiert.
+2601	Getrennten Spieler durch Bot ersetzen
+2602	Wiederhole denselben Betrag und Modus, um die vorherige Anfrage zu prüfen.
+2603	Karte aufdecken
+2604	Deck die oberste Karte auf. Die höchste gewinnt den Pott. Bei Gleichstand gibt es eine Schlacht unter den Gleichauf liegenden. Wer zuletzt Karten hat, gewinnt.
+2605	Zeitüberschreitung beim Erstellen des Raums.
+2606	Raum voll, nicht verfügbar oder du wurdest entfernt.
+2607	RUNDE
+2608	Rundenlimit erreicht.
+2609	Sag deinen Freunden Hallo!
+2611	Erlaubte Aktionen ansehen.
+2612	Münzen senden an
+2613	Münzen an {0} senden
+2614	Sicheres Senden…
+2615	Zu schnelles Senden.
+2616	Wird gesendet…
+2617	Teile den Raumcode, um deine Freunde einzuladen.
+2618	Fehler im Signalisierungsdienst. Bestehende Verbindungen können weiterlaufen.
+2619	Runde nur mit Einzelkarten: Lege eine höhere Karte (2 ist die höchste) oder passe. Wenn alle anderen passen, beginnt der Führende neu. Wer zuerst keine Karten mehr hat, gewinnt.
+2620	Alle aussetzen
+2621	Solo · mit Bots spielen
+2622	SOLO-PARTIE
+2623	Zuschauer
+2624	Beginne mit der Karo-Neun. Baue jede Farbe von der Neun auf- und abwärts. Passe, wenn kein Zug möglich ist. Wer zuletzt Karten hat, verliert.
+2625	Bleib für ein weiteres Spiel im Raum.
+2626	Ablage nehmen
+2627	Tippe auf ein Spiel, um abzustimmen.
+2628	Tippe bis zu drei Karten zum Tauschen an und dann auf „Karten behalten“.
+2629	Teamkollege
+2630	Diese Karte ist nicht mehr verfügbar.
+@it
+2406	Poker · Texas Hold’em (amichevole)
+2407	Numero di giocatori non supportato
+2408	limite di round
+2409	⚠️ STRUMENTI ADMIN USATI · NON CLASSIFICATA
+2410	✎ Nome
+2411	🏆 Trova giocatori online · Arena
+2412	🛠️ Strumenti admin
+2413	2–6 giocatori · 28 modalità · Una stanza
+2414	Max 5 · 6 posti in totale
+2415	Aggiungi alla mia mano
+2416	Importo
+2417	Card Universe · Amici
+2418	Scegli una carta
+2419	Scegli una carta dal mazzo
+2420	Chiudi regalo
+2421	Dono admin gratuito
+2422	Dal mio saldo
+2423	Categorie di giochi
+2424	Libreria giochi
+2425	Tipo di regalo
+2426	Esci dalla modalità spettatore
+2427	In questo round non si guadagnano vittorie, missioni o monete.
+2428	Numero di bot
+2429	Casuale
+2430	Reazioni
+2431	Codice QR di invito alla stanza
+2432	Seleziona giocatore
+2433	Invia monete
+2434	Invia a
+2435	Vota
+2436	Solo guardare (spettatore)
+2437	🃏 Scegli una carta dal mazzo
+2438	👁 Vedi le altre mani
+2439	🪙 Regala monete
+2440	Codice stanza a 8 cifre
+2441	Torna alla lobby
+2442	Round del campionato
+2443	Chat
+2444	Scegli un gioco →
+2445	Scegli un nuovo gioco
+2446	Chiudi chat
+2447	Avversari computer
+2448	Giocatori computer
+2449	Crea festa locale
+2450	Crea festa online
+2451	Tutti in questa stanza
+2452	Votano tutti
+2453	Scelta del gioco
+2454	Sceglie l’host
+2455	QR di invito
+2456	Unisciti a una festa online
+2457	Entra nella stanza
+2458	Segna come pronto
+2459	Scelta del prossimo gioco
+2460	Nomi dei giocatori
+2461	Giocatori
+2462	Richiedi pronto
+2463	Chat della stanza
+2464	Salva nome
+2465	LA LOBBY
+2466	Timer del turno
+2467	Scrivi un messaggio…
+2468	La tua festa
+2469	← Lobby
+2470	Nome visualizzato
+2471	Off
+2473	{0}/{1} hanno votato · Si parte quando votano tutti
+2474	✎ Il mio nome
+2475	✎ Nomi
+2476	✓ Pronto
+2477	🪙 {0} monete inviate a
+2478	🪙 {0} monete inviate a {1}
+2479	🪙 {0} monete inviate a {1}!
+2480	2–6 giocatori · 29 giochi · Una stanza
+2481	3–6 giocatori
+2482	4 o 6 giocatori
+2483	Un regalo è in sospeso. Chiudi e riapri per controllarne lo stato.
+2484	Un giocatore si è disconnesso. Il suo posto è riservato.
+2485	Un round bloccato finisce in pareggio dopo 3.000 mosse.
+2486	Aggiungi carte uguali o passa.
+2487	Aggiungi alla combinazione
+2488	L’admin ha aggiunto una carta del mazzo alla propria mano.
+2489	Dono admin: il tuo saldo non cambierà.
+2490	L’admin ha aperto la scelta dal mazzo.
+2491	L’admin ha aperto la vista delle altre mani.
+2492	Gli strumenti admin compaiono nelle partite online.
+2493	Gli strumenti admin richiedono che tutti i giocatori usino la versione 5.5.11 o successiva. Il gioco normale non cambia.
+2494	Scopri tutto
+2495	Tutti i poteri
+2496	Chiedi a un altro giocatore un valore che hai. Raccogli quattro carte dello stesso valore; vince chi ha più set.
+2497	Chiedi un valore che hai.
+2498	Attacca con valori uguali, batti con carte più alte dello stesso seme o con briscole. In modalità passaggio puoi passare con lo stesso valore prima di battere. La mano iniziale del difensore limita gli attacchi; dopo che raccoglie, aggiunte illimitate di valori uguali. Passa finché il round finisce; ricarica fino a sei. Perde l’ultimo con carte in mano.
+2499	Disponibile nel tuo turno quando ci sono carte da pescare. Alcuni giochi non hanno un mazzo da pesca.
+2500	Punta / rilancia
+2501	Dichiarazione
+2502	Dichiara le prese, rispondi al seme, picche è briscola. I posti opposti sono compagni. La squadra guadagna 10 per presa dichiarata più le prese extra, o perde 10 per dichiarazione mancata. Round rapido, senza bonus nil né penalità per le prese extra.
+2503	Bot
+2504	Il bot sta pensando…
+2505	Entrambi i giocatori devono avere account verificati e il server cloud online.
+2506	CARD UNIVERSE / SOLO
+2507	Campionato
+2508	Cambia il tuo nome
+2509	Chat temporaneamente silenziata.
+2510	Verifica dell’account del destinatario…
+2511	Scegli un gioco per la tua festa.
+2512	Scegli una carta coperta.
+2513	Scegli un giocatore da rinominare. Cambia il suo nome solo in questa festa.
+2514	Scegli una carta reale dal mazzo rimanente.
+2515	Scegli un colore della roulette.
+2516	Scegli gli avversari e inizia subito. Nessun codice stanza richiesto.
+2517	Carte classiche
+2518	Chiudi la scelta dal mazzo
+2519	monete disponibili
+2520	monete inviate a
+2521	monete inviate. Puoi inviarne altre.
+2522	Le monete saranno detratte dal tuo saldo.
+2523	Connessione scaduta.
+2525	Impossibile creare la stanza. Controlla la connessione.
+2526	Creazione stanza…
+2530	Il mazzo è vuoto
+2531	Dichiara matrimonio
+2532	Difensore
+2533	Digital 101: rispondi a valore o seme; le donne scelgono il seme, il sei fa pescare una, il sette due, l’asso fa saltare. Vince chi svuota per primo la mano.
+2534	Fatto
+2535	Pesca 1
+2536	Pesca 10
+2537	Pesca 2
+2538	Pesca 5
+2539	Pesca una carta coperta dal vicino. Le coppie dello stesso colore e valore vengono scartate automaticamente. Evita la donna di picche.
+2540	Pesca dal mazzo o dagli scarti, cala tre carte dello stesso valore o in scala dello stesso seme, poi scarta. Vince chi svuota per primo la mano. Puoi aggiungere alle combinazioni esistenti.
+2541	Insieme
+2542	Inserisci un nome da 1 a 24 caratteri.
+2543	Inserisci esattamente otto cifre.
+2544	Votano tutti. Il gioco parte automaticamente dopo l’ultimo voto.
+2545	Scambia carta
+2546	Rispondi al seme; i cuori valgono 1 punto, la donna di picche 13. Vince il punteggio più basso; chi fa cappotto dà 26 a tutti gli altri. Nessun passaggio di carte in questo round rapido.
+2549	Il regalo non è stato confermato. Riprova la stessa richiesta.
+2550	Regala a
+2551	Bella partita!
+2552	Buona fortuna!
+2553	Coperta
+2554	Nascondi le altre mani
+2555	SCELTA DELL’HOST
+2556	Tieni le carte
+2557	Espelli
+2558	Link
+2559	FESTA LOCALE
+2560	Rispondi a valore o seme. Gli otto cambiano seme. Pesca se non puoi rispondere; vince chi svuota per primo la mano.
+2561	Impostazioni partita
+2562	Rispondi a colore, numero o azione. Scegli un colore jolly o un bersaglio quando richiesto. L’edizione scelta usa il mazzo e gli adattamenti digitali della collezione esistente. Nelle partite di gruppo UNO viene chiamato automaticamente con una carta; nessuna penalità se colto. No Mercy accumula penalità uguali o maggiori, elimina a 25, usa lo scambio col 7 e la rotazione con lo 0. Le squadre condividono metà della mano del compagno, arrotondata per difetto; entrambi devono svuotare la mano. A sei giocatori le squadre sono tre coppie.
+2563	Cala
+2564	Cala con le carte
+2565	Messaggio non inviato. Riprova.
+2566	ROUND MODIFICATO
+2567	Round modificato: niente premi né statistiche.
+2568	I nomi si possono modificare nella lobby o tra un round e l’altro.
+2570	Bella mossa!
+2571	Ancora nessun attacco
+2572	Nessuna risposta dall’host. Riconnettiti o chiedi all’host di aggiornare l’app.
+2573	Niente premi o statistiche per questo round modificato.
+2574	Monete insufficienti.
+2575	Non pronto
+2576	Non ha votato
+2577	Sul tavolo
+2578	FESTA ONLINE
+2579	Impossibile caricare il servizio online. Riprova online.
+2580	Servizio online non disponibile.
+2581	Classifica della festa
+2582	Passatevi un solo dispositivo.
+2583	Passa il dispositivo a questo giocatore prima di mostrare la sua mano privata.
+2584	Gioca una carta coperta dichiarando il valore mostrato. Il successivo accetta o contesta; il bugiardo o chi contesta a torto prende la pila. Vince chi svuota per primo la mano dopo una contestazione.
+2585	Gioca invece con gli amici
+2586	Nome del giocatore cambiato. Chiudi e riapri il regalo.
+2587	Giocatore o account cambiato. Apri di nuovo il regalo.
+2588	Attendi un momento prima di cambiare di nuovo nome.
+2589	Attendi un momento prima di inviare un altro regalo.
+2590	Attendi prima di inviare un’altra reazione o messaggio.
+2591	Puntato
+2592	Puntato: vota un giocatore.
+2593	Potere usato
+2594	fiche di prova
+2595	Pronto?
+2596	Riconnessione
+2597	Riconnessione… Il tuo posto è riservato.
+2598	Rimuovi bot
+2599	Rimuovere il giocatore?
+2600	Messaggio ripetuto bloccato.
+2601	Sostituisci il giocatore disconnesso con un bot
+2602	Riprova con lo stesso importo e modalità per verificare la richiesta precedente.
+2603	Scopri carta
+2604	Scopri la carta in cima. La più alta vince il piatto. I pareggi scatenano una battaglia tra i giocatori pari. Vince l’ultimo con carte in mano.
+2605	Creazione della stanza scaduta.
+2606	Stanza piena, non disponibile o sei stato rimosso.
+2607	ROUND
+2608	Limite di round raggiunto.
+2609	Saluta i tuoi amici!
+2611	Vedi le azioni consentite.
+2612	Invia monete a
+2613	Invia monete a {0}
+2614	Invio sicuro…
+2615	Invii troppo veloci.
+2616	Invio…
+2617	Condividi il codice della stanza per invitare i tuoi amici.
+2618	Errore del servizio di segnalazione. Le connessioni esistenti possono continuare.
+2619	Round solo singole: gioca una carta più alta (il 2 è la più alta) o passa. Quando tutti gli altri passano, chi guida riparte da capo. Vince chi svuota per primo la mano.
+2620	Salta tutti
+2621	Solo · gioca con i bot
+2622	PARTITA SOLO
+2623	Spettatore
+2624	Inizia con il nove di quadri. Costruisci ogni seme dal nove in su e in giù. Passa se non hai mosse. Perde l’ultimo con carte in mano.
+2625	Resta nella stanza per un’altra partita.
+2626	Prendi lo scarto
+2627	Tocca un gioco per votare.
+2628	Tocca fino a tre carte da scambiare, poi Tieni le carte.
+2629	Compagno di squadra
+2630	Quella carta non è più disponibile.
+@pl
+2406	Poker · Texas Hold’em (towarzyski)
+2407	Nieobsługiwana liczba graczy
+2408	limit rund
+2409	⚠️ UŻYTO NARZĘDZI ADMINA · BEZ RANKINGU
+2410	✎ Imię
+2411	🏆 Znajdź graczy online · Arena
+2412	🛠️ Narzędzia admina
+2413	2–6 graczy · 28 trybów gry · Jeden pokój
+2414	Maks. 5 · łącznie 6 miejsc
+2415	Dodaj do mojej ręki
+2416	Kwota
+2417	Card Universe · Znajomi
+2418	Wybierz kartę
+2419	Wybierz kartę z talii
+2420	Zamknij prezent
+2421	Darmowy przydział admina
+2422	Z mojego salda
+2423	Kategorie gier
+2424	Biblioteka gier
+2425	Rodzaj prezentu
+2426	Opuść tryb widza
+2427	W tej rundzie nie zdobywa się zwycięstw, zadań ani monet.
+2428	Liczba botów
+2429	Losowo
+2430	Reakcje
+2431	Kod QR zaproszenia do pokoju
+2432	Wybierz gracza
+2433	Wyślij monety
+2434	Wyślij do
+2435	Głosuj
+2436	Tylko oglądaj (widz)
+2437	🃏 Wybierz kartę z talii
+2438	👁 Zobacz inne ręce
+2439	🪙 Podaruj monety
+2440	8-cyfrowy kod pokoju
+2441	Wróć do lobby
+2442	Rundy mistrzostw
+2443	Czat
+2444	Wybierz grę →
+2445	Wybierz nową grę
+2446	Zamknij czat
+2447	Przeciwnicy komputerowi
+2448	Gracze komputerowi
+2449	Utwórz lokalną imprezę
+2450	Utwórz imprezę online
+2451	Wszyscy w tym pokoju
+2452	Głosują wszyscy
+2453	Wybór gry
+2454	Wybiera gospodarz
+2455	QR zaproszenia
+2456	Dołącz do imprezy online
+2457	Dołącz do pokoju
+2458	Zgłoś gotowość
+2459	Wybór następnej gry
+2460	Imiona graczy
+2461	Gracze
+2462	Wymagaj gotowości
+2463	Czat pokoju
+2464	Zapisz imię
+2465	LOBBY
+2466	Limit czasu tury
+2467	Napisz wiadomość…
+2468	Twoja impreza
+2469	← Lobby
+2470	Wyświetlana nazwa
+2471	Wył.
+2473	Głosowało {0}/{1} · Start, gdy zagłosują wszyscy
+2474	✎ Moje imię
+2475	✎ Imiona
+2476	✓ Gotowe
+2477	🪙 Wysłano {0} monet do
+2478	🪙 Wysłano {0} monet do {1}
+2479	🪙 Wysłano {0} monet do {1}!
+2480	2–6 graczy · 29 gier · Jeden pokój
+2481	3–6 graczy
+2482	4 lub 6 graczy
+2483	Prezent oczekuje. Zamknij i otwórz ponownie, aby sprawdzić jego status.
+2484	Gracz się rozłączył. Jego miejsce jest zarezerwowane.
+2485	Zablokowana runda kończy się remisem po 3000 ruchach.
+2486	Dołóż pasujące karty lub spasuj.
+2487	Dołóż do układu
+2488	Admin dobrał do swojej ręki jedną kartę z talii.
+2489	Przydział admina: twoje saldo się nie zmieni.
+2490	Admin otworzył wybór z talii.
+2491	Admin otworzył podgląd innych rąk.
+2492	Narzędzia admina pojawiają się w meczach online.
+2493	Narzędzia admina wymagają, aby wszyscy gracze mieli wersję 5.5.11 lub nowszą. Zwykła gra działa bez zmian.
+2494	Odkryj wszystko
+2495	Wszystkie moce
+2496	Poproś innego gracza o figurę, którą masz. Zbierz cztery karty jednej figury; wygrywa najwięcej kompletów.
+2497	Poproś o figurę, którą masz.
+2498	Atakuj kartami tej samej figury, bij wyższymi kartami tego samego koloru lub atutami. W trybie przerzucanym można przed biciem przerzucić kartą tej samej figury. Początkowa ręka obrońcy ogranicza ataki; po zebraniu kart można dorzucać dowolnie wiele pasujących. Pasuj, aż runda się skończy; dobierz do sześciu. Przegrywa ostatni gracz z kartami.
+2499	Dostępne w twojej turze, gdy zostały karty do dobrania. Niektóre gry nie mają stosu do dobierania.
+2500	Postaw / podbij
+2501	Deklaracja
+2502	Deklaruj lewy, dokładaj do koloru, piki są atutem. Gracze naprzeciw siebie są partnerami. Drużyna zdobywa 10 za każdą zadeklarowaną lewę plus nadróbki albo traci 10 za każdą niespełnioną deklarację. Szybka runda, bez premii za nil i kary za nadróbki.
+2503	Bot
+2504	Bot myśli…
+2505	Obaj gracze potrzebują zweryfikowanych kont i działającego serwera w chmurze.
+2506	CARD UNIVERSE / SOLO
+2507	Mistrzostwa
+2508	Zmień swoje imię
+2509	Czat tymczasowo wyciszony.
+2510	Sprawdzanie konta odbiorcy…
+2511	Wybierz grę dla swojej imprezy.
+2512	Wybierz zakrytą kartę.
+2513	Wybierz gracza, któremu chcesz zmienić imię. Zmiana dotyczy tylko tej imprezy.
+2514	Wybierz prawdziwą kartę z pozostałej talii.
+2515	Wybierz kolor ruletki.
+2516	Wybierz przeciwników i zacznij od razu. Kod pokoju nie jest potrzebny.
+2517	Klasyczne karty
+2518	Zamknij wybór z talii
+2519	dostępnych monet
+2520	monety wysłane do
+2521	monety zostały wysłane. Możesz wysłać kolejne.
+2522	Monety zostaną pobrane z twojego salda.
+2523	Przekroczono czas połączenia.
+2525	Nie udało się utworzyć pokoju. Sprawdź internet.
+2526	Tworzenie pokoju…
+2530	Talia jest pusta
+2531	Zgłoś meldunek
+2532	Obrońca
+2533	Digital 101: dopasuj figurę lub kolor; damy wybierają kolor, szóstka każe dobrać jedną, siódemka dwie, as wstrzymuje. Wygrywa ten, kto pierwszy pozbędzie się kart.
+2534	Gotowe
+2535	Dobierz 1
+2536	Dobierz 10
+2537	Dobierz 2
+2538	Dobierz 5
+2539	Wyciągnij zakrytą kartę od sąsiada. Pary tej samej figury i koloru są odrzucane automatycznie. Unikaj damy pik.
+2540	Dobierz ze stosu lub odrzutów, wyłóż trzy karty tej samej figury lub sekwens w jednym kolorze, potem odrzuć kartę. Wygrywa ten, kto pierwszy pozbędzie się kart. Możesz dokładać do istniejących układów.
+2541	Razem
+2542	Wpisz imię od 1 do 24 znaków.
+2543	Wpisz dokładnie osiem cyfr.
+2544	Głosują wszyscy. Gra zaczyna się automatycznie po ostatnim głosie.
+2545	Wymień kartę
+2546	Dokładaj do koloru; kiery to 1 punkt, dama pik 13. Wygrywa najniższy wynik; zebranie wszystkich daje pozostałym po 26. W tej szybkiej rundzie bez wymiany kart.
+2549	Prezent nie został potwierdzony. Ponów to samo żądanie.
+2550	Podaruj
+2551	Dobra gra!
+2552	Powodzenia!
+2553	Zakryta
+2554	Ukryj inne ręce
+2555	WYBÓR GOSPODARZA
+2556	Zatrzymaj karty
+2557	Wyrzuć
+2558	Link
+2559	IMPREZA LOKALNA
+2560	Dopasuj figurę lub kolor. Ósemki zmieniają kolor. Dobierz, jeśli nie pasuje; wygrywa ten, kto pierwszy pozbędzie się kart.
+2561	Ustawienia meczu
+2562	Dopasuj kolor, liczbę lub akcję. Wybierz kolor dzikiej karty lub cel, gdy pojawi się prośba. Wybrana edycja używa talii i cyfrowych dostosowań istniejącej kolekcji. W meczach imprezowych UNO jest wołane automatycznie przy jednej karcie; brak kary za przyłapanie. No Mercy kumuluje równe lub wyższe kary, eliminuje przy 25, używa wymiany przy 7 i rotacji przy 0. Drużyny dzielą połowę ręki partnera, zaokrągloną w dół; obaj muszą pozbyć się kart. Drużyny w grze na sześciu to trzy pary.
+2563	Wyłóż
+2564	Wyłóż karty
+2565	Wiadomość nie została wysłana. Spróbuj ponownie.
+2566	ZMIENIONA RUNDA
+2567	Zmieniona runda: bez nagród i statystyk.
+2568	Imiona można edytować w lobby lub między rundami.
+2570	Dobry ruch!
+2571	Jeszcze bez ataku
+2572	Brak odpowiedzi od gospodarza. Połącz się ponownie lub poproś gospodarza o aktualizację aplikacji.
+2573	Brak nagród i statystyk za tę zmienioną rundę.
+2574	Za mało monet.
+2575	Niegotowy
+2576	Nie głosował
+2577	Na stole
+2578	IMPREZA ONLINE
+2579	Nie udało się wczytać usługi online. Spróbuj ponownie online.
+2580	Usługa online niedostępna.
+2581	Tabela wyników imprezy
+2582	Przekazujcie sobie jedno urządzenie.
+2583	Przekaż urządzenie temu graczowi, zanim pokażesz jego prywatną rękę.
+2584	Zagraj zakrytą kartę, deklarując pokazaną figurę. Następny gracz akceptuje lub sprawdza; kłamca lub błędnie sprawdzający bierze stos. Wygrywa ten, kto pierwszy pozbędzie się kart po sprawdzeniu.
+2585	Zagraj zamiast tego ze znajomymi
+2586	Zmieniono imię gracza. Zamknij i otwórz prezent ponownie.
+2587	Zmienił się gracz lub konto. Otwórz prezent ponownie.
+2588	Odczekaj chwilę przed ponowną zmianą imienia.
+2589	Odczekaj chwilę przed wysłaniem kolejnego prezentu.
+2590	Odczekaj przed wysłaniem kolejnej reakcji lub wiadomości.
+2591	Wskazany
+2592	Wskazany: zagłosuj na gracza.
+2593	Moc użyta
+2594	żetony treningowe
+2595	Gotowy?
+2596	Ponowne łączenie
+2597	Ponowne łączenie… Twoje miejsce jest zarezerwowane.
+2598	Usuń bota
+2599	Usunąć gracza?
+2600	Zablokowano powtórzoną wiadomość.
+2601	Zastąp rozłączonego gracza botem
+2602	Ponów z tą samą kwotą i trybem, aby sprawdzić poprzednie żądanie.
+2603	Odkryj kartę
+2604	Odkryj wierzchnią kartę. Najwyższa wygrywa pulę. Remis wywołuje bitwę między remisującymi graczami. Wygrywa ostatni gracz z kartami.
+2605	Przekroczono czas tworzenia pokoju.
+2606	Pokój pełny, niedostępny lub zostałeś usunięty.
+2607	RUNDA
+2608	Osiągnięto limit rund.
+2609	Przywitaj się ze znajomymi!
+2611	Zobacz dozwolone ruchy.
+2612	Wyślij monety do
+2613	Wyślij monety do {0}
+2614	Bezpieczne wysyłanie…
+2615	Wysyłasz zbyt szybko.
+2616	Wysyłanie…
+2617	Udostępnij kod pokoju, aby zaprosić znajomych.
+2618	Błąd usługi sygnalizacji. Istniejące połączenia mogą działać dalej.
+2619	Runda tylko pojedynczych kart: zagraj wyższą kartę (2 jest najwyższa) lub spasuj. Gdy wszyscy inni spasują, prowadzący zaczyna od nowa. Wygrywa ten, kto pierwszy pozbędzie się kart.
+2620	Stop dla wszystkich
+2621	Solo · graj z botami
+2622	MECZ SOLO
+2623	Widz
+2624	Zacznij od dziewiątki karo. Buduj każdy kolor od dziewiątki w górę i w dół. Pasuj, jeśli nie masz ruchu. Przegrywa ostatni z kartami.
+2625	Zostań w pokoju na kolejną grę.
+2626	Weź odrzut
+2627	Dotknij gry, aby zagłosować.
+2628	Dotknij do trzech kart do wymiany, potem Zatrzymaj karty.
+2629	Partner z drużyny
+2630	Ta karta nie jest już dostępna.
+@cs
+2406	Poker · Texas Hold’em (přátelský)
+2407	Nepodporovaný počet hráčů
+2408	limit kol
+2409	⚠️ POUŽITY NÁSTROJE ADMINA · BEZ HODNOCENÍ
+2410	✎ Jméno
+2411	🏆 Najít hráče online · Aréna
+2412	🛠️ Nástroje admina
+2413	2–6 hráčů · 28 herních režimů · Jedna místnost
+2414	Max. 5 · celkem 6 míst
+2415	Přidat do mé ruky
+2416	Částka
+2417	Card Universe · Přátelé
+2418	Vyber kartu
+2419	Vybrat kartu z balíčku
+2420	Zavřít dárek
+2421	Bezplatný příděl admina
+2422	Z mého zůstatku
+2423	Kategorie her
+2424	Knihovna her
+2425	Typ dárku
+2426	Opustit režim diváka
+2427	V tomto kole se nezískávají výhry, úkoly ani mince.
+2428	Počet botů
+2429	Náhodně
+2430	Reakce
+2431	QR kód pozvánky do místnosti
+2432	Vybrat hráče
+2433	Poslat mince
+2434	Poslat komu
+2435	Hlasovat
+2436	Jen sledovat (divák)
+2437	🃏 Vyber kartu z balíčku
+2438	👁 Zobrazit ostatní ruce
+2439	🪙 Darovat mince
+2440	8místný kód místnosti
+2441	Zpět do lobby
+2442	Kola šampionátu
+2443	Chat
+2444	Vybrat hru →
+2445	Vybrat novou hru
+2446	Zavřít chat
+2447	Počítačoví soupeři
+2448	Počítačoví hráči
+2449	Vytvořit místní párty
+2450	Vytvořit online párty
+2451	Všichni v této místnosti
+2452	Hlasují všichni
+2453	Výběr hry
+2454	Vybírá hostitel
+2455	QR pozvánka
+2456	Připojit se k online párty
+2457	Vstoupit do místnosti
+2458	Označit připravenost
+2459	Výběr další hry
+2460	Jména hráčů
+2461	Hráči
+2462	Vyžadovat připravenost
+2463	Chat místnosti
+2464	Uložit jméno
+2465	LOBBY
+2466	Časovač tahu
+2467	Napiš zprávu…
+2468	Tvoje párty
+2469	← Lobby
+2470	Zobrazované jméno
+2471	Vyp.
+2473	Hlasovalo {0}/{1} · Začne, až všichni zahlasují
+2474	✎ Moje jméno
+2475	✎ Jména
+2476	✓ Připraven
+2477	🪙 {0} mincí posláno hráči
+2478	🪙 {0} mincí posláno hráči {1}
+2479	🪙 {0} mincí posláno hráči {1}!
+2480	2–6 hráčů · 29 her · Jedna místnost
+2481	3–6 hráčů
+2482	4 nebo 6 hráčů
+2483	Dárek čeká na vyřízení. Zavři a znovu otevři, abys zjistil jeho stav.
+2484	Hráč se odpojil. Jeho místo je rezervováno.
+2485	Zaseknuté kolo končí po 3 000 tazích remízou.
+2486	Přidej odpovídající karty, nebo pasuj.
+2487	Přidat ke kombinaci
+2488	Admin si vzal do ruky jednu kartu z balíčku.
+2489	Příděl admina: tvůj zůstatek se nezmění.
+2490	Admin otevřel výběr z balíčku.
+2491	Admin otevřel náhled ostatních rukou.
+2492	Nástroje admina se zobrazují v online zápasech.
+2493	Nástroje admina vyžadují, aby všichni hráči měli verzi 5.5.11 nebo novější. Běžná hra není ovlivněna.
+2494	Otočit vše
+2495	Všechny síly
+2496	Požádej jiného hráče o hodnotu, kterou máš. Sesbírej čtyři karty jedné hodnoty; vyhrává nejvíc sad.
+2497	Požádej o hodnotu, kterou máš.
+2498	Útoč kartami stejné hodnoty, přebíjej vyššími kartami stejné barvy nebo trumfy. V režimu předávání lze před přebitím předat kartou stejné hodnoty. Počáteční ruka obránce omezuje útoky; po sebrání lze přihazovat neomezeně stejné hodnoty. Pasuj, dokud kolo neskončí; doplň na šest. Kdo má karty poslední, prohrává.
+2499	Dostupné ve tvém tahu, pokud zbývají karty k líznutí. Některé hry nemají dobírací balíček.
+2500	Vsadit / navýšit
+2501	Hlášení
+2502	Hlas štychy, přiznávej barvu, piky jsou trumf. Protější místa jsou partneři. Tým získá 10 za každý hlášený štych plus štychy navíc, nebo ztratí 10 za nesplněné hlášení. Rychlé kolo, bez bonusu za nulu a trestu za štychy navíc.
+2503	Bot
+2504	Bot přemýšlí…
+2505	Oba hráči potřebují ověřené účty a dostupný cloudový server.
+2506	CARD UNIVERSE / SOLO
+2507	Šampionát
+2508	Změnit jméno
+2509	Chat je dočasně ztlumen.
+2510	Kontrola účtu příjemce…
+2511	Vyber hru pro svou párty.
+2512	Vyber skrytou kartu.
+2513	Vyber hráče k přejmenování. Změní se jen jeho jméno v této párty.
+2514	Vyber skutečnou kartu ze zbytku balíčku.
+2515	Vyber barvu rulety.
+2516	Vyber soupeře a začni hned. Kód místnosti není potřeba.
+2517	Klasické karty
+2518	Zavřít výběr z balíčku
+2519	dostupných mincí
+2520	mince poslány hráči
+2521	mince byly poslány. Můžeš poslat další.
+2522	Mince budou odečteny z tvého zůstatku.
+2523	Vypršel časový limit připojení.
+2525	Místnost se nepodařilo vytvořit. Zkontroluj internet.
+2526	Vytváření místnosti…
+2530	Balíček je prázdný
+2531	Ohlásit mariáš
+2532	Obránce
+2533	Digital 101: přiznej hodnotu nebo barvu; dámy volí barvu, šestka dává líznout jednu, sedmička dvě, eso stojí. Vyhrává, kdo se první zbaví karet.
+2534	Hotovo
+2535	Líznout 1
+2536	Líznout 10
+2537	Líznout 2
+2538	Líznout 5
+2539	Vytáhni sousedovi skrytou kartu. Páry stejné hodnoty a barvy se odhodí automaticky. Vyhni se pikové dámě.
+2540	Lízni z balíčku nebo odhazovací hromádky, vylož tři karty stejné hodnoty nebo postupku ve stejné barvě, pak odhoď. Vyhrává, kdo se první zbaví karet. Můžeš přikládat k existujícím kombinacím.
+2541	Spolu
+2542	Zadej jméno o délce 1 až 24 znaků.
+2543	Zadej přesně osm číslic.
+2544	Hlasují všichni. Hra začne automaticky po posledním hlasu.
+2545	Vyměnit kartu
+2546	Přiznávej barvu; srdce mají 1 bod, piková dáma 13. Vyhrává nejnižší skóre; kdo sebere vše, dá ostatním po 26. V tomto rychlém kole se karty nepředávají.
+2549	Dárek nebyl potvrzen. Zopakuj stejný požadavek.
+2550	Darovat komu
+2551	Dobrá hra!
+2552	Hodně štěstí!
+2553	Skrytá
+2554	Skrýt ostatní ruce
+2555	VOLBA HOSTITELE
+2556	Ponechat karty
+2557	Vyhodit
+2558	Odkaz
+2559	MÍSTNÍ PÁRTY
+2560	Přiznej hodnotu nebo barvu. Osmičky mění barvu. Když nemůžeš, lízni; vyhrává, kdo se první zbaví karet.
+2561	Nastavení zápasu
+2562	Přiznej barvu, číslo nebo akci. Když budeš vyzván, vyber barvu žolíka nebo cíl. Zvolená edice používá balíček a digitální úpravy stávající kolekce. V párty zápasech se UNO hlásí automaticky při jedné kartě; bez trestu za přistižení. No Mercy sčítá stejné nebo vyšší tresty, vyřazuje při 25, používá výměnu u 7 a rotaci u 0. Týmy sdílejí polovinu partnerovy ruky, zaokrouhleno dolů; oba musí vyprázdnit ruce. Týmy pro šest hráčů tvoří tři dvojice.
+2563	Vyložit
+2564	Vyložit kartami
+2565	Zpráva nebyla odeslána. Zkus to znovu.
+2566	UPRAVENÉ KOLO
+2567	Upravené kolo: bez odměn a statistik.
+2568	Jména lze upravit v lobby nebo mezi koly.
+2570	Pěkný tah!
+2571	Zatím žádný útok
+2572	Hostitel neodpovídá. Připoj se znovu nebo požádej hostitele o aktualizaci aplikace.
+2573	Za toto upravené kolo nejsou odměny ani statistiky.
+2574	Nedostatek mincí.
+2575	Nepřipraven
+2576	Nehlasoval
+2577	Na stole
+2578	ONLINE PÁRTY
+2579	Online službu se nepodařilo načíst. Zkus to znovu online.
+2580	Online služba není dostupná.
+2581	Výsledková tabule párty
+2582	Hrajte na jednom zařízení a předávejte si ho.
+2583	Než ukážeš soukromou ruku tohoto hráče, předej mu zařízení.
+2584	Zahraj kartu lícem dolů a tvrď zobrazenou hodnotu. Další hráč přijme, nebo zpochybní; lhář nebo chybný zpochybňovatel bere hromádku. Vyhrává, kdo se první po zpochybnění zbaví karet.
+2585	Hrát raději s přáteli
+2586	Jméno hráče se změnilo. Zavři a znovu otevři dárek.
+2587	Hráč nebo účet se změnil. Otevři dárek znovu.
+2588	Před další změnou jména chvíli počkej.
+2589	Před odesláním dalšího dárku chvíli počkej.
+2590	Před odesláním další reakce nebo zprávy počkej.
+2591	Ukázáno
+2592	Ukázáno: hlasuj pro hráče.
+2593	Síla použita
+2594	tréninkové žetony
+2595	Připraven?
+2596	Obnovování připojení
+2597	Obnovování připojení… Tvé místo je rezervováno.
+2598	Odebrat bota
+2599	Odebrat hráče?
+2600	Opakovaná zpráva zablokována.
+2601	Nahradit odpojeného hráče botem
+2602	Zopakuj stejnou částku a režim pro kontrolu předchozího požadavku.
+2603	Otočit kartu
+2604	Otoč vrchní kartu. Nejvyšší vyhrává bank. Remíza spustí bitvu mezi hráči se shodou. Vyhrává poslední hráč s kartami.
+2605	Vypršel čas vytvoření místnosti.
+2606	Místnost je plná, nedostupná nebo jsi byl odebrán.
+2607	KOLO
+2608	Dosažen limit kol.
+2609	Pozdrav své přátele!
+2611	Zobrazit povolené akce.
+2612	Poslat mince hráči
+2613	Poslat mince hráči {0}
+2614	Bezpečné odesílání…
+2615	Odesíláš příliš rychle.
+2616	Odesílání…
+2617	Sdílej kód místnosti a pozvi přátele.
+2618	Chyba signalizační služby. Stávající spojení mohou pokračovat.
+2619	Kolo jen s jednotlivými kartami: zahraj vyšší kartu (2 je nejvyšší) nebo pasuj. Když všichni ostatní pasují, vedoucí začíná znovu. Vyhrává, kdo se první zbaví karet.
+2620	Stop pro všechny
+2621	Sólo · hraj s boty
+2622	SÓLO ZÁPAS
+2623	Divák
+2624	Začni károvou devítkou. Stav každou barvu od devítky nahoru i dolů. Pasuj, pokud nemáš tah. Kdo má karty poslední, prohrává.
+2625	Zůstaň v místnosti na další hru.
+2626	Vzít odhozenou
+2627	Klepnutím na hru hlasuješ.
+2628	Klepni až na tři karty k výměně, pak na Ponechat karty.
+2629	Spoluhráč
+2630	Tato karta už není dostupná.

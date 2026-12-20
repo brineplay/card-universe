@@ -1,0 +1,944 @@
+@de
+2866	Synchronisierung pausiert · Konto öffnen
+2867	E-Mail bestätigen
+2868	Meine Karten behalten
+2870	30 Spielmodi. Ein Tisch. Unendliche Möglichkeiten.
+2871	Option wählen
+2872	Wählen…
+2873	Party erstellen oder beitreten · 2–6 Spieler
+2874	Gast · lokale Speicherstände
+2875	Spielen lernen
+2876	Du bist dran.
+2877	Noch kein Cloud-Speicherstand
+2878	Offline · Fortschritt bleibt auf dem Gerät
+2879	SPIELEN
+2880	Profil & Belohnungen
+2881	Reduziert
+2883	Solospiele · offline spielen
+2884	Statistiken und Anpassung
+2885	DEIN KARTENCLUB
+2886	DEIN CLUB
+2887	Animationen
+2888	Konto wird geprüft…
+2889	Spielregeln
+2890	An
+2891	← Kartenspiele
+2892	🏆 Arena-Profil
+2893	Kartenrücken
+2894	Card Universe · Profil
+2895	Bestenliste
+2896	Spielerprofil
+2897	Ranglisten-Statistiken, Freunde, Saison-Embleme und Spielverlauf.
+2898	Profil speichern
+2899	Saison-Embleme
+2900	Tischdesign
+2901	Schalte Designs frei, indem du Party-Partien gewinnst. Gilt für Kartenrücken in Partys.
+2902	Einstellungen
+2903	← Aufgaben
+2904	Erfolg freigeschaltet!
+2905	Erfolge freigeschaltet!
+2906	Münzen · Shop öffnen
+2907	Münzen automatisch hinzugefügt
+2908	Münzen zum Abholen bereit
+2909	Aktueller Aufgabenfortschritt
+2910	Tägliche Aufgabe
+2911	Endlose Aufgabe
+2912	Nächste Herausforderung →
+2913	Öffne Aufgaben, um abzuholen oder weiterzumachen.
+2914	Spieler-Schnellzugriffe
+2915	Aufgabe erledigt!
+2916	Aufgaben erledigt!
+2917	Sonderaufgabe
+2918	Wöchentliche Aufgabe
+2919	Münzen
+2920	← Profil
+2921	App-Tour
+2922	Regeln und Erklärungen der Kartenspiele
+2923	Card Universe · 6.8.1
+2924	Card Universe · Einstellungen
+2925	Geführte Partien für alle Spiele
+2926	Hilfe
+2927	Präferenzen
+2928	Noch einmal sehen, wie die App funktioniert
+2929	Admin-Bereich
+2930	Card Universe · Solitär
+2931	Klondike · Tippe eine Karte oder einen Stapel an, dann ein Ziel. Baue absteigend mit wechselnden Farben; Ablagen steigen nach Farbe ab dem Ass. Leere Spalten nehmen Könige an. Tippe auf den Talon, um zu ziehen oder neu zu mischen.
+2932	Spieltisch
+2933	Neues Spiel
+2934	. Jeder Zielstapel beginnt mit einem Ass, dann 2, dann 3 und so weiter bis zum König.
+2935	{0} von {1} (
+2936	{0} von {1} ({2}
+2937	{0} von {1} ({2})
+2938	{0}Tippe auf die markierte
+2939	{0}Tippe auf die markierte {1}
+2940	{0}Tippe auf die markierte {1}. Jeder Zielstapel beginnt mit einem Ass, dann 2, dann 3 und so weiter bis zum König.
+2941	Eine Karte darf auf eine Karte, die um eins höher ist und die andere Farbe hat. Zum Beispiel darf eine schwarze 7 auf eine rote 8. Nur ein König darf eine leere Spalte beginnen.
+2942	Großartig! Alle 52 Karten liegen auf ihren Zielstapeln. Du hast gewonnen!
+2943	und dann auf den passenden Zielstapel.
+2944	Coach Max · Freies Spiel
+2945	Coach Max · Geführter Sieg
+2946	kommt als Nächstes auf diesen Stapel.
+2947	Folge der markierten Karte oder dem Zielstapel zu diesem berechneten Sieg. Danach kannst du im freien Spiel beliebig ziehen.
+2948	Zielstapel, um zu verschieben:
+2949	Legen wir alle 52 Karten auf ihre vier Zielstapel!
+2950	Züge: {0}
+2951	Züge: {0} · Karten zum Ziehen:
+2952	Züge: {0} · Karten zum Ziehen: {1}
+2953	Züge: {0} · Karten zum Ziehen: {1} · Zielstapel:
+2954	Züge: {0} · Karten zum Ziehen: {1} · Zielstapel: {2}
+2955	Züge: {0} · Karten zum Ziehen: {1} · Zielstapel: {2}/52
+2956	Tippe jetzt auf die markierte
+2957	Tippe jetzt auf die markierte {0}
+2958	Tippe jetzt auf den markierten {0}-Zielstapel.
+2959	Tippe jetzt auf den markierten {0}-Zielstapel. {1}
+2960	Tippe jetzt auf den markierten {0}-Zielstapel. {1} kommt als Nächstes auf diesen Stapel.
+2961	Frei spielen
+2962	Tippe auf die markierte
+2963	Tippe auf den markierten verdeckten Stapel, um eine Karte zu ziehen. Sie wird neben dem Stapel aufgedeckt.
+2964	Zieh eine Karte vom verdeckten Stapel oder leg eine Karte auf eine, die um eins höher ist und eine andere Farbe hat. Du entscheidest!
+2965	Tippe auf
+2966	Tippe auf {0}
+2967	Tippe auf {0} und dann auf den passenden Zielstapel.
+2968	Tippe auf den
+2969	Tippe auf den {0}
+2970	Tippe auf den {0}-Zielstapel, um zu verschieben:
+2971	Tippe auf den {0}-Zielstapel, um {1} zu verschieben
+2972	Tippe auf den {0}-Zielstapel, um {1} zu verschieben.
+2973	Ablage
+2974	Du hast gewonnen! {0}
+2975	Du hast gewonnen! {0} Züge
+2976	Geführte Partie wiederholen
+2977	Regeln & Beispiele
+2978	Karten zum Ziehen:
+2979	Geführte Partie neu starten
+2980	Du hast gewonnen!
+2983	vor {0} Tagen
+2984	vor {0} Std.
+2985	vor {0} Min.
+2986	{0}, letzte {1} Tage. Gesamt {2}, Höchstwert {3}.
+2987	{0}:00 – {1} Seitenaufrufe
+2988	💻 Computer
+2989	📟 Tablet
+2990	📱 Telefon
+2991	🟢 Online
+2992	Arena-Partie
+2993	Browser
+2995	Karten (klassische Spiele)
+2996	Klassisches Kartenspiel
+2997	Statistiken konnten nicht geladen werden:
+2998	Statistiken konnten nicht geladen werden: {0}
+2999	Tage her
+3000	Direkt oder App
+3001	Durak zu zweit
+3002	Gast
+3003	Std. her
+3004	Im Spiel
+3005	Installierte App
+3006	Lektion mit Max
+3007	Beendete Partien pro Tag
+3008	Min. her
+3009	Für diesen Zeitraum noch keine Daten.
+3010	Noch keine Spieler erfasst.
+3011	Sonstige
+3012	Sonstige (
+3013	Sonstige ({0}
+3014	Sonstige ({0})
+3015	Seitenaufrufe
+3016	Seitenaufrufe nach Tageszeit. Stärkste Stunde
+3017	Seitenaufrufe nach Tageszeit. Stärkste Stunde {0}
+3018	Seitenaufrufe nach Tageszeit. Stärkste Stunde {0}:00.
+3019	Seitenaufrufe pro Stunde in deiner Zeitzone (
+3020	Seitenaufrufe pro Stunde in deiner Zeitzone ({0}
+3021	Seitenaufrufe pro Stunde in deiner Zeitzone ({0}).
+3022	Seitenaufrufe pro Tag
+3023	Party
+3024	Party ·
+3025	Party · {0}
+3026	Party-Raum (wartet)
+3027	Zugriff verweigert. Nur der verifizierte Administrator kann Statistiken lesen.
+3028	Aufgaben & Shop
+3029	Sek. her
+3030	Suchmaschinen
+3031	Soziale Apps
+3032	Statistiken
+3033	Statistiken brauchen eine Internetverbindung. Neuer Versuch, sobald du online bist.
+3034	Unbekannt
+3035	Aktualisiert
+3036	Aktualisiert {0}
+3037	Besuche pro Tag
+3038	Besucher pro Tag
+3039	▶️ Gestartete Spiele
+3040	🃏 Beendete Partien nach Spiel
+3041	🌍 Regionen
+3042	👥 Spieler
+3043	📄 Besuchte Seiten
+3044	📈 Aktivität
+3045	📱 Geräte
+3046	🔗 Herkunft der Besuche
+3047	🕐 Stoßzeiten
+3048	🗣️ Sprachen
+3049	🧑‍🤝‍🧑 Letzte Spieler
+3050	30 Tage
+3051	7 Tage
+3052	90 Tage
+3053	Konten sind alle gespeicherten Cloud-Konten. Besucher werden pro Gerät und Browser gezählt, daher zählt eine Person mit Handy und Laptop doppelt. Die Statistik beginnt am Tag, an dem dieses Update installiert wurde.
+3054	Aktiv in den letzten 30 Tagen
+3055	Aktiv in den letzten 7 Tagen
+3056	Heute aktiv (UTC)
+3057	Ø Besucher pro Tag
+3058	Wiedergekommen (2+ Besuche)
+3059	CARD UNIVERSE · ADMIN
+3060	Card Universe · Statistiken
+3061	Diagramm-Messgröße
+3062	Gerät
+3063	Geräte insgesamt (eindeutige Besucher)
+3064	Tätigkeit
+3065	CSV herunterladen
+3066	Erster Besuch
+3067	Nach der Zeitzone jedes Geräts, einmal pro Besucher und Tag gezählt. Es wird keine IP-Adresse verwendet.
+3068	Gestartete Spiele
+3069	In Menüs
+3070	Installierte App oder Browser
+3071	Letzte 100, neueste zuerst
+3072	Zuletzt gesehen
+3073	Die Live-Liste aktualisiert sich alle 20 Sekunden. Jemand gilt als online, wenn sein Spiel in den letzten 3 Minuten offen und in Benutzung war.
+3074	Jetzt live
+3075	Beendete Partien
+3076	Neu in den letzten 7 Tagen
+3077	Spitznamen und Münzen sind die letzten Angaben jedes Geräts. Gäste ohne Spitznamen erscheinen als Gast. ✓ markiert ein angemeldetes Konto.
+3078	Gerade ist niemand online.
+3079	Auf der Website
+3080	Seitenaufrufe
+3081	Seiten
+3082	Seiten pro Besuch
+3083	Personen auf der Website in den letzten 3 Minuten
+3084	Spieler können Statistiken in den Einstellungen ausschalten. Die Firestore-Regeln aus diesem Update müssen veröffentlicht sein.
+3085	Spielt gerade
+3086	Region
+3087	Registrierte Konten
+3088	Gesehen
+3089	Angemeldete Konten
+3090	Zeitraum
+3091	Besucher
+3092	Besuche
+3095	Anonyme Statistiken
+3096	Hilft, Spieler und Besuche zu zählen. Keine E-Mail oder IP-Adresse.
+3097	Statistiken offline
+3098	Statistiken abgelehnt
+3099	Arena: gegen echte Menschen spielen
+3102	Kartenspiele, UNO, Poker und Online-Spiel in einer App. Eine einminütige Tour?
+3103	Tägliche, wöchentliche und endlose Aufgaben bringen Münzen fürs Spielen. Eine rote Zahl hier heißt, dass eine Belohnung bereitliegt.
+3104	Verdiene Münzen durch Spielen, Aufgaben und tägliche Belohnungen. Tippe hier, um den Shop zu öffnen.
+3105	Hier sind alle Spiele: 18 Kartenspiele, 11 UNO-Editionen, Poker, Solitär und Lektionen mit Coach Max. Du spielst gegen freundliche Bots.
+3106	Jeden Tag kostenlose Münzen. Komm mehrere Tage hintereinander wieder und die Belohnung wächst, bis zu 400 Münzen an Tag 7.
+3107	Viel Spaß! Du kannst diese Tour jederzeit unter Profil › Einstellungen › App-Tour erneut ansehen.
+3108	Erstelle einen Party-Raum und teile den Code, oder reicht ein Handy am Tisch herum.
+3109	„Spielen“ bringt dich immer zurück zu den Spielen. Auf jeder Spielseite wechselt die Leiste oben zwischen Kartenspielen, UNO, Poker, Solitär, Freunden und Lektionen. Tippe auf ein Spiel und seine Einstellungen erscheinen: Wähle Gegner und drücke Start.
+@it
+2866	Sincronizzazione in pausa · apri Account
+2867	Verifica email
+2868	Tieni le mie carte
+2870	30 modalità di gioco. Un tavolo. Possibilità infinite.
+2871	Scegli un’opzione
+2872	Scegli…
+2873	Crea o unisciti a una festa · 2–6 giocatori
+2874	Ospite · salvataggi locali
+2875	Impara a giocare
+2876	Tocca a te.
+2877	Ancora nessun salvataggio nel cloud
+2878	Offline · progressi salvati sul dispositivo
+2879	GIOCA
+2880	Profilo e premi
+2881	Ridotte
+2883	Giochi in solitaria · gioca offline
+2884	Statistiche e personalizzazione
+2885	IL TUO CLUB DI CARTE
+2886	IL TUO CLUB
+2887	Animazioni
+2888	Verifica dell’account…
+2889	Regole dei giochi
+2890	On
+2891	← Giochi di carte
+2892	🏆 Profilo arena
+2893	Dorsi delle carte
+2894	Card Universe · Profilo
+2895	Classifica
+2896	Profilo giocatore
+2897	Statistiche classificate, amici, emblemi stagionali e cronologia delle partite.
+2898	Salva profilo
+2899	Emblemi stagionali
+2900	Tema del tavolo
+2901	Sblocca design vincendo partite di gruppo. Applicati ai dorsi delle carte nelle feste.
+2902	Impostazioni
+2903	← Missioni
+2904	Obiettivo sbloccato!
+2905	Obiettivi sbloccati!
+2906	monete · apri il negozio
+2907	monete aggiunte automaticamente
+2908	monete da riscuotere
+2909	Progresso della missione attuale
+2910	Missione giornaliera
+2911	Missione infinita
+2912	Prossima sfida →
+2913	Apri Missioni per riscuotere o continuare.
+2914	Scorciatoie del giocatore
+2915	Missione completata!
+2916	Missioni completate!
+2917	Missione speciale
+2918	Missione settimanale
+2919	Monete
+2920	← Profilo
+2921	Tour dell’app
+2922	Regole e spiegazioni dei giochi di carte
+2923	Card Universe · 6.8.1
+2924	Card Universe · Impostazioni
+2925	Partite guidate per tutti i giochi
+2926	Aiuto
+2927	Preferenze
+2928	Rivedi come funziona l’app
+2929	Pannello di amministrazione
+2930	Card Universe · Solitario
+2931	Klondike · Tocca una carta o una pila, poi una destinazione. Costruisci in discesa alternando i colori; le basi salgono per seme dall’Asso. Le colonne vuote accettano i Re. Tocca il mazzo per pescare o rimescolare.
+2932	Tavolo di gioco
+2933	Nuova partita
+2934	. Ogni pila base inizia con un Asso, poi 2, poi 3 e continua fino al Re.
+2935	{0} di {1} (
+2936	{0} di {1} ({2}
+2937	{0} di {1} ({2})
+2938	{0}Tocca il
+2939	{0}Tocca il {1} evidenziato
+2940	{0}Tocca il {1} evidenziato. Ogni pila base inizia con un Asso, poi 2, poi 3 e continua fino al Re.
+2941	Una carta può andare su una carta di un valore più alta e di colore opposto. Per esempio, un 7 nero può andare su un 8 rosso. Solo un Re può iniziare una colonna vuota.
+2942	Fantastico! Tutte le 52 carte sono nelle pile base. Hai vinto!
+2943	e poi la pila base corrispondente.
+2944	Coach Max · Gioco libero
+2945	Coach Max · Vittoria guidata
+2946	è la prossima su quella pila.
+2947	Segui la carta o la pila base evidenziata verso questa vittoria calcolata. Dopo potrai fare qualsiasi mossa nel gioco libero.
+2948	pila base per spostare
+2949	Mettiamo tutte le 52 carte nelle quattro pile base!
+2950	Mosse: {0}
+2951	Mosse: {0} · Carte da pescare:
+2952	Mosse: {0} · Carte da pescare: {1}
+2953	Mosse: {0} · Carte da pescare: {1} · Pile base:
+2954	Mosse: {0} · Carte da pescare: {1} · Pile base: {2}
+2955	Mosse: {0} · Carte da pescare: {1} · Pile base: {2}/52
+2956	Ora tocca il
+2957	Ora tocca il {0} evidenziato
+2958	Ora tocca la pila base di {0} evidenziata.
+2959	Ora tocca la pila base di {0} evidenziata. {1}
+2960	Ora tocca la pila base di {0} evidenziata. {1} è la prossima su quella pila.
+2961	Gioca liberamente
+2962	Tocca il
+2963	Tocca la pila coperta evidenziata per pescare una carta. Si girerà scoperta accanto alla pila.
+2964	Prova a pescare una carta dalla pila coperta o a spostare una carta su una di un valore più alta e di colore diverso. Scegli tu!
+2965	Prova a toccare
+2966	Prova a toccare {0}
+2967	Prova a toccare {0} e poi la pila base corrispondente.
+2968	Prova a toccare la
+2969	Prova a toccare la {0}
+2970	Prova a toccare la pila base di {0} per spostare
+2971	Prova a toccare la pila base di {0} per spostare {1}
+2972	Prova a toccare la pila base di {0} per spostare {1}.
+2973	Scarti
+2974	Hai vinto! {0}
+2975	Hai vinto! {0} mosse
+2976	Rigioca la partita guidata
+2977	Regole ed esempi
+2978	Carte da pescare:
+2979	Ricomincia la partita guidata
+2980	Hai vinto!
+2983	{0} giorni fa
+2984	{0} h fa
+2985	{0} min fa
+2986	{0}, ultimi {1} giorni. Totale {2}, massimo {3}.
+2987	{0}:00 – {1} visualizzazioni di pagina
+2988	💻 Computer
+2989	📟 Tablet
+2990	📱 Telefono
+2991	🟢 Online
+2992	Partita in arena
+2993	Browser
+2995	Carte (giochi classici)
+2996	Gioco di carte classico
+2997	Impossibile caricare le statistiche:
+2998	Impossibile caricare le statistiche: {0}
+2999	giorni fa
+3000	Diretto o app
+3001	Durak a due
+3002	Ospite
+3003	h fa
+3004	Nel gioco
+3005	App installata
+3006	Lezione con Max
+3007	Partite concluse al giorno
+3008	min fa
+3009	Ancora nessun dato per questo periodo.
+3010	Ancora nessun giocatore registrato.
+3011	Altro
+3012	Altro (
+3013	Altro ({0}
+3014	Altro ({0})
+3015	visualizzazioni di pagina
+3016	Visualizzazioni di pagina per ora del giorno. Ora di punta
+3017	Visualizzazioni di pagina per ora del giorno. Ora di punta {0}
+3018	Visualizzazioni di pagina per ora del giorno. Ora di punta {0}:00.
+3019	Visualizzazioni di pagina per ora, nel tuo fuso orario (
+3020	Visualizzazioni di pagina per ora, nel tuo fuso orario ({0}
+3021	Visualizzazioni di pagina per ora, nel tuo fuso orario ({0}).
+3022	Visualizzazioni di pagina al giorno
+3023	Festa
+3024	Festa ·
+3025	Festa · {0}
+3026	Stanza della festa (in attesa)
+3027	Permesso negato. Solo l’amministratore verificato può leggere le statistiche.
+3028	Missioni e negozio
+3029	s fa
+3030	Motori di ricerca
+3031	App social
+3032	Statistiche
+3033	Le statistiche richiedono una connessione internet. Nuovo tentativo quando sarai online.
+3034	Sconosciuto
+3035	Aggiornato
+3036	Aggiornato {0}
+3037	Visite al giorno
+3038	Visitatori al giorno
+3039	▶️ Giochi avviati
+3040	🃏 Partite concluse per gioco
+3041	🌍 Regioni
+3042	👥 Giocatori
+3043	📄 Pagine visitate
+3044	📈 Attività
+3045	📱 Dispositivi
+3046	🔗 Da dove arrivano le visite
+3047	🕐 Ore di punta
+3048	🗣️ Lingue
+3049	🧑‍🤝‍🧑 Giocatori recenti
+3050	30 giorni
+3051	7 giorni
+3052	90 giorni
+3053	Gli account sono tutti gli account cloud salvati. I visitatori sono contati per dispositivo e browser, quindi una persona su telefono e portatile conta due volte. Le statistiche partono dal giorno di installazione di questo aggiornamento.
+3054	Attivi negli ultimi 30 giorni
+3055	Attivi negli ultimi 7 giorni
+3056	Attivi oggi (UTC)
+3057	Media visitatori al giorno
+3058	Tornati (2+ visite)
+3059	CARD UNIVERSE · ADMIN
+3060	Card Universe · Statistiche
+3061	Misura del grafico
+3062	Dispositivo
+3063	Dispositivi totali (visitatori unici)
+3064	Attività
+3065	Scarica CSV
+3066	Prima visita
+3067	In base al fuso orario di ogni dispositivo, contato una volta per visitatore al giorno. Nessun indirizzo IP viene usato.
+3068	Giochi avviati
+3069	Nei menu
+3070	App installata o browser
+3071	Ultimi 100, più recenti prima
+3072	Ultima visita
+3073	L’elenco dal vivo si aggiorna ogni 20 secondi. Qualcuno è online se il suo gioco era aperto e in uso negli ultimi 3 minuti.
+3074	Ora dal vivo
+3075	Partite concluse
+3076	Nuovi negli ultimi 7 giorni
+3077	Nickname e monete sono gli ultimi dati inviati da ogni dispositivo. Gli ospiti senza nickname appaiono come Ospite. ✓ indica un account con accesso effettuato.
+3078	Nessuno è online in questo momento.
+3079	Sul sito
+3080	Visualizzazioni di pagina
+3081	Pagine
+3082	Pagine per visita
+3083	Persone sul sito negli ultimi 3 minuti
+3084	I giocatori possono disattivare le statistiche nelle Impostazioni. Servono le regole Firestore di questo aggiornamento pubblicate.
+3085	Sta giocando
+3086	Regione
+3087	Account registrati
+3088	Visto
+3089	Account con accesso
+3090	Periodo
+3091	Visitatori
+3092	Visite
+3095	Statistiche anonime
+3096	Aiuta a contare giocatori e visite. Nessuna email né indirizzo IP.
+3097	Statistiche offline
+3098	Statistiche rifiutate
+3099	Arena: gioca con persone reali
+3102	Giochi di carte, UNO, poker e gioco online, tutto in un’unica app. Facciamo un tour di un minuto?
+3103	Le missioni giornaliere, settimanali e infinite pagano monete per giocare. Un numero rosso qui indica che un premio è pronto.
+3104	Guadagna monete giocando, completando missioni e riscuotendo i premi giornalieri. Tocca qui per aprire il Negozio.
+3105	Qui ci sono tutti i giochi: 18 giochi di carte, 11 edizioni di UNO, Poker, Solitario e lezioni con Coach Max. Giochi contro bot amichevoli.
+3106	Monete gratis ogni giorno. Torna più giorni di fila e il premio cresce, fino a 400 monete il giorno 7.
+3107	Divertiti! Puoi rivedere questo tour quando vuoi in Profilo › Impostazioni › Tour dell’app.
+3108	Crea una stanza della festa e condividi il codice, oppure passatevi un telefono al tavolo.
+3109	Gioca ti riporta sempre ai giochi. In ogni pagina di gioco, la barra in alto passa tra giochi di carte, UNO, poker, solitario, amici e lezioni. Tocca un gioco e compaiono le impostazioni: scegli gli avversari e premi Inizia.
+@pl
+2866	Synchronizacja wstrzymana · otwórz Konto
+2867	Zweryfikuj e-mail
+2868	Zostaw moje karty
+2870	30 trybów gry. Jeden stół. Nieskończone możliwości.
+2871	Wybierz opcję
+2872	Wybierz…
+2873	Utwórz imprezę lub dołącz · 2–6 graczy
+2874	Gość · zapisy lokalne
+2875	Naucz się grać
+2876	Twój ruch.
+2877	Brak zapisu w chmurze
+2878	Offline · postęp zapisany na urządzeniu
+2879	GRAJ
+2880	Profil i nagrody
+2881	Ograniczone
+2883	Gry solo · graj offline
+2884	Statystyki i personalizacja
+2885	TWÓJ KLUB KARCIANY
+2886	TWÓJ KLUB
+2887	Animacje
+2888	Sprawdzanie konta…
+2889	Zasady gier
+2890	Wł.
+2891	← Gry karciane
+2892	🏆 Profil areny
+2893	Rewersy kart
+2894	Card Universe · Profil
+2895	Ranking
+2896	Profil gracza
+2897	Statystyki rankingowe, znajomi, emblematy sezonowe i historia meczów.
+2898	Zapisz profil
+2899	Emblematy sezonowe
+2900	Motyw stołu
+2901	Odblokuj wzory, wygrywając mecze na imprezach. Stosowane do rewersów kart na imprezach.
+2902	Ustawienia
+2903	← Zadania
+2904	Osiągnięcie odblokowane!
+2905	Osiągnięcia odblokowane!
+2906	monet · otwórz sklep
+2907	monety dodane automatycznie
+2908	monet do odebrania
+2909	Postęp bieżącego zadania
+2910	Zadanie dzienne
+2911	Zadanie nieskończone
+2912	Następne wyzwanie →
+2913	Otwórz Zadania, aby odebrać lub kontynuować.
+2914	Skróty gracza
+2915	Zadanie ukończone!
+2916	Zadania ukończone!
+2917	Zadanie specjalne
+2918	Zadanie tygodniowe
+2919	Monety
+2920	← Profil
+2921	Przewodnik po aplikacji
+2922	Zasady i objaśnienia gier karcianych
+2923	Card Universe · 6.8.1
+2924	Card Universe · Ustawienia
+2925	Mecze z przewodnikiem we wszystkich grach
+2926	Pomoc
+2927	Preferencje
+2928	Zobacz ponownie, jak działa aplikacja
+2929	Panel administratora
+2930	Card Universe · Pasjans
+2931	Klondike · Dotknij karty lub stosu, potem miejsca docelowego. Układaj w dół na przemian kolorami; stosy bazowe rosną w kolorze od asa. Puste kolumny przyjmują króle. Dotknij talii, aby dobrać lub przetasować.
+2932	Stół do gry
+2933	Nowe rozdanie
+2934	. Każdy stos bazowy zaczyna się od asa, potem 2, potem 3 i tak aż do króla.
+2935	{0} {1} (
+2936	{0} {1} ({2}
+2937	{0} {1} ({2})
+2938	{0}Dotknij podświetlonej
+2939	{0}Dotknij podświetlonej karty {1}
+2940	{0}Dotknij podświetlonej karty {1}. Każdy stos bazowy zaczyna się od asa, potem 2, potem 3 i tak aż do króla.
+2941	Kartę można położyć na kartę o jeden wyższą i w przeciwnym kolorze. Na przykład czarną 7 można położyć na czerwoną 8. Pustą kolumnę może zacząć tylko król.
+2942	Niesamowite! Wszystkie 52 karty są na stosach bazowych. Wygrałeś!
+2943	a potem odpowiedniego stosu bazowego.
+2944	Trener Max · Gra swobodna
+2945	Trener Max · Wygrana z przewodnikiem
+2946	jest następna na tym stosie.
+2947	Podążaj za podświetloną kartą lub stosem bazowym do tej wyliczonej wygranej. Potem w grze swobodnej możesz wykonywać dowolne ruchy.
+2948	stosu bazowego, aby przenieść
+2949	Ułóżmy wszystkie 52 karty na czterech stosach bazowych!
+2950	Ruchy: {0}
+2951	Ruchy: {0} · Karty do dobrania:
+2952	Ruchy: {0} · Karty do dobrania: {1}
+2953	Ruchy: {0} · Karty do dobrania: {1} · Stosy bazowe:
+2954	Ruchy: {0} · Karty do dobrania: {1} · Stosy bazowe: {2}
+2955	Ruchy: {0} · Karty do dobrania: {1} · Stosy bazowe: {2}/52
+2956	Teraz dotknij podświetlonej
+2957	Teraz dotknij podświetlonej karty {0}
+2958	Teraz dotknij podświetlonego stosu bazowego {0}.
+2959	Teraz dotknij podświetlonego stosu bazowego {0}. {1}
+2960	Teraz dotknij podświetlonego stosu bazowego {0}. {1} jest następna na tym stosie.
+2961	Graj swobodnie
+2962	Dotknij podświetlonej
+2963	Dotknij podświetlonego zakrytego stosu, aby dobrać jedną kartę. Odwróci się obok stosu.
+2964	Spróbuj dobrać kartę z zakrytego stosu albo przenieść kartę na kartę o jeden wyższą i w innym kolorze. Twój wybór!
+2965	Spróbuj dotknąć
+2966	Spróbuj dotknąć {0}
+2967	Spróbuj dotknąć {0}, a potem odpowiedniego stosu bazowego.
+2968	Spróbuj dotknąć
+2969	Spróbuj dotknąć {0}
+2970	Spróbuj dotknąć stosu bazowego {0}, aby przenieść
+2971	Spróbuj dotknąć stosu bazowego {0}, aby przenieść {1}
+2972	Spróbuj dotknąć stosu bazowego {0}, aby przenieść {1}.
+2973	Odrzucone
+2974	Wygrałeś! {0}
+2975	Wygrałeś! Ruchy: {0}
+2976	Powtórz mecz z przewodnikiem
+2977	Zasady i przykłady
+2978	Karty do dobrania:
+2979	Zacznij mecz z przewodnikiem od nowa
+2980	Wygrałeś!
+2983	{0} dni temu
+2984	{0} godz. temu
+2985	{0} min temu
+2986	{0}, ostatnie {1} dni. Łącznie {2}, najwięcej {3}.
+2987	{0}:00 – {1} wyświetleń stron
+2988	💻 Komputer
+2989	📟 Tablet
+2990	📱 Telefon
+2991	🟢 Online
+2992	Mecz na arenie
+2993	Przeglądarka
+2995	Karty (gry klasyczne)
+2996	Klasyczna gra karciana
+2997	Nie udało się wczytać statystyk:
+2998	Nie udało się wczytać statystyk: {0}
+2999	dni temu
+3000	Bezpośrednio lub z aplikacji
+3001	Durak we dwoje
+3002	Gość
+3003	godz. temu
+3004	W grze
+3005	Zainstalowana aplikacja
+3006	Lekcja z Maxem
+3007	Ukończone mecze dziennie
+3008	min temu
+3009	Brak danych dla tego okresu.
+3010	Nie zarejestrowano jeszcze graczy.
+3011	Inne
+3012	Inne (
+3013	Inne ({0}
+3014	Inne ({0})
+3015	wyświetleń stron
+3016	Wyświetlenia stron według godziny. Najbardziej ruchliwa godzina
+3017	Wyświetlenia stron według godziny. Najbardziej ruchliwa godzina {0}
+3018	Wyświetlenia stron według godziny. Najbardziej ruchliwa godzina {0}:00.
+3019	Wyświetlenia stron według godziny w twojej strefie czasowej (
+3020	Wyświetlenia stron według godziny w twojej strefie czasowej ({0}
+3021	Wyświetlenia stron według godziny w twojej strefie czasowej ({0}).
+3022	Wyświetlenia stron dziennie
+3023	Impreza
+3024	Impreza ·
+3025	Impreza · {0}
+3026	Pokój imprezy (oczekiwanie)
+3027	Brak uprawnień. Tylko zweryfikowany administrator może czytać statystyki.
+3028	Zadania i sklep
+3029	s temu
+3030	Wyszukiwarki
+3031	Media społecznościowe
+3032	Statystyki
+3033	Statystyki wymagają internetu. Ponowimy, gdy będziesz online.
+3034	Nieznane
+3035	Zaktualizowano
+3036	Zaktualizowano {0}
+3037	Wizyty dziennie
+3038	Odwiedzający dziennie
+3039	▶️ Rozpoczęte gry
+3040	🃏 Ukończone mecze według gry
+3041	🌍 Regiony
+3042	👥 Gracze
+3043	📄 Odwiedzone strony
+3044	📈 Aktywność
+3045	📱 Urządzenia
+3046	🔗 Skąd pochodzą wizyty
+3047	🕐 Godziny szczytu
+3048	🗣️ Języki
+3049	🧑‍🤝‍🧑 Ostatni gracze
+3050	30 dni
+3051	7 dni
+3052	90 dni
+3053	Konta to wszystkie zapisane konta w chmurze. Odwiedzający są liczeni według urządzenia i przeglądarki, więc jedna osoba na telefonie i laptopie liczy się podwójnie. Statystyki zaczynają się w dniu instalacji tej aktualizacji.
+3054	Aktywni w ostatnich 30 dniach
+3055	Aktywni w ostatnich 7 dniach
+3056	Aktywni dziś (UTC)
+3057	Śr. odwiedzających dziennie
+3058	Powracający (2+ wizyty)
+3059	CARD UNIVERSE · ADMIN
+3060	Card Universe · Statystyki
+3061	Miara wykresu
+3062	Urządzenie
+3063	Urządzenia łącznie (unikalni odwiedzający)
+3064	Aktywność
+3065	Pobierz CSV
+3066	Pierwsza wizyta
+3067	Według strefy czasowej każdego urządzenia, liczone raz na odwiedzającego dziennie. Adresy IP nie są używane.
+3068	Rozpoczęte gry
+3069	W menu
+3070	Zainstalowana aplikacja lub przeglądarka
+3071	Ostatnie 100, najnowsze najpierw
+3072	Ostatnio widziany
+3073	Lista na żywo odświeża się co 20 sekund. Ktoś jest online, jeśli jego gra była otwarta i używana w ciągu ostatnich 3 minut.
+3074	Teraz na żywo
+3075	Ukończone mecze
+3076	Nowi w ostatnich 7 dniach
+3077	Pseudonimy i monety to ostatnie dane z każdego urządzenia. Goście bez pseudonimu są wyświetlani jako Gość. ✓ oznacza zalogowane konto.
+3078	Nikogo teraz nie ma online.
+3079	Na stronie
+3080	Wyświetlenia stron
+3081	Strony
+3082	Strony na wizytę
+3083	Osoby na stronie w ostatnich 3 minutach
+3084	Gracze mogą wyłączyć statystyki w Ustawieniach. Wymaga opublikowania reguł Firestore z tej aktualizacji.
+3085	Gra
+3086	Region
+3087	Zarejestrowane konta
+3088	Widziany
+3089	Zalogowane konta
+3090	Zakres czasu
+3091	Odwiedzający
+3092	Wizyty
+3095	Anonimowe statystyki
+3096	Pomaga liczyć graczy i wizyty. Bez e-maila i adresu IP.
+3097	Statystyki offline
+3098	Statystyki odrzucone
+3099	Arena: graj z prawdziwymi ludźmi
+3102	Gry karciane, UNO, poker i gra online w jednej aplikacji. Minutowy przewodnik?
+3103	Zadania dzienne, tygodniowe i nieskończone dają monety za granie. Czerwona liczba tutaj oznacza, że nagroda czeka.
+3104	Zdobywaj monety, grając, wykonując zadania i odbierając dzienne nagrody. Dotknij tutaj, aby otworzyć Sklep.
+3105	Tu są wszystkie gry: 18 gier karcianych, 11 edycji UNO, Poker, Pasjans i lekcje z Trenerem Maxem. Grasz z przyjaznymi botami.
+3106	Darmowe monety codziennie. Wracaj kilka dni z rzędu, a nagroda rośnie, do 400 monet 7. dnia.
+3107	Miłej zabawy! Ten przewodnik możesz zobaczyć ponownie w Profil › Ustawienia › Przewodnik po aplikacji.
+3108	Utwórz pokój imprezy i udostępnij kod albo podawajcie sobie jeden telefon przy stole.
+3109	Graj zawsze zabiera cię z powrotem do gier. Na każdej stronie gry pasek u góry przełącza między grami karcianymi, UNO, pokerem, pasjansem, znajomymi i lekcjami. Dotknij gry, a pojawią się jej ustawienia: wybierz przeciwników i naciśnij Start.
+@cs
+2866	Synchronizace pozastavena · otevři Účet
+2867	Ověřit e-mail
+2868	Ponechat karty
+2870	30 herních režimů. Jeden stůl. Nekonečné možnosti.
+2871	Vyber možnost
+2872	Vyber…
+2873	Vytvoř párty nebo se připoj · 2–6 hráčů
+2874	Host · místní uložení
+2875	Nauč se hrát
+2876	Jsi na tahu.
+2877	Zatím žádné uložení v cloudu
+2878	Offline · postup se ukládá v zařízení
+2879	HRÁT
+2880	Profil a odměny
+2881	Omezené
+2883	Hry pro jednoho · hraj offline
+2884	Statistiky a přizpůsobení
+2885	TVŮJ KARETNÍ KLUB
+2886	TVŮJ KLUB
+2887	Animace
+2888	Kontrola účtu…
+2889	Pravidla her
+2890	Zap.
+2891	← Karetní hry
+2892	🏆 Profil arény
+2893	Rubové strany karet
+2894	Card Universe · Profil
+2895	Žebříček
+2896	Profil hráče
+2897	Hodnocené statistiky, přátelé, sezónní emblémy a historie zápasů.
+2898	Uložit profil
+2899	Sezónní emblémy
+2900	Motiv stolu
+2901	Odemykej vzory výhrami v párty zápasech. Použijí se na rubové strany karet v párty.
+2902	Nastavení
+2903	← Úkoly
+2904	Úspěch odemčen!
+2905	Úspěchy odemčeny!
+2906	mincí · otevřít obchod
+2907	mince přidány automaticky
+2908	mincí připraveno k vyzvednutí
+2909	Aktuální postup úkolu
+2910	Denní úkol
+2911	Nekonečný úkol
+2912	Další výzva →
+2913	Otevři Úkoly a vyzvedni odměnu nebo pokračuj.
+2914	Zkratky hráče
+2915	Úkol splněn!
+2916	Úkoly splněny!
+2917	Speciální úkol
+2918	Týdenní úkol
+2919	Mince
+2920	← Profil
+2921	Prohlídka aplikace
+2922	Pravidla a vysvětlení karetních her
+2923	Card Universe · 6.8.1
+2924	Card Universe · Nastavení
+2925	Zápasy s průvodcem pro všechny hry
+2926	Nápověda
+2927	Předvolby
+2928	Znovu ukázat, jak aplikace funguje
+2929	Panel správce
+2930	Card Universe · Solitér
+2931	Klondike · Klepni na kartu nebo hromádku, pak na cíl. Stav dolů se střídáním barev; základny rostou podle barvy od esa. Prázdné sloupce přijímají krále. Klepni na balíček pro líznutí nebo otočení.
+2932	Herní stůl
+2933	Nové rozdání
+2934	. Každá základna začíná esem, pak 2, pak 3 a pokračuje až ke králi.
+2935	{0} {1} (
+2936	{0} {1} ({2}
+2937	{0} {1} ({2})
+2938	{0}Klepni na zvýrazněnou
+2939	{0}Klepni na zvýrazněnou kartu {1}
+2940	{0}Klepni na zvýrazněnou kartu {1}. Každá základna začíná esem, pak 2, pak 3 a pokračuje až ke králi.
+2941	Kartu lze položit na kartu o jedna vyšší a opačné barvy. Například černou 7 lze položit na červenou 8. Prázdný sloupec může začít jen král.
+2942	Úžasné! Všech 52 karet je na základnách. Vyhrál jsi!
+2943	a pak na odpovídající základnu.
+2944	Trenér Max · Volná hra
+2945	Trenér Max · Výhra s průvodcem
+2946	přijde na tuto hromádku jako další.
+2947	Sleduj zvýrazněnou kartu nebo základnu k této spočítané výhře. Pak můžeš ve volné hře táhnout libovolně.
+2948	základnu a přesuň
+2949	Dejme všech 52 karet na čtyři základny!
+2950	Tahy: {0}
+2951	Tahy: {0} · Karet k líznutí:
+2952	Tahy: {0} · Karet k líznutí: {1}
+2953	Tahy: {0} · Karet k líznutí: {1} · Základny:
+2954	Tahy: {0} · Karet k líznutí: {1} · Základny: {2}
+2955	Tahy: {0} · Karet k líznutí: {1} · Základny: {2}/52
+2956	Teď klepni na zvýrazněnou
+2957	Teď klepni na zvýrazněnou kartu {0}
+2958	Teď klepni na zvýrazněnou základnu {0}.
+2959	Teď klepni na zvýrazněnou základnu {0}. {1}
+2960	Teď klepni na zvýrazněnou základnu {0}. {1} přijde na tuto hromádku jako další.
+2961	Hrát volně
+2962	Klepni na zvýrazněnou
+2963	Klepni na zvýrazněnou hromádku lícem dolů a lízni jednu kartu. Otočí se lícem nahoru vedle hromádky.
+2964	Zkus líznout kartu z hromádky lícem dolů nebo přesunout kartu na kartu o jedna vyšší a jiné barvy. Je to na tobě!
+2965	Zkus klepnout na
+2966	Zkus klepnout na {0}
+2967	Zkus klepnout na {0} a pak na odpovídající základnu.
+2968	Zkus klepnout na
+2969	Zkus klepnout na {0}
+2970	Zkus klepnout na základnu {0} a přesuň
+2971	Zkus klepnout na základnu {0} a přesunout {1}
+2972	Zkus klepnout na základnu {0} a přesunout {1}.
+2973	Odhozené
+2974	Vyhrál jsi! {0}
+2975	Vyhrál jsi! Tahů: {0}
+2976	Přehrát zápas s průvodcem
+2977	Pravidla a příklady
+2978	Karet k líznutí:
+2979	Restartovat zápas s průvodcem
+2980	Vyhrál jsi!
+2983	před {0} dny
+2984	před {0} h
+2985	před {0} min
+2986	{0}, posledních {1} dní. Celkem {2}, nejvíc {3}.
+2987	{0}:00 – {1} zobrazení stránek
+2988	💻 Počítač
+2989	📟 Tablet
+2990	📱 Telefon
+2991	🟢 Online
+2992	Zápas v aréně
+2993	Prohlížeč
+2995	Karty (klasické hry)
+2996	Klasická karetní hra
+2997	Statistiky se nepodařilo načíst:
+2998	Statistiky se nepodařilo načíst: {0}
+2999	dny zpět
+3000	Přímo nebo z aplikace
+3001	Durak pro dva
+3002	Host
+3003	h zpět
+3004	Ve hře
+3005	Nainstalovaná aplikace
+3006	Lekce s Maxem
+3007	Dokončené zápasy za den
+3008	min zpět
+3009	Pro toto období zatím nejsou data.
+3010	Zatím nejsou zaznamenáni žádní hráči.
+3011	Ostatní
+3012	Ostatní (
+3013	Ostatní ({0}
+3014	Ostatní ({0})
+3015	zobrazení stránek
+3016	Zobrazení stránek podle hodiny. Nejrušnější hodina
+3017	Zobrazení stránek podle hodiny. Nejrušnější hodina {0}
+3018	Zobrazení stránek podle hodiny. Nejrušnější hodina {0}:00.
+3019	Zobrazení stránek podle hodiny ve tvém časovém pásmu (
+3020	Zobrazení stránek podle hodiny ve tvém časovém pásmu ({0}
+3021	Zobrazení stránek podle hodiny ve tvém časovém pásmu ({0}).
+3022	Zobrazení stránek za den
+3023	Párty
+3024	Párty ·
+3025	Párty · {0}
+3026	Místnost párty (čeká)
+3027	Přístup odepřen. Statistiky může číst jen ověřený správce.
+3028	Úkoly a obchod
+3029	s zpět
+3030	Vyhledávače
+3031	Sociální sítě
+3032	Statistiky
+3033	Statistiky potřebují internet. Zkusíme to znovu, až budeš online.
+3034	Neznámé
+3035	Aktualizováno
+3036	Aktualizováno {0}
+3037	Návštěvy za den
+3038	Návštěvníci za den
+3039	▶️ Spuštěné hry
+3040	🃏 Dokončené zápasy podle hry
+3041	🌍 Regiony
+3042	👥 Hráči
+3043	📄 Navštívené stránky
+3044	📈 Aktivita
+3045	📱 Zařízení
+3046	🔗 Odkud návštěvy přicházejí
+3047	🕐 Špičky
+3048	🗣️ Jazyky
+3049	🧑‍🤝‍🧑 Nedávní hráči
+3050	30 dní
+3051	7 dní
+3052	90 dní
+3053	Účty jsou všechny uložené cloudové účty. Návštěvníci se počítají podle zařízení a prohlížeče, takže jeden člověk na telefonu a notebooku se počítá dvakrát. Statistiky začínají dnem instalace této aktualizace.
+3054	Aktivní za 30 dní
+3055	Aktivní za 7 dní
+3056	Aktivní dnes (UTC)
+3057	Prům. návštěvníků za den
+3058	Vrátili se (2+ návštěvy)
+3059	CARD UNIVERSE · ADMIN
+3060	Card Universe · Statistiky
+3061	Ukazatel grafu
+3062	Zařízení
+3063	Zařízení celkem (unikátní návštěvníci)
+3064	Činnost
+3065	Stáhnout CSV
+3066	První návštěva
+3067	Podle časového pásma každého zařízení, jednou na návštěvníka za den. Nepoužívají se žádné IP adresy.
+3068	Spuštěné hry
+3069	V menu
+3070	Nainstalovaná aplikace nebo prohlížeč
+3071	Posledních 100, nejnovější první
+3072	Naposledy viděn
+3073	Živý seznam se obnovuje každých 20 sekund. Hráč je online, pokud měl hru otevřenou a používal ji během posledních 3 minut.
+3074	Právě živě
+3075	Dokončené zápasy
+3076	Noví za posledních 7 dní
+3077	Přezdívky a mince jsou poslední údaje z každého zařízení. Hosté bez přezdívky se zobrazují jako Host. ✓ označuje přihlášený účet.
+3078	Právě teď nikdo není online.
+3079	Na webu
+3080	Zobrazení stránek
+3081	Stránky
+3082	Stránek na návštěvu
+3083	Lidé na webu za poslední 3 minuty
+3084	Hráči mohou statistiky vypnout v Nastavení. Je potřeba zveřejnit pravidla Firestore z této aktualizace.
+3085	Hraje
+3086	Region
+3087	Registrované účty
+3088	Viděn
+3089	Přihlášené účty
+3090	Časové období
+3091	Návštěvníci
+3092	Návštěvy
+3095	Anonymní statistiky
+3096	Pomáhá počítat hráče a návštěvy. Bez e-mailu a IP adresy.
+3097	Statistiky offline
+3098	Statistiky odmítnuty
+3099	Aréna: hraj se skutečnými lidmi
+3102	Karetní hry, UNO, poker a online hra v jedné aplikaci. Chceš minutovou prohlídku?
+3103	Denní, týdenní a nekonečné úkoly platí mince za hraní. Červené číslo tady znamená, že čeká odměna.
+3104	Získávej mince hraním, plněním úkolů a denními odměnami. Klepni sem a otevři Obchod.
+3105	Tady jsou všechny hry: 18 karetních her, 11 edic UNO, Poker, Solitér a lekce s trenérem Maxem. Hraješ proti přátelským botům.
+3106	Mince zdarma každý den. Vracej se několik dní po sobě a odměna roste, až na 400 mincí 7. den.
+3107	Bav se! Tuto prohlídku si můžeš kdykoli znovu pustit v Profil › Nastavení › Prohlídka aplikace.
+3108	Vytvoř místnost párty a sdílej její kód, nebo si u stolu předávejte jeden telefon.
+3109	Hrát tě vždy vrátí ke hrám. Na každé stránce hry přepíná lišta nahoře mezi karetními hrami, UNO, pokerem, solitérem, přáteli a lekcemi. Klepni na hru a vysune se její nastavení: vyber soupeře a stiskni Start.

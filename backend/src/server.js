@@ -11,6 +11,7 @@ const { createEventHub } = require('./events');
 const { createApp } = require('./app');
 const { createArenaChat } = require('./arena-chat');
 const { createDirectMessages } = require('./direct-messages');
+const { createPush } = require('./push');
 
 function build(cfg, overrides = {}) {
   const db = overrides.db || new Db(cfg.databaseUrl);
@@ -22,11 +23,12 @@ function build(cfg, overrides = {}) {
   const events = overrides.events || createEventHub(cfg.databaseUrl);
   const arenaChat = createArenaChat(db, arenaStore);
   const directMessages = createDirectMessages(db, arenaStore);
-  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessages, events, now: overrides.now });
+  const push = createPush({ cfg, db, sender: overrides.pushSender });
+  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessages, events, push, now: overrides.now });
   const server = http.createServer(handler);
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;
-  return { server, db, events, mailer, auth, passkeys };
+  return { server, db, events, mailer, auth, passkeys, push };
 }
 
 module.exports = { build };
@@ -69,6 +71,8 @@ if (require.main === module) (async () => {
   await loadProviderSettings(cfg);
   const app = build(cfg);
   app.events.start();
+  app.push.start();
+  console.log(`Reminders: ${app.push.enabled ? 'on' : 'off (no VAPID keys)'}.`);
   app.server.listen(cfg.port, () => console.log(`Card Universe API listening on ${cfg.port}`));
   const stop = () => { app.server.close(); app.events.stop().then(() => app.db.end()).then(() => process.exit(0)); };
   process.on('SIGTERM', stop);

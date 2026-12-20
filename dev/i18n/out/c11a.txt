@@ -1,0 +1,934 @@
+@ru
+2163	52 карты. Картинки стоят 10, туз — 1 или 11. Берите или остановитесь; обыграйте дилера, не перебрав 21. Дилер останавливается на любых 17. Блэкджек из двух карт бьёт обычные 21; равные руки — ничья. Без ставок, сплитов, удвоения и страховки.
+2164	Текущая масть
+2165	Спросите у соперника достоинство, которое уже есть у вас. Если у него есть такие карты, он отдаёт все; спрашивайте снова. Иначе возьмите одну. Если взяли запрошенное достоинство — спрашивайте снова. Четыре карты одного достоинства составляют комплект. Побеждает тот, у кого больше комплектов. С пустой рукой берут одну, пока есть колода. Вдвоём раздаётся по семь карт, при большем числе — по пять.
+2166	Спросить
+2167	Спросить {0}
+2170	атакует картой
+2171	Спор {0}
+2173	бьёт картой
+2174	комплектов!
+2177	ПЕРЕБОР
+2178	карта {0}{1} {2}
+2179	карта {0}{1} {2}{3}
+2180	рубашка карты
+2182	карт осталось
+2187	решает взять.
+2188	собирает комплект:
+2190	Раздаются все 36 карт. Владелец 9♦ ходит ею первым. Кладите девятку другой масти или продолжайте ряд масти на одно достоинство к шестёрке или к тузу. Если есть допустимая карта — играть обязательно; иначе пас. Игроки без карт выходят; последний с картами проигрывает.
+2191	Все 52 карты раздаются как можно поровну 2–4 игрокам. Каждый, у кого есть карты, открывает по одной; старшая забирает банк. При равенстве старших в спор вступают только они, кладя до трёх карт рубашкой вверх и одну открыто. Игроки без карт не могут продолжать спор. Если у всех спорящих кончились карты — ничья. Выигранные стопки перемешиваются и кладутся вниз. Побеждает последний с картами. Это многопользовательский домашний вариант.
+2205	берёт карту.
+2206	берёт закрытую карту.
+2207	Каждый получает 26 закрытых карт. Откройте верхнюю; старшая забирает обе. При равенстве каждый кладёт три карты рубашкой вверх и одну открыто, пока кто-то не выиграет. Если карт не хватает, последняя карта кладётся открытой. Выигрыш кладётся под низ колоды. Решений нет — только открывать карты. В этой версии выигранные стопки перемешиваются, чтобы избежать зацикливания.
+2210	закончил!
+2214	— дама пик у него, а вы спаслись!
+2216	подкидывает карты перед взятием…
+2217	спрашивает…
+2218	атакует
+2219	выбирает…
+2220	отбивается…
+2221	— дурак, а вы спаслись!
+2222	проигрывает — вы спаслись!
+2224	Совпадайте с верхней картой мастью или достоинством. Восьмёрки дикие и позволяют выбрать масть. Если нечем ходить — возьмите одну; если она подходит, можно сыграть, иначе ход заканчивается. Побеждает тот, кто первым избавится от карт. Раздаётся по пять карт, добор — одна карта.
+2225	Ходов больше нет.
+2226	Ходов больше нет. {0}
+2227	Ходов больше нет. {0} побеждает с наименьшим числом карт.
+2230	Соперник берёт — подкиньте подходящие карты и нажмите «Готово». (
+2231	Соперник берёт — подкиньте подходящие карты и нажмите «Готово». ({0}
+2232	Соперник берёт — подкиньте подходящие карты и нажмите «Готово». ({0}/
+2233	Соперник берёт — подкиньте подходящие карты и нажмите «Готово». ({0}/{1}
+2234	Соперник берёт — подкиньте подходящие карты и нажмите «Готово». ({0}/{1})
+2241	игрок {0}
+2242	игрок {0}{1}
+2244	Банк {0}
+2245	Банк: {0} карт
+2255	Выбрать атаку {0}{1}
+2256	Колода {0}
+2257	Колода: {0} карт
+2260	Сумма: {0}
+2262	переводит на
+2264	Козырь —
+2265	Козырь — {0}
+2266	Козырь — {0}.
+2267	Козырь — {0}. {1}
+2268	Козырь — {0}. Первым атакует {1}.
+2269	Колода из 36 карт без Q♣, чтобы у Q♠ не было пары того же цвета. Раздаются все 35 карт. Пары одного достоинства и цвета масти сбрасываются автоматически. Каждый ход тяните одну закрытую карту у следующего игрока с картами. Новые пары сбрасываются. Игроки без карт выходят; проигрывает последний, у кого Q♠.
+2271	ДИКАЯ МАСТЬ ·
+2272	ДИКАЯ МАСТЬ · {0}
+2273	побеждает картой
+2274	побеждает с наименьшим числом карт.
+2275	ВЫИГРЫВАЕТ СПОР
+2276	выигрывает спор.
+2277	побеждает картой
+2283	Ваша защита — побейте выделенную карту
+2284	Ваша защита — побейте выделенную карту{0}
+2293	карта {0}{1}
+2294	карта {0}
+2296	{0} думает…
+2297	{0} сыграл
+2298	{0} сыграл {1}
+2300	Английский
+2301	думает…
+2303	Язык правил
+2304	Расположение карт
+2305	Карты переносятся на новые ряды. Прокрутите вниз, если карт много.
+2306	Изогнутая рука. Прокручивайте вбок, если карт много.
+2307	Веер
+2308	Ряд
+2309	Ряды
+2310	Проведите или прокрутите вбок, чтобы увидеть все карты.
+2314	11 изданий
+2315	18 режимов
+2316	Главная Card Universe
+2317	Вечер игр начинается здесь
+2318	Холдем · Дро
+2319	Оформление главной недоступно:
+2320	Пригласите друзей или бросьте вызов ботам.
+2321	Косынка
+2322	Уроки с Максом
+2323	Рейтинг · Турниры
+2326	Играть с друзьями
+2329	1000 — Тысяча
+2330	101 — Сто одно
+2331	18 игровых режимов
+2332	2 бота
+2333	3 бота
+2334	3 игрока · 2 бота
+2337	Настройка анимации
+2338	Избегайте штрафных карт · 4 игрока
+2340	Блеф и проверка · 2–6 игроков
+2346	Избавьтесь от карт · 3–6 игроков
+2348	Холдем и пятикарточный дро · 2–6 игроков
+2349	Косынка · соло
+2350	Наборы и последовательности · 2–6 игроков
+2351	Совпадения по достоинству и масти · 2–6 игроков
+2354	Командные взятки · 4 игрока
+2358	Взятки и очки · 3 игрока
+2367	. Переносим ваш прогресс…
+2368	Card Universe переехал на
+2369	Card Universe переехал на {0}
+2370	Card Universe переехал на {0}. Переносим ваш прогресс…
+2373	Переносим ваш прогресс…
+2374	Запрос не выполнен
+2388	Главное меню
+2396	наград готово
+2402	Card Universe · Вход
+2403	Подключаемся к Google…
+2404	Вход выполнен. Это окно можно закрыть.
+2405	Покер · Пятикарточный дро (без ставок)
+@uk
+2163	52 карти. Фігури коштують 10, туз — 1 або 11. Беріть або зупиніться; обіграйте дилера, не перебравши 21. Дилер зупиняється на будь-яких 17. Блекджек із двох карт б'є звичайні 21; рівні руки — нічия. Без ставок, сплітів, подвоєння і страховки.
+2164	Поточна масть
+2165	Запитайте в суперника значення, яке вже є у вас. Якщо в нього є такі карти, він віддає всі; питайте знову. Інакше візьміть одну. Якщо взяли запитане значення — питайте знову. Чотири карти одного значення складають комплект. Перемагає той, у кого більше комплектів. З порожньою рукою беруть одну, поки є колода. Удвох роздається по сім карт, за більшої кількості — по п'ять.
+2166	Запитати
+2167	Запитати {0}
+2168	Карти атаки з'являються тут
+2169	Нападник
+2170	атакує картою
+2171	Суперечка {0}
+2172	Побито
+2173	б'є картою
+2174	комплектів!
+2175	Будуйте кожну масть від 9
+2176	Перебір
+2177	ПЕРЕБІР
+2178	карта {0}{1} {2}
+2179	карта {0}{1} {2}{3}
+2180	сорочка карти
+2181	Карти забрано. Наступна атака…
+2182	карт залишилося
+2183	Виберіть закриту карту в сусіда.
+2184	Виберіть значення з руки, щоб запитати суперника.
+2185	Виберіть масть
+2186	Виберіть хід
+2187	вирішує взяти.
+2188	збирає комплект:
+2189	Поточний прогрес буде втрачено.
+2190	Роздаються всі 36 карт. Власник 9♦ ходить нею першим. Кладіть дев'ятку іншої масті або продовжуйте ряд масті на одне значення до шістки чи до туза. Якщо є дозволена карта — грати обов'язково; інакше пас. Гравці без карт виходять; останній із картами програє.
+2191	Усі 52 карти роздаються якомога порівну 2–4 гравцям. Кожен, у кого є карти, відкриває по одній; найстарша забирає банк. Якщо найстарші рівні, у суперечку вступають лише вони, кладучи до трьох карт сорочкою догори і одну відкрито. Гравці без карт не можуть продовжувати суперечку. Якщо у всіх, хто сперечається, скінчилися карти — нічия. Виграні стоси перемішуються й кладуться вниз. Перемагає останній із картами. Це багатокористувацький домашній варіант.
+2192	ВІДБИТО!
+2193	Захищається
+2194	Захист
+2195	Захист успішний. Наступна атака…
+2197	Нічия — рівні найкращі суми!
+2198	Нічия — перебір у всіх!
+2199	Нічия — усі закінчили!
+2200	Нічия — у суперечці скінчилися карти!
+2201	Нічия — у гравців із рівними картами скінчилися карти!
+2202	Взяти з колоди
+2203	Беріть або зупиніться — наберіть якомога ближче до 21.
+2204	Нічия!
+2205	бере карту.
+2206	бере закриту карту.
+2207	Кожен отримує 26 закритих карт. Відкрийте верхню; старша забирає обидві. У разі рівності кожен кладе три карти сорочкою догори й одну відкрито, доки хтось не виграє. Якщо карт не вистачає, остання карта кладеться відкритою. Виграш кладеться під низ колоди. Рішень немає — лише відкривати карти. У цій версії виграні стоси перемішуються, щоб уникнути зациклення.
+2210	закінчив!
+2211	КАРЕ
+2212	Іди рибалити!
+2213	ІДИ РИБАЛИТИ!
+2214	— дама пік у нього, а ви врятувалися!
+2215	Установіть із HTTPS-сайту для роботи офлайн.
+2216	підкидає карти перед взяттям…
+2217	питає…
+2218	атакує
+2219	вибирає…
+2220	відбивається…
+2221	— дурень, а ви врятувалися!
+2222	програє — ви врятувалися!
+2223	Збігайтеся значенням або мастю — вісімки дикі.
+2224	Збігайтеся з верхньою картою мастю або значенням. Вісімки дикі й дозволяють вибрати масть. Якщо нічим ходити — візьміть одну; якщо вона підходить, можна зіграти, інакше хід завершується. Перемагає той, хто першим позбудеться карт. Роздається по п'ять карт, добір — одна карта.
+2225	Ходів більше немає.
+2226	Ходів більше немає. {0}
+2227	Ходів більше немає. {0} перемагає з найменшою кількістю карт.
+2229	Не вдалося налаштувати офлайн. Відкрийте знову з підключенням.
+2230	Суперник бере — підкиньте відповідні карти й натисніть «Готово». (
+2231	Суперник бере — підкиньте відповідні карти й натисніть «Готово». ({0}
+2232	Суперник бере — підкиньте відповідні карти й натисніть «Готово». ({0}/
+2233	Суперник бере — підкиньте відповідні карти й натисніть «Готово». ({0}/{1}
+2234	Суперник бере — підкиньте відповідні карти й натисніть «Готово». ({0}/{1})
+2235	Суперники беруть карти…
+2236	ПАРА!
+2237	Пари скидаються автоматично
+2238	ПАС
+2239	ВЗЯТТЯ
+2240	Зіграйте підсвічену карту або пасуйте, якщо жодна не підходить.
+2241	гравець {0}
+2242	гравець {0}{1}
+2243	Грає
+2244	Банк {0}
+2245	Банк: {0} карт
+2246	Отримує карти
+2247	Скинути рахунок
+2248	Відкрийте карти, щоб почати.
+2249	Відкрити наступні карти
+2250	Відкрити карти суперечки
+2254	Таблиця рахунку
+2255	Вибрати атаку {0}{1}
+2256	Колода {0}
+2257	Колода: {0} карт
+2258	ВЗЯТИ КАРТИ
+2259	Підкиньте карту того самого значення або пасуйте.
+2260	Сума: {0}
+2261	ПЕРЕВЕДЕННЯ!
+2262	переводить на
+2264	Козир —
+2265	Козир — {0}
+2266	Козир — {0}.
+2267	Козир — {0}. {1}
+2268	Козир — {0}. Першим атакує {1}.
+2269	Колода з 36 карт без Q♣, щоб Q♠ не мала пари того самого кольору. Роздаються всі 35 карт. Пари одного значення й кольору масті скидаються автоматично. Щоходу тягніть одну закриту карту в наступного гравця з картами. Нові пари скидаються. Гравці без карт виходять; програє останній, у кого Q♠.
+2270	СУПЕРЕЧКА! Однакові значення. Відкрийте знову.
+2271	ДИКА МАСТЬ ·
+2272	ДИКА МАСТЬ · {0}
+2273	перемагає картою
+2274	перемагає з найменшою кількістю карт.
+2275	ВИГРАЄ СУПЕРЕЧКУ
+2276	виграє суперечку.
+2277	перемагає картою
+2278	Ви — дурень!
+2279	У вас дама пік — ви програли!
+2280	Ви програли!
+2281	Ви перемогли!
+2282	Ваші зібрані комплекти
+2283	Ваш захист — побийте виділену карту
+2284	Ваш захист — побийте виділену карту{0}
+2285	Суперечка
+2286	Банк
+2287	Готові до суперечки
+2288	СУПЕРЕЧКА!
+2289	Ваш хід
+2293	карта {0}{1}
+2294	карта {0}
+2295	Бере карти
+2296	{0} думає…
+2297	{0} зіграв
+2298	{0} зіграв {1}
+2299	Роздаємо карти…
+2300	Англійська
+2301	думає…
+2302	Матч завершено
+2303	Мова правил
+2304	Розташування карт
+2305	Карти переносяться на нові ряди. Прокрутіть униз, якщо карт багато.
+2306	Вигнута рука. Прокручуйте вбік, якщо карт багато.
+2307	Віяло
+2308	Ряд
+2309	Ряди
+2310	Проведіть або прокрутіть убік, щоб побачити всі карти.
+2314	11 видань
+2315	18 режимів
+2316	Головна Card Universe
+2317	Вечір ігор починається тут
+2318	Холдем · Дро
+2319	Оформлення головної недоступне:
+2320	Запросіть друзів або киньте виклик ботам.
+2321	Косинка
+2322	Уроки з Максом
+2323	Рейтинг · Турніри
+2324	CARD
+2325	UNIVERSE
+2326	Грати з друзями
+2327	Аватар
+2328	← Меню
+2329	1000 — Тисяча
+2330	101 — Сто одне
+2331	18 ігрових режимів
+2332	2 боти
+2333	3 боти
+2334	3 гравці · 2 боти
+2335	36 карт · російські очки
+2336	52 карти · Ще чи досить
+2337	Налаштування анімації
+2338	Уникайте штрафних карт · 4 гравці
+2339	Уникайте дами пік
+2340	Блеф і перевірка · 2–6 гравців
+2341	Будуйте послідовності мастей від дев'яток
+2342	Перевіряємо офлайн-підтримку…
+2343	Виберіть гру
+2344	Класичні улюблені ігри — від «Дурня» до пасьянсу. Виберіть гру і зробіть хід.
+2345	Зберіть чотири однакові
+2346	Позбудьтеся карт · 3–6 гравців
+2347	Старша карта перемагає · 1–3 боти
+2348	Холдем і п'ятикарточний дро · 2–6 гравців
+2349	Косинка · соло
+2350	Набори й послідовності · 2–6 гравців
+2351	Збіги за значенням і мастю · 2–6 гравців
+2352	Збігайтеся мастю або значенням · дикі вісімки
+2353	Сортувати
+2354	Командні взятки · 4 гравці
+2355	Підкидний
+2356	Підкидний або перекидний · 1–3 боти
+2357	Перекидний
+2358	Взятки й очки · 3 гравці
+2359	Безлімітне підкидання під час взяття (домашнє правило)
+2360	⌂ Головна
+2361	Як грати
+2362	Суперники
+2363	Активність матчу
+2364	НАЛАШТУВАННЯ МАТЧУ
+2365	ПОЧАТИ МАТЧ ▶
+2366	КОЛЕКЦІЯ КАРТКОВИХ ІГОР
+2367	. Переносимо ваш прогрес…
+2368	Card Universe переїхав на
+2369	Card Universe переїхав на {0}
+2370	Card Universe переїхав на {0}. Переносимо ваш прогрес…
+2373	Переносимо ваш прогрес…
+2374	Запит не виконано
+2388	Головне меню
+2396	нагород готово
+2401	Вийти з цієї гри?
+2402	Card Universe · Вхід
+2403	Підключаємося до Google…
+2404	Вхід виконано. Це вікно можна закрити.
+2405	Покер · П'ятикарточний дро (без ставок)
+@es
+2163	52 cartas. Las figuras valen 10 y los ases 1 u 11. Pide o plántate; gana al crupier sin pasar de 21. El crupier se planta en cualquier 17. Un blackjack de dos cartas gana a un 21 normal; manos iguales empatan. Sin apuestas, divisiones, doblar ni seguro.
+2164	Palo activo
+2165	Pide a un rival un valor que ya tengas. Si tiene cartas de ese valor, te las da todas; vuelve a pedir. Si no, roba una. Si robas el valor pedido, vuelve a pedir. Reúne cuatro cartas de un valor para formar un grupo. Gana quien tenga más grupos. Con la mano vacía se roba una mientras quede mazo. Siete cartas cada uno con dos jugadores, cinco con más.
+2166	Pedir
+2167	Pedir {0}
+2168	Las cartas de ataque aparecen aquí
+2169	Atacante
+2170	ataca con
+2171	Batalla {0}
+2172	Superada
+2173	supera con
+2174	¡grupos!
+2175	Construye cada palo desde el 9
+2176	Te pasaste
+2177	TE PASASTE
+2178	carta {0}{1} {2}
+2179	carta {0}{1} {2}{3}
+2180	dorso de carta
+2181	Cartas recogidas. Siguiente ataque…
+2182	cartas restantes
+2183	Elige una carta oculta de tu vecino.
+2184	Elige un valor de tu mano para pedírselo a un rival.
+2185	Elige un palo
+2186	Elige jugada
+2187	decide recoger.
+2188	completó un grupo de
+2189	Se perderá el progreso actual.
+2190	Se reparten las 36 cartas. Quien tiene el 9♦ empieza con él. Añade un nueve de otro palo o amplía una fila de palo un valor hacia el seis o el as. Si tienes una carta válida, debes jugar; si no, pasa. Los jugadores sin cartas salen; el último con cartas pierde.
+2191	Se reparten las 52 cartas lo más igual posible entre 2–4 jugadores. Todos los que tienen cartas descubren una; la más alta gana el bote. Si hay empate en el valor más alto, solo los empatados van a la guerra, poniendo hasta tres cartas boca abajo y una boca arriba. Los jugadores sin cartas no pueden seguir una guerra. Si todos los empatados se quedan sin cartas, es empate. Los montones ganados se barajan y se colocan abajo. Gana el último con cartas. Es una variante casera multijugador.
+2192	¡DEFENDIDO!
+2193	Defendiendo
+2194	Defensa
+2195	Defensa con éxito. Siguiente ataque…
+2197	Empate: ¡mejores totales iguales!
+2198	Empate: ¡todos se pasaron!
+2199	Empate: ¡todos terminaron!
+2200	Empate: ¡no quedan cartas en la guerra!
+2201	Empate: ¡los empatados se quedaron sin cartas!
+2202	Robar del mazo
+2203	Pide o plántate: acércate lo más posible a 21.
+2204	¡Empate!
+2205	roba una carta.
+2206	roba una carta oculta.
+2207	Cada jugador recibe 26 cartas boca abajo. Descubre la carta superior; el valor más alto se lleva ambas. En caso de empate, cada uno pone tres cartas boca abajo y una boca arriba, hasta que alguien gane. Si a un jugador no le alcanzan las cartas, usa su última carta boca arriba. Las ganancias van debajo del mazo. No hay decisiones aparte de descubrir cartas. Esta edición baraja los montones ganados para evitar ciclos.
+2210	¡terminó!
+2211	PÓQUER
+2212	¡A pescar!
+2213	¡A PESCAR!
+2214	tiene la reina de picas: ¡te salvaste!
+2215	Instala desde un sitio HTTPS para usarlo sin conexión.
+2216	está añadiendo cartas antes de recoger…
+2217	está pidiendo…
+2218	ataca
+2219	está eligiendo…
+2220	se defiende…
+2221	es el Durak: ¡te salvaste!
+2222	pierde: ¡te salvaste!
+2223	Iguala valor o palo: los ochos son comodines.
+2224	Iguala la carta superior en palo o valor. Los ochos son comodines y te dejan elegir palo. Roba una si no tienes coincidencia; si es jugable, puedes jugarla; si no, termina tu turno. Gana quien vacíe primero su mano. Se usan manos iniciales de cinco cartas y se roba una sola.
+2225	No quedan jugadas.
+2226	No quedan jugadas. {0}
+2227	No quedan jugadas. {0} gana por tener menos cartas.
+2229	Falló la preparación sin conexión. Vuelve a abrir con conexión.
+2230	El rival recoge: añade cartas iguales y toca Hecho. (
+2231	El rival recoge: añade cartas iguales y toca Hecho. ({0}
+2232	El rival recoge: añade cartas iguales y toca Hecho. ({0}/
+2233	El rival recoge: añade cartas iguales y toca Hecho. ({0}/{1}
+2234	El rival recoge: añade cartas iguales y toca Hecho. ({0}/{1})
+2235	Los rivales están robando…
+2236	¡PAREJA!
+2237	Las parejas se descartan automáticamente
+2238	PASA
+2239	RECOGE
+2240	Juega una carta resaltada o pasa si ninguna sirve.
+2241	jugador {0}
+2242	jugador {0}{1}
+2243	Jugando
+2244	Bote {0}
+2245	Bote: {0} cartas
+2246	Recibiendo cartas
+2247	Reiniciar marcador
+2248	Descubre cartas para empezar.
+2249	Descubrir siguientes cartas
+2250	Descubrir cartas de guerra
+2254	Marcador
+2255	Seleccionar ataque {0}{1}
+2256	Mazo {0}
+2257	Mazo: {0} cartas
+2258	RECOGER CARTAS
+2259	Añade un valor igual o pasa.
+2260	Total: {0}
+2261	¡TRANSFERENCIA!
+2262	transfiere a
+2264	El triunfo es
+2265	El triunfo es {0}
+2266	El triunfo es {0}.
+2267	El triunfo es {0}. {1}
+2268	El triunfo es {0}. {1} ataca primero.
+2269	Se usan 36 cartas y se quita la Q♣ para que la Q♠ no tenga pareja del mismo color. Se reparten las 35 cartas. Las parejas del mismo valor y color de palo se descartan automáticamente. En cada turno roba una carta oculta de la siguiente mano con cartas. Las nuevas parejas se descartan. Los jugadores sin cartas salen; pierde el último que tenga la Q♠.
+2270	¡GUERRA! Valores iguales. Descubre de nuevo.
+2271	PALO COMODÍN ·
+2272	PALO COMODÍN · {0}
+2273	gana con
+2274	gana por tener menos cartas.
+2275	GANA LA BATALLA
+2276	gana la batalla.
+2277	gana con
+2278	¡Eres el Durak!
+2279	Tienes la reina de picas: ¡pierdes!
+2280	¡Pierdes!
+2281	¡Ganas!
+2282	Tus grupos completados
+2283	Tu defensa: supera la carta resaltada
+2284	Tu defensa: supera la carta resaltada{0}
+2285	Batalla
+2286	Bote
+2287	Listo para la batalla
+2288	¡GUERRA!
+2289	Tu turno
+2293	carta {0}{1}
+2294	carta {0}
+2295	Recogiendo cartas
+2296	{0} está pensando…
+2297	{0} jugó
+2298	{0} jugó {1}
+2299	Repartiendo cartas…
+2300	Inglés
+2301	está pensando…
+2302	Partida terminada
+2303	Idioma de las reglas
+2304	Disposición de cartas
+2305	Las cartas pasan a nuevas filas. Desplázate hacia abajo con manos grandes.
+2306	Mano curvada. Desplázate de lado cuando tengas muchas cartas.
+2307	Abanico
+2308	Fila
+2309	Filas
+2310	Desliza o desplázate de lado para ver todas las cartas.
+2314	11 ediciones
+2315	18 modos
+2316	Inicio de Card Universe
+2317	La noche de juegos empieza aquí
+2318	Hold’em · Draw
+2319	Cosméticos de inicio no disponibles:
+2320	Invita a tus amigos o reta a los bots.
+2321	Klondike
+2322	Lecciones con Max
+2323	Clasificatoria · Torneos
+2324	CARD
+2325	UNIVERSE
+2326	Jugar con amigos
+2327	Avatar
+2328	← Menú
+2329	1000 — Mil
+2330	101 — Ciento uno
+2331	18 modos de juego
+2332	2 bots
+2333	3 bots
+2334	3 jugadores · 2 bots
+2335	36 cartas · puntuación rusa
+2336	52 cartas · Pedir o plantarse
+2337	Preferencia de animación
+2338	Evita las cartas de penalización · 4 jugadores
+2339	Evita la reina de picas
+2340	Farol y desafío · 2–6 jugadores
+2341	Forma secuencias por palo desde los nueves
+2342	Comprobando el soporte sin conexión…
+2343	Elige tu juego
+2344	Clásicos favoritos, del Durak al Solitario. Elige un juego y haz tu jugada.
+2345	Reúne cuatro iguales
+2346	Vacía tu mano · 3–6 jugadores
+2347	La carta más alta gana · 1–3 bots
+2348	Hold’em y Five-Card Draw · 2–6 jugadores
+2349	Klondike · individual
+2350	Forma grupos y escaleras · 2–6 jugadores
+2351	Iguala valores y palos · 2–6 jugadores
+2352	Iguala palos o valores · ochos comodín
+2353	Ordenar
+2354	Bazas en equipo · 4 jugadores
+2355	Añadir (Podkidnoy)
+2356	Añadir o Transferir · 1–3 bots
+2357	Transferir (Perevodnoy)
+2358	Bazas y puntos · 3 jugadores
+2359	Añadidos ilimitados al recoger (regla de la casa)
+2360	⌂ Inicio
+2361	Cómo jugar
+2362	Rivales
+2363	Actividad de la partida
+2364	CONFIGURAR PARTIDA
+2365	EMPEZAR PARTIDA ▶
+2366	LA COLECCIÓN DE JUEGOS DE CARTAS
+2367	. Llevando tu progreso allí…
+2368	Card Universe se ha mudado a
+2369	Card Universe se ha mudado a {0}
+2370	Card Universe se ha mudado a {0}. Llevando tu progreso allí…
+2373	Trasladando tu progreso…
+2374	La solicitud falló
+2388	Navegación principal
+2396	recompensas listas
+2401	¿Salir de esta partida?
+2402	Card Universe · Iniciando sesión
+2403	Conectando con Google…
+2404	Sesión iniciada. Puedes cerrar esta ventana.
+2405	Póquer · Five-Card Draw (casual)
+@pt
+2163	52 cartas. Figuras valem 10, ases 1 ou 11. Peça ou pare; vença o crupiê sem passar de 21. O crupiê para em qualquer 17. Um blackjack de duas cartas vence um 21 comum; mãos iguais empatam. Sem apostas, divisões, dobrar ou seguro.
+2164	Naipe ativo
+2165	Peça a um adversário um valor que você já tem. Se ele tiver cartas desse valor, entrega todas; peça de novo. Senão, compre uma. Se comprar o valor pedido, peça de novo. Junte quatro cartas de um valor para formar um conjunto. Vence quem tiver mais conjuntos. Mãos vazias compram uma enquanto houver monte. Sete cartas para cada um com dois jogadores, cinco com mais.
+2166	Pedir
+2167	Pedir {0}
+2168	As cartas de ataque aparecem aqui
+2169	Atacante
+2170	ataca com
+2171	Batalha {0}
+2172	Vencida
+2173	vence com
+2174	conjuntos!
+2175	Monte cada naipe a partir do 9
+2176	Estourou
+2177	ESTOUROU
+2178	carta {0}{1} {2}
+2179	carta {0}{1} {2}{3}
+2180	verso da carta
+2181	Cartas recolhidas. Próximo ataque…
+2182	cartas restantes
+2183	Escolha uma carta oculta do seu vizinho.
+2184	Escolha um valor da sua mão para pedir a um adversário.
+2185	Escolha um naipe
+2186	Escolha a jogada
+2187	decide pegar.
+2188	completou um conjunto de
+2189	O progresso atual será perdido.
+2190	Distribua as 36 cartas. Quem tem o 9♦ começa com ele. Adicione um nove de outro naipe ou estenda uma fileira de naipe um valor rumo ao seis ou ao ás. Se houver carta válida, você deve jogar; senão, passe. Jogadores sem cartas saem; o último com cartas perde.
+2191	Distribua as 52 cartas o mais igual possível entre 2–4 jogadores. Todos com cartas revelam uma; a maior leva o pote. Se houver empate no maior valor, só os empatados entram na guerra, colocando até três cartas viradas para baixo e uma para cima. Jogadores sem cartas não podem continuar a guerra. Se todos os empatados ficarem sem cartas, é empate. As pilhas ganhas são embaralhadas e colocadas embaixo. Vence o último com cartas. Esta é uma variante caseira multijogador.
+2192	DEFENDIDO!
+2193	Defendendo
+2194	Defesa
+2195	Defesa bem-sucedida. Próximo ataque…
+2197	Empate — melhores totais iguais!
+2198	Empate — todos estouraram!
+2199	Empate — todos terminaram!
+2200	Empate — acabaram as cartas na guerra!
+2201	Empate — os empatados ficaram sem cartas!
+2202	Comprar do monte
+2203	Peça ou pare — chegue o mais perto possível de 21.
+2204	Empate!
+2205	compra uma carta.
+2206	compra uma carta oculta.
+2207	Cada jogador recebe 26 cartas viradas para baixo. Revele a carta de cima; o maior valor leva as duas. Em caso de empate, cada um coloca três cartas para baixo e uma para cima, até alguém vencer. Quem não tiver cartas suficientes usa a última virada para cima. Os ganhos vão para o fundo do monte. Não há decisões além de revelar cartas. Esta edição embaralha as pilhas ganhas para evitar ciclos.
+2210	terminou!
+2211	QUADRA
+2212	Vai pescar!
+2213	VAI PESCAR!
+2214	está com a dama de espadas — você se salvou!
+2215	Instale a partir de um site HTTPS para usar offline.
+2216	está lançando cartas antes de pegar…
+2217	está pedindo…
+2218	está atacando
+2219	está escolhendo…
+2220	está defendendo…
+2221	é o Durak — você se salvou!
+2222	perdeu — você se salvou!
+2223	Combine valor ou naipe — oitos são coringas.
+2224	Combine a carta de cima por naipe ou valor. Oitos são coringas e permitem escolher um naipe. Compre uma se não tiver combinação; se der para jogar, você pode jogá-la, senão sua vez termina. Vence quem esvaziar a mão primeiro. Usa mão inicial de cinco cartas e compra de uma carta.
+2225	Sem jogadas restantes.
+2226	Sem jogadas restantes. {0}
+2227	Sem jogadas restantes. {0} vence por ter menos cartas.
+2229	A preparação offline falhou. Reabra com conexão.
+2230	O adversário está pegando — lance cartas iguais e toque em Pronto. (
+2231	O adversário está pegando — lance cartas iguais e toque em Pronto. ({0}
+2232	O adversário está pegando — lance cartas iguais e toque em Pronto. ({0}/
+2233	O adversário está pegando — lance cartas iguais e toque em Pronto. ({0}/{1}
+2234	O adversário está pegando — lance cartas iguais e toque em Pronto. ({0}/{1})
+2235	Os adversários estão comprando…
+2236	PAR!
+2237	Os pares são descartados automaticamente
+2238	PASSA
+2239	PEGA
+2240	Jogue uma carta destacada ou passe se nenhuma servir.
+2241	jogador {0}
+2242	jogador {0}{1}
+2243	Jogando
+2244	Pote {0}
+2245	Pote: {0} cartas
+2246	Recebendo cartas
+2247	Zerar placar
+2248	Revele cartas para começar.
+2249	Revelar próximas cartas
+2250	Revelar cartas da guerra
+2254	Placar
+2255	Selecionar ataque {0}{1}
+2256	Monte {0}
+2257	Monte: {0} cartas
+2258	PEGAR CARTAS
+2259	Lance um valor igual ou passe.
+2260	Total: {0}
+2261	TRANSFERÊNCIA!
+2262	transfere para
+2264	O trunfo é
+2265	O trunfo é {0}
+2266	O trunfo é {0}.
+2267	O trunfo é {0}. {1}
+2268	O trunfo é {0}. {1} ataca primeiro.
+2269	Use 36 cartas e retire a Q♣ para que a Q♠ não tenha par da mesma cor. Distribua as 35 cartas. Pares de mesmo valor e cor de naipe são descartados automaticamente. A cada vez, pegue uma carta oculta da próxima mão com cartas. Novos pares são descartados. Jogadores sem cartas saem; perde o último com a Q♠.
+2270	GUERRA! Valores iguais. Revele de novo.
+2271	NAIPE CORINGA ·
+2272	NAIPE CORINGA · {0}
+2273	vence com
+2274	vence por ter menos cartas.
+2275	VENCE A BATALHA
+2276	vence a batalha.
+2277	vence com
+2278	Você é o Durak!
+2279	Você está com a dama de espadas — você perdeu!
+2280	Você perdeu!
+2281	Você venceu!
+2282	Seus conjuntos completos
+2283	Sua defesa — vença a carta destacada
+2284	Sua defesa — vença a carta destacada{0}
+2285	Batalha
+2286	Pote
+2287	Pronto para a batalha
+2288	GUERRA!
+2289	Sua vez
+2293	carta {0}{1}
+2294	carta {0}
+2295	Pegando cartas
+2296	{0} está pensando…
+2297	{0} jogou
+2298	{0} jogou {1}
+2299	Distribuindo cartas…
+2300	Inglês
+2301	está pensando…
+2302	Partida concluída
+2303	Idioma das regras
+2304	Disposição das cartas
+2305	As cartas passam para novas fileiras. Role para baixo com mãos maiores.
+2306	Mão curva. Role para o lado quando tiver muitas cartas.
+2307	Leque
+2308	Fileira
+2309	Fileiras
+2310	Deslize ou role para o lado para ver todas as cartas.
+2314	11 edições
+2315	18 modos
+2316	Início do Card Universe
+2317	A noite de jogos começa aqui
+2318	Hold’em · Draw
+2319	Cosméticos do início indisponíveis:
+2320	Convide amigos ou desafie os bots.
+2321	Klondike
+2322	Lições com o Max
+2323	Ranqueado · Torneios
+2324	CARD
+2325	UNIVERSE
+2326	Jogar com amigos
+2327	Avatar
+2328	← Menu
+2329	1000 — Mil
+2330	101 — Cento e um
+2331	18 modos de jogo
+2332	2 bots
+2333	3 bots
+2334	3 jogadores · 2 bots
+2335	36 cartas · pontuação russa
+2336	52 cartas · Pedir ou parar
+2337	Preferência de animação
+2338	Evite cartas de penalidade · 4 jogadores
+2339	Evite a dama de espadas
+2340	Blefe e desafio · 2–6 jogadores
+2341	Monte sequências de naipe a partir dos noves
+2342	Verificando suporte offline…
+2343	Escolha seu jogo
+2344	Clássicos favoritos, do Durak à Paciência. Escolha um jogo e faça sua jogada.
+2345	Junte quatro iguais
+2346	Esvazie a mão · 3–6 jogadores
+2347	A carta mais alta vence · 1–3 bots
+2348	Hold’em e Five-Card Draw · 2–6 jogadores
+2349	Klondike · solo
+2350	Forme trincas e sequências · 2–6 jogadores
+2351	Combine valores e naipes · 2–6 jogadores
+2352	Combine naipes ou valores · oitos coringa
+2353	Ordenar
+2354	Vazas em equipe · 4 jogadores
+2355	Lançar (Podkidnoy)
+2356	Lançar ou Transferir · 1–3 bots
+2357	Transferir (Perevodnoy)
+2358	Vazas e pontos · 3 jogadores
+2359	Lançamentos ilimitados ao pegar (regra da casa)
+2360	⌂ Início
+2361	Como jogar
+2362	Adversários
+2363	Atividade da partida
+2364	CONFIGURAR PARTIDA
+2365	INICIAR PARTIDA ▶
+2366	A COLEÇÃO DE JOGOS DE CARTAS
+2367	. Levando seu progresso para lá…
+2368	O Card Universe mudou para
+2369	O Card Universe mudou para {0}
+2370	O Card Universe mudou para {0}. Levando seu progresso para lá…
+2373	Transferindo seu progresso…
+2374	A solicitação falhou
+2388	Navegação principal
+2396	recompensas prontas
+2401	Sair desta partida?
+2402	Card Universe · Entrando
+2403	Conectando ao Google…
+2404	Login concluído. Você pode fechar esta janela.
+2405	Pôquer · Five-Card Draw (casual)
+@fr
+2163	52 cartes. Les figures valent 10, les as 1 ou 11. Tirez ou restez ; battez le croupier sans dépasser 21. Le croupier reste sur tous les 17. Un blackjack à deux cartes bat un 21 ordinaire ; des mains égales font égalité. Sans mises, séparation, doublement ni assurance.
+2164	Couleur active
+2165	Demandez à un adversaire une valeur que vous avez déjà. S’il en a, il vous donne toutes les cartes de cette valeur ; redemandez. Sinon, piochez une carte. Si vous piochez la valeur demandée, redemandez. Réunissez quatre cartes d’une valeur pour former une famille. Le plus de familles gagne. Une main vide pioche une carte tant qu’il reste une pioche. Sept cartes chacun à deux joueurs, cinq au-delà.
+2166	Demander
+2167	Demander {0}
+2168	Les cartes d’attaque apparaissent ici
+2169	Attaquant
+2170	attaque avec
+2171	Bataille {0}
+2172	Battue
+2173	bat avec
+2174	familles !
+2175	Construisez chaque couleur à partir du 9
+2176	Dépassé
+2177	DÉPASSÉ
+2178	carte {0}{1} {2}
+2179	carte {0}{1} {2}{3}
+2180	dos de carte
+2181	Cartes ramassées. Attaque suivante…
+2182	cartes restantes
+2183	Choisissez une carte cachée chez votre voisin.
+2184	Choisissez une valeur de votre main à demander à un adversaire.
+2185	Choisissez une couleur
+2186	Choisir un coup
+2187	choisit de ramasser.
+2188	a complété une famille de
+2189	La progression actuelle sera perdue.
+2190	Les 36 cartes sont distribuées. Celui qui a le 9♦ commence avec. Posez un neuf d’une autre couleur ou prolongez une rangée de couleur d’un rang vers le six ou l’as. Si vous avez une carte valide, vous devez jouer ; sinon, passez. Les joueurs sans cartes sortent ; le dernier avec des cartes perd.
+2191	Les 52 cartes sont distribuées aussi équitablement que possible entre 2 et 4 joueurs. Chaque joueur avec des cartes en révèle une ; la plus haute remporte le pot. En cas d’égalité sur la plus haute, seuls les ex æquo entrent en bataille, posant jusqu’à trois cartes face cachée et une face visible. Les joueurs sans cartes ne peuvent pas continuer une bataille. Si tous les ex æquo n’ont plus de cartes, c’est une égalité. Les piles gagnées sont mélangées et placées en dessous. Le dernier avec des cartes gagne. Variante maison multijoueur.
+2192	DÉFENDU !
+2193	Défend
+2194	Défense
+2195	Défense réussie. Attaque suivante…
+2197	Égalité — meilleurs totaux identiques !
+2198	Égalité — tout le monde a dépassé !
+2199	Égalité — tout le monde a fini !
+2200	Égalité — plus de cartes dans la bataille !
+2201	Égalité — les ex æquo n’ont plus de cartes !
+2202	Piocher dans la pioche
+2203	Tirez ou restez — approchez-vous le plus possible de 21.
+2204	Égalité !
+2205	pioche une carte.
+2206	pioche une carte cachée.
+2207	Chaque joueur reçoit 26 cartes face cachée. Révélez la carte du dessus ; la plus haute remporte les deux. En cas d’égalité, chacun pose trois cartes face cachée et une face visible, jusqu’à ce que quelqu’un gagne. Un joueur sans assez de cartes joue sa dernière face visible. Les gains vont sous le paquet. Aucune décision à part révéler des cartes. Cette édition mélange les piles gagnées pour éviter les boucles.
+2210	a fini !
+2211	CARRÉ
+2212	Va pêcher !
+2213	VA PÊCHER !
+2214	a la dame de pique — vous êtes sauvé !
+2215	Installez depuis un site HTTPS pour le mode hors ligne.
+2216	ajoute des cartes avant le ramassage…
+2217	demande…
+2218	attaque
+2219	choisit…
+2220	défend…
+2221	est le Durak — vous êtes sauvé !
+2222	perd — vous êtes sauvé !
+2223	Même valeur ou couleur — les huit sont des jokers.
+2224	Jouez la même couleur ou valeur que la carte du dessus. Les huit sont des jokers et permettent de choisir une couleur. Piochez une carte si rien ne correspond ; si elle est jouable, vous pouvez la jouer, sinon votre tour se termine. Le premier à vider sa main gagne. Main de départ de cinq cartes et pioche d’une seule carte.
+2225	Plus aucun coup possible.
+2226	Plus aucun coup possible. {0}
+2227	Plus aucun coup possible. {0} gagne avec le moins de cartes.
+2229	Échec de la préparation hors ligne. Rouvrez avec une connexion.
+2230	L’adversaire ramasse — ajoutez des cartes identiques, puis touchez Terminé. (
+2231	L’adversaire ramasse — ajoutez des cartes identiques, puis touchez Terminé. ({0}
+2232	L’adversaire ramasse — ajoutez des cartes identiques, puis touchez Terminé. ({0}/
+2233	L’adversaire ramasse — ajoutez des cartes identiques, puis touchez Terminé. ({0}/{1}
+2234	L’adversaire ramasse — ajoutez des cartes identiques, puis touchez Terminé. ({0}/{1})
+2235	Les adversaires piochent…
+2236	PAIRE !
+2237	Les paires sont défaussées automatiquement
+2238	PASSE
+2239	RAMASSAGE
+2240	Jouez une carte en surbrillance ou passez si aucune ne convient.
+2241	joueur {0}
+2242	joueur {0}{1}
+2243	En jeu
+2244	Pot {0}
+2245	Pot : {0} cartes
+2246	Reçoit des cartes
+2247	Réinitialiser le score
+2248	Révélez des cartes pour commencer.
+2249	Révéler les cartes suivantes
+2250	Révéler les cartes de bataille
+2254	Tableau des scores
+2255	Sélectionner l’attaque {0}{1}
+2256	Pioche {0}
+2257	Pioche : {0} cartes
+2258	RAMASSER LES CARTES
+2259	Ajoutez une valeur identique ou passez.
+2260	Total : {0}
+2261	TRANSFERT !
+2262	transfère à
+2264	L’atout est
+2265	L’atout est {0}
+2266	L’atout est {0}.
+2267	L’atout est {0}. {1}
+2268	L’atout est {0}. {1} attaque en premier.
+2269	On utilise 36 cartes et on retire la Q♣ pour que la Q♠ n’ait pas de paire de même couleur. Les 35 cartes sont distribuées. Les paires de même rang et de même couleur sont défaussées automatiquement. À chaque tour, tirez une carte cachée de la prochaine main non vide. Les nouvelles paires sont défaussées. Les joueurs sans cartes sortent ; le dernier qui a la Q♠ perd.
+2270	BATAILLE ! Valeurs égales. Révélez à nouveau.
+2271	COULEUR JOKER ·
+2272	COULEUR JOKER · {0}
+2273	gagne avec
+2274	gagne avec le moins de cartes.
+2275	GAGNE LA BATAILLE
+2276	gagne la bataille.
+2277	gagne avec
+2278	Vous êtes le Durak !
+2279	Vous avez la dame de pique — vous perdez !
+2280	Vous perdez !
+2281	Vous gagnez !
+2282	Vos familles complètes
+2283	Votre défense — battez la carte en surbrillance
+2284	Votre défense — battez la carte en surbrillance{0}
+2285	Bataille
+2286	Pot
+2287	Prêt pour la bataille
+2288	BATAILLE !
+2289	Votre tour
+2293	carte {0}{1}
+2294	carte {0}
+2295	Ramasse les cartes
+2296	{0} réfléchit…
+2297	{0} a joué
+2298	{0} a joué {1}
+2299	Distribution des cartes…
+2300	Anglais
+2301	réfléchit…
+2302	Partie terminée
+2303	Langue des règles
+2304	Disposition des cartes
+2305	Les cartes passent à la ligne. Faites défiler vers le bas pour les grandes mains.
+2306	Main en éventail courbé. Faites défiler sur le côté quand vous avez beaucoup de cartes.
+2307	Éventail
+2308	Ligne
+2309	Lignes
+2310	Balayez ou faites défiler sur le côté pour voir toutes les cartes.
+2314	11 éditions
+2315	18 modes
+2316	Accueil Card Universe
+2317	La soirée jeux commence ici
+2318	Hold’em · Draw
+2319	Cosmétiques de l’accueil indisponibles :
+2320	Invitez des amis ou défiez les bots.
+2321	Klondike
+2322	Leçons avec Max
+2323	Classé · Tournois
+2324	CARD
+2325	UNIVERSE
+2326	Jouer avec des amis
+2327	Avatar
+2328	← Menu
+2329	1000 — Mille
+2330	101 — Cent un
+2331	18 modes de jeu
+2332	2 bots
+2333	3 bots
+2334	3 joueurs · 2 bots
+2335	36 cartes · valeurs russes
+2336	52 cartes · Tirer ou rester
+2337	Préférence d’animation
+2338	Évitez les cartes de pénalité · 4 joueurs
+2339	Évitez la dame de pique
+2340	Bluff et contestation · 2–6 joueurs
+2341	Construisez des suites par couleur à partir des neuf
+2342	Vérification du mode hors ligne…
+2343	Choisissez votre jeu
+2344	Les grands classiques, du Durak au Solitaire. Choisissez un jeu et jouez.
+2345	Réunissez un carré
+2346	Videz votre main · 3–6 joueurs
+2347	La carte la plus haute gagne · 1–3 bots
+2348	Hold’em et Five-Card Draw · 2–6 joueurs
+2349	Klondike · solo
+2350	Posez brelans et suites · 2–6 joueurs
+2351	Même valeur ou couleur · 2–6 joueurs
+2352	Même couleur ou valeur · huit jokers
+2353	Trier
+2354	Levées en équipe · 4 joueurs
+2355	Ajout (Podkidnoy)
+2356	Ajout ou Transfert · 1–3 bots
+2357	Transfert (Perevodnoy)
+2358	Plis et points · 3 joueurs
+2359	Ajouts illimités au ramassage (règle maison)
+2360	⌂ Accueil
+2361	Comment jouer
+2362	Adversaires
+2363	Activité de la partie
+2364	CONFIGURATION DE LA PARTIE
+2365	LANCER LA PARTIE ▶
+2366	LA COLLECTION DE JEUX DE CARTES
+2367	. Transfert de votre progression…
+2368	Card Universe a déménagé vers
+2369	Card Universe a déménagé vers {0}
+2370	Card Universe a déménagé vers {0}. Transfert de votre progression…
+2373	Transfert de votre progression…
+2374	La requête a échoué
+2388	Navigation principale
+2396	récompenses prêtes
+2401	Quitter cette partie ?
+2402	Card Universe · Connexion
+2403	Connexion à Google…
+2404	Connecté. Vous pouvez fermer cette fenêtre.
+2405	Poker · Five-Card Draw (sans mise)

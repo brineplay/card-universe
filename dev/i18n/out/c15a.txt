@@ -1,0 +1,1225 @@
+@ru
+3110	Играйте во что угодно
+3111	Профиль и настройки
+3112	Рейтинговые матчи с ежемесячными сезонами и наградами, приватные столы для друзей, турниры выходного дня с призами в монетах, чат и сообщения. Нужен бесплатный аккаунт.
+3113	Пропустить экскурсию
+3114	Тратьте монеты в магазине на дизайны карт, столы и стили интерфейса, создайте аватар и смотрите всё своё в «Коллекции».
+3118	Вкладка «Играть»
+3119	Добро пожаловать в Card Universe!
+3120	Всё готово!
+3121	Ваши монеты
+3122	Ваша статистика, достижения и настройки. Войдите в разделе «Аккаунт», чтобы хранить прогресс в облаке и играть на любом устройстве.
+3125	♥ Червы · ♦ Бубны · ♣ Трефы · ♠ Пики. Эти четыре знака называются мастями.
+3126	🎓 Победный матч с подсказками
+3127	🎓 Покер · урок пятикарточного дро
+3128	🎓 Покер · урок техасского холдема
+3131	ТРЕНЕР МАКС
+3132	Тренер Макс · Card Universe
+3133	Прогресс матча с подсказками
+3134	Прогресс урока
+3135	Пусть Макс сделает этот ход
+3136	История ходов
+3137	Новая тренировочная раздача
+3138	Сыграйте настоящий матч с Максом. Он покажет, куда нажимать и почему.
+3139	Тренировочный раунд
+3140	Что означают карты?
+3141	💡 Подсказка
+3142	Ваша рука
+3143	{0} · {1} очк.
+3144	Лимит атаки: {0}
+3145	{0} заявил
+3146	{0} заявил: {1}
+3147	Группа карт: {0}
+3148	{0} ходит…
+3149	{0} только что сходил.
+3150	Ряд {0}
+3151	{0} выиграл этот раунд.
+3152	{0} Можно выбрать и любой другой разрешённый ход.
+3153	{0}Следите за столом, пока
+3154	{0}Следите за столом, пока {1}
+3155	{0}Следите за столом, пока {1} делает ход.
+3156	▶ Сыграть ещё матч
+3157	▶ Свободная игра с Максом
+3158	✓ Матч с подсказками выигран
+3159	✓ Победа с подсказками · игра с Максом
+3160	💡 Объяснить ещё раз
+3162	Добавить {0} в группу
+3163	Добавить {0} в группу {1}{2}
+3164	Переворот всех сил
+3165	Попросите число или букву, которые у вас есть.
+3166	лимит атаки
+3167	Атаковать картой
+3168	Атаковать: {0}
+3169	Банк битвы: {0}
+3170	Поверить Максу
+3171	Карты кладутся рубашкой вверх.
+3172	Атакованные и покрытые карты
+3173	Карты, сыгранные в прошлый ход
+3174	Карты, сыгранные в этот ход
+3175	Карт в колоде: {0}
+3176	Проверить карту
+3177	Выберите позицию закрытой карты.
+3178	Выберите подходящее действие или цвет ниже.
+3179	Выберите, что сделать с этой картой, кнопками ниже.
+3180	Заявка: {0}
+3181	По часовой
+3182	Против часовой
+3183	Покрыть карту
+3184	Покрыть карту {0}{1}
+3185	Покрыть карту {0}{1} картой
+3186	Покрыть карту {0}{1} картой {2}
+3187	Тёмная сторона
+3188	Объявить марьяж с
+3189	Объявить марьяж с {0}
+3190	Защищается: {0}
+3191	Защищается: {0} ·
+3192	Защищается: {0} · {1}
+3193	Взять ещё одну карту
+3194	Пусто
+3195	Точно!
+3196	Точно! {0}
+3197	Изучить правила и особые ходы
+3198	Лишние карты: +{0}
+3199	Завершить урок
+3200	Отдать {0}{1}
+3201	Отлично! У вас получилось. Теперь можно сыграть со мной новой колодой и выбирать ходы самостоятельно.
+3202	Группа
+3203	Группа {0}
+3204	Четвёрки:
+3205	Четвёрки: {0}
+3206	Вот какие действия вам доступны. Попробуйте одно на примере, чтобы увидеть, что произойдёт.
+3207	Привет! Я Макс. Давайте изучим
+3208	Привет! Я Макс. Давайте изучим {0}
+3209	Привет! Я Макс. Давайте шаг за шагом изучим {0}. Вот к чему вы стремитесь.
+3210	Закрытая карта {0}{1}
+3211	Закрытая стопка: {0}
+3212	Только старшие карты
+3213	Как победить
+3214	ходит…
+3215	Последняя сыгранная карта
+3216	Урок пройден!
+3217	Светлая сторона
+3218	Связаны: {0}
+3219	Посмотрите на
+3220	Посмотрите на {0}
+3221	Посмотрите на {0}.
+3222	Посмотрите на {0}. {1}
+3223	Совпадение: {0}
+3224	Макс сделал ход. Посмотрите на стол.
+3225	Ход {0} из
+3226	Ход {0} из {1}
+3227	Следующее упражнение
+3228	Отлично! Теперь сыграем. Я буду подсказывать ваши решения. Помните: тренировочные раунды не меняют настоящую статистику.
+3229	Отлично!
+3230	У бота не осталось ходов. Начните новую тренировочную раздачу.
+3231	Нет карт
+3232	Монеты, задания и игровая статистика не изменились.
+3233	Теперь выберите выделенную кнопку.
+3234	Партнёр
+3235	Открытая рука партнёра
+3236	Выбрать из
+3237	Выбрать из {0}
+3238	Взять
+3239	Взять {0}
+3240	Взять {0} карт
+3241	Стопка: {0}
+3242	Сыграть {0}{1}
+3243	Сыграть {0}{1}{2}
+3244	Играй и учись
+3245	Сыграть матч с подсказками
+3246	Сыграть матч с подсказками
+3247	Играть с Максом
+3248	Обычная игра
+3249	Очки / выигранные наборы:
+3250	Очки / выигранные наборы: {0}
+3251	Тренировка с Максом
+3252	Заказ
+3253	Заказ {0}
+3254	Заказ: {0}
+3255	Заказы: {0}
+3256	Откройте следующую карту из своей закрытой стопки.
+3257	Открытые карты
+3258	Повторить урок
+3259	Покажи
+3260	шаг за шагом. Вот к чему вы стремитесь.
+3261	Старшая масть: {0}
+3262	делает ход.
+3263	Взять карты со стола
+3264	Взять последнюю сыгранную карту
+3265	делает ход.
+3266	Нажмите «Подсказка», если нужна помощь.
+3267	Нажмите на карту в руке, чтобы сыграть её.
+3268	Эту карту сейчас нельзя сыграть. Проверьте число, цвет или масть на столе.
+3269	Эта карта не подходит для этого шага.
+3270	Это тоже возможный ход, но в этом тренировочном раунде давайте следовать выделенному.
+3271	Этот ход не соответствует правилам ситуации. Проверьте карты и попробуйте снова.
+3272	Ход разрешён, но не решает задачу. Прочитайте цель и попробуйте снова.
+3273	Сейчас этот ход недоступен. Посмотрите на выделенный вариант.
+3274	Расчётная подсказка не может продолжить. Начните урок заново.
+3275	Колода — это откуда берут карты. Рука — это все карты, которые у вас есть. Червы ♥, бубны ♦, трефы ♣ и пики ♠ — четыре масти обычных карт. A, J, Q и K — это туз, валет, дама и король.
+3276	Тренировка окончена.
+3277	Раунд закончился вничью.
+3278	Думайте наперёд, а не только о следующей карте. Применим эти правила на практике.
+3279	Эта карта не входит в доступные ответы. Проверьте условия упражнения.
+3280	Тренировочный раунд не может продолжиться. Начните раздачу заново.
+3281	Этот очень долгий тренировочный раунд закончился вничью.
+3282	Советы для победы
+3283	в группу
+3284	Тренировочный бот
+3285	Тренировочный бот {0}
+3286	Перевести {0}
+3287	Перевести {0}{1}
+3288	Попробуйте другой ход.
+3289	Попробовать первое упражнение
+3290	Повторить победу с подсказками
+3291	Сначала попробуйте выделенную карту.
+3292	Перевернуть карту
+3293	UNO! У вас осталась одна карта · объявлено автоматически
+3294	Сделайте ход с помощью действий ниже.
+3295	Голосовать за {0}
+3296	Дождитесь своего хода.
+3297	Смотрите на {0}
+3298	Смотрите, как ходит {0}.
+3299	Посмотрите, как начнёт Макс, затем следуйте моим выделенным шагам.
+3300	Следите за столом, пока
+3301	Хорошая игра! Каждая партия помогает учиться. Попробуйте снова, когда захотите.
+3302	Что означают карты
+3303	Что можно сделать
+3304	выиграл этот раунд.
+3305	Можно выбрать и любой другой разрешённый ход.
+3306	Можно сделать ещё один ход.
+3307	Все ходы выбираете вы. Нажмите «Подсказка», когда понадоблюсь.
+3308	Вы следовали шагам и обыграли тренера. Теперь попробуйте обычную игру против Макса!
+3309	Вы изучили правила и прошли все тренировочные ситуации. Попробуйте полную тренировку, чтобы применить знания.
+3310	Ваши очки: {0}
+3311	Ваша сила: {0}
+3312	Ваш ход · следуйте за выделенной картой или кнопкой
+3313	Ваш ход · сыграйте карту или попросите подсказку у Макса
+3314	Ваш ход!
+3315	Ваш ход! {0}
+3316	Ваш ход! {0} Нажмите «Подсказка», если нужна помощь.
+3322	{0} · взято {1}{2}
+3323	{0} бот{1}
+3324	{0} выбирает…
+3325	{0} берёт карты…
+3326	{0} взял
+3327	{0} взял {1}
+3328	{0} взял карт: {1}
+3329	{0} ВЫБЫЛ
+3330	{0} сбросил все карты
+3331	{0} забыл сказать UNO!
+3332	{0} выбит
+3333	{0} ходит
+3334	{0} играет {1}
+3335	{0} получил
+3336	{0} получил {1}
+3337	{0} получил карт от напарника: {1}
+3338	{0} РУЛЕТКА
+3339	Правила: {0}
+3340	Стартовых карт: {0}
+3341	{0} ПОБЕЖДАЕТ
+3343	+{0} В СТОПКЕ
+3346	✓ Готово к офлайну — можно играть без интернета
+3348	0 карт · ждём напарника
+3350	7 стартовых карт
+3351	Адаптировано для 2–4 игроков: голосуйте за штрафы на взятие, связывайте игроков и собирайте стопку по цвету.
+3352	Все карты играбельны; есть прицельная «Возьми две», принудительные обмены и пропуск двух.
+3357	АТАКА +
+3358	АТАКА +{0}
+3363	карт от напарника
+@uk
+3110	Грайте у що завгодно
+3111	Профіль і налаштування
+3112	Рейтингові матчі з щомісячними сезонами й нагородами, приватні столи для друзів, турніри вихідного дня з призами в монетах, чат і повідомлення. Потрібен безкоштовний акаунт.
+3113	Пропустити екскурсію
+3114	Витрачайте монети в магазині на дизайни карт, столи й стилі інтерфейсу, створіть аватар і переглядайте все своє в «Колекції».
+3115	Почати гру
+3116	Почати екскурсію
+3118	Вкладка «Грати»
+3119	Ласкаво просимо до Card Universe!
+3120	Усе готово!
+3121	Ваші монети
+3122	Ваша статистика, досягнення й налаштування. Увійдіть у розділі «Акаунт», щоб зберігати прогрес у хмарі й грати на будь-якому пристрої.
+3123	Назад
+3124	Далі
+3125	♥ Чирви · ♦ Бубни · ♣ Трефи · ♠ Піки. Ці чотири знаки називаються мастями.
+3126	🎓 Переможний матч із підказками
+3127	🎓 Покер · урок п’ятикарткового дро
+3128	🎓 Покер · урок техаського холдему
+3129	Усі уроки
+3130	Оберіть урок
+3131	ТРЕНЕР МАКС
+3132	Тренер Макс · Card Universe
+3133	Прогрес матчу з підказками
+3134	Прогрес уроку
+3135	Нехай Макс зробить цей хід
+3136	Історія ходів
+3137	Нова тренувальна роздача
+3138	Зіграйте справжній матч із Максом. Він покаже, куди натискати й чому.
+3139	Тренувальний раунд
+3140	Що означають карти?
+3141	💡 Підказка
+3142	Ваша рука
+3143	{0} · {1} очк.
+3144	Ліміт атаки: {0}
+3145	{0} заявив
+3146	{0} заявив: {1}
+3147	Група карт: {0}
+3148	{0} ходить…
+3149	{0} щойно походив.
+3150	Ряд {0}
+3151	{0} виграв цей раунд.
+3152	{0} Можна обрати й будь-який інший дозволений хід.
+3153	{0}Стежте за столом, поки
+3154	{0}Стежте за столом, поки {1}
+3155	{0}Стежте за столом, поки {1} робить хід.
+3156	▶ Зіграти ще матч
+3157	▶ Вільна гра з Максом
+3158	✓ Матч із підказками виграно
+3159	✓ Перемога з підказками · гра з Максом
+3160	💡 Пояснити ще раз
+3162	Додати {0} до групи
+3163	Додати {0} до групи {1}{2}
+3164	Переворот усіх сил
+3165	Попросіть число або літеру, які у вас є.
+3166	ліміт атаки
+3167	Атакувати картою
+3168	Атакувати: {0}
+3169	Банк битви: {0}
+3170	Повірити Максу
+3171	Карти кладуть сорочкою вгору.
+3172	Атаковані й покриті карти
+3173	Карти, зіграні минулого ходу
+3174	Карти, зіграні цього ходу
+3175	Карт у колоді: {0}
+3176	Перевірити карту
+3177	Оберіть позицію закритої карти.
+3178	Оберіть відповідну дію або колір нижче.
+3179	Оберіть, що зробити з цією картою, кнопками нижче.
+3180	Заявка: {0}
+3181	За годинниковою
+3182	Проти годинникової
+3183	Покрити карту
+3184	Покрити карту {0}{1}
+3185	Покрити карту {0}{1} картою
+3186	Покрити карту {0}{1} картою {2}
+3187	Темна сторона
+3188	Оголосити шлюб із
+3189	Оголосити шлюб із {0}
+3190	Захищається: {0}
+3191	Захищається: {0} ·
+3192	Захищається: {0} · {1}
+3193	Взяти ще одну карту
+3194	Порожньо
+3195	Саме так!
+3196	Саме так! {0}
+3197	Вивчити правила й особливі ходи
+3198	Зайві карти: +{0}
+3199	Завершити урок
+3200	Віддати {0}{1}
+3201	Чудово! У вас вийшло. Тепер можна зіграти зі мною новою колодою й обирати ходи самостійно.
+3202	Група
+3203	Група {0}
+3204	Четвірки:
+3205	Четвірки: {0}
+3206	Ось які дії вам доступні. Спробуйте одну на прикладі, щоб побачити, що станеться.
+3207	Привіт! Я Макс. Вивчімо
+3208	Привіт! Я Макс. Вивчімо {0}
+3209	Привіт! Я Макс. Вивчімо {0} крок за кроком. Ось до чого ви прагнете.
+3210	Закрита карта {0}{1}
+3211	Закритий стос: {0}
+3212	Лише старші карти
+3213	Як перемогти
+3214	ходить…
+3215	Остання зіграна карта
+3216	Урок пройдено!
+3217	Світла сторона
+3218	Пов’язані: {0}
+3219	Подивіться на
+3220	Подивіться на {0}
+3221	Подивіться на {0}.
+3222	Подивіться на {0}. {1}
+3223	Збіг: {0}
+3224	Макс зробив хід. Подивіться на стіл.
+3225	Хід {0} з
+3226	Хід {0} з {1}
+3227	Наступна вправа
+3228	Чудово! Тепер зіграймо. Я підказуватиму ваші рішення. Пам’ятайте: тренувальні раунди не змінюють справжню статистику.
+3229	Чудово!
+3230	У бота не лишилося ходів. Почніть нову тренувальну роздачу.
+3231	Немає карт
+3232	Монети, завдання й ігрова статистика не змінилися.
+3233	Тепер оберіть виділену кнопку.
+3234	Партнер
+3235	Відкрита рука партнера
+3236	Обрати з
+3237	Обрати з {0}
+3238	Взяти
+3239	Взяти {0}
+3240	Взяти {0} карт
+3241	Стос: {0}
+3242	Зіграти {0}{1}
+3243	Зіграти {0}{1}{2}
+3244	Грай і вчися
+3245	Зіграти матч із підказками
+3246	Зіграти матч із підказками
+3247	Грати з Максом
+3248	Звичайна гра
+3249	Очки / виграні набори:
+3250	Очки / виграні набори: {0}
+3251	Тренування з Максом
+3252	Замовлення
+3253	Замовлення {0}
+3254	Замовлення: {0}
+3255	Замовлення: {0}
+3256	Відкрийте наступну карту зі свого закритого стосу.
+3257	Відкриті карти
+3258	Повторити урок
+3259	Покажи
+3260	крок за кроком. Ось до чого ви прагнете.
+3261	Старша масть: {0}
+3262	робить хід.
+3263	Взяти карти зі столу
+3264	Взяти останню зіграну карту
+3265	робить хід.
+3266	Натисніть «Підказка», якщо потрібна допомога.
+3267	Натисніть на карту в руці, щоб зіграти її.
+3268	Цю карту зараз не можна зіграти. Перевірте число, колір або масть на столі.
+3269	Ця карта не підходить для цього кроку.
+3270	Це теж можливий хід, але в цьому тренувальному раунді дотримуймося виділеного.
+3271	Цей хід не відповідає правилам ситуації. Перевірте карти й спробуйте знову.
+3272	Хід дозволений, але не розв’язує завдання. Прочитайте мету й спробуйте знову.
+3273	Зараз цей хід недоступний. Подивіться на виділений варіант.
+3274	Розрахована підказка не може продовжити. Почніть урок заново.
+3275	Колода — це звідки беруть карти. Рука — це всі карти, які у вас є. Чирви ♥, бубни ♦, трефи ♣ і піки ♠ — чотири масті звичайних карт. A, J, Q і K — це туз, валет, дама й король.
+3276	Тренування закінчено.
+3277	Раунд закінчився внічию.
+3278	Думайте наперед, а не лише про наступну карту. Застосуймо ці правила на практиці.
+3279	Ця карта не входить до доступних відповідей. Перевірте умови вправи.
+3280	Тренувальний раунд не може продовжитися. Почніть роздачу заново.
+3281	Цей дуже довгий тренувальний раунд закінчився внічию.
+3282	Поради для перемоги
+3283	до групи
+3284	Тренувальний бот
+3285	Тренувальний бот {0}
+3286	Перевести {0}
+3287	Перевести {0}{1}
+3288	Спробуйте інший хід.
+3289	Спробувати першу вправу
+3290	Повторити перемогу з підказками
+3291	Спершу спробуйте виділену карту.
+3292	Перевернути карту
+3293	UNO! У вас лишилася одна карта · оголошено автоматично
+3294	Зробіть хід за допомогою дій нижче.
+3295	Голосувати за {0}
+3296	Зачекайте свого ходу.
+3297	Дивіться на {0}
+3298	Дивіться, як ходить {0}.
+3299	Подивіться, як почне Макс, потім дотримуйтеся моїх виділених кроків.
+3300	Стежте за столом, поки
+3301	Гарна гра! Кожна партія допомагає вчитися. Спробуйте знову, коли захочете.
+3302	Що означають карти
+3303	Що можна зробити
+3304	виграв цей раунд.
+3305	Можна обрати й будь-який інший дозволений хід.
+3306	Можна зробити ще один хід.
+3307	Усі ходи обираєте ви. Натисніть «Підказка», коли знадоблюся.
+3308	Ви дотримувалися кроків і обіграли тренера. Тепер спробуйте звичайну гру проти Макса!
+3309	Ви вивчили правила й пройшли всі тренувальні ситуації. Спробуйте повне тренування, щоб застосувати знання.
+3310	Ваші очки: {0}
+3311	Ваша сила: {0}
+3312	Ваш хід · дотримуйтеся виділеної карти або кнопки
+3313	Ваш хід · зіграйте карту або попросіть підказку в Макса
+3314	Ваш хід!
+3315	Ваш хід! {0}
+3316	Ваш хід! {0} Натисніть «Підказка», якщо потрібна допомога.
+3317	Разом
+3318	Скид партнеру
+3319	Накопичення
+3320	Командний обмін
+3322	{0} · взято {1}{2}
+3323	{0} бот{1}
+3324	{0} обирає…
+3325	{0} бере карти…
+3326	{0} взяв
+3327	{0} взяв {1}
+3328	{0} взяв карт: {1}
+3329	{0} ВИБУВ
+3330	{0} скинув усі карти
+3331	{0} забув сказати UNO!
+3332	{0} вибитий
+3333	{0} ходить
+3334	{0} грає {1}
+3335	{0} отримав
+3336	{0} отримав {1}
+3337	{0} отримав карт від напарника: {1}
+3338	{0} РУЛЕТКА
+3339	Правила: {0}
+3340	Стартових карт: {0}
+3341	{0} ПЕРЕМАГАЄ
+3342	← Головна
+3343	+{0} У СТОСІ
+3344	⛶ Вийти з повноекранного
+3345	⛶ На весь екран
+3346	✓ Готово до офлайну — можна грати без інтернету
+3347	🏆 ПЕРЕМОГА!
+3348	0 карт · чекаємо напарника
+3349	11 ігор
+3350	7 стартових карт
+3351	Адаптовано для 2–4 гравців: голосуйте за штрафи на взяття, пов’язуйте гравців і збирайте стос за кольором.
+3352	Усі карти грабельні; є прицільна «Візьми дві», примусові обміни й пропуск двох.
+3353	Переворот усіх
+3354	ПЕРЕВОРОТ УСІХ!
+3355	УСІ ДИКІ
+3356	Швидкість анімації
+3357	АТАКА +
+3358	АТАКА +{0}
+3363	карт від напарника
+3364	Звичайний
+@es
+3110	Juega a lo que quieras
+3111	Perfil y ajustes
+3112	Partidas clasificatorias con temporadas mensuales y recompensas, mesas privadas para amigos, torneos de fin de semana con premios en monedas, chat y mensajes. Necesitas una cuenta gratuita.
+3113	Saltar recorrido
+3114	Gasta monedas en la Tienda en diseños de cartas, mesas y estilos de interfaz, crea tu avatar y mira todo lo que tienes en el Inventario.
+3115	Empezar a jugar
+3116	Empezar el recorrido
+3118	La pestaña Jugar
+3119	¡Bienvenido a Card Universe!
+3120	¡Todo listo!
+3121	Tus monedas
+3122	Tus estadísticas, logros y ajustes. Inicia sesión en Cuenta para guardar tu progreso en la nube y jugar en cualquier dispositivo.
+3123	Atrás
+3124	Siguiente
+3125	♥ Corazones · ♦ Diamantes · ♣ Tréboles · ♠ Picas. Estas cuatro figuras se llaman palos.
+3126	🎓 Partida ganadora guiada
+3127	🎓 Póker · lección de cinco cartas
+3128	🎓 Póker · lección de Texas Hold’em
+3129	Todas las lecciones
+3130	Elige una lección
+3131	ENTRENADOR MAX
+3132	Entrenador Max · Card Universe
+3133	Progreso de la partida guiada
+3134	Progreso de la lección
+3135	Que Max haga esta jugada
+3136	Historial de jugadas
+3137	Nuevo reparto de práctica
+3138	Juega una partida real con Max. Te mostrará qué tocar y por qué.
+3139	Ronda de práctica
+3140	¿Qué significan las cartas?
+3141	💡 Pista
+3142	Tu mano
+3143	{0} · {1} puntos
+3144	Límite de ataque: {0}
+3145	{0} declaró
+3146	{0} declaró {1}
+3147	Grupo de cartas: {0}
+3148	{0} está jugando…
+3149	{0} acaba de jugar.
+3150	Fila {0}
+3151	{0} ganó esta ronda.
+3152	{0} También puedes elegir cualquier otra jugada permitida.
+3153	{0}Mira la mesa mientras
+3154	{0}Mira la mesa mientras {1}
+3155	{0}Mira la mesa mientras {1} juega su turno.
+3156	▶ Jugar otra partida
+3157	▶ Jugar libre con Max
+3158	✓ Partida guiada ganada
+3159	✓ Victoria guiada · juega con Max
+3160	💡 Explicar otra vez
+3162	Añadir {0} al grupo
+3163	Añadir {0} al grupo {1}{2}
+3164	Giro de todos los poderes
+3165	Pide un número o letra que tengas.
+3166	límite de ataque
+3167	Atacar con
+3168	Atacar con {0}
+3169	Bote de batalla: {0}
+3170	Creer a Max
+3171	Las cartas se juegan boca abajo.
+3172	Cartas atacadas y cubiertas
+3173	Cartas jugadas el turno anterior
+3174	Cartas jugadas este turno
+3175	Cartas por robar: {0}
+3176	Comprobar la carta
+3177	Elige la posición de una carta oculta.
+3178	Elige abajo la acción o el color que corresponda.
+3179	Elige qué hacer con esta carta con los botones de abajo.
+3180	Declaración: {0}
+3181	Horario
+3182	Antihorario
+3183	Cubrir carta
+3184	Cubrir carta {0}{1}
+3185	Cubrir carta {0}{1} con
+3186	Cubrir carta {0}{1} con {2}
+3187	Lado oscuro
+3188	Declarar matrimonio con
+3189	Declarar matrimonio con {0}
+3190	Defensor: {0}
+3191	Defensor: {0} ·
+3192	Defensor: {0} · {1}
+3193	Robar una carta más
+3194	Vacío
+3195	¡Exacto!
+3196	¡Exacto! {0}
+3197	Explorar reglas y jugadas especiales
+3198	Cartas extra: +{0}
+3199	Terminar lección
+3200	Dar {0}{1}
+3201	¡Buen trabajo! Lo lograste. Ahora puedes jugar contra mí con un mazo nuevo y elegir tus jugadas.
+3202	Grupo
+3203	Grupo {0}
+3204	Grupos de cuatro:
+3205	Grupos de cuatro: {0}
+3206	Estas son las acciones que puedes hacer. Prueba una en un ejemplo para ver qué pasa.
+3207	¡Hola! Soy Max. Aprendamos
+3208	¡Hola! Soy Max. Aprendamos {0}
+3209	¡Hola! Soy Max. Aprendamos {0} paso a paso. Esto es lo que intentas lograr.
+3210	Carta oculta {0}{1}
+3211	Montón oculto: {0}
+3212	Solo cartas más altas
+3213	Cómo ganar
+3214	está jugando…
+3215	Última carta jugada
+3216	¡Lección completada!
+3217	Lado claro
+3218	Vinculados: {0}
+3219	Mira
+3220	Mira {0}
+3221	Mira {0}.
+3222	Mira {0}. {1}
+3223	Coincidencia: {0}
+3224	Max hizo una jugada. Mira la mesa.
+3225	Jugada {0} de
+3226	Jugada {0} de {1}
+3227	Siguiente ejercicio
+3228	¡Buen trabajo! Ahora juguemos. Te guiaré en tus decisiones. Recuerda: las rondas de práctica no cambian tus estadísticas reales.
+3229	¡Bien!
+3230	No quedan jugadas del bot. Empieza un nuevo reparto de práctica.
+3231	Sin cartas
+3232	No se cambiaron monedas, misiones ni estadísticas.
+3233	Ahora elige el botón resaltado.
+3234	Compañero
+3235	Mano visible del compañero
+3236	Elegir de
+3237	Elegir de {0}
+3238	Recoger
+3239	Recoger {0}
+3240	Recoger {0} cartas
+3241	Montón: {0}
+3242	Jugar {0}{1}
+3243	Jugar {0}{1}{2}
+3244	Juega y aprende
+3245	Jugar una partida guiada
+3246	Jugar partida guiada
+3247	Jugar con Max
+3248	Jugar partida normal
+3249	Puntos / sets ganados:
+3250	Puntos / sets ganados: {0}
+3251	Practicar con Max
+3252	Promesa
+3253	Promesa {0}
+3254	Promesa: {0}
+3255	Promesas: {0}
+3256	Revela la siguiente carta de tu montón oculto.
+3257	Cartas reveladas
+3258	Repasar lección
+3259	Muéstrame
+3260	paso a paso. Esto es lo que intentas lograr.
+3261	Palo más fuerte: {0}
+3262	juega su turno.
+3263	Recoger las cartas de la mesa
+3264	Recoger la última carta jugada
+3265	juega su turno.
+3266	Toca «Pista» si quieres ayuda.
+3267	Toca una carta de tu mano para jugarla.
+3268	Esa carta no se puede jugar ahora. Mira el número, el color o el palo de la mesa.
+3269	Esa carta no encaja en este paso.
+3270	Es otra jugada posible, pero sigamos la resaltada en esta ronda de práctica.
+3271	Esa jugada no sigue las reglas de esta situación. Revisa las cartas e inténtalo de nuevo.
+3272	Esa jugada es válida, pero no resuelve este reto. Lee el objetivo e inténtalo de nuevo.
+3273	Esa jugada no está permitida ahora. Mira la opción resaltada.
+3274	La guía calculada no pudo continuar. Reinicia esta lección.
+3275	El mazo es de donde robas cartas. La mano son todas las cartas que tienes. Corazones ♥, diamantes ♦, tréboles ♣ y picas ♠ son los cuatro palos de las cartas normales. A, J, Q y K significan As, Jota, Reina y Rey.
+3276	La práctica ha terminado.
+3277	La ronda terminó en empate.
+3278	Piensa a futuro, no solo en la siguiente carta. Pongamos estas reglas en práctica.
+3279	Esta carta no es una de las respuestas disponibles. Revisa las instrucciones del ejercicio.
+3280	Esta ronda de práctica no pudo continuar. Reinicia el reparto.
+3281	Esta ronda de práctica tan larga terminó en empate.
+3282	Consejos para ganar
+3283	al grupo
+3284	Bot de práctica
+3285	Bot de práctica {0}
+3286	Pasar {0}
+3287	Pasar {0}{1}
+3288	Prueba otra jugada.
+3289	Prueba el primer ejercicio
+3290	Intenta de nuevo la victoria guiada
+3291	Prueba primero la carta resaltada.
+3292	Dar vuelta a una carta
+3293	¡UNO! Te queda una carta · cantado automáticamente
+3294	Usa las acciones de abajo para hacer tu jugada.
+3295	Votar por {0}
+3296	Espera a que sea tu turno.
+3297	Mira a {0}
+3298	Mira cómo juega {0}.
+3299	Mira cómo empieza Max y luego sigue mis pasos resaltados.
+3300	Mira la mesa mientras
+3301	¡Bien jugado! Cada partida nos ayuda a aprender. Vuelve a intentarlo cuando quieras.
+3302	Qué significan las cartas
+3303	Qué puedes hacer
+3304	ganó esta ronda.
+3305	También puedes elegir cualquier otra jugada permitida.
+3306	Puedes hacer otra jugada.
+3307	Tú eliges cada jugada. Toca Pista cuando me necesites.
+3308	Seguiste los pasos y le ganaste al entrenador. ¡Ahora prueba una partida normal contra Max!
+3309	Has repasado las reglas y superado cada situación de práctica. Prueba una sesión completa para aplicar lo aprendido.
+3310	Tus puntos: {0}
+3311	Tu poder: {0}
+3312	Tu turno · Sigue la carta o el botón resaltado
+3313	Tu turno · Juega una carta o pide una pista a Max
+3314	¡Tu turno!
+3315	¡Tu turno! {0}
+3316	¡Tu turno! {0} Toca «Pista» si quieres ayuda.
+3317	Juntos
+3318	Descarte al compañero
+3319	Acumular
+3320	Intercambio de equipo
+3322	{0} · {1}{2} robadas
+3323	{0} bot{1}
+3324	{0} está eligiendo…
+3325	{0} está robando cartas…
+3326	{0} robó
+3327	{0} robó {1}
+3328	{0} robó {1} cartas
+3329	{0} ELIMINADO
+3330	{0} terminó su mano
+3331	¡{0} olvidó decir UNO!
+3332	{0} eliminado
+3333	{0} juega
+3334	{0} juega {1}
+3335	{0} recibió
+3336	{0} recibió {1}
+3337	{0} recibió {1} cartas de su compañero
+3338	RULETA {0}
+3339	Reglas de {0}
+3340	{0} cartas iniciales
+3341	{0} GANA
+3342	← Inicio
+3343	+{0} ACUMULADO
+3344	⛶ Salir de pantalla completa
+3345	⛶ Pantalla completa
+3346	✓ Listo sin conexión — puedes jugar sin internet
+3347	🏆 ¡VICTORIA!
+3348	0 cartas · esperando al compañero
+3349	11 juegos
+3350	7 cartas iniciales
+3351	Adaptado para 2–4 jugadores: vota penalizaciones de robo, vincula jugadores y forma una pila de color.
+3352	Todas las cartas se pueden jugar; incluye roba dos dirigido, intercambios forzados y salto doble.
+3353	Giro total
+3354	¡GIRO TOTAL!
+3355	TODO COMODÍN
+3356	Velocidad de animación
+3357	ATAQUE +
+3358	ATAQUE +{0}
+3363	cartas de su compañero
+3364	Casual
+@pt
+3110	Jogue o que quiser
+3111	Perfil e configurações
+3112	Partidas ranqueadas com temporadas mensais e recompensas, mesas privadas para amigos, torneios de fim de semana com prêmios em moedas, chat e mensagens. Requer uma conta gratuita.
+3113	Pular tour
+3114	Gaste moedas na Loja em designs de cartas, mesas e estilos de interface, crie seu avatar e veja tudo o que você tem no Inventário.
+3115	Começar a jogar
+3116	Começar o tour
+3118	A aba Jogar
+3119	Bem-vindo ao Card Universe!
+3120	Tudo pronto!
+3121	Suas moedas
+3122	Suas estatísticas, conquistas e configurações. Entre em Conta para manter seu progresso na nuvem e jogar em qualquer dispositivo.
+3123	Voltar
+3124	Próximo
+3125	♥ Copas · ♦ Ouros · ♣ Paus · ♠ Espadas. Esses quatro símbolos se chamam naipes.
+3126	🎓 Partida vencedora guiada
+3127	🎓 Pôquer · lição de cinco cartas
+3128	🎓 Pôquer · lição de Texas Hold’em
+3129	Todas as lições
+3130	Escolha uma lição
+3131	TREINADOR MAX
+3132	Treinador Max · Card Universe
+3133	Progresso da partida guiada
+3134	Progresso da lição
+3135	Deixe o Max fazer esta jogada
+3136	Histórico de jogadas
+3137	Nova mão de treino
+3138	Jogue uma partida real com o Max. Ele vai mostrar onde tocar e por quê.
+3139	Rodada de treino
+3140	O que as cartas significam?
+3141	💡 Dica
+3142	Sua mão
+3143	{0} · {1} pontos
+3144	Limite de ataque: {0}
+3145	{0} declarou
+3146	{0} declarou {1}
+3147	Grupo de cartas: {0}
+3148	{0} está jogando…
+3149	{0} acabou de jogar.
+3150	Fileira {0}
+3151	{0} venceu esta rodada.
+3152	{0} Você também pode escolher qualquer outra jogada permitida.
+3153	{0}Observe a mesa enquanto
+3154	{0}Observe a mesa enquanto {1}
+3155	{0}Observe a mesa enquanto {1} faz a jogada.
+3156	▶ Jogar outra partida
+3157	▶ Jogar livre com o Max
+3158	✓ Partida guiada vencida
+3159	✓ Vitória guiada · jogue com o Max
+3160	💡 Explicar de novo
+3162	Adicionar {0} ao grupo
+3163	Adicionar {0} ao grupo {1}{2}
+3164	Virada de todos os poderes
+3165	Peça um número ou letra que você tem.
+3166	limite de ataque
+3167	Atacar com
+3168	Atacar com {0}
+3169	Pote da batalha: {0}
+3170	Acreditar no Max
+3171	As cartas são jogadas viradas para baixo.
+3172	Cartas atacadas e cobertas
+3173	Cartas jogadas no turno anterior
+3174	Cartas jogadas neste turno
+3175	Cartas para comprar: {0}
+3176	Conferir a carta
+3177	Escolha a posição de uma carta oculta.
+3178	Escolha abaixo a ação ou a cor correspondente.
+3179	Escolha o que fazer com esta carta usando os botões abaixo.
+3180	Declaração: {0}
+3181	Horário
+3182	Anti-horário
+3183	Cobrir carta
+3184	Cobrir carta {0}{1}
+3185	Cobrir carta {0}{1} com
+3186	Cobrir carta {0}{1} com {2}
+3187	Lado escuro
+3188	Declarar casamento com
+3189	Declarar casamento com {0}
+3190	Defensor: {0}
+3191	Defensor: {0} ·
+3192	Defensor: {0} · {1}
+3193	Comprar mais uma carta
+3194	Vazio
+3195	Exatamente!
+3196	Exatamente! {0}
+3197	Explorar regras e jogadas especiais
+3198	Cartas extras: +{0}
+3199	Concluir lição
+3200	Dar {0}{1}
+3201	Muito bem! Você conseguiu. Agora pode jogar comigo com um baralho novo e escolher suas jogadas.
+3202	Grupo
+3203	Grupo {0}
+3204	Grupos de quatro:
+3205	Grupos de quatro: {0}
+3206	Estas são as ações que você pode fazer. Experimente uma num exemplo para ver o que acontece.
+3207	Oi! Eu sou o Max. Vamos aprender
+3208	Oi! Eu sou o Max. Vamos aprender {0}
+3209	Oi! Eu sou o Max. Vamos aprender {0} passo a passo. Veja o que você quer alcançar.
+3210	Carta oculta {0}{1}
+3211	Pilha oculta: {0}
+3212	Só cartas maiores
+3213	Como vencer
+3214	está jogando…
+3215	Última carta jogada
+3216	Lição concluída!
+3217	Lado claro
+3218	Vinculados: {0}
+3219	Veja
+3220	Veja {0}
+3221	Veja {0}.
+3222	Veja {0}. {1}
+3223	Combinação: {0}
+3224	O Max fez uma jogada. Confira a mesa.
+3225	Jogada {0} de
+3226	Jogada {0} de {1}
+3227	Próximo exercício
+3228	Muito bem! Agora vamos jogar. Vou orientar suas decisões. Lembre-se: rodadas de treino não mudam suas estatísticas reais.
+3229	Boa!
+3230	Não resta jogada do bot. Comece uma nova mão de treino.
+3231	Sem cartas
+3232	Nenhuma moeda, missão ou estatística foi alterada.
+3233	Agora escolha o botão destacado.
+3234	Parceiro
+3235	Mão visível do parceiro
+3236	Escolher de
+3237	Escolher de {0}
+3238	Pegar
+3239	Pegar {0}
+3240	Pegar {0} cartas
+3241	Pilha: {0}
+3242	Jogar {0}{1}
+3243	Jogar {0}{1}{2}
+3244	Jogue e aprenda
+3245	Jogar uma partida guiada
+3246	Jogar partida guiada
+3247	Jogar com o Max
+3248	Jogar partida normal
+3249	Pontos / conjuntos ganhos:
+3250	Pontos / conjuntos ganhos: {0}
+3251	Treinar com o Max
+3252	Promessa
+3253	Promessa {0}
+3254	Promessa: {0}
+3255	Promessas: {0}
+3256	Revele a próxima carta da sua pilha oculta.
+3257	Cartas reveladas
+3258	Revisar lição
+3259	Mostre-me
+3260	passo a passo. Veja o que você quer alcançar.
+3261	Naipe mais forte: {0}
+3262	faz a jogada.
+3263	Pegar as cartas da mesa
+3264	Pegar a última carta jogada
+3265	faz a jogada.
+3266	Toque em “Dica” se quiser ajuda.
+3267	Toque em uma carta da sua mão para jogá-la.
+3268	Essa carta não pode ser jogada agora. Confira o número, a cor ou o naipe na mesa.
+3269	Essa carta não serve para este passo.
+3270	Essa é outra jogada possível, mas vamos seguir a destacada nesta rodada de treino.
+3271	Essa jogada não segue as regras desta situação. Confira as cartas e tente de novo.
+3272	Essa jogada é válida, mas não resolve este desafio. Leia o objetivo e tente de novo.
+3273	Essa jogada não é permitida agora. Veja a opção destacada.
+3274	O guia calculado não pôde continuar. Reinicie esta lição.
+3275	O monte é de onde você compra cartas. A mão são todas as cartas que você tem. Copas ♥, ouros ♦, paus ♣ e espadas ♠ são os quatro naipes das cartas comuns. A, J, Q e K significam Ás, Valete, Dama e Rei.
+3276	O treino terminou.
+3277	A rodada terminou empatada.
+3278	Pense adiante, não só na próxima carta. Vamos colocar essas regras em prática.
+3279	Esta carta não é uma das respostas disponíveis. Confira as instruções do exercício.
+3280	Esta rodada de treino não pôde continuar. Reinicie a mão.
+3281	Esta rodada de treino muito longa terminou empatada.
+3282	Dicas para vencer
+3283	ao grupo
+3284	Bot de treino
+3285	Bot de treino {0}
+3286	Transferir {0}
+3287	Transferir {0}{1}
+3288	Tente outra jogada.
+3289	Experimente o primeiro exercício
+3290	Tente a vitória guiada de novo
+3291	Tente primeiro a carta destacada.
+3292	Virar uma carta
+3293	UNO! Você tem uma carta · chamado automaticamente
+3294	Use as ações abaixo para fazer sua jogada.
+3295	Votar em {0}
+3296	Aguarde a sua vez.
+3297	Observe {0}
+3298	Observe {0} fazer a jogada.
+3299	Veja o Max começar e depois siga meus passos destacados.
+3300	Observe a mesa enquanto
+3301	Bem jogado! Cada partida ajuda a aprender. Tente de novo quando quiser.
+3302	O que as cartas significam
+3303	O que você pode fazer
+3304	venceu esta rodada.
+3305	Você também pode escolher qualquer outra jogada permitida.
+3306	Você pode fazer outra jogada.
+3307	Você escolhe cada jogada. Toque em Dica sempre que precisar de mim.
+3308	Você seguiu os passos e venceu o treinador. Agora tente um jogo normal contra o Max!
+3309	Você revisou as regras e passou por todas as situações de treino. Faça uma sessão completa para aplicar o que aprendeu.
+3310	Seus pontos: {0}
+3311	Seu poder: {0}
+3312	Sua vez · Siga a carta ou o botão destacado
+3313	Sua vez · Jogue uma carta ou peça uma dica ao Max
+3314	Sua vez!
+3315	Sua vez! {0}
+3316	Sua vez! {0} Toque em “Dica” se quiser ajuda.
+3317	Juntos
+3318	Descarte ao parceiro
+3319	Acumular
+3320	Troca de equipe
+3322	{0} · {1}{2} compradas
+3323	{0} bot{1}
+3324	{0} está escolhendo…
+3325	{0} está comprando cartas…
+3326	{0} comprou
+3327	{0} comprou {1}
+3328	{0} comprou {1} cartas
+3329	{0} ELIMINADO
+3330	{0} terminou a mão
+3331	{0} esqueceu o UNO!
+3332	{0} eliminado
+3333	{0} jogando
+3334	{0} jogando {1}
+3335	{0} recebeu
+3336	{0} recebeu {1}
+3337	{0} recebeu {1} cartas do parceiro
+3338	ROLETA {0}
+3339	Regras de {0}
+3340	{0} cartas iniciais
+3341	{0} VENCE
+3342	← Início
+3343	+{0} ACUMULADO
+3344	⛶ Sair da tela cheia
+3345	⛶ Tela cheia
+3346	✓ Pronto offline — você pode jogar sem internet
+3347	🏆 VITÓRIA!
+3348	0 cartas · aguardando o parceiro
+3349	11 jogos
+3350	7 cartas iniciais
+3351	Adaptado para 2–4 jogadores: vote em penalidades de compra, vincule jogadores e monte uma pilha de cor.
+3352	Todas as cartas são jogáveis; inclui compra dois direcionado, trocas forçadas e pular dois.
+3353	Virada geral
+3354	VIRADA GERAL!
+3355	TUDO CORINGA
+3356	Velocidade da animação
+3357	ATAQUE +
+3358	ATAQUE +{0}
+3363	cartas do parceiro
+3364	Casual
+@fr
+3110	Jouez à tout
+3111	Profil et paramètres
+3112	Matchs classés avec saisons mensuelles et récompenses, tables privées entre amis, tournois du week-end avec des pièces à gagner, chat et messages. Nécessite un compte gratuit.
+3113	Passer la visite
+3114	Dépensez vos pièces dans la Boutique pour des motifs de cartes, des tables et des styles d’interface, créez votre avatar et retrouvez tout ce que vous possédez dans l’Inventaire.
+3115	Commencer à jouer
+3116	Commencer la visite
+3118	L’onglet Jouer
+3119	Bienvenue dans Card Universe !
+3120	Tout est prêt !
+3121	Vos pièces
+3122	Vos statistiques, succès et paramètres. Connectez-vous dans Compte pour garder votre progression dans le cloud et jouer sur n’importe quel appareil.
+3123	Retour
+3124	Suivant
+3125	♥ Cœur · ♦ Carreau · ♣ Trèfle · ♠ Pique. Ces quatre symboles s’appellent les couleurs.
+3126	🎓 Match gagnant guidé
+3127	🎓 Poker · leçon de poker à cinq cartes
+3128	🎓 Poker · leçon de Texas Hold’em
+3129	Toutes les leçons
+3130	Choisissez une leçon
+3131	COACH MAX
+3132	Coach Max · Card Universe
+3133	Progression du match guidé
+3134	Progression de la leçon
+3135	Laisser Max jouer ce coup
+3136	Historique des coups
+3137	Nouvelle donne d’entraînement
+3138	Jouez un vrai match avec Max. Il vous montrera où toucher et pourquoi.
+3139	Manche d’entraînement
+3140	Que signifient les cartes ?
+3141	💡 Indice
+3142	Votre main
+3143	{0} · {1} points
+3144	Limite d’attaque : {0}
+3145	{0} a annoncé
+3146	{0} a annoncé {1}
+3147	Groupe de cartes : {0}
+3148	{0} joue…
+3149	{0} vient de jouer.
+3150	Rangée {0}
+3151	{0} a gagné cette manche.
+3152	{0} Vous pouvez aussi choisir n’importe quel autre coup autorisé.
+3153	{0}Regardez la table pendant que
+3154	{0}Regardez la table pendant que {1}
+3155	{0}Regardez la table pendant que {1} joue son tour.
+3156	▶ Jouer un autre match
+3157	▶ Jouer librement contre Max
+3158	✓ Match guidé gagné
+3159	✓ Victoire guidée · jouer contre Max
+3160	💡 Réexpliquer
+3162	Ajouter {0} au groupe
+3163	Ajouter {0} au groupe {1}{2}
+3164	Retournement de tous les pouvoirs
+3165	Demandez un chiffre ou une lettre que vous avez.
+3166	limite d’attaque
+3167	Attaquer avec
+3168	Attaquer avec {0}
+3169	Pot de bataille : {0}
+3170	Croire Max
+3171	Les cartes sont jouées face cachée.
+3172	Cartes attaquées et couvertes
+3173	Cartes jouées au tour précédent
+3174	Cartes jouées ce tour
+3175	Cartes à piocher : {0}
+3176	Vérifier la carte
+3177	Choisissez la position d’une carte cachée.
+3178	Choisissez ci-dessous l’action ou la couleur correspondante.
+3179	Choisissez quoi faire de cette carte avec les boutons ci-dessous.
+3180	Annonce : {0}
+3181	Sens horaire
+3182	Sens antihoraire
+3183	Couvrir la carte
+3184	Couvrir la carte {0}{1}
+3185	Couvrir la carte {0}{1} avec
+3186	Couvrir la carte {0}{1} avec {2}
+3187	Face sombre
+3188	Annoncer un mariage avec
+3189	Annoncer un mariage avec {0}
+3190	Défenseur : {0}
+3191	Défenseur : {0} ·
+3192	Défenseur : {0} · {1}
+3193	Piocher une carte de plus
+3194	Vide
+3195	Exactement !
+3196	Exactement ! {0}
+3197	Explorer les règles et les coups spéciaux
+3198	Cartes en plus : +{0}
+3199	Terminer la leçon
+3200	Donner {0}{1}
+3201	Bravo ! Vous avez réussi. Vous pouvez maintenant jouer contre moi avec un paquet neuf et choisir vos coups.
+3202	Groupe
+3203	Groupe {0}
+3204	Groupes de quatre :
+3205	Groupes de quatre : {0}
+3206	Voici les actions possibles. Essayez-en une sur un exemple pour voir ce qui se passe.
+3207	Salut ! Je suis Max. Apprenons
+3208	Salut ! Je suis Max. Apprenons {0}
+3209	Salut ! Je suis Max. Apprenons {0} pas à pas. Voici ce que vous cherchez à faire.
+3210	Carte cachée {0}{1}
+3211	Pile cachée : {0}
+3212	Cartes plus fortes uniquement
+3213	Comment gagner
+3214	joue…
+3215	Dernière carte jouée
+3216	Leçon terminée !
+3217	Face claire
+3218	Liés : {0}
+3219	Regardez
+3220	Regardez {0}
+3221	Regardez {0}.
+3222	Regardez {0}. {1}
+3223	Correspondance : {0}
+3224	Max a joué. Regardez la table.
+3225	Coup {0} sur
+3226	Coup {0} sur {1}
+3227	Exercice suivant
+3228	Beau travail ! Maintenant, jouons. Je vous conseillerai. Rappel : les manches d’entraînement ne modifient pas vos vraies statistiques.
+3229	Bien !
+3230	Le bot n’a plus de coup. Lancez une nouvelle donne d’entraînement.
+3231	Aucune carte
+3232	Aucune pièce, quête ni statistique n’a été modifiée.
+3233	Choisissez maintenant le bouton en surbrillance.
+3234	Partenaire
+3235	Main visible du partenaire
+3236	Choisir dans
+3237	Choisir dans {0}
+3238	Ramasser
+3239	Ramasser {0}
+3240	Ramasser {0} cartes
+3241	Pile : {0}
+3242	Jouer {0}{1}
+3243	Jouer {0}{1}{2}
+3244	Jouer et apprendre
+3245	Jouer un match guidé
+3246	Jouer le match guidé
+3247	Jouer contre Max
+3248	Partie normale
+3249	Points / séries gagnées :
+3250	Points / séries gagnées : {0}
+3251	S’entraîner avec Max
+3252	Contrat
+3253	Contrat {0}
+3254	Contrat : {0}
+3255	Contrats : {0}
+3256	Révélez la carte suivante de votre pile cachée.
+3257	Cartes révélées
+3258	Revoir la leçon
+3259	Montre-moi
+3260	pas à pas. Voici ce que vous cherchez à faire.
+3261	Couleur la plus forte : {0}
+3262	joue son tour.
+3263	Ramasser les cartes de la table
+3264	Ramasser la dernière carte jouée
+3265	joue son tour.
+3266	Touchez « Indice » si vous voulez de l’aide.
+3267	Touchez une carte de votre main pour la jouer.
+3268	Cette carte ne peut pas être jouée maintenant. Vérifiez le chiffre, la couleur ou le symbole sur la table.
+3269	Cette carte ne convient pas à cette étape.
+3270	C’est un autre coup possible, mais suivons celui en surbrillance dans cette manche d’entraînement.
+3271	Ce coup ne respecte pas les règles de cette situation. Vérifiez les cartes et réessayez.
+3272	Ce coup est autorisé, mais ne résout pas ce défi. Lisez l’objectif et réessayez.
+3273	Ce coup n’est pas autorisé maintenant. Regardez le choix en surbrillance.
+3274	Le guide calculé n’a pas pu continuer. Recommencez cette leçon.
+3275	La pioche est l’endroit où vous prenez des cartes. La main, ce sont toutes les cartes que vous tenez. Cœur ♥, carreau ♦, trèfle ♣ et pique ♠ sont les quatre symboles des cartes classiques. A, J, Q et K signifient As, Valet, Dame et Roi.
+3276	L’entraînement est terminé.
+3277	La manche s’est terminée par une égalité.
+3278	Anticipez, ne pensez pas seulement à la carte suivante. Mettons ces règles en pratique.
+3279	Cette carte ne fait pas partie des réponses possibles. Relisez les consignes de l’exercice.
+3280	Cette manche d’entraînement n’a pas pu continuer. Redistribuez.
+3281	Cette très longue manche d’entraînement s’est terminée par une égalité.
+3282	Conseils pour gagner
+3283	au groupe
+3284	Bot d’entraînement
+3285	Bot d’entraînement {0}
+3286	Renvoyer {0}
+3287	Renvoyer {0}{1}
+3288	Essayez un autre coup.
+3289	Essayer le premier exercice
+3290	Réessayer la victoire guidée
+3291	Essayez d’abord la carte en surbrillance.
+3292	Retourner une carte
+3293	UNO ! Il vous reste une carte · annoncé automatiquement
+3294	Utilisez les actions ci-dessous pour jouer.
+3295	Voter pour {0}
+3296	Attendez votre tour.
+3297	Regardez {0}
+3298	Regardez {0} jouer son tour.
+3299	Regardez Max commencer, puis suivez mes étapes en surbrillance.
+3300	Regardez la table pendant que
+3301	Bien joué ! Chaque partie aide à apprendre. Réessayez quand vous voulez.
+3302	Ce que signifient les cartes
+3303	Ce que vous pouvez faire
+3304	a gagné cette manche.
+3305	Vous pouvez aussi choisir n’importe quel autre coup autorisé.
+3306	Vous pouvez jouer un autre coup.
+3307	Vous choisissez chaque coup. Touchez Indice dès que vous avez besoin de moi.
+3308	Vous avez suivi les étapes et battu le coach. Essayez maintenant une partie normale contre Max !
+3309	Vous avez vu les règles et réussi chaque situation d’entraînement. Faites une séance complète pour appliquer ce que vous avez appris.
+3310	Vos points : {0}
+3311	Votre pouvoir : {0}
+3312	Votre tour · Suivez la carte ou le bouton en surbrillance
+3313	Votre tour · Jouez une carte ou demandez un indice à Max
+3314	À vous !
+3315	À vous ! {0}
+3316	À vous ! {0} Touchez « Indice » si vous voulez de l’aide.
+3317	Ensemble
+3318	Défausse au partenaire
+3319	Empiler
+3320	Échange d’équipe
+3322	{0} · {1}{2} piochées
+3323	{0} bot{1}
+3324	{0} choisit…
+3325	{0} pioche des cartes…
+3326	{0} a pioché
+3327	{0} a pioché {1}
+3328	{0} a pioché {1} cartes
+3329	{0} ÉLIMINÉ
+3330	{0} a vidé sa main
+3331	{0} a oublié de dire UNO !
+3332	{0} éliminé
+3333	{0} joue
+3334	{0} joue {1}
+3335	{0} a reçu
+3336	{0} a reçu {1}
+3337	{0} a reçu {1} cartes de son coéquipier
+3338	ROULETTE {0}
+3339	Règles de {0}
+3340	{0} cartes de départ
+3341	{0} GAGNE
+3342	← Accueil
+3343	+{0} EMPILÉ
+3344	⛶ Quitter le plein écran
+3345	⛶ Plein écran
+3346	✓ Prêt hors ligne — vous pouvez jouer sans internet
+3347	🏆 VICTOIRE !
+3348	0 carte · en attente du coéquipier
+3349	11 jeux
+3350	7 cartes de départ
+3351	Adapté pour 2 à 4 joueurs : votez pour les pénalités de pioche, liez des joueurs et formez une pile de couleur.
+3352	Toutes les cartes sont jouables ; inclut +2 ciblé, échanges forcés et double passe.
+3353	Retournement général
+3354	RETOURNEMENT GÉNÉRAL !
+3355	TOUT JOKER
+3356	Vitesse des animations
+3357	ATTAQUE +
+3358	ATTAQUE +{0}
+3363	cartes de son coéquipier
+3364	Décontracté

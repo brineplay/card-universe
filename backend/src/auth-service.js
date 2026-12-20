@@ -70,7 +70,7 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
 
   const link = (kind, token) => cfg.siteUrl + 'account.html#' + kind + '=' + token;
 
-  async function signUp({ email, password }, ip, userAgent) {
+  async function signUp({ email, password }, ip, userAgent, lang) {
     email = normalizeEmail(email);
     checkPassword(password);
     await limit('signup:ip:' + ip, 10, 3600);
@@ -85,7 +85,7 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
       verifyToken = await emailToken(c, u, 'verify', VERIFY_TTL);
       return session(c, u, userAgent);
     });
-    await mailer.verification(email, link('verify', verifyToken)).catch(() => {});
+    await mailer.verification(email, link('verify', verifyToken), lang).catch(() => {});
     return result;
   }
 
@@ -176,7 +176,7 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
     return { ok: true };
   }
 
-  async function sendVerification(uid) {
+  async function sendVerification(uid, lang) {
     await limit('verify:' + uid, 5, 3600);
     let target = null;
     await db.authService(async c => {
@@ -184,7 +184,7 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
       if (!u || u.email_verified || !u.email || u.disabled) return;
       target = { email: u.email, token: await emailToken(c, u, 'verify', VERIFY_TTL) };
     });
-    if (target) await mailer.verification(target.email, link('verify', target.token));
+    if (target) await mailer.verification(target.email, link('verify', target.token), lang);
     return { ok: true };
   }
 
@@ -208,7 +208,7 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
     });
   }
 
-  async function sendPasswordReset({ email }, ip) {
+  async function sendPasswordReset({ email }, ip, lang) {
     email = normalizeEmail(email);
     await limit('reset:ip:' + ip, 20, 3600);
     await limit('reset:email:' + email, 5, 3600);
@@ -217,7 +217,7 @@ function createAuthService({ db, cfg, mailer, google, now = () => Date.now() }) 
       const u = (await c.query('select * from cu_auth.users where email = $1 and not disabled', [email])).rows[0];
       if (u) token = await emailToken(c, u, 'reset', RESET_TTL);
     });
-    if (token) await mailer.passwordReset(email, link('reset', token));
+    if (token) await mailer.passwordReset(email, link('reset', token), lang);
     return { ok: true }; // same answer whether or not the account exists
   }
 

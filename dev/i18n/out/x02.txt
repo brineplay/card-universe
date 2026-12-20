@@ -1,0 +1,450 @@
+#The special card adds to the extra cards the next player must take.
+ru	Особая карта добавляется к штрафным картам, которые возьмёт следующий игрок.
+uk	Особлива карта додається до штрафних карт, які візьме наступний гравець.
+es	La carta especial se suma a las cartas extra que debe tomar el siguiente jugador.
+pt	A carta especial soma às cartas extras que o próximo jogador deve pegar.
+fr	La carte spéciale s’ajoute aux cartes en plus que le joueur suivant doit prendre.
+de	Die Sonderkarte erhöht die Strafkarten, die der nächste Spieler nehmen muss.
+it	La carta speciale si somma alle carte extra che il prossimo giocatore deve prendere.
+pl	Karta specjalna dokłada się do kart karnych, które musi wziąć następny gracz.
+cs	Speciální karta se přičte k trestným kartám, které musí vzít další hráč.
+#Wild cards can be played without matching a color.
+ru	Дикие карты можно играть без совпадения цвета.
+uk	Дикі карти можна грати без збігу кольору.
+es	Los comodines se pueden jugar sin coincidir en color.
+pt	Os coringas podem ser jogados sem combinar a cor.
+fr	Les jokers peuvent être joués sans correspondre à la couleur.
+de	Joker können ohne passende Farbe gespielt werden.
+it	I jolly si possono giocare senza abbinare il colore.
+pl	Dzikie karty można zagrać bez dopasowania koloru.
+cs	Žolíky lze zahrát bez shody barvy.
+#Its {0} color matches the table.
+ru	Её цвет ({0}) совпадает со столом.
+uk	Її колір ({0}) збігається зі столом.
+es	Su color {0} coincide con la mesa.
+pt	Sua cor {0} combina com a mesa.
+fr	Sa couleur {0} correspond à la table.
+de	Ihre Farbe {0} passt zum Tisch.
+it	Il suo colore {0} corrisponde al tavolo.
+pl	Jej kolor ({0}) pasuje do stołu.
+cs	Její barva ({0}) odpovídá stolu.
+#Its number or picture matches the table.
+ru	Её число или картинка совпадает со столом.
+uk	Її число чи малюнок збігається зі столом.
+es	Su número o dibujo coincide con la mesa.
+pt	Seu número ou desenho combina com a mesa.
+fr	Son chiffre ou son image correspond à la table.
+de	Ihre Zahl oder ihr Bild passt zum Tisch.
+it	Il suo numero o simbolo corrisponde al tavolo.
+pl	Jej liczba lub obrazek pasuje do stołu.
+cs	Její číslo nebo obrázek odpovídá stolu.
+#This card has a matching second color and your power is on.
+ru	У этой карты совпадает второй цвет, и ваша сила включена.
+uk	У цієї карти збігається другий колір, і ваша сила ввімкнена.
+es	Esta carta tiene un segundo color que coincide y tu poder está activo.
+pt	Esta carta tem uma segunda cor que combina e seu poder está ativo.
+fr	Cette carte a une seconde couleur correspondante et votre pouvoir est actif.
+de	Diese Karte hat eine passende Zweitfarbe und deine Kraft ist an.
+it	Questa carta ha un secondo colore corrispondente e il tuo potere è attivo.
+pl	Ta karta ma pasujący drugi kolor, a twoja moc jest włączona.
+cs	Tato karta má odpovídající druhou barvu a tvoje síla je zapnutá.
+#All cards are Wild in this version.
+ru	В этой версии все карты дикие.
+uk	У цій версії всі карти дикі.
+es	En esta versión todas las cartas son comodines.
+pt	Nesta versão todas as cartas são coringas.
+fr	Dans cette version, toutes les cartes sont des jokers.
+de	In dieser Version sind alle Karten Joker.
+it	In questa versione tutte le carte sono jolly.
+pl	W tej wersji wszystkie karty są dzikie.
+cs	V této verzi jsou všechny karty žolíky.
+#You can use Draw Four only when you have no card of the color to match.
+ru	«Возьми четыре» можно сыграть, только если у вас нет карты нужного цвета.
+uk	«Візьми чотири» можна зіграти, лише якщо у вас немає карти потрібного кольору.
+es	Solo puedes usar Roba Cuatro si no tienes ninguna carta del color a igualar.
+pt	Você só pode usar Compra Quatro quando não tem carta da cor a combinar.
+fr	Vous ne pouvez jouer +4 que si vous n’avez aucune carte de la couleur demandée.
+de	Zieh Vier darfst du nur spielen, wenn du keine Karte der passenden Farbe hast.
+it	Puoi usare Pesca Quattro solo se non hai carte del colore da abbinare.
+pl	Weź Cztery możesz zagrać tylko, gdy nie masz karty w kolorze do dopasowania.
+cs	Ber čtyři můžeš použít jen tehdy, když nemáš kartu požadované barvy.
+#This card lets you choose a new card symbol.
+ru	Эта карта позволяет выбрать новую масть.
+uk	Ця карта дає змогу обрати нову масть.
+es	Esta carta te deja elegir un palo nuevo.
+pt	Esta carta deixa você escolher um novo naipe.
+fr	Cette carte vous permet de choisir une nouvelle couleur.
+de	Mit dieser Karte wählst du eine neue Farbe.
+it	Questa carta ti permette di scegliere un nuovo seme.
+pl	Ta karta pozwala wybrać nowy kolor.
+cs	Tato karta ti dovolí zvolit novou barvu.
+#The card symbol matches.
+ru	Масть совпадает.
+uk	Масть збігається.
+es	El palo coincide.
+pt	O naipe combina.
+fr	La couleur correspond.
+de	Die Farbe passt.
+it	Il seme corrisponde.
+pl	Kolor pasuje.
+cs	Barva odpovídá.
+#Its number or letter matches the card on the table.
+ru	Её число или буква совпадает с картой на столе.
+uk	Її число чи літера збігається з картою на столі.
+es	Su número o letra coincide con la carta de la mesa.
+pt	Seu número ou letra combina com a carta da mesa.
+fr	Son chiffre ou sa lettre correspond à la carte sur la table.
+de	Ihre Zahl oder ihr Buchstabe passt zur Karte auf dem Tisch.
+it	Il suo numero o lettera corrisponde alla carta sul tavolo.
+pl	Jej liczba lub litera pasuje do karty na stole.
+cs	Její číslo nebo písmeno odpovídá kartě na stole.
+#This special card affects the next player.
+ru	Эта особая карта действует на следующего игрока.
+uk	Ця особлива карта діє на наступного гравця.
+es	Esta carta especial afecta al siguiente jugador.
+pt	Esta carta especial afeta o próximo jogador.
+fr	Cette carte spéciale affecte le joueur suivant.
+de	Diese Sonderkarte wirkt auf den nächsten Spieler.
+it	Questa carta speciale colpisce il prossimo giocatore.
+pl	Ta karta specjalna działa na następnego gracza.
+cs	Tato speciální karta působí na dalšího hráče.
+#A 2 beats every other card in this game.
+ru	В этой игре двойка бьёт любую другую карту.
+uk	У цій грі двійка б’є будь-яку іншу карту.
+es	En este juego, el 2 gana a cualquier otra carta.
+pt	Neste jogo, o 2 vence qualquer outra carta.
+fr	Dans ce jeu, le 2 bat toutes les autres cartes.
+de	In diesem Spiel schlägt eine 2 jede andere Karte.
+it	In questo gioco il 2 batte ogni altra carta.
+pl	W tej grze 2 bije każdą inną kartę.
+cs	V této hře 2 přebije každou jinou kartu.
+#You can play it to start or beat the last card played.
+ru	Её можно сыграть, чтобы начать или побить последнюю сыгранную карту.
+uk	Її можна зіграти, щоб почати або побити останню зіграну карту.
+es	Puedes jugarla para empezar o para superar la última carta jugada.
+pt	Você pode jogá-la para começar ou superar a última carta jogada.
+fr	Vous pouvez la jouer pour ouvrir ou battre la dernière carte jouée.
+de	Du kannst sie spielen, um zu eröffnen oder die zuletzt gespielte Karte zu schlagen.
+it	Puoi giocarla per iniziare o battere l’ultima carta giocata.
+pl	Możesz ją zagrać, by zacząć lub przebić ostatnio zagraną kartę.
+cs	Můžeš ji zahrát pro začátek nebo k přebití poslední zahrané karty.
+#Higher cards beat lower ones.
+ru	Старшие карты бьют младшие.
+uk	Старші карти б’ють молодші.
+es	Las cartas altas ganan a las bajas.
+pt	Cartas maiores vencem as menores.
+fr	Les cartes hautes battent les basses.
+de	Höhere Karten schlagen niedrigere.
+it	Le carte alte battono quelle basse.
+pl	Wyższe karty biją niższe.
+cs	Vyšší karty přebíjejí nižší.
+#A 9 starts a new line for that symbol.
+ru	Девятка начинает новый ряд этой масти.
+uk	Дев’ятка починає новий ряд цієї масті.
+es	Un 9 empieza una nueva fila de ese palo.
+pt	Um 9 inicia uma nova fileira desse naipe.
+fr	Un 9 commence une nouvelle rangée de cette couleur.
+de	Eine 9 beginnt eine neue Reihe dieser Farbe.
+it	Un 9 inizia una nuova fila di quel seme.
+pl	9 zaczyna nowy rząd w tym kolorze.
+cs	Devítka začíná novou řadu této barvy.
+#It fits next to a card already in the line, with the same symbol.
+ru	Она встаёт рядом с картой той же масти, уже лежащей в ряду.
+uk	Вона стає поруч із картою тієї ж масті, що вже лежить у ряду.
+es	Encaja junto a una carta que ya está en la fila, del mismo palo.
+pt	Ela se encaixa ao lado de uma carta já na fileira, do mesmo naipe.
+fr	Elle se place à côté d’une carte déjà dans la rangée, de la même couleur.
+de	Sie passt neben eine Karte derselben Farbe, die schon in der Reihe liegt.
+it	Si mette accanto a una carta già nella fila, dello stesso seme.
+pl	Pasuje obok karty w tym samym kolorze, która już leży w rzędzie.
+cs	Hodí se vedle karty stejné barvy, která už je v řadě.
+#This makes the next player miss a turn.
+ru	Следующий игрок пропускает ход.
+uk	Наступний гравець пропускає хід.
+es	El siguiente jugador pierde un turno.
+pt	O próximo jogador perde a vez.
+fr	Le joueur suivant passe son tour.
+de	Der nächste Spieler setzt eine Runde aus.
+it	Il prossimo giocatore salta un turno.
+pl	Następny gracz traci turę.
+cs	Další hráč vynechá tah.
+#This changes whose turn comes next.
+ru	Это меняет, чей ход следующий.
+uk	Це змінює, чий хід наступний.
+es	Cambia a quién le toca después.
+pt	Isso muda de quem é a próxima vez.
+fr	Cela change à qui c’est le tour ensuite.
+de	Das ändert, wer als Nächstes dran ist.
+it	Cambia chi gioca dopo.
+pl	To zmienia, czyja tura będzie następna.
+cs	Tím se mění, kdo táhne další.
+#With two people, the other person misses a turn.
+ru	Если играют двое, соперник пропускает ход.
+uk	Якщо грають двоє, суперник пропускає хід.
+es	Con dos personas, la otra pierde un turno.
+pt	Com duas pessoas, a outra perde a vez.
+fr	À deux, l’autre personne passe son tour.
+de	Zu zweit setzt die andere Person aus.
+it	In due, l’altra persona salta un turno.
+pl	Przy dwóch osobach druga traci turę.
+cs	Ve dvou druhý hráč vynechá tah.
+#Everyone else misses a turn, so you go again.
+ru	Все остальные пропускают ход, и вы ходите снова.
+uk	Усі інші пропускають хід, і ви ходите знову.
+es	Todos los demás pierden un turno, así que vuelves a jugar.
+pt	Todos os outros perdem a vez, então você joga de novo.
+fr	Tous les autres passent leur tour, vous rejouez donc.
+de	Alle anderen setzen aus, also bist du wieder dran.
+it	Tutti gli altri saltano un turno, quindi rigiochi tu.
+pl	Wszyscy pozostali tracą turę, więc grasz ponownie.
+cs	Všichni ostatní vynechají tah, takže hraješ znovu.
+#Put down your other cards of this color together.
+ru	Сбросьте вместе другие свои карты этого цвета.
+uk	Скиньте разом інші свої карти цього кольору.
+es	Suelta a la vez tus otras cartas de este color.
+pt	Descarte juntas suas outras cartas desta cor.
+fr	Posez ensemble vos autres cartes de cette couleur.
+de	Lege deine anderen Karten dieser Farbe zusammen ab.
+it	Scarta insieme le tue altre carte di questo colore.
+pl	Odłóż razem pozostałe karty w tym kolorze.
+cs	Odhoď najednou své další karty této barvy.
+#The next player picks up one more card.
+ru	Следующий игрок берёт ещё одну карту.
+uk	Наступний гравець бере ще одну карту.
+es	El siguiente jugador toma una carta más.
+pt	O próximo jogador pega mais uma carta.
+fr	Le joueur suivant prend une carte de plus.
+de	Der nächste Spieler nimmt eine Karte mehr.
+it	Il prossimo giocatore prende un’altra carta.
+pl	Następny gracz bierze jeszcze jedną kartę.
+cs	Další hráč si vezme ještě jednu kartu.
+#The next player picks up two cards.
+ru	Следующий игрок берёт две карты.
+uk	Наступний гравець бере дві карти.
+es	El siguiente jugador toma dos cartas.
+pt	O próximo jogador pega duas cartas.
+fr	Le joueur suivant prend deux cartes.
+de	Der nächste Spieler nimmt zwei Karten.
+it	Il prossimo giocatore prende due carte.
+pl	Następny gracz bierze dwie karty.
+cs	Další hráč si vezme dvě karty.
+#This can make the next player pick up four cards.
+ru	Следующий игрок может взять четыре карты.
+uk	Наступний гравець може взяти чотири карти.
+es	Puede hacer que el siguiente jugador tome cuatro cartas.
+pt	Pode fazer o próximo jogador pegar quatro cartas.
+fr	Cela peut obliger le joueur suivant à prendre quatre cartes.
+de	Der nächste Spieler muss dann eventuell vier Karten nehmen.
+it	Può far prendere quattro carte al prossimo giocatore.
+pl	Może sprawić, że następny gracz weźmie cztery karty.
+cs	Další hráč si tak může muset vzít čtyři karty.
+#The next player picks up five more cards.
+ru	Следующий игрок берёт ещё пять карт.
+uk	Наступний гравець бере ще п’ять карт.
+es	El siguiente jugador toma cinco cartas más.
+pt	O próximo jogador pega mais cinco cartas.
+fr	Le joueur suivant prend cinq cartes de plus.
+de	Der nächste Spieler nimmt fünf Karten mehr.
+it	Il prossimo giocatore prende altre cinque carte.
+pl	Następny gracz bierze jeszcze pięć kart.
+cs	Další hráč si vezme dalších pět karet.
+#The next player picks up six cards.
+ru	Следующий игрок берёт шесть карт.
+uk	Наступний гравець бере шість карт.
+es	El siguiente jugador toma seis cartas.
+pt	O próximo jogador pega seis cartas.
+fr	Le joueur suivant prend six cartes.
+de	Der nächste Spieler nimmt sechs Karten.
+it	Il prossimo giocatore prende sei carte.
+pl	Następny gracz bierze sześć kart.
+cs	Další hráč si vezme šest karet.
+#The next player picks up ten cards.
+ru	Следующий игрок берёт десять карт.
+uk	Наступний гравець бере десять карт.
+es	El siguiente jugador toma diez cartas.
+pt	O próximo jogador pega dez cartas.
+fr	Le joueur suivant prend dix cartes.
+de	Der nächste Spieler nimmt zehn Karten.
+it	Il prossimo giocatore prende dieci carte.
+pl	Następny gracz bierze dziesięć kart.
+cs	Další hráč si vezme deset karet.
+#The order reverses and another player has to pick up four.
+ru	Порядок меняется, и другой игрок берёт четыре.
+uk	Порядок змінюється, і інший гравець бере чотири.
+es	El orden se invierte y otro jugador debe tomar cuatro.
+pt	A ordem se inverte e outro jogador precisa pegar quatro.
+fr	Le sens s’inverse et un autre joueur doit en prendre quatre.
+de	Die Richtung kehrt sich um und ein anderer Spieler muss vier nehmen.
+it	L’ordine si inverte e un altro giocatore deve prenderne quattro.
+pl	Kolejność się odwraca, a inny gracz musi wziąć cztery.
+cs	Pořadí se obrátí a jiný hráč si musí vzít čtyři.
+#The next player picks up cards until the chosen color appears.
+ru	Следующий игрок берёт карты, пока не выпадет выбранный цвет.
+uk	Наступний гравець бере карти, доки не випаде обраний колір.
+es	El siguiente jugador toma cartas hasta que aparezca el color elegido.
+pt	O próximo jogador pega cartas até aparecer a cor escolhida.
+fr	Le joueur suivant pioche jusqu’à ce que la couleur choisie apparaisse.
+de	Der nächste Spieler nimmt Karten, bis die gewählte Farbe erscheint.
+it	Il prossimo giocatore pesca finché non compare il colore scelto.
+pl	Następny gracz dobiera karty, aż pojawi się wybrany kolor.
+cs	Další hráč líže karty, dokud se neobjeví zvolená barva.
+#A Wild card lets you choose what color everyone must match next.
+ru	Дикая карта позволяет выбрать цвет, который нужно класть дальше.
+uk	Дика карта дає змогу обрати колір, який треба класти далі.
+es	Un comodín te deja elegir el color que todos deben igualar después.
+pt	Um coringa deixa você escolher a cor que todos devem combinar depois.
+fr	Un joker vous permet de choisir la couleur que tout le monde doit suivre.
+de	Mit einem Joker wählst du die Farbe, die alle als Nächstes bedienen müssen.
+it	Un jolly ti fa scegliere il colore che tutti devono abbinare dopo.
+pl	Dzika karta pozwala wybrać kolor, do którego wszyscy muszą dopasować.
+cs	Žolík ti dovolí zvolit barvu, kterou musí všichni dál přiznávat.
+#Everyone turns all cards over.
+ru	Все переворачивают все карты.
+uk	Усі перевертають усі карти.
+es	Todos dan vuelta todas las cartas.
+pt	Todos viram todas as cartas.
+fr	Tout le monde retourne toutes ses cartes.
+de	Alle drehen alle Karten um.
+it	Tutti girano tutte le carte.
+pl	Wszyscy odwracają wszystkie karty.
+cs	Všichni otočí všechny karty.
+#The other side has different colors and actions.
+ru	На другой стороне другие цвета и действия.
+uk	На іншому боці інші кольори й дії.
+es	El otro lado tiene colores y acciones distintos.
+pt	O outro lado tem cores e ações diferentes.
+fr	L’autre face a des couleurs et des actions différentes.
+de	Die andere Seite hat andere Farben und Aktionen.
+it	L’altro lato ha colori e azioni diversi.
+pl	Druga strona ma inne kolory i akcje.
+cs	Druhá strana má jiné barvy a akce.
+#Two other turns are skipped.
+ru	Пропускаются два следующих хода.
+uk	Пропускаються два наступні ходи.
+es	Se saltan otros dos turnos.
+pt	Duas outras vezes são puladas.
+fr	Deux autres tours sont sautés.
+de	Zwei andere Züge werden übersprungen.
+it	Si saltano altri due turni.
+pl	Dwie kolejne tury są pomijane.
+cs	Dva další tahy se přeskočí.
+#You exchange your cards with the chosen player.
+ru	Вы меняетесь картами с выбранным игроком.
+uk	Ви обмінюєтеся картами з обраним гравцем.
+es	Intercambias tus cartas con el jugador elegido.
+pt	Você troca suas cartas com o jogador escolhido.
+fr	Vous échangez vos cartes avec le joueur choisi.
+de	Du tauschst deine Karten mit dem gewählten Spieler.
+it	Scambi le tue carte con il giocatore scelto.
+pl	Wymieniasz się kartami z wybranym graczem.
+cs	Vyměníš si karty se zvoleným hráčem.
+#The chosen player must pick up two cards.
+ru	Выбранный игрок должен взять две карты.
+uk	Обраний гравець має взяти дві карти.
+es	El jugador elegido debe tomar dos cartas.
+pt	O jogador escolhido precisa pegar duas cartas.
+fr	Le joueur choisi doit prendre deux cartes.
+de	Der gewählte Spieler muss zwei Karten nehmen.
+it	Il giocatore scelto deve prendere due carte.
+pl	Wybrany gracz musi wziąć dwie karty.
+cs	Zvolený hráč si musí vzít dvě karty.
+#The launcher may give another player extra cards.
+ru	Пускатель может выдать другому игроку лишние карты.
+uk	Автомат може видати іншому гравцю зайві карти.
+es	El lanzador puede dar cartas extra a otro jugador.
+pt	O lançador pode dar cartas extras a outro jogador.
+fr	Le lanceur peut donner des cartes en plus à un autre joueur.
+de	Der Kartenwerfer kann einem anderen Spieler Extrakarten geben.
+it	Il lanciacarte può dare carte extra a un altro giocatore.
+pl	Wyrzutnia może dać innemu graczowi dodatkowe karty.
+cs	Vystřelovač může jinému hráči dát karty navíc.
+#This changes your power, which can let you match a second color.
+ru	Это меняет вашу силу, и вы сможете совпадать по второму цвету.
+uk	Це змінює вашу силу, і ви зможете збігатися за другим кольором.
+es	Cambia tu poder, lo que te permite igualar un segundo color.
+pt	Isso muda seu poder, o que permite combinar uma segunda cor.
+fr	Cela change votre pouvoir, ce qui peut vous permettre de suivre une seconde couleur.
+de	Das ändert deine Kraft, sodass du eine zweite Farbe bedienen kannst.
+it	Cambia il tuo potere, che ti permette di abbinare un secondo colore.
+pl	To zmienia twoją moc, dzięki czemu możesz dopasować drugi kolor.
+cs	Tím se mění tvoje síla, takže můžeš přiznat druhou barvu.
+#This changes every player’s power.
+ru	Это меняет силу всех игроков.
+uk	Це змінює силу всіх гравців.
+es	Cambia el poder de todos los jugadores.
+pt	Isso muda o poder de todos os jogadores.
+fr	Cela change le pouvoir de tous les joueurs.
+de	Das ändert die Kraft aller Spieler.
+it	Cambia il potere di tutti i giocatori.
+pl	To zmienia moc wszystkich graczy.
+cs	Tím se mění síla všech hráčů.
+#Choose someone to receive a vote.
+ru	Выберите, кому отдать голос.
+uk	Оберіть, кому віддати голос.
+es	Elige a alguien para recibir un voto.
+pt	Escolha alguém para receber um voto.
+fr	Choisissez quelqu’un qui recevra un vote.
+de	Wähle jemanden, der eine Stimme bekommt.
+it	Scegli qualcuno che riceva un voto.
+pl	Wybierz osobę, która dostanie głos.
+cs	Vyber někoho, kdo dostane hlas.
+#Each vote means extra cards.
+ru	Каждый голос — это лишние карты.
+uk	Кожен голос — це зайві карти.
+es	Cada voto significa cartas extra.
+pt	Cada voto significa cartas extras.
+fr	Chaque vote signifie des cartes en plus.
+de	Jede Stimme bedeutet Extrakarten.
+it	Ogni voto significa carte extra.
+pl	Każdy głos oznacza dodatkowe karty.
+cs	Každý hlas znamená karty navíc.
+#This starts a pile that can grow with matching colors.
+ru	Так начинается стопка, которая растёт картами того же цвета.
+uk	Так починається стос, що росте картами того ж кольору.
+es	Empieza una pila que crece con colores iguales.
+pt	Isso inicia uma pilha que cresce com cores iguais.
+fr	Cela commence une pile qui grandit avec les couleurs assorties.
+de	Das beginnt einen Stapel, der mit passenden Farben wächst.
+it	Inizia una pila che cresce con i colori uguali.
+pl	To zaczyna stos, który rośnie przy pasujących kolorach.
+cs	Tím začíná hromádka, která roste se stejnými barvami.
+#Two connected players can share extra cards.
+ru	Двое связанных игроков делят лишние карты.
+uk	Двоє пов’язаних гравців ділять зайві карти.
+es	Dos jugadores vinculados pueden compartir cartas extra.
+pt	Dois jogadores vinculados podem dividir cartas extras.
+fr	Deux joueurs liés peuvent partager des cartes en plus.
+de	Zwei verbundene Spieler können Extrakarten teilen.
+it	Due giocatori collegati possono condividere carte extra.
+pl	Dwóch połączonych graczy może dzielić dodatkowe karty.
+cs	Dva propojení hráči mohou sdílet karty navíc.
+#You exchange cards with your partner.
+ru	Вы меняетесь картами с партнёром.
+uk	Ви обмінюєтеся картами з партнером.
+es	Intercambias cartas con tu compañero.
+pt	Você troca cartas com seu parceiro.
+fr	Vous échangez des cartes avec votre partenaire.
+de	Du tauschst Karten mit deinem Partner.
+it	Scambi carte con il tuo compagno.
+pl	Wymieniasz się kartami z partnerem.
+cs	Vyměníš si karty s partnerem.
+#Your partner can get rid of cards of this color.
+ru	Партнёр может избавиться от карт этого цвета.
+uk	Партнер може позбутися карт цього кольору.
+es	Tu compañero puede deshacerse de cartas de este color.
+pt	Seu parceiro pode se livrar de cartas desta cor.
+fr	Votre partenaire peut se débarrasser des cartes de cette couleur.
+de	Dein Partner kann Karten dieser Farbe loswerden.
+it	Il tuo compagno può liberarsi delle carte di questo colore.
+pl	Partner może pozbyć się kart w tym kolorze.
+cs	Tvůj partner se může zbavit karet této barvy.
+#Action card: {0}
+ru	Карта действия: {0}
+uk	Карта дії: {0}
+es	Carta de acción: {0}
+pt	Carta de ação: {0}
+fr	Carte action : {0}
+de	Aktionskarte: {0}
+it	Carta azione: {0}
+pl	Karta akcji: {0}
+cs	Akční karta: {0}

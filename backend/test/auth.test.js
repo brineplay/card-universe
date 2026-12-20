@@ -176,3 +176,16 @@ test('CORS: only the configured website origin may call the API', async () => {
   const evil = await api.call('GET', '/v1/config', undefined, undefined, { origin: 'https://evil.example' });
   assert.equal(evil.status, 403);
 });
+
+test('account emails use the language chosen in the app, then the browser language', async () => {
+  await api.call('POST', '/v1/auth/signup', { email: 'de@example.test', password: 'long enough pw' }, undefined, { 'x-cu-lang': 'de' });
+  let mail = api.mailer.sent.filter(m => m.to === 'de@example.test').at(-1);
+  assert.equal(mail.subject, 'Bestätige deine E-Mail für Card Universe');
+  assert.match(mail.text, /account\.html#verify=/);
+  await api.call('POST', '/v1/auth/reset/send', { email: 'de@example.test' }, undefined, { 'accept-language': 'pl-PL,pl;q=0.9,en;q=0.8' });
+  mail = api.mailer.sent.filter(m => m.to === 'de@example.test').at(-1);
+  assert.equal(mail.subject, 'Zresetuj hasło do Card Universe');
+  await api.call('POST', '/v1/auth/reset/send', { email: 'de@example.test' }, undefined, { 'x-cu-lang': 'zz', 'accept-language': 'ja' });
+  mail = api.mailer.sent.filter(m => m.to === 'de@example.test').at(-1);
+  assert.equal(mail.subject, 'Reset your Card Universe password');
+});

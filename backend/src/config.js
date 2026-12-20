@@ -47,6 +47,13 @@ function loadConfig(env = process.env) {
       rpName: env.WEBAUTHN_RP_NAME || 'Card Universe',
       origins: list(env.WEBAUTHN_ORIGINS),
     },
+    // Reminder notifications (Web Push). Generate a key pair once with
+    // `npx web-push generate-vapid-keys`; without keys reminders are off.
+    push: {
+      publicKey: (env.VAPID_PUBLIC_KEY || '').trim(),
+      privateKey: (env.VAPID_PRIVATE_KEY || '').trim(),
+      subject: (env.VAPID_SUBJECT || '').trim(),
+    },
     mail: {
       // 'auto' (default) picks Brevo or Resend when its API key is set, otherwise 'log'.
       transport: (!env.MAIL_TRANSPORT || env.MAIL_TRANSPORT === 'auto')

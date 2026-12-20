@@ -1,0 +1,1323 @@
+@ru
+1094	Избавьтесь от карт. Карта «Флип» переворачивает карты всех на другую сторону; следите за новыми цветами.
+1095	Избавьтесь от карт. Сыграть можно любую карту, так что выбирайте особые карты, которые помогают больше всего.
+1096	Избавьтесь от карт. Совпадайте числом, буквой или мастью. Некоторые карты заставляют следующего игрока брать лишние карты.
+1097	Избавьтесь от карт. Совпадайте цветом, числом или картинкой. Особые карты позволяют брать или пропускать.
+1098	Избавьтесь от карт. Совпадайте цветом, числом или картинкой.
+1099	Избавьтесь от карт. Совпадайте числом или мастью в углу. Восьмёрка позволяет выбрать новую масть.
+1100	Избавьтесь от карт. Кладите карту рубашкой вверх и называйте её число или букву. Следующий игрок может проверить, сказали ли вы правду.
+1101	Избавьтесь от карт. Некоторые карты запускают пусковую установку и могут заставить другого игрока взять лишние карты.
+1102	Избавьтесь от карт. Используйте особые карты, чтобы связывать игроков и делить лишние карты.
+1103	Избавьтесь от карт. Когда ваша сила включена, некоторые карты совпадают и по второму цвету.
+1105	Отдайте {0} игроку {1}
+1106	Отдайте {0} игроку {1}. Раньше вы взяли лишние карты; теперь отдайте по одной каждому игроку.
+1107	перебрать 21
+1108	по убыванию
+1109	перебор 21
+1110	по возрастанию
+1111	перебрали 21
+1112	группы карт
+1113	Помогите союзнику и себе избавиться от всех карт. Союзник сидит напротив вас.
+1114	старшая карта сильной масти
+1115	Старшие карты помогают набирать очки.
+1116	базовая стопка
+1117	базовые стопки
+1118	Если все атаки отбиты, карты уходят со стола.
+1119	— более сильная масть (козырь), поэтому она бьёт другую масть.
+1120	Она подходит рядом с картой в ряду, той же масти.
+1121	У неё то же число или буква, что у карты на столе.
+1122	Она той же масти и старше.
+1123	Это другая карта; Макс может проверить, что вы сказали.
+1125	Её {0}
+1126	Её цвет {0} совпадает со столом.
+1127	Её число или буква совпадает с картой на столе.
+1128	Её число или картинка совпадает со столом.
+1129	Король и дама одной масти
+1130	младшая карта сильной масти
+1131	Собирайте пары и избавляйтесь от карт. Не останьтесь с дамой пик (♠) на руках.
+1132	Соберите больше всего четвёрок карт одного числа или буквы. Просите у другого игрока карту, которая у вас уже есть.
+1133	сколько очков вы сможете набрать
+1134	сколько взяток ваша команда сможет взять
+1135	Макс должен побить её старшей картой той же масти или картой сильной масти (козырем).
+1136	Переложите все карты в четыре базовые стопки, по одной на каждую масть. Начните с тузов, потом 2, 3 и так далее до короля.
+1137	подряд по порядку
+1138	число или буква
+1139	числа или буквы
+1140	нет этой масти
+1141	стопка сыгранных карт
+1142	Сыграйте {0} и объявите короля и даму одной масти. Это даёт дополнительные очки и делает их масть сильнее.
+1143	Сыграйте все карты, выстраивая четыре ряда. Каждый ряд начинается с девятки.
+1144	игрок, который дал обещание
+1145	Указать на игрока
+1146	очков. Нажмите «Взять ещё карту». Цель — 21, но больше 21 — проигрыш.
+1147	очков. Нажмите «Оставить карты». Ещё одна карта может дать перебор.
+1148	Сила
+1149	выдавать карту за другую
+1150	обещать очки или взятки
+1151	положить
+1152	Выложите вместе остальные карты этого цвета.
+1153	Сложите эти три вместе:
+1154	Сложите эти три вместе: {0}
+1155	Сложите эти три вместе: {0}. Они совпадают числом или буквой либо идут подряд одной масти.
+1156	кладёт
+1157	кладя
+1158	Разворот и взять четыре
+1160	набор сыгранных карт
+1161	наборы сыгранных карт
+1162	чтобы дальше все клали этот цвет.
+1163	Пики бьют другие масти, когда у вас нет подходящей карты.
+1164	особая старшая карта
+1165	старшие карты
+1166	сильная масть
+1167	Возьмите последнюю положенную карту,
+1168	Возьмите последнюю положенную карту, {0}
+1169	Возьмите последнюю положенную карту, {0}. Она может помочь собрать группу.
+1171	Нажмите {0}
+1172	Нажмите {0}, чтобы атаковать.
+1173	Нажмите {0}, чтобы атаковать. {1}
+1174	Нажмите {0}, чтобы побить
+1175	Нажмите {0}, чтобы побить {1}
+1176	Нажмите {0}, чтобы побить {1}.
+1177	Нажмите {0}, чтобы побить {1}. {2}
+1178	Нажмите {0}, чтобы побить {1}. {2} Так вы защищаетесь.
+1179	Нажмите {0}, чтобы положить её и закончить ход. Оставьте карты, из которых можно собрать группу.
+1180	Нажмите {0}, чтобы положить её рубашкой вверх. Вы говорите, что это
+1181	Нажмите {0}, чтобы положить её рубашкой вверх. Вы говорите, что это {1}
+1182	Нажмите {0}, чтобы положить её рубашкой вверх. Вы говорите, что это {1}.
+1183	Нажмите {0}, чтобы положить её рубашкой вверх. Вы говорите, что это {1}. {2}
+1184	Нажмите {0}, чтобы положить её на стол.
+1185	Нажмите {0}.
+1186	Нажмите {0}. {1}
+1187	Нажмите {0}. {1} {2}
+1188	Нажмите {0}. {1} {2}{3}
+1189	Нажмите {0}. {1} {2}{3}{4}
+1190	Нажмите {0}. {1} {2}{3}{4}{5}
+1191	Нажмите {0}. {1} {2}{3}{4}{5}{6}
+1192	Нажмите {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Нажмите {0}. {1}{2}
+1194	Нажмите {0}. {1}{2}{3}
+1196	Нажмите {0}. Её число или буква совпадает с атакой. Вы передаёте защиту игроку {1}
+1197	Нажмите {0}. Её число или буква совпадает с атакой. Вы передаёте защиту игроку {1}.
+1199	Нажмите {0}. Это ваше обещание: {1}
+1200	Нажмите {0}. Это ваше обещание: {1}.
+1201	Нажмите {0}. Этот игрок получает один голос, из-за которого может взять карту.
+1202	Нажмите «Поверить Максу». Закрытая карта остаётся скрытой, и игра переходит к следующему числу или букве.
+1203	Нажмите «Проверить карту». Если Макс соврал, он забирает стопку. Если сказал правду — забираете вы.
+1204	Нажмите «Взять карту», чтобы взять одну из закрытой колоды.
+1205	Нажмите «Взять карту», чтобы взять одну из закрытой колоды. {0}
+1206	Нажмите на закрытую карту
+1207	Нажмите на закрытую карту {0}{1}
+1208	Нажмите на закрытую карту {0}{1}. Её не видно до выбора. Если она составит пару, обе карты исчезнут.
+1209	Нажмите «Пас». На этом ваша часть хода заканчивается.
+1210	Нажмите «Пас». На этом ваша часть хода заканчивается.{0}
+1211	Нажмите «Взять»
+1212	Нажмите «Взять» {0}
+1213	Нажмите «Взять {0} карт». Этого требуют особые карты, сыгранные до вашего хода.
+1214	Нажмите «Забрать карты со стола». Вы забираете их все вместо того, чтобы отбиваться. Потом постарайтесь снова от них избавиться.
+1215	Нажмите «Открыть карту». Все открывают по одной; старшая карта выигрывает. При равенстве открывают ещё карты.
+1216	Так вы защищаетесь.
+1217	Масть карты совпадает.
+1218	Выбранный игрок должен взять две карты.
+1219	Первая карта —
+1220	Первая карта — {0}
+1221	Первая карта — {0}. Если у вас есть эта масть, нужно сыграть её.
+1222	Пусковая установка может дать другому игроку лишние карты.
+1223	Следующий игрок берёт карты, пока не выпадет выбранный цвет.
+1224	Следующий игрок берёт ещё пять карт.
+1225	Следующий игрок берёт ещё одну карту.
+1226	Следующий игрок берёт шесть карт.
+1227	Следующий игрок берёт десять карт.
+1228	Следующий игрок берёт две карты.
+1229	число, напечатанное на карте
+1230	Направление меняется, а другой игрок берёт четыре.
+1231	Особая карта добавляет к лишним картам, которые возьмёт следующий игрок.
+1232	Из-за этого следующий игрок может взять четыре карты.
+1233	У этой карты подходящий второй цвет, а ваша сила включена.
+1234	Эта карта позволяет выбрать новую масть.
+1235	Это меняет силу каждого игрока.
+1236	Это меняет порядок ходов. Если вас двое, соперник пропускает ход.
+1237	Это меняет вашу силу, и вы сможете совпадать по второму цвету.
+1238	Следующий игрок пропускает ход.
+1239	Эта особая карта действует на следующего игрока.
+1240	Это начинает стопку, которая растёт с картами того же цвета.
+1241	три лишние карты
+1247	Старайтесь не брать черви и даму пик.
+1248	Постарайтесь набрать как можно меньше очков. Каждая черва (♥) стоит 1 очко, а дама пик (♠) — 13.
+1249	Постарайтесь набрать больше всех очков. Решите, сколько очков сможете взять, затем собирайте старшие карты и пары король–дама.
+1250	Открывайте по одной карте. Старшая карта забирает обе. Постарайтесь собрать все.
+@uk
+1094	Позбудьтеся карт. Карта «Фліп» перевертає карти всіх на інший бік; стежте за новими кольорами.
+1095	Позбудьтеся карт. Зіграти можна будь-яку карту, тож обирайте особливі карти, які допомагають найбільше.
+1096	Позбудьтеся карт. Збігайтеся числом, літерою або мастю. Деякі карти змушують наступного гравця брати зайві карти.
+1097	Позбудьтеся карт. Збігайтеся кольором, числом або картинкою. Особливі карти дають змогу брати чи пропускати.
+1098	Позбудьтеся карт. Збігайтеся кольором, числом або картинкою.
+1099	Позбудьтеся карт. Збігайтеся числом або мастю в кутку. Вісімка дає змогу вибрати нову масть.
+1100	Позбудьтеся карт. Кладіть карту сорочкою догори й називайте її число чи літеру. Наступний гравець може перевірити, чи сказали ви правду.
+1101	Позбудьтеся карт. Деякі карти запускають пускову установку й можуть змусити іншого гравця взяти зайві карти.
+1102	Позбудьтеся карт. Використовуйте особливі карти, щоб пов’язувати гравців і ділити зайві карти.
+1103	Позбудьтеся карт. Коли ваша сила ввімкнена, деякі карти збігаються й за другим кольором.
+1105	Віддайте {0} гравцю {1}
+1106	Віддайте {0} гравцю {1}. Раніше ви взяли зайві карти; тепер віддайте по одній кожному гравцю.
+1107	перебрати 21
+1108	за спаданням
+1109	перебір 21
+1110	за зростанням
+1111	перебрали 21
+1112	групи карт
+1113	Допоможіть союзнику й собі позбутися всіх карт. Союзник сидить навпроти вас.
+1114	старша карта сильної масті
+1115	Старші карти допомагають набирати очки.
+1116	базова стопка
+1117	базові стопки
+1118	Якщо всі атаки відбито, карти йдуть зі столу.
+1119	— сильніша масть (козир), тому вона б’є іншу масть.
+1120	Вона пасує поруч із картою в ряду, тієї ж масті.
+1121	У неї те саме число чи літера, що в карти на столі.
+1122	Вона тієї ж масті й старша.
+1123	Це інша карта; Макс може перевірити, що ви сказали.
+1125	Її {0}
+1126	Її колір {0} збігається зі столом.
+1127	Її число чи літера збігається з картою на столі.
+1128	Її число чи картинка збігається зі столом.
+1129	Король і дама однієї масті
+1130	молодша карта сильної масті
+1131	Збирайте пари й позбувайтеся карт. Не лишіться з дамою пік (♠) на руках.
+1132	Зберіть найбільше четвірок карт одного числа чи літери. Просіть в іншого гравця карту, яка у вас уже є.
+1133	скільки очок ви зможете набрати
+1134	скільки взяток ваша команда зможе взяти
+1135	Макс має побити її старшою картою тієї ж масті або картою сильної масті (козирем).
+1136	Перекладіть усі карти в чотири базові стопки, по одній на кожну масть. Почніть із тузів, потім 2, 3 і так далі до короля.
+1137	поспіль по порядку
+1138	число або літера
+1139	числа або літери
+1140	немає цієї масті
+1141	стопка зіграних карт
+1142	Зіграйте {0} і оголосіть короля й даму однієї масті. Це дає додаткові очки й робить їхню масть сильнішою.
+1143	Зіграйте всі карти, вибудовуючи чотири ряди. Кожен ряд починається з дев’ятки.
+1144	гравець, який дав обіцянку
+1145	Вказати на гравця
+1146	очок. Натисніть «Взяти ще карту». Мета — 21, але більше 21 — програш.
+1147	очок. Натисніть «Залишити карти». Ще одна карта може дати перебір.
+1148	Сила
+1149	видавати карту за іншу
+1150	обіцяти очки чи взятки
+1151	покласти
+1152	Викладіть разом решту карт цього кольору.
+1153	Складіть ці три разом:
+1154	Складіть ці три разом: {0}
+1155	Складіть ці три разом: {0}. Вони збігаються числом чи літерою або йдуть поспіль однієї масті.
+1156	кладе
+1157	кладучи
+1158	Розворот і взяти чотири
+1160	набір зіграних карт
+1161	набори зіграних карт
+1162	щоб далі всі клали цей колір.
+1163	Піки б’ють інші масті, коли у вас немає відповідної карти.
+1164	особлива старша карта
+1165	старші карти
+1166	сильна масть
+1167	Візьміть останню покладену карту,
+1168	Візьміть останню покладену карту, {0}
+1169	Візьміть останню покладену карту, {0}. Вона може допомогти зібрати групу.
+1171	Натисніть {0}
+1172	Натисніть {0}, щоб атакувати.
+1173	Натисніть {0}, щоб атакувати. {1}
+1174	Натисніть {0}, щоб побити
+1175	Натисніть {0}, щоб побити {1}
+1176	Натисніть {0}, щоб побити {1}.
+1177	Натисніть {0}, щоб побити {1}. {2}
+1178	Натисніть {0}, щоб побити {1}. {2} Так ви захищаєтеся.
+1179	Натисніть {0}, щоб покласти її й завершити хід. Залиште карти, з яких можна зібрати групу.
+1180	Натисніть {0}, щоб покласти її сорочкою догори. Ви кажете, що це
+1181	Натисніть {0}, щоб покласти її сорочкою догори. Ви кажете, що це {1}
+1182	Натисніть {0}, щоб покласти її сорочкою догори. Ви кажете, що це {1}.
+1183	Натисніть {0}, щоб покласти її сорочкою догори. Ви кажете, що це {1}. {2}
+1184	Натисніть {0}, щоб покласти її на стіл.
+1185	Натисніть {0}.
+1186	Натисніть {0}. {1}
+1187	Натисніть {0}. {1} {2}
+1188	Натисніть {0}. {1} {2}{3}
+1189	Натисніть {0}. {1} {2}{3}{4}
+1190	Натисніть {0}. {1} {2}{3}{4}{5}
+1191	Натисніть {0}. {1} {2}{3}{4}{5}{6}
+1192	Натисніть {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Натисніть {0}. {1}{2}
+1194	Натисніть {0}. {1}{2}{3}
+1196	Натисніть {0}. Її число чи літера збігається з атакою. Ви передаєте захист гравцю {1}
+1197	Натисніть {0}. Її число чи літера збігається з атакою. Ви передаєте захист гравцю {1}.
+1199	Натисніть {0}. Це ваша обіцянка: {1}
+1200	Натисніть {0}. Це ваша обіцянка: {1}.
+1201	Натисніть {0}. Цей гравець отримує один голос, через який може взяти карту.
+1202	Натисніть «Повірити Максу». Закрита карта лишається прихованою, а гра переходить до наступного числа чи літери.
+1203	Натисніть «Перевірити карту». Якщо Макс збрехав, він забирає стопку. Якщо сказав правду — забираєте ви.
+1204	Натисніть «Взяти карту», щоб узяти одну із закритої колоди.
+1205	Натисніть «Взяти карту», щоб узяти одну із закритої колоди. {0}
+1206	Натисніть на закриту карту
+1207	Натисніть на закриту карту {0}{1}
+1208	Натисніть на закриту карту {0}{1}. Її не видно до вибору. Якщо вона утворить пару, обидві карти зникнуть.
+1209	Натисніть «Пас». На цьому ваша частина ходу завершується.
+1210	Натисніть «Пас». На цьому ваша частина ходу завершується.{0}
+1211	Натисніть «Взяти»
+1212	Натисніть «Взяти» {0}
+1213	Натисніть «Взяти {0} карт». Цього вимагають особливі карти, зіграні перед вашим ходом.
+1214	Натисніть «Забрати карти зі столу». Ви забираєте всі замість того, щоб відбиватися. Потім спробуйте знову їх позбутися.
+1215	Натисніть «Відкрити карту». Усі відкривають по одній; старша карта виграє. При рівності відкривають ще карти.
+1216	Так ви захищаєтеся.
+1217	Масть карти збігається.
+1218	Вибраний гравець має взяти дві карти.
+1219	Перша карта —
+1220	Перша карта — {0}
+1221	Перша карта — {0}. Якщо у вас є ця масть, треба зіграти її.
+1222	Пускова установка може дати іншому гравцю зайві карти.
+1223	Наступний гравець бере карти, доки не випаде вибраний колір.
+1224	Наступний гравець бере ще п’ять карт.
+1225	Наступний гравець бере ще одну карту.
+1226	Наступний гравець бере шість карт.
+1227	Наступний гравець бере десять карт.
+1228	Наступний гравець бере дві карти.
+1229	число, надруковане на карті
+1230	Напрямок змінюється, а інший гравець бере чотири.
+1231	Особлива карта додає до зайвих карт, які візьме наступний гравець.
+1232	Через це наступний гравець може взяти чотири карти.
+1233	У цієї карти відповідний другий колір, а ваша сила ввімкнена.
+1234	Ця карта дає змогу вибрати нову масть.
+1235	Це змінює силу кожного гравця.
+1236	Це змінює порядок ходів. Якщо вас двоє, суперник пропускає хід.
+1237	Це змінює вашу силу, і ви зможете збігатися за другим кольором.
+1238	Наступний гравець пропускає хід.
+1239	Ця особлива карта діє на наступного гравця.
+1240	Це починає стопку, що росте з картами того ж кольору.
+1241	три зайві карти
+1247	Намагайтеся не брати чирви й даму пік.
+1248	Спробуйте набрати якомога менше очок. Кожна чирва (♥) коштує 1 очко, а дама пік (♠) — 13.
+1249	Спробуйте набрати найбільше очок. Вирішіть, скільки очок зможете взяти, потім збирайте старші карти й пари король–дама.
+1250	Відкривайте по одній карті. Старша карта забирає обидві. Спробуйте зібрати всі.
+@es
+1094	Deshazte de tus cartas. Una carta Flip da la vuelta a las cartas de todos; fíjate en los nuevos colores.
+1095	Deshazte de tus cartas. Se puede jugar cualquier carta, así que elige las especiales que más te ayuden.
+1096	Deshazte de tus cartas. Coincide en número, letra o palo. Algunas cartas hacen que el siguiente jugador robe de más.
+1097	Deshazte de tus cartas. Coincide en color, número o dibujo. Las cartas especiales hacen robar o saltar.
+1098	Deshazte de tus cartas. Coincide en color, número o dibujo.
+1099	Deshazte de tus cartas. Coincide en número o en el palo de la esquina. Un 8 te deja elegir un palo nuevo.
+1100	Deshazte de tus cartas. Juega una boca abajo y di qué número o letra es. El siguiente jugador puede comprobar si dijiste la verdad.
+1101	Deshazte de tus cartas. Algunas cartas activan el lanzador y pueden hacer que otro jugador robe cartas de más.
+1102	Deshazte de tus cartas. Usa cartas especiales para unir jugadores y repartir cartas de más.
+1103	Deshazte de tus cartas. Con tu poder activo, algunas cartas también coinciden con su segundo color.
+1105	Da {0} a {1}
+1106	Da {0} a {1}. Antes robaste cartas de más; ahora da una a cada jugador.
+1107	pasarte de 21
+1108	en orden descendente
+1109	pasarte de 21
+1110	en orden ascendente
+1111	te pasaste de 21
+1112	grupos de cartas
+1113	Ayuda a tu compañero y a ti mismo a quedaros sin cartas. Tu compañero se sienta enfrente.
+1114	carta alta del palo más fuerte
+1115	Las cartas altas te ayudan a sumar puntos.
+1116	montón base
+1117	montones base
+1118	Si se cubrieron todos los ataques, las cartas salen de la mesa.
+1119	es el palo más fuerte (el triunfo), así que gana a otro palo.
+1120	Encaja junto a una carta de la fila, del mismo palo.
+1121	Tiene el mismo número o letra que una carta de la mesa.
+1122	Es del mismo palo y más alta.
+1123	Es una carta distinta; Max puede comprobar lo que dijiste.
+1125	Su {0}
+1126	Su color {0} coincide con la mesa.
+1127	Su número o letra coincide con la carta de la mesa.
+1128	Su número o dibujo coincide con la mesa.
+1129	Rey y reina del mismo palo
+1130	carta baja del palo más fuerte
+1131	Forma parejas y deshazte de tus cartas. No seas quien se quede con la reina de picas (♠).
+1132	Forma el mayor número de grupos de cuatro cartas del mismo número o letra. Pide a otro jugador una carta que ya tengas.
+1133	cuántos puntos puedes conseguir
+1134	cuántas bazas puede ganar tu equipo
+1135	Max debe cubrirla con una carta más alta del mismo palo o con una del palo más fuerte (triunfo).
+1136	Lleva todas las cartas a los cuatro montones base, uno por palo. Empieza por los ases, luego 2, 3 y así hasta el rey.
+1137	seguidas en orden
+1138	número o letra
+1139	números o letras
+1140	sin ese palo
+1141	montón de cartas jugadas
+1142	Juega {0} y anuncia tu rey y tu reina del mismo palo. Da puntos extra y hace más fuerte ese palo.
+1143	Juega todas tus cartas formando cuatro filas. Cada fila empieza con un 9.
+1144	jugador que hizo la promesa
+1145	Señalar a alguien
+1146	puntos. Toca Pedir otra carta. Busca 21, pero más de 21 pierde.
+1147	puntos. Toca Plantarse. Otra carta podría pasarte de 21.
+1148	Poder
+1149	fingir que tu carta es otra
+1150	prometer puntos o bazas
+1151	poner
+1152	Baja juntas tus otras cartas de este color.
+1153	Junta estas tres:
+1154	Junta estas tres: {0}
+1155	Junta estas tres: {0}. Coinciden en número o letra, o van seguidas del mismo palo.
+1156	pone
+1157	poniendo
+1158	Invertir y robar cuatro
+1160	grupo de cartas jugadas
+1161	grupos de cartas jugadas
+1162	para que todos sigan ese color.
+1163	Las picas ganan a otros palos cuando no tienes carta del palo.
+1164	carta especial más fuerte
+1165	cartas más fuertes
+1166	palo más fuerte
+1167	Toma la última carta descartada,
+1168	Toma la última carta descartada, {0}
+1169	Toma la última carta descartada, {0}. Puede ayudarte a formar un grupo.
+1171	Toca {0}
+1172	Toca {0} para atacar.
+1173	Toca {0} para atacar. {1}
+1174	Toca {0} para cubrir
+1175	Toca {0} para cubrir {1}
+1176	Toca {0} para cubrir {1}.
+1177	Toca {0} para cubrir {1}. {2}
+1178	Toca {0} para cubrir {1}. {2} Así te defiendes.
+1179	Toca {0} para bajarla y terminar tu turno. Quédate las cartas que pueden formar un grupo.
+1180	Toca {0} para ponerla boca abajo. Estás diciendo que es
+1181	Toca {0} para ponerla boca abajo. Estás diciendo que es {1}
+1182	Toca {0} para ponerla boca abajo. Estás diciendo que es {1}.
+1183	Toca {0} para ponerla boca abajo. Estás diciendo que es {1}. {2}
+1184	Toca {0} para ponerla en la mesa.
+1185	Toca {0}.
+1186	Toca {0}. {1}
+1187	Toca {0}. {1} {2}
+1188	Toca {0}. {1} {2}{3}
+1189	Toca {0}. {1} {2}{3}{4}
+1190	Toca {0}. {1} {2}{3}{4}{5}
+1191	Toca {0}. {1} {2}{3}{4}{5}{6}
+1192	Toca {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Toca {0}. {1}{2}
+1194	Toca {0}. {1}{2}{3}
+1196	Toca {0}. Su número o letra coincide con un ataque. Pasas la tarea de cubrir las cartas a {1}
+1197	Toca {0}. Su número o letra coincide con un ataque. Pasas la tarea de cubrir las cartas a {1}.
+1199	Toca {0}. Esta es tu promesa de {1}
+1200	Toca {0}. Esta es tu promesa de {1}.
+1201	Toca {0}. Este jugador recibe un voto, que puede hacerle robar una carta.
+1202	Toca Creer a Max. La carta boca abajo sigue oculta y el juego pasa al siguiente número o letra.
+1203	Toca Comprobar la carta. Si Max mintió, Max se lleva el montón. Si dijo la verdad, te lo llevas tú.
+1204	Toca Robar una carta para tomar una del mazo boca abajo.
+1205	Toca Robar una carta para tomar una del mazo boca abajo. {0}
+1206	Toca la carta oculta
+1207	Toca la carta oculta {0}{1}
+1208	Toca la carta oculta {0}{1}. No puedes verla antes de elegir. Si forma pareja, las dos cartas desaparecen.
+1209	Toca Pasar. Así terminas tu parte del turno.
+1210	Toca Pasar. Así terminas tu parte del turno.{0}
+1211	Toca Recoger
+1212	Toca Recoger {0}
+1213	Toca Recoger {0} cartas. Lo exigen las cartas especiales jugadas antes de tu turno.
+1214	Toca Llevarse las cartas de la mesa. Te las llevas todas en lugar de cubrirlas. Intenta deshacerte de ellas más tarde.
+1215	Toca Voltear una carta. Todos voltean una; la más alta gana. Si empatan, se voltean más cartas.
+1216	Así te defiendes.
+1217	El palo de la carta coincide.
+1218	El jugador elegido debe robar dos cartas.
+1219	La primera carta es
+1220	La primera carta es {0}
+1221	La primera carta es {0}. Si tienes ese palo, debes jugarlo.
+1222	El lanzador puede dar cartas de más a otro jugador.
+1223	El siguiente jugador roba hasta que sale el color elegido.
+1224	El siguiente jugador roba cinco cartas más.
+1225	El siguiente jugador roba una carta más.
+1226	El siguiente jugador roba seis cartas.
+1227	El siguiente jugador roba diez cartas.
+1228	El siguiente jugador roba dos cartas.
+1229	el número impreso en la carta
+1230	El sentido se invierte y otro jugador roba cuatro.
+1231	La carta especial se suma a las cartas que debe robar el siguiente jugador.
+1232	Esto puede hacer que el siguiente jugador robe cuatro cartas.
+1233	Esta carta tiene un segundo color que coincide y tu poder está activo.
+1234	Esta carta te deja elegir un palo nuevo.
+1235	Esto cambia el poder de todos los jugadores.
+1236	Esto cambia a quién le toca. Con dos personas, la otra pierde el turno.
+1237	Esto cambia tu poder, lo que te deja coincidir con un segundo color.
+1238	El siguiente jugador pierde el turno.
+1239	Esta carta especial afecta al siguiente jugador.
+1240	Empieza un montón que crece con cartas del mismo color.
+1241	tres cartas de más
+1247	Intenta no ganar corazones ni la reina de picas.
+1248	Intenta sumar los menos puntos posibles. Cada corazón (♥) vale 1 punto y la reina de picas (♠) 13.
+1249	Intenta sumar más puntos que nadie. Decide cuántos puntos puedes ganar y reúne cartas altas y parejas de rey y reina.
+1250	Voltea una carta cada vez. La más alta gana las dos. Intenta reunirlas todas.
+@pt
+1094	Livre-se das cartas. Uma carta Flip vira as cartas de todos para o outro lado; preste atenção nas novas cores.
+1095	Livre-se das cartas. Qualquer carta pode ser jogada, então escolha as especiais que mais ajudam.
+1096	Livre-se das cartas. Combine número, letra ou naipe. Algumas cartas fazem o próximo jogador comprar mais.
+1097	Livre-se das cartas. Combine cor, número ou figura. Cartas especiais fazem comprar ou pular.
+1098	Livre-se das cartas. Combine cor, número ou figura.
+1099	Livre-se das cartas. Combine o número ou o naipe do canto. Um 8 deixa você escolher um novo naipe.
+1100	Livre-se das cartas. Jogue uma virada para baixo e diga qual número ou letra é. O próximo jogador pode conferir se você disse a verdade.
+1101	Livre-se das cartas. Algumas cartas acionam o lançador e podem fazer outro jogador comprar cartas extras.
+1102	Livre-se das cartas. Use cartas especiais para ligar jogadores e dividir cartas extras.
+1103	Livre-se das cartas. Com seu poder ativo, algumas cartas também combinam pela segunda cor.
+1105	Dê {0} para {1}
+1106	Dê {0} para {1}. Antes você comprou cartas extras; agora dê uma para cada jogador.
+1107	passar de 21
+1108	em ordem decrescente
+1109	passar de 21
+1110	em ordem crescente
+1111	passou de 21
+1112	grupos de cartas
+1113	Ajude seu parceiro e a si mesmo a se livrarem de todas as cartas. Seu parceiro senta à sua frente.
+1114	carta alta do naipe mais forte
+1115	Cartas altas ajudam a fazer pontos.
+1116	pilha base
+1117	pilhas base
+1118	Se todos os ataques foram cobertos, as cartas saem da mesa.
+1119	é o naipe mais forte (o trunfo), então vence outro naipe.
+1120	Ela encaixa ao lado de uma carta da fileira, do mesmo naipe.
+1121	Tem o mesmo número ou letra que uma carta da mesa.
+1122	É do mesmo naipe e maior.
+1123	É uma carta diferente; o Max pode conferir o que você disse.
+1125	Seu {0}
+1126	A cor {0} dela combina com a mesa.
+1127	O número ou letra dela combina com a carta da mesa.
+1128	O número ou figura dela combina com a mesa.
+1129	Rei e dama do mesmo naipe
+1130	carta baixa do naipe mais forte
+1131	Forme pares e livre-se das cartas. Não fique com a dama de espadas (♠) na mão.
+1132	Forme o maior número de grupos de quatro cartas com o mesmo número ou letra. Peça a outro jogador uma carta que você já tem.
+1133	quantos pontos você consegue fazer
+1134	quantas vazas sua equipe consegue ganhar
+1135	O Max precisa cobri-la com uma carta maior do mesmo naipe ou uma do naipe mais forte (trunfo).
+1136	Leve todas as cartas para as quatro pilhas base, uma por naipe. Comece pelos ases, depois 2, 3 e assim até o rei.
+1137	em sequência
+1138	número ou letra
+1139	números ou letras
+1140	sem esse naipe
+1141	pilha de cartas jogadas
+1142	Jogue {0} e anuncie seu rei e sua dama do mesmo naipe. Isso dá pontos extras e deixa esse naipe mais forte.
+1143	Jogue todas as cartas montando quatro fileiras. Cada fileira começa com um 9.
+1144	jogador que fez a promessa
+1145	Apontar para alguém
+1146	pontos. Toque em Comprar mais uma carta. Busque 21, mas mais de 21 perde.
+1147	pontos. Toque em Ficar com minhas cartas. Outra carta pode passar de 21.
+1148	Poder
+1149	fingir que sua carta é outra
+1150	prometer pontos ou vazas
+1151	baixar
+1152	Baixe juntas suas outras cartas desta cor.
+1153	Junte estas três:
+1154	Junte estas três: {0}
+1155	Junte estas três: {0}. Elas combinam por número ou letra, ou seguem em sequência no mesmo naipe.
+1156	baixa
+1157	baixando
+1158	Inverter e comprar quatro
+1160	grupo de cartas jogadas
+1161	grupos de cartas jogadas
+1162	para que todos sigam essa cor.
+1163	Espadas vencem outros naipes quando você não tem carta do naipe.
+1164	carta especial mais forte
+1165	cartas mais fortes
+1166	naipe mais forte
+1167	Pegue a última carta descartada,
+1168	Pegue a última carta descartada, {0}
+1169	Pegue a última carta descartada, {0}. Ela pode ajudar a formar um grupo.
+1171	Toque em {0}
+1172	Toque em {0} para atacar.
+1173	Toque em {0} para atacar. {1}
+1174	Toque em {0} para cobrir
+1175	Toque em {0} para cobrir {1}
+1176	Toque em {0} para cobrir {1}.
+1177	Toque em {0} para cobrir {1}. {2}
+1178	Toque em {0} para cobrir {1}. {2} É assim que se defende.
+1179	Toque em {0} para baixá-la e terminar a vez. Guarde as cartas que podem formar um grupo.
+1180	Toque em {0} para colocá-la virada para baixo. Você está dizendo que é
+1181	Toque em {0} para colocá-la virada para baixo. Você está dizendo que é {1}
+1182	Toque em {0} para colocá-la virada para baixo. Você está dizendo que é {1}.
+1183	Toque em {0} para colocá-la virada para baixo. Você está dizendo que é {1}. {2}
+1184	Toque em {0} para colocá-la na mesa.
+1185	Toque em {0}.
+1186	Toque em {0}. {1}
+1187	Toque em {0}. {1} {2}
+1188	Toque em {0}. {1} {2}{3}
+1189	Toque em {0}. {1} {2}{3}{4}
+1190	Toque em {0}. {1} {2}{3}{4}{5}
+1191	Toque em {0}. {1} {2}{3}{4}{5}{6}
+1192	Toque em {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Toque em {0}. {1}{2}
+1194	Toque em {0}. {1}{2}{3}
+1196	Toque em {0}. O número ou letra dela combina com um ataque. Você passa a tarefa de cobrir as cartas para {1}
+1197	Toque em {0}. O número ou letra dela combina com um ataque. Você passa a tarefa de cobrir as cartas para {1}.
+1199	Toque em {0}. Esta é sua promessa de {1}
+1200	Toque em {0}. Esta é sua promessa de {1}.
+1201	Toque em {0}. Este jogador recebe um voto, que pode fazê-lo comprar uma carta.
+1202	Toque em Acreditar no Max. A carta virada continua escondida e o jogo passa para o próximo número ou letra.
+1203	Toque em Conferir a carta. Se o Max mentiu, ele pega a pilha. Se disse a verdade, você pega.
+1204	Toque em Comprar uma carta para pegar uma do monte virado.
+1205	Toque em Comprar uma carta para pegar uma do monte virado. {0}
+1206	Toque na carta escondida
+1207	Toque na carta escondida {0}{1}
+1208	Toque na carta escondida {0}{1}. Você não a vê antes de escolher. Se formar um par, as duas cartas somem.
+1209	Toque em Passar. Isso encerra sua parte da vez.
+1210	Toque em Passar. Isso encerra sua parte da vez.{0}
+1211	Toque em Pegar
+1212	Toque em Pegar {0}
+1213	Toque em Pegar {0} cartas. As cartas especiais jogadas antes da sua vez exigem isso.
+1214	Toque em Pegar cartas da mesa. Você pega todas em vez de cobri-las. Tente se livrar delas depois.
+1215	Toque em Virar uma carta. Todos viram uma; a maior vence. Se empatar, mais cartas são viradas.
+1216	É assim que se defende.
+1217	O naipe da carta combina.
+1218	O jogador escolhido precisa comprar duas cartas.
+1219	A primeira carta é
+1220	A primeira carta é {0}
+1221	A primeira carta é {0}. Se você tiver esse naipe, precisa jogá-lo.
+1222	O lançador pode dar cartas extras a outro jogador.
+1223	O próximo jogador compra até aparecer a cor escolhida.
+1224	O próximo jogador compra mais cinco cartas.
+1225	O próximo jogador compra mais uma carta.
+1226	O próximo jogador compra seis cartas.
+1227	O próximo jogador compra dez cartas.
+1228	O próximo jogador compra duas cartas.
+1229	o número impresso na carta
+1230	O sentido se inverte e outro jogador compra quatro.
+1231	A carta especial se soma às cartas extras que o próximo jogador deve comprar.
+1232	Isso pode fazer o próximo jogador comprar quatro cartas.
+1233	Esta carta tem uma segunda cor que combina e seu poder está ativo.
+1234	Esta carta deixa você escolher um novo naipe.
+1235	Isso muda o poder de todos os jogadores.
+1236	Isso muda de quem é a vez. Com duas pessoas, a outra perde a vez.
+1237	Isso muda seu poder e permite combinar pela segunda cor.
+1238	O próximo jogador perde a vez.
+1239	Esta carta especial afeta o próximo jogador.
+1240	Isso começa uma pilha que cresce com cartas da mesma cor.
+1241	três cartas extras
+1247	Tente não ganhar copas nem a dama de espadas.
+1248	Tente fazer o mínimo de pontos. Cada copas (♥) vale 1 ponto e a dama de espadas (♠) vale 13.
+1249	Tente fazer o máximo de pontos. Decida quantos pontos consegue ganhar e junte cartas altas e pares de rei e dama.
+1250	Vire uma carta por vez. A maior leva as duas. Tente juntar todas.
+@fr
+1094	Débarrassez-vous de vos cartes. Une carte Flip retourne les cartes de tout le monde ; attention aux nouvelles couleurs.
+1095	Débarrassez-vous de vos cartes. Toutes les cartes sont jouables, choisissez donc les cartes spéciales qui vous aident le plus.
+1096	Débarrassez-vous de vos cartes. Associez un chiffre, une lettre ou un symbole. Certaines cartes font piocher le joueur suivant.
+1097	Débarrassez-vous de vos cartes. Associez couleur, chiffre ou image. Les cartes spéciales font piocher ou passer.
+1098	Débarrassez-vous de vos cartes. Associez couleur, chiffre ou image.
+1099	Débarrassez-vous de vos cartes. Associez le chiffre ou le symbole dans le coin. Un 8 permet de choisir un nouveau symbole.
+1100	Débarrassez-vous de vos cartes. Posez-en une face cachée et annoncez son chiffre ou sa lettre. Le joueur suivant peut vérifier si vous avez dit vrai.
+1101	Débarrassez-vous de vos cartes. Certaines cartes déclenchent le lanceur et peuvent faire piocher un autre joueur.
+1102	Débarrassez-vous de vos cartes. Utilisez les cartes spéciales pour relier des joueurs et partager des cartes en plus.
+1103	Débarrassez-vous de vos cartes. Quand votre pouvoir est actif, certaines cartes s’associent aussi par leur seconde couleur.
+1105	Donnez {0} à {1}
+1106	Donnez {0} à {1}. Vous avez pioché des cartes en plus ; donnez-en maintenant une à chaque joueur.
+1107	dépasser 21
+1108	en descendant
+1109	dépasser 21
+1110	en montant
+1111	dépassé 21
+1112	groupes de cartes
+1113	Aidez votre coéquipier et vous-même à vider vos mains. Votre coéquipier est assis en face.
+1114	carte haute de la couleur la plus forte
+1115	Les cartes hautes aident à marquer des points.
+1116	pile de fondation
+1117	piles de fondation
+1118	Si toutes les attaques sont battues, les cartes quittent la table.
+1119	est la couleur la plus forte (l’atout), elle bat donc une autre couleur.
+1120	Elle se place à côté d’une carte de la rangée, de la même couleur.
+1121	Elle a le même chiffre ou la même lettre qu’une carte sur la table.
+1122	Elle est de la même couleur et plus forte.
+1123	C’est une autre carte ; Max peut vérifier ce que vous avez dit.
+1125	Son {0}
+1126	Sa couleur {0} correspond à la table.
+1127	Son chiffre ou sa lettre correspond à la carte sur la table.
+1128	Son chiffre ou son image correspond à la table.
+1129	Roi et dame de la même couleur
+1130	carte basse de la couleur la plus forte
+1131	Formez des paires et débarrassez-vous de vos cartes. Ne restez pas avec la dame de pique (♠).
+1132	Formez le plus de groupes de quatre cartes de même chiffre ou lettre. Demandez à un autre joueur une carte que vous avez déjà.
+1133	combien de points vous pouvez marquer
+1134	combien de plis votre équipe peut gagner
+1135	Max doit la battre avec une carte plus forte de la même couleur ou une carte de la couleur la plus forte (atout).
+1136	Placez toutes les cartes sur les quatre fondations, une par couleur. Commencez par les as, puis 2, 3 et ainsi de suite jusqu’au roi.
+1137	qui se suivent
+1138	chiffre ou lettre
+1139	chiffres ou lettres
+1140	plus de cette couleur
+1141	pile des cartes jouées
+1142	Jouez {0} et annoncez votre roi et votre dame de la même couleur. Cela rapporte des points en plus et rend leur couleur plus forte.
+1143	Jouez toutes vos cartes en formant quatre rangées. Chaque rangée commence par un 9.
+1144	joueur qui a fait la promesse
+1145	Désigner quelqu’un
+1146	points. Touchez Piocher une carte de plus. Visez 21, mais plus de 21 perd.
+1147	points. Touchez Garder mes cartes. Une carte de plus pourrait dépasser 21.
+1148	Pouvoir
+1149	faire passer votre carte pour une autre
+1150	promettre des points ou des plis
+1151	poser
+1152	Posez ensemble vos autres cartes de cette couleur.
+1153	Réunissez ces trois cartes :
+1154	Réunissez ces trois cartes : {0}
+1155	Réunissez ces trois cartes : {0}. Elles ont le même chiffre ou la même lettre, ou se suivent dans la même couleur.
+1156	pose
+1157	en posant
+1158	Inverser et piocher quatre
+1160	série de cartes jouées
+1161	séries de cartes jouées
+1162	pour que tout le monde suive cette couleur.
+1163	Les piques battent les autres couleurs quand vous n’avez pas la couleur demandée.
+1164	carte spéciale plus forte
+1165	cartes plus fortes
+1166	couleur la plus forte
+1167	Prenez la dernière carte posée,
+1168	Prenez la dernière carte posée, {0}
+1169	Prenez la dernière carte posée, {0}. Elle peut aider à former un groupe.
+1171	Touchez {0}
+1172	Touchez {0} pour attaquer.
+1173	Touchez {0} pour attaquer. {1}
+1174	Touchez {0} pour battre
+1175	Touchez {0} pour battre {1}
+1176	Touchez {0} pour battre {1}.
+1177	Touchez {0} pour battre {1}. {2}
+1178	Touchez {0} pour battre {1}. {2} C’est ainsi qu’on se défend.
+1179	Touchez {0} pour la poser et finir votre tour. Gardez les cartes qui peuvent former un groupe.
+1180	Touchez {0} pour la poser face cachée. Vous annoncez que c’est
+1181	Touchez {0} pour la poser face cachée. Vous annoncez que c’est {1}
+1182	Touchez {0} pour la poser face cachée. Vous annoncez que c’est {1}.
+1183	Touchez {0} pour la poser face cachée. Vous annoncez que c’est {1}. {2}
+1184	Touchez {0} pour la poser sur la table.
+1185	Touchez {0}.
+1186	Touchez {0}. {1}
+1187	Touchez {0}. {1} {2}
+1188	Touchez {0}. {1} {2}{3}
+1189	Touchez {0}. {1} {2}{3}{4}
+1190	Touchez {0}. {1} {2}{3}{4}{5}
+1191	Touchez {0}. {1} {2}{3}{4}{5}{6}
+1192	Touchez {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Touchez {0}. {1}{2}
+1194	Touchez {0}. {1}{2}{3}
+1196	Touchez {0}. Son chiffre ou sa lettre correspond à une attaque. Vous passez la défense à {1}
+1197	Touchez {0}. Son chiffre ou sa lettre correspond à une attaque. Vous passez la défense à {1}.
+1199	Touchez {0}. C’est votre promesse de {1}
+1200	Touchez {0}. C’est votre promesse de {1}.
+1201	Touchez {0}. Ce joueur reçoit un vote, qui peut lui faire piocher une carte.
+1202	Touchez Croire Max. La carte face cachée reste cachée et le jeu passe au chiffre ou à la lettre suivante.
+1203	Touchez Vérifier la carte. Si Max a menti, il ramasse la pile. S’il a dit vrai, c’est vous qui la prenez.
+1204	Touchez Piocher une carte pour en prendre une dans la pioche face cachée.
+1205	Touchez Piocher une carte pour en prendre une dans la pioche face cachée. {0}
+1206	Touchez la carte cachée
+1207	Touchez la carte cachée {0}{1}
+1208	Touchez la carte cachée {0}{1}. Vous ne la voyez pas avant de choisir. Si elle forme une paire, les deux cartes disparaissent.
+1209	Touchez Passer. Cela termine votre part du tour.
+1210	Touchez Passer. Cela termine votre part du tour.{0}
+1211	Touchez Ramasser
+1212	Touchez Ramasser {0}
+1213	Touchez Ramasser {0} cartes. Les cartes spéciales jouées avant votre tour l’exigent.
+1214	Touchez Prendre les cartes de la table. Vous les ramassez toutes au lieu de les battre. Essayez de vous en débarrasser plus tard.
+1215	Touchez Retourner une carte. Chacun en retourne une ; la plus forte gagne. En cas d’égalité, on en retourne d’autres.
+1216	C’est ainsi qu’on se défend.
+1217	La couleur de la carte correspond.
+1218	Le joueur choisi doit piocher deux cartes.
+1219	La première carte est
+1220	La première carte est {0}
+1221	La première carte est {0}. Si vous avez cette couleur, vous devez la jouer.
+1222	Le lanceur peut donner des cartes en plus à un autre joueur.
+1223	Le joueur suivant pioche jusqu’à ce que la couleur choisie apparaisse.
+1224	Le joueur suivant pioche cinq cartes de plus.
+1225	Le joueur suivant pioche une carte de plus.
+1226	Le joueur suivant pioche six cartes.
+1227	Le joueur suivant pioche dix cartes.
+1228	Le joueur suivant pioche deux cartes.
+1229	le chiffre imprimé sur la carte
+1230	Le sens s’inverse et un autre joueur pioche quatre cartes.
+1231	La carte spéciale s’ajoute aux cartes que le joueur suivant doit piocher.
+1232	Cela peut faire piocher quatre cartes au joueur suivant.
+1233	Cette carte a une seconde couleur qui correspond et votre pouvoir est actif.
+1234	Cette carte permet de choisir un nouveau symbole.
+1235	Cela change le pouvoir de chaque joueur.
+1236	Cela change le joueur suivant. À deux, l’autre passe son tour.
+1237	Cela change votre pouvoir, ce qui permet d’associer une seconde couleur.
+1238	Le joueur suivant passe son tour.
+1239	Cette carte spéciale agit sur le joueur suivant.
+1240	Cela démarre une pile qui grandit avec les cartes de même couleur.
+1241	trois cartes en plus
+1247	Essayez de ne pas gagner de cœurs ni la dame de pique.
+1248	Essayez de marquer le moins de points possible. Chaque cœur (♥) coûte 1 point et la dame de pique (♠) 13.
+1249	Essayez de marquer le plus de points. Décidez combien de points vous pouvez gagner, puis ramassez les cartes hautes et les paires roi-dame.
+1250	Retournez une carte à la fois. La plus forte remporte les deux. Essayez de toutes les gagner.
+@de
+1094	Werde deine Karten los. Eine Flip-Karte dreht die Karten aller auf die andere Seite; achte auf die neuen Farben.
+1095	Werde deine Karten los. Jede Karte kann gespielt werden, also wähle die Sonderkarten, die dir am meisten helfen.
+1096	Werde deine Karten los. Bediene Zahl, Buchstabe oder Symbol. Manche Karten lassen den nächsten Spieler extra ziehen.
+1097	Werde deine Karten los. Bediene Farbe, Zahl oder Bild. Sonderkarten lassen ziehen oder aussetzen.
+1098	Werde deine Karten los. Bediene Farbe, Zahl oder Bild.
+1099	Werde deine Karten los. Bediene die Zahl oder das Symbol in der Ecke. Mit einer 8 wählst du ein neues Symbol.
+1100	Werde deine Karten los. Leg eine verdeckt und sag, welche Zahl oder welcher Buchstabe es ist. Der nächste Spieler kann prüfen, ob du die Wahrheit sagst.
+1101	Werde deine Karten los. Manche Karten lösen den Werfer aus und können einen anderen Spieler extra ziehen lassen.
+1102	Werde deine Karten los. Nutze Sonderkarten, um Spieler zu verbinden und Extrakarten zu teilen.
+1103	Werde deine Karten los. Wenn deine Kraft aktiv ist, passen manche Karten auch über ihre zweite Farbe.
+1105	Gib {0} an {1}
+1106	Gib {0} an {1}. Du hast vorhin Extrakarten genommen; gib jetzt jedem anderen Spieler eine.
+1107	über 21 kommen
+1108	absteigend
+1109	über 21 zu kommen
+1110	aufsteigend
+1111	über 21 gekommen
+1112	Kartengruppen
+1113	Hilf deinem Partner und dir, alle Karten loszuwerden. Dein Partner sitzt dir gegenüber.
+1114	hohe Karte der stärkeren Farbe
+1115	Hohe Karten helfen beim Punktesammeln.
+1116	Ablagestapel
+1117	Ablagestapel
+1118	Wurden alle Angriffe gestochen, verlassen die Karten den Tisch.
+1119	ist die stärkere Farbe (Trumpf) und sticht deshalb eine andere Farbe.
+1120	Sie passt neben eine Karte der Reihe in derselben Farbe.
+1121	Sie hat dieselbe Zahl oder denselben Buchstaben wie eine Karte auf dem Tisch.
+1122	Sie hat dieselbe Farbe und ist höher.
+1123	Es ist eine andere Karte; Max kann prüfen, was du gesagt hast.
+1125	Ihr {0}
+1126	Ihre Farbe {0} passt zum Tisch.
+1127	Ihre Zahl oder ihr Buchstabe passt zur Karte auf dem Tisch.
+1128	Ihre Zahl oder ihr Bild passt zum Tisch.
+1129	König und Dame derselben Farbe
+1130	niedrige Karte der stärkeren Farbe
+1131	Bilde Paare und werde deine Karten los. Bleib nicht auf der Pik-Dame (♠) sitzen.
+1132	Sammle die meisten Vierergruppen mit gleicher Zahl oder gleichem Buchstaben. Frag einen anderen Spieler nach einer Karte, die du schon hast.
+1133	wie viele Punkte du holen kannst
+1134	wie viele Stiche dein Team holen kann
+1135	Max muss sie mit einer höheren Karte derselben Farbe oder einer Karte der stärkeren Farbe (Trumpf) stechen.
+1136	Bring alle Karten auf die vier Ablagestapel, einen pro Farbe. Beginne mit den Assen, dann 2, 3 und so weiter bis zum König.
+1137	der Reihe nach
+1138	Zahl oder Buchstabe
+1139	Zahlen oder Buchstaben
+1140	diese Farbe nicht mehr hat
+1141	Stapel der gespielten Karten
+1142	Spiel {0} und melde König und Dame derselben Farbe. Das bringt Extrapunkte und macht ihre Farbe stärker.
+1143	Spiel alle Karten aus, indem du vier Reihen baust. Jede Reihe beginnt mit einer 9.
+1144	Spieler, der das Versprechen gab
+1145	Auf jemanden zeigen
+1146	Punkte. Tippe auf „Noch eine Karte“. Ziel ist 21, aber über 21 verliert.
+1147	Punkte. Tippe auf „Karten behalten“. Eine weitere Karte könnte dich über 21 bringen.
+1148	Kraft
+1149	so tun, als wäre deine Karte eine andere
+1150	Punkte oder Stiche versprechen
+1151	auslegen
+1152	Leg deine anderen Karten dieser Farbe zusammen aus.
+1153	Leg diese drei zusammen:
+1154	Leg diese drei zusammen: {0}
+1155	Leg diese drei zusammen: {0}. Sie haben dieselbe Zahl oder denselben Buchstaben oder folgen in derselben Farbe aufeinander.
+1156	legt aus
+1157	beim Auslegen
+1158	Richtungswechsel und vier ziehen
+1160	Satz gespielter Karten
+1161	Sätze gespielter Karten
+1162	damit alle als Nächstes diese Farbe bedienen.
+1163	Pik sticht andere Farben, wenn du keine passende Karte hast.
+1164	besondere stärkere Karte
+1165	stärkere Karten
+1166	stärkere Farbe
+1167	Nimm die zuletzt abgelegte Karte,
+1168	Nimm die zuletzt abgelegte Karte, {0}
+1169	Nimm die zuletzt abgelegte Karte, {0}. Sie kann helfen, eine Gruppe zu bilden.
+1171	Tippe auf {0}
+1172	Tippe auf {0}, um anzugreifen.
+1173	Tippe auf {0}, um anzugreifen. {1}
+1174	Tippe auf {0}, um zu stechen
+1175	Tippe auf {0}, um {1} zu stechen
+1176	Tippe auf {0}, um {1} zu stechen.
+1177	Tippe auf {0}, um {1} zu stechen. {2}
+1178	Tippe auf {0}, um {1} zu stechen. {2} So verteidigst du dich.
+1179	Tippe auf {0}, um sie abzulegen und deinen Zug zu beenden. Behalte die Karten, die eine Gruppe bilden können.
+1180	Tippe auf {0}, um sie verdeckt abzulegen. Du sagst, es ist
+1181	Tippe auf {0}, um sie verdeckt abzulegen. Du sagst, es ist {1}
+1182	Tippe auf {0}, um sie verdeckt abzulegen. Du sagst, es ist {1}.
+1183	Tippe auf {0}, um sie verdeckt abzulegen. Du sagst, es ist {1}. {2}
+1184	Tippe auf {0}, um sie auf den Tisch zu legen.
+1185	Tippe auf {0}.
+1186	Tippe auf {0}. {1}
+1187	Tippe auf {0}. {1} {2}
+1188	Tippe auf {0}. {1} {2}{3}
+1189	Tippe auf {0}. {1} {2}{3}{4}
+1190	Tippe auf {0}. {1} {2}{3}{4}{5}
+1191	Tippe auf {0}. {1} {2}{3}{4}{5}{6}
+1192	Tippe auf {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Tippe auf {0}. {1}{2}
+1194	Tippe auf {0}. {1}{2}{3}
+1196	Tippe auf {0}. Ihre Zahl oder ihr Buchstabe passt zu einem Angriff. Du gibst das Stechen an {1} weiter
+1197	Tippe auf {0}. Ihre Zahl oder ihr Buchstabe passt zu einem Angriff. Du gibst das Stechen an {1} weiter.
+1199	Tippe auf {0}. Das ist dein Versprechen, {1}
+1200	Tippe auf {0}. Das ist dein Versprechen, {1}.
+1201	Tippe auf {0}. Dieser Spieler bekommt eine Stimme, wegen der er eine Karte ziehen kann.
+1202	Tippe auf „Max glauben“. Die verdeckte Karte bleibt verborgen und das Spiel geht zur nächsten Zahl oder zum nächsten Buchstaben.
+1203	Tippe auf „Karte prüfen“. Hat Max gelogen, nimmt Max den Stapel. War Max ehrlich, nimmst du ihn.
+1204	Tippe auf „Karte ziehen“, um eine vom verdeckten Stapel zu nehmen.
+1205	Tippe auf „Karte ziehen“, um eine vom verdeckten Stapel zu nehmen. {0}
+1206	Tippe auf die verdeckte Karte
+1207	Tippe auf die verdeckte Karte {0}{1}
+1208	Tippe auf die verdeckte Karte {0}{1}. Du siehst sie vor der Wahl nicht. Bildet sie ein Paar, verschwinden beide Karten.
+1209	Tippe auf „Passen“. Damit endet dein Teil des Zugs.
+1210	Tippe auf „Passen“. Damit endet dein Teil des Zugs.{0}
+1211	Tippe auf „Aufnehmen“
+1212	Tippe auf „Aufnehmen“ {0}
+1213	Tippe auf „{0} Karten aufnehmen“. Das verlangen die Sonderkarten vor deinem Zug.
+1214	Tippe auf „Tischkarten nehmen“. Du nimmst alle auf, statt zu stechen. Versuch, sie später wieder loszuwerden.
+1215	Tippe auf „Karte umdrehen“. Alle drehen eine um; die höhere gewinnt. Bei Gleichstand werden mehr Karten umgedreht.
+1216	So verteidigst du dich.
+1217	Das Kartensymbol passt.
+1218	Der gewählte Spieler muss zwei Karten ziehen.
+1219	Die erste Karte ist
+1220	Die erste Karte ist {0}
+1221	Die erste Karte ist {0}. Hast du diese Farbe, musst du sie bedienen.
+1222	Der Werfer kann einem anderen Spieler Extrakarten geben.
+1223	Der nächste Spieler zieht, bis die gewählte Farbe erscheint.
+1224	Der nächste Spieler zieht fünf weitere Karten.
+1225	Der nächste Spieler zieht eine weitere Karte.
+1226	Der nächste Spieler zieht sechs Karten.
+1227	Der nächste Spieler zieht zehn Karten.
+1228	Der nächste Spieler zieht zwei Karten.
+1229	die auf die Karte gedruckte Zahl
+1230	Die Richtung wechselt und ein anderer Spieler muss vier ziehen.
+1231	Die Sonderkarte erhöht die Extrakarten, die der nächste Spieler nehmen muss.
+1232	Das kann den nächsten Spieler vier Karten ziehen lassen.
+1233	Diese Karte hat eine passende zweite Farbe und deine Kraft ist aktiv.
+1234	Mit dieser Karte wählst du ein neues Kartensymbol.
+1235	Das ändert die Kraft aller Spieler.
+1236	Das ändert, wer als Nächstes dran ist. Zu zweit setzt der andere aus.
+1237	Das ändert deine Kraft, sodass du über eine zweite Farbe bedienen kannst.
+1238	Der nächste Spieler setzt aus.
+1239	Diese Sonderkarte wirkt auf den nächsten Spieler.
+1240	Das startet einen Stapel, der mit gleichfarbigen Karten wächst.
+1241	drei Extrakarten
+1247	Versuch, keine Herzen und nicht die Pik-Dame zu bekommen.
+1248	Versuch, möglichst wenige Punkte zu sammeln. Jedes Herz (♥) kostet 1 Punkt, die Pik-Dame (♠) 13.
+1249	Versuch, die meisten Punkte zu holen. Entscheide, wie viele Punkte du schaffen kannst, und sammle dann hohe Karten und König-Dame-Paare.
+1250	Dreh eine Karte nach der anderen um. Die höhere Karte gewinnt beide. Versuch, alle zu sammeln.
+@it
+1094	Liberati delle carte. Una carta Flip gira le carte di tutti sull’altro lato; fai attenzione ai nuovi colori.
+1095	Liberati delle carte. Ogni carta si può giocare, quindi scegli le carte speciali che ti aiutano di più.
+1096	Liberati delle carte. Abbina numero, lettera o seme. Alcune carte fanno pescare carte extra al giocatore successivo.
+1097	Liberati delle carte. Abbina colore, numero o figura. Le carte speciali fanno pescare o saltare.
+1098	Liberati delle carte. Abbina colore, numero o figura.
+1099	Liberati delle carte. Abbina il numero o il seme nell’angolo. Un 8 ti fa scegliere un nuovo seme.
+1100	Liberati delle carte. Giocane una coperta e di’ che numero o lettera è. Il giocatore successivo può controllare se hai detto la verità.
+1101	Liberati delle carte. Alcune carte attivano il lanciatore e possono far pescare carte extra a un altro giocatore.
+1102	Liberati delle carte. Usa le carte speciali per collegare i giocatori e dividere le carte extra.
+1103	Liberati delle carte. Con il potere attivo, alcune carte si abbinano anche per il secondo colore.
+1105	Dai {0} a {1}
+1106	Dai {0} a {1}. Prima hai preso carte extra; ora danne una a ogni altro giocatore.
+1107	superare 21
+1108	in discesa
+1109	superare 21
+1110	in salita
+1111	superato 21
+1112	gruppi di carte
+1113	Aiuta il tuo compagno e te stesso a liberarvi di tutte le carte. Il compagno siede di fronte a te.
+1114	carta alta del seme più forte
+1115	Le carte alte aiutano a fare punti.
+1116	pila base
+1117	pile base
+1118	Se tutti gli attacchi sono stati battuti, le carte lasciano il tavolo.
+1119	è il seme più forte (briscola), quindi batte un altro seme.
+1120	Si mette accanto a una carta della fila, dello stesso seme.
+1121	Ha lo stesso numero o la stessa lettera di una carta sul tavolo.
+1122	È dello stesso seme e più alta.
+1123	È una carta diversa; Max può controllare cosa hai detto.
+1125	Il suo {0}
+1126	Il suo colore {0} corrisponde al tavolo.
+1127	Il suo numero o lettera corrisponde alla carta sul tavolo.
+1128	Il suo numero o figura corrisponde al tavolo.
+1129	Re e regina dello stesso seme
+1130	carta bassa del seme più forte
+1131	Fai coppie e liberati delle carte. Non restare con la regina di picche (♠).
+1132	Fai il maggior numero di gruppi di quattro carte con lo stesso numero o lettera. Chiedi a un altro giocatore una carta che hai già.
+1133	quanti punti puoi fare
+1134	quante prese può vincere la tua squadra
+1135	Max deve batterla con una carta più alta dello stesso seme o con una del seme più forte (briscola).
+1136	Sposta tutte le carte sulle quattro pile base, una per seme. Inizia dagli assi, poi 2, 3 e così via fino al re.
+1137	in fila
+1138	numero o lettera
+1139	numeri o lettere
+1140	senza quel seme
+1141	pila delle carte giocate
+1142	Gioca {0} e dichiara re e regina dello stesso seme. Valgono punti extra e rendono il loro seme più forte.
+1143	Gioca tutte le carte costruendo quattro file. Ogni fila inizia con un 9.
+1144	giocatore che ha fatto la promessa
+1145	Indica qualcuno
+1146	punti. Tocca Pesca un’altra carta. Punta a 21, ma oltre 21 perdi.
+1147	punti. Tocca Tengo le carte. Un’altra carta potrebbe portarti oltre 21.
+1148	Potere
+1149	fingere che la tua carta sia un’altra
+1150	promettere punti o prese
+1151	calare
+1152	Cala insieme le altre carte di questo colore.
+1153	Metti insieme queste tre:
+1154	Metti insieme queste tre: {0}
+1155	Metti insieme queste tre: {0}. Hanno lo stesso numero o lettera, oppure si seguono nello stesso seme.
+1156	cala
+1157	calando
+1158	Inverti e pesca quattro
+1160	gruppo di carte giocate
+1161	gruppi di carte giocate
+1162	così tutti seguono quel colore.
+1163	Le picche battono gli altri semi quando non hai una carta del seme.
+1164	carta speciale più forte
+1165	carte più forti
+1166	seme più forte
+1167	Prendi l’ultima carta scartata,
+1168	Prendi l’ultima carta scartata, {0}
+1169	Prendi l’ultima carta scartata, {0}. Può aiutarti a fare un gruppo.
+1171	Tocca {0}
+1172	Tocca {0} per attaccare.
+1173	Tocca {0} per attaccare. {1}
+1174	Tocca {0} per battere
+1175	Tocca {0} per battere {1}
+1176	Tocca {0} per battere {1}.
+1177	Tocca {0} per battere {1}. {2}
+1178	Tocca {0} per battere {1}. {2} Così ti difendi.
+1179	Tocca {0} per calarla e finire il turno. Tieni le carte che possono fare un gruppo.
+1180	Tocca {0} per metterla coperta. Stai dicendo che è
+1181	Tocca {0} per metterla coperta. Stai dicendo che è {1}
+1182	Tocca {0} per metterla coperta. Stai dicendo che è {1}.
+1183	Tocca {0} per metterla coperta. Stai dicendo che è {1}. {2}
+1184	Tocca {0} per metterla sul tavolo.
+1185	Tocca {0}.
+1186	Tocca {0}. {1}
+1187	Tocca {0}. {1} {2}
+1188	Tocca {0}. {1} {2}{3}
+1189	Tocca {0}. {1} {2}{3}{4}
+1190	Tocca {0}. {1} {2}{3}{4}{5}
+1191	Tocca {0}. {1} {2}{3}{4}{5}{6}
+1192	Tocca {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Tocca {0}. {1}{2}
+1194	Tocca {0}. {1}{2}{3}
+1196	Tocca {0}. Il suo numero o lettera corrisponde a un attacco. Passi il compito di battere le carte a {1}
+1197	Tocca {0}. Il suo numero o lettera corrisponde a un attacco. Passi il compito di battere le carte a {1}.
+1199	Tocca {0}. È la tua promessa di {1}
+1200	Tocca {0}. È la tua promessa di {1}.
+1201	Tocca {0}. Questo giocatore riceve un voto, che può fargli pescare una carta.
+1202	Tocca Credi a Max. La carta coperta resta nascosta e si passa al numero o alla lettera successiva.
+1203	Tocca Controlla la carta. Se Max ha mentito, Max prende il mucchio. Se ha detto la verità, lo prendi tu.
+1204	Tocca Pesca una carta per prenderne una dal mazzo coperto.
+1205	Tocca Pesca una carta per prenderne una dal mazzo coperto. {0}
+1206	Tocca la carta nascosta
+1207	Tocca la carta nascosta {0}{1}
+1208	Tocca la carta nascosta {0}{1}. Non la vedi prima di scegliere. Se forma una coppia, entrambe le carte spariscono.
+1209	Tocca Passa. Così termina la tua parte del turno.
+1210	Tocca Passa. Così termina la tua parte del turno.{0}
+1211	Tocca Raccogli
+1212	Tocca Raccogli {0}
+1213	Tocca Raccogli {0} carte. Lo richiedono le carte speciali giocate prima del tuo turno.
+1214	Tocca Prendi le carte dal tavolo. Le prendi tutte invece di batterle. Prova a liberartene più tardi.
+1215	Tocca Gira una carta. Ognuno ne gira una; vince la più alta. In caso di parità si girano altre carte.
+1216	Così ti difendi.
+1217	Il seme della carta corrisponde.
+1218	Il giocatore scelto deve pescare due carte.
+1219	La prima carta è
+1220	La prima carta è {0}
+1221	La prima carta è {0}. Se hai quel seme, devi giocarlo.
+1222	Il lanciatore può dare carte extra a un altro giocatore.
+1223	Il giocatore successivo pesca finché esce il colore scelto.
+1224	Il giocatore successivo pesca altre cinque carte.
+1225	Il giocatore successivo pesca un’altra carta.
+1226	Il giocatore successivo pesca sei carte.
+1227	Il giocatore successivo pesca dieci carte.
+1228	Il giocatore successivo pesca due carte.
+1229	il numero stampato sulla carta
+1230	Il senso si inverte e un altro giocatore pesca quattro carte.
+1231	La carta speciale si aggiunge alle carte extra che il giocatore successivo deve prendere.
+1232	Può far pescare quattro carte al giocatore successivo.
+1233	Questa carta ha un secondo colore che corrisponde e il tuo potere è attivo.
+1234	Questa carta ti fa scegliere un nuovo seme.
+1235	Cambia il potere di tutti i giocatori.
+1236	Cambia a chi tocca dopo. In due, l’altro salta il turno.
+1237	Cambia il tuo potere, così puoi abbinare un secondo colore.
+1238	Il giocatore successivo salta il turno.
+1239	Questa carta speciale colpisce il giocatore successivo.
+1240	Inizia una pila che cresce con carte dello stesso colore.
+1241	tre carte extra
+1247	Cerca di non prendere cuori né la regina di picche.
+1248	Cerca di fare meno punti possibile. Ogni cuori (♥) costa 1 punto e la regina di picche (♠) 13.
+1249	Cerca di fare più punti di tutti. Decidi quanti punti puoi vincere, poi raccogli carte alte e coppie re-regina.
+1250	Gira una carta alla volta. La più alta vince entrambe. Prova a raccoglierle tutte.
+@pl
+1094	Pozbądź się kart. Karta Flip odwraca karty wszystkich na drugą stronę; zwróć uwagę na nowe kolory.
+1095	Pozbądź się kart. Można zagrać każdą kartę, więc wybieraj karty specjalne, które najbardziej pomagają.
+1096	Pozbądź się kart. Dopasuj liczbę, literę lub symbol. Niektóre karty każą następnemu graczowi dobrać dodatkowe karty.
+1097	Pozbądź się kart. Dopasuj kolor, liczbę lub obrazek. Karty specjalne każą dobierać lub pomijają.
+1098	Pozbądź się kart. Dopasuj kolor, liczbę lub obrazek.
+1099	Pozbądź się kart. Dopasuj liczbę lub symbol w rogu. Ósemka pozwala wybrać nowy symbol.
+1100	Pozbądź się kart. Połóż jedną zakrytą i powiedz, jaka to liczba lub litera. Następny gracz może sprawdzić, czy mówisz prawdę.
+1101	Pozbądź się kart. Niektóre karty uruchamiają wyrzutnię i mogą zmusić innego gracza do dobrania kart.
+1102	Pozbądź się kart. Używaj kart specjalnych, aby łączyć graczy i dzielić dodatkowe karty.
+1103	Pozbądź się kart. Gdy twoja moc jest włączona, niektóre karty pasują też drugim kolorem.
+1105	Daj {0} graczowi {1}
+1106	Daj {0} graczowi {1}. Wcześniej dobrałeś dodatkowe karty; teraz daj po jednej każdemu graczowi.
+1107	przekroczyć 21
+1108	malejąco
+1109	przekroczenie 21
+1110	rosnąco
+1111	przekroczono 21
+1112	grupy kart
+1113	Pomóż partnerowi i sobie pozbyć się wszystkich kart. Partner siedzi naprzeciwko ciebie.
+1114	wysoka karta silniejszego koloru
+1115	Wysokie karty pomagają zdobywać punkty.
+1116	stos bazowy
+1117	stosy bazowe
+1118	Jeśli wszystkie ataki zostały pobite, karty schodzą ze stołu.
+1119	to silniejszy kolor (atut), więc bije inny kolor.
+1120	Pasuje obok karty w rzędzie, w tym samym kolorze.
+1121	Ma tę samą liczbę lub literę co karta na stole.
+1122	Jest w tym samym kolorze i wyższa.
+1123	To inna karta; Max może sprawdzić, co powiedziałeś.
+1125	Jej {0}
+1126	Jej kolor {0} pasuje do stołu.
+1127	Jej liczba lub litera pasuje do karty na stole.
+1128	Jej liczba lub obrazek pasuje do stołu.
+1129	Król i dama w tym samym kolorze
+1130	niska karta silniejszego koloru
+1131	Twórz pary i pozbywaj się kart. Nie zostań z damą pik (♠).
+1132	Zbierz najwięcej czwórek kart z tą samą liczbą lub literą. Proś innego gracza o kartę, którą już masz.
+1133	ile punktów możesz zdobyć
+1134	ile lew może wziąć twoja drużyna
+1135	Max musi ją pobić wyższą kartą w tym samym kolorze albo kartą silniejszego koloru (atutem).
+1136	Przenieś wszystkie karty na cztery stosy bazowe, po jednym na kolor. Zacznij od asów, potem 2, 3 i tak dalej aż do króla.
+1137	po kolei
+1138	liczba lub litera
+1139	liczby lub litery
+1140	nie ma tego koloru
+1141	stos zagranych kart
+1142	Zagraj {0} i zgłoś króla i damę w tym samym kolorze. Daje to dodatkowe punkty i wzmacnia ich kolor.
+1143	Zagraj wszystkie karty, budując cztery rzędy. Każdy rząd zaczyna się od dziewiątki.
+1144	gracz, który złożył obietnicę
+1145	Wskaż kogoś
+1146	pkt. Dotknij Dobierz jeszcze jedną kartę. Celuj w 21, ale powyżej 21 przegrywasz.
+1147	pkt. Dotknij Zostawiam karty. Kolejna karta mogłaby przekroczyć 21.
+1148	Moc
+1149	udawanie, że karta jest inna
+1150	obiecywanie punktów lub lew
+1151	położyć
+1152	Wyłóż razem pozostałe karty w tym kolorze.
+1153	Połącz te trzy:
+1154	Połącz te trzy: {0}
+1155	Połącz te trzy: {0}. Pasują liczbą lub literą albo idą po kolei w jednym kolorze.
+1156	kładzie
+1157	kładąc
+1158	Zmiana kierunku i dobierz cztery
+1160	zestaw zagranych kart
+1161	zestawy zagranych kart
+1162	aby wszyscy dokładali ten kolor.
+1163	Piki biją inne kolory, gdy nie masz pasującej karty.
+1164	specjalna silniejsza karta
+1165	silniejsze karty
+1166	silniejszy kolor
+1167	Weź ostatnią odrzuconą kartę,
+1168	Weź ostatnią odrzuconą kartę, {0}
+1169	Weź ostatnią odrzuconą kartę, {0}. Może pomóc utworzyć grupę.
+1171	Dotknij {0}
+1172	Dotknij {0}, aby zaatakować.
+1173	Dotknij {0}, aby zaatakować. {1}
+1174	Dotknij {0}, aby pobić
+1175	Dotknij {0}, aby pobić {1}
+1176	Dotknij {0}, aby pobić {1}.
+1177	Dotknij {0}, aby pobić {1}. {2}
+1178	Dotknij {0}, aby pobić {1}. {2} Tak się bronisz.
+1179	Dotknij {0}, aby ją położyć i zakończyć turę. Zostaw karty, z których da się utworzyć grupę.
+1180	Dotknij {0}, aby położyć ją zakrytą. Mówisz, że to
+1181	Dotknij {0}, aby położyć ją zakrytą. Mówisz, że to {1}
+1182	Dotknij {0}, aby położyć ją zakrytą. Mówisz, że to {1}.
+1183	Dotknij {0}, aby położyć ją zakrytą. Mówisz, że to {1}. {2}
+1184	Dotknij {0}, aby położyć ją na stole.
+1185	Dotknij {0}.
+1186	Dotknij {0}. {1}
+1187	Dotknij {0}. {1} {2}
+1188	Dotknij {0}. {1} {2}{3}
+1189	Dotknij {0}. {1} {2}{3}{4}
+1190	Dotknij {0}. {1} {2}{3}{4}{5}
+1191	Dotknij {0}. {1} {2}{3}{4}{5}{6}
+1192	Dotknij {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Dotknij {0}. {1}{2}
+1194	Dotknij {0}. {1}{2}{3}
+1196	Dotknij {0}. Jej liczba lub litera pasuje do ataku. Przekazujesz obronę graczowi {1}
+1197	Dotknij {0}. Jej liczba lub litera pasuje do ataku. Przekazujesz obronę graczowi {1}.
+1199	Dotknij {0}. To twoja obietnica: {1}
+1200	Dotknij {0}. To twoja obietnica: {1}.
+1201	Dotknij {0}. Ten gracz dostaje jeden głos, przez który może dobrać kartę.
+1202	Dotknij Uwierz Maxowi. Zakryta karta pozostaje ukryta, a gra przechodzi do następnej liczby lub litery.
+1203	Dotknij Sprawdź kartę. Jeśli Max skłamał, Max zabiera stos. Jeśli mówił prawdę, zabierasz go ty.
+1204	Dotknij Dobierz kartę, aby wziąć jedną z zakrytej talii.
+1205	Dotknij Dobierz kartę, aby wziąć jedną z zakrytej talii. {0}
+1206	Dotknij ukrytej karty
+1207	Dotknij ukrytej karty {0}{1}
+1208	Dotknij ukrytej karty {0}{1}. Nie widzisz jej przed wyborem. Jeśli utworzy parę, obie karty znikną.
+1209	Dotknij Pas. To kończy twoją część tury.
+1210	Dotknij Pas. To kończy twoją część tury.{0}
+1211	Dotknij Zbierz
+1212	Dotknij Zbierz {0}
+1213	Dotknij Zbierz {0} kart. Wymagają tego karty specjalne zagrane przed twoją turą.
+1214	Dotknij Weź karty ze stołu. Zabierasz wszystkie zamiast je bić. Spróbuj się ich później pozbyć.
+1215	Dotknij Odkryj kartę. Każdy odkrywa jedną; wyższa wygrywa. Przy remisie odkrywa się więcej kart.
+1216	Tak się bronisz.
+1217	Kolor karty pasuje.
+1218	Wybrany gracz musi dobrać dwie karty.
+1219	Pierwsza karta to
+1220	Pierwsza karta to {0}
+1221	Pierwsza karta to {0}. Jeśli masz ten kolor, musisz go zagrać.
+1222	Wyrzutnia może dać innemu graczowi dodatkowe karty.
+1223	Następny gracz dobiera, aż pojawi się wybrany kolor.
+1224	Następny gracz dobiera jeszcze pięć kart.
+1225	Następny gracz dobiera jeszcze jedną kartę.
+1226	Następny gracz dobiera sześć kart.
+1227	Następny gracz dobiera dziesięć kart.
+1228	Następny gracz dobiera dwie karty.
+1229	liczba nadrukowana na karcie
+1230	Kierunek się zmienia, a inny gracz dobiera cztery.
+1231	Karta specjalna dodaje się do kart, które musi dobrać następny gracz.
+1232	Może to zmusić następnego gracza do dobrania czterech kart.
+1233	Ta karta ma pasujący drugi kolor, a twoja moc jest włączona.
+1234	Ta karta pozwala wybrać nowy symbol.
+1235	To zmienia moc każdego gracza.
+1236	To zmienia, czyja tura jest następna. Przy dwóch osobach druga traci turę.
+1237	To zmienia twoją moc, więc możesz dopasować drugi kolor.
+1238	Następny gracz traci turę.
+1239	Ta karta specjalna działa na następnego gracza.
+1240	To zaczyna stos, który rośnie z kartami tego samego koloru.
+1241	trzy dodatkowe karty
+1247	Staraj się nie brać kier ani damy pik.
+1248	Staraj się zdobyć jak najmniej punktów. Każde kier (♥) kosztuje 1 punkt, a dama pik (♠) 13.
+1249	Staraj się zdobyć najwięcej punktów. Zdecyduj, ile punktów możesz zdobyć, potem zbieraj wysokie karty i pary król–dama.
+1250	Odkrywaj po jednej karcie. Wyższa zabiera obie. Spróbuj zebrać wszystkie.
+@cs
+1094	Zbavte se karet. Karta Flip otočí karty všech na druhou stranu; dávejte pozor na nové barvy.
+1095	Zbavte se karet. Hrát jde každá karta, tak vybírejte speciální karty, které vám nejvíc pomohou.
+1096	Zbavte se karet. Přikládejte podle čísla, písmene nebo symbolu. Některé karty nutí dalšího hráče brát karty navíc.
+1097	Zbavte se karet. Přikládejte podle barvy, čísla nebo obrázku. Speciální karty nutí líznout nebo přeskakují.
+1098	Zbavte se karet. Přikládejte podle barvy, čísla nebo obrázku.
+1099	Zbavte se karet. Přikládejte podle čísla nebo symbolu v rohu. Osmička vám dovolí zvolit nový symbol.
+1100	Zbavte se karet. Položte jednu lícem dolů a řekněte, jaké je to číslo nebo písmeno. Další hráč může zkontrolovat, jestli mluvíte pravdu.
+1101	Zbavte se karet. Některé karty spustí vrhač a mohou jinému hráči přidat karty.
+1102	Zbavte se karet. Speciálními kartami propojujte hráče a dělte se o karty navíc.
+1103	Zbavte se karet. Když máte zapnutou sílu, některé karty pasují i druhou barvou.
+1105	Dejte {0} hráči {1}
+1106	Dejte {0} hráči {1}. Dřív jste si vzali karty navíc; teď dejte po jedné každému hráči.
+1107	přetáhnout 21
+1108	sestupně
+1109	přetažení 21
+1110	vzestupně
+1111	přetáhli 21
+1112	skupiny karet
+1113	Pomozte spoluhráči i sobě zbavit se všech karet. Spoluhráč sedí naproti vám.
+1114	vysoká karta silnější barvy
+1115	Vyšší karty pomáhají sbírat body.
+1116	základní hromádka
+1117	základní hromádky
+1118	Když jsou všechny útoky přebité, karty odcházejí ze stolu.
+1119	je silnější barva (trumf), takže přebije jinou barvu.
+1120	Patří vedle karty v řadě, stejné barvy.
+1121	Má stejné číslo nebo písmeno jako karta na stole.
+1122	Je stejné barvy a vyšší.
+1123	Je to jiná karta; Max může zkontrolovat, co jste řekli.
+1125	Její {0}
+1126	Její barva {0} odpovídá stolu.
+1127	Její číslo nebo písmeno odpovídá kartě na stole.
+1128	Její číslo nebo obrázek odpovídá stolu.
+1129	Král a dáma stejné barvy
+1130	nízká karta silnější barvy
+1131	Tvořte páry a zbavte se karet. Nezůstaňte s pikovou dámou (♠) v ruce.
+1132	Sestavte co nejvíc čtveřic karet se stejným číslem nebo písmenem. Řekněte si jinému hráči o kartu, kterou už máte.
+1133	kolik bodů dokážete získat
+1134	kolik štychů vaše družstvo získá
+1135	Max ji musí přebít vyšší kartou stejné barvy nebo kartou silnější barvy (trumfem).
+1136	Přesuňte všechny karty na čtyři základní hromádky, jednu pro každou barvu. Začněte esy, pak 2, 3 a tak dál až po krále.
+1137	po sobě jdoucí
+1138	číslo nebo písmeno
+1139	čísla nebo písmena
+1140	nemá tuto barvu
+1141	hromádka zahraných karet
+1142	Zahrajte {0} a ohlaste krále a dámu stejné barvy. Dostanete body navíc a jejich barva zesílí.
+1143	Vyložte všechny karty ve čtyřech řadách. Každá řada začíná devítkou.
+1144	hráč, který dal slib
+1145	Ukázat na někoho
+1146	bodů. Klepněte na Líznout další kartu. Mířte na 21, ale víc než 21 prohrává.
+1147	bodů. Klepněte na Nechat si karty. Další karta by vás mohla přetáhnout přes 21.
+1148	Síla
+1149	vydávat kartu za jinou
+1150	slibovat body nebo štychy
+1151	vyložit
+1152	Vyložte spolu ostatní karty této barvy.
+1153	Dejte tyto tři dohromady:
+1154	Dejte tyto tři dohromady: {0}
+1155	Dejte tyto tři dohromady: {0}. Shodují se číslem nebo písmenem, nebo jdou po sobě ve stejné barvě.
+1156	vykládá
+1157	vykládáním
+1158	Obrátit a líznout čtyři
+1160	sada zahraných karet
+1161	sady zahraných karet
+1162	aby všichni dál přikládali tuto barvu.
+1163	Piky přebijí jiné barvy, když nemáte kartu do barvy.
+1164	speciální silnější karta
+1165	silnější karty
+1166	silnější barva
+1167	Vezměte poslední odhozenou kartu,
+1168	Vezměte poslední odhozenou kartu, {0}
+1169	Vezměte poslední odhozenou kartu, {0}. Může pomoct sestavit skupinu.
+1171	Klepněte na {0}
+1172	Klepnutím na {0} zaútočíte.
+1173	Klepnutím na {0} zaútočíte. {1}
+1174	Klepnutím na {0} přebijete
+1175	Klepnutím na {0} přebijete {1}
+1176	Klepnutím na {0} přebijete {1}.
+1177	Klepnutím na {0} přebijete {1}. {2}
+1178	Klepnutím na {0} přebijete {1}. {2} Takhle se bráníte.
+1179	Klepnutím na {0} ji vyložíte a ukončíte tah. Nechte si karty, ze kterých jde sestavit skupina.
+1180	Klepnutím na {0} ji položíte lícem dolů. Tvrdíte, že je to
+1181	Klepnutím na {0} ji položíte lícem dolů. Tvrdíte, že je to {1}
+1182	Klepnutím na {0} ji položíte lícem dolů. Tvrdíte, že je to {1}.
+1183	Klepnutím na {0} ji položíte lícem dolů. Tvrdíte, že je to {1}. {2}
+1184	Klepnutím na {0} ji položíte na stůl.
+1185	Klepněte na {0}.
+1186	Klepněte na {0}. {1}
+1187	Klepněte na {0}. {1} {2}
+1188	Klepněte na {0}. {1} {2}{3}
+1189	Klepněte na {0}. {1} {2}{3}{4}
+1190	Klepněte na {0}. {1} {2}{3}{4}{5}
+1191	Klepněte na {0}. {1} {2}{3}{4}{5}{6}
+1192	Klepněte na {0}. {1} {2}{3}{4}{5}{6}{7}
+1193	Klepněte na {0}. {1}{2}
+1194	Klepněte na {0}. {1}{2}{3}
+1196	Klepněte na {0}. Její číslo nebo písmeno odpovídá útoku. Přebíjení předáváte hráči {1}
+1197	Klepněte na {0}. Její číslo nebo písmeno odpovídá útoku. Přebíjení předáváte hráči {1}.
+1199	Klepněte na {0}. Tohle je váš slib: {1}
+1200	Klepněte na {0}. Tohle je váš slib: {1}.
+1201	Klepněte na {0}. Tento hráč dostane jeden hlas, kvůli kterému si může líznout kartu.
+1202	Klepněte na Věřit Maxovi. Karta lícem dolů zůstane skrytá a hra pokračuje dalším číslem nebo písmenem.
+1203	Klepněte na Zkontrolovat kartu. Pokud Max lhal, bere hromádku Max. Pokud mluvil pravdu, berete ji vy.
+1204	Klepnutím na Líznout kartu si vezmete jednu z balíčku lícem dolů.
+1205	Klepnutím na Líznout kartu si vezmete jednu z balíčku lícem dolů. {0}
+1206	Klepněte na skrytou kartu
+1207	Klepněte na skrytou kartu {0}{1}
+1208	Klepněte na skrytou kartu {0}{1}. Před výběrem ji nevidíte. Pokud vytvoří pár, obě karty zmizí.
+1209	Klepněte na Pas. Tím končí vaše část tahu.
+1210	Klepněte na Pas. Tím končí vaše část tahu.{0}
+1211	Klepněte na Vzít
+1212	Klepněte na Vzít {0}
+1213	Klepněte na Vzít {0} karet. Vyžadují to speciální karty zahrané před vaším tahem.
+1214	Klepněte na Vzít karty ze stolu. Vezmete si všechny místo přebíjení. Zkuste se jich později zbavit.
+1215	Klepněte na Otočit kartu. Každý otočí jednu; vyšší vyhrává. Při shodě se otáčí další karty.
+1216	Takhle se bráníte.
+1217	Barva karty odpovídá.
+1218	Vybraný hráč si musí vzít dvě karty.
+1219	První karta je
+1220	První karta je {0}
+1221	První karta je {0}. Pokud máte tuto barvu, musíte ji zahrát.
+1222	Vrhač může jinému hráči dát karty navíc.
+1223	Další hráč bere karty, dokud nepadne zvolená barva.
+1224	Další hráč si bere dalších pět karet.
+1225	Další hráč si bere ještě jednu kartu.
+1226	Další hráč si bere šest karet.
+1227	Další hráč si bere deset karet.
+1228	Další hráč si bere dvě karty.
+1229	číslo vytištěné na kartě
+1230	Směr se obrací a jiný hráč si musí vzít čtyři.
+1231	Speciální karta přidává ke kartám, které si musí vzít další hráč.
+1232	Kvůli tomu si další hráč může vzít čtyři karty.
+1233	Tato karta má odpovídající druhou barvu a vaše síla je zapnutá.
+1234	Tato karta vám dovolí zvolit nový symbol.
+1235	Tím se mění síla každého hráče.
+1236	Tím se mění, kdo hraje další. Ve dvou druhý hráč stojí.
+1237	Tím se mění vaše síla, takže můžete přikládat i podle druhé barvy.
+1238	Další hráč stojí.
+1239	Tato speciální karta působí na dalšího hráče.
+1240	Tím začíná hromádka, která roste s kartami stejné barvy.
+1241	tři karty navíc
+1247	Snažte se nebrat srdce ani pikovou dámu.
+1248	Snažte se nasbírat co nejméně bodů. Každé srdce (♥) stojí 1 bod a piková dáma (♠) 13.
+1249	Snažte se získat nejvíc bodů. Rozhodněte, kolik bodů dokážete získat, a pak sbírejte vysoké karty a páry král–dáma.
+1250	Otáčejte po jedné kartě. Vyšší karta bere obě. Zkuste je nasbírat všechny.

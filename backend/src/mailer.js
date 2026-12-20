@@ -4,6 +4,8 @@
 // APIs (hosts such as Railway block SMTP). With Brevo and no MAIL_FROM, the
 // first active sender confirmed in the Brevo account is used.
 
+const { mailText } = require('./mail-texts');
+
 function createMailer(cfg, { fetch = globalThis.fetch, log = console.log } = {}) {
   const sent = [];
   const parseFrom = f => { const m = /^\s*(.*?)\s*<([^>]+)>\s*$/.exec(f || ''); return m ? { name: m[1] || 'Card Universe', email: m[2] } : f ? { name: 'Card Universe', email: f.trim() } : null; };
@@ -57,12 +59,9 @@ function createMailer(cfg, { fetch = globalThis.fetch, log = console.log } = {})
   }
   return {
     sent,
-    verification: (to, link) => send(to, 'Verify your Card Universe email',
-      `Open this link to verify your email and turn on cloud saves:\n\n${link}\n\nThe link works for 3 days. If you did not create a Card Universe account, ignore this email.`),
-    passwordReset: (to, link) => send(to, 'Reset your Card Universe password',
-      `Open this link to choose a new password:\n\n${link}\n\nThe link works for 1 hour and only once. If you did not ask for this, ignore this email; your password stays the same.`),
-    passkeyAdded: (to, name, link) => send(to, 'A passkey was added to your Card Universe account',
-      `A passkey (${name}) was just added to your Card Universe account. You can now sign in with Face ID, your fingerprint or your device's screen lock.\n\nIf this was not you, reset your password right away; that signs out every device and removes all passkeys:\n\n${link}`),
+    verification: (to, link, lang = 'en') => { const m = mailText('verify', lang, link); return send(to, m.subject, m.text); },
+    passwordReset: (to, link, lang = 'en') => { const m = mailText('reset', lang, link); return send(to, m.subject, m.text); },
+    passkeyAdded: (to, name, link, lang = 'en') => { const m = mailText('passkey', lang, link, name); return send(to, m.subject, m.text); },
   };
 }
 

@@ -61,7 +61,7 @@ $('arAdvance').onclick=async()=>{if(account?.weekend){setTab('weekend');return}l
 $('arGlobal').onclick=()=>{boardFriends=false;loadBoard()};$('arFriendBoard').onclick=()=>{boardFriends=true;loadBoard()};$('arRefreshBoard').onclick=loadBoard;
 function row(title,detail,right=null,tag=null){let x=node('div','ar-row'),a=node('div');a.append(tag?nameLink(title,tag,'strong'):node('strong','',title),node('small','',detail));x.append(a);if(right)x.append(right);return x}
 // A player's name that opens their profile.
-function nameLink(name,tag,tagName='b'){const b=node('button','ar-name '+tagName,name);b.type='button';b.onclick=e=>{e.stopPropagation();openProfile(tag)};b.setAttribute('aria-label','View '+name+'’s profile');return b}
+function nameLink(name,tag,tagName='b'){const b=node('button','ar-name '+tagName,name);b.dataset.userText='';b.type='button';b.onclick=e=>{e.stopPropagation();openProfile(tag)};b.setAttribute('aria-label','View '+name+'’s profile');return b}
 const empty=(root,msg)=>root.append(node('p','ar-empty',msg));
 async function loadBoard(){if(!account||busy)return;const want=boardFriends;for(const [id,b] of [['arGlobal',!want],['arFriendBoard',want]])$(id).classList.toggle('on',b);let list=$('arLeaderList');list.replaceChildren(node('p','ar-empty','Loading standings…'));let r=await request('leaderboard',{friends:want},true);if(want!==boardFriends)return;list.replaceChildren();if(!r){empty(list,'Leaderboard unavailable.');return}if(!r.rows.length){empty(list,'No ranked results yet.');return}r.rows.forEach((r,i)=>list.append(row((i+1)+'. '+r.alias,r.rank+' · '+r.wins+' / '+r.played+' ranked wins',node('b','',fmt(r.points)),r.tag)))}
 function actions(...items){let a=node('div','ar-row-actions');a.append(...items);return a}
@@ -190,7 +190,7 @@ function chatBox(mount,{onUnread=null,onEmote=null}={}){
  function draw(){const stick=log.scrollHeight-log.scrollTop-log.clientHeight<40,mute=muted();log.replaceChildren();
   for(const r of rows){if(r.emote||mute.has(r.tag)&&!r.mine)continue;const line=node('div','ar-msg'+(r.mine?' mine':''));const head=node('div','ar-msg-head');head.append(r.mine?node('b','','You'):nameLink(r.name,r.tag),node('time','',new Date(r.at).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})));
    if(!r.mine){let m=btn('🔇',()=>{const set=muted();set.add(r.tag);saveMuted(set)},'ar-mute');m.setAttribute('aria-label','Mute '+r.name);m.title='Mute '+r.name;let w=btn('✉️',()=>openDm(r.tag,r.name),'ar-mute ar-msgbtn');w.setAttribute('aria-label','Message '+r.name);w.title='Message '+r.name;head.append(m,w)}
-   line.append(head,node('p','',r.text));log.append(line)}
+   const msg=node('p','',r.text);msg.dataset.userText='';line.append(head,msg);log.append(line)}
   if(!log.children.length)log.append(node('p','ar-empty',room==='lobby'?'No messages yet. Say hello!':'No messages at this table yet.'));
   if(loaded)for(const r of rows)if(r.emote&&r.id>seen&&!mute.has(r.tag))onEmote?.(r);
   const n=mute.size;foot.replaceChildren();if(n){foot.append(node('span','',n+(n===1?' muted player':' muted players')),btn('Unmute all',()=>saveMuted(new Set)))}
@@ -281,7 +281,7 @@ function drawDm(){const p=dmPeer;if(!p)return;$('arDmName').replaceChildren(name
  show('arDmNote',!p.canSend);txt('arDmNote',p.reason||'');dmForm.hidden=!p.canSend;
  const stick=!dmLog.dataset.loaded||dmLog.scrollHeight-dmLog.scrollTop-dmLog.clientHeight<40;dmLog.replaceChildren();
  for(const r of dmRows){const line=node('div','ar-msg'+(r.mine?' mine':'')),head=node('div','ar-msg-head'),inv=TABLE_MSG.exec(r.text);head.append(node('b','',r.mine?'You':p.name),node('time','',stamp(r.at)));
-  if(inv){const card=node('div','ar-table-invite');card.append(node('b','','🔒 '+(r.mine?'You invited '+p.name+' to your table':p.name+' invited you to a private table')),node('small','',r.text.slice(inv[0].length).trim()+' · code '+inv[1]));if(!r.mine)card.append(btn('Join table',()=>joinTable(inv[1]),'ar-primary'));line.append(head,card)}else line.append(head,node('p','',r.text));dmLog.append(line)}
+  if(inv){const card=node('div','ar-table-invite');card.append(node('b','','🔒 '+(r.mine?'You invited '+p.name+' to your table':p.name+' invited you to a private table')),node('small','',r.text.slice(inv[0].length).trim()+' · code '+inv[1]));if(!r.mine)card.append(btn('Join table',()=>joinTable(inv[1]),'ar-primary'));line.append(head,card)}else{const msg=node('p','',r.text);msg.dataset.userText='';line.append(head,msg)}dmLog.append(line)}
  if(!dmRows.length)dmLog.append(node('p','ar-empty',p.canSend?'No messages yet. Say hello!':'No messages.'));if(stick)dmLog.scrollTop=dmLog.scrollHeight;dmLog.dataset.loaded='1'}
 let dmSending=false;
 dmForm.onsubmit=async e=>{e.preventDefault();const text=dmInput.value.trim(),tag=dmTag;if(!text||!tag||dmSending)return;dmSending=true;dmSend.disabled=true;

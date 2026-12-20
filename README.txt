@@ -1,3 +1,75 @@
+CARD UNIVERSE 6.10.0 — REMINDERS AND EMAILS IN YOUR LANGUAGE
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Database migration 014_push.sql (runs with the usual migrate step). Asset versions are bumped (?v=6100).
+New API settings for reminders (without them reminders stay off and the Settings switches are hidden):
+  VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY  — one key pair per server; make one with `npx web-push generate-vapid-keys`
+  VAPID_SUBJECT                        — optional, for example https://carduniverse.app/ or mailto:you@example.com
+Keep the same keys afterwards: new keys make every saved reminder stop working until players turn it on again.
+
+REMINDERS (requested by Restik):
+- Settings → Reminders has two switches:
+  - Daily reward: a notification at 6 PM on the player's clock when today's reward is still waiting (signed-in players who already claimed it get none).
+  - Weekend Arena cup: a notification 10 minutes before the Saturday and Sunday cups.
+- Works for guests and signed-in players. Notifications are written in the player's app language and open the right page when tapped.
+- iPhone and iPad: Apple only allows notifications for web apps added to the Home Screen (iOS 16.4 or later). Settings explains this when needed.
+
+EMAILS IN YOUR LANGUAGE:
+- Sign-up, password reset and new-passkey emails are sent in the language chosen in the app (or the browser's language), in all 10 languages.
+
+
+CARD UNIVERSE 6.9.0 — THE WHOLE GAME IN ALL 10 LANGUAGES
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). No database change and no new settings. Asset versions are bumped (?v=690) so phones that already opened 6.8.x get the new files.
+
+TRANSLATION (requested by Restik):
+- Every part of the app now switches language, not just English and Russian: English, Russian, Ukrainian, Spanish, Portuguese, French, German, Italian, Polish and Czech.
+- About 3,500 lines per language, including the "hidden" text: pop-ups, confirm boxes, error messages, Coach Max hints and lessons, bot and table status messages, quests, shop items, achievements, Arena (seasons, cups, rewards), poker, solitaire, account and sign-in, the app tour, and the admin and stats pages.
+- How it works: locales.js loads one language file (lang/<code>.js) and translates the page as it changes, including pop-ups. Player names and chat are never translated.
+- Language files are saved for offline play once opened.
+- Emails sent by the account server stay in English.
+- Translation tools and source files are in dev/i18n/ (see dev/i18n/README.txt) for adding or fixing lines later.
+
+ALSO FIXED:
+- English Coach Max hints no longer garble words (for example "avoid" became "aout of that symbol").
+
+
+CARD UNIVERSE 6.8.1 — SCREEN FIXES AFTER A FULL UI CHECK
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). No database change and no new settings. Asset versions are bumped (?v=681) so phones that already opened 6.8.0 get the new files.
+
+FIXES (requested by Restik):
+- Home: the first line of the banner title ("Game night") was cut off after the app tour. The tour no longer scrolls inside the banner.
+- Card games: game descriptions are shown in full instead of being cut after two lines.
+- Home: the daily reward button, the Quests / Collection / Inventory tiles and other words no longer run out of their boxes or break in the middle on small phones.
+- Durak: the score line no longer sits under the Reset score button.
+- Solitaire: the Waste pile label fits on small phones (and reads "Сброс" in Russian).
+- Shop: the Poker chip shop button no longer overlaps the category tabs.
+- Russian: correct word endings in quests and card counts ("1 игру", "3 карты"), and the card-game tiles, library, club and profile labels are translated.
+
+
+CARD UNIVERSE 6.8.0 — EASIER NAVIGATION AND A FIRST-TIME APP TOUR
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). When it looks right, merge into main. No database change and no new settings.
+
+EASIER NAVIGATION (requested by Restik):
+- Bottom bar: five tabs instead of seven: Home, Play, Arena (the big middle button), Quests and Profile. Quests shows a red number when a quest reward is ready to claim.
+- Play: every game page (card games, UNO, poker, lessons, play with friends) has a bar at the top that jumps between Card games, UNO, Poker, Solitaire, With friends and Learn.
+- Phones: tapping a game opens its match setup as a sheet from the bottom (opponents, variant, Start) instead of scrolling down below the game list. Swipe it down, tap outside or tap ✕ to close it. Desktop keeps the setup beside the list.
+- Shorter pages on phones:
+  - Home: one "Play" grid with every game (Card games, UNO, Arena, Poker, Solitaire, Learn); a smaller banner; the daily reward folds up once claimed.
+  - Card games and UNO: compact game list without the big banner.
+  - Quests: Daily, Weekly and Endless tabs instead of one long page. A finished quest shows Claim, an unfinished one shows Play.
+  - Arena: all nine sections fit in a grid at the top (no sideways scrolling), with a smaller season card.
+  - Poker and lessons: smaller headers and a tighter lesson list.
+
+APP TOUR:
+- The first time a player opens the game, a short guided tour points out each part of the app: the Play grid, the Play tab and its game bar, playing with friends, Arena, daily rewards, quests, coins, the club (shop, avatar, inventory) and the profile. "Not now" or "Skip tour" closes it.
+- Seen once is seen everywhere: the tour is remembered on the device (it stays even after signing out) and in the save, so it follows the account to other devices.
+- Profile > Settings > App tour shows it again.
+
+FILES: app-ux.js and app-ux.css (bottom bar layout, game bar, setup sheet, compact phone layouts), tour.js and tour.css (the app tour). nav.js has the new tabs and the quest badge; club.js adds the quest tabs; economy.js and cloud-sync.js remember the tour in the save; daily-reward files are now cached for offline play.
+
+
 CARD UNIVERSE 6.7.0 — DAILY REWARDS, ARENA SEASONS, PRIVATE TABLES, WEEKEND TOURNAMENTS, PROFILES AND REACTIONS
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app, which deploys from this branch). When it looks right, merge into main. Railway deploys the api and web services from main, and the api's pre-deploy step (node db/migrate.js) applies db/migrations/013_rewards_rooms.sql (server-paid rewards, private tables). Staging also sets ARENA_TEST_MODE=1 on the api, which adds test buttons for seasons and weekend tournaments. Never set ARENA_TEST_MODE on production.

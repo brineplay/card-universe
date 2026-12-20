@@ -1,0 +1,40 @@
+#Ranked points start again at 1,000 on the 1st of every month. When the season ends you get a reward for the rank you finish on (play at least one ranked duel). Ends in {0} days · {1}.
+ru	Очки рейтинга сбрасываются до 1 000 первого числа каждого месяца. По окончании сезона вы получаете награду за итоговый ранг (сыграйте хотя бы одну рейтинговую дуэль). До конца: {0|one:# день|few:# дня|many:# дней|other:# дня} · {1}.
+uk	Очки рейтингу скидаються до 1 000 першого числа кожного місяця. Після сезону ви отримуєте нагороду за підсумковий ранг (зіграйте хоча б одну рейтингову дуель). До кінця: {0|one:# день|few:# дні|many:# днів|other:# дня} · {1}.
+es	Los puntos de rango vuelven a 1.000 el día 1 de cada mes. Al terminar la temporada recibes un premio según tu rango final (juega al menos un duelo clasificatorio). Termina en {0|one:# día|other:# días} · {1}.
+pt	Os pontos de ranking voltam a 1.000 no dia 1º de cada mês. Quando a temporada termina, você ganha uma recompensa pelo nível final (jogue pelo menos um duelo ranqueado). Termina em {0|one:# dia|other:# dias} · {1}.
+fr	Les points de rang repartent à 1 000 le 1er de chaque mois. À la fin de la saison, vous recevez une récompense selon votre rang final (jouez au moins un duel classé). Fin dans {0|one:# jour|other:# jours} · {1}.
+de	Rangpunkte starten am 1. jedes Monats wieder bei 1.000. Am Saisonende bekommst du eine Belohnung für deinen Endrang (spiele mindestens ein Ranglistenduell). Endet in {0|one:# Tag|other:# Tagen} · {1}.
+it	I punti classifica ripartono da 1.000 il 1° di ogni mese. A fine stagione ricevi un premio per il grado finale (gioca almeno un duello classificato). Termina tra {0|one:# giorno|other:# giorni} · {1}.
+pl	Punkty rankingowe wracają do 1000 pierwszego dnia każdego miesiąca. Po sezonie dostajesz nagrodę za końcową rangę (zagraj przynajmniej jeden pojedynek rankingowy). Koniec za {0|one:# dzień|few:# dni|many:# dni|other:# dnia} · {1}.
+cs	Body žebříčku se 1. dne každého měsíce vracejí na 1 000. Na konci sezóny dostanete odměnu podle konečné hodnosti (odehrajte aspoň jeden hodnocený souboj). Končí za {0|one:# den|few:# dny|many:# dne|other:# dní} · {1}.
+#Ranked points start again at 1,000 on the 1st of every month. When the season ends you get a reward for the rank you finish on (play at least one ranked duel). Ends in {0} day · {1}.
+ru	Очки рейтинга сбрасываются до 1 000 первого числа каждого месяца. По окончании сезона вы получаете награду за итоговый ранг (сыграйте хотя бы одну рейтинговую дуэль). До конца: {0|one:# день|few:# дня|many:# дней|other:# дня} · {1}.
+uk	Очки рейтингу скидаються до 1 000 першого числа кожного місяця. Після сезону ви отримуєте нагороду за підсумковий ранг (зіграйте хоча б одну рейтингову дуель). До кінця: {0|one:# день|few:# дні|many:# днів|other:# дня} · {1}.
+es	Los puntos de rango vuelven a 1.000 el día 1 de cada mes. Al terminar la temporada recibes un premio según tu rango final (juega al menos un duelo clasificatorio). Termina en {0|one:# día|other:# días} · {1}.
+pt	Os pontos de ranking voltam a 1.000 no dia 1º de cada mês. Quando a temporada termina, você ganha uma recompensa pelo nível final (jogue pelo menos um duelo ranqueado). Termina em {0|one:# dia|other:# dias} · {1}.
+fr	Les points de rang repartent à 1 000 le 1er de chaque mois. À la fin de la saison, vous recevez une récompense selon votre rang final (jouez au moins un duel classé). Fin dans {0|one:# jour|other:# jours} · {1}.
+de	Rangpunkte starten am 1. jedes Monats wieder bei 1.000. Am Saisonende bekommst du eine Belohnung für deinen Endrang (spiele mindestens ein Ranglistenduell). Endet in {0|one:# Tag|other:# Tagen} · {1}.
+it	I punti classifica ripartono da 1.000 il 1° di ogni mese. A fine stagione ricevi un premio per il grado finale (gioca almeno un duello classificato). Termina tra {0|one:# giorno|other:# giorni} · {1}.
+pl	Punkty rankingowe wracają do 1000 pierwszego dnia każdego miesiąca. Po sezonie dostajesz nagrodę za końcową rangę (zagraj przynajmniej jeden pojedynek rankingowy). Koniec za {0|one:# dzień|few:# dni|many:# dni|other:# dnia} · {1}.
+cs	Body žebříčku se 1. dne každého měsíce vracejí na 1 000. Na konci sezóny dostanete odměnu podle konečné hodnosti (odehrajte aspoň jeden hodnocený souboj). Končí za {0|one:# den|few:# dny|many:# dne|other:# dní} · {1}.
+#🏆 {0} reward on its way: {1} coins. Equip new tables in Club › Inventory.
+ru	🏆 Награда за {0} уже в пути: {1} монет. Новые столы выбирайте в Клубе › Коллекция.
+uk	🏆 Нагорода за {0} уже в дорозі: {1} монет. Нові столи обирайте в Клубі › Колекція.
+es	🏆 Tu premio de {0} va en camino: {1} monedas. Equipa las mesas nuevas en Club › Inventario.
+pt	🏆 Recompensa de {0} a caminho: {1} moedas. Equipe as mesas novas em Clube › Inventário.
+fr	🏆 Récompense {0} en route : {1} pièces. Équipez les nouvelles tables dans Club › Inventaire.
+de	🏆 {0}-Belohnung ist unterwegs: {1} Münzen. Neue Tische legst du unter Club › Inventar an.
+it	🏆 Premio {0} in arrivo: {1} monete. Equipaggia i nuovi tavoli in Club › Inventario.
+pl	🏆 Nagroda {0} w drodze: {1} monet. Nowe stoły wybierzesz w Klubie › Kolekcja.
+cs	🏆 Odměna {0} je na cestě: {1} mincí. Nové stoly si nasaďte v Klubu › Sbírka.
+#🏆 {0} reward on its way: {1} coins and {2}. Equip new tables in Club › Inventory.
+ru	🏆 Награда за {0} уже в пути: {1} монет и {2}. Новые столы выбирайте в Клубе › Коллекция.
+uk	🏆 Нагорода за {0} уже в дорозі: {1} монет і {2}. Нові столи обирайте в Клубі › Колекція.
+es	🏆 Tu premio de {0} va en camino: {1} monedas y {2}. Equipa las mesas nuevas en Club › Inventario.
+pt	🏆 Recompensa de {0} a caminho: {1} moedas e {2}. Equipe as mesas novas em Clube › Inventário.
+fr	🏆 Récompense {0} en route : {1} pièces et {2}. Équipez les nouvelles tables dans Club › Inventaire.
+de	🏆 {0}-Belohnung ist unterwegs: {1} Münzen und {2}. Neue Tische legst du unter Club › Inventar an.
+it	🏆 Premio {0} in arrivo: {1} monete e {2}. Equipaggia i nuovi tavoli in Club › Inventario.
+pl	🏆 Nagroda {0} w drodze: {1} monet i {2}. Nowe stoły wybierzesz w Klubie › Kolekcja.
+cs	🏆 Odměna {0} je na cestě: {1} mincí a {2}. Nové stoly si nasaďte v Klubu › Sbírka.
