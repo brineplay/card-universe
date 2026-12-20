@@ -83,7 +83,8 @@
     return Math.max(0, Math.min(LEVELS.length - 1, base + adj));
   }
   // Bot move for a practice seat at the given level. Casual sometimes picks a random card move (never a
-  // pointless draw or pass when a card can be played); Normal is the engine bot; Expert uses the coach's own
+  // pointless draw or pass when a card can be played); Normal plays the 7.2 classic strategy (CUBots.classic,
+  // from the seat's own view) where it is loaded, otherwise the engine bot; Expert uses the coach's own
   // recommendation for that seat (from the seat's own view only) when it is legal.
   function pickBot(E, s, p, level, rnd = Math.random, smart = null) {
     const legal = E.legal(s, p);
@@ -101,6 +102,14 @@
       try {
         const a = smart(E.view(s, p));
         const ok = a && legal.find((x) => Object.keys(x).length === Object.keys(a).length && Object.keys(x).every((k) => x[k] === a[k]));
+        if (ok) return ok;
+      } catch {}
+    }
+    const C = root.CUBots && root.CUBots.classic;
+    if (level === 1 && C && C.supports(s.id)) {
+      try {
+        const a = C.act(E, s, p, { level: "normal", rand: rnd });
+        const ok = a && legal.find((x) => C.sameAction(x, a));
         if (ok) return ok;
       } catch {}
     }
