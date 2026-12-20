@@ -1728,3 +1728,13 @@ de	Gesamt
 it	Totale
 pl	Razem
 cs	Celkem
+#Opponent took from the discard
+ru	Соперник взял из сброса
+uk	Суперник узяв зі скиду
+es	El rival cogió del descarte
+pt	O adversário pegou do descarte
+fr	L'adversaire a pris dans la défausse
+de	Gegner nahm vom Ablagestapel
+it	L'avversario ha preso dagli scarti
+pl	Przeciwnik wziął ze stosu odrzuconych
+cs	Soupeř vzal z odhozených

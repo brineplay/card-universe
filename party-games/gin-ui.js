@@ -210,7 +210,11 @@
       ctx.data.prevHand = hand.map((c) => c.id);
       const phase = v.phase,
         mine = v.actor === ctx.me;
-      if (phase === "hand") return ctx.el("small", "quiet gin-hint", T("Both hands are shown in the summary above.", "Обе руки показаны в итогах выше."));
+      if (phase === "hand") {
+        const w = ctx.el("div", "gin-hand gin-hand-wait");
+        w.append(ctx.el("small", "quiet gin-hint", T("Both hands are shown in the summary above.", "Обе руки показаны в итогах выше.")));
+        return w;
+      }
       const sel = [...ctx.select][0];
       if (sel !== undefined && !hand.some((c) => c.id === sel)) ctx.select.clear();
       const wrap = ctx.el("div", "gin-hand");

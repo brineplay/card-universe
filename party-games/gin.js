@@ -1059,6 +1059,7 @@
   }
   // Post-match review: each hand is played out to its end; score = 0.5 + points margin / 80 (clamped).
   const analyzer = {
+    labels: { oppKnown: "Opponent took from the discard" },
     memory: true,
     public: ["discard"],
     maxSamples: 16,

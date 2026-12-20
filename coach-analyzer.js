@@ -503,7 +503,7 @@
       if (Array.isArray(v.points)) info.push(["points", v.points[v.seat]]);
       // Unknown future games: any other list of face-up cards in the view.
       for (const [k, val] of Object.entries(v))
-        if (!used.has(k) && Array.isArray(val) && val.length && val.every(isCard)) add(k, val.slice(-6));
+        if (!used.has(k) && Array.isArray(val) && val.length && val.every(isCard)) add((plugins[v.id] && plugins[v.id].labels && plugins[v.id].labels[k]) || k, val.slice(-6));
     }
     if (v.stock) info.push(["stock", v.stock]);
     const o = (v.counts || []).map((n, i) => [i, n]).filter(([i]) => i !== v.seat);
