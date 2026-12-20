@@ -19,7 +19,10 @@ const TABLES=Object.freeze({
  'carbon-fiber':['#252a32','#8291a6',0],
  'slate-stone':['#45515d','#9aabb9',.04],
  'honey-oak':['#946238','#d9ba84',.33],
- 'midnight-denim':['#233f57','#8aa6bb',0]
+ 'midnight-denim':['#233f57','#8aa6bb',0],
+ // 6.7 Arena season reward tables (not sold in the shop).
+ 'platinum-arena':['#4a505a','#dfe5ee',.05],
+ 'diamond-arena':['#123a56','#8fd8f2',0]
 });
 const TILE_SIZE='256px 256px';
 function resolveTable(id){

@@ -406,12 +406,12 @@ test('Arena: two accounts are matched, each sees only their own hand, and a move
   assert.ok(handA.length > 0 && handB.length > 0);
   const turnA = await a.page.textContent('#arTurn');
   const mover = /Your turn/.test(turnA) ? a : b, waiter = mover === a ? b : a;
-  const before = await waiter.page.textContent('#arOppCards');
+  const before = await waiter.page.textContent('#arOppList');
   const legal = await mover.page.$('#arHand button.ar-card');
   if (legal) await legal.click();
   const action = await mover.page.waitForSelector('#arActions button', { timeout: 5000 });
   await action.click();
-  await waiter.page.waitForFunction(t => document.getElementById('arOppCards').textContent !== t || /Your turn/.test(document.getElementById('arTurn').textContent), before, { timeout: 15000 });
+  await waiter.page.waitForFunction(t => document.getElementById('arOppList').textContent !== t || /Your turn/.test(document.getElementById('arTurn').textContent), before, { timeout: 15000 });
   assert.deepEqual([...a.errors, ...b.errors], []);
   await a.ctx.close(); await b.ctx.close();
 });
@@ -445,13 +445,13 @@ test('Arena: join an open table from the Live tab, watch it as a spectator, and 
   assert.equal(await c.page.$$eval('#arHand button', x => x.length), 0, 'spectators get no playable cards');
   assert.ok(await c.page.isHidden('#arForfeit'));
   // What a spectator sees of the table: turn, card counts, piles.
-  const tableText = () => ['arTurn', 'arOppCards', 'arHandCount', 'arBoardInfo', 'arBoard'].map(id => document.getElementById(id).textContent).join('|');
+  const tableText = () => ['arTurn', 'arOppList', 'arHandCount', 'arBoardInfo', 'arBoard'].map(id => document.getElementById(id).textContent).join('|');
   const before = await c.page.evaluate(tableText);
   const mover = /Your turn/.test(await a.page.textContent('#arTurn')) ? a : b;
   const legal = await mover.page.$('#arHand button.ar-card');
   if (legal) await legal.click();
   await (await mover.page.waitForSelector('#arActions button', { timeout: 5000 })).click();
-  await c.page.waitForFunction(t => ['arTurn', 'arOppCards', 'arHandCount', 'arBoardInfo', 'arBoard'].map(id => document.getElementById(id).textContent).join('|') !== t, before, { timeout: 15000 });
+  await c.page.waitForFunction(t => ['arTurn', 'arOppList', 'arHandCount', 'arBoardInfo', 'arBoard'].map(id => document.getElementById(id).textContent).join('|') !== t, before, { timeout: 15000 });
 
   // Table chat: the spectator writes, a player sees an unread count, then the message.
   await c.page.click('#arTableChat summary');

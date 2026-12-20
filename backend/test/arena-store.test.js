@@ -55,7 +55,7 @@ test('original Arena service suite passes on PostgreSQL', async t => {
   m.paths = Module._nodeModulePaths(path.dirname(file));
   const shim = id => (id === 'node:test' ? (name, fn) => cases.push([name, fn]) : m.require(id));
   new Function('require', 'module', 'exports', '__filename', '__dirname', src)(shim, m, m.exports, file, path.dirname(file));
-  assert.equal(cases.length, 7);
+  assert.equal(cases.length, 12);
   for (const [name, fn] of cases) await t.test(name, fn);
   void realTest;
 });

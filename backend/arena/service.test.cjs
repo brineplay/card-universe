@@ -1,5 +1,5 @@
 'use strict';
-const test=require('node:test'),assert=require('node:assert/strict'),E=require('./party-engine.js'),{dispatch,path,GAMES,TURN,liveList,spectate,chatAllowed,tagFor,messagePeer,findPlayers}=require('./service.cjs');
+const test=require('node:test'),assert=require('node:assert/strict'),E=require('./party-engine.js'),{profile,dispatch,path,GAMES,TURN,liveList,spectate,chatAllowed,tagFor,messagePeer,findPlayers}=require('./service.cjs');
 const copy=x=>x===undefined?null:JSON.parse(JSON.stringify(x));
 class Store{
  constructor(){this.docs=new Map;this.tail=Promise.resolve()}
@@ -8,7 +8,7 @@ class Store{
  async queues(){return [...this.docs.entries()].filter(([k])=>k.startsWith('onlineQueues/')).map(([k,v])=>({id:k.slice(13),data:copy(v)}))}
  async searchPlayers(q,n){return [...this.docs.entries()].filter(([k])=>/^onlinePlayers\/[^/]+$/.test(k)).map(([k,v])=>({uid:k.slice(14),data:copy(v)})).filter(r=>(r.data.name||r.data.alias).toLowerCase().includes(q)).slice(0,n)}
  async liveMatches(n){return [...this.docs.entries()].filter(([k,v])=>k.startsWith('onlineMatches/')&&!v.finished).map(([,v])=>copy(v)).sort((a,b)=>b.updated-a.updated).slice(0,n)}
- transaction(fn){const execute=async()=>{let temp=new Map([...this.docs].map(([k,v])=>[k,copy(v)]));let r=await fn({get:async p=>copy(temp.get(p)),set:(p,d)=>temp.set(p,copy(d))});this.docs=temp;return r};let r=this.tail.then(execute);this.tail=r.catch(()=>{});return r}
+ transaction(fn){const execute=async()=>{let temp=new Map([...this.docs].map(([k,v])=>[k,copy(v)])),paid=[];let r=await fn({get:async p=>copy(temp.get(p)),set:(p,d)=>temp.set(p,copy(d)),reward:(...a)=>paid.push(a)});this.docs=temp;(this.rewards||=[]).push(...paid);return r};let r=this.tail.then(execute);this.tail=r.catch(()=>{});return r}
 }
 const setup=()=>{let S=new Store,now=Date.UTC(2026,11,16),run=(u,op,d={},advance=1000)=>dispatch(S,u,op,d,now+=advance);return {S,run}};
 async function duel(s,a,b,game='classic',mode='ranked'){await s.run(a,'queue',{game,mode});await s.run(b,'queue',{game,mode});let p=await s.S.read(path.p(a));assert.ok(p.active);let q=await s.S.read(path.p(b));assert.equal(p.active,q.active);return p.active}
@@ -131,4 +131,90 @@ test('find players by name, friend requests by tag, invite links and short codes
  await assert.rejects(s.run('ann','friendRequest',{tag:tag('ben')}),/Unblock/);
  await s.run('ann','unblock',{tag:tag('ben')});assert.equal((await messagePeer(s.S,'ben',tag('ann'))).canSend,true);
  await assert.rejects(s.run('ann','dmSetting',{who:'nobody'}),/Choose/);void t;
+});
+// ---- 6.7: private tables, season rewards, weekend tournaments, profiles -----
+async function friends(s,a,b){let l=await s.run(a,'friendLink');await s.run(b,'acceptFriendLink',{code:l.code})}
+test('private tables: create, invite a friend, join by code, start a three-player match, leave',async()=>{
+ let s=setup();for(const u of ['host','ann','ben','eve'])await s.run(u,'init');
+ await friends(s,'host','ann');
+ let r=await s.run('host','roomCreate',{game:'classic',seats:3});assert.match(r.code,/^[2-9A-HJ-NP-Z]{6}$/);
+ await assert.rejects(s.run('host','queue',{game:'classic',mode:'casual'}),/Leave your private table/);
+ await assert.rejects(s.run('host','roomInvite',{tag:tagFor('ben')}),/Invite a friend|Player not found/);
+ await s.run('host','roomInvite',{uid:'ann'});
+ let ann=await s.S.read(path.p('ann'));assert.equal(ann.invites[0].room,r.code);
+ await s.run('ann','respondInvite',{uid:'host',accept:true});
+ ann=await s.S.read(path.p('ann'));assert.equal(ann.room,r.code);assert.equal(ann.roomView.players.length,2);assert.equal(ann.invites.length,0);
+ assert.deepEqual(await s.run('ben','roomJoin',{code:'ZZZZZZ'}),{missing:true});
+ await s.run('ben','roomJoin',{code:r.code.toLowerCase()});
+ await assert.rejects(s.run('eve','roomJoin',{code:r.code}),/full/);
+ await assert.rejects(s.run('ann','roomStart'),/Only the host/);
+ let st=await s.run('host','roomStart');assert.ok(st.matched);
+ let m=await s.S.read(path.m(st.id));assert.equal(m.players.length,3);assert.equal(m.mode,'friend');
+ for(const u of ['host','ann','ben']){let p=await s.S.read(path.p(u));assert.equal(p.active,st.id);assert.equal(p.room,null);let v=await s.S.read(path.v(u,st.id));assert.equal(v.players.length,3);assert.equal(JSON.parse(v.view).counts.length,3)}
+ // One player leaves: the other two share the result as a draw, the leaver loses.
+ await s.run('ben','forfeit',{id:st.id});
+ assert.equal((await s.S.read(path.h('ben',st.id))).outcome,'loss');assert.equal((await s.S.read(path.h('host',st.id))).outcome,'draw');
+ assert.equal((await s.S.read(path.p('host'))).games.classic.p,1);
+ // Host hand-over when the host leaves an open table.
+ let r2=await s.run('ann','roomCreate',{game:'eights'});await s.run('eve','roomJoin',{code:r2.code});await s.run('ann','roomLeave');
+ let eve=await s.S.read(path.p('eve'));assert.equal(eve.roomView.host,true);await s.run('eve','roomLeave');
+ assert.equal((await s.S.read(path.r(r2.code))).status,'closed');
+});
+test('season rewards: last month’s rank pays once, with Diamond items; test preview only in test mode',async()=>{
+ let S=new Store,now=Date.UTC(2026,11,5),run=(u,op,d={})=>dispatch(S,u,op,d,now+=1000,{});
+ await run('dia','init');await run('bro','init');
+ await S.transaction(async tx=>{tx.set(path.s('2026-11','dia'),{alias:'Dia',points:1820,ranked:40,rankedWins:35,played:40,wins:35});tx.set(path.s('2026-11','bro'),{alias:'Bro',points:1000,ranked:1,played:1})});
+ let info=await run('dia','seasonInfo');assert.equal(info.last.tier,'Diamond');assert.equal(info.last.claimed,false);assert.equal(info.test,undefined);
+ let c=await run('dia','claimSeason');assert.equal(c.coins,2000);assert.deepEqual(c.items,['table:diamond-arena','table:platinum-arena']);
+ await assert.rejects(run('dia','claimSeason'),/already claimed/);
+ assert.ok((await S.read(path.p('dia'))).badges.includes('2026-11:diamond'));
+ assert.equal((await run('bro','claimSeason')).coins,100);
+ await assert.rejects(run('nobody','claimSeason'),/at least one ranked/);
+ assert.equal(S.rewards.length,2);assert.equal(S.rewards[0][4],'season:2026-11:dia');
+ await assert.rejects(run('dia','claimSeason',{test:true}),/after the season ends/);
+ let t=await dispatch(S,'dia','seasonInfo',{},now,{testing:true});assert.ok(t.test);
+});
+test('weekend tournament: registration, lazy start at 18:00 UTC, bracket with a bye, prizes and badge',async()=>{
+ let S=new Store,now=Date.UTC(2026,11,19,12),run=(u,op,d={},o={})=>dispatch(S,u,op,d,now+=1000,o);
+ const players=['w1','w2','w3','w4','w5'];for(const u of players)await run(u,'init');
+ let v=await run('w1','weekend'),next=v.list.find(t=>t.status==='open');assert.equal(next.id,'wk-2026-12-19');assert.equal(next.start,Date.UTC(2026,11,19,18));
+ for(const u of players)await run(u,'weekendJoin',{id:next.id});
+ await assert.rejects(run('w1','weekendJoin',{id:next.id}),/already registered/);
+ await run('w5','weekendLeave',{id:next.id});await run('w5','weekendJoin',{id:next.id});
+ now=Date.UTC(2026,11,19,17,55);await assert.rejects(run('w1','queue',{game:'classic',mode:'casual'}),/starts soon/);
+ now=Date.UTC(2026,11,19,18,0,5);
+ v=await run('w2','weekend');let t=v.list.find(x=>x.id==='wk-2026-12-19');assert.equal(t.status,'playing');assert.equal(t.rounds.length,3);assert.equal(t.pool,1000);
+ // Play it out by forfeits: whoever is in a live match forfeits until a champion is left.
+ for(let guard=0;guard<20;guard++){
+  let doc=await S.read(path.t('wk-2026-12-19'));if(doc.status==='finished')break;
+  let live=doc.rounds.flat().find(x=>x.match&&!x.winner);assert.ok(live,'a match should be live');
+  let m=await S.read(path.m(live.match));assert.equal(m.mode,'weekend');await run(m.players[0],'forfeit',{id:m.id});
+ }
+ let doc=await S.read(path.t('wk-2026-12-19'));assert.equal(doc.status,'finished');
+ let champ=await S.read(path.p(doc.champion));assert.ok(champ.badges.includes('2026-12-19:weekend'));assert.equal(champ.weekend,null);
+ assert.deepEqual(S.rewards.map(r=>r[1]).sort((a,b)=>b-a),[500,250,130,130]);
+ for(const u of players){let p=await S.read(path.p(u));assert.equal(p.weekend,null)}
+});
+test('weekend tournament: too few players is called off; test mode starts early with two; no-shows time out',async()=>{
+ let S=new Store,now=Date.UTC(2026,11,20,10),run=(u,op,d={},o={})=>dispatch(S,u,op,d,now+=1000,o);
+ for(const u of ['a1','a2'])await run(u,'init');
+ let id='wk-2026-12-20';await run('a1','weekendJoin',{id});await run('a2','weekendJoin',{id});
+ await assert.rejects(run('a1','weekendStart',{id}),/scheduled time/);
+ now=Date.UTC(2026,11,20,18,1);await run('a1','queue',{game:'classic',mode:'casual'}).catch(()=>{});
+ assert.equal((await S.read(path.t(id))).status,'cancelled');assert.equal((await S.read(path.p('a1'))).weekendReg,null);
+ let T=new Store;now=Date.UTC(2026,11,20,10);const r2=(u,op,d={})=>dispatch(T,u,op,d,now+=1000,{testing:true});
+ for(const u of ['b1','b2'])await r2(u,'init');await r2('b1','weekendJoin',{id});await r2('b2','weekendJoin',{id});
+ let st=await r2('b1','weekendStart',{id});assert.ok(st.started);
+ let doc=await T.read(path.t(id));let mid=doc.rounds[0][0].match;assert.ok(mid);
+ now+=TURN+60000;await r2('b2','weekend');
+ doc=await T.read(path.t(id));assert.equal(doc.status,'finished');assert.equal((await T.read(path.m(mid))).result.reason,'Turn timed out');
+});
+test('profiles: per-game record, favourite game, rank, privacy',async()=>{
+ let s=setup(),id=await duel(s,'pa','pb','eights','casual');await s.run('pb','forfeit',{id});
+ let pr=await profile(s.S,'pb',tagFor('pa'),Date.UTC(2026,11,17));
+ assert.equal(pr.name.startsWith('Player'),true);assert.equal(pr.favorite,'eights');assert.equal(pr.games[0].wins,1);assert.equal(pr.winRate,100);assert.equal(pr.rank,'Bronze I');assert.equal(pr.uid,undefined);
+ let me=await profile(s.S,'pa',tagFor('pa'),Date.UTC(2026,11,17));assert.equal(me.self,true);
+ await s.run('pa','block',{tag:tagFor('pb')});
+ await assert.rejects(profile(s.S,'pb',tagFor('pa'),Date.UTC(2026,11,17)),/not found/);
+ let board=await s.run('pa','leaderboard');assert.ok(Array.isArray(board.rows));
 });

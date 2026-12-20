@@ -30,8 +30,16 @@ function clean(text) {
   return { text: s };
 }
 
+// Quick reactions at a table. Stored with the table's chat, marked with a
+// control character that typed messages can never contain (clean() removes it).
+const EMOTES = ['gg', 'lol', 'wow', 'nice', 'oops', 'think', 'angry', 'love', 'hi', 'thanks'];
+const EMOTE_MARK = '\u0001emote:';
+
 function createArenaChat(db, arenaStore) {
-  const out = (r, uid) => ({ id: Number(r.id), name: r.name, tag: r.tag, text: r.body, at: new Date(r.at).getTime(), mine: r.uid === uid });
+  const out = (r, uid) => {
+    const base = { id: Number(r.id), name: r.name, tag: r.tag, at: new Date(r.at).getTime(), mine: r.uid === uid };
+    return r.body.startsWith(EMOTE_MARK) ? { ...base, emote: r.body.slice(EMOTE_MARK.length), text: '' } : { ...base, text: r.body };
+  };
 
   async function room(uid, id) {
     if (typeof id !== 'string' || !ROOM.test(id)) throw new HttpError(400, 'invalid-argument', 'Invalid chat room.');
@@ -40,6 +48,26 @@ function createArenaChat(db, arenaStore) {
   }
 
   return {
+    async emote(uid, id, key) {
+      if (typeof id !== 'string' || !ROOM.test(id) || id === 'lobby') throw new HttpError(400, 'invalid-argument', 'Invalid table.');
+      if (!EMOTES.includes(key)) throw new HttpError(400, 'invalid-argument', 'Choose a reaction.');
+      const match = await arenaStore.read(path.m(id));
+      if (!match || !match.players.includes(uid)) throw new HttpError(403, 'permission-denied', 'Only players at this table can react.');
+      const player = await arenaStore.read(path.p(uid));
+      const name = String(nameOf(uid, player)).slice(0, 40);
+      return db.arena(async c => {
+        // At most one reaction every 1.5 seconds and eight a minute per player.
+        const recent = (await c.query(
+          `select count(*)::int as n, coalesce(max(at) > now() - interval '1.5 seconds', false) as busy
+             from cu.arena_chat where uid = $1 and room = $2 and at > now() - interval '1 minute' and body like $3`, [uid, id, EMOTE_MARK + '%'])).rows[0];
+        if (recent.busy || recent.n >= 8) throw new HttpError(429, 'resource-exhausted', 'Easy there! Wait a moment before reacting again.');
+        const row = (await c.query(
+          'insert into cu.arena_chat(room, uid, name, tag, body) values ($1, $2, $3, $4, $5) returning id, uid, name, tag, body, at',
+          [id, uid, name, tagFor(uid), EMOTE_MARK + key])).rows[0];
+        return out(row, uid);
+      });
+    },
+
     async list(uid, id) {
       await room(uid, id);
       const rows = await db.arena(c => c.query(
@@ -72,4 +100,4 @@ function createArenaChat(db, arenaStore) {
   };
 }
 
-module.exports = { createArenaChat, clean, MAX_LENGTH };
+module.exports = { createArenaChat, clean, MAX_LENGTH, EMOTES };
