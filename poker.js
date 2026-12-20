@@ -55,7 +55,7 @@ function coachText(t){
  return "You have three aces and two kings. That's a full house! "+(call?'Match the bet with Call.':'Tap Check to continue.');
 }
 function actionLabel(t,a){return a.type==='fold'?'Fold':a.type==='check'?'Check':a.type==='call'?'Call '+fmt(a.amount):a.type==='raise'?(t.toCall?'Raise · '+fmt(a.amount):'Bet '+fmt(a.amount)):a.type==='doneDraw'?'Keep my cards':a.type}
-async function move(a){if(busy)return;const t=gameTable();if(!t)return;if(mode==='practice'){if(!t.lesson)window.CUCoachAnalyzer?.note(t,0,a);if(P.apply(t,0,a)){P.bots(t);drawGame()}return}let w=W.wallet();if(!w.active)return;await save({action:'move',tableId:w.active.id,rev:t.rev,move:a})}
+async function move(a){if(busy)return;const t=gameTable();if(!t)return;window.CardHaptics?.play();if(mode==='practice'){if(!t.lesson)window.CUCoachAnalyzer?.note(t,0,a);if(P.apply(t,0,a)){P.bots(t);drawGame()}return}let w=W.wallet();if(!w.active)return;await save({action:'move',tableId:w.active.id,rev:t.rev,move:a})}
 function drawGame(){
  let t=gameTable();if(!t){showTab('play');return}
  const v=P.view(t,0),done=t.phase==='end';
@@ -66,9 +66,9 @@ function drawGame(){
  $('pkPot').textContent='◉ '+fmt(v.pot);$('pkStreet').textContent=streetName(t);$('pkBoard').replaceChildren();if(t.variant==='holdem'){for(let i=0;i<5;i++)$('pkBoard').append(face(t.board[i]||null,null,false,!t.board[i]))}
  $('pkTurn').textContent=done?(v.winners.includes(0)?'You won'+(v.winners.length>1?' a share of the pot!':'!'):t.reason):t.phase==='draw'?'Tap a card to exchange it · '+(3-t.drawCount[0])+' left':v.toCall?'Your turn · '+fmt(v.toCall)+' chips to match':'Your turn · Check or bet';
  C.identity($('pkPlayer'),C.profileName('You'),true);$('pkStack').textContent='◉ '+fmt(t.stacks[0])+' chips';
- const h=$('pkHand');h.replaceChildren();for(const c of t.h[0]){const a=v.legal.find(x=>x.type==='replace'&&x.id===c.id);h.append(face(c,!busy&&a?()=>move(a):null))}
+ const h=$('pkHand');h.replaceChildren();for(const c of t.h[0]){const a=v.legal.find(x=>x.type==='replace'&&x.id===c.id);let e=face(c,!busy&&a?()=>move(a):null);if(!busy&&a)window.CardHaptics?.mark(e);h.append(e)}
  $('pkStrength').textContent='Your hand: '+handName(t);
- const actions=$('pkActions');actions.replaceChildren();for(const a of v.legal.filter(a=>a.type!=='replace')){let preferred=t.lesson&&(a.type==='call'||a.type==='check'||a.type==='doneDraw'),b=button(actionLabel(v,a),()=>move(a),preferred||a.type==='call'||a.type==='check'||a.type==='doneDraw'?'pk-gold':'');b.disabled=busy;actions.append(b)}
+ const actions=$('pkActions');actions.replaceChildren();for(const a of v.legal.filter(a=>a.type!=='replace')){let preferred=t.lesson&&(a.type==='call'||a.type==='check'||a.type==='doneDraw'),b=button(actionLabel(v,a),()=>move(a),preferred||a.type==='call'||a.type==='check'||a.type==='doneDraw'?'pk-gold':'');b.disabled=busy;window.CardHaptics?.mark(b);actions.append(b)}
  $('pkResult').hidden=!done;$('pkAbandon').hidden=done||mode==='practice';$('pkAbandon').disabled=busy;
  if(done){
   if(mode==='practice'&&!practiceRecorded){practiceRecorded=true;W.practice(t);refreshWallet()}

@@ -354,6 +354,7 @@
     const list = G.sol.moves(G.s),
       x = list.find((y) => S.same(y.a, a));
     if (!x) return;
+    window.CardHaptics?.move(a);
     if (!x.win) return mistake(x);
     const strong = list.some((y) => !y.win) && list.length > 1;
     advance(a);
@@ -583,6 +584,7 @@
       if (opt.active) {
         e.disabled = !acts.length;
         if (acts.length) e.classList.add("legal");
+        if (acts.length === 1) window.CardHaptics?.mark(e);
         if (G.pick && G.pick.id === c.id) e.classList.add("picked");
         if (G.suggest && G.suggest.id === c.id) e.classList.add("suggest");
       }
@@ -614,6 +616,7 @@
         b.setAttribute("aria-label", C.suitName(a.color));
         b.dataset.move = S.moveCode(G.s, a);
         if (G.suggest && S.same(G.suggest, a)) b.classList.add("suggest");
+        window.CardHaptics?.mark(b);
         return b;
       }),
     );

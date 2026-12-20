@@ -1,3 +1,15 @@
+CARD UNIVERSE 7.1.5 — VIBRATION WHEN YOU PLAY A CARD
+
+INSTALL: web-only release on top of 7.1.4. No database migrations, no server settings. Asset versions are bumped (?v=715) and the language packs carry the new Settings text (language pack version 715). New file: haptics.js (also in the service-worker cache list).
+
+NEW (requested by Restik):
+- A short vibration when you play a card, in every game: card games (Durak, Crazy Eights, Go Fish, War, 21, Blackjack, Nines, Old Maid), UNO, party and friend games, Arena, Solitaire, Poker, Puzzles and Coach Max practice. Only your own plays vibrate, not bots or other players. In War, Old Maid and Go Fish your reveal, pick and ask count as plays; in Blackjack and 21, Hit and Stand; in Poker, every move you make.
+- Settings › Preferences › Vibration turns it on or off (on by default). The choice stays on the device and is not part of the cloud save.
+- Android (Chrome, Samsung Internet, Firefox, the installed app): the phone vibrates.
+- iPhone and iPad: Safari does not let web apps vibrate. Instead you feel the light system tap when your finger taps a card to play it (iOS 17.4 and later, with System Haptics on in iOS Settings). On iOS 26.5 and later, Solitaire moves give no tap.
+
+CHECKED: vibration on your plays only and the Settings switch (simulated Android), the iPhone tap overlay on playable cards only, one click per tap, the card still plays (simulated iPhone), every page on phone and desktop without errors, random taps on every solo page, every party game played to the end with 3 players, regression checks.
+
 CARD UNIVERSE 7.1.4 — LIFELIKE AVATARS
 
 INSTALL: web-only release on top of 7.1.3. No database migrations, no new settings. Asset versions are bumped (?v=714) so phones replace the avatar renderer cached by 7.1.3.

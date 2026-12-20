@@ -1,6 +1,6 @@
 {
   "name": "card-universe-backend",
-  "version": "7.1.4",
+  "version": "7.1.5",
   "private": true,
   "description": "Card Universe API on PostgreSQL 18: accounts, cloud saves, gifts, policy and the server-authoritative Arena.",
   "type": "commonjs",

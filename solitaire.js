@@ -53,7 +53,7 @@ function remove(){if(sel.type==='waste')waste.pop();else if(sel.type==='found')f
 function move(type,i){
  let a=source(),c=a[0];if(!c)return false;if(sel.type===type&&sel.i===i)return false;let dest=type==='found'?found[i]:cols[i],top=dest.at(-1);
  if(type==='found'?(a.length===1&&c.s===suits[i]&&c.v===(top?.v||0)+1):top?top.up&&red(c)!==red(top)&&c.v===top.v-1:c.v===13){
-  coachLog({type,from:{...sel},to:i});remove();dest.push(...a);if(type==='found'&&c.v>foundationHigh[i]){foundationHigh[i]=c.v;if(!practiceMode)window.CUEconomy?.action('solitaireFoundation')}sel=null;moves++;draw();return true
+  coachLog({type,from:{...sel},to:i});remove();dest.push(...a);if(type==='found'&&c.v>foundationHigh[i]){foundationHigh[i]=c.v;if(!practiceMode)window.CUEconomy?.action('solitaireFoundation')}sel=null;moves++;window.CardHaptics?.play();draw();return true
  }return false
 }
 function b(c,fn,chosen=false,label='',action=null){
