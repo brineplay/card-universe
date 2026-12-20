@@ -57,7 +57,9 @@ function show(n){
  card.querySelector('.cu-tour-back')?.addEventListener('click',()=>show(i-1));
  card.querySelector('.cu-tour-next').addEventListener('click',()=>st.last?finish(false):show(i+1));
  card.style.top=card.style.left='';
- if(el&&getComputedStyle(el).position!=='fixed'&&!el.closest('#cuBottomNav')){el.scrollIntoView({block:'center',behavior:'auto'})}
+ // Scroll the page only: scrollIntoView would also scroll boxes with overflow:hidden
+ // (like the home banner) and leave their content shifted out of view.
+ if(el&&getComputedStyle(el).position!=='fixed'&&!el.closest('#cuBottomNav')){const r=el.getBoundingClientRect();scrollTo({top:Math.max(0,scrollY+r.top-(innerHeight-r.height)/2),behavior:'auto'})}
  place();requestAnimationFrame(place);setTimeout(place,120);
  card.focus({preventScroll:true});
 }

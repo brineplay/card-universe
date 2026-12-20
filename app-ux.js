@@ -68,7 +68,9 @@ function arenaTabs(){
  for(const b of doc.querySelectorAll('.ar-tabs button')){const t=b.firstChild;if(!t||t.nodeType!==3)continue;const m=/^\s*(\S+)\s+(.+?)\s*$/u.exec(t.textContent);if(!m)continue;const i=doc.createElement('span');i.className='ar-tab-ico';i.setAttribute('aria-hidden','true');i.textContent=m[1];const l=doc.createElement('span');l.className='ar-tab-label';l.textContent=m[2];b.replaceChild(l,t);b.prepend(i)}
 }
 
-function init(){buildSwitcher();setupSheet();arenaTabs();
+// Elements with both data-en and data-ru show the text for the chosen language.
+function bilingual(){for(const e of doc.querySelectorAll('[data-en][data-ru]')){if(e.closest('.cu-play-switch'))continue;const t=ru()?e.dataset.ru:e.dataset.en;if(e.textContent!==t)e.textContent=t}}
+function init(){bilingual();window.addEventListener('app-language',bilingual);buildSwitcher();setupSheet();arenaTabs();
  const dock=$('cuBottomNav');const mo=new MutationObserver(refreshSwitcher);if(dock)mo.observe(dock,{attributes:true,attributeFilter:['hidden']});
  if(page==='party.html'){const e=$('entry');if(e)mo.observe(e,{attributes:true,attributeFilter:['hidden','style']})}
  window.addEventListener('app-language',refreshSwitcher);window.addEventListener('pageshow',refreshSwitcher);
