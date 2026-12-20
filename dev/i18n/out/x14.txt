@@ -1,0 +1,610 @@
+#Two face-down cards lie under 7♣.
+ru	Под 7♣ лежат две закрытые карты.
+uk	Під 7♣ лежать дві закриті карти.
+es	Hay dos cartas boca abajo debajo del 7♣.
+pt	Há duas cartas viradas para baixo debaixo do 7♣.
+fr	Deux cartes face cachée sont sous le 7♣.
+de	Unter der 7♣ liegen zwei verdeckte Karten.
+it	Sotto il 7♣ ci sono due carte coperte.
+pl	Pod 7♣ leżą dwie zakryte karty.
+cs	Pod 7♣ leží dvě skryté karty.
+#You can move 7♣ onto 8♥, or turn a new card from the pile.
+ru	Можно переложить 7♣ на 8♥ или открыть новую карту из колоды.
+uk	Можна перекласти 7♣ на 8♥ або відкрити нову карту з колоди.
+es	Puedes mover el 7♣ sobre el 8♥ o girar una carta nueva del montón.
+pt	Você pode mover o 7♣ para o 8♥ ou virar uma carta nova do monte.
+fr	Vous pouvez poser le 7♣ sur le 8♥ ou retourner une nouvelle carte de la pioche.
+de	Du kannst die 7♣ auf die 8♥ legen oder eine neue Karte vom Stapel aufdecken.
+it	Puoi spostare il 7♣ sull’8♥ oppure girare una nuova carta dalla pila.
+pl	Możesz przełożyć 7♣ na 8♥ albo odkryć nową kartę ze stosu.
+cs	Můžeš přesunout 7♣ na 8♥, nebo otočit novou kartu z balíčku.
+#Moving 7♣ uncovers a face-down card, and every uncovered card gives you new moves.
+ru	Если переложить 7♣, откроется закрытая карта, а каждая открытая карта даёт новые ходы.
+uk	Якщо перекласти 7♣, відкриється закрита карта, а кожна відкрита карта дає нові ходи.
+es	Mover el 7♣ destapa una carta boca abajo, y cada carta destapada te da nuevas jugadas.
+pt	Mover o 7♣ revela uma carta virada para baixo, e cada carta revelada dá novas jogadas.
+fr	Déplacer le 7♣ découvre une carte cachée, et chaque carte découverte vous donne de nouveaux coups.
+de	Wenn du die 7♣ bewegst, wird eine verdeckte Karte frei, und jede freie Karte bringt dir neue Züge.
+it	Spostare il 7♣ scopre una carta coperta, e ogni carta scoperta ti dà nuove mosse.
+pl	Przełożenie 7♣ odsłania zakrytą kartę, a każda odsłonięta karta daje nowe ruchy.
+cs	Přesunutím 7♣ odkryješ skrytou kartu a každá odkrytá karta ti dá nové tahy.
+#Turn the pile only when nothing better is left.
+ru	Открывайте карты из колоды, только когда ничего лучше не осталось.
+uk	Відкривайте карти з колоди, лише коли нічого кращого не лишилося.
+es	Gira el montón solo cuando no quede nada mejor.
+pt	Vire o monte só quando não houver nada melhor.
+fr	Ne retournez la pioche que lorsqu’il ne reste rien de mieux.
+de	Deck den Stapel nur auf, wenn nichts Besseres übrig ist.
+it	Gira la pila solo quando non resta niente di meglio.
+pl	Odkrywaj karty ze stosu dopiero wtedy, gdy nie ma nic lepszego.
+cs	Z balíčku otáčej, jen když nezbývá nic lepšího.
+#Turn a new card from the pile
+ru	Открыть новую карту из колоды
+uk	Відкрити нову карту з колоди
+es	Girar una carta nueva del montón
+pt	Virar uma carta nova do monte
+fr	Retourner une nouvelle carte de la pioche
+de	Neue Karte vom Stapel aufdecken
+it	Gira una nuova carta dalla pila
+pl	Odkryj nową kartę ze stosu
+cs	Otočit novou kartu z balíčku
+#Move {0} onto {1}
+ru	Переложить {0} на {1}
+uk	Перекласти {0} на {1}
+es	Mover {0} sobre {1}
+pt	Mover {0} para {1}
+fr	Poser {0} sur {1}
+de	{0} auf {1} legen
+it	Sposta {0} su {1}
+pl	Przełóż {0} na {1}
+cs	Přesunout {0} na {1}
+#Move {0} to its home pile
+ru	Переложить {0} в домашнюю стопку
+uk	Перекласти {0} в домашній стос
+es	Llevar {0} a su pila de casa
+pt	Levar {0} para a pilha de casa
+fr	Poser {0} sur sa pile de base
+de	{0} auf seinen Ablagestapel legen
+it	Sposta {0} sulla sua pila base
+pl	Przełóż {0} na stos bazowy
+cs	Přesunout {0} na odkládací hromádku
+#Face-down cards left: 24
+ru	Закрытых карт в колоде: 24
+uk	Закритих карт у колоді: 24
+es	Cartas boca abajo restantes: 24
+pt	Cartas viradas restantes: 24
+fr	Cartes cachées restantes : 24
+de	Verdeckte Karten übrig: 24
+it	Carte coperte rimaste: 24
+pl	Pozostałe zakryte karty: 24
+cs	Zbývá skrytých karet: 24
+#Both 9♠ and 9♣ can go onto a red 10.
+ru	И 9♠, и 9♣ можно положить на красную 10.
+uk	І 9♠, і 9♣ можна покласти на червону 10.
+es	Tanto el 9♠ como el 9♣ pueden ir sobre un 10 rojo.
+pt	Tanto o 9♠ quanto o 9♣ podem ir para um 10 vermelho.
+fr	Le 9♠ et le 9♣ peuvent tous deux aller sur un 10 rouge.
+de	Sowohl die 9♠ als auch die 9♣ passen auf eine rote 10.
+it	Sia il 9♠ sia il 9♣ possono andare su un 10 rosso.
+pl	Zarówno 9♠, jak i 9♣ można położyć na czerwoną 10.
+cs	9♠ i 9♣ se obě hodí na červenou 10.
+#Which move helps you most?
+ru	Какой ход поможет больше всего?
+uk	Який хід допоможе найбільше?
+es	¿Qué jugada te ayuda más?
+pt	Qual jogada ajuda mais?
+fr	Quel coup vous aide le plus ?
+de	Welcher Zug hilft dir am meisten?
+it	Quale mossa ti aiuta di più?
+pl	Który ruch pomoże ci najbardziej?
+cs	Který tah ti pomůže nejvíc?
+#9♣ lies on two face-down cards, so moving it uncovers one.
+ru	9♣ лежит на двух закрытых картах, поэтому этот ход откроет одну из них.
+uk	9♣ лежить на двох закритих картах, тому цей хід відкриє одну з них.
+es	El 9♣ está sobre dos cartas boca abajo, así que al moverlo destapas una.
+pt	O 9♣ está sobre duas cartas viradas para baixo, então movê-lo revela uma.
+fr	Le 9♣ repose sur deux cartes cachées : le déplacer en découvre une.
+de	Die 9♣ liegt auf zwei verdeckten Karten, also deckst du eine davon auf, wenn du sie bewegst.
+it	Il 9♣ sta sopra due carte coperte, quindi spostandolo ne scopri una.
+pl	9♣ leży na dwóch zakrytych kartach, więc przełożenie jej odsłoni jedną z nich.
+cs	9♣ leží na dvou skrytých kartách, takže jejím přesunem jednu odkryješ.
+#Nothing is hidden under 9♠, so moving it uncovers nothing.
+ru	Под 9♠ ничего не спрятано, так что этот ход ничего не откроет.
+uk	Під 9♠ нічого не сховано, тож цей хід нічого не відкриє.
+es	Debajo del 9♠ no hay nada oculto, así que moverlo no destapa nada.
+pt	Não há nada escondido debaixo do 9♠, então movê-lo não revela nada.
+fr	Rien n’est caché sous le 9♠ : le déplacer ne découvre rien.
+de	Unter der 9♠ liegt nichts Verdecktes, also deckt dieser Zug nichts auf.
+it	Sotto il 9♠ non c’è niente di nascosto, quindi spostarlo non scopre nulla.
+pl	Pod 9♠ nic nie leży, więc przełożenie jej niczego nie odsłoni.
+cs	Pod 9♠ nic skrytého neleží, takže jejím přesunem nic neodkryješ.
+#You just turned A♦ from the pile.
+ru	Вы только что открыли A♦ из колоды.
+uk	Ви щойно відкрили A♦ з колоди.
+es	Acabas de girar el A♦ del montón.
+pt	Você acabou de virar o A♦ do monte.
+fr	Vous venez de retourner l’A♦ de la pioche.
+de	Du hast gerade das A♦ vom Stapel aufgedeckt.
+it	Hai appena girato l’A♦ dalla pila.
+pl	Właśnie odkryłeś A♦ ze stosu.
+cs	Právě jsi z balíčku otočil A♦.
+#No column move uncovers a card.
+ru	Ни один ход по столбцам не открывает карту.
+uk	Жоден хід стовпцями не відкриває карту.
+es	Ninguna jugada entre columnas destapa una carta.
+pt	Nenhuma jogada nas colunas revela uma carta.
+fr	Aucun coup dans les colonnes ne découvre de carte.
+de	Kein Zug in den Spalten deckt eine Karte auf.
+it	Nessuna mossa tra le colonne scopre una carta.
+pl	Żaden ruch w kolumnach nie odsłania karty.
+cs	Žádný tah ve sloupcích neodkryje kartu.
+#An Ace can always go home at once: no other card can ever be placed on it in the columns.
+ru	Туза всегда можно сразу отправить домой: в столбцах на него никогда нельзя положить другую карту.
+uk	Туза завжди можна одразу відправити додому: у стовпцях на нього ніколи не можна покласти іншу карту.
+es	Un As siempre puede ir a casa enseguida: en las columnas nunca se le puede poner otra carta encima.
+pt	Um Ás sempre pode ir para casa na hora: nas colunas nenhuma outra carta pode ser colocada sobre ele.
+fr	Un As peut toujours rejoindre sa pile de base tout de suite : dans les colonnes, aucune carte ne peut jamais être posée dessus.
+de	Ein Ass darf immer sofort auf seinen Ablagestapel: In den Spalten kann nie eine andere Karte darauf gelegt werden.
+it	Un Asso può sempre andare subito a casa: nelle colonne nessun’altra carta può mai essere messa sopra di lui.
+pl	As zawsze możesz od razu odłożyć na stos bazowy: w kolumnach nie da się na nim położyć żadnej innej karty.
+cs	Eso můžeš vždy hned dát domů: ve sloupcích na něj nikdy nejde položit jinou kartu.
+#The spade home pile has A♠ and 2♠, and both red 2s are already home.
+ru	В домашней стопке пик лежат A♠ и 2♠, а обе красные двойки уже дома.
+uk	У домашньому стосі пік лежать A♠ і 2♠, а обидві червоні двійки вже вдома.
+es	La pila de casa de picas tiene el A♠ y el 2♠, y los dos 2 rojos ya están en casa.
+pt	A pilha de casa de espadas tem o A♠ e o 2♠, e os dois 2 vermelhos já estão em casa.
+fr	La pile de base de pique contient l’A♠ et le 2♠, et les deux 2 rouges y sont déjà.
+de	Auf dem Pik-Ablagestapel liegen A♠ und 2♠, und beide roten 2er sind schon abgelegt.
+it	La pila base di picche ha l’A♠ e il 2♠, e entrambi i 2 rossi sono già a casa.
+pl	Na stosie bazowym pik leżą A♠ i 2♠, a obie czerwone dwójki są już na swoich stosach.
+cs	Na pikové odkládací hromádce leží A♠ a 2♠ a obě červené 2 už jsou doma.
+#What should you do with 3♠?
+ru	Что делать с 3♠?
+uk	Що робити з 3♠?
+es	¿Qué debes hacer con el 3♠?
+pt	O que você deve fazer com o 3♠?
+fr	Que devez-vous faire du 3♠ ?
+de	Was solltest du mit der 3♠ machen?
+it	Cosa dovresti fare con il 3♠?
+pl	Co zrobić z 3♠?
+cs	Co máš udělat s 3♠?
+#No red 2 is left in the game, so no card will need 3♠ to land on.
+ru	Красных двоек в игре не осталось, поэтому никакой карте не понадобится 3♠, чтобы на неё лечь.
+uk	Червоних двійок у грі не лишилося, тому жодній карті не знадобиться 3♠, щоб на неї лягти.
+es	No queda ningún 2 rojo en juego, así que ninguna carta necesitará el 3♠ para colocarse encima.
+pt	Não resta nenhum 2 vermelho em jogo, então nenhuma carta vai precisar do 3♠ para ficar em cima.
+fr	Il ne reste aucun 2 rouge en jeu, donc aucune carte n’aura besoin du 3♠ pour s’y poser.
+de	Es ist keine rote 2 mehr im Spiel, also braucht keine Karte die 3♠ als Unterlage.
+it	Non resta nessun 2 rosso in gioco, quindi nessuna carta avrà bisogno del 3♠ per appoggiarsi.
+pl	W grze nie ma już czerwonej dwójki, więc żadna karta nie będzie potrzebować 3♠, by na niej leżeć.
+cs	Ve hře už nezbyla žádná červená 2, takže žádná karta nebude 3♠ potřebovat, aby na ni šla položit.
+#It is safe to move it home, and its column becomes free for a King.
+ru	Её безопасно отправить домой, а её столбец освободится для короля.
+uk	Її безпечно відправити додому, а її стовпець звільниться для короля.
+es	Es seguro llevarlo a casa, y su columna queda libre para un Rey.
+pt	É seguro levá-lo para casa, e a coluna dele fica livre para um Rei.
+fr	Vous pouvez la poser sur sa pile sans risque, et sa colonne se libère pour un Roi.
+de	Du kannst sie gefahrlos ablegen, und ihre Spalte wird frei für einen König.
+it	Puoi mandarlo a casa senza rischi, e la sua colonna si libera per un Re.
+pl	Możesz ją bezpiecznie odłożyć, a jej kolumna zwolni się dla Króla.
+cs	Můžeš ji bez obav dát domů a její sloupec se uvolní pro Krále.
+#All five shared cards are out.
+ru	Все пять общих карт уже открыты.
+uk	Усі п’ять спільних карт уже відкриті.
+es	Ya están las cinco cartas comunitarias.
+pt	As cinco cartas comunitárias já estão na mesa.
+fr	Les cinq cartes communes sont sorties.
+de	Alle fünf Gemeinschaftskarten liegen offen.
+it	Tutte e cinque le carte comuni sono scoperte.
+pl	Wszystkie pięć kart wspólnych jest już odkrytych.
+cs	Všech pět společných karet je venku.
+#You have only 7 high, no pair.
+ru	У вас только старшая 7, пары нет.
+uk	У вас лише старша 7, пари немає.
+es	Solo tienes un 7 como carta más alta, sin pareja.
+pt	Você só tem 7 como carta mais alta, sem par.
+fr	Vous n’avez qu’une hauteur 7, sans paire.
+de	Du hast nur eine 7 als höchste Karte, kein Paar.
+it	Hai solo un 7 come carta più alta, nessuna coppia.
+pl	Masz tylko 7 jako najwyższą kartę, bez pary.
+cs	Máš jen 7 jako nejvyšší kartu, žádný pár.
+#Max bets 20 chips and the pot is now 60.
+ru	Макс ставит 20 фишек, и в банке теперь 60.
+uk	Макс ставить 20 фішок, і в банку тепер 60.
+es	Max apuesta 20 fichas y el bote es ahora de 60.
+pt	Max aposta 20 fichas e o pote agora tem 60.
+fr	Max mise 20 jetons et le pot est maintenant de 60.
+de	Max setzt 20 Chips, und im Pott liegen jetzt 60.
+it	Max punta 20 fiches e ora il piatto è di 60.
+pl	Max stawia 20 żetonów, a w puli jest teraz 60.
+cs	Max vsadí 20 žetonů a v banku je teď 60.
+#You must add 20 chips to win 80, so you need to win at least 1 time in 4.
+ru	Нужно добавить 20 фишек, чтобы выиграть 80, значит, выигрывать надо хотя бы 1 раз из 4.
+uk	Треба додати 20 фішок, щоб виграти 80, тож вигравати треба хоча б 1 раз із 4.
+es	Debes poner 20 fichas para ganar 80, así que necesitas ganar al menos 1 vez de cada 4.
+pt	Você precisa colocar 20 fichas para ganhar 80, então precisa vencer pelo menos 1 vez em 4.
+fr	Vous devez ajouter 20 jetons pour en gagner 80 : il faut donc gagner au moins 1 fois sur 4.
+de	Du musst 20 Chips dazulegen, um 80 zu gewinnen, also musst du mindestens 1 von 4 Malen gewinnen.
+it	Devi aggiungere 20 fiches per vincerne 80, quindi devi vincere almeno 1 volta su 4.
+pl	Musisz dołożyć 20 żetonów, żeby wygrać 80, więc musisz wygrywać co najmniej 1 raz na 4.
+cs	Musíš přidat 20 žetonů, abys vyhrál 80, takže potřebuješ vyhrát aspoň 1 ze 4 případů.
+#Seven high almost never wins at the end, so fold and keep your chips.
+ru	Старшая семёрка в конце почти никогда не выигрывает, так что сбросьте карты и сохраните фишки.
+uk	Старша сімка наприкінці майже ніколи не виграє, тож скиньте карти й збережіть фішки.
+es	Un siete como carta más alta casi nunca gana al final, así que retírate y guarda tus fichas.
+pt	Um sete como carta mais alta quase nunca vence no final, então desista e guarde suas fichas.
+fr	Une hauteur sept ne gagne presque jamais à la fin : couchez-vous et gardez vos jetons.
+de	Eine Sieben als höchste Karte gewinnt am Ende fast nie, also steig aus und behalte deine Chips.
+it	Un sette come carta più alta non vince quasi mai alla fine, quindi lascia e tieni le tue fiches.
+pl	Siódemka jako najwyższa karta prawie nigdy nie wygrywa na końcu, więc spasuj i zachowaj żetony.
+cs	Sedmička jako nejvyšší karta na konci skoro nikdy nevyhraje, takže slož a nech si žetony.
+#Shared cards
+ru	Общие карты
+uk	Спільні карти
+es	Cartas comunitarias
+pt	Cartas comunitárias
+fr	Cartes communes
+de	Gemeinschaftskarten
+it	Carte comuni
+pl	Karty wspólne
+cs	Společné karty
+#To call: 20
+ru	Уравнять: 20
+uk	Зрівняти: 20
+es	Para igualar: 20
+pt	Para pagar: 20
+fr	Pour suivre : 20
+de	Zum Mitgehen: 20
+it	Per vedere: 20
+pl	Do sprawdzenia: 20
+cs	K dorovnání: 20
+#You hold A♥ 8♥ and two hearts are on the table.
+ru	У вас A♥ 8♥, и на столе две червы.
+uk	У вас A♥ 8♥, і на столі дві чирви.
+es	Tienes A♥ 8♥ y hay dos corazones en la mesa.
+pt	Você tem A♥ 8♥ e há duas copas na mesa.
+fr	Vous avez A♥ 8♥ et deux cœurs sont sur la table.
+de	Du hast A♥ 8♥, und auf dem Tisch liegen zwei Herz.
+it	Hai A♥ 8♥ e sul tavolo ci sono due cuori.
+pl	Masz A♥ 8♥, a na stole leżą dwa kiery.
+cs	Máš A♥ 8♥ a na stole leží dvě srdce.
+#One more heart makes a flush.
+ru	Ещё одна черва даст флеш.
+uk	Ще одна чирва дасть флеш.
+es	Un corazón más te da color.
+pt	Mais uma copa faz um flush.
+fr	Un cœur de plus vous donne une couleur.
+de	Ein weiteres Herz ergibt einen Flush.
+it	Un altro cuore fa colore.
+pl	Jeszcze jeden kier daje kolor.
+cs	Ještě jedno srdce a máš barvu.
+#Nine hearts are left, so the last card gives you a flush about 1 time in 5.
+ru	Осталось девять черв, поэтому последняя карта даст флеш примерно 1 раз из 5.
+uk	Лишилося дев’ять чирв, тому остання карта дасть флеш приблизно 1 раз із 5.
+es	Quedan nueve corazones, así que la última carta te da color más o menos 1 vez de cada 5.
+pt	Restam nove copas, então a última carta dá flush mais ou menos 1 vez em 5.
+fr	Il reste neuf cœurs : la dernière carte vous donne une couleur environ 1 fois sur 5.
+de	Es sind noch neun Herz übrig, also bringt dir die letzte Karte etwa 1 von 5 Malen einen Flush.
+it	Restano nove cuori, quindi l’ultima carta ti dà colore circa 1 volta su 5.
+pl	Zostało dziewięć kierów, więc ostatnia karta da ci kolor mniej więcej 1 raz na 5.
+cs	Zbývá devět srdcí, takže poslední karta ti dá barvu zhruba 1 z 5 případů.
+#You only need to win 1 time in 7 (20 chips to win 140), so calling pays off.
+ru	Вам нужно выигрывать лишь 1 раз из 7 (20 фишек, чтобы выиграть 140), так что уравнять выгодно.
+uk	Вам треба вигравати лише 1 раз із 7 (20 фішок, щоб виграти 140), тож зрівняти вигідно.
+es	Solo necesitas ganar 1 vez de cada 7 (20 fichas para ganar 140), así que igualar compensa.
+pt	Você só precisa vencer 1 vez em 7 (20 fichas para ganhar 140), então pagar compensa.
+fr	Il vous suffit de gagner 1 fois sur 7 (20 jetons pour en gagner 140) : suivre est rentable.
+de	Du musst nur 1 von 7 Malen gewinnen (20 Chips, um 140 zu gewinnen), also lohnt sich Mitgehen.
+it	Ti basta vincere 1 volta su 7 (20 fiches per vincerne 140), quindi vedere conviene.
+pl	Wystarczy wygrywać 1 raz na 7 (20 żetonów, żeby wygrać 140), więc sprawdzenie się opłaca.
+cs	Stačí vyhrát 1 ze 7 případů (20 žetonů za výhru 140), takže dorovnat se vyplatí.
+#You have three Aces and a pair of 7s: a full house.
+ru	У вас три туза и пара семёрок: фулл-хаус.
+uk	У вас три тузи й пара сімок: фул-хаус.
+es	Tienes tres Ases y una pareja de 7: un full.
+pt	Você tem três Ases e um par de 7: um full house.
+fr	Vous avez trois As et une paire de 7 : un full.
+de	Du hast drei Asse und ein Paar 7er: ein Full House.
+it	Hai tre Assi e una coppia di 7: un full.
+pl	Masz trzy Asy i parę 7: full.
+cs	Máš tři esa a pár 7: full house.
+#Nobody has bet yet and it is your turn.
+ru	Ставок ещё не было, и сейчас ваш ход.
+uk	Ставок ще не було, і зараз ваш хід.
+es	Nadie ha apostado todavía y es tu turno.
+pt	Ninguém apostou ainda e é a sua vez.
+fr	Personne n’a encore misé et c’est à vous.
+de	Noch hat niemand gesetzt, und du bist dran.
+it	Nessuno ha ancora puntato ed è il tuo turno.
+pl	Nikt jeszcze nie postawił, a teraz twoja kolej.
+cs	Zatím nikdo nevsadil a jsi na tahu.
+#A full house almost always wins here.
+ru	Фулл-хаус здесь почти всегда выигрывает.
+uk	Фул-хаус тут майже завжди виграє.
+es	Aquí un full gana casi siempre.
+pt	Aqui um full house quase sempre vence.
+fr	Ici, un full gagne presque toujours.
+de	Ein Full House gewinnt hier fast immer.
+it	Qui un full vince quasi sempre.
+pl	Full prawie zawsze tu wygrywa.
+cs	Full house tady skoro vždy vyhraje.
+#Bet so the pot grows.
+ru	Ставьте, чтобы банк рос.
+uk	Ставте, щоб банк зростав.
+es	Apuesta para que crezca el bote.
+pt	Aposte para o pote crescer.
+fr	Misez pour faire grossir le pot.
+de	Setz, damit der Pott wächst.
+it	Punta, così il piatto cresce.
+pl	Postaw, żeby pula rosła.
+cs	Vsaď, ať bank roste.
+#If you check, Max sees the end for free.
+ru	Если сыграть чек, Макс дойдёт до вскрытия бесплатно.
+uk	Якщо зіграти чек, Макс дійде до розкриття безкоштовно.
+es	Si pasas, Max llega al final gratis.
+pt	Se você der mesa, Max chega ao final de graça.
+fr	Si vous dites parole, Max voit la fin gratuitement.
+de	Wenn du schiebst, sieht Max das Ende umsonst.
+it	Se fai check, Max arriva alla fine gratis.
+pl	Jeśli czekasz, Max zobaczy koniec za darmo.
+cs	Když počkáš, Max se dostane na konec zadarmo.
+#Nobody has bet yet
+ru	Ставок ещё не было
+uk	Ставок ще не було
+es	Nadie ha apostado todavía
+pt	Ninguém apostou ainda
+fr	Personne n’a encore misé
+de	Noch hat niemand gesetzt
+it	Nessuno ha ancora puntato
+pl	Nikt jeszcze nie postawił
+cs	Zatím nikdo nevsadil
+#After the exchange you hold three 6s and two Jacks: a full house.
+ru	После обмена у вас три шестёрки и два валета: фулл-хаус.
+uk	Після обміну у вас три шістки й два валети: фул-хаус.
+es	Tras el cambio tienes tres 6 y dos Jotas: un full.
+pt	Depois da troca você tem três 6 e dois Valetes: um full house.
+fr	Après l’échange, vous avez trois 6 et deux Valets : un full.
+de	Nach dem Tausch hast du drei 6er und zwei Buben: ein Full House.
+it	Dopo il cambio hai tre 6 e due Fanti: un full.
+pl	Po wymianie masz trzy 6 i dwa Walety: full.
+cs	Po výměně máš tři 6 a dva kluky: full house.
+#Max bets 20 chips.
+ru	Макс ставит 20 фишек.
+uk	Макс ставить 20 фішок.
+es	Max apuesta 20 fichas.
+pt	Max aposta 20 fichas.
+fr	Max mise 20 jetons.
+de	Max setzt 20 Chips.
+it	Max punta 20 fiches.
+pl	Max stawia 20 żetonów.
+cs	Max vsadí 20 žetonů.
+#A full house is very strong.
+ru	Фулл-хаус — очень сильная рука.
+uk	Фул-хаус — дуже сильна рука.
+es	Un full es muy fuerte.
+pt	Um full house é muito forte.
+fr	Un full est très fort.
+de	Ein Full House ist sehr stark.
+it	Un full è molto forte.
+pl	Full to bardzo silny układ.
+cs	Full house je velmi silný.
+#Raise so more chips go into a pot you will probably win.
+ru	Повышайте, чтобы в банк, который вы, скорее всего, выиграете, попало больше фишек.
+uk	Підвищуйте, щоб у банк, який ви, найімовірніше, виграєте, потрапило більше фішок.
+es	Sube para que entren más fichas en un bote que probablemente ganarás.
+pt	Aumente para que mais fichas entrem num pote que você provavelmente vai ganhar.
+fr	Relancez pour mettre plus de jetons dans un pot que vous gagnerez sans doute.
+de	Erhöhe, damit mehr Chips in einen Pott kommen, den du wahrscheinlich gewinnst.
+it	Rilancia, così entrano più fiches in un piatto che probabilmente vincerai.
+pl	Podbij, żeby więcej żetonów trafiło do puli, którą pewnie wygrasz.
+cs	Navyš, ať do banku, který nejspíš vyhraješ, přijde víc žetonů.
+#Folding would throw that pot away.
+ru	Сбросив карты, вы отдадите этот банк.
+uk	Скинувши карти, ви віддасте цей банк.
+es	Retirarte sería tirar ese bote.
+pt	Desistir seria jogar esse pote fora.
+fr	Vous coucher reviendrait à abandonner ce pot.
+de	Aussteigen hieße, diesen Pott wegzuwerfen.
+it	Lasciare vorrebbe dire buttare via quel piatto.
+pl	Pas oznaczałby oddanie tej puli.
+cs	Složením bys ten bank zahodil.
+#Time to exchange cards.
+ru	Пора менять карты.
+uk	Час міняти карти.
+es	Hora de cambiar cartas.
+pt	Hora de trocar cartas.
+fr	C’est l’heure d’échanger des cartes.
+de	Zeit, Karten zu tauschen.
+it	È il momento di cambiare carte.
+pl	Czas wymienić karty.
+cs	Je čas vyměnit karty.
+#You hold K♠ K♥ 9♦ 6♣ 3♠.
+ru	У вас K♠ K♥ 9♦ 6♣ 3♠.
+uk	У вас K♠ K♥ 9♦ 6♣ 3♠.
+es	Tienes K♠ K♥ 9♦ 6♣ 3♠.
+pt	Você tem K♠ K♥ 9♦ 6♣ 3♠.
+fr	Vous avez K♠ K♥ 9♦ 6♣ 3♠.
+de	Du hast K♠ K♥ 9♦ 6♣ 3♠.
+it	Hai K♠ K♥ 9♦ 6♣ 3♠.
+pl	Masz K♠ K♥ 9♦ 6♣ 3♠.
+cs	Máš K♠ K♥ 9♦ 6♣ 3♠.
+#Which cards should you swap?
+ru	Какие карты стоит поменять?
+uk	Які карти варто поміняти?
+es	¿Qué cartas deberías cambiar?
+pt	Quais cartas você deve trocar?
+fr	Quelles cartes devriez-vous échanger ?
+de	Welche Karten solltest du tauschen?
+it	Quali carte dovresti cambiare?
+pl	Które karty warto wymienić?
+cs	Které karty bys měl vyměnit?
+#Keep the pair of Kings and swap the three lonely cards.
+ru	Оставьте пару королей и поменяйте три одиночные карты.
+uk	Залиште пару королів і поміняйте три самотні карти.
+es	Quédate con la pareja de Reyes y cambia las tres cartas sueltas.
+pt	Fique com o par de Reis e troque as três cartas soltas.
+fr	Gardez la paire de Rois et échangez les trois cartes isolées.
+de	Behalte das Königspaar und tausche die drei einzelnen Karten.
+it	Tieni la coppia di Re e cambia le tre carte isolate.
+pl	Zatrzymaj parę Króli i wymień trzy pojedyncze karty.
+cs	Nech si pár králů a vyměň tři osamělé karty.
+#Each new card could bring a third King or a second pair.
+ru	Каждая новая карта может принести третьего короля или вторую пару.
+uk	Кожна нова карта може принести третього короля або другу пару.
+es	Cada carta nueva podría darte un tercer Rey o una segunda pareja.
+pt	Cada carta nova pode trazer um terceiro Rei ou um segundo par.
+fr	Chaque nouvelle carte peut apporter un troisième Roi ou une deuxième paire.
+de	Jede neue Karte könnte einen dritten König oder ein zweites Paar bringen.
+it	Ogni nuova carta potrebbe portare un terzo Re o una seconda coppia.
+pl	Każda nowa karta może dać trzeciego Króla albo drugą parę.
+cs	Každá nová karta může přinést třetího krále nebo druhý pár.
+#You hold two pairs, J♥ J♣ and 4♠ 4♦, plus K♣.
+ru	У вас две пары, J♥ J♣ и 4♠ 4♦, плюс K♣.
+uk	У вас дві пари, J♥ J♣ і 4♠ 4♦, плюс K♣.
+es	Tienes dobles parejas, J♥ J♣ y 4♠ 4♦, más el K♣.
+pt	Você tem dois pares, J♥ J♣ e 4♠ 4♦, mais o K♣.
+fr	Vous avez deux paires, J♥ J♣ et 4♠ 4♦, plus le K♣.
+de	Du hast zwei Paare, J♥ J♣ und 4♠ 4♦, dazu K♣.
+it	Hai doppia coppia, J♥ J♣ e 4♠ 4♦, più il K♣.
+pl	Masz dwie pary, J♥ J♣ i 4♠ 4♦, oraz K♣.
+cs	Máš dva páry, J♥ J♣ a 4♠ 4♦, a k tomu K♣.
+#Two pairs already beat most hands.
+ru	Две пары уже бьют большинство рук.
+uk	Дві пари вже б’ють більшість рук.
+es	Unas dobles parejas ya ganan a la mayoría de manos.
+pt	Dois pares já vencem a maioria das mãos.
+fr	Deux paires battent déjà la plupart des mains.
+de	Zwei Paare schlagen schon die meisten Hände.
+it	Una doppia coppia batte già la maggior parte delle mani.
+pl	Dwie pary biją już większość układów.
+cs	Dva páry už porazí většinu karet.
+#Keep both pairs and swap only K♣: the new card could even give you a full house.
+ru	Оставьте обе пары и поменяйте только K♣: новая карта может даже дать фулл-хаус.
+uk	Залиште обидві пари й поміняйте лише K♣: нова карта може навіть дати фул-хаус.
+es	Quédate con las dos parejas y cambia solo el K♣: la carta nueva hasta podría darte un full.
+pt	Fique com os dois pares e troque só o K♣: a carta nova pode até dar um full house.
+fr	Gardez les deux paires et n’échangez que le K♣ : la nouvelle carte pourrait même vous donner un full.
+de	Behalte beide Paare und tausche nur K♣: Die neue Karte könnte dir sogar ein Full House bringen.
+it	Tieni entrambe le coppie e cambia solo il K♣: la nuova carta potrebbe perfino darti un full.
+pl	Zatrzymaj obie pary i wymień tylko K♣: nowa karta może dać ci nawet fulla.
+cs	Nech si oba páry a vyměň jen K♣: nová karta ti může dát i full house.
+#Look for a move that turns over a face-down card.
+ru	Ищите ход, который открывает закрытую карту.
+uk	Шукайте хід, який відкриває закриту карту.
+es	Busca una jugada que destape una carta boca abajo.
+pt	Procure uma jogada que revele uma carta virada para baixo.
+fr	Cherchez un coup qui retourne une carte cachée.
+de	Such einen Zug, der eine verdeckte Karte aufdeckt.
+it	Cerca una mossa che scopra una carta coperta.
+pl	Szukaj ruchu, który odsłania zakrytą kartę.
+cs	Hledej tah, který otočí skrytou kartu.
+#Make that move before you turn a new card from the pile.
+ru	Сделайте этот ход, прежде чем открывать новую карту из колоды.
+uk	Зробіть цей хід, перш ніж відкривати нову карту з колоди.
+es	Haz esa jugada antes de girar una carta nueva del montón.
+pt	Faça essa jogada antes de virar uma carta nova do monte.
+fr	Jouez ce coup avant de retourner une nouvelle carte de la pioche.
+de	Mach diesen Zug, bevor du eine neue Karte vom Stapel aufdeckst.
+it	Fai quella mossa prima di girare una nuova carta dalla pila.
+pl	Wykonaj ten ruch, zanim odkryjesz nową kartę ze stosu.
+cs	Udělej ten tah dřív, než otočíš novou kartu z balíčku.
+#Aces and twos can always go home.
+ru	Тузов и двойки всегда можно отправлять домой.
+uk	Тузів і двійки завжди можна відправляти додому.
+es	Los Ases y los doses siempre pueden ir a casa.
+pt	Ases e dois sempre podem ir para casa.
+fr	Les As et les 2 peuvent toujours rejoindre leur pile de base.
+de	Asse und Zweier dürfen immer auf den Ablagestapel.
+it	Assi e due possono sempre andare a casa.
+pl	Asy i dwójki zawsze możesz odłożyć na stosy bazowe.
+cs	Esa a dvojky můžeš dát domů vždycky.
+#Other cards can go home once no card still needs them in the columns.
+ru	Остальные карты можно отправлять домой, когда они больше не нужны ни одной карте в столбцах.
+uk	Інші карти можна відправляти додому, коли вони вже не потрібні жодній карті в стовпцях.
+es	Las demás cartas pueden ir a casa cuando ninguna carta de las columnas las necesite.
+pt	As outras cartas podem ir para casa quando nenhuma carta das colunas precisar mais delas.
+fr	Les autres cartes peuvent y aller dès qu’aucune carte des colonnes n’en a plus besoin.
+de	Andere Karten dürfen hin, sobald keine Karte in den Spalten sie mehr braucht.
+it	Le altre carte possono andare a casa quando nessuna carta nelle colonne ne ha più bisogno.
+pl	Inne karty możesz odłożyć, gdy żadna karta w kolumnach już ich nie potrzebuje.
+cs	Ostatní karty můžou domů, jakmile je už žádná karta ve sloupcích nepotřebuje.
+#Compare what you must add with what you can win.
+ru	Сравните, сколько нужно добавить и сколько можно выиграть.
+uk	Порівняйте, скільки треба додати і скільки можна виграти.
+es	Compara lo que debes poner con lo que puedes ganar.
+pt	Compare o que você precisa colocar com o que pode ganhar.
+fr	Comparez ce que vous devez ajouter avec ce que vous pouvez gagner.
+de	Vergleiche, was du dazulegen musst, mit dem, was du gewinnen kannst.
+it	Confronta quello che devi aggiungere con quello che puoi vincere.
+pl	Porównaj, ile musisz dołożyć, z tym, ile możesz wygrać.
+cs	Porovnej, kolik musíš přidat, s tím, kolik můžeš vyhrát.
+#A weak hand that rarely wins is not worth the chips.
+ru	Слабая рука, которая редко выигрывает, не стоит этих фишек.
+uk	Слабка рука, яка рідко виграє, не варта цих фішок.
+es	Una mano débil que casi nunca gana no vale esas fichas.
+pt	Uma mão fraca que raramente vence não vale essas fichas.
+fr	Une main faible qui gagne rarement ne vaut pas ces jetons.
+de	Eine schwache Hand, die selten gewinnt, ist die Chips nicht wert.
+it	Una mano debole che vince di rado non vale quelle fiches.
+pl	Słaby układ, który rzadko wygrywa, nie jest wart tych żetonów.
+cs	Slabé karty, které málokdy vyhrají, za ty žetony nestojí.
+#When your hand is very strong, add chips.
+ru	Когда рука очень сильная, добавляйте фишки.
+uk	Коли рука дуже сильна, додавайте фішки.
+es	Cuando tu mano es muy fuerte, pon fichas.
+pt	Quando sua mão é muito forte, coloque fichas.
+fr	Quand votre main est très forte, ajoutez des jetons.
+de	Wenn deine Hand sehr stark ist, leg Chips nach.
+it	Quando la tua mano è molto forte, aggiungi fiches.
+pl	Gdy twój układ jest bardzo silny, dokładaj żetony.
+cs	Když máš velmi silné karty, přidávej žetony.
+#A bigger pot means a bigger win.
+ru	Чем больше банк, тем больше выигрыш.
+uk	Що більший банк, то більший виграш.
+es	Un bote más grande es una ganancia más grande.
+pt	Um pote maior é um ganho maior.
+fr	Un plus gros pot, c’est un plus gros gain.
+de	Ein größerer Pott bedeutet einen größeren Gewinn.
+it	Un piatto più grande vuol dire una vincita più grande.
+pl	Większa pula to większa wygrana.
+cs	Větší bank znamená větší výhru.
+#Keep the cards that already work together, like pairs.
+ru	Оставляйте карты, которые уже сочетаются, например пары.
+uk	Залишайте карти, які вже поєднуються, наприклад пари.
+es	Quédate con las cartas que ya combinan, como las parejas.
+pt	Fique com as cartas que já combinam, como pares.
+fr	Gardez les cartes qui vont déjà ensemble, comme les paires.
+de	Behalte Karten, die schon zusammenpassen, zum Beispiel Paare.
+it	Tieni le carte che già stanno bene insieme, come le coppie.
+pl	Zatrzymuj karty, które już do siebie pasują, na przykład pary.
+cs	Nech si karty, které už spolu ladí, třeba páry.
+#Swap the single cards that do not help.
+ru	Меняйте одиночные карты, которые не помогают.
+uk	Міняйте поодинокі карти, які не допомагають.
+es	Cambia las cartas sueltas que no ayudan.
+pt	Troque as cartas soltas que não ajudam.
+fr	Échangez les cartes isolées qui n’aident pas.
+de	Tausche die einzelnen Karten, die nicht helfen.
+it	Cambia le carte isolate che non aiutano.
+pl	Wymieniaj pojedyncze karty, które nie pomagają.
+cs	Vyměň samotné karty, které nepomáhají.
+#Column 1
+ru	Столбец 1
+uk	Стовпець 1
+es	Columna 1
+pt	Coluna 1
+fr	Colonne 1
+de	Spalte 1
+it	Colonna 1
+pl	Kolumna 1
+cs	Sloupec 1
+#Face-down: 2
+ru	Закрытых: 2
+uk	Закритих: 2
+es	Boca abajo: 2
+pt	Viradas para baixo: 2
+fr	Face cachée : 2
+de	Verdeckt: 2
+it	Coperte: 2
+pl	Zakryte: 2
+cs	Skrytých: 2

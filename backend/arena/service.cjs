@@ -78,6 +78,9 @@ async function finalize(tx,m,state,now){
   if(p.active===m.id)p.active=null;p.lastMatch=m.id;
   tx.set(path.p(u),p);tx.set(path.s(m.season,u),s);if(rated)tx.set('onlineSeasons/'+m.season+'/ranked/'+u,s);
   tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:players.map((x,j)=>j===i?null:m.names?.[j]||aliasFor(x)).filter(Boolean).join(', '),points:delta,at:now,reason:m.result.reason,stage:m.stage||null});
+  // 7.0: a finished Arena match counts for the player's club quests (not friend matches). Credited after the
+  // match transaction commits (dispatch → creditClubs), so a club problem can never stop a match from finishing.
+  if(m.mode!=='friend')(tx.clubCredits||(tx.clubCredits=[])).push([u,m.game,outcome==='win',m.id]);
  }
  writeViews(tx,m);
  if(m.weekend){await weekendResult(tx,m,winner===null?null:players[winner],now);return}
@@ -523,7 +526,9 @@ async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
   let rows=d.friends===true?await Promise.all([u,...p.friends.map(x=>x.uid)].map(x=>store.read(path.s(ss,x)))):await store.top('onlineSeasons/'+ss+'/ranked',50);
   return {season:ss,rows:rows.filter(Boolean).filter(s=>s.ranked>0).sort((a,b)=>b.points-a.points||a.alias.localeCompare(b.alias)).slice(0,50).map(s=>({alias:s.alias,tag:s.tag||(s._uid?tagFor(s._uid):null),points:s.points,rank:rank(s.points),wins:s.rankedWins,played:s.ranked}))}
  }
- return store.transaction(async tx=>{
+ let credits=[];
+ const out=await store.transaction(async tx=>{
+  tx.clubCredits=credits=[];
   let p=await ensure(tx,u);
   // Register the public tag once, and give older friend entries theirs.
   if(p.tag!==tagFor(u)||[...p.friends,...p.requests].some(x=>!x.tag)){p.tag=tagFor(u);p.blocked=p.blocked||[];p.dm=p.dm||'everyone';tx.set(path.g(p.tag),{uid:u});
@@ -569,6 +574,18 @@ async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
   if(state.phase==='end')await finalize(tx,m,state,now);
   else{m.state=JSON.stringify(state);m.updated=now;writeViews(tx,m)}
   return {finished:m.finished}
- })
+ });
+ await creditClubs(store,credits,now);
+ return out
 }
-module.exports={profile,SEASON_REWARDS,weekendStarts,weekendId,previousSeason,dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN};
+// Club credit for finished Arena matches, each player in a transaction of its own after the match committed.
+// creditArena is idempotent per match ('arena:<id>' in the player's day), and an error is only logged.
+async function creditClubs(store,credits,now){
+ if(!credits.length)return;
+ const clubs=require('../clubs/service.cjs');
+ for(const [u,game,won,id] of credits){
+  try{await store.transaction(tx=>clubs.creditArena(tx,u,game,won,id,now))}
+  catch(e){console.error('club credit failed',id,e&&e.message)}
+ }
+}
+module.exports={creditClubs,profile,SEASON_REWARDS,weekendStarts,weekendId,previousSeason,dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN};

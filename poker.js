@@ -38,7 +38,7 @@ function renderStats(){let w=W.wallet(),grid=el('div','pk-stat-grid');for(const 
  const list=$('pkBadges');list.replaceChildren();for(const [icon,title,desc,ok] of [['🎓','Hold’em graduate','Win the guided Texas Hold’em hand.',w.practice.lessons.includes('holdem')],['🎓','Draw graduate','Win the guided Five-Card Draw hand.',w.practice.lessons.includes('draw')],['🃏','First hand','Finish one practice hand.',w.practice.hands>=1],['♠','Hold’em explorer','Finish 5 free Hold’em hands.',w.practice.holdem>=5],['♦','Draw explorer','Finish 5 free draw hands.',w.practice.draw>=5],['🏆','Table student','Finish 20 free practice hands.',w.practice.hands>=20]]){let x=el('div','pk-badge'),d=el('div');d.append(el('b','',title+' · '+(ok?'✓':'Locked')),el('small','',desc));x.append(el('span','',icon),d);list.append(x)}}
 function gameTable(){if(mode==='practice')return practice;let w=W.wallet();return w.active?.table||(viewLast?w.last?.table:null)}
 function enter(){screen='game';tab='play';for(const x of ['pkMenu','pkShop','pkStats','pkRules'])$(x).hidden=true;$('pkGame').hidden=false;refreshWallet();drawGame();const t=$('pkGame');if(t&&matchMedia('(max-width:700px) and (orientation:portrait)').matches)requestAnimationFrame(()=>window.scrollTo({top:Math.max(0,t.getBoundingClientRect().top+scrollY-8)}));else window.scrollTo(0,0)}
-function free(lesson=false){mode='practice';practiceRecorded=false;viewLast=false;practice=P.bots(P.create(variant,lesson?2:bots+1,200,lesson?42:seed(),lesson));navSetup();enter()}
+function free(lesson=false){mode='practice';practiceRecorded=false;viewLast=false;practice=P.bots(P.create(variant,lesson?2:bots+1,200,lesson?42:seed(),lesson));if(window.CUCoachAnalyzer){if(lesson)CUCoachAnalyzer.abort();else CUCoachAnalyzer.begin(practice.id,{names:['You','James','Michael','Alex','Sam','Taylor'].slice(0,practice.n),source:'poker'})}navSetup();enter()}
 $('pkCoach').onclick=()=>free(true);$('pkRulesCoach').onclick=()=>free(true);
 $('pkStart').onclick=async()=>{if(busy)return;if(mode==='practice'){free(!W.wallet().practice.lessons.includes(variant)&&confirm('Would you like a free guided practice hand with Coach Max first?'));return}
  if(W.wallet().active){resume();return}if(await save({action:'start',variant,players:bots+1,stack,seed:seed()})){viewLast=true;enter()}};
@@ -55,7 +55,7 @@ function coachText(t){
  return "You have three aces and two kings. That's a full house! "+(call?'Match the bet with Call.':'Tap Check to continue.');
 }
 function actionLabel(t,a){return a.type==='fold'?'Fold':a.type==='check'?'Check':a.type==='call'?'Call '+fmt(a.amount):a.type==='raise'?(t.toCall?'Raise · '+fmt(a.amount):'Bet '+fmt(a.amount)):a.type==='doneDraw'?'Keep my cards':a.type}
-async function move(a){if(busy)return;const t=gameTable();if(!t)return;if(mode==='practice'){if(P.apply(t,0,a)){P.bots(t);drawGame()}return}let w=W.wallet();if(!w.active)return;await save({action:'move',tableId:w.active.id,rev:t.rev,move:a})}
+async function move(a){if(busy)return;const t=gameTable();if(!t)return;if(mode==='practice'){if(!t.lesson)window.CUCoachAnalyzer?.note(t,0,a);if(P.apply(t,0,a)){P.bots(t);drawGame()}return}let w=W.wallet();if(!w.active)return;await save({action:'move',tableId:w.active.id,rev:t.rev,move:a})}
 function drawGame(){
  let t=gameTable();if(!t){showTab('play');return}
  const v=P.view(t,0),done=t.phase==='end';
@@ -73,7 +73,7 @@ function drawGame(){
  if(done){
   if(mode==='practice'&&!practiceRecorded){practiceRecorded=true;W.practice(t);refreshWallet()}
   let r=$('pkResult');r.replaceChildren(el('h2','',v.winners.includes(0)?'Hand won!':'Hand complete'),el('p','pk-result-line',mode==='chips'?'Returned to wallet: ◉ '+fmt(t.stacks[0]):'Practice chips: ◉ '+fmt(t.stacks[0])),el('p','',v.ranks?.[0]?('Your best hand: '+P.names[v.ranks[0][0]]):'You can review the rules before your next hand.'));
-  let buttons=el('div','pk-result-actions');buttons.append(button('Lobby',()=>showTab('play')),button(mode==='practice'?'New practice hand':'Choose next table',()=>{if(mode==='practice')free(false);else showTab('play')},'pk-gold'));r.append(buttons)
+  let buttons=el('div','pk-result-actions');buttons.append(button('Lobby',()=>showTab('play')),button(mode==='practice'?'New practice hand':'Choose next table',()=>{if(mode==='practice')free(false);else showTab('play')},'pk-gold'));r.append(buttons);if(mode==='practice'&&!t.lesson&&window.CUCoachAnalyzer){CUCoachAnalyzer.end({won:v.winners.includes(0)});CUCoachAnalyzer.offer(buttons)}
  }
 }
 $('pkAbandon').onclick=async()=>{let w=W.wallet();if(!w.active||!confirm('Fold and leave this hand? Unused chips return to your poker wallet.'))return;await save({action:'leave',tableId:w.active.id,rev:w.active.table.rev})};

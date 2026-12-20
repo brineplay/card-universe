@@ -1,0 +1,2530 @@
+#Winter Crown
+ru	Зимняя корона
+uk	Зимова корона
+es	Corona de Invierno
+pt	Coroa de Inverno
+fr	Couronne d’hiver
+de	Winterkrone
+it	Corona d’Inverno
+pl	Zimowa Korona
+cs	Zimní koruna
+#Ice, starlight and a crown for the bold.
+ru	Лёд, звёздный свет и корона для смелых.
+uk	Лід, зоряне світло й корона для сміливих.
+es	Hielo, luz de estrellas y una corona para los valientes.
+pt	Gelo, luz das estrelas e uma coroa para os ousados.
+fr	De la glace, la lueur des étoiles et une couronne pour les audacieux.
+de	Eis, Sternenlicht und eine Krone für die Mutigen.
+it	Ghiaccio, luce delle stelle e una corona per i più audaci.
+pl	Lód, blask gwiazd i korona dla odważnych.
+cs	Led, svit hvězd a koruna pro odvážné.
+#Frost Court
+ru	Ледяной двор
+uk	Крижаний двір
+es	Corte de Escarcha
+pt	Corte Gélida
+fr	Cour du Givre
+de	Frosthof
+it	Corte del Gelo
+pl	Mroźny Dwór
+cs	Mrazivý dvůr
+#Glacier Lace
+ru	Ледяное кружево
+uk	Крижане мереживо
+es	Encaje Glaciar
+pt	Renda Glacial
+fr	Dentelle glaciaire
+de	Gletscherspitze
+it	Pizzo di Ghiacciaio
+pl	Lodowa Koronka
+cs	Ledovcová krajka
+#Aurora Veil
+ru	Вуаль сияния
+uk	Вуаль сяйва
+es	Velo de Aurora
+pt	Véu da Aurora
+fr	Voile d’aurore
+de	Polarlichtschleier
+it	Velo d’Aurora
+pl	Welon Zorzy
+cs	Závoj polární záře
+#Frozen Lake
+ru	Замёрзшее озеро
+uk	Замерзле озеро
+es	Lago Helado
+pt	Lago Congelado
+fr	Lac gelé
+de	Gefrorener See
+it	Lago Ghiacciato
+pl	Zamarznięte Jezioro
+cs	Zamrzlé jezero
+#Polar Night
+ru	Полярная ночь
+uk	Полярна ніч
+es	Noche Polar
+pt	Noite Polar
+fr	Nuit polaire
+de	Polarnacht
+it	Notte Polare
+pl	Noc Polarna
+cs	Polární noc
+#Frost Circlet
+ru	Морозный обруч
+uk	Морозний обруч
+es	Diadema de Escarcha
+pt	Diadema de Geada
+fr	Diadème de givre
+de	Frostreif
+it	Cerchietto di Brina
+pl	Mroźny Diadem
+cs	Mrazivá čelenka
+#Ice Crown
+ru	Ледяная корона
+uk	Крижана корона
+es	Corona de Hielo
+pt	Coroa de Gelo
+fr	Couronne de glace
+de	Eiskrone
+it	Corona di Ghiaccio
+pl	Lodowa Korona
+cs	Ledová koruna
+#Hoarfrost
+ru	Иней
+uk	Іній
+es	Escarcha
+pt	Geada
+fr	Givre
+de	Raureif
+it	Brina
+pl	Szron
+cs	Jinovatka
+#Crystal Halo
+ru	Кристальный ореол
+uk	Кришталевий ореол
+es	Halo de Cristal
+pt	Halo de Cristal
+fr	Halo de cristal
+de	Kristallschein
+it	Aureola di Cristallo
+pl	Kryształowa Aureola
+cs	Křišťálová svatozář
+#Winter Throne
+ru	Зимний трон
+uk	Зимовий трон
+es	Trono Invernal
+pt	Trono do Inverno
+fr	Trône d’hiver
+de	Winterthron
+it	Trono d’Inverno
+pl	Zimowy Tron
+cs	Zimní trůn
+#First Snow
+ru	Первый снег
+uk	Перший сніг
+es	Primera Nevada
+pt	Primeira Neve
+fr	Première neige
+de	Erster Schnee
+it	Prima Neve
+pl	Pierwszy Śnieg
+cs	První sníh
+#Northern Lights
+ru	Северное сияние
+uk	Північне сяйво
+es	Aurora Boreal
+pt	Aurora Boreal
+fr	Aurore boréale
+de	Nordlicht
+it	Aurora Boreale
+pl	Zorza Polarna
+cs	Polární záře
+#Crown of Winter
+ru	Венец зимы
+uk	Вінець зими
+es	Corona del Invierno
+pt	Coroa do Inverno
+fr	Couronne de l’hiver
+de	Krone des Winters
+it	Corona dell’Inverno
+pl	Korona Zimy
+cs	Koruna zimy
+#Snow Wanderer
+ru	Снежный странник
+uk	Сніговий мандрівник
+es	Errante de la Nieve
+pt	Andarilho da Neve
+fr	Vagabond des neiges
+de	Schneewanderer
+it	Viandante della Neve
+pl	Śnieżny Wędrowiec
+cs	Sněžný poutník
+#Frost Tactician
+ru	Ледяной тактик
+uk	Крижаний тактик
+es	Estratega Helado
+pt	Tático Gélido
+fr	Tacticien du givre
+de	Frosttaktiker
+it	Tattico del Gelo
+pl	Mroźny Taktyk
+cs	Mrazivý taktik
+#Blizzard Master
+ru	Повелитель метели
+uk	Володар хуртовини
+es	Maestro de la Ventisca
+pt	Mestre da Nevasca
+fr	Maître du blizzard
+de	Meister des Schneesturms
+it	Maestro della Bufera
+pl	Mistrz Zamieci
+cs	Pán vánice
+#Winter Monarch
+ru	Зимний монарх
+uk	Зимовий монарх
+es	Monarca Invernal
+pt	Monarca do Inverno
+fr	Monarque de l’hiver
+de	Wintermonarch
+it	Monarca d’Inverno
+pl	Zimowy Monarcha
+cs	Zimní panovník
+#Blossom Court
+ru	Цветущий двор
+uk	Квітучий двір
+es	Corte en Flor
+pt	Corte em Flor
+fr	Cour des Fleurs
+de	Blütenhof
+it	Corte in Fiore
+pl	Kwitnący Dwór
+cs	Kvetoucí dvůr
+#Petals, lanterns and the first warm wind.
+ru	Лепестки, фонарики и первый тёплый ветер.
+uk	Пелюстки, ліхтарики й перший теплий вітер.
+es	Pétalos, farolillos y el primer viento cálido.
+pt	Pétalas, lanternas e o primeiro vento morno.
+fr	Des pétales, des lanternes et le premier vent tiède.
+de	Blütenblätter, Laternen und der erste warme Wind.
+it	Petali, lanterne e il primo vento tiepido.
+pl	Płatki, lampiony i pierwszy ciepły wiatr.
+cs	Okvětní lístky, lampiony a první teplý vítr.
+#Sakura Court
+ru	Двор сакуры
+uk	Двір сакури
+es	Corte Sakura
+pt	Corte Sakura
+fr	Cour Sakura
+de	Sakurahof
+it	Corte Sakura
+pl	Dwór Sakury
+cs	Dvůr sakury
+#Petal Rain
+ru	Дождь лепестков
+uk	Дощ пелюсток
+es	Lluvia de Pétalos
+pt	Chuva de Pétalas
+fr	Pluie de pétales
+de	Blütenregen
+it	Pioggia di Petali
+pl	Deszcz Płatków
+cs	Déšť okvětních lístků
+#Jade Garden
+ru	Нефритовый сад
+uk	Нефритовий сад
+es	Jardín de Jade
+pt	Jardim de Jade
+fr	Jardin de jade
+de	Jadegarten
+it	Giardino di Giada
+pl	Nefrytowy Ogród
+cs	Nefritová zahrada
+#Spring Meadow
+ru	Весенний луг
+uk	Весняний луг
+es	Prado Primaveral
+pt	Prado da Primavera
+fr	Prairie printanière
+de	Frühlingswiese
+it	Prato di Primavera
+pl	Wiosenna Łąka
+cs	Jarní louka
+#Moonlit Pond
+ru	Лунный пруд
+uk	Місячний ставок
+es	Estanque Lunar
+pt	Lago ao Luar
+fr	Étang au clair de lune
+de	Mondteich
+it	Stagno al Chiaro di Luna
+pl	Księżycowy Staw
+cs	Měsíční jezírko
+#Blossom Circlet
+ru	Цветочный обруч
+uk	Квітковий обруч
+es	Diadema en Flor
+pt	Diadema Florido
+fr	Diadème fleuri
+de	Blütenreif
+it	Cerchietto Fiorito
+pl	Kwiatowy Diadem
+cs	Květinová čelenka
+#Flower Crown
+ru	Венок из цветов
+uk	Вінок із квітів
+es	Corona de Flores
+pt	Coroa de Flores
+fr	Couronne de fleurs
+de	Blumenkrone
+it	Corona di Fiori
+pl	Wianek z Kwiatów
+cs	Květinová koruna
+#Budding Vine
+ru	Молодая лоза
+uk	Молода лоза
+es	Enredadera en Brote
+pt	Videira Brotando
+fr	Vigne en bourgeons
+de	Knospende Ranke
+it	Vite in Germoglio
+pl	Pączkujące Pnącze
+cs	Rašící úponek
+#Sakura Ring
+ru	Кольцо сакуры
+uk	Кільце сакури
+es	Anillo Sakura
+pt	Anel Sakura
+fr	Anneau Sakura
+de	Sakuraring
+it	Anello Sakura
+pl	Pierścień Sakury
+cs	Prstenec sakury
+#Court of Petals
+ru	Двор лепестков
+uk	Двір пелюсток
+es	Corte de Pétalos
+pt	Corte das Pétalas
+fr	Cour des pétales
+de	Hof der Blüten
+it	Corte dei Petali
+pl	Dwór Płatków
+cs	Dvůr okvětí
+#Morning Petals
+ru	Утренние лепестки
+uk	Ранкові пелюстки
+es	Pétalos del Alba
+pt	Pétalas da Manhã
+fr	Pétales du matin
+de	Morgenblüten
+it	Petali del Mattino
+pl	Poranne Płatki
+cs	Ranní okvětí
+#Lantern Garden
+ru	Сад фонарей
+uk	Сад ліхтарів
+es	Jardín de Farolillos
+pt	Jardim de Lanternas
+fr	Jardin des lanternes
+de	Laternengarten
+it	Giardino delle Lanterne
+pl	Ogród Lampionów
+cs	Zahrada lampionů
+#Eternal Bloom
+ru	Вечное цветение
+uk	Вічне цвітіння
+es	Floración Eterna
+pt	Florescer Eterno
+fr	Floraison éternelle
+de	Ewige Blüte
+it	Fioritura Eterna
+pl	Wieczny Rozkwit
+cs	Věčný květ
+#Spring Sprout
+ru	Весенний росток
+uk	Весняний паросток
+es	Brote de Primavera
+pt	Broto da Primavera
+fr	Pousse de printemps
+de	Frühlingsspross
+it	Germoglio di Primavera
+pl	Wiosenny Kiełek
+cs	Jarní výhonek
+#Petal Dancer
+ru	Танцующий с лепестками
+uk	Танцівник пелюсток
+es	Danzante de Pétalos
+pt	Dançarino das Pétalas
+fr	Danseur des pétales
+de	Blütentänzer
+it	Danzatore dei Petali
+pl	Tancerz Płatków
+cs	Tanečník okvětí
+#Garden Keeper
+ru	Хранитель сада
+uk	Охоронець саду
+es	Guardián del Jardín
+pt	Guardião do Jardim
+fr	Gardien du jardin
+de	Gartenhüter
+it	Custode del Giardino
+pl	Strażnik Ogrodu
+cs	Strážce zahrady
+#Blossom Sovereign
+ru	Властитель цветения
+uk	Володар цвітіння
+es	Soberano en Flor
+pt	Soberano das Flores
+fr	Souverain des fleurs
+de	Herrscher der Blüte
+it	Sovrano della Fioritura
+pl	Władca Rozkwitu
+cs	Vládce květů
+#Coral Tides
+ru	Коралловые приливы
+uk	Коралові припливи
+es	Mareas de Coral
+pt	Marés de Coral
+fr	Marées de corail
+de	Korallengezeiten
+it	Maree di Corallo
+pl	Koralowe Przypływy
+cs	Korálové přílivy
+#Sea glass, pearls and the pull of the tide.
+ru	Морское стекло, жемчуг и зов прилива.
+uk	Морське скло, перли й поклик припливу.
+es	Vidrio marino, perlas y el tirón de la marea.
+pt	Vidro do mar, pérolas e a força da maré.
+fr	Du verre de mer, des perles et l’appel de la marée.
+de	Meerglas, Perlen und der Sog der Flut.
+it	Vetro di mare, perle e il richiamo della marea.
+pl	Morskie szkło, perły i siła przypływu.
+cs	Mořské sklo, perly a tah přílivu.
+#Tidecaller
+ru	Призыватель приливов
+uk	Закликач припливів
+es	Llamamareas
+pt	Chamador das Marés
+fr	Appel des marées
+de	Gezeitenrufer
+it	Richiamo delle Maree
+pl	Przywoływacz Fal
+cs	Vládce přílivu
+#Sea Glass
+ru	Морское стекло
+uk	Морське скло
+es	Vidrio Marino
+pt	Vidro do Mar
+fr	Verre de mer
+de	Meerglas
+it	Vetro di Mare
+pl	Morskie Szkło
+cs	Mořské sklo
+#Pearl Current
+ru	Жемчужное течение
+uk	Перлова течія
+es	Corriente de Perlas
+pt	Corrente de Pérolas
+fr	Courant de perles
+de	Perlenströmung
+it	Corrente di Perle
+pl	Perłowy Nurt
+cs	Perlový proud
+#Lagoon
+ru	Лагуна
+uk	Лагуна
+es	Laguna
+pt	Lagoa
+fr	Lagon
+de	Lagune
+it	Laguna
+pl	Laguna
+cs	Laguna
+#Deep Reef
+ru	Глубокий риф
+uk	Глибокий риф
+es	Arrecife Profundo
+pt	Recife Profundo
+fr	Récif profond
+de	Tiefes Riff
+it	Barriera Profonda
+pl	Głęboka Rafa
+cs	Hluboký útes
+#Pearl Circlet
+ru	Жемчужный обруч
+uk	Перловий обруч
+es	Diadema de Perlas
+pt	Diadema de Pérolas
+fr	Diadème de perles
+de	Perlenreif
+it	Cerchietto di Perle
+pl	Perłowy Diadem
+cs	Perlová čelenka
+#Coral Tiara
+ru	Коралловая тиара
+uk	Коралова тіара
+es	Tiara de Coral
+pt	Tiara de Coral
+fr	Tiare de corail
+de	Korallentiara
+it	Tiara di Corallo
+pl	Koralowa Tiara
+cs	Korálová tiára
+#Driftwood
+ru	Плавник
+uk	Плавник
+es	Madera a la Deriva
+pt	Madeira à Deriva
+fr	Bois flotté
+de	Treibholz
+it	Legno di Mare
+pl	Dryfujące Drewno
+cs	Naplavené dřevo
+#Coral Ring
+ru	Коралловое кольцо
+uk	Коралове кільце
+es	Anillo de Coral
+pt	Anel de Coral
+fr	Anneau de corail
+de	Korallenring
+it	Anello di Corallo
+pl	Koralowy Pierścień
+cs	Korálový prstenec
+#Tidal Crown
+ru	Корона приливов
+uk	Корона припливів
+es	Corona de las Mareas
+pt	Coroa das Marés
+fr	Couronne des marées
+de	Gezeitenkrone
+it	Corona delle Maree
+pl	Korona Przypływów
+cs	Koruna přílivu
+#Shoreline
+ru	Берег
+uk	Берег
+es	Orilla
+pt	Litoral
+fr	Rivage
+de	Küstenlinie
+it	Battigia
+pl	Linia Brzegowa
+cs	Pobřeží
+#Coral Reef
+ru	Коралловый риф
+uk	Кораловий риф
+es	Arrecife de Coral
+pt	Recife de Coral
+fr	Récif corallien
+de	Korallenriff
+it	Barriera Corallina
+pl	Rafa Koralowa
+cs	Korálový útes
+#Leviathan Deep
+ru	Бездна левиафана
+uk	Безодня левіафана
+es	Abismo del Leviatán
+pt	Abismo do Leviatã
+fr	Abysses du Léviathan
+de	Leviathan-Tiefe
+it	Abisso del Leviatano
+pl	Głębia Lewiatana
+cs	Hlubina leviatana
+#Beachcomber
+ru	Искатель сокровищ
+uk	Шукач скарбів
+es	Buscador de Playa
+pt	Catador da Praia
+fr	Glaneur de plage
+de	Strandgutsucher
+it	Cercatore di Spiaggia
+pl	Poszukiwacz Skarbów
+cs	Hledač pokladů
+#Wave Rider
+ru	Покоритель волн
+uk	Підкорювач хвиль
+es	Jinete de Olas
+pt	Surfista das Ondas
+fr	Chevaucheur de vagues
+de	Wellenreiter
+it	Cavalcaonde
+pl	Jeździec Fal
+cs	Jezdec vln
+#Reef Guardian
+ru	Страж рифа
+uk	Вартовий рифу
+es	Guardián del Arrecife
+pt	Guardião do Recife
+fr	Gardien du récif
+de	Riffwächter
+it	Guardiano della Barriera
+pl	Strażnik Rafy
+cs	Strážce útesu
+#Lord of Tides
+ru	Повелитель приливов
+uk	Володар припливів
+es	Señor de las Mareas
+pt	Senhor das Marés
+fr	Seigneur des marées
+de	Herr der Gezeiten
+it	Signore delle Maree
+pl	Pan Przypływów
+cs	Pán přílivů
+#Solar Flare
+ru	Солнечная вспышка
+uk	Сонячний спалах
+es	Llamarada Solar
+pt	Erupção Solar
+fr	Éruption solaire
+de	Sonnenflamme
+it	Brillamento Solare
+pl	Rozbłysk Słoneczny
+cs	Sluneční erupce
+#Golden dunes, burning skies and bold plays.
+ru	Золотые дюны, пылающее небо и смелые ходы.
+uk	Золоті дюни, палаюче небо й сміливі ходи.
+es	Dunas doradas, cielos en llamas y jugadas audaces.
+pt	Dunas douradas, céus em chamas e jogadas ousadas.
+fr	Des dunes dorées, un ciel brûlant et des coups audacieux.
+de	Goldene Dünen, glühender Himmel und mutige Züge.
+it	Dune dorate, cieli infuocati e mosse audaci.
+pl	Złote wydmy, płonące niebo i śmiałe zagrania.
+cs	Zlaté duny, planoucí nebe a odvážné tahy.
+#Sunforged
+ru	Солнечная ковка
+uk	Сонячне кування
+es	Forjado al Sol
+pt	Forjado ao Sol
+fr	Forgé au soleil
+de	Sonnengeschmiedet
+it	Forgiato dal Sole
+pl	Wykuty w Słońcu
+cs	Kováno sluncem
+#Desert Mirage
+ru	Мираж пустыни
+uk	Міраж пустелі
+es	Espejismo del Desierto
+pt	Miragem do Deserto
+fr	Mirage du désert
+de	Wüstenspiegelung
+it	Miraggio nel Deserto
+pl	Pustynny Miraż
+cs	Pouštní fata morgána
+#Solar Wind
+ru	Солнечный ветер
+uk	Сонячний вітер
+es	Viento Solar
+pt	Vento Solar
+fr	Vent solaire
+de	Sonnenwind
+it	Vento Solare
+pl	Wiatr Słoneczny
+cs	Sluneční vítr
+#Golden Dunes
+ru	Золотые дюны
+uk	Золоті дюни
+es	Dunas Doradas
+pt	Dunas Douradas
+fr	Dunes dorées
+de	Goldene Dünen
+it	Dune Dorate
+pl	Złote Wydmy
+cs	Zlaté duny
+#Ember Sands
+ru	Тлеющие пески
+uk	Тліючі піски
+es	Arenas de Brasa
+pt	Areias em Brasa
+fr	Sables de braise
+de	Glutsand
+it	Sabbie di Brace
+pl	Żarzące Piaski
+cs	Žhnoucí písky
+#Sunstone Circlet
+ru	Обруч солнечного камня
+uk	Обруч сонячного каменю
+es	Diadema de Piedra Solar
+pt	Diadema de Pedra do Sol
+fr	Diadème de pierre de soleil
+de	Sonnensteinreif
+it	Cerchietto di Pietra del Sole
+pl	Diadem Kamienia Słońca
+cs	Čelenka slunečního kamene
+#Solar Crown
+ru	Солнечная корона
+uk	Сонячна корона
+es	Corona Solar
+pt	Coroa Solar
+fr	Couronne solaire
+de	Sonnenkrone
+it	Corona Solare
+pl	Słoneczna Korona
+cs	Sluneční koruna
+#Sunburst
+ru	Солнечный взрыв
+uk	Сонячний вибух
+es	Estallido Solar
+pt	Explosão Solar
+fr	Éclat de soleil
+de	Sonnenstrahl
+it	Raggio di Sole
+pl	Słoneczny Wybuch
+cs	Sluneční záblesk
+#Flare Ring
+ru	Кольцо вспышки
+uk	Кільце спалаху
+es	Anillo de Llamas
+pt	Anel de Chamas
+fr	Anneau de flammes
+de	Flammenring
+it	Anello di Fiamma
+pl	Pierścień Rozbłysku
+cs	Prstenec erupce
+#Corona
+ru	Корона светила
+uk	Корона світила
+es	Corona Estelar
+pt	Coroa Estelar
+fr	Couronne stellaire
+de	Korona
+it	Corona Stellare
+pl	Korona Słońca
+cs	Sluneční koróna
+#High Noon
+ru	Полдень
+uk	Полудень
+es	Mediodía
+pt	Meio-Dia
+fr	Plein midi
+de	Hochmittag
+it	Mezzogiorno
+pl	Samo Południe
+cs	Pravé poledne
+#Mirage
+ru	Мираж
+uk	Міраж
+es	Espejismo
+pt	Miragem
+fr	Mirage
+de	Fata Morgana
+it	Miraggio
+pl	Miraż
+cs	Fata morgána
+#Heart of the Sun
+ru	Сердце солнца
+uk	Серце сонця
+es	Corazón del Sol
+pt	Coração do Sol
+fr	Cœur du soleil
+de	Herz der Sonne
+it	Cuore del Sole
+pl	Serce Słońca
+cs	Srdce slunce
+#Sun Chaser
+ru	Охотник за солнцем
+uk	Мисливець за сонцем
+es	Cazador del Sol
+pt	Caçador do Sol
+fr	Chasseur de soleil
+de	Sonnenjäger
+it	Inseguitore del Sole
+pl	Łowca Słońca
+cs	Lovec slunce
+#Heat Wave
+ru	Знойная волна
+uk	Хвиля спеки
+es	Ola de Calor
+pt	Onda de Calor
+fr	Canicule
+de	Hitzewelle
+it	Ondata di Calore
+pl	Fala Upałów
+cs	Vlna veder
+#Flame Tactician
+ru	Огненный тактик
+uk	Вогняний тактик
+es	Estratega de Fuego
+pt	Tático das Chamas
+fr	Tacticien des flammes
+de	Flammentaktiker
+it	Tattico di Fuoco
+pl	Ognisty Taktyk
+cs	Ohnivý taktik
+#Solar Sovereign
+ru	Солнечный властитель
+uk	Сонячний володар
+es	Soberano Solar
+pt	Soberano Solar
+fr	Souverain solaire
+de	Sonnenherrscher
+it	Sovrano Solare
+pl	Słoneczny Władca
+cs	Sluneční vládce
+#Harvest Moon
+ru	Урожайная луна
+uk	Місяць урожаю
+es	Luna de Cosecha
+pt	Lua da Colheita
+fr	Lune des moissons
+de	Erntemond
+it	Luna del Raccolto
+pl	Księżyc Żniw
+cs	Sklizňový měsíc
+#Amber leaves, lantern nights and a moon to win by.
+ru	Янтарные листья, ночи с фонарями и луна для побед.
+uk	Бурштинове листя, ночі з ліхтарями й місяць для перемог.
+es	Hojas ámbar, noches de farolillos y una luna para ganar.
+pt	Folhas cor de âmbar, noites de lanternas e uma lua para vencer.
+fr	Des feuilles d’ambre, des nuits de lanternes et une lune pour gagner.
+de	Bernsteinblätter, Laternennächte und ein Mond zum Gewinnen.
+it	Foglie d’ambra, notti di lanterne e una luna per vincere.
+pl	Bursztynowe liście, noce lampionów i księżyc do wygranej.
+cs	Jantarové listí, noci s lampiony a měsíc pro vítězství.
+#Moonlit Harvest
+ru	Лунный урожай
+uk	Місячний урожай
+es	Cosecha Lunar
+pt	Colheita ao Luar
+fr	Moisson au clair de lune
+de	Mondscheinernte
+it	Raccolto al Chiaro di Luna
+pl	Księżycowe Żniwa
+cs	Měsíční sklizeň
+#Maple Weave
+ru	Кленовое плетение
+uk	Кленове плетиво
+es	Tejido de Arce
+pt	Trama de Bordo
+fr	Tissage d’érable
+de	Ahorngeflecht
+it	Trama d’Acero
+pl	Klonowy Splot
+cs	Javorový vzor
+#Twilight Orchard
+ru	Сумеречный сад
+uk	Присмерковий сад
+es	Huerto del Ocaso
+pt	Pomar ao Crepúsculo
+fr	Verger du crépuscule
+de	Dämmerungsgarten
+it	Frutteto al Crepuscolo
+pl	Sad o Zmierzchu
+cs	Soumračný sad
+#Autumn Oak
+ru	Осенний дуб
+uk	Осінній дуб
+es	Roble Otoñal
+pt	Carvalho de Outono
+fr	Chêne d’automne
+de	Herbsteiche
+it	Quercia d’Autunno
+pl	Jesienny Dąb
+cs	Podzimní dub
+#Plum Velvet
+ru	Сливовый бархат
+uk	Сливовий оксамит
+es	Terciopelo Ciruela
+pt	Veludo Ameixa
+fr	Velours prune
+de	Pflaumensamt
+it	Velluto Prugna
+pl	Śliwkowy Aksamit
+cs	Švestkový samet
+#Maple Circlet
+ru	Кленовый обруч
+uk	Кленовий обруч
+es	Diadema de Arce
+pt	Diadema de Bordo
+fr	Diadème d’érable
+de	Ahornreif
+it	Cerchietto d’Acero
+pl	Klonowy Diadem
+cs	Javorová čelenka
+#Harvest Crown
+ru	Корона урожая
+uk	Корона врожаю
+es	Corona de la Cosecha
+pt	Coroa da Colheita
+fr	Couronne des moissons
+de	Erntekrone
+it	Corona del Raccolto
+pl	Korona Żniw
+cs	Koruna sklizně
+#Falling Leaves
+ru	Листопад
+uk	Листопад
+es	Hojas que Caen
+pt	Folhas Caindo
+fr	Feuilles qui tombent
+de	Fallende Blätter
+it	Foglie Cadenti
+pl	Spadające Liście
+cs	Padající listí
+#Amber Wreath
+ru	Янтарный венок
+uk	Бурштиновий вінок
+es	Guirnalda Ámbar
+pt	Guirlanda de Âmbar
+fr	Couronne d’ambre
+de	Bernsteinkranz
+it	Ghirlanda d’Ambra
+pl	Bursztynowy Wieniec
+cs	Jantarový věnec
+#Moon Throne
+ru	Лунный трон
+uk	Місячний трон
+es	Trono Lunar
+pt	Trono da Lua
+fr	Trône lunaire
+de	Mondthron
+it	Trono della Luna
+pl	Księżycowy Tron
+cs	Měsíční trůn
+#Golden Fields
+ru	Золотые поля
+uk	Золоті поля
+es	Campos Dorados
+pt	Campos Dourados
+fr	Champs dorés
+de	Goldene Felder
+it	Campi Dorati
+pl	Złote Pola
+cs	Zlatá pole
+#Lantern Night
+ru	Ночь фонарей
+uk	Ніч ліхтарів
+es	Noche de Farolillos
+pt	Noite das Lanternas
+fr	Nuit des lanternes
+de	Laternennacht
+it	Notte delle Lanterne
+pl	Noc Lampionów
+cs	Noc lampionů
+#Blood Moon
+ru	Кровавая луна
+uk	Кривавий місяць
+es	Luna de Sangre
+pt	Lua de Sangue
+fr	Lune de sang
+de	Blutmond
+it	Luna di Sangue
+pl	Krwawy Księżyc
+cs	Krvavý měsíc
+#Leaf Gatherer
+ru	Собиратель листьев
+uk	Збирач листя
+es	Recolector de Hojas
+pt	Colhedor de Folhas
+fr	Cueilleur de feuilles
+de	Blättersammler
+it	Raccoglitore di Foglie
+pl	Zbieracz Liści
+cs	Sběrač listí
+#Orchard Keeper
+ru	Хранитель сада
+uk	Охоронець саду
+es	Guardián del Huerto
+pt	Guardião do Pomar
+fr	Gardien du verger
+de	Obstgartenhüter
+it	Custode del Frutteto
+pl	Strażnik Sadu
+cs	Strážce sadu
+#Moon Watcher
+ru	Наблюдатель луны
+uk	Спостерігач місяця
+es	Vigía de la Luna
+pt	Vigia da Lua
+fr	Guetteur de lune
+de	Mondwächter
+it	Osservatore della Luna
+pl	Obserwator Księżyca
+cs	Pozorovatel měsíce
+#Harvest Lord
+ru	Властелин урожая
+uk	Володар урожаю
+es	Señor de la Cosecha
+pt	Senhor da Colheita
+fr	Seigneur des moissons
+de	Herr der Ernte
+it	Signore del Raccolto
+pl	Pan Żniw
+cs	Pán sklizně
+#Starfall Gala
+ru	Звездопадный бал
+uk	Зорепадний бал
+es	Gala de Estrellas Fugaces
+pt	Gala da Chuva de Estrelas
+fr	Gala des étoiles filantes
+de	Sternschnuppen-Gala
+it	Gala delle Stelle Cadenti
+pl	Gala Spadających Gwiazd
+cs	Gala padajících hvězd
+#Midnight velvet, golden stars and the grand finale.
+ru	Полуночный бархат, золотые звёзды и большой финал.
+uk	Опівнічний оксамит, золоті зорі й великий фінал.
+es	Terciopelo de medianoche, estrellas doradas y el gran final.
+pt	Veludo da meia-noite, estrelas douradas e o grande final.
+fr	Du velours de minuit, des étoiles dorées et le grand final.
+de	Mitternachtssamt, goldene Sterne und das große Finale.
+it	Velluto di mezzanotte, stelle dorate e il gran finale.
+pl	Północny aksamit, złote gwiazdy i wielki finał.
+cs	Půlnoční samet, zlaté hvězdy a velké finále.
+#Midnight Gala
+ru	Полуночный бал
+uk	Опівнічний бал
+es	Gala de Medianoche
+pt	Gala da Meia-Noite
+fr	Gala de minuit
+de	Mitternachtsgala
+it	Gala di Mezzanotte
+pl	Północna Gala
+cs	Půlnoční gala
+#Constellation
+ru	Созвездие
+uk	Сузір’я
+es	Constelación
+pt	Constelação
+fr	Constellation
+de	Sternbild
+it	Costellazione
+pl	Konstelacja
+cs	Souhvězdí
+#Gilded Night
+ru	Позолоченная ночь
+uk	Позолочена ніч
+es	Noche Dorada
+pt	Noite Dourada
+fr	Nuit dorée
+de	Vergoldete Nacht
+it	Notte Dorata
+pl	Złocona Noc
+cs	Pozlacená noc
+#Midnight Velvet
+ru	Полуночный бархат
+uk	Опівнічний оксамит
+es	Terciopelo de Medianoche
+pt	Veludo da Meia-Noite
+fr	Velours de minuit
+de	Mitternachtssamt
+it	Velluto di Mezzanotte
+pl	Północny Aksamit
+cs	Půlnoční samet
+#Starlit Marble
+ru	Звёздный мрамор
+uk	Зоряний мармур
+es	Mármol Estrellado
+pt	Mármore Estrelado
+fr	Marbre étoilé
+de	Sternenmarmor
+it	Marmo Stellato
+pl	Gwiezdny Marmur
+cs	Hvězdný mramor
+#Star Circlet
+ru	Звёздный обруч
+uk	Зоряний обруч
+es	Diadema Estelar
+pt	Diadema Estelar
+fr	Diadème étoilé
+de	Sternenreif
+it	Cerchietto Stellato
+pl	Gwiezdny Diadem
+cs	Hvězdná čelenka
+#Gala Tiara
+ru	Бальная тиара
+uk	Бальна тіара
+es	Tiara de Gala
+pt	Tiara de Gala
+fr	Tiare de gala
+de	Galatiara
+it	Tiara di Gala
+pl	Balowa Tiara
+cs	Plesová tiára
+#Starlight
+ru	Звёздный свет
+uk	Зоряне світло
+es	Luz de Estrellas
+pt	Luz das Estrelas
+fr	Lumière d’étoiles
+de	Sternenlicht
+it	Luce di Stelle
+pl	Blask Gwiazd
+cs	Svit hvězd
+#Comet Ring
+ru	Кольцо кометы
+uk	Кільце комети
+es	Anillo de Cometa
+pt	Anel do Cometa
+fr	Anneau de comète
+de	Kometenring
+it	Anello della Cometa
+pl	Pierścień Komety
+cs	Prstenec komety
+#Celestial Crown
+ru	Небесная корона
+uk	Небесна корона
+es	Corona Celestial
+pt	Coroa Celestial
+fr	Couronne céleste
+de	Himmelskrone
+it	Corona Celeste
+pl	Niebiańska Korona
+cs	Nebeská koruna
+#Night Sky
+ru	Ночное небо
+uk	Нічне небо
+es	Cielo Nocturno
+pt	Céu Noturno
+fr	Ciel nocturne
+de	Nachthimmel
+it	Cielo Notturno
+pl	Nocne Niebo
+cs	Noční obloha
+#Starfall
+ru	Звездопад
+uk	Зорепад
+es	Lluvia de Estrellas
+pt	Chuva de Estrelas
+fr	Pluie d’étoiles
+de	Sternschnuppen
+it	Pioggia di Stelle
+pl	Deszcz Gwiazd
+cs	Padající hvězdy
+#Galaxy Ballroom
+ru	Галактический бальный зал
+uk	Галактична бальна зала
+es	Salón Galáctico
+pt	Salão Galáctico
+fr	Salle de bal galactique
+de	Galaxie-Ballsaal
+it	Sala da Ballo Galattica
+pl	Galaktyczna Sala Balowa
+cs	Galaktický sál
+#Stargazer
+ru	Звездочёт
+uk	Зоречет
+es	Observador de Estrellas
+pt	Observador de Estrelas
+fr	Contemplateur d’étoiles
+de	Sterngucker
+it	Osservatore di Stelle
+pl	Gwiazdopatrz
+cs	Hvězdář
+#Night Owl
+ru	Ночная сова
+uk	Нічна сова
+es	Ave Nocturna
+pt	Coruja da Noite
+fr	Oiseau de nuit
+de	Nachteule
+it	Nottambulo
+pl	Nocny Marek
+cs	Noční sova
+#Comet Chaser
+ru	Охотник за кометами
+uk	Мисливець за кометами
+es	Cazador de Cometas
+pt	Caçador de Cometas
+fr	Chasseur de comètes
+de	Kometenjäger
+it	Cacciatore di Comete
+pl	Łowca Komet
+cs	Lovec komet
+#Star Sovereign
+ru	Звёздный властитель
+uk	Зоряний володар
+es	Soberano Estelar
+pt	Soberano das Estrelas
+fr	Souverain des étoiles
+de	Sternenherrscher
+it	Sovrano delle Stelle
+pl	Gwiezdny Władca
+cs	Hvězdný vládce
+#Emerald Tide
+ru	Изумрудный прилив
+uk	Смарагдовий приплив
+es	Marea Esmeralda
+pt	Maré Esmeralda
+fr	Marée d’émeraude
+de	Smaragdflut
+it	Marea di Smeraldo
+pl	Szmaragdowy Przypływ
+cs	Smaragdový příliv
+#Crimson Eclipse
+ru	Багровое затмение
+uk	Багряне затемнення
+es	Eclipse Carmesí
+pt	Eclipse Carmesim
+fr	Éclipse pourpre
+de	Purpurne Finsternis
+it	Eclissi Cremisi
+pl	Szkarłatne Zaćmienie
+cs	Karmínové zatmění
+#Sapphire Dream
+ru	Сапфировый сон
+uk	Сапфіровий сон
+es	Sueño de Zafiro
+pt	Sonho de Safira
+fr	Rêve de saphir
+de	Saphirtraum
+it	Sogno di Zaffiro
+pl	Szafirowy Sen
+cs	Safírový sen
+#Golden Dawn
+ru	Золотой рассвет
+uk	Золотий світанок
+es	Amanecer Dorado
+pt	Aurora Dourada
+fr	Aube dorée
+de	Goldene Morgenröte
+it	Alba Dorata
+pl	Złoty Świt
+cs	Zlatý úsvit
+#Violet Storm
+ru	Фиолетовая буря
+uk	Фіолетова буря
+es	Tormenta Violeta
+pt	Tempestade Violeta
+fr	Tempête violette
+de	Violetter Sturm
+it	Tempesta Viola
+pl	Fioletowa Burza
+cs	Fialová bouře
+#Obsidian Night
+ru	Обсидиановая ночь
+uk	Обсидіанова ніч
+es	Noche de Obsidiana
+pt	Noite de Obsidiana
+fr	Nuit d’obsidienne
+de	Obsidiannacht
+it	Notte d’Ossidiana
+pl	Obsydianowa Noc
+cs	Obsidiánová noc
+#Jade Mountain
+ru	Нефритовая гора
+uk	Нефритова гора
+es	Montaña de Jade
+pt	Montanha de Jade
+fr	Montagne de jade
+de	Jadeberg
+it	Montagna di Giada
+pl	Nefrytowa Góra
+cs	Nefritová hora
+#Amber Sky
+ru	Янтарное небо
+uk	Бурштинове небо
+es	Cielo Ámbar
+pt	Céu de Âmbar
+fr	Ciel d’ambre
+de	Bernsteinhimmel
+it	Cielo d’Ambra
+pl	Bursztynowe Niebo
+cs	Jantarové nebe
+#Ruby Comet
+ru	Рубиновая комета
+uk	Рубінова комета
+es	Cometa de Rubí
+pt	Cometa de Rubi
+fr	Comète de rubis
+de	Rubinkomet
+it	Cometa di Rubino
+pl	Rubinowa Kometa
+cs	Rubínová kometa
+#Silver Mist
+ru	Серебряный туман
+uk	Срібний туман
+es	Niebla Plateada
+pt	Névoa Prateada
+fr	Brume d’argent
+de	Silbernebel
+it	Nebbia d’Argento
+pl	Srebrna Mgła
+cs	Stříbrná mlha
+#Cobalt Wave
+ru	Кобальтовая волна
+uk	Кобальтова хвиля
+es	Ola de Cobalto
+pt	Onda de Cobalto
+fr	Vague de cobalt
+de	Kobaltwelle
+it	Onda di Cobalto
+pl	Kobaltowa Fala
+cs	Kobaltová vlna
+#Rose Nebula
+ru	Розовая туманность
+uk	Рожева туманність
+es	Nebulosa Rosa
+pt	Nebulosa Rosa
+fr	Nébuleuse rose
+de	Rosennebel
+it	Nebulosa Rosa
+pl	Różowa Mgławica
+cs	Růžová mlhovina
+#Card Sage
+ru	Карточный мудрец
+uk	Картковий мудрець
+es	Sabio de las Cartas
+pt	Sábio das Cartas
+fr	Sage des cartes
+de	Kartenweiser
+it	Saggio delle Carte
+pl	Karciany Mędrzec
+cs	Karetní mudrc
+#Table Legend
+ru	Легенда стола
+uk	Легенда столу
+es	Leyenda de la Mesa
+pt	Lenda da Mesa
+fr	Légende de la table
+de	Tischlegende
+it	Leggenda del Tavolo
+pl	Legenda Stołu
+cs	Legenda stolu
+#Lucky Star
+ru	Счастливая звезда
+uk	Щаслива зірка
+es	Estrella de la Suerte
+pt	Estrela da Sorte
+fr	Bonne étoile
+de	Glücksstern
+it	Stella Fortunata
+pl	Szczęśliwa Gwiazda
+cs	Šťastná hvězda
+#Grand Strategist
+ru	Великий стратег
+uk	Великий стратег
+es	Gran Estratega
+pt	Grande Estrategista
+fr	Grand stratège
+de	Großstratege
+it	Grande Stratega
+pl	Wielki Strateg
+cs	Velký stratég
+#Trick Master
+ru	Мастер взяток
+uk	Майстер взяток
+es	Maestro de Bazas
+pt	Mestre das Vazas
+fr	Maître des plis
+de	Stichmeister
+it	Maestro delle Prese
+pl	Mistrz Lew
+cs	Mistr štychů
+#Deck Whisperer
+ru	Заклинатель колоды
+uk	Заклинач колоди
+es	Susurrador de Barajas
+pt	Encantador de Baralhos
+fr	Murmureur de paquets
+de	Deckflüsterer
+it	Sussurratore di Mazzi
+pl	Zaklinacz Talii
+cs	Zaklínač balíčků
+#Ace Hunter
+ru	Охотник за тузами
+uk	Мисливець за тузами
+es	Cazador de Ases
+pt	Caçador de Ases
+fr	Chasseur d’as
+de	Assjäger
+it	Cacciatore di Assi
+pl	Łowca Asów
+cs	Lovec es
+#Bold Bluffer
+ru	Смелый блефующий
+uk	Сміливий блефувальник
+es	Farolero Audaz
+pt	Blefador Ousado
+fr	Bluffeur audacieux
+de	Kühner Bluffer
+it	Bluffatore Audace
+pl	Śmiały Blefiarz
+cs	Odvážný blufař
+#Quiet Genius
+ru	Тихий гений
+uk	Тихий геній
+es	Genio Silencioso
+pt	Gênio Silencioso
+fr	Génie discret
+de	Stilles Genie
+it	Genio Silenzioso
+pl	Cichy Geniusz
+cs	Tichý génius
+#Night Dealer
+ru	Ночной сдающий
+uk	Нічний роздавач
+es	Crupier Nocturno
+pt	Carteador Noturno
+fr	Donneur de nuit
+de	Nachtgeber
+it	Mazziere Notturno
+pl	Nocny Rozdający
+cs	Noční rozdávající
+#Silver Tongue
+ru	Серебряный язык
+uk	Срібний язик
+es	Pico de Oro
+pt	Língua de Prata
+fr	Langue d’argent
+de	Silberzunge
+it	Lingua d’Argento
+pl	Srebrny Język
+cs	Stříbrný jazyk
+#Iron Nerves
+ru	Стальные нервы
+uk	Сталеві нерви
+es	Nervios de Acero
+pt	Nervos de Aço
+fr	Nerfs d’acier
+de	Eiserne Nerven
+it	Nervi d’Acciaio
+pl	Żelazne Nerwy
+cs	Ocelové nervy
+#Golden Touch
+ru	Золотое касание
+uk	Золотий дотик
+es	Toque de Oro
+pt	Toque de Ouro
+fr	Toucher d’or
+de	Goldenes Händchen
+it	Tocco d’Oro
+pl	Złoty Dotyk
+cs	Zlatý dotek
+#Wild Card
+ru	Джокер
+uk	Джокер
+es	Comodín
+pt	Curinga
+fr	Joker
+de	Joker
+it	Jolly
+pl	Dzika Karta
+cs	Žolík
+#Comeback Kid
+ru	Мастер камбэков
+uk	Майстер камбеків
+es	Rey de la Remontada
+pt	Rei da Virada
+fr	Roi du retour
+de	Comeback-König
+it	Re della Rimonta
+pl	Król Powrotów
+cs	Mistr obratů
+#Steady Hand
+ru	Твёрдая рука
+uk	Тверда рука
+es	Mano Firme
+pt	Mão Firme
+fr	Main sûre
+de	Ruhige Hand
+it	Mano Ferma
+pl	Pewna Ręka
+cs	Pevná ruka
+#Sharp Eye
+ru	Зоркий глаз
+uk	Пильне око
+es	Ojo Agudo
+pt	Olho Afiado
+fr	Œil de lynx
+de	Scharfes Auge
+it	Occhio di Lince
+pl	Bystre Oko
+cs	Bystré oko
+#Fearless
+ru	Бесстрашный
+uk	Безстрашний
+es	Intrépido
+pt	Destemido
+fr	Intrépide
+de	Furchtlos
+it	Impavido
+pl	Nieustraszony
+cs	Nebojácný
+#Mastermind
+ru	Вдохновитель
+uk	Натхненник
+es	Mente Maestra
+pt	Mente Brilhante
+fr	Cerveau
+de	Mastermind
+it	Mente Geniale
+pl	Mózg Operacji
+cs	Strůjce
+#Trailblazer
+ru	Первопроходец
+uk	Першопроходець
+es	Pionero
+pt	Pioneiro
+fr	Pionnier
+de	Wegbereiter
+it	Pioniere
+pl	Pionier
+cs	Průkopník
+#Champion of Seasons
+ru	Чемпион сезонов
+uk	Чемпіон сезонів
+es	Campeón de Temporadas
+pt	Campeão das Temporadas
+fr	Champion des saisons
+de	Champion der Saisons
+it	Campione delle Stagioni
+pl	Mistrz Sezonów
+cs	Šampion sezón
+#Card Virtuoso
+ru	Виртуоз карт
+uk	Віртуоз карт
+es	Virtuoso de las Cartas
+pt	Virtuoso das Cartas
+fr	Virtuose des cartes
+de	Kartenvirtuose
+it	Virtuoso delle Carte
+pl	Wirtuoz Kart
+cs	Karetní virtuos
+#Shuffle Star
+ru	Звезда тасовки
+uk	Зірка тасування
+es	Estrella del Barajeo
+pt	Estrela do Embaralhar
+fr	Star du mélange
+de	Mischstar
+it	Stella del Mescolare
+pl	Gwiazda Tasowania
+cs	Hvězda míchání
+#Table Ruler
+ru	Владыка стола
+uk	Володар столу
+es	Dueño de la Mesa
+pt	Senhor da Mesa
+fr	Maître de la table
+de	Herrscher des Tisches
+it	Signore del Tavolo
+pl	Władca Stołu
+cs	Vládce stolu
+#Cards
+ru	Карты
+uk	Карти
+es	Cartas
+pt	Cartas
+fr	Cartes
+de	Karten
+it	Carte
+pl	Karty
+cs	Karty
+#Card back I
+ru	Рубашка I
+uk	Сорочка I
+es	Reverso I
+pt	Verso I
+fr	Dos de carte I
+de	Kartenrücken I
+it	Dorso I
+pl	Rewers I
+cs	Rub karet I
+#Card back II
+ru	Рубашка II
+uk	Сорочка II
+es	Reverso II
+pt	Verso II
+fr	Dos de carte II
+de	Kartenrücken II
+it	Dorso II
+pl	Rewers II
+cs	Rub karet II
+#Table I
+ru	Стол I
+uk	Стіл I
+es	Mesa I
+pt	Mesa I
+fr	Table I
+de	Tisch I
+it	Tavolo I
+pl	Stół I
+cs	Stůl I
+#Table II
+ru	Стол II
+uk	Стіл II
+es	Mesa II
+pt	Mesa II
+fr	Table II
+de	Tisch II
+it	Tavolo II
+pl	Stół II
+cs	Stůl II
+#Circlet
+ru	Обруч
+uk	Обруч
+es	Diadema
+pt	Diadema
+fr	Diadème
+de	Stirnreif
+it	Cerchietto
+pl	Diadem
+cs	Čelenka
+#Frame I
+ru	Рамка I
+uk	Рамка I
+es	Marco I
+pt	Moldura I
+fr	Cadre I
+de	Rahmen I
+it	Cornice I
+pl	Ramka I
+cs	Rámeček I
+#Frame II
+ru	Рамка II
+uk	Рамка II
+es	Marco II
+pt	Moldura II
+fr	Cadre II
+de	Rahmen II
+it	Cornice II
+pl	Ramka II
+cs	Rámeček II
+#Frame III
+ru	Рамка III
+uk	Рамка III
+es	Marco III
+pt	Moldura III
+fr	Cadre III
+de	Rahmen III
+it	Cornice III
+pl	Ramka III
+cs	Rámeček III
+#Banner I
+ru	Баннер I
+uk	Банер I
+es	Estandarte I
+pt	Estandarte I
+fr	Bannière I
+de	Banner I
+it	Stendardo I
+pl	Baner I
+cs	Banner I
+#Banner II
+ru	Баннер II
+uk	Банер II
+es	Estandarte II
+pt	Estandarte II
+fr	Bannière II
+de	Banner II
+it	Stendardo II
+pl	Baner II
+cs	Banner II
+#Banner III
+ru	Баннер III
+uk	Банер III
+es	Estandarte III
+pt	Estandarte III
+fr	Bannière III
+de	Banner III
+it	Stendardo III
+pl	Baner III
+cs	Banner III
+#A brand-new season of free rewards.
+ru	Новый сезон бесплатных наград.
+uk	Новий сезон безкоштовних нагород.
+es	Una temporada nueva de recompensas gratis.
+pt	Uma nova temporada de recompensas grátis.
+fr	Une toute nouvelle saison de récompenses gratuites.
+de	Eine brandneue Saison mit Gratis-Belohnungen.
+it	Una nuova stagione di ricompense gratuite.
+pl	Zupełnie nowy sezon darmowych nagród.
+cs	Zbrusu nová sezóna odměn zdarma.
+#Season pass level {0}!
+ru	Уровень сезонного пропуска {0}!
+uk	Рівень сезонного пропуску {0}!
+es	¡Nivel {0} del pase de temporada!
+pt	Nível {0} do passe de temporada!
+fr	Niveau {0} du passe de saison !
+de	Saisonpass-Stufe {0}!
+it	Livello {0} del pass stagionale!
+pl	Poziom {0} przepustki sezonowej!
+cs	Úroveň {0} sezónní permanentky!
+#A new reward is ready to claim.
+ru	Новая награда ждёт вас.
+uk	Нова нагорода чекає на вас.
+es	Hay una recompensa nueva lista para reclamar.
+pt	Uma nova recompensa está pronta para resgatar.
+fr	Une nouvelle récompense est prête.
+de	Eine neue Belohnung wartet auf dich.
+it	Una nuova ricompensa è pronta da riscattare.
+pl	Nowa nagroda czeka na odebranie.
+cs	Nová odměna čeká na vyzvednutí.
+#Keep playing to reach the next level.
+ru	Играйте дальше, чтобы получить следующий уровень.
+uk	Грайте далі, щоб отримати наступний рівень.
+es	Sigue jugando para alcanzar el siguiente nivel.
+pt	Continue jogando para chegar ao próximo nível.
+fr	Continuez à jouer pour atteindre le niveau suivant.
+de	Spiel weiter, um die nächste Stufe zu erreichen.
+it	Continua a giocare per raggiungere il livello successivo.
+pl	Graj dalej, aby zdobyć kolejny poziom.
+cs	Hrajte dál a získáte další úroveň.
+#Season challenge complete
+ru	Сезонное испытание выполнено
+uk	Сезонне випробування виконано
+es	Desafío de temporada completado
+pt	Desafio da temporada concluído
+fr	Défi de saison terminé
+de	Saison-Herausforderung geschafft
+it	Sfida stagionale completata
+pl	Wyzwanie sezonowe ukończone
+cs	Sezónní výzva splněna
+#A new season has begun
+ru	Начался новый сезон
+uk	Почався новий сезон
+es	Ha empezado una nueva temporada
+pt	Uma nova temporada começou
+fr	Une nouvelle saison a commencé
+de	Eine neue Saison hat begonnen
+it	È iniziata una nuova stagione
+pl	Rozpoczął się nowy sezon
+cs	Začala nová sezóna
+#Win {0} matches
+ru	Выиграйте {0|one:# партию|few:# партии|many:# партий|other:# партии}
+uk	Виграйте {0|one:# партію|few:# партії|many:# партій|other:# партії}
+es	Gana {0} partidas
+pt	Vença {0} partidas
+fr	Gagnez {0} parties
+de	Gewinne {0} Partien
+it	Vinci {0} partite
+pl	Wygraj {0|one:# partię|few:# partie|many:# partii|other:# partii}
+cs	Vyhrajte {0|one:# hru|few:# hry|many:# hry|other:# her}
+#Win {0} matches in any game
+ru	Выиграйте {0|one:# партию|few:# партии|many:# партий|other:# партии} в любой игре
+uk	Виграйте {0|one:# партію|few:# партії|many:# партій|other:# партії} у будь-якій грі
+es	Gana {0} partidas en cualquier juego
+pt	Vença {0} partidas em qualquer jogo
+fr	Gagnez {0} parties dans n’importe quel jeu
+de	Gewinne {0} Partien in einem beliebigen Spiel
+it	Vinci {0} partite in qualsiasi gioco
+pl	Wygraj {0|one:# partię|few:# partie|many:# partii|other:# partii} w dowolnej grze
+cs	Vyhrajte {0|one:# hru|few:# hry|many:# hry|other:# her} v jakékoli hře
+#Finish {0} matches
+ru	Сыграйте до конца {0|one:# партию|few:# партии|many:# партий|other:# партии}
+uk	Зіграйте до кінця {0|one:# партію|few:# партії|many:# партій|other:# партії}
+es	Termina {0} partidas
+pt	Termine {0} partidas
+fr	Terminez {0} parties
+de	Beende {0} Partien
+it	Completa {0} partite
+pl	Dokończ {0|one:# partię|few:# partie|many:# partii|other:# partii}
+cs	Dohrajte {0|one:# hru|few:# hry|many:# hry|other:# her}
+#Finish a match on {0} different days
+ru	Играйте {0|one:# день|few:# разных дня|many:# разных дней|other:# дня} (хотя бы одна партия в день)
+uk	Грайте {0|one:# день|few:# різні дні|many:# різних днів|other:# дня} (хоча б одна партія на день)
+es	Termina una partida en {0} días distintos
+pt	Termine uma partida em {0} dias diferentes
+fr	Terminez une partie sur {0} jours différents
+de	Beende an {0} verschiedenen Tagen eine Partie
+it	Completa una partita in {0} giorni diversi
+pl	Dokończ partię w {0|one:# dniu|few:# różnych dniach|many:# różnych dniach|other:# dnia}
+cs	Dohrajte hru v {0|one:# den|few:# různé dny|many:# dne|other:# různých dnech}
+#Play {0} different games
+ru	Сыграйте в {0|one:# игру|few:# разные игры|many:# разных игр|other:# игры}
+uk	Зіграйте в {0|one:# гру|few:# різні гри|many:# різних ігор|other:# гри}
+es	Juega a {0} juegos distintos
+pt	Jogue {0} jogos diferentes
+fr	Jouez à {0} jeux différents
+de	Spiele {0} verschiedene Spiele
+it	Gioca a {0} giochi diversi
+pl	Zagraj w {0|one:# grę|few:# różne gry|many:# różnych gier|other:# gry}
+cs	Zahrajte si {0|one:# hru|few:# různé hry|many:# hry|other:# různých her}
+#Solve {0} daily puzzles
+ru	Решите {0|one:# головоломку дня|few:# головоломки дня|many:# головоломок дня|other:# головоломки дня}
+uk	Розв’яжіть {0|one:# головоломку дня|few:# головоломки дня|many:# головоломок дня|other:# головоломки дня}
+es	Resuelve {0} rompecabezas diarios
+pt	Resolva {0} quebra-cabeças diários
+fr	Résolvez {0} énigmes du jour
+de	Löse {0} Tagesrätsel
+it	Risolvi {0} rompicapi del giorno
+pl	Rozwiąż {0|one:# łamigłówkę dnia|few:# łamigłówki dnia|many:# łamigłówek dnia|other:# łamigłówki dnia}
+cs	Vyřešte {0|one:# hádanku dne|few:# hádanky dne|many:# hádanky dne|other:# hádanek dne}
+#Solve {0} advanced or expert puzzles
+ru	Решите {0|one:# сложную или экспертную головоломку|few:# сложные или экспертные головоломки|many:# сложных или экспертных головоломок|other:# сложной или экспертной головоломки}
+uk	Розв’яжіть {0|one:# складну або експертну головоломку|few:# складні або експертні головоломки|many:# складних або експертних головоломок|other:# складної або експертної головоломки}
+es	Resuelve {0} rompecabezas avanzados o expertos
+pt	Resolva {0} quebra-cabeças avançados ou especialistas
+fr	Résolvez {0} énigmes avancées ou expertes
+de	Löse {0} Rätsel der Stufe Fortgeschritten oder Experte
+it	Risolvi {0} rompicapi avanzati o esperti
+pl	Rozwiąż {0|one:# zaawansowaną lub ekspercką łamigłówkę|few:# zaawansowane lub eksperckie łamigłówki|many:# zaawansowanych lub eksperckich łamigłówek|other:# łamigłówki}
+cs	Vyřešte {0|one:# pokročilou nebo expertní hádanku|few:# pokročilé nebo expertní hádanky|many:# hádanky|other:# pokročilých nebo expertních hádanek}
+#Claim {0} daily quests
+ru	Получите награду за {0|one:# ежедневное задание|few:# ежедневных задания|many:# ежедневных заданий|other:# задания}
+uk	Отримайте нагороду за {0|one:# щоденне завдання|few:# щоденні завдання|many:# щоденних завдань|other:# завдання}
+es	Reclama {0} misiones diarias
+pt	Resgate {0} missões diárias
+fr	Récupérez {0} quêtes quotidiennes
+de	Hole dir {0} Tagesaufgaben ab
+it	Riscatta {0} missioni giornaliere
+pl	Odbierz {0|one:# zadanie dzienne|few:# zadania dzienne|many:# zadań dziennych|other:# zadania}
+cs	Vyzvedněte {0|one:# denní úkol|few:# denní úkoly|many:# úkolu|other:# denních úkolů}
+#Claim {0} weekly quests
+ru	Получите награду за {0|one:# еженедельное задание|few:# еженедельных задания|many:# еженедельных заданий|other:# задания}
+uk	Отримайте нагороду за {0|one:# щотижневе завдання|few:# щотижневі завдання|many:# щотижневих завдань|other:# завдання}
+es	Reclama {0} misiones semanales
+pt	Resgate {0} missões semanais
+fr	Récupérez {0} quêtes hebdomadaires
+de	Hole dir {0} Wochenaufgaben ab
+it	Riscatta {0} missioni settimanali
+pl	Odbierz {0|one:# zadanie tygodniowe|few:# zadania tygodniowe|many:# zadań tygodniowych|other:# zadania}
+cs	Vyzvedněte {0|one:# týdenní úkol|few:# týdenní úkoly|many:# úkolu|other:# týdenních úkolů}
+#Collect the daily reward {0} times
+ru	Заберите ежедневную награду {0|one:# раз|few:# раза|many:# раз|other:# раза}
+uk	Заберіть щоденну нагороду {0|one:# раз|few:# рази|many:# разів|other:# разу}
+es	Recoge la recompensa diaria {0} veces
+pt	Colete a recompensa diária {0} vezes
+fr	Récupérez la récompense quotidienne {0} fois
+de	Hole dir {0}-mal die Tagesbelohnung
+it	Riscuoti la ricompensa giornaliera {0} volte
+pl	Odbierz nagrodę dzienną {0|one:# raz|few:# razy|many:# razy|other:# razy}
+cs	Vyzvedněte denní odměnu {0|one:#krát|few:#krát|many:#krát|other:#krát}
+#Free pass
+ru	Бесплатный пропуск
+uk	Безкоштовний пропуск
+es	Pase gratis
+pt	Passe grátis
+fr	Passe gratuit
+de	Gratis-Pass
+it	Pass gratuito
+pl	Darmowa przepustka
+cs	Permanentka zdarma
+#Season pass complete!
+ru	Сезонный пропуск пройден!
+uk	Сезонний пропуск пройдено!
+es	¡Pase de temporada completado!
+pt	Passe de temporada concluído!
+fr	Passe de saison terminé !
+de	Saisonpass abgeschlossen!
+it	Pass stagionale completato!
+pl	Przepustka sezonowa ukończona!
+cs	Sezónní permanentka dokončena!
+#Next: level
+ru	Далее: уровень
+uk	Далі: рівень
+es	Siguiente: nivel
+pt	Próximo: nível
+fr	Suivant : niveau
+de	Nächste: Stufe
+it	Prossimo: livello
+pl	Następny: poziom
+cs	Další: úroveň
+#Claim all rewards
+ru	Забрать все награды
+uk	Забрати всі нагороди
+es	Reclamar todo
+pt	Resgatar tudo
+fr	Tout récupérer
+de	Alle abholen
+it	Riscatta tutto
+pl	Odbierz wszystkie
+cs	Vyzvednout vše
+#Season XP
+ru	Опыт сезона
+uk	Досвід сезону
+es	XP de temporada
+pt	XP da temporada
+fr	XP de saison
+de	Saison-XP
+it	XP stagionali
+pl	XP sezonu
+cs	Sezónní XP
+#Starts in
+ru	Начнётся через
+uk	Почнеться через
+es	Empieza en
+pt	Começa em
+fr	Commence dans
+de	Beginnt in
+it	Inizia tra
+pl	Start za
+cs	Začíná za
+#Ends in
+ru	Закончится через
+uk	Закінчиться через
+es	Termina en
+pt	Termina em
+fr	Se termine dans
+de	Endet in
+it	Termina tra
+pl	Koniec za
+cs	Končí za
+#Season not started
+ru	Сезон ещё не начался
+uk	Сезон ще не почався
+es	La temporada no ha empezado
+pt	A temporada ainda não começou
+fr	La saison n’a pas commencé
+de	Saison noch nicht gestartet
+it	Stagione non ancora iniziata
+pl	Sezon jeszcze się nie zaczął
+cs	Sezóna ještě nezačala
+#Reward track
+ru	Дорожка наград
+uk	Доріжка нагород
+es	Camino de recompensas
+pt	Trilha de recompensas
+fr	Parcours des récompenses
+de	Belohnungspfad
+it	Percorso premi
+pl	Ścieżka nagród
+cs	Cesta odměn
+#Scroll back
+ru	Прокрутить назад
+uk	Прокрутити назад
+es	Desplazar atrás
+pt	Rolar para trás
+fr	Défiler en arrière
+de	Zurückblättern
+it	Scorri indietro
+pl	Przewiń wstecz
+cs	Posunout zpět
+#My level
+ru	Мой уровень
+uk	Мій рівень
+es	Mi nivel
+pt	Meu nível
+fr	Mon niveau
+de	Meine Stufe
+it	Il mio livello
+pl	Mój poziom
+cs	Moje úroveň
+#Scroll forward
+ru	Прокрутить вперёд
+uk	Прокрутити вперед
+es	Desplazar adelante
+pt	Rolar para frente
+fr	Défiler en avant
+de	Weiterblättern
+it	Scorri avanti
+pl	Przewiń dalej
+cs	Posunout dál
+#50 levels of free rewards. Everything you claim stays in your collection forever.
+ru	50 уровней бесплатных наград. Всё, что вы получите, останется в коллекции навсегда.
+uk	50 рівнів безкоштовних нагород. Усе, що ви отримаєте, залишиться в колекції назавжди.
+es	50 niveles de recompensas gratis. Todo lo que reclames se queda en tu colección para siempre.
+pt	50 níveis de recompensas grátis. Tudo o que você resgatar fica na sua coleção para sempre.
+fr	50 niveaux de récompenses gratuites. Tout ce que vous récupérez reste à jamais dans votre collection.
+de	50 Stufen mit Gratis-Belohnungen. Alles, was du abholst, bleibt für immer in deiner Sammlung.
+it	50 livelli di ricompense gratuite. Tutto ciò che riscatti resta per sempre nella tua collezione.
+pl	50 poziomów darmowych nagród. Wszystko, co odbierzesz, zostaje w kolekcji na zawsze.
+cs	50 úrovní odměn zdarma. Vše, co vyzvednete, vám ve sbírce zůstane navždy.
+#Season challenges
+ru	Испытания сезона
+uk	Випробування сезону
+es	Desafíos de temporada
+pt	Desafios da temporada
+fr	Défis de saison
+de	Saison-Herausforderungen
+it	Sfide stagionali
+pl	Wyzwania sezonu
+cs	Sezónní výzvy
+#Long goals that last the whole season. Each one pays bonus XP once, automatically.
+ru	Долгие цели на весь сезон. Каждая один раз автоматически приносит бонусный опыт.
+uk	Довгі цілі на весь сезон. Кожна один раз автоматично дає бонусний досвід.
+es	Metas largas que duran toda la temporada. Cada una da XP extra una vez, automáticamente.
+pt	Metas longas que duram a temporada inteira. Cada uma dá XP bônus uma vez, automaticamente.
+fr	Des objectifs longs qui durent toute la saison. Chacun rapporte une fois de l’XP bonus, automatiquement.
+de	Lange Ziele für die ganze Saison. Jedes bringt einmal automatisch Bonus-XP.
+it	Obiettivi lunghi che durano tutta la stagione. Ognuno dà XP bonus una volta, in automatico.
+pl	Długie cele na cały sezon. Każdy raz automatycznie daje dodatkowe XP.
+cs	Dlouhé cíle na celou sezónu. Každý jednou automaticky přidá bonusové XP.
+#Milestones
+ru	Вехи
+uk	Віхи
+es	Hitos
+pt	Marcos
+fr	Étapes clés
+de	Meilensteine
+it	Traguardi
+pl	Kamienie milowe
+cs	Milníky
+#Every 10 levels: a big coin bonus and the season’s rarest rewards.
+ru	Каждые 10 уровней: большой бонус монет и самые редкие награды сезона.
+uk	Кожні 10 рівнів: великий бонус монет і найрідкісніші нагороди сезону.
+es	Cada 10 niveles: un gran bonus de monedas y las recompensas más raras de la temporada.
+pt	A cada 10 níveis: um grande bônus de moedas e as recompensas mais raras da temporada.
+fr	Tous les 10 niveaux : un gros bonus de pièces et les récompenses les plus rares de la saison.
+de	Alle 10 Stufen: ein großer Münzbonus und die seltensten Belohnungen der Saison.
+it	Ogni 10 livelli: un grande bonus di monete e le ricompense più rare della stagione.
+pl	Co 10 poziomów: duży bonus monet i najrzadsze nagrody sezonu.
+cs	Každých 10 úrovní: velký bonus mincí a nejvzácnější odměny sezóny.
+#Finish a match
+ru	Доиграть партию
+uk	Дограти партію
+es	Terminar una partida
+pt	Terminar uma partida
+fr	Terminer une partie
+de	Eine Partie beenden
+it	Completare una partita
+pl	Dokończ partię
+cs	Dohrát hru
+#Win a match
+ru	Выиграть партию
+uk	Виграти партію
+es	Ganar una partida
+pt	Vencer uma partida
+fr	Gagner une partie
+de	Eine Partie gewinnen
+it	Vincere una partita
+pl	Wygraj partię
+cs	Vyhrát hru
+#extra
+ru	сверху
+uk	додатково
+es	extra
+pt	extra
+fr	en plus
+de	extra
+it	extra
+pl	ekstra
+cs	navíc
+#Collect the daily reward
+ru	Забрать ежедневную награду
+uk	Забрати щоденну нагороду
+es	Recoger la recompensa diaria
+pt	Coletar a recompensa diária
+fr	Récupérer la récompense quotidienne
+de	Tagesbelohnung abholen
+it	Riscuotere la ricompensa giornaliera
+pl	Odbierz nagrodę dzienną
+cs	Vyzvednout denní odměnu
+#Claim a daily quest
+ru	Получить награду за ежедневное задание
+uk	Отримати нагороду за щоденне завдання
+es	Reclamar una misión diaria
+pt	Resgatar uma missão diária
+fr	Récupérer une quête quotidienne
+de	Eine Tagesaufgabe abholen
+it	Riscattare una missione giornaliera
+pl	Odbierz zadanie dzienne
+cs	Vyzvednout denní úkol
+#Claim a weekly quest
+ru	Получить награду за еженедельное задание
+uk	Отримати нагороду за щотижневе завдання
+es	Reclamar una misión semanal
+pt	Resgatar uma missão semanal
+fr	Récupérer une quête hebdomadaire
+de	Eine Wochenaufgabe abholen
+it	Riscattare una missione settimanale
+pl	Odbierz zadanie tygodniowe
+cs	Vyzvednout týdenní úkol
+#Solve the daily puzzle
+ru	Решить головоломку дня
+uk	Розв’язати головоломку дня
+es	Resolver el rompecabezas diario
+pt	Resolver o quebra-cabeça diário
+fr	Résoudre l’énigme du jour
+de	Das Tagesrätsel lösen
+it	Risolvere il rompicapo del giorno
+pl	Rozwiąż łamigłówkę dnia
+cs	Vyřešit hádanku dne
+#Complete a season challenge
+ru	Выполнить испытание сезона
+uk	Виконати випробування сезону
+es	Completar un desafío de temporada
+pt	Concluir um desafio da temporada
+fr	Terminer un défi de saison
+de	Eine Saison-Herausforderung schaffen
+it	Completare una sfida stagionale
+pl	Ukończ wyzwanie sezonu
+cs	Splnit sezónní výzvu
+#How to earn XP
+ru	Как получать опыт
+uk	Як отримувати досвід
+es	Cómo ganar XP
+pt	Como ganhar XP
+fr	Comment gagner de l’XP
+de	So verdienst du XP
+it	Come guadagnare XP
+pl	Jak zdobywać XP
+cs	Jak získat XP
+#Match XP today
+ru	Опыт за партии сегодня
+uk	Досвід за партії сьогодні
+es	XP de partidas hoy
+pt	XP de partidas hoje
+fr	XP de parties aujourd’hui
+de	Partie-XP heute
+it	XP dalle partite oggi
+pl	XP z partii dzisiaj
+cs	XP za hry dnes
+#Matches give full XP up to 300 XP a day, then a quarter, up to 450 XP a day. Quests, puzzles, the daily reward and challenges are not limited.
+ru	Партии дают полный опыт до 300 в день, затем четверть, максимум 450 в день. Задания, головоломки, ежедневная награда и испытания не ограничены.
+uk	Партії дають повний досвід до 300 на день, далі чверть, максимум 450 на день. Завдання, головоломки, щоденна нагорода й випробування не обмежені.
+es	Las partidas dan XP completos hasta 300 al día, luego una cuarta parte, hasta 450 al día. Misiones, rompecabezas, la recompensa diaria y los desafíos no tienen límite.
+pt	As partidas dão XP total até 300 por dia, depois um quarto, até 450 por dia. Missões, quebra-cabeças, a recompensa diária e os desafios não têm limite.
+fr	Les parties rapportent toute l’XP jusqu’à 300 par jour, puis un quart, jusqu’à 450 par jour. Quêtes, énigmes, récompense quotidienne et défis sont illimités.
+de	Partien geben bis 300 XP am Tag volle XP, danach ein Viertel, bis höchstens 450 XP am Tag. Aufgaben, Rätsel, die Tagesbelohnung und Herausforderungen sind nicht begrenzt.
+it	Le partite danno XP pieni fino a 300 al giorno, poi un quarto, fino a 450 al giorno. Missioni, rompicapi, ricompensa giornaliera e sfide non hanno limiti.
+pl	Partie dają pełne XP do 300 dziennie, potem jedną czwartą, maksymalnie 450 dziennie. Zadania, łamigłówki, nagroda dzienna i wyzwania nie mają limitu.
+cs	Hry dávají plné XP až do 300 denně, potom čtvrtinu, nejvýš 450 denně. Úkoly, hádanky, denní odměna a výzvy omezené nejsou.
+#War gives 30% and Blackjack 50% of the match XP.
+ru	«Пьяница» даёт 30%, а блэкджек 50% опыта за партию.
+uk	«Пияниця» дає 30%, а блекджек 50% досвіду за партію.
+es	La Guerra da el 30% y el Blackjack el 50% de los XP de partida.
+pt	A Guerra dá 30% e o Blackjack 50% do XP da partida.
+fr	La Bataille rapporte 30 % et le Blackjack 50 % de l’XP de partie.
+de	Krieg gibt 30 % und Blackjack 50 % der Partie-XP.
+it	La Guerra dà il 30% e il Blackjack il 50% dei XP della partita.
+pl	Wojna daje 30%, a blackjack 50% XP za partię.
+cs	Válka dává 30 % a blackjack 50 % XP za hru.
+#Poker and the Arena keep their own rewards.
+ru	У покера и Арены свои награды.
+uk	У покеру й Арени свої нагороди.
+es	El póquer y la Arena tienen sus propias recompensas.
+pt	O pôquer e a Arena têm suas próprias recompensas.
+fr	Le poker et l’Arène gardent leurs propres récompenses.
+de	Poker und die Arena haben eigene Belohnungen.
+it	Il poker e l’Arena hanno le loro ricompense.
+pl	Poker i Arena mają własne nagrody.
+cs	Poker a Aréna mají vlastní odměny.
+#About 20 minutes of play a day reaches level 50 in six to seven weeks. The whole pass is free.
+ru	Около 20 минут игры в день — и уровень 50 через шесть–семь недель. Весь пропуск бесплатный.
+uk	Близько 20 хвилин гри на день — і рівень 50 за шість–сім тижнів. Увесь пропуск безкоштовний.
+es	Con unos 20 minutos de juego al día llegas al nivel 50 en seis o siete semanas. Todo el pase es gratis.
+pt	Com cerca de 20 minutos de jogo por dia, você chega ao nível 50 em seis a sete semanas. O passe inteiro é grátis.
+fr	Environ 20 minutes de jeu par jour suffisent pour atteindre le niveau 50 en six à sept semaines. Le passe est entièrement gratuit.
+de	Mit etwa 20 Minuten Spielzeit am Tag erreichst du Stufe 50 in sechs bis sieben Wochen. Der ganze Pass ist kostenlos.
+it	Con circa 20 minuti di gioco al giorno arrivi al livello 50 in sei-sette settimane. L’intero pass è gratuito.
+pl	Około 20 minut gry dziennie wystarczy, by w sześć–siedem tygodni dojść do poziomu 50. Cała przepustka jest darmowa.
+cs	Asi 20 minut hraní denně stačí na úroveň 50 za šest až sedm týdnů. Celá permanentka je zdarma.
+#Match
+ru	Партия
+uk	Партія
+es	Partida
+pt	Partida
+fr	Partie
+de	Partie
+it	Partita
+pl	Partia
+cs	Hra
+#Daily puzzle
+ru	Головоломка дня
+uk	Головоломка дня
+es	Rompecabezas diario
+pt	Quebra-cabeça diário
+fr	Énigme du jour
+de	Tagesrätsel
+it	Rompicapo del giorno
+pl	Łamigłówka dnia
+cs	Hádanka dne
+#Recent XP
+ru	Недавний опыт
+uk	Нещодавній досвід
+es	XP recientes
+pt	XP recente
+fr	XP récente
+de	Letzte XP
+it	XP recenti
+pl	Ostatnie XP
+cs	Nedávné XP
+#Until
+ru	До
+uk	До
+es	Hasta
+pt	Até
+fr	Jusqu’au
+de	Bis
+it	Fino al
+pl	Do
+cs	Do
+#Challenges
+ru	Испытания
+uk	Випробування
+es	Desafíos
+pt	Desafios
+fr	Défis
+de	Herausforderungen
+it	Sfide
+pl	Wyzwania
+cs	Výzvy
+#Ended
+ru	Завершился
+uk	Завершився
+es	Terminó
+pt	Terminou
+fr	Terminée le
+de	Endete am
+it	Terminata il
+pl	Zakończony
+cs	Skončila
+#Next season
+ru	Следующий сезон
+uk	Наступний сезон
+es	Próxima temporada
+pt	Próxima temporada
+fr	Saison suivante
+de	Nächste Saison
+it	Prossima stagione
+pl	Następny sezon
+cs	Další sezóna
+#Season history
+ru	История сезонов
+uk	Історія сезонів
+es	Historial de temporadas
+pt	Histórico de temporadas
+fr	Historique des saisons
+de	Saisonverlauf
+it	Storico stagioni
+pl	Historia sezonów
+cs	Historie sezón
+#Rewards from earlier seasons stay yours. Unclaimed rewards can still be claimed for 7 days after a season ends.
+ru	Награды прошлых сезонов остаются вашими. Неполученные награды можно забрать ещё 7 дней после конца сезона.
+uk	Нагороди минулих сезонів залишаються вашими. Неотримані нагороди можна забрати ще 7 днів після кінця сезону.
+es	Las recompensas de temporadas anteriores siguen siendo tuyas. Las no reclamadas se pueden reclamar hasta 7 días después del final.
+pt	As recompensas de temporadas anteriores continuam suas. As não resgatadas ainda podem ser resgatadas por 7 dias após o fim.
+fr	Les récompenses des saisons passées restent à vous. Celles non récupérées le restent encore 7 jours après la fin de la saison.
+de	Belohnungen früherer Saisons bleiben dir. Nicht abgeholte kannst du noch 7 Tage nach Saisonende abholen.
+it	Le ricompense delle stagioni passate restano tue. Quelle non riscattate si possono riscattare ancora per 7 giorni dopo la fine.
+pl	Nagrody z poprzednich sezonów zostają twoje. Nieodebrane można odebrać jeszcze przez 7 dni po końcu sezonu.
+cs	Odměny z dřívějších sezón vám zůstávají. Nevyzvednuté si můžete vyzvednout ještě 7 dní po konci sezóny.
+#This is your first season. Your results will be kept here.
+ru	Это ваш первый сезон. Здесь будут храниться ваши результаты.
+uk	Це ваш перший сезон. Тут зберігатимуться ваші результати.
+es	Esta es tu primera temporada. Tus resultados se guardarán aquí.
+pt	Esta é sua primeira temporada. Seus resultados ficarão aqui.
+fr	C’est votre première saison. Vos résultats seront conservés ici.
+de	Das ist deine erste Saison. Deine Ergebnisse werden hier gespeichert.
+it	Questa è la tua prima stagione. I tuoi risultati saranno conservati qui.
+pl	To twój pierwszy sezon. Twoje wyniki będą tu zapisane.
+cs	Toto je vaše první sezóna. Vaše výsledky se uloží sem.
+#In your collection
+ru	В вашей коллекции
+uk	У вашій колекції
+es	En tu colección
+pt	Na sua coleção
+fr	Dans votre collection
+de	In deiner Sammlung
+it	Nella tua collezione
+pl	W twojej kolekcji
+cs	Ve vaší sbírce
+#Unequip
+ru	Снять
+uk	Зняти
+es	Quitar
+pt	Remover
+fr	Retirer
+de	Ablegen
+it	Rimuovi
+pl	Zdejmij
+cs	Sundat
+#Removed
+ru	Снято
+uk	Знято
+es	Quitado
+pt	Removido
+fr	Retiré
+de	Abgelegt
+it	Rimosso
+pl	Zdjęto
+cs	Sundáno
+#Milestone reached
+ru	Веха достигнута
+uk	Віху досягнуто
+es	Hito alcanzado
+pt	Marco alcançado
+fr	Étape clé atteinte
+de	Meilenstein erreicht
+it	Traguardo raggiunto
+pl	Kamień milowy osiągnięty
+cs	Milník dosažen
+#You completed the season pass. Legendary!
+ru	Вы прошли сезонный пропуск. Легендарно!
+uk	Ви пройшли сезонний пропуск. Легендарно!
+es	Has completado el pase de temporada. ¡Legendario!
+pt	Você concluiu o passe de temporada. Lendário!
+fr	Vous avez terminé le passe de saison. Légendaire !
+de	Du hast den Saisonpass abgeschlossen. Legendär!
+it	Hai completato il pass stagionale. Leggendario!
+pl	Ukończyłeś przepustkę sezonową. Legendarnie!
+cs	Dokončili jste sezónní permanentku. Legendární!
+#Your rewards are in your collection. Equip them from Inventory or from here.
+ru	Награды уже в коллекции. Выберите их в «Коллекции» или прямо здесь.
+uk	Нагороди вже в колекції. Оберіть їх у «Колекції» або просто тут.
+es	Tus recompensas están en tu colección. Equípalas desde el Inventario o desde aquí.
+pt	Suas recompensas estão na sua coleção. Equipe-as no Inventário ou aqui mesmo.
+fr	Vos récompenses sont dans votre collection. Équipez-les depuis l’Inventaire ou d’ici.
+de	Deine Belohnungen sind in deiner Sammlung. Rüste sie im Inventar oder hier aus.
+it	Le ricompense sono nella tua collezione. Equipaggiale dall’Inventario o da qui.
+pl	Nagrody są w twojej kolekcji. Załóż je w Ekwipunku albo tutaj.
+cs	Odměny jsou ve vaší sbírce. Nasaďte si je v Inventáři nebo přímo tady.
+#Awesome!
+ru	Отлично!
+uk	Чудово!
+es	¡Genial!
+pt	Incrível!
+fr	Génial !
+de	Super!
+it	Fantastico!
+pl	Super!
+cs	Paráda!
+#new items
+ru	новых предметов
+uk	нових предметів
+es	objetos nuevos
+pt	itens novos
+fr	nouveaux objets
+de	neue Gegenstände
+it	nuovi oggetti
+pl	nowe przedmioty
+cs	nové předměty
+#Season pass
+ru	Сезонный пропуск
+uk	Сезонний пропуск
+es	Pase de temporada
+pt	Passe de temporada
+fr	Passe de saison
+de	Saisonpass
+it	Pass stagionale
+pl	Przepustka sezonowa
+cs	Sezónní permanentka
+#Card Universe · Season pass
+ru	Card Universe · Сезонный пропуск
+uk	Card Universe · Сезонний пропуск
+es	Card Universe · Pase de temporada
+pt	Card Universe · Passe de temporada
+fr	Card Universe · Passe de saison
+de	Card Universe · Saisonpass
+it	Card Universe · Pass stagionale
+pl	Card Universe · Przepustka sezonowa
+cs	Card Universe · Sezónní permanentka
+#Loading the season…
+ru	Загружаем сезон…
+uk	Завантажуємо сезон…
+es	Cargando la temporada…
+pt	Carregando a temporada…
+fr	Chargement de la saison…
+de	Saison wird geladen…
+it	Caricamento della stagione…
+pl	Wczytywanie sezonu…
+cs	Načítáme sezónu…
+#The first season starts soon
+ru	Первый сезон скоро начнётся
+uk	Перший сезон незабаром почнеться
+es	La primera temporada empieza pronto
+pt	A primeira temporada começa em breve
+fr	La première saison commence bientôt
+de	Die erste Saison beginnt bald
+it	La prima stagione inizia presto
+pl	Pierwszy sezon wkrótce się zacznie
+cs	První sezóna brzy začne
+#Season XP starts counting when the season begins. Here is a preview of every free reward.
+ru	Опыт сезона начнёт считаться с началом сезона. Ниже — все бесплатные награды.
+uk	Досвід сезону почне рахуватися з початком сезону. Нижче — усі безкоштовні нагороди.
+es	Los XP de temporada empiezan a contar cuando empieza la temporada. Aquí tienes un adelanto de todas las recompensas gratis.
+pt	O XP da temporada começa a contar quando a temporada começar. Veja uma prévia de todas as recompensas grátis.
+fr	L’XP de saison commence à compter au début de la saison. Voici un aperçu de toutes les récompenses gratuites.
+de	Saison-XP zählen ab Saisonbeginn. Hier siehst du schon alle Gratis-Belohnungen.
+it	I XP stagionali iniziano a contare quando parte la stagione. Ecco un’anteprima di tutte le ricompense gratuite.
+pl	XP sezonu zaczną się liczyć od startu sezonu. Oto podgląd wszystkich darmowych nagród.
+cs	Sezónní XP se začnou počítat se začátkem sezóny. Tady je náhled všech odměn zdarma.
+#Offline: your progress is saved on this device and syncs when you are back online.
+ru	Нет сети: прогресс сохранён на устройстве и синхронизируется, когда вы снова будете онлайн.
+uk	Немає мережі: прогрес збережено на пристрої, він синхронізується, коли ви знову будете онлайн.
+es	Sin conexión: tu progreso se guarda en este dispositivo y se sincroniza cuando vuelvas a estar en línea.
+pt	Offline: seu progresso fica salvo neste aparelho e sincroniza quando você voltar a ficar online.
+fr	Hors ligne : votre progression est enregistrée sur cet appareil et se synchronise à votre retour en ligne.
+de	Offline: Dein Fortschritt wird auf diesem Gerät gespeichert und synchronisiert, sobald du wieder online bist.
+it	Offline: i progressi sono salvati su questo dispositivo e si sincronizzano quando torni online.
+pl	Offline: postęp zapisuje się na tym urządzeniu i zsynchronizuje się, gdy wrócisz do sieci.
+cs	Offline: postup se ukládá v tomto zařízení a synchronizuje se, až budete zase online.
+#Season XP and rewards save on this device and sync to your account through AutoSave. Seasons change at 00:00 UTC.
+ru	Опыт и награды сезона сохраняются на устройстве и синхронизируются с аккаунтом через автосохранение. Сезоны меняются в 00:00 UTC.
+uk	Досвід і нагороди сезону зберігаються на пристрої та синхронізуються з акаунтом через автозбереження. Сезони змінюються о 00:00 UTC.
+es	Los XP y las recompensas de temporada se guardan en este dispositivo y se sincronizan con tu cuenta mediante el autoguardado. Las temporadas cambian a las 00:00 UTC.
+pt	O XP e as recompensas da temporada ficam salvos neste aparelho e sincronizam com sua conta pelo salvamento automático. As temporadas mudam às 00:00 UTC.
+fr	L’XP et les récompenses de saison sont enregistrées sur cet appareil et synchronisées avec votre compte par la sauvegarde automatique. Les saisons changent à 00:00 UTC.
+de	Saison-XP und Belohnungen werden auf diesem Gerät gespeichert und per AutoSave mit deinem Konto synchronisiert. Saisons wechseln um 00:00 UTC.
+it	XP e ricompense stagionali si salvano su questo dispositivo e si sincronizzano con l’account tramite il salvataggio automatico. Le stagioni cambiano alle 00:00 UTC.
+pl	XP i nagrody sezonu zapisują się na tym urządzeniu i synchronizują z kontem przez autozapis. Sezony zmieniają się o 00:00 UTC.
+cs	Sezónní XP a odměny se ukládají v tomto zařízení a synchronizují s účtem přes automatické ukládání. Sezóny se mění v 00:00 UTC.
+#Common
+ru	Обычный
+uk	Звичайний
+es	Común
+pt	Comum
+fr	Commun
+de	Gewöhnlich
+it	Comune
+pl	Zwykły
+cs	Běžný
+#Rare
+ru	Редкий
+uk	Рідкісний
+es	Raro
+pt	Raro
+fr	Rare
+de	Selten
+it	Raro
+pl	Rzadki
+cs	Vzácný
+#Epic
+ru	Эпический
+uk	Епічний
+es	Épico
+pt	Épico
+fr	Épique
+de	Episch
+it	Epico
+pl	Epicki
+cs	Epický
+#Legendary
+ru	Легендарный
+uk	Легендарний
+es	Legendario
+pt	Lendário
+fr	Légendaire
+de	Legendär
+it	Leggendario
+pl	Legendarny
+cs	Legendární
+#Mythic
+ru	Мифический
+uk	Міфічний
+es	Mítico
+pt	Mítico
+fr	Mythique
+de	Mythisch
+it	Mitico
+pl	Mityczny
+cs	Mýtický
+#Card design
+ru	Дизайн карт
+uk	Дизайн карт
+es	Diseño de cartas
+pt	Design de cartas
+fr	Design de cartes
+de	Kartendesign
+it	Design delle carte
+pl	Wzór kart
+cs	Vzhled karet
+#Avatar frame
+ru	Рамка аватара
+uk	Рамка аватара
+es	Marco de avatar
+pt	Moldura de avatar
+fr	Cadre d’avatar
+de	Avatarrahmen
+it	Cornice avatar
+pl	Ramka awatara
+cs	Rámeček avatara
+#Profile banner
+ru	Баннер профиля
+uk	Банер профілю
+es	Estandarte de perfil
+pt	Estandarte de perfil
+fr	Bannière de profil
+de	Profilbanner
+it	Stendardo del profilo
+pl	Baner profilu
+cs	Banner profilu
+#Profile title
+ru	Титул профиля
+uk	Титул профілю
+es	Título de perfil
+pt	Título de perfil
+fr	Titre de profil
+de	Profiltitel
+it	Titolo del profilo
+pl	Tytuł profilu
+cs	Titul profilu
+#Avatar accessory
+ru	Аксессуар аватара
+uk	Аксесуар аватара
+es	Accesorio de avatar
+pt	Acessório de avatar
+fr	Accessoire d’avatar
+de	Avatar-Accessoire
+it	Accessorio avatar
+pl	Dodatek awatara
+cs	Doplněk avatara
+#Earn banners and titles for free in the season pass.
+ru	Баннеры и титулы бесплатно открываются в сезонном пропуске.
+uk	Банери й титули безкоштовно відкриваються в сезонному пропуску.
+es	Consigue estandartes y títulos gratis en el pase de temporada.
+pt	Ganhe estandartes e títulos grátis no passe de temporada.
+fr	Gagnez gratuitement bannières et titres dans le passe de saison.
+de	Banner und Titel gibt es gratis im Saisonpass.
+it	Ottieni stendardi e titoli gratis nel pass stagionale.
+pl	Banery i tytuły zdobędziesz za darmo w przepustce sezonowej.
+cs	Bannery a tituly získáte zdarma v sezónní permanentce.
+#Nothing here yet.
+ru	Здесь пока пусто.
+uk	Тут поки порожньо.
+es	Aún no hay nada aquí.
+pt	Ainda não há nada aqui.
+fr	Rien ici pour l’instant.
+de	Hier ist noch nichts.
+it	Ancora niente qui.
+pl	Na razie nic tu nie ma.
+cs	Zatím tu nic není.
+#Season pass →
+ru	Сезонный пропуск →
+uk	Сезонний пропуск →
+es	Pase de temporada →
+pt	Passe de temporada →
+fr	Passe de saison →
+de	Saisonpass →
+it	Pass stagionale →
+pl	Przepustka sezonowa →
+cs	Sezónní permanentka →
+#Remove banner
+ru	Снять баннер
+uk	Зняти банер
+es	Quitar estandarte
+pt	Remover estandarte
+fr	Retirer la bannière
+de	Banner ablegen
+it	Rimuovi stendardo
+pl	Zdejmij baner
+cs	Sundat banner
+#Remove title
+ru	Снять титул
+uk	Зняти титул
+es	Quitar título
+pt	Remover título
+fr	Retirer le titre
+de	Titel ablegen
+it	Rimuovi titolo
+pl	Zdejmij tytuł
+cs	Sundat titul
+#🎏 Banners
+ru	🎏 Баннеры
+uk	🎏 Банери
+es	🎏 Estandartes
+pt	🎏 Estandartes
+fr	🎏 Bannières
+de	🎏 Banner
+it	🎏 Stendardi
+pl	🎏 Banery
+cs	🎏 Bannery
+#🏷️ Titles
+ru	🏷️ Титулы
+uk	🏷️ Титули
+es	🏷️ Títulos
+pt	🏷️ Títulos
+fr	🏷️ Titres
+de	🏷️ Titel
+it	🏷️ Titoli
+pl	🏷️ Tytuły
+cs	🏷️ Tituly
+#Change banner and title
+ru	Сменить баннер и титул
+uk	Змінити банер і титул
+es	Cambiar estandarte y título
+pt	Trocar estandarte e título
+fr	Changer de bannière et de titre
+de	Banner und Titel ändern
+it	Cambia stendardo e titolo
+pl	Zmień baner i tytuł
+cs	Změnit banner a titul
+#Unlock banners and titles in the season pass
+ru	Баннеры и титулы — в сезонном пропуске
+uk	Банери й титули — у сезонному пропуску
+es	Desbloquea estandartes y títulos en el pase de temporada
+pt	Desbloqueie estandartes e títulos no passe de temporada
+fr	Débloquez bannières et titres dans le passe de saison
+de	Schalte Banner und Titel im Saisonpass frei
+it	Sblocca stendardi e titoli nel pass stagionale
+pl	Odblokuj banery i tytuły w przepustce sezonowej
+cs	Odemkněte bannery a tituly v sezónní permanentce

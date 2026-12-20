@@ -1,0 +1,140 @@
+#Menu
+ru	Меню
+uk	Меню
+es	Menú
+pt	Menu
+fr	Menu
+de	Menü
+it	Menu
+pl	Menu
+cs	Menu
+#Close menu
+ru	Закрыть меню
+uk	Закрити меню
+es	Cerrar el menú
+pt	Fechar o menu
+fr	Fermer le menu
+de	Menü schließen
+it	Chiudi il menu
+pl	Zamknij menu
+cs	Zavřít menu
+#Community
+ru	Сообщество
+uk	Спільнота
+es	Comunidad
+pt	Comunidade
+fr	Communauté
+de	Community
+it	Community
+pl	Społeczność
+cs	Komunita
+#Profile & settings
+ru	Профиль и настройки
+uk	Профіль і налаштування
+es	Perfil y ajustes
+pt	Perfil e configurações
+fr	Profil et paramètres
+de	Profil & Einstellungen
+it	Profilo e impostazioni
+pl	Profil i ustawienia
+cs	Profil a nastavení
+#Profile & stats
+ru	Профиль и статистика
+uk	Профіль і статистика
+es	Perfil y estadísticas
+pt	Perfil e estatísticas
+fr	Profil et statistiques
+de	Profil & Statistiken
+it	Profilo e statistiche
+pl	Profil i statystyki
+cs	Profil a statistiky
+#Your profile
+ru	Ваш профиль
+uk	Ваш профіль
+es	Tu perfil
+pt	Seu perfil
+fr	Ton profil
+de	Dein Profil
+it	Il tuo profilo
+pl	Twój profil
+cs	Tvůj profil
+#Match reviews
+ru	Разборы партий
+uk	Розбори партій
+es	Análisis de partidas
+pt	Análises de partidas
+fr	Analyses de parties
+de	Partieanalysen
+it	Analisi delle partite
+pl	Analizy partii
+cs	Rozbory partií
+#Avatar
+ru	Аватар
+uk	Аватар
+es	Avatar
+pt	Avatar
+fr	Avatar
+de	Avatar
+it	Avatar
+pl	Awatar
+cs	Avatar
+#Quick access
+ru	Быстрый доступ
+uk	Швидкий доступ
+es	Acceso rápido
+pt	Acesso rápido
+fr	Accès rapide
+de	Schnellzugriff
+it	Accesso rapido
+pl	Szybki dostęp
+cs	Rychlý přístup
+#Shortcuts
+ru	Быстрый доступ
+uk	Швидкий доступ
+es	Accesos rápidos
+pt	Atalhos
+fr	Raccourcis
+de	Schnellzugriff
+it	Scorciatoie
+pl	Skróty
+cs	Zkratky
+#Today’s puzzles, the season pass, clubs, Coach Max and the shop are one tap away at the top of Home.
+ru	Головоломки дня, сезонный пропуск, клубы, тренер Макс и магазин — в одно касание вверху главной.
+uk	Головоломки дня, сезонний пропуск, клуби, тренер Макс і магазин — за один дотик угорі головної.
+es	Los acertijos de hoy, el pase de temporada, los clubes, el entrenador Max y la tienda están a un toque en la parte superior de Inicio.
+pt	Os quebra-cabeças de hoje, o passe de temporada, os clubes, o treinador Max e a loja estão a um toque no topo do Início.
+fr	Les énigmes du jour, le passe de saison, les clubs, le coach Max et la boutique sont à portée de doigt en haut de l’accueil.
+de	Die Rätsel von heute, der Saisonpass, Clubs, Coach Max und der Shop sind oben auf der Startseite nur einen Tipp entfernt.
+it	I rompicapi di oggi, il pass stagionale, i club, Coach Max e il negozio sono a un tocco in cima alla Home.
+pl	Dzisiejsze łamigłówki, przepustka sezonowa, kluby, trener Max i sklep są o jedno dotknięcie, na górze ekranu startowego.
+cs	Dnešní hádanky, sezónní permanentka, kluby, trenér Max a obchod jsou na jedno klepnutí nahoře na úvodní stránce.
+#Menu: everything in one place
+ru	Меню: всё в одном месте
+uk	Меню: усе в одному місці
+es	Menú: todo en un solo lugar
+pt	Menu: tudo em um só lugar
+fr	Menu : tout au même endroit
+de	Menü: alles an einem Ort
+it	Menu: tutto in un unico posto
+pl	Menu: wszystko w jednym miejscu
+cs	Menu: všechno na jednom místě
+#Every page is in the Menu: all games, the season pass, clubs, Coach Max, your profile, the shop, settings and language. Sign in under Account to keep your progress in the cloud.
+ru	В меню есть всё: все игры, сезонный пропуск, клубы, тренер Макс, профиль, магазин, настройки и язык. Войдите в аккаунт, чтобы прогресс сохранялся в облаке.
+uk	У меню є все: усі ігри, сезонний пропуск, клуби, тренер Макс, профіль, магазин, налаштування і мова. Увійдіть в акаунт, щоб прогрес зберігався в хмарі.
+es	En el menú está todo: todos los juegos, el pase de temporada, los clubes, el entrenador Max, tu perfil, la tienda, los ajustes y el idioma. Inicia sesión en Cuenta para guardar tu progreso en la nube.
+pt	No menu tem tudo: todos os jogos, o passe de temporada, os clubes, o treinador Max, seu perfil, a loja, as configurações e o idioma. Entre na Conta para salvar seu progresso na nuvem.
+fr	Tout est dans le menu : tous les jeux, le passe de saison, les clubs, le coach Max, ton profil, la boutique, les paramètres et la langue. Connecte-toi dans Compte pour garder ta progression dans le cloud.
+de	Im Menü findest du alles: alle Spiele, den Saisonpass, Clubs, Coach Max, dein Profil, den Shop, die Einstellungen und die Sprache. Melde dich unter Konto an, um deinen Fortschritt in der Cloud zu sichern.
+it	Nel menu c’è tutto: tutti i giochi, il pass stagionale, i club, Coach Max, il tuo profilo, il negozio, le impostazioni e la lingua. Accedi in Account per salvare i tuoi progressi nel cloud.
+pl	W menu jest wszystko: wszystkie gry, przepustka sezonowa, kluby, trener Max, twój profil, sklep, ustawienia i język. Zaloguj się w Koncie, aby zapisywać postępy w chmurze.
+cs	V menu je všechno: všechny hry, sezónní permanentka, kluby, trenér Max, tvůj profil, obchod, nastavení a jazyk. Přihlas se v Účtu a tvůj postup se uloží do cloudu.
+#Have fun! You can see this tour again any time in Menu › App tour.
+ru	Удачной игры! Экскурсию можно открыть снова: Меню › Экскурсия.
+uk	Вдалої гри! Екскурсію можна відкрити знову: Меню › Екскурсія.
+es	¡Diviértete! Puedes volver a ver esta guía cuando quieras en Menú › Recorrido por la app.
+pt	Divirta-se! Você pode rever este tour quando quiser em Menu › Tour pelo app.
+fr	Amuse-toi bien ! Tu peux revoir cette visite à tout moment dans Menu › Visite de l’app.
+de	Viel Spaß! Du kannst diese Tour jederzeit wieder unter Menü › App-Tour ansehen.
+it	Buon divertimento! Puoi rivedere questo tour quando vuoi in Menu › Tour dell’app.
+pl	Miłej zabawy! Ten przewodnik możesz obejrzeć ponownie w Menu › Przewodnik po aplikacji.
+cs	Bav se! Tuhle prohlídku si můžeš kdykoli pustit znovu v Menu › Prohlídka aplikace.

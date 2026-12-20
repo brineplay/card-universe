@@ -1,3 +1,82 @@
+CARD UNIVERSE 7.1.1 — FIXES BEFORE THE 7.0/7.1 RELEASE
+
+INSTALL: web-only fix release on top of 7.1.0. No database migrations, no new settings. Asset versions are bumped (?v=711) so phones replace files cached by 7.1.0.
+
+FIXES (reported by Restik):
+- US English: "Practise" is now "Practice" everywhere in English text (for example "Practice again" when a Coach Max practice is complete, "Practice this", and the Daily puzzles calendar). The language packs follow the new English wording, so translations are unchanged.
+- Play tab on phones: a game opened from Quests (a ?quest= link) showed only "Tap a game to set up your match" with no game list, because the list was hidden and the match setup sheet stayed closed. On phones the match setup now opens straight away, and the game list stays underneath, so closing the setup shows all games. Tablet and desktop are unchanged. The same applies to the UNO page.
+- With a UI style from the shop equipped, the chosen chip in the Play switcher ("Card games", "UNO", ...) had dark text on a dark chip and looked blank. It now uses the style's accent colour with readable text.
+
+CHECKED: phone and desktop pages with every UI style, quest links to the card games and UNO pages, all 10 language packs load.
+
+CARD UNIVERSE 7.1.0 — COACH MAX 2.0 AND EASIER PHONE NAVIGATION
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Web-only release: no database migrations, no new settings and no paid services. Asset versions are bumped (?v=710) and the language packs are rebuilt. Coach data lives in the existing synced profile save (cu-profile, key "mastery"), so older app versions keep it untouched.
+
+POST-MATCH REVIEW WITH COACH MAX (review.html):
+- After a match ends, "Review with Coach Max" rates every decision you made: best, good, inaccuracy, mistake or blunder, with an accuracy score from 0 to 100.
+- Key moments: the three biggest mistakes, each showing what you could see at the time, what you played, the better move and a plain-language reason.
+- A move-by-move timeline with previous/next buttons and arrow keys.
+- How it works: each choice is replayed many times with the cards you could not see shuffled again, so the review never uses hidden information. It runs in the background after the match, gives the same result every time for the same match, and keeps the last 10 reviews on the device.
+- Covered: every party game (Durak, all UNO modes, Crazy Eights, Go Fish, 21, Blackjack, Devyatka, 101, Cheat, President, Hearts, Spades, Rummy, 1000), the card games page, the UNO page, Poker practice hands, Durak for two (host) and Klondike Solitaire (rule checks). War and Akulina have no real choices to review and say so.
+- Fair play: nothing is recorded, analysed or hinted during a match, and there is no coaching in the Arena. Reviews never give coins, quests, season XP or achievements.
+
+COACH MAX'S PAGE (tutorial.html):
+- Mastery for every game: Newcomer, Learner, Skilled, Advanced, Expert, Master. A level needs both experience and accuracy over your last 10 reviewed matches, so playing a lot is not enough on its own.
+- Accuracy trend, matches reviewed, your best game, your top three weak spots with Max's tip, and links to recent reviews.
+- Practice plan from Max: 62 short drills that target your weak spots (at least two for each of the 24 skills, including Solitaire and Poker). Every answer is checked by the game engine. Drills give no coins.
+- Adaptive lessons: a wrong answer gets a simpler explanation and an extra similar example; quick right answers let you skip ahead. Practice bots get easier after losses and stronger after wins (Casual to Expert).
+- Hints in practice matches only: a nudge first, then the card, then the full reason. After a weak practice move, "Undo and explain" lets you take it back and learn why.
+
+EASIER TO FIND EVERYTHING ON A PHONE (requested by Restik):
+- New Menu tab in the bottom bar (Home, Play, Arena, Quests, Menu). It opens a sheet with every part of the app in five groups: Play, Season, Community, Learn, Profile & settings. It shows badges for the daily reward, pass rewards, quests and today's puzzles, includes the language picker and works offline.
+- Every feature is at most two taps from any page. Profile is one tap from the avatar on Home.
+- Home on phones: a quick-access row (Puzzles, Season pass, Clubs, Coach Max, Shop), a shorter banner, and the game tiles higher up. Tablet and desktop layouts are unchanged.
+- Fixes: Profile has a Home button, puzzles are in the Play switcher, the rules open directly, and German and Russian text no longer overflows on small screens. The app tour now points at the Menu.
+
+CHECKED: post-match analyser tests (18), academy tests (12), 62 drills verified by the engine, engine check (774 bot games, 0 errors), review, academy, Coach Max end-to-end and phone navigation walkthroughs (1,940 phone checks on 5 screen sizes and languages), page smoke on phone and desktop, regression checks, monkey test and the 6.10 save compatibility check.
+
+CARD UNIVERSE 7.0.0 — COMMUNITY & SEASONS: DAILY PUZZLES, PLAYER CLUBS AND A FREE SEASON PASS
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Database migrations 015_clubs.sql and 016_club_events.sql run with the usual migrate step (pre-deploy node db/migrate.js) and must be applied before the new api starts, because Arena results now also count for clubs. No new settings and no paid services. Asset versions are bumped (?v=700) and the language packs are rebuilt.
+
+HOME (requested by Restik):
+- A new "This season" row: the season pass (level, XP bar, time left, rewards waiting), today's daily puzzles (solved count, streak, time until new puzzles) and your club. It reads only data already on the device, so it adds no server requests.
+- The personal hub's heading on Home is now "Quests & collection", so it isn't confused with the new player clubs.
+
+DAILY PUZZLES (puzzles.html):
+- Four new puzzles every day (UTC), the same for every player: Beginner, Intermediate, Advanced and Expert. They are Durak endgames, Crazy Eights finishes with a known draw pile, and Spades endings played with all hands open.
+- Every puzzle is calculated: an exact solver proves a winning line exists and that not every first move wins. Opponents always answer with their best move, and any other winning line the player finds is accepted.
+- Coach Max gives up to three optional hints (what to look at, the key idea, then the move). A losing move is played out, Max explains in plain words why it fails, and the position resets. After solving, the full solution is explained step by step, or played again on the table.
+- Rewards: 20, 30, 45 and 60 coins, paid once per puzzle and only for today's puzzles, also when the same account plays on two devices. Season pass XP too.
+- Streaks (days in a row with at least one solved puzzle), statistics (by level, solved without hints, average tries, best streak), a 30-day calendar to replay past puzzles for practice (no coins), and a new "Puzzle solver" achievement set.
+- The puzzle bank runs to January 2028 and works offline.
+
+PLAYER CLUBS (clubs.html, needs a verified account like the Arena):
+- Create or join a club: name, description, one of 32 original emblems and two colours. Public clubs are open to everyone; private clubs take requests or invitations (requests and invitations expire after 7 days).
+- Roles: owner, up to 6 moderators and members. Clubs start with 10 places and grow to 30 with club levels.
+- 3 daily and 3 weekly club quests shared by all members. Finished matches and solved puzzles count (sent in small batches, at most every 2 minutes); Arena matches count automatically. Daily limits per player stop farming, and War wins don't count. Every member who helped can claim the coin reward once.
+- 20 club levels with perks (more places, colours, emblems and emblem frames), 13 club achievements, and the new "Club spirit" player achievements.
+- All-time club ranking and a weekly competition (Monday 00:00 UTC). Members of the top 3 clubs claim a podium prize once.
+- Club chat (members only) with the same filter as the Arena chat. Moderators can delete messages and mute; owners and moderators can kick and ban. Players can report a club, a member or a message; blocked players are hidden.
+- Admin: a new "Club reports" section to dismiss a report, clear a description, rename or close a club, remove a message or a member.
+- The Arena profile shows the player's club.
+
+FREE SEASON PASS (pass.html):
+- A 50-level reward track, completely free. Season 1 "Winter Crown" runs from 21 December 2026 to 28 February 2027; after that every season lasts two months, each with its own theme and rewards (Blossom Court, Coral Tides, Solar Flare, Harvest Moon and Starfall Gala follow in 2027).
+- XP from playing (finish +25, win +15 extra, full XP up to 300 a day then less; War, Blackjack and 21 give less), the daily reward, daily and weekly quests, daily puzzles and 8 season challenges per season. About 20 minutes a day reaches level 50 in six to seven weeks.
+- Exclusive rewards each season: a card design, 2 card backs, 2 tables, 2 avatar accessories, 3 profile frames, 3 profile banners and 4 titles, with rarity colours (Common, Rare, Epic, Legendary, Mythic), and coins on the other levels. Milestones every 10 levels pay extra and celebrate.
+- Countdown, "Claim all", the season history (unclaimed rewards stay claimable for 7 days after a season ends), and everything earned stays owned for good.
+- New in the Inventory: Banners and Titles tabs and season card backs. The profile shows the equipped banner and title.
+
+ALSO:
+- New achievement sets: Puzzle solver, Season traveller and Club spirit.
+- The reward message for gifts and prizes now names coins and items correctly (it used to always say "a new table").
+- Developer checks (dev/) run the site in guest mode, so the page check really loads every page again.
+
+FILES: puzzles.html/js/css, puzzle-core.js, puzzle-solver.js, puzzle-coach.js, puzzle-bank.js; pass.html/js/css, pass-core.js; clubs.html/js/css, club-core.js, club-emblem.js, admin-clubs.js; home-hub.js/css; backend/clubs/service.cjs, backend/src/club-store.js, backend/db/migrations/015_clubs.sql; dev/puzzles/, dev/pass-check.js, dev/pass-e2e.cjs, backend/test/clubs.test.js and new e2e tests. economy.js gains extension points (extra reward types, equip slots, progress hooks); cloud-sync.js merges puzzle and season pass progress from two devices.
+
+
 CARD UNIVERSE 6.10.0 — REMINDERS AND EMAILS IN YOUR LANGUAGE
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Database migration 014_push.sql (runs with the usual migrate step). Asset versions are bumped (?v=6100).

@@ -218,3 +218,20 @@ test('profiles: per-game record, favourite game, rank, privacy',async()=>{
  await assert.rejects(profile(s.S,'pb',tagFor('pa'),Date.UTC(2026,11,17)),/not found/);
  let board=await s.run('pa','leaderboard');assert.ok(Array.isArray(board.rows));
 });
+test('club credit runs after the match commits: once per match, and a club error never stops the match',async()=>{
+ const C=require('../clubs/service.cjs');
+ // a club member and a stranger play a ranked match; the club is credited once, even when the forfeit repeats
+ let s=setup();await C.dispatch(s.S,'cm1','create',{name:'Arena Club',desc:'',emblem:1,colors:[0,1],public:true},Date.UTC(2026,11,16));
+ let id=await duel(s,'cm1','cs1');await s.run('cs1','forfeit',{id});await s.run('cs1','forfeit',{id});
+ let m=await s.S.read(path.m(id));assert.ok(m.finished);
+ let mem=await s.S.read(C.path.mem('cm1')),c=await s.S.read(C.path.club(mem.club));assert.equal(c.stats.matches,1);assert.equal(c.stats.wins,1);
+ // a store whose club documents fail: the match still finishes and the result is saved
+ s=setup();await C.dispatch(s.S,'cm2','create',{name:'Broken Club',desc:'',emblem:1,colors:[0,1],public:true},Date.UTC(2026,11,16));
+ id=await duel(s,'cm2','cs2');
+ const tx0=s.S.transaction.bind(s.S);let failed=0;
+ s.S.transaction=fn=>tx0(tx=>fn({...tx,get:async p=>{if(p.startsWith('clubMembers/')){failed++;throw Object.assign(new Error('club store down'),{code:'XX000'})}return tx.get(p)}}));
+ const err=console.error;console.error=()=>{};
+ try{await s.run('cs2','forfeit',{id})}finally{console.error=err}
+ assert.ok(failed>0);assert.ok((await s.S.read(path.m(id))).finished);
+ assert.equal((await s.S.read(path.h('cm2',id))).outcome,'win');assert.equal((await s.S.read(path.p('cm2'))).active,null);
+});

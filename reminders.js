@@ -10,7 +10,7 @@ const lang=()=>{try{return window.CardLocales?.get()||'en'}catch(e){return 'en'}
 const supported=()=>'serviceWorker'in navigator&&'PushManager'in window&&'Notification'in window&&window.isSecureContext;
 const ios=()=>/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const standalone=()=>window.matchMedia?.('(display-mode: standalone)').matches||navigator.standalone===true;
-let backend=null;const sdk=()=>backend||(backend=import('./cu-backend.js?v=6100'));
+let backend=null;const sdk=()=>backend||(backend=import('./cu-backend.js?v=711'));
 async function key(){const m=await sdk();if(!m.api.base)return null;const r=await fetch(m.api.base+'/v1/push/key',{cache:'no-store'}).then(r=>r.json()).catch(()=>null);return r&&r.enabled?r.publicKey:null}
 function bytes(b64){const s=atob((b64+'='.repeat((4-b64.length%4)%4)).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(s,c=>c.charCodeAt(0))}
 async function post(path,body){const m=await sdk();if(window.CUCloud?.user){try{return await m.api.call('POST',path,body)}catch(e){if(e?.code!=='unauthenticated')throw e}}

@@ -1,0 +1,4820 @@
+#No cards are left to draw.
+ru	В колоде не осталось карт.
+uk	У колоді не залишилося карт.
+es	No quedan cartas por robar.
+pt	Não restam cartas para comprar.
+fr	Il ne reste plus de cartes à piocher.
+de	Es gibt keine Karten mehr zum Ziehen.
+it	Non ci sono più carte da pescare.
+pl	Nie ma już kart do dobrania.
+cs	Už nejsou žádné karty k líznutí.
+#Spades (♠) are the stronger symbol.
+ru	Пики (♠) — старшая масть.
+uk	Піки (♠) — старша масть.
+es	Las picas (♠) son el palo más fuerte.
+pt	Espadas (♠) são o naipe mais forte.
+fr	Le pique (♠) est la couleur la plus forte.
+de	Pik (♠) ist die stärkere Farbe.
+it	Picche (♠) è il seme più forte.
+pl	Piki (♠) to silniejszy kolor.
+cs	Piky (♠) jsou silnější barva.
+#Cover the attack without spending your spade.
+ru	Отбейте атаку, не тратя пику.
+uk	Відбийте атаку, не витрачаючи піку.
+es	Cubre el ataque sin gastar tu pica.
+pt	Cubra o ataque sem gastar sua espada.
+fr	Couvrez l’attaque sans utiliser votre pique.
+de	Wehre den Angriff ab, ohne dein Pik zu verbrauchen.
+it	Copri l’attacco senza usare la tua picca.
+pl	Odbij atak, nie zużywając pika.
+cs	Přebij útok, aniž bys použil piku.
+#9♣ is a higher club, so it beats 7♣.
+ru	9♣ — трефа постарше, поэтому она бьёт 7♣.
+uk	9♣ — старша трефа, тому вона б’є 7♣.
+es	9♣ es un trébol más alto, así que gana a 7♣.
+pt	9♣ é um paus mais alto, então vence 7♣.
+fr	9♣ est un trèfle plus fort, il bat donc 7♣.
+de	9♣ ist ein höheres Kreuz und schlägt deshalb 7♣.
+it	9♣ è un fiori più alto, quindi batte 7♣.
+pl	9♣ to wyższy trefl, więc bije 7♣.
+cs	9♣ je vyšší křížová karta, takže přebije 7♣.
+#Keep 6♠: Max has no spades, so it will beat anything later.
+ru	Сохраните 6♠: у Макса нет пик, так что потом она побьёт что угодно.
+uk	Збережіть 6♠: у Макса немає пік, тож потім вона поб’є будь-що.
+es	Guarda 6♠: Max no tiene picas, así que luego ganará a cualquier carta.
+pt	Guarde 6♠: Max não tem espadas, então depois ela vence qualquer carta.
+fr	Gardez 6♠ : Max n’a pas de pique, elle battra donc n’importe quelle carte plus tard.
+de	Behalte 6♠: Max hat kein Pik, also schlägt sie später jede Karte.
+it	Tieni 6♠: Max non ha picche, quindi più tardi batterà qualsiasi carta.
+pl	Zachowaj 6♠: Max nie ma pików, więc później pobije każdą kartę.
+cs	Nech si 6♠: Max nemá piky, takže později přebije cokoli.
+#Hearts (♥) are the stronger symbol.
+ru	Червы (♥) — старшая масть.
+uk	Чирви (♥) — старша масть.
+es	Los corazones (♥) son el palo más fuerte.
+pt	Copas (♥) são o naipe mais forte.
+fr	Le cœur (♥) est la couleur la plus forte.
+de	Herz (♥) ist die stärkere Farbe.
+it	Cuori (♥) è il seme più forte.
+pl	Kiery (♥) to silniejszy kolor.
+cs	Srdce (♥) jsou silnější barva.
+#Which card covers J♦ and keeps your hearts?
+ru	Какой картой отбить J♦ и сохранить червы?
+uk	Якою картою відбити J♦ і зберегти чирви?
+es	¿Qué carta cubre J♦ y te deja conservar tus corazones?
+pt	Qual carta cobre J♦ e mantém suas copas?
+fr	Quelle carte couvre J♦ tout en gardant vos cœurs ?
+de	Welche Karte wehrt J♦ ab und lässt dir deine Herzen?
+it	Quale carta copre J♦ e ti fa tenere i cuori?
+pl	Którą kartą odbić J♦ i zachować kiery?
+cs	Kterou kartou přebiješ J♦ a necháš si srdce?
+#Q♦ is one step higher than J♦, with the same symbol.
+ru	Q♦ на одну ступень выше J♦ и той же масти.
+uk	Q♦ на один щабель вища за J♦ і тієї ж масті.
+es	Q♦ está un paso por encima de J♦ y es del mismo palo.
+pt	Q♦ está um degrau acima de J♦, com o mesmo naipe.
+fr	Q♦ est juste au-dessus de J♦, dans la même couleur.
+de	Q♦ ist eine Stufe höher als J♦ und hat dieselbe Farbe.
+it	Q♦ è un gradino sopra J♦, con lo stesso seme.
+pl	Q♦ jest o jeden stopień wyższa od J♦, w tym samym kolorze.
+cs	Q♦ je o stupeň vyšší než J♦ a má stejnou barvu.
+#Your hearts stay in your hand for harder attacks.
+ru	Червы остаются у вас для более сложных атак.
+uk	Чирви залишаються у вас для складніших атак.
+es	Tus corazones se quedan en la mano para ataques más difíciles.
+pt	Suas copas ficam na mão para ataques mais difíceis.
+fr	Vos cœurs restent en main pour des attaques plus dures.
+de	Deine Herzen bleiben für schwierigere Angriffe auf der Hand.
+it	I tuoi cuori restano in mano per attacchi più difficili.
+pl	Kiery zostają w ręce na trudniejsze ataki.
+cs	Srdce ti zůstanou v ruce na těžší útoky.
+#The card on the table is red 5.
+ru	На столе красная 5.
+uk	На столі червона 5.
+es	La carta de la mesa es un 5 rojo.
+pt	A carta na mesa é um 5 vermelho.
+fr	La carte sur la table est un 5 rouge.
+de	Auf dem Tisch liegt eine rote 5.
+it	La carta sul tavolo è un 5 rosso.
+pl	Na stole leży czerwona 5.
+cs	Na stole je červená 5.
+#You hold red 9, a Wild card and blue 2.
+ru	У вас красная 9, дикая карта и синяя 2.
+uk	У вас червона 9, дика карта і синя 2.
+es	Tienes un 9 rojo, un comodín y un 2 azul.
+pt	Você tem um 9 vermelho, um coringa e um 2 azul.
+fr	Vous avez un 9 rouge, un Joker et un 2 bleu.
+de	Du hast eine rote 9, einen Joker und eine blaue 2.
+it	Hai un 9 rosso, un jolly e un 2 blu.
+pl	Masz czerwoną 9, dziką kartę i niebieską 2.
+cs	Máš červenou 9, žolíka a modrou 2.
+#Which card should you play now?
+ru	Какую карту сыграть сейчас?
+uk	Яку карту зіграти зараз?
+es	¿Qué carta deberías jugar ahora?
+pt	Qual carta você deve jogar agora?
+fr	Quelle carte devriez-vous jouer maintenant ?
+de	Welche Karte solltest du jetzt spielen?
+it	Quale carta dovresti giocare adesso?
+pl	Którą kartę zagrać teraz?
+cs	Kterou kartu bys měl teď zahrát?
+#Red 9 matches the red color.
+ru	Красная 9 подходит по красному цвету.
+uk	Червона 9 підходить за червоним кольором.
+es	El 9 rojo coincide con el color rojo.
+pt	O 9 vermelho combina com a cor vermelha.
+fr	Le 9 rouge correspond à la couleur rouge.
+de	Die rote 9 passt zur Farbe Rot.
+it	Il 9 rosso corrisponde al colore rosso.
+pl	Czerwona 9 pasuje do czerwonego koloru.
+cs	Červená 9 sedí k červené barvě.
+#Keep the Wild card for a turn when nothing else fits.
+ru	Сохраните дикую карту для хода, когда больше ничего не подходит.
+uk	Збережіть дику карту для ходу, коли більше нічого не підходить.
+es	Guarda el comodín para un turno en el que no te sirva nada más.
+pt	Guarde o coringa para uma vez em que nada mais sirva.
+fr	Gardez le Joker pour un tour où rien d’autre ne convient.
+de	Heb den Joker für einen Zug auf, in dem nichts anderes passt.
+it	Tieni il jolly per un turno in cui nient’altro va bene.
+pl	Zachowaj dziką kartę na turę, w której nic innego nie pasuje.
+cs	Žolíka si nech na tah, kdy nic jiného nepasuje.
+#The card on the table is 7♥.
+ru	На столе 7♥.
+uk	На столі 7♥.
+es	La carta de la mesa es 7♥.
+pt	A carta na mesa é 7♥.
+fr	La carte sur la table est 7♥.
+de	Auf dem Tisch liegt 7♥.
+it	La carta sul tavolo è 7♥.
+pl	Na stole leży 7♥.
+cs	Na stole je 7♥.
+#You hold 9♥, 8♣ and K♠.
+ru	У вас 9♥, 8♣ и K♠.
+uk	У вас 9♥, 8♣ і K♠.
+es	Tienes 9♥, 8♣ y K♠.
+pt	Você tem 9♥, 8♣ e K♠.
+fr	Vous avez 9♥, 8♣ et K♠.
+de	Du hast 9♥, 8♣ und K♠.
+it	Hai 9♥, 8♣ e K♠.
+pl	Masz 9♥, 8♣ i K♠.
+cs	Máš 9♥, 8♣ a K♠.
+#Which card should you play?
+ru	Какую карту сыграть?
+uk	Яку карту зіграти?
+es	¿Qué carta deberías jugar?
+pt	Qual carta você deve jogar?
+fr	Quelle carte devriez-vous jouer ?
+de	Welche Karte solltest du spielen?
+it	Quale carta dovresti giocare?
+pl	Którą kartę zagrać?
+cs	Kterou kartu bys měl zahrát?
+#9♥ matches the hearts.
+ru	9♥ подходит по червам.
+uk	9♥ підходить за чирвами.
+es	9♥ coincide con los corazones.
+pt	9♥ combina com as copas.
+fr	9♥ correspond aux cœurs.
+de	9♥ passt zu Herz.
+it	9♥ corrisponde ai cuori.
+pl	9♥ pasuje do kierów.
+cs	9♥ sedí k srdcím.
+#The 8 can change the symbol at any time, so keep it for when you are stuck.
+ru	Восьмёркой можно сменить масть в любой момент, так что сохраните её на трудный случай.
+uk	Вісімкою можна змінити масть будь-коли, тож збережіть її на скрутний випадок.
+es	El 8 puede cambiar el palo en cualquier momento, así que guárdalo para cuando no tengas jugada.
+pt	O 8 pode mudar o naipe a qualquer momento, então guarde-o para quando estiver sem saída.
+fr	Le 8 peut changer la couleur à tout moment, gardez-le pour quand vous serez bloqué.
+de	Die 8 kann jederzeit die Farbe wechseln, also heb sie auf, bis du nicht weiterkommst.
+it	L’8 può cambiare seme in qualsiasi momento, quindi tienilo per quando sei bloccato.
+pl	Ósemką można zmienić kolor w każdej chwili, więc zachowaj ją na trudną sytuację.
+cs	Osmičkou můžeš kdykoli změnit barvu, tak si ji nech, až nebudeš mít co hrát.
+#The card on the table is 10♣.
+ru	На столе 10♣.
+uk	На столі 10♣.
+es	La carta de la mesa es 10♣.
+pt	A carta na mesa é 10♣.
+fr	La carte sur la table est 10♣.
+de	Auf dem Tisch liegt 10♣.
+it	La carta sul tavolo è 10♣.
+pl	Na stole leży 10♣.
+cs	Na stole je 10♣.
+#You hold J♣, Q♥ and 8♦.
+ru	У вас J♣, Q♥ и 8♦.
+uk	У вас J♣, Q♥ і 8♦.
+es	Tienes J♣, Q♥ y 8♦.
+pt	Você tem J♣, Q♥ e 8♦.
+fr	Vous avez J♣, Q♥ et 8♦.
+de	Du hast J♣, Q♥ und 8♦.
+it	Hai J♣, Q♥ e 8♦.
+pl	Masz J♣, Q♥ i 8♦.
+cs	Máš J♣, Q♥ a 8♦.
+#J♣ matches the clubs.
+ru	J♣ подходит по трефам.
+uk	J♣ підходить за трефами.
+es	J♣ coincide con los tréboles.
+pt	J♣ combina com paus.
+fr	J♣ correspond aux trèfles.
+de	J♣ passt zu Kreuz.
+it	J♣ corrisponde ai fiori.
+pl	J♣ pasuje do trefli.
+cs	J♣ sedí ke křížům.
+#A Queen can change the symbol, so save it for a turn when nothing else fits.
+ru	Дамой можно сменить масть, поэтому сохраните её для хода, когда больше ничего не подходит.
+uk	Дамою можна змінити масть, тому збережіть її для ходу, коли більше нічого не підходить.
+es	Una reina puede cambiar el palo, así que guárdala para un turno en el que no te sirva nada más.
+pt	Uma dama pode mudar o naipe, então guarde-a para uma vez em que nada mais sirva.
+fr	Une Dame peut changer la couleur, gardez-la pour un tour où rien d’autre ne convient.
+de	Eine Dame kann die Farbe wechseln, also heb sie für einen Zug auf, in dem nichts anderes passt.
+it	Una regina può cambiare seme, quindi tienila per un turno in cui nient’altro va bene.
+pl	Damą można zmienić kolor, więc zachowaj ją na turę, w której nic innego nie pasuje.
+cs	Dámou můžeš změnit barvu, tak si ji nech na tah, kdy nic jiného nepasuje.
+#Your partner started with K♥ and the next player added 7♥.
+ru	Ваш партнёр начал с K♥, а следующий игрок положил 7♥.
+uk	Ваш партнер почав з K♥, а наступний гравець поклав 7♥.
+es	Tu compañero empezó con K♥ y el siguiente jugador puso 7♥.
+pt	Seu parceiro começou com K♥ e o próximo jogador pôs 7♥.
+fr	Votre partenaire a commencé par K♥ et le joueur suivant a posé 7♥.
+de	Dein Partner hat mit K♥ begonnen und der nächste Spieler hat 7♥ gelegt.
+it	Il tuo compagno ha iniziato con K♥ e il giocatore dopo ha messo 7♥.
+pl	Twój partner zaczął od K♥, a następny gracz dołożył 7♥.
+cs	Tvůj spoluhráč začal K♥ a další hráč přidal 7♥.
+#You hold A♥ and 4♥.
+ru	У вас A♥ и 4♥.
+uk	У вас A♥ і 4♥.
+es	Tienes A♥ y 4♥.
+pt	Você tem A♥ e 4♥.
+fr	Vous avez A♥ et 4♥.
+de	Du hast A♥ und 4♥.
+it	Hai A♥ e 4♥.
+pl	Masz A♥ i 4♥.
+cs	Máš A♥ a 4♥.
+#Which heart should you play?
+ru	Какую черву сыграть?
+uk	Яку чирву зіграти?
+es	¿Qué corazón deberías jugar?
+pt	Qual carta de copas você deve jogar?
+fr	Quel cœur devriez-vous jouer ?
+de	Welches Herz solltest du spielen?
+it	Quale cuori dovresti giocare?
+pl	Którego kiera zagrać?
+cs	Které srdce bys měl zahrát?
+#Your partner's K♥ is already winning.
+ru	K♥ вашего партнёра уже берёт взятку.
+uk	K♥ вашого партнера вже бере взятку.
+es	El K♥ de tu compañero ya va ganando.
+pt	O K♥ do seu parceiro já está ganhando.
+fr	Le K♥ de votre partenaire gagne déjà.
+de	Der K♥ deines Partners gewinnt schon.
+it	Il K♥ del tuo compagno sta già vincendo.
+pl	K♥ twojego partnera już wygrywa.
+cs	K♥ tvého spoluhráče už vyhrává.
+#Play 4♥ and keep A♥ to win a later set of cards.
+ru	Сыграйте 4♥ и сохраните A♥, чтобы взять одну из следующих взяток.
+uk	Зіграйте 4♥ і збережіть A♥, щоб узяти одну з наступних взяток.
+es	Juega 4♥ y guarda A♥ para ganar una baza más adelante.
+pt	Jogue 4♥ e guarde A♥ para ganhar uma vaza mais tarde.
+fr	Jouez 4♥ et gardez A♥ pour gagner un pli plus tard.
+de	Spiel 4♥ und behalte A♥, um später einen Stich zu gewinnen.
+it	Gioca 4♥ e tieni A♥ per vincere una presa più avanti.
+pl	Zagraj 4♥ i zachowaj A♥, by wziąć późniejszą lewę.
+cs	Zahraj 4♥ a nech si A♥, abys později vyhrál jiný štych.
+#Your partner started with A♦.
+ru	Ваш партнёр начал с A♦.
+uk	Ваш партнер почав з A♦.
+es	Tu compañero empezó con A♦.
+pt	Seu parceiro começou com A♦.
+fr	Votre partenaire a commencé par A♦.
+de	Dein Partner hat mit A♦ begonnen.
+it	Il tuo compagno ha iniziato con A♦.
+pl	Twój partner zaczął od A♦.
+cs	Tvůj spoluhráč začal A♦.
+#You have no diamonds, only 5♠ and 3♣.
+ru	У вас нет бубен, только 5♠ и 3♣.
+uk	У вас немає бубон, лише 5♠ і 3♣.
+es	No tienes diamantes, solo 5♠ y 3♣.
+pt	Você não tem ouros, só 5♠ e 3♣.
+fr	Vous n’avez pas de carreau, seulement 5♠ et 3♣.
+de	Du hast kein Karo, nur 5♠ und 3♣.
+it	Non hai quadri, solo 5♠ e 3♣.
+pl	Nie masz kar, tylko 5♠ i 3♣.
+cs	Nemáš káry, jen 5♠ a 3♣.
+#What should you play?
+ru	Что сыграть?
+uk	Що зіграти?
+es	¿Qué deberías jugar?
+pt	O que você deve jogar?
+fr	Que devriez-vous jouer ?
+de	Was solltest du spielen?
+it	Cosa dovresti giocare?
+pl	Co zagrać?
+cs	Co bys měl zahrát?
+#A♦ already wins unless someone uses a spade.
+ru	A♦ уже берёт взятку, если только кто-то не положит пику.
+uk	A♦ уже бере взятку, якщо тільки хтось не покладе піку.
+es	A♦ ya gana, salvo que alguien use una pica.
+pt	A♦ já ganha, a menos que alguém use uma espada.
+fr	A♦ gagne déjà, sauf si quelqu’un joue un pique.
+de	A♦ gewinnt schon, außer jemand spielt ein Pik.
+it	A♦ vince già, a meno che qualcuno usi una picca.
+pl	A♦ już wygrywa, chyba że ktoś użyje pika.
+cs	A♦ už vyhrává, pokud někdo nepoužije piku.
+#Play 3♣ and save your spade for later.
+ru	Сыграйте 3♣ и сохраните пику на потом.
+uk	Зіграйте 3♣ і збережіть піку на потім.
+es	Juega 3♣ y guarda tu pica para después.
+pt	Jogue 3♣ e guarde sua espada para depois.
+fr	Jouez 3♣ et gardez votre pique pour plus tard.
+de	Spiel 3♣ und heb dein Pik für später auf.
+it	Gioca 3♣ e tieni la picca per dopo.
+pl	Zagraj 3♣ i zachowaj pika na później.
+cs	Zahraj 3♣ a piku si nech na později.
+#Max started with A♣.
+ru	Макс начал с A♣.
+uk	Макс почав з A♣.
+es	Max empezó con A♣.
+pt	Max começou com A♣.
+fr	Max a commencé par A♣.
+de	Max hat mit A♣ begonnen.
+it	Max ha iniziato con A♣.
+pl	Max zaczął od A♣.
+cs	Max začal A♣.
+#You must play a club: K♣ or 4♣.
+ru	Вы должны сыграть трефу: K♣ или 4♣.
+uk	Ви маєте зіграти трефу: K♣ або 4♣.
+es	Debes jugar un trébol: K♣ o 4♣.
+pt	Você precisa jogar paus: K♣ ou 4♣.
+fr	Vous devez jouer un trèfle : K♣ ou 4♣.
+de	Du musst Kreuz spielen: K♣ oder 4♣.
+it	Devi giocare un fiori: K♣ o 4♣.
+pl	Musisz zagrać trefla: K♣ albo 4♣.
+cs	Musíš zahrát kříž: K♣ nebo 4♣.
+#Which one?
+ru	Какую?
+uk	Яку?
+es	¿Cuál?
+pt	Qual?
+fr	Laquelle ?
+de	Welche?
+it	Quale?
+pl	Którą?
+cs	Kterou?
+#A♣ beats every other club, so this set is lost anyway.
+ru	A♣ бьёт любую другую трефу, так что эта взятка всё равно потеряна.
+uk	A♣ б’є будь-яку іншу трефу, тож ця взятка все одно втрачена.
+es	A♣ gana a cualquier otro trébol, así que esta baza está perdida de todos modos.
+pt	A♣ vence qualquer outra carta de paus, então esta vaza está perdida de qualquer jeito.
+fr	A♣ bat tous les autres trèfles, ce pli est donc perdu de toute façon.
+de	A♣ schlägt jedes andere Kreuz, dieser Stich ist also sowieso verloren.
+it	A♣ batte ogni altro fiori, quindi questa presa è persa comunque.
+pl	A♣ bije każdego innego trefla, więc tę lewę i tak przegrasz.
+cs	A♣ přebije každý jiný kříž, takže tenhle štych je stejně ztracený.
+#Play 4♣; your K♣ can win later, once the Ace is gone.
+ru	Сыграйте 4♣: ваш K♣ сможет взять взятку позже, когда туза уже не будет.
+uk	Зіграйте 4♣: ваш K♣ зможе взяти взятку пізніше, коли туза вже не буде.
+es	Juega 4♣; tu K♣ podrá ganar más tarde, cuando ya no esté el as.
+pt	Jogue 4♣; seu K♣ pode ganhar depois, quando o ás já tiver saído.
+fr	Jouez 4♣ ; votre K♣ pourra gagner plus tard, quand l’As sera parti.
+de	Spiel 4♣; dein K♣ kann später gewinnen, wenn das Ass weg ist.
+it	Gioca 4♣; il tuo K♣ potrà vincere più tardi, quando l’asso non ci sarà più.
+pl	Zagraj 4♣; twój K♣ może wygrać później, gdy asa już nie będzie.
+cs	Zahraj 4♣; tvůj K♣ může vyhrát později, až eso odejde.
+#Max started with A♠.
+ru	Макс начал с A♠.
+uk	Макс почав з A♠.
+es	Max empezó con A♠.
+pt	Max começou com A♠.
+fr	Max a commencé par A♠.
+de	Max hat mit A♠ begonnen.
+it	Max ha iniziato con A♠.
+pl	Max zaczął od A♠.
+cs	Max začal A♠.
+#You must play a spade: 10♠ or 9♠.
+ru	Вы должны сыграть пику: 10♠ или 9♠.
+uk	Ви маєте зіграти піку: 10♠ або 9♠.
+es	Debes jugar una pica: 10♠ o 9♠.
+pt	Você precisa jogar espadas: 10♠ ou 9♠.
+fr	Vous devez jouer un pique : 10♠ ou 9♠.
+de	Du musst Pik spielen: 10♠ oder 9♠.
+it	Devi giocare una picca: 10♠ o 9♠.
+pl	Musisz zagrać pika: 10♠ albo 9♠.
+cs	Musíš zahrát piku: 10♠ nebo 9♠.
+#Max's Ace wins this set.
+ru	Туз Макса берёт эту взятку.
+uk	Туз Макса бере цю взятку.
+es	El as de Max gana esta baza.
+pt	O ás de Max ganha esta vaza.
+fr	L’As de Max gagne ce pli.
+de	Max’ Ass gewinnt diesen Stich.
+it	L’asso di Max vince questa presa.
+pl	As Maxa wygrywa tę lewę.
+cs	Maxovo eso vyhrává tenhle štych.
+#The 10 is worth 10 points and the 9 is worth nothing, so give away 9♠.
+ru	Десятка стоит 10 очков, а девятка ничего, поэтому отдайте 9♠.
+uk	Десятка коштує 10 очок, а дев’ятка нічого, тому віддайте 9♠.
+es	El 10 vale 10 puntos y el 9 no vale nada, así que entrega 9♠.
+pt	O 10 vale 10 pontos e o 9 não vale nada, então entregue 9♠.
+fr	Le 10 vaut 10 points et le 9 ne vaut rien, donnez donc 9♠.
+de	Die 10 ist 10 Punkte wert und die 9 nichts, also gib 9♠ ab.
+it	Il 10 vale 10 punti e il 9 non vale niente, quindi cedi 9♠.
+pl	Dziesiątka jest warta 10 punktów, a dziewiątka nic, więc oddaj 9♠.
+cs	Desítka má 10 bodů a devítka nic, takže odhoď 9♠.
+#Max started with A♥ and the other player added 9♥.
+ru	Макс начал с A♥, а другой игрок положил 9♥.
+uk	Макс почав з A♥, а інший гравець поклав 9♥.
+es	Max empezó con A♥ y el otro jugador puso 9♥.
+pt	Max começou com A♥ e o outro jogador pôs 9♥.
+fr	Max a commencé par A♥ et l’autre joueur a posé 9♥.
+de	Max hat mit A♥ begonnen und der andere Spieler hat 9♥ gelegt.
+it	Max ha iniziato con A♥ e l’altro giocatore ha messo 9♥.
+pl	Max zaczął od A♥, a drugi gracz dołożył 9♥.
+cs	Max začal A♥ a druhý hráč přidal 9♥.
+#You hold 10♥ and J♥.
+ru	У вас 10♥ и J♥.
+uk	У вас 10♥ і J♥.
+es	Tienes 10♥ y J♥.
+pt	Você tem 10♥ e J♥.
+fr	Vous avez 10♥ et J♥.
+de	Du hast 10♥ und J♥.
+it	Hai 10♥ e J♥.
+pl	Masz 10♥ i J♥.
+cs	Máš 10♥ a J♥.
+#You cannot beat the Ace.
+ru	Туза вам не побить.
+uk	Туза вам не побити.
+es	No puedes ganar al as.
+pt	Você não consegue vencer o ás.
+fr	Vous ne pouvez pas battre l’As.
+de	Das Ass kannst du nicht schlagen.
+it	Non puoi battere l’asso.
+pl	Asa nie pobijesz.
+cs	Eso nepřebiješ.
+#J♥ costs you only 2 points instead of 10.
+ru	J♥ стоит вам всего 2 очка вместо 10.
+uk	J♥ коштує вам лише 2 очки замість 10.
+es	J♥ solo te cuesta 2 puntos en vez de 10.
+pt	J♥ custa só 2 pontos em vez de 10.
+fr	J♥ ne vous coûte que 2 points au lieu de 10.
+de	J♥ kostet dich nur 2 Punkte statt 10.
+it	J♥ ti costa solo 2 punti invece di 10.
+pl	J♥ kosztuje cię tylko 2 punkty zamiast 10.
+cs	J♥ tě stojí jen 2 body místo 10.
+#You play last.
+ru	Вы ходите последним.
+uk	Ви ходите останнім.
+es	Juegas el último.
+pt	Você joga por último.
+fr	Vous jouez en dernier.
+de	Du spielst als Letzter.
+it	Giochi per ultimo.
+pl	Grasz jako ostatni.
+cs	Hraješ poslední.
+#The highest heart so far is J♥.
+ru	Самая старшая черва пока J♥.
+uk	Найстарша чирва поки що J♥.
+es	El corazón más alto hasta ahora es J♥.
+pt	A carta de copas mais alta até agora é J♥.
+fr	Le cœur le plus fort pour l’instant est J♥.
+de	Das höchste Herz bisher ist J♥.
+it	Il cuori più alto finora è J♥.
+pl	Najwyższy kier do tej pory to J♥.
+cs	Nejvyšší srdce zatím je J♥.
+#You hold Q♥ and A♥.
+ru	У вас Q♥ и A♥.
+uk	У вас Q♥ і A♥.
+es	Tienes Q♥ y A♥.
+pt	Você tem Q♥ e A♥.
+fr	Vous avez Q♥ et A♥.
+de	Du hast Q♥ und A♥.
+it	Hai Q♥ e A♥.
+pl	Masz Q♥ i A♥.
+cs	Máš Q♥ a A♥.
+#Which one wins the set and keeps more power?
+ru	Какой картой взять взятку и сохранить больше силы?
+uk	Якою картою взяти взятку і зберегти більше сили?
+es	¿Cuál gana la baza y te deja más fuerza?
+pt	Qual ganha a vaza e mantém mais força?
+fr	Laquelle gagne le pli en gardant plus de force ?
+de	Welche gewinnt den Stich und lässt dir mehr Stärke?
+it	Quale vince la presa e ti lascia più forza?
+pl	Która wygra lewę i zostawi ci więcej siły?
+cs	Která vyhraje štych a nechá ti víc síly?
+#Q♥ already beats J♥.
+ru	Q♥ уже бьёт J♥.
+uk	Q♥ уже б’є J♥.
+es	Q♥ ya gana a J♥.
+pt	Q♥ já vence J♥.
+fr	Q♥ bat déjà J♥.
+de	Q♥ schlägt J♥ schon.
+it	Q♥ batte già J♥.
+pl	Q♥ już bije J♥.
+cs	Q♥ už přebije J♥.
+#Keep A♥: it can win another set later.
+ru	Сохраните A♥: он сможет взять другую взятку позже.
+uk	Збережіть A♥: він зможе взяти іншу взятку пізніше.
+es	Guarda A♥: puede ganar otra baza más tarde.
+pt	Guarde A♥: ele pode ganhar outra vaza depois.
+fr	Gardez A♥ : il pourra gagner un autre pli plus tard.
+de	Behalte A♥: es kann später einen anderen Stich gewinnen.
+it	Tieni A♥: potrà vincere un’altra presa più avanti.
+pl	Zachowaj A♥: później może wygrać inną lewę.
+cs	Nech si A♥: později může vyhrát jiný štych.
+#Max started with Q♦ and the other player added 9♦.
+ru	Макс начал с Q♦, а другой игрок положил 9♦.
+uk	Макс почав з Q♦, а інший гравець поклав 9♦.
+es	Max empezó con Q♦ y el otro jugador puso 9♦.
+pt	Max começou com Q♦ e o outro jogador pôs 9♦.
+fr	Max a commencé par Q♦ et l’autre joueur a posé 9♦.
+de	Max hat mit Q♦ begonnen und der andere Spieler hat 9♦ gelegt.
+it	Max ha iniziato con Q♦ e l’altro giocatore ha messo 9♦.
+pl	Max zaczął od Q♦, a drugi gracz dołożył 9♦.
+cs	Max začal Q♦ a druhý hráč přidal 9♦.
+#You hold A♦ and K♦.
+ru	У вас A♦ и K♦.
+uk	У вас A♦ і K♦.
+es	Tienes A♦ y K♦.
+pt	Você tem A♦ e K♦.
+fr	Vous avez A♦ et K♦.
+de	Du hast A♦ und K♦.
+it	Hai A♦ e K♦.
+pl	Masz A♦ i K♦.
+cs	Máš A♦ a K♦.
+#Which card wins more cheaply?
+ru	Какой картой взять дешевле?
+uk	Якою картою взяти дешевше?
+es	¿Qué carta gana de forma más barata?
+pt	Qual carta ganha gastando menos?
+fr	Quelle carte gagne à moindre coût ?
+de	Welche Karte gewinnt günstiger?
+it	Quale carta vince spendendo meno?
+pl	Która karta wygra taniej?
+cs	Která karta vyhraje levněji?
+#K♦ already beats Q♦.
+ru	K♦ уже бьёт Q♦.
+uk	K♦ уже б’є Q♦.
+es	K♦ ya gana a Q♦.
+pt	K♦ já vence Q♦.
+fr	K♦ bat déjà Q♦.
+de	K♦ schlägt Q♦ schon.
+it	K♦ batte già Q♦.
+pl	K♦ już bije Q♦.
+cs	K♦ už přebije Q♦.
+#Keep A♦: it can still beat the 10♦ later.
+ru	Сохраните A♦: позже он ещё сможет побить 10♦.
+uk	Збережіть A♦: пізніше він ще зможе побити 10♦.
+es	Guarda A♦: aún puede ganar al 10♦ más tarde.
+pt	Guarde A♦: ele ainda pode vencer o 10♦ depois.
+fr	Gardez A♦ : il pourra encore battre le 10♦ plus tard.
+de	Behalte A♦: es kann später noch die 10♦ schlagen.
+it	Tieni A♦: più tardi potrà ancora battere il 10♦.
+pl	Zachowaj A♦: później jeszcze pobije 10♦.
+cs	Nech si A♦: později ještě přebije 10♦.
+#Diamonds (♦) are the stronger symbol.
+ru	Бубны (♦) — старшая масть.
+uk	Бубни (♦) — старша масть.
+es	Los diamantes (♦) son el palo más fuerte.
+pt	Ouros (♦) são o naipe mais forte.
+fr	Le carreau (♦) est la couleur la plus forte.
+de	Karo (♦) ist die stärkere Farbe.
+it	Quadri (♦) è il seme più forte.
+pl	Kara (♦) to silniejszy kolor.
+cs	Káry (♦) jsou silnější barva.
+#You hold J♣, A♣ and 7♦.
+ru	У вас J♣, A♣ и 7♦.
+uk	У вас J♣, A♣ і 7♦.
+es	Tienes J♣, A♣ y 7♦.
+pt	Você tem J♣, A♣ e 7♦.
+fr	Vous avez J♣, A♣ et 7♦.
+de	Du hast J♣, A♣ und 7♦.
+it	Hai J♣, A♣ e 7♦.
+pl	Masz J♣, A♣ i 7♦.
+cs	Máš J♣, A♣ a 7♦.
+#Which card should cover?
+ru	Какой картой отбиться?
+uk	Якою картою відбитися?
+es	¿Con qué carta deberías cubrir?
+pt	Com qual carta você deve cobrir?
+fr	Avec quelle carte couvrir ?
+de	Mit welcher Karte solltest du abwehren?
+it	Con quale carta dovresti coprire?
+pl	Którą kartą się odbić?
+cs	Kterou kartou bys měl přebít?
+#J♣ is the smallest club that beats 10♣.
+ru	J♣ — самая младшая трефа, которая бьёт 10♣.
+uk	J♣ — наймолодша трефа, яка б’є 10♣.
+es	J♣ es el trébol más bajo que gana a 10♣.
+pt	J♣ é a carta de paus mais baixa que vence 10♣.
+fr	J♣ est le plus petit trèfle qui bat 10♣.
+de	J♣ ist das kleinste Kreuz, das 10♣ schlägt.
+it	J♣ è il fiori più basso che batte 10♣.
+pl	J♣ to najniższy trefl, który bije 10♣.
+cs	J♣ je nejnižší kříž, který přebije 10♣.
+#Keep A♣ for Max's K♣, and your diamond for later.
+ru	Сохраните A♣ против K♣ Макса, а бубну — на потом.
+uk	Збережіть A♣ проти K♣ Макса, а бубну — на потім.
+es	Guarda A♣ para el K♣ de Max y tu diamante para después.
+pt	Guarde A♣ para o K♣ de Max e seu ouros para depois.
+fr	Gardez A♣ pour le K♣ de Max, et votre carreau pour plus tard.
+de	Behalte A♣ für Max’ K♣ und dein Karo für später.
+it	Tieni A♣ per il K♣ di Max e il tuo quadri per dopo.
+pl	Zachowaj A♣ na K♣ Maxa, a karo na później.
+cs	A♣ si nech na Maxova K♣ a káro na později.
+#Max started with K♦.
+ru	Макс начал с K♦.
+uk	Макс почав з K♦.
+es	Max empezó con K♦.
+pt	Max começou com K♦.
+fr	Max a commencé par K♦.
+de	Max hat mit K♦ begonnen.
+it	Max ha iniziato con K♦.
+pl	Max zaczął od K♦.
+cs	Max začal K♦.
+#You have no diamonds.
+ru	У вас нет бубен.
+uk	У вас немає бубон.
+es	No tienes diamantes.
+pt	Você não tem ouros.
+fr	Vous n’avez pas de carreau.
+de	Du hast kein Karo.
+it	Non hai quadri.
+pl	Nie masz kar.
+cs	Nemáš káry.
+#You hold Q♠, A♣ and K♣.
+ru	У вас Q♠, A♣ и K♣.
+uk	У вас Q♠, A♣ і K♣.
+es	Tienes Q♠, A♣ y K♣.
+pt	Você tem Q♠, A♣ e K♣.
+fr	Vous avez Q♠, A♣ et K♣.
+de	Du hast Q♠, A♣ und K♣.
+it	Hai Q♠, A♣ e K♣.
+pl	Masz Q♠, A♣ i K♣.
+cs	Máš Q♠, A♣ a K♣.
+#You cannot follow diamonds, so you may play any card.
+ru	Бубен у вас нет, поэтому можно сыграть любую карту.
+uk	Бубон у вас немає, тому можна зіграти будь-яку карту.
+es	No puedes seguir con diamantes, así que puedes jugar cualquier carta.
+pt	Você não pode seguir ouros, então pode jogar qualquer carta.
+fr	Vous ne pouvez pas fournir à carreau, vous pouvez donc jouer n’importe quelle carte.
+de	Du kannst kein Karo bedienen, also darfst du jede Karte spielen.
+it	Non puoi rispondere a quadri, quindi puoi giocare qualsiasi carta.
+pl	Nie możesz dołożyć kara, więc możesz zagrać dowolną kartę.
+cs	Káro přiznat nemůžeš, takže smíš zahrát jakoukoli kartu.
+#Give away the Queen of spades (13 points) now, while Max's K♦ wins this set.
+ru	Сбросьте даму пик (13 очков) сейчас, пока K♦ Макса берёт эту взятку.
+uk	Скиньте даму пік (13 очок) зараз, поки K♦ Макса бере цю взятку.
+es	Suelta ahora la reina de picas (13 puntos), mientras el K♦ de Max gana esta baza.
+pt	Descarte a dama de espadas (13 pontos) agora, enquanto o K♦ de Max ganha esta vaza.
+fr	Défaussez la Dame de pique (13 points) maintenant, pendant que le K♦ de Max gagne ce pli.
+de	Wirf die Pik-Dame (13 Punkte) jetzt ab, während Max’ K♦ diesen Stich gewinnt.
+it	Scarta ora la regina di picche (13 punti), mentre il K♦ di Max vince questa presa.
+pl	Zrzuć teraz damę pik (13 punktów), gdy K♦ Maxa wygrywa tę lewę.
+cs	Zbav se teď pikové dámy (13 bodů), dokud Maxův K♦ vyhrává tenhle štych.
+#Max started with 10♣.
+ru	Макс начал с 10♣.
+uk	Макс почав з 10♣.
+es	Max empezó con 10♣.
+pt	Max começou com 10♣.
+fr	Max a commencé par 10♣.
+de	Max hat mit 10♣ begonnen.
+it	Max ha iniziato con 10♣.
+pl	Max zaczął od 10♣.
+cs	Max začal 10♣.
+#You have no clubs.
+ru	У вас нет треф.
+uk	У вас немає треф.
+es	No tienes tréboles.
+pt	Você não tem paus.
+fr	Vous n’avez pas de trèfle.
+de	Du hast kein Kreuz.
+it	Non hai fiori.
+pl	Nie masz trefli.
+cs	Nemáš kříže.
+#You hold A♥ and 2♦.
+ru	У вас A♥ и 2♦.
+uk	У вас A♥ і 2♦.
+es	Tienes A♥ y 2♦.
+pt	Você tem A♥ e 2♦.
+fr	Vous avez A♥ et 2♦.
+de	Du hast A♥ und 2♦.
+it	Hai A♥ e 2♦.
+pl	Masz A♥ i 2♦.
+cs	Máš A♥ a 2♦.
+#A♥ is a penalty card that could win a set for you later.
+ru	A♥ — штрафная карта, которая потом может принести вам взятку.
+uk	A♥ — штрафна карта, яка потім може принести вам взятку.
+es	A♥ es una carta de castigo que más tarde podría hacerte ganar una baza.
+pt	A♥ é uma carta de penalidade que pode fazer você ganhar uma vaza depois.
+fr	A♥ est une carte de pénalité qui pourrait vous faire gagner un pli plus tard.
+de	A♥ ist eine Strafkarte, mit der du später einen Stich gewinnen könntest.
+it	A♥ è una carta di penalità che più tardi potrebbe farti vincere una presa.
+pl	A♥ to karta karna, przez którą możesz później wziąć lewę.
+cs	A♥ je trestná karta, se kterou bys později mohl vyhrát štych.
+#Give it away now, while Max's 10♣ wins this set.
+ru	Сбросьте её сейчас, пока 10♣ Макса берёт эту взятку.
+uk	Скиньте її зараз, поки 10♣ Макса бере цю взятку.
+es	Suéltala ahora, mientras el 10♣ de Max gana esta baza.
+pt	Descarte-a agora, enquanto o 10♣ de Max ganha esta vaza.
+fr	Défaussez-la maintenant, pendant que le 10♣ de Max gagne ce pli.
+de	Wirf sie jetzt ab, während Max’ 10♣ diesen Stich gewinnt.
+it	Scartala ora, mentre il 10♣ di Max vince questa presa.
+pl	Zrzuć ją teraz, gdy 10♣ Maxa wygrywa tę lewę.
+cs	Zbav se jí teď, dokud Maxova 10♣ vyhrává tenhle štych.
+#Max started with K♠.
+ru	Макс начал с K♠.
+uk	Макс почав з K♠.
+es	Max empezó con K♠.
+pt	Max começou com K♠.
+fr	Max a commencé par K♠.
+de	Max hat mit K♠ begonnen.
+it	Max ha iniziato con K♠.
+pl	Max zaczął od K♠.
+cs	Max začal K♠.
+#You hold Q♠ and 5♠.
+ru	У вас Q♠ и 5♠.
+uk	У вас Q♠ і 5♠.
+es	Tienes Q♠ y 5♠.
+pt	Você tem Q♠ e 5♠.
+fr	Vous avez Q♠ et 5♠.
+de	Du hast Q♠ und 5♠.
+it	Hai Q♠ e 5♠.
+pl	Masz Q♠ i 5♠.
+cs	Máš Q♠ a 5♠.
+#Which spade should you play?
+ru	Какую пику сыграть?
+uk	Яку піку зіграти?
+es	¿Qué pica deberías jugar?
+pt	Qual carta de espadas você deve jogar?
+fr	Quel pique devriez-vous jouer ?
+de	Welches Pik solltest du spielen?
+it	Quale picca dovresti giocare?
+pl	Którego pika zagrać?
+cs	Kterou piku bys měl zahrát?
+#K♠ is higher than your Queen.
+ru	K♠ старше вашей дамы.
+uk	K♠ старший за вашу даму.
+es	K♠ es más alto que tu reina.
+pt	K♠ é mais alto que sua dama.
+fr	K♠ est plus fort que votre Dame.
+de	K♠ ist höher als deine Dame.
+it	K♠ è più alto della tua regina.
+pl	K♠ jest wyższy niż twoja dama.
+cs	K♠ je vyšší než tvoje dáma.
+#Put Q♠ under it now, so the 13 points go to someone else.
+ru	Подложите под него Q♠ сейчас, и 13 очков достанутся кому-то другому.
+uk	Підкладіть під нього Q♠ зараз, і 13 очок дістануться комусь іншому.
+es	Pon Q♠ debajo ahora, así los 13 puntos se los lleva otro.
+pt	Coloque Q♠ por baixo agora, e os 13 pontos vão para outra pessoa.
+fr	Placez Q♠ dessous maintenant : les 13 points iront à quelqu’un d’autre.
+de	Leg Q♠ jetzt darunter, dann bekommt jemand anders die 13 Punkte.
+it	Metti ora Q♠ sotto, così i 13 punti vanno a qualcun altro.
+pl	Podłóż teraz Q♠, a 13 punktów trafi do kogoś innego.
+cs	Přilož teď Q♠ pod něj a 13 bodů dostane někdo jiný.
+#The card on the table is 5♣ and you have no clubs.
+ru	На столе 5♣, а треф у вас нет.
+uk	На столі 5♣, а треф у вас немає.
+es	La carta de la mesa es 5♣ y no tienes tréboles.
+pt	A carta na mesa é 5♣ e você não tem paus.
+fr	La carte sur la table est 5♣ et vous n’avez pas de trèfle.
+de	Auf dem Tisch liegt 5♣ und du hast kein Kreuz.
+it	La carta sul tavolo è 5♣ e non hai fiori.
+pl	Na stole leży 5♣, a ty nie masz trefli.
+cs	Na stole je 5♣ a ty nemáš kříže.
+#You will play your 8.
+ru	Вы сыграете восьмёрку.
+uk	Ви зіграєте вісімку.
+es	Vas a jugar tu 8.
+pt	Você vai jogar seu 8.
+fr	Vous allez jouer votre 8.
+de	Du spielst deine 8.
+it	Giocherai il tuo 8.
+pl	Zagrasz swoją ósemkę.
+cs	Zahraješ svou osmičku.
+#Which symbol should you choose?
+ru	Какую масть выбрать?
+uk	Яку масть обрати?
+es	¿Qué palo deberías elegir?
+pt	Qual naipe você deve escolher?
+fr	Quelle couleur devriez-vous choisir ?
+de	Welche Farbe solltest du wählen?
+it	Quale seme dovresti scegliere?
+pl	Jaki kolor wybrać?
+cs	Kterou barvu bys měl zvolit?
+#You hold two diamonds, so choose diamonds.
+ru	У вас две бубны, поэтому выберите бубны.
+uk	У вас дві бубни, тому оберіть бубни.
+es	Tienes dos diamantes, así que elige diamantes.
+pt	Você tem duas cartas de ouros, então escolha ouros.
+fr	Vous avez deux carreaux, choisissez donc carreau.
+de	Du hast zwei Karo, also wähle Karo.
+it	Hai due quadri, quindi scegli quadri.
+pl	Masz dwa kara, więc wybierz karo.
+cs	Máš dvě káry, tak zvol káry.
+#Then you have more cards that fit next time.
+ru	Тогда в следующий раз у вас будет больше подходящих карт.
+uk	Тоді наступного разу у вас буде більше відповідних карт.
+es	Así la próxima vez tendrás más cartas que encajen.
+pt	Assim, da próxima vez, você terá mais cartas que servem.
+fr	Ainsi, la prochaine fois, vous aurez plus de cartes qui conviennent.
+de	Dann hast du nächstes Mal mehr passende Karten.
+it	Così la prossima volta avrai più carte che vanno bene.
+pl	Wtedy następnym razem będziesz mieć więcej pasujących kart.
+cs	Pak budeš mít příště víc karet, které pasují.
+#The color on the table is green and you have no green cards.
+ru	Цвет на столе — зелёный, а зелёных карт у вас нет.
+uk	Колір на столі — зелений, а зелених карт у вас немає.
+es	El color de la mesa es verde y no tienes cartas verdes.
+pt	A cor na mesa é verde e você não tem cartas verdes.
+fr	La couleur sur la table est le vert et vous n’avez pas de carte verte.
+de	Die Farbe auf dem Tisch ist Grün und du hast keine grünen Karten.
+it	Il colore sul tavolo è verde e non hai carte verdi.
+pl	Na stole jest zielony kolor, a ty nie masz zielonych kart.
+cs	Na stole je zelená a ty nemáš žádné zelené karty.
+#You play your Wild card.
+ru	Вы играете дикую карту.
+uk	Ви граєте дику карту.
+es	Juegas tu comodín.
+pt	Você joga seu coringa.
+fr	Vous jouez votre Joker.
+de	Du spielst deinen Joker.
+it	Giochi il tuo jolly.
+pl	Zagrywasz dziką kartę.
+cs	Zahraješ žolíka.
+#Which color should you choose?
+ru	Какой цвет выбрать?
+uk	Який колір обрати?
+es	¿Qué color deberías elegir?
+pt	Qual cor você deve escolher?
+fr	Quelle couleur devriez-vous choisir ?
+de	Welche Farbe solltest du wählen?
+it	Quale colore dovresti scegliere?
+pl	Jaki kolor wybrać?
+cs	Kterou barvu bys měl zvolit?
+#You hold three blue cards, so choose blue.
+ru	У вас три синие карты, поэтому выберите синий.
+uk	У вас три сині карти, тому оберіть синій.
+es	Tienes tres cartas azules, así que elige azul.
+pt	Você tem três cartas azuis, então escolha azul.
+fr	Vous avez trois cartes bleues, choisissez donc le bleu.
+de	Du hast drei blaue Karten, also wähle Blau.
+it	Hai tre carte blu, quindi scegli il blu.
+pl	Masz trzy niebieskie karty, więc wybierz niebieski.
+cs	Máš tři modré karty, tak zvol modrou.
+#Your next turns become easier.
+ru	Следующие ходы станут проще.
+uk	Наступні ходи стануть простішими.
+es	Tus próximos turnos serán más fáciles.
+pt	Suas próximas jogadas ficam mais fáceis.
+fr	Vos prochains tours seront plus faciles.
+de	Deine nächsten Züge werden leichter.
+it	I tuoi prossimi turni saranno più facili.
+pl	Kolejne tury będą łatwiejsze.
+cs	Další tahy budou snazší.
+#The card on the table is 6♦ and you have no diamonds.
+ru	На столе 6♦, а бубен у вас нет.
+uk	На столі 6♦, а бубон у вас немає.
+es	La carta de la mesa es 6♦ y no tienes diamantes.
+pt	A carta na mesa é 6♦ e você não tem ouros.
+fr	La carte sur la table est 6♦ et vous n’avez pas de carreau.
+de	Auf dem Tisch liegt 6♦ und du hast kein Karo.
+it	La carta sul tavolo è 6♦ e non hai quadri.
+pl	Na stole leży 6♦, a ty nie masz kar.
+cs	Na stole je 6♦ a ty nemáš káry.
+#Play your Queen and choose a symbol.
+ru	Сыграйте даму и выберите масть.
+uk	Зіграйте даму й оберіть масть.
+es	Juega tu reina y elige un palo.
+pt	Jogue sua dama e escolha um naipe.
+fr	Jouez votre Dame et choisissez une couleur.
+de	Spiel deine Dame und wähle eine Farbe.
+it	Gioca la tua regina e scegli un seme.
+pl	Zagraj damę i wybierz kolor.
+cs	Zahraj dámu a zvol barvu.
+#You hold two hearts, so choose hearts.
+ru	У вас две червы, поэтому выберите червы.
+uk	У вас дві чирви, тому оберіть чирви.
+es	Tienes dos corazones, así que elige corazones.
+pt	Você tem duas cartas de copas, então escolha copas.
+fr	Vous avez deux cœurs, choisissez donc cœur.
+de	Du hast zwei Herz, also wähle Herz.
+it	Hai due cuori, quindi scegli cuori.
+pl	Masz dwa kiery, więc wybierz kiery.
+cs	Máš dvě srdce, tak zvol srdce.
+#Max has no hearts and must pass.
+ru	У Макса нет черв, и ему придётся пасовать.
+uk	У Макса немає чирв, і йому доведеться пасувати.
+es	Max no tiene corazones y debe pasar.
+pt	Max não tem copas e precisa passar.
+fr	Max n’a pas de cœur et doit passer.
+de	Max hat kein Herz und muss passen.
+it	Max non ha cuori e deve passare.
+pl	Max nie ma kierów i musi spasować.
+cs	Max nemá srdce a musí pasovat.
+#Max has only one card left.
+ru	У Макса осталась всего одна карта.
+uk	У Макса залишилася лише одна карта.
+es	A Max solo le queda una carta.
+pt	Max só tem uma carta.
+fr	Il ne reste qu’une carte à Max.
+de	Max hat nur noch eine Karte.
+it	A Max resta solo una carta.
+pl	Maxowi została tylko jedna karta.
+cs	Maxovi zbývá jen jedna karta.
+#The table shows red 6.
+ru	На столе красная 6.
+uk	На столі червона 6.
+es	En la mesa hay un 6 rojo.
+pt	A mesa mostra um 6 vermelho.
+fr	Sur la table, il y a un 6 rouge.
+de	Auf dem Tisch liegt eine rote 6.
+it	Sul tavolo c’è un 6 rosso.
+pl	Na stole leży czerwona 6.
+cs	Na stole je červená 6.
+#You hold red 3, red +2 and blue 5.
+ru	У вас красная 3, красная +2 и синяя 5.
+uk	У вас червона 3, червона +2 і синя 5.
+es	Tienes un 3 rojo, un +2 rojo y un 5 azul.
+pt	Você tem um 3 vermelho, um +2 vermelho e um 5 azul.
+fr	Vous avez un 3 rouge, un +2 rouge et un 5 bleu.
+de	Du hast eine rote 3, eine rote +2 und eine blaue 5.
+it	Hai un 3 rosso, un +2 rosso e un 5 blu.
+pl	Masz czerwoną 3, czerwoną +2 i niebieską 5.
+cs	Máš červenou 3, červenou +2 a modrou 5.
+#Red +2 makes Max pick up two cards and miss a turn, so Max cannot win right away.
+ru	Красная +2 заставит Макса взять две карты и пропустить ход, так что сразу он не выиграет.
+uk	Червона +2 змусить Макса взяти дві карти й пропустити хід, тож одразу він не виграє.
+es	El +2 rojo obliga a Max a robar dos cartas y perder el turno, así que no puede ganar enseguida.
+pt	O +2 vermelho faz Max comprar duas cartas e perder a vez, então ele não pode ganhar logo.
+fr	Le +2 rouge oblige Max à piocher deux cartes et à passer son tour : il ne peut pas gagner tout de suite.
+de	Die rote +2 lässt Max zwei Karten ziehen und aussetzen, so kann er nicht sofort gewinnen.
+it	Il +2 rosso fa pescare due carte a Max e gli fa saltare il turno, così non può vincere subito.
+pl	Czerwona +2 każe Maxowi dobrać dwie karty i stracić turę, więc nie wygra od razu.
+cs	Červená +2 donutí Maxe líznout dvě karty a vynechat tah, takže hned nevyhraje.
+#Max has one card left.
+ru	У Макса осталась одна карта.
+uk	У Макса залишилася одна карта.
+es	A Max le queda una carta.
+pt	Max tem uma carta.
+fr	Il reste une carte à Max.
+de	Max hat noch eine Karte.
+it	A Max resta una carta.
+pl	Maxowi została jedna karta.
+cs	Maxovi zbývá jedna karta.
+#The table shows blue 8.
+ru	На столе синяя 8.
+uk	На столі синя 8.
+es	En la mesa hay un 8 azul.
+pt	A mesa mostra um 8 azul.
+fr	Sur la table, il y a un 8 bleu.
+de	Auf dem Tisch liegt eine blaue 8.
+it	Sul tavolo c’è un 8 blu.
+pl	Na stole leży niebieska 8.
+cs	Na stole je modrá 8.
+#You hold blue Skip and blue 4.
+ru	У вас синий «Пропуск» и синяя 4.
+uk	У вас синій «Пропуск» і синя 4.
+es	Tienes un Salto azul y un 4 azul.
+pt	Você tem um Pular azul e um 4 azul.
+fr	Vous avez un Passe bleu et un 4 bleu.
+de	Du hast ein blaues Aussetzen und eine blaue 4.
+it	Hai un Salta blu e un 4 blu.
+pl	Masz niebieskie Stop i niebieską 4.
+cs	Máš modré Stop a modrou 4.
+#The Skip makes Max miss a turn, and you get another go.
+ru	«Пропуск» заставит Макса пропустить ход, и вы сходите ещё раз.
+uk	«Пропуск» змусить Макса пропустити хід, і ви підете ще раз.
+es	El Salto hace que Max pierda su turno y tú vuelves a jugar.
+pt	O Pular faz Max perder a vez, e você joga de novo.
+fr	Le Passe fait sauter le tour de Max, et vous rejouez.
+de	Mit Aussetzen muss Max einmal aussetzen und du bist gleich wieder dran.
+it	Il Salta fa saltare il turno a Max e tu giochi di nuovo.
+pl	Stop sprawia, że Max traci turę, a ty grasz jeszcze raz.
+cs	Stop donutí Maxe vynechat tah a ty hraješ znovu.
+#Max cannot play his last card.
+ru	Макс не сможет сыграть последнюю карту.
+uk	Макс не зможе зіграти останню карту.
+es	Max no puede jugar su última carta.
+pt	Max não consegue jogar a última carta.
+fr	Max ne peut pas jouer sa dernière carte.
+de	Max kann seine letzte Karte nicht spielen.
+it	Max non può giocare la sua ultima carta.
+pl	Max nie może zagrać ostatniej karty.
+cs	Max nemůže zahrát svou poslední kartu.
+#Blue Skip
+ru	Синий «Пропуск»
+uk	Синій «Пропуск»
+es	Salto azul
+pt	Pular azul
+fr	Passe bleu
+de	Blaues Aussetzen
+it	Salta blu
+pl	Niebieskie Stop
+cs	Modré Stop
+#The table shows K♥.
+ru	На столе K♥.
+uk	На столі K♥.
+es	En la mesa está K♥.
+pt	A mesa mostra K♥.
+fr	Sur la table, il y a K♥.
+de	Auf dem Tisch liegt K♥.
+it	Sul tavolo c’è K♥.
+pl	Na stole leży K♥.
+cs	Na stole je K♥.
+#You hold 9♥ and 7♥.
+ru	У вас 9♥ и 7♥.
+uk	У вас 9♥ і 7♥.
+es	Tienes 9♥ y 7♥.
+pt	Você tem 9♥ e 7♥.
+fr	Vous avez 9♥ et 7♥.
+de	Du hast 9♥ und 7♥.
+it	Hai 9♥ e 7♥.
+pl	Masz 9♥ i 7♥.
+cs	Máš 9♥ a 7♥.
+#In 101 a 7 makes the next player pick up two cards and miss a turn.
+ru	В «101» семёрка заставляет следующего игрока взять две карты и пропустить ход.
+uk	У «101» сімка змушує наступного гравця взяти дві карти й пропустити хід.
+es	En 101, un 7 obliga al siguiente jugador a robar dos cartas y perder el turno.
+pt	No 101, um 7 faz o próximo jogador comprar duas cartas e perder a vez.
+fr	Au 101, un 7 oblige le joueur suivant à piocher deux cartes et à passer son tour.
+de	Bei 101 muss der nächste Spieler bei einer 7 zwei Karten ziehen und aussetzen.
+it	Nel 101 un 7 fa pescare due carte al giocatore successivo e gli fa saltare il turno.
+pl	W 101 siódemka każe następnemu graczowi dobrać dwie karty i stracić turę.
+cs	Ve hře 101 sedmička donutí dalšího hráče líznout dvě karty a vynechat tah.
+#That stops Max from finishing.
+ru	Так Макс не сможет закончить.
+uk	Так Макс не зможе закінчити.
+es	Así Max no puede terminar.
+pt	Assim Max não consegue terminar.
+fr	Cela empêche Max de finir.
+de	So kann Max nicht fertig werden.
+it	Così Max non può finire.
+pl	To powstrzyma Maxa przed skończeniem.
+cs	Tím Maxovi zabráníš dohrát.
+#You start a new round.
+ru	Вы начинаете новый круг.
+uk	Ви починаєте нове коло.
+es	Empiezas una ronda nueva.
+pt	Você começa uma nova rodada.
+fr	Vous commencez une nouvelle manche.
+de	Du beginnst eine neue Runde.
+it	Inizi un nuovo giro.
+pl	Zaczynasz nową rundę.
+cs	Začínáš nové kolo.
+#You hold 3♣, 9♦ and 2♠.
+ru	У вас 3♣, 9♦ и 2♠.
+uk	У вас 3♣, 9♦ і 2♠.
+es	Tienes 3♣, 9♦ y 2♠.
+pt	Você tem 3♣, 9♦ e 2♠.
+fr	Vous avez 3♣, 9♦ et 2♠.
+de	Du hast 3♣, 9♦ und 2♠.
+it	Hai 3♣, 9♦ e 2♠.
+pl	Masz 3♣, 9♦ i 2♠.
+cs	Máš 3♣, 9♦ a 2♠.
+#Which card should you play first?
+ru	Какую карту сыграть первой?
+uk	Яку карту зіграти першою?
+es	¿Qué carta deberías jugar primero?
+pt	Qual carta você deve jogar primeiro?
+fr	Quelle carte devriez-vous jouer en premier ?
+de	Welche Karte solltest du zuerst spielen?
+it	Quale carta dovresti giocare per prima?
+pl	Którą kartę zagrać najpierw?
+cs	Kterou kartu bys měl zahrát jako první?
+#The 3 is the lowest card and the hardest to get rid of later.
+ru	Тройка — самая младшая карта, и избавиться от неё потом труднее всего.
+uk	Трійка — наймолодша карта, і позбутися її потім найважче.
+es	El 3 es la carta más baja y la más difícil de soltar después.
+pt	O 3 é a carta mais baixa e a mais difícil de descartar depois.
+fr	Le 3 est la carte la plus basse et la plus difficile à placer plus tard.
+de	Die 3 ist die niedrigste Karte und später am schwersten loszuwerden.
+it	Il 3 è la carta più bassa e la più difficile da scartare dopo.
+pl	Trójka to najniższa karta i najtrudniej się jej później pozbyć.
+cs	Trojka je nejnižší karta a později se jí zbavíš nejhůř.
+#Play it now and keep your 2, the highest card, to win back the lead.
+ru	Сыграйте её сейчас, а двойку — самую старшую карту — сохраните, чтобы вернуть себе ход.
+uk	Зіграйте її зараз, а двійку — найстаршу карту — збережіть, щоб повернути собі хід.
+es	Juégalo ahora y guarda tu 2, la carta más alta, para recuperar la salida.
+pt	Jogue-o agora e guarde seu 2, a carta mais alta, para voltar a começar.
+fr	Jouez-le maintenant et gardez votre 2, la carte la plus forte, pour reprendre la main.
+de	Spiel sie jetzt und behalte deine 2, die höchste Karte, um wieder ans Ausspielen zu kommen.
+it	Giocalo ora e tieni il 2, la carta più alta, per tornare a iniziare tu.
+pl	Zagraj ją teraz, a dwójkę, najwyższą kartę, zachowaj, by odzyskać prowadzenie.
+cs	Zahraj ji teď a dvojku, nejvyšší kartu, si nech, abys znovu získal výnos.
+#You have already drawn.
+ru	Вы уже взяли карту.
+uk	Ви вже взяли карту.
+es	Ya has robado.
+pt	Você já comprou.
+fr	Vous avez déjà pioché.
+de	Du hast schon gezogen.
+it	Hai già pescato.
+pl	Już dobrałeś kartę.
+cs	Už sis líznul.
+#You hold 5♦, 6♦, K♠ and 9♣.
+ru	У вас 5♦, 6♦, K♠ и 9♣.
+uk	У вас 5♦, 6♦, K♠ і 9♣.
+es	Tienes 5♦, 6♦, K♠ y 9♣.
+pt	Você tem 5♦, 6♦, K♠ e 9♣.
+fr	Vous avez 5♦, 6♦, K♠ et 9♣.
+de	Du hast 5♦, 6♦, K♠ und 9♣.
+it	Hai 5♦, 6♦, K♠ e 9♣.
+pl	Masz 5♦, 6♦, K♠ i 9♣.
+cs	Máš 5♦, 6♦, K♠ a 9♣.
+#Which card should you put down to end your turn?
+ru	Какую карту сбросить, чтобы закончить ход?
+uk	Яку карту скинути, щоб закінчити хід?
+es	¿Qué carta deberías descartar para terminar tu turno?
+pt	Qual carta você deve descartar para encerrar a vez?
+fr	Quelle carte devriez-vous défausser pour finir votre tour ?
+de	Welche Karte solltest du ablegen, um deinen Zug zu beenden?
+it	Quale carta dovresti scartare per finire il turno?
+pl	Którą kartę odrzucić, by zakończyć turę?
+cs	Kterou kartu bys měl odhodit, abys ukončil tah?
+#5♦ and 6♦ belong together and can become a row of three.
+ru	5♦ и 6♦ подходят друг к другу и могут стать рядом из трёх карт.
+uk	5♦ і 6♦ пасують одна до одної і можуть стати рядом із трьох карт.
+es	5♦ y 6♦ van juntos y pueden formar una escalera de tres.
+pt	5♦ e 6♦ combinam e podem virar uma sequência de três.
+fr	5♦ et 6♦ vont ensemble et peuvent devenir une suite de trois.
+de	5♦ und 6♦ gehören zusammen und können eine Reihe aus drei werden.
+it	5♦ e 6♦ stanno insieme e possono diventare una scala di tre.
+pl	5♦ i 6♦ pasują do siebie i mogą stać się sekwensem z trzech kart.
+cs	5♦ a 6♦ k sobě patří a můžou z nich být tři v řadě.
+#K♠ fits nothing, so let it go.
+ru	K♠ ни к чему не подходит, так что сбросьте его.
+uk	K♠ ні до чого не пасує, тож скиньте його.
+es	K♠ no encaja con nada, así que suéltalo.
+pt	K♠ não combina com nada, então descarte-o.
+fr	K♠ ne va avec rien, laissez-le partir.
+de	K♠ passt zu nichts, also gib ihn ab.
+it	K♠ non si abbina a niente, quindi scartalo.
+pl	K♠ do niczego nie pasuje, więc go odrzuć.
+cs	K♠ se k ničemu nehodí, tak ho odhoď.
+#The table shows yellow 3.
+ru	На столе жёлтая 3.
+uk	На столі жовта 3.
+es	En la mesa hay un 3 amarillo.
+pt	A mesa mostra um 3 amarelo.
+fr	Sur la table, il y a un 3 jaune.
+de	Auf dem Tisch liegt eine gelbe 3.
+it	Sul tavolo c’è un 3 giallo.
+pl	Na stole leży żółta 3.
+cs	Na stole je žlutá 3.
+#You hold yellow 7 and a Wild card.
+ru	У вас жёлтая 7 и дикая карта.
+uk	У вас жовта 7 і дика карта.
+es	Tienes un 7 amarillo y un comodín.
+pt	Você tem um 7 amarelo e um coringa.
+fr	Vous avez un 7 jaune et un Joker.
+de	Du hast eine gelbe 7 und einen Joker.
+it	Hai un 7 giallo e un jolly.
+pl	Masz żółtą 7 i dziką kartę.
+cs	Máš žlutou 7 a žolíka.
+#You may also draw.
+ru	Можно также взять карту из колоды.
+uk	Можна також узяти карту з колоди.
+es	También puedes robar.
+pt	Você também pode comprar.
+fr	Vous pouvez aussi piocher.
+de	Du darfst auch ziehen.
+it	Puoi anche pescare.
+pl	Możesz też dobrać kartę.
+cs	Můžeš si také líznout.
+#What should you do?
+ru	Что сделать?
+uk	Що зробити?
+es	¿Qué deberías hacer?
+pt	O que você deve fazer?
+fr	Que devriez-vous faire ?
+de	Was solltest du tun?
+it	Cosa dovresti fare?
+pl	Co zrobić?
+cs	Co bys měl udělat?
+#Play yellow 7.
+ru	Сыграйте жёлтую 7.
+uk	Зіграйте жовту 7.
+es	Juega el 7 amarillo.
+pt	Jogue o 7 amarelo.
+fr	Jouez le 7 jaune.
+de	Spiel die gelbe 7.
+it	Gioca il 7 giallo.
+pl	Zagraj żółtą 7.
+cs	Zahraj žlutou 7.
+#Drawing a card makes your hand bigger and gives Max time.
+ru	Если взять карту, рука станет больше, а Макс выиграет время.
+uk	Якщо взяти карту, рука стане більшою, а Макс виграє час.
+es	Robar hace tu mano más grande y le da tiempo a Max.
+pt	Comprar aumenta sua mão e dá tempo a Max.
+fr	Piocher agrandit votre main et donne du temps à Max.
+de	Ziehen macht deine Hand größer und verschafft Max Zeit.
+it	Pescare ingrandisce la tua mano e dà tempo a Max.
+pl	Dobranie karty powiększa twoją rękę i daje Maxowi czas.
+cs	Líznutí ti zvětší ruku a dá Maxovi čas.
+#Yellow 7
+ru	Жёлтая 7
+uk	Жовта 7
+es	7 amarillo
+pt	7 amarelo
+fr	7 jaune
+de	Gelbe 7
+it	7 giallo
+pl	Żółta 7
+cs	Žlutá 7
+#You have 10♠ and 8♥, that is 18 points.
+ru	У вас 10♠ и 8♥ — это 18 очков.
+uk	У вас 10♠ і 8♥ — це 18 очок.
+es	Tienes 10♠ y 8♥, eso son 18 puntos.
+pt	Você tem 10♠ e 8♥, ou seja, 18 pontos.
+fr	Vous avez 10♠ et 8♥, soit 18 points.
+de	Du hast 10♠ und 8♥, das sind 18 Punkte.
+it	Hai 10♠ e 8♥, cioè 18 punti.
+pl	Masz 10♠ i 8♥, czyli 18 punktów.
+cs	Máš 10♠ a 8♥, to je 18 bodů.
+#Should you take another card?
+ru	Брать ещё карту?
+uk	Брати ще карту?
+es	¿Deberías pedir otra carta?
+pt	Você deve pedir outra carta?
+fr	Devriez-vous prendre une autre carte ?
+de	Solltest du noch eine Karte nehmen?
+it	Dovresti prendere un’altra carta?
+pl	Czy dobrać kolejną kartę?
+cs	Měl by sis vzít další kartu?
+#Most cards would take you over 21.
+ru	С большинством карт у вас будет больше 21.
+uk	З більшістю карт у вас буде понад 21.
+es	Con la mayoría de las cartas te pasarías de 21.
+pt	A maioria das cartas faria você passar de 21.
+fr	La plupart des cartes vous feraient dépasser 21.
+de	Mit den meisten Karten kämst du über 21.
+it	Con quasi tutte le carte supereresti 21.
+pl	Większość kart dałaby ci ponad 21.
+cs	S většinou karet bys měl přes 21.
+#Keep your 18.
+ru	Оставайтесь на 18.
+uk	Залишайтеся на 18.
+es	Quédate con tus 18.
+pt	Fique com seus 18.
+fr	Restez à 18.
+de	Bleib bei deinen 18.
+it	Tieniti i tuoi 18.
+pl	Zostań przy 18.
+cs	Zůstaň na 18.
+#You have 10♠ and 9♦, that is 19 points.
+ru	У вас 10♠ и 9♦ — это 19 очков.
+uk	У вас 10♠ і 9♦ — це 19 очок.
+es	Tienes 10♠ y 9♦, eso son 19 puntos.
+pt	Você tem 10♠ e 9♦, ou seja, 19 pontos.
+fr	Vous avez 10♠ et 9♦, soit 19 points.
+de	Du hast 10♠ und 9♦, das sind 19 Punkte.
+it	Hai 10♠ e 9♦, cioè 19 punti.
+pl	Masz 10♠ i 9♦, czyli 19 punktów.
+cs	Máš 10♠ a 9♦, to je 19 bodů.
+#Only a Jack (2) can keep you at 21 or less.
+ru	Только валет (2) оставит вас на 21 или меньше.
+uk	Тільки валет (2) залишить вас на 21 або менше.
+es	Solo una jota (2) te deja en 21 o menos.
+pt	Só um valete (2) deixa você com 21 ou menos.
+fr	Seul un Valet (2) vous garde à 21 ou moins.
+de	Nur ein Bube (2) hält dich bei 21 oder weniger.
+it	Solo un fante (2) ti tiene a 21 o meno.
+pl	Tylko walet (2) utrzyma cię na 21 lub mniej.
+cs	Jen kluk (2) tě udrží na 21 nebo méně.
+#Stop now and keep 19.
+ru	Остановитесь и оставьте 19.
+uk	Зупиніться й залиште 19.
+es	Plántate ahora y quédate con 19.
+pt	Pare agora e fique com 19.
+fr	Arrêtez-vous et gardez 19.
+de	Hör jetzt auf und behalte 19.
+it	Fermati ora e tieni 19.
+pl	Zatrzymaj się teraz i zostań przy 19.
+cs	Teď přestaň a nech si 19.
+#You have K♣, 3♦ and 5♠, that is 18 points.
+ru	У вас K♣, 3♦ и 5♠ — это 18 очков.
+uk	У вас K♣, 3♦ і 5♠ — це 18 очок.
+es	Tienes K♣, 3♦ y 5♠, eso son 18 puntos.
+pt	Você tem K♣, 3♦ e 5♠, ou seja, 18 pontos.
+fr	Vous avez K♣, 3♦ et 5♠, soit 18 points.
+de	Du hast K♣, 3♦ und 5♠, das sind 18 Punkte.
+it	Hai K♣, 3♦ e 5♠, cioè 18 punti.
+pl	Masz K♣, 3♦ i 5♠, czyli 18 punktów.
+cs	Máš K♣, 3♦ a 5♠, to je 18 bodů.
+#Only an Ace, 2 or 3 keeps you at 21 or less.
+ru	Только туз, двойка или тройка оставят вас на 21 или меньше.
+uk	Тільки туз, двійка або трійка залишать вас на 21 або менше.
+es	Solo un as, un 2 o un 3 te dejan en 21 o menos.
+pt	Só um ás, 2 ou 3 deixa você com 21 ou menos.
+fr	Seuls un As, un 2 ou un 3 vous gardent à 21 ou moins.
+de	Nur ein Ass, eine 2 oder eine 3 halten dich bei 21 oder weniger.
+it	Solo un asso, un 2 o un 3 ti tengono a 21 o meno.
+pl	Tylko as, dwójka lub trójka utrzymają cię na 21 lub mniej.
+cs	Jen eso, dvojka nebo trojka tě udrží na 21 nebo méně.
+#You have 6♣ and 5♥, that is 11 points.
+ru	У вас 6♣ и 5♥ — это 11 очков.
+uk	У вас 6♣ і 5♥ — це 11 очок.
+es	Tienes 6♣ y 5♥, eso son 11 puntos.
+pt	Você tem 6♣ e 5♥, ou seja, 11 pontos.
+fr	Vous avez 6♣ et 5♥, soit 11 points.
+de	Du hast 6♣ und 5♥, das sind 11 Punkte.
+it	Hai 6♣ e 5♥, cioè 11 punti.
+pl	Masz 6♣ i 5♥, czyli 11 punktów.
+cs	Máš 6♣ a 5♥, to je 11 bodů.
+#With 11 points, no card can take you over 21.
+ru	С 11 очками ни одна карта не даст вам больше 21.
+uk	З 11 очками жодна карта не дасть вам понад 21.
+es	Con 11 puntos, ninguna carta te pasa de 21.
+pt	Com 11 pontos, nenhuma carta faz você passar de 21.
+fr	Avec 11 points, aucune carte ne peut vous faire dépasser 21.
+de	Mit 11 Punkten bringt dich keine Karte über 21.
+it	Con 11 punti nessuna carta ti fa superare 21.
+pl	Przy 11 punktach żadna karta nie da ci ponad 21.
+cs	S 11 body tě žádná karta nedostane přes 21.
+#Take one more.
+ru	Возьмите ещё одну.
+uk	Візьміть ще одну.
+es	Pide una más.
+pt	Peça mais uma.
+fr	Prenez-en une de plus.
+de	Nimm noch eine.
+it	Prendine un’altra.
+pl	Dobierz jeszcze jedną.
+cs	Vezmi si ještě jednu.
+#You have 7♠ and J♥.
+ru	У вас 7♠ и J♥.
+uk	У вас 7♠ і J♥.
+es	Tienes 7♠ y J♥.
+pt	Você tem 7♠ e J♥.
+fr	Vous avez 7♠ et J♥.
+de	Du hast 7♠ und J♥.
+it	Hai 7♠ e J♥.
+pl	Masz 7♠ i J♥.
+cs	Máš 7♠ a J♥.
+#In this game a Jack is 2, so you have 9 points.
+ru	В этой игре валет стоит 2, так что у вас 9 очков.
+uk	У цій грі валет коштує 2, тож у вас 9 очок.
+es	En este juego la jota vale 2, así que tienes 9 puntos.
+pt	Neste jogo o valete vale 2, então você tem 9 pontos.
+fr	Dans ce jeu, un Valet vaut 2, vous avez donc 9 points.
+de	In diesem Spiel zählt ein Bube 2, du hast also 9 Punkte.
+it	In questo gioco il fante vale 2, quindi hai 9 punti.
+pl	W tej grze walet jest wart 2, więc masz 9 punktów.
+cs	V této hře má kluk hodnotu 2, takže máš 9 bodů.
+#The highest card is an Ace (11), so you would have 20 at most.
+ru	Самая старшая карта — туз (11), так что у вас будет не больше 20.
+uk	Найстарша карта — туз (11), тож у вас буде не більше 20.
+es	La carta más alta es el as (11), así que tendrías 20 como mucho.
+pt	A carta mais alta é o ás (11), então você teria no máximo 20.
+fr	La carte la plus forte est l’As (11) : vous auriez donc 20 au maximum.
+de	Die höchste Karte ist ein Ass (11), du hättest also höchstens 20.
+it	La carta più alta è l’asso (11), quindi avresti al massimo 20.
+pl	Najwyższa karta to as (11), więc miałbyś najwyżej 20.
+cs	Nejvyšší karta je eso (11), takže bys měl nejvýš 20.
+#Taking a card is safe.
+ru	Брать карту безопасно.
+uk	Брати карту безпечно.
+es	Pedir carta es seguro.
+pt	Pedir carta é seguro.
+fr	Prendre une carte est sans risque.
+de	Eine Karte zu nehmen ist sicher.
+it	Prendere una carta è sicuro.
+pl	Dobranie karty jest bezpieczne.
+cs	Vzít si kartu je bezpečné.
+#You hold 7♦, K♦ and 9♠.
+ru	У вас 7♦, K♦ и 9♠.
+uk	У вас 7♦, K♦ і 9♠.
+es	Tienes 7♦, K♦ y 9♠.
+pt	Você tem 7♦, K♦ e 9♠.
+fr	Vous avez 7♦, K♦ et 9♠.
+de	Du hast 7♦, K♦ und 9♠.
+it	Hai 7♦, K♦ e 9♠.
+pl	Masz 7♦, K♦ i 9♠.
+cs	Máš 7♦, K♦ a 9♠.
+#7♦ is the smallest card that beats 6♦.
+ru	7♦ — самая младшая карта, которая бьёт 6♦.
+uk	7♦ — наймолодша карта, яка б’є 6♦.
+es	7♦ es la carta más baja que gana a 6♦.
+pt	7♦ é a carta mais baixa que vence 6♦.
+fr	7♦ est la plus petite carte qui bat 6♦.
+de	7♦ ist die kleinste Karte, die 6♦ schlägt.
+it	7♦ è la carta più bassa che batte 6♦.
+pl	7♦ to najniższa karta, która bije 6♦.
+cs	7♦ je nejnižší karta, která přebije 6♦.
+#Keep K♦ to beat Max's Q♦ later, and keep your spade.
+ru	Сохраните K♦, чтобы потом побить Q♦ Макса, и сохраните пику.
+uk	Збережіть K♦, щоб потім побити Q♦ Макса, і збережіть піку.
+es	Guarda K♦ para ganar luego a la Q♦ de Max, y guarda tu pica.
+pt	Guarde K♦ para vencer a Q♦ de Max depois, e guarde sua espada.
+fr	Gardez K♦ pour battre la Q♦ de Max plus tard, et gardez votre pique.
+de	Behalte K♦, um später Max’ Q♦ zu schlagen, und behalte dein Pik.
+it	Tieni K♦ per battere più tardi la Q♦ di Max, e tieni la picca.
+pl	Zachowaj K♦, by później pobić Q♦ Maxa, i zachowaj pika.
+cs	Nech si K♦ na Maxovu Q♦ a nech si i piku.
+#Clubs (♣) are the stronger symbol and you have no higher hearts.
+ru	Трефы (♣) — старшая масть, а черв постарше у вас нет.
+uk	Трефи (♣) — старша масть, а старших чирв у вас немає.
+es	Los tréboles (♣) son el palo más fuerte y no tienes corazones más altos.
+pt	Paus (♣) são o naipe mais forte e você não tem copas mais altas.
+fr	Le trèfle (♣) est la couleur la plus forte et vous n’avez pas de cœur plus fort.
+de	Kreuz (♣) ist die stärkere Farbe und du hast kein höheres Herz.
+it	Fiori (♣) è il seme più forte e non hai cuori più alti.
+pl	Trefle (♣) to silniejszy kolor, a nie masz wyższych kierów.
+cs	Kříže (♣) jsou silnější barva a vyšší srdce nemáš.
+#Which club should cover?
+ru	Какой трефой отбиться?
+uk	Якою трефою відбитися?
+es	¿Con qué trébol deberías cubrir?
+pt	Com qual carta de paus você deve cobrir?
+fr	Avec quel trèfle couvrir ?
+de	Mit welchem Kreuz solltest du abwehren?
+it	Con quale fiori dovresti coprire?
+pl	Którym treflem się odbić?
+cs	Kterým křížem bys měl přebít?
+#Both clubs beat 9♥.
+ru	Обе трефы бьют 9♥.
+uk	Обидві трефи б’ють 9♥.
+es	Los dos tréboles ganan a 9♥.
+pt	As duas cartas de paus vencem 9♥.
+fr	Les deux trèfles battent 9♥.
+de	Beide Kreuz schlagen 9♥.
+it	Entrambi i fiori battono 9♥.
+pl	Oba trefle biją 9♥.
+cs	Oba kříže přebijí 9♥.
+#Use 6♣, the smaller one.
+ru	Используйте 6♣ — она младше.
+uk	Використайте 6♣ — вона молодша.
+es	Usa 6♣, el más bajo.
+pt	Use 6♣, a menor.
+fr	Utilisez 6♣, la plus petite.
+de	Nimm 6♣, die kleinere.
+it	Usa 6♣, il più basso.
+pl	Użyj 6♣, niższej.
+cs	Použij 6♣, tu nižší.
+#Your A♣ can still beat Max's K♣ later.
+ru	Ваш A♣ потом ещё сможет побить K♣ Макса.
+uk	Ваш A♣ потім ще зможе побити K♣ Макса.
+es	Tu A♣ aún puede ganar luego al K♣ de Max.
+pt	Seu A♣ ainda pode vencer o K♣ de Max depois.
+fr	Votre A♣ pourra encore battre le K♣ de Max plus tard.
+de	Dein A♣ kann später noch Max’ K♣ schlagen.
+it	Il tuo A♣ potrà ancora battere più tardi il K♣ di Max.
+pl	Twój A♣ może jeszcze później pobić K♣ Maxa.
+cs	Tvoje A♣ může později ještě přebít Maxova K♣.
+#Spades (♠) are the stronger symbol here.
+ru	Здесь пики (♠) — старшая масть.
+uk	Тут піки (♠) — старша масть.
+es	Aquí las picas (♠) son el palo más fuerte.
+pt	Aqui espadas (♠) são o naipe mais forte.
+fr	Ici, le pique (♠) est la couleur la plus forte.
+de	Hier ist Pik (♠) die stärkere Farbe.
+it	Qui picche (♠) è il seme più forte.
+pl	Tu piki (♠) to silniejszy kolor.
+cs	Tady jsou piky (♠) silnější barva.
+#You hold 10♠, A♠ and Q♥.
+ru	У вас 10♠, A♠ и Q♥.
+uk	У вас 10♠, A♠ і Q♥.
+es	Tienes 10♠, A♠ y Q♥.
+pt	Você tem 10♠, A♠ e Q♥.
+fr	Vous avez 10♠, A♠ et Q♥.
+de	Du hast 10♠, A♠ und Q♥.
+it	Hai 10♠, A♠ e Q♥.
+pl	Masz 10♠, A♠ i Q♥.
+cs	Máš 10♠, A♠ a Q♥.
+#Only a higher spade can beat a spade.
+ru	Пику бьёт только пика постарше.
+uk	Піку б’є тільки старша піка.
+es	Solo una pica más alta gana a una pica.
+pt	Só uma espada mais alta vence uma espada.
+fr	Seul un pique plus fort bat un pique.
+de	Nur ein höheres Pik schlägt ein Pik.
+it	Solo una picca più alta batte una picca.
+pl	Pika bije tylko wyższy pik.
+cs	Piku přebije jen vyšší pika.
+#10♠ does the job and keeps your Ace.
+ru	10♠ справится, а туз останется у вас.
+uk	10♠ упорається, а туз залишиться у вас.
+es	10♠ sirve y te deja el as.
+pt	10♠ resolve e mantém seu ás.
+fr	10♠ fait l’affaire et vous gardez votre As.
+de	10♠ reicht und du behältst dein Ass.
+it	10♠ basta e ti lascia l’asso.
+pl	10♠ wystarczy, a as zostaje.
+cs	10♠ stačí a eso ti zůstane.
+#You hold Q♥, A♥ and 6♦.
+ru	У вас Q♥, A♥ и 6♦.
+uk	У вас Q♥, A♥ і 6♦.
+es	Tienes Q♥, A♥ y 6♦.
+pt	Você tem Q♥, A♥ e 6♦.
+fr	Vous avez Q♥, A♥ et 6♦.
+de	Du hast Q♥, A♥ und 6♦.
+it	Hai Q♥, A♥ e 6♦.
+pl	Masz Q♥, A♥ i 6♦.
+cs	Máš Q♥, A♥ a 6♦.
+#Q♥ is just high enough.
+ru	Q♥ как раз хватает.
+uk	Q♥ якраз вистачає.
+es	Q♥ es justo lo bastante alta.
+pt	Q♥ é alta o suficiente.
+fr	Q♥ est juste assez forte.
+de	Q♥ ist gerade hoch genug.
+it	Q♥ è alta quanto basta.
+pl	Q♥ wystarczy w sam raz.
+cs	Q♥ je akorát dost vysoká.
+#Keep A♥ to beat Max's K♥ later, and keep your diamond.
+ru	Сохраните A♥, чтобы потом побить K♥ Макса, и сохраните бубну.
+uk	Збережіть A♥, щоб потім побити K♥ Макса, і збережіть бубну.
+es	Guarda A♥ para ganar luego al K♥ de Max, y guarda tu diamante.
+pt	Guarde A♥ para vencer o K♥ de Max depois, e guarde seu ouros.
+fr	Gardez A♥ pour battre le K♥ de Max plus tard, et gardez votre carreau.
+de	Behalte A♥, um später Max’ K♥ zu schlagen, und behalte dein Karo.
+it	Tieni A♥ per battere più tardi il K♥ di Max, e tieni il quadri.
+pl	Zachowaj A♥, by później pobić K♥ Maxa, i zachowaj karo.
+cs	Nech si A♥ na Maxova K♥ a nech si i káro.
+#There are no cards left to draw.
+ru	В колоде больше нет карт.
+uk	У колоді більше немає карт.
+es	No quedan cartas por robar.
+pt	Não há mais cartas para comprar.
+fr	Il n’y a plus de cartes à piocher.
+de	Es gibt keine Karten mehr zum Ziehen.
+it	Non ci sono più carte da pescare.
+pl	Nie ma już kart do dobrania.
+cs	Už nejsou karty k líznutí.
+#Your only card is J♥.
+ru	Ваша единственная карта — J♥.
+uk	Ваша єдина карта — J♥.
+es	Tu única carta es J♥.
+pt	Sua única carta é J♥.
+fr	Votre seule carte est J♥.
+de	Deine einzige Karte ist J♥.
+it	La tua unica carta è J♥.
+pl	Twoja jedyna karta to J♥.
+cs	Tvoje jediná karta je J♥.
+#Cover or take?
+ru	Отбиваться или брать?
+uk	Відбиватися чи брати?
+es	¿Cubrir o recoger?
+pt	Cobrir ou pegar?
+fr	Couvrir ou ramasser ?
+de	Abwehren oder aufnehmen?
+it	Coprire o prendere?
+pl	Odbić czy wziąć?
+cs	Přebít, nebo vzít?
+#Cover with J♥.
+ru	Отбейтесь J♥.
+uk	Відбийтеся J♥.
+es	Cubre con J♥.
+pt	Cubra com J♥.
+fr	Couvrez avec J♥.
+de	Wehre mit J♥ ab.
+it	Copri con J♥.
+pl	Odbij J♥.
+cs	Přebij J♥.
+#Then you have no cards left and you are out of the game safely.
+ru	Тогда у вас не останется карт, и вы спокойно выйдете из игры.
+uk	Тоді у вас не залишиться карт, і ви спокійно вийдете з гри.
+es	Así te quedas sin cartas y sales de la partida a salvo.
+pt	Assim você fica sem cartas e sai do jogo em segurança.
+fr	Ainsi, vous n’avez plus de cartes et vous sortez du jeu sans risque.
+de	Dann hast du keine Karten mehr und bist sicher raus.
+it	Così resti senza carte e sei fuori dal gioco al sicuro.
+pl	Wtedy nie zostaje ci żadna karta i bezpiecznie wychodzisz z gry.
+cs	Pak ti nezůstanou žádné karty a jsi bezpečně ze hry venku.
+#Take the cards
+ru	Взять карты
+uk	Взяти карти
+es	Recoger las cartas
+pt	Pegar as cartas
+fr	Ramasser les cartes
+de	Karten aufnehmen
+it	Prendi le carte
+pl	Weź karty
+cs	Vzít karty
+#You can only beat it with A♠, your strongest card (spades are stronger).
+ru	Побить её можно только A♠, вашей самой сильной картой (пики — старшая масть).
+uk	Побити її можна тільки A♠, вашою найсильнішою картою (піки — старша масть).
+es	Solo puedes ganarla con A♠, tu carta más fuerte (las picas son más fuertes).
+pt	Você só consegue vencê-la com A♠, sua carta mais forte (espadas são mais fortes).
+fr	Vous ne pouvez la battre qu’avec A♠, votre carte la plus forte (le pique est plus fort).
+de	Du kannst sie nur mit A♠ schlagen, deiner stärksten Karte (Pik ist stärker).
+it	Puoi batterla solo con A♠, la tua carta più forte (le picche sono più forti).
+pl	Możesz ją pobić tylko A♠, swoją najsilniejszą kartą (piki są silniejsze).
+cs	Přebít ji můžeš jen A♠, svou nejsilnější kartou (piky jsou silnější).
+#Taking one small 6♥ is cheap.
+ru	Взять одну маленькую 6♥ — недорого.
+uk	Узяти одну маленьку 6♥ — недорого.
+es	Recoger un solo 6♥ pequeño sale barato.
+pt	Pegar um único 6♥ pequeno sai barato.
+fr	Ramasser un seul petit 6♥ coûte peu.
+de	Eine kleine 6♥ aufzunehmen kostet wenig.
+it	Prendere un solo piccolo 6♥ costa poco.
+pl	Wzięcie jednej małej 6♥ niewiele kosztuje.
+cs	Vzít si jednu malou 6♥ je levné.
+#If you spend A♠ now, Max's K♠ becomes the strongest card left.
+ru	Если потратить A♠ сейчас, K♠ Макса станет самой сильной оставшейся картой.
+uk	Якщо витратити A♠ зараз, K♠ Макса стане найсильнішою картою, що залишилася.
+es	Si gastas A♠ ahora, el K♠ de Max pasa a ser la carta más fuerte que queda.
+pt	Se você gastar A♠ agora, o K♠ de Max vira a carta mais forte que sobrou.
+fr	Si vous utilisez A♠ maintenant, le K♠ de Max devient la plus forte carte restante.
+de	Wenn du A♠ jetzt verbrauchst, wird Max’ K♠ die stärkste verbleibende Karte.
+it	Se usi A♠ adesso, il K♠ di Max diventa la carta più forte rimasta.
+pl	Jeśli zużyjesz teraz A♠, K♠ Maxa stanie się najsilniejszą kartą w grze.
+cs	Když teď použiješ A♠, Maxův K♠ bude nejsilnější zbývající karta.
+#No cards are left to draw and you attack first.
+ru	Карт в колоде не осталось, и вы ходите первым.
+uk	Карт у колоді не залишилося, і ви ходите першим.
+es	No quedan cartas por robar y atacas tú primero.
+pt	Não restam cartas para comprar e você ataca primeiro.
+fr	Il ne reste plus de cartes à piocher et vous attaquez en premier.
+de	Es gibt keine Karten mehr zum Ziehen und du greifst zuerst an.
+it	Non ci sono più carte da pescare e attacchi per primo.
+pl	Nie ma już kart do dobrania, a ty atakujesz pierwszy.
+cs	Už nejsou karty k líznutí a ty útočíš první.
+#You hold 6♣, 6♥, K♦ and A♠.
+ru	У вас 6♣, 6♥, K♦ и A♠.
+uk	У вас 6♣, 6♥, K♦ і A♠.
+es	Tienes 6♣, 6♥, K♦ y A♠.
+pt	Você tem 6♣, 6♥, K♦ e A♠.
+fr	Vous avez 6♣, 6♥, K♦ et A♠.
+de	Du hast 6♣, 6♥, K♦ und A♠.
+it	Hai 6♣, 6♥, K♦ e A♠.
+pl	Masz 6♣, 6♥, K♦ i A♠.
+cs	Máš 6♣, 6♥, K♦ a A♠.
+#Which card should you attack with?
+ru	С какой карты пойти?
+uk	З якої карти піти?
+es	¿Con qué carta deberías atacar?
+pt	Com qual carta você deve atacar?
+fr	Avec quelle carte devriez-vous attaquer ?
+de	Mit welcher Karte solltest du angreifen?
+it	Con quale carta dovresti attaccare?
+pl	Którą kartą zaatakować?
+cs	Kterou kartou bys měl zaútočit?
+#Attack with a low card you hold twice.
+ru	Ходите младшей картой, которая есть у вас дважды.
+uk	Ходіть молодшою картою, яка є у вас двічі.
+es	Ataca con una carta baja que tengas repetida.
+pt	Ataque com uma carta baixa que você tem repetida.
+fr	Attaquez avec une petite carte que vous avez en double.
+de	Greif mit einer niedrigen Karte an, die du doppelt hast.
+it	Attacca con una carta bassa che hai doppia.
+pl	Zaatakuj niską kartą, którą masz podwójnie.
+cs	Zaútoč nízkou kartou, kterou máš dvakrát.
+#If Max covers 6♣, you can add 6♥ too.
+ru	Если Макс отобьёт 6♣, можно подкинуть ещё 6♥.
+uk	Якщо Макс відіб’є 6♣, можна підкинути ще 6♥.
+es	Si Max cubre 6♣, también puedes añadir 6♥.
+pt	Se Max cobrir 6♣, você também pode juntar 6♥.
+fr	Si Max couvre 6♣, vous pouvez aussi ajouter 6♥.
+de	Wenn Max 6♣ abwehrt, kannst du auch 6♥ nachlegen.
+it	Se Max copre 6♣, puoi aggiungere anche 6♥.
+pl	Jeśli Max odbije 6♣, możesz dorzucić jeszcze 6♥.
+cs	Když Max přebije 6♣, můžeš přihodit i 6♥.
+#You hold 7♠, 8♥ and A♦.
+ru	У вас 7♠, 8♥ и A♦.
+uk	У вас 7♠, 8♥ і A♦.
+es	Tienes 7♠, 8♥ y A♦.
+pt	Você tem 7♠, 8♥ e A♦.
+fr	Vous avez 7♠, 8♥ et A♦.
+de	Du hast 7♠, 8♥ und A♦.
+it	Hai 7♠, 8♥ e A♦.
+pl	Masz 7♠, 8♥ i A♦.
+cs	Máš 7♠, 8♥ a A♦.
+#7♠ is your smallest ordinary card.
+ru	7♠ — ваша самая младшая обычная карта.
+uk	7♠ — ваша наймолодша звичайна карта.
+es	7♠ es tu carta normal más baja.
+pt	7♠ é sua carta comum mais baixa.
+fr	7♠ est votre plus petite carte ordinaire.
+de	7♠ ist deine kleinste normale Karte.
+it	7♠ è la tua carta normale più bassa.
+pl	7♠ to twoja najniższa zwykła karta.
+cs	7♠ je tvoje nejnižší obyčejná karta.
+#Keep high cards and your heart for defending.
+ru	Старшие карты и черву сохраните для защиты.
+uk	Старші карти й чирву збережіть для захисту.
+es	Guarda las cartas altas y tu corazón para defenderte.
+pt	Guarde as cartas altas e sua copas para defender.
+fr	Gardez les cartes fortes et votre cœur pour défendre.
+de	Behalte hohe Karten und dein Herz zum Abwehren.
+it	Tieni le carte alte e il cuori per difenderti.
+pl	Wysokie karty i kiera zachowaj do obrony.
+cs	Vysoké karty a srdce si nech na obranu.
+#Clubs (♣) are the stronger symbol.
+ru	Трефы (♣) — старшая масть.
+uk	Трефи (♣) — старша масть.
+es	Los tréboles (♣) son el palo más fuerte.
+pt	Paus (♣) são o naipe mais forte.
+fr	Le trèfle (♣) est la couleur la plus forte.
+de	Kreuz (♣) ist die stärkere Farbe.
+it	Fiori (♣) è il seme più forte.
+pl	Trefle (♣) to silniejszy kolor.
+cs	Kříže (♣) jsou silnější barva.
+#You hold 8♦, 8♠ and K♥.
+ru	У вас 8♦, 8♠ и K♥.
+uk	У вас 8♦, 8♠ і K♥.
+es	Tienes 8♦, 8♠ y K♥.
+pt	Você tem 8♦, 8♠ e K♥.
+fr	Vous avez 8♦, 8♠ et K♥.
+de	Du hast 8♦, 8♠ und K♥.
+it	Hai 8♦, 8♠ e K♥.
+pl	Masz 8♦, 8♠ i K♥.
+cs	Máš 8♦, 8♠ a K♥.
+#Max must cover it, and then you can add your second 8.
+ru	Макс должен её отбить, а потом можно подкинуть вторую восьмёрку.
+uk	Макс має її відбити, а потім можна підкинути другу вісімку.
+es	Max tiene que cubrirla y luego puedes añadir tu segundo 8.
+pt	Max precisa cobri-la e depois você pode juntar seu segundo 8.
+fr	Max doit la couvrir, puis vous pouvez ajouter votre deuxième 8.
+de	Max muss sie abwehren, dann kannst du deine zweite 8 nachlegen.
+it	Max deve coprirla, poi puoi aggiungere il tuo secondo 8.
+pl	Max musi ją odbić, a potem możesz dorzucić drugą ósemkę.
+cs	Max ji musí přebít a pak můžeš přihodit druhou osmičku.
+#You start this set.
+ru	Вы начинаете эту взятку.
+uk	Ви починаєте цю взятку.
+es	Empiezas tú esta baza.
+pt	Você começa esta vaza.
+fr	Vous commencez ce pli.
+de	Du spielst diesen Stich an.
+it	Inizi tu questa presa.
+pl	Zaczynasz tę lewę.
+cs	Tenhle štych začínáš ty.
+#A♣ was played earlier, so it is gone.
+ru	A♣ уже сыгран, его больше нет.
+uk	A♣ уже зіграно, його більше немає.
+es	A♣ ya se jugó antes, así que ya no está.
+pt	A♣ já foi jogado antes, então já saiu.
+fr	A♣ a déjà été joué, il n’est plus là.
+de	A♣ wurde schon gespielt, es ist also weg.
+it	A♣ è già stato giocato, quindi non c’è più.
+pl	A♣ został już zagrany, więc go nie ma.
+cs	A♣ už se hrálo, takže je pryč.
+#You hold 10♣, 9♦ and J♥.
+ru	У вас 10♣, 9♦ и J♥.
+uk	У вас 10♣, 9♦ і J♥.
+es	Tienes 10♣, 9♦ y J♥.
+pt	Você tem 10♣, 9♦ e J♥.
+fr	Vous avez 10♣, 9♦ et J♥.
+de	Du hast 10♣, 9♦ und J♥.
+it	Hai 10♣, 9♦ e J♥.
+pl	Masz 10♣, 9♦ i J♥.
+cs	Máš 10♣, 9♦ a J♥.
+#With A♣ gone, your 10♣ is the highest club left.
+ru	Раз A♣ вышел, ваша 10♣ — самая старшая оставшаяся трефа.
+uk	Оскільки A♣ вийшов, ваша 10♣ — найстарша трефа, що залишилася.
+es	Sin A♣, tu 10♣ es el trébol más alto que queda.
+pt	Sem A♣, seu 10♣ é a carta de paus mais alta que sobrou.
+fr	Sans A♣, votre 10♣ est le plus fort trèfle restant.
+de	Ohne A♣ ist deine 10♣ das höchste verbleibende Kreuz.
+it	Senza A♣, il tuo 10♣ è il fiori più alto rimasto.
+pl	Bez A♣ twoja 10♣ to najwyższy pozostały trefl.
+cs	Bez A♣ je tvoje 10♣ nejvyšší zbývající kříž.
+#It wins the set and its 10 points.
+ru	Она возьмёт взятку и её 10 очков.
+uk	Вона візьме взятку і її 10 очок.
+es	Gana la baza y sus 10 puntos.
+pt	Ele ganha a vaza e seus 10 pontos.
+fr	Il gagne le pli et ses 10 points.
+de	Sie gewinnt den Stich und seine 10 Punkte.
+it	Vince la presa e i suoi 10 punti.
+pl	Wygra lewę i jej 10 punktów.
+cs	Vyhraje štych i jeho 10 bodů.
+#A♥ and K♥ were played earlier.
+ru	A♥ и K♥ уже сыграны.
+uk	A♥ і K♥ уже зіграно.
+es	A♥ y K♥ ya se jugaron antes.
+pt	A♥ e K♥ já foram jogados.
+fr	A♥ et K♥ ont déjà été joués.
+de	A♥ und K♥ wurden schon gespielt.
+it	A♥ e K♥ sono già stati giocati.
+pl	A♥ i K♥ zostały już zagrane.
+cs	A♥ a K♥ už se hrály.
+#You hold Q♥, 3♦ and 4♣.
+ru	У вас Q♥, 3♦ и 4♣.
+uk	У вас Q♥, 3♦ і 4♣.
+es	Tienes Q♥, 3♦ y 4♣.
+pt	Você tem Q♥, 3♦ e 4♣.
+fr	Vous avez Q♥, 3♦ et 4♣.
+de	Du hast Q♥, 3♦ und 4♣.
+it	Hai Q♥, 3♦ e 4♣.
+pl	Masz Q♥, 3♦ i 4♣.
+cs	Máš Q♥, 3♦ a 4♣.
+#The two higher hearts are gone, so Q♥ is now the highest heart left.
+ru	Две старшие червы вышли, так что Q♥ теперь самая старшая оставшаяся черва.
+uk	Дві старші чирви вийшли, тож Q♥ тепер найстарша чирва, що залишилася.
+es	Los dos corazones más altos ya no están, así que Q♥ es ahora el corazón más alto que queda.
+pt	As duas copas mais altas já saíram, então Q♥ agora é a mais alta que sobrou.
+fr	Les deux cœurs plus forts sont partis, Q♥ est donc maintenant le plus fort cœur restant.
+de	Die zwei höheren Herz sind weg, also ist Q♥ jetzt das höchste verbleibende Herz.
+it	I due cuori più alti non ci sono più, quindi Q♥ è ora il cuori più alto rimasto.
+pl	Dwa wyższe kiery już wyszły, więc Q♥ jest teraz najwyższym pozostałym kierem.
+cs	Dvě vyšší srdce jsou pryč, takže Q♥ je teď nejvyšší zbývající srdce.
+#It wins this set for your team.
+ru	Она возьмёт эту взятку для вашей команды.
+uk	Вона візьме цю взятку для вашої команди.
+es	Gana esta baza para tu equipo.
+pt	Ela ganha esta vaza para sua equipe.
+fr	Elle gagne ce pli pour votre équipe.
+de	Sie gewinnt diesen Stich für dein Team.
+it	Vince questa presa per la tua squadra.
+pl	Wygra tę lewę dla twojej drużyny.
+cs	Vyhraje tenhle štych pro tvůj tým.
+#Earlier, Max asked you for 7s, so Max holds at least one 7.
+ru	Раньше Макс просил у вас семёрки, значит, хотя бы одна семёрка у него есть.
+uk	Раніше Макс просив у вас сімки, отже, хоча б одна сімка в нього є.
+es	Antes Max te pidió sietes, así que tiene al menos un 7.
+pt	Antes Max pediu setes para você, então ele tem pelo menos um 7.
+fr	Plus tôt, Max vous a demandé des 7 : il en a donc au moins un.
+de	Vorhin hat Max dich nach 7ern gefragt, also hat er mindestens eine 7.
+it	Prima Max ti ha chiesto dei 7, quindi ne ha almeno uno.
+pl	Wcześniej Max prosił cię o siódemki, więc ma co najmniej jedną.
+cs	Max se tě dřív ptal na sedmičky, takže má aspoň jednu 7.
+#You hold 7♣, 4♥ and 10♠.
+ru	У вас 7♣, 4♥ и 10♠.
+uk	У вас 7♣, 4♥ і 10♠.
+es	Tienes 7♣, 4♥ y 10♠.
+pt	Você tem 7♣, 4♥ e 10♠.
+fr	Vous avez 7♣, 4♥ et 10♠.
+de	Du hast 7♣, 4♥ und 10♠.
+it	Hai 7♣, 4♥ e 10♠.
+pl	Masz 7♣, 4♥ i 10♠.
+cs	Máš 7♣, 4♥ a 10♠.
+#What should you ask for?
+ru	Что попросить?
+uk	Що попросити?
+es	¿Qué deberías pedir?
+pt	O que você deve pedir?
+fr	Que devriez-vous demander ?
+de	Wonach solltest du fragen?
+it	Cosa dovresti chiedere?
+pl	O co poprosić?
+cs	Na co by ses měl zeptat?
+#Max told you he has a 7 when he asked for it.
+ru	Макс сам показал, что у него есть семёрка, когда попросил её.
+uk	Макс сам показав, що в нього є сімка, коли попросив її.
+es	Max te dijo que tiene un 7 cuando lo pidió.
+pt	Max mostrou que tem um 7 quando pediu.
+fr	Max vous a révélé qu’il a un 7 en le demandant.
+de	Max hat dir verraten, dass er eine 7 hat, als er danach fragte.
+it	Max ti ha detto di avere un 7 quando l’ha chiesto.
+pl	Max zdradził, że ma siódemkę, gdy o nią prosił.
+cs	Max ti prozradil, že má sedmičku, když se na ni ptal.
+#You hold three 8s and one 4.
+ru	У вас три восьмёрки и одна четвёрка.
+uk	У вас три вісімки й одна четвірка.
+es	Tienes tres 8 y un 4.
+pt	Você tem três 8 e um 4.
+fr	Vous avez trois 8 et un 4.
+de	Du hast drei 8er und eine 4.
+it	Hai tre 8 e un 4.
+pl	Masz trzy ósemki i jedną czwórkę.
+cs	Máš tři osmičky a jednu čtyřku.
+#Which number should you ask Max for?
+ru	Какое достоинство попросить у Макса?
+uk	Яке значення попросити в Макса?
+es	¿Qué número deberías pedirle a Max?
+pt	Qual número você deve pedir a Max?
+fr	Quel chiffre devriez-vous demander à Max ?
+de	Nach welcher Zahl solltest du Max fragen?
+it	Quale numero dovresti chiedere a Max?
+pl	O jaką wartość poprosić Maxa?
+cs	Na jaké číslo by ses měl Maxe zeptat?
+#One more 8 would complete a group of four.
+ru	Ещё одна восьмёрка соберёт группу из четырёх.
+uk	Ще одна вісімка збере групу з чотирьох.
+es	Un 8 más completaría un grupo de cuatro.
+pt	Mais um 8 completaria um grupo de quatro.
+fr	Un 8 de plus compléterait un groupe de quatre.
+de	Eine weitere 8 würde eine Vierergruppe vollmachen.
+it	Un altro 8 completerebbe un gruppo di quattro.
+pl	Jeszcze jedna ósemka da komplet czterech.
+cs	Ještě jedna osmička by doplnila čtveřici.
+#Ask for the number you hold most of.
+ru	Просите то достоинство, которого у вас больше всего.
+uk	Просіть те значення, якого у вас найбільше.
+es	Pide el número del que tienes más cartas.
+pt	Peça o número que você mais tem.
+fr	Demandez le chiffre que vous avez le plus.
+de	Frag nach der Zahl, von der du am meisten hast.
+it	Chiedi il numero che hai di più.
+pl	Proś o wartość, której masz najwięcej.
+cs	Ptej se na číslo, kterého máš nejvíc.
+#You hold three Queens, a 2 and a 6.
+ru	У вас три дамы, двойка и шестёрка.
+uk	У вас три дами, двійка й шістка.
+es	Tienes tres reinas, un 2 y un 6.
+pt	Você tem três damas, um 2 e um 6.
+fr	Vous avez trois Dames, un 2 et un 6.
+de	Du hast drei Damen, eine 2 und eine 6.
+it	Hai tre regine, un 2 e un 6.
+pl	Masz trzy damy, dwójkę i szóstkę.
+cs	Máš tři dámy, dvojku a šestku.
+#One more Queen completes a group of four.
+ru	Ещё одна дама соберёт группу из четырёх.
+uk	Ще одна дама збере групу з чотирьох.
+es	Una reina más completa un grupo de cuatro.
+pt	Mais uma dama completa um grupo de quatro.
+fr	Une Dame de plus complète un groupe de quatre.
+de	Eine weitere Dame macht eine Vierergruppe voll.
+it	Un’altra regina completa un gruppo di quattro.
+pl	Jeszcze jedna dama da komplet czterech.
+cs	Ještě jedna dáma doplní čtveřici.
+#Max puts a card face down and says it is a King.
+ru	Макс кладёт карту рубашкой вверх и говорит, что это король.
+uk	Макс кладе карту сорочкою вгору й каже, що це король.
+es	Max pone una carta boca abajo y dice que es un rey.
+pt	Max põe uma carta virada para baixo e diz que é um rei.
+fr	Max pose une carte face cachée et dit que c’est un Roi.
+de	Max legt eine Karte verdeckt ab und sagt, es sei ein König.
+it	Max mette una carta coperta e dice che è un re.
+pl	Max kładzie kartę zakrytą i mówi, że to król.
+cs	Max položí kartu lícem dolů a tvrdí, že je to král.
+#You hold all four Kings.
+ru	У вас все четыре короля.
+uk	У вас усі чотири королі.
+es	Tienes los cuatro reyes.
+pt	Você tem os quatro reis.
+fr	Vous avez les quatre Rois.
+de	Du hast alle vier Könige.
+it	Hai tutti e quattro i re.
+pl	Masz wszystkie cztery króle.
+cs	Máš všechny čtyři krále.
+#There are only four Kings and you hold them all.
+ru	Королей всего четыре, и все они у вас.
+uk	Королів лише чотири, і всі вони у вас.
+es	Solo hay cuatro reyes y los tienes todos.
+pt	Só existem quatro reis e todos estão com você.
+fr	Il n’y a que quatre Rois et vous les avez tous.
+de	Es gibt nur vier Könige und du hast alle.
+it	Ci sono solo quattro re e li hai tutti tu.
+pl	Są tylko cztery króle i wszystkie masz ty.
+cs	Králové jsou jen čtyři a máš je všechny.
+#Max cannot be telling the truth, so check the card.
+ru	Макс не может говорить правду, так что проверьте карту.
+uk	Макс не може казати правду, тож перевірте карту.
+es	Max no puede estar diciendo la verdad, así que comprueba la carta.
+pt	Max não pode estar dizendo a verdade, então confira a carta.
+fr	Max ne peut pas dire la vérité, vérifiez donc la carte.
+de	Max kann nicht die Wahrheit sagen, also prüf die Karte.
+it	Max non può dire la verità, quindi controlla la carta.
+pl	Max nie może mówić prawdy, więc sprawdź kartę.
+cs	Max nemůže mluvit pravdu, tak kartu zkontroluj.
+#Max says his face-down card is a 9.
+ru	Макс говорит, что его закрытая карта — девятка.
+uk	Макс каже, що його закрита карта — дев’ятка.
+es	Max dice que su carta boca abajo es un 9.
+pt	Max diz que a carta virada para baixo é um 9.
+fr	Max dit que sa carte cachée est un 9.
+de	Max sagt, seine verdeckte Karte sei eine 9.
+it	Max dice che la sua carta coperta è un 9.
+pl	Max mówi, że jego zakryta karta to 9.
+cs	Max tvrdí, že jeho zakrytá karta je 9.
+#Look at your hand: you hold 9♠, 9♥, 9♦ and 9♣.
+ru	Посмотрите на свои карты: у вас 9♠, 9♥, 9♦ и 9♣.
+uk	Подивіться на свої карти: у вас 9♠, 9♥, 9♦ і 9♣.
+es	Mira tu mano: tienes 9♠, 9♥, 9♦ y 9♣.
+pt	Olhe sua mão: você tem 9♠, 9♥, 9♦ e 9♣.
+fr	Regardez votre main : vous avez 9♠, 9♥, 9♦ et 9♣.
+de	Schau auf deine Hand: Du hast 9♠, 9♥, 9♦ und 9♣.
+it	Guarda la tua mano: hai 9♠, 9♥, 9♦ e 9♣.
+pl	Spójrz na rękę: masz 9♠, 9♥, 9♦ i 9♣.
+cs	Podívej se do ruky: máš 9♠, 9♥, 9♦ a 9♣.
+#All four 9s are in your hand, so Max's card cannot be a 9.
+ru	Все четыре девятки у вас, так что карта Макса не может быть девяткой.
+uk	Усі чотири дев’ятки у вас, тож карта Макса не може бути дев’яткою.
+es	Los cuatro 9 están en tu mano, así que la carta de Max no puede ser un 9.
+pt	Os quatro 9 estão na sua mão, então a carta de Max não pode ser um 9.
+fr	Les quatre 9 sont dans votre main, la carte de Max ne peut donc pas être un 9.
+de	Alle vier 9er sind in deiner Hand, also kann Max’ Karte keine 9 sein.
+it	Tutti e quattro i 9 sono in mano tua, quindi la carta di Max non può essere un 9.
+pl	Wszystkie cztery dziewiątki masz ty, więc karta Maxa nie może być 9.
+cs	Všechny čtyři devítky máš ty, takže Maxova karta nemůže být 9.
+#Check it and Max takes the pile.
+ru	Проверьте её — и Макс заберёт стопку.
+uk	Перевірте її — і Макс забере стос.
+es	Compruébala y Max se lleva el montón.
+pt	Confira e Max fica com a pilha.
+fr	Vérifiez-la et Max ramasse la pile.
+de	Prüf sie und Max muss den Stapel nehmen.
+it	Controllala e Max prende il mazzo.
+pl	Sprawdź ją, a Max weźmie stos.
+cs	Zkontroluj ji a Max si vezme balíček.
+#You have drawn a card.
+ru	Вы взяли карту.
+uk	Ви взяли карту.
+es	Has robado una carta.
+pt	Você comprou uma carta.
+fr	Vous avez pioché une carte.
+de	Du hast eine Karte gezogen.
+it	Hai pescato una carta.
+pl	Dobrałeś kartę.
+cs	Líznul sis kartu.
+#You hold 5♦, 6♦, 7♦ and K♠.
+ru	У вас 5♦, 6♦, 7♦ и K♠.
+uk	У вас 5♦, 6♦, 7♦ і K♠.
+es	Tienes 5♦, 6♦, 7♦ y K♠.
+pt	Você tem 5♦, 6♦, 7♦ e K♠.
+fr	Vous avez 5♦, 6♦, 7♦ et K♠.
+de	Du hast 5♦, 6♦, 7♦ und K♠.
+it	Hai 5♦, 6♦, 7♦ e K♠.
+pl	Masz 5♦, 6♦, 7♦ i K♠.
+cs	Máš 5♦, 6♦, 7♦ a K♠.
+#What should you do first?
+ru	Что сделать сначала?
+uk	Що зробити спочатку?
+es	¿Qué deberías hacer primero?
+pt	O que você deve fazer primeiro?
+fr	Que devriez-vous faire d’abord ?
+de	Was solltest du zuerst tun?
+it	Cosa dovresti fare per prima cosa?
+pl	Co zrobić najpierw?
+cs	Co bys měl udělat nejdřív?
+#5♦, 6♦ and 7♦ make a row of three.
+ru	5♦, 6♦ и 7♦ — это ряд из трёх карт.
+uk	5♦, 6♦ і 7♦ — це ряд із трьох карт.
+es	5♦, 6♦ y 7♦ forman una escalera de tres.
+pt	5♦, 6♦ e 7♦ formam uma sequência de três.
+fr	5♦, 6♦ et 7♦ forment une suite de trois.
+de	5♦, 6♦ und 7♦ bilden eine Reihe aus drei.
+it	5♦, 6♦ e 7♦ formano una scala di tre.
+pl	5♦, 6♦ i 7♦ tworzą sekwens z trzech kart.
+cs	5♦, 6♦ a 7♦ tvoří tři v řadě.
+#Put them down now, then put down K♠ and your hand is empty.
+ru	Выложите их сейчас, потом сбросьте K♠ — и рука пуста.
+uk	Викладіть їх зараз, потім скиньте K♠ — і рука порожня.
+es	Bájalas ahora, luego descarta K♠ y tu mano queda vacía.
+pt	Baixe-as agora, depois descarte K♠ e sua mão fica vazia.
+fr	Posez-les maintenant, puis défaussez K♠ : votre main est vide.
+de	Leg sie jetzt aus, dann lege K♠ ab und deine Hand ist leer.
+it	Calale adesso, poi scarta K♠ e la tua mano è vuota.
+pl	Wyłóż je teraz, potem odrzuć K♠ i ręka jest pusta.
+cs	Vylož je teď, pak odhoď K♠ a ruku máš prázdnou.
+#Put down K♠
+ru	Сбросить K♠
+uk	Скинути K♠
+es	Descartar K♠
+pt	Descartar K♠
+fr	Défausser K♠
+de	K♠ ablegen
+it	Scarta K♠
+pl	Odrzuć K♠
+cs	Odhodit K♠
+#Put down 5♦
+ru	Сбросить 5♦
+uk	Скинути 5♦
+es	Descartar 5♦
+pt	Descartar 5♦
+fr	Défausser 5♦
+de	5♦ ablegen
+it	Scarta 5♦
+pl	Odrzuć 5♦
+cs	Odhodit 5♦
+#Max has put down 9♣, 10♣ and J♣.
+ru	Макс выложил 9♣, 10♣ и J♣.
+uk	Макс виклав 9♣, 10♣ і J♣.
+es	Max ha bajado 9♣, 10♣ y J♣.
+pt	Max baixou 9♣, 10♣ e J♣.
+fr	Max a posé 9♣, 10♣ et J♣.
+de	Max hat 9♣, 10♣ und J♣ ausgelegt.
+it	Max ha calato 9♣, 10♣ e J♣.
+pl	Max wyłożył 9♣, 10♣ i J♣.
+cs	Max vyložil 9♣, 10♣ a J♣.
+#You have drawn and hold Q♣ and 4♥.
+ru	Вы взяли карту, и у вас Q♣ и 4♥.
+uk	Ви взяли карту, і у вас Q♣ і 4♥.
+es	Has robado y tienes Q♣ y 4♥.
+pt	Você comprou e tem Q♣ e 4♥.
+fr	Vous avez pioché et vous avez Q♣ et 4♥.
+de	Du hast gezogen und hältst Q♣ und 4♥.
+it	Hai pescato e hai Q♣ e 4♥.
+pl	Dobrałeś kartę i masz Q♣ i 4♥.
+cs	Líznul sis a máš Q♣ a 4♥.
+#Q♣ fits after J♣.
+ru	Q♣ подходит после J♣.
+uk	Q♣ пасує після J♣.
+es	Q♣ encaja después de J♣.
+pt	Q♣ encaixa depois de J♣.
+fr	Q♣ va après J♣.
+de	Q♣ passt hinter J♣.
+it	Q♣ va dopo J♣.
+pl	Q♣ pasuje po J♣.
+cs	Q♣ pasuje za J♣.
+#Add it to Max's group, then put down 4♥ and your hand is empty.
+ru	Добавьте её к группе Макса, потом сбросьте 4♥ — и рука пуста.
+uk	Додайте її до групи Макса, потім скиньте 4♥ — і рука порожня.
+es	Añádela al grupo de Max, luego descarta 4♥ y tu mano queda vacía.
+pt	Junte-a ao grupo de Max, depois descarte 4♥ e sua mão fica vazia.
+fr	Ajoutez-la au groupe de Max, puis défaussez 4♥ : votre main est vide.
+de	Leg sie an Max’ Gruppe an, dann lege 4♥ ab und deine Hand ist leer.
+it	Aggiungila al gruppo di Max, poi scarta 4♥ e la tua mano è vuota.
+pl	Dołóż ją do grupy Maxa, potem odrzuć 4♥ i ręka jest pusta.
+cs	Přilož ji k Maxově skupině, pak odhoď 4♥ a ruku máš prázdnou.
+#Put down Q♣
+ru	Сбросить Q♣
+uk	Скинути Q♣
+es	Descartar Q♣
+pt	Descartar Q♣
+fr	Défausser Q♣
+de	Q♣ ablegen
+it	Scarta Q♣
+pl	Odrzuć Q♣
+cs	Odhodit Q♣
+#Add Q♣ to group 1
+ru	Добавить Q♣ к группе 1
+uk	Додати Q♣ до групи 1
+es	Añadir Q♣ al grupo 1
+pt	Juntar Q♣ ao grupo 1
+fr	Ajouter Q♣ au groupe 1
+de	Q♣ an Gruppe 1 anlegen
+it	Aggiungi Q♣ al gruppo 1
+pl	Dołóż Q♣ do grupy 1
+cs	Přiložit Q♣ ke skupině 1
+#Put down 4♥
+ru	Сбросить 4♥
+uk	Скинути 4♥
+es	Descartar 4♥
+pt	Descartar 4♥
+fr	Défausser 4♥
+de	4♥ ablegen
+it	Scarta 4♥
+pl	Odrzuć 4♥
+cs	Odhodit 4♥
+#Time to promise how many sets you will win.
+ru	Пора заказать, сколько взяток вы возьмёте.
+uk	Час замовити, скільки взяток ви візьмете.
+es	Es hora de prometer cuántas bazas vas a ganar.
+pt	Hora de prometer quantas vazas você vai ganhar.
+fr	Il est temps d’annoncer combien de plis vous allez gagner.
+de	Zeit anzusagen, wie viele Stiche du gewinnst.
+it	È ora di promettere quante prese vincerai.
+pl	Czas zadeklarować, ile lew weźmiesz.
+cs	Je čas slíbit, kolik štychů vyhraješ.
+#You hold A♠, K♠, A♥ and A♦ and only small cards besides.
+ru	У вас A♠, K♠, A♥ и A♦, а остальные карты мелкие.
+uk	У вас A♠, K♠, A♥ і A♦, а решта карт дрібні.
+es	Tienes A♠, K♠, A♥ y A♦, y aparte solo cartas bajas.
+pt	Você tem A♠, K♠, A♥ e A♦ e, fora isso, só cartas baixas.
+fr	Vous avez A♠, K♠, A♥ et A♦, et sinon seulement de petites cartes.
+de	Du hast A♠, K♠, A♥ und A♦ und sonst nur kleine Karten.
+it	Hai A♠, K♠, A♥ e A♦ e per il resto solo carte basse.
+pl	Masz A♠, K♠, A♥ i A♦, a poza tym tylko małe karty.
+cs	Máš A♠, K♠, A♥ a A♦ a jinak jen malé karty.
+#What should you promise?
+ru	Что заказать?
+uk	Що замовити?
+es	¿Qué deberías prometer?
+pt	O que você deve prometer?
+fr	Que devriez-vous annoncer ?
+de	Was solltest du ansagen?
+it	Cosa dovresti promettere?
+pl	Co zadeklarować?
+cs	Co bys měl slíbit?
+#Your three Aces and K♠ are very likely to win.
+ru	Ваши три туза и K♠ почти наверняка возьмут взятки.
+uk	Ваші три тузи й K♠ майже напевно візьмуть взятки.
+es	Tus tres ases y K♠ tienen muchas posibilidades de ganar.
+pt	Seus três ases e K♠ muito provavelmente vão ganhar.
+fr	Vos trois As et K♠ ont de très grandes chances de gagner.
+de	Deine drei Asse und K♠ gewinnen sehr wahrscheinlich.
+it	I tuoi tre assi e K♠ molto probabilmente vinceranno.
+pl	Twoje trzy asy i K♠ bardzo prawdopodobnie wygrają.
+cs	Tvoje tři esa a K♠ velmi pravděpodobně vyhrají.
+#You may promise to collect at least 105 points.
+ru	Можно заказать не меньше 105 очков.
+uk	Можна замовити не менше 105 очок.
+es	Puedes prometer reunir al menos 105 puntos.
+pt	Você pode prometer fazer pelo menos 105 pontos.
+fr	Vous pouvez annoncer au moins 105 points.
+de	Du kannst ansagen, mindestens 105 Punkte zu holen.
+it	Puoi promettere di fare almeno 105 punti.
+pl	Możesz zadeklarować co najmniej 105 punktów.
+cs	Můžeš slíbit, že získáš aspoň 105 bodů.
+#Your hand is weak: 9♠, 9♣, J♦, J♣, Q♥, 10♠ and K♣.
+ru	У вас слабые карты: 9♠, 9♣, J♦, J♣, Q♥, 10♠ и K♣.
+uk	У вас слабкі карти: 9♠, 9♣, J♦, J♣, Q♥, 10♠ і K♣.
+es	Tu mano es débil: 9♠, 9♣, J♦, J♣, Q♥, 10♠ y K♣.
+pt	Sua mão é fraca: 9♠, 9♣, J♦, J♣, Q♥, 10♠ e K♣.
+fr	Votre main est faible : 9♠, 9♣, J♦, J♣, Q♥, 10♠ et K♣.
+de	Deine Hand ist schwach: 9♠, 9♣, J♦, J♣, Q♥, 10♠ und K♣.
+it	La tua mano è debole: 9♠, 9♣, J♦, J♣, Q♥, 10♠ e K♣.
+pl	Twoja ręka jest słaba: 9♠, 9♣, J♦, J♣, Q♥, 10♠ i K♣.
+cs	Máš slabé karty: 9♠, 9♣, J♦, J♣, Q♥, 10♠ a K♣.
+#You have no Aces and no King and Queen of the same symbol.
+ru	У вас нет тузов и нет короля с дамой одной масти.
+uk	У вас немає тузів і немає короля з дамою однієї масті.
+es	No tienes ases ni rey y reina del mismo palo.
+pt	Você não tem ases nem rei e dama do mesmo naipe.
+fr	Vous n’avez ni As, ni Roi et Dame de la même couleur.
+de	Du hast keine Asse und kein Königspaar (König und Dame derselben Farbe).
+it	Non hai assi né re e regina dello stesso seme.
+pl	Nie masz asów ani króla z damą w tym samym kolorze.
+cs	Nemáš esa ani krále a dámu stejné barvy.
+#Pass and let someone else take the risk.
+ru	Пасуйте, пусть рискует кто-то другой.
+uk	Пасуйте, хай ризикує хтось інший.
+es	Pasa y deja que otro corra el riesgo.
+pt	Passe e deixe outra pessoa correr o risco.
+fr	Passez et laissez quelqu’un d’autre prendre le risque.
+de	Pass und lass jemand anderen das Risiko tragen.
+it	Passa e lascia che sia un altro a rischiare.
+pl	Spasuj i niech ktoś inny ryzykuje.
+cs	Pasuj a nech riskovat někoho jiného.
+#You hold 9♠ and 10♠.
+ru	У вас 9♠ и 10♠.
+uk	У вас 9♠ і 10♠.
+es	Tienes 9♠ y 10♠.
+pt	Você tem 9♠ e 10♠.
+fr	Vous avez 9♠ et 10♠.
+de	Du hast 9♠ und 10♠.
+it	Hai 9♠ e 10♠.
+pl	Masz 9♠ i 10♠.
+cs	Máš 9♠ a 10♠.
+#The last card put down is J♠.
+ru	Последняя сброшенная карта — J♠.
+uk	Остання скинута карта — J♠.
+es	La última carta descartada es J♠.
+pt	A última carta descartada é J♠.
+fr	La dernière carte défaussée est J♠.
+de	Die zuletzt abgelegte Karte ist J♠.
+it	L’ultima carta scartata è J♠.
+pl	Ostatnia odrzucona karta to J♠.
+cs	Poslední odhozená karta je J♠.
+#How should you start your turn?
+ru	Как начать ход?
+uk	Як почати хід?
+es	¿Cómo deberías empezar tu turno?
+pt	Como você deve começar a vez?
+fr	Comment devriez-vous commencer votre tour ?
+de	Wie solltest du deinen Zug beginnen?
+it	Come dovresti iniziare il turno?
+pl	Jak zacząć turę?
+cs	Jak bys měl začít tah?
+#J♠ completes a row 9, 10, J of spades.
+ru	J♠ дополняет ряд пик 9, 10, J.
+uk	J♠ доповнює ряд пік 9, 10, J.
+es	J♠ completa una escalera 9, 10, J de picas.
+pt	J♠ completa uma sequência 9, 10, J de espadas.
+fr	J♠ complète une suite 9, 10, J de pique.
+de	J♠ macht eine Pik-Reihe 9, 10, J komplett.
+it	J♠ completa una scala 9, 10, J di picche.
+pl	J♠ uzupełnia sekwens pikowy 9, 10, J.
+cs	J♠ doplní řadu 9, 10, J v pikách.
+#Take it instead of a random card from the face-down pile.
+ru	Возьмите её, а не случайную карту из закрытой колоды.
+uk	Візьміть її, а не випадкову карту із закритої колоди.
+es	Cógela en lugar de una carta al azar del mazo boca abajo.
+pt	Pegue-a em vez de uma carta qualquer do monte virado.
+fr	Prenez-la plutôt qu’une carte au hasard de la pioche.
+de	Nimm sie statt einer zufälligen Karte vom verdeckten Stapel.
+it	Prendila invece di una carta a caso dal mazzo coperto.
+pl	Weź ją zamiast losowej karty z zakrytego stosu.
+cs	Vezmi si ji místo náhodné karty z balíčku lícem dolů.
+#The diamond line has 9♦.
+ru	В ряду бубен лежит 9♦.
+uk	У ряду бубон лежить 9♦.
+es	La fila de diamantes tiene 9♦.
+pt	A fileira de ouros tem 9♦.
+fr	La ligne de carreau a le 9♦.
+de	In der Karo-Reihe liegt 9♦.
+it	Nella fila di quadri c’è 9♦.
+pl	W rzędzie kar leży 9♦.
+cs	V řadě kár leží 9♦.
+#You hold 10♦, J♦ and 6♣.
+ru	У вас 10♦, J♦ и 6♣.
+uk	У вас 10♦, J♦ і 6♣.
+es	Tienes 10♦, J♦ y 6♣.
+pt	Você tem 10♦, J♦ e 6♣.
+fr	Vous avez 10♦, J♦ et 6♣.
+de	Du hast 10♦, J♦ und 6♣.
+it	Hai 10♦, J♦ e 6♣.
+pl	Masz 10♦, J♦ i 6♣.
+cs	Máš 10♦, J♦ a 6♣.
+#Which card makes progress?
+ru	Какая карта продвинет вас вперёд?
+uk	Яка карта просуне вас уперед?
+es	¿Qué carta te hace avanzar?
+pt	Qual carta faz você avançar?
+fr	Quelle carte vous fait avancer ?
+de	Welche Karte bringt dich voran?
+it	Quale carta ti fa avanzare?
+pl	Która karta posuwa cię do przodu?
+cs	Která karta tě posune dál?
+#10♦ fits right next to 9♦, and then your J♦ can follow on your next turn.
+ru	10♦ встаёт прямо рядом с 9♦, а следующим ходом за ней пойдёт ваш J♦.
+uk	10♦ стає просто поруч із 9♦, а наступним ходом за нею піде ваш J♦.
+es	10♦ encaja justo al lado de 9♦, y luego tu J♦ puede seguir en tu próximo turno.
+pt	10♦ encaixa ao lado de 9♦, e depois seu J♦ pode vir na próxima vez.
+fr	10♦ se place juste à côté de 9♦, puis votre J♦ pourra suivre au prochain tour.
+de	10♦ passt direkt neben 9♦, und im nächsten Zug kann dein J♦ folgen.
+it	10♦ va proprio accanto a 9♦, e poi il tuo J♦ potrà seguire al prossimo turno.
+pl	10♦ pasuje tuż obok 9♦, a w następnej turze może pójść twój J♦.
+cs	10♦ pasuje hned vedle 9♦ a v dalším tahu může následovat tvůj J♦.
+#Your strongest cards are like a spare key.
+ru	Ваши самые сильные карты — как запасной ключ.
+uk	Ваші найсильніші карти — як запасний ключ.
+es	Tus cartas más fuertes son como una llave de repuesto.
+pt	Suas cartas mais fortes são como uma chave reserva.
+fr	Vos cartes les plus fortes sont comme une clé de secours.
+de	Deine stärksten Karten sind wie ein Ersatzschlüssel.
+it	Le tue carte più forti sono come una chiave di riserva.
+pl	Twoje najsilniejsze karty są jak zapasowy klucz.
+cs	Tvoje nejsilnější karty jsou jako náhradní klíč.
+#Use an ordinary card when it works, and keep the strong card for an emergency.
+ru	Если подходит обычная карта, играйте ею, а сильную держите на крайний случай.
+uk	Якщо підходить звичайна карта, грайте нею, а сильну тримайте на крайній випадок.
+es	Usa una carta normal cuando sirva y guarda la fuerte para una emergencia.
+pt	Use uma carta comum quando der e guarde a forte para uma emergência.
+fr	Utilisez une carte ordinaire quand elle suffit, et gardez la forte pour les urgences.
+de	Nimm eine normale Karte, wenn sie reicht, und heb die starke für den Notfall auf.
+it	Usa una carta normale quando funziona e tieni quella forte per le emergenze.
+pl	Gdy wystarczy zwykła karta, zagraj nią, a silną zachowaj na wypadek kłopotów.
+cs	Když stačí obyčejná karta, použij ji a silnou si nech na horší chvíli.
+#Your partner is already winning this set of cards.
+ru	Ваш партнёр уже берёт эту взятку.
+uk	Ваш партнер уже бере цю взятку.
+es	Tu compañero ya va ganando esta baza.
+pt	Seu parceiro já está ganhando esta vaza.
+fr	Votre partenaire gagne déjà ce pli.
+de	Dein Partner gewinnt diesen Stich schon.
+it	Il tuo compagno sta già vincendo questa presa.
+pl	Twój partner już wygrywa tę lewę.
+cs	Tvůj spoluhráč už tenhle štych vyhrává.
+#Play a small card and let your partner win it.
+ru	Сыграйте мелкую карту — пусть взятку возьмёт партнёр.
+uk	Зіграйте дрібну карту — хай взятку візьме партнер.
+es	Juega una carta baja y deja que la gane tu compañero.
+pt	Jogue uma carta baixa e deixe seu parceiro ganhar.
+fr	Jouez une petite carte et laissez votre partenaire le gagner.
+de	Spiel eine kleine Karte und lass deinen Partner ihn gewinnen.
+it	Gioca una carta bassa e lascia vincere il tuo compagno.
+pl	Zagraj małą kartę i pozwól partnerowi ją wziąć.
+cs	Zahraj malou kartu a nech ho vyhrát spoluhráče.
+#You cannot win this set of cards.
+ru	Эту взятку вам не взять.
+uk	Цю взятку вам не взяти.
+es	No puedes ganar esta baza.
+pt	Você não consegue ganhar esta vaza.
+fr	Vous ne pouvez pas gagner ce pli.
+de	Diesen Stich kannst du nicht gewinnen.
+it	Non puoi vincere questa presa.
+pl	Tej lewy nie wygrasz.
+cs	Tenhle štych nevyhraješ.
+#So give away your smallest card and keep the big one for later.
+ru	Поэтому отдайте самую младшую карту, а старшую сохраните на потом.
+uk	Тому віддайте наймолодшу карту, а старшу збережіть на потім.
+es	Así que entrega tu carta más baja y guarda la alta para después.
+pt	Então entregue sua carta mais baixa e guarde a alta para depois.
+fr	Donnez donc votre plus petite carte et gardez la grosse pour plus tard.
+de	Gib also deine kleinste Karte ab und heb die große für später auf.
+it	Quindi cedi la carta più bassa e tieni quella alta per dopo.
+pl	Oddaj więc najniższą kartę, a wysoką zachowaj na później.
+cs	Dej tedy pryč nejnižší kartu a tu vysokou si nech na později.
+#Several of your cards can win here.
+ru	Здесь могут выиграть несколько ваших карт.
+uk	Тут можуть виграти кілька ваших карт.
+es	Aquí pueden ganar varias de tus cartas.
+pt	Várias cartas suas podem ganhar aqui.
+fr	Plusieurs de vos cartes peuvent gagner ici.
+de	Hier können mehrere deiner Karten gewinnen.
+it	Qui possono vincere diverse tue carte.
+pl	Kilka twoich kart może tu wygrać.
+cs	Tady může vyhrát víc tvých karet.
+#Win with the smallest one and keep the biggest for later.
+ru	Берите самой младшей, а старшую сохраните на потом.
+uk	Беріть наймолодшою, а старшу збережіть на потім.
+es	Gana con la más baja y guarda la más alta para después.
+pt	Ganhe com a mais baixa e guarde a mais alta para depois.
+fr	Gagnez avec la plus petite et gardez la plus grosse pour plus tard.
+de	Gewinn mit der kleinsten und heb die größte für später auf.
+it	Vinci con la più bassa e tieni la più alta per dopo.
+pl	Wygraj najniższą, a najwyższą zachowaj na później.
+cs	Vyhraj tou nejnižší a nejvyšší si nech na později.
+#Penalty cards hurt the player who wins them.
+ru	Штрафные карты вредят тому, кто их забирает.
+uk	Штрафні карти шкодять тому, хто їх забирає.
+es	Las cartas de castigo perjudican a quien las gana.
+pt	Cartas de penalidade prejudicam quem as ganha.
+fr	Les cartes de pénalité pénalisent celui qui les gagne.
+de	Strafkarten schaden dem, der sie gewinnt.
+it	Le carte di penalità danneggiano chi le vince.
+pl	Karty karne szkodzą temu, kto je weźmie.
+cs	Trestné karty škodí tomu, kdo je vyhraje.
+#Give yours away when someone else is sure to win.
+ru	Сбрасывайте свои, когда взятку точно берёт кто-то другой.
+uk	Скидайте свої, коли взятку точно бере хтось інший.
+es	Suelta las tuyas cuando otro vaya a ganar seguro.
+pt	Descarte as suas quando outra pessoa com certeza vai ganhar.
+fr	Défaussez les vôtres quand quelqu’un d’autre est sûr de gagner.
+de	Wirf deine ab, wenn sicher jemand anders gewinnt.
+it	Scarta le tue quando qualcun altro vincerà di sicuro.
+pl	Zrzucaj swoje, gdy na pewno wygra ktoś inny.
+cs	Zbav se svých, když určitě vyhraje někdo jiný.
+#When you choose the next color or symbol, pick the one you hold most of.
+ru	Когда выбираете следующий цвет или масть, берите ту, которой у вас больше всего.
+uk	Коли обираєте наступний колір або масть, беріть ту, якої у вас найбільше.
+es	Cuando elijas el siguiente color o palo, escoge el que más tengas.
+pt	Ao escolher a próxima cor ou naipe, escolha o que você mais tem.
+fr	Quand vous choisissez la couleur suivante, prenez celle que vous avez le plus.
+de	Wenn du die nächste Farbe wählst, nimm die, von der du am meisten hast.
+it	Quando scegli il prossimo colore o seme, prendi quello che hai di più.
+pl	Wybierając następny kolor, bierz ten, którego masz najwięcej.
+cs	Když volíš další barvu, vyber tu, které máš nejvíc.
+#Special cards are strongest when an opponent is about to win.
+ru	Особые карты сильнее всего, когда соперник вот-вот выиграет.
+uk	Особливі карти найсильніші, коли суперник ось-ось виграє.
+es	Las cartas especiales son más fuertes cuando un rival está a punto de ganar.
+pt	Cartas especiais são mais fortes quando um adversário está quase ganhando.
+fr	Les cartes spéciales sont les plus utiles quand un adversaire est sur le point de gagner.
+de	Sonderkarten wirken am stärksten, wenn ein Gegner kurz vor dem Sieg steht.
+it	Le carte speciali sono più forti quando un avversario sta per vincere.
+pl	Karty specjalne są najsilniejsze, gdy rywal zaraz wygra.
+cs	Speciální karty jsou nejsilnější, když soupeř skoro vyhrává.
+#Use them to slow that player down.
+ru	Используйте их, чтобы притормозить этого игрока.
+uk	Використовуйте їх, щоб пригальмувати цього гравця.
+es	Úsalas para frenar a ese jugador.
+pt	Use-as para segurar esse jogador.
+fr	Utilisez-les pour freiner ce joueur.
+de	Nutze sie, um diesen Spieler zu bremsen.
+it	Usale per rallentare quel giocatore.
+pl	Użyj ich, by spowolnić tego gracza.
+cs	Použij je, abys toho hráče zabrzdil.
+#Get rid of the cards that are hard to play later.
+ru	Избавляйтесь от карт, которые потом будет трудно сыграть.
+uk	Позбувайтеся карт, які потім буде важко зіграти.
+es	Deshazte de las cartas que luego serán difíciles de jugar.
+pt	Livre-se das cartas que serão difíceis de jogar depois.
+fr	Débarrassez-vous des cartes difficiles à jouer plus tard.
+de	Werde die Karten los, die später schwer zu spielen sind.
+it	Liberati delle carte che dopo saranno difficili da giocare.
+pl	Pozbywaj się kart, które później trudno będzie zagrać.
+cs	Zbav se karet, které se později budou hrát těžko.
+#Keep the cards that fit with each other.
+ru	Оставляйте карты, которые подходят друг к другу.
+uk	Залишайте карти, які пасують одна до одної.
+es	Quédate con las cartas que encajan entre sí.
+pt	Fique com as cartas que combinam entre si.
+fr	Gardez les cartes qui vont ensemble.
+de	Behalte die Karten, die zusammenpassen.
+it	Tieni le carte che stanno bene insieme.
+pl	Zachowaj karty, które do siebie pasują.
+cs	Nech si karty, které k sobě pasují.
+#Add up your points first.
+ru	Сначала посчитайте свои очки.
+uk	Спочатку порахуйте свої очки.
+es	Primero suma tus puntos.
+pt	Primeiro some seus pontos.
+fr	Additionnez d’abord vos points.
+de	Zähl zuerst deine Punkte zusammen.
+it	Prima somma i tuoi punti.
+pl	Najpierw policz swoje punkty.
+cs	Nejdřív si sečti body.
+#With a high total, one more card will often take you over 21.
+ru	Когда очков много, ещё одна карта часто даёт больше 21.
+uk	Коли очок багато, ще одна карта часто дає понад 21.
+es	Con un total alto, otra carta muchas veces te pasa de 21.
+pt	Com um total alto, mais uma carta muitas vezes faz você passar de 21.
+fr	Avec un total élevé, une carte de plus vous fait souvent dépasser 21.
+de	Bei einer hohen Summe bringt dich eine weitere Karte oft über 21.
+it	Con un totale alto, un’altra carta spesso ti fa superare 21.
+pl	Przy wysokiej sumie kolejna karta często daje ponad 21.
+cs	S vysokým součtem tě další karta často dostane přes 21.
+#With a low total, no card can take you over 21, so take one.
+ru	Когда очков мало, ни одна карта не даст больше 21, так что берите.
+uk	Коли очок мало, жодна карта не дасть понад 21, тож беріть.
+es	Con un total bajo, ninguna carta te pasa de 21, así que pide una.
+pt	Com um total baixo, nenhuma carta faz você passar de 21, então peça uma.
+fr	Avec un total bas, aucune carte ne vous fait dépasser 21 : prenez-en une.
+de	Bei einer niedrigen Summe bringt dich keine Karte über 21, also nimm eine.
+it	Con un totale basso nessuna carta ti fa superare 21, quindi prendine una.
+pl	Przy niskiej sumie żadna karta nie da ponad 21, więc dobierz.
+cs	S nízkým součtem tě žádná karta nedostane přes 21, tak si vezmi.
+#Cover an attack with the smallest card that can beat it.
+ru	Отбивайтесь самой младшей картой, которая может побить атаку.
+uk	Відбивайтеся наймолодшою картою, яка може побити атаку.
+es	Cubre un ataque con la carta más baja que pueda ganarle.
+pt	Cubra um ataque com a carta mais baixa que consiga vencê-lo.
+fr	Couvrez une attaque avec la plus petite carte qui la bat.
+de	Wehre einen Angriff mit der kleinsten Karte ab, die ihn schlägt.
+it	Copri un attacco con la carta più bassa che lo batte.
+pl	Odbijaj atak najniższą kartą, która go pobije.
+cs	Útok přebij nejnižší kartou, která na něj stačí.
+#Save big cards and the stronger symbol for later.
+ru	Старшие карты и старшую масть приберегите на потом.
+uk	Старші карти й старшу масть приберіть на потім.
+es	Guarda las cartas altas y el palo fuerte para después.
+pt	Guarde as cartas altas e o naipe forte para depois.
+fr	Gardez les grosses cartes et la couleur forte pour plus tard.
+de	Heb große Karten und die stärkere Farbe für später auf.
+it	Tieni le carte alte e il seme forte per dopo.
+pl	Wysokie karty i silniejszy kolor zachowaj na później.
+cs	Vysoké karty a silnější barvu si nech na později.
+#Ask yourself: what does it cost to cover these cards?
+ru	Спросите себя: чего стоит отбить эти карты?
+uk	Запитайте себе: чого коштує відбити ці карти?
+es	Pregúntate: ¿cuánto cuesta cubrir estas cartas?
+pt	Pergunte-se: quanto custa cobrir essas cartas?
+fr	Demandez-vous : combien coûte la défense contre ces cartes ?
+de	Frag dich: Was kostet es, diese Karten abzuwehren?
+it	Chiediti: quanto costa coprire queste carte?
+pl	Zapytaj siebie: ile kosztuje odbicie tych kart?
+cs	Zeptej se sám sebe: kolik stojí tyhle karty přebít?
+#If it costs your best cards, taking them can be cheaper.
+ru	Если для этого нужны лучшие карты, взять может оказаться дешевле.
+uk	Якщо для цього потрібні найкращі карти, узяти може виявитися дешевше.
+es	Si te cuesta tus mejores cartas, recogerlas puede salir más barato.
+pt	Se custar suas melhores cartas, pegá-las pode sair mais barato.
+fr	Si cela coûte vos meilleures cartes, les ramasser peut revenir moins cher.
+de	Wenn es deine besten Karten kostet, kann Aufnehmen günstiger sein.
+it	Se ti costa le carte migliori, prenderle può costare meno.
+pl	Jeśli kosztuje to twoje najlepsze karty, wzięcie może być tańsze.
+cs	Pokud by tě to stálo nejlepší karty, vzít je může být levnější.
+#Attack with your smallest cards, and with numbers you hold twice so you can add the second one.
+ru	Ходите самыми младшими картами и теми, что есть у вас дважды, — тогда можно подкинуть вторую.
+uk	Ходіть наймолодшими картами і тими, що є у вас двічі, — тоді можна підкинути другу.
+es	Ataca con tus cartas más bajas y con números repetidos, para poder añadir el segundo.
+pt	Ataque com suas cartas mais baixas e com números repetidos, para poder juntar o segundo.
+fr	Attaquez avec vos plus petites cartes, et avec des chiffres en double pour ajouter le second.
+de	Greif mit deinen kleinsten Karten an und mit Zahlen, die du doppelt hast, damit du die zweite nachlegen kannst.
+it	Attacca con le carte più basse e con numeri doppi, così puoi aggiungere il secondo.
+pl	Atakuj najniższymi kartami i wartościami, które masz podwójnie, by móc dorzucić drugą.
+cs	Útoč nejnižšími kartami a čísly, která máš dvakrát, abys mohl přihodit druhou.
+#Think about the cards that have already been played.
+ru	Вспомните, какие карты уже сыграны.
+uk	Згадайте, які карти вже зіграно.
+es	Piensa en las cartas que ya se han jugado.
+pt	Pense nas cartas que já foram jogadas.
+fr	Pensez aux cartes déjà jouées.
+de	Denk an die Karten, die schon gespielt wurden.
+it	Pensa alle carte già giocate.
+pl	Pomyśl o kartach, które już zagrano.
+cs	Mysli na karty, které už se hrály.
+#They cannot be in anyone's hand any more.
+ru	Их больше ни у кого не может быть.
+uk	Їх більше ні в кого не може бути.
+es	Ya no pueden estar en la mano de nadie.
+pt	Elas não podem mais estar na mão de ninguém.
+fr	Elles ne peuvent plus être dans la main de personne.
+de	Sie können in niemandes Hand mehr sein.
+it	Non possono più essere in mano a nessuno.
+pl	Nie mogą już być w niczyjej ręce.
+cs	Už je nemůže mít nikdo v ruce.
+#One more card can complete a group of four.
+ru	Ещё одна карта может собрать группу из четырёх.
+uk	Ще одна карта може зібрати групу з чотирьох.
+es	Una carta más puede completar un grupo de cuatro.
+pt	Mais uma carta pode completar um grupo de quatro.
+fr	Une carte de plus peut compléter un groupe de quatre.
+de	Eine weitere Karte kann eine Vierergruppe vollmachen.
+it	Un’altra carta può completare un gruppo di quattro.
+pl	Jeszcze jedna karta może dać komplet czterech.
+cs	Ještě jedna karta může doplnit čtveřici.
+#Count the cards you hold yourself.
+ru	Посчитайте, сколько таких карт у вас самого.
+uk	Порахуйте, скільки таких карт у вас самого.
+es	Cuenta las cartas que tienes tú.
+pt	Conte as cartas que você mesmo tem.
+fr	Comptez les cartes que vous avez vous-même.
+de	Zähl die Karten, die du selbst hast.
+it	Conta le carte che hai tu.
+pl	Policz karty, które masz sam.
+cs	Spočítej karty, které máš sám.
+#If the other player's claim is impossible, check it.
+ru	Если слова соперника невозможны, проверяйте.
+uk	Якщо слова суперника неможливі, перевіряйте.
+es	Si lo que dice el otro jugador es imposible, compruébalo.
+pt	Se o que o outro jogador diz é impossível, confira.
+fr	Si l’annonce de l’autre joueur est impossible, vérifiez-la.
+de	Wenn die Behauptung des anderen unmöglich ist, prüf sie.
+it	Se quello che dice l’altro giocatore è impossibile, controlla.
+pl	Jeśli to, co mówi rywal, jest niemożliwe, sprawdź.
+cs	Když je tvrzení soupeře nemožné, zkontroluj ho.
+#Put down a finished group as soon as you have it.
+ru	Выкладывайте готовую группу, как только она собрана.
+uk	Викладайте готову групу, щойно вона зібрана.
+es	Baja un grupo terminado en cuanto lo tengas.
+pt	Baixe um grupo pronto assim que tiver.
+fr	Posez un groupe complet dès que vous l’avez.
+de	Leg eine fertige Gruppe aus, sobald du sie hast.
+it	Cala un gruppo completo appena ce l’hai.
+pl	Wykładaj gotową grupę, gdy tylko ją masz.
+cs	Hotovou skupinu vylož, jakmile ji máš.
+#Cards left in your hand only slow you down.
+ru	Карты, оставшиеся в руке, только тормозят вас.
+uk	Карти, що залишилися в руці, тільки гальмують вас.
+es	Las cartas que se quedan en la mano solo te frenan.
+pt	Cartas que ficam na mão só atrasam você.
+fr	Les cartes qui restent en main ne font que vous ralentir.
+de	Karten, die in deiner Hand bleiben, bremsen dich nur.
+it	Le carte che restano in mano ti rallentano soltanto.
+pl	Karty, które zostają w ręce, tylko cię spowalniają.
+cs	Karty, které ti zůstanou v ruce, tě jen brzdí.
+#Count the cards that will surely win, like Aces and high cards of the stronger symbol.
+ru	Посчитайте карты, которые точно возьмут взятку: тузы и старшие карты старшей масти.
+uk	Порахуйте карти, які точно візьмуть взятку: тузи й старші карти старшої масті.
+es	Cuenta las cartas que ganarán seguro, como los ases y las cartas altas del palo fuerte.
+pt	Conte as cartas que vão ganhar com certeza, como ases e cartas altas do naipe forte.
+fr	Comptez les cartes qui gagneront à coup sûr, comme les As et les grosses cartes de la couleur forte.
+de	Zähl die Karten, die sicher gewinnen, wie Asse und hohe Karten der stärkeren Farbe.
+it	Conta le carte che vinceranno di sicuro, come gli assi e le carte alte del seme forte.
+pl	Policz karty, które na pewno wygrają, jak asy i wysokie karty silniejszego koloru.
+cs	Spočítej karty, které určitě vyhrají, třeba esa a vysoké karty silnější barvy.
+#Promise about that many.
+ru	Заказывайте примерно столько же.
+uk	Замовляйте приблизно стільки ж.
+es	Promete más o menos esa cantidad.
+pt	Prometa mais ou menos isso.
+fr	Annoncez à peu près ce nombre.
+de	Sag ungefähr so viele an.
+it	Prometti più o meno quel numero.
+pl	Deklaruj mniej więcej tyle.
+cs	Slib zhruba tolik.
+#Choose the move that brings you closer to winning right now, not just a safe one.
+ru	Выбирайте ход, который приближает к победе прямо сейчас, а не просто безопасный.
+uk	Обирайте хід, який наближає до перемоги просто зараз, а не просто безпечний.
+es	Elige la jugada que te acerca a ganar ahora mismo, no solo una segura.
+pt	Escolha a jogada que deixa você mais perto de ganhar agora, não só uma segura.
+fr	Choisissez le coup qui vous rapproche de la victoire tout de suite, pas seulement un coup sûr.
+de	Wähle den Zug, der dich jetzt dem Sieg näherbringt, nicht nur einen sicheren.
+it	Scegli la mossa che ti avvicina alla vittoria subito, non solo una sicura.
+pl	Wybierz ruch, który od razu przybliża cię do wygranej, a nie tylko bezpieczny.
+cs	Vyber tah, který tě hned přiblíží k výhře, ne jen ten bezpečný.
+#Saving your strongest cards
+ru	Берегите сильные карты
+uk	Бережіть сильні карти
+es	Guardar tus mejores cartas
+pt	Guardar suas melhores cartas
+fr	Garder vos meilleures cartes
+de	Starke Karten aufheben
+it	Conservare le carte più forti
+pl	Oszczędzanie najsilniejszych kart
+cs	Šetření nejsilnějších karet
+#Keep trumps and wild cards for when nothing else works.
+ru	Держите козыри и дикие карты на случай, когда больше ничего не подходит.
+uk	Тримайте козирі й дикі карти на випадок, коли більше нічого не підходить.
+es	Guarda los triunfos y los comodines para cuando nada más sirva.
+pt	Guarde trunfos e coringas para quando nada mais funcionar.
+fr	Gardez les atouts et les Jokers pour quand rien d’autre ne marche.
+de	Heb Trümpfe und Joker auf, bis nichts anderes mehr geht.
+it	Tieni briscole e jolly per quando nient’altro funziona.
+pl	Zachowaj atuty i dzikie karty na chwilę, gdy nic innego nie działa.
+cs	Trumfy a žolíky si nech, až nic jiného nepůjde.
+#Helping your partner
+ru	Помощь партнёру
+uk	Допомога партнеру
+es	Ayudar a tu compañero
+pt	Ajudar o parceiro
+fr	Aider votre partenaire
+de	Dem Partner helfen
+it	Aiutare il compagno
+pl	Pomaganie partnerowi
+cs	Pomoc spoluhráči
+#If your partner is already winning the trick, play a low card instead of beating them.
+ru	Если партнёр уже берёт взятку, сыграйте мелкую карту, а не бейте его.
+uk	Якщо партнер уже бере взятку, зіграйте дрібну карту, а не бийте його.
+es	Si tu compañero ya gana la baza, juega una carta baja en vez de superarlo.
+pt	Se seu parceiro já está ganhando a vaza, jogue uma carta baixa em vez de superá-lo.
+fr	Si votre partenaire gagne déjà le pli, jouez une petite carte au lieu de le battre.
+de	Wenn dein Partner den Stich schon gewinnt, spiel eine kleine Karte, statt ihn zu überstechen.
+it	Se il tuo compagno sta già vincendo la presa, gioca una carta bassa invece di superarlo.
+pl	Jeśli partner już wygrywa lewę, zagraj niską kartę zamiast go przebijać.
+cs	Když spoluhráč štych už vyhrává, zahraj nízkou kartu a nepřebíjej ho.
+#Losing high cards
+ru	Потеря старших карт
+uk	Втрата старших карт
+es	Perder cartas altas
+pt	Perder cartas altas
+fr	Perdre des cartes hautes
+de	Hohe Karten verschenken
+it	Perdere carte alte
+pl	Tracenie wysokich kart
+cs	Ztráta vysokých karet
+#Do not throw a high card into a trick you cannot win.
+ru	Не бросайте старшую карту во взятку, которую не взять.
+uk	Не кидайте старшу карту у взятку, яку не взяти.
+es	No tires una carta alta en una baza que no puedes ganar.
+pt	Não jogue uma carta alta numa vaza que você não pode ganhar.
+fr	Ne jetez pas une carte forte dans un pli que vous ne pouvez pas gagner.
+de	Wirf keine hohe Karte in einen Stich, den du nicht gewinnen kannst.
+it	Non buttare una carta alta in una presa che non puoi vincere.
+pl	Nie wrzucaj wysokiej karty do lewy, której nie wygrasz.
+cs	Nevyhazuj vysokou kartu do štychu, který nemůžeš vyhrát.
+#Play your lowest card instead.
+ru	Лучше сыграйте самую младшую.
+uk	Краще зіграйте наймолодшу.
+es	Juega tu carta más baja en su lugar.
+pt	Jogue sua carta mais baixa no lugar.
+fr	Jouez plutôt votre carte la plus basse.
+de	Spiel lieber deine niedrigste Karte.
+it	Gioca invece la carta più bassa.
+pl	Zagraj zamiast tego najniższą kartę.
+cs	Zahraj radši nejnižší kartu.
+#Winning cheaply
+ru	Брать взятку дёшево
+uk	Брати взятку дешево
+es	Ganar con poco
+pt	Ganhar barato
+fr	Gagner à moindre coût
+de	Günstig gewinnen
+it	Vincere con poco
+pl	Wygrywanie tanio
+cs	Levné vítězství
+#When you must win, win with the lowest card that is enough.
+ru	Если нужно взять, берите самой младшей картой, которой хватает.
+uk	Якщо треба взяти, беріть наймолодшою картою, якої досить.
+es	Cuando debas ganar, hazlo con la carta más baja que baste.
+pt	Quando precisar ganhar, ganhe com a carta mais baixa que baste.
+fr	Quand vous devez gagner, gagnez avec la plus petite carte suffisante.
+de	Wenn du gewinnen musst, dann mit der niedrigsten Karte, die reicht.
+it	Quando devi vincere, vinci con la carta più bassa che basta.
+pl	Gdy musisz wygrać, wygraj najniższą wystarczającą kartą.
+cs	Když musíš vyhrát, vyhraj nejnižší kartou, která stačí.
+#Avoiding penalty cards
+ru	Как избегать штрафных карт
+uk	Як уникати штрафних карт
+es	Evitar cartas de castigo
+pt	Evitar cartas de penalidade
+fr	Éviter les cartes de pénalité
+de	Strafkarten vermeiden
+it	Evitare le carte penalità
+pl	Unikanie kart karnych
+cs	Vyhýbání se trestným kartám
+#Get rid of dangerous cards like the Queen of spades and hearts when you cannot follow suit.
+ru	Сбрасывайте опасные карты — даму пик и червы, — когда нечем ответить в масть.
+uk	Скидайте небезпечні карти — даму пік і чирви, — коли нічим відповісти в масть.
+es	Deshazte de cartas peligrosas como la reina de picas y los corazones cuando no puedas seguir el palo.
+pt	Livre-se de cartas perigosas, como a dama de espadas e as copas, quando não puder seguir o naipe.
+fr	Débarrassez-vous des cartes dangereuses comme la Dame de pique et les cœurs quand vous ne pouvez pas fournir.
+de	Wirf gefährliche Karten wie die Pik-Dame und Herz ab, wenn du nicht bedienen kannst.
+it	Liberati delle carte pericolose come la regina di picche e i cuori quando non puoi rispondere al seme.
+pl	Pozbywaj się groźnych kart, jak dama pik i kiery, gdy nie musisz dokładać do koloru.
+cs	Zbavuj se nebezpečných karet jako piková dáma a srdce, když nemůžeš přiznat barvu.
+#Changing the suit at the right time
+ru	Смена масти в нужный момент
+uk	Зміна масті в потрібний момент
+es	Cambiar de palo en el momento justo
+pt	Mudar o naipe na hora certa
+fr	Changer de couleur au bon moment
+de	Die Farbe zur richtigen Zeit wechseln
+it	Cambiare seme al momento giusto
+pl	Zmiana koloru we właściwym momencie
+cs	Změna barvy ve správnou chvíli
+#Change the suit or colour to one your opponents are short of.
+ru	Меняйте масть или цвет на тот, которого мало у соперников.
+uk	Змінюйте масть або колір на той, якого мало в суперників.
+es	Cambia el palo o el color a uno que les falte a tus rivales.
+pt	Mude o naipe ou a cor para um que falta aos adversários.
+fr	Passez à une couleur qui manque à vos adversaires.
+de	Wechsle zu einer Farbe, die deinen Gegnern fehlt.
+it	Cambia seme o colore con uno che manca agli avversari.
+pl	Zmieniaj kolor na taki, którego brakuje rywalom.
+cs	Měň barvu na tu, která soupeřům chybí.
+#Timing action cards
+ru	Когда играть карты действий
+uk	Коли грати карти дій
+es	Cuándo usar cartas de acción
+pt	Quando usar cartas de ação
+fr	Le bon moment pour les cartes action
+de	Aktionskarten richtig timen
+it	Quando usare le carte azione
+pl	Moment na karty akcji
+cs	Kdy hrát akční karty
+#Save draw and skip cards for when the next player is close to winning.
+ru	Берегите карты «возьми» и «пропуск» на момент, когда следующий игрок близок к победе.
+uk	Бережіть карти «візьми» і «пропуск» на момент, коли наступний гравець близький до перемоги.
+es	Guarda las cartas de robar y de salto para cuando el siguiente jugador esté cerca de ganar.
+pt	Guarde as cartas de comprar e de pular para quando o próximo jogador estiver perto de ganhar.
+fr	Gardez les cartes +2 et Passe pour quand le joueur suivant est près de gagner.
+de	Heb Zieh- und Aussetzkarten auf, bis der nächste Spieler kurz vor dem Sieg steht.
+it	Tieni le carte pesca e salta per quando il giocatore successivo sta per vincere.
+pl	Zachowaj karty dobierania i stopu na chwilę, gdy następny gracz jest blisko wygranej.
+cs	Karty „ber“ a „stop“ si nech na chvíli, kdy je další hráč blízko výhry.
+#Emptying your hand
+ru	Как избавиться от карт
+uk	Як позбутися карт
+es	Vaciar tu mano
+pt	Esvaziar a mão
+fr	Vider votre main
+de	Die Hand leeren
+it	Svuotare la mano
+pl	Pozbywanie się kart
+cs	Vyprázdnění ruky
+#Play the cards that are hardest to get rid of first.
+ru	Сначала играйте карты, от которых труднее всего избавиться.
+uk	Спочатку грайте карти, яких найважче позбутися.
+es	Juega primero las cartas más difíciles de soltar.
+pt	Jogue primeiro as cartas mais difíceis de descartar.
+fr	Jouez d’abord les cartes les plus difficiles à placer.
+de	Spiel zuerst die Karten, die am schwersten loszuwerden sind.
+it	Gioca prima le carte più difficili da scartare.
+pl	Najpierw zagrywaj karty, których najtrudniej się pozbyć.
+cs	Nejdřív hraj karty, kterých se zbavíš nejhůř.
+#Drawing too much
+ru	Перебор
+uk	Перебір
+es	Pedir demasiado
+pt	Pedir demais
+fr	Tirer trop
+de	Zu viel ziehen
+it	Chiedere troppo
+pl	Dobieranie za dużo
+cs	Příliš mnoho karet
+#Count your points before you take another card.
+ru	Посчитайте очки, прежде чем брать ещё карту.
+uk	Порахуйте очки, перш ніж брати ще карту.
+es	Cuenta tus puntos antes de pedir otra carta.
+pt	Conte seus pontos antes de pedir outra carta.
+fr	Comptez vos points avant de prendre une autre carte.
+de	Zähl deine Punkte, bevor du noch eine Karte nimmst.
+it	Conta i punti prima di prendere un’altra carta.
+pl	Policz punkty, zanim dobierzesz kolejną kartę.
+cs	Spočítej si body, než si vezmeš další kartu.
+#Stop when the risk is too high.
+ru	Остановитесь, когда риск слишком велик.
+uk	Зупиніться, коли ризик завеликий.
+es	Plántate cuando el riesgo sea demasiado alto.
+pt	Pare quando o risco for alto demais.
+fr	Arrêtez-vous quand le risque est trop grand.
+de	Hör auf, wenn das Risiko zu hoch ist.
+it	Fermati quando il rischio è troppo alto.
+pl	Zatrzymaj się, gdy ryzyko jest za duże.
+cs	Přestaň, když je riziko moc velké.
+#Stopping too early
+ru	Слишком ранняя остановка
+uk	Передчасна зупинка
+es	Plantarse demasiado pronto
+pt	Parar cedo demais
+fr	S’arrêter trop tôt
+de	Zu früh aufhören
+it	Fermarsi troppo presto
+pl	Zbyt wczesne zatrzymanie
+cs	Příliš brzké zastavení
+#With a low total, one more card is usually safe.
+ru	Когда очков мало, ещё одна карта обычно безопасна.
+uk	Коли очок мало, ще одна карта зазвичай безпечна.
+es	Con un total bajo, otra carta suele ser segura.
+pt	Com um total baixo, mais uma carta costuma ser segura.
+fr	Avec un total bas, une carte de plus est en général sans risque.
+de	Bei einer niedrigen Summe ist eine weitere Karte meist sicher.
+it	Con un totale basso, un’altra carta di solito è sicura.
+pl	Przy niskiej sumie kolejna karta jest zwykle bezpieczna.
+cs	S nízkým součtem je další karta obvykle bezpečná.
+#Defending efficiently
+ru	Экономная защита
+uk	Ощадливий захист
+es	Defender con eficacia
+pt	Defender com eficiência
+fr	Défendre efficacement
+de	Effizient verteidigen
+it	Difendersi bene
+pl	Oszczędna obrona
+cs	Úsporná obrana
+#Beat an attack with the smallest card that works, and avoid using trumps on low cards.
+ru	Отбивайтесь самой младшей подходящей картой и не тратьте козыри на мелкие карты.
+uk	Відбивайтеся наймолодшою відповідною картою й не витрачайте козирі на дрібні карти.
+es	Gana un ataque con la carta más baja que sirva y no gastes triunfos en cartas bajas.
+pt	Vença um ataque com a carta mais baixa que funcione e não gaste trunfos em cartas baixas.
+fr	Battez une attaque avec la plus petite carte qui marche, et n’utilisez pas d’atout sur les petites cartes.
+de	Schlag einen Angriff mit der kleinsten passenden Karte und verschwende keine Trümpfe auf kleine Karten.
+it	Batti un attacco con la carta più bassa che funziona ed evita di usare briscole sulle carte basse.
+pl	Odbijaj atak najniższą pasującą kartą i nie marnuj atutów na niskie karty.
+cs	Útok přebij nejnižší kartou, která stačí, a neplýtvej trumfy na nízké karty.
+#When to take the cards
+ru	Когда брать карты
+uk	Коли брати карти
+es	Cuándo tomar las cartas
+pt	Quando pegar as cartas
+fr	Quand prendre les cartes
+de	Wann man die Karten nimmt
+it	Quando prendere le carte
+pl	Kiedy wziąć karty
+cs	Kdy vzít karty
+#Sometimes taking cards now is cheaper than giving away your best cards.
+ru	Иногда взять карты сейчас дешевле, чем отдать свои лучшие карты.
+uk	Іноді взяти карти зараз дешевше, ніж віддати свої найкращі карти.
+es	A veces recoger cartas ahora sale más barato que gastar tus mejores cartas.
+pt	Às vezes pegar as cartas agora sai mais barato do que gastar suas melhores cartas.
+fr	Parfois, ramasser maintenant coûte moins cher que de sacrifier vos meilleures cartes.
+de	Manchmal ist es günstiger, jetzt Karten aufzunehmen, als deine besten Karten herzugeben.
+it	A volte prendere le carte ora costa meno che sacrificare le migliori.
+pl	Czasem wzięcie kart teraz jest tańsze niż oddanie najlepszych.
+cs	Někdy je levnější karty teď vzít, než přijít o ty nejlepší.
+#Choosing an attack
+ru	Выбор атаки
+uk	Вибір атаки
+es	Elegir el ataque
+pt	Escolher o ataque
+fr	Choisir l’attaque
+de	Den Angriff wählen
+it	Scegliere l’attacco
+pl	Wybór ataku
+cs	Volba útoku
+#Attack with low cards and with ranks you hold more than once.
+ru	Ходите мелкими картами и теми достоинствами, что есть у вас не по одной.
+uk	Ходіть дрібними картами й тими значеннями, що є у вас не по одній.
+es	Ataca con cartas bajas y con valores que tengas repetidos.
+pt	Ataque com cartas baixas e com valores que você tem repetidos.
+fr	Attaquez avec de petites cartes et des valeurs que vous avez en plusieurs exemplaires.
+de	Greif mit niedrigen Karten an und mit Werten, die du mehrfach hast.
+it	Attacca con carte basse e con valori che hai più di una volta.
+pl	Atakuj niskimi kartami i wartościami, które masz więcej niż raz.
+cs	Útoč nízkými kartami a hodnotami, které máš víckrát.
+#Remembering cards
+ru	Запоминание карт
+uk	Запам’ятовування карт
+es	Recordar cartas
+pt	Lembrar as cartas
+fr	Mémoriser les cartes
+de	Karten merken
+it	Ricordare le carte
+pl	Zapamiętywanie kart
+cs	Pamatování karet
+#Use the cards that have already been played to guess what is still out there.
+ru	По уже сыгранным картам догадывайтесь, что ещё осталось в игре.
+uk	За вже зіграними картами здогадуйтеся, що ще залишилося в грі.
+es	Usa las cartas ya jugadas para adivinar qué queda por salir.
+pt	Use as cartas já jogadas para adivinhar o que ainda falta sair.
+fr	Servez-vous des cartes déjà jouées pour deviner ce qui reste.
+de	Nutze die schon gespielten Karten, um zu erraten, was noch im Spiel ist.
+it	Usa le carte già giocate per indovinare cosa resta in giro.
+pl	Na podstawie zagranych kart zgaduj, co jeszcze zostało.
+cs	Podle karet, které už se hrály, odhaduj, co ještě zbývá.
+#Asking smart questions
+ru	Умные вопросы
+uk	Розумні запитання
+es	Preguntar con cabeza
+pt	Perguntar com inteligência
+fr	Poser les bonnes questions
+de	Klug fragen
+it	Fare domande furbe
+pl	Mądre pytania
+cs	Chytré otázky
+#Ask for ranks you hold most, and for cards someone recently asked for.
+ru	Просите достоинства, которых у вас больше всего, и карты, которые недавно просил кто-то другой.
+uk	Просіть значення, яких у вас найбільше, і карти, які нещодавно просив хтось інший.
+es	Pide los valores que más tengas y las cartas que otro pidió hace poco.
+pt	Peça os valores que você mais tem e as cartas que alguém pediu há pouco.
+fr	Demandez les valeurs que vous avez le plus, et les cartes que quelqu’un a demandées récemment.
+de	Frag nach Werten, die du am meisten hast, und nach Karten, die jemand gerade erst wollte.
+it	Chiedi i valori che hai di più e le carte che qualcuno ha chiesto da poco.
+pl	Proś o wartości, których masz najwięcej, i o karty, o które ktoś niedawno prosił.
+cs	Ptej se na hodnoty, kterých máš nejvíc, a na karty, které někdo nedávno chtěl.
+#Calling bluffs
+ru	Ловля на блефе
+uk	Ловля на блефі
+es	Descubrir faroles
+pt	Pegar blefes
+fr	Démasquer les bluffs
+de	Bluffs aufdecken
+it	Smascherare i bluff
+pl	Łapanie na blefie
+cs	Odhalování blafů
+#Call when the claim is impossible or very unlikely from the cards you hold.
+ru	Проверяйте, когда по вашим картам слова соперника невозможны или очень маловероятны.
+uk	Перевіряйте, коли за вашими картами слова суперника неможливі або дуже малоймовірні.
+es	Desconfía cuando, por tus cartas, lo que dicen sea imposible o muy poco probable.
+pt	Desconfie quando, pelas suas cartas, a afirmação for impossível ou muito improvável.
+fr	Contestez quand, d’après vos cartes, l’annonce est impossible ou très improbable.
+de	Zweifle an, wenn die Behauptung nach deinen Karten unmöglich oder sehr unwahrscheinlich ist.
+it	Contesta quando, con le carte che hai, la dichiarazione è impossibile o molto improbabile.
+pl	Sprawdzaj, gdy po twoich kartach widać, że to niemożliwe albo bardzo mało prawdopodobne.
+cs	Zpochybni to, když je tvrzení podle tvých karet nemožné nebo velmi nepravděpodobné.
+#Laying down sets
+ru	Выкладка комбинаций
+uk	Викладання комбінацій
+es	Bajar combinaciones
+pt	Baixar combinações
+fr	Poser les combinaisons
+de	Kombinationen auslegen
+it	Calare le combinazioni
+pl	Wykładanie układów
+cs	Vykládání kombinací
+#Lay down sets and runs before you get caught with many points in your hand.
+ru	Выкладывайте группы и ряды, пока у вас на руках не осталось много очков.
+uk	Викладайте групи й ряди, поки у вас на руках не залишилося багато очок.
+es	Baja grupos y escaleras antes de que te pillen con muchos puntos en la mano.
+pt	Baixe grupos e sequências antes de ser pego com muitos pontos na mão.
+fr	Posez groupes et suites avant de vous faire surprendre avec beaucoup de points en main.
+de	Leg Sätze und Reihen aus, bevor du mit vielen Punkten auf der Hand erwischt wirst.
+it	Cala gruppi e scale prima di restare con molti punti in mano.
+pl	Wykładaj grupy i sekwensy, zanim zostaniesz z wieloma punktami w ręce.
+cs	Vykládej skupiny a postupky dřív, než tě někdo načapá s mnoha body v ruce.
+#Bidding well
+ru	Точный заказ
+uk	Точне замовлення
+es	Apostar bien
+pt	Apostar bem
+fr	Bien annoncer
+de	Gut reizen
+it	Dichiarare bene
+pl	Dobra licytacja
+cs	Dobré hlášení
+#Count your sure winners before you bid.
+ru	Перед заказом посчитайте карты, которые точно возьмут взятку.
+uk	Перед замовленням порахуйте карти, які точно візьмуть взятку.
+es	Cuenta tus bazas seguras antes de pujar.
+pt	Conte suas vazas certas antes de apostar.
+fr	Comptez vos plis sûrs avant d’annoncer.
+de	Zähl deine sicheren Stiche, bevor du ansagst.
+it	Conta le prese sicure prima di dichiarare.
+pl	Policz pewne lewy, zanim zalicytujesz.
+cs	Než budeš hlásit, spočítej si jisté štychy.
+#Making progress every turn
+ru	Продвигаться каждый ход
+uk	Просуватися щоходу
+es	Avanzar en cada turno
+pt	Avançar a cada turno
+fr	Progresser à chaque tour
+de	In jedem Zug vorankommen
+it	Avanzare a ogni turno
+pl	Postęp w każdej turze
+cs	Postup v každém tahu
+#Prefer moves that bring you closer to winning, not only safe ones.
+ru	Выбирайте ходы, которые приближают к победе, а не только безопасные.
+uk	Обирайте ходи, що наближають до перемоги, а не лише безпечні.
+es	Prefiere jugadas que te acerquen a ganar, no solo las seguras.
+pt	Prefira jogadas que aproximem você da vitória, não só as seguras.
+fr	Préférez les coups qui vous rapprochent de la victoire, pas seulement les coups sûrs.
+de	Bevorzuge Züge, die dich dem Sieg näherbringen, nicht nur sichere.
+it	Preferisci le mosse che ti avvicinano alla vittoria, non solo quelle sicure.
+pl	Wybieraj ruchy, które przybliżają do wygranej, nie tylko bezpieczne.
+cs	Dávej přednost tahům, které tě přiblíží k výhře, nejen těm bezpečným.
+#Newcomer
+ru	Новичок
+uk	Новачок
+es	Principiante
+pt	Iniciante
+fr	Débutant
+de	Neuling
+it	Principiante
+pl	Nowicjusz
+cs	Nováček
+#Learner
+ru	Ученик
+uk	Учень
+es	Aprendiz
+pt	Aprendiz
+fr	Apprenti
+de	Lernender
+it	Apprendista
+pl	Uczeń
+cs	Učeň
+#Skilled
+ru	Умелый
+uk	Вправний
+es	Hábil
+pt	Habilidoso
+fr	Habile
+de	Geübt
+it	Abile
+pl	Wprawny
+cs	Zručný
+#Master
+ru	Мастер
+uk	Майстер
+es	Maestro
+pt	Mestre
+fr	Maître
+de	Meister
+it	Maestro
+pl	Mistrz
+cs	Mistr
+#Look at the cards on the table and in your hand.
+ru	Посмотрите на карты на столе и у себя в руке.
+uk	Подивіться на карти на столі й у себе в руці.
+es	Mira las cartas de la mesa y de tu mano.
+pt	Olhe as cartas na mesa e na sua mão.
+fr	Regardez les cartes sur la table et dans votre main.
+de	Schau dir die Karten auf dem Tisch und in deiner Hand an.
+it	Guarda le carte sul tavolo e in mano.
+pl	Spójrz na karty na stole i w ręce.
+cs	Podívej se na karty na stole a v ruce.
+#Which move brings you closer to winning?
+ru	Какой ход приблизит вас к победе?
+uk	Який хід наблизить вас до перемоги?
+es	¿Qué jugada te acerca más a ganar?
+pt	Qual jogada deixa você mais perto de ganhar?
+fr	Quel coup vous rapproche de la victoire ?
+de	Welcher Zug bringt dich dem Sieg näher?
+it	Quale mossa ti avvicina alla vittoria?
+pl	Który ruch przybliży cię do wygranej?
+cs	Který tah tě přiblíží k výhře?
+#Count your points first.
+ru	Сначала посчитайте очки.
+uk	Спочатку порахуйте очки.
+es	Primero cuenta tus puntos.
+pt	Primeiro conte seus pontos.
+fr	Comptez d’abord vos points.
+de	Zähl zuerst deine Punkte.
+it	Prima conta i punti.
+pl	Najpierw policz punkty.
+cs	Nejdřív spočítej body.
+#How far are you from 21?
+ru	Сколько вам не хватает до 21?
+uk	Скільки вам бракує до 21?
+es	¿Cuánto te falta para 21?
+pt	Quanto falta para 21?
+fr	À quelle distance êtes-vous de 21 ?
+de	Wie weit bist du von 21 entfernt?
+it	Quanto ti manca a 21?
+pl	Ile brakuje ci do 21?
+cs	Kolik ti chybí do 21?
+#Look for the smallest card that can cover the attack.
+ru	Найдите самую младшую карту, которой можно отбить атаку.
+uk	Знайдіть наймолодшу карту, якою можна відбити атаку.
+es	Busca la carta más baja que pueda cubrir el ataque.
+pt	Procure a carta mais baixa que possa cobrir o ataque.
+fr	Cherchez la plus petite carte qui peut couvrir l’attaque.
+de	Such die kleinste Karte, die den Angriff abwehren kann.
+it	Cerca la carta più bassa che può coprire l’attacco.
+pl	Szukaj najniższej karty, którą odbijesz atak.
+cs	Hledej nejnižší kartu, která útok přebije.
+#Keep your stronger symbol for later.
+ru	Старшую масть сохраните на потом.
+uk	Старшу масть збережіть на потім.
+es	Guarda el palo más fuerte para después.
+pt	Guarde o naipe mais forte para depois.
+fr	Gardez la couleur forte pour plus tard.
+de	Heb die stärkere Farbe für später auf.
+it	Tieni il seme più forte per dopo.
+pl	Silniejszy kolor zachowaj na później.
+cs	Silnější barvu si nech na později.
+#Do you hold a card with the same number as the attack?
+ru	Есть ли у вас карта того же достоинства, что и атакующая?
+uk	Чи є у вас карта того самого значення, що й атакувальна?
+es	¿Tienes una carta con el mismo número que el ataque?
+pt	Você tem uma carta com o mesmo número do ataque?
+fr	Avez-vous une carte de même valeur que l’attaque ?
+de	Hast du eine Karte mit derselben Zahl wie der Angriff?
+it	Hai una carta con lo stesso numero dell’attacco?
+pl	Masz kartę o tej samej wartości co atakująca?
+cs	Máš kartu se stejným číslem jako útok?
+#You can pass the attack on.
+ru	Тогда атаку можно перевести дальше.
+uk	Тоді атаку можна перевести далі.
+es	Puedes pasar el ataque al siguiente.
+pt	Você pode passar o ataque adiante.
+fr	Vous pouvez renvoyer l’attaque.
+de	Dann kannst du den Angriff weitergeben.
+it	Puoi passare l’attacco al prossimo.
+pl	Możesz przekazać atak dalej.
+cs	Útok můžeš poslat dál.
+#Covering would cost you strong cards.
+ru	Чтобы отбиться, придётся потратить сильные карты.
+uk	Щоб відбитися, доведеться витратити сильні карти.
+es	Cubrir te costaría cartas fuertes.
+pt	Cobrir custaria cartas fortes.
+fr	Couvrir vous coûterait des cartes fortes.
+de	Abwehren würde dich starke Karten kosten.
+it	Coprire ti costerebbe carte forti.
+pl	Odbicie kosztowałoby cię silne karty.
+cs	Přebití by tě stálo silné karty.
+#Sometimes taking the cards is cheaper.
+ru	Иногда взять карты дешевле.
+uk	Іноді взяти карти дешевше.
+es	A veces recoger las cartas sale más barato.
+pt	Às vezes pegar as cartas sai mais barato.
+fr	Parfois, ramasser les cartes coûte moins cher.
+de	Manchmal ist Aufnehmen günstiger.
+it	A volte prendere le carte costa meno.
+pl	Czasem wzięcie kart jest tańsze.
+cs	Někdy je levnější karty vzít.
+#You do not have to add more cards.
+ru	Подкидывать ещё карты не обязательно.
+uk	Підкидати ще карти не обов’язково.
+es	No tienes que añadir más cartas.
+pt	Você não precisa juntar mais cartas.
+fr	Vous n’êtes pas obligé d’ajouter des cartes.
+de	Du musst keine Karten nachlegen.
+it	Non sei obbligato ad aggiungere carte.
+pl	Nie musisz dorzucać kart.
+cs	Nemusíš přihazovat další karty.
+#Keep your good cards for later.
+ru	Хорошие карты сохраните на потом.
+uk	Добрі карти збережіть на потім.
+es	Guarda tus buenas cartas para después.
+pt	Guarde suas boas cartas para depois.
+fr	Gardez vos bonnes cartes pour plus tard.
+de	Heb deine guten Karten für später auf.
+it	Tieni le carte buone per dopo.
+pl	Dobre karty zachowaj na później.
+cs	Dobré karty si nech na později.
+#Attack with a small card, best one you hold twice.
+ru	Ходите мелкой картой, лучше той, что есть у вас дважды.
+uk	Ходіть дрібною картою, краще тією, що є у вас двічі.
+es	Ataca con una carta baja, mejor si la tienes repetida.
+pt	Ataque com uma carta baixa, de preferência uma repetida.
+fr	Attaquez avec une petite carte, de préférence une que vous avez en double.
+de	Greif mit einer kleinen Karte an, am besten einer, die du doppelt hast.
+it	Attacca con una carta bassa, meglio se ce l’hai doppia.
+pl	Atakuj małą kartą, najlepiej taką, którą masz podwójnie.
+cs	Zaútoč malou kartou, nejlépe takovou, kterou máš dvakrát.
+#Can any card in your hand match the color, number or picture?
+ru	Подходит ли какая-нибудь ваша карта по цвету, числу или картинке?
+uk	Чи підходить якась ваша карта за кольором, числом або картинкою?
+es	¿Alguna carta de tu mano coincide en color, número o dibujo?
+pt	Alguma carta da sua mão combina na cor, número ou figura?
+fr	Une de vos cartes correspond-elle par la couleur, le chiffre ou le dessin ?
+de	Passt eine deiner Karten bei Farbe, Zahl oder Bild?
+it	Una delle tue carte corrisponde per colore, numero o disegno?
+pl	Czy któraś twoja karta pasuje kolorem, liczbą albo obrazkiem?
+cs	Sedí nějaká tvoje karta barvou, číslem nebo obrázkem?
+#If not, draw.
+ru	Если нет, берите из колоды.
+uk	Якщо ні, беріть із колоди.
+es	Si no, roba.
+pt	Se não, compre.
+fr	Sinon, piochez.
+de	Wenn nicht, zieh.
+it	Se no, pesca.
+pl	Jeśli nie, dobierz.
+cs	Když ne, lízni si.
+#Look for a card with the same color or number as the table.
+ru	Ищите карту того же цвета или числа, что и на столе.
+uk	Шукайте карту того самого кольору чи числа, що й на столі.
+es	Busca una carta del mismo color o número que la de la mesa.
+pt	Procure uma carta da mesma cor ou número da mesa.
+fr	Cherchez une carte de la même couleur ou du même chiffre que la table.
+de	Such eine Karte mit derselben Farbe oder Zahl wie auf dem Tisch.
+it	Cerca una carta dello stesso colore o numero di quella sul tavolo.
+pl	Szukaj karty w tym samym kolorze lub z tą samą liczbą co na stole.
+cs	Hledej kartu stejné barvy nebo čísla jako na stole.
+#Keep Wild cards for when nothing else fits.
+ru	Дикие карты берегите на случай, когда ничего другого не подходит.
+uk	Дикі карти бережіть на випадок, коли нічого іншого не підходить.
+es	Guarda los comodines para cuando nada más sirva.
+pt	Guarde os coringas para quando nada mais servir.
+fr	Gardez les Jokers pour quand rien d’autre ne convient.
+de	Heb Joker auf, bis nichts anderes passt.
+it	Tieni i jolly per quando nient’altro va bene.
+pl	Dzikie karty zachowaj na chwilę, gdy nic innego nie pasuje.
+cs	Žolíky si nech, až nebude pasovat nic jiného.
+#Match the symbol or the number on the table.
+ru	Подберите карту той же масти или того же числа, что на столе.
+uk	Доберіть карту тієї ж масті або того ж числа, що на столі.
+es	Haz coincidir el palo o el número de la mesa.
+pt	Combine o naipe ou o número da mesa.
+fr	Jouez la même couleur ou le même chiffre que sur la table.
+de	Bediene die Farbe oder die Zahl auf dem Tisch.
+it	Rispondi al seme o al numero sul tavolo.
+pl	Dopasuj kolor albo liczbę na stole.
+cs	Přiznej barvu nebo číslo na stole.
+#Keep your special card for when you are stuck.
+ru	Особую карту сохраните на трудный случай.
+uk	Особливу карту збережіть на скрутний випадок.
+es	Guarda tu carta especial para cuando no tengas jugada.
+pt	Guarde sua carta especial para quando estiver sem saída.
+fr	Gardez votre carte spéciale pour quand vous serez bloqué.
+de	Heb deine Sonderkarte auf, bis du nicht weiterkommst.
+it	Tieni la carta speciale per quando sei bloccato.
+pl	Kartę specjalną zachowaj na trudną sytuację.
+cs	Speciální kartu si nech, až nebudeš mít co hrát.
+#Count the cards that will surely win, like Aces.
+ru	Посчитайте карты, которые точно возьмут взятку, например тузы.
+uk	Порахуйте карти, які точно візьмуть взятку, наприклад тузи.
+es	Cuenta las cartas que ganarán seguro, como los ases.
+pt	Conte as cartas que vão ganhar com certeza, como os ases.
+fr	Comptez les cartes qui gagneront à coup sûr, comme les As.
+de	Zähl die Karten, die sicher gewinnen, wie Asse.
+it	Conta le carte che vinceranno di sicuro, come gli assi.
+pl	Policz karty, które na pewno wygrają, jak asy.
+cs	Spočítej karty, které určitě vyhrají, třeba esa.
+#Check the symbol of the first card.
+ru	Посмотрите масть первой карты.
+uk	Подивіться масть першої карти.
+es	Mira el palo de la primera carta.
+pt	Veja o naipe da primeira carta.
+fr	Regardez la couleur de la première carte.
+de	Schau dir die Farbe der ersten Karte an.
+it	Guarda il seme della prima carta.
+pl	Sprawdź kolor pierwszej karty.
+cs	Podívej se na barvu první karty.
+#You must follow it if you can.
+ru	Если можете, отвечайте в эту масть.
+uk	Якщо можете, відповідайте в цю масть.
+es	Debes seguirlo si puedes.
+pt	Você precisa segui-lo se puder.
+fr	Vous devez la fournir si vous pouvez.
+de	Du musst sie bedienen, wenn du kannst.
+it	Devi rispondere a quel seme se puoi.
+pl	Musisz dołożyć do koloru, jeśli możesz.
+cs	Pokud můžeš, musíš ji přiznat.
+#Then ask: can you win this set, and do you want to?
+ru	Потом спросите себя: можете ли вы взять эту взятку и нужно ли это вам?
+uk	Потім запитайте себе: чи можете ви взяти цю взятку і чи потрібно це вам?
+es	Después pregúntate: ¿puedes ganar esta baza y te conviene?
+pt	Depois pergunte: você consegue ganhar esta vaza, e quer ganhar?
+fr	Puis demandez-vous : pouvez-vous gagner ce pli, et le voulez-vous ?
+de	Dann frag dich: Kannst du diesen Stich gewinnen, und willst du das?
+it	Poi chiediti: puoi vincere questa presa, e ti conviene?
+pl	Potem zapytaj: czy możesz wziąć tę lewę i czy tego chcesz?
+cs	Pak se zeptej: můžeš tenhle štych vyhrát, a chceš?
+#Pick a card that is safe to lead.
+ru	Выберите карту, с которой безопасно начать.
+uk	Оберіть карту, з якої безпечно почати.
+es	Elige una carta con la que sea seguro salir.
+pt	Escolha uma carta segura para começar.
+fr	Choisissez une carte sûre pour ouvrir.
+de	Wähle eine Karte, mit der du gefahrlos ausspielen kannst.
+it	Scegli una carta sicura con cui iniziare.
+pl	Wybierz kartę, od której bezpiecznie zacząć.
+cs	Vyber kartu, se kterou můžeš bezpečně vynést.
+#Ask for a number you already hold several of.
+ru	Просите достоинство, которого у вас уже несколько.
+uk	Просіть значення, якого у вас уже кілька.
+es	Pide un número del que ya tengas varias cartas.
+pt	Peça um número que você já tem várias vezes.
+fr	Demandez un chiffre que vous avez déjà en plusieurs exemplaires.
+de	Frag nach einer Zahl, von der du schon mehrere hast.
+it	Chiedi un numero di cui hai già più carte.
+pl	Proś o wartość, której masz już kilka.
+cs	Ptej se na číslo, kterého už máš víc.
+#Count how many of that card you hold yourself.
+ru	Посчитайте, сколько таких карт у вас самого.
+uk	Порахуйте, скільки таких карт у вас самого.
+es	Cuenta cuántas de esas cartas tienes tú.
+pt	Conte quantas dessas cartas você mesmo tem.
+fr	Comptez combien de ces cartes vous avez vous-même.
+de	Zähl, wie viele dieser Karten du selbst hast.
+it	Conta quante di quelle carte hai tu.
+pl	Policz, ile takich kart masz sam.
+cs	Spočítej, kolik takových karet máš sám.
+#Could Max really have one?
+ru	Может ли такая карта и правда быть у Макса?
+uk	Чи може така карта справді бути в Макса?
+es	¿De verdad puede tener una Max?
+pt	Max pode mesmo ter uma?
+fr	Max peut-il vraiment en avoir une ?
+de	Kann Max wirklich eine haben?
+it	Max può davvero averne una?
+pl	Czy Max naprawdę może taką mieć?
+cs	Může ji Max opravdu mít?
+#Do you have a card that matches the number you must say?
+ru	Есть ли у вас карта с тем числом, которое нужно назвать?
+uk	Чи є у вас карта з тим числом, яке треба назвати?
+es	¿Tienes una carta con el número que debes decir?
+pt	Você tem uma carta com o número que precisa dizer?
+fr	Avez-vous une carte avec le chiffre que vous devez annoncer ?
+de	Hast du eine Karte mit der Zahl, die du sagen musst?
+it	Hai una carta con il numero che devi dire?
+pl	Masz kartę z liczbą, którą musisz podać?
+cs	Máš kartu s číslem, které musíš říct?
+#Look for three cards that belong together: the same number, or three in a row with the same symbol.
+ru	Ищите три карты, которые подходят друг к другу: одного достоинства или три подряд одной масти.
+uk	Шукайте три карти, що пасують одна до одної: одного значення або три поспіль однієї масті.
+es	Busca tres cartas que vayan juntas: del mismo número o tres seguidas del mismo palo.
+pt	Procure três cartas que combinem: do mesmo número ou três em sequência do mesmo naipe.
+fr	Cherchez trois cartes qui vont ensemble : le même chiffre, ou trois à la suite dans la même couleur.
+de	Such drei Karten, die zusammengehören: dieselbe Zahl oder drei in einer Reihe in derselben Farbe.
+it	Cerca tre carte che stanno insieme: lo stesso numero, o tre di fila dello stesso seme.
+pl	Szukaj trzech kart, które do siebie pasują: tej samej wartości albo trzech po kolei w jednym kolorze.
+cs	Hledej tři karty, které k sobě patří: stejné číslo, nebo tři po sobě ve stejné barvě.
+#Play your lowest card that is allowed.
+ru	Сыграйте самую младшую разрешённую карту.
+uk	Зіграйте наймолодшу дозволену карту.
+es	Juega la carta más baja que esté permitida.
+pt	Jogue a carta mais baixa permitida.
+fr	Jouez votre plus petite carte autorisée.
+de	Spiel deine niedrigste erlaubte Karte.
+it	Gioca la carta più bassa consentita.
+pl	Zagraj najniższą dozwoloną kartę.
+cs	Zahraj nejnižší povolenou kartu.
+#Save the 2 for later.
+ru	Двойку сохраните на потом.
+uk	Двійку збережіть на потім.
+es	Guarda el 2 para después.
+pt	Guarde o 2 para depois.
+fr	Gardez le 2 pour plus tard.
+de	Heb die 2 für später auf.
+it	Tieni il 2 per dopo.
+pl	Dwójkę zachowaj na później.
+cs	Dvojku si nech na později.
+#Which card fits next to a card already in a line?
+ru	Какая карта встаёт рядом с картой, которая уже лежит в ряду?
+uk	Яка карта стає поруч із картою, що вже лежить у ряду?
+es	¿Qué carta encaja junto a una que ya está en una fila?
+pt	Qual carta encaixa ao lado de uma que já está numa fileira?
+fr	Quelle carte va à côté d’une carte déjà dans une ligne ?
+de	Welche Karte passt neben eine Karte, die schon in einer Reihe liegt?
+it	Quale carta va accanto a una carta già in fila?
+pl	Która karta pasuje obok karty, która już leży w rzędzie?
+cs	Která karta pasuje vedle karty, která už leží v řadě?
+#Your coach
+ru	Ваш тренер
+uk	Ваш тренер
+es	Tu entrenador
+pt	Seu treinador
+fr	Votre coach
+de	Dein Coach
+it	Il tuo coach
+pl	Twój trener
+cs	Tvůj trenér
+#Your progress with Max
+ru	Ваши успехи с Максом
+uk	Ваші успіхи з Максом
+es	Tu progreso con Max
+pt	Seu progresso com Max
+fr	Vos progrès avec Max
+de	Dein Fortschritt mit Max
+it	I tuoi progressi con Max
+pl	Twoje postępy z Maxem
+cs	Tvůj pokrok s Maxem
+#Here is how you are doing.
+ru	Вот как у вас дела.
+uk	Ось як у вас справи.
+es	Así vas.
+pt	Veja como você está indo.
+fr	Voici où vous en êtes.
+de	So läuft es bei dir.
+it	Ecco come stai andando.
+pl	Oto jak ci idzie.
+cs	Takhle se ti daří.
+#Max picked your top weak spots and built a practice plan for them.
+ru	Макс выбрал ваши главные слабые места и составил для них план тренировки.
+uk	Макс вибрав ваші головні слабкі місця й склав для них план тренування.
+es	Max eligió tus principales puntos débiles y preparó un plan de práctica para ellos.
+pt	Max escolheu seus principais pontos fracos e montou um plano de treino para eles.
+fr	Max a repéré vos principaux points faibles et a préparé un plan d’entraînement.
+de	Max hat deine größten Schwachstellen gefunden und einen Übungsplan dafür gebaut.
+it	Max ha scelto i tuoi punti deboli principali e ha preparato un piano di allenamento.
+pl	Max wybrał twoje główne słabe punkty i ułożył dla nich plan treningu.
+cs	Max vybral tvoje hlavní slabá místa a sestavil na ně plán tréninku.
+#Keep playing and Max will spot what to practice next.
+ru	Играйте дальше, и Макс подскажет, что потренировать.
+uk	Грайте далі, і Макс підкаже, що потренувати.
+es	Sigue jugando y Max verá qué practicar después.
+pt	Continue jogando e Max vai descobrir o que treinar em seguida.
+fr	Continuez à jouer et Max verra quoi travailler ensuite.
+de	Spiel weiter, dann sieht Max, was du als Nächstes üben kannst.
+it	Continua a giocare e Max capirà cosa allenare dopo.
+pl	Graj dalej, a Max wypatrzy, co ćwiczyć dalej.
+cs	Hraj dál a Max pozná, co trénovat dál.
+#Matches analysed
+ru	Разобрано матчей
+uk	Розібрано матчів
+es	Partidas analizadas
+pt	Partidas analisadas
+fr	Parties analysées
+de	Analysierte Partien
+it	Partite analizzate
+pl	Przeanalizowane mecze
+cs	Rozebrané zápasy
+#Best game
+ru	Лучшая игра
+uk	Найкраща гра
+es	Mejor juego
+pt	Melhor jogo
+fr	Meilleur jeu
+de	Bestes Spiel
+it	Gioco migliore
+pl	Najlepsza gra
+cs	Nejlepší hra
+#Drills done
+ru	Упражнений пройдено
+uk	Вправ пройдено
+es	Ejercicios hechos
+pt	Exercícios feitos
+fr	Exercices faits
+de	Erledigte Übungen
+it	Esercizi fatti
+pl	Ukończone ćwiczenia
+cs	Hotová cvičení
+#Practice plan from Max
+ru	План тренировки от Макса
+uk	План тренування від Макса
+es	Plan de práctica de Max
+pt	Plano de treino do Max
+fr	Plan d’entraînement de Max
+de	Übungsplan von Max
+it	Piano di allenamento di Max
+pl	Plan treningu od Maxa
+cs	Plán tréninku od Maxe
+#Pick a lesson
+ru	Выбрать урок
+uk	Обрати урок
+es	Elegir una lección
+pt	Escolher uma lição
+fr	Choisir une leçon
+de	Lektion wählen
+it	Scegli una lezione
+pl	Wybierz lekcję
+cs	Vybrat lekci
+#Your top 3 weak spots
+ru	Ваши 3 главных слабых места
+uk	Ваші 3 головні слабкі місця
+es	Tus 3 puntos débiles principales
+pt	Seus 3 principais pontos fracos
+fr	Vos 3 principaux points faibles
+de	Deine 3 größten Schwachstellen
+it	I tuoi 3 punti deboli principali
+pl	Twoje 3 główne słabe punkty
+cs	Tvoje 3 hlavní slabá místa
+#No weak spots yet.
+ru	Слабых мест пока нет.
+uk	Слабких місць поки немає.
+es	Todavía no hay puntos débiles.
+pt	Ainda não há pontos fracos.
+fr	Aucun point faible pour l’instant.
+de	Noch keine Schwachstellen.
+it	Ancora nessun punto debole.
+pl	Na razie brak słabych punktów.
+cs	Zatím žádná slabá místa.
+#Max will tell you as soon as he notices one.
+ru	Макс скажет, как только заметит.
+uk	Макс скаже, щойно помітить.
+es	Max te avisará en cuanto vea uno.
+pt	Max avisa assim que notar um.
+fr	Max vous le dira dès qu’il en remarquera un.
+de	Max sagt dir Bescheid, sobald er eine bemerkt.
+it	Max te lo dirà appena ne nota uno.
+pl	Max powie ci, gdy tylko jakiś zauważy.
+cs	Max ti řekne, jakmile nějaké uvidí.
+#Max’s tip:
+ru	Совет Макса:
+uk	Порада Макса:
+es	Consejo de Max:
+pt	Dica do Max:
+fr	Conseil de Max :
+de	Max’ Tipp:
+it	Consiglio di Max:
+pl	Rada Maxa:
+cs	Maxova rada:
+#{0} per match
+ru	{0} за матч
+uk	{0} за матч
+es	{0} por partida
+pt	{0} por partida
+fr	{0} par partie
+de	{0} pro Partie
+it	{0} a partita
+pl	{0} na mecz
+cs	{0} na zápas
+#Practice this
+ru	Потренировать
+uk	Потренувати
+es	Practicar esto
+pt	Treinar isto
+fr	S’entraîner
+de	Das üben
+it	Allena questo
+pl	Poćwicz to
+cs	Trénovat
+#Recent reviews
+ru	Последние разборы
+uk	Останні розбори
+es	Análisis recientes
+pt	Análises recentes
+fr	Analyses récentes
+de	Letzte Analysen
+it	Analisi recenti
+pl	Ostatnie analizy
+cs	Poslední rozbory
+#Won
+ru	Победа
+uk	Перемога
+es	Ganada
+pt	Vitória
+fr	Gagnée
+de	Gewonnen
+it	Vinta
+pl	Wygrana
+cs	Výhra
+#Lost
+ru	Поражение
+uk	Поразка
+es	Perdida
+pt	Derrota
+fr	Perdue
+de	Verloren
+it	Persa
+pl	Przegrana
+cs	Prohra
+#Mistakes: {0}
+ru	Ошибок: {0}
+uk	Помилок: {0}
+es	Errores: {0}
+pt	Erros: {0}
+fr	Erreurs : {0}
+de	Fehler: {0}
+it	Errori: {0}
+pl	Błędy: {0}
+cs	Chyby: {0}
+#Accuracy
+ru	Точность
+uk	Точність
+es	Precisión
+pt	Precisão
+fr	Précision
+de	Genauigkeit
+it	Precisione
+pl	Dokładność
+cs	Přesnost
+#Open review
+ru	Открыть разбор
+uk	Відкрити розбір
+es	Abrir análisis
+pt	Abrir análise
+fr	Ouvrir l’analyse
+de	Analyse öffnen
+it	Apri analisi
+pl	Otwórz analizę
+cs	Otevřít rozbor
+#Your next analysed match will appear here.
+ru	Здесь появится ваш следующий разобранный матч.
+uk	Тут з’явиться ваш наступний розібраний матч.
+es	Aquí aparecerá tu próxima partida analizada.
+pt	Sua próxima partida analisada aparece aqui.
+fr	Votre prochaine partie analysée apparaîtra ici.
+de	Deine nächste analysierte Partie erscheint hier.
+it	Qui comparirà la tua prossima partita analizzata.
+pl	Tu pojawi się twój następny przeanalizowany mecz.
+cs	Tady se objeví tvůj další rozebraný zápas.
+#Mastery by game
+ru	Мастерство по играм
+uk	Майстерність за іграми
+es	Dominio por juego
+pt	Domínio por jogo
+fr	Maîtrise par jeu
+de	Können pro Spiel
+it	Padronanza per gioco
+pl	Mistrzostwo w grach
+cs	Mistrovství podle her
+#Levels need both experience and accuracy, so practice pays off.
+ru	Для уровней нужны и опыт, и точность, поэтому тренировка окупается.
+uk	Для рівнів потрібні і досвід, і точність, тому тренування окупається.
+es	Los niveles piden experiencia y precisión, así que practicar vale la pena.
+pt	Os níveis exigem experiência e precisão, então treinar vale a pena.
+fr	Les niveaux demandent de l’expérience et de la précision : l’entraînement paie.
+de	Für Stufen brauchst du Erfahrung und Genauigkeit, Üben lohnt sich also.
+it	I livelli richiedono esperienza e precisione, quindi allenarsi conviene.
+pl	Poziomy wymagają doświadczenia i dokładności, więc trening się opłaca.
+cs	Úrovně chtějí zkušenosti i přesnost, takže se trénink vyplatí.
+#Level {0} of {1}
+ru	Уровень {0} из {1}
+uk	Рівень {0} з {1}
+es	Nivel {0} de {1}
+pt	Nível {0} de {1}
+fr	Niveau {0} sur {1}
+de	Stufe {0} von {1}
+it	Livello {0} di {1}
+pl	Poziom {0} z {1}
+cs	Úroveň {0} z {1}
+#Experience: {0} / {1} XP
+ru	Опыт: {0} / {1} XP
+uk	Досвід: {0} / {1} XP
+es	Experiencia: {0} / {1} XP
+pt	Experiência: {0} / {1} XP
+fr	Expérience : {0} / {1} XP
+de	Erfahrung: {0} / {1} XP
+it	Esperienza: {0} / {1} XP
+pl	Doświadczenie: {0} / {1} XP
+cs	Zkušenosti: {0} / {1} XP
+#Experience
+ru	Опыт
+uk	Досвід
+es	Experiencia
+pt	Experiência
+fr	Expérience
+de	Erfahrung
+it	Esperienza
+pl	Doświadczenie
+cs	Zkušenosti
+#Next: {0}
+ru	Дальше: {0}
+uk	Далі: {0}
+es	Siguiente: {0}
+pt	Próximo: {0}
+fr	Suivant : {0}
+de	Als Nächstes: {0}
+it	Prossimo: {0}
+pl	Dalej: {0}
+cs	Další: {0}
+#{0} XP
+ru	{0} XP
+uk	{0} XP
+es	{0} XP
+pt	{0} XP
+fr	{0} XP
+de	{0} XP
+it	{0} XP
+pl	{0} XP
+cs	{0} XP
+#{0}% accuracy
+ru	точность {0}%
+uk	точність {0}%
+es	{0}% de precisión
+pt	{0}% de precisão
+fr	{0} % de précision
+de	{0} % Genauigkeit
+it	{0}% di precisione
+pl	{0}% dokładności
+cs	přesnost {0} %
+#Accuracy counts after 3 analysed matches.
+ru	Точность учитывается после 3 разобранных матчей.
+uk	Точність ураховується після 3 розібраних матчів.
+es	La precisión cuenta a partir de 3 partidas analizadas.
+pt	A precisão conta depois de 3 partidas analisadas.
+fr	La précision compte après 3 parties analysées.
+de	Die Genauigkeit zählt ab 3 analysierten Partien.
+it	La precisione conta dopo 3 partite analizzate.
+pl	Dokładność liczy się po 3 przeanalizowanych meczach.
+cs	Přesnost se počítá po 3 rozebraných zápasech.
+#Top level reached
+ru	Достигнут высший уровень
+uk	Досягнуто найвищого рівня
+es	Nivel máximo alcanzado
+pt	Nível máximo alcançado
+fr	Niveau maximum atteint
+de	Höchste Stufe erreicht
+it	Livello massimo raggiunto
+pl	Osiągnięto najwyższy poziom
+cs	Dosažena nejvyšší úroveň
+#Matches analysed: {0}
+ru	Разобрано матчей: {0}
+uk	Розібрано матчів: {0}
+es	Partidas analizadas: {0}
+pt	Partidas analisadas: {0}
+fr	Parties analysées : {0}
+de	Analysierte Partien: {0}
+it	Partite analizzate: {0}
+pl	Przeanalizowane mecze: {0}
+cs	Rozebrané zápasy: {0}
+#Lesson
+ru	Урок
+uk	Урок
+es	Lección
+pt	Lição
+fr	Leçon
+de	Lektion
+it	Lezione
+pl	Lekcja
+cs	Lekce
+#How mastery levels work
+ru	Как работают уровни мастерства
+uk	Як працюють рівні майстерності
+es	Cómo funcionan los niveles de dominio
+pt	Como funcionam os níveis de domínio
+fr	Comment fonctionnent les niveaux de maîtrise
+de	So funktionieren die Stufen
+it	Come funzionano i livelli di padronanza
+pl	Jak działają poziomy mistrzostwa
+cs	Jak fungují úrovně mistrovství
+#Where everyone starts
+ru	С этого начинают все
+uk	З цього починають усі
+es	Donde empieza todo el mundo
+pt	Onde todo mundo começa
+fr	Là où tout le monde commence
+de	Hier fängt jeder an
+it	Da qui partono tutti
+pl	Tu zaczyna każdy
+cs	Tady začíná každý
+#Every analysed match gives experience.
+ru	Каждый разобранный матч даёт опыт.
+uk	Кожен розібраний матч дає досвід.
+es	Cada partida analizada da experiencia.
+pt	Cada partida analisada dá experiência.
+fr	Chaque partie analysée donne de l’expérience.
+de	Jede analysierte Partie gibt Erfahrung.
+it	Ogni partita analizzata dà esperienza.
+pl	Każdy przeanalizowany mecz daje doświadczenie.
+cs	Každý rozebraný zápas dává zkušenosti.
+#Accuracy is the average of your last 10 analysed matches.
+ru	Точность — это среднее за ваши последние 10 разобранных матчей.
+uk	Точність — це середнє за ваші останні 10 розібраних матчів.
+es	La precisión es la media de tus últimas 10 partidas analizadas.
+pt	A precisão é a média das suas últimas 10 partidas analisadas.
+fr	La précision est la moyenne de vos 10 dernières parties analysées.
+de	Die Genauigkeit ist der Durchschnitt deiner letzten 10 analysierten Partien.
+it	La precisione è la media delle tue ultime 10 partite analizzate.
+pl	Dokładność to średnia z twoich ostatnich 10 przeanalizowanych meczów.
+cs	Přesnost je průměr tvých posledních 10 rozebraných zápasů.
+#Accuracy trend: {0}
+ru	Динамика точности: {0}
+uk	Динаміка точності: {0}
+es	Evolución de la precisión: {0}
+pt	Evolução da precisão: {0}
+fr	Évolution de la précision : {0}
+de	Verlauf der Genauigkeit: {0}
+it	Andamento della precisione: {0}
+pl	Zmiana dokładności: {0}
+cs	Vývoj přesnosti: {0}
+#Let’s get you started.
+ru	Давайте начнём.
+uk	Почнімо.
+es	Vamos a empezar.
+pt	Vamos começar.
+fr	C’est parti.
+de	Lass uns loslegen.
+it	Cominciamo.
+pl	Zaczynajmy.
+cs	Pojďme na to.
+#I haven’t seen you play yet.
+ru	Я ещё не видел, как вы играете.
+uk	Я ще не бачив, як ви граєте.
+es	Todavía no te he visto jugar.
+pt	Ainda não vi você jogar.
+fr	Je ne vous ai pas encore vu jouer.
+de	Ich habe dich noch nicht spielen sehen.
+it	Non ti ho ancora visto giocare.
+pl	Jeszcze nie widziałem, jak grasz.
+cs	Ještě jsem tě neviděl hrát.
+#After your matches I review your moves and build a practice plan just for you.
+ru	После ваших матчей я разберу ваши ходы и составлю план тренировки специально для вас.
+uk	Після ваших матчів я розберу ваші ходи й складу план тренування спеціально для вас.
+es	Después de tus partidas reviso tus jugadas y preparo un plan de práctica solo para ti.
+pt	Depois das suas partidas eu analiso suas jogadas e monto um plano de treino só para você.
+fr	Après vos parties, j’analyse vos coups et je prépare un plan d’entraînement rien que pour vous.
+de	Nach deinen Partien schaue ich mir deine Züge an und baue einen Übungsplan nur für dich.
+it	Dopo le tue partite analizzo le tue mosse e preparo un piano di allenamento solo per te.
+pl	Po twoich meczach przejrzę twoje ruchy i ułożę plan treningu specjalnie dla ciebie.
+cs	Po tvých zápasech projdu tvoje tahy a sestavím plán tréninku přímo pro tebe.
+#Play any match
+ru	Сыграйте любой матч
+uk	Зіграйте будь-який матч
+es	Juega cualquier partida
+pt	Jogue qualquer partida
+fr	Jouez une partie
+de	Spiel eine beliebige Partie
+it	Gioca una partita qualsiasi
+pl	Zagraj dowolny mecz
+cs	Zahraj si jakýkoli zápas
+#Against bots or friends.
+ru	С ботами или с друзьями.
+uk	З ботами або з друзями.
+es	Contra bots o amigos.
+pt	Contra bots ou amigos.
+fr	Contre des bots ou des amis.
+de	Gegen Bots oder Freunde.
+it	Contro bot o amici.
+pl	Z botami lub znajomymi.
+cs	Proti botům nebo přátelům.
+#Max reviews your moves
+ru	Макс разбирает ваши ходы
+uk	Макс розбирає ваші ходи
+es	Max revisa tus jugadas
+pt	Max analisa suas jogadas
+fr	Max analyse vos coups
+de	Max schaut sich deine Züge an
+it	Max analizza le tue mosse
+pl	Max analizuje twoje ruchy
+cs	Max projde tvoje tahy
+#Good moves, mistakes and why.
+ru	Хорошие ходы, ошибки и почему.
+uk	Добрі ходи, помилки й чому.
+es	Buenas jugadas, errores y por qué.
+pt	Boas jogadas, erros e o porquê.
+fr	Bons coups, erreurs et pourquoi.
+de	Gute Züge, Fehler und warum.
+it	Mosse buone, errori e perché.
+pl	Dobre ruchy, błędy i dlaczego.
+cs	Dobré tahy, chyby a proč.
+#Practice your weak spots
+ru	Тренируйте слабые места
+uk	Тренуйте слабкі місця
+es	Practica tus puntos débiles
+pt	Treine seus pontos fracos
+fr	Travaillez vos points faibles
+de	Übe deine Schwachstellen
+it	Allena i tuoi punti deboli
+pl	Ćwicz słabe punkty
+cs	Trénuj slabá místa
+#Short drills, no coins at stake.
+ru	Короткие упражнения, монеты не нужны.
+uk	Короткі вправи, монети не потрібні.
+es	Ejercicios cortos, sin monedas en juego.
+pt	Exercícios curtos, sem moedas em jogo.
+fr	Exercices courts, aucune pièce en jeu.
+de	Kurze Übungen, keine Münzen im Spiel.
+it	Esercizi brevi, nessuna moneta in gioco.
+pl	Krótkie ćwiczenia, bez monet w grze.
+cs	Krátká cvičení, žádné mince v sázce.
+#Start a 2-minute warm-up
+ru	Начать разминку на 2 минуты
+uk	Почати розминку на 2 хвилини
+es	Empezar un calentamiento de 2 minutos
+pt	Começar um aquecimento de 2 minutos
+fr	Commencer un échauffement de 2 minutes
+de	2-Minuten-Aufwärmen starten
+it	Inizia un riscaldamento di 2 minuti
+pl	Zacznij 2-minutową rozgrzewkę
+cs	Začít 2minutovou rozcvičku
+#Drills done: {0}
+ru	Упражнений пройдено: {0}
+uk	Вправ пройдено: {0}
+es	Ejercicios hechos: {0}
+pt	Exercícios feitos: {0}
+fr	Exercices faits : {0}
+de	Erledigte Übungen: {0}
+it	Esercizi fatti: {0}
+pl	Ukończone ćwiczenia: {0}
+cs	Hotová cvičení: {0}
+#My progress
+ru	Мои успехи
+uk	Мої успіхи
+es	Mi progreso
+pt	Meu progresso
+fr	Mes progrès
+de	Mein Fortschritt
+it	I miei progressi
+pl	Moje postępy
+cs	Můj pokrok
+#Short drills for your weak spots, built from real positions.
+ru	Короткие упражнения на ваши слабые места, собранные из настоящих игровых ситуаций.
+uk	Короткі вправи на ваші слабкі місця, зібрані зі справжніх ігрових ситуацій.
+es	Ejercicios cortos para tus puntos débiles, creados a partir de posiciones reales.
+pt	Exercícios curtos para seus pontos fracos, feitos a partir de posições reais.
+fr	Des exercices courts sur vos points faibles, tirés de vraies positions.
+de	Kurze Übungen für deine Schwachstellen, gebaut aus echten Spielsituationen.
+it	Esercizi brevi per i tuoi punti deboli, costruiti da posizioni reali.
+pl	Krótkie ćwiczenia na twoje słabe punkty, zbudowane z prawdziwych sytuacji.
+cs	Krátká cvičení na tvoje slabá místa, postavená ze skutečných pozic.
+#Every answer is checked by the game engine.
+ru	Каждый ответ проверен игровым движком.
+uk	Кожну відповідь перевірено ігровим рушієм.
+es	Cada respuesta está comprobada por el motor del juego.
+pt	Cada resposta é conferida pelo motor do jogo.
+fr	Chaque réponse est vérifiée par le moteur du jeu.
+de	Jede Antwort wurde von der Spiel-Engine geprüft.
+it	Ogni risposta è verificata dal motore di gioco.
+pl	Każda odpowiedź jest sprawdzona przez silnik gry.
+cs	Každou odpověď ověřil herní engine.
+#Max has not seen enough of your games yet, so here is a warm-up plan with the skills that help most beginners.
+ru	Макс пока видел мало ваших игр, поэтому вот разминка с навыками, которые помогают большинству новичков.
+uk	Макс поки бачив мало ваших ігор, тому ось розминка з навичками, які допомагають більшості новачків.
+es	Max aún no ha visto suficientes partidas tuyas, así que aquí tienes un calentamiento con las habilidades que más ayudan a los principiantes.
+pt	Max ainda não viu partidas suficientes suas, então aqui vai um aquecimento com as habilidades que mais ajudam iniciantes.
+fr	Max n’a pas encore vu assez de vos parties : voici un échauffement avec les compétences qui aident le plus les débutants.
+de	Max hat noch nicht genug Partien von dir gesehen, darum hier ein Aufwärmplan mit den Fähigkeiten, die den meisten Anfängern helfen.
+it	Max non ha ancora visto abbastanza partite tue, quindi ecco un riscaldamento con le abilità che aiutano di più i principianti.
+pl	Max nie widział jeszcze wystarczająco twoich gier, więc oto rozgrzewka z umiejętnościami, które najbardziej pomagają początkującym.
+cs	Max zatím neviděl dost tvých her, takže tady je rozcvička s dovednostmi, které pomáhají většině začátečníků.
+#Practice never changes coins, quests or rankings.
+ru	Тренировка никогда не меняет монеты, задания и рейтинг.
+uk	Тренування ніколи не змінює монети, завдання й рейтинг.
+es	La práctica nunca cambia monedas, misiones ni clasificaciones.
+pt	O treino nunca muda moedas, missões ou rankings.
+fr	L’entraînement ne change jamais les pièces, les quêtes ni les classements.
+de	Üben ändert nie Münzen, Aufgaben oder Ranglisten.
+it	L’allenamento non cambia mai monete, missioni o classifiche.
+pl	Trening nigdy nie zmienia monet, zadań ani rankingów.
+cs	Trénink nikdy nemění mince, úkoly ani žebříčky.
+#All skills
+ru	Все навыки
+uk	Усі навички
+es	Todas las habilidades
+pt	Todas as habilidades
+fr	Toutes les compétences
+de	Alle Fähigkeiten
+it	Tutte le abilità
+pl	Wszystkie umiejętności
+cs	Všechny dovednosti
+#Pick any skill to practice it.
+ru	Выберите любой навык, чтобы потренировать его.
+uk	Оберіть будь-яку навичку, щоб потренувати її.
+es	Elige cualquier habilidad para practicarla.
+pt	Escolha qualquer habilidade para treinar.
+fr	Choisissez une compétence pour vous entraîner.
+de	Wähle eine Fähigkeit, um sie zu üben.
+it	Scegli un’abilità per allenarla.
+pl	Wybierz dowolną umiejętność, by ją poćwiczyć.
+cs	Vyber si dovednost, kterou chceš trénovat.
+#{0} / {1} done
+ru	пройдено {0} / {1}
+uk	пройдено {0} / {1}
+es	{0} / {1} hechos
+pt	{0} / {1} feitos
+fr	{0} / {1} faits
+de	{0} / {1} erledigt
+it	{0} / {1} fatti
+pl	ukończono {0} / {1}
+cs	hotovo {0} / {1}
+#Choose the matching button below.
+ru	Выберите подходящую кнопку ниже.
+uk	Оберіть відповідну кнопку нижче.
+es	Elige el botón correspondiente abajo.
+pt	Escolha o botão correspondente abaixo.
+fr	Choisissez le bouton correspondant ci-dessous.
+de	Wähle unten die passende Schaltfläche.
+it	Scegli il pulsante corrispondente qui sotto.
+pl	Wybierz pasujący przycisk poniżej.
+cs	Vyber níže odpovídající tlačítko.
+#This card is not one of the answers here.
+ru	Эта карта не входит в варианты ответа.
+uk	Ця карта не входить до варіантів відповіді.
+es	Esta carta no es una de las respuestas.
+pt	Esta carta não é uma das respostas.
+fr	Cette carte ne fait pas partie des réponses.
+de	Diese Karte gehört hier nicht zu den Antworten.
+it	Questa carta non è tra le risposte.
+pl	Ta karta nie jest jedną z odpowiedzi.
+cs	Tahle karta mezi odpověďmi není.
+#Look at the buttons below.
+ru	Посмотрите на кнопки ниже.
+uk	Подивіться на кнопки нижче.
+es	Mira los botones de abajo.
+pt	Olhe os botões abaixo.
+fr	Regardez les boutons ci-dessous.
+de	Schau dir die Schaltflächen unten an.
+it	Guarda i pulsanti qui sotto.
+pl	Spójrz na przyciski poniżej.
+cs	Podívej se na tlačítka níže.
+#Drill {0} of {1}
+ru	Упражнение {0} из {1}
+uk	Вправа {0} з {1}
+es	Ejercicio {0} de {1}
+pt	Exercício {0} de {1}
+fr	Exercice {0} sur {1}
+de	Übung {0} von {1}
+it	Esercizio {0} di {1}
+pl	Ćwiczenie {0} z {1}
+cs	Cvičení {0} z {1}
+#Practice plan progress
+ru	Прогресс плана тренировки
+uk	Прогрес плану тренування
+es	Progreso del plan de práctica
+pt	Progresso do plano de treino
+fr	Progression du plan d’entraînement
+de	Fortschritt des Übungsplans
+it	Avanzamento del piano di allenamento
+pl	Postęp planu treningu
+cs	Postup plánu tréninku
+#One more like this
+ru	Ещё одно такое же
+uk	Ще одна така сама
+es	Uno más como este
+pt	Mais um parecido
+fr	Encore un comme celui-ci
+de	Noch eine wie diese
+it	Un altro come questo
+pl	Jeszcze jedno takie
+cs	Ještě jedno podobné
+#Here is a similar example.
+ru	Вот похожий пример.
+uk	Ось схожий приклад.
+es	Aquí tienes un ejemplo parecido.
+pt	Aqui vai um exemplo parecido.
+fr	Voici un exemple semblable.
+de	Hier ist ein ähnliches Beispiel.
+it	Ecco un esempio simile.
+pl	Oto podobny przykład.
+cs	Tady je podobný příklad.
+#Look at the highlighted answer.
+ru	Посмотрите на выделенный ответ.
+uk	Подивіться на виділену відповідь.
+es	Fíjate en la respuesta resaltada.
+pt	Olhe a resposta destacada.
+fr	Regardez la réponse en surbrillance.
+de	Schau dir die markierte Antwort an.
+it	Guarda la risposta evidenziata.
+pl	Spójrz na podświetloną odpowiedź.
+cs	Podívej se na zvýrazněnou odpověď.
+#Next drill
+ru	Следующее упражнение
+uk	Наступна вправа
+es	Siguiente ejercicio
+pt	Próximo exercício
+fr	Exercice suivant
+de	Nächste Übung
+it	Esercizio successivo
+pl	Następne ćwiczenie
+cs	Další cvičení
+#End practice
+ru	Закончить тренировку
+uk	Завершити тренування
+es	Terminar la práctica
+pt	Encerrar o treino
+fr	Terminer l’entraînement
+de	Üben beenden
+it	Termina l’allenamento
+pl	Zakończ trening
+cs	Ukončit trénink
+#That move is allowed, but it is not the best choice here.
+ru	Так ходить можно, но здесь это не лучший выбор.
+uk	Так ходити можна, але тут це не найкращий вибір.
+es	Esa jugada está permitida, pero aquí no es la mejor opción.
+pt	Essa jogada é permitida, mas não é a melhor escolha aqui.
+fr	Ce coup est autorisé, mais ce n’est pas le meilleur choix ici.
+de	Dieser Zug ist erlaubt, aber hier nicht die beste Wahl.
+it	Questa mossa è consentita, ma qui non è la scelta migliore.
+pl	Ten ruch jest dozwolony, ale tu nie jest najlepszy.
+cs	Tenhle tah je povolený, ale tady není nejlepší.
+#That move is not allowed here.
+ru	Так ходить здесь нельзя.
+uk	Так ходити тут не можна.
+es	Esa jugada no está permitida aquí.
+pt	Essa jogada não é permitida aqui.
+fr	Ce coup n’est pas autorisé ici.
+de	Dieser Zug ist hier nicht erlaubt.
+it	Questa mossa qui non è consentita.
+pl	Ten ruch jest tu niedozwolony.
+cs	Tenhle tah tady není povolený.
+#Let me say it more simply.
+ru	Скажу проще.
+uk	Скажу простіше.
+es	Te lo digo más fácil.
+pt	Vou explicar de um jeito mais simples.
+fr	Je vais le dire plus simplement.
+de	Ich sag’s einfacher.
+it	Te lo dico in modo più semplice.
+pl	Powiem to prościej.
+cs	Řeknu to jednodušeji.
+#Here is the answer, step by step.
+ru	Вот ответ, шаг за шагом.
+uk	Ось відповідь, крок за кроком.
+es	Aquí tienes la respuesta, paso a paso.
+pt	Aqui está a resposta, passo a passo.
+fr	Voici la réponse, étape par étape.
+de	Hier ist die Antwort, Schritt für Schritt.
+it	Ecco la risposta, passo dopo passo.
+pl	Oto odpowiedź krok po kroku.
+cs	Tady je odpověď krok za krokem.
+#Let’s try one more like this before moving on.
+ru	Давайте попробуем ещё одно такое же, прежде чем идти дальше.
+uk	Спробуймо ще одну таку саму, перш ніж іти далі.
+es	Probemos uno más como este antes de seguir.
+pt	Vamos tentar mais um parecido antes de seguir.
+fr	Essayons encore un exemple comme celui-ci avant de continuer.
+de	Lass uns noch eine ähnliche probieren, bevor es weitergeht.
+it	Proviamone un altro come questo prima di andare avanti.
+pl	Spróbujmy jeszcze jednego takiego, zanim pójdziemy dalej.
+cs	Zkusme ještě jedno podobné, než půjdeme dál.
+#Skip ahead
+ru	Пропустить вперёд
+uk	Пропустити вперед
+es	Saltar adelante
+pt	Pular adiante
+fr	Passer à la suite
+de	Weiter springen
+it	Salta avanti
+pl	Przeskocz dalej
+cs	Přeskočit dál
+#You are quick at this.
+ru	У вас это быстро получается.
+uk	У вас це швидко виходить.
+es	Lo haces rápido.
+pt	Você é rápido nisso.
+fr	Vous êtes rapide là-dessus.
+de	Darin bist du schnell.
+it	Sei veloce in questo.
+pl	Szybko ci to idzie.
+cs	Jde ti to rychle.
+#Skip the rest of this skill if you like.
+ru	Если хотите, пропустите остальное по этому навыку.
+uk	Якщо хочете, пропустіть решту з цієї навички.
+es	Si quieres, sáltate el resto de esta habilidad.
+pt	Se quiser, pule o resto desta habilidade.
+fr	Si vous voulez, passez le reste de cette compétence.
+de	Wenn du willst, überspring den Rest dieser Fähigkeit.
+it	Se vuoi, salta il resto di questa abilità.
+pl	Jeśli chcesz, pomiń resztę tej umiejętności.
+cs	Jestli chceš, zbytek téhle dovednosti přeskoč.
+#Practice complete
+ru	Тренировка завершена
+uk	Тренування завершено
+es	Práctica terminada
+pt	Treino concluído
+fr	Entraînement terminé
+de	Übung abgeschlossen
+it	Allenamento completato
+pl	Trening ukończony
+cs	Trénink dokončen
+#Warm-up
+ru	Разминка
+uk	Розминка
+es	Calentamiento
+pt	Aquecimento
+fr	Échauffement
+de	Aufwärmen
+it	Riscaldamento
+pl	Rozgrzewka
+cs	Rozcvička
+#Well done!
+ru	Отлично!
+uk	Чудово!
+es	¡Bien hecho!
+pt	Muito bem!
+fr	Bien joué !
+de	Gut gemacht!
+it	Ben fatto!
+pl	Dobra robota!
+cs	Výborně!
+#See you soon!
+ru	До скорого!
+uk	До зустрічі!
+es	¡Hasta pronto!
+pt	Até logo!
+fr	À bientôt !
+de	Bis bald!
+it	A presto!
+pl	Do zobaczenia!
+cs	Brzy na viděnou!
+#Drills solved
+ru	Решено упражнений
+uk	Розв’язано вправ
+es	Ejercicios resueltos
+pt	Exercícios resolvidos
+fr	Exercices réussis
+de	Gelöste Übungen
+it	Esercizi risolti
+pl	Rozwiązane ćwiczenia
+cs	Vyřešená cvičení
+#First try
+ru	С первой попытки
+uk	З першої спроби
+es	Al primer intento
+pt	De primeira
+fr	Du premier coup
+de	Beim ersten Versuch
+it	Al primo colpo
+pl	Za pierwszym razem
+cs	Napoprvé
+#Coins at stake
+ru	Монет на кону
+uk	Монет на кону
+es	Monedas en juego
+pt	Moedas em jogo
+fr	Pièces en jeu
+de	Münzen im Spiel
+it	Monete in gioco
+pl	Monety w grze
+cs	Mince v sázce
+#Your finished drills are saved with your profile.
+ru	Пройденные упражнения сохраняются в вашем профиле.
+uk	Пройдені вправи зберігаються у вашому профілі.
+es	Tus ejercicios terminados se guardan en tu perfil.
+pt	Seus exercícios concluídos ficam salvos no seu perfil.
+fr	Vos exercices terminés sont enregistrés avec votre profil.
+de	Deine erledigten Übungen werden in deinem Profil gespeichert.
+it	I tuoi esercizi completati vengono salvati nel profilo.
+pl	Ukończone ćwiczenia zapisują się w twoim profilu.
+cs	Hotová cvičení se ukládají do tvého profilu.
+#Practice again
+ru	Ещё раз
+uk	Ще раз
+es	Practicar de nuevo
+pt	Treinar de novo
+fr	Recommencer
+de	Nochmal üben
+it	Allenati ancora
+pl	Ćwicz jeszcze raz
+cs	Trénovat znovu
+#Perfect!
+ru	Идеально!
+uk	Ідеально!
+es	¡Perfecto!
+pt	Perfeito!
+fr	Parfait !
+de	Perfekt!
+it	Perfetto!
+pl	Idealnie!
+cs	Perfektní!
+#Every drill right on the first try.
+ru	Все упражнения решены с первой попытки.
+uk	Усі вправи розв’язано з першої спроби.
+es	Todos los ejercicios bien al primer intento.
+pt	Todos os exercícios certos de primeira.
+fr	Tous les exercices réussis du premier coup.
+de	Jede Übung beim ersten Versuch richtig.
+it	Tutti gli esercizi giusti al primo colpo.
+pl	Każde ćwiczenie dobrze za pierwszym razem.
+cs	Všechna cvičení správně napoprvé.
+#Nice work.
+ru	Хорошая работа.
+uk	Гарна робота.
+es	Buen trabajo.
+pt	Bom trabalho.
+fr	Beau travail.
+de	Gute Arbeit.
+it	Bel lavoro.
+pl	Dobra robota.
+cs	Dobrá práce.
+#Each drill you finish makes these moves feel natural in real games.
+ru	С каждым упражнением такие ходы в настоящих играх даются всё естественнее.
+uk	З кожною вправою такі ходи в справжніх іграх даються дедалі природніше.
+es	Cada ejercicio que terminas hace que estas jugadas te salgan solas en partidas reales.
+pt	Cada exercício concluído deixa essas jogadas mais naturais nos jogos de verdade.
+fr	Chaque exercice terminé rend ces coups plus naturels en vraie partie.
+de	Jede erledigte Übung macht diese Züge in echten Partien natürlicher.
+it	Ogni esercizio completato rende queste mosse più naturali nelle partite vere.
+pl	Każde ukończone ćwiczenie sprawia, że te ruchy w prawdziwych grach przychodzą naturalnie.
+cs	Každé hotové cvičení ti tyhle tahy ve skutečných hrách zpřirození.
+#Come back any time.
+ru	Возвращайтесь в любое время.
+uk	Повертайтеся будь-коли.
+es	Vuelve cuando quieras.
+pt	Volte quando quiser.
+fr	Revenez quand vous voulez.
+de	Komm jederzeit wieder.
+it	Torna quando vuoi.
+pl	Wracaj, kiedy chcesz.
+cs	Vrať se kdykoli.
+#Short practice often works best.
+ru	Короткие тренировки часто работают лучше всего.
+uk	Короткі тренування часто працюють найкраще.
+es	Practicar poco y a menudo suele funcionar mejor.
+pt	Treinos curtos costumam funcionar melhor.
+fr	De courts entraînements marchent souvent le mieux.
+de	Kurzes Üben wirkt oft am besten.
+it	Allenamenti brevi spesso funzionano meglio.
+pl	Krótkie treningi często działają najlepiej.
+cs	Krátký trénink často funguje nejlíp.
+#Max plays: {0}
+ru	Макс играет: {0}
+uk	Макс грає: {0}
+es	Max juega: {0}
+pt	Max joga: {0}
+fr	Max joue : {0}
+de	Max spielt: {0}
+it	Max gioca: {0}
+pl	Max gra: {0}
+cs	Max hraje: {0}
+#Undo and explain
+ru	Отменить и объяснить
+uk	Скасувати й пояснити
+es	Deshacer y explicar
+pt	Desfazer e explicar
+fr	Annuler et expliquer
+de	Rückgängig und erklären
+it	Annulla e spiega
+pl	Cofnij i wyjaśnij
+cs	Vrátit a vysvětlit
+#Keep my move
+ru	Оставить мой ход
+uk	Залишити мій хід
+es	Mantener mi jugada
+pt	Manter minha jogada
+fr	Garder mon coup
+de	Meinen Zug behalten
+it	Tieni la mia mossa
+pl	Zostaw mój ruch
+cs	Nechat můj tah
+#Max noticed a weaker move: {0}. Do you want to take it back?
+ru	Макс заметил слабый ход: {0}. Хотите его отменить?
+uk	Макс помітив слабкий хід: {0}. Хочете його скасувати?
+es	Max vio una jugada más débil: {0}. ¿Quieres deshacerla?
+pt	Max notou uma jogada mais fraca: {0}. Quer desfazê-la?
+fr	Max a repéré un coup plus faible : {0}. Voulez-vous l’annuler ?
+de	Max hat einen schwächeren Zug bemerkt: {0}. Willst du ihn zurücknehmen?
+it	Max ha notato una mossa più debole: {0}. Vuoi annullarla?
+pl	Max zauważył słabszy ruch: {0}. Chcesz go cofnąć?
+cs	Max si všiml slabšího tahu: {0}. Chceš ho vrátit?
+#Wait a moment!
+ru	Минутку!
+uk	Хвилинку!
+es	¡Un momento!
+pt	Espere um pouco!
+fr	Un instant !
+de	Moment mal!
+it	Un momento!
+pl	Chwileczkę!
+cs	Moment!
+#Max has a tip about your last move.
+ru	У Макса есть совет по вашему последнему ходу.
+uk	У Макса є порада щодо вашого останнього ходу.
+es	Max tiene un consejo sobre tu última jugada.
+pt	Max tem uma dica sobre sua última jogada.
+fr	Max a un conseil sur votre dernier coup.
+de	Max hat einen Tipp zu deinem letzten Zug.
+it	Max ha un consiglio sulla tua ultima mossa.
+pl	Max ma radę co do twojego ostatniego ruchu.
+cs	Max má radu k tvému poslednímu tahu.
+#Okay, we keep your move.
+ru	Хорошо, оставляем ваш ход.
+uk	Добре, залишаємо ваш хід.
+es	Vale, mantenemos tu jugada.
+pt	Tudo bem, mantemos sua jogada.
+fr	D’accord, on garde votre coup.
+de	Okay, wir behalten deinen Zug.
+it	Va bene, teniamo la tua mossa.
+pl	Dobrze, zostawiamy twój ruch.
+cs	Dobře, tah necháme.
+#Watch what happens next.
+ru	Смотрите, что будет дальше.
+uk	Дивіться, що буде далі.
+es	Mira lo que pasa ahora.
+pt	Veja o que acontece agora.
+fr	Regardez ce qui se passe ensuite.
+de	Schau, was jetzt passiert.
+it	Guarda cosa succede ora.
+pl	Zobacz, co będzie dalej.
+cs	Sleduj, co se stane dál.
+#Move taken back.
+ru	Ход отменён.
+uk	Хід скасовано.
+es	Jugada deshecha.
+pt	Jogada desfeita.
+fr	Coup annulé.
+de	Zug zurückgenommen.
+it	Mossa annullata.
+pl	Ruch cofnięty.
+cs	Tah vrácen.
+#A better move here: {0}
+ru	Здесь лучше так: {0}
+uk	Тут краще так: {0}
+es	Una jugada mejor aquí: {0}
+pt	Uma jogada melhor aqui: {0}
+fr	Un meilleur coup ici : {0}
+de	Ein besserer Zug hier: {0}
+it	Una mossa migliore qui: {0}
+pl	Lepszy ruch tutaj: {0}
+cs	Lepší tah tady: {0}
+#Hint 1 of 3: {0}
+ru	Подсказка 1 из 3: {0}
+uk	Підказка 1 з 3: {0}
+es	Pista 1 de 3: {0}
+pt	Dica 1 de 3: {0}
+fr	Indice 1 sur 3 : {0}
+de	Tipp 1 von 3: {0}
+it	Suggerimento 1 di 3: {0}
+pl	Podpowiedź 1 z 3: {0}
+cs	Nápověda 1 ze 3: {0}
+#Hint 2 of 3: {0}
+ru	Подсказка 2 из 3: {0}
+uk	Підказка 2 з 3: {0}
+es	Pista 2 de 3: {0}
+pt	Dica 2 de 3: {0}
+fr	Indice 2 sur 3 : {0}
+de	Tipp 2 von 3: {0}
+it	Suggerimento 2 di 3: {0}
+pl	Podpowiedź 2 z 3: {0}
+cs	Nápověda 2 ze 3: {0}
+#Hint 3 of 3: {0}
+ru	Подсказка 3 из 3: {0}
+uk	Підказка 3 з 3: {0}
+es	Pista 3 de 3: {0}
+pt	Dica 3 de 3: {0}
+fr	Indice 3 sur 3 : {0}
+de	Tipp 3 von 3: {0}
+it	Suggerimento 3 di 3: {0}
+pl	Podpowiedź 3 z 3: {0}
+cs	Nápověda 3 ze 3: {0}
+#Try the highlighted card: {0}.
+ru	Попробуйте выделенную карту: {0}.
+uk	Спробуйте виділену карту: {0}.
+es	Prueba la carta resaltada: {0}.
+pt	Tente a carta destacada: {0}.
+fr	Essayez la carte en surbrillance : {0}.
+de	Probier die markierte Karte: {0}.
+it	Prova la carta evidenziata: {0}.
+pl	Spróbuj podświetlonej karty: {0}.
+cs	Zkus zvýrazněnou kartu: {0}.
+#Try the highlighted button: {0}.
+ru	Попробуйте выделенную кнопку: {0}.
+uk	Спробуйте виділену кнопку: {0}.
+es	Prueba el botón resaltado: {0}.
+pt	Tente o botão destacado: {0}.
+fr	Essayez le bouton en surbrillance : {0}.
+de	Probier die markierte Schaltfläche: {0}.
+it	Prova il pulsante evidenziato: {0}.
+pl	Spróbuj podświetlonego przycisku: {0}.
+cs	Zkus zvýrazněné tlačítko: {0}.
+#Show me the card
+ru	Покажи карту
+uk	Покажи карту
+es	Muéstrame la carta
+pt	Mostre a carta
+fr	Montre-moi la carte
+de	Zeig mir die Karte
+it	Mostrami la carta
+pl	Pokaż kartę
+cs	Ukaž mi kartu
+#Explain why
+ru	Объясни почему
+uk	Поясни чому
+es	Explícame por qué
+pt	Explique por quê
+fr	Explique pourquoi
+de	Erklär warum
+it	Spiega perché
+pl	Wyjaśnij dlaczego
+cs	Vysvětli proč
+#Hint again
+ru	Подсказка ещё раз
+uk	Підказка ще раз
+es	Otra pista
+pt	Dica de novo
+fr	Encore un indice
+de	Noch ein Tipp
+it	Ancora un suggerimento
+pl	Podpowiedź jeszcze raz
+cs	Nápověda znovu
+#Next match: Max will play a little easier ({0}).
+ru	Следующий матч: Макс сыграет чуть легче ({0}).
+uk	Наступний матч: Макс зіграє трохи легше ({0}).
+es	Próxima partida: Max jugará un poco más fácil ({0}).
+pt	Próxima partida: Max vai jogar um pouco mais fácil ({0}).
+fr	Prochaine partie : Max jouera un peu plus facilement ({0}).
+de	Nächste Partie: Max spielt etwas leichter ({0}).
+it	Prossima partita: Max giocherà un po’ più facile ({0}).
+pl	Następny mecz: Max zagra trochę łatwiej ({0}).
+cs	Příští zápas: Max bude hrát o něco lehčeji ({0}).
+#Next match: Max will play stronger ({0}).
+ru	Следующий матч: Макс сыграет сильнее ({0}).
+uk	Наступний матч: Макс зіграє сильніше ({0}).
+es	Próxima partida: Max jugará más fuerte ({0}).
+pt	Próxima partida: Max vai jogar mais forte ({0}).
+fr	Prochaine partie : Max jouera plus fort ({0}).
+de	Nächste Partie: Max spielt stärker ({0}).
+it	Prossima partita: Max giocherà più forte ({0}).
+pl	Następny mecz: Max zagra mocniej ({0}).
+cs	Příští zápas: Max bude hrát silněji ({0}).
+#Next match: Max stays at {0}.
+ru	Следующий матч: Макс остаётся на уровне «{0}».
+uk	Наступний матч: Макс залишається на рівні «{0}».
+es	Próxima partida: Max sigue en {0}.
+pt	Próxima partida: Max continua em {0}.
+fr	Prochaine partie : Max reste au niveau {0}.
+de	Nächste Partie: Max bleibt bei {0}.
+it	Prossima partita: Max resta a {0}.
+pl	Następny mecz: Max zostaje na poziomie {0}.
+cs	Příští zápas: Max zůstává na úrovni {0}.
+#That move is allowed, but it does not solve this challenge.
+ru	Так ходить можно, но эту задачу это не решает.
+uk	Так ходити можна, але цього завдання це не розв’язує.
+es	Esa jugada está permitida, pero no resuelve este reto.
+pt	Essa jogada é permitida, mas não resolve este desafio.
+fr	Ce coup est autorisé, mais il ne résout pas ce défi.
+de	Dieser Zug ist erlaubt, löst aber diese Aufgabe nicht.
+it	Questa mossa è consentita, ma non risolve questa sfida.
+pl	Ten ruch jest dozwolony, ale nie rozwiązuje tego zadania.
+cs	Tenhle tah je povolený, ale úkol nevyřeší.
+#Not quite.
+ru	Не совсем.
+uk	Не зовсім.
+es	No exactamente.
+pt	Não exatamente.
+fr	Pas tout à fait.
+de	Nicht ganz.
+it	Non proprio.
+pl	Nie całkiem.
+cs	Ne tak úplně.
+#Read the question again slowly and look at each card.
+ru	Прочитайте вопрос ещё раз медленно и посмотрите на каждую карту.
+uk	Прочитайте запитання ще раз повільно й подивіться на кожну карту.
+es	Vuelve a leer la pregunta despacio y mira cada carta.
+pt	Leia a pergunta de novo com calma e olhe cada carta.
+fr	Relisez la question lentement et regardez chaque carte.
+de	Lies die Frage noch einmal langsam und schau dir jede Karte an.
+it	Rileggi la domanda con calma e guarda ogni carta.
+pl	Przeczytaj pytanie jeszcze raz powoli i spójrz na każdą kartę.
+cs	Přečti si otázku znovu pomalu a podívej se na každou kartu.
+#Here is the answer: {0}
+ru	Вот ответ: {0}
+uk	Ось відповідь: {0}
+es	Aquí tienes la respuesta: {0}
+pt	Aqui está a resposta: {0}
+fr	Voici la réponse : {0}
+de	Hier ist die Antwort: {0}
+it	Ecco la risposta: {0}
+pl	Oto odpowiedź: {0}
+cs	Tady je odpověď: {0}
+#One more example
+ru	Ещё один пример
+uk	Ще один приклад
+es	Un ejemplo más
+pt	Mais um exemplo
+fr	Encore un exemple
+de	Noch ein Beispiel
+it	Un altro esempio
+pl	Jeszcze jeden przykład
+cs	Ještě jeden příklad
+#Continue the lesson
+ru	Продолжить урок
+uk	Продовжити урок
+es	Seguir con la lección
+pt	Continuar a lição
+fr	Continuer la leçon
+de	Lektion fortsetzen
+it	Continua la lezione
+pl	Kontynuuj lekcję
+cs	Pokračovat v lekci
+#Skip to the exercises
+ru	Перейти к упражнениям
+uk	Перейти до вправ
+es	Ir a los ejercicios
+pt	Ir para os exercícios
+fr	Passer aux exercices
+de	Zu den Übungen springen
+it	Vai agli esercizi
+pl	Przejdź do ćwiczeń
+cs	Přejít ke cvičením
+#Skip ahead to the guided match
+ru	Перейти к матчу с подсказками
+uk	Перейти до матчу з підказками
+es	Saltar a la partida guiada
+pt	Pular para a partida guiada
+fr	Passer à la partie guidée
+de	Zur geführten Partie springen
+it	Salta alla partita guidata
+pl	Przejdź do meczu z przewodnikiem
+cs	Přeskočit na zápas s průvodcem
+#Hint 1 of 3:
+ru	Подсказка 1 из 3:
+uk	Підказка 1 з 3:
+es	Pista 1 de 3:
+pt	Dica 1 de 3:
+fr	Indice 1 sur 3 :
+de	Tipp 1 von 3:
+it	Suggerimento 1 di 3:
+pl	Podpowiedź 1 z 3:
+cs	Nápověda 1 ze 3:
+#Hint 2 of 3:
+ru	Подсказка 2 из 3:
+uk	Підказка 2 з 3:
+es	Pista 2 de 3:
+pt	Dica 2 de 3:
+fr	Indice 2 sur 3 :
+de	Tipp 2 von 3:
+it	Suggerimento 2 di 3:
+pl	Podpowiedź 2 z 3:
+cs	Nápověda 2 ze 3:
+#Hint 3 of 3:
+ru	Подсказка 3 из 3:
+uk	Підказка 3 з 3:
+es	Pista 3 de 3:
+pt	Dica 3 de 3:
+fr	Indice 3 sur 3 :
+de	Tipp 3 von 3:
+it	Suggerimento 3 di 3:
+pl	Podpowiedź 3 z 3:
+cs	Nápověda 3 ze 3:
+#A better move here:
+ru	Здесь лучше так:
+uk	Тут краще так:
+es	Una jugada mejor aquí:
+pt	Uma jogada melhor aqui:
+fr	Un meilleur coup ici :
+de	Ein besserer Zug hier:
+it	Una mossa migliore qui:
+pl	Lepszy ruch tutaj:
+cs	Lepší tah tady:
+#Here is the answer:
+ru	Вот ответ:
+uk	Ось відповідь:
+es	Aquí tienes la respuesta:
+pt	Aqui está a resposta:
+fr	Voici la réponse :
+de	Hier ist die Antwort:
+it	Ecco la risposta:
+pl	Oto odpowiedź:
+cs	Tady je odpověď:
+#clubs (♣)
+ru	трефы (♣)
+uk	трефи (♣)
+es	tréboles (♣)
+pt	paus (♣)
+fr	trèfle (♣)
+de	Kreuz (♣)
+it	fiori (♣)
+pl	trefle (♣)
+cs	kříže (♣)
+#diamonds (♦)
+ru	бубны (♦)
+uk	бубни (♦)
+es	diamantes (♦)
+pt	ouros (♦)
+fr	carreau (♦)
+de	Karo (♦)
+it	quadri (♦)
+pl	karo (♦)
+cs	káry (♦)
+#hearts (♥)
+ru	червы (♥)
+uk	чирви (♥)
+es	corazones (♥)
+pt	copas (♥)
+fr	cœur (♥)
+de	Herz (♥)
+it	cuori (♥)
+pl	kiery (♥)
+cs	srdce (♥)
+#spades (♠)
+ru	пики (♠)
+uk	піки (♠)
+es	picas (♠)
+pt	espadas (♠)
+fr	pique (♠)
+de	Pik (♠)
+it	picche (♠)
+pl	piki (♠)
+cs	piky (♠)
+#red
+ru	красный
+uk	червоний
+es	rojo
+pt	vermelho
+fr	rouge
+de	Rot
+it	rosso
+pl	czerwony
+cs	červená
+#blue
+ru	синий
+uk	синій
+es	azul
+pt	azul
+fr	bleu
+de	Blau
+it	blu
+pl	niebieski
+cs	modrá
+#green
+ru	зелёный
+uk	зелений
+es	verde
+pt	verde
+fr	vert
+de	Grün
+it	verde
+pl	zielony
+cs	zelená
+#yellow
+ru	жёлтый
+uk	жовтий
+es	amarillo
+pt	amarelo
+fr	jaune
+de	Gelb
+it	giallo
+pl	żółty
+cs	žlutá
+#Red
+ru	Красный
+uk	Червоний
+es	Rojo
+pt	Vermelho
+fr	Rouge
+de	Rot
+it	Rosso
+pl	Czerwony
+cs	Červená
+#Blue
+ru	Синий
+uk	Синій
+es	Azul
+pt	Azul
+fr	Bleu
+de	Blau
+it	Blu
+pl	Niebieski
+cs	Modrá
+#Green
+ru	Зелёный
+uk	Зелений
+es	Verde
+pt	Verde
+fr	Vert
+de	Grün
+it	Verde
+pl	Zielony
+cs	Zelená
+#Yellow
+ru	Жёлтый
+uk	Жовтий
+es	Amarillo
+pt	Amarelo
+fr	Jaune
+de	Gelb
+it	Giallo
+pl	Żółty
+cs	Žlutá
+#This player receives one vote, which can make them pick up a card.
+ru	Этот игрок получает один голос, из-за которого ему, возможно, придётся взять карту.
+uk	Цей гравець отримує один голос, через який йому, можливо, доведеться взяти карту.
+es	Este jugador recibe un voto, que puede obligarle a robar una carta.
+pt	Este jogador recebe um voto, que pode fazê-lo comprar uma carta.
+fr	Ce joueur reçoit une voix, qui peut l’obliger à piocher une carte.
+de	Dieser Spieler bekommt eine Stimme, wegen der er eine Karte ziehen muss.
+it	Questo giocatore riceve un voto, che può fargli pescare una carta.
+pl	Ten gracz dostaje jeden głos, przez który może musieć dobrać kartę.
+cs	Tento hráč dostane jeden hlas, kvůli kterému si možná bude muset líznout kartu.
+#You took extra cards earlier; now give one to each other player.
+ru	Раньше вы взяли лишние карты — теперь отдайте по одной каждому другому игроку.
+uk	Раніше ви взяли зайві карти — тепер віддайте по одній кожному іншому гравцеві.
+es	Antes cogiste cartas de más; ahora da una a cada uno de los demás jugadores.
+pt	Antes você pegou cartas extras; agora dê uma para cada outro jogador.
+fr	Vous avez pris des cartes en trop ; donnez-en maintenant une à chaque autre joueur.
+de	Du hast vorhin extra Karten genommen; gib jetzt jedem anderen Spieler eine.
+it	Prima hai preso carte in più; ora danne una a ciascun altro giocatore.
+pl	Wcześniej wziąłeś dodatkowe karty; teraz daj po jednej każdemu innemu graczowi.
+cs	Předtím sis vzal karty navíc; teď dej po jedné každému dalšímu hráči.
+#Start the whole plan
+ru	Пройти весь план
+uk	Пройти весь план
+es	Empezar el plan completo
+pt	Começar o plano todo
+fr	Lancer tout le plan
+de	Ganzen Plan starten
+it	Inizia tutto il piano
+pl	Zacznij cały plan
+cs	Spustit celý plán
+#{0} drills
+ru	{0|one:# упражнение|few:# упражнения|many:# упражнений|other:# упражнения}
+uk	{0|one:# вправа|few:# вправи|many:# вправ|other:# вправи}
+es	{0|one:# ejercicio|other:# ejercicios}
+pt	{0|one:# exercício|other:# exercícios}
+fr	{0|one:# exercice|other:# exercices}
+de	{0|one:# Übung|other:# Übungen}
+it	{0|one:# esercizio|other:# esercizi}
+pl	{0|one:# ćwiczenie|few:# ćwiczenia|many:# ćwiczeń|other:# ćwiczenia}
+cs	{0|one:# cvičení|few:# cvičení|many:# cvičení|other:# cvičení}

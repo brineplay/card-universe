@@ -99,16 +99,31 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  m.owned=[...new Set([...mergeArr(r.owned),...mergeArr(l.owned).filter(id=>!baseOwned.has(id))])];
  if(l.equip&&b.equip){m.equip={...(r.equip||{})};for(const k of Object.keys(l.equip))if(l.equip[k]!==b.equip[k])m.equip[k]=l.equip[k]}
  if(JSON.stringify(l.avatar)!==JSON.stringify(b.avatar))m.avatar=l.avatar;
+ // 7.0 avatarKeep (economy.js keepAccessory) follows the avatar it belongs to.
+ if(JSON.stringify(l.avatarKeep)!==JSON.stringify(b.avatarKeep)){if(l.avatarKeep===undefined)delete m.avatarKeep;else m.avatarKeep=l.avatarKeep}
  // Achievement progress: counters add up, best streaks keep the higher one.
  const la=l.achievements,ba=b.achievements,ra=m.achievements;
  if(la?.counts&&ra?.counts&&typeof ra.counts==='object'){
   const bc=ba?.counts||{};
   for(const k of Object.keys(la.counts)){
-   if(k==='winStreak'||k.startsWith('streak:')||k==='activeDays')ra.counts[k]=Math.max(mergeNum(ra.counts[k]),mergeNum(la.counts[k]));
+   if(k==='winStreak'||k.startsWith('streak:')||k==='activeDays'||k==='puzzleStreak'||k.startsWith('club'))ra.counts[k]=Math.max(mergeNum(ra.counts[k]),mergeNum(la.counts[k]));
    else ra.counts[k]=mergeAdd(ra.counts[k],la.counts[k],bc[k]);
   }
   if(typeof la.lastDay==='string'&&(!ra.lastDay||la.lastDay>ra.lastDay))ra.lastDay=la.lastDay;
  }
+ // Claimed badges and collection stages only ever grow: a claim on either device stays claimed (an older app
+ // may also have dropped the ones it does not know), and a collection keeps the higher stage.
+ const higher=(to,from)=>{if(!from||typeof from!=='object'||Array.isArray(from))return;for(const [id,v] of Object.entries(from)){const o=to[id];if(v&&typeof v==='object'&&Number.isSafeInteger(v.stage)&&(!o||typeof o!=='object'||!Number.isSafeInteger(o.stage)||v.stage>o.stage||v.stage===o.stage&&mergeNum(v.progress)>mergeNum(o.progress)))to[id]={...v}}};
+ const obj=(x,k)=>x[k]&&typeof x[k]==='object'&&!Array.isArray(x[k])?x[k]:(x[k]={});
+ if(la&&typeof la==='object'){
+  if(!ra||typeof ra!=='object')m.achievements=JSON.parse(JSON.stringify(la));
+  else{ra.claimed=[...new Set([...mergeArr(ra.claimed),...mergeArr(la.claimed)])];higher(obj(ra,'collections'),la.collections)}
+ }
+ const lr=l.rewardReceipts,rr=m.rewardReceipts;
+ if(lr&&lr.schema===1&&rr&&typeof rr==='object'&&rr.schema===1){
+  rr.badges=[...new Set([...mergeArr(rr.badges),...mergeArr(lr.badges)])];higher(obj(rr,'collections'),lr.collections);
+  if(lr.ext&&typeof lr.ext==='object'){const re=obj(rr,'ext');re.badges=[...new Set([...mergeArr(re.badges),...mergeArr(lr.ext.badges)])];higher(obj(re,'collections'),lr.ext.collections)}
+ }else if(lr&&lr.schema===1&&!rr)m.rewardReceipts=JSON.parse(JSON.stringify(lr));
  // Daily login reward: keep the most recent claim (the coins already merged above).
  if(l.login&&typeof l.login==='object'&&typeof l.login.last==='string'&&(!m.login||!(m.login.last>=l.login.last)))m.login=l.login;
  // App tour: once seen on any device, it stays seen.
@@ -122,16 +137,72 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  // Poker: chips move only through cloud-confirmed saves; practice stats are local.
  const lp=l.poker?.practice,bp=b.poker?.practice,rp=m.poker?.practice;
  if(lp&&rp){for(const k of ['hands','wins','holdem','draw'])rp[k]=mergeAdd(rp[k],lp[k],bp?.[k]);rp.lessons=[...new Set([...mergeArr(rp.lessons),...mergeArr(lp.lessons)])]}
+    // 7.0 Daily puzzles {v:1, days:{date:{b|i|a|e:[hints,tries,seconds]}}, older:{to,n,clean,tries,b,i,a,e,run,runTo}, best}
+    // (contract in puzzle-core.js): keep every puzzle solved on either device (the cloud entry wins for the
+    // same puzzle). A puzzle paid on both devices since the last sync is paid once: this device's coins and
+    // achievement counts for it are taken back. `older` covers trimmed days: the copy that reaches the later
+    // `to` wins, the same `to` keeps the higher counters. best keeps the higher.
+    const lz=l.puzzles,bz=b.puzzles&&b.puzzles.v===1?b.puzzles:{};
+    if(lz&&typeof lz==='object'&&lz.v===1){const rz=m.puzzles&&m.puzzles.v===1?m.puzzles:(m.puzzles={v:1,days:{},older:{},best:0});const days=rz.days&&typeof rz.days==='object'&&!Array.isArray(rz.days)?rz.days:(rz.days={});
+     const bd=bz.days&&typeof bz.days==='object'?bz.days:{},pay={b:20,i:30,a:45,e:60},rc=m.achievements&&m.achievements.counts&&typeof m.achievements.counts==='object'?m.achievements.counts:null,less=(k)=>{if(rc&&mergeNum(rc[k])>0)rc[k]--};
+     for(const [d,x] of Object.entries(lz.days&&typeof lz.days==='object'?lz.days:{}))if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&x&&typeof x==='object'&&!Array.isArray(x)){
+      const rd=days[d]&&typeof days[d]==='object'?days[d]:{};
+      for(const k of Object.keys(x))if(pay[k]&&rd[k]&&!(bd[d]&&bd[d][k])){m.coins=Math.max(0,m.coins-pay[k]);less('puzzleSolve');if(k==='e')less('puzzleExpert');if(Array.isArray(x[k])&&x[k][0]===0)less('puzzleClean')}
+      days[d]={...x,...rd}}
+     const lo=lz.older&&typeof lz.older==='object'?lz.older:{},ro=rz.older&&typeof rz.older==='object'?rz.older:(rz.older={}),lt=String(lo.to||''),rt=String(ro.to||'');
+     if(lt>rt)rz.older={...lo};else if(lt===rt&&lt)for(const k of Object.keys(lo))if(k!=='to'&&k!=='runTo')ro[k]=Math.max(mergeNum(ro[k]),mergeNum(lo[k]));
+     rz.best=Math.max(mergeNum(rz.best),mergeNum(lz.best))}
+    // 7.0 Season pass: merged season by season in mergePass (below).
+    const mp=mergePass(b.pass,l.pass,m.pass);if(mp)m.pass=mp;
  return JSON.stringify(m);
+}
+// 7.0 Season pass (shape in pass-core.js): {v:1, season, xp, done:[challenge ids], prog:{id: n | [dates|games]},
+// claimed:[levels], day:{id, m, g}, log:[…], past:{<season>: {xp, done, claimed}}}. Every season, current or
+// past, is merged on its own: XP adds up (what this device earned since the base is added to the cloud value),
+// finished challenges and claimed levels are united. The newest season is the current one and every other
+// season goes to past, so a device that was offline across a season boundary keeps the XP it earned in the old
+// season. Open challenge progress and today's soft-cap counters add up the same way; the XP log is united.
+function mergePass(bq,lq,rq){
+ const ok=q=>!!q&&typeof q==='object'&&q.v===1&&Number.isSafeInteger(q.season)&&q.season>=0,obj=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
+ if(!ok(lq))return null;
+ if(!ok(rq))return lq;
+ const B=ok(bq)?bq:null,unite=(...a)=>[...new Set(a.flatMap(mergeArr))];
+ const view=q=>{const o={};for(const [k,v] of Object.entries(obj(q.past)))if(/^\d{1,4}$/.test(k)&&v&&typeof v==='object')o[k]=v;o[q.season]={xp:q.xp,done:q.done,claimed:q.claimed};return o};
+ const vb=B?view(B):{},vl=view(lq),vr=view(rq),season=Math.max(lq.season,rq.season),seasons={};
+ for(const k of new Set([...Object.keys(vl),...Object.keys(vr)])){
+  const x=vl[k],y=vr[k],z=vb[k],one=x||y;
+  // A season the base had but one side no longer has was folded into another season there (see below): only
+  // what the other side added since the base is still new.
+  seasons[k]={xp:x&&y?mergeAdd(y.xp,x.xp,z?z.xp:0):z?Math.max(0,mergeNum(one.xp)-mergeNum(z.xp)):mergeNum(one.xp),done:x&&y||!z?unite(y&&y.done,x&&x.done).filter(v=>typeof v==='string'):mergeArr(one.done).filter(v=>typeof v==='string'&&!mergeArr(z.done).includes(v)),claimed:unite(y&&y.claimed,x&&x.claimed).filter(Number.isSafeInteger).sort((p,q)=>p-q)};
+ }
+ const cur=seasons[season]||{xp:0,done:[],claimed:[]};delete seasons[season];
+ const L=lq.season===season?lq:null,R=rq.season===season?rq:null,S=B&&B.season===season?B:null;
+ const out={...(R||L),v:1,season,xp:cur.xp,done:cur.done,claimed:cur.claimed,past:seasons};
+ if(L&&R){
+  const lp=obj(L.prog),rp=obj(R.prog),bp=S?obj(S.prog):{},prog={};
+  for(const k of new Set([...Object.keys(lp),...Object.keys(rp)])){const a=lp[k],c=rp[k];prog[k]=Array.isArray(a)||Array.isArray(c)?unite(c,a):mergeAdd(c,a,bp[k])}
+  out.prog=prog;
+  const ld=obj(L.day),rd=obj(R.day),bd=S?obj(S.day):{},same=bd.id&&bd.id===ld.id;
+  if(ld.id&&ld.id===rd.id){const g={...obj(rd.g)};for(const k of Object.keys(obj(ld.g)))g[k]=mergeAdd(obj(rd.g)[k],ld.g[k],same?obj(bd.g)[k]:0);out.day={id:ld.id,m:mergeAdd(rd.m,ld.m,same?bd.m:0),g}}
+  else out.day=String(ld.id||'')>String(rd.id||'')?L.day:R.day;
+  const seen=new Set(),log=[];for(const e of [...mergeArr(R.log),...mergeArr(L.log)])if(e&&typeof e==='object'&&!seen.has(e.t+'|'+e.k+'|'+e.g+'|'+e.x)){seen.add(e.t+'|'+e.k+'|'+e.g+'|'+e.x);log.push(e)}
+  out.log=log.sort((p,q)=>p.t-q.t).slice(-12);
+ }
+ const keys=Object.keys(out.past).map(Number).sort((p,q)=>q-p).slice(0,24).sort((p,q)=>p-q);
+ out.past=Object.fromEntries(keys.map(k=>[k,out.past[k]]));
+ // Never adopt a season later than the clock allows (a device whose clock ran ahead): fold it back into the
+ // current season by the server-corrected clock (pass-core.js).
+ const P=window.CUPass;
+ return P&&typeof P.fold==='function'?P.fold(out)||out:out;
 }
 function mergeProfile(bRaw,lRaw,rRaw){
  const b=bRaw===undefined?{}:mergeJSON(bRaw),l=mergeJSON(lRaw),r=mergeJSON(rRaw);
  if(!b||!l||!r)return null;
  const m={...r};
  for(const k of ['games','wins'])m[k]=mergeAdd(r[k],l[k],b[k]);
- for(const k of Object.keys(l))if(!['games','wins','seen','coach'].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];
+ for(const k of Object.keys(l))if(!['games','wins','seen','coach',...(window.CUMastery?['mastery']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];
  if(Array.isArray(l.seen)||Array.isArray(r.seen))m.seen=[...new Set([...mergeArr(r.seen),...mergeArr(l.seen)])].slice(-200);
- if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
+ if(window.CUMastery&&(l.mastery||r.mastery))m.mastery=CUMastery.merge(b.mastery,l.mastery,r.mastery);if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
  return JSON.stringify(m);
 }
 function mergeScore(bRaw,lRaw,rRaw){
@@ -524,7 +595,9 @@ async function pollGifts(){
 window.addEventListener('cu-coin-gift',e=>{
  if(!document.body||!e.detail)return;
  const toast=document.createElement('div');toast.setAttribute('role','status');
- toast.textContent=e.detail.reward?'🏆 '+(e.detail.name||'Arena reward')+': +'+e.detail.amount.toLocaleString()+' coins'+(e.detail.items?.length?' and '+(e.detail.items.length===1?'a new table':e.detail.items.length+' new tables'):''):'🪙 +'+e.detail.amount.toLocaleString()+' coins from '+(e.detail.name||'a party player');
+ // 7.0: rewards can be coins only (club quests and podiums) or items of any kind, not only tables.
+ const gi=e.detail.items||[],tables=gi.length&&gi.every(i=>String(i).startsWith('table:')),gn=e.detail.name||'Arena reward';
+ toast.textContent=e.detail.reward?'🏆 '+(window.CardLocales?.t?.(gn)||gn)+': +'+e.detail.amount.toLocaleString()+' coins'+(gi.length?' and '+(tables?(gi.length===1?'a new table':gi.length+' new tables'):(gi.length===1?'a new item':gi.length+' new items')):''):'🪙 +'+e.detail.amount.toLocaleString()+' coins from '+(e.detail.name||'a party player');
  Object.assign(toast.style,{position:'fixed',top:'max(12px,env(safe-area-inset-top))',left:'50%',transform:'translateX(-50%)',maxWidth:'90vw',width:'max-content',padding:'14px 20px',border:'1px solid #eace84',borderRadius:'14px',background:'#243e30',color:'#ffe5a0',boxShadow:'0 8px 30px #0008',zIndex:99999,fontWeight:'800',pointerEvents:'none'});
  document.body.append(toast);setTimeout(()=>toast.remove(),5000);
 });
@@ -557,7 +630,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=6100');
+  const B=await import('./cu-backend.js?v=711');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;

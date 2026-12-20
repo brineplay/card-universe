@@ -35,6 +35,9 @@ function resolveTable(id){
  return 'green-felt';
 }
 function material(id){
+ // 7.0 season pass tables (table:s<n>-<i>) are procedural tiles from pass-core.js.
+ const season=window.CUPassArt?.table(id);
+ if(season)return {...season,layer:'linear-gradient(rgba(9,14,20,0),rgba(9,14,20,0)), '+season.url,size:TILE_SIZE+', '+TILE_SIZE};
  const key=resolveTable(id),[base,edge,shade]=TABLES[key];
  const url='url("./cu-texture-'+key+'.webp")';
  // A flat shade, not a stretched overlay or viewport-dependent vignette.
@@ -81,6 +84,8 @@ function warmSelected(){
 }
 
 function sprite(style,key,alt=''){
+ // 7.0 season pass decks and backs are drawn by pass-core.js; it returns '' for UNO faces so UNO keeps its own look.
+ if(window.CUPassArt?.has(style))return window.CUPassArt.sprite(style,key,alt);
  const p=sheet(style,key);
  if(!p)return '';
  // Use a real image with a clipped viewport rather than oversized composited
@@ -125,7 +130,7 @@ function apply(){
  if(changed)window.dispatchEvent(new CustomEvent('cu-style-change'));
 }
 function setContext(isUno=false,side=false){context={uno:!!isUno,side:!!side};apply()}
-function frame(i){i=Math.max(0,Math.min(11,Number(i)||0));return '<span class="cu-frame-art" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
+function frame(i){if(typeof i==='string'&&!/^\d+$/.test(i))return window.CUPassArt?.frame(i)||frame(0);i=Math.max(0,Math.min(11,Number(i)||0));return '<span class="cu-frame-art" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
 function icon(i){return '<span class="cu-reward-icon" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
 window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape,material,surface,tablePreview,TILE_SIZE};
 apply();
