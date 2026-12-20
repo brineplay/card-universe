@@ -47,6 +47,9 @@
     "draw-choice": "Keep the cards that already work together, like pairs. Swap the single cards that do not help.",
     deadwood: "Add up the cards that are not in a meld. Throw the one that costs the most, and never break a finished meld.",
     "knock-timing": "Count your deadwood after the discard. 10 or less: knock now. 0: that is gin, which is even better.",
+    // Canasta and Egyptian Ratscrew (7.2)
+    "pile-control": "A big pile is worth taking if its top card fits a meld. When you discard, avoid cards the next player can add to their melds.",
+    "slap-timing": "Look at the top three cards. Two of a kind on top, or with one card between them: slap! Anything else: keep your hands still.",
   };
   // ---------- building positions ----------
   // spec: { opp: {seat: [cards]}, oppCount: n | {seat:n}, trick: [[seat, card]...], played: [cards],

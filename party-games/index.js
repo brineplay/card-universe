@@ -5,4 +5,6 @@
 for (const f of [
   "bots.js",
   "gin.js",
+  "canasta.js",
+  "ratscrew.js",
 ]) require("./" + f);

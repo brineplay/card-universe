@@ -33,10 +33,10 @@
     "defence-cost": { title: "Defending efficiently", tip: "Beat an attack with the smallest card that works, and avoid using trumps on low cards.", games: ["durak-throw", "durak-transfer", "durak-combined", "akulina"] },
     "take-or-defend": { title: "When to take the cards", tip: "Sometimes taking cards now is cheaper than giving away your best cards.", games: ["durak-throw", "durak-transfer", "durak-combined", "akulina"] },
     "attack-choice": { title: "Choosing an attack", tip: "Attack with low cards and with ranks you hold more than once.", games: ["durak-throw", "durak-transfer", "durak-combined"] },
-    "card-memory": { title: "Remembering cards", tip: "Use the cards that have already been played to guess what is still out there.", games: ["fish", "hearts", "spades", "thousand", "cheat", "rummy", "gin"] },
+    "card-memory": { title: "Remembering cards", tip: "Use the cards that have already been played to guess what is still out there.", games: ["fish", "hearts", "spades", "thousand", "cheat", "rummy", "gin", "canasta"] },
     "ask-choice": { title: "Asking smart questions", tip: "Ask for ranks you hold most, and for cards someone recently asked for.", games: ["fish"] },
     "bluff-call": { title: "Calling bluffs", tip: "Call when the claim is impossible or very unlikely from the cards you hold.", games: ["cheat"] },
-    "meld-timing": { title: "Laying down sets", tip: "Lay down sets and runs before you get caught with many points in your hand.", games: ["rummy", "gin"] },
+    "meld-timing": { title: "Laying down sets", tip: "Lay down sets and runs before you get caught with many points in your hand.", games: ["rummy", "gin", "canasta"] },
     // Added with Gin Rummy (7.2).
     "deadwood": { title: "Cutting deadwood", tip: "Throw away high cards that are not in a meld, and keep your melds together.", games: ["gin"] },
     "knock-timing": { title: "Knocking at the right time", tip: "Knock as soon as your deadwood is low enough, unless gin is one card away. Gin cannot be undercut.", games: ["gin"] },
@@ -48,6 +48,9 @@
     "pot-odds": { title: "Calling the right bets", tip: "Compare the chips you must add with the chips you can win. Give up weak hands when the bet is big.", games: ["poker-holdem", "poker-draw"] },
     "value-bet": { title: "Playing strong hands", tip: "With a strong hand, bet or raise so the pot grows, and do not give up a hand that is likely to win.", games: ["poker-holdem", "poker-draw"] },
     "draw-choice": { title: "Choosing cards to exchange", tip: "Keep pairs and cards that work together. Exchange lonely low cards.", games: ["poker-draw"] },
+    // Added with Canasta and Egyptian Ratscrew (7.2).
+    "pile-control": { title: "Controlling the pile", tip: "Take the pile when it is big and you can use its top card. Do not throw cards the next player can use to take it.", games: ["canasta"] },
+    "slap-timing": { title: "Slapping at the right time", tip: "Slap only a double or a sandwich, and slap it before anyone else. A wrong slap costs you a card.", games: ["ratscrew"] },
   };
   // Mastery levels: [name, experience needed, average accuracy needed over the last 10 analysed matches].
   const LEVELS = [
