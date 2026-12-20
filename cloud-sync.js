@@ -104,7 +104,7 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  if(la?.counts&&ra?.counts&&typeof ra.counts==='object'){
   const bc=ba?.counts||{};
   for(const k of Object.keys(la.counts)){
-   if(k==='winStreak'||k.startsWith('streak:')||k==='activeDays')ra.counts[k]=Math.max(mergeNum(ra.counts[k]),mergeNum(la.counts[k]));
+   if(k==='winStreak'||k.startsWith('streak:')||k==='activeDays'||k==='puzzleStreak')ra.counts[k]=Math.max(mergeNum(ra.counts[k]),mergeNum(la.counts[k]));
    else ra.counts[k]=mergeAdd(ra.counts[k],la.counts[k],bc[k]);
   }
   if(typeof la.lastDay==='string'&&(!ra.lastDay||la.lastDay>ra.lastDay))ra.lastDay=la.lastDay;
@@ -122,6 +122,20 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  // Poker: chips move only through cloud-confirmed saves; practice stats are local.
  const lp=l.poker?.practice,bp=b.poker?.practice,rp=m.poker?.practice;
  if(lp&&rp){for(const k of ['hands','wins','holdem','draw'])rp[k]=mergeAdd(rp[k],lp[k],bp?.[k]);rp.lessons=[...new Set([...mergeArr(rp.lessons),...mergeArr(lp.lessons)])]}
+    // 7.0 Daily puzzles {v:1, days:{date:{level:{h,t,ms,at}}}, older:{counters}, best}: keep every puzzle
+    // solved on either device (the cloud entry wins for the same puzzle); counters add up, best keeps the higher.
+    const lz=l.puzzles,bz=b.puzzles&&b.puzzles.v===1?b.puzzles:{};
+    if(lz&&typeof lz==='object'&&lz.v===1){const rz=m.puzzles&&m.puzzles.v===1?m.puzzles:(m.puzzles={v:1,days:{},older:{},best:0});const days=rz.days&&typeof rz.days==='object'&&!Array.isArray(rz.days)?rz.days:(rz.days={});
+     for(const [d,x] of Object.entries(lz.days&&typeof lz.days==='object'?lz.days:{}))if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&x&&typeof x==='object'&&!Array.isArray(x))days[d]={...x,...(days[d]&&typeof days[d]==='object'?days[d]:{})};
+     const ro=rz.older&&typeof rz.older==='object'?rz.older:(rz.older={});for(const k of Object.keys(lz.older&&typeof lz.older==='object'?lz.older:{}))ro[k]=mergeAdd(ro[k],lz.older[k],bz.older?.[k]);
+     rz.best=Math.max(mergeNum(rz.best),mergeNum(lz.best))}
+    // 7.0 Season pass {v:1, season, xp, claimed:[levels], past:{season:{xp}}}: XP adds up within a season,
+    // claimed levels are united, a newer season wins and the older one is kept in past with its best XP.
+    const lq=l.pass,bq=b.pass,rq=m.pass,pastMax=(...ps)=>{const o={};for(const p of ps)for(const [k,v] of Object.entries(p&&typeof p==='object'?p:{}))if(v&&typeof v==='object'&&(!o[k]||mergeNum(v.xp)>mergeNum(o[k].xp)))o[k]={...v};return o};
+    if(lq&&lq.v===1&&Number.isSafeInteger(lq.season)){
+     if(!rq||rq.v!==1||!Number.isSafeInteger(rq.season)||lq.season>rq.season)m.pass={...lq,past:pastMax(rq&&rq.v===1?rq.past:null,lq.past,rq&&rq.v===1&&Number.isSafeInteger(rq.season)?{[rq.season]:{xp:mergeNum(rq.xp)}}:null)};
+     else if(lq.season===rq.season){rq.xp=mergeAdd(rq.xp,lq.xp,bq&&bq.v===1&&bq.season===lq.season?bq.xp:0);rq.claimed=[...new Set([...mergeArr(rq.claimed),...mergeArr(lq.claimed)])].filter(Number.isSafeInteger).sort((x,y)=>x-y);rq.past=pastMax(rq.past,lq.past)}
+     else rq.past=pastMax(rq.past,lq.past,{[lq.season]:{xp:mergeNum(lq.xp)}})}
  return JSON.stringify(m);
 }
 function mergeProfile(bRaw,lRaw,rRaw){
