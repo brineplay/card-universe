@@ -1,0 +1,2842 @@
+#Partner
+de	Partner
+pl	Partner
+cs	Partner
+#Hand over · Next hand when you are ready
+ru	Раздача окончена · Следующая — когда будете готовы
+uk	Роздачу завершено · Наступна — коли будете готові
+es	Mano terminada · Siguiente mano cuando quieras
+pt	Mão encerrada · Próxima mão quando quiser
+fr	Manche terminée · Manche suivante quand vous êtes prêt
+de	Runde vorbei · Nächste Runde, wenn du bereit bist
+it	Mano finita · Prossima mano quando sei pronto
+pl	Rozdanie zakończone · Następne, gdy będziesz gotowy
+cs	Kolo skončilo · Další kolo, až budeš připraven
+#The stock is empty: take the pile or end the hand
+ru	Колода пуста: возьмите сброс или закончите раздачу
+uk	Колода порожня: візьміть скид або завершіть роздачу
+es	El mazo está vacío: toma el pozo o termina la mano
+pt	O monte acabou: pegue o lixo ou encerre a mão
+fr	La pioche est vide : prenez la défausse ou terminez la manche
+de	Der Talon ist leer: Nimm den Stapel oder beende die Runde
+it	Il mazzo è vuoto: prendi il pozzo o chiudi la mano
+pl	Talia jest pusta: weź stos lub zakończ rozdanie
+cs	Balíček je prázdný: vezmi odhazovací balíček, nebo ukonči kolo
+#Draw from the stock or take the pile
+ru	Возьмите карту из колоды или весь сброс
+uk	Візьміть карту з колоди або весь скид
+es	Roba del mazo o toma el pozo
+pt	Compre do monte ou pegue o lixo
+fr	Piochez ou prenez la défausse
+de	Zieh vom Talon oder nimm den Stapel
+it	Pesca dal mazzo o prendi il pozzo
+pl	Dobierz z talii lub weź stos
+cs	Lízni si z balíčku, nebo vezmi odhazovací balíček
+#Meld, then discard one card
+ru	Выкладывайте, затем сбросьте одну карту
+uk	Викладайте, потім скиньте одну карту
+es	Baja combinaciones y luego descarta una carta
+pt	Baixe jogos e depois descarte uma carta
+fr	Posez vos combinaisons, puis défaussez une carte
+de	Lege Kombinationen aus und wirf dann eine Karte ab
+it	Cala le combinazioni, poi scarta una carta
+pl	Wyłóż układy, potem odrzuć jedną kartę
+cs	Vylož kombinace a pak odhoď jednu kartu
+#Take the pile
+ru	Взять сброс
+uk	Взяти скид
+es	Tomar el pozo
+pt	Pegar o lixo
+fr	Prendre la défausse
+de	Stapel nehmen
+it	Prendi il pozzo
+pl	Weź stos
+cs	Vzít odhazovací balíček
+#Frozen
+ru	Заморожен
+uk	Заморожено
+es	Congelado
+pt	Congelado
+fr	Gelée
+de	Eingefroren
+it	Congelato
+pl	Zamrożony
+cs	Zmrazený
+#The stock ran out
+ru	Колода закончилась
+uk	Колода закінчилася
+es	Se acabó el mazo
+pt	O monte acabou
+fr	La pioche est épuisée
+de	Der Talon ist aufgebraucht
+it	Il mazzo è finito
+pl	Talia się skończyła
+cs	Balíček došel
+#You went out
+ru	Вы вышли
+uk	Ви вийшли
+es	Te has ido
+pt	Você bateu
+fr	Vous êtes sorti
+de	Du bist ausgegangen
+it	Sei uscito
+pl	Wyszedłeś
+cs	Vyšel jsi
+#Concealed!
+ru	С руки!
+uk	З руки!
+es	¡Desde la mano!
+pt	Direto da mão!
+fr	Main cachée !
+de	Aus der Hand!
+it	Dalla mano!
+pl	Z ręki!
+cs	Z ruky!
+#The score sheet is above.
+ru	Итоги раздачи — выше.
+uk	Підсумки роздачі — вище.
+es	La hoja de puntos está arriba.
+pt	A folha de pontos está acima.
+fr	La feuille de score est au-dessus.
+de	Der Punktezettel steht oben.
+it	Il foglio dei punti è sopra.
+pl	Tabela wyników jest powyżej.
+cs	Tabulka bodů je nahoře.
+#End the hand
+ru	Закончить раздачу
+uk	Завершити роздачу
+es	Terminar la mano
+pt	Encerrar a mão
+fr	Terminer la manche
+de	Runde beenden
+it	Chiudi la mano
+pl	Zakończ rozdanie
+cs	Ukončit kolo
+#Go out ✨
+ru	Выйти ✨
+uk	Вийти ✨
+es	Irse ✨
+pt	Bater ✨
+fr	Sortir ✨
+de	Ausgehen ✨
+it	Esci ✨
+pl	Wyjdź ✨
+cs	Vyjít ✨
+#Clear
+ru	Сбросить выбор
+uk	Скинути вибір
+es	Borrar
+pt	Limpar
+fr	Effacer
+de	Auswahl löschen
+it	Annulla
+pl	Wyczyść
+cs	Zrušit výběr
+#First meld (auto)
+ru	Первая выкладка (авто)
+uk	Перша викладка (авто)
+es	Primera bajada (auto)
+pt	Primeira baixa (auto)
+fr	Première pose (auto)
+de	Erste Auslage (auto)
+it	Prima calata (auto)
+pl	Pierwsze wyłożenie (auto)
+cs	První vyložení (auto)
+#Select cards to meld, or one card to discard.
+ru	Выберите карты для выкладки или одну карту для сброса.
+uk	Виберіть карти для викладки або одну карту для скидання.
+es	Elige cartas para bajar, o una carta para descartar.
+pt	Escolha cartas para baixar, ou uma carta para descartar.
+fr	Choisissez des cartes à poser, ou une carte à défausser.
+de	Wähle Karten zum Auslegen oder eine Karte zum Abwerfen.
+it	Scegli le carte da calare, o una carta da scartare.
+pl	Wybierz karty do wyłożenia albo jedną kartę do odrzucenia.
+cs	Vyber karty k vyložení, nebo jednu kartu k odhození.
+#Shared win!
+ru	Общая победа!
+uk	Спільна перемога!
+es	¡Victoria compartida!
+pt	Vitória dividida!
+fr	Victoire partagée !
+de	Geteilter Sieg!
+it	Vittoria condivisa!
+pl	Wspólna wygrana!
+cs	Společná výhra!
+#Your side wins the match!
+ru	Ваша сторона выиграла матч!
+uk	Ваша сторона виграла матч!
+es	¡Tu bando gana la partida!
+pt	Seu lado vence a partida!
+fr	Votre camp gagne la partie !
+de	Deine Seite gewinnt die Partie!
+it	La tua squadra vince la partita!
+pl	Twoja strona wygrywa mecz!
+cs	Tvoje strana vyhrává zápas!
+#Match total
+ru	Всего в матче
+uk	Усього в матчі
+es	Total de la partida
+pt	Total da partida
+fr	Total de la partie
+de	Gesamt in der Partie
+it	Totale della partita
+pl	Suma w meczu
+cs	Celkem v zápase
+#Red threes
+ru	Красные тройки
+uk	Червоні трійки
+es	Treses rojos
+pt	Três vermelhos
+fr	Trois rouges
+de	Rote Dreien
+it	Tre rossi
+pl	Czerwone trójki
+cs	Červené trojky
+#Your side's melds appear here
+ru	Здесь появятся ваши выкладки
+uk	Тут з'являться ваші викладки
+es	Aquí aparecen las combinaciones de tu bando
+pt	Os jogos do seu lado aparecem aqui
+fr	Les combinaisons de votre camp apparaissent ici
+de	Hier erscheinen die Auslagen deiner Seite
+it	Qui compaiono le combinazioni della tua squadra
+pl	Tu pojawią się układy twojej strony
+cs	Tady se objeví kombinace tvé strany
+#No melds yet
+ru	Выкладок пока нет
+uk	Викладок поки немає
+es	Aún no hay combinaciones
+pt	Ainda sem jogos
+fr	Pas encore de combinaison
+de	Noch keine Auslagen
+it	Ancora nessuna combinazione
+pl	Brak układów
+cs	Zatím žádné kombinace
+#NATURAL
+ru	ЧИСТАЯ
+uk	ЧИСТА
+es	NATURAL
+pt	NATURAL
+fr	NATURELLE
+de	NATÜRLICH
+it	NATURALE
+pl	NATURALNA
+cs	ČISTÁ
+#MIXED
+ru	СМЕШАННАЯ
+uk	ЗМІШАНА
+es	MIXTA
+pt	MISTA
+fr	MIXTE
+de	GEMISCHT
+it	MISTA
+pl	MIESZANA
+cs	SMÍŠENÁ
+#You & {0}
+ru	Вы и {0}
+uk	Ви і {0}
+es	Tú y {0}
+pt	Você e {0}
+fr	Vous et {0}
+de	Du & {0}
+it	Tu e {0}
+pl	Ty i {0}
+cs	Ty a {0}
+#Hand {0}
+ru	Раздача {0}
+uk	Роздача {0}
+es	Mano {0}
+pt	Mão {0}
+fr	Manche {0}
+de	Runde {0}
+it	Mano {0}
+pl	Rozdanie {0}
+cs	Kolo {0}
+#Game to {0}
+ru	Игра до {0}
+uk	Гра до {0}
+es	Partida a {0}
+pt	Partida até {0}
+fr	Partie en {0}
+de	Partie bis {0}
+it	Partita a {0}
+pl	Gra do {0}
+cs	Hra do {0}
+#Meld at least {0} points, or discard
+ru	Первая выкладка — от {0} очков, или сбросьте карту
+uk	Перша викладка — від {0} очок, або скиньте карту
+es	Baja al menos {0} puntos, o descarta
+pt	Baixe pelo menos {0} pontos, ou descarte
+fr	Posez au moins {0} points, ou défaussez
+de	Lege mindestens {0} Punkte aus oder wirf ab
+it	Cala almeno {0} punti, o scarta
+pl	Wyłóż co najmniej {0} punktów albo odrzuć kartę
+cs	Vylož aspoň {0} bodů, nebo odhoď
+#First meld {0}+
+ru	Первая выкладка {0}+
+uk	Перша викладка {0}+
+es	Primera bajada {0}+
+pt	Primeira baixa {0}+
+fr	Première pose {0}+
+de	Erste Auslage {0}+
+it	Prima calata {0}+
+pl	Pierwsze wyłożenie {0}+
+cs	První vyložení {0}+
+#Pile {0}
+ru	Стопка {0}
+uk	Стос {0}
+es	Pozo {0}
+pt	Lixo {0}
+fr	Défausse {0}
+de	Stapel {0}
+it	Pozzo {0}
+pl	Stos {0}
+cs	Balíček {0}
+#{0} took with the pile:
+ru	{0} взял(а) со сбросом:
+uk	{0} взяв(-ла) зі скидом:
+es	{0} se llevó con el pozo:
+pt	{0} levou com o lixo:
+fr	{0} a pris avec la défausse :
+de	{0} hat mit dem Stapel genommen:
+it	{0} ha preso con il pozzo:
+pl	{0} wziął ze stosem:
+cs	{0} vzal s balíčkem:
+#{0} went out
+ru	{0} — выход
+uk	{0} — вихід
+es	{0} se fue
+pt	{0} bateu
+fr	{0} est sorti
+de	{0} ist ausgegangen
+it	{0} è uscito
+pl	{0} wychodzi
+cs	{0} vyšel
+#Cards {0}
+ru	Карт {0}
+uk	Карт {0}
+es	Cartas {0}
+pt	Cartas {0}
+fr	Cartes {0}
+de	Karten {0}
+it	Carte {0}
+pl	Karty {0}
+cs	Karty {0}
+#Selected {0}
+ru	Выбрано {0}
+uk	Вибрано {0}
+es	Elegidas {0}
+pt	Escolhidas {0}
+fr	Choisies {0}
+de	Gewählt {0}
+it	Scelte {0}
+pl	Wybrane {0}
+cs	Vybráno {0}
+#Red threes {0}
+ru	Красные тройки {0}
+uk	Червоні трійки {0}
+es	Treses rojos {0}
+pt	Três vermelhos {0}
+fr	Trois rouges {0}
+de	Rote Dreien {0}
+it	Tre rossi {0}
+pl	Czerwone trójki {0}
+cs	Červené trojky {0}
+#Take the pile ({0})
+ru	Взять сброс ({0})
+uk	Взяти скид ({0})
+es	Tomar el pozo ({0})
+pt	Pegar o lixo ({0})
+fr	Prendre la défausse ({0})
+de	Stapel nehmen ({0})
+it	Prendi il pozzo ({0})
+pl	Weź stos ({0})
+cs	Vzít balíček ({0})
+#Meld {0}
+ru	Выложить {0}
+uk	Викласти {0}
+es	Bajar {0}
+pt	Baixar {0}
+fr	Poser {0}
+de	{0} auslegen
+it	Cala {0}
+pl	Wyłóż {0}
+cs	Vyložit {0}
+#{0} win the match
+ru	{0} — победа в матче
+uk	{0} — перемога в матчі
+es	{0} ganan la partida
+pt	{0} vencem a partida
+fr	{0} gagnent la partie
+de	{0} gewinnen die Partie
+it	{0} vincono la partita
+pl	{0} wygrywają mecz
+cs	{0} vyhrávají zápas
+#Canastas {0} / {1}
+ru	Канасты {0} / {1}
+uk	Канасти {0} / {1}
+es	Canastas {0} / {1}
+pt	Canastras {0} / {1}
+fr	Canastas {0} / {1}
+de	Canastas {0} / {1}
+it	Canaste {0} / {1}
+pl	Kanasty {0} / {1}
+cs	Kanasty {0} / {1}
+#Canastas {0}
+ru	Канасты {0}
+uk	Канасти {0}
+es	Canastas {0}
+pt	Canastras {0}
+fr	Canastas {0}
+de	Canastas {0}
+it	Canaste {0}
+pl	Kanasty {0}
+cs	Kanasty {0}
+#{0} wild
+ru	диких: {0}
+uk	диких: {0}
+es	{0} comodines
+pt	{0} curingas
+fr	{0} jokers
+de	{0} Joker
+it	{0} jolly
+pl	dzikich: {0}
+cs	divokých: {0}
+#Meld of {0}, {1} cards
+ru	Выкладка: {0}, карт: {1}
+uk	Викладка: {0}, карт: {1}
+es	Combinación de {0}, {1} cartas
+pt	Jogo de {0}, {1} cartas
+fr	Combinaison de {0}, {1} cartes
+de	Auslage aus {0}, {1} Karten
+it	Combinazione di {0}, {1} carte
+pl	Układ {0}, kart: {1}
+cs	Kombinace {0}, karet: {1}
+#Melded cards
+ru	Карты в выкладках
+uk	Карти у викладках
+es	Cartas bajadas
+pt	Cartas baixadas
+fr	Cartes posées
+de	Ausgelegte Karten
+it	Carte calate
+pl	Wyłożone karty
+cs	Vyložené karty
+#Canastas
+ru	Канасты
+uk	Канасти
+es	Canastas
+pt	Canastras
+fr	Canastas
+de	Canastas
+it	Canaste
+pl	Kanasty
+cs	Kanasty
+#Going out
+ru	Выход
+uk	Вихід
+es	Irse
+pt	Bater
+fr	Sortie
+de	Ausgehen
+it	Uscita
+pl	Wyjście
+cs	Vyjití
+#Cards left in hand
+ru	Карты в руке
+uk	Карти в руці
+es	Cartas en la mano
+pt	Cartas na mão
+fr	Cartes en main
+de	Karten auf der Hand
+it	Carte in mano
+pl	Karty w ręce
+cs	Karty v ruce
+#This hand
+ru	За раздачу
+uk	За роздачу
+es	Esta mano
+pt	Esta mão
+fr	Cette manche
+de	Diese Runde
+it	Questa mano
+pl	To rozdanie
+cs	Toto kolo
+#Flip
+es	Voltear
+pt	Virar
+fr	Retourner
+de	Aufdecken
+it	Gira
+pl	Odkryj
+cs	Otočit
+#Wrong slap with no cards: you are out
+ru	Неверный шлепок без карт: вы выбываете
+uk	Хибний ляпас без карт: ви вибуваєте
+es	Palmada errónea sin cartas: quedas fuera
+pt	Tapa errada sem cartas: você está fora
+fr	Mauvaise tape sans cartes : vous êtes éliminé
+de	Falscher Schlag ohne Karten: Du bist raus
+it	Schiaffo sbagliato senza carte: sei fuori
+pl	Błędne klepnięcie bez kart: odpadasz
+cs	Špatné plácnutí bez karet: vypadáváš
+#Wrong slap! Your top card went under the pile
+ru	Неверный шлепок! Ваша верхняя карта ушла под стопку
+uk	Хибний ляпас! Ваша верхня карта пішла під стос
+es	¡Palmada errónea! Tu carta de arriba va debajo del montón
+pt	Tapa errada! Sua carta de cima foi para baixo do monte
+fr	Mauvaise tape ! Votre carte du dessus passe sous la pile
+de	Falscher Schlag! Deine oberste Karte kommt unter den Stapel
+it	Schiaffo sbagliato! La tua carta in cima va sotto il mazzo
+pl	Błędne klepnięcie! Twoja górna karta trafia pod stos
+cs	Špatné plácnutí! Tvoje horní karta jde pod balíček
+#Flip in turn. Slap doubles and sandwiches!
+ru	Открывайте по очереди. Хлопайте пары и сэндвичи!
+uk	Відкривайте по черзі. Ляскайте пари й сендвічі!
+es	Voltea por turnos. ¡Golpea dobles y sándwiches!
+pt	Vire na sua vez. Bata em pares e sanduíches!
+fr	Retournez à tour de rôle. Tapez les doubles et les sandwichs !
+de	Deck reihum auf. Schlag auf Paare und Sandwiches!
+it	Gira a turno. Schiaffeggia coppie e sandwich!
+pl	Odkrywaj po kolei. Klepij pary i kanapki!
+cs	Otáčej po řadě. Plácej dvojice a sendviče!
+#Out
+ru	Выбыл
+uk	Вибув
+es	Fuera
+pt	Fora
+fr	Éliminé
+de	Raus
+it	Fuori
+pl	Odpada
+cs	Venku
+#No cards: slap to get back in
+ru	Нет карт: хлопните, чтобы вернуться
+uk	Немає карт: ляскайте, щоб повернутися
+es	Sin cartas: golpea para volver
+pt	Sem cartas: bata para voltar
+fr	Plus de cartes : tapez pour revenir
+de	Keine Karten: Schlag zu, um zurückzukommen
+it	Niente carte: schiaffeggia per rientrare
+pl	Brak kart: klepnij, by wrócić
+cs	Bez karet: plácni, abys se vrátil
+#The pile is yours: collect it!
+ru	Стопка ваша: заберите её!
+uk	Стос ваш: заберіть його!
+es	El montón es tuyo: ¡recógelo!
+pt	O monte é seu: recolha!
+fr	La pile est à vous : ramassez-la !
+de	Der Stapel gehört dir: Nimm ihn!
+it	Il mazzo è tuo: raccoglilo!
+pl	Stos jest twój: zbierz go!
+cs	Balíček je tvůj: seber ho!
+#Your turn: flip a card
+ru	Ваш ход: откройте карту
+uk	Ваш хід: відкрийте карту
+es	Tu turno: voltea una carta
+pt	Sua vez: vire uma carta
+fr	À vous : retournez une carte
+de	Du bist dran: Deck eine Karte auf
+it	Tocca a te: gira una carta
+pl	Twoja kolej: odkryj kartę
+cs	Jsi na tahu: otoč kartu
+#The pile is empty
+ru	Стопка пуста
+uk	Стос порожній
+es	El montón está vacío
+pt	O monte está vazio
+fr	La pile est vide
+de	Der Stapel ist leer
+it	Il mazzo è vuoto
+pl	Stos jest pusty
+cs	Balíček je prázdný
+#Too late!
+ru	Поздно!
+uk	Запізно!
+es	¡Demasiado tarde!
+pt	Tarde demais!
+fr	Trop tard !
+de	Zu spät!
+it	Troppo tardi!
+pl	Za późno!
+cs	Pozdě!
+#Flip your top card
+ru	Открыть верхнюю карту
+uk	Відкрити верхню карту
+es	Voltea tu carta de arriba
+pt	Vire sua carta de cima
+fr	Retournez votre carte du dessus
+de	Deck deine oberste Karte auf
+it	Gira la tua carta in cima
+pl	Odkryj swoją górną kartę
+cs	Otoč svou horní kartu
+#Collect the pile
+ru	Забрать стопку
+uk	Забрати стос
+es	Recoger el montón
+pt	Recolher o monte
+fr	Ramasser la pile
+de	Stapel nehmen
+it	Raccogli il mazzo
+pl	Zbierz stos
+cs	Sebrat balíček
+#You are out. Watch the others finish.
+ru	Вы выбыли. Досмотрите игру.
+uk	Ви вибули. Додивіться гру.
+es	Estás fuera. Mira cómo terminan los demás.
+pt	Você está fora. Veja os outros terminarem.
+fr	Vous êtes éliminé. Regardez les autres finir.
+de	Du bist raus. Sieh den anderen beim Beenden zu.
+it	Sei fuori. Guarda gli altri finire.
+pl	Odpadłeś. Obejrzyj koniec gry.
+cs	Vypadl jsi. Sleduj, jak ostatní dohrají.
+#No cards left: slap a double or a sandwich to get back in.
+ru	Карт нет: хлопните пару или сэндвич, чтобы вернуться.
+uk	Карт немає: ляскайте пару чи сендвіч, щоб повернутися.
+es	Sin cartas: golpea un doble o un sándwich para volver.
+pt	Sem cartas: bata num par ou sanduíche para voltar.
+fr	Plus de cartes : tapez un double ou un sandwich pour revenir.
+de	Keine Karten mehr: Schlag auf ein Paar oder Sandwich, um zurückzukommen.
+it	Niente carte: schiaffeggia una coppia o un sandwich per rientrare.
+pl	Brak kart: klepnij parę lub kanapkę, by wrócić.
+cs	Žádné karty: plácni dvojici nebo sendvič a vrať se.
+#Tap your stack to flip. Tap the pile to slap.
+ru	Нажмите на свою колоду, чтобы открыть карту. Нажмите на стопку, чтобы хлопнуть.
+uk	Торкніться своєї колоди, щоб відкрити карту. Торкніться стосу, щоб ляснути.
+es	Toca tu mazo para voltear. Toca el montón para golpear.
+pt	Toque seu maço para virar. Toque o monte para bater.
+fr	Touchez votre paquet pour retourner. Touchez la pile pour taper.
+de	Tippe auf deinen Stapel zum Aufdecken. Tippe auf die Mitte zum Schlagen.
+it	Tocca il tuo mazzo per girare. Tocca il mucchio per schiaffeggiare.
+pl	Dotknij swojej talii, by odkryć. Dotknij stosu, by klepnąć.
+cs	Klepni na svůj balíček pro otočení. Klepni na hromádku pro plácnutí.
+#SLAP!
+ru	ХЛОП!
+uk	ЛЯСЬ!
+es	¡GOLPE!
+pt	TAPA!
+fr	TAPE !
+de	SCHLAG!
+it	SCHIAFFO!
+pl	KLAP!
+cs	PLÁC!
+#Keys: Space slaps · F flips
+ru	Клавиши: пробел — хлопнуть · F — открыть
+uk	Клавіші: пробіл — ляснути · F — відкрити
+es	Teclas: Espacio golpea · F voltea
+pt	Teclas: Espaço bate · F vira
+fr	Touches : Espace pour taper · F pour retourner
+de	Tasten: Leertaste schlägt · F deckt auf
+it	Tasti: Spazio schiaffeggia · F gira
+pl	Klawisze: spacja klepie · F odkrywa
+cs	Klávesy: mezerník plácá · F otáčí
+#You won every card!
+ru	Все карты ваши!
+uk	Усі карти ваші!
+es	¡Has ganado todas las cartas!
+pt	Você ganhou todas as cartas!
+fr	Vous avez gagné toutes les cartes !
+de	Du hast alle Karten gewonnen!
+it	Hai vinto tutte le carte!
+pl	Wygrałeś wszystkie karty!
+cs	Vyhrál jsi všechny karty!
+#The flip limit was reached: most cards wins.
+ru	Достигнут предел ходов: побеждает тот, у кого больше карт.
+uk	Досягнуто межі ходів: перемагає той, у кого більше карт.
+es	Se alcanzó el límite de jugadas: gana quien tenga más cartas.
+pt	O limite de jogadas foi atingido: vence quem tem mais cartas.
+fr	La limite de cartes retournées est atteinte : le plus de cartes gagne.
+de	Das Limit wurde erreicht: Die meisten Karten gewinnen.
+it	Raggiunto il limite di giocate: vince chi ha più carte.
+pl	Osiągnięto limit ruchów: wygrywa ten, kto ma najwięcej kart.
+cs	Bylo dosaženo limitu tahů: vyhrává ten, kdo má nejvíc karet.
+#Good slaps
+ru	Верные шлепки
+uk	Влучні ляпаси
+es	Golpes buenos
+pt	Tapas certas
+fr	Bonnes tapes
+de	Richtige Schläge
+it	Schiaffi giusti
+pl	Trafne klepnięcia
+cs	Správná plácnutí
+#Wrong slaps
+ru	Неверные шлепки
+uk	Хибні ляпаси
+es	Golpes erróneos
+pt	Tapas erradas
+fr	Mauvaises tapes
+de	Falsche Schläge
+it	Schiaffi sbagliati
+pl	Błędne klepnięcia
+cs	Špatná plácnutí
+#Piles won
+ru	Выиграно стопок
+uk	Виграно стосів
+es	Montones ganados
+pt	Montes ganhos
+fr	Piles gagnées
+de	Gewonnene Stapel
+it	Mazzi vinti
+pl	Wygrane stosy
+cs	Vyhrané balíčky
+#Challenges won
+ru	Выиграно вызовов
+uk	Виграно викликів
+es	Desafíos ganados
+pt	Desafios ganhos
+fr	Défis gagnés
+de	Gewonnene Herausforderungen
+it	Sfide vinte
+pl	Wygrane wyzwania
+cs	Vyhrané výzvy
+#You slapped a double and won {0} cards
+ru	Вы прихлопнули пару и забрали {0} карт
+uk	Ви ляснули пару і забрали {0} карт
+es	Golpeaste un doble y ganaste {0} cartas
+pt	Você bateu num par e ganhou {0} cartas
+fr	Vous avez tapé un double et gagné {0} cartes
+de	Du hast ein Paar geschlagen und {0} Karten gewonnen
+it	Hai schiaffeggiato una coppia e vinto {0} carte
+pl	Klepnąłeś parę i wygrałeś {0} kart
+cs	Plácl jsi dvojici a vyhrál {0} karet
+#You slapped a sandwich and won {0} cards
+ru	Вы прихлопнули сэндвич и забрали {0} карт
+uk	Ви ляснули сендвіч і забрали {0} карт
+es	Golpeaste un sándwich y ganaste {0} cartas
+pt	Você bateu num sanduíche e ganhou {0} cartas
+fr	Vous avez tapé un sandwich et gagné {0} cartes
+de	Du hast ein Sandwich geschlagen und {0} Karten gewonnen
+it	Hai schiaffeggiato un sandwich e vinto {0} carte
+pl	Klepnąłeś kanapkę i wygrałeś {0} kart
+cs	Plácl jsi sendvič a vyhrál {0} karet
+#{0} slapped a double and won {1} cards
+ru	{0}: пара! Забрано карт: {1}
+uk	{0}: пара! Забрано карт: {1}
+es	{0} golpeó un doble y ganó {1} cartas
+pt	{0} bateu num par e ganhou {1} cartas
+fr	{0} a tapé un double et gagné {1} cartes
+de	{0} hat ein Paar geschlagen und {1} Karten gewonnen
+it	{0} ha schiaffeggiato una coppia e vinto {1} carte
+pl	{0} klepnął parę i wygrał {1} kart
+cs	{0} plácl dvojici a vyhrál {1} karet
+#{0} slapped a sandwich and won {1} cards
+ru	{0}: сэндвич! Забрано карт: {1}
+uk	{0}: сендвіч! Забрано карт: {1}
+es	{0} golpeó un sándwich y ganó {1} cartas
+pt	{0} bateu num sanduíche e ganhou {1} cartas
+fr	{0} a tapé un sandwich et gagné {1} cartes
+de	{0} hat ein Sandwich geschlagen und {1} Karten gewonnen
+it	{0} ha schiaffeggiato un sandwich e vinto {1} carte
+pl	{0} klepnął kanapkę i wygrał {1} kart
+cs	{0} plácl sendvič a vyhrál {1} karet
+#{0} slapped wrong with no cards and is out
+ru	{0}: неверный шлепок без карт, выбывает
+uk	{0}: хибний ляпас без карт, вибуває
+es	{0} golpeó mal sin cartas y queda fuera
+pt	{0} bateu errado sem cartas e está fora
+fr	{0} a mal tapé sans cartes et est éliminé
+de	{0} hat ohne Karten falsch geschlagen und ist raus
+it	{0} ha sbagliato schiaffo senza carte ed è fuori
+pl	{0} błędnie klepnął bez kart i odpada
+cs	{0} špatně plácl bez karet a vypadává
+#{0} slapped wrong and lost a card
+ru	{0}: неверный шлепок, минус карта
+uk	{0}: хибний ляпас, мінус карта
+es	{0} golpeó mal y perdió una carta
+pt	{0} bateu errado e perdeu uma carta
+fr	{0} a mal tapé et perd une carte
+de	{0} hat falsch geschlagen und eine Karte verloren
+it	{0} ha sbagliato schiaffo e perde una carta
+pl	{0} błędnie klepnął i traci kartę
+cs	{0} špatně plácl a ztrácí kartu
+#You collected {0} cards
+ru	Вы забрали {0} карт
+uk	Ви забрали {0} карт
+es	Recogiste {0} cartas
+pt	Você recolheu {0} cartas
+fr	Vous avez ramassé {0} cartes
+de	Du hast {0} Karten genommen
+it	Hai raccolto {0} carte
+pl	Zebrałeś {0} kart
+cs	Sebral jsi {0} karet
+#{0} collected {1} cards
+ru	{0}: забрано карт: {1}
+uk	{0}: забрано карт: {1}
+es	{0} recogió {1} cartas
+pt	{0} recolheu {1} cartas
+fr	{0} a ramassé {1} cartes
+de	{0} hat {1} Karten genommen
+it	{0} ha raccolto {1} carte
+pl	{0} zebrał {1} kart
+cs	{0} sebral {1} karet
+#Flips {0}
+ru	Ходов {0}
+uk	Ходів {0}
+es	Volteos {0}
+pt	Viradas {0}
+fr	Cartes retournées {0}
+de	Aufgedeckt {0}
+it	Giocate {0}
+pl	Odkryte {0}
+cs	Otočeno {0}
+#{0} wins the challenge
+ru	{0} выигрывает вызов
+uk	{0} виграє виклик
+es	{0} gana el desafío
+pt	{0} vence o desafio
+fr	{0} gagne le défi
+de	{0} gewinnt die Herausforderung
+it	{0} vince la sfida
+pl	{0} wygrywa wyzwanie
+cs	{0} vyhrává výzvu
+#Answer the {0}: {1} chances left
+ru	Ответьте на вызов ({0}): попыток {1}
+uk	Дайте відповідь на виклик ({0}): спроб {1}
+es	Responde a la {0}: quedan {1} oportunidades
+pt	Responda ao {0}: restam {1} chances
+fr	Répondez au {0} : encore {1} essais
+de	Antworte auf die {0}: noch {1} Versuche
+it	Rispondi al {0}: restano {1} tentativi
+pl	Odpowiedz na wyzwanie ({0}): zostało prób: {1}
+cs	Odpověz na výzvu ({0}): zbývá pokusů {1}
+#Flipping: {0}
+ru	Открывает: {0}
+uk	Відкриває: {0}
+es	Voltea: {0}
+pt	Vira: {0}
+fr	Retourne : {0}
+de	Deckt auf: {0}
+it	Gira: {0}
+pl	Odkrywa: {0}
+cs	Otáčí: {0}
+#Chances left: {0}
+ru	Осталось попыток: {0}
+uk	Залишилося спроб: {0}
+es	Oportunidades restantes: {0}
+pt	Chances restantes: {0}
+fr	Essais restants : {0}
+de	Verbleibende Versuche: {0}
+it	Tentativi rimasti: {0}
+pl	Pozostałe próby: {0}
+cs	Zbývající pokusy: {0}
+#Slap the pile ({0})
+ru	Хлопнуть по стопке ({0})
+uk	Ляснути по стосу ({0})
+es	Golpear el montón ({0})
+pt	Bater no monte ({0})
+fr	Taper la pile ({0})
+de	Auf den Stapel schlagen ({0})
+it	Schiaffeggia il mazzo ({0})
+pl	Klepnij w stos ({0})
+cs	Plácnout na balíček ({0})
+#Your cards: {0}
+ru	Ваши карты: {0}
+uk	Ваші карти: {0}
+es	Tus cartas: {0}
+pt	Suas cartas: {0}
+fr	Vos cartes : {0}
+de	Deine Karten: {0}
+it	Le tue carte: {0}
+pl	Twoje karty: {0}
+cs	Tvoje karty: {0}
+#A meld needs at least three cards.
+ru	В комбинации нужно не меньше трёх карт.
+uk	У комбінації потрібно щонайменше три карти.
+es	Una combinación necesita al menos tres cartas.
+pt	Um jogo precisa de pelo menos três cartas.
+fr	Une combinaison demande au moins trois cartes.
+de	Eine Auslage braucht mindestens drei Karten.
+it	Una combinazione richiede almeno tre carte.
+pl	Układ wymaga co najmniej trzech kart.
+cs	Kombinace potřebuje aspoň tři karty.
+#Red threes are never melded.
+ru	Красные тройки никогда не выкладываются в комбинации.
+uk	Червоні трійки ніколи не викладаються в комбінації.
+es	Los treses rojos nunca se bajan en combinaciones.
+pt	Três vermelhos nunca entram em jogos.
+fr	Les trois rouges ne se posent jamais en combinaison.
+de	Rote Dreien werden nie ausgelegt.
+it	I tre rossi non si calano mai in combinazione.
+pl	Czerwonych trójek nigdy się nie wykłada w układach.
+cs	Červené trojky se nikdy nevykládají do kombinací.
+#A meld needs natural cards, not only wild cards.
+ru	В комбинации нужны натуральные карты, а не только дикие.
+uk	У комбінації потрібні натуральні карти, а не лише дикі.
+es	Una combinación necesita cartas naturales, no solo comodines.
+pt	Um jogo precisa de cartas naturais, não só curingas.
+fr	Une combinaison demande des cartes naturelles, pas seulement des jokers.
+de	Eine Auslage braucht natürliche Karten, nicht nur Joker.
+it	Una combinazione richiede carte naturali, non solo jolly.
+pl	Układ wymaga kart naturalnych, nie tylko dzikich.
+cs	Kombinace potřebuje přirozené karty, nejen divoké.
+#All natural cards in a meld must be the same rank.
+ru	Все натуральные карты в комбинации должны быть одного ранга.
+uk	Усі натуральні карти в комбінації мають бути одного рангу.
+es	Todas las cartas naturales de una combinación deben ser del mismo valor.
+pt	Todas as cartas naturais de um jogo devem ter o mesmo valor.
+fr	Toutes les cartes naturelles d'une combinaison doivent être de même rang.
+de	Alle natürlichen Karten einer Auslage müssen denselben Rang haben.
+it	Tutte le carte naturali di una combinazione devono avere lo stesso valore.
+pl	Wszystkie naturalne karty w układzie muszą mieć tę samą wartość.
+cs	Všechny přirozené karty v kombinaci musí mít stejnou hodnotu.
+#Black threes can only be melded when you go out.
+ru	Чёрные тройки можно выложить только при выходе.
+uk	Чорні трійки можна викласти лише під час виходу.
+es	Los treses negros solo se bajan al irte.
+pt	Três pretos só podem ser baixados ao bater.
+fr	Les trois noirs ne se posent qu'au moment de sortir.
+de	Schwarze Dreien darfst du nur beim Ausgehen auslegen.
+it	I tre neri si calano solo quando esci.
+pl	Czarne trójki można wyłożyć tylko przy wyjściu.
+cs	Černé trojky lze vyložit jen při vyjití.
+#Black threes are melded without wild cards.
+ru	Чёрные тройки выкладываются без диких карт.
+uk	Чорні трійки викладаються без диких карт.
+es	Los treses negros se bajan sin comodines.
+pt	Três pretos são baixados sem curingas.
+fr	Les trois noirs se posent sans joker.
+de	Schwarze Dreien werden ohne Joker ausgelegt.
+it	I tre neri si calano senza jolly.
+pl	Czarne trójki wykłada się bez dzikich kart.
+cs	Černé trojky se vykládají bez divokých karet.
+#A meld needs at least two natural cards.
+ru	В комбинации нужно не меньше двух натуральных карт.
+uk	У комбінації потрібно щонайменше дві натуральні карти.
+es	Una combinación necesita al menos dos cartas naturales.
+pt	Um jogo precisa de pelo menos duas cartas naturais.
+fr	Une combinaison demande au moins deux cartes naturelles.
+de	Eine Auslage braucht mindestens zwei natürliche Karten.
+it	Una combinazione richiede almeno due carte naturali.
+pl	Układ wymaga co najmniej dwóch kart naturalnych.
+cs	Kombinace potřebuje aspoň dvě přirozené karty.
+#A meld can hold at most three wild cards.
+ru	В комбинации может быть не больше трёх диких карт.
+uk	У комбінації може бути щонайбільше три дикі карти.
+es	Una combinación admite como máximo tres comodines.
+pt	Um jogo pode ter no máximo três curingas.
+fr	Une combinaison contient au plus trois jokers.
+de	Eine Auslage darf höchstens drei Joker enthalten.
+it	Una combinazione può avere al massimo tre jolly.
+pl	Układ może mieć najwyżej trzy dzikie karty.
+cs	Kombinace smí mít nejvýš tři divoké karty.
+#Those cards are not all in your hand.
+ru	Не все эти карты у вас в руке.
+uk	Не всі ці карти у вас у руці.
+es	No tienes todas esas cartas en la mano.
+pt	Nem todas essas cartas estão na sua mão.
+fr	Ces cartes ne sont pas toutes dans votre main.
+de	Nicht alle diese Karten sind auf deiner Hand.
+it	Non hai tutte queste carte in mano.
+pl	Nie wszystkie te karty masz w ręce.
+cs	Ne všechny tyto karty máš v ruce.
+#That meld does not exist.
+ru	Такой комбинации нет.
+uk	Такої комбінації немає.
+es	Esa combinación no existe.
+pt	Esse jogo não existe.
+fr	Cette combinaison n'existe pas.
+de	Diese Auslage gibt es nicht.
+it	Questa combinazione non esiste.
+pl	Taki układ nie istnieje.
+cs	Taková kombinace neexistuje.
+#Your side already has a meld of that rank: add to it instead.
+ru	У вашей стороны уже есть комбинация этого ранга: доложите к ней.
+uk	У вашої сторони вже є комбінація цього рангу: докладіть до неї.
+es	Tu bando ya tiene una combinación de ese valor: añade a ella.
+pt	Seu lado já tem um jogo desse valor: acrescente a ele.
+fr	Votre camp a déjà une combinaison de ce rang : complétez-la.
+de	Deine Seite hat schon eine Auslage dieses Rangs: Lege dort an.
+it	La tua squadra ha già una combinazione di quel valore: aggiungi a quella.
+pl	Twoja strona ma już układ tej wartości: dołóż do niego.
+cs	Tvoje strana už má kombinaci této hodnoty: přidej k ní.
+#Black threes cannot be added to.
+ru	К чёрным тройкам нельзя докладывать.
+uk	До чорних трійок не можна докладати.
+es	No se puede añadir a los treses negros.
+pt	Não se pode acrescentar aos três pretos.
+fr	On ne peut rien ajouter aux trois noirs.
+de	An schwarze Dreien kann nicht angelegt werden.
+it	Non si può aggiungere ai tre neri.
+pl	Do czarnych trójek nie można dokładać.
+cs	K černým trojkám nelze přidávat.
+#You need two canastas before you can go out.
+ru	Чтобы выйти, нужны две канасты.
+uk	Щоб вийти, потрібні дві канасти.
+es	Necesitas dos canastas para poder irte.
+pt	Você precisa de duas canastras para bater.
+fr	Il vous faut deux canastas pour sortir.
+de	Du brauchst zwei Canastas, um auszugehen.
+it	Ti servono due canaste per uscire.
+pl	Potrzebujesz dwóch kanast, by wyjść.
+cs	K vyjití potřebuješ dvě kanasty.
+#Your side needs a canasta before you can go out.
+ru	Чтобы выйти, вашей стороне нужна канаста.
+uk	Щоб вийти, вашій стороні потрібна канаста.
+es	Tu bando necesita una canasta para que puedas irte.
+pt	Seu lado precisa de uma canastra para você bater.
+fr	Votre camp a besoin d'une canasta pour que vous sortiez.
+de	Deine Seite braucht eine Canasta, damit du ausgehen kannst.
+it	La tua squadra ha bisogno di una canasta per uscire.
+pl	Twoja strona potrzebuje kanasty, byś mógł wyjść.
+cs	Tvoje strana potřebuje kanastu, abys mohl vyjít.
+#Keep at least two cards: you need two canastas before you can go out.
+ru	Оставьте хотя бы две карты: чтобы выйти, нужны две канасты.
+uk	Залиште хоча б дві карти: щоб вийти, потрібні дві канасти.
+es	Quédate al menos dos cartas: necesitas dos canastas para irte.
+pt	Fique com pelo menos duas cartas: você precisa de duas canastras para bater.
+fr	Gardez au moins deux cartes : il vous faut deux canastas pour sortir.
+de	Behalte mindestens zwei Karten: Du brauchst zwei Canastas zum Ausgehen.
+it	Tieni almeno due carte: ti servono due canaste per uscire.
+pl	Zostaw co najmniej dwie karty: potrzebujesz dwóch kanast, by wyjść.
+cs	Nech si aspoň dvě karty: k vyjití potřebuješ dvě kanasty.
+#Keep at least two cards: your side needs a canasta before you can go out.
+ru	Оставьте хотя бы две карты: чтобы выйти, вашей стороне нужна канаста.
+uk	Залиште хоча б дві карти: щоб вийти, вашій стороні потрібна канаста.
+es	Quédate al menos dos cartas: tu bando necesita una canasta para que te vayas.
+pt	Fique com pelo menos duas cartas: seu lado precisa de uma canastra para você bater.
+fr	Gardez au moins deux cartes : votre camp a besoin d'une canasta pour sortir.
+de	Behalte mindestens zwei Karten: Deine Seite braucht eine Canasta zum Ausgehen.
+it	Tieni almeno due carte: la tua squadra ha bisogno di una canasta per uscire.
+pl	Zostaw co najmniej dwie karty: twoja strona potrzebuje kanasty, byś mógł wyjść.
+cs	Nech si aspoň dvě karty: tvoje strana potřebuje kanastu, abys mohl vyjít.
+#The discard pile is empty.
+ru	Сброс пуст.
+uk	Скид порожній.
+es	El pozo está vacío.
+pt	O lixo está vazio.
+fr	La défausse est vide.
+de	Der Ablagestapel ist leer.
+it	Il pozzo è vuoto.
+pl	Stos odrzuconych jest pusty.
+cs	Odhazovací balíček je prázdný.
+#A black three on top blocks the pile this turn.
+ru	Чёрная тройка сверху блокирует сброс на этот ход.
+uk	Чорна трійка згори блокує скид на цей хід.
+es	Un tres negro arriba bloquea el pozo este turno.
+pt	Um três preto no topo bloqueia o lixo nesta jogada.
+fr	Un trois noir au-dessus bloque la défausse ce tour-ci.
+de	Eine schwarze Drei oben sperrt den Stapel in diesem Zug.
+it	Un tre nero in cima blocca il pozzo per questo turno.
+pl	Czarna trójka na wierzchu blokuje stos w tej turze.
+cs	Černá trojka nahoře blokuje balíček v tomto tahu.
+#You cannot take the pile when a wild card is on top.
+ru	Нельзя взять сброс, когда сверху дикая карта.
+uk	Не можна взяти скид, коли згори дика карта.
+es	No puedes tomar el pozo con un comodín arriba.
+pt	Você não pode pegar o lixo com um curinga no topo.
+fr	Impossible de prendre la défausse avec un joker au-dessus.
+de	Mit einem Joker oben kannst du den Stapel nicht nehmen.
+it	Non puoi prendere il pozzo con un jolly in cima.
+pl	Nie możesz wziąć stosu, gdy na wierzchu jest dzika karta.
+cs	Balíček nevezmeš, když je nahoře divoká karta.
+#The pile is frozen: you need a natural pair that matches the top card.
+ru	Сброс заморожен: нужна натуральная пара к верхней карте.
+uk	Скид заморожено: потрібна натуральна пара до верхньої карти.
+es	El pozo está congelado: necesitas una pareja natural igual a la carta de arriba.
+pt	O lixo está congelado: você precisa de um par natural igual à carta do topo.
+fr	La défausse est gelée : il vous faut une paire naturelle assortie à la carte du dessus.
+de	Der Stapel ist eingefroren: Du brauchst ein natürliches Paar passend zur obersten Karte.
+it	Il pozzo è congelato: ti serve una coppia naturale uguale alla carta in cima.
+pl	Stos jest zamrożony: potrzebujesz naturalnej pary pasującej do górnej karty.
+cs	Balíček je zmrazený: potřebuješ přirozený pár k horní kartě.
+#The top card does not match that meld.
+ru	Верхняя карта не подходит к этой комбинации.
+uk	Верхня карта не підходить до цієї комбінації.
+es	La carta de arriba no encaja en esa combinación.
+pt	A carta do topo não combina com esse jogo.
+fr	La carte du dessus ne va pas avec cette combinaison.
+de	Die oberste Karte passt nicht zu dieser Auslage.
+it	La carta in cima non va con quella combinazione.
+pl	Górna karta nie pasuje do tego układu.
+cs	Horní karta k této kombinaci nepatří.
+#Choose cards that match the top card.
+ru	Выберите карты, подходящие к верхней карте.
+uk	Виберіть карти, що підходять до верхньої карти.
+es	Elige cartas que coincidan con la de arriba.
+pt	Escolha cartas iguais à carta do topo.
+fr	Choisissez des cartes assorties à la carte du dessus.
+de	Wähle Karten, die zur obersten Karte passen.
+it	Scegli carte uguali a quella in cima.
+pl	Wybierz karty pasujące do górnej karty.
+cs	Vyber karty, které odpovídají horní kartě.
+#Until your side has melded, you need a natural pair that matches the top card.
+ru	Пока у вашей стороны нет выкладки, нужна натуральная пара к верхней карте.
+uk	Поки ваша сторона не має викладки, потрібна натуральна пара до верхньої карти.
+es	Hasta que tu bando baje, necesitas una pareja natural igual a la carta de arriba.
+pt	Até seu lado baixar, você precisa de um par natural igual à carta do topo.
+fr	Tant que votre camp n'a rien posé, il vous faut une paire naturelle assortie à la carte du dessus.
+de	Bis deine Seite ausgelegt hat, brauchst du ein natürliches Paar passend zur obersten Karte.
+it	Finché la tua squadra non ha calato, ti serve una coppia naturale uguale alla carta in cima.
+pl	Dopóki twoja strona nic nie wyłożyła, potrzebujesz naturalnej pary pasującej do górnej karty.
+cs	Dokud tvá strana nic nevyložila, potřebuješ přirozený pár k horní kartě.
+#Your side already has that meld: take the pile onto it.
+ru	У вашей стороны уже есть эта комбинация: возьмите сброс в неё.
+uk	У вашої сторони вже є ця комбінація: візьміть скид до неї.
+es	Tu bando ya tiene esa combinación: toma el pozo sobre ella.
+pt	Seu lado já tem esse jogo: pegue o lixo para ele.
+fr	Votre camp a déjà cette combinaison : prenez la défausse dessus.
+de	Deine Seite hat diese Auslage schon: Nimm den Stapel darauf.
+it	La tua squadra ha già quella combinazione: prendi il pozzo su di essa.
+pl	Twoja strona ma już ten układ: weź stos do niego.
+cs	Tvoje strana už tu kombinaci má: vezmi balíček k ní.
+#A card is used twice.
+ru	Карта использована дважды.
+uk	Карту використано двічі.
+es	Una carta se usa dos veces.
+pt	Uma carta foi usada duas vezes.
+fr	Une carte est utilisée deux fois.
+de	Eine Karte ist doppelt verwendet.
+it	Una carta è usata due volte.
+pl	Karta jest użyta dwa razy.
+cs	Karta je použitá dvakrát.
+#Holding one card, you cannot take a pile of one card.
+ru	С одной картой в руке нельзя взять сброс из одной карты.
+uk	З однією картою в руці не можна взяти скид з однієї карти.
+es	Con una carta en la mano no puedes tomar un pozo de una carta.
+pt	Com uma carta na mão você não pode pegar um lixo de uma carta.
+fr	Avec une seule carte en main, vous ne pouvez pas prendre une défausse d'une carte.
+de	Mit einer Karte auf der Hand darfst du keinen Stapel aus einer Karte nehmen.
+it	Con una carta in mano non puoi prendere un pozzo di una carta.
+pl	Mając jedną kartę, nie możesz wziąć stosu z jednej karty.
+cs	S jednou kartou v ruce nemůžeš vzít balíček s jednou kartou.
+#You cannot go out yet.
+ru	Выйти пока нельзя.
+uk	Вийти поки не можна.
+es	Aún no puedes irte.
+pt	Você ainda não pode bater.
+fr	Vous ne pouvez pas encore sortir.
+de	Du kannst noch nicht ausgehen.
+it	Non puoi ancora uscire.
+pl	Nie możesz jeszcze wyjść.
+cs	Ještě nemůžeš vyjít.
+#Your first meld must be worth at least {0} points (this is {1}).
+ru	Первая выкладка должна стоить не меньше {0} очков (сейчас {1}).
+uk	Перша викладка має коштувати щонайменше {0} очок (зараз {1}).
+es	Tu primera bajada debe valer al menos {0} puntos (esta vale {1}).
+pt	Sua primeira baixa deve valer pelo menos {0} pontos (esta vale {1}).
+fr	Votre première pose doit valoir au moins {0} points (celle-ci en vaut {1}).
+de	Deine erste Auslage muss mindestens {0} Punkte wert sein (diese: {1}).
+it	La tua prima calata deve valere almeno {0} punti (questa ne vale {1}).
+pl	Pierwsze wyłożenie musi być warte co najmniej {0} punktów (to ma {1}).
+cs	První vyložení musí mít aspoň {0} bodů (toto má {1}).
+#Unknown move.
+ru	Неизвестный ход.
+uk	Невідомий хід.
+es	Jugada desconocida.
+pt	Jogada desconhecida.
+fr	Coup inconnu.
+de	Unbekannter Zug.
+it	Mossa sconosciuta.
+pl	Nieznany ruch.
+cs	Neznámý tah.
+#The hand is not over.
+ru	Раздача ещё не закончена.
+uk	Роздачу ще не завершено.
+es	La mano no ha terminado.
+pt	A mão não terminou.
+fr	La manche n'est pas finie.
+de	Die Runde ist noch nicht vorbei.
+it	La mano non è finita.
+pl	Rozdanie się nie skończyło.
+cs	Kolo ještě neskončilo.
+#The match is over.
+ru	Матч окончен.
+uk	Матч завершено.
+es	La partida ha terminado.
+pt	A partida acabou.
+fr	La partie est terminée.
+de	Die Partie ist vorbei.
+it	La partita è finita.
+pl	Mecz się skończył.
+cs	Zápas skončil.
+#It is not your turn.
+ru	Сейчас не ваш ход.
+uk	Зараз не ваш хід.
+es	No es tu turno.
+pt	Não é a sua vez.
+fr	Ce n'est pas votre tour.
+de	Du bist nicht dran.
+it	Non è il tuo turno.
+pl	To nie twoja kolej.
+cs	Nejsi na tahu.
+#That move is not possible now.
+ru	Этот ход сейчас невозможен.
+uk	Цей хід зараз неможливий.
+es	Esa jugada no es posible ahora.
+pt	Essa jogada não é possível agora.
+fr	Ce coup n'est pas possible maintenant.
+de	Dieser Zug ist jetzt nicht möglich.
+it	Questa mossa ora non è possibile.
+pl	Ten ruch nie jest teraz możliwy.
+cs	Tento tah teď není možný.
+#The stock is empty.
+ru	Колода пуста.
+uk	Колода порожня.
+es	El mazo está vacío.
+pt	O monte está vazio.
+fr	La pioche est vide.
+de	Der Talon ist leer.
+it	Il mazzo è vuoto.
+pl	Talia jest pusta.
+cs	Balíček je prázdný.
+#You must play on.
+ru	Нужно продолжать игру.
+uk	Потрібно грати далі.
+es	Debes seguir jugando.
+pt	Você precisa continuar.
+fr	Vous devez continuer.
+de	Du musst weiterspielen.
+it	Devi continuare a giocare.
+pl	Musisz grać dalej.
+cs	Musíš hrát dál.
+#Draw from the stock or take the discard pile first.
+ru	Сначала возьмите карту из колоды или сброс.
+uk	Спершу візьміть карту з колоди або скид.
+es	Primero roba del mazo o toma el pozo.
+pt	Primeiro compre do monte ou pegue o lixo.
+fr	Piochez ou prenez d'abord la défausse.
+de	Zieh zuerst vom Talon oder nimm den Ablagestapel.
+it	Prima pesca dal mazzo o prendi il pozzo.
+pl	Najpierw dobierz z talii albo weź stos.
+cs	Nejdřív si lízni z balíčku, nebo vezmi odhazovací balíček.
+#Wait for the next hand.
+ru	Дождитесь следующей раздачи.
+uk	Дочекайтеся наступної роздачі.
+es	Espera a la siguiente mano.
+pt	Espere a próxima mão.
+fr	Attendez la manche suivante.
+de	Warte auf die nächste Runde.
+it	Aspetta la prossima mano.
+pl	Poczekaj na następne rozdanie.
+cs	Počkej na další kolo.
+#Choose cards to meld.
+ru	Выберите карты для выкладки.
+uk	Виберіть карти для викладки.
+es	Elige cartas para bajar.
+pt	Escolha cartas para baixar.
+fr	Choisissez des cartes à poser.
+de	Wähle Karten zum Auslegen.
+it	Scegli le carte da calare.
+pl	Wybierz karty do wyłożenia.
+cs	Vyber karty k vyložení.
+#Meld everything except the card you discard.
+ru	Выложите всё, кроме карты, которую сбросите.
+uk	Викладіть усе, крім карти, яку скинете.
+es	Baja todo menos la carta que descartes.
+pt	Baixe tudo menos a carta que vai descartar.
+fr	Posez tout sauf la carte que vous défaussez.
+de	Lege alles aus außer der Karte, die du abwirfst.
+it	Cala tutto tranne la carta che scarti.
+pl	Wyłóż wszystko oprócz karty, którą odrzucasz.
+cs	Vylož vše kromě karty, kterou odhodíš.
+#Choose a card to discard.
+ru	Выберите карту для сброса.
+uk	Виберіть карту для скидання.
+es	Elige una carta para descartar.
+pt	Escolha uma carta para descartar.
+fr	Choisissez une carte à défausser.
+de	Wähle eine Karte zum Abwerfen.
+it	Scegli una carta da scartare.
+pl	Wybierz kartę do odrzucenia.
+cs	Vyber kartu k odhození.
+#Choose a card from your hand.
+ru	Выберите карту из руки.
+uk	Виберіть карту з руки.
+es	Elige una carta de tu mano.
+pt	Escolha uma carta da sua mão.
+fr	Choisissez une carte de votre main.
+de	Wähle eine Karte aus deiner Hand.
+it	Scegli una carta dalla tua mano.
+pl	Wybierz kartę z ręki.
+cs	Vyber kartu z ruky.
+#Taking the pile must also make your first meld of at least {0} points.
+ru	Взятие сброса должно сразу дать первую выкладку не меньше {0} очков.
+uk	Взяття скиду має одразу дати першу викладку щонайменше {0} очок.
+es	Tomar el pozo también debe formar tu primera bajada de al menos {0} puntos.
+pt	Pegar o lixo também deve formar sua primeira baixa de pelo menos {0} pontos.
+fr	Prendre la défausse doit aussi faire votre première pose d'au moins {0} points.
+de	Wer den Stapel nimmt, muss damit auch die erste Auslage von mindestens {0} Punkten machen.
+it	Prendere il pozzo deve anche formare la tua prima calata di almeno {0} punti.
+pl	Wzięcie stosu musi też dać pierwsze wyłożenie za co najmniej {0} punktów.
+cs	Vzetí balíčku musí zároveň dát první vyložení za aspoň {0} bodů.
+#You need cards that match the top card to take the pile.
+ru	Чтобы взять сброс, нужны карты к верхней карте.
+uk	Щоб взяти скид, потрібні карти до верхньої карти.
+es	Para tomar el pozo necesitas cartas iguales a la de arriba.
+pt	Para pegar o lixo você precisa de cartas iguais à do topo.
+fr	Pour prendre la défausse, il faut des cartes assorties à celle du dessus.
+de	Um den Stapel zu nehmen, brauchst du Karten passend zur obersten.
+it	Per prendere il pozzo servono carte uguali a quella in cima.
+pl	Aby wziąć stos, potrzebujesz kart pasujących do górnej.
+cs	K vzetí balíčku potřebuješ karty k horní kartě.
+#Draw from the stock. You cannot use the top card of the pile right now, or the pile is too small to be worth it.
+ru	Возьмите из колоды. Верхнюю карту сброса сейчас не использовать, или сброс слишком мал.
+uk	Візьміть з колоди. Верхню карту скиду зараз не використати, або скид замалий.
+es	Roba del mazo. Ahora no puedes usar la carta de arriba del pozo, o el pozo es demasiado pequeño.
+pt	Compre do monte. Agora você não pode usar a carta do topo do lixo, ou o lixo é pequeno demais.
+fr	Piochez. Vous ne pouvez pas utiliser la carte du dessus maintenant, ou la défausse est trop petite.
+de	Zieh vom Talon. Die oberste Karte des Stapels nützt dir jetzt nicht, oder der Stapel ist zu klein.
+it	Pesca dal mazzo. Ora non puoi usare la carta in cima al pozzo, oppure il pozzo è troppo piccolo.
+pl	Dobierz z talii. Górnej karty stosu nie użyjesz teraz albo stos jest za mały.
+cs	Lízni si z balíčku. Horní kartu teď nevyužiješ, nebo je balíček příliš malý.
+#Take the pile. The {0} fits your cards, and {1} cards join your hand: more cards for melds and canastas.
+ru	Возьмите сброс. {0} подходит к вашим картам, и в руку придут {1} карт: больше карт для комбинаций и канаст.
+uk	Візьміть скид. {0} підходить до ваших карт, і в руку прийдуть {1} карт: більше карт для комбінацій і канаст.
+es	Toma el pozo. La {0} encaja con tus cartas y {1} cartas pasan a tu mano: más cartas para combinaciones y canastas.
+pt	Pegue o lixo. A {0} combina com suas cartas e {1} cartas entram na sua mão: mais cartas para jogos e canastras.
+fr	Prenez la défausse. Le {0} va avec vos cartes et {1} cartes rejoignent votre main : plus de cartes pour combinaisons et canastas.
+de	Nimm den Stapel. Die {0} passt zu deinen Karten, und {1} Karten kommen auf die Hand: mehr Material für Auslagen und Canastas.
+it	Prendi il pozzo. La {0} va con le tue carte e {1} carte ti entrano in mano: più carte per combinazioni e canaste.
+pl	Weź stos. {0} pasuje do twoich kart, a {1} kart trafia do ręki: więcej kart na układy i kanasty.
+cs	Vezmi balíček. {0} se hodí k tvým kartám a do ruky ti přijde {1} karet: víc karet na kombinace a kanasty.
+#The stock is empty and the pile does not help, so the hand ends here.
+ru	Колода пуста, а сброс не помогает, поэтому раздача заканчивается.
+uk	Колода порожня, а скид не допомагає, тож роздача закінчується.
+es	El mazo está vacío y el pozo no ayuda, así que la mano termina aquí.
+pt	O monte acabou e o lixo não ajuda, então a mão termina aqui.
+fr	La pioche est vide et la défausse n'aide pas : la manche s'arrête ici.
+de	Der Talon ist leer und der Stapel hilft nicht, also endet die Runde hier.
+it	Il mazzo è vuoto e il pozzo non aiuta, quindi la mano finisce qui.
+pl	Talia jest pusta, a stos nie pomaga, więc rozdanie się kończy.
+cs	Balíček je prázdný a odhozené karty nepomohou, takže kolo končí.
+#Lay down your first meld now. It is worth at least {0} points, and after it the pile is easier to take.
+ru	Сделайте первую выкладку сейчас. Она стоит не меньше {0} очков, и после неё сброс брать проще.
+uk	Зробіть першу викладку зараз. Вона варта щонайменше {0} очок, і після неї скид брати простіше.
+es	Haz tu primera bajada ahora. Vale al menos {0} puntos, y después es más fácil tomar el pozo.
+pt	Faça sua primeira baixa agora. Vale pelo menos {0} pontos, e depois fica mais fácil pegar o lixo.
+fr	Faites votre première pose maintenant. Elle vaut au moins {0} points, et ensuite la défausse se prend plus facilement.
+de	Mach jetzt deine erste Auslage. Sie ist mindestens {0} Punkte wert, danach nimmst du den Stapel leichter.
+it	Fai ora la tua prima calata. Vale almeno {0} punti, e dopo è più facile prendere il pozzo.
+pl	Wyłóż teraz pierwszy układ. Jest wart co najmniej {0} punktów, a potem łatwiej wziąć stos.
+cs	Vylož teď první kombinaci. Má aspoň {0} bodů a potom se balíček bere snáz.
+#Meld your {0}s. Melded cards score for your side and no longer count against you if the hand ends.
+ru	Выложите {0}. Выложенные карты приносят очки и не идут в минус, если раздача закончится.
+uk	Викладіть {0}. Викладені карти приносять очки й не йдуть у мінус, якщо роздача закінчиться.
+es	Baja tus {0}. Las cartas bajadas suman para tu bando y ya no restan si la mano termina.
+pt	Baixe seus {0}. Cartas baixadas pontuam para seu lado e não contam contra você se a mão acabar.
+fr	Posez vos {0}. Les cartes posées rapportent des points et ne comptent plus contre vous si la manche s'arrête.
+de	Lege deine {0} aus. Ausgelegte Karten zählen für deine Seite und nicht mehr gegen dich, wenn die Runde endet.
+it	Cala i tuoi {0}. Le carte calate fanno punti e non contano più contro di te se la mano finisce.
+pl	Wyłóż swoje {0}. Wyłożone karty punktują i nie liczą się przeciw tobie, gdy rozdanie się skończy.
+cs	Vylož své {0}. Vyložené karty bodují a už se ti nepočítají proti, když kolo skončí.
+#Add the {0} to your meld. Seven cards make a canasta.
+ru	Доложите {0} в комбинацию. Семь карт — это канаста.
+uk	Докладіть {0} до комбінації. Сім карт — це канаста.
+es	Añade la {0} a tu combinación. Siete cartas forman una canasta.
+pt	Acrescente a {0} ao seu jogo. Sete cartas formam uma canastra.
+fr	Ajoutez le {0} à votre combinaison. Sept cartes font une canasta.
+de	Lege die {0} an deine Auslage. Sieben Karten ergeben eine Canasta.
+it	Aggiungi la {0} alla tua combinazione. Sette carte fanno una canasta.
+pl	Dołóż {0} do układu. Siedem kart to kanasta.
+cs	Přidej {0} ke kombinaci. Sedm karet tvoří kanastu.
+#Go out! Your side has the canastas it needs, and every card left in the other hands counts against them.
+ru	Выходите! У вашей стороны есть нужные канасты, а каждая карта в чужих руках пойдёт им в минус.
+uk	Виходьте! У вашої сторони є потрібні канасти, а кожна карта в чужих руках піде їм у мінус.
+es	¡Vete! Tu bando tiene las canastas necesarias, y cada carta en las otras manos resta a sus dueños.
+pt	Bata! Seu lado tem as canastras necessárias, e cada carta nas outras mãos conta contra eles.
+fr	Sortez ! Votre camp a les canastas nécessaires, et chaque carte restée chez les autres compte contre eux.
+de	Geh aus! Deine Seite hat die nötigen Canastas, und jede Karte in den anderen Händen zählt gegen sie.
+it	Esci! La tua squadra ha le canaste necessarie e ogni carta rimasta agli altri conta contro di loro.
+pl	Wyjdź! Twoja strona ma potrzebne kanasty, a każda karta w cudzych rękach liczy się przeciw nim.
+cs	Vyjdi! Tvoje strana má potřebné kanasty a každá karta v rukou ostatních se jim počítá proti.
+#Discard the {0}. It does not help your melds, and it is the card least likely to give the pile away.
+ru	Сбросьте {0}. Она не помогает вашим комбинациям, и с ней меньше всего риска отдать сброс.
+uk	Скиньте {0}. Вона не допомагає вашим комбінаціям, і з нею найменше ризику віддати скид.
+es	Descarta la {0}. No ayuda a tus combinaciones y es la que menos probablemente regala el pozo.
+pt	Descarte a {0}. Ela não ajuda seus jogos e é a que menos chance tem de entregar o lixo.
+fr	Défaussez le {0}. Il n'aide pas vos combinaisons et c'est la carte qui risque le moins de livrer la défausse.
+de	Wirf die {0} ab. Sie hilft deinen Auslagen nicht und verschenkt am wenigsten den Stapel.
+it	Scarta la {0}. Non aiuta le tue combinazioni ed è la carta che meno regala il pozzo.
+pl	Odrzuć {0}. Nie pomaga twoim układom i najmniej ryzykuje oddanie stosu.
+cs	Odhoď {0}. Tvým kombinacím nepomůže a nejméně hrozí, že někomu dá balíček.
+#Count what the pile is worth and look for pairs in your hand that match its top card.
+ru	Оцените, сколько стоит сброс, и поищите в руке пары к его верхней карте.
+uk	Оцініть, скільки вартий скид, і пошукайте в руці пари до його верхньої карти.
+es	Calcula cuánto vale el pozo y busca en tu mano parejas iguales a su carta de arriba.
+pt	Calcule quanto vale o lixo e procure pares na mão iguais à carta do topo.
+fr	Évaluez la défausse et cherchez dans votre main des paires assorties à sa carte du dessus.
+de	Schätze den Wert des Stapels und such auf deiner Hand Paare zur obersten Karte.
+it	Valuta quanto vale il pozzo e cerca in mano coppie uguali alla carta in cima.
+pl	Policz, ile wart jest stos, i poszukaj w ręce par do jego górnej karty.
+cs	Spočítej, kolik balíček stojí, a hledej v ruce páry k jeho horní kartě.
+#Look at the top card of the pile. Do you hold two of that rank, or a meld of it?
+ru	Посмотрите на верхнюю карту сброса. У вас есть две такие или комбинация этого ранга?
+uk	Подивіться на верхню карту скиду. У вас є дві такі або комбінація цього рангу?
+es	Mira la carta de arriba del pozo. ¿Tienes dos de ese valor, o una combinación de él?
+pt	Olhe a carta do topo do lixo. Você tem duas desse valor, ou um jogo dele?
+fr	Regardez la carte du dessus. En avez-vous deux de ce rang, ou une combinaison ?
+de	Sieh dir die oberste Karte an. Hast du zwei davon oder eine Auslage dieses Rangs?
+it	Guarda la carta in cima al pozzo. Ne hai due di quel valore, o una combinazione?
+pl	Spójrz na górną kartę stosu. Masz dwie takie albo układ tej wartości?
+cs	Podívej se na horní kartu. Máš dvě takové, nebo kombinaci této hodnoty?
+#Which of your cards can go into a meld right now?
+ru	Какие из ваших карт можно выложить прямо сейчас?
+uk	Які з ваших карт можна викласти просто зараз?
+es	¿Qué cartas tuyas pueden ir a una combinación ahora mismo?
+pt	Quais cartas suas podem formar um jogo agora?
+fr	Lesquelles de vos cartes peuvent être posées tout de suite ?
+de	Welche deiner Karten können jetzt in eine Auslage?
+it	Quali tue carte possono andare in una combinazione adesso?
+pl	Które z twoich kart można teraz wyłożyć?
+cs	Které tvé karty můžeš hned vyložit?
+#Your side has enough canastas. Can everything but one card go into melds?
+ru	У вашей стороны хватает канаст. Можно ли выложить всё, кроме одной карты?
+uk	У вашої сторони досить канаст. Чи можна викласти все, крім однієї карти?
+es	Tu bando tiene suficientes canastas. ¿Puede ir todo menos una carta a combinaciones?
+pt	Seu lado tem canastras suficientes. Dá para baixar tudo menos uma carta?
+fr	Votre camp a assez de canastas. Pouvez-vous tout poser sauf une carte ?
+de	Deine Seite hat genug Canastas. Kann alles außer einer Karte ausgelegt werden?
+it	La tua squadra ha abbastanza canaste. Puoi calare tutto tranne una carta?
+pl	Twoja strona ma dość kanast. Czy wszystko poza jedną kartą da się wyłożyć?
+cs	Tvoje strana má dost kanast. Dá se vyložit vše kromě jedné karty?
+#Which card is least useful to you and to the next player?
+ru	Какая карта меньше всего нужна вам и следующему игроку?
+uk	Яка карта найменше потрібна вам і наступному гравцеві?
+es	¿Qué carta es la menos útil para ti y para el siguiente jugador?
+pt	Qual carta é menos útil para você e para o próximo jogador?
+fr	Quelle carte est la moins utile pour vous et pour le joueur suivant ?
+de	Welche Karte nützt dir und dem nächsten Spieler am wenigsten?
+it	Quale carta è meno utile a te e al giocatore successivo?
+pl	Która karta jest najmniej przydatna tobie i następnemu graczowi?
+cs	Která karta je nejméně užitečná tobě i dalšímu hráči?
+#You could have taken the pile with {0} cards.
+ru	Можно было взять сброс из {0} карт.
+uk	Можна було взяти скид з {0} карт.
+es	Podías haber tomado el pozo de {0} cartas.
+pt	Você poderia ter pegado o lixo de {0} cartas.
+fr	Vous pouviez prendre la défausse de {0} cartes.
+de	Du hättest den Stapel mit {0} Karten nehmen können.
+it	Potevi prendere il pozzo di {0} carte.
+pl	Mogłeś wziąć stos z {0} kartami.
+cs	Mohl jsi vzít balíček s {0} kartami.
+#You could have gone out here and ended the hand in your favor.
+ru	Здесь можно было выйти и закончить раздачу в свою пользу.
+uk	Тут можна було вийти й завершити роздачу на свою користь.
+es	Aquí podías haberte ido y cerrar la mano a tu favor.
+pt	Aqui você poderia ter batido e encerrado a mão a seu favor.
+fr	Vous pouviez sortir ici et finir la manche à votre avantage.
+de	Hier hättest du ausgehen und die Runde für dich entscheiden können.
+it	Qui potevi uscire e chiudere la mano a tuo favore.
+pl	Tu mogłeś wyjść i zakończyć rozdanie na swoją korzyść.
+cs	Tady jsi mohl vyjít a ukončit kolo ve svůj prospěch.
+#You had a first meld worth enough points.
+ru	У вас была первая выкладка на нужное число очков.
+uk	У вас була перша викладка на потрібну кількість очок.
+es	Tenías una primera bajada con puntos suficientes.
+pt	Você tinha uma primeira baixa com pontos suficientes.
+fr	Vous aviez une première pose valant assez de points.
+de	Du hattest eine erste Auslage mit genug Punkten.
+it	Avevi una prima calata con abbastanza punti.
+pl	Miałeś pierwsze wyłożenie za wystarczającą liczbę punktów.
+cs	Měl jsi první vyložení s dostatkem bodů.
+#Discarding a wild card freezes the pile, but it also throws away 20 or 50 points of melding power.
+ru	Сброс дикой карты замораживает сброс, но выбрасывает 20 или 50 очков для выкладок.
+uk	Скидання дикої карти заморожує скид, але викидає 20 або 50 очок для викладок.
+es	Descartar un comodín congela el pozo, pero también tira 20 o 50 puntos de poder para bajar.
+pt	Descartar um curinga congela o lixo, mas também joga fora 20 ou 50 pontos de jogo.
+fr	Défausser un joker gèle la défausse, mais jette aussi 20 ou 50 points pour vos combinaisons.
+de	Ein abgeworfener Joker friert den Stapel ein, verschenkt aber auch 20 oder 50 Punkte für Auslagen.
+it	Scartare un jolly congela il pozzo, ma butta via anche 20 o 50 punti per calare.
+pl	Odrzucenie dzikiej karty zamraża stos, ale wyrzuca też 20 lub 50 punktów do układów.
+cs	Odhození divoké karty zmrazí balíček, ale zahodí i 20 nebo 50 bodů pro kombinace.
+#The {0} was part of a pair: pairs let you take the pile.
+ru	{0} была в паре: пары позволяют брать сброс.
+uk	{0} була в парі: пари дають змогу брати скид.
+es	La {0} formaba pareja: las parejas te permiten tomar el pozo.
+pt	A {0} fazia parte de um par: pares deixam você pegar o lixo.
+fr	Le {0} faisait partie d'une paire : les paires permettent de prendre la défausse.
+de	Die {0} gehörte zu einem Paar: Mit Paaren nimmst du den Stapel.
+it	La {0} faceva parte di una coppia: le coppie ti permettono di prendere il pozzo.
+pl	{0} była w parze: pary pozwalają brać stos.
+cs	{0} byla součástí páru: páry ti umožní vzít balíček.
+#The next player has a meld of {0}s: that discard let them take the pile.
+ru	У следующего игрока есть комбинация {0}: этот сброс позволил ему взять стопку.
+uk	Наступний гравець має комбінацію {0}: цей скид дав йому взяти стос.
+es	El siguiente jugador tiene una combinación de {0}: ese descarte le dejó tomar el pozo.
+pt	O próximo jogador tem um jogo de {0}: esse descarte deixou-o pegar o lixo.
+fr	Le joueur suivant a une combinaison de {0} : cette défausse lui a permis de prendre la pile.
+de	Der nächste Spieler hat eine Auslage aus {0}: Dieser Abwurf ließ ihn den Stapel nehmen.
+it	Il giocatore successivo ha una combinazione di {0}: quello scarto gli ha fatto prendere il pozzo.
+pl	Następny gracz ma układ {0}: ten zrzut pozwolił mu wziąć stos.
+cs	Další hráč má kombinaci {0}: tvé odhození mu dalo balíček.
+#Joker
+ru	Джокер
+uk	Джокер
+es	Comodín
+pt	Coringa
+fr	Joker
+de	Joker
+it	Jolly
+pl	Joker
+cs	Žolík
+#Build melds of the same rank and canastas of seven cards. With four players you share melds with the partner opposite you. The first side to 5,000 points wins.
+ru	Собирайте комбинации одного ранга и канасты из семи карт. Вчетвером вы выкладываете общие комбинации с партнёром напротив. Побеждает сторона, первой набравшая 5000 очков.
+uk	Збирайте комбінації одного рангу й канасти із семи карт. Учотирьох ви викладаєте спільні комбінації з партнером навпроти. Перемагає сторона, що першою набере 5000 очок.
+es	Forma combinaciones del mismo valor y canastas de siete cartas. Con cuatro jugadores compartes combinaciones con el compañero de enfrente. Gana el primer bando que llegue a 5.000 puntos.
+pt	Forme jogos do mesmo valor e canastras de sete cartas. Com quatro jogadores você divide os jogos com o parceiro à sua frente. Vence o primeiro lado a chegar a 5.000 pontos.
+fr	Formez des combinaisons de même rang et des canastas de sept cartes. À quatre, vous partagez vos combinaisons avec le partenaire en face. Le premier camp à 5 000 points gagne.
+de	Bilde Auslagen gleichen Rangs und Canastas aus sieben Karten. Zu viert teilst du die Auslagen mit dem Partner gegenüber. Die erste Seite mit 5.000 Punkten gewinnt.
+it	Forma combinazioni dello stesso valore e canaste di sette carte. In quattro condividi le combinazioni con il compagno di fronte. Vince la prima squadra a 5.000 punti.
+pl	Buduj układy jednej wartości i kanasty z siedmiu kart. We czwórkę dzielisz układy z partnerem naprzeciwko. Wygrywa strona, która pierwsza zdobędzie 5000 punktów.
+cs	Skládej kombinace stejné hodnoty a kanasty ze sedmi karet. Ve čtyřech sdílíš kombinace s partnerem naproti. Vyhrává strana, která první získá 5 000 bodů.
+#Two decks and four jokers. Jokers and twos are wild. A meld needs at least two natural cards and at most three wild cards. Red threes are bonus cards; black threes block the pile.
+ru	Две колоды и четыре джокера. Джокеры и двойки — дикие. В комбинации не меньше двух натуральных и не больше трёх диких карт. Красные тройки — бонус, чёрные блокируют сброс.
+uk	Дві колоди й чотири джокери. Джокери та двійки — дикі. У комбінації щонайменше дві натуральні й щонайбільше три дикі карти. Червоні трійки — бонус, чорні блокують скид.
+es	Dos barajas y cuatro comodines. Los comodines y los doses son comodines. Una combinación necesita al menos dos cartas naturales y como máximo tres comodines. Los treses rojos son bonus; los negros bloquean el pozo.
+pt	Dois baralhos e quatro coringas. Coringas e dois são curingas. Um jogo precisa de pelo menos duas cartas naturais e no máximo três curingas. Três vermelhos são bônus; três pretos bloqueiam o lixo.
+fr	Deux jeux et quatre jokers. Les jokers et les deux sont des cartes libres. Une combinaison demande au moins deux cartes naturelles et au plus trois jokers. Les trois rouges sont des bonus ; les trois noirs bloquent la défausse.
+de	Zwei Kartenspiele und vier Joker. Joker und Zweien sind wild. Eine Auslage braucht mindestens zwei natürliche Karten und höchstens drei wilde. Rote Dreien sind Bonuskarten, schwarze sperren den Stapel.
+it	Due mazzi e quattro jolly. Jolly e due sono matte. Una combinazione richiede almeno due carte naturali e al massimo tre matte. I tre rossi sono bonus; i tre neri bloccano il pozzo.
+pl	Dwie talie i cztery jokery. Jokery i dwójki są dzikie. Układ wymaga co najmniej dwóch kart naturalnych i najwyżej trzech dzikich. Czerwone trójki to premia, czarne blokują stos.
+cs	Dva balíčky a čtyři žolíci. Žolíci a dvojky jsou divoké. Kombinace potřebuje aspoň dvě přirozené a nejvýš tři divoké karty. Červené trojky jsou bonus, černé blokují balíček.
+#Each turn draw from the stock or take the whole discard pile, meld if you can, then discard one card. To take the pile you must use its top card in a meld at once. Your side's first meld must reach a minimum of points.
+ru	Каждый ход берите карту из колоды или весь сброс, выкладывайте, если можете, затем сбросьте одну карту. Чтобы взять сброс, его верхнюю карту нужно сразу выложить. Первая выкладка стороны должна набрать минимум очков.
+uk	Щоходу беріть карту з колоди або весь скид, викладайте, якщо можете, потім скиньте одну карту. Щоб взяти скид, його верхню карту треба одразу викласти. Перша викладка сторони має набрати мінімум очок.
+es	Cada turno roba del mazo o toma todo el pozo, baja si puedes y descarta una carta. Para tomar el pozo debes usar su carta de arriba en una combinación al momento. La primera bajada de tu bando debe llegar a un mínimo de puntos.
+pt	A cada vez, compre do monte ou pegue todo o lixo, baixe se puder e descarte uma carta. Para pegar o lixo você precisa usar a carta do topo num jogo na hora. A primeira baixa do seu lado precisa de um mínimo de pontos.
+fr	À chaque tour, piochez ou prenez toute la défausse, posez si vous pouvez, puis défaussez une carte. Pour prendre la défausse, sa carte du dessus doit aller aussitôt dans une combinaison. La première pose de votre camp doit atteindre un minimum de points.
+de	Zieh in jedem Zug vom Talon oder nimm den ganzen Ablagestapel, lege aus, wenn du kannst, und wirf eine Karte ab. Wer den Stapel nimmt, muss die oberste Karte sofort auslegen. Die erste Auslage deiner Seite braucht eine Mindestpunktzahl.
+it	A ogni turno pesca dal mazzo o prendi tutto il pozzo, cala se puoi, poi scarta una carta. Per prendere il pozzo devi usare subito la carta in cima in una combinazione. La prima calata della tua squadra deve raggiungere un minimo di punti.
+pl	W każdej turze dobierz z talii albo weź cały stos, wyłóż, jeśli możesz, potem odrzuć jedną kartę. Aby wziąć stos, musisz od razu użyć jego górnej karty w układzie. Pierwsze wyłożenie twojej strony musi osiągnąć minimum punktów.
+cs	V každém tahu si lízni z balíčku, nebo vezmi celý odhazovací balíček, vylož, co můžeš, a odhoď jednu kartu. Kdo bere balíček, musí jeho horní kartu hned vyložit. První vyložení tvé strany musí dosáhnout minima bodů.
+#Keep pairs: they let you take the pile. Do not discard a rank the next player has melded. Black threes are safe discards. Go out when your side has the canastas it needs and the others hold many points.
+ru	Храните пары: они позволяют брать сброс. Не сбрасывайте ранг, который следующий игрок уже выложил. Чёрные тройки — безопасный сброс. Выходите, когда у стороны есть нужные канасты, а у соперников много очков в руках.
+uk	Зберігайте пари: вони дають брати скид. Не скидайте ранг, який наступний гравець уже виклав. Чорні трійки — безпечний скид. Виходьте, коли у сторони є потрібні канасти, а в суперників багато очок у руках.
+es	Guarda parejas: te dejan tomar el pozo. No descartes un valor que el siguiente jugador ya ha bajado. Los treses negros son descartes seguros. Vete cuando tu bando tenga las canastas necesarias y los demás tengan muchos puntos en mano.
+pt	Guarde pares: eles deixam você pegar o lixo. Não descarte um valor que o próximo jogador já baixou. Três pretos são descartes seguros. Bata quando seu lado tiver as canastras necessárias e os outros tiverem muitos pontos na mão.
+fr	Gardez les paires : elles permettent de prendre la défausse. Ne défaussez pas un rang que le joueur suivant a posé. Les trois noirs sont des défausses sûres. Sortez quand votre camp a ses canastas et que les autres ont beaucoup de points en main.
+de	Behalte Paare: Mit ihnen nimmst du den Stapel. Wirf keinen Rang ab, den der nächste Spieler ausgelegt hat. Schwarze Dreien sind sichere Abwürfe. Geh aus, wenn deine Seite die nötigen Canastas hat und die anderen viele Punkte halten.
+it	Tieni le coppie: ti fanno prendere il pozzo. Non scartare un valore che il giocatore successivo ha calato. I tre neri sono scarti sicuri. Esci quando la tua squadra ha le canaste necessarie e gli altri hanno molti punti in mano.
+pl	Zatrzymuj pary: pozwalają brać stos. Nie odrzucaj wartości, którą następny gracz już wyłożył. Czarne trójki to bezpieczny zrzut. Wychodź, gdy twoja strona ma potrzebne kanasty, a inni trzymają dużo punktów.
+cs	Drž páry: díky nim bereš balíček. Neodhazuj hodnotu, kterou další hráč vyložil. Černé trojky jsou bezpečné odhozy. Vyjdi, když má tvoje strana potřebné kanasty a ostatní drží hodně bodů.
+#Make canastas, take big discard piles and go out first to reach 5,000 points.
+ru	Собирайте канасты, забирайте большие сбросы и выходите первыми, чтобы набрать 5000 очков.
+uk	Збирайте канасти, забирайте великі скиди й виходьте першими, щоб набрати 5000 очок.
+es	Forma canastas, toma pozos grandes y vete primero para llegar a 5.000 puntos.
+pt	Forme canastras, pegue lixos grandes e bata primeiro para chegar a 5.000 pontos.
+fr	Faites des canastas, prenez les grosses défausses et sortez le premier pour atteindre 5 000 points.
+de	Bilde Canastas, nimm große Ablagestapel und geh zuerst aus, um 5.000 Punkte zu erreichen.
+it	Fai canaste, prendi pozzi grandi ed esci per primo per arrivare a 5.000 punti.
+pl	Buduj kanasty, bierz duże stosy i wychodź pierwszy, by dojść do 5000 punktów.
+cs	Skládej kanasty, ber velké balíčky a vyjdi první, abys dosáhl 5 000 bodů.
+#Take a big pile
+ru	Возьмите большой сброс
+uk	Візьміть великий скид
+es	Toma un pozo grande
+pt	Pegue um lixo grande
+fr	Prenez une grosse défausse
+de	Nimm einen großen Stapel
+it	Prendi un pozzo grande
+pl	Weź duży stos
+cs	Vezmi velký balíček
+#Your side has melded. The pile has 8 cards and its top card is 9♣. You hold 9♥ and 9♦. Draw from the stock, or take the pile?
+ru	Ваша сторона уже выкладывала. В сбросе 8 карт, сверху 9♣. У вас 9♥ и 9♦. Взять из колоды или забрать сброс?
+uk	Ваша сторона вже викладала. У скиді 8 карт, згори 9♣. У вас 9♥ і 9♦. Взяти з колоди чи забрати скид?
+es	Tu bando ya ha bajado. El pozo tiene 8 cartas y arriba hay un 9♣. Tienes 9♥ y 9♦. ¿Robas del mazo o tomas el pozo?
+pt	Seu lado já baixou. O lixo tem 8 cartas e no topo está o 9♣. Você tem 9♥ e 9♦. Compra do monte ou pega o lixo?
+fr	Votre camp a déjà posé. La défausse compte 8 cartes, avec le 9♣ dessus. Vous avez 9♥ et 9♦. Piocher ou prendre la défausse ?
+de	Deine Seite hat ausgelegt. Der Stapel hat 8 Karten, oben liegt die 9♣. Du hast 9♥ und 9♦. Vom Talon ziehen oder den Stapel nehmen?
+it	La tua squadra ha già calato. Il pozzo ha 8 carte e in cima c'è il 9♣. Hai 9♥ e 9♦. Peschi dal mazzo o prendi il pozzo?
+pl	Twoja strona już wykładała. Stos ma 8 kart, na wierzchu 9♣. Masz 9♥ i 9♦. Dobrać z talii czy wziąć stos?
+cs	Tvoje strana už vykládala. Balíček má 8 karet a nahoře je 9♣. Máš 9♥ a 9♦. Líznout si, nebo vzít balíček?
+#Your natural pair of nines takes the pile: the 9♣ makes a meld at once and seven more cards join your hand.
+ru	Ваша натуральная пара девяток забирает сброс: 9♣ сразу даёт комбинацию, а ещё семь карт приходят в руку.
+uk	Ваша натуральна пара дев'яток забирає скид: 9♣ одразу дає комбінацію, а ще сім карт приходять у руку.
+es	Tu pareja natural de nueves toma el pozo: el 9♣ forma combinación al momento y otras siete cartas llegan a tu mano.
+pt	Seu par natural de noves pega o lixo: o 9♣ forma um jogo na hora e mais sete cartas entram na sua mão.
+fr	Votre paire naturelle de neuf prend la défausse : le 9♣ forme aussitôt une combinaison et sept autres cartes rejoignent votre main.
+de	Dein natürliches Neunerpaar nimmt den Stapel: Die 9♣ bildet sofort eine Auslage, und sieben weitere Karten kommen auf die Hand.
+it	La tua coppia naturale di nove prende il pozzo: il 9♣ forma subito una combinazione e altre sette carte ti entrano in mano.
+pl	Twoja naturalna para dziewiątek bierze stos: 9♣ od razu tworzy układ, a siedem kolejnych kart trafia do ręki.
+cs	Tvůj přirozený pár devítek bere balíček: 9♣ hned tvoří kombinaci a dalších sedm karet ti přijde do ruky.
+#The black three
+ru	Чёрная тройка
+uk	Чорна трійка
+es	El tres negro
+pt	O três preto
+fr	Le trois noir
+de	Die schwarze Drei
+it	Il tre nero
+pl	Czarna trójka
+cs	Černá trojka
+#The top of the pile is 3♣, a black three. You hold 3♠ and another 3♣. Can you take the pile?
+ru	Сверху сброса 3♣ — чёрная тройка. У вас 3♠ и ещё одна 3♣. Можно забрать сброс?
+uk	Згори скиду 3♣ — чорна трійка. У вас 3♠ і ще одна 3♣. Чи можна забрати скид?
+es	Arriba del pozo hay un 3♣, un tres negro. Tienes 3♠ y otro 3♣. ¿Puedes tomar el pozo?
+pt	No topo do lixo está o 3♣, um três preto. Você tem 3♠ e outro 3♣. Pode pegar o lixo?
+fr	Le dessus de la défausse est le 3♣, un trois noir. Vous avez 3♠ et un autre 3♣. Pouvez-vous prendre la défausse ?
+de	Oben auf dem Stapel liegt die 3♣, eine schwarze Drei. Du hast 3♠ und eine weitere 3♣. Darfst du den Stapel nehmen?
+it	In cima al pozzo c'è il 3♣, un tre nero. Hai 3♠ e un altro 3♣. Puoi prendere il pozzo?
+pl	Na wierzchu stosu leży 3♣, czarna trójka. Masz 3♠ i drugą 3♣. Możesz wziąć stos?
+cs	Nahoře je 3♣, černá trojka. Máš 3♠ a další 3♣. Můžeš vzít balíček?
+#A black three on top blocks the pile for this turn, even if you hold matching threes. Draw from the stock.
+ru	Чёрная тройка сверху блокирует сброс на этот ход, даже если у вас есть такие же тройки. Берите из колоды.
+uk	Чорна трійка згори блокує скид на цей хід, навіть якщо у вас є такі самі трійки. Беріть з колоди.
+es	Un tres negro arriba bloquea el pozo este turno, aunque tengas treses iguales. Roba del mazo.
+pt	Um três preto no topo bloqueia o lixo nesta vez, mesmo que você tenha três iguais. Compre do monte.
+fr	Un trois noir au-dessus bloque la défausse ce tour-ci, même avec des trois assortis en main. Piochez.
+de	Eine schwarze Drei oben sperrt den Stapel in diesem Zug, auch wenn du passende Dreien hast. Zieh vom Talon.
+it	Un tre nero in cima blocca il pozzo per questo turno, anche se hai tre uguali. Pesca dal mazzo.
+pl	Czarna trójka na wierzchu blokuje stos w tej turze, nawet jeśli masz pasujące trójki. Dobierz z talii.
+cs	Černá trojka nahoře blokuje balíček v tomto tahu, i když máš stejné trojky. Lízni si z balíčku.
+#Your first meld
+ru	Ваша первая выкладка
+uk	Ваша перша викладка
+es	Tu primera bajada
+pt	Sua primeira baixa
+fr	Votre première pose
+de	Deine erste Auslage
+it	La tua prima calata
+pl	Twoje pierwsze wyłożenie
+cs	Tvé první vyložení
+#Your side has not melded and needs 50 points. You hold K♠ K♥ K♦ (30 points) and A♣ A♦ with a joker. What do you do?
+ru	Ваша сторона ещё не выкладывала, нужно 50 очков. У вас K♠ K♥ K♦ (30 очков) и A♣ A♦ с джокером. Что делать?
+uk	Ваша сторона ще не викладала, потрібно 50 очок. У вас K♠ K♥ K♦ (30 очок) і A♣ A♦ з джокером. Що робити?
+es	Tu bando no ha bajado y necesita 50 puntos. Tienes K♠ K♥ K♦ (30 puntos) y A♣ A♦ con un comodín. ¿Qué haces?
+pt	Seu lado não baixou e precisa de 50 pontos. Você tem K♠ K♥ K♦ (30 pontos) e A♣ A♦ com um coringa. O que você faz?
+fr	Votre camp n'a rien posé et il lui faut 50 points. Vous avez K♠ K♥ K♦ (30 points) et A♣ A♦ avec un joker. Que faites-vous ?
+de	Deine Seite hat noch nicht ausgelegt und braucht 50 Punkte. Du hast K♠ K♥ K♦ (30 Punkte) und A♣ A♦ mit einem Joker. Was tust du?
+it	La tua squadra non ha calato e servono 50 punti. Hai K♠ K♥ K♦ (30 punti) e A♣ A♦ con un jolly. Cosa fai?
+pl	Twoja strona nic nie wyłożyła i potrzebuje 50 punktów. Masz K♠ K♥ K♦ (30 punktów) i A♣ A♦ z jokerem. Co robisz?
+cs	Tvoje strana nic nevyložila a potřebuje 50 bodů. Máš K♠ K♥ K♦ (30 bodů) a A♣ A♦ se žolíkem. Co uděláš?
+#Kings (30) plus aces with the joker (20 + 20 + 50) make 120, well over 50. Laying them down now scores and lets you take the pile more easily.
+ru	Короли (30) плюс тузы с джокером (20 + 20 + 50) дают 120 — гораздо больше 50. Выложив их сейчас, вы получите очки и легче возьмёте сброс.
+uk	Королі (30) плюс тузи з джокером (20 + 20 + 50) дають 120 — набагато більше за 50. Виклавши їх зараз, ви отримаєте очки й легше візьмете скид.
+es	Los reyes (30) más los ases con el comodín (20 + 20 + 50) suman 120, muy por encima de 50. Bajarlos ahora puntúa y te deja tomar el pozo con más facilidad.
+pt	Os reis (30) mais os ases com o coringa (20 + 20 + 50) somam 120, bem acima de 50. Baixá-los agora pontua e facilita pegar o lixo.
+fr	Les rois (30) plus les as avec le joker (20 + 20 + 50) font 120, bien plus que 50. Les poser maintenant rapporte et facilite la prise de la défausse.
+de	Könige (30) plus Asse mit Joker (20 + 20 + 50) ergeben 120, weit über 50. Jetzt auslegen bringt Punkte und macht den Stapel leichter erreichbar.
+it	I re (30) più gli assi con il jolly (20 + 20 + 50) fanno 120, ben oltre 50. Calarli ora fa punti e rende più facile prendere il pozzo.
+pl	Króle (30) plus asy z jokerem (20 + 20 + 50) dają 120, dużo ponad 50. Wyłożenie ich teraz daje punkty i ułatwia branie stosu.
+cs	Králové (30) a esa se žolíkem (20 + 20 + 50) dají 120, daleko přes 50. Vyložit je teď znamená body a snazší braní balíčku.
+#Lay down your first meld
+ru	Сделать первую выкладку
+uk	Зробити першу викладку
+es	Haz tu primera bajada
+pt	Faça sua primeira baixa
+fr	Faire votre première pose
+de	Erste Auslage machen
+it	Fai la prima calata
+pl	Wyłóż pierwszy układ
+cs	Proveď první vyložení
+#Do not feed the pile
+ru	Не кормите соперника
+uk	Не годуйте суперника
+es	No alimentes el pozo
+pt	Não alimente o lixo
+fr	Ne nourrissez pas la défausse
+de	Füttere den Stapel nicht
+it	Non alimentare il pozzo
+pl	Nie karm stosu
+cs	Nekrm balíček
+#The next player has a meld of jacks and the pile is not frozen. Which card do you discard: J♣, 3♠ or 6♦?
+ru	У следующего игрока выложены валеты, сброс не заморожен. Что сбросить: J♣, 3♠ или 6♦?
+uk	У наступного гравця викладені валети, скид не заморожений. Що скинути: J♣, 3♠ чи 6♦?
+es	El siguiente jugador tiene una combinación de jotas y el pozo no está congelado. ¿Qué descartas: J♣, 3♠ o 6♦?
+pt	O próximo jogador tem um jogo de valetes e o lixo não está congelado. O que você descarta: J♣, 3♠ ou 6♦?
+fr	Le joueur suivant a posé des valets et la défausse n'est pas gelée. Que défaussez-vous : J♣, 3♠ ou 6♦ ?
+de	Der nächste Spieler hat Buben ausgelegt, und der Stapel ist nicht eingefroren. Was wirfst du ab: J♣, 3♠ oder 6♦?
+it	Il giocatore successivo ha calato dei fanti e il pozzo non è congelato. Cosa scarti: J♣, 3♠ o 6♦?
+pl	Następny gracz ma wyłożone walety, a stos nie jest zamrożony. Co odrzucasz: J♣, 3♠ czy 6♦?
+cs	Další hráč má vyložené kluky a balíček není zmrazený. Co odhodíš: J♣, 3♠, nebo 6♦?
+#A jack lets the next player take the whole pile onto their meld. A black three blocks the pile for them, so it is the safest discard.
+ru	Валет позволит следующему игроку забрать весь сброс в свою комбинацию. Чёрная тройка блокирует для него сброс — это самый безопасный вариант.
+uk	Валет дозволить наступному гравцеві забрати весь скид до своєї комбінації. Чорна трійка блокує для нього скид — це найбезпечніший варіант.
+es	Una jota deja al siguiente jugador tomar todo el pozo sobre su combinación. Un tres negro le bloquea el pozo, así que es el descarte más seguro.
+pt	Um valete deixa o próximo jogador pegar todo o lixo para o jogo dele. Um três preto bloqueia o lixo para ele, então é o descarte mais seguro.
+fr	Un valet permet au joueur suivant de prendre toute la défausse sur sa combinaison. Un trois noir la lui bloque : c'est la défausse la plus sûre.
+de	Ein Bube lässt den nächsten Spieler den ganzen Stapel an seine Auslage nehmen. Eine schwarze Drei sperrt ihm den Stapel, also ist sie der sicherste Abwurf.
+it	Un fante permette al giocatore successivo di prendere tutto il pozzo sulla sua combinazione. Un tre nero gli blocca il pozzo, quindi è lo scarto più sicuro.
+pl	Walet pozwoli następnemu graczowi wziąć cały stos do swojego układu. Czarna trójka blokuje mu stos, więc to najbezpieczniejszy zrzut.
+cs	Kluk dovolí dalšímu hráči vzít celý balíček ke své kombinaci. Černá trojka mu balíček zablokuje, takže je to nejbezpečnější odhoz.
+#Watch what they took
+ru	Следите за взятыми картами
+uk	Стежте за взятими картами
+es	Fíjate en lo que se llevaron
+pt	Veja o que eles pegaram
+fr	Retenez ce qu'ils ont pris
+de	Merk dir, was sie genommen haben
+it	Ricorda cosa hanno preso
+pl	Zapamiętaj, co wzięli
+cs	Sleduj, co si vzali
+#Your opponent took the pile and you saw two 7s go into their hand. Discard 7♥ or 5♣?
+ru	Соперник забрал сброс, и вы видели, как к нему ушли две семёрки. Сбросить 7♥ или 5♣?
+uk	Суперник забрав скид, і ви бачили, як до нього пішли дві сімки. Скинути 7♥ чи 5♣?
+es	Tu rival tomó el pozo y viste que se llevaba dos 7. ¿Descartas 7♥ o 5♣?
+pt	Seu oponente pegou o lixo e você viu dois 7 irem para a mão dele. Descarta 7♥ ou 5♣?
+fr	Votre adversaire a pris la défausse et vous avez vu deux 7 partir dans sa main. Défausser 7♥ ou 5♣ ?
+de	Dein Gegner hat den Stapel genommen, und du hast zwei 7er in seine Hand gehen sehen. 7♥ oder 5♣ abwerfen?
+it	Il tuo avversario ha preso il pozzo e hai visto due 7 finirgli in mano. Scarti 7♥ o 5♣?
+pl	Przeciwnik wziął stos i widziałeś, jak trafiły do niego dwie siódemki. Odrzucić 7♥ czy 5♣?
+cs	Soupeř vzal balíček a viděl jsi, jak mu do ruky šly dvě sedmičky. Odhodit 7♥, nebo 5♣?
+#Your opponent holds a natural pair of sevens, so a 7 lets them take the pile even when it is frozen. Keep the 7 and throw the 5♣.
+ru	У соперника натуральная пара семёрок, поэтому семёрка позволит ему взять сброс даже замороженным. Оставьте 7 и сбросьте 5♣.
+uk	Суперник має натуральну пару сімок, тож сімка дасть йому взяти скид навіть замороженим. Залиште 7 і скиньте 5♣.
+es	Tu rival tiene una pareja natural de sietes, así que un 7 le deja tomar el pozo aunque esté congelado. Guarda el 7 y tira el 5♣.
+pt	Seu oponente tem um par natural de setes, então um 7 deixa-o pegar o lixo mesmo congelado. Guarde o 7 e jogue o 5♣.
+fr	Votre adversaire a une paire naturelle de 7 : un 7 lui permet de prendre la défausse même gelée. Gardez le 7 et jetez le 5♣.
+de	Dein Gegner hält ein natürliches Siebenerpaar, mit einer 7 nimmt er den Stapel sogar eingefroren. Behalte die 7 und wirf die 5♣ ab.
+it	Il tuo avversario ha una coppia naturale di sette, quindi un 7 gli fa prendere il pozzo anche congelato. Tieni il 7 e butta il 5♣.
+pl	Przeciwnik ma naturalną parę siódemek, więc siódemka pozwoli mu wziąć stos nawet zamrożony. Zatrzymaj 7 i odrzuć 5♣.
+cs	Soupeř drží přirozený pár sedmiček, takže sedmička mu dá balíček i zmrazený. Nech si 7 a odhoď 5♣.
+#Your side has two canastas. You can meld everything except one card. Go out now, or discard and wait?
+ru	У вашей стороны две канасты. Вы можете выложить всё, кроме одной карты. Выйти сейчас или сбросить и подождать?
+uk	У вашої сторони дві канасти. Ви можете викласти все, крім однієї карти. Вийти зараз чи скинути й почекати?
+es	Tu bando tiene dos canastas. Puedes bajar todo menos una carta. ¿Te vas ahora o descartas y esperas?
+pt	Seu lado tem duas canastras. Você pode baixar tudo menos uma carta. Bate agora ou descarta e espera?
+fr	Votre camp a deux canastas. Vous pouvez tout poser sauf une carte. Sortir maintenant ou défausser et attendre ?
+de	Deine Seite hat zwei Canastas. Du kannst alles außer einer Karte auslegen. Jetzt ausgehen oder abwerfen und warten?
+it	La tua squadra ha due canaste. Puoi calare tutto tranne una carta. Esci ora o scarti e aspetti?
+pl	Twoja strona ma dwie kanasty. Możesz wyłożyć wszystko poza jedną kartą. Wyjść teraz czy odrzucić i czekać?
+cs	Tvoje strana má dvě kanasty. Můžeš vyložit vše kromě jedné karty. Vyjít hned, nebo odhodit a čekat?
+#Going out scores 100, and every card left in your opponent's hand counts against them. Go out!
+ru	Выход приносит 100 очков, а каждая карта в руке соперника идёт ему в минус. Выходите!
+uk	Вихід приносить 100 очок, а кожна карта в руці суперника йде йому в мінус. Виходьте!
+es	Irte suma 100, y cada carta que le quede a tu rival le resta. ¡Vete!
+pt	Bater vale 100, e cada carta que sobra na mão do oponente conta contra ele. Bata!
+fr	Sortir rapporte 100, et chaque carte restée chez l'adversaire compte contre lui. Sortez !
+de	Ausgehen bringt 100, und jede Karte auf der Hand deines Gegners zählt gegen ihn. Geh aus!
+it	Uscire vale 100, e ogni carta rimasta in mano all'avversario conta contro di lui. Esci!
+pl	Wyjście daje 100, a każda karta w ręce przeciwnika liczy się przeciw niemu. Wychodź!
+cs	Vyjití dává 100 a každá karta v ruce soupeře se mu počítá proti. Vyjdi!
+#Go out
+ru	Выйти
+uk	Вийти
+es	Irse
+pt	Bater
+fr	Sortir
+de	Ausgehen
+it	Esci
+pl	Wyjdź
+cs	Vyjít
+#The pile holds 9 cards and shows Q♦. You hold Q♠ and Q♣. Take it or draw?
+ru	В сбросе 9 карт, сверху Q♦. У вас Q♠ и Q♣. Забрать или взять из колоды?
+uk	У скиді 9 карт, згори Q♦. У вас Q♠ і Q♣. Забрати чи взяти з колоди?
+es	El pozo tiene 9 cartas y muestra la Q♦. Tienes Q♠ y Q♣. ¿Lo tomas o robas?
+pt	O lixo tem 9 cartas e mostra a Q♦. Você tem Q♠ e Q♣. Pega ou compra?
+fr	La défausse compte 9 cartes avec la Q♦ dessus. Vous avez Q♠ et Q♣. La prendre ou piocher ?
+de	Der Stapel hat 9 Karten, oben die Q♦. Du hast Q♠ und Q♣. Nehmen oder ziehen?
+it	Il pozzo ha 9 carte e mostra la Q♦. Hai Q♠ e Q♣. Lo prendi o peschi?
+pl	Stos ma 9 kart, na wierzchu Q♦. Masz Q♠ i Q♣. Wziąć czy dobrać?
+cs	Balíček má 9 karet a nahoře Q♦. Máš Q♠ a Q♣. Vzít, nebo líznout?
+#Nine cards is a big pile: they feed your melds for the rest of the hand.
+ru	Девять карт — большой сброс: они будут кормить ваши комбинации до конца раздачи.
+uk	Дев'ять карт — великий скид: вони живитимуть ваші комбінації до кінця роздачі.
+es	Nueve cartas es un pozo grande: alimentan tus combinaciones el resto de la mano.
+pt	Nove cartas é um lixo grande: elas alimentam seus jogos pelo resto da mão.
+fr	Neuf cartes, c'est une grosse défausse : elles nourrissent vos combinaisons jusqu'à la fin de la manche.
+de	Neun Karten sind ein großer Stapel: Sie füttern deine Auslagen für den Rest der Runde.
+it	Nove carte sono un pozzo grande: alimentano le tue combinazioni per il resto della mano.
+pl	Dziewięć kart to duży stos: zasilą twoje układy do końca rozdania.
+cs	Devět karet je velký balíček: budou krmit tvé kombinace po zbytek kola.
+#The next player melded sixes. Discard 6♣ or 4♦?
+ru	Следующий игрок выложил шестёрки. Сбросить 6♣ или 4♦?
+uk	Наступний гравець виклав шістки. Скинути 6♣ чи 4♦?
+es	El siguiente jugador bajó seises. ¿Descartas 6♣ o 4♦?
+pt	O próximo jogador baixou seis. Descarta 6♣ ou 4♦?
+fr	Le joueur suivant a posé des 6. Défausser 6♣ ou 4♦ ?
+de	Der nächste Spieler hat Sechsen ausgelegt. 6♣ oder 4♦ abwerfen?
+it	Il giocatore successivo ha calato dei sei. Scarti 6♣ o 4♦?
+pl	Następny gracz wyłożył szóstki. Odrzucić 6♣ czy 4♦?
+cs	Další hráč vyložil šestky. Odhodit 6♣, nebo 4♦?
+#A six would give the next player the whole pile onto their meld. The 4♦ is safe.
+ru	Шестёрка отдаст следующему игроку весь сброс в его комбинацию. 4♦ безопасна.
+uk	Шістка віддасть наступному гравцеві весь скид до його комбінації. 4♦ безпечна.
+es	Un seis daría al siguiente jugador todo el pozo sobre su combinación. El 4♦ es seguro.
+pt	Um seis daria ao próximo jogador todo o lixo para o jogo dele. O 4♦ é seguro.
+fr	Un 6 donnerait au joueur suivant toute la défausse sur sa combinaison. Le 4♦ est sûr.
+de	Eine Sechs gäbe dem nächsten Spieler den ganzen Stapel an seine Auslage. Die 4♦ ist sicher.
+it	Un sei darebbe al giocatore successivo tutto il pozzo sulla sua combinazione. Il 4♦ è sicuro.
+pl	Szóstka dałaby następnemu graczowi cały stos do jego układu. 4♦ jest bezpieczna.
+cs	Šestka by dalšímu hráči dala celý balíček k jeho kombinaci. 4♦ je bezpečná.
+#You can go out now with your two canastas, or discard 5♥ and keep building. What is better?
+ru	Можно выйти сейчас с двумя канастами или сбросить 5♥ и строить дальше. Что лучше?
+uk	Можна вийти зараз із двома канастами або скинути 5♥ і будувати далі. Що краще?
+es	Puedes irte ya con tus dos canastas, o descartar el 5♥ y seguir construyendo. ¿Qué es mejor?
+pt	Você pode bater agora com suas duas canastras, ou descartar o 5♥ e continuar. O que é melhor?
+fr	Vous pouvez sortir avec vos deux canastas, ou défausser le 5♥ et continuer. Que vaut-il mieux ?
+de	Du kannst jetzt mit deinen zwei Canastas ausgehen oder die 5♥ abwerfen und weiterbauen. Was ist besser?
+it	Puoi uscire ora con le tue due canaste, o scartare il 5♥ e continuare. Cosa conviene?
+pl	Możesz wyjść teraz z dwiema kanastami albo odrzucić 5♥ i budować dalej. Co lepsze?
+cs	Můžeš vyjít hned se dvěma kanastami, nebo odhodit 5♥ a stavět dál. Co je lepší?
+#Your opponent still holds many points. Going out ends the hand with your bonus and their cards counting against them.
+ru	У соперника в руке ещё много очков. Выход закончит раздачу: вам бонус, а его карты пойдут ему в минус.
+uk	У суперника в руці ще багато очок. Вихід завершить роздачу: вам бонус, а його карти підуть йому в мінус.
+es	Tu rival aún tiene muchos puntos. Irte termina la mano con tu bonus y sus cartas restándole.
+pt	Seu oponente ainda tem muitos pontos. Bater encerra a mão com seu bônus e as cartas dele contando contra ele.
+fr	Votre adversaire a encore beaucoup de points. Sortir termine la manche avec votre bonus et ses cartes contre lui.
+de	Dein Gegner hält noch viele Punkte. Ausgehen beendet die Runde mit deinem Bonus, und seine Karten zählen gegen ihn.
+it	Il tuo avversario ha ancora molti punti. Uscire chiude la mano con il tuo bonus e le sue carte contro di lui.
+pl	Przeciwnik trzyma jeszcze dużo punktów. Wyjście kończy rozdanie z twoją premią, a jego karty liczą się przeciw niemu.
+cs	Soupeř drží ještě hodně bodů. Vyjití ukončí kolo s tvým bonusem a jeho karty se mu počítají proti.
+#Only three cards are left in the stock and you hold your first meld. Meld now, or discard and wait?
+ru	В колоде осталось три карты, а у вас на руках первая выкладка. Выложить сейчас или сбросить и подождать?
+uk	У колоді лишилося три карти, а у вас на руках перша викладка. Викласти зараз чи скинути й почекати?
+es	Solo quedan tres cartas en el mazo y tienes tu primera bajada. ¿Bajas ahora o descartas y esperas?
+pt	Restam só três cartas no monte e você tem sua primeira baixa. Baixa agora ou descarta e espera?
+fr	Il ne reste que trois cartes dans la pioche et vous tenez votre première pose. Poser maintenant ou défausser et attendre ?
+de	Nur noch drei Karten im Talon, und du hältst deine erste Auslage. Jetzt auslegen oder abwerfen und warten?
+it	Nel mazzo restano solo tre carte e hai in mano la prima calata. Cali ora o scarti e aspetti?
+pl	W talii zostały tylko trzy karty, a masz pierwsze wyłożenie. Wyłożyć teraz czy odrzucić i czekać?
+cs	V balíčku zbývají jen tři karty a máš v ruce první vyložení. Vyložit hned, nebo odhodit a čekat?
+#The hand is about to end. Cards still in your hand count against you, so lay the meld down while you can.
+ru	Раздача вот-вот закончится. Карты в руке пойдут вам в минус, так что выкладывайте, пока можно.
+uk	Роздача ось-ось закінчиться. Карти в руці підуть вам у мінус, тож викладайте, поки можна.
+es	La mano está a punto de acabar. Las cartas en tu mano te restan, así que baja mientras puedas.
+pt	A mão está para acabar. Cartas na sua mão contam contra você, então baixe enquanto pode.
+fr	La manche va finir. Les cartes en main comptent contre vous : posez tant que vous le pouvez.
+de	Die Runde endet gleich. Karten auf der Hand zählen gegen dich, also leg aus, solange du kannst.
+it	La mano sta per finire. Le carte in mano contano contro di te, quindi cala finché puoi.
+pl	Rozdanie zaraz się skończy. Karty w ręce liczą się przeciw tobie, więc wykładaj, póki możesz.
+cs	Kolo brzy skončí. Karty v ruce se ti počítají proti, tak vykládej, dokud můžeš.
+#Your opponent took the pile with two 10s that you saw. Discard 10♥ or 4♠?
+ru	Соперник забрал сброс с двумя десятками, которые вы видели. Сбросить 10♥ или 4♠?
+uk	Суперник забрав скид із двома десятками, які ви бачили. Скинути 10♥ чи 4♠?
+es	Tu rival tomó el pozo con dos 10 que viste. ¿Descartas 10♥ o 4♠?
+pt	Seu oponente pegou o lixo com dois 10 que você viu. Descarta 10♥ ou 4♠?
+fr	Votre adversaire a pris la défausse avec deux 10 que vous avez vus. Défausser 10♥ ou 4♠ ?
+de	Dein Gegner hat den Stapel mit zwei 10ern genommen, die du gesehen hast. 10♥ oder 4♠ abwerfen?
+it	Il tuo avversario ha preso il pozzo con due 10 che hai visto. Scarti 10♥ o 4♠?
+pl	Przeciwnik wziął stos z dwiema dziesiątkami, które widziałeś. Odrzucić 10♥ czy 4♠?
+cs	Soupeř vzal balíček se dvěma desítkami, které jsi viděl. Odhodit 10♥, nebo 4♠?
+#They hold a natural pair of tens: a 10 lets them take the pile. Throw the 4♠.
+ru	У него натуральная пара десяток: десятка позволит ему взять сброс. Сбросьте 4♠.
+uk	У нього натуральна пара десяток: десятка дасть йому взяти скид. Скиньте 4♠.
+es	Tiene una pareja natural de dieces: un 10 le deja tomar el pozo. Tira el 4♠.
+pt	Ele tem um par natural de dez: um 10 deixa-o pegar o lixo. Jogue o 4♠.
+fr	Il a une paire naturelle de 10 : un 10 lui donne la défausse. Jetez le 4♠.
+de	Er hält ein natürliches Zehnerpaar: Eine 10 gibt ihm den Stapel. Wirf die 4♠ ab.
+it	Ha una coppia naturale di dieci: un 10 gli fa prendere il pozzo. Butta il 4♠.
+pl	Ma naturalną parę dziesiątek: dziesiątka da mu stos. Odrzuć 4♠.
+cs	Drží přirozený pár desítek: desítka mu dá balíček. Odhoď 4♠.
+#Your opponent took the pile with two kings that you saw. The pile has 8 cards again. Discard K♦ or 7♣?
+ru	Соперник забрал сброс с двумя королями, которых вы видели. В сбросе снова 8 карт. Сбросить K♦ или 7♣?
+uk	Суперник забрав скид із двома королями, яких ви бачили. У скиді знову 8 карт. Скинути K♦ чи 7♣?
+es	Tu rival tomó el pozo con dos reyes que viste. El pozo vuelve a tener 8 cartas. ¿Descartas K♦ o 7♣?
+pt	Seu oponente pegou o lixo com dois reis que você viu. O lixo tem 8 cartas de novo. Descarta K♦ ou 7♣?
+fr	Votre adversaire a pris la défausse avec deux rois que vous avez vus. La défausse compte de nouveau 8 cartes. Défausser K♦ ou 7♣ ?
+de	Dein Gegner hat den Stapel mit zwei Königen genommen, die du gesehen hast. Der Stapel hat wieder 8 Karten. K♦ oder 7♣ abwerfen?
+it	Il tuo avversario ha preso il pozzo con due re che hai visto. Il pozzo ha di nuovo 8 carte. Scarti K♦ o 7♣?
+pl	Przeciwnik wziął stos z dwoma królami, które widziałeś. Stos znów ma 8 kart. Odrzucić K♦ czy 7♣?
+cs	Soupeř vzal balíček se dvěma králi, které jsi viděl. Balíček má zase 8 karet. Odhodit K♦, nebo 7♣?
+#They still hold that pair of kings, so a king hands them all 8 cards. The 7♣ gives nothing away.
+ru	У него всё ещё пара королей, так что король отдаст ему все 8 карт. 7♣ ничего не дарит.
+uk	У нього досі пара королів, тож король віддасть йому всі 8 карт. 7♣ нічого не дарує.
+es	Aún tiene esa pareja de reyes, así que un rey le regala las 8 cartas. El 7♣ no regala nada.
+pt	Ele ainda tem aquele par de reis, então um rei entrega as 8 cartas. O 7♣ não entrega nada.
+fr	Il a toujours cette paire de rois : un roi lui livre les 8 cartes. Le 7♣ ne donne rien.
+de	Er hält das Königspaar noch, also schenkt ihm ein König alle 8 Karten. Die 7♣ verrät nichts.
+it	Ha ancora quella coppia di re, quindi un re gli regala tutte e 8 le carte. Il 7♣ non regala nulla.
+pl	Wciąż ma tę parę królów, więc król odda mu wszystkie 8 kart. 7♣ nic nie daje.
+cs	Pořád drží ten pár králů, takže král mu dá všech 8 karet. 7♣ nic neprozradí.
+#Cards seen going into a hand with the pile
+ru	Карты, ушедшие в руку вместе со сбросом
+uk	Карти, що пішли в руку разом зі скидом
+es	Cartas vistas entrar en una mano con el pozo
+pt	Cartas vistas entrando numa mão com o lixo
+fr	Cartes vues partir dans une main avec la défausse
+de	Karten, die mit dem Stapel in eine Hand gingen
+it	Carte viste entrare in una mano con il pozzo
+pl	Karty widziane, jak trafiły do ręki ze stosem
+cs	Karty, které odešly do ruky s balíčkem
+#Pile: {0} (frozen)
+ru	Сброс: {0} (заморожен)
+uk	Скид: {0} (заморожений)
+es	Pozo: {0} (congelado)
+pt	Lixo: {0} (congelado)
+fr	Défausse : {0} (gelée)
+de	Stapel: {0} (eingefroren)
+it	Pozzo: {0} (congelato)
+pl	Stos: {0} (zamrożony)
+cs	Balíček: {0} (zmrazený)
+#First meld: done
+ru	Первая выкладка: есть
+uk	Перша викладка: є
+es	Primera bajada: hecha
+pt	Primeira baixa: feita
+fr	Première pose : faite
+de	Erste Auslage: erledigt
+it	Prima calata: fatta
+pl	Pierwsze wyłożenie: gotowe
+cs	První vyložení: hotovo
+#First meld: {0}+
+ru	Первая выкладка: {0}+
+uk	Перша викладка: {0}+
+es	Primera bajada: {0}+
+pt	Primeira baixa: {0}+
+fr	Première pose : {0}+
+de	Erste Auslage: {0}+
+it	Prima calata: {0}+
+pl	Pierwsze wyłożenie: {0}+
+cs	První vyložení: {0}+
+#Top of the pile
+ru	Верх сброса
+uk	Верх скиду
+es	Arriba del pozo
+pt	Topo do lixo
+fr	Dessus de la défausse
+de	Oben auf dem Stapel
+it	In cima al pozzo
+pl	Wierzch stosu
+cs	Vršek balíčku
+#Your meld of {0}s
+ru	Ваша комбинация: {0}
+uk	Ваша комбінація: {0}
+es	Tu combinación de {0}
+pt	Seu jogo de {0}
+fr	Votre combinaison de {0}
+de	Deine Auslage aus {0}
+it	La tua combinazione di {0}
+pl	Twój układ: {0}
+cs	Tvoje kombinace: {0}
+#Max's meld of {0}s
+ru	Комбинация Макса: {0}
+uk	Комбінація Макса: {0}
+es	Combinación de Max de {0}
+pt	Jogo de {0} do Max
+fr	Combinaison de {0} de Max
+de	Max' Auslage aus {0}
+it	Combinazione di {0} di Max
+pl	Układ Maxa: {0}
+cs	Maxova kombinace: {0}
+#Max holds (taken with the pile)
+ru	У Макса (взято со сбросом)
+uk	У Макса (взято зі скидом)
+es	Max tiene (tomadas con el pozo)
+pt	Max tem (pegas com o lixo)
+fr	Max détient (pris avec la défausse)
+de	Max hält (mit dem Stapel genommen)
+it	Max ha (prese con il pozzo)
+pl	Max ma (wzięte ze stosem)
+cs	Max drží (vzato s balíčkem)
+#Meld your {0}s
+ru	Выложить {0}
+uk	Викласти {0}
+es	Baja tus {0}
+pt	Baixe seus {0}
+fr	Posez vos {0}
+de	Lege deine {0} aus
+it	Cala i tuoi {0}
+pl	Wyłóż swoje {0}
+cs	Vylož své {0}
+#Add {0} to a meld
+ru	Доложить {0} в комбинацию
+uk	Докласти {0} до комбінації
+es	Añadir {0} a una combinación
+pt	Acrescentar {0} a um jogo
+fr	Ajouter {0} à une combinaison
+de	{0} an eine Auslage anlegen
+it	Aggiungi {0} a una combinazione
+pl	Dołóż {0} do układu
+cs	Přidat {0} ke kombinaci
+#It is not your turn to flip.
+ru	Сейчас не ваша очередь открывать.
+uk	Зараз не ваша черга відкривати.
+es	No te toca voltear.
+pt	Não é sua vez de virar.
+fr	Ce n'est pas à vous de retourner.
+de	Du bist nicht mit Aufdecken dran.
+it	Non tocca a te girare.
+pl	To nie twoja kolej na odkrycie.
+cs	Nejsi na řadě s otáčením.
+#This pile is not yours to collect.
+ru	Эту стопку забирать не вам.
+uk	Цей стос забирати не вам.
+es	Este montón no es tuyo para recoger.
+pt	Este monte não é seu para recolher.
+fr	Cette pile n'est pas à vous.
+de	Dieser Stapel gehört nicht dir.
+it	Questo mazzo non è tuo da raccogliere.
+pl	Ten stos nie jest twój do zebrania.
+cs	Tento balíček nemáš sebrat ty.
+#You cannot slap now.
+ru	Сейчас хлопать нельзя.
+uk	Зараз ляскати не можна.
+es	Ahora no puedes golpear.
+pt	Você não pode bater agora.
+fr	Vous ne pouvez pas taper maintenant.
+de	Du kannst jetzt nicht schlagen.
+it	Ora non puoi schiaffeggiare.
+pl	Nie możesz teraz klepnąć.
+cs	Teď nemůžeš plácnout.
+#The top two cards have the same rank: a double. Slap first and the whole pile is yours.
+ru	Две верхние карты одного ранга — это пара. Хлопните первым, и вся стопка ваша.
+uk	Дві верхні карти одного рангу — це пара. Ляскайте першим, і весь стос ваш.
+es	Las dos cartas de arriba tienen el mismo valor: un doble. Golpea primero y todo el montón es tuyo.
+pt	As duas cartas de cima têm o mesmo valor: um par. Bata primeiro e o monte inteiro é seu.
+fr	Les deux cartes du dessus ont le même rang : un double. Tapez le premier et toute la pile est à vous.
+de	Die obersten zwei Karten haben denselben Rang: ein Paar. Schlag zuerst zu, und der ganze Stapel gehört dir.
+it	Le due carte in cima hanno lo stesso valore: una coppia. Schiaffeggia per primo e tutto il mazzo è tuo.
+pl	Dwie górne karty mają tę samą wartość: para. Klepnij pierwszy, a cały stos jest twój.
+cs	Dvě horní karty mají stejnou hodnotu: dvojice. Plácni první a celý balíček je tvůj.
+#The top card matches the card two below it: a sandwich. Slap first and the pile is yours.
+ru	Верхняя карта совпадает с картой через одну — это сэндвич. Хлопните первым, и стопка ваша.
+uk	Верхня карта збігається з картою через одну — це сендвіч. Ляскайте першим, і стос ваш.
+es	La carta de arriba coincide con la que está dos más abajo: un sándwich. Golpea primero y el montón es tuyo.
+pt	A carta de cima é igual à que está duas abaixo: um sanduíche. Bata primeiro e o monte é seu.
+fr	La carte du dessus correspond à celle deux cartes plus bas : un sandwich. Tapez le premier et la pile est à vous.
+de	Die oberste Karte passt zur Karte zwei darunter: ein Sandwich. Schlag zuerst zu, und der Stapel gehört dir.
+it	La carta in cima è uguale a quella due più sotto: un sandwich. Schiaffeggia per primo e il mazzo è tuo.
+pl	Górna karta pasuje do karty dwie niżej: kanapka. Klepnij pierwszy, a stos jest twój.
+cs	Horní karta odpovídá kartě o dvě níž: sendvič. Plácni první a balíček je tvůj.
+#Your challenge was not answered in time, so the pile is yours. Collect it before anyone slaps it.
+ru	На ваш вызов не ответили вовремя, стопка ваша. Заберите её, пока никто не хлопнул.
+uk	На ваш виклик не відповіли вчасно, стос ваш. Заберіть його, поки ніхто не ляснув.
+es	Nadie respondió a tu desafío a tiempo, así que el montón es tuyo. Recógelo antes de que alguien lo golpee.
+pt	Ninguém respondeu ao seu desafio a tempo, então o monte é seu. Recolha antes que alguém bata nele.
+fr	Personne n'a répondu à votre défi à temps : la pile est à vous. Ramassez-la avant qu'on la tape.
+de	Deine Herausforderung wurde nicht rechtzeitig beantwortet, der Stapel gehört dir. Nimm ihn, bevor jemand zuschlägt.
+it	Nessuno ha risposto in tempo alla tua sfida, quindi il mazzo è tuo. Raccoglilo prima che qualcuno lo schiaffeggi.
+pl	Nikt nie odpowiedział na twoje wyzwanie na czas, więc stos jest twój. Zbierz go, zanim ktoś klepnie.
+cs	Na tvou výzvu nikdo včas neodpověděl, balíček je tvůj. Seber ho, než ho někdo plácne.
+#You must answer the challenge: flip up to {0} more cards and hope for a face card or an ace.
+ru	Нужно ответить на вызов: откройте ещё до {0} карт в надежде на картинку или туза.
+uk	Треба відповісти на виклик: відкрийте ще до {0} карт у надії на фігуру чи туза.
+es	Debes responder al desafío: voltea hasta {0} cartas más y espera una figura o un as.
+pt	Você precisa responder ao desafio: vire até mais {0} cartas e torça por uma figura ou um ás.
+fr	Vous devez répondre au défi : retournez jusqu'à {0} cartes de plus en espérant une figure ou un as.
+de	Du musst die Herausforderung beantworten: Deck bis zu {0} weitere Karten auf und hoffe auf ein Bild oder ein Ass.
+it	Devi rispondere alla sfida: gira fino a {0} carte in più e spera in una figura o un asso.
+pl	Musisz odpowiedzieć na wyzwanie: odkryj jeszcze do {0} kart i licz na figurę lub asa.
+cs	Musíš odpovědět na výzvu: otoč až {0} dalších karet a doufej v obrázek nebo eso.
+#There is nothing to slap. Flip your top card and watch the pile.
+ru	Хлопать нечего. Откройте верхнюю карту и следите за стопкой.
+uk	Ляскати нема чого. Відкрийте верхню карту й стежте за стосом.
+es	No hay nada que golpear. Voltea tu carta de arriba y vigila el montón.
+pt	Não há nada para bater. Vire sua carta de cima e observe o monte.
+fr	Rien à taper. Retournez votre carte du dessus et surveillez la pile.
+de	Hier gibt es nichts zu schlagen. Deck deine oberste Karte auf und behalte den Stapel im Blick.
+it	Non c'è niente da schiaffeggiare. Gira la tua carta in cima e osserva il mazzo.
+pl	Nie ma czego klepać. Odkryj górną kartę i obserwuj stos.
+cs	Není co plácat. Otoč horní kartu a sleduj balíček.
+#Watch the top three cards: a double or a sandwich can be slapped by anyone.
+ru	Следите за тремя верхними картами: пару или сэндвич может прихлопнуть любой.
+uk	Стежте за трьома верхніми картами: пару чи сендвіч може ляснути будь-хто.
+es	Vigila las tres cartas de arriba: cualquiera puede golpear un doble o un sándwich.
+pt	Observe as três cartas de cima: qualquer um pode bater num par ou sanduíche.
+fr	Surveillez les trois cartes du dessus : n'importe qui peut taper un double ou un sandwich.
+de	Behalte die obersten drei Karten im Blick: Jeder darf auf ein Paar oder Sandwich schlagen.
+it	Osserva le tre carte in cima: chiunque può schiaffeggiare una coppia o un sandwich.
+pl	Obserwuj trzy górne karty: każdy może klepnąć parę lub kanapkę.
+cs	Sleduj tři horní karty: dvojici nebo sendvič může plácnout kdokoli.
+#Look at the top cards of the pile. Is there a pair, right on top or with one card between?
+ru	Посмотрите на верх стопки. Есть ли пара — подряд или через одну карту?
+uk	Подивіться на верх стосу. Чи є пара — підряд або через одну карту?
+es	Mira las cartas de arriba. ¿Hay una pareja, seguida o con una carta en medio?
+pt	Olhe as cartas de cima. Há um par, seguido ou com uma carta no meio?
+fr	Regardez le dessus de la pile. Y a-t-il une paire, l'une sur l'autre ou séparée d'une carte ?
+de	Sieh dir die obersten Karten an. Gibt es ein Paar, direkt übereinander oder mit einer Karte dazwischen?
+it	Guarda le carte in cima. C'è una coppia, una sopra l'altra o con una carta in mezzo?
+pl	Spójrz na górne karty. Czy jest para, jedna na drugiej albo z kartą pomiędzy?
+cs	Podívej se na horní karty. Je tam pár, hned za sebou, nebo s jednou kartou mezi?
+#Your challenge worked. What do you do with the pile?
+ru	Ваш вызов сработал. Что делать со стопкой?
+uk	Ваш виклик спрацював. Що робити зі стосом?
+es	Tu desafío funcionó. ¿Qué haces con el montón?
+pt	Seu desafio deu certo. O que você faz com o monte?
+fr	Votre défi a marché. Que faites-vous de la pile ?
+de	Deine Herausforderung hat geklappt. Was machst du mit dem Stapel?
+it	La tua sfida ha funzionato. Cosa fai con il mazzo?
+pl	Twoje wyzwanie się udało. Co robisz ze stosem?
+cs	Tvoje výzva vyšla. Co uděláš s balíčkem?
+#No pair on the pile. What does a wrong slap cost you?
+ru	Пары в стопке нет. Чего стоит неверный шлепок?
+uk	Пари в стосі немає. Чого коштує хибний ляпас?
+es	No hay pareja en el montón. ¿Cuánto te cuesta un golpe erróneo?
+pt	Não há par no monte. Quanto custa uma tapa errada?
+fr	Pas de paire sur la pile. Que vous coûte une mauvaise tape ?
+de	Kein Paar auf dem Stapel. Was kostet dich ein falscher Schlag?
+it	Nessuna coppia sul mazzo. Quanto ti costa uno schiaffo sbagliato?
+pl	Brak pary na stosie. Ile kosztuje błędne klepnięcie?
+cs	Na balíčku není pár. Co tě stojí špatné plácnutí?
+#There is no double or sandwich, so a slap is wrong and your top card goes under the pile.
+ru	Нет ни пары, ни сэндвича, так что шлепок неверный, и ваша верхняя карта уходит под стопку.
+uk	Немає ні пари, ні сендвіча, тож ляпас хибний, і ваша верхня карта йде під стос.
+es	No hay doble ni sándwich, así que el golpe es erróneo y tu carta de arriba va debajo del montón.
+pt	Não há par nem sanduíche, então a tapa é errada e sua carta de cima vai para baixo do monte.
+fr	Il n'y a ni double ni sandwich : la tape est fausse et votre carte du dessus passe sous la pile.
+de	Es gibt weder Paar noch Sandwich, also ist der Schlag falsch, und deine oberste Karte kommt unter den Stapel.
+it	Non c'è né coppia né sandwich, quindi lo schiaffo è sbagliato e la tua carta in cima va sotto il mazzo.
+pl	Nie ma pary ani kanapki, więc klepnięcie jest błędne, a twoja górna karta trafia pod stos.
+cs	Není tam dvojice ani sendvič, takže plácnutí je špatné a tvoje horní karta jde pod balíček.
+#Win all 52 cards. Everyone flips the top card of their face-down stack onto the centre pile in turn.
+ru	Соберите все 52 карты. По очереди каждый открывает верхнюю карту своей колоды в центральную стопку.
+uk	Зберіть усі 52 карти. По черзі кожен відкриває верхню карту своєї колоди в центральний стос.
+es	Gana las 52 cartas. Por turnos, cada uno voltea la carta de arriba de su mazo boca abajo sobre el montón central.
+pt	Ganhe as 52 cartas. Na sua vez, cada um vira a carta de cima do seu maço virado para baixo no monte central.
+fr	Gagnez les 52 cartes. À tour de rôle, chacun retourne la carte du dessus de son paquet sur la pile centrale.
+de	Gewinne alle 52 Karten. Reihum deckt jeder die oberste Karte seines verdeckten Stapels auf die Mitte auf.
+it	Vinci tutte le 52 carte. A turno, ognuno gira la carta in cima al proprio mazzo coperto sul mucchio centrale.
+pl	Zdobądź wszystkie 52 karty. Każdy po kolei odkrywa górną kartę swojej zakrytej talii na środkowy stos.
+cs	Získej všech 52 karet. Každý po řadě otáčí horní kartu svého balíčku rubem nahoru na prostřední hromádku.
+#A jack, queen, king or ace starts a challenge. The next player gets 1, 2, 3 or 4 chances to answer with a face card or ace of their own. If they fail, the challenger takes the pile.
+ru	Валет, дама, король или туз начинают вызов. У следующего игрока 1, 2, 3 или 4 попытки ответить своей картинкой или тузом. Если не вышло, стопку забирает бросивший вызов.
+uk	Валет, дама, король чи туз починають виклик. Наступний гравець має 1, 2, 3 або 4 спроби відповісти своєю фігурою чи тузом. Якщо не вийшло, стос забирає той, хто кинув виклик.
+es	Una jota, reina, rey o as inicia un desafío. El siguiente jugador tiene 1, 2, 3 o 4 oportunidades para responder con una figura o un as propio. Si falla, quien desafió se lleva el montón.
+pt	Um valete, dama, rei ou ás inicia um desafio. O próximo jogador tem 1, 2, 3 ou 4 chances de responder com uma figura ou ás. Se falhar, quem desafiou leva o monte.
+fr	Un valet, une dame, un roi ou un as lance un défi. Le joueur suivant a 1, 2, 3 ou 4 essais pour répondre avec sa propre figure ou un as. S'il échoue, le lanceur du défi prend la pile.
+de	Ein Bube, eine Dame, ein König oder ein Ass startet eine Herausforderung. Der nächste Spieler hat 1, 2, 3 oder 4 Versuche, mit einem eigenen Bild oder Ass zu antworten. Schafft er es nicht, nimmt der Herausforderer den Stapel.
+it	Un fante, una regina, un re o un asso avvia una sfida. Il giocatore successivo ha 1, 2, 3 o 4 tentativi per rispondere con una figura o un asso. Se fallisce, chi ha lanciato la sfida prende il mazzo.
+pl	Walet, dama, król lub as rozpoczyna wyzwanie. Następny gracz ma 1, 2, 3 lub 4 próby, by odpowiedzieć własną figurą lub asem. Jeśli mu się nie uda, stos bierze wyzywający.
+cs	Kluk, dáma, král nebo eso zahájí výzvu. Další hráč má 1, 2, 3 nebo 4 pokusy odpovědět vlastním obrázkem nebo esem. Když neuspěje, balíček bere vyzyvatel.
+#A double is two cards of the same rank on top. A sandwich is a pair with one card between. Anyone may slap either one, and the first slap wins the pile.
+ru	Пара — две карты одного ранга сверху. Сэндвич — пара с одной картой между ними. Хлопать может любой, и стопку получает первый.
+uk	Пара — дві карти одного рангу згори. Сендвіч — пара з однією картою між ними. Ляскати може будь-хто, і стос отримує перший.
+es	Un doble son dos cartas del mismo valor arriba. Un sándwich es una pareja con una carta en medio. Cualquiera puede golpear, y el primer golpe gana el montón.
+pt	Um par são duas cartas do mesmo valor no topo. Um sanduíche é um par com uma carta no meio. Qualquer um pode bater, e a primeira tapa ganha o monte.
+fr	Un double, ce sont deux cartes de même rang dessus. Un sandwich est une paire séparée d'une carte. Tout le monde peut taper, et la première tape gagne la pile.
+de	Ein Paar sind zwei Karten gleichen Rangs obenauf. Ein Sandwich ist ein Paar mit einer Karte dazwischen. Jeder darf zuschlagen, und der erste Schlag gewinnt den Stapel.
+it	Una coppia sono due carte dello stesso valore in cima. Un sandwich è una coppia con una carta in mezzo. Chiunque può schiaffeggiare, e il primo schiaffo vince il mazzo.
+pl	Para to dwie karty tej samej wartości na wierzchu. Kanapka to para z jedną kartą pomiędzy. Każdy może klepnąć, a pierwsze klepnięcie wygrywa stos.
+cs	Dvojice jsou dvě karty stejné hodnoty nahoře. Sendvič je pár s jednou kartou mezi. Plácnout smí kdokoli a první plácnutí vyhrává balíček.
+#A slap with no double or sandwich costs a card, which goes under the pile. With no cards left you are still in while you can slap a correct pile.
+ru	Шлепок без пары или сэндвича стоит карты: она уходит под стопку. Без карт вы в игре, пока можете прихлопнуть верную стопку.
+uk	Ляпас без пари чи сендвіча коштує карти: вона йде під стос. Без карт ви в грі, поки можете ляснути правильний стос.
+es	Un golpe sin doble ni sándwich cuesta una carta, que va debajo del montón. Sin cartas sigues dentro mientras puedas golpear un montón correcto.
+pt	Uma tapa sem par ou sanduíche custa uma carta, que vai para baixo do monte. Sem cartas você continua no jogo enquanto puder bater num monte certo.
+fr	Une tape sans double ni sandwich coûte une carte, qui passe sous la pile. Sans cartes, vous restez en jeu tant que vous pouvez taper une bonne pile.
+de	Ein Schlag ohne Paar oder Sandwich kostet eine Karte, die unter den Stapel kommt. Ohne Karten bleibst du im Spiel, solange du einen richtigen Stapel schlagen kannst.
+it	Uno schiaffo senza coppia né sandwich costa una carta, che va sotto il mazzo. Senza carte resti in gioco finché puoi schiaffeggiare un mazzo giusto.
+pl	Klepnięcie bez pary lub kanapki kosztuje kartę, która trafia pod stos. Bez kart nadal grasz, dopóki możesz klepnąć właściwy stos.
+cs	Plácnutí bez dvojice nebo sendviče stojí kartu, která jde pod balíček. Bez karet zůstáváš ve hře, dokud můžeš plácnout správný balíček.
+#Win every card. Flip in turn, answer face cards, and slap doubles and sandwiches before anyone else.
+ru	Соберите все карты. Открывайте по очереди, отвечайте на картинки и хлопайте пары и сэндвичи раньше всех.
+uk	Зберіть усі карти. Відкривайте по черзі, відповідайте на фігури й ляскайте пари та сендвічі раніше за всіх.
+es	Gana todas las cartas. Voltea por turnos, responde a las figuras y golpea dobles y sándwiches antes que nadie.
+pt	Ganhe todas as cartas. Vire na sua vez, responda às figuras e bata em pares e sanduíches antes de todos.
+fr	Gagnez toutes les cartes. Retournez à votre tour, répondez aux figures et tapez doubles et sandwichs avant tout le monde.
+de	Gewinne alle Karten. Deck reihum auf, beantworte Bilder und schlag vor allen anderen auf Paare und Sandwiches.
+it	Vinci tutte le carte. Gira a turno, rispondi alle figure e schiaffeggia coppie e sandwich prima di tutti.
+pl	Zdobądź wszystkie karty. Odkrywaj po kolei, odpowiadaj na figury i klepij pary oraz kanapki przed innymi.
+cs	Získej všechny karty. Otáčej po řadě, odpovídej na obrázky a plácej dvojice a sendviče dřív než ostatní.
+#A double!
+ru	Пара!
+uk	Пара!
+es	¡Un doble!
+pt	Um par!
+fr	Un double !
+de	Ein Paar!
+it	Una coppia!
+pl	Para!
+cs	Dvojice!
+#Your opponent just flipped 7♥ onto 7♣. Do you flip your next card or slap the pile?
+ru	Соперник только что открыл 7♥ на 7♣. Открыть следующую карту или хлопнуть по стопке?
+uk	Суперник щойно відкрив 7♥ на 7♣. Відкрити наступну карту чи ляснути по стосу?
+es	Tu rival acaba de voltear 7♥ sobre 7♣. ¿Volteas tu carta o golpeas el montón?
+pt	Seu oponente acabou de virar 7♥ sobre 7♣. Você vira sua carta ou bate no monte?
+fr	Votre adversaire vient de retourner 7♥ sur 7♣. Retournez-vous votre carte ou tapez-vous la pile ?
+de	Dein Gegner hat gerade 7♥ auf 7♣ aufgedeckt. Deckst du deine Karte auf oder schlägst du auf den Stapel?
+it	Il tuo avversario ha appena girato 7♥ su 7♣. Giri la tua carta o schiaffeggi il mazzo?
+pl	Przeciwnik właśnie odkrył 7♥ na 7♣. Odkrywasz kartę czy klepiesz stos?
+cs	Soupeř právě otočil 7♥ na 7♣. Otočíš svou kartu, nebo plácneš na balíček?
+#Two sevens on top make a double. The first player to slap wins the whole pile, even when it is not their turn to flip.
+ru	Две семёрки сверху — это пара. Кто хлопнет первым, получит всю стопку, даже если сейчас не его очередь.
+uk	Дві сімки згори — це пара. Хто лясне першим, отримає весь стос, навіть якщо зараз не його черга.
+es	Dos sietes arriba forman un doble. El primero en golpear gana todo el montón, aunque no le toque voltear.
+pt	Dois setes no topo formam um par. O primeiro a bater ganha o monte inteiro, mesmo que não seja a vez dele.
+fr	Deux 7 dessus font un double. Le premier à taper gagne toute la pile, même si ce n'est pas son tour.
+de	Zwei Siebenen oben sind ein Paar. Wer zuerst zuschlägt, gewinnt den ganzen Stapel, auch wenn er nicht dran ist.
+it	Due sette in cima fanno una coppia. Il primo a schiaffeggiare vince tutto il mazzo, anche se non è il suo turno.
+pl	Dwie siódemki na wierzchu to para. Kto pierwszy klepnie, wygrywa cały stos, nawet jeśli to nie jego kolej.
+cs	Dvě sedmičky nahoře tvoří dvojici. Kdo plácne první, vyhraje celý balíček, i když není na řadě.
+#Flip your card
+ru	Открыть карту
+uk	Відкрити карту
+es	Voltear tu carta
+pt	Virar sua carta
+fr	Retourner votre carte
+de	Karte aufdecken
+it	Gira la tua carta
+pl	Odkryj kartę
+cs	Otočit kartu
+#Slap the pile
+ru	Хлопнуть по стопке
+uk	Ляснути по стосу
+es	Golpear el montón
+pt	Bater no monte
+fr	Taper la pile
+de	Auf den Stapel schlagen
+it	Schiaffeggia il mazzo
+pl	Klepnij w stos
+cs	Plácnout na balíček
+#A sandwich
+ru	Сэндвич
+uk	Сендвіч
+es	Un sándwich
+pt	Um sanduíche
+fr	Un sandwich
+de	Ein Sandwich
+it	Un sandwich
+pl	Kanapka
+cs	Sendvič
+#The pile shows 5♠, then 10♦, then 5♥ on top. Flip or slap?
+ru	В стопке 5♠, затем 10♦, сверху 5♥. Открыть или хлопнуть?
+uk	У стосі 5♠, потім 10♦, згори 5♥. Відкрити чи ляснути?
+es	El montón muestra 5♠, luego 10♦ y 5♥ arriba. ¿Volteas o golpeas?
+pt	O monte mostra 5♠, depois 10♦ e 5♥ no topo. Vira ou bate?
+fr	La pile montre 5♠, puis 10♦, puis 5♥ dessus. Retourner ou taper ?
+de	Auf dem Stapel liegen 5♠, dann 10♦, oben 5♥. Aufdecken oder schlagen?
+it	Il mazzo mostra 5♠, poi 10♦, poi 5♥ in cima. Giri o schiaffeggi?
+pl	Na stosie leży 5♠, potem 10♦, a na wierzchu 5♥. Odkryć czy klepnąć?
+cs	Na balíčku je 5♠, pak 10♦ a nahoře 5♥. Otočit, nebo plácnout?
+#A pair with one card between them is a sandwich. It wins the pile just like a double.
+ru	Пара с одной картой между ними — это сэндвич. Он выигрывает стопку так же, как пара.
+uk	Пара з однією картою між ними — це сендвіч. Він виграє стос так само, як пара.
+es	Una pareja con una carta en medio es un sándwich. Gana el montón igual que un doble.
+pt	Um par com uma carta no meio é um sanduíche. Ganha o monte igual a um par.
+fr	Une paire séparée d'une carte est un sandwich. Il gagne la pile comme un double.
+de	Ein Paar mit einer Karte dazwischen ist ein Sandwich. Es gewinnt den Stapel wie ein Paar.
+it	Una coppia con una carta in mezzo è un sandwich. Vince il mazzo proprio come una coppia.
+pl	Para z jedną kartą pomiędzy to kanapka. Wygrywa stos tak samo jak para.
+cs	Pár s jednou kartou mezi je sendvič. Vyhrává balíček stejně jako dvojice.
+#Nothing to slap
+ru	Хлопать нечего
+uk	Ляскати нема чого
+es	Nada que golpear
+pt	Nada para bater
+fr	Rien à taper
+de	Nichts zu schlagen
+it	Niente da schiaffeggiare
+pl	Nie ma czego klepać
+cs	Není co plácat
+#The top cards are 6♣ and 8♦, with 3♠ below. It is your turn. Flip or slap?
+ru	Сверху 6♣ и 8♦, под ними 3♠. Ваш ход. Открыть или хлопнуть?
+uk	Згори 6♣ і 8♦, під ними 3♠. Ваш хід. Відкрити чи ляснути?
+es	Arriba están 6♣ y 8♦, con 3♠ debajo. Es tu turno. ¿Volteas o golpeas?
+pt	No topo estão 6♣ e 8♦, com 3♠ embaixo. É sua vez. Vira ou bate?
+fr	Dessus il y a 6♣ et 8♦, avec 3♠ en dessous. C'est votre tour. Retourner ou taper ?
+de	Oben liegen 6♣ und 8♦, darunter 3♠. Du bist dran. Aufdecken oder schlagen?
+it	In cima ci sono 6♣ e 8♦, con 3♠ sotto. Tocca a te. Giri o schiaffeggi?
+pl	Na wierzchu są 6♣ i 8♦, pod nimi 3♠. Twoja kolej. Odkryć czy klepnąć?
+cs	Nahoře jsou 6♣ a 8♦, pod nimi 3♠. Jsi na tahu. Otočit, nebo plácnout?
+#There is no pair on top, so a slap is wrong and costs you a card. Flip your top card.
+ru	Пары сверху нет, поэтому шлепок неверный и стоит карты. Откройте верхнюю карту.
+uk	Пари згори немає, тож ляпас хибний і коштує карти. Відкрийте верхню карту.
+es	No hay pareja arriba, así que golpear es un error y te cuesta una carta. Voltea tu carta de arriba.
+pt	Não há par no topo, então bater é erro e custa uma carta. Vire sua carta de cima.
+fr	Pas de paire dessus : taper serait une faute et coûterait une carte. Retournez votre carte du dessus.
+de	Oben liegt kein Paar, ein Schlag wäre falsch und kostet eine Karte. Deck deine oberste Karte auf.
+it	Non c'è una coppia in cima, quindi lo schiaffo è sbagliato e costa una carta. Gira la tua carta in cima.
+pl	Na wierzchu nie ma pary, więc klepnięcie jest błędem i kosztuje kartę. Odkryj górną kartę.
+cs	Nahoře není pár, plácnutí je chyba a stojí kartu. Otoč horní kartu.
+#Answer the king
+ru	Ответ на короля
+uk	Відповідь на короля
+es	Responde al rey
+pt	Responda ao rei
+fr	Répondez au roi
+de	Antworte auf den König
+it	Rispondi al re
+pl	Odpowiedz na króla
+cs	Odpověz na krále
+#Your opponent flipped a king. You have three chances to turn up a face card or an ace. What now?
+ru	Соперник открыл короля. У вас три попытки открыть картинку или туза. Что дальше?
+uk	Суперник відкрив короля. У вас три спроби відкрити фігуру чи туза. Що далі?
+es	Tu rival volteó un rey. Tienes tres oportunidades para sacar una figura o un as. ¿Y ahora?
+pt	Seu oponente virou um rei. Você tem três chances de tirar uma figura ou um ás. E agora?
+fr	Votre adversaire a retourné un roi. Vous avez trois essais pour sortir une figure ou un as. Et maintenant ?
+de	Dein Gegner hat einen König aufgedeckt. Du hast drei Versuche für ein Bild oder ein Ass. Was jetzt?
+it	Il tuo avversario ha girato un re. Hai tre tentativi per scoprire una figura o un asso. E adesso?
+pl	Przeciwnik odkrył króla. Masz trzy próby, by odkryć figurę lub asa. Co teraz?
+cs	Soupeř otočil krále. Máš tři pokusy otočit obrázek nebo eso. Co teď?
+#A king gives you three flips. If one of them is a jack, queen, king or ace, the challenge passes back. If not, your opponent takes the pile.
+ru	Король даёт вам три попытки. Если среди них будет валет, дама, король или туз, вызов переходит обратно. Если нет, стопку забирает соперник.
+uk	Король дає вам три спроби. Якщо серед них буде валет, дама, король чи туз, виклик переходить назад. Якщо ні, стос забирає суперник.
+es	Un rey te da tres volteos. Si uno es jota, reina, rey o as, el desafío vuelve. Si no, tu rival se lleva el montón.
+pt	Um rei dá a você três viradas. Se uma delas for valete, dama, rei ou ás, o desafio volta. Se não, seu oponente leva o monte.
+fr	Un roi vous donne trois essais. Si l'un d'eux est un valet, une dame, un roi ou un as, le défi repart. Sinon, votre adversaire prend la pile.
+de	Ein König gibt dir drei Versuche. Ist ein Bube, eine Dame, ein König oder ein Ass dabei, geht die Herausforderung zurück. Sonst nimmt dein Gegner den Stapel.
+it	Un re ti dà tre tentativi. Se uno è un fante, una regina, un re o un asso, la sfida torna indietro. Altrimenti il tuo avversario prende il mazzo.
+pl	Król daje ci trzy próby. Jeśli trafisz walet, damę, króla lub asa, wyzwanie wraca. Jeśli nie, przeciwnik bierze stos.
+cs	Král ti dává tři pokusy. Když mezi nimi bude kluk, dáma, král nebo eso, výzva se vrací. Když ne, balíček bere soupeř.
+#Your challenge worked
+ru	Ваш вызов сработал
+uk	Ваш виклик спрацював
+es	Tu desafío funcionó
+pt	Seu desafio deu certo
+fr	Votre défi a marché
+de	Deine Herausforderung hat geklappt
+it	La tua sfida ha funzionato
+pl	Twoje wyzwanie się udało
+cs	Tvoje výzva vyšla
+#You flipped a queen and your opponent turned up 4♦ and 9♣. The pile is yours. What do you do?
+ru	Вы открыли даму, а соперник открыл 4♦ и 9♣. Стопка ваша. Что делать?
+uk	Ви відкрили даму, а суперник відкрив 4♦ і 9♣. Стос ваш. Що робити?
+es	Volteaste una reina y tu rival sacó 4♦ y 9♣. El montón es tuyo. ¿Qué haces?
+pt	Você virou uma dama e seu oponente tirou 4♦ e 9♣. O monte é seu. O que você faz?
+fr	Vous avez retourné une dame et votre adversaire a sorti 4♦ et 9♣. La pile est à vous. Que faites-vous ?
+de	Du hast eine Dame aufgedeckt, dein Gegner 4♦ und 9♣. Der Stapel gehört dir. Was tust du?
+it	Hai girato una regina e il tuo avversario ha scoperto 4♦ e 9♣. Il mazzo è tuo. Cosa fai?
+pl	Odkryłeś damę, a przeciwnik odkrył 4♦ i 9♣. Stos jest twój. Co robisz?
+cs	Otočil jsi dámu a soupeř otočil 4♦ a 9♣. Balíček je tvůj. Co uděláš?
+#Collect the pile now. Until you do, anyone who spots a double or a sandwich can still slap it away from you.
+ru	Заберите стопку сейчас. Пока вы этого не сделали, любой, кто заметит пару или сэндвич, может её перехватить.
+uk	Заберіть стос зараз. Поки ви цього не зробили, будь-хто, хто помітить пару чи сендвіч, може його перехопити.
+es	Recoge el montón ya. Hasta entonces, quien vea un doble o un sándwich aún puede quitártelo de un golpe.
+pt	Recolha o monte agora. Até lá, quem vir um par ou sanduíche ainda pode tomá-lo com uma tapa.
+fr	Ramassez la pile maintenant. D'ici là, quiconque repère un double ou un sandwich peut encore vous la prendre d'une tape.
+de	Nimm den Stapel jetzt. Bis dahin kann ihn dir jeder, der ein Paar oder Sandwich entdeckt, noch wegschlagen.
+it	Raccogli il mazzo ora. Finché non lo fai, chi vede una coppia o un sandwich può ancora soffiartelo con uno schiaffo.
+pl	Zbierz stos teraz. Dopóki tego nie zrobisz, każdy, kto zauważy parę lub kanapkę, może ci go odebrać klepnięciem.
+cs	Seber balíček hned. Dokud to neuděláš, kdo uvidí dvojici nebo sendvič, ti ho může ještě vyplácnout.
+#Slap back in
+ru	Вернуться шлепком
+uk	Повернутися ляпасом
+es	Vuelve de un golpe
+pt	Volte com uma tapa
+fr	Revenir d'une tape
+de	Zurück per Schlag
+it	Rientra con uno schiaffo
+pl	Wróć klepnięciem
+cs	Návrat plácnutím
+#You have no cards left, but the pile shows J♥ on J♠. Can you still win it?
+ru	У вас не осталось карт, но в стопке J♥ на J♠. Можно ли её выиграть?
+uk	У вас не лишилося карт, але в стосі J♥ на J♠. Чи можна його виграти?
+es	No te quedan cartas, pero el montón muestra J♥ sobre J♠. ¿Aún puedes ganarlo?
+pt	Você não tem mais cartas, mas o monte mostra J♥ sobre J♠. Ainda pode ganhá-lo?
+fr	Vous n'avez plus de cartes, mais la pile montre J♥ sur J♠. Pouvez-vous encore la gagner ?
+de	Du hast keine Karten mehr, aber auf dem Stapel liegt J♥ auf J♠. Kannst du ihn noch gewinnen?
+it	Non hai più carte, ma il mazzo mostra J♥ su J♠. Puoi ancora vincerlo?
+pl	Nie masz już kart, ale na stosie leży J♥ na J♠. Czy możesz go jeszcze wygrać?
+cs	Nemáš už žádné karty, ale na balíčku je J♥ na J♠. Můžeš ho ještě vyhrát?
+#Yes. With no cards you are still in while you can slap a correct pile. A double wins you the whole pile and puts you back in the game.
+ru	Да. Без карт вы в игре, пока можете прихлопнуть верную стопку. Пара принесёт вам всю стопку и вернёт в игру.
+uk	Так. Без карт ви в грі, поки можете ляснути правильний стос. Пара принесе вам увесь стос і поверне в гру.
+es	Sí. Sin cartas sigues dentro mientras puedas golpear un montón correcto. Un doble te da todo el montón y te devuelve al juego.
+pt	Sim. Sem cartas você continua enquanto puder bater num monte certo. Um par lhe dá o monte inteiro e o põe de volta no jogo.
+fr	Oui. Sans cartes, vous restez en jeu tant que vous pouvez taper une bonne pile. Un double vous rapporte toute la pile et vous remet en jeu.
+de	Ja. Ohne Karten bleibst du im Spiel, solange du einen richtigen Stapel schlagen kannst. Ein Paar bringt dir den ganzen Stapel und dich zurück ins Spiel.
+it	Sì. Senza carte resti in gioco finché puoi schiaffeggiare un mazzo giusto. Una coppia ti dà tutto il mazzo e ti rimette in gioco.
+pl	Tak. Bez kart nadal grasz, dopóki możesz klepnąć właściwy stos. Para da ci cały stos i przywróci cię do gry.
+cs	Ano. Bez karet zůstáváš ve hře, dokud můžeš plácnout správný balíček. Dvojice ti dá celý balíček a vrátí tě do hry.
+#You are down to 6 cards and it is your turn. The pile has 20 cards and shows 9♠ on 9♦. Flip or slap?
+ru	У вас осталось 6 карт, и ваш ход. В стопке 20 карт, сверху 9♠ на 9♦. Открыть или хлопнуть?
+uk	У вас лишилося 6 карт, і ваш хід. У стосі 20 карт, згори 9♠ на 9♦. Відкрити чи ляснути?
+es	Te quedan 6 cartas y es tu turno. El montón tiene 20 cartas y muestra 9♠ sobre 9♦. ¿Volteas o golpeas?
+pt	Você tem só 6 cartas e é sua vez. O monte tem 20 cartas e mostra 9♠ sobre 9♦. Vira ou bate?
+fr	Il vous reste 6 cartes et c'est votre tour. La pile compte 20 cartes et montre 9♠ sur 9♦. Retourner ou taper ?
+de	Du hast nur noch 6 Karten und bist dran. Der Stapel hat 20 Karten und zeigt 9♠ auf 9♦. Aufdecken oder schlagen?
+it	Ti restano 6 carte ed è il tuo turno. Il mazzo ha 20 carte e mostra 9♠ su 9♦. Giri o schiaffeggi?
+pl	Zostało ci 6 kart i jest twoja kolej. Stos ma 20 kart i pokazuje 9♠ na 9♦. Odkryć czy klepnąć?
+cs	Zbývá ti 6 karet a jsi na tahu. Balíček má 20 karet a ukazuje 9♠ na 9♦. Otočit, nebo plácnout?
+#A double wins all 20 cards. Flipping first would bury it and the chance is gone.
+ru	Пара приносит все 20 карт. Если сначала открыть карту, пара скроется и шанс пропадёт.
+uk	Пара приносить усі 20 карт. Якщо спершу відкрити карту, пара сховається й шанс зникне.
+es	Un doble gana las 20 cartas. Si volteas primero, lo tapas y la oportunidad se pierde.
+pt	Um par ganha as 20 cartas. Virar primeiro o enterraria e a chance se perde.
+fr	Un double gagne les 20 cartes. Retourner d'abord l'enterrerait et l'occasion serait perdue.
+de	Ein Paar gewinnt alle 20 Karten. Wer zuerst aufdeckt, verdeckt es, und die Chance ist weg.
+it	Una coppia vince tutte le 20 carte. Girare prima la coprirebbe e l'occasione sarebbe persa.
+pl	Para wygrywa wszystkie 20 kart. Odkrycie najpierw by ją zakryło i szansa przepadnie.
+cs	Dvojice vyhraje všech 20 karet. Otočením bys ji zakryl a šance by byla pryč.
+#The pile shows 3♥, then K♣, then 3♦ on top. Your turn to flip. Flip or slap?
+ru	В стопке 3♥, затем K♣, сверху 3♦. Ваша очередь открывать. Открыть или хлопнуть?
+uk	У стосі 3♥, потім K♣, згори 3♦. Ваша черга відкривати. Відкрити чи ляснути?
+es	El montón muestra 3♥, luego K♣ y 3♦ arriba. Te toca voltear. ¿Volteas o golpeas?
+pt	O monte mostra 3♥, depois K♣ e 3♦ no topo. Sua vez de virar. Vira ou bate?
+fr	La pile montre 3♥, puis K♣, puis 3♦ dessus. À vous de retourner. Retourner ou taper ?
+de	Auf dem Stapel liegen 3♥, dann K♣, oben 3♦. Du bist mit Aufdecken dran. Aufdecken oder schlagen?
+it	Il mazzo mostra 3♥, poi K♣, poi 3♦ in cima. Tocca a te girare. Giri o schiaffeggi?
+pl	Na stosie leży 3♥, potem K♣, na wierzchu 3♦. Twoja kolej. Odkryć czy klepnąć?
+cs	Na balíčku je 3♥, pak K♣ a nahoře 3♦. Jsi na řadě. Otočit, nebo plácnout?
+#A pair with one card between is a sandwich. Slap it and the pile is yours.
+ru	Пара с картой между ними — сэндвич. Хлопните, и стопка ваша.
+uk	Пара з картою між ними — сендвіч. Ляскайте, і стос ваш.
+es	Una pareja con una carta en medio es un sándwich. Golpéalo y el montón es tuyo.
+pt	Um par com uma carta no meio é um sanduíche. Bata e o monte é seu.
+fr	Une paire séparée d'une carte est un sandwich. Tapez et la pile est à vous.
+de	Ein Paar mit einer Karte dazwischen ist ein Sandwich. Schlag zu, und der Stapel gehört dir.
+it	Una coppia con una carta in mezzo è un sandwich. Schiaffeggialo e il mazzo è tuo.
+pl	Para z kartą pomiędzy to kanapka. Klepnij, a stos jest twój.
+cs	Pár s kartou mezi je sendvič. Plácni a balíček je tvůj.
+#Canasta
+ru	Канаста
+uk	Канаста
+es	Canasta
+pt	Canastra
+fr	Canasta
+de	Canasta
+it	Canasta
+pl	Kanasta
+cs	Kanasta
+#Egyptian Ratscrew
+ru	Египетская война
+uk	Єгипетська війна
+es	Guerra egipcia
+pt	Guerra egípcia
+fr	Bataille égyptienne
+de	Ägyptischer Krieg
+it	Guerra egiziana
+pl	Egipska wojna
+cs	Egyptská válka
+#Melds, canastas and the pile · 2–4 players
+ru	Комбинации, канасты и прикуп · 2–4 игрока
+uk	Комбінації, канасти й прикуп · 2–4 гравці
+es	Combinaciones, canastas y el pozo · 2–4 jugadores
+pt	Jogos, canastras e o lixo · 2–4 jogadores
+fr	Combinaisons, canastas et défausse · 2 à 4 joueurs
+de	Auslagen, Canastas und der Stapel · 2–4 Spieler
+it	Combinazioni, canaste e il pozzo · 2–4 giocatori
+pl	Układy, kanasty i stos · 2–4 graczy
+cs	Kombinace, kanasty a balíček · 2–4 hráči
+#Flip, slap doubles and win every card · 2–4 players, real time
+ru	Открывайте, хлопайте пары и забирайте все карты · 2–4 игрока, в реальном времени
+uk	Відкривайте, ляскайте пари й забирайте всі карти · 2–4 гравці, у реальному часі
+es	Voltea, golpea dobles y gana todas las cartas · 2–4 jugadores, en tiempo real
+pt	Vire, bata em pares e ganhe todas as cartas · 2–4 jogadores, em tempo real
+fr	Retournez, tapez les doubles et gagnez toutes les cartes · 2 à 4 joueurs, en temps réel
+de	Aufdecken, auf Paare schlagen, alle Karten gewinnen · 2–4 Spieler, in Echtzeit
+it	Gira, schiaffeggia le coppie e vinci tutte le carte · 2–4 giocatori, in tempo reale
+pl	Odkrywaj, klepij pary i zdobądź wszystkie karty · 2–4 graczy, w czasie rzeczywistym
+cs	Otáčej, plácej dvojice a vyhraj všechny karty · 2–4 hráči, v reálném čase
+#Be the first side to reach 5,000 points over several hands. Points come from melds, canastas, red threes and going out.
+ru	Первой наберите 5000 очков за несколько раздач. Очки дают комбинации, канасты, красные тройки и выход из игры.
+uk	Першою наберіть 5000 очок за кілька роздач. Очки дають комбінації, канасти, червоні трійки та вихід із гри.
+es	Sé el primer bando en llegar a 5.000 puntos a lo largo de varias manos. Los puntos salen de combinaciones, canastas, treses rojos e irse.
+pt	Seja o primeiro lado a chegar a 5.000 pontos em várias mãos. Os pontos vêm de jogos, canastras, três vermelhos e bater.
+fr	Soyez le premier camp à atteindre 5 000 points en plusieurs manches. Les points viennent des combinaisons, des canastas, des trois rouges et de la sortie.
+de	Erreiche als erste Seite über mehrere Runden 5.000 Punkte. Punkte gibt es für Auslagen, Canastas, rote Dreien und Ausgehen.
+it	Sii la prima squadra a raggiungere 5.000 punti in più mani. I punti vengono da combinazioni, canaste, tre rossi e uscita.
+pl	Bądź pierwszą stroną, która w kilku rozdaniach zdobędzie 5000 punktów. Punkty dają układy, kanasty, czerwone trójki i wyjście.
+cs	Buď první stranou, která za několik kol získá 5 000 bodů. Body přinášejí kombinace, kanasty, červené trojky a vyjití.
+#Cards and players
+ru	Карты и игроки
+uk	Карти й гравці
+es	Cartas y jugadores
+pt	Cartas e jogadores
+fr	Cartes et joueurs
+de	Karten und Spieler
+it	Carte e giocatori
+pl	Karty i gracze
+cs	Karty a hráči
+#Two 52-card decks and four jokers, 108 cards. Two players get 15 cards each, three players 13, four players 11. With four players, partners sit opposite and share their melds.
+ru	Две колоды по 52 карты и четыре джокера, всего 108 карт. Двое игроков получают по 15 карт, трое по 13, четверо по 11. Вчетвером партнёры сидят напротив и выкладывают общие комбинации.
+uk	Дві колоди по 52 карти й чотири джокери, разом 108 карт. Двоє гравців отримують по 15 карт, троє по 13, четверо по 11. Учотирьох партнери сидять навпроти й викладають спільні комбінації.
+es	Dos barajas de 52 cartas y cuatro comodines, 108 cartas. Con dos jugadores se reparten 15 cartas a cada uno, con tres 13 y con cuatro 11. Con cuatro, los compañeros se sientan enfrente y comparten combinaciones.
+pt	Dois baralhos de 52 cartas e quatro coringas, 108 cartas. Com dois jogadores são 15 cartas para cada, com três 13 e com quatro 11. Com quatro, os parceiros sentam frente a frente e dividem os jogos.
+fr	Deux jeux de 52 cartes et quatre jokers, 108 cartes. À deux, chacun reçoit 15 cartes, à trois 13, à quatre 11. À quatre, les partenaires sont face à face et partagent leurs combinaisons.
+de	Zwei Spiele mit 52 Karten und vier Joker, 108 Karten. Zu zweit bekommt jeder 15 Karten, zu dritt 13, zu viert 11. Zu viert sitzen Partner gegenüber und teilen ihre Auslagen.
+it	Due mazzi da 52 carte e quattro jolly, 108 carte. In due si ricevono 15 carte a testa, in tre 13, in quattro 11. In quattro i compagni siedono di fronte e condividono le combinazioni.
+pl	Dwie talie po 52 karty i cztery jokery, razem 108 kart. Przy dwóch graczach każdy dostaje 15 kart, przy trzech 13, przy czterech 11. We czwórkę partnerzy siedzą naprzeciw i dzielą układy.
+cs	Dva balíčky po 52 kartách a čtyři žolíci, celkem 108 karet. Dva hráči dostanou po 15 kartách, tři po 13, čtyři po 11. Ve čtyřech sedí partneři naproti a sdílejí kombinace.
+#Wild cards and threes
+ru	Дикие карты и тройки
+uk	Дикі карти й трійки
+es	Comodines y treses
+pt	Curingas e três
+fr	Cartes libres et trois
+de	Joker und Dreien
+it	Matte e tre
+pl	Dzikie karty i trójki
+cs	Divoké karty a trojky
+#Jokers and twos are wild. A red three is a bonus: it goes face up on the table at once and you draw a replacement. A black three on top of the pile stops the next player from taking it.
+ru	Джокеры и двойки — дикие карты. Красная тройка — бонус: она сразу выкладывается на стол, а вы берёте замену. Чёрная тройка сверху сброса не даёт следующему игроку взять прикуп.
+uk	Джокери та двійки — дикі карти. Червона трійка — бонус: вона одразу викладається на стіл, а ви берете заміну. Чорна трійка згори скиду не дає наступному гравцеві взяти прикуп.
+es	Los comodines y los doses son comodines. Un tres rojo es un bonus: se pone boca arriba en la mesa al momento y robas otra carta. Un tres negro encima del pozo impide que el siguiente jugador lo tome.
+pt	Coringas e dois são curingas. Um três vermelho é bônus: vai virado para cima na mesa na hora e você compra uma substituta. Um três preto no topo do lixo impede o próximo jogador de pegá-lo.
+fr	Les jokers et les deux sont des cartes libres. Un trois rouge est un bonus : il se pose aussitôt face visible et vous piochez une carte de remplacement. Un trois noir sur la défausse empêche le joueur suivant de la prendre.
+de	Joker und Zweien sind wild. Eine rote Drei ist ein Bonus: Sie kommt sofort offen auf den Tisch, und du ziehst Ersatz. Eine schwarze Drei oben auf dem Stapel hindert den nächsten Spieler daran, ihn zu nehmen.
+it	Jolly e due sono matte. Un tre rosso è un bonus: va subito scoperto sul tavolo e peschi una carta al suo posto. Un tre nero in cima al pozzo impedisce al giocatore successivo di prenderlo.
+pl	Jokery i dwójki są dzikie. Czerwona trójka to premia: od razu trafia odkryta na stół, a ty dobierasz zamiennik. Czarna trójka na wierzchu stosu nie pozwala następnemu graczowi go wziąć.
+cs	Žolíci a dvojky jsou divoké. Červená trojka je bonus: hned jde lícem nahoru na stůl a lízneš si náhradu. Černá trojka navrchu balíčku brání dalšímu hráči ho vzít.
+#Draw from the stock (two cards with two players) or take the whole discard pile. Then meld if you can, and end by discarding one card.
+ru	Возьмите карту из колоды (вдвоём — две карты) или заберите весь сброс. Затем выложите комбинации, если можете, и закончите ход сбросом одной карты.
+uk	Візьміть карту з колоди (удвох — дві карти) або заберіть весь скид. Потім викладіть комбінації, якщо можете, і завершіть хід скиданням однієї карти.
+es	Roba del mazo (dos cartas si sois dos) o toma todo el pozo. Luego baja si puedes y termina descartando una carta.
+pt	Compre do monte (duas cartas com dois jogadores) ou pegue todo o lixo. Depois baixe se puder e termine descartando uma carta.
+fr	Piochez (deux cartes à deux joueurs) ou prenez toute la défausse. Posez ensuite si vous pouvez, et finissez en défaussant une carte.
+de	Zieh vom Talon (zu zweit zwei Karten) oder nimm den ganzen Ablagestapel. Leg dann aus, wenn du kannst, und wirf am Ende eine Karte ab.
+it	Pesca dal mazzo (due carte in due giocatori) o prendi tutto il pozzo. Poi cala se puoi e chiudi scartando una carta.
+pl	Dobierz z talii (we dwóch dwie karty) albo weź cały stos. Potem wyłóż układy, jeśli możesz, i zakończ, odrzucając jedną kartę.
+cs	Lízni si z balíčku (ve dvou dvě karty), nebo vezmi celý odhazovací balíček. Pak vylož, co můžeš, a tah ukonči odhozením jedné karty.
+#Melds and canastas
+ru	Комбинации и канасты
+uk	Комбінації й канасти
+es	Combinaciones y canastas
+pt	Jogos e canastras
+fr	Combinaisons et canastas
+de	Auslagen und Canastas
+it	Combinazioni e canaste
+pl	Układy i kanasty
+cs	Kombinace a kanasty
+#A meld is three or more cards of one rank, with at least two natural cards and no more than three wild cards. Each side has one meld per rank and can keep adding to it. Seven cards make a canasta: 500 if it has no wild cards, 300 if it does.
+ru	Комбинация — три и более карты одного ранга, из них не меньше двух натуральных и не больше трёх диких. У стороны одна комбинация на ранг, к ней можно докладывать. Семь карт — канаста: 500 очков без диких карт, 300 с дикими.
+uk	Комбінація — три й більше карт одного рангу, з них щонайменше дві натуральні й щонайбільше три дикі. У сторони одна комбінація на ранг, до неї можна докладати. Сім карт — канаста: 500 очок без диких карт, 300 з дикими.
+es	Una combinación son tres o más cartas del mismo valor, con al menos dos naturales y no más de tres comodines. Cada bando tiene una combinación por valor y puede seguir añadiendo. Siete cartas forman una canasta: 500 si no tiene comodines, 300 si los tiene.
+pt	Um jogo é formado por três ou mais cartas do mesmo valor, com pelo menos duas naturais e no máximo três curingas. Cada lado tem um jogo por valor e pode continuar acrescentando. Sete cartas formam uma canastra: 500 sem curingas, 300 com.
+fr	Une combinaison compte trois cartes ou plus de même rang, dont au moins deux naturelles et au plus trois jokers. Chaque camp a une combinaison par rang et peut la compléter. Sept cartes font une canasta : 500 sans joker, 300 avec.
+de	Eine Auslage sind drei oder mehr Karten eines Rangs, mit mindestens zwei natürlichen und höchstens drei wilden Karten. Jede Seite hat eine Auslage pro Rang und kann weiter anlegen. Sieben Karten ergeben eine Canasta: 500 ohne Joker, 300 mit.
+it	Una combinazione è di tre o più carte dello stesso valore, con almeno due naturali e non più di tre matte. Ogni squadra ha una combinazione per valore e può continuare ad aggiungere. Sette carte fanno una canasta: 500 senza matte, 300 con.
+pl	Układ to co najmniej trzy karty jednej wartości, w tym minimum dwie naturalne i najwyżej trzy dzikie. Każda strona ma jeden układ na wartość i może do niego dokładać. Siedem kart to kanasta: 500 bez dzikich kart, 300 z dzikimi.
+cs	Kombinace jsou tři a více karet stejné hodnoty, z toho aspoň dvě přirozené a nejvýš tři divoké. Každá strana má jednu kombinaci na hodnotu a může k ní přidávat. Sedm karet tvoří kanastu: 500 bez divokých karet, 300 s nimi.
+#The first meld
+ru	Первая выкладка
+uk	Перша викладка
+es	La primera bajada
+pt	A primeira baixa
+fr	La première pose
+de	Die erste Auslage
+it	La prima calata
+pl	Pierwsze wyłożenie
+cs	První vyložení
+#Your side's first meld must be worth a minimum that grows with your score: 15 below zero, 50 from zero, 90 from 1,500 and 120 from 3,000. Jokers count 50, twos and aces 20, eight to king 10, four to seven 5.
+ru	Первая выкладка стороны должна стоить не меньше минимума, который растёт со счётом: 15 при минусе, 50 от нуля, 90 от 1500 и 120 от 3000. Джокер стоит 50, двойка и туз 20, от восьмёрки до короля 10, от четвёрки до семёрки 5.
+uk	Перша викладка сторони має коштувати не менше мінімуму, що зростає з рахунком: 15 при мінусі, 50 від нуля, 90 від 1500 і 120 від 3000. Джокер коштує 50, двійка й туз 20, від вісімки до короля 10, від четвірки до сімки 5.
+es	La primera bajada de tu bando debe valer un mínimo que sube con tu puntuación: 15 bajo cero, 50 desde cero, 90 desde 1.500 y 120 desde 3.000. El comodín vale 50, doses y ases 20, del ocho al rey 10, del cuatro al siete 5.
+pt	A primeira baixa do seu lado precisa valer um mínimo que cresce com a pontuação: 15 abaixo de zero, 50 a partir de zero, 90 a partir de 1.500 e 120 a partir de 3.000. Coringa vale 50, dois e ases 20, do oito ao rei 10, do quatro ao sete 5.
+fr	La première pose de votre camp doit valoir un minimum qui augmente avec le score : 15 sous zéro, 50 dès zéro, 90 dès 1 500 et 120 dès 3 000. Le joker vaut 50, les deux et les as 20, du huit au roi 10, du quatre au sept 5.
+de	Die erste Auslage deiner Seite braucht ein Minimum, das mit dem Punktestand steigt: 15 unter null, 50 ab null, 90 ab 1.500 und 120 ab 3.000. Joker zählen 50, Zweien und Asse 20, Acht bis König 10, Vier bis Sieben 5.
+it	La prima calata della tua squadra deve valere un minimo che cresce con il punteggio: 15 sotto zero, 50 da zero, 90 da 1.500 e 120 da 3.000. Il jolly vale 50, due e assi 20, dall'otto al re 10, dal quattro al sette 5.
+pl	Pierwsze wyłożenie twojej strony musi być warte minimum rosnące z wynikiem: 15 poniżej zera, 50 od zera, 90 od 1500 i 120 od 3000. Joker liczy się 50, dwójki i asy 20, od ósemki do króla 10, od czwórki do siódemki 5.
+cs	První vyložení tvé strany musí mít minimum, které roste se skóre: 15 pod nulou, 50 od nuly, 90 od 1 500 a 120 od 3 000. Žolík má 50, dvojky a esa 20, osmička až král 10, čtyřka až sedmička 5.
+#Taking the pile
+ru	Прикуп
+uk	Прикуп
+es	Tomar el pozo
+pt	Pegar o lixo
+fr	Prendre la défausse
+de	Den Stapel nehmen
+it	Prendere il pozzo
+pl	Branie stosu
+cs	Braní balíčku
+#To take the pile you must meld its top card at once, with cards from your hand or on one of your melds. The pile is frozen while it holds a wild card, and for a side that has not melded yet: then you need a natural pair that matches the top card.
+ru	Чтобы забрать сброс, нужно сразу выложить его верхнюю карту — с картами из руки или в свою комбинацию. Сброс заморожен, пока в нём есть дикая карта, и для стороны без выкладки: тогда нужна натуральная пара к верхней карте.
+uk	Щоб забрати скид, треба одразу викласти його верхню карту — з картами з руки або до своєї комбінації. Скид заморожений, поки в ньому є дика карта, і для сторони без викладки: тоді потрібна натуральна пара до верхньої карти.
+es	Para tomar el pozo debes bajar al momento su carta de arriba, con cartas de tu mano o sobre una de tus combinaciones. El pozo está congelado mientras tenga un comodín, y para un bando que aún no ha bajado: entonces necesitas una pareja natural igual a la carta de arriba.
+pt	Para pegar o lixo você precisa baixar na hora a carta do topo, com cartas da mão ou num dos seus jogos. O lixo fica congelado enquanto tiver um curinga, e para um lado que ainda não baixou: então você precisa de um par natural igual à carta do topo.
+fr	Pour prendre la défausse, il faut poser aussitôt sa carte du dessus, avec des cartes de votre main ou sur l'une de vos combinaisons. La défausse est gelée tant qu'elle contient un joker, et pour un camp qui n'a pas encore posé : il faut alors une paire naturelle assortie à la carte du dessus.
+de	Wer den Stapel nimmt, muss die oberste Karte sofort auslegen, mit Karten aus der Hand oder an eine eigene Auslage. Der Stapel ist eingefroren, solange ein Joker darin liegt, und für eine Seite ohne Auslage: Dann brauchst du ein natürliches Paar passend zur obersten Karte.
+it	Per prendere il pozzo devi calare subito la carta in cima, con carte della tua mano o su una tua combinazione. Il pozzo è congelato finché contiene una matta, e per una squadra che non ha ancora calato: allora serve una coppia naturale uguale alla carta in cima.
+pl	Aby wziąć stos, musisz od razu wyłożyć jego górną kartę, z kartami z ręki lub do swojego układu. Stos jest zamrożony, dopóki leży w nim dzika karta, oraz dla strony bez wyłożenia: wtedy potrzebujesz naturalnej pary do górnej karty.
+cs	Kdo bere balíček, musí jeho horní kartu hned vyložit, s kartami z ruky nebo ke své kombinaci. Balíček je zmrazený, dokud v něm je divoká karta, a pro stranu bez vyložení: pak potřebuješ přirozený pár k horní kartě.
+#You may go out when your side has a canasta (two with two players): meld or discard your last card. Going out scores 100, or 200 if you meld your whole hand at once without having melded before.
+ru	Выйти можно, когда у стороны есть канаста (вдвоём — две): выложите или сбросьте последнюю карту. Выход приносит 100 очков, или 200, если вы выложили всю руку за один ход без прежних выкладок.
+uk	Вийти можна, коли сторона має канасту (удвох — дві): викладіть або скиньте останню карту. Вихід приносить 100 очок, або 200, якщо ви виклали всю руку за один хід без попередніх викладок.
+es	Puedes irte cuando tu bando tenga una canasta (dos si sois dos): baja o descarta tu última carta. Irte suma 100, o 200 si bajas toda la mano de una vez sin haber bajado antes.
+pt	Você pode bater quando seu lado tiver uma canastra (duas com dois jogadores): baixe ou descarte sua última carta. Bater vale 100, ou 200 se você baixar a mão inteira de uma vez sem ter baixado antes.
+fr	Vous pouvez sortir quand votre camp a une canasta (deux à deux joueurs) : posez ou défaussez votre dernière carte. Sortir rapporte 100, ou 200 si vous posez toute votre main d'un coup sans avoir posé avant.
+de	Du darfst ausgehen, wenn deine Seite eine Canasta hat (zu zweit zwei): Leg deine letzte Karte aus oder wirf sie ab. Ausgehen bringt 100, oder 200, wenn du deine ganze Hand auf einmal auslegst, ohne vorher ausgelegt zu haben.
+it	Puoi uscire quando la tua squadra ha una canasta (due in due giocatori): cala o scarta l'ultima carta. Uscire vale 100, o 200 se cali tutta la mano in una volta senza aver calato prima.
+pl	Możesz wyjść, gdy twoja strona ma kanastę (we dwóch dwie): wyłóż lub odrzuć ostatnią kartę. Wyjście daje 100, albo 200, jeśli wyłożysz całą rękę naraz bez wcześniejszych wyłożeń.
+cs	Vyjít můžeš, když má tvoje strana kanastu (ve dvou dvě): vylož nebo odhoď poslední kartu. Vyjití dává 100, nebo 200, když vyložíš celou ruku najednou bez předchozího vykládání.
+#Each side adds its melded cards, canasta bonuses, 100 per red three (800 for all four) and the going-out bonus, then subtracts the cards left in its hands. Red threes count against a side that has not melded.
+ru	Каждая сторона считает выложенные карты, бонусы за канасты, по 100 за красную тройку (800 за все четыре) и бонус за выход, затем вычитает карты, оставшиеся в руках. Красные тройки идут в минус стороне без выкладки.
+uk	Кожна сторона рахує викладені карти, бонуси за канасти, по 100 за червону трійку (800 за всі чотири) і бонус за вихід, потім віднімає карти, що лишилися в руках. Червоні трійки йдуть у мінус стороні без викладки.
+es	Cada bando suma sus cartas bajadas, los bonus de canasta, 100 por tres rojo (800 por los cuatro) y el bonus por irse, y resta las cartas que le quedan en la mano. Los treses rojos restan a un bando que no ha bajado.
+pt	Cada lado soma suas cartas baixadas, os bônus de canastra, 100 por três vermelho (800 pelos quatro) e o bônus de batida, e subtrai as cartas que restam na mão. Três vermelhos contam contra um lado que não baixou.
+fr	Chaque camp additionne ses cartes posées, les primes de canasta, 100 par trois rouge (800 pour les quatre) et la prime de sortie, puis soustrait les cartes restées en main. Les trois rouges comptent contre un camp qui n'a rien posé.
+de	Jede Seite zählt ihre ausgelegten Karten, Canasta-Boni, 100 pro roter Drei (800 für alle vier) und den Bonus fürs Ausgehen und zieht die Karten auf der Hand ab. Rote Dreien zählen gegen eine Seite ohne Auslage.
+it	Ogni squadra somma le carte calate, i bonus delle canaste, 100 per tre rosso (800 per tutti e quattro) e il bonus di uscita, poi sottrae le carte rimaste in mano. I tre rossi contano contro una squadra che non ha calato.
+pl	Każda strona liczy wyłożone karty, premie za kanasty, 100 za czerwoną trójkę (800 za wszystkie cztery) i premię za wyjście, potem odejmuje karty pozostałe w rękach. Czerwone trójki liczą się na minus stronie bez wyłożenia.
+cs	Každá strana sečte vyložené karty, bonusy za kanasty, 100 za červenou trojku (800 za všechny čtyři) a bonus za vyjití a odečte karty, které zůstaly v rukou. Červené trojky se počítají proti straně, která nic nevyložila.
+#One card in hand cannot take a one-card pile. When the stock runs out, the next player may take the pile if they can; otherwise the hand ends. Black threes can only be melded when going out. No bonus for a concealed hand beyond the 200 for going out.
+ru	С одной картой в руке нельзя забрать сброс из одной карты. Когда колода кончилась, следующий игрок может забрать сброс, если может; иначе раздача заканчивается. Чёрные тройки выкладываются только при выходе. Кроме 200 за выход, за скрытую руку бонуса нет.
+uk	З однією картою в руці не можна забрати скид з однієї карти. Коли колода скінчилася, наступний гравець може забрати скид, якщо може; інакше роздача закінчується. Чорні трійки викладаються лише під час виходу. Окрім 200 за вихід, за приховану руку бонусу немає.
+es	Con una carta en la mano no se puede tomar un pozo de una carta. Cuando se acaba el mazo, el siguiente jugador puede tomar el pozo si puede; si no, la mano termina. Los treses negros solo se bajan al irse. No hay más bonus por mano oculta que los 200 por irse.
+pt	Com uma carta na mão não se pode pegar um lixo de uma carta. Quando o monte acaba, o próximo jogador pode pegar o lixo se puder; senão a mão termina. Três pretos só são baixados ao bater. Não há bônus por mão oculta além dos 200 da batida.
+fr	Avec une carte en main, on ne peut pas prendre une défausse d'une carte. Quand la pioche est épuisée, le joueur suivant peut prendre la défausse s'il le peut ; sinon la manche s'arrête. Les trois noirs ne se posent qu'en sortant. Pas de prime pour main cachée au-delà des 200 de sortie.
+de	Mit einer Karte auf der Hand darf man keinen Stapel aus einer Karte nehmen. Ist der Talon leer, darf der nächste Spieler den Stapel nehmen, wenn er kann; sonst endet die Runde. Schwarze Dreien werden nur beim Ausgehen ausgelegt. Außer den 200 fürs Ausgehen gibt es keinen Bonus für eine verdeckte Hand.
+it	Con una carta in mano non si può prendere un pozzo di una carta. Quando il mazzo finisce, il giocatore successivo può prendere il pozzo se può; altrimenti la mano finisce. I tre neri si calano solo uscendo. Nessun bonus per mano nascosta oltre ai 200 dell'uscita.
+pl	Mając jedną kartę w ręce, nie można wziąć stosu z jednej karty. Gdy talia się skończy, następny gracz może wziąć stos, jeśli może; inaczej rozdanie się kończy. Czarne trójki wykłada się tylko przy wyjściu. Poza 200 za wyjście nie ma premii za ukrytą rękę.
+cs	S jednou kartou v ruce nelze vzít balíček s jednou kartou. Když balíček dojde, další hráč smí vzít odhazovací balíček, pokud může; jinak kolo končí. Černé trojky se vykládají jen při vyjití. Kromě 200 za vyjití není bonus za skrytou ruku.
+#Canasta builder
+ru	Строитель канаст
+uk	Будівничий канаст
+es	Constructor de canastas
+pt	Construtor de canastras
+fr	Bâtisseur de canastas
+de	Canasta-Baumeister
+it	Costruttore di canaste
+pl	Budowniczy kanast
+cs	Stavitel kanast
+#Complete {n} canastas in Canasta.
+ru	Соберите {n} канаст в Канасте.
+uk	Зберіть {n} канаст у Канасті.
+es	Completa {n} canastas en Canasta.
+pt	Complete {n} canastras na Canastra.
+fr	Complétez {n} canastas à la Canasta.
+de	Vervollständige {n} Canastas in Canasta.
+it	Completa {n} canaste a Canasta.
+pl	Ułóż {n} kanast w Kanaście.
+cs	Dokonči {n} kanast v Kanastě.
+#Pure canasta
+ru	Чистая канаста
+uk	Чиста канаста
+es	Canasta pura
+pt	Canastra limpa
+fr	Canasta pure
+de	Reine Canasta
+it	Canasta pulita
+pl	Czysta kanasta
+cs	Čistá kanasta
+#Complete {n} natural canastas in Canasta.
+ru	Соберите {n} натуральных канаст в Канасте.
+uk	Зберіть {n} натуральних канаст у Канасті.
+es	Completa {n} canastas naturales en Canasta.
+pt	Complete {n} canastras limpas na Canastra.
+fr	Complétez {n} canastas naturelles à la Canasta.
+de	Vervollständige {n} natürliche Canastas in Canasta.
+it	Completa {n} canaste pulite a Canasta.
+pl	Ułóż {n} czystych kanast w Kanaście.
+cs	Dokonči {n} čistých kanast v Kanastě.
+#Way out
+ru	Выход найден
+uk	Вихід знайдено
+es	Salida encontrada
+pt	Saída encontrada
+fr	Sortie trouvée
+de	Ausweg gefunden
+it	Via d'uscita
+pl	Wyjście znalezione
+cs	Cesta ven
+#Go out {n} times in Canasta.
+ru	Выйдите из игры {n} раз в Канасте.
+uk	Вийдіть із гри {n} разів у Канасті.
+es	Vete {n} veces en Canasta.
+pt	Bata {n} vezes na Canastra.
+fr	Sortez {n} fois à la Canasta.
+de	Geh {n}-mal in Canasta aus.
+it	Esci {n} volte a Canasta.
+pl	Wyjdź {n} razy w Kanaście.
+cs	Vyjdi {n}krát v Kanastě.
+#Win all 52 cards. The deck is dealt face down as evenly as possible, and nobody looks at their stack.
+ru	Соберите все 52 карты. Колода раздаётся рубашкой вверх поровну, и никто не смотрит свои карты.
+uk	Зберіть усі 52 карти. Колода роздається сорочкою догори порівну, і ніхто не дивиться свої карти.
+es	Gana las 52 cartas. La baraja se reparte boca abajo lo más igualada posible y nadie mira su mazo.
+pt	Ganhe as 52 cartas. O baralho é distribuído virado para baixo o mais igual possível, e ninguém olha o próprio maço.
+fr	Gagnez les 52 cartes. Le jeu est distribué face cachée aussi équitablement que possible, et personne ne regarde son paquet.
+de	Gewinne alle 52 Karten. Das Spiel wird verdeckt so gleichmäßig wie möglich verteilt, und niemand schaut seinen Stapel an.
+it	Vinci tutte le 52 carte. Il mazzo si distribuisce coperto nel modo più equo possibile e nessuno guarda il proprio mazzetto.
+pl	Zdobądź wszystkie 52 karty. Talia jest rozdawana zakryta możliwie po równo i nikt nie ogląda swoich kart.
+cs	Získej všech 52 karet. Balíček se rozdá rubem nahoru co nejrovnoměrněji a nikdo se do svých karet nedívá.
+#Flipping
+ru	Ход
+uk	Хід
+es	Voltear
+pt	Virar
+fr	Retourner
+de	Aufdecken
+it	Girare
+pl	Odkrywanie
+cs	Otáčení
+#In turn, each player flips the top card of their stack face up onto the centre pile.
+ru	По очереди каждый открывает верхнюю карту своей колоды и кладёт её в центральную стопку.
+uk	По черзі кожен відкриває верхню карту своєї колоди й кладе її в центральний стос.
+es	Por turnos, cada jugador voltea la carta de arriba de su mazo sobre el montón central.
+pt	Na sua vez, cada jogador vira a carta de cima do seu maço no monte central.
+fr	À tour de rôle, chaque joueur retourne la carte du dessus de son paquet sur la pile centrale.
+de	Reihum deckt jeder Spieler die oberste Karte seines Stapels auf die Mitte auf.
+it	A turno, ogni giocatore gira la carta in cima al proprio mazzetto sul mucchio centrale.
+pl	Po kolei każdy gracz odkrywa górną kartę swojej talii na środkowy stos.
+cs	Po řadě každý hráč otočí horní kartu svého balíčku na prostřední hromádku.
+#Face cards and aces
+ru	Картинки и тузы
+uk	Фігури й тузи
+es	Figuras y ases
+pt	Figuras e ases
+fr	Figures et as
+de	Bilder und Asse
+it	Figure e assi
+pl	Figury i asy
+cs	Obrázky a esa
+#A jack, queen, king or ace starts a challenge. The next player gets 1, 2, 3 or 4 chances to flip a face card or ace of their own. If they do, the challenge passes on to the next player. If they run out of chances, the player who started the challenge collects the pile.
+ru	Валет, дама, король или туз начинают вызов. У следующего игрока 1, 2, 3 или 4 попытки открыть свою картинку или туза. Если получилось, вызов переходит к следующему игроку. Если попытки кончились, стопку забирает тот, кто начал вызов.
+uk	Валет, дама, король чи туз починають виклик. Наступний гравець має 1, 2, 3 або 4 спроби відкрити свою фігуру чи туза. Якщо вийшло, виклик переходить до наступного гравця. Якщо спроби скінчилися, стос забирає той, хто почав виклик.
+es	Una jota, reina, rey o as inicia un desafío. El siguiente jugador tiene 1, 2, 3 o 4 oportunidades de voltear una figura o un as propio. Si lo logra, el desafío pasa al siguiente. Si se le acaban, quien inició el desafío recoge el montón.
+pt	Um valete, dama, rei ou ás inicia um desafio. O próximo jogador tem 1, 2, 3 ou 4 chances de virar uma figura ou ás. Se conseguir, o desafio passa para o próximo. Se as chances acabarem, quem iniciou o desafio recolhe o monte.
+fr	Un valet, une dame, un roi ou un as lance un défi. Le joueur suivant a 1, 2, 3 ou 4 essais pour retourner sa propre figure ou un as. S'il y parvient, le défi passe au suivant. S'il n'a plus d'essais, celui qui a lancé le défi ramasse la pile.
+de	Ein Bube, eine Dame, ein König oder ein Ass startet eine Herausforderung. Der nächste Spieler hat 1, 2, 3 oder 4 Versuche, selbst ein Bild oder Ass aufzudecken. Gelingt es, geht die Herausforderung weiter. Sind die Versuche aufgebraucht, nimmt der Herausforderer den Stapel.
+it	Un fante, una regina, un re o un asso avvia una sfida. Il giocatore successivo ha 1, 2, 3 o 4 tentativi per girare una figura o un asso. Se ci riesce, la sfida passa al successivo. Se finisce i tentativi, chi ha avviato la sfida raccoglie il mazzo.
+pl	Walet, dama, król lub as zaczyna wyzwanie. Następny gracz ma 1, 2, 3 lub 4 próby, by odkryć własną figurę lub asa. Jeśli się uda, wyzwanie przechodzi dalej. Jeśli próby się skończą, stos zbiera ten, kto zaczął wyzwanie.
+cs	Kluk, dáma, král nebo eso zahájí výzvu. Další hráč má 1, 2, 3 nebo 4 pokusy otočit vlastní obrázek nebo eso. Když se to podaří, výzva jde dál. Když pokusy dojdou, balíček sebere ten, kdo výzvu zahájil.
+#Slapping
+ru	Шлепки
+uk	Ляпаси
+es	Golpes
+pt	Tapas
+fr	Les tapes
+de	Schlagen
+it	Schiaffi
+pl	Klepanie
+cs	Plácání
+#Anyone may slap the pile at any moment, whoever's turn it is. A double (the top two cards share a rank) or a sandwich (the top card matches the card two below it) wins the whole pile for the first player to slap.
+ru	Хлопнуть по стопке может любой и в любой момент, чей бы ни был ход. Пара (две верхние карты одного ранга) или сэндвич (верхняя карта совпадает с картой через одну) приносит всю стопку тому, кто хлопнул первым.
+uk	Ляснути по стосу може будь-хто й будь-коли, чий би не був хід. Пара (дві верхні карти одного рангу) або сендвіч (верхня карта збігається з картою через одну) приносить увесь стос тому, хто ляснув першим.
+es	Cualquiera puede golpear el montón en cualquier momento, sea el turno de quien sea. Un doble (las dos cartas de arriba del mismo valor) o un sándwich (la de arriba igual a la que está dos más abajo) da todo el montón al primero que golpee.
+pt	Qualquer um pode bater no monte a qualquer momento, seja a vez de quem for. Um par (as duas cartas de cima com o mesmo valor) ou um sanduíche (a de cima igual à que está duas abaixo) dá o monte inteiro a quem bater primeiro.
+fr	Tout le monde peut taper la pile à tout moment, quel que soit le joueur dont c'est le tour. Un double (les deux cartes du dessus de même rang) ou un sandwich (la carte du dessus égale à celle deux plus bas) donne toute la pile au premier qui tape.
+de	Jeder darf jederzeit auf den Stapel schlagen, egal wer dran ist. Ein Paar (die obersten zwei Karten haben denselben Rang) oder ein Sandwich (die oberste Karte passt zur Karte zwei darunter) bringt dem Schnellsten den ganzen Stapel.
+it	Chiunque può schiaffeggiare il mazzo in qualsiasi momento, di chiunque sia il turno. Una coppia (le due carte in cima dello stesso valore) o un sandwich (la carta in cima uguale a quella due più sotto) dà tutto il mazzo al primo che schiaffeggia.
+pl	Każdy może klepnąć w stos w dowolnej chwili, niezależnie od kolejki. Para (dwie górne karty tej samej wartości) lub kanapka (górna karta pasuje do karty dwie niżej) daje cały stos temu, kto klepnie pierwszy.
+cs	Plácnout na balíček smí kdokoli a kdykoli, ať je na tahu kdokoli. Dvojice (dvě horní karty stejné hodnoty) nebo sendvič (horní karta odpovídá kartě o dvě níž) dá celý balíček tomu, kdo plácne první.
+#A slap when there is no double or sandwich costs you your top card, which goes under the pile.
+ru	Шлепок без пары или сэндвича стоит вам верхней карты: она уходит под стопку.
+uk	Ляпас без пари чи сендвіча коштує вам верхньої карти: вона йде під стос.
+es	Un golpe sin doble ni sándwich te cuesta tu carta de arriba, que va debajo del montón.
+pt	Uma tapa sem par nem sanduíche custa sua carta de cima, que vai para baixo do monte.
+fr	Une tape sans double ni sandwich vous coûte votre carte du dessus, qui passe sous la pile.
+de	Ein Schlag ohne Paar oder Sandwich kostet dich deine oberste Karte, die unter den Stapel kommt.
+it	Uno schiaffo senza coppia né sandwich ti costa la carta in cima, che va sotto il mazzo.
+pl	Klepnięcie bez pary lub kanapki kosztuje cię górną kartę, która trafia pod stos.
+cs	Plácnutí bez dvojice nebo sendviče tě stojí horní kartu, která jde pod balíček.
+#Running out
+ru	Без карт
+uk	Без карт
+es	Sin cartas
+pt	Sem cartas
+fr	Plus de cartes
+de	Ohne Karten
+it	Senza carte
+pl	Bez kart
+cs	Bez karet
+#With no cards left you are still in while you can slap a correct pile and win it back. A wrong slap with no cards puts you out. The player who ends up with every card wins.
+ru	Оставшись без карт, вы ещё в игре, пока можете прихлопнуть верную стопку и вернуть карты. Неверный шлепок без карт выбивает из игры. Побеждает тот, у кого окажутся все карты.
+uk	Залишившись без карт, ви ще в грі, поки можете ляснути правильний стос і повернути карти. Хибний ляпас без карт вибиває з гри. Перемагає той, у кого опиняться всі карти.
+es	Sin cartas sigues en juego mientras puedas golpear un montón correcto y recuperarlas. Un golpe erróneo sin cartas te deja fuera. Gana quien acabe con todas las cartas.
+pt	Sem cartas você continua no jogo enquanto puder bater num monte certo e recuperá-las. Uma tapa errada sem cartas tira você do jogo. Vence quem ficar com todas as cartas.
+fr	Sans cartes, vous restez en jeu tant que vous pouvez taper une bonne pile et la regagner. Une mauvaise tape sans cartes vous élimine. Celui qui finit avec toutes les cartes gagne.
+de	Ohne Karten bleibst du im Spiel, solange du einen richtigen Stapel schlagen und zurückgewinnen kannst. Ein falscher Schlag ohne Karten wirft dich raus. Wer am Ende alle Karten hat, gewinnt.
+it	Senza carte resti in gioco finché puoi schiaffeggiare un mazzo giusto e riprenderle. Uno schiaffo sbagliato senza carte ti elimina. Vince chi finisce con tutte le carte.
+pl	Bez kart nadal grasz, dopóki możesz klepnąć właściwy stos i odzyskać karty. Błędne klepnięcie bez kart eliminuje cię z gry. Wygrywa ten, kto skończy ze wszystkimi kartami.
+cs	Bez karet zůstáváš ve hře, dokud můžeš plácnout správný balíček a získat je zpět. Špatné plácnutí bez karet tě vyřadí. Vyhrává ten, kdo skončí se všemi kartami.
+#Only doubles and sandwiches can be slapped (no marriages, tens or top-and-bottom). Online, the first slap the host receives wins; a slap made against a pile that has already changed is too late. A challenger who wins taps Collect, and the pile can still be slapped until then. After 2,000 flips the player with the most cards wins.
+ru	Хлопать можно только пары и сэндвичи (без «свадеб», десяток и «верх-низ»). В онлайне побеждает шлепок, который хост получил первым; шлепок по уже изменившейся стопке опоздал. Выигравший вызов нажимает «Забрать», и до этого стопку ещё можно прихлопнуть. После 2000 ходов побеждает тот, у кого больше карт.
+uk	Ляскати можна лише пари й сендвічі (без «весіль», десяток і «верх-низ»). Онлайн перемагає ляпас, який хост отримав першим; ляпас по стосу, що вже змінився, запізнився. Переможець виклику натискає «Забрати», і до того стос ще можна ляснути. Після 2000 ходів перемагає той, у кого більше карт.
+es	Solo se pueden golpear dobles y sándwiches (sin matrimonios, dieces ni arriba-abajo). En línea gana el primer golpe que recibe el anfitrión; un golpe sobre un montón que ya cambió llega tarde. Quien gana un desafío pulsa Recoger, y hasta entonces aún se puede golpear el montón. Tras 2.000 volteos gana quien tenga más cartas.
+pt	Só pares e sanduíches podem levar tapa (sem casamentos, dez ou topo-e-fundo). Online, vence a primeira tapa que o anfitrião recebe; uma tapa num monte que já mudou chega tarde. Quem vence um desafio toca em Recolher, e até lá ainda se pode bater no monte. Após 2.000 viradas vence quem tiver mais cartas.
+fr	Seuls les doubles et les sandwichs se tapent (pas de mariages, de dix ni de dessus-dessous). En ligne, la première tape reçue par l'hôte gagne ; une tape sur une pile qui a déjà changé arrive trop tard. Le gagnant d'un défi touche Ramasser, et la pile peut encore être tapée jusque-là. Après 2 000 cartes retournées, le joueur avec le plus de cartes gagne.
+de	Geschlagen werden dürfen nur Paare und Sandwiches (keine Hochzeiten, Zehnen oder Oben-unten). Online gewinnt der Schlag, den der Gastgeber zuerst erhält; ein Schlag auf einen schon veränderten Stapel kommt zu spät. Wer eine Herausforderung gewinnt, tippt auf Nehmen, und bis dahin darf noch geschlagen werden. Nach 2.000 aufgedeckten Karten gewinnt, wer die meisten Karten hat.
+it	Si possono schiaffeggiare solo coppie e sandwich (niente matrimoni, dieci o sopra-sotto). Online vince il primo schiaffo ricevuto dall'host; uno schiaffo su un mazzo già cambiato arriva tardi. Chi vince una sfida tocca Raccogli, e fino ad allora il mazzo si può ancora schiaffeggiare. Dopo 2.000 giocate vince chi ha più carte.
+pl	Klepać można tylko pary i kanapki (bez małżeństw, dziesiątek i góra-dół). Online wygrywa pierwsze klepnięcie, które dostanie gospodarz; klepnięcie w stos, który już się zmienił, jest spóźnione. Zwycięzca wyzwania naciska Zbierz, a do tego czasu stos można jeszcze klepnąć. Po 2000 ruchach wygrywa ten, kto ma najwięcej kart.
+cs	Plácat se smí jen dvojice a sendviče (žádné svatby, desítky ani horní-dolní). Online vyhrává plácnutí, které hostitel dostane první; plácnutí na balíček, který se už změnil, je pozdě. Vítěz výzvy klepne na Sebrat a do té doby lze balíček ještě plácnout. Po 2 000 otočeních vyhrává ten, kdo má nejvíc karet.
+#Quick hands
+ru	Быстрые руки
+uk	Швидкі руки
+es	Manos rápidas
+pt	Mãos rápidas
+fr	Mains rapides
+de	Schnelle Hände
+it	Mani veloci
+pl	Szybkie ręce
+cs	Rychlé ruce
+#Win {n} piles with a slap in Egyptian Ratscrew.
+ru	Выиграйте {n} стопок шлепком в Египетской войне.
+uk	Виграйте {n} стосів ляпасом у Єгипетській війні.
+es	Gana {n} montones de un golpe en Guerra egipcia.
+pt	Ganhe {n} montes com uma tapa na Guerra egípcia.
+fr	Gagnez {n} piles d'une tape à la Bataille égyptienne.
+de	Gewinne {n} Stapel mit einem Schlag in Ägyptischer Krieg.
+it	Vinci {n} mazzi con uno schiaffo a Guerra egiziana.
+pl	Wygraj {n} stosów klepnięciem w Egipskiej wojnie.
+cs	Vyhraj {n} balíčků plácnutím v Egyptské válce.
+#Back in the game
+ru	Снова в игре
+uk	Знову в грі
+es	De vuelta al juego
+pt	De volta ao jogo
+fr	De retour en jeu
+de	Zurück im Spiel
+it	Di nuovo in gioco
+pl	Z powrotem w grze
+cs	Zpátky ve hře
+#Slap your way back in with no cards {n} times in Egyptian Ratscrew.
+ru	Вернитесь в игру шлепком без карт {n} раз в Египетской войне.
+uk	Поверніться в гру ляпасом без карт {n} разів у Єгипетській війні.
+es	Vuelve al juego de un golpe sin cartas {n} veces en Guerra egipcia.
+pt	Volte ao jogo com uma tapa sem cartas {n} vezes na Guerra egípcia.
+fr	Revenez en jeu d'une tape sans cartes {n} fois à la Bataille égyptienne.
+de	Schlag dich {n}-mal ohne Karten zurück ins Spiel in Ägyptischer Krieg.
+it	Rientra in gioco con uno schiaffo senza carte {n} volte a Guerra egiziana.
+pl	Wróć do gry klepnięciem bez kart {n} razy w Egipskiej wojnie.
+cs	Vrať se do hry plácnutím bez karet {n}krát v Egyptské válce.
+#Controlling the pile
+ru	Контроль сброса
+uk	Контроль скиду
+es	Controlar el pozo
+pt	Controlar o lixo
+fr	Maîtriser la défausse
+de	Den Stapel kontrollieren
+it	Controllare il pozzo
+pl	Kontrola stosu
+cs	Kontrola balíčku
+#Take the pile when it is big and you can use its top card. Do not throw cards the next player can use to take it.
+ru	Берите сброс, когда он большой и верхняя карта вам подходит. Не сбрасывайте карты, с которыми его заберёт следующий игрок.
+uk	Беріть скид, коли він великий і верхня карта вам підходить. Не скидайте карти, з якими його забере наступний гравець.
+es	Toma el pozo cuando sea grande y puedas usar su carta de arriba. No tires cartas que el siguiente jugador pueda usar para tomarlo.
+pt	Pegue o lixo quando for grande e você puder usar a carta do topo. Não jogue cartas que o próximo jogador possa usar para pegá-lo.
+fr	Prenez la défausse quand elle est grosse et que sa carte du dessus vous sert. Ne jetez pas de cartes qui permettraient au joueur suivant de la prendre.
+de	Nimm den Stapel, wenn er groß ist und du die oberste Karte verwenden kannst. Wirf keine Karten ab, mit denen der nächste Spieler ihn nehmen kann.
+it	Prendi il pozzo quando è grande e puoi usare la carta in cima. Non scartare carte che il giocatore successivo può usare per prenderlo.
+pl	Bierz stos, gdy jest duży i możesz użyć górnej karty. Nie odrzucaj kart, którymi następny gracz go weźmie.
+cs	Ber balíček, když je velký a horní kartu využiješ. Neodhazuj karty, se kterými ho vezme další hráč.
+#Slapping at the right time
+ru	Шлепок вовремя
+uk	Ляпас вчасно
+es	Golpear en el momento justo
+pt	Bater na hora certa
+fr	Taper au bon moment
+de	Im richtigen Moment schlagen
+it	Schiaffeggiare al momento giusto
+pl	Klepanie we właściwej chwili
+cs	Plácnutí ve správnou chvíli
+#Slap only a double or a sandwich, and slap it before anyone else. A wrong slap costs you a card.
+ru	Хлопайте только пару или сэндвич — и раньше всех. Неверный шлепок стоит карты.
+uk	Ляскайте лише пару чи сендвіч — і раніше за всіх. Хибний ляпас коштує карти.
+es	Golpea solo un doble o un sándwich, y antes que nadie. Un golpe erróneo te cuesta una carta.
+pt	Bata só num par ou sanduíche, e antes de todos. Uma tapa errada custa uma carta.
+fr	Ne tapez qu'un double ou un sandwich, et avant tout le monde. Une mauvaise tape coûte une carte.
+de	Schlag nur auf ein Paar oder ein Sandwich, und zwar vor allen anderen. Ein falscher Schlag kostet eine Karte.
+it	Schiaffeggia solo una coppia o un sandwich, e prima di tutti. Uno schiaffo sbagliato costa una carta.
+pl	Klepij tylko parę lub kanapkę, i to przed innymi. Błędne klepnięcie kosztuje kartę.
+cs	Plácej jen dvojici nebo sendvič, a dřív než ostatní. Špatné plácnutí stojí kartu.
+#A big pile is worth taking if its top card fits a meld. When you discard, avoid cards the next player can add to their melds.
+ru	Большой сброс стоит брать, если его верхняя карта подходит к комбинации. Сбрасывая, избегайте карт, которые следующий игрок может доложить в свои комбинации.
+uk	Великий скид варто брати, якщо його верхня карта підходить до комбінації. Скидаючи, уникайте карт, які наступний гравець може докласти до своїх комбінацій.
+es	Vale la pena tomar un pozo grande si su carta de arriba encaja en una combinación. Al descartar, evita cartas que el siguiente jugador pueda añadir a sus combinaciones.
+pt	Vale a pena pegar um lixo grande se a carta do topo encaixa num jogo. Ao descartar, evite cartas que o próximo jogador possa acrescentar aos jogos dele.
+fr	Une grosse défausse vaut la peine si sa carte du dessus complète une combinaison. En défaussant, évitez les cartes que le joueur suivant peut ajouter à ses combinaisons.
+de	Ein großer Stapel lohnt sich, wenn die oberste Karte zu einer Auslage passt. Wirf beim Abwerfen keine Karten ab, die der nächste Spieler an seine Auslagen anlegen kann.
+it	Un pozzo grande conviene se la carta in cima entra in una combinazione. Quando scarti, evita carte che il giocatore successivo può aggiungere alle sue combinazioni.
+pl	Duży stos warto wziąć, jeśli jego górna karta pasuje do układu. Odrzucając, unikaj kart, które następny gracz może dołożyć do swoich układów.
+cs	Velký balíček se vyplatí vzít, když jeho horní karta pasuje do kombinace. Při odhazování se vyhni kartám, které může další hráč přidat ke svým kombinacím.
+#Look at the top three cards. Two of a kind on top, or with one card between them: slap! Anything else: keep your hands still.
+ru	Смотрите на три верхние карты. Две одинаковые подряд или через одну — хлопайте! Иначе держите руки при себе.
+uk	Дивіться на три верхні карти. Дві однакові підряд або через одну — ляскайте! Інакше тримайте руки при собі.
+es	Mira las tres cartas de arriba. Dos iguales seguidas o con una carta en medio: ¡golpea! Si no, quieto.
+pt	Olhe as três cartas de cima. Duas iguais seguidas ou com uma no meio: bata! Fora isso, mãos paradas.
+fr	Regardez les trois cartes du dessus. Deux pareilles l'une sur l'autre ou séparées d'une carte : tapez ! Sinon, ne bougez pas.
+de	Sieh dir die obersten drei Karten an. Zwei gleiche direkt übereinander oder mit einer Karte dazwischen: schlagen! Sonst Hände still halten.
+it	Guarda le tre carte in cima. Due uguali una sopra l'altra o con una carta in mezzo: schiaffo! Altrimenti, mani ferme.
+pl	Patrz na trzy górne karty. Dwie takie same jedna na drugiej lub z kartą pomiędzy: klepnij! Inaczej trzymaj ręce przy sobie.
+cs	Sleduj tři horní karty. Dvě stejné za sebou nebo s jednou kartou mezi: plácni! Jinak drž ruce v klidu.
+#Meld one rank at a time.
+ru	Выкладывайте по одному достоинству за раз.
+uk	Викладайте по одному рангу за раз.
+es	Baja un rango cada vez.
+pt	Baixe um valor de cada vez.
+fr	Posez un seul rang à la fois.
+de	Lege jeweils nur einen Rang aus.
+it	Cala un valore alla volta.
+pl	Wykładaj jedną wartość naraz.
+cs	Vykládej vždy jen jednu hodnotu.
+#Tap one of your melds to add the wild card.
+ru	Нажмите на свою выкладку, чтобы добавить дикую карту.
+uk	Натисніть на свою викладку, щоб додати дику карту.
+es	Toca una de tus combinaciones para añadir el comodín.
+pt	Toque num dos seus jogos para juntar o curinga.
+fr	Touchez une de vos combinaisons pour y ajouter le joker.
+de	Tippe auf eine deiner Auslagen, um den Joker anzulegen.
+it	Tocca una delle tue combinazioni per aggiungere il jolly.
+pl	Dotknij jednego ze swoich układów, aby dołożyć dziką kartę.
+cs	Klepni na jednu ze svých vyložených kombinací a přilož divokou kartu.
+#That meld is a different rank.
+ru	В этой выкладке другое достоинство.
+uk	У цій викладці інший ранг.
+es	Esa combinación es de otro rango.
+pt	Esse jogo é de outro valor.
+fr	Cette combinaison est d'un autre rang.
+de	Diese Auslage hat einen anderen Rang.
+it	Quella combinazione è di un altro valore.
+pl	Ten układ ma inną wartość.
+cs	Tahle kombinace má jinou hodnotu.

@@ -792,5 +792,213 @@
     coach: { tags: ["bid-accuracy", "cheap-win", "high-card-loss", "card-memory"] },
     cosmetics: { decks: true, backs: true, tables: true },
   });
+
+  /* ---- Canasta and Egyptian Ratscrew (7.2 · canasta, ratscrew) ---- */
+  // ---- Canasta (7.2) ----
+  define({
+    id: "canasta",
+    name: "Canasta",
+    nameRu: "Канаста",
+    family: "rummy",
+    players: { min: 2, max: 4, default: 4 },
+    icon: "🃁",
+    art: "CAN",
+    accent: "#7a2f3b",
+    desc: ["Melds, canastas and the pile · 2–4 players", "Комбинации, канасты и прикуп · 2–4 игрока"],
+    files: { engine: "party-games/canasta.js", ui: "party-games/canasta-ui.js" },
+    rules: [
+      {
+        t: ["Goal", "Цель"],
+        x: [
+          "Be the first side to reach 5,000 points over several hands. Points come from melds, canastas, red threes and going out.",
+          "Первой наберите 5000 очков за несколько раздач. Очки дают комбинации, канасты, красные тройки и выход из игры.",
+        ],
+      },
+      {
+        t: ["Cards and players", "Карты и игроки"],
+        x: [
+          "Two 52-card decks and four jokers, 108 cards. Two players get 15 cards each, three players 13, four players 11. With four players, partners sit opposite and share their melds.",
+          "Две колоды по 52 карты и четыре джокера, всего 108 карт. Двое игроков получают по 15 карт, трое по 13, четверо по 11. Вчетвером партнёры сидят напротив и выкладывают общие комбинации.",
+        ],
+      },
+      {
+        t: ["Wild cards and threes", "Дикие карты и тройки"],
+        x: [
+          "Jokers and twos are wild. A red three is a bonus: it goes face up on the table at once and you draw a replacement. A black three on top of the pile stops the next player from taking it.",
+          "Джокеры и двойки — дикие карты. Красная тройка — бонус: она сразу выкладывается на стол, а вы берёте замену. Чёрная тройка сверху сброса не даёт следующему игроку взять прикуп.",
+        ],
+      },
+      {
+        t: ["Your turn", "Ваш ход"],
+        x: [
+          "Draw from the stock (two cards with two players) or take the whole discard pile. Then meld if you can, and end by discarding one card.",
+          "Возьмите карту из колоды (вдвоём — две карты) или заберите весь сброс. Затем выложите комбинации, если можете, и закончите ход сбросом одной карты.",
+        ],
+      },
+      {
+        t: ["Melds and canastas", "Комбинации и канасты"],
+        x: [
+          "A meld is three or more cards of one rank, with at least two natural cards and no more than three wild cards. Each side has one meld per rank and can keep adding to it. Seven cards make a canasta: 500 if it has no wild cards, 300 if it does.",
+          "Комбинация — три и более карты одного ранга, из них не меньше двух натуральных и не больше трёх диких. У стороны одна комбинация на ранг, к ней можно докладывать. Семь карт — канаста: 500 очков без диких карт, 300 с дикими.",
+        ],
+      },
+      {
+        t: ["The first meld", "Первая выкладка"],
+        x: [
+          "Your side's first meld must be worth a minimum that grows with your score: 15 below zero, 50 from zero, 90 from 1,500 and 120 from 3,000. Jokers count 50, twos and aces 20, eight to king 10, four to seven 5.",
+          "Первая выкладка стороны должна стоить не меньше минимума, который растёт со счётом: 15 при минусе, 50 от нуля, 90 от 1500 и 120 от 3000. Джокер стоит 50, двойка и туз 20, от восьмёрки до короля 10, от четвёрки до семёрки 5.",
+        ],
+      },
+      {
+        t: ["Taking the pile", "Прикуп"],
+        x: [
+          "To take the pile you must meld its top card at once, with cards from your hand or on one of your melds. The pile is frozen while it holds a wild card, and for a side that has not melded yet: then you need a natural pair that matches the top card.",
+          "Чтобы забрать сброс, нужно сразу выложить его верхнюю карту — с картами из руки или в свою комбинацию. Сброс заморожен, пока в нём есть дикая карта, и для стороны без выкладки: тогда нужна натуральная пара к верхней карте.",
+        ],
+      },
+      {
+        t: ["Going out", "Выход"],
+        x: [
+          "You may go out when your side has a canasta (two with two players): meld or discard your last card. Going out scores 100, or 200 if you meld your whole hand at once without having melded before.",
+          "Выйти можно, когда у стороны есть канаста (вдвоём — две): выложите или сбросьте последнюю карту. Выход приносит 100 очков, или 200, если вы выложили всю руку за один ход без прежних выкладок.",
+        ],
+      },
+      {
+        t: ["Scoring", "Подсчёт"],
+        x: [
+          "Each side adds its melded cards, canasta bonuses, 100 per red three (800 for all four) and the going-out bonus, then subtracts the cards left in its hands. Red threes count against a side that has not melded.",
+          "Каждая сторона считает выложенные карты, бонусы за канасты, по 100 за красную тройку (800 за все четыре) и бонус за выход, затем вычитает карты, оставшиеся в руках. Красные тройки идут в минус стороне без выкладки.",
+        ],
+      },
+    ],
+    variant: [
+      "One card in hand cannot take a one-card pile. When the stock runs out, the next player may take the pile if they can; otherwise the hand ends. Black threes can only be melded when going out. No bonus for a concealed hand beyond the 200 for going out.",
+      "С одной картой в руке нельзя забрать сброс из одной карты. Когда колода кончилась, следующий игрок может забрать сброс, если может; иначе раздача заканчивается. Чёрные тройки выкладываются только при выходе. Кроме 200 за выход, за скрытую руку бонуса нет.",
+    ],
+    quest: { name: ["Canasta", "Канаста"] },
+    ach: {
+      icon: "🃁",
+      extra: [
+        {
+          metric: "canastaMade",
+          icon: "🏛️",
+          name: ["Canasta builder", "Строитель канаст"],
+          desc: ["Complete {n} canastas in Canasta.", "Соберите {n} канаст в Канасте."],
+          targets: [1, 5, 15, 30, 60, 100],
+        },
+        {
+          metric: "canastaNatural",
+          icon: "💎",
+          name: ["Pure canasta", "Чистая канаста"],
+          desc: ["Complete {n} natural canastas in Canasta.", "Соберите {n} натуральных канаст в Канасте."],
+          targets: [1, 3, 8, 15, 30],
+        },
+        {
+          metric: "canastaOut",
+          icon: "🚪",
+          name: ["Way out", "Выход найден"],
+          desc: ["Go out {n} times in Canasta.", "Выйдите из игры {n} раз в Канасте."],
+          targets: [1, 3, 6, 12, 25],
+        },
+      ],
+    },
+    stats(v, seat) {
+      const st = v && v.stats;
+      if (!st) return { canastaMade: 0, canastaNatural: 0, canastaOut: 0 };
+      const team = v.n === 4 || (v.counts && v.counts.length === 4) ? seat % 2 : seat;
+      return { canastaMade: st.canastas[team] || 0, canastaNatural: st.natural[team] || 0, canastaOut: st.out[seat] || 0 };
+    },
+    coach: { tags: ["meld-timing", "pile-control", "card-memory"] },
+    cosmetics: { decks: true, backs: true, tables: true },
+  });
+  // ---- Egyptian Ratscrew (7.2) ----
+  define({
+    id: "ratscrew",
+    name: "Egyptian Ratscrew",
+    nameRu: "Египетская война",
+    family: "realtime",
+    players: { min: 2, max: 4, default: 2 },
+    realtime: true,
+    icon: "🖐️",
+    art: "ERS",
+    accent: "#8a5a1c",
+    desc: ["Flip, slap doubles and win every card · 2–4 players, real time", "Открывайте, хлопайте пары и забирайте все карты · 2–4 игрока, в реальном времени"],
+    files: { engine: "party-games/ratscrew.js", ui: "party-games/ratscrew-ui.js" },
+    rules: [
+      {
+        t: ["Goal", "Цель"],
+        x: [
+          "Win all 52 cards. The deck is dealt face down as evenly as possible, and nobody looks at their stack.",
+          "Соберите все 52 карты. Колода раздаётся рубашкой вверх поровну, и никто не смотрит свои карты.",
+        ],
+      },
+      {
+        t: ["Flipping", "Ход"],
+        x: [
+          "In turn, each player flips the top card of their stack face up onto the centre pile.",
+          "По очереди каждый открывает верхнюю карту своей колоды и кладёт её в центральную стопку.",
+        ],
+      },
+      {
+        t: ["Face cards and aces", "Картинки и тузы"],
+        x: [
+          "A jack, queen, king or ace starts a challenge. The next player gets 1, 2, 3 or 4 chances to flip a face card or ace of their own. If they do, the challenge passes on to the next player. If they run out of chances, the player who started the challenge collects the pile.",
+          "Валет, дама, король или туз начинают вызов. У следующего игрока 1, 2, 3 или 4 попытки открыть свою картинку или туза. Если получилось, вызов переходит к следующему игроку. Если попытки кончились, стопку забирает тот, кто начал вызов.",
+        ],
+      },
+      {
+        t: ["Slapping", "Шлепки"],
+        x: [
+          "Anyone may slap the pile at any moment, whoever's turn it is. A double (the top two cards share a rank) or a sandwich (the top card matches the card two below it) wins the whole pile for the first player to slap.",
+          "Хлопнуть по стопке может любой и в любой момент, чей бы ни был ход. Пара (две верхние карты одного ранга) или сэндвич (верхняя карта совпадает с картой через одну) приносит всю стопку тому, кто хлопнул первым.",
+        ],
+      },
+      {
+        t: ["Wrong slaps", "Неверные шлепки"],
+        x: [
+          "A slap when there is no double or sandwich costs you your top card, which goes under the pile.",
+          "Шлепок без пары или сэндвича стоит вам верхней карты: она уходит под стопку.",
+        ],
+      },
+      {
+        t: ["Running out", "Без карт"],
+        x: [
+          "With no cards left you are still in while you can slap a correct pile and win it back. A wrong slap with no cards puts you out. The player who ends up with every card wins.",
+          "Оставшись без карт, вы ещё в игре, пока можете прихлопнуть верную стопку и вернуть карты. Неверный шлепок без карт выбивает из игры. Побеждает тот, у кого окажутся все карты.",
+        ],
+      },
+    ],
+    variant: [
+      "Only doubles and sandwiches can be slapped (no marriages, tens or top-and-bottom). Online, the first slap the host receives wins; a slap made against a pile that has already changed is too late. A challenger who wins taps Collect, and the pile can still be slapped until then. After 2,000 flips the player with the most cards wins.",
+      "Хлопать можно только пары и сэндвичи (без «свадеб», десяток и «верх-низ»). В онлайне побеждает шлепок, который хост получил первым; шлепок по уже изменившейся стопке опоздал. Выигравший вызов нажимает «Забрать», и до этого стопку ещё можно прихлопнуть. После 2000 ходов побеждает тот, у кого больше карт.",
+    ],
+    quest: { name: ["Egyptian Ratscrew", "Египетская война"] },
+    ach: {
+      icon: "🖐️",
+      extra: [
+        {
+          metric: "ratscrewSlaps",
+          icon: "⚡",
+          name: ["Quick hands", "Быстрые руки"],
+          desc: ["Win {n} piles with a slap in Egyptian Ratscrew.", "Выиграйте {n} стопок шлепком в Египетской войне."],
+          targets: [1, 10, 30, 75, 150, 300],
+        },
+        {
+          metric: "ratscrewComeback",
+          icon: "🔁",
+          name: ["Back in the game", "Снова в игре"],
+          desc: ["Slap your way back in with no cards {n} times in Egyptian Ratscrew.", "Вернитесь в игру шлепком без карт {n} раз в Египетской войне."],
+          targets: [1, 3, 8, 15],
+        },
+      ],
+    },
+    stats(v, seat) {
+      const st = v && v.stats;
+      if (!st) return { ratscrewSlaps: 0, ratscrewComeback: 0 };
+      return { ratscrewSlaps: st.slaps[seat] || 0, ratscrewComeback: st.comeback[seat] || 0 };
+    },
+    coach: { tags: ["slap-timing"] },
+    cosmetics: { decks: true, backs: true, tables: true },
+  });
 })(typeof window === "undefined" ? globalThis : window);
 if (typeof module !== "undefined" && module.exports) module.exports = globalThis.CUGames;

@@ -11,4 +11,6 @@ for (const f of [
   "bridge.js",
   "euchre.js",
   "pinochle.js",
+  "canasta.js",
+  "ratscrew.js",
 ]) require("./" + f);
