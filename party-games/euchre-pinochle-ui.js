@@ -20,6 +20,7 @@
   const POS = ["bottom", "left", "top", "right"];
   const team = (p) => p % 2;
   const label = (c) => (c ? c.r + c.s : "");
+  const signed = (n) => (n > 0 ? "+" + n : n < 0 ? "−" + -n : "0");
 
   /* ---------- styles (kept here so the shared party.css stays untouched) ---------- */
   const CSS = `
@@ -456,8 +457,10 @@
               x.trump +
               " · " +
               T(...(EKIND[x.kind] || EKIND.made)) +
-              " · +" +
-              Math.max(x.points[0], x.points[1]),
+              " · " +
+              (x.points[team(ctx.me)] > 0
+                ? F(ctx, "Your team {0}", "Ваша команда {0}", "+" + x.points[team(ctx.me)])
+                : F(ctx, "Opponents {0}", "Соперники {0}", "+" + x.points[1 - team(ctx.me)])),
             ),
           ),
         );
@@ -823,7 +826,11 @@
                 " " +
                 x.trump +
                 " · " +
-                (x.made ? T("Bid made", "Ставка сыграна") : T("Set!", "Недобор!")),
+                (x.made ? T("Bid made", "Ставка сыграна") : T("Set!", "Недобор!")) +
+                " · " +
+                F(ctx, "Your team {0}", "Ваша команда {0}", signed(x.points[team(ctx.me)])) +
+                " · " +
+                F(ctx, "Opponents {0}", "Соперники {0}", signed(x.points[1 - team(ctx.me)])),
             ),
           ),
         );

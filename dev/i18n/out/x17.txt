@@ -2858,3 +2858,21 @@ de	{0} schiebt dir Karten
 it	{0} ti passa le carte
 pl	{0} przekazuje ci karty
 cs	{0} ti předává karty
+#Your team {0}
+uk	Ваша команда {0}
+es	Tu equipo {0}
+pt	Sua equipe {0}
+fr	Votre équipe {0}
+de	Dein Team {0}
+it	La tua squadra {0}
+pl	Twoja drużyna {0}
+cs	Tvůj tým {0}
+#Opponents {0}
+uk	Суперники {0}
+es	Rivales {0}
+pt	Adversários {0}
+fr	Adversaires {0}
+de	Gegner {0}
+it	Avversari {0}
+pl	Rywale {0}
+cs	Soupeři {0}
