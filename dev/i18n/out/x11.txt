@@ -1,0 +1,1960 @@
+#Review with Coach Max
+ru	Разбор с тренером Максом
+uk	Розбір з тренером Максом
+es	Revisar con el entrenador Max
+pt	Revisar com o treinador Max
+fr	Analyser avec le coach Max
+de	Mit Coach Max analysieren
+it	Analizza con il coach Max
+pl	Analiza z trenerem Maxem
+cs	Rozbor s trenérem Maxem
+#Best
+ru	Лучший
+uk	Найкращий
+es	Mejor
+pt	Melhor
+fr	Meilleur
+de	Bester
+it	Migliore
+pl	Najlepszy
+cs	Nejlepší
+#Good
+ru	Хороший
+uk	Добрий
+es	Bueno
+pt	Bom
+fr	Bon
+de	Gut
+it	Buono
+pl	Dobry
+cs	Dobrý
+#Inaccuracy
+ru	Неточность
+uk	Неточність
+es	Imprecisión
+pt	Imprecisão
+fr	Imprécision
+de	Ungenauigkeit
+it	Imprecisione
+pl	Niedokładność
+cs	Nepřesnost
+#Mistake
+ru	Ошибка
+uk	Помилка
+es	Error
+pt	Erro
+fr	Erreur
+de	Fehler
+it	Errore
+pl	Błąd
+cs	Chyba
+#Blunder
+ru	Грубая ошибка
+uk	Груба помилка
+es	Error grave
+pt	Erro grave
+fr	Gaffe
+de	Grober Fehler
+it	Errore grave
+pl	Poważny błąd
+cs	Hrubá chyba
+#Only move
+ru	Единственный ход
+uk	Єдиний хід
+es	Única jugada
+pt	Única jogada
+fr	Seul coup
+de	Einziger Zug
+it	Unica mossa
+pl	Jedyny ruch
+cs	Jediný tah
+#a hidden card
+ru	скрытая карта
+uk	прихована карта
+es	una carta oculta
+pt	uma carta escondida
+fr	une carte cachée
+de	eine verdeckte Karte
+it	una carta coperta
+pl	zakryta karta
+cs	skrytá karta
+#Color
+ru	Цвет
+uk	Колір
+es	Color
+pt	Cor
+fr	Couleur
+de	Farbe
+it	Colore
+pl	Kolor
+cs	Barva
+#Extra cards waiting
+ru	Ждут добора
+uk	Чекають добору
+es	Cartas por robar
+pt	Cartas a comprar
+fr	Cartes à piocher
+de	Wartende Zusatzkarten
+it	Carte da pescare
+pl	Karty do dobrania
+cs	Karty k líznutí
+#To call
+ru	Чтобы уравнять
+uk	Щоб зрівняти
+es	Para igualar
+pt	Para pagar
+fr	Pour suivre
+de	Zum Mitgehen
+it	Per vedere
+pl	Do sprawdzenia
+cs	K dorovnání
+#Your chips
+ru	Ваши фишки
+uk	Ваші фішки
+es	Tus fichas
+pt	Suas fichas
+fr	Vos jetons
+de	Deine Chips
+it	Le tue fiches
+pl	Twoje żetony
+cs	Vaše žetony
+#Suit to match
+ru	Нужная масть
+uk	Потрібна масть
+es	Palo a seguir
+pt	Naipe a seguir
+fr	Couleur à suivre
+de	Zu bedienende Farbe
+it	Seme da seguire
+pl	Kolor do dołożenia
+cs	Barva k přiznání
+#Your books
+ru	Ваши комплекты
+uk	Ваші комплекти
+es	Tus juegos
+pt	Seus livros
+fr	Vos familles
+de	Deine Quartette
+it	I tuoi set
+pl	Twoje komplety
+cs	Vaše čtveřice
+#Your total
+ru	Ваша сумма
+uk	Ваша сума
+es	Tu total
+pt	Seu total
+fr	Votre total
+de	Deine Summe
+it	Il tuo totale
+pl	Twoja suma
+cs	Váš součet
+#Card to claim
+ru	Заявленная карта
+uk	Заявлена карта
+es	Carta declarada
+pt	Carta declarada
+fr	Carte annoncée
+de	Angesagte Karte
+it	Carta dichiarata
+pl	Deklarowana karta
+cs	Ohlášená karta
+#Promise
+ru	Заказ
+uk	Замовлення
+es	Apuesta
+pt	Aposta
+fr	Annonce
+de	Ansage
+it	Dichiarazione
+pl	Deklaracja
+cs	Hlášení
+#Your points
+ru	Ваши очки
+uk	Ваші очки
+es	Tus puntos
+pt	Seus pontos
+fr	Vos points
+de	Deine Punkte
+it	I tuoi punti
+pl	Twoje punkty
+cs	Vaše body
+#Cards left to draw
+ru	Осталось в колоде
+uk	Залишилось у колоді
+es	Cartas en el mazo
+pt	Cartas no monte
+fr	Cartes dans la pioche
+de	Karten im Stapel
+it	Carte nel mazzo
+pl	Kart w talii
+cs	Karet v balíčku
+#No cards yet
+ru	Пока нет карт
+uk	Поки немає карт
+es	Aún no hay cartas
+pt	Ainda sem cartas
+fr	Pas encore de cartes
+de	Noch keine Karten
+it	Ancora nessuna carta
+pl	Jeszcze brak kart
+cs	Zatím žádné karty
+#This was the only move you could make.
+ru	Это был единственный возможный ход.
+uk	Це був єдиний можливий хід.
+es	Era la única jugada posible.
+pt	Era a única jogada possível.
+fr	C’était le seul coup possible.
+de	Das war der einzige mögliche Zug.
+it	Era l’unica mossa possibile.
+pl	To był jedyny możliwy ruch.
+cs	Byl to jediný možný tah.
+#Coach Max agrees with this move.
+ru	Тренер Макс согласен с этим ходом.
+uk	Тренер Макс погоджується з цим ходом.
+es	El entrenador Max está de acuerdo con esta jugada.
+pt	O treinador Max concorda com esta jogada.
+fr	Le coach Max approuve ce coup.
+de	Coach Max stimmt diesem Zug zu.
+it	Il coach Max approva questa mossa.
+pl	Trener Max zgadza się z tym ruchem.
+cs	Trenér Max s tímto tahem souhlasí.
+#A fine move.
+ru	Хороший ход.
+uk	Добрий хід.
+es	Una buena jugada.
+pt	Uma boa jogada.
+fr	Un bon coup.
+de	Ein guter Zug.
+it	Una buona mossa.
+pl	Dobry ruch.
+cs	Dobrý tah.
+#A fine move. The difference is very small.
+ru	Хороший ход. Разница совсем небольшая.
+uk	Добрий хід. Різниця зовсім невелика.
+es	Una buena jugada. La diferencia es muy pequeña.
+pt	Uma boa jogada. A diferença é muito pequena.
+fr	Un bon coup. La différence est très faible.
+de	Ein guter Zug. Der Unterschied ist sehr klein.
+it	Una buona mossa. La differenza è minima.
+pl	Dobry ruch. Różnica jest bardzo mała.
+cs	Dobrý tah. Rozdíl je velmi malý.
+#A fair move. The replays slightly favoured another move, but it is a close call.
+ru	Неплохой ход. В повторах другой ход был чуть лучше, но разница невелика.
+uk	Непоганий хід. У повторах інший хід був трохи кращим, але різниця невелика.
+es	Una jugada aceptable. En las repeticiones otra jugada fue algo mejor, pero la diferencia es pequeña.
+pt	Uma jogada razoável. Nas repetições outra jogada foi um pouco melhor, mas a diferença é pequena.
+fr	Un coup correct. Les rejeux favorisent un peu un autre coup, mais c’est serré.
+de	Ein ordentlicher Zug. In den Wiederholungen war ein anderer Zug etwas besser, aber es ist knapp.
+it	Una mossa discreta. Nelle ripetizioni un’altra mossa è andata un po’ meglio, ma è una scelta difficile.
+pl	Niezły ruch. W powtórkach inny ruch wypadł nieco lepiej, ale różnica jest niewielka.
+cs	Slušný tah. V opakováních vyšel o něco lépe jiný tah, ale rozdíl je těsný.
+#Accuracy
+ru	Точность
+uk	Точність
+es	Precisión
+pt	Precisão
+fr	Précision
+de	Genauigkeit
+it	Precisione
+pl	Dokładność
+cs	Přesnost
+#Your mastery
+ru	Ваше мастерство
+uk	Ваша майстерність
+es	Tu maestría
+pt	Sua maestria
+fr	Votre maîtrise
+de	Dein Können
+it	La tua maestria
+pl	Twoje mistrzostwo
+cs	Vaše mistrovství
+#Mastery is saved on the device where the review was made.
+ru	Мастерство сохраняется на устройстве, где был сделан разбор.
+uk	Майстерність зберігається на пристрої, де було зроблено розбір.
+es	La maestría se guarda en el dispositivo donde se hizo la revisión.
+pt	A maestria é guardada no dispositivo onde a revisão foi feita.
+fr	La maîtrise est enregistrée sur l’appareil où l’analyse a été faite.
+de	Das Können wird auf dem Gerät gespeichert, auf dem die Analyse erstellt wurde.
+it	La maestria è salvata sul dispositivo in cui è stata fatta l’analisi.
+pl	Mistrzostwo jest zapisywane na urządzeniu, na którym wykonano analizę.
+cs	Mistrovství se ukládá v zařízení, kde byl rozbor vytvořen.
+#This match was already counted.
+ru	Эта партия уже учтена.
+uk	Цю партію вже враховано.
+es	Esta partida ya se contó.
+pt	Esta partida já foi contada.
+fr	Cette partie a déjà été comptée.
+de	Diese Partie wurde bereits gezählt.
+it	Questa partita è già stata contata.
+pl	Ta partia została już policzona.
+cs	Tato hra už byla započítána.
+#average accuracy
+ru	средняя точность
+uk	середня точність
+es	precisión media
+pt	precisão média
+fr	précision moyenne
+de	durchschnittliche Genauigkeit
+it	precisione media
+pl	średnia dokładność
+cs	průměrná přesnost
+#Next level
+ru	Следующий уровень
+uk	Наступний рівень
+es	Siguiente nivel
+pt	Próximo nível
+fr	Niveau suivant
+de	Nächste Stufe
+it	Livello successivo
+pl	Następny poziom
+cs	Další úroveň
+#Top level reached!
+ru	Достигнут высший уровень!
+uk	Досягнуто найвищого рівня!
+es	¡Nivel máximo alcanzado!
+pt	Nível máximo alcançado!
+fr	Niveau maximal atteint !
+de	Höchste Stufe erreicht!
+it	Livello massimo raggiunto!
+pl	Osiągnięto najwyższy poziom!
+cs	Dosažena nejvyšší úroveň!
+#COACH MAX · MATCH REVIEW
+ru	ТРЕНЕР МАКС · РАЗБОР ПАРТИИ
+uk	ТРЕНЕР МАКС · РОЗБІР ПАРТІЇ
+es	ENTRENADOR MAX · REVISIÓN DE PARTIDA
+pt	TREINADOR MAX · REVISÃO DA PARTIDA
+fr	COACH MAX · ANALYSE DE PARTIE
+de	COACH MAX · PARTIEANALYSE
+it	COACH MAX · ANALISI DELLA PARTITA
+pl	TRENER MAX · ANALIZA PARTII
+cs	TRENÉR MAX · ROZBOR HRY
+#COACH MAX
+ru	ТРЕНЕР МАКС
+uk	ТРЕНЕР МАКС
+es	ENTRENADOR MAX
+pt	TREINADOR MAX
+fr	COACH MAX
+de	COACH MAX
+it	COACH MAX
+pl	TRENER MAX
+cs	TRENÉR MAX
+#Won
+ru	Победа
+uk	Перемога
+es	Ganada
+pt	Vitória
+fr	Gagnée
+de	Gewonnen
+it	Vinta
+pl	Wygrana
+cs	Výhra
+#Lost
+ru	Поражение
+uk	Поразка
+es	Perdida
+pt	Derrota
+fr	Perdue
+de	Verloren
+it	Persa
+pl	Przegrana
+cs	Prohra
+#Close
+ru	Закрыть
+uk	Закрити
+es	Cerrar
+pt	Fechar
+fr	Fermer
+de	Schließen
+it	Chiudi
+pl	Zamknij
+cs	Zavřít
+#Solitaire review: Max checks each move for missed chances to uncover cards and fill the home piles.
+ru	Разбор пасьянса: Макс проверяет каждый ход — не упущен ли шанс открыть карту или пополнить домашние стопки.
+uk	Розбір пасьянсу: Макс перевіряє кожен хід — чи не втрачено шанс відкрити карту або поповнити домашні стоси.
+es	Revisión de Solitario: Max revisa cada jugada en busca de ocasiones perdidas de destapar cartas y llenar las pilas de casa.
+pt	Revisão de Paciência: Max verifica cada jogada à procura de chances perdidas de virar cartas e encher as pilhas de casa.
+fr	Analyse du Solitaire : Max vérifie chaque coup pour repérer les occasions manquées de retourner des cartes et de remplir les piles de base.
+de	Solitär-Analyse: Max prüft jeden Zug auf verpasste Chancen, Karten aufzudecken und die Ablagestapel zu füllen.
+it	Analisi del Solitario: Max controlla ogni mossa per trovare occasioni perse di scoprire carte e riempire le pile base.
+pl	Analiza pasjansa: Max sprawdza każdy ruch pod kątem straconych okazji do odkrycia kart i zapełnienia stosów bazowych.
+cs	Rozbor solitéru: Max u každého tahu hledá promarněné šance odkrýt kartu a doplnit odkládací hromádky.
+#Key moments
+ru	Ключевые моменты
+uk	Ключові моменти
+es	Momentos clave
+pt	Momentos-chave
+fr	Moments clés
+de	Schlüsselmomente
+it	Momenti chiave
+pl	Kluczowe momenty
+cs	Klíčové okamžiky
+#No mistakes found. Max is impressed!
+ru	Ошибок не найдено. Макс впечатлён!
+uk	Помилок не знайдено. Макс вражений!
+es	No se encontraron errores. ¡Max está impresionado!
+pt	Nenhum erro encontrado. Max ficou impressionado!
+fr	Aucune erreur trouvée. Max est impressionné !
+de	Keine Fehler gefunden. Max ist beeindruckt!
+it	Nessun errore trovato. Max è colpito!
+pl	Nie znaleziono błędów. Max jest pod wrażeniem!
+cs	Žádné chyby. Max je ohromen!
+#Move
+ru	Ход
+uk	Хід
+es	Jugada
+pt	Jogada
+fr	Coup
+de	Zug
+it	Mossa
+pl	Ruch
+cs	Tah
+#Show in timeline
+ru	Показать на ленте ходов
+uk	Показати на стрічці ходів
+es	Ver en la línea de jugadas
+pt	Ver na linha de jogadas
+fr	Voir dans la chronologie
+de	In der Zugfolge zeigen
+it	Mostra nella sequenza
+pl	Pokaż na osi ruchów
+cs	Ukázat v přehledu tahů
+#Move by move
+ru	Ход за ходом
+uk	Хід за ходом
+es	Jugada a jugada
+pt	Jogada a jogada
+fr	Coup par coup
+de	Zug für Zug
+it	Mossa per mossa
+pl	Ruch po ruchu
+cs	Tah za tahem
+#Previous
+ru	Назад
+uk	Назад
+es	Anterior
+pt	Anterior
+fr	Précédent
+de	Zurück
+it	Precedente
+pl	Poprzedni
+cs	Předchozí
+#Coach Max only uses what you could see during the match. Hidden cards are shuffled again for every replay, and reviews never change coins, quests or achievements.
+ru	Тренер Макс использует только то, что вы видели во время партии. Скрытые карты перемешиваются заново для каждого повтора, а разборы никогда не меняют монеты, задания или достижения.
+uk	Тренер Макс використовує лише те, що ви бачили під час партії. Приховані карти перемішуються заново для кожного повтору, а розбори ніколи не змінюють монети, завдання чи досягнення.
+es	El entrenador Max solo usa lo que podías ver durante la partida. Las cartas ocultas se barajan de nuevo en cada repetición, y las revisiones nunca cambian monedas, misiones ni logros.
+pt	O treinador Max usa apenas o que você podia ver durante a partida. As cartas escondidas são embaralhadas de novo a cada repetição, e as revisões nunca alteram moedas, missões ou conquistas.
+fr	Le coach Max n’utilise que ce que vous pouviez voir pendant la partie. Les cartes cachées sont remélangées à chaque rejeu, et les analyses ne changent jamais les pièces, les quêtes ni les succès.
+de	Coach Max nutzt nur, was du während der Partie sehen konntest. Verdeckte Karten werden für jede Wiederholung neu gemischt, und Analysen ändern nie Münzen, Aufgaben oder Erfolge.
+it	Il coach Max usa solo ciò che potevi vedere durante la partita. Le carte coperte vengono rimescolate a ogni ripetizione e le analisi non cambiano mai monete, missioni o obiettivi.
+pl	Trener Max korzysta tylko z tego, co widziałeś w trakcie partii. Zakryte karty są tasowane od nowa przy każdej powtórce, a analizy nigdy nie zmieniają monet, zadań ani osiągnięć.
+cs	Trenér Max používá jen to, co jste během hry viděli. Skryté karty se pro každé opakování znovu zamíchají a rozbory nikdy nemění mince, úkoly ani úspěchy.
+#Open as a page
+ru	Открыть страницей
+uk	Відкрити сторінкою
+es	Abrir como página
+pt	Abrir como página
+fr	Ouvrir en page
+de	Als Seite öffnen
+it	Apri come pagina
+pl	Otwórz jako stronę
+cs	Otevřít jako stránku
+#Back to the game
+ru	Вернуться к игре
+uk	Повернутися до гри
+es	Volver al juego
+pt	Voltar ao jogo
+fr	Retour au jeu
+de	Zurück zum Spiel
+it	Torna al gioco
+pl	Wróć do gry
+cs	Zpět do hry
+#Max is replaying your match…
+ru	Макс переигрывает вашу партию…
+uk	Макс переграє вашу партію…
+es	Max está repitiendo tu partida…
+pt	Max está repetindo sua partida…
+fr	Max rejoue votre partie…
+de	Max spielt deine Partie nach…
+it	Max sta rigiocando la tua partita…
+pl	Max odtwarza twoją partię…
+cs	Max přehrává vaši hru…
+#He tries other moves in every position, with the hidden cards shuffled each time.
+ru	Он пробует другие ходы в каждой позиции, каждый раз заново перемешивая скрытые карты.
+uk	Він пробує інші ходи в кожній позиції, щоразу заново перемішуючи приховані карти.
+es	Prueba otras jugadas en cada posición, barajando las cartas ocultas cada vez.
+pt	Ele testa outras jogadas em cada posição, embaralhando as cartas escondidas a cada vez.
+fr	Il essaie d’autres coups dans chaque position, en remélangeant les cartes cachées à chaque fois.
+de	Er probiert in jeder Stellung andere Züge aus und mischt die verdeckten Karten jedes Mal neu.
+it	Prova altre mosse in ogni posizione, rimescolando ogni volta le carte coperte.
+pl	Próbuje innych ruchów w każdej pozycji, za każdym razem tasując zakryte karty.
+cs	V každé pozici zkouší jiné tahy a skryté karty pokaždé znovu zamíchá.
+#Max could not review this match.
+ru	Макс не смог разобрать эту партию.
+uk	Макс не зміг розібрати цю партію.
+es	Max no pudo revisar esta partida.
+pt	Max não conseguiu revisar esta partida.
+fr	Max n’a pas pu analyser cette partie.
+de	Max konnte diese Partie nicht analysieren.
+it	Max non è riuscito ad analizzare questa partita.
+pl	Max nie mógł przeanalizować tej partii.
+cs	Max tuto hru nedokázal rozebrat.
+#Please try again after your next match.
+ru	Попробуйте снова после следующей партии.
+uk	Спробуйте знову після наступної партії.
+es	Inténtalo de nuevo después de tu próxima partida.
+pt	Tente novamente depois da próxima partida.
+fr	Réessayez après votre prochaine partie.
+de	Versuche es nach deiner nächsten Partie erneut.
+it	Riprova dopo la prossima partita.
+pl	Spróbuj ponownie po następnej partii.
+cs	Zkuste to znovu po další hře.
+#Your match reviews
+ru	Ваши разборы партий
+uk	Ваші розбори партій
+es	Tus revisiones de partidas
+pt	Suas revisões de partidas
+fr	Vos analyses de parties
+de	Deine Partieanalysen
+it	Le tue analisi delle partite
+pl	Twoje analizy partii
+cs	Vaše rozbory her
+#No reviews yet. Finish a match and tap “📊 Review with Coach Max” on the results screen.
+ru	Разборов пока нет. Доиграйте партию и нажмите «📊 Разбор с тренером Максом» на экране результатов.
+uk	Розборів поки немає. Дограйте партію і натисніть «📊 Розбір з тренером Максом» на екрані результатів.
+es	Aún no hay revisiones. Termina una partida y toca «📊 Revisar con el entrenador Max» en la pantalla de resultados.
+pt	Ainda não há revisões. Termine uma partida e toque em “📊 Revisar com o treinador Max” na tela de resultados.
+fr	Pas encore d’analyse. Terminez une partie et touchez « 📊 Analyser avec le coach Max » sur l’écran des résultats.
+de	Noch keine Analysen. Beende eine Partie und tippe auf dem Ergebnisbildschirm auf „📊 Mit Coach Max analysieren“.
+it	Ancora nessuna analisi. Finisci una partita e tocca «📊 Analizza con il coach Max» nella schermata dei risultati.
+pl	Brak analiz. Dokończ partię i dotknij „📊 Analiza z trenerem Maxem” na ekranie wyników.
+cs	Zatím žádné rozbory. Dohrajte hru a na obrazovce výsledků klepněte na „📊 Rozbor s trenérem Maxem“.
+#Play a game
+ru	Сыграть
+uk	Зіграти
+es	Jugar una partida
+pt	Jogar uma partida
+fr	Jouer une partie
+de	Eine Partie spielen
+it	Gioca una partita
+pl	Zagraj partię
+cs	Zahrát si
+#Your last 10 reviews are kept on this device.
+ru	Последние 10 разборов хранятся на этом устройстве.
+uk	Останні 10 розборів зберігаються на цьому пристрої.
+es	Tus últimas 10 revisiones se guardan en este dispositivo.
+pt	Suas últimas 10 revisões ficam guardadas neste dispositivo.
+fr	Vos 10 dernières analyses sont conservées sur cet appareil.
+de	Deine letzten 10 Analysen werden auf diesem Gerät gespeichert.
+it	Le tue ultime 10 analisi sono salvate su questo dispositivo.
+pl	Ostatnie 10 analiz jest przechowywanych na tym urządzeniu.
+cs	Posledních 10 rozborů se uchovává v tomto zařízení.
+#Mistakes
+ru	Ошибки
+uk	Помилки
+es	Errores
+pt	Erros
+fr	Erreurs
+de	Fehler
+it	Errori
+pl	Błędy
+cs	Chyby
+#This review is not on this device any more. Reviews are kept only for your last 10 matches.
+ru	Этого разбора больше нет на устройстве. Хранятся только разборы последних 10 партий.
+uk	Цього розбору вже немає на пристрої. Зберігаються лише розбори останніх 10 партій.
+es	Esta revisión ya no está en este dispositivo. Solo se guardan las de tus últimas 10 partidas.
+pt	Esta revisão não está mais neste dispositivo. Só ficam guardadas as das suas últimas 10 partidas.
+fr	Cette analyse n’est plus sur cet appareil. Seules les analyses de vos 10 dernières parties sont conservées.
+de	Diese Analyse ist nicht mehr auf diesem Gerät. Gespeichert werden nur die Analysen deiner letzten 10 Partien.
+it	Questa analisi non è più su questo dispositivo. Vengono conservate solo quelle delle ultime 10 partite.
+pl	Tej analizy nie ma już na tym urządzeniu. Przechowywane są tylko analizy ostatnich 10 partii.
+cs	Tento rozbor už v zařízení není. Uchovávají se jen rozbory posledních 10 her.
+#All reviews
+ru	Все разборы
+uk	Усі розбори
+es	Todas las revisiones
+pt	Todas as revisões
+fr	Toutes les analyses
+de	Alle Analysen
+it	Tutte le analisi
+pl	Wszystkie analizy
+cs	Všechny rozbory
+#Match review
+ru	Разбор партии
+uk	Розбір партії
+es	Revisión de la partida
+pt	Revisão da partida
+fr	Analyse de la partie
+de	Partieanalyse
+it	Analisi della partita
+pl	Analiza partii
+cs	Rozbor hry
+#Texas Hold’em
+ru	Техасский холдем
+uk	Техаський холдем
+es	Texas Hold’em
+pt	Texas Hold’em
+fr	Texas Hold’em
+de	Texas Hold’em
+it	Texas Hold’em
+pl	Texas Hold’em
+cs	Texas Hold’em
+#Pile
+ru	Стопка
+uk	Стос
+es	Montón
+pt	Monte
+fr	Pile
+de	Stapel
+it	Pila
+pl	Stos
+cs	Hromádka
+#Board
+ru	Стол
+uk	Стіл
+es	Mesa
+pt	Mesa
+fr	Tableau
+de	Tisch
+it	Tavolo
+pl	Stół
+cs	Stůl
+#Trick
+ru	Взятка
+uk	Взятка
+es	Baza
+pt	Vaza
+fr	Pli
+de	Stich
+it	Presa
+pl	Lewa
+cs	Štych
+#Home piles
+ru	Домашние стопки
+uk	Домашні стоси
+es	Pilas de casa
+pt	Pilhas de casa
+fr	Piles de base
+de	Ablagestapel
+it	Pile base
+pl	Stosy bazowe
+cs	Odkládací hromádky
+#Columns
+ru	Столбцы
+uk	Стовпці
+es	Columnas
+pt	Colunas
+fr	Colonnes
+de	Spalten
+it	Colonne
+pl	Kolumny
+cs	Sloupce
+#Teammate
+ru	Партнёр
+uk	Партнер
+es	Compañero
+pt	Parceiro
+fr	Partenaire
+de	Partner
+it	Compagno
+pl	Partner
+cs	Spoluhráč
+#Group
+ru	Группа
+uk	Група
+es	Grupo
+pt	Grupo
+fr	Groupe
+de	Gruppe
+it	Gruppo
+pl	Grupa
+cs	Skupina
+#The match is not finished.
+ru	Партия не закончена.
+uk	Партію не завершено.
+es	La partida no ha terminado.
+pt	A partida não terminou.
+fr	La partie n’est pas terminée.
+de	Die Partie ist nicht beendet.
+it	La partita non è finita.
+pl	Partia nie jest zakończona.
+cs	Hra není dokončena.
+#Nothing to review.
+ru	Нечего разбирать.
+uk	Нічого розбирати.
+es	No hay nada que revisar.
+pt	Não há nada para revisar.
+fr	Rien à analyser.
+de	Nichts zu analysieren.
+it	Niente da analizzare.
+pl	Nie ma czego analizować.
+cs	Není co rozebírat.
+#Red
+ru	Красный
+uk	Червоний
+es	Rojo
+pt	Vermelho
+fr	Rouge
+de	Rot
+it	Rosso
+pl	Czerwony
+cs	Červená
+#Yellow
+ru	Жёлтый
+uk	Жовтий
+es	Amarillo
+pt	Amarelo
+fr	Jaune
+de	Gelb
+it	Giallo
+pl	Żółty
+cs	Žlutá
+#Pink
+ru	Розовый
+uk	Рожевий
+es	Rosa
+pt	Rosa
+fr	Rose
+de	Rosa
+it	Rosa
+pl	Różowy
+cs	Růžová
+#Orange
+ru	Оранжевый
+uk	Помаранчевий
+es	Naranja
+pt	Laranja
+fr	Orange
+de	Orange
+it	Arancione
+pl	Pomarańczowy
+cs	Oranžová
+#Newcomer
+ru	Новичок
+uk	Новачок
+es	Principiante
+pt	Iniciante
+fr	Débutant
+de	Neuling
+it	Principiante
+pl	Nowicjusz
+cs	Nováček
+#Learner
+ru	Ученик
+uk	Учень
+es	Aprendiz
+pt	Aprendiz
+fr	Apprenti
+de	Lernender
+it	Apprendista
+pl	Uczeń
+cs	Učeň
+#Skilled
+ru	Умелый
+uk	Вправний
+es	Hábil
+pt	Habilidoso
+fr	Habile
+de	Geübt
+it	Abile
+pl	Wprawny
+cs	Zručný
+#Advanced
+ru	Продвинутый
+uk	Просунутий
+es	Avanzado
+pt	Avançado
+fr	Avancé
+de	Fortgeschritten
+it	Avanzato
+pl	Zaawansowany
+cs	Pokročilý
+#Expert
+ru	Эксперт
+uk	Експерт
+es	Experto
+pt	Especialista
+fr	Expert
+de	Experte
+it	Esperto
+pl	Ekspert
+cs	Expert
+#Master
+ru	Мастер
+uk	Майстер
+es	Maestro
+pt	Mestre
+fr	Maître
+de	Meister
+it	Maestro
+pl	Mistrz
+cs	Mistr
+#play the {0} and choose {1} for {2}
+ru	сыграть {0}, выбрать {1} и указать на {2}
+uk	зіграти {0}, вибрати {1} і вказати на {2}
+es	jugar {0}, elegir {1} y señalar a {2}
+pt	jogar {0}, escolher {1} e apontar para {2}
+fr	jouer {0}, choisir {1} et viser {2}
+de	{0} spielen, {1} wählen und {2} angreifen
+it	giocare {0}, scegliere {1} e puntare su {2}
+pl	zagrać {0}, wybrać {1} i wskazać {2}
+cs	zahrát {0}, zvolit {1} a mířit na {2}
+#play the {0} and choose {1}
+ru	сыграть {0} и выбрать {1}
+uk	зіграти {0} і вибрати {1}
+es	jugar {0} y elegir {1}
+pt	jogar {0} e escolher {1}
+fr	jouer {0} et choisir {1}
+de	{0} spielen und {1} wählen
+it	giocare {0} e scegliere {1}
+pl	zagrać {0} i wybrać {1}
+cs	zahrát {0} a zvolit {1}
+#play the {0} against {1}
+ru	сыграть {0} против {1}
+uk	зіграти {0} проти {1}
+es	jugar {0} contra {1}
+pt	jogar {0} contra {1}
+fr	jouer {0} contre {1}
+de	{0} gegen {1} spielen
+it	giocare {0} contro {1}
+pl	zagrać {0} przeciw {1}
+cs	zahrát {0} proti {1}
+#play the {0}
+ru	сыграть {0}
+uk	зіграти {0}
+es	jugar {0}
+pt	jogar {0}
+fr	jouer {0}
+de	{0} spielen
+it	giocare {0}
+pl	zagrać {0}
+cs	zahrát {0}
+#attack with the {0}
+ru	атаковать картой {0}
+uk	атакувати картою {0}
+es	atacar con {0}
+pt	atacar com {0}
+fr	attaquer avec {0}
+de	mit {0} angreifen
+it	attaccare con {0}
+pl	zaatakować kartą {0}
+cs	zaútočit kartou {0}
+#cover the {0} with the {1}
+ru	побить {0} картой {1}
+uk	побити {0} картою {1}
+es	cubrir {0} con {1}
+pt	cobrir {0} com {1}
+fr	couvrir {0} avec {1}
+de	{0} mit {1} schlagen
+it	coprire {0} con {1}
+pl	pobić {0} kartą {1}
+cs	přebít {0} kartou {1}
+#pass the attack on with the {0}
+ru	перевести атаку картой {0}
+uk	перевести атаку картою {0}
+es	pasar el ataque con {0}
+pt	passar o ataque com {0}
+fr	transférer l’attaque avec {0}
+de	den Angriff mit {0} weitergeben
+it	passare l’attacco con {0}
+pl	przekazać atak kartą {0}
+cs	přehrát útok kartou {0}
+#take the cards
+ru	взять карты
+uk	взяти карти
+es	tomar las cartas
+pt	pegar as cartas
+fr	prendre les cartes
+de	die Karten aufnehmen
+it	prendere le carte
+pl	wziąć karty
+cs	vzít karty
+#stop adding cards
+ru	больше не подкидывать
+uk	більше не підкидати
+es	dejar de añadir cartas
+pt	parar de adicionar cartas
+fr	arrêter d’ajouter des cartes
+de	keine Karten mehr zulegen
+it	smettere di aggiungere carte
+pl	przestać dokładać karty
+cs	přestat přikládat karty
+#pass without bidding
+ru	пасовать без заказа
+uk	пасувати без замовлення
+es	pasar sin apostar
+pt	passar sem apostar
+fr	passer sans annoncer
+de	ohne Ansage passen
+it	passare senza dichiarare
+pl	spasować bez licytacji
+cs	pasovat bez hlášení
+#pick up the {0} extra cards
+ru	взять {0} штрафных карт
+uk	взяти {0} штрафних карт
+es	robar las {0} cartas extra
+pt	comprar as {0} cartas extras
+fr	piocher les {0} cartes en plus
+de	die {0} Zusatzkarten aufnehmen
+it	pescare le {0} carte extra
+pl	dobrać {0} dodatkowych kart
+cs	líznout {0} karet navíc
+#draw a card
+ru	взять карту
+uk	взяти карту
+es	robar una carta
+pt	comprar uma carta
+fr	piocher une carte
+de	eine Karte ziehen
+it	pescare una carta
+pl	dobrać kartę
+cs	líznout kartu
+#take the {0} from the pile
+ru	взять {0} из сброса
+uk	взяти {0} зі скиду
+es	tomar {0} del montón
+pt	pegar {0} do monte
+fr	prendre {0} dans la défausse
+de	{0} vom Ablagestapel nehmen
+it	prendere {0} dalla pila
+pl	wziąć {0} ze stosu
+cs	vzít {0} z odhazovací hromádky
+#take another card
+ru	взять ещё карту
+uk	взяти ще карту
+es	pedir otra carta
+pt	pedir outra carta
+fr	prendre une autre carte
+de	noch eine Karte nehmen
+it	prendere un’altra carta
+pl	wziąć kolejną kartę
+cs	vzít si další kartu
+#stop and keep your cards
+ru	остановиться и оставить карты
+uk	зупинитися й залишити карти
+es	plantarte con tus cartas
+pt	parar e manter suas cartas
+fr	s’arrêter et garder ses cartes
+de	stehen bleiben und die Karten behalten
+it	fermarti e tenere le carte
+pl	zatrzymać się i zachować karty
+cs	zastavit a ponechat si karty
+#ask {0} for {1} cards
+ru	спросить у {0} карты {1}
+uk	запитати в {0} карти {1}
+es	pedir a {0} cartas {1}
+pt	pedir a {0} cartas {1}
+fr	demander les {1} à {0}
+de	{0} nach {1} fragen
+it	chiedere a {0} le carte {1}
+pl	poprosić {0} o karty {1}
+cs	požádat {0} o karty {1}
+#promise {0}
+ru	заказать {0}
+uk	замовити {0}
+es	apostar {0}
+pt	apostar {0}
+fr	annoncer {0}
+de	{0} ansagen
+it	dichiarare {0}
+pl	zadeklarować {0}
+cs	nahlásit {0}
+#give the {0} to {1}
+ru	отдать {0} игроку {1}
+uk	віддати {0} гравцю {1}
+es	dar {0} a {1}
+pt	dar {0} para {1}
+fr	donner {0} à {1}
+de	{0} an {1} geben
+it	dare {0} a {1}
+pl	oddać {0} graczowi {1}
+cs	dát {0} hráči {1}
+#play the {0} and show your King and Queen
+ru	сыграть {0} и объявить марьяж
+uk	зіграти {0} й оголосити марьяж
+es	jugar {0} y mostrar tu Rey y tu Reina
+pt	jogar {0} e mostrar seu Rei e sua Dama
+fr	jouer {0} et montrer votre Roi et votre Dame
+de	{0} spielen und König und Dame zeigen
+it	giocare {0} e mostrare il Re e la Donna
+pl	zagrać {0} i pokazać Króla z Damą
+cs	zahrát {0} a ukázat krále s dámou
+#check the card
+ru	проверить карту
+uk	перевірити карту
+es	comprobar la carta
+pt	verificar a carta
+fr	vérifier la carte
+de	die Karte prüfen
+it	controllare la carta
+pl	sprawdzić kartę
+cs	zkontrolovat kartu
+#believe the claim
+ru	поверить
+uk	повірити
+es	creer la jugada
+pt	acreditar na jogada
+fr	croire l’annonce
+de	der Ansage glauben
+it	credere alla dichiarazione
+pl	uwierzyć
+cs	uvěřit
+#put down {0}, {1} and {2}
+ru	выложить {0}, {1} и {2}
+uk	викласти {0}, {1} і {2}
+es	bajar {0}, {1} y {2}
+pt	baixar {0}, {1} e {2}
+fr	poser {0}, {1} et {2}
+de	{0}, {1} und {2} auslegen
+it	calare {0}, {1} e {2}
+pl	wyłożyć {0}, {1} i {2}
+cs	vyložit {0}, {1} a {2}
+#add the {0} to a group on the table
+ru	доложить {0} к комбинации на столе
+uk	докласти {0} до комбінації на столі
+es	añadir {0} a un grupo de la mesa
+pt	adicionar {0} a um grupo na mesa
+fr	ajouter {0} à un groupe sur la table
+de	{0} an eine Gruppe auf dem Tisch anlegen
+it	aggiungere {0} a un gruppo sul tavolo
+pl	dołożyć {0} do układu na stole
+cs	přiložit {0} ke skupině na stole
+#choose {0}
+ru	выбрать {0}
+uk	вибрати {0}
+es	elegir {0}
+pt	escolher {0}
+fr	choisir {0}
+de	{0} wählen
+it	scegliere {0}
+pl	wybrać {0}
+cs	zvolit {0}
+#vote for {0}
+ru	проголосовать за {0}
+uk	проголосувати за {0}
+es	votar por {0}
+pt	votar em {0}
+fr	voter pour {0}
+de	für {0} stimmen
+it	votare per {0}
+pl	zagłosować na {0}
+cs	hlasovat pro {0}
+#pick hidden card {0}
+ru	вытянуть скрытую карту {0}
+uk	витягнути приховану карту {0}
+es	elegir la carta oculta {0}
+pt	escolher a carta escondida {0}
+fr	piocher la carte cachée {0}
+de	verdeckte Karte {0} ziehen
+it	pescare la carta coperta {0}
+pl	wyciągnąć zakrytą kartę {0}
+cs	vytáhnout skrytou kartu {0}
+#turn over a card
+ru	перевернуть карту
+uk	перевернути карту
+es	dar la vuelta a una carta
+pt	virar uma carta
+fr	retourner une carte
+de	eine Karte umdrehen
+it	girare una carta
+pl	odkryć kartę
+cs	otočit kartu
+#exchange the {0}
+ru	обменять {0}
+uk	обміняти {0}
+es	cambiar {0}
+pt	trocar {0}
+fr	échanger {0}
+de	{0} tauschen
+it	cambiare {0}
+pl	wymienić {0}
+cs	vyměnit {0}
+#keep the rest of your cards
+ru	оставить остальные карты
+uk	залишити решту карт
+es	quedarte con el resto de cartas
+pt	ficar com o resto das cartas
+fr	garder le reste de vos cartes
+de	die übrigen Karten behalten
+it	tenere le altre carte
+pl	zatrzymać resztę kart
+cs	ponechat si ostatní karty
+#call {0} chips
+ru	уравнять {0} фишек
+uk	зрівняти {0} фішок
+es	igualar {0} fichas
+pt	pagar {0} fichas
+fr	suivre pour {0} jetons
+de	mit {0} Chips mitgehen
+it	vedere con {0} fiches
+pl	sprawdzić za {0} żetonów
+cs	dorovnat {0} žetonů
+#raise with {0} chips
+ru	повысить на {0} фишек
+uk	підвищити на {0} фішок
+es	subir con {0} fichas
+pt	aumentar com {0} fichas
+fr	relancer de {0} jetons
+de	um {0} Chips erhöhen
+it	rilanciare di {0} fiches
+pl	podbić o {0} żetonów
+cs	zvýšit o {0} žetonů
+#turn a new card from the pile
+ru	открыть новую карту из колоды
+uk	відкрити нову карту з колоди
+es	voltear una carta nueva del mazo
+pt	virar uma carta nova do monte
+fr	retourner une nouvelle carte de la pioche
+de	eine neue Karte vom Stapel aufdecken
+it	girare una nuova carta dal mazzo
+pl	odkryć nową kartę ze stosu
+cs	otočit novou kartu z balíčku
+#turn the pile over
+ru	перевернуть колоду
+uk	перевернути колоду
+es	dar la vuelta al mazo
+pt	virar o monte
+fr	retourner la pioche
+de	den Stapel umdrehen
+it	girare il mazzo
+pl	odwrócić stos
+cs	otočit balíček
+#move the {0} to its home pile
+ru	переложить {0} в домашнюю стопку
+uk	перекласти {0} в домашній стос
+es	mover {0} a su pila de casa
+pt	mover {0} para a pilha de casa
+fr	placer {0} sur sa pile de base
+de	{0} auf den Ablagestapel legen
+it	spostare {0} sulla sua pila base
+pl	przełożyć {0} na stos bazowy
+cs	přesunout {0} na odkládací hromádku
+#move the {0} back to the columns
+ru	вернуть {0} в столбцы
+uk	повернути {0} у стовпці
+es	devolver {0} a las columnas
+pt	devolver {0} às colunas
+fr	remettre {0} dans les colonnes
+de	{0} zurück in die Spalten legen
+it	riportare {0} nelle colonne
+pl	przenieść {0} z powrotem do kolumn
+cs	vrátit {0} do sloupců
+#move the {0} onto the {1}
+ru	положить {0} на {1}
+uk	покласти {0} на {1}
+es	poner {0} sobre {1}
+pt	colocar {0} sobre {1}
+fr	poser {0} sur {1}
+de	{0} auf {1} legen
+it	mettere {0} su {1}
+pl	położyć {0} na {1}
+cs	položit {0} na {1}
+#move the {0} to the empty column
+ru	переложить {0} в пустой столбец
+uk	перекласти {0} в порожній стовпець
+es	mover {0} a la columna vacía
+pt	mover {0} para a coluna vazia
+fr	placer {0} dans la colonne vide
+de	{0} in die leere Spalte legen
+it	spostare {0} nella colonna vuota
+pl	przełożyć {0} do pustej kolumny
+cs	přesunout {0} do prázdného sloupce
+#Moving a card that uncovers a face-down card gives you more choices than turning a new card.
+ru	Ход, который открывает перевёрнутую карту, даёт больше вариантов, чем новая карта из колоды.
+uk	Хід, що відкриває перевернуту карту, дає більше варіантів, ніж нова карта з колоди.
+es	Mover una carta que destapa otra boca abajo te da más opciones que voltear una carta nueva.
+pt	Mover uma carta que revela outra virada para baixo dá mais opções do que virar uma carta nova.
+fr	Déplacer une carte qui en découvre une face cachée offre plus de choix que retourner une nouvelle carte.
+de	Ein Zug, der eine verdeckte Karte aufdeckt, bringt mehr Möglichkeiten als eine neue Karte vom Stapel.
+it	Spostare una carta che ne scopre una coperta ti dà più scelte che girarne una nuova.
+pl	Ruch odkrywający zakrytą kartę daje więcej możliwości niż odkrycie nowej karty ze stosu.
+cs	Tah, který odkryje otočenou kartu, dává víc možností než nová karta z balíčku.
+#That card was safe to move to its home pile, which frees space in the columns.
+ru	Эту карту можно было спокойно переложить в домашнюю стопку — это освобождает место в столбцах.
+uk	Цю карту можна було спокійно перекласти в домашній стос — це звільняє місце в стовпцях.
+es	Esa carta se podía mover sin riesgo a su pila de casa, lo que libera espacio en las columnas.
+pt	Essa carta podia ir sem risco para a pilha de casa, o que libera espaço nas colunas.
+fr	Cette carte pouvait aller sans risque sur sa pile de base, ce qui libère de la place dans les colonnes.
+de	Diese Karte konnte gefahrlos auf den Ablagestapel, das schafft Platz in den Spalten.
+it	Quella carta poteva andare senza rischi sulla pila base, liberando spazio nelle colonne.
+pl	Tę kartę można było bezpiecznie przełożyć na stos bazowy, co zwalnia miejsce w kolumnach.
+cs	Tuto kartu šlo bezpečně přesunout na odkládací hromádku, což uvolní místo ve sloupcích.
+#Moving a King from one empty spot to another does not uncover anything new.
+ru	Перенос короля из одного пустого места в другое ничего нового не открывает.
+uk	Перенесення короля з одного порожнього місця в інше нічого нового не відкриває.
+es	Mover un Rey de un hueco vacío a otro no destapa nada nuevo.
+pt	Mover um Rei de um espaço vazio para outro não revela nada novo.
+fr	Déplacer un Roi d’une place vide à une autre ne découvre rien de nouveau.
+de	Einen König von einem leeren Platz auf einen anderen zu legen, deckt nichts Neues auf.
+it	Spostare un Re da un posto vuoto a un altro non scopre nulla di nuovo.
+pl	Przeniesienie Króla z jednego pustego miejsca na drugie niczego nie odkrywa.
+cs	Přesun krále z jednoho prázdného místa na jiné nic nového neodkryje.
+#The {0} is a trump card, and trumps beat every other suit. Keep it for a moment when nothing else works.
+ru	{0} — козырь, а козыри бьют любую другую масть. Приберегите его на момент, когда ничего другого не подойдёт.
+uk	{0} — козир, а козирі б’ють будь-яку іншу масть. Збережіть його на момент, коли нічого іншого не підійде.
+es	{0} es triunfo, y los triunfos ganan a cualquier otro palo. Guárdalo para cuando nada más funcione.
+pt	{0} é trunfo, e os trunfos vencem qualquer outro naipe. Guarde-o para quando nada mais funcionar.
+fr	{0} est un atout, et les atouts battent toutes les autres couleurs. Gardez-le pour un moment où rien d’autre ne marche.
+de	{0} ist Trumpf, und Trumpf sticht jede andere Farbe. Heb ihn für einen Moment auf, in dem nichts anderes hilft.
+it	{0} è una briscola, e le briscole battono ogni altro seme. Tienila per quando nient’altro funziona.
+pl	{0} to atut, a atuty biją każdy inny kolor. Zachowaj go na chwilę, gdy nic innego nie zadziała.
+cs	{0} je trumf a trumfy přebijí každou jinou barvu. Nechte si ho na chvíli, kdy nic jiného nepomůže.
+#The {0} is one of your strongest cards. Keep it for a moment when nothing else works.
+ru	{0} — одна из ваших сильнейших карт. Приберегите её на момент, когда ничего другого не подойдёт.
+uk	{0} — одна з ваших найсильніших карт. Збережіть її на момент, коли нічого іншого не підійде.
+es	{0} es una de tus cartas más fuertes. Guárdala para cuando nada más funcione.
+pt	{0} é uma das suas cartas mais fortes. Guarde-a para quando nada mais funcionar.
+fr	{0} est l’une de vos cartes les plus fortes. Gardez-la pour un moment où rien d’autre ne marche.
+de	{0} ist eine deiner stärksten Karten. Heb sie für einen Moment auf, in dem nichts anderes hilft.
+it	{0} è una delle tue carte più forti. Tienila per quando nient’altro funziona.
+pl	{0} to jedna z twoich najsilniejszych kart. Zachowaj ją na chwilę, gdy nic innego nie zadziała.
+cs	{0} je jedna z vašich nejsilnějších karet. Nechte si ji na chvíli, kdy nic jiného nepomůže.
+#The {0} can be played on anything. Keep it for a moment when nothing else works.
+ru	{0} можно сыграть на любую карту. Приберегите её на момент, когда ничего другого не подойдёт.
+uk	{0} можна зіграти на будь-яку карту. Збережіть її на момент, коли нічого іншого не підійде.
+es	{0} se puede jugar sobre cualquier carta. Guárdala para cuando nada más funcione.
+pt	{0} pode ser jogada sobre qualquer carta. Guarde-a para quando nada mais funcionar.
+fr	{0} se joue sur n’importe quelle carte. Gardez-la pour un moment où rien d’autre ne marche.
+de	{0} passt auf jede Karte. Heb sie für einen Moment auf, in dem nichts anderes hilft.
+it	{0} si può giocare su qualsiasi carta. Tienila per quando nient’altro funziona.
+pl	{0} można zagrać na dowolną kartę. Zachowaj ją na chwilę, gdy nic innego nie zadziała.
+cs	{0} lze zahrát na cokoli. Nechte si ji na chvíli, kdy nic jiného nepomůže.
+#The {0} was enough to cover it, so your stronger card could stay in your hand.
+ru	Хватило бы карты {0}, и более сильная карта осталась бы у вас на руке.
+uk	Вистачило б карти {0}, і сильніша карта лишилася б у вас на руці.
+es	{0} bastaba para cubrirla, así tu carta más fuerte se quedaba en la mano.
+pt	{0} bastava para cobri-la, assim sua carta mais forte ficava na mão.
+fr	{0} suffisait pour la couvrir, et votre carte plus forte restait en main.
+de	{0} hätte zum Schlagen gereicht, dann wäre deine stärkere Karte auf der Hand geblieben.
+it	{0} bastava per coprirla, così la tua carta più forte restava in mano.
+pl	{0} wystarczyłaby do pobicia, a silniejsza karta zostałaby w ręce.
+cs	{0} by stačila na přebití a silnější karta by vám zůstala v ruce.
+#You could cover the cards and keep your hand small.
+ru	Можно было отбиться и не набирать лишних карт.
+uk	Можна було відбитися й не набирати зайвих карт.
+es	Podías cubrir las cartas y mantener tu mano pequeña.
+pt	Você podia cobrir as cartas e manter a mão pequena.
+fr	Vous pouviez couvrir les cartes et garder une petite main.
+de	Du hättest die Karten schlagen und deine Hand klein halten können.
+it	Potevi coprire le carte e tenere la mano piccola.
+pl	Można było się obronić i nie zbierać kart.
+cs	Mohli jste se ubránit a nebrat zbytečné karty.
+#Taking the cards now was cheaper than giving away your best cards.
+ru	Взять карты сейчас было дешевле, чем отдавать лучшие карты.
+uk	Взяти карти зараз було дешевше, ніж віддавати найкращі карти.
+es	Tomar las cartas ahora costaba menos que gastar tus mejores cartas.
+pt	Pegar as cartas agora custava menos do que gastar suas melhores cartas.
+fr	Prendre les cartes maintenant coûtait moins que de sacrifier vos meilleures cartes.
+de	Die Karten jetzt aufzunehmen war günstiger, als deine besten Karten herzugeben.
+it	Prendere le carte adesso costava meno che sprecare le tue carte migliori.
+pl	Wzięcie kart teraz kosztowało mniej niż oddanie najlepszych kart.
+cs	Vzít karty teď bylo levnější než vydat své nejlepší karty.
+#With {0} points, most cards would take you over 21.
+ru	При {0} очках почти любая карта даст перебор.
+uk	При {0} очках майже будь-яка карта дасть перебір.
+es	Con {0} puntos, la mayoría de cartas te pasarían de 21.
+pt	Com {0} pontos, a maioria das cartas passaria de 21.
+fr	Avec {0} points, la plupart des cartes vous feraient dépasser 21.
+de	Mit {0} Punkten würden dich die meisten Karten über 21 bringen.
+it	Con {0} punti, quasi ogni carta ti farebbe sballare oltre 21.
+pl	Przy {0} punktach większość kart dałaby ponad 21.
+cs	Při {0} bodech by vás většina karet dostala přes 21.
+#With only {0} points, one more card was quite safe.
+ru	При всего {0} очках ещё одна карта была почти безопасной.
+uk	Лише при {0} очках ще одна карта була майже безпечною.
+es	Con solo {0} puntos, otra carta era bastante segura.
+pt	Com apenas {0} pontos, mais uma carta era bem segura.
+fr	Avec seulement {0} points, une carte de plus était sans grand risque.
+de	Mit nur {0} Punkten war eine weitere Karte ziemlich sicher.
+it	Con solo {0} punti, un’altra carta era abbastanza sicura.
+pl	Przy zaledwie {0} punktach kolejna karta była dość bezpieczna.
+cs	Při pouhých {0} bodech byla další karta docela bezpečná.
+#You could play a card instead of taking more.
+ru	Можно было сыграть карту вместо того, чтобы брать новые.
+uk	Можна було зіграти карту замість того, щоб брати нові.
+es	Podías jugar una carta en vez de robar más.
+pt	Você podia jogar uma carta em vez de comprar mais.
+fr	Vous pouviez jouer une carte au lieu d’en piocher d’autres.
+de	Du hättest eine Karte spielen können, statt weitere zu ziehen.
+it	Potevi giocare una carta invece di pescarne altre.
+pl	Można było zagrać kartę zamiast dobierać kolejne.
+cs	Mohli jste zahrát kartu místo líznutí dalších.
+#Choosing {0} would make your next turns easier.
+ru	Выбор {0} облегчил бы следующие ходы.
+uk	Вибір {0} полегшив би наступні ходи.
+es	Elegir {0} haría más fáciles tus próximos turnos.
+pt	Escolher {0} facilitaria suas próximas jogadas.
+fr	Choisir {0} aurait facilité vos prochains tours.
+de	{0} zu wählen hätte deine nächsten Züge leichter gemacht.
+it	Scegliere {0} renderebbe più facili i prossimi turni.
+pl	Wybór {0} ułatwiłby kolejne ruchy.
+cs	Volba {0} by vám usnadnila další tahy.
+#You chose: {0}.
+ru	Ваш ход: {0}.
+uk	Ваш хід: {0}.
+es	Elegiste: {0}.
+pt	Você escolheu: {0}.
+fr	Votre choix : {0}.
+de	Deine Wahl: {0}.
+it	Hai scelto: {0}.
+pl	Twój wybór: {0}.
+cs	Zvolili jste: {0}.
+#Better: {0}.
+ru	Лучше: {0}.
+uk	Краще: {0}.
+es	Mejor: {0}.
+pt	Melhor: {0}.
+fr	Mieux : {0}.
+de	Besser: {0}.
+it	Meglio: {0}.
+pl	Lepiej: {0}.
+cs	Lepší: {0}.
+#Max replayed this moment {0} times with the hidden cards shuffled.
+ru	Макс переиграл этот момент {0} раз, перемешивая скрытые карты.
+uk	Макс переграв цей момент {0} разів, перемішуючи приховані карти.
+es	Max repitió este momento {0} veces barajando las cartas ocultas.
+pt	Max repetiu este momento {0} vezes embaralhando as cartas escondidas.
+fr	Max a rejoué ce moment {0} fois en remélangeant les cartes cachées.
+de	Max hat diesen Moment {0}-mal mit neu gemischten verdeckten Karten nachgespielt.
+it	Max ha rigiocato questo momento {0} volte rimescolando le carte coperte.
+pl	Max odtworzył ten moment {0} razy, tasując zakryte karty.
+cs	Max tento okamžik přehrál {0}krát se zamíchanými skrytými kartami.
+#In {0} of those replays the better move came out ahead; yours came out ahead in {1}.
+ru	В {0} повторах лучше сработал другой ход, ваш — в {1}.
+uk	У {0} повторах краще спрацював інший хід, ваш — у {1}.
+es	En {0} de esas repeticiones ganó la mejor jugada; la tuya ganó en {1}.
+pt	Em {0} dessas repetições a melhor jogada se saiu melhor; a sua, em {1}.
+fr	Dans {0} de ces rejeux le meilleur coup l’a emporté ; le vôtre dans {1}.
+de	In {0} dieser Wiederholungen lag der bessere Zug vorn, deiner in {1}.
+it	In {0} di queste ripetizioni ha prevalso la mossa migliore; la tua in {1}.
+pl	W {0} powtórkach lepiej wypadł lepszy ruch, twój w {1}.
+cs	V {0} opakováních vyšel lépe lepší tah, váš v {1}.
+#Chance to win: {0}% with your move, {1}% with the better move.
+ru	Шанс на победу: {0}% с вашим ходом, {1}% с лучшим.
+uk	Шанс на перемогу: {0}% з вашим ходом, {1}% з кращим.
+es	Probabilidad de ganar: {0}% con tu jugada, {1}% con la mejor.
+pt	Chance de vencer: {0}% com sua jogada, {1}% com a melhor.
+fr	Chances de gagner : {0} % avec votre coup, {1} % avec le meilleur.
+de	Gewinnchance: {0} % mit deinem Zug, {1} % mit dem besseren.
+it	Probabilità di vincere: {0}% con la tua mossa, {1}% con la migliore.
+pl	Szansa na wygraną: {0}% z twoim ruchem, {1}% z lepszym.
+cs	Šance na výhru: {0} % s vaším tahem, {1} % s lepším.
+#Brilliant play! You found the strongest move almost every time.
+ru	Блестящая игра! Вы почти всегда находили сильнейший ход.
+uk	Блискуча гра! Ви майже завжди знаходили найсильніший хід.
+es	¡Juego brillante! Encontraste la mejor jugada casi siempre.
+pt	Jogo brilhante! Você achou a melhor jogada quase sempre.
+fr	Partie brillante ! Vous avez trouvé le meilleur coup presque à chaque fois.
+de	Glänzend gespielt! Du hast fast immer den stärksten Zug gefunden.
+it	Gioco brillante! Hai trovato la mossa migliore quasi sempre.
+pl	Świetna gra! Prawie zawsze znajdowałeś najlepszy ruch.
+cs	Skvělá hra! Téměř pokaždé jste našli nejsilnější tah.
+#Great game! Just a few moments to polish.
+ru	Отличная игра! Осталось отшлифовать пару моментов.
+uk	Чудова гра! Залишилося відшліфувати кілька моментів.
+es	¡Gran partida! Solo hay que pulir algunos momentos.
+pt	Ótima partida! Só alguns momentos para aperfeiçoar.
+fr	Belle partie ! Juste quelques moments à peaufiner.
+de	Tolles Spiel! Nur ein paar Momente zum Feinschliff.
+it	Ottima partita! Solo qualche momento da rifinire.
+pl	Świetna partia! Tylko kilka momentów do dopracowania.
+cs	Skvělá hra! Stačí doladit pár okamžiků.
+#Good effort. Let’s look at the moments that cost you the most.
+ru	Хорошая попытка. Давайте посмотрим на моменты, которые стоили больше всего.
+uk	Гарна спроба. Погляньмо на моменти, які коштували найбільше.
+es	Buen esfuerzo. Veamos los momentos que más te costaron.
+pt	Bom esforço. Vamos ver os momentos que mais custaram.
+fr	Bel effort. Regardons les moments qui vous ont le plus coûté.
+de	Gute Leistung. Sehen wir uns die Momente an, die dich am meisten gekostet haben.
+it	Buon impegno. Guardiamo i momenti che ti sono costati di più.
+pl	Dobra próba. Spójrzmy na momenty, które kosztowały najwięcej.
+cs	Dobrý výkon. Podívejme se na okamžiky, které vás stály nejvíc.
+#Every expert started here. Fix the key moments below and you will improve fast.
+ru	Все мастера с этого начинали. Разберите ключевые моменты ниже — и вы быстро станете сильнее.
+uk	Усі майстри з цього починали. Розберіть ключові моменти нижче — і ви швидко станете сильнішими.
+es	Todos los expertos empezaron aquí. Corrige los momentos clave de abajo y mejorarás rápido.
+pt	Todo especialista começou assim. Corrija os momentos-chave abaixo e você vai melhorar rápido.
+fr	Tous les experts sont passés par là. Corrigez les moments clés ci-dessous et vous progresserez vite.
+de	Jeder Experte hat so angefangen. Verbessere die Schlüsselmomente unten, dann wirst du schnell besser.
+it	Ogni esperto è partito da qui. Correggi i momenti chiave qui sotto e migliorerai in fretta.
+pl	Każdy ekspert od tego zaczynał. Popraw kluczowe momenty poniżej, a szybko się poprawisz.
+cs	Každý expert tu začínal. Opravte klíčové okamžiky níže a rychle se zlepšíte.
+#Tough match, but that is how we learn. Start with the first key moment.
+ru	Трудная партия, но так мы и учимся. Начните с первого ключевого момента.
+uk	Важка партія, але так ми й вчимося. Почніть з першого ключового моменту.
+es	Partida difícil, pero así se aprende. Empieza por el primer momento clave.
+pt	Partida difícil, mas é assim que se aprende. Comece pelo primeiro momento-chave.
+fr	Partie difficile, mais c’est ainsi qu’on apprend. Commencez par le premier moment clé.
+de	Schwere Partie, aber so lernt man. Fang mit dem ersten Schlüsselmoment an.
+it	Partita dura, ma è così che si impara. Inizia dal primo momento chiave.
+pl	Trudna partia, ale tak się uczymy. Zacznij od pierwszego kluczowego momentu.
+cs	Těžká hra, ale tak se učíme. Začněte prvním klíčovým okamžikem.
+#War has no choices: every card is turned over in order.
+ru	В «Пьянице» нет выбора: карты открываются по порядку.
+uk	У «Пияниці» немає вибору: карти відкриваються по черзі.
+es	En la Guerra no hay decisiones: cada carta se gira en orden.
+pt	Na Guerra não há escolhas: cada carta é virada em ordem.
+fr	La Bataille n’a pas de choix : chaque carte est retournée dans l’ordre.
+de	Bei „Krieg“ gibt es keine Entscheidungen: Jede Karte wird der Reihe nach aufgedeckt.
+it	In Guerra non ci sono scelte: ogni carta viene girata in ordine.
+pl	W Wojnie nie ma wyborów: karty odkrywa się po kolei.
+cs	Ve Válce se nic nevolí: karty se otáčejí popořadě.
+#In Akulina you pick hidden cards, so every choice is luck.
+ru	В «Акулине» вы тянете скрытые карты, поэтому каждый выбор — это удача.
+uk	В «Акулині» ви тягнете приховані карти, тож кожен вибір — це вдача.
+es	En Akulina eliges cartas ocultas, así que cada elección es suerte.
+pt	Em Akulina você escolhe cartas escondidas, então toda escolha é sorte.
+fr	Dans Akulina vous piochez des cartes cachées, chaque choix est donc une question de chance.
+de	Bei Akulina ziehst du verdeckte Karten, jede Wahl ist also Glück.
+it	In Akulina peschi carte coperte, quindi ogni scelta è fortuna.
+pl	W Akulinie wybierasz zakryte karty, więc każdy wybór to szczęście.
+cs	V Akulině vybíráte skryté karty, takže každá volba je náhoda.
+#Uncovering hidden cards
+ru	Открытие закрытых карт
+uk	Відкриття закритих карт
+es	Destapar cartas ocultas
+pt	Revelar cartas escondidas
+fr	Découvrir les cartes cachées
+de	Verdeckte Karten aufdecken
+it	Scoprire le carte coperte
+pl	Odkrywanie zakrytych kart
+cs	Odkrývání skrytých karet
+#Moves that turn over a face-down card usually help most. Make them before you turn a new card from the pile.
+ru	Ходы, открывающие перевёрнутую карту, обычно полезнее всего. Делайте их, прежде чем брать новую карту из колоды.
+uk	Ходи, що відкривають перевернуту карту, зазвичай найкорисніші. Робіть їх, перш ніж брати нову карту з колоди.
+es	Las jugadas que destapan una carta boca abajo suelen ayudar más. Hazlas antes de voltear una carta nueva del mazo.
+pt	Jogadas que viram uma carta para cima costumam ajudar mais. Faça-as antes de virar uma carta nova do monte.
+fr	Les coups qui retournent une carte face cachée aident le plus. Jouez-les avant de retourner une nouvelle carte de la pioche.
+de	Züge, die eine verdeckte Karte aufdecken, helfen meist am meisten. Mach sie, bevor du eine neue Karte vom Stapel aufdeckst.
+it	Le mosse che girano una carta coperta di solito aiutano di più. Falle prima di girare una nuova carta dal mazzo.
+pl	Ruchy odkrywające zakrytą kartę zwykle pomagają najbardziej. Wykonuj je, zanim odkryjesz nową kartę ze stosu.
+cs	Tahy, které otočí skrytou kartu, obvykle pomohou nejvíc. Udělejte je dřív, než otočíte novou kartu z balíčku.
+#Building the home piles
+ru	Сборка домашних стопок
+uk	Збирання домашніх стосів
+es	Construir las pilas de casa
+pt	Montar as pilhas de casa
+fr	Construire les piles de base
+de	Die Ablagestapel aufbauen
+it	Costruire le pile base
+pl	Budowanie stosów bazowych
+cs	Stavění odkládacích hromádek
+#Move Aces, twos and other safe cards to the home piles as soon as you can.
+ru	Перекладывайте тузы, двойки и другие безопасные карты в домашние стопки как можно раньше.
+uk	Перекладайте тузи, двійки та інші безпечні карти в домашні стоси якомога раніше.
+es	Mueve los Ases, los doses y otras cartas seguras a las pilas de casa en cuanto puedas.
+pt	Mova Ases, dois e outras cartas seguras para as pilhas de casa assim que puder.
+fr	Placez les As, les deux et les autres cartes sûres sur les piles de base dès que possible.
+de	Lege Asse, Zweien und andere sichere Karten so früh wie möglich auf die Ablagestapel.
+it	Sposta Assi, due e altre carte sicure sulle pile base appena puoi.
+pl	Przekładaj asy, dwójki i inne bezpieczne karty na stosy bazowe jak najszybciej.
+cs	Přesouvejte esa, dvojky a další bezpečné karty na odkládací hromádky co nejdřív.
+#Calling the right bets
+ru	Правильные уравнивания
+uk	Правильні зрівнювання
+es	Igualar las apuestas correctas
+pt	Pagar as apostas certas
+fr	Suivre les bonnes mises
+de	Die richtigen Einsätze mitgehen
+it	Vedere le puntate giuste
+pl	Sprawdzanie właściwych zakładów
+cs	Dorovnávání správných sázek
+#Compare the chips you must add with the chips you can win. Give up weak hands when the bet is big.
+ru	Сравните, сколько фишек нужно добавить и сколько можно выиграть. Сбрасывайте слабые руки, когда ставка большая.
+uk	Порівняйте, скільки фішок треба додати і скільки можна виграти. Скидайте слабкі руки, коли ставка велика.
+es	Compara las fichas que debes poner con las que puedes ganar. Abandona las manos débiles cuando la apuesta es grande.
+pt	Compare as fichas que precisa colocar com as que pode ganhar. Desista de mãos fracas quando a aposta for alta.
+fr	Comparez les jetons à ajouter avec ceux que vous pouvez gagner. Abandonnez les mains faibles quand la mise est grosse.
+de	Vergleiche die Chips, die du setzen musst, mit denen, die du gewinnen kannst. Gib schwache Hände auf, wenn der Einsatz hoch ist.
+it	Confronta le fiches da aggiungere con quelle che puoi vincere. Lascia le mani deboli quando la puntata è alta.
+pl	Porównaj żetony, które musisz dołożyć, z tymi, które możesz wygrać. Odpuszczaj słabe ręce, gdy zakład jest duży.
+cs	Porovnejte žetony, které musíte přidat, s těmi, které můžete vyhrát. Slabé karty při velké sázce zahoďte.
+#Playing strong hands
+ru	Игра сильными руками
+uk	Гра сильними руками
+es	Jugar manos fuertes
+pt	Jogar mãos fortes
+fr	Jouer les mains fortes
+de	Starke Hände spielen
+it	Giocare le mani forti
+pl	Granie silnymi rękami
+cs	Hraní silných karet
+#With a strong hand, bet or raise so the pot grows, and do not give up a hand that is likely to win.
+ru	С сильной рукой ставьте или повышайте, чтобы банк рос, и не сбрасывайте руку, которая скорее всего выиграет.
+uk	Із сильною рукою ставте або підвищуйте, щоб банк зростав, і не скидайте руку, яка найімовірніше виграє.
+es	Con una mano fuerte, apuesta o sube para que el bote crezca, y no abandones una mano que probablemente gane.
+pt	Com uma mão forte, aposte ou aumente para o pote crescer, e não desista de uma mão que provavelmente vai vencer.
+fr	Avec une main forte, misez ou relancez pour faire grossir le pot, et n’abandonnez pas une main qui a de bonnes chances de gagner.
+de	Mit einer starken Hand setze oder erhöhe, damit der Pot wächst, und gib keine Hand auf, die wahrscheinlich gewinnt.
+it	Con una mano forte, punta o rilancia per far crescere il piatto, e non lasciare una mano che probabilmente vince.
+pl	Z silną ręką stawiaj lub podbijaj, żeby pula rosła, i nie odpuszczaj ręki, która prawdopodobnie wygra.
+cs	Se silnými kartami sázejte nebo zvyšujte, aby bank rostl, a nevzdávejte karty, které nejspíš vyhrají.
+#Choosing cards to exchange
+ru	Выбор карт для обмена
+uk	Вибір карт для обміну
+es	Elegir cartas para cambiar
+pt	Escolher cartas para trocar
+fr	Choisir les cartes à échanger
+de	Karten zum Tauschen wählen
+it	Scegliere le carte da cambiare
+pl	Wybór kart do wymiany
+cs	Výběr karet k výměně
+#Keep pairs and cards that work together. Exchange lonely low cards.
+ru	Оставляйте пары и карты, которые сочетаются. Меняйте одинокие младшие карты.
+uk	Залишайте пари та карти, що поєднуються. Міняйте самотні молодші карти.
+es	Quédate con las parejas y las cartas que combinan. Cambia las cartas bajas sueltas.
+pt	Fique com pares e cartas que combinam. Troque cartas baixas soltas.
+fr	Gardez les paires et les cartes qui vont ensemble. Échangez les petites cartes isolées.
+de	Behalte Paare und Karten, die zusammenpassen. Tausche einzelne niedrige Karten.
+it	Tieni le coppie e le carte che stanno bene insieme. Cambia le carte basse isolate.
+pl	Zatrzymuj pary i karty, które do siebie pasują. Wymieniaj pojedyncze niskie karty.
+cs	Nechte si páry a karty, které spolu ladí. Vyměňte osamělé nízké karty.
+#clubs (♣)
+ru	трефы (♣)
+uk	трефи (♣)
+es	tréboles (♣)
+pt	paus (♣)
+fr	trèfle (♣)
+de	Kreuz (♣)
+it	fiori (♣)
+pl	trefle (♣)
+cs	kříže (♣)
+#spades (♠)
+ru	пики (♠)
+uk	піки (♠)
+es	picas (♠)
+pt	espadas (♠)
+fr	pique (♠)
+de	Pik (♠)
+it	picche (♠)
+pl	piki (♠)
+cs	piky (♠)
+#hearts (♥)
+ru	червы (♥)
+uk	чирви (♥)
+es	corazones (♥)
+pt	copas (♥)
+fr	cœur (♥)
+de	Herz (♥)
+it	cuori (♥)
+pl	kiery (♥)
+cs	srdce (♥)
+#diamonds (♦)
+ru	бубны (♦)
+uk	бубни (♦)
+es	diamantes (♦)
+pt	ouros (♦)
+fr	carreau (♦)
+de	Karo (♦)
+it	quadri (♦)
+pl	kara (♦)
+cs	kára (♦)
+#fold
+ru	сбросить карты
+uk	скинути карти
+es	retirarse
+pt	desistir
+fr	se coucher
+de	aussteigen
+it	lasciare
+pl	spasować
+cs	složit karty
+#check
+ru	пропустить ставку
+uk	пропустити ставку
+es	pasar
+pt	passar a vez
+fr	checker
+de	schieben
+it	passare
+pl	czekać
+cs	čekat
+#pass
+ru	пас
+uk	пас
+es	pasar
+pt	passar
+fr	passer
+de	passen
+it	passare
+pl	pas
+cs	pas
+#Saving your strongest cards
+ru	Берегите сильные карты
+uk	Бережіть сильні карти
+es	Guardar tus mejores cartas
+pt	Guardar suas melhores cartas
+fr	Garder vos meilleures cartes
+de	Starke Karten aufheben
+it	Conservare le carte più forti
+pl	Oszczędzanie najsilniejszych kart
+cs	Šetření nejsilnějších karet
+#Keep trumps and wild cards for when nothing else works.
+ru	Приберегайте козыри и джокеры на случай, когда ничего другого не подойдёт.
+uk	Бережіть козирі та джокери на випадок, коли нічого іншого не підійде.
+es	Guarda los triunfos y comodines para cuando nada más funcione.
+pt	Guarde trunfos e coringas para quando nada mais funcionar.
+fr	Gardez atouts et jokers pour quand rien d’autre ne marche.
+de	Heb Trümpfe und Joker für Momente auf, in denen nichts anderes hilft.
+it	Tieni briscole e jolly per quando nient’altro funziona.
+pl	Zachowuj atuty i dżokery na chwilę, gdy nic innego nie działa.
+cs	Trumfy a žolíky si nechte na chvíli, kdy nic jiného nepomůže.
+#Helping your partner
+ru	Помощь партнёру
+uk	Допомога партнеру
+es	Ayudar a tu compañero
+pt	Ajudar o parceiro
+fr	Aider votre partenaire
+de	Dem Partner helfen
+it	Aiutare il compagno
+pl	Pomaganie partnerowi
+cs	Pomoc spoluhráči
+#If your partner is already winning the trick, play a low card instead of beating them.
+ru	Если взятку уже берёт партнёр, сыграйте младшую карту, а не перебивайте его.
+uk	Якщо взятку вже бере партнер, зіграйте молодшу карту, а не перебивайте його.
+es	Si tu compañero ya gana la baza, juega una carta baja en lugar de superarlo.
+pt	Se o parceiro já está ganhando a vaza, jogue uma carta baixa em vez de superá-lo.
+fr	Si votre partenaire remporte déjà le pli, jouez une petite carte au lieu de le dépasser.
+de	Wenn dein Partner den Stich schon gewinnt, spiel eine niedrige Karte, statt ihn zu überstechen.
+it	Se il compagno sta già vincendo la presa, gioca una carta bassa invece di superarlo.
+pl	Jeśli partner już bierze lewę, zagraj niską kartę zamiast go przebijać.
+cs	Pokud štych už bere spoluhráč, zahrajte nízkou kartu místo přebití.
+#Losing high cards
+ru	Потеря старших карт
+uk	Втрата старших карт
+es	Perder cartas altas
+pt	Perder cartas altas
+fr	Perdre des cartes hautes
+de	Hohe Karten verschenken
+it	Perdere carte alte
+pl	Tracenie wysokich kart
+cs	Ztráta vysokých karet
+#Do not throw a high card into a trick you cannot win. Play your lowest card instead.
+ru	Не бросайте старшую карту во взятку, которую не взять. Лучше сыграйте самую младшую.
+uk	Не кидайте старшу карту у взятку, яку не взяти. Краще зіграйте наймолодшу.
+es	No tires una carta alta en una baza que no puedes ganar. Juega tu carta más baja.
+pt	Não jogue uma carta alta numa vaza que não pode ganhar. Jogue sua carta mais baixa.
+fr	Ne jetez pas une carte haute dans un pli que vous ne pouvez pas gagner. Jouez plutôt votre plus petite carte.
+de	Wirf keine hohe Karte in einen Stich, den du nicht gewinnen kannst. Spiel lieber deine niedrigste Karte.
+it	Non buttare una carta alta in una presa che non puoi vincere. Gioca la tua carta più bassa.
+pl	Nie wrzucaj wysokiej karty do lewy, której nie wygrasz. Zagraj najniższą.
+cs	Nedávejte vysokou kartu do štychu, který nevyhrajete. Zahrajte raději nejnižší.
+#Winning cheaply
+ru	Брать взятку дёшево
+uk	Брати взятку дешево
+es	Ganar con poco
+pt	Ganar barato
+fr	Gagner à moindre coût
+de	Günstig gewinnen
+it	Vincere con poco
+pl	Wygrywanie tanio
+cs	Levné vítězství
+#When you must win, win with the lowest card that is enough.
+ru	Если нужно взять взятку, берите самой младшей подходящей картой.
+uk	Якщо треба взяти взятку, беріть наймолодшою картою, якої достатньо.
+es	Cuando debas ganar, gana con la carta más baja que baste.
+pt	Quando precisar ganhar, ganhe com a carta mais baixa que baste.
+fr	Quand vous devez gagner, gagnez avec la plus petite carte suffisante.
+de	Wenn du gewinnen musst, dann mit der niedrigsten Karte, die reicht.
+it	Quando devi vincere, vinci con la carta più bassa che basta.
+pl	Gdy musisz wygrać, wygraj najniższą wystarczającą kartą.
+cs	Když musíte vyhrát, vyhrajte nejnižší kartou, která stačí.
+#Avoiding penalty cards
+ru	Как избегать штрафных карт
+uk	Як уникати штрафних карт
+es	Evitar cartas de castigo
+pt	Evitar cartas de penalidade
+fr	Éviter les cartes de pénalité
+de	Strafkarten vermeiden
+it	Evitare le carte penalità
+pl	Unikanie kart karnych
+cs	Vyhýbání se trestným kartám
+#Get rid of dangerous cards like the Queen of spades and hearts when you cannot follow suit.
+ru	Сбрасывайте опасные карты — даму пик и червы, — когда нечем ходить в масть.
+uk	Скидайте небезпечні карти — даму пік і чирви, — коли нема чим ходити в масть.
+es	Deshazte de cartas peligrosas como la Reina de picas y los corazones cuando no puedas seguir el palo.
+pt	Livre-se de cartas perigosas como a Dama de espadas e as copas quando não puder seguir o naipe.
+fr	Débarrassez-vous des cartes dangereuses comme la Dame de pique et les cœurs quand vous ne pouvez pas fournir.
+de	Werde gefährliche Karten wie die Pik-Dame und Herzen los, wenn du nicht bedienen kannst.
+it	Liberati delle carte pericolose come la Donna di picche e i cuori quando non puoi rispondere al seme.
+pl	Pozbywaj się groźnych kart, jak Dama pik i kiery, gdy nie możesz dołożyć do koloru.
+cs	Zbavte se nebezpečných karet, jako je pikový svršek a srdce, když nemůžete přiznat barvu.
+#Changing the suit at the right time
+ru	Смена масти в нужный момент
+uk	Зміна масті в потрібний момент
+es	Cambiar de palo en el momento justo
+pt	Mudar o naipe na hora certa
+fr	Changer de couleur au bon moment
+de	Die Farbe zur richtigen Zeit wechseln
+it	Cambiare seme al momento giusto
+pl	Zmiana koloru we właściwym momencie
+cs	Změna barvy ve správnou chvíli
+#Change the suit or colour to one your opponents are short of.
+ru	Меняйте масть или цвет на тот, которого мало у соперников.
+uk	Змінюйте масть або колір на той, якого мало в суперників.
+es	Cambia el palo o color a uno que les falte a tus rivales.
+pt	Mude o naipe ou a cor para um que falte aos adversários.
+fr	Passez à une couleur qui manque à vos adversaires.
+de	Wechsle zu einer Farbe, die deinen Gegnern fehlt.
+it	Passa a un seme o colore che manca agli avversari.
+pl	Zmieniaj kolor na taki, którego brakuje rywalom.
+cs	Změňte barvu na takovou, které mají soupeři málo.
+#Timing action cards
+ru	Когда играть карты действий
+uk	Коли грати карти дій
+es	Cuándo usar cartas de acción
+pt	Quando usar cartas de ação
+fr	Le bon moment pour les cartes action
+de	Aktionskarten richtig timen
+it	Quando usare le carte azione
+pl	Moment na karty akcji
+cs	Kdy hrát akční karty
+#Save draw and skip cards for when the next player is close to winning.
+ru	Берегите карты «возьми» и «пропуск» на момент, когда следующий игрок близок к победе.
+uk	Бережіть карти «візьми» та «пропуск» на момент, коли наступний гравець близький до перемоги.
+es	Guarda las cartas de robar y saltar para cuando el siguiente jugador esté cerca de ganar.
+pt	Guarde as cartas de comprar e pular para quando o próximo jogador estiver perto de vencer.
+fr	Gardez les cartes +2 et Passe pour quand le joueur suivant est près de gagner.
+de	Heb Zieh- und Aussetzkarten auf, bis der nächste Spieler kurz vor dem Sieg steht.
+it	Tieni le carte pesca e salta per quando il prossimo giocatore sta per vincere.
+pl	Zachowaj karty dobierania i stopu na chwilę, gdy następny gracz jest blisko wygranej.
+cs	Karty lízni si a stop si nechte na chvíli, kdy je další hráč blízko výhry.
+#Emptying your hand
+ru	Как избавиться от карт
+uk	Як позбутися карт
+es	Vaciar tu mano
+pt	Esvaziar a mão
+fr	Vider votre main
+de	Die Hand leeren
+it	Svuotare la mano
+pl	Pozbywanie się kart
+cs	Vyprázdnění ruky
+#Play the cards that are hardest to get rid of first.
+ru	Сначала играйте карты, от которых труднее всего избавиться.
+uk	Спочатку грайте карти, яких найважче позбутися.
+es	Juega primero las cartas más difíciles de soltar.
+pt	Jogue primeiro as cartas mais difíceis de descartar.
+fr	Jouez d’abord les cartes les plus difficiles à placer.
+de	Spiel zuerst die Karten, die am schwersten loszuwerden sind.
+it	Gioca prima le carte più difficili da scartare.
+pl	Najpierw zagrywaj karty, których najtrudniej się pozbyć.
+cs	Nejdřív hrajte karty, kterých se nejhůř zbavíte.
+#Drawing too much
+ru	Перебор
+uk	Перебір
+es	Pedir demasiado
+pt	Pedir demais
+fr	Tirer trop
+de	Zu viel ziehen
+it	Chiedere troppo
+pl	Dobieranie za dużo
+cs	Příliš mnoho karet
+#Count your points before you take another card. Stop when the risk is too high.
+ru	Посчитайте очки, прежде чем брать ещё карту. Остановитесь, когда риск слишком велик.
+uk	Порахуйте очки, перш ніж брати ще карту. Зупиніться, коли ризик завеликий.
+es	Cuenta tus puntos antes de pedir otra carta. Plántate cuando el riesgo sea alto.
+pt	Conte seus pontos antes de pedir outra carta. Pare quando o risco for alto.
+fr	Comptez vos points avant de prendre une carte. Arrêtez-vous quand le risque est trop grand.
+de	Zähl deine Punkte, bevor du noch eine Karte nimmst. Hör auf, wenn das Risiko zu groß ist.
+it	Conta i punti prima di prendere un’altra carta. Fermati quando il rischio è troppo alto.
+pl	Policz punkty, zanim weźmiesz kolejną kartę. Zatrzymaj się, gdy ryzyko jest za duże.
+cs	Než si vezmete další kartu, spočítejte body. Zastavte, když je riziko moc velké.
+#Stopping too early
+ru	Слишком ранняя остановка
+uk	Передчасна зупинка
+es	Plantarse demasiado pronto
+pt	Parar cedo demais
+fr	S’arrêter trop tôt
+de	Zu früh aufhören
+it	Fermarsi troppo presto
+pl	Zbyt wczesne zatrzymanie
+cs	Příliš brzké zastavení
+#With a low total, one more card is usually safe.
+ru	При маленькой сумме ещё одна карта обычно безопасна.
+uk	При малій сумі ще одна карта зазвичай безпечна.
+es	Con un total bajo, otra carta suele ser segura.
+pt	Com um total baixo, mais uma carta costuma ser segura.
+fr	Avec un petit total, une carte de plus est en général sans risque.
+de	Bei einer niedrigen Summe ist eine weitere Karte meist sicher.
+it	Con un totale basso, un’altra carta di solito è sicura.
+pl	Przy niskiej sumie kolejna karta jest zwykle bezpieczna.
+cs	Při nízkém součtu je další karta obvykle bezpečná.
+#Defending efficiently
+ru	Экономная защита
+uk	Ощадливий захист
+es	Defender con eficacia
+pt	Defender com eficiência
+fr	Défendre efficacement
+de	Effizient verteidigen
+it	Difendersi bene
+pl	Oszczędna obrona
+cs	Úsporná obrana
+#Beat an attack with the smallest card that works, and avoid using trumps on low cards.
+ru	Бейте атаку самой младшей подходящей картой и не тратьте козыри на мелкие карты.
+uk	Бийте атаку наймолодшою картою, що підходить, і не витрачайте козирі на дрібні карти.
+es	Cubre un ataque con la carta más baja que sirva y no gastes triunfos en cartas bajas.
+pt	Cubra o ataque com a menor carta que sirva e não gaste trunfos em cartas baixas.
+fr	Couvrez une attaque avec la plus petite carte possible et n’utilisez pas d’atout sur les petites cartes.
+de	Schlag einen Angriff mit der kleinsten passenden Karte und verschwende keine Trümpfe auf niedrige Karten.
+it	Copri un attacco con la carta più bassa che basta ed evita le briscole sulle carte basse.
+pl	Odbijaj atak najmniejszą pasującą kartą i nie marnuj atutów na niskie karty.
+cs	Přebíjejte útok nejmenší vhodnou kartou a neplýtvejte trumfy na nízké karty.
+#When to take the cards
+ru	Когда брать карты
+uk	Коли брати карти
+es	Cuándo tomar las cartas
+pt	Quando pegar as cartas
+fr	Quand prendre les cartes
+de	Wann man die Karten nimmt
+it	Quando prendere le carte
+pl	Kiedy wziąć karty
+cs	Kdy vzít karty
+#Sometimes taking cards now is cheaper than giving away your best cards.
+ru	Иногда взять карты сейчас дешевле, чем отдать лучшие карты.
+uk	Іноді взяти карти зараз дешевше, ніж віддати найкращі.
+es	A veces tomar las cartas ahora cuesta menos que gastar tus mejores cartas.
+pt	Às vezes pegar as cartas agora custa menos que gastar suas melhores.
+fr	Parfois, prendre les cartes maintenant coûte moins que de sacrifier vos meilleures.
+de	Manchmal ist es günstiger, die Karten jetzt zu nehmen, als die besten herzugeben.
+it	A volte prendere le carte ora costa meno che sprecare le migliori.
+pl	Czasem wzięcie kart teraz kosztuje mniej niż oddanie najlepszych.
+cs	Někdy je levnější karty vzít, než vydat ty nejlepší.
+#Choosing an attack
+ru	Выбор атаки
+uk	Вибір атаки
+es	Elegir el ataque
+pt	Escolher o ataque
+fr	Choisir l’attaque
+de	Den Angriff wählen
+it	Scegliere l’attacco
+pl	Wybór ataku
+cs	Volba útoku
+#Attack with low cards and with ranks you hold more than once.
+ru	Атакуйте младшими картами и теми, что есть у вас в нескольких экземплярах.
+uk	Атакуйте молодшими картами й тими, що маєте в кількох екземплярах.
+es	Ataca con cartas bajas y con valores que tengas repetidos.
+pt	Ataque com cartas baixas e com valores que você tem repetidos.
+fr	Attaquez avec des petites cartes et avec les valeurs que vous avez en double.
+de	Greif mit niedrigen Karten und mit Werten an, die du mehrfach hast.
+it	Attacca con carte basse e con i valori che hai più volte.
+pl	Atakuj niskimi kartami i figurami, które masz kilka razy.
+cs	Útočte nízkými kartami a hodnotami, které máte víckrát.
+#Remembering cards
+ru	Запоминание карт
+uk	Запам’ятовування карт
+es	Recordar cartas
+pt	Lembrar as cartas
+fr	Mémoriser les cartes
+de	Karten merken
+it	Ricordare le carte
+pl	Zapamiętywanie kart
+cs	Pamatování karet
+#Use the cards that have already been played to guess what is still out there.
+ru	По уже сыгранным картам угадывайте, что ещё осталось в игре.
+uk	За вже зіграними картами вгадуйте, що ще лишилося в грі.
+es	Usa las cartas ya jugadas para adivinar cuáles quedan.
+pt	Use as cartas já jogadas para adivinhar quais ainda faltam.
+fr	Servez-vous des cartes déjà jouées pour deviner celles qui restent.
+de	Nutze die bereits gespielten Karten, um zu erraten, was noch im Spiel ist.
+it	Usa le carte già giocate per indovinare cosa resta in gioco.
+pl	Na podstawie zagranych kart zgaduj, co jeszcze zostało.
+cs	Podle zahraných karet odhadněte, co ještě zbývá.
+#Asking smart questions
+ru	Умные вопросы
+uk	Розумні запитання
+es	Preguntar con cabeza
+pt	Perguntar com inteligência
+fr	Poser les bonnes questions
+de	Klug fragen
+it	Fare domande furbe
+pl	Mądre pytania
+cs	Chytré otázky
+#Ask for ranks you hold most, and for cards someone recently asked for.
+ru	Спрашивайте карты, которых у вас больше всего, и те, что недавно просил кто-то другой.
+uk	Питайте карти, яких у вас найбільше, і ті, що нещодавно просив хтось інший.
+es	Pide los valores que más tienes y las cartas que alguien pidió hace poco.
+pt	Peça os valores que você mais tem e as cartas que alguém pediu há pouco.
+fr	Demandez les valeurs que vous avez le plus et les cartes qu’un autre a demandées récemment.
+de	Frag nach Werten, die du am häufigsten hast, und nach Karten, nach denen gerade jemand gefragt hat.
+it	Chiedi i valori che hai di più e le carte che qualcuno ha chiesto di recente.
+pl	Pytaj o figury, których masz najwięcej, i o karty, o które ktoś niedawno pytał.
+cs	Ptejte se na hodnoty, kterých máte nejvíc, a na karty, o které nedávno někdo žádal.
+#Calling bluffs
+ru	Ловля на блефе
+uk	Ловля на блефі
+es	Descubrir faroles
+pt	Pegar blefes
+fr	Démasquer les bluffs
+de	Bluffs aufdecken
+it	Smascherare i bluff
+pl	Łapanie na blefie
+cs	Odhalování blafů
+#Call when the claim is impossible or very unlikely from the cards you hold.
+ru	Не верьте, когда по вашим картам заявка невозможна или очень маловероятна.
+uk	Не вірте, коли з ваших карт заявка неможлива або дуже малоймовірна.
+es	Desconfía cuando, según tus cartas, la jugada es imposible o muy poco probable.
+pt	Duvide quando, pelas suas cartas, a jogada é impossível ou muito improvável.
+fr	Contestez quand l’annonce est impossible ou très improbable vu vos cartes.
+de	Widersprich, wenn die Ansage nach deinen Karten unmöglich oder sehr unwahrscheinlich ist.
+it	Contesta quando, dalle tue carte, la dichiarazione è impossibile o molto improbabile.
+pl	Sprawdzaj, gdy według twoich kart deklaracja jest niemożliwa lub bardzo mało prawdopodobna.
+cs	Nevěřte, když je podle vašich karet ohlášení nemožné nebo velmi nepravděpodobné.
+#Laying down sets
+ru	Выкладка комбинаций
+uk	Викладання комбінацій
+es	Bajar combinaciones
+pt	Baixar combinações
+fr	Poser les combinaisons
+de	Kombinationen auslegen
+it	Calare le combinazioni
+pl	Wykładanie układów
+cs	Vykládání kombinací
+#Lay down sets and runs before you get caught with many points in your hand.
+ru	Выкладывайте наборы и ряды, пока на руке не осталось много очков.
+uk	Викладайте набори та ряди, поки на руці не лишилося багато очок.
+es	Baja tríos y escaleras antes de quedarte con muchos puntos en la mano.
+pt	Baixe trincas e sequências antes de ficar com muitos pontos na mão.
+fr	Posez brelans et suites avant de rester avec beaucoup de points en main.
+de	Leg Sätze und Folgen aus, bevor du mit vielen Punkten auf der Hand erwischt wirst.
+it	Cala tris e scale prima di restare con molti punti in mano.
+pl	Wykładaj zestawy i sekwensy, zanim zostaniesz z wieloma punktami w ręce.
+cs	Vykládejte trojice a postupky dřív, než vám v ruce zůstane hodně bodů.
+#Bidding well
+ru	Точный заказ
+uk	Точне замовлення
+es	Apostar bien
+pt	Apostar bem
+fr	Bien annoncer
+de	Gut reizen
+it	Dichiarare bene
+pl	Dobra licytacja
+cs	Dobré hlášení
+#Count your sure winners before you bid.
+ru	Перед заказом посчитайте верные взятки.
+uk	Перед замовленням порахуйте певні взятки.
+es	Cuenta tus bazas seguras antes de apostar.
+pt	Conte suas vazas garantidas antes de apostar.
+fr	Comptez vos levées sûres avant d’annoncer.
+de	Zähl deine sicheren Stiche, bevor du reizt.
+it	Conta le prese sicure prima di dichiarare.
+pl	Policz pewne lewy, zanim zalicytujesz.
+cs	Před hlášením si spočítejte jisté štychy.
+#Making progress every turn
+ru	Продвигаться каждый ход
+uk	Просуватися щоходу
+es	Avanzar en cada turno
+pt	Avançar a cada turno
+fr	Progresser à chaque tour
+de	In jedem Zug vorankommen
+it	Avanzare a ogni turno
+pl	Postęp w każdej turze
+cs	Postup v každém tahu
+#Prefer moves that bring you closer to winning, not only safe ones.
+ru	Выбирайте ходы, которые приближают к победе, а не только безопасные.
+uk	Обирайте ходи, що наближають до перемоги, а не лише безпечні.
+es	Prefiere jugadas que te acerquen a ganar, no solo las seguras.
+pt	Prefira jogadas que aproximem da vitória, não só as seguras.
+fr	Préférez les coups qui vous rapprochent de la victoire, pas seulement les coups sûrs.
+de	Bevorzuge Züge, die dich dem Sieg näher bringen, nicht nur sichere.
+it	Preferisci mosse che ti avvicinano alla vittoria, non solo quelle sicure.
+pl	Wybieraj ruchy, które przybliżają do wygranej, a nie tylko bezpieczne.
+cs	Volte tahy, které vás přiblíží k výhře, ne jen ty bezpečné.

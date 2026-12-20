@@ -39,6 +39,12 @@
     "meld-timing": { title: "Laying down sets", tip: "Lay down sets and runs before you get caught with many points in your hand.", games: ["rummy"] },
     "bid-accuracy": { title: "Bidding well", tip: "Count your sure winners before you bid.", games: ["spades", "thousand"] },
     "tempo": { title: "Making progress every turn", tip: "Prefer moves that bring you closer to winning, not only safe ones.", games: [] },
+    // Added for post-match reviews (7.1): Solitaire checks and Poker.
+    "reveal-cards": { title: "Uncovering hidden cards", tip: "Moves that turn over a face-down card usually help most. Make them before you turn a new card from the pile.", games: ["solitaire"] },
+    "foundation-timing": { title: "Building the home piles", tip: "Move Aces, twos and other safe cards to the home piles as soon as you can.", games: ["solitaire"] },
+    "pot-odds": { title: "Calling the right bets", tip: "Compare the chips you must add with the chips you can win. Give up weak hands when the bet is big.", games: ["poker-holdem", "poker-draw"] },
+    "value-bet": { title: "Playing strong hands", tip: "With a strong hand, bet or raise so the pot grows, and do not give up a hand that is likely to win.", games: ["poker-holdem", "poker-draw"] },
+    "draw-choice": { title: "Choosing cards to exchange", tip: "Keep pairs and cards that work together. Exchange lonely low cards.", games: ["poker-draw"] },
   };
   // Mastery levels: [name, experience needed, average accuracy needed over the last 10 analysed matches].
   const LEVELS = [
