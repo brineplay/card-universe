@@ -412,4 +412,6 @@ setInterval(()=>{timer();if(!account)return;let t=now();if(account.queue&&accoun
 try{let s=E.read();$('arAvatar').innerHTML=window.CUAvatar.portrait(s.avatar,s.equip.frame,true)}catch(e){}
 window.addEventListener('cu-style-change',()=>{if(screen==='match')drawMatch();if(screen==='spectate')drawSpectate()});window.addEventListener('online',()=>{if(!account&&!connecting)start()});initControls();start();
 if('serviceWorker'in navigator&&window.isSecureContext)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
+// 7.2 "Tear the ace": the result box shows only when a match is over, for players and spectators.
+window.CUCosmetics?.tearAce?.($('arResult'),{before:$('arResultBack')});
 })();

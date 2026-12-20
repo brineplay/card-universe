@@ -1,0 +1,44 @@
+#Vibration
+ru	Вибрация
+uk	Вібрація
+es	Vibración
+pt	Vibração
+fr	Vibration
+de	Vibration
+it	Vibrazione
+pl	Wibracje
+cs	Vibrace
+#A short vibration when you play a card
+ru	Короткая вибрация, когда вы кладёте карту
+uk	Коротка вібрація, коли ви кладете карту
+es	Una vibración corta al jugar una carta
+pt	Uma vibração curta quando você joga uma carta
+fr	Une courte vibration quand vous jouez une carte
+de	Kurzes Vibrieren, wenn du eine Karte spielst
+it	Una breve vibrazione quando giochi una carta
+pl	Krótka wibracja, gdy zagrywasz kartę
+cs	Krátké zavibrování, když zahraješ kartu
+#iPhone: a light tap when you tap a card to play it
+ru	iPhone: лёгкий отклик, когда вы нажимаете на карту, чтобы её сыграть
+uk	iPhone: легкий відгук, коли ви торкаєтеся карти, щоб її зіграти
+es	iPhone: un toque suave al tocar una carta para jugarla
+pt	iPhone: um toque leve quando você toca numa carta para jogá-la
+fr	iPhone : un léger retour quand vous touchez une carte pour la jouer
+de	iPhone: ein leichtes Tippen, wenn du zum Spielen auf eine Karte tippst
+it	iPhone: un leggero tocco quando tocchi una carta per giocarla
+pl	iPhone: lekkie stuknięcie, gdy dotykasz karty, aby ją zagrać
+cs	iPhone: jemné ťuknutí, když klepneš na kartu, abys ji zahrál
+#This device can’t vibrate from a web app
+ru	Это устройство не поддерживает вибрацию в веб-приложении
+uk	Цей пристрій не підтримує вібрацію у вебзастосунку
+es	Este dispositivo no puede vibrar desde una app web
+pt	Este dispositivo não consegue vibrar a partir de uma app web
+fr	Cet appareil ne peut pas vibrer depuis une application web
+de	Dieses Gerät kann in einer Web-App nicht vibrieren
+it	Questo dispositivo non può vibrare da un’app web
+pl	To urządzenie nie obsługuje wibracji w aplikacji webowej
+cs	Toto zařízení nemůže ve webové aplikaci vibrovat
+#On
+it	Sì
+#Off
+it	No
