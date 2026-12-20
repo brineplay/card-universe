@@ -115,7 +115,7 @@ function createPasskeyService({ db, cfg, mailer, issueSession, limit }) {
     return options;
   }
 
-  async function register(uid, { response }, userAgent) {
+  async function register(uid, { response }, userAgent, lang) {
     if (!P.enabled) throw off();
     const challenge = challengeOf(response);
     await consume(challenge, 'register', uid);
@@ -145,7 +145,7 @@ function createPasskeyService({ db, cfg, mailer, issueSession, limit }) {
       return { row: r.rows[0], email: u.email };
     });
     // Tell the owner, so a passkey added from a stolen session does not go unnoticed.
-    if (email) await mailer.passkeyAdded(email, row.name, cfg.siteUrl + 'account.html').catch(() => {});
+    if (email) await mailer.passkeyAdded(email, row.name, cfg.siteUrl + 'account.html', lang).catch(() => {});
     return { passkey: publicPasskey(row) };
   }
 

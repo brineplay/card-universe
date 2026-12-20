@@ -1,0 +1,17 @@
+CARD UNIVERSE 6.10.0 — REMINDERS AND EMAILS IN YOUR LANGUAGE
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Database migration 014_push.sql (runs with the usual migrate step). Asset versions are bumped (?v=6100).
+New API settings for reminders (without them reminders stay off and the Settings switches are hidden):
+  VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY  — one key pair per server; make one with `npx web-push generate-vapid-keys`
+  VAPID_SUBJECT                        — optional, for example https://carduniverse.app/ or mailto:you@example.com
+Keep the same keys afterwards: new keys make every saved reminder stop working until players turn it on again.
+
+REMINDERS (requested by Restik):
+- Settings → Reminders has two switches:
+  - Daily reward: a notification at 6 PM on the player's clock when today's reward is still waiting (signed-in players who already claimed it get none).
+  - Weekend Arena cup: a notification 10 minutes before the Saturday and Sunday cups.
+- Works for guests and signed-in players. Notifications are written in the player's app language and open the right page when tapped.
+- iPhone and iPad: Apple only allows notifications for web apps added to the Home Screen (iOS 16.4 or later). Settings explains this when needed.
+
+EMAILS IN YOUR LANGUAGE:
+- Sign-up, password reset and new-passkey emails are sent in the language chosen in the app (or the browser's language), in all 10 languages.

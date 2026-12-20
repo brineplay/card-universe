@@ -63,3 +63,6 @@
 .cu-nav-item[data-tab=arena]:active{background:none}
 .cu-nav-item[data-tab=arena]:active .cu-nav-icon{transform:scale(.94)}
 @media(max-width:420px){.cu-nav-item[data-tab=arena] .cu-nav-icon{width:48px;height:48px;margin-top:-24px}.cu-nav-item[data-tab=arena] .cu-nav-icon svg{width:24px;height:24px}}
+
+.cu-reminder-note{margin:6px 14px 12px;font-size:13px;line-height:1.4;opacity:.8}
+.cu-setting-row button[aria-pressed="true"]{font-weight:700}
