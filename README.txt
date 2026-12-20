@@ -1,3 +1,14 @@
+CARD UNIVERSE 7.1.1 — FIXES BEFORE THE 7.0/7.1 RELEASE
+
+INSTALL: web-only fix release on top of 7.1.0. No database migrations, no new settings. Asset versions are bumped (?v=711) so phones replace files cached by 7.1.0.
+
+FIXES (reported by Restik):
+- US English: "Practise" is now "Practice" everywhere in English text (for example "Practice again" when a Coach Max practice is complete, "Practice this", and the Daily puzzles calendar). The language packs follow the new English wording, so translations are unchanged.
+- Play tab on phones: a game opened from Quests (a ?quest= link) showed only "Tap a game to set up your match" with no game list, because the list was hidden and the match setup sheet stayed closed. On phones the match setup now opens straight away, and the game list stays underneath, so closing the setup shows all games. Tablet and desktop are unchanged. The same applies to the UNO page.
+- With a UI style from the shop equipped, the chosen chip in the Play switcher ("Card games", "UNO", ...) had dark text on a dark chip and looked blank. It now uses the style's accent colour with readable text.
+
+CHECKED: phone and desktop pages with every UI style, quest links to the card games and UNO pages, all 10 language packs load.
+
 CARD UNIVERSE 7.1.0 — COACH MAX 2.0 AND EASIER PHONE NAVIGATION
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Web-only release: no database migrations, no new settings and no paid services. Asset versions are bumped (?v=710) and the language packs are rebuilt. Coach data lives in the existing synced profile save (cu-profile, key "mastery"), so older app versions keep it untouched.

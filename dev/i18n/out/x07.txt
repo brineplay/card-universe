@@ -1498,7 +1498,7 @@ de	Nicht gelöst
 it	Non risolto
 pl	Nierozwiązane
 cs	Nevyřešeno
-#Practise
+#Practice
 ru	Потренироваться
 uk	Потренуватися
 es	Practicar
@@ -1998,7 +1998,7 @@ de	Letzte 30 Tage
 it	Ultimi 30 giorni
 pl	Ostatnie 30 dni
 cs	Posledních 30 dní
-#Tap a day to practise its puzzles. Practice gives no coins.
+#Tap a day to practice its puzzles. Practice gives no coins.
 ru	Нажмите на день, чтобы потренироваться на его головоломках. Тренировка не даёт монет.
 uk	Натисніть на день, щоб потренуватися на його головоломках. Тренування не дає монет.
 es	Toca un día para practicar sus rompecabezas. La práctica no da monedas.
