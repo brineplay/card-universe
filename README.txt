@@ -1,3 +1,30 @@
+CARD UNIVERSE 7.1.0 — COACH MAX 2.0 AND EASIER PHONE NAVIGATION
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Web-only release: no database migrations, no new settings and no paid services. Asset versions are bumped (?v=710) and the language packs are rebuilt. Coach data lives in the existing synced profile save (cu-profile, key "mastery"), so older app versions keep it untouched.
+
+POST-MATCH REVIEW WITH COACH MAX (review.html):
+- After a match ends, "Review with Coach Max" rates every decision you made: best, good, inaccuracy, mistake or blunder, with an accuracy score from 0 to 100.
+- Key moments: the three biggest mistakes, each showing what you could see at the time, what you played, the better move and a plain-language reason.
+- A move-by-move timeline with previous/next buttons and arrow keys.
+- How it works: each choice is replayed many times with the cards you could not see shuffled again, so the review never uses hidden information. It runs in the background after the match, gives the same result every time for the same match, and keeps the last 10 reviews on the device.
+- Covered: every party game (Durak, all UNO modes, Crazy Eights, Go Fish, 21, Blackjack, Devyatka, 101, Cheat, President, Hearts, Spades, Rummy, 1000), the card games page, the UNO page, Poker practice hands, Durak for two (host) and Klondike Solitaire (rule checks). War and Akulina have no real choices to review and say so.
+- Fair play: nothing is recorded, analysed or hinted during a match, and there is no coaching in the Arena. Reviews never give coins, quests, season XP or achievements.
+
+COACH MAX'S PAGE (tutorial.html):
+- Mastery for every game: Newcomer, Learner, Skilled, Advanced, Expert, Master. A level needs both experience and accuracy over your last 10 reviewed matches, so playing a lot is not enough on its own.
+- Accuracy trend, matches reviewed, your best game, your top three weak spots with Max's tip, and links to recent reviews.
+- Practice plan from Max: 62 short drills that target your weak spots (at least two for each of the 24 skills, including Solitaire and Poker). Every answer is checked by the game engine. Drills give no coins.
+- Adaptive lessons: a wrong answer gets a simpler explanation and an extra similar example; quick right answers let you skip ahead. Practice bots get easier after losses and stronger after wins (Casual to Expert).
+- Hints in practice matches only: a nudge first, then the card, then the full reason. After a weak practice move, "Undo and explain" lets you take it back and learn why.
+
+EASIER TO FIND EVERYTHING ON A PHONE (requested by Restik):
+- New Menu tab in the bottom bar (Home, Play, Arena, Quests, Menu). It opens a sheet with every part of the app in five groups: Play, Season, Community, Learn, Profile & settings. It shows badges for the daily reward, pass rewards, quests and today's puzzles, includes the language picker and works offline.
+- Every feature is at most two taps from any page. Profile is one tap from the avatar on Home.
+- Home on phones: a quick-access row (Puzzles, Season pass, Clubs, Coach Max, Shop), a shorter banner, and the game tiles higher up. Tablet and desktop layouts are unchanged.
+- Fixes: Profile has a Home button, puzzles are in the Play switcher, the rules open directly, and German and Russian text no longer overflows on small screens. The app tour now points at the Menu.
+
+CHECKED: post-match analyser tests (18), academy tests (12), 62 drills verified by the engine, engine check (774 bot games, 0 errors), review, academy, Coach Max end-to-end and phone navigation walkthroughs (1,940 phone checks on 5 screen sizes and languages), page smoke on phone and desktop, regression checks, monkey test and the 6.10 save compatibility check.
+
 CARD UNIVERSE 7.0.0 — COMMUNITY & SEASONS: DAILY PUZZLES, PLAYER CLUBS AND A FREE SEASON PASS
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Database migrations 015_clubs.sql and 016_club_events.sql run with the usual migrate step (pre-deploy node db/migrate.js) and must be applied before the new api starts, because Arena results now also count for clubs. No new settings and no paid services. Asset versions are bumped (?v=700) and the language packs are rebuilt.
