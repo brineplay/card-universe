@@ -200,6 +200,7 @@ function practiceAction(a,p=0){
  const before=!guided&&p===0?clone(practice):null,seenBefore=before?[...seenCards]:null;
  try{if(!(guided?E.trainingApply(practice,p,a):E.apply(practice,p,a))){speak('That move is not allowed right now. Look at the highlighted choice.','retry',true);return}}
  catch(e){endPractice('This training round could not continue. Restart the deal.');return}
+ if(p===0)window.CardHaptics?.move(a);
  if(guided&&p===0)guideIndex++;
  log.unshift(name+': '+label);log=log.slice(0,30);selected=null;hint=false;hintStage=0;hintAction=null;
  const playedCard=v.hand.find(c=>c.id===a.id);$('coachLastMove').textContent=log[0]+(p!==0&&v.kind==='uno'&&a.type==='play'&&playedCard?' · '+B.specialWhy(playedCard.t):'');
@@ -294,7 +295,7 @@ function renderPractice(){
   if(!a.length){if(guided)showGuide(v,'That card does not fit this step. ');else speak('That card cannot be played right now. Check the number, color or symbol on the table.','retry',true);return}
   if(a.length===1){practiceAction(a[0]);return}if(guided&&!a.some(x=>equalAction(x,rec))){showGuide(v,'Try the highlighted card first. ');return}
   selected=c.id;renderPractice();if(guided)showGuide(v,'Now choose the highlighted button. ');else speak('Choose what you want to do with this card using the buttons below.','',true)
- },selected===c.id,!!(rec&&matchCard(rec,c))))}
+ },selected===c.id,!!(rec&&matchCard(rec,c))));if(a.length===1&&v.actor===0&&!practiceFinished&&(!guided||equalAction(a[0],rec)))window.CardHaptics?.mark(hand.lastChild)}
  if(!v.hand.length)hand.append(el('span','coach-empty',id==='war'?'Hidden stack: '+v.counts[0]:'No cards'));
  // Card actions are grouped by the selected card; non-card decisions are always shown.
  let available=actions.filter(a=>a.id===undefined||selected!==null&&v.hand.some(c=>c.id===selected&&matchCard(a,c)));

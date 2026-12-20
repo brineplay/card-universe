@@ -85,6 +85,9 @@ function createDirectMessages(db, arenaStore) {
         const row = (await c.query(
           'insert into cu.direct_messages(from_uid, to_uid, body) values ($1, $2, $3) returning id, from_uid, body, at',
           [uid, peer.uid, msg.text])).rows[0];
+        // A phone notification if the message is still unread 20 seconds later (an open
+        // conversation reads it first), then at most one every 45 seconds per sender (src/push.js).
+        await c.query("select cu.push_queue($1, 'messages', $2, $3::jsonb, 20, 45)", [peer.uid, uid, JSON.stringify({ t: 'dm', from: uid })]);
         if (crypto.randomInt(0, 50) === 0) await c.query('delete from cu.direct_messages where at < now() - make_interval(days => $1)', [KEEP_DAYS]);
         return out(row, uid);
       });

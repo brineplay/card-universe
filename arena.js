@@ -28,7 +28,7 @@ function watchAccount(owner){subscriptions.push(sdk.api.watch('/v1/arena/me',ev=
   if(uid!==owner||matchId!==id||!v.exists())return;let raw=v.data();try{match={...raw,view:JSON.parse(raw.view),cached:v.metadata.fromCache};selected=null;
   if(account?.active===id&&shownMatch!==id){shownMatch=id;openMatch()}else if(screen==='match')drawMatch();renderHome()}catch(e){notice('Could not read match. Reconnect to your account.') }
  },watchError)}
- if(screen==='hub')show('arHub',true);if(!window.__cuArenaOpened){window.__cuArenaOpened=true;const requested=location.hash.slice(1);if(['friends','season','history','boards','live','chat','messages','weekend'].includes(requested))setTab(requested)}if(!dmListSub)watchMessages(owner);checkPendingLink();if(tab==='chat'&&screen==='hub')lobbyChat?.room('lobby');if(tab==='live'&&screen==='hub'&&!liveSub)startLive();renderHome();if(tab==='friends')renderFriends();if(tab==='messages')renderMessages();if(tab==='season')renderSeason();if(tab==='history')loadHistory();if(tab==='weekend')loadWeekend(true)
+ if(screen==='hub')show('arHub',true);if(!window.__cuArenaOpened){window.__cuArenaOpened=true;const requested=location.hash.slice(1);if(['friends','season','history','boards','live','chat','messages','weekend'].includes(requested))setTab(requested);/* 7.2: a message notification opens that conversation (?dm=<tag>#messages) */const dmFrom=new URLSearchParams(location.search).get('dm');if(dmFrom&&/^[0-9a-f]{12}$/.test(dmFrom)){history.replaceState(null,'',location.pathname+'#messages');setTimeout(()=>openDm(dmFrom),0)}}if(!dmListSub)watchMessages(owner);checkPendingLink();if(tab==='chat'&&screen==='hub')lobbyChat?.room('lobby');if(tab==='live'&&screen==='hub'&&!liveSub)startLive();renderHome();if(tab==='friends')renderFriends();if(tab==='messages')renderMessages();if(tab==='season')renderSeason();if(tab==='history')loadHistory();if(tab==='weekend')loadWeekend(true)
 },watchError))}
 async function start(){
  if(connecting)return;connecting=true;notice('Connecting to your account…');clearSubs();authSub?.();authSub=null;
@@ -114,7 +114,7 @@ function actionName(a,v){
  if(a.type==='meld')return type+' '+[a.id,a.b,a.c].map(x=>name(look(x))).join(' / ');
  return type+(c?' '+name(c):'')+(a.rank?' '+a.rank:'')+(a.color?' · '+a.color:'')+(a.pair!==undefined?' on pair '+(a.pair+1):'')+(a.meld!==undefined?' on set '+(a.meld+1):'')
 }
-function renderActions(){const box=$('arActions');box.replaceChildren();if(!match||match.finished||screen!=='match')return;let v=match.view;if(v.actor!==match.seat)return;let a=v.legal.filter(a=>a.id===undefined||selected===a.id);if(selected===null&&v.legal.some(a=>a.id!==undefined))box.append(node('span','ar-muted','Select a highlighted card to see its moves.'));for(let x of a){let b=btn(actionName(x,v),async()=>{let r=await request('move',{id:match.id,rev:v.rev,action:x},true);if(!r)renderActions()},'ar-primary');b.disabled=busy||match.cached;box.append(b)}}
+function renderActions(){const box=$('arActions');box.replaceChildren();if(!match||match.finished||screen!=='match')return;let v=match.view;if(v.actor!==match.seat)return;let a=v.legal.filter(a=>a.id===undefined||selected===a.id);if(selected===null&&v.legal.some(a=>a.id!==undefined))box.append(node('span','ar-muted','Select a highlighted card to see its moves.'));for(let x of a){let b=btn(actionName(x,v),async()=>{window.CardHaptics?.move(x);let r=await request('move',{id:match.id,rev:v.rev,action:x},true);if(!r)renderActions()},'ar-primary');b.disabled=busy||match.cached;if(window.CardHaptics?.isPlay(x))CardHaptics.mark(b);box.append(b)}}
 // The shared table: piles, pairs, rows and sets. Used by players and spectators.
 function drawBoard(v,seat,opp){
  C?.setContext(v.kind==='uno',!!v.side);let board=$('arBoard'),info=$('arBoardInfo');board.replaceChildren();info.replaceChildren(node('span','','Stock: '+v.stock),node('span','','Discard: '+v.discardCount));
@@ -412,4 +412,6 @@ setInterval(()=>{timer();if(!account)return;let t=now();if(account.queue&&accoun
 try{let s=E.read();$('arAvatar').innerHTML=window.CUAvatar.portrait(s.avatar,s.equip.frame,true)}catch(e){}
 window.addEventListener('cu-style-change',()=>{if(screen==='match')drawMatch();if(screen==='spectate')drawSpectate()});window.addEventListener('online',()=>{if(!account&&!connecting)start()});initControls();start();
 if('serviceWorker'in navigator&&window.isSecureContext)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
+// 7.2 "Tear the ace": the result box shows only when a match is over, for players and spectators.
+window.CUCosmetics?.tearAce?.($('arResult'),{before:$('arResultBack')});
 })();

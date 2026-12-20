@@ -53,7 +53,7 @@ function remove(){if(sel.type==='waste')waste.pop();else if(sel.type==='found')f
 function move(type,i){
  let a=source(),c=a[0];if(!c)return false;if(sel.type===type&&sel.i===i)return false;let dest=type==='found'?found[i]:cols[i],top=dest.at(-1);
  if(type==='found'?(a.length===1&&c.s===suits[i]&&c.v===(top?.v||0)+1):top?top.up&&red(c)!==red(top)&&c.v===top.v-1:c.v===13){
-  coachLog({type,from:{...sel},to:i});remove();dest.push(...a);if(type==='found'&&c.v>foundationHigh[i]){foundationHigh[i]=c.v;if(!practiceMode)window.CUEconomy?.action('solitaireFoundation')}sel=null;moves++;draw();return true
+  coachLog({type,from:{...sel},to:i});remove();dest.push(...a);if(type==='found'&&c.v>foundationHigh[i]){foundationHigh[i]=c.v;if(!practiceMode)window.CUEconomy?.action('solitaireFoundation')}sel=null;moves++;window.CardHaptics?.play();draw();return true
  }return false
 }
 function b(c,fn,chosen=false,label='',action=null){
@@ -69,6 +69,7 @@ function draw(){
  table.replaceChildren();cols.forEach((a,i)=>{let d=document.createElement('div');d.className='column';if(!a.length)d.append(b(null,()=>move('col',i),false,'K',{type:'col',i,j:0}));a.forEach((c,j)=>d.append(b(c,()=>{if(move('col',i))return;if(c.up){sel={type:'col',i,j};draw()}},sel?.type==='col'&&sel.i===i&&sel.j===j,'',{type:'col',i,j})));table.append(d)});
  if(!practiceMode&&found.every(a=>a.length===13)&&window.CUCoachAnalyzer?.current()?.game==='solitaire'&&CUCoachAnalyzer.end({won:true}))coachOffer();
  if(!practiceMode&&found.every(a=>a.length===13)&&cuRecorded!==cuRound){cuRecorded=cuRound;window.CUEconomy?.record('solitaire',true,'solitaire:'+cuRound)}
+ {let won=!practiceMode&&found.every(a=>a.length===13),box=$('solTear');if(won&&!box){box=document.createElement('div');box.id='solTear';box.className='cu-tear-slot';$('status').after(box)}if(box)window.CUCosmetics?.tearAce?.(box,{show:won})}
  $('status').textContent=found.every(a=>a.length===13)?'You won! '+moves+' moves':'Moves: '+moves+' · Cards to draw: '+stock.length+' · Home piles: '+found.reduce((n,a)=>n+a.length,0)+'/52';practiceHint()
 }
 window.addEventListener('cu-style-change',draw);$('new').onclick=start;window.CUCoach?.mountLink($('coachSetup'),'solitaire',true);

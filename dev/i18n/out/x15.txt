@@ -1,0 +1,460 @@
+#New quests, your daily reward, the weekend cup and the season pass
+ru	Новые задания, ежедневная награда, кубок выходного дня и сезонный пропуск
+uk	Нові завдання, щоденна нагорода, кубок вихідного дня і сезонний пропуск
+es	Nuevas misiones, tu recompensa diaria, la copa del fin de semana y el pase de temporada
+pt	Novas missões, a sua recompensa diária, a taça de fim de semana e o passe de temporada
+fr	Nouvelles quêtes, récompense du jour, coupe du week-end et passe de saison
+de	Neue Aufgaben, deine Tagesbelohnung, der Wochenend-Cup und der Saisonpass
+it	Nuove missioni, il premio giornaliero, la coppa del weekend e il pass stagionale
+pl	Nowe zadania, nagroda dzienna, weekendowy puchar i przepustka sezonowa
+cs	Nové úkoly, denní odměna, víkendový pohár a sezónní permanentka
+#Notifications
+ru	Уведомления
+uk	Сповіщення
+es	Notificaciones
+pt	Notificações
+fr	Notifications
+de	Benachrichtigungen
+it	Notifiche
+pl	Powiadomienia
+cs	Oznámení
+#Turn on notifications
+ru	Включить уведомления
+uk	Увімкнути сповіщення
+es	Activar notificaciones
+pt	Ativar notificações
+fr	Activer les notifications
+de	Benachrichtigungen einschalten
+it	Attiva le notifiche
+pl	Włącz powiadomienia
+cs	Zapnout oznámení
+#Messages, friends, challenges, your club and new quests
+ru	Сообщения, друзья, вызовы, ваш клуб и новые задания
+uk	Повідомлення, друзі, виклики, ваш клуб і нові завдання
+es	Mensajes, amigos, desafíos, tu club y nuevas misiones
+pt	Mensagens, amigos, desafios, o seu clube e novas missões
+fr	Messages, amis, défis, votre club et nouvelles quêtes
+de	Nachrichten, Freunde, Herausforderungen, dein Club und neue Aufgaben
+it	Messaggi, amici, sfide, il tuo club e nuove missioni
+pl	Wiadomości, znajomi, wyzwania, twój klub i nowe zadania
+cs	Zprávy, přátelé, výzvy, tvůj klub a nové úkoly
+#Turn on
+ru	Включить
+uk	Увімкнути
+es	Activar
+pt	Ativar
+fr	Activer
+de	Einschalten
+it	Attiva
+pl	Włącz
+cs	Zapnout
+#People
+ru	Люди
+uk	Люди
+es	Personas
+pt	Pessoas
+fr	Personnes
+de	Menschen
+it	Persone
+pl	Ludzie
+cs	Lidé
+#Game
+ru	Игра
+uk	Гра
+es	Juego
+pt	Jogo
+fr	Jeu
+de	Spiel
+it	Gioco
+pl	Gra
+cs	Hra
+#When someone sends you a private message
+ru	Когда вам пишут личное сообщение
+uk	Коли вам надсилають особисте повідомлення
+es	Cuando alguien te envía un mensaje privado
+pt	Quando alguém lhe envia uma mensagem privada
+fr	Quand quelqu’un vous envoie un message privé
+de	Wenn dir jemand eine private Nachricht schickt
+it	Quando qualcuno ti invia un messaggio privato
+pl	Gdy ktoś wyśle ci prywatną wiadomość
+cs	Když ti někdo pošle soukromou zprávu
+#Friend requests
+ru	Заявки в друзья
+uk	Запити в друзі
+es	Solicitudes de amistad
+pt	Pedidos de amizade
+fr	Demandes d’ami
+de	Freundschaftsanfragen
+it	Richieste di amicizia
+pl	Zaproszenia do znajomych
+cs	Žádosti o přátelství
+#New requests, and when someone accepts yours
+ru	Новые заявки и когда принимают вашу
+uk	Нові запити і коли приймають ваш
+es	Nuevas solicitudes y cuando alguien acepta la tuya
+pt	Novos pedidos e quando alguém aceita o seu
+fr	Nouvelles demandes, et quand quelqu’un accepte la vôtre
+de	Neue Anfragen und wenn jemand deine annimmt
+it	Nuove richieste e quando qualcuno accetta la tua
+pl	Nowe zaproszenia i gdy ktoś przyjmie twoje
+cs	Nové žádosti a když někdo přijme tu tvou
+#Game invitations
+ru	Приглашения в игру
+uk	Запрошення до гри
+es	Invitaciones a partidas
+pt	Convites para jogos
+fr	Invitations à jouer
+de	Spieleinladungen
+it	Inviti a giocare
+pl	Zaproszenia do gry
+cs	Pozvánky ke hře
+#When a friend invites you to a game or to their table
+ru	Когда друг зовёт вас сыграть или за свой стол
+uk	Коли друг кличе вас зіграти або за свій стіл
+es	Cuando un amigo te invita a una partida o a su mesa
+pt	Quando um amigo convida você para um jogo ou para a mesa dele
+fr	Quand un ami vous invite à une partie ou à sa table
+de	Wenn dich ein Freund zu einem Spiel oder an seinen Tisch einlädt
+it	Quando un amico ti invita a una partita o al suo tavolo
+pl	Gdy znajomy zaprosi cię do gry lub do swojego stołu
+cs	Když tě přítel pozve ke hře nebo ke svému stolu
+#Club
+ru	Клуб
+uk	Клуб
+es	Club
+pt	Clube
+fr	Club
+de	Club
+it	Club
+pl	Klub
+cs	Klub
+#Club quests finished, invitations and join requests
+ru	Выполненные задания клуба, приглашения и заявки на вступление
+uk	Виконані завдання клубу, запрошення і заявки на вступ
+es	Misiones del club completadas, invitaciones y solicitudes para unirse
+pt	Missões do clube concluídas, convites e pedidos para entrar
+fr	Quêtes de club terminées, invitations et demandes d’adhésion
+de	Erledigte Club-Aufgaben, Einladungen und Beitrittsanfragen
+it	Missioni del club completate, inviti e richieste di entrare
+pl	Wykonane zadania klubu, zaproszenia i prośby o dołączenie
+cs	Splněné klubové úkoly, pozvánky a žádosti o vstup
+#New quests
+ru	Новые задания
+uk	Нові завдання
+es	Nuevas misiones
+pt	Novas missões
+fr	Nouvelles quêtes
+de	Neue Aufgaben
+it	Nuove missioni
+pl	Nowe zadania
+cs	Nové úkoly
+#Around noon, when new daily and weekly quests are ready
+ru	Около полудня, когда готовы новые ежедневные и еженедельные задания
+uk	Близько полудня, коли готові нові щоденні й щотижневі завдання
+es	Hacia el mediodía, cuando hay nuevas misiones diarias y semanales
+pt	Por volta do meio-dia, quando há novas missões diárias e semanais
+fr	Vers midi, quand de nouvelles quêtes du jour et de la semaine sont prêtes
+de	Gegen Mittag, wenn neue Tages- und Wochenaufgaben bereit sind
+it	Verso mezzogiorno, quando sono pronte nuove missioni giornaliere e settimanali
+pl	Około południa, gdy są gotowe nowe zadania dzienne i tygodniowe
+cs	Kolem poledne, když jsou připravené nové denní a týdenní úkoly
+#Season pass
+ru	Сезонный пропуск
+uk	Сезонний пропуск
+es	Pase de temporada
+pt	Passe de temporada
+fr	Passe de saison
+de	Saisonpass
+it	Pass stagionale
+pl	Przepustka sezonowa
+cs	Sezónní permanentka
+#When a new season starts and 3 days before it ends
+ru	Когда начинается новый сезон и за 3 дня до его конца
+uk	Коли починається новий сезон і за 3 дні до його кінця
+es	Cuando empieza una nueva temporada y 3 días antes de que termine
+pt	Quando começa uma nova temporada e 3 dias antes de terminar
+fr	Quand une nouvelle saison commence et 3 jours avant sa fin
+de	Wenn eine neue Saison beginnt und 3 Tage vor ihrem Ende
+it	Quando inizia una nuova stagione e 3 giorni prima che finisca
+pl	Gdy zaczyna się nowy sezon i 3 dni przed jego końcem
+cs	Když začíná nová sezóna a 3 dny před jejím koncem
+#Messages, friends and clubs
+ru	Сообщения, друзья и клубы
+uk	Повідомлення, друзі та клуби
+es	Mensajes, amigos y clubes
+pt	Mensagens, amigos e clubes
+fr	Messages, amis et clubs
+de	Nachrichten, Freunde und Clubs
+it	Messaggi, amici e club
+pl	Wiadomości, znajomi i kluby
+cs	Zprávy, přátelé a kluby
+#Sign in to get notifications about messages, friend requests, challenges and your club
+ru	Войдите, чтобы получать уведомления о сообщениях, заявках в друзья, вызовах и вашем клубе
+uk	Увійдіть, щоб отримувати сповіщення про повідомлення, запити в друзі, виклики та ваш клуб
+es	Inicia sesión para recibir notificaciones de mensajes, solicitudes de amistad, desafíos y tu club
+pt	Entre para receber notificações de mensagens, pedidos de amizade, desafios e do seu clube
+fr	Connectez-vous pour être notifié des messages, demandes d’ami, défis et de votre club
+de	Melde dich an, um Benachrichtigungen zu Nachrichten, Freundschaftsanfragen, Herausforderungen und deinem Club zu bekommen
+it	Accedi per ricevere notifiche su messaggi, richieste di amicizia, sfide e il tuo club
+pl	Zaloguj się, aby dostawać powiadomienia o wiadomościach, zaproszeniach, wyzwaniach i twoim klubie
+cs	Přihlas se a dostávej oznámení o zprávách, žádostech o přátelství, výzvách a svém klubu
+#Send a test notification
+ru	Отправить тестовое уведомление
+uk	Надіслати тестове сповіщення
+es	Enviar una notificación de prueba
+pt	Enviar uma notificação de teste
+fr	Envoyer une notification de test
+de	Test-Benachrichtigung senden
+it	Invia una notifica di prova
+pl	Wyślij powiadomienie testowe
+cs	Poslat zkušební oznámení
+#Sent. It should arrive in a few seconds. On a phone, lock the screen to see it.
+ru	Отправлено. Оно придёт через несколько секунд. На телефоне заблокируйте экран, чтобы увидеть его.
+uk	Надіслано. Воно прийде за кілька секунд. На телефоні заблокуйте екран, щоб побачити його.
+es	Enviada. Llegará en unos segundos. En el móvil, bloquea la pantalla para verla.
+pt	Enviada. Deve chegar em alguns segundos. No celular, bloqueie a tela para vê-la.
+fr	Envoyée. Elle arrive dans quelques secondes. Sur un téléphone, verrouillez l’écran pour la voir.
+de	Gesendet. Sie kommt in ein paar Sekunden an. Sperre am Handy den Bildschirm, um sie zu sehen.
+it	Inviata. Arriverà tra pochi secondi. Sul telefono, blocca lo schermo per vederla.
+pl	Wysłano. Dotrze za kilka sekund. Na telefonie zablokuj ekran, aby je zobaczyć.
+cs	Odesláno. Dorazí za pár sekund. Na telefonu zamkni obrazovku, abys ho viděl(a).
+#Wait a minute before sending another test.
+ru	Подождите минуту перед следующим тестом.
+uk	Зачекайте хвилину перед наступним тестом.
+es	Espera un minuto antes de enviar otra prueba.
+pt	Espere um minuto antes de enviar outro teste.
+fr	Attendez une minute avant d’envoyer un autre test.
+de	Warte eine Minute, bevor du noch einen Test sendest.
+it	Aspetta un minuto prima di inviare un’altra prova.
+pl	Odczekaj minutę przed kolejnym testem.
+cs	Počkej minutu, než pošleš další test.
+#Couldn’t send a test notification. Turn notifications off and on again.
+ru	Не удалось отправить тестовое уведомление. Выключите и снова включите уведомления.
+uk	Не вдалося надіслати тестове сповіщення. Вимкніть і знову увімкніть сповіщення.
+es	No se pudo enviar la notificación de prueba. Desactiva y vuelve a activar las notificaciones.
+pt	Não foi possível enviar a notificação de teste. Desative e ative de novo as notificações.
+fr	Impossible d’envoyer la notification de test. Désactivez puis réactivez les notifications.
+de	Die Test-Benachrichtigung konnte nicht gesendet werden. Schalte Benachrichtigungen aus und wieder ein.
+it	Impossibile inviare la notifica di prova. Disattiva e riattiva le notifiche.
+pl	Nie udało się wysłać powiadomienia testowego. Wyłącz i włącz ponownie powiadomienia.
+cs	Zkušební oznámení se nepodařilo poslat. Vypni a znovu zapni oznámení.
+#On iPhone and iPad, add Card Universe to your Home Screen first (Share → Add to Home Screen), then open it from there and turn notifications on.
+ru	На iPhone и iPad сначала добавьте Card Universe на экран «Домой» (Поделиться → На экран «Домой»), затем откройте игру оттуда и включите уведомления.
+uk	На iPhone та iPad спочатку додайте Card Universe на початковий екран (Поширити → На початковий екран), потім відкрийте гру звідти й увімкніть сповіщення.
+es	En iPhone y iPad, primero añade Card Universe a tu pantalla de inicio (Compartir → Añadir a pantalla de inicio); después ábrelo desde ahí y activa las notificaciones.
+pt	No iPhone e iPad, adicione primeiro o Card Universe à Tela de Início (Compartilhar → Adicionar à Tela de Início), depois abra-o a partir daí e ative as notificações.
+fr	Sur iPhone et iPad, ajoutez d’abord Card Universe à l’écran d’accueil (Partager → Sur l’écran d’accueil), puis ouvrez-le depuis là et activez les notifications.
+de	Füge Card Universe auf iPhone und iPad zuerst zum Home-Bildschirm hinzu (Teilen → Zum Home-Bildschirm), öffne es dann von dort und schalte Benachrichtigungen ein.
+it	Su iPhone e iPad, aggiungi prima Card Universe alla schermata Home (Condividi → Aggiungi alla schermata Home), poi aprilo da lì e attiva le notifiche.
+pl	Na iPhonie i iPadzie najpierw dodaj Card Universe do ekranu początkowego (Udostępnij → Do ekranu początkowego), potem otwórz grę stamtąd i włącz powiadomienia.
+cs	Na iPhonu a iPadu nejdřív přidej Card Universe na plochu (Sdílet → Přidat na plochu), pak hru otevři odtud a zapni oznámení.
+#Allow notifications to get them.
+ru	Разрешите уведомления, чтобы получать их.
+uk	Дозвольте сповіщення, щоб отримувати їх.
+es	Permite las notificaciones para recibirlas.
+pt	Permita as notificações para recebê-las.
+fr	Autorisez les notifications pour les recevoir.
+de	Erlaube Benachrichtigungen, um sie zu bekommen.
+it	Consenti le notifiche per riceverle.
+pl	Zezwól na powiadomienia, aby je dostawać.
+cs	Povol oznámení, abys je dostával(a).
+#Notifications aren’t available right now.
+ru	Уведомления сейчас недоступны.
+uk	Сповіщення зараз недоступні.
+es	Las notificaciones no están disponibles ahora.
+pt	As notificações não estão disponíveis agora.
+fr	Les notifications ne sont pas disponibles pour le moment.
+de	Benachrichtigungen sind gerade nicht verfügbar.
+it	Le notifiche non sono disponibili al momento.
+pl	Powiadomienia są teraz niedostępne.
+cs	Oznámení teď nejsou k dispozici.
+#Couldn’t turn notifications on. Check your connection and try again.
+ru	Не удалось включить уведомления. Проверьте подключение и попробуйте снова.
+uk	Не вдалося увімкнути сповіщення. Перевірте з’єднання і спробуйте ще раз.
+es	No se pudieron activar las notificaciones. Comprueba tu conexión e inténtalo de nuevo.
+pt	Não foi possível ativar as notificações. Verifique a ligação e tente de novo.
+fr	Impossible d’activer les notifications. Vérifiez votre connexion et réessayez.
+de	Benachrichtigungen konnten nicht eingeschaltet werden. Prüfe deine Verbindung und versuche es noch einmal.
+it	Impossibile attivare le notifiche. Controlla la connessione e riprova.
+pl	Nie udało się włączyć powiadomień. Sprawdź połączenie i spróbuj ponownie.
+cs	Oznámení se nepodařilo zapnout. Zkontroluj připojení a zkus to znovu.
+#Get notifications on your iPhone
+ru	Уведомления на вашем iPhone
+uk	Сповіщення на вашому iPhone
+es	Recibe notificaciones en tu iPhone
+pt	Receba notificações no seu iPhone
+fr	Recevez des notifications sur votre iPhone
+de	Benachrichtigungen auf deinem iPhone
+it	Ricevi notifiche sul tuo iPhone
+pl	Powiadomienia na twoim iPhonie
+cs	Oznámení na tvém iPhonu
+#Apple only sends notifications to games added to the Home Screen. It takes a few seconds:
+ru	Apple отправляет уведомления только играм, добавленным на экран «Домой». Это займёт несколько секунд:
+uk	Apple надсилає сповіщення лише іграм, доданим на початковий екран. Це займе кілька секунд:
+es	Apple solo envía notificaciones a los juegos añadidos a la pantalla de inicio. Se hace en unos segundos:
+pt	A Apple só envia notificações para jogos adicionados à Tela de Início. Leva poucos segundos:
+fr	Apple n’envoie des notifications qu’aux jeux ajoutés à l’écran d’accueil. Cela prend quelques secondes :
+de	Apple schickt Benachrichtigungen nur an Spiele auf dem Home-Bildschirm. Das dauert nur ein paar Sekunden:
+it	Apple invia notifiche solo ai giochi aggiunti alla schermata Home. Bastano pochi secondi:
+pl	Apple wysyła powiadomienia tylko do gier dodanych do ekranu początkowego. To zajmie kilka sekund:
+cs	Apple posílá oznámení jen hrám přidaným na plochu. Zabere to pár sekund:
+#Tap the Share button in Safari
+ru	Нажмите «Поделиться» в Safari
+uk	Натисніть «Поширити» в Safari
+es	Toca el botón Compartir en Safari
+pt	Toque no botão Compartilhar no Safari
+fr	Touchez le bouton Partager dans Safari
+de	Tippe in Safari auf „Teilen“
+it	Tocca il pulsante Condividi in Safari
+pl	Stuknij przycisk Udostępnij w Safari
+cs	Klepni v Safari na tlačítko Sdílet
+#Choose “Add to Home Screen”
+ru	Выберите «На экран «Домой»»
+uk	Виберіть «На початковий екран»
+es	Elige “Añadir a pantalla de inicio”
+pt	Escolha “Adicionar à Tela de Início”
+fr	Choisissez « Sur l’écran d’accueil »
+de	Wähle „Zum Home-Bildschirm“
+it	Scegli “Aggiungi alla schermata Home”
+pl	Wybierz „Do ekranu początkowego”
+cs	Vyber „Přidat na plochu“
+#Open Card Universe from your Home Screen and turn notifications on
+ru	Откройте Card Universe с экрана «Домой» и включите уведомления
+uk	Відкрийте Card Universe з початкового екрана й увімкніть сповіщення
+es	Abre Card Universe desde tu pantalla de inicio y activa las notificaciones
+pt	Abra o Card Universe a partir da Tela de Início e ative as notificações
+fr	Ouvrez Card Universe depuis l’écran d’accueil et activez les notifications
+de	Öffne Card Universe vom Home-Bildschirm und schalte Benachrichtigungen ein
+it	Apri Card Universe dalla schermata Home e attiva le notifiche
+pl	Otwórz Card Universe z ekranu początkowego i włącz powiadomienia
+cs	Otevři Card Universe z plochy a zapni oznámení
+#Got it
+ru	Понятно
+uk	Зрозуміло
+es	Entendido
+pt	Entendi
+fr	Compris
+de	Verstanden
+it	Ho capito
+pl	Rozumiem
+cs	Rozumím
+#Don’t miss a thing
+ru	Ничего не пропустите
+uk	Нічого не пропустіть
+es	No te pierdas nada
+pt	Não perca nada
+fr	Ne manquez rien
+de	Verpasse nichts
+it	Non perderti nulla
+pl	Nic cię nie ominie
+cs	Nic ti neuteče
+#Card Universe can let you know:
+ru	Card Universe может сообщить вам:
+uk	Card Universe може повідомити вас:
+es	Card Universe puede avisarte:
+pt	O Card Universe pode avisar você:
+fr	Card Universe peut vous prévenir :
+de	Card Universe kann dir Bescheid geben:
+it	Card Universe può avvisarti:
+pl	Card Universe może dać ci znać:
+cs	Card Universe ti může dát vědět:
+#When a friend sends you a message
+ru	Когда друг пишет вам сообщение
+uk	Коли друг надсилає вам повідомлення
+es	Cuando un amigo te envía un mensaje
+pt	Quando um amigo lhe envia uma mensagem
+fr	Quand un ami vous envoie un message
+de	Wenn dir ein Freund eine Nachricht schickt
+it	Quando un amico ti invia un messaggio
+pl	Gdy znajomy wyśle ci wiadomość
+cs	Když ti přítel pošle zprávu
+#When someone sends you a friend request
+ru	Когда вам отправляют заявку в друзья
+uk	Коли вам надсилають запит у друзі
+es	Cuando alguien te envía una solicitud de amistad
+pt	Quando alguém lhe envia um pedido de amizade
+fr	Quand quelqu’un vous envoie une demande d’ami
+de	Wenn dir jemand eine Freundschaftsanfrage schickt
+it	Quando qualcuno ti invia una richiesta di amicizia
+pl	Gdy ktoś wyśle ci zaproszenie do znajomych
+cs	Když ti někdo pošle žádost o přátelství
+#When a friend challenges you to a game
+ru	Когда друг вызывает вас на игру
+uk	Коли друг викликає вас на гру
+es	Cuando un amigo te desafía a una partida
+pt	Quando um amigo desafia você para um jogo
+fr	Quand un ami vous défie à une partie
+de	Wenn dich ein Freund zu einem Spiel herausfordert
+it	Quando un amico ti sfida a una partita
+pl	Gdy znajomy wyzwie cię do gry
+cs	Když tě přítel vyzve ke hře
+#When your club finishes a quest
+ru	Когда ваш клуб выполняет задание
+uk	Коли ваш клуб виконує завдання
+es	Cuando tu club completa una misión
+pt	Quando o seu clube conclui uma missão
+fr	Quand votre club termine une quête
+de	Wenn dein Club eine Aufgabe erledigt
+it	Quando il tuo club completa una missione
+pl	Gdy twój klub wykona zadanie
+cs	Když tvůj klub splní úkol
+#When new quests are ready
+ru	Когда готовы новые задания
+uk	Коли готові нові завдання
+es	Cuando hay nuevas misiones
+pt	Quando há novas missões
+fr	Quand de nouvelles quêtes sont prêtes
+de	Wenn neue Aufgaben bereit sind
+it	Quando sono pronte nuove missioni
+pl	Gdy są gotowe nowe zadania
+cs	Když jsou připravené nové úkoly
+#When your daily reward is waiting
+ru	Когда вас ждёт ежедневная награда
+uk	Коли на вас чекає щоденна нагорода
+es	Cuando te espera tu recompensa diaria
+pt	Quando a sua recompensa diária está à espera
+fr	Quand votre récompense du jour vous attend
+de	Wenn deine Tagesbelohnung wartet
+it	Quando ti aspetta il premio giornaliero
+pl	Gdy czeka na ciebie nagroda dzienna
+cs	Když na tebe čeká denní odměna
+#Before the weekend Arena cup
+ru	Перед кубком Арены выходного дня
+uk	Перед кубком Арени вихідного дня
+es	Antes de la copa de fin de semana de la Arena
+pt	Antes da taça de fim de semana da Arena
+fr	Avant la coupe du week-end de l’Arène
+de	Vor dem Wochenend-Cup der Arena
+it	Prima della coppa del weekend dell’Arena
+pl	Przed weekendowym pucharem Areny
+cs	Před víkendovým pohárem Arény
+#Messages and friend requests too, once you sign in
+ru	А после входа ещё и о сообщениях и заявках в друзья
+uk	А після входу ще й про повідомлення і запити в друзі
+es	También mensajes y solicitudes de amistad cuando inicies sesión
+pt	Também mensagens e pedidos de amizade, depois de entrar
+fr	Et aussi les messages et demandes d’ami, une fois connecté
+de	Nach der Anmeldung auch Nachrichten und Freundschaftsanfragen
+it	Anche messaggi e richieste di amicizia, dopo l’accesso
+pl	Po zalogowaniu także wiadomości i zaproszenia do znajomych
+cs	Po přihlášení i zprávy a žádosti o přátelství
+#You choose exactly which ones in Settings, and you can turn them off at any time.
+ru	Какие именно — выбираете вы в Настройках, и отключить их можно в любой момент.
+uk	Які саме — обираєте ви в Налаштуваннях, і вимкнути їх можна будь-коли.
+es	Tú eliges cuáles en Ajustes y puedes desactivarlas cuando quieras.
+pt	Você escolhe quais nas Definições e pode desativá-las a qualquer momento.
+fr	Vous choisissez lesquelles dans les Réglages, et vous pouvez les couper à tout moment.
+de	Welche genau, wählst du in den Einstellungen, und du kannst sie jederzeit ausschalten.
+it	Scegli tu quali nelle Impostazioni e puoi disattivarle quando vuoi.
+pl	Sam wybierasz które w Ustawieniach i możesz je wyłączyć w każdej chwili.
+cs	Které přesně, si vybereš v Nastavení, a kdykoli je můžeš vypnout.
+#No problem. You can turn them on later in Settings.
+ru	Хорошо. Включить их можно позже в Настройках.
+uk	Добре. Увімкнути їх можна пізніше в Налаштуваннях.
+es	Sin problema. Puedes activarlas más tarde en Ajustes.
+pt	Sem problema. Pode ativá-las mais tarde nas Definições.
+fr	Pas de souci. Vous pourrez les activer plus tard dans les Réglages.
+de	Kein Problem. Du kannst sie später in den Einstellungen einschalten.
+it	Nessun problema. Puoi attivarle più tardi nelle Impostazioni.
+pl	Nie ma sprawy. Możesz je włączyć później w Ustawieniach.
+cs	Žádný problém. Zapnout je můžeš později v Nastavení.
