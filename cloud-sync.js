@@ -200,9 +200,9 @@ function mergeProfile(bRaw,lRaw,rRaw){
  if(!b||!l||!r)return null;
  const m={...r};
  for(const k of ['games','wins'])m[k]=mergeAdd(r[k],l[k],b[k]);
- for(const k of Object.keys(l))if(!['games','wins','seen','coach'].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];
+ for(const k of Object.keys(l))if(!['games','wins','seen','coach',...(window.CUMastery?['mastery']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];
  if(Array.isArray(l.seen)||Array.isArray(r.seen))m.seen=[...new Set([...mergeArr(r.seen),...mergeArr(l.seen)])].slice(-200);
- if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
+ if(window.CUMastery&&(l.mastery||r.mastery))m.mastery=CUMastery.merge(b.mastery,l.mastery,r.mastery);if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
  return JSON.stringify(m);
 }
 function mergeScore(bRaw,lRaw,rRaw){
