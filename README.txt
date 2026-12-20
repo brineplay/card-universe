@@ -1,3 +1,17 @@
+CARD UNIVERSE 6.8.1 — SCREEN FIXES AFTER A FULL UI CHECK
+
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). No database change and no new settings. Asset versions are bumped (?v=681) so phones that already opened 6.8.0 get the new files.
+
+FIXES (requested by Restik):
+- Home: the first line of the banner title ("Game night") was cut off after the app tour. The tour no longer scrolls inside the banner.
+- Card games: game descriptions are shown in full instead of being cut after two lines.
+- Home: the daily reward button, the Quests / Collection / Inventory tiles and other words no longer run out of their boxes or break in the middle on small phones.
+- Durak: the score line no longer sits under the Reset score button.
+- Solitaire: the Waste pile label fits on small phones (and reads "Сброс" in Russian).
+- Shop: the Poker chip shop button no longer overlaps the category tabs.
+- Russian: correct word endings in quests and card counts ("1 игру", "3 карты"), and the card-game tiles, library, club and profile labels are translated.
+
+
 CARD UNIVERSE 6.8.0 — EASIER NAVIGATION AND A FIRST-TIME APP TOUR
 
 INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). When it looks right, merge into main. No database change and no new settings.
