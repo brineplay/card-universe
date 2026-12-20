@@ -28,6 +28,7 @@ The browser tests reroute the PeerJS CDN script to the local copy and point it a
 | `PLAYERS=3 npm run sweep` | Plays every party game to the end through the UI (`ONLY=hearts,spades PLAYERS=4` to pick games) |
 | `npm run pages` | Loads every page on desktop and phone sizes; reports JS errors and horizontal overflow |
 | `npm run monkey` | Random clicks on every solo page; reports JS errors |
+| `npm run haptics` | Vibration on card plays: Android-style vibrate on your plays only, the Settings switch, and the iPhone tap overlay on playable cards (simulated in Chromium) |
 | `npm run regressions` | Browser checks for fixed bugs (plain-HTTP LAN play, UNO styles, reduced motion, profile save, poker resume) |
 | `npm run saves` | Cloud-save scenarios on a fake Firebase with two devices: guest to new account, offline play on one device while another plays (merge), damaged local save, reward claimed on one device, account switching, closing the tab right after a win, purchases on two devices, large save size |
 | `npm run stats` | Statistics on the 6.1.x Firebase release only. From 6.2.0 statistics run on the account server: see `backend/test/stats.test.js` and the statistics check in `backend/test/e2e/site.e2e.cjs` |

@@ -9,6 +9,7 @@ ASSETS.push('./poker.html','./poker.css?v=711','./poker-engine.js?v=711','./poke
 ASSETS.push('./arena.html','./arena.css?v=711','./arena.js?v=711');
 ASSETS.push('./stats.html','./stats.css?v=711','./stats.js?v=711','./stats-admin.js?v=711');
 ASSETS.push('./locales.js?v=711','./reminders.js?v=711');
+ASSETS.push('./haptics.js?v=711');
 ASSETS.push('./ui-style.js?v=711','./ui-styles.css?v=711','./inter-latin.woff2','./inter-cyrillic.woff2');
 ASSETS.push('./home-hub.js?v=711','./home-hub.css?v=711');
 ASSETS.push('./puzzles.html','./puzzles.css?v=711','./puzzles.js?v=711','./puzzle-solver.js?v=711','./puzzle-coach.js?v=711','./puzzle-bank.js?v=711');
