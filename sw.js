@@ -9,6 +9,8 @@ ASSETS.push('./poker.html','./poker.css?v=710','./poker-engine.js?v=710','./poke
 ASSETS.push('./arena.html','./arena.css?v=710','./arena.js?v=710');
 ASSETS.push('./stats.html','./stats.css?v=710','./stats.js?v=710','./stats-admin.js?v=710');
 ASSETS.push('./locales.js?v=710','./reminders.js?v=710');
+// 7.2 game modules: registry, bot framework, engines and table UIs
+ASSETS.push('./games-meta.js?v=710','./party-games/bots.js?v=710','./party-games/gin.js?v=710','./party-games/gin-ui.js?v=710');
 ASSETS.push('./ui-style.js?v=710','./ui-styles.css?v=710','./inter-latin.woff2','./inter-cyrillic.woff2');
 ASSETS.push('./home-hub.js?v=710','./home-hub.css?v=710');
 ASSETS.push('./puzzles.html','./puzzles.css?v=710','./puzzles.js?v=710','./puzzle-solver.js?v=710','./puzzle-coach.js?v=710','./puzzle-bank.js?v=710');

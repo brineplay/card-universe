@@ -37,7 +37,8 @@ function card(c,click=null,chosen=false,recommended=false){
 function row(parent,label,cards){let group=el('div','coach-table-group');group.append(el('h3','',label));let r=el('div','coach-card-row');if(cards?.length)for(let c of cards)r.append(card(c));else r.append(el('span','coach-empty','Empty'));group.append(r);parent.append(group);return r}
 function pill(box,text){if(text!==null&&text!==undefined&&text!=='')box.append(el('span','coach-pill',String(text)))}
 function nameOf(p){if(p===0)return 'You';if(p===1)return 'Max';return 'Training bot '+p}
-function board(v,node){
+// 7.2 game modules draw their own practice table and name their own moves (module.coach.board / label).
+function board(v,node){const MC=L.modCoach&&L.modCoach(v.id);if(MC&&MC.board){node.replaceChildren();MC.board(v,node,{row,pill,el,nameOf});return}
  node.replaceChildren();let m=el('div','coach-metrics');
  if(v.stock!==undefined)pill(m,'Cards to draw: '+v.stock);
  if(v.active)pill(m,'Match: '+(v.active.length===1?B.symbol(v.active):colorText(v.active)));
@@ -147,7 +148,7 @@ function renderLesson(){
 // Practice is deliberately separate from the game leaderboard and economy. It uses only the in-memory engine.
 function stopPractice(){token++;practice=null;selected=null;hint=false;practiceFinished=false;guided=false;route=null;guideIndex=0;guideIntro=false;hintStage=0;hintAction=null;pendingUndo=null;gate=null;seenCards=new Set();$('undoBox')&&($('undoBox').hidden=true)}
 function actionCard(v,a){return v.hand.find(c=>c.id===a.id)}
-function labelAction(a,v,hide=false){
+function labelAction(a,v,hide=false){const MC=L.modCoach&&L.modCoach(v.id);if(MC&&MC.label){const t=MC.label(a,v,hide);if(t)return t}
  let c=hide?'a face-down card':cardName(actionCard(v,a));let target=a.target!==null&&a.target!==undefined?' → '+nameOf(a.target):'',color=a.color?' → '+colorText(a.color):'';
  switch(a.type){
   case 'play':return 'Play '+c+color+target;

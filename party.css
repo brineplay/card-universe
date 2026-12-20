@@ -73,3 +73,55 @@ html[data-table=midnight] .party-board{background:#1d2d4a!important}html[data-ta
 .party-battle .durak-deck-empty{gap:8px;font-size:12px;color:#d8e2d3}
 .party-battle .durak-deck-empty strong{color:#f3dca5}
 .party-battle .durak-zone-label{flex:0 0 100%;order:-1;text-align:center;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#cfdac9b3;margin-bottom:-4px}
+/* 7.2 game modules: shared panels (party.js ctx helpers) and the Gin Rummy table */
+.party-app .cu-gm-table{flex-direction:column;align-items:stretch;gap:10px}
+.party-app .cu-gm-panel{background:#0d1d16cc;border:1px solid #d7b96a55;border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px;box-shadow:inset 0 1px 0 #ffffff10}
+.party-app .cu-gm-panel-title{font-size:12px;font-weight:800;letter-spacing:.4px;color:#ecd59a;text-transform:uppercase}
+.party-app .cu-gm-mini{width:40px!important;height:60px!important}.party-app .cu-gm-mini .rank{font-size:17px!important}.party-app .cu-gm-mini .pip{font-size:13px!important}.party-app .cu-gm-mini .corner{font-size:7px!important}
+.party-app .cu-gm-scores{width:100%;border-collapse:collapse;font-size:13px}.party-app .cu-gm-scores th,.party-app .cu-gm-scores td{padding:6px 8px;text-align:right;border-bottom:1px solid #ffffff14}.party-app .cu-gm-scores th:first-child,.party-app .cu-gm-scores td:first-child{text-align:left;color:#c8d3c6}.party-app .cu-gm-scores th{color:#ecd59a;font-size:12px}.party-app .cu-gm-scores .cu-gm-foot td{font-weight:900;font-size:15px;color:#fff3cf;border-bottom:0;border-top:2px solid #d7b96a88}
+.party-app .cu-gm-trick{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.party-app .cu-gm-play{display:flex;flex-direction:column;align-items:center;gap:3px}.party-app .cu-gm-play.won .fcard{outline:3px solid #f2d48b}
+.party-app .cu-gm-melds{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.party-app .cu-gm-meld{display:flex;flex-direction:column;gap:3px;padding:6px;border-radius:10px;border:1px solid #ffffff1f;background:#0003}.party-app .cu-gm-meld-cards{display:flex}.party-app .cu-gm-meld-cards .fcard+.fcard{margin-left:-18px}.party-app .cu-gm-meld.legal{cursor:pointer;border-color:#f2d48b;box-shadow:0 0 0 2px #f2d48b66,0 0 18px #f2d48b55;animation:cu-gm-glow 1.4s ease-in-out infinite alternate}
+.party-app .cu-gm-bids{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.party-app .cu-gm-persona{display:block;color:#ecd59a;font-size:10px;margin-top:2px}
+.party-app .cu-gm-pop{animation:cu-gm-pop .22s ease-out}
+.party-app .cu-gm-result{margin:6px 0 12px}
+.party-app .cu-gm-rules h3{font-size:14px;color:#ecd59a;margin:12px 0 4px}.party-app .cu-gm-rules p{margin:0 0 6px;line-height:1.45;font-size:13px}
+@keyframes cu-gm-pop{0%{transform:scale(1)}45%{transform:scale(.9)}100%{transform:scale(1)}}
+@keyframes cu-gm-glow{from{box-shadow:0 0 0 2px #f2d48b55,0 0 8px #f2d48b33}to{box-shadow:0 0 0 2px #f2d48b,0 0 20px #f2d48b77}}
+.party-app .gin-scorebar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.party-app .gin-score{background:linear-gradient(160deg,#10241b,#0a1712);border:1px solid #d7b96a44;border-radius:12px;padding:7px 10px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 8px;min-width:0}
+.party-app .gin-score.me{border-color:#e8cd85aa}.party-app .gin-score small{font-size:11px;color:#c9d5c6;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.party-app .gin-score strong{font-size:22px;color:#f4dc9c;font-variant-numeric:tabular-nums;grid-row:span 1}
+.party-app .gin-track{grid-column:1/-1;height:4px;border-radius:4px;background:#ffffff14;overflow:hidden}.party-app .gin-track i{display:block;height:100%;background:linear-gradient(90deg,#b8913e,#f2d48b);transition:width .5s}
+.party-app .gin-boxes{grid-column:1/-1;font-size:10px!important}
+.party-app .gin-piles{display:flex;justify-content:center;gap:26px;padding:6px 0}.party-app .gin-pile{display:flex;flex-direction:column;align-items:center;gap:5px}.party-app .gin-pile small{font-size:11px;color:#d9e2d6}.party-app .gin-empty{width:58px;height:88px;border:2px dashed #ffffff2a;border-radius:8px}
+.party-app .gin-pile .fcard.legal{animation:cu-gm-glow 1.4s ease-in-out infinite alternate}
+.party-app .gin-known{text-align:center}.party-app .gin-known small{color:#c9d5c6;font-size:11px}.party-app .gin-known-cards{display:flex;justify-content:center;gap:4px;margin-top:4px}
+.party-app .gin-hand{width:100%;display:flex;flex-direction:column;gap:8px}
+.party-app .gin-hand-info{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.party-app .gin-hand-info span{font-size:12px;font-weight:800;border-radius:20px;padding:4px 10px;background:#1d2b24;border:1px solid #ffffff22;color:#dfe7dc}
+.party-app .gin-dw{color:#ffd9a3!important;border-color:#d99a4e66!important}.party-app .gin-dw.low{color:#c9f1c9!important;border-color:#6dbb7c88!important;background:#173022!important}.party-app .gin-dw.zero{color:#18271f!important;background:#f2d48b!important}
+.party-app .gin-can-knock{background:#f2d48b!important;color:#1c2a21!important;border-color:#f2d48b!important}
+.party-app .gin-groups{display:flex;flex-wrap:wrap;gap:10px 12px;align-items:flex-end}
+.party-app .gin-group{display:flex;padding:6px 6px 6px 6px;border-radius:12px}.party-app .gin-group.meld{background:linear-gradient(160deg,#d7b96a2e,#d7b96a12);border:1px solid #d7b96a99;box-shadow:inset 0 0 12px #d7b96a22}.party-app .gin-group.dead{border:1px dashed #ffffff30}
+.party-app .gin-group .fcard+.fcard{margin-left:-24px}.party-app .gin-group.dead .fcard+.fcard{margin-left:-14px}
+.party-app .gin-group .fcard.chosen{transform:translateY(-10px);z-index:2}
+.party-app .gin-group .fcard:disabled{opacity:1;cursor:default}
+.party-app .gin-taken::after{content:"↩";position:absolute;right:3px;bottom:2px;font-size:12px;color:#f2d48b;z-index:3}
+.party-app .gin-fresh{box-shadow:0 0 0 2px #7fd3a0,0 4px 12px #0007}
+.party-app .gin-after{color:#d9e2d6;font-size:12px}
+.party-app .gin-hint{align-self:center}
+.party-app .gin-laid{outline:2px solid #f2d48b;outline-offset:-2px}
+.party-app .gin-arranged{display:flex;flex-wrap:wrap;gap:6px}.party-app .gin-arranged.small .gin-group{padding:4px}.party-app .gin-arranged.small .fcard+.fcard{margin-left:-20px}
+.party-app .gin-summary{display:flex;flex-direction:column;gap:8px;align-items:stretch;background:#0b1a13d9;border:1px solid #d7b96a66;border-radius:14px;padding:12px}
+.party-app .gin-summary-kind{font-size:22px;font-weight:900;color:#f4dc9c;text-align:center;letter-spacing:.5px}.party-app .gin-summary.kind-undercut .gin-summary-kind{color:#ffb9a6}.party-app .gin-summary.kind-gin .gin-summary-kind{text-shadow:0 0 14px #f2d48b99}
+.party-app .gin-summary-points{text-align:center;margin:0;font-weight:800}
+.party-app .gin-summary-side{display:flex;flex-direction:column;gap:4px;padding:6px;border-radius:10px;background:#ffffff08}.party-app .gin-summary-side.won{background:#d7b96a1a}.party-app .gin-summary-side>small{color:#d9e2d6;font-size:11px}
+.party-app .gin-final{display:flex;flex-direction:column;gap:8px;background:linear-gradient(170deg,#12291e,#0a1510);border:1px solid #d7b96a88;border-radius:16px;padding:14px}
+.party-app .gin-final-title{font-size:20px;font-weight:900;color:#f4dc9c;text-align:center}.party-app .gin-shutout{text-align:center;color:#ffd38f}
+.party-app .gin-history{display:flex;flex-direction:column;gap:2px}.party-app .gin-history small{color:#c9d5c6;font-size:11px}
+.party-app .gin-seat-score{display:block;color:#f4dc9c;font-weight:800}.party-app .gin-dealer{display:inline-block;margin-top:2px;font-size:9px!important;padding:1px 6px;border-radius:10px;background:#f2d48b;color:#1c2a21!important;font-weight:800}
+.party-app #friendHand:has(.gin-hand){overflow:visible}
+.party-app:has(.gin-hand) .hand-layout-bar,.party-app:has(.gin-hand) .hand-layout-note{display:none}
+.party-app .gin-note{text-align:center;color:#d9e2d6}
+@media(max-width:600px){.party-app .gin-piles{gap:18px}.party-app .gin-group .fcard+.fcard{margin-left:-30px}.party-app .gin-group.dead .fcard+.fcard{margin-left:-30px}.party-app .gin-groups{gap:8px}.party-app .gin-group{padding:4px}}
+@media(prefers-reduced-motion:reduce){.party-app .cu-gm-meld.legal,.party-app .gin-pile .fcard.legal,.party-app .cu-gm-pop{animation:none}}

@@ -58,7 +58,9 @@ function simple(t){
 }
 function specialWhy(t){return ({
  skip:'This makes the next player miss a turn.',reverse:'This changes whose turn comes next. With two people, the other person misses a turn.',all:'Everyone else misses a turn, so you go again.',discard:'Put down your other cards of this color together.',d1:'The next player picks up one more card.',d2:'The next player picks up two cards.',d4:'This can make the next player pick up four cards.',d5:'The next player picks up five more cards.',d6:'The next player picks up six cards.',d10:'The next player picks up ten cards.',r4:'The order reverses and another player has to pick up four.',roulette:'The next player picks up cards until the chosen color appears.',wild:'A Wild card lets you choose what color everyone must match next.',flip:'Everyone turns all cards over. The other side has different colors and actions.',skip2:'Two other turns are skipped.',swap:'You exchange your cards with the chosen player.',target:'The chosen player must pick up two cards.',hit:'The launcher may give another player extra cards.',attack:'The launcher may give another player extra cards.',power:'This changes your power, which can let you match a second color.',powerall:'This changes every player’s power.',point:'Choose someone to receive a vote. Each vote means extra cards.',pile:'This starts a pile that can grow with matching colors.',link:'Two connected players can share extra cards.',team:'You exchange cards with your partner.',partner:'Your partner can get rid of cards of this color.'})[t]||''}
-function why(id,v,a,playerName=()=> 'Max'){
+// 7.2 game modules explain their own moves (module.coach.why).
+const modCoach=id=>root.PartyEngine&&root.PartyEngine.module&&root.PartyEngine.module(id)&&root.PartyEngine.module(id).coach||null;
+function why(id,v,a,playerName=()=> 'Max'){if(modCoach(id)&&modCoach(id).why)return modCoach(id).why(v,a);
  const c=v.hand.find(x=>x.id===a.id),cn=card(c),top=v.top?.at(-1),nm=i=>playerName(i),sameSymbol=c&&top&&c.s===top.s;
  switch(a.type){
  case 'play':
@@ -94,6 +96,7 @@ function why(id,v,a,playerName=()=> 'Max'){
  default:return 'Follow the highlighted button to continue. Watch how the table changes.';
  }
 }
+if(root.PartyEngine&&root.PartyEngine.catalog)for(const [id] of root.PartyEngine.catalog){const M=modCoach(id);if(M&&M.goal)goals[id]=M.goal}
 root.CUCoachBeginner={goals,symbol,rank,card,simple,why,specialWhy};
 if(typeof module!=='undefined')module.exports=root.CUCoachBeginner;
 })(typeof window==='undefined'?globalThis:window);

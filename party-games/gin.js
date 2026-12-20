@@ -438,7 +438,7 @@
       score: s.score.slice(),
       boxes: s.boxes.slice(),
       handNo: s.hand,
-      target: s.target,
+      targetScore: s.target,
       taken: s.actor === p ? s.taken : null,
       forceStock: !!s.forceStock,
       offer: s.phase === "offer" ? s.offer : null,
@@ -510,7 +510,7 @@
     const hand = s.h[p],
       opts = hand.filter((c) => c.id !== s.taken);
     if (cfg.L <= 0) {
-      // casual: the highest unmatched card (sometimes another unmatched card): the highest unmatched card (casual sometimes another unmatched card)
+      // casual and normal: the highest unmatched card (casual sometimes another unmatched card)
       const ar = arrange(hand),
         dead = ar.dead.filter((c) => c.id !== s.taken);
       let c = dead[0] || opts.slice().sort((a, b) => pts(b) - pts(a))[0];
@@ -774,6 +774,376 @@
     return policy(s, p, legal, cfg, H);
   }
 
+
+  /* ---------- Coach Max (tutorial lessons, practice hints, drills, post-match review) ---------- */
+  // Hints from what the player can see (view), never from hidden cards.
+  function recommendView(v) {
+    const legal = (v && v.legal) || [];
+    if (!legal.length) return null;
+    const hand = v.hand || [];
+    const K = { opp: v.oppKnown || [], oppIds: new Set(), threw: new Set(), pile: new Set() };
+    const find = (t, id, meld) => legal.find((a) => a.type === t && (id === undefined || a.id === id) && (meld === undefined || a.meld === meld));
+    if (v.phase === "hand") return legal[0];
+    if (v.phase === "offer" || v.phase === "draw") {
+      const top = v.top && v.top[0],
+        take = find("take"),
+        other = legal.find((a) => a.type !== "take");
+      if (!take || !top) return other || legal[0];
+      const cur = arrange(hand).dw,
+        after = Math.min(...hand.map((c) => arrange([...hand.filter((x) => x.id !== c.id), top]).dw));
+      const melded = arrange([...hand, top]).melds.some((m) => m.some((c) => c.id === top.id));
+      return melded && after < cur ? take : other || take;
+    }
+    if (v.phase === "discard") {
+      const opts = hand.filter((c) => c.id !== v.taken);
+      const scored = opts
+        .map((c) => {
+          const rest = hand.filter((x) => x.id !== c.id);
+          return { c, dw: arrange(rest).dw, score: -arrange(rest).dw - 0.85 * potential(c, rest, K) - 0.6 * Math.max(0, danger(c, K)) + pts(c) * 0.02 };
+        })
+        .sort((a, b) => b.score - a.score);
+      const g = scored.filter((x) => x.dw === 0)[0];
+      if (g) return find("gin", g.c.id);
+      const k = scored.filter((x) => x.dw <= 10).sort((a, b) => a.dw - b.dw)[0];
+      if (k) return find("knock", k.c.id);
+      return find("discard", scored[0].c.id) || legal[0];
+    }
+    if (v.phase === "layoff" && v.knock) {
+      const b = bestLayoff(hand, v.knock.melds.map((m) => m.slice()));
+      const f = b.seq[0];
+      return (f && find("layoff", f.id, f.meld)) || find("done");
+    }
+    return legal[0];
+  }
+  const cardIn = (v, id) => (v.hand || []).find((c) => c.id === id) || null;
+  function why(v, a) {
+    if (!a) return "";
+    const c = a.id !== undefined ? cardIn(v, a.id) : null,
+      top = v.top && v.top[0];
+    const rest = c ? (v.hand || []).filter((x) => x.id !== c.id) : null;
+    switch (a.type) {
+      case "take":
+        return "Take the " + label(top) + ". It joins cards you already hold in a meld, so your deadwood goes down.";
+      case "draw":
+        return "Draw from the stock. The " + label(top) + " does not fit with your cards, and taking it would show Max what you collect.";
+      case "pass":
+        return "Pass. The " + label(top) + " does not join a meld in your hand.";
+      case "discard":
+        return "Throw away the " + label(c) + ". It is not part of a meld and it costs " + pts(c) + " points. Your deadwood becomes " + arrange(rest).dw + ".";
+      case "knock":
+        return "Knock and discard the " + label(c) + ". Your deadwood is then " + arrange(rest).dw + ", which is 10 or less, so you can end the hand before Max improves.";
+      case "gin":
+        return "Go gin: discard the " + label(c) + " and every other card is in a meld. Gin earns 25 extra points and Max cannot lay off.";
+      case "layoff":
+        return "Lay off the " + label(c) + " on Max's meld. It fits there, so it no longer counts against you.";
+      case "done":
+        return "None of your other cards fit on Max's melds. Tap Done to score the hand.";
+      case "next":
+        return "Start the next hand.";
+    }
+    return "";
+  }
+  function nudge(v, a) {
+    if (!a) return "Count your deadwood: the points of the cards that are not in a meld.";
+    if (a.type === "take" || a.type === "draw" || a.type === "pass")
+      return "Look at the top card of the discard pile. Does it make a set or a run with cards you hold?";
+    if (a.type === "knock") return "Count your deadwood after a discard. Is it 10 or less?";
+    if (a.type === "gin") return "Can you discard a card and have every other card in a meld?";
+    if (a.type === "layoff" || a.type === "done") return "Look at Max's melds. Does one of your loose cards extend a set or a run?";
+    return "Keep your melds together. Which loose card costs you the most points?";
+  }
+  function judge(v, a) {
+    const rec = recommendView(v);
+    if (!rec || !a || (rec.type === a.type && rec.id === a.id && rec.meld === a.meld)) return null;
+    if (a.type === "discard" && rec.type === "knock") return "You could have knocked here: your deadwood was low enough.";
+    if (a.type === "discard" && rec.type === "gin") return "You had gin! Every card but one was in a meld.";
+    if (a.type === "discard" && rec.type === "discard") {
+      const c = cardIn(v, a.id),
+        b = cardIn(v, rec.id);
+      const dwA = arrange(v.hand.filter((x) => x.id !== a.id)).dw,
+        dwB = arrange(v.hand.filter((x) => x.id !== rec.id)).dw;
+      if (dwA > dwB) return "Throwing the " + label(c) + " keeps more deadwood than throwing the " + label(b) + ".";
+      return null;
+    }
+    if (a.type === "draw" && rec.type === "take") return "The discard would have joined a meld in your hand.";
+    if (a.type === "done" && rec.type === "layoff") return "One of your cards still fitted on Max's melds.";
+    return null;
+  }
+  // Positions for lessons and drills: exact cards for the player, the upcard, optional known opponent cards;
+  // everything else is dealt from a seeded shuffle, so a position is the same every time.
+  const CODE = (x) => ({ r: x.slice(0, -1), s: x.slice(-1) });
+  function position(spec) {
+    return () => {
+      const E = ENGINE();
+      const s = E.create("gin", 2, spec.seed || 2026);
+      const pool = [...s.deck, ...s.h[0], ...s.h[1], ...s.discard].sort((a, b) => a.id - b.id);
+      const pick = (code) => {
+        const q = CODE(code),
+          i = pool.findIndex((c) => c.r === q.r && c.s === q.s);
+        if (i < 0) throw Error("Gin position: card unavailable " + code);
+        return pool.splice(i, 1)[0];
+      };
+      const mine = spec.hand.map(pick),
+        opp = (spec.opp || []).map(pick),
+        top = spec.top ? pick(spec.top) : null,
+        under = (spec.under || []).map(pick);
+      const r = B.rng(spec.seed || 2026);
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(r() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      while (opp.length < (spec.oppCount || 10)) opp.push(pool.pop());
+      const stock = spec.stock === undefined ? 31 - under.length : spec.stock;
+      const deck = pool.splice(0, Math.min(stock, pool.length));
+      Object.assign(s, {
+        h: [mine, opp],
+        deck,
+        discard: [...pool, ...under, ...(top ? [top] : [])],
+        phase: spec.phase,
+        actor: 0,
+        dealer: spec.dealer === undefined ? 1 : spec.dealer,
+        offer: spec.phase === "offer" ? 0 : null,
+        forceStock: false,
+        taken: spec.taken ? mine.find((c) => c.r === CODE(spec.taken).r && c.s === CODE(spec.taken).s).id : null,
+        knock: null,
+        lay: [],
+        seen: (spec.seen || []).map(([p, t, code]) => ({ p, t, id: [...mine, ...opp, ...under, top].find((c) => c && c.r === CODE(code).r && c.s === CODE(code).s).id })),
+        turns: spec.turns || 4,
+        result: null,
+        handOnly: true,
+        hand: 1,
+        rev: 0,
+        winners: [],
+        last: "",
+        lastPlayer: -1,
+      });
+      if (spec.knock) {
+        // the opponent knocked: their melds (exact cards) and deadwood cards are in opp
+        const ar = arrange(opp);
+        s.knock = { p: 1, gin: false, melds: ar.melds, dead: ar.dead, dw: ar.dw };
+      }
+      return s;
+    };
+  }
+  const TOPICS = [
+    "Reach 100 points before your opponent. You win a hand by knocking with less deadwood than your opponent, or by going gin.",
+    "52 cards, ten each. A meld is three or four cards of one rank, or three or more cards in a row of one suit. Ace is low. Cards outside melds are deadwood: Ace 1, number cards their value, J, Q and K 10.",
+    "Each turn draw one card, from the stock or the top of the discard pile, then discard one. With 10 or less deadwood you may knock; with none you go gin. After a knock the other player lays off cards on the knocker's melds.",
+    "Throw away high unmatched cards early. Watch which cards your opponent picks up and do not feed them. Knock as soon as your deadwood is low, unless you are close to gin.",
+  ];
+  const GOAL = "Win hands by knocking with low deadwood or by going gin, and reach 100 points first.";
+  const LAY = { hand: ["8♥", "K♣", "Q♠", "2♦", "2♥", "9♠", "J♠", "4♣", "A♦", "10♣"], opp: ["5♥", "6♥", "7♥", "3♠", "3♦", "3♣", "10♦", "J♦", "Q♦", "A♣"] };
+  const LAY_SPEC = { seed: 16, phase: "layoff", knock: true, hand: LAY.hand, opp: LAY.opp };
+  const layMeld = () => position(LAY_SPEC)().knock.melds.findIndex((m) => m.some((c) => c.r === "7" && c.s === "♥"));
+  function lessons(K) {
+    const { q, option } = K;
+    const C = (x) => CODE(x);
+    const TAGS = ["meld-timing", "meld-timing", "deadwood", "knock-timing", "knock-timing", "deadwood"];
+    return [
+      q(
+        "Take the upcard or pass",
+        "The deal is done and the upcard is 7♥. You hold 7♣ and 7♦. Take the upcard or pass?",
+        "7♥ makes a set with 7♣ and 7♦, so taking it turns three loose cards into a meld.",
+        position({ seed: 11, phase: "offer", hand: ["7♣", "7♦", "K♠", "Q♥", "9♣", "4♠", "2♦", "J♦", "5♣", "8♥"], top: "7♥" }),
+        [option("Take 7♥", "take"), option("Pass", "pass")],
+        0,
+      ),
+      q(
+        "Draw or take the discard",
+        "You hold 5♠ 6♠ and the discard pile shows 4♠. Take the 4♠ or draw from the stock?",
+        "4♠ completes the run 4♠ 5♠ 6♠. A card that finishes a meld is worth taking from the discard pile.",
+        position({ seed: 12, phase: "draw", hand: ["5♠", "6♠", "K♣", "Q♦", "9♥", "J♠", "2♣", "8♦", "10♥", "3♥"], top: "4♠" }),
+        [option("Draw from the stock", "draw"), option("Take 4♠", "take")],
+        1,
+      ),
+      q(
+        "Throw your highest loose card",
+        "You have two melds and five loose cards: K♣, 9♦, 3♥, 2♠ and A♣. Which card should you discard?",
+        "K♣ is not in a meld and costs 10 points, the most of your loose cards. Throwing it lowers your deadwood the most.",
+        position({ seed: 13, phase: "discard", hand: ["4♠", "5♠", "6♠", "8♣", "8♥", "8♦", "K♣", "9♦", "3♥", "2♠", "A♣"] }),
+        [option("Discard 2♠", "discard", C("2♠")), option("Discard K♣", "discard", C("K♣")), option("Discard 8♣", "discard", C("8♣"))],
+        1,
+      ),
+      q(
+        "Knock with 10 or less",
+        "After you discard K♦ your loose cards are 3♣, 2♥ and A♠: 6 points. What is the strongest move?",
+        "With 6 deadwood (10 or less) you may knock: discard K♦ face down and end the hand while Max still holds many points.",
+        position({ seed: 14, phase: "discard", hand: ["4♠", "5♠", "6♠", "7♠", "9♣", "9♥", "9♦", "K♦", "3♣", "2♥", "A♠"] }),
+        [option("Discard K♦ and keep playing", "discard", C("K♦")), option("Knock, discarding K♦", "knock", C("K♦")), option("Gin with K♦", "gin", C("K♦"))],
+        1,
+      ),
+      q(
+        "Go gin",
+        "Discard 8♣ and every other card is in a meld. What do you do?",
+        "No deadwood at all is gin. Gin scores 25 extra points plus Max's deadwood, and Max cannot lay off.",
+        position({ seed: 15, phase: "discard", hand: ["2♥", "3♥", "4♥", "5♥", "J♠", "J♦", "J♣", "6♦", "7♦", "8♦", "8♣"] }),
+        [option("Knock, discarding 8♣", "knock", C("8♣")), option("Go gin, discarding 8♣", "gin", C("8♣")), option("Discard 8♣", "discard", C("8♣"))],
+        1,
+      ),
+      q(
+        "Lay off after a knock",
+        "Max knocked with the run 5♥ 6♥ 7♥ among his melds. You hold 8♥. What should you do with it?",
+        "8♥ extends Max's run 5♥ 6♥ 7♥. Laying it off removes 8 points from your deadwood.",
+        position(LAY_SPEC),
+        [option("Lay off 8♥ on the run", "layoff", C("8♥"), { meld: layMeld() }), option("Done: keep 8♥", "done")],
+        0,
+      ),
+    ].map((x, i) => Object.assign(x, { tag: TAGS[i] }));
+  }
+  // Practice drills (dev/coach-drills-verify.cjs plays every option out many times with the cards Max cannot see
+  // shuffled: the answer must win the hand more often).
+  function drills(K) {
+    const { option } = K;
+    const C = (x) => CODE(x);
+    return [
+      {
+        id: "dr-dw-gin1",
+        tag: "deadwood",
+        game: "gin",
+        ask: "You hold two melds and five loose cards: K♥, 9♠, 6♥, 2♦ and A♥. Which card do you discard?",
+        explain: "K♥ is the loose card that costs the most. Throwing it cuts your deadwood by 10 and brings a knock closer.",
+        build: position({ seed: 31, phase: "discard", turns: 3, hand: ["3♣", "4♣", "5♣", "Q♠", "Q♥", "Q♦", "K♥", "9♠", "6♥", "2♦", "A♥"] }),
+        options: [option("Discard 2♦", "discard", C("2♦")), option("Discard K♥", "discard", C("K♥")), option("Discard Q♠", "discard", C("Q♠"))],
+        good: 1,
+        check: "rollout",
+      },
+      {
+        id: "dr-dw-gin2",
+        tag: "deadwood",
+        game: "gin",
+        ask: "Your run 7♦ 8♦ 9♦ 10♦ is complete. Which card do you discard: K♠, 10♦ or A♠?",
+        explain: "Keep the run together and throw K♠, the highest loose card. Breaking the run or throwing the Ace leaves more deadwood.",
+        build: position({ seed: 32, phase: "discard", turns: 3, hand: ["7♦", "8♦", "9♦", "10♦", "J♣", "J♥", "5♠", "K♠", "4♥", "3♣", "A♠"] }),
+        options: [option("Discard 10♦", "discard", C("10♦")), option("Discard A♠", "discard", C("A♠")), option("Discard K♠", "discard", C("K♠"))],
+        good: 2,
+        check: "rollout",
+      },
+      {
+        id: "dr-kt-gin1",
+        measure: "points",
+        tag: "knock-timing",
+        game: "gin",
+        ask: "Discarding K♠ leaves every other card in a meld. Discarding 4♣ lets you knock with 10. Which is better?",
+        explain: "Gin can never be undercut and scores 25 extra. A knock with 10 deadwood can lose to an undercut.",
+        build: position({ seed: 33, phase: "discard", turns: 5, hand: ["A♣", "2♣", "3♣", "4♣", "7♠", "7♥", "7♦", "9♥", "10♥", "J♥", "K♠"] }),
+        options: [option("Knock, discarding 4♣", "knock", C("4♣")), option("Go gin, discarding K♠", "gin", C("K♠"))],
+        good: 1,
+        check: "rollout",
+      },
+      {
+        id: "dr-kt-gin2",
+        measure: "points",
+        tag: "knock-timing",
+        game: "gin",
+        ask: "Only 3 cards are left in the stock. Discard K♣ and only A♥ is outside your melds. Knock now, or keep playing for gin?",
+        explain: "You will not draw again: after Max's turn only two cards are left and the hand is void. Knock now with 1 deadwood and take the points.",
+        build: position({ seed: 34, phase: "discard", turns: 12, stock: 3, hand: ["5♠", "6♠", "7♠", "Q♣", "Q♦", "Q♥", "8♦", "9♦", "10♦", "A♥", "K♣"] }),
+        options: [option("Discard K♣ and keep playing", "discard", C("K♣")), option("Knock, discarding K♣", "knock", C("K♣"))],
+        good: 1,
+        check: "rollout",
+      },
+      {
+        id: "dr-mt-gin1",
+        tag: "meld-timing",
+        game: "gin",
+        ask: "The discard pile shows 9♣. You hold 9♥ and 9♠. Take the 9♣ or draw from the stock?",
+        explain: "9♣ completes a set of nines at once. A card from the stock only helps you sometimes.",
+        build: position({ seed: 35, phase: "draw", turns: 2, hand: ["9♥", "9♠", "K♦", "Q♣", "J♠", "2♥", "3♦", "6♣", "7♥", "4♠"], top: "9♣" }),
+        options: [option("Draw from the stock", "draw"), option("Take 9♣", "take")],
+        good: 1,
+        check: "rollout",
+      },
+    ];
+  }
+  // Post-match review: each hand is played out to its end; score = 0.5 + points margin / 80 (clamped).
+  const analyzer = {
+    memory: true,
+    public: ["discard"],
+    maxSamples: 16,
+    scrub(s) {
+      s.handOnly = true;
+      s.ai = [{ level: "rollout" }, { level: "rollout" }];
+    },
+    score(s, seat) {
+      const r = s.result;
+      if (s.phase !== "end" || !r || r.winner === null || r.winner === undefined) return 0.5;
+      const m = r.winner === seat ? r.points : -r.points;
+      return Math.max(0, Math.min(1, 0.5 + m / 80));
+    },
+    tag(ctx) {
+      const a = ctx.a || {},
+        b = ctx.b || {},
+        v = ctx.view || {};
+      const k = (x) => x.type === "knock" || x.type === "gin";
+      if (k(a) || k(b)) return "knock-timing";
+      if (["take", "draw", "pass"].includes(a.type)) return "meld-timing";
+      if (a.type === "layoff" || a.type === "done") return "deadwood";
+      if (a.type === "discard" && b.type === "discard" && v.hand) {
+        const dw = (id) => arrange(v.hand.filter((c) => c.id !== id)).dw;
+        return dw(a.id) > dw(b.id) ? "deadwood" : "card-memory";
+      }
+      return "deadwood";
+    },
+  };
+  // Coach Max practice table (tutorial.html): K = {row, pill, el, nameOf}
+  function practiceBoard(v, node, K) {
+    const m = K.el("div", "coach-metrics");
+    K.pill(m, "Cards to draw: " + v.stock);
+    K.pill(m, "Your deadwood: " + v.deadwood);
+    K.pill(m, "Your melds: " + v.mine.melds.length);
+    node.append(m);
+    if (v.knock && v.phase === "layoff") v.knock.melds.forEach((mm, i) => K.row(node, "Max's meld " + (i + 1), mm));
+    K.row(node, v.phase === "offer" ? "Upcard" : "Discard pile", v.top);
+    if (v.oppKnown && v.oppKnown.length) K.row(node, "Max holds (taken from the discard)", v.oppKnown);
+    if (v.mine.melds.length) {
+      const byId = new Map(v.hand.map((c) => [c.id, c]));
+      v.mine.melds.forEach((ids, i) => K.row(node, "Your meld " + (i + 1), ids.map((id) => byId.get(id))));
+    }
+  }
+  function actionLabel(a, v, hide) {
+    const c = a.id !== undefined ? cardIn(v, a.id) : null,
+      top = v.top && v.top[0];
+    switch (a.type) {
+      case "take":
+        return "Take " + label(top) + " from the discard pile";
+      case "draw":
+        return "Draw from the stock";
+      case "pass":
+        return "Pass";
+      case "discard":
+        return "Discard " + (hide ? "a card" : label(c));
+      case "knock":
+        return "Knock, discarding " + label(c);
+      case "gin":
+        return "Go gin, discarding " + label(c);
+      case "layoff":
+        return "Lay off " + label(c) + " on meld " + (a.meld + 1);
+      case "done":
+        return "Done laying off";
+      case "next":
+        return "Next hand";
+    }
+    return "";
+  }
+  const coach = {
+    seats: 2,
+    board: practiceBoard,
+    label: actionLabel,
+    topics: TOPICS,
+    goal: GOAL,
+    // practice and lessons: one hand is one match
+    prepare(s) {
+      s.handOnly = true;
+    },
+    lessons,
+    drills,
+    recommend: recommendView,
+    why,
+    nudge,
+    judge,
+    position,
+  };
+
   const mod = {
     id: "gin",
     name: "Gin Rummy",
@@ -785,9 +1155,12 @@
     view,
     bot,
     valid,
+    coach,
+    analyzer,
     lib: { rank, pts, label, arrange, solve, deadwood, allMelds, fits, isSet, bestLayoff, knowledge, danger, potential, sampleWorld, playout, policy, quick, act },
   };
   root.CUGin = mod;
+  if (root.CUCoachAnalyzer && root.CUCoachAnalyzer.register) root.CUCoachAnalyzer.register("gin", analyzer);
   const E = ENGINE();
   if (E && E.register && !(E.module && E.module("gin"))) E.register(mod);
   if (typeof module !== "undefined" && module.exports) module.exports = mod;

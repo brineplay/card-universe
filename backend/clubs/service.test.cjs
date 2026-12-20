@@ -379,7 +379,7 @@ test('sync and empty contributions are rate-limited; only real game ids count', 
   // made-up games are ignored; variants count for their game
   const r = await s.run('a', 'contribute', { e: [ev('x:1', 'notagame'), ev('x:2', 'durak-transfer'), ev('x:3', 'mercy'), ev('x:4', 'poker-holdem'), ev('x:5', 'Durak')] }, 3000);
   assert.equal(r.counted, 3);
-  assert.equal(S.gameOf('uno-classic'), null); assert.equal(S.gameOf('classic'), 'uno'); assert.equal(S.gameOf('101'), '101');
+  assert.equal(S.gameOf('uno-classic'), null); assert.equal(S.gameOf('classic'), 'uno'); assert.equal(S.gameOf('101'), '101'); assert.equal(S.gameOf('gin'), 'gin'); assert.equal(S.gameOf('gin-x'), null);
   const c = await s.st.read(path.club(id));
   assert.equal(c.stats.matches, 3);
 });
