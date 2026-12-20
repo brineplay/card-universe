@@ -25,7 +25,7 @@ function build(cfg, overrides = {}) {
   const events = overrides.events || createEventHub(cfg.databaseUrl);
   const arenaChat = createArenaChat(db, arenaStore);
   const directMessages = createDirectMessages(db, arenaStore);
-  const push = createPush({ cfg, db, sender: overrides.pushSender });
+  const push = createPush({ cfg, db, arenaStore, clubStore, sender: overrides.pushSender });
   const handler = createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, directMessages, events, push, now: overrides.now });
   const server = http.createServer(handler);
   server.requestTimeout = 30000;
@@ -74,7 +74,7 @@ if (require.main === module) (async () => {
   const app = build(cfg);
   app.events.start();
   app.push.start();
-  console.log(`Reminders: ${app.push.enabled ? 'on' : 'off (no VAPID keys)'}.`);
+  console.log(`Notifications: ${app.push.enabled ? 'on' : 'off (no VAPID keys)'}.`);
   app.server.listen(cfg.port, () => console.log(`Card Universe API listening on ${cfg.port}`));
   const stop = () => { app.server.close(); app.events.stop().then(() => app.db.end()).then(() => process.exit(0)); };
   process.on('SIGTERM', stop);
