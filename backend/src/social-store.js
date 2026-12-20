@@ -26,16 +26,15 @@ function createSocialStore(db) {
     people(uids) {
       if (!uids.length) return { docs: new Map(), profiles: new Map(), clubs: new Map() };
       return db.arena(async (c) => {
-        const [d, p, k] = await Promise.all([
-          c.query('select uid, data from cu.online_players where uid = any($1::text[])', [uids]),
-          c.query('select uid, data, last_seen from cu.social_profiles where uid = any($1::text[])', [uids]),
-          c.query(
+        // One connection runs one query at a time.
+        const d = await c.query('select uid, data from cu.online_players where uid = any($1::text[])', [uids]);
+        const p = await c.query('select uid, data, last_seen from cu.social_profiles where uid = any($1::text[])', [uids]);
+        const k = await c.query(
             `select m.uid, c.id, c.data ->> 'name' as name, c.data -> 'emblem' as emblem, c.data -> 'colors' as colors,
                     coalesce((c.data ->> 'level')::int, 1) as level,
                     (select (x ->> 'joined')::bigint from jsonb_array_elements(c.data -> 'members') x where x ->> 'uid' = m.uid limit 1) as joined
                from cu.club_members m join cu.clubs c on c.id = m.club_id
-              where m.uid = any($1::text[]) and c.active`, [uids]),
-        ].map((q) => q));
+              where m.uid = any($1::text[]) and c.active`, [uids]);
         return {
           docs: new Map(d.rows.map((r) => [r.uid, r.data])),
           profiles: new Map(p.rows.map((r) => [r.uid, { data: r.data || {}, lastSeen: ts(r.last_seen) }])),

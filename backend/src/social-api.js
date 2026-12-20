@@ -129,8 +129,16 @@ function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now }
     };
   }));
   on('GET', '/v1/social/inbox', 'verified', call(async (ctx) => {
-    const me = await arenaStore.read(A.path.p(ctx.token.sub));
-    return { rows: S.inbox(me, now(), A.tagFor), now: now() };
+    const u = ctx.token.sub, t = now();
+    const me = await arenaStore.read(A.path.p(u));
+    // A match that just started (a challenge, rematch or private table was accepted): "Your match is ready".
+    let ready = null;
+    if (me?.active) {
+      const m = await arenaStore.read(A.path.m(me.active));
+      if (m && !m.finished && !m.lastAction && m.updated > t - 120000)
+        ready = { id: m.id, game: m.game, mode: m.mode, vs: m.players.map((x, i) => (x === u ? null : (m.names || [])[i] || 'Player')).filter(Boolean) };
+    }
+    return { rows: S.inbox(me, t, A.tagFor), ready, now: t };
   }));
 
   // ---- recent opponents ------------------------------------------------------------------

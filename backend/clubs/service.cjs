@@ -826,7 +826,7 @@ async function report(store, u, d, now) {
 async function adminReports(store, status) {
   const rows = await store.reports(status === 'closed' ? 'closed' : 'open', 100);
   const clubs = {};
-  for (const r of rows) if (!(r.club_id in clubs)) clubs[r.club_id] = await store.read(path.club(r.club_id));
+  for (const r of rows) if (r.club_id && !(r.club_id in clubs)) clubs[r.club_id] = await store.read(path.club(r.club_id));
   return { rows: rows.map(r => {
     const c = clubs[r.club_id];
     return { id: r.id, at: r.at, kind: r.kind, reason: r.reason, note: r.note, excerpt: r.excerpt, status: r.status, action: r.action,
