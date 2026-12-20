@@ -35,7 +35,7 @@ function load(root = ROOT, files = ["poker-engine.js", "party-engine.js", ...GAM
 }
 const clone = (x) => JSON.parse(JSON.stringify(x));
 const eq = (a, b) => !!a && !!b && Object.keys(a).length === Object.keys(b).length && Object.keys(a).every((k) => a[k] === b[k]);
-const TEAM = { spades: [0, 2] };
+const TEAM = { spades: [0, 2], bridge: [0, 2] };
 function value(s) {
   const mine = TEAM[s.id] || [0];
   const win = (s.winners || []).some((w) => mine.includes(w)) ? 1 : 0;
@@ -45,6 +45,7 @@ function value(s) {
   else if (s.id === "thousand") metric = s.points[0] - Math.max(...s.points.slice(1));
   else if (s.id === "cribbage" && s.handPts) metric = s.handPts[0] - s.handPts[1];
   else if (s.id === "gin" && s.result && s.result.winner !== null && s.result.winner !== undefined) metric = s.result.winner === 0 ? s.result.points : -s.result.points;
+  else if (s.id === "bridge") metric = s.totals[0] - s.totals[1];
   return { win, metric };
 }
 const score = (v) => v.win * 1000 + v.metric;

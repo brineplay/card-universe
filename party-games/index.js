@@ -8,4 +8,5 @@ for (const f of [
   "gin.js",
   "cribbage.js",
   "speed.js",
+  "bridge.js",
 ]) require("./" + f);

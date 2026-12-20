@@ -1,0 +1,1520 @@
+#Bridge
+ru	Бридж
+uk	Бридж
+es	Bridge
+pt	Bridge
+fr	Bridge
+de	Bridge
+it	Bridge
+pl	Brydż
+cs	Bridž
+#Bid a contract, then make it with your partner
+ru	Закажите контракт и выполните его с партнёром
+uk	Замовте контракт і виконайте його з партнером
+es	Declara un contrato y cúmplelo con tu compañero
+pt	Declare um contrato e cumpra-o com seu parceiro
+fr	Annoncez un contrat, puis réalisez-le avec votre partenaire
+de	Reize einen Kontrakt und erfülle ihn mit deinem Partner
+it	Dichiara un contratto e realizzalo con il tuo compagno
+pl	Wylicytuj kontrakt i zrealizuj go z partnerem
+cs	Vydražte závazek a splňte ho se svým partnerem
+#The auction
+ru	Торговля
+uk	Торгівля
+es	La subasta
+pt	O leilão
+fr	Les enchères
+de	Die Reizung
+it	La licitazione
+pl	Licytacja
+cs	Dražba
+#Declarer and dummy
+ru	Разыгрывающий и болван
+uk	Розігрувач і болван
+es	Declarante y muerto
+pt	Declarante e morto
+fr	Déclarant et mort
+de	Alleinspieler und Dummy
+it	Dichiarante e morto
+pl	Rozgrywający i dziadek
+cs	Hlavní hráč a stůl
+#Tricks
+ru	Взятки
+uk	Взятки
+es	Bazas
+pt	Vazas
+fr	Levées
+de	Stiche
+it	Prese
+pl	Lewy
+cs	Zdvihy
+#Vulnerability
+ru	Зона
+uk	Зона
+es	Vulnerabilidad
+pt	Vulnerabilidade
+fr	Vulnérabilité
+de	Gefahrenlage
+it	Zona
+pl	Założenia
+cs	Manše
+#How the bots bid
+ru	Как торгуются боты
+uk	Як торгуються боти
+es	Cómo declaran los bots
+pt	Como os bots declaram
+fr	Comment les bots enchérissent
+de	Wie die Bots reizen
+it	Come dichiarano i bot
+pl	Jak licytują boty
+cs	Jak dražili boti
+#Four players in two partnerships: South and North against West and East. A match is four deals. The side with more points after the fourth deal wins.
+ru	Четыре игрока в двух парах: Юг и Север против Запада и Востока. Матч — четыре сдачи. Побеждает пара, набравшая больше очков после четвёртой сдачи.
+uk	Четверо гравців у двох парах: Південь і Північ проти Заходу і Сходу. Матч — чотири роздачі. Перемагає пара, що набрала більше очок після четвертої роздачі.
+es	Cuatro jugadores en dos parejas: Sur y Norte contra Oeste y Este. Una partida son cuatro manos. Gana la pareja con más puntos tras la cuarta mano.
+pt	Quatro jogadores em duas duplas: Sul e Norte contra Oeste e Leste. Uma partida tem quatro mãos. Vence a dupla com mais pontos depois da quarta mão.
+fr	Quatre joueurs en deux équipes : Sud et Nord contre Ouest et Est. Une partie compte quatre donnes. L'équipe qui a le plus de points après la quatrième donne gagne.
+de	Vier Spieler in zwei Paaren: Süd und Nord gegen West und Ost. Eine Partie hat vier Austeilungen. Das Paar mit mehr Punkten nach der vierten gewinnt.
+it	Quattro giocatori in due coppie: Sud e Nord contro Ovest ed Est. Una partita dura quattro smazzate. Vince la coppia con più punti dopo la quarta.
+pl	Czterech graczy w dwóch parach: S i N przeciwko W i E. Mecz to cztery rozdania. Wygrywa para, która po czwartym rozdaniu ma więcej punktów.
+cs	Čtyři hráči ve dvou párech: Jih a Sever proti Západu a Východu. Partie má čtyři rozdání. Vyhrává pár s více body po čtvrtém rozdání.
+#Each player gets 13 cards. Starting with the dealer and going clockwise, each player passes or bids a number of tricks above six (1 to 7) and a trump suit or No Trump. Every bid must be higher than the last: a higher level, or the same level in a higher strain (♣ ♦ ♥ ♠ NT). You may double the opponents' last bid and redouble their double. Three passes in a row after a bid end the auction. If all four players pass, the deal is thrown in and scores nothing.
+ru	Каждый получает 13 карт. Начиная со сдающего и по часовой стрелке, игрок пасует или называет число взяток сверх шести (от 1 до 7) и козырную масть или «без козыря». Каждая заявка должна быть выше предыдущей: выше уровнем или того же уровня в старшей деноминации (♣ ♦ ♥ ♠ БК). Можно контровать последнюю заявку соперников и реконтровать их контру. Три паса подряд после заявки завершают торговлю. Если пасуют все четверо, сдача не играется и не приносит очков.
+uk	Кожен отримує 13 карт. Починаючи з того, хто здає, і за годинниковою стрілкою, гравець пасує або називає кількість взяток понад шість (від 1 до 7) і козирну масть або «без козиря». Кожна заявка має бути вищою за попередню: вищий рівень або той самий рівень у старшій деномінації (♣ ♦ ♥ ♠ БК). Можна контрувати останню заявку суперників і реконтрувати їхню контру. Три паси поспіль після заявки завершують торгівлю. Якщо пасують усі четверо, роздача не грається і не дає очок.
+es	Cada jugador recibe 13 cartas. Empezando por el repartidor y en el sentido de las agujas del reloj, cada uno pasa o declara un número de bazas por encima de seis (de 1 a 7) y un palo de triunfo o Sin Triunfo. Cada declaración debe superar a la anterior: un nivel más alto, o el mismo nivel en una denominación superior (♣ ♦ ♥ ♠ ST). Puedes doblar la última declaración rival y redoblar su doblo. Tres pasos seguidos tras una declaración terminan la subasta. Si pasan los cuatro, la mano se anula y no puntúa.
+pt	Cada jogador recebe 13 cartas. Começando pelo carteador e em sentido horário, cada um passa ou declara um número de vazas acima de seis (de 1 a 7) e um naipe de trunfo ou Sem Trunfo. Cada voz deve ser maior que a anterior: um nível mais alto, ou o mesmo nível num naipe superior (♣ ♦ ♥ ♠ ST). Você pode dobrar a última voz adversária e redobrar o dobro deles. Três passes seguidos após uma voz encerram o leilão. Se os quatro passarem, a mão é anulada e não pontua.
+fr	Chaque joueur reçoit 13 cartes. En commençant par le donneur et dans le sens des aiguilles d'une montre, chacun passe ou annonce un nombre de levées au-delà de six (de 1 à 7) et une couleur d'atout ou Sans-Atout. Chaque enchère doit dépasser la précédente : un palier plus haut, ou le même palier dans une dénomination supérieure (♣ ♦ ♥ ♠ SA). Vous pouvez contrer la dernière enchère adverse et surcontrer leur contre. Trois passes de suite après une enchère terminent les enchères. Si les quatre joueurs passent, la donne est annulée et ne marque rien.
+de	Jeder erhält 13 Karten. Beginnend beim Geber und im Uhrzeigersinn passt jeder oder bietet eine Zahl von Stichen über sechs (1 bis 7) und eine Trumpffarbe oder Sans Atout. Jedes Gebot muss höher sein als das letzte: eine höhere Stufe oder dieselbe Stufe in einer höheren Denomination (♣ ♦ ♥ ♠ SA). Du darfst das letzte Gebot der Gegner kontrieren und ihr Kontra rekontrieren. Drei Pässe hintereinander nach einem Gebot beenden die Reizung. Passen alle vier, wird die Hand nicht gespielt und zählt nichts.
+it	Ogni giocatore riceve 13 carte. A partire dal mazziere e in senso orario, ciascuno passa o dichiara un numero di prese oltre le sei (da 1 a 7) e un seme di atout o Senza Atout. Ogni dichiarazione deve superare la precedente: un livello più alto, o lo stesso livello in una denominazione superiore (♣ ♦ ♥ ♠ SA). Puoi contrare l'ultima dichiarazione avversaria e surcontrare il loro contro. Tre passo di fila dopo una dichiarazione chiudono la licitazione. Se passano tutti e quattro, la smazzata è annullata e non dà punti.
+pl	Każdy dostaje 13 kart. Zaczynając od rozdającego i zgodnie z ruchem wskazówek zegara, gracz pasuje albo licytuje liczbę lew ponad sześć (od 1 do 7) i kolor atutowy lub bez atu. Każda odzywka musi być wyższa od poprzedniej: wyższy poziom albo ten sam poziom w starszym mianie (♣ ♦ ♥ ♠ BA). Możesz skontrować ostatnią odzywkę przeciwników i zrekontrować ich kontrę. Trzy pasy z rzędu po odzywce kończą licytację. Jeśli spasują wszyscy czterej, rozdanie się unieważnia i nie daje punktów.
+cs	Každý dostane 13 karet. Od rozdávajícího po směru hodinových ručiček každý pasuje, nebo hlásí počet zdvihů nad šest (1 až 7) a trumfovou barvu nebo bez trumfů. Každá hláška musí být vyšší než předchozí: vyšší úroveň, nebo stejná úroveň ve vyšší denominaci (♣ ♦ ♥ ♠ BT). Poslední hlášku soupeřů můžete kontrovat a jejich kontru rekontrovat. Tři pasy za sebou po hlášce dražbu ukončí. Když pasují všichni čtyři, rozdání se nehraje a nepočítá se.
+#The last bid is the contract. The declarer is the player of the winning side who first named its strain. The player on the declarer's left leads the first card, then the declarer's partner lays their hand face up as the dummy, and the declarer plays both hands.
+ru	Последняя заявка становится контрактом. Разыгрывающий — тот игрок выигравшей пары, кто первым назвал эту деноминацию. Игрок слева от разыгрывающего делает первый ход, затем партнёр разыгрывающего открывает свои карты — это болван, и разыгрывающий играет за обе руки.
+uk	Остання заявка стає контрактом. Розігрувач — той гравець пари-переможниці, хто першим назвав цю деномінацію. Гравець ліворуч від розігрувача робить перший хід, потім партнер розігрувача відкриває свої карти — це болван, і розігрувач грає за обидві руки.
+es	La última declaración es el contrato. El declarante es el jugador de la pareja ganadora que nombró primero esa denominación. El jugador a la izquierda del declarante sale con la primera carta; luego el compañero del declarante extiende su mano boca arriba como muerto, y el declarante juega ambas manos.
+pt	A última voz é o contrato. O declarante é o jogador da dupla vencedora que primeiro nomeou aquele naipe. O jogador à esquerda do declarante faz a saída; depois o parceiro do declarante abaixa a mão como morto, e o declarante joga as duas mãos.
+fr	La dernière enchère est le contrat. Le déclarant est le joueur de l'équipe gagnante qui a nommé cette dénomination en premier. Le joueur à gauche du déclarant entame, puis le partenaire du déclarant étale son jeu face visible : c'est le mort, et le déclarant joue les deux mains.
+de	Das letzte Gebot ist der Kontrakt. Alleinspieler ist der Spieler des siegreichen Paares, der diese Denomination zuerst genannt hat. Der Spieler links vom Alleinspieler spielt aus, dann legt der Partner des Alleinspielers seine Karten offen als Dummy hin, und der Alleinspieler spielt beide Hände.
+it	L'ultima dichiarazione è il contratto. Il dichiarante è il giocatore della coppia vincente che ha nominato per primo quella denominazione. Il giocatore alla sinistra del dichiarante attacca, poi il compagno del dichiarante scopre le sue carte come morto e il dichiarante gioca entrambe le mani.
+pl	Ostatnia odzywka staje się kontraktem. Rozgrywającym jest ten gracz zwycięskiej pary, który pierwszy wymienił to miano. Gracz po lewej rozgrywającego wychodzi pierwszą kartą, potem partner rozgrywającego wykłada karty odkryte jako dziadek, a rozgrywający gra obiema rękami.
+cs	Poslední hláška je závazek. Hlavní hráč je ten hráč vítězného páru, který tuto denominaci jmenoval první. Hráč vlevo od hlavního hráče vynáší, potom partner hlavního hráče vyloží karty lícem nahoru jako stůl a hlavní hráč hraje za obě ruce.
+#Follow the suit that was led if you can; otherwise play any card. The highest trump wins the trick, or the highest card of the suit led if no trump was played. The winner leads to the next trick. The declarer needs six tricks plus the contract level: 4♠ needs ten tricks.
+ru	Ходите в масть первой карты, если можете; иначе — любой картой. Взятку берёт старший козырь, а если козырей не было — старшая карта масти хода. Взявший взятку ходит следующим. Разыгрывающему нужно шесть взяток плюс уровень контракта: для 4♠ нужно десять взяток.
+uk	Ходіть у масть першої карти, якщо можете; інакше — будь-якою картою. Взятку бере найстарший козир, а якщо козирів не було — найстарша карта масті ходу. Хто взяв взятку, ходить наступним. Розігрувачу потрібно шість взяток плюс рівень контракту: для 4♠ потрібно десять взяток.
+es	Sigue el palo de salida si puedes; si no, juega cualquier carta. Gana la baza el triunfo más alto o, si no hay triunfos, la carta más alta del palo de salida. Quien gana sale en la siguiente baza. El declarante necesita seis bazas más el nivel del contrato: 4♠ necesita diez bazas.
+pt	Siga o naipe da saída se puder; senão, jogue qualquer carta. Vence a vaza o trunfo mais alto ou, sem trunfos, a carta mais alta do naipe da saída. Quem vence sai na vaza seguinte. O declarante precisa de seis vazas mais o nível do contrato: 4♠ precisa de dez vazas.
+fr	Fournissez dans la couleur demandée si vous le pouvez ; sinon, jouez n'importe quelle carte. L'atout le plus fort remporte la levée, sinon la plus forte carte de la couleur demandée. Le gagnant joue en premier à la levée suivante. Le déclarant a besoin de six levées plus le palier du contrat : 4♠ demande dix levées.
+de	Bediene die ausgespielte Farbe, wenn du kannst; sonst spiele eine beliebige Karte. Den Stich gewinnt der höchste Trumpf oder, ohne Trumpf, die höchste Karte der ausgespielten Farbe. Der Gewinner spielt zum nächsten Stich aus. Der Alleinspieler braucht sechs Stiche plus die Stufe des Kontrakts: 4♠ braucht zehn Stiche.
+it	Rispondi al seme di uscita se puoi; altrimenti gioca una carta qualsiasi. Vince la presa l'atout più alto o, se non ci sono atout, la carta più alta del seme di uscita. Chi vince esce alla presa successiva. Il dichiarante ha bisogno di sei prese più il livello del contratto: 4♠ richiede dieci prese.
+pl	Dokładaj do koloru wyjścia, jeśli możesz; w przeciwnym razie zagraj dowolną kartę. Lewę bierze najwyższy atut, a bez atutów najwyższa karta w kolorze wyjścia. Zwycięzca wychodzi do następnej lewy. Rozgrywający potrzebuje sześciu lew plus poziom kontraktu: 4♠ wymaga dziesięciu lew.
+cs	Přiznávejte vynesenou barvu, pokud můžete; jinak zahrajte libovolnou kartu. Zdvih bere nejvyšší trumf, a když trumf nepadl, nejvyšší karta vynesené barvy. Kdo zdvih vzal, vynáší do dalšího. Hlavní hráč potřebuje šest zdvihů plus úroveň závazku: 4♠ vyžaduje deset zdvihů.
+#Each trick bid and made scores 20 in ♣ or ♦, 30 in ♥ or ♠, and in No Trump 40 for the first and 30 for each next one. Doubling multiplies these by 2, redoubling by 4. 100 or more trick points is a game: +300 bonus, or +500 when vulnerable; less is a part score: +50. A small slam (12 tricks) adds 500 or 750, a grand slam (13 tricks) 1000 or 1500. Overtricks score like the strain, or 100 each doubled (200 vulnerable), twice that redoubled; making a doubled contract adds 50, redoubled 100. Each undertrick gives the defenders 50 (100 vulnerable); doubled: 100, 200, 200, then 300 each (vulnerable 200, then 300 each); redoubled is twice that.
+ru	Каждая заказанная и взятая взятка стоит 20 в ♣ или ♦, 30 в ♥ или ♠, а в «без козыря» — 40 за первую и по 30 за следующие. Контра удваивает эти очки, реконтра умножает на 4. 100 и более очков за взятки — это гейм: бонус +300, или +500 в зоне; меньше — частичная запись: +50. Малый шлем (12 взяток) добавляет 500 или 750, большой шлем (13 взяток) — 1000 или 1500. Лишние взятки стоят как деноминация, а с контрой — по 100 (200 в зоне), с реконтрой вдвое больше; за выполненный контракт с контрой ещё 50, с реконтрой 100. Каждая недобранная взятка даёт защитникам 50 (100 в зоне); с контрой: 100, 200, 200, затем по 300 (в зоне 200, затем по 300); с реконтрой — вдвое больше.
+uk	Кожна замовлена і взята взятка коштує 20 у ♣ або ♦, 30 у ♥ або ♠, а в «без козиря» — 40 за першу і по 30 за наступні. Контра подвоює ці очки, реконтра множить на 4. 100 і більше очок за взятки — це гейм: бонус +300, або +500 у зоні; менше — часткова запис: +50. Малий шлем (12 взяток) додає 500 або 750, великий шлем (13 взяток) — 1000 або 1500. Зайві взятки коштують як деномінація, а з контрою — по 100 (200 у зоні), з реконтрою вдвічі більше; за виконаний контракт з контрою ще 50, з реконтрою 100. Кожна недобрана взятка дає захисникам 50 (100 у зоні); з контрою: 100, 200, 200, далі по 300 (у зоні 200, далі по 300); з реконтрою — вдвічі більше.
+es	Cada baza declarada y cumplida vale 20 en ♣ o ♦, 30 en ♥ o ♠, y en Sin Triunfo 40 la primera y 30 cada una de las siguientes. El doblo multiplica estos puntos por 2 y el redoblo por 4. 100 o más puntos de bazas son una manga: +300 de prima, o +500 si eres vulnerable; menos es un parcial: +50. Un pequeño slam (12 bazas) suma 500 o 750 y un gran slam (13 bazas) 1000 o 1500. Las bazas extra valen como la denominación, o 100 cada una doblada (200 vulnerable) y el doble redoblada; cumplir un contrato doblado suma 50, redoblado 100. Cada baza de menos da a los defensores 50 (100 vulnerable); doblado: 100, 200, 200 y luego 300 cada una (vulnerable 200 y luego 300 cada una); redoblado es el doble.
+pt	Cada vaza declarada e cumprida vale 20 em ♣ ou ♦, 30 em ♥ ou ♠, e em Sem Trunfo 40 a primeira e 30 cada uma das seguintes. O dobro multiplica esses pontos por 2 e o redobro por 4. 100 ou mais pontos de vazas formam uma partida: +300 de prêmio, ou +500 se vulnerável; menos é um parcial: +50. Um pequeno slam (12 vazas) soma 500 ou 750 e um grande slam (13 vazas) 1000 ou 1500. As vazas extras valem como o naipe, ou 100 cada dobradas (200 vulnerável) e o dobro redobradas; cumprir um contrato dobrado soma 50, redobrado 100. Cada vaza a menos dá aos defensores 50 (100 vulnerável); dobrado: 100, 200, 200 e depois 300 cada (vulnerável 200 e depois 300 cada); redobrado é o dobro.
+fr	Chaque levée demandée et réalisée vaut 20 à ♣ ou ♦, 30 à ♥ ou ♠, et à Sans-Atout 40 pour la première et 30 pour chacune des suivantes. Le contre multiplie ces points par 2, le surcontre par 4. 100 points de levées ou plus font une manche : prime de +300, ou +500 si vous êtes vulnérable ; en dessous c'est une partielle : +50. Un petit chelem (12 levées) ajoute 500 ou 750, un grand chelem (13 levées) 1000 ou 1500. Les levées de mieux valent comme la dénomination, ou 100 chacune contrées (200 vulnérable), le double surcontrées ; réussir un contrat contré ajoute 50, surcontré 100. Chaque levée de chute donne aux défenseurs 50 (100 vulnérable) ; contré : 100, 200, 200, puis 300 chacune (vulnérable 200, puis 300 chacune) ; surcontré, c'est le double.
+de	Jeder gebotene und erfüllte Stich zählt 20 in ♣ oder ♦, 30 in ♥ oder ♠, und in Sans Atout 40 für den ersten und 30 für jeden weiteren. Kontra verdoppelt diese Punkte, Rekontra vervierfacht sie. 100 oder mehr Stichpunkte sind ein Vollspiel: +300 Prämie, in Gefahr +500; weniger ist ein Teilkontrakt: +50. Ein Kleinschlemm (12 Stiche) bringt 500 oder 750 extra, ein Großschlemm (13 Stiche) 1000 oder 1500. Überstiche zählen wie die Denomination, kontriert je 100 (in Gefahr 200), rekontriert das Doppelte; ein erfüllter kontrierter Kontrakt bringt 50 extra, rekontriert 100. Jeder Unterstich bringt den Gegenspielern 50 (in Gefahr 100); kontriert: 100, 200, 200, dann je 300 (in Gefahr 200, dann je 300); rekontriert das Doppelte.
+it	Ogni presa dichiarata e realizzata vale 20 a ♣ o ♦, 30 a ♥ o ♠, e a Senza Atout 40 la prima e 30 ciascuna delle successive. Il contro moltiplica questi punti per 2, il surcontro per 4. 100 o più punti di prese sono una manche: premio +300, o +500 in zona; meno è un parziale: +50. Un piccolo slam (12 prese) aggiunge 500 o 750, un grande slam (13 prese) 1000 o 1500. Le prese in più valgono come la denominazione, o 100 ciascuna contrate (200 in zona), il doppio surcontrate; realizzare un contratto contrato aggiunge 50, surcontrato 100. Ogni presa di sotto dà ai difensori 50 (100 in zona); contrato: 100, 200, 200, poi 300 ciascuna (in zona 200, poi 300 ciascuna); surcontrato è il doppio.
+pl	Każda zalicytowana i wzięta lewa jest warta 20 w ♣ lub ♦, 30 w ♥ lub ♠, a w bez atu 40 za pierwszą i po 30 za kolejne. Kontra mnoży te punkty przez 2, rekontra przez 4. 100 lub więcej punktów za lewy to dograna: premia +300 lub +500 po partii; mniej to częściówka: +50. Mały szlem (12 lew) dodaje 500 lub 750, wielki szlem (13 lew) 1000 lub 1500. Nadróbki liczą się jak miano, a z kontrą po 100 (po partii 200), z rekontrą dwa razy więcej; wygrany kontrakt z kontrą daje dodatkowo 50, z rekontrą 100. Każda wpadka daje obrońcom 50 (po partii 100); z kontrą: 100, 200, 200, potem po 300 (po partii 200, potem po 300); z rekontrą dwa razy więcej.
+cs	Každý vydražený a splněný zdvih má hodnotu 20 v ♣ nebo ♦, 30 v ♥ nebo ♠ a bez trumfů 40 za první a 30 za každý další. Kontra tyto body násobí 2, rekontra 4. 100 a více bodů za zdvihy je hra: prémie +300, ve druhé hře +500; méně je částečný závazek: +50. Malý slem (12 zdvihů) přidá 500 nebo 750, velký slem (13 zdvihů) 1000 nebo 1500. Zdvihy navíc se počítají jako denominace, s kontrou po 100 (ve druhé hře 200), s rekontrou dvojnásobek; splněný kontrovaný závazek přidá 50, rekontrovaný 100. Každý chybějící zdvih dá obráncům 50 (ve druhé hře 100); s kontrou: 100, 200, 200, pak po 300 (ve druhé hře 200, pak po 300); s rekontrou dvojnásobek.
+#Being vulnerable raises both bonuses and penalties. Deal 1: nobody is vulnerable. Deals 2 and 3: the dealer's side. Deal 4: both sides. The dealer moves one seat to the left each deal.
+ru	В зоне выше и бонусы, и штрафы. Сдача 1: никто не в зоне. Сдачи 2 и 3: в зоне пара сдающего. Сдача 4: обе пары. Сдающий каждый раз сдвигается на одно место влево.
+uk	У зоні вищі і бонуси, і штрафи. Роздача 1: ніхто не в зоні. Роздачі 2 і 3: у зоні пара того, хто здає. Роздача 4: обидві пари. Той, хто здає, щоразу зсувається на одне місце ліворуч.
+es	Ser vulnerable aumenta tanto las primas como las multas. Mano 1: nadie es vulnerable. Manos 2 y 3: la pareja del repartidor. Mano 4: ambas parejas. El repartidor avanza un puesto a la izquierda en cada mano.
+pt	Estar vulnerável aumenta tanto os prêmios quanto as multas. Mão 1: ninguém está vulnerável. Mãos 2 e 3: a dupla do carteador. Mão 4: as duas duplas. O carteador avança um lugar para a esquerda a cada mão.
+fr	Être vulnérable augmente les primes comme les pénalités. Donne 1 : personne n'est vulnérable. Donnes 2 et 3 : l'équipe du donneur. Donne 4 : les deux équipes. Le donneur avance d'une place vers la gauche à chaque donne.
+de	In Gefahr steigen Prämien und Strafen. Austeilung 1: niemand in Gefahr. Austeilungen 2 und 3: das Paar des Gebers. Austeilung 4: beide Paare. Der Geber rückt jede Austeilung einen Platz nach links.
+it	Essere in zona aumenta sia i premi sia le penalità. Smazzata 1: nessuno in zona. Smazzate 2 e 3: la coppia del mazziere. Smazzata 4: entrambe le coppie. Il mazziere si sposta di un posto a sinistra a ogni smazzata.
+pl	Gra po partii podnosi zarówno premie, jak i kary. Rozdanie 1: nikt po partii. Rozdania 2 i 3: para rozdającego. Rozdanie 4: obie pary. Rozdający przesuwa się co rozdanie o jedno miejsce w lewo.
+cs	Ve druhé hře rostou prémie i pokuty. Rozdání 1: nikdo není ve druhé hře. Rozdání 2 a 3: pár rozdávajícího. Rozdání 4: oba páry. Rozdávající se každé rozdání posune o jedno místo doleva.
+#Bots play a simple standard system. Opening bids: 1♥ or 1♠ shows five or more cards and 12+ points (A=4, K=3, Q=2, J=1); 1NT shows 15–17 points with no short suit; 2NT shows 20–21; 2♣ is a strong 22+ (2♦ is the waiting reply); 2♦ 2♥ 2♠ are weak with a good six-card suit; three of a suit is a preempt with seven cards. A double of a low suit bid asks partner to bid (takeout); 4NT asks for aces (answers 5♣ 0 or 4, 5♦ 1, 5♥ 2, 5♠ 3). Tap any call in the auction to see what it showed.
+ru	Боты играют простую стандартную систему. Открытия: 1♥ или 1♠ — пять и более карт и 12+ очков (туз 4, король 3, дама 2, валет 1); 1БК — 15–17 очков без коротких мастей; 2БК — 20–21; 2♣ — сильная рука 22+ (2♦ — ожидающий ответ); 2♦ 2♥ 2♠ — слабые с хорошей шестикартной мастью; трёх в масти — заслон с семью картами. Контра низкой заявки в масти просит партнёра заявиться (вызывная); 4БК спрашивает тузы (ответы 5♣ 0 или 4, 5♦ 1, 5♥ 2, 5♠ 3). Нажмите любую заявку в торговле, чтобы увидеть, что она показала.
+uk	Боти грають просту стандартну систему. Відкриття: 1♥ або 1♠ — п'ять і більше карт і 12+ очок (туз 4, король 3, дама 2, валет 1); 1БК — 15–17 очок без коротких мастей; 2БК — 20–21; 2♣ — сильна рука 22+ (2♦ — відповідь-очікування); 2♦ 2♥ 2♠ — слабкі з доброю шестикартною мастю; три в масті — заслін із сімома картами. Контра низької заявки в масті просить партнера заявитися (виклична); 4БК питає тузи (відповіді 5♣ 0 або 4, 5♦ 1, 5♥ 2, 5♠ 3). Торкніться будь-якої заявки в торгівлі, щоб побачити, що вона показала.
+es	Los bots juegan un sistema estándar sencillo. Aperturas: 1♥ o 1♠ muestra cinco o más cartas y 12+ puntos (A=4, K=3, Q=2, J=1); 1ST muestra 15–17 puntos sin palo corto; 2ST muestra 20–21; 2♣ es fuerte, 22+ (2♦ es la respuesta de espera); 2♦ 2♥ 2♠ son débiles con un buen palo de seis; tres de un palo es un barrage con siete cartas. Un doblo de una declaración baja de palo pide al compañero que declare (informativo); 4ST pregunta ases (respuestas 5♣ 0 o 4, 5♦ 1, 5♥ 2, 5♠ 3). Toca cualquier voz de la subasta para ver qué mostró.
+pt	Os bots jogam um sistema padrão simples. Aberturas: 1♥ ou 1♠ mostra cinco ou mais cartas e 12+ pontos (A=4, K=3, Q=2, J=1); 1ST mostra 15–17 pontos sem naipe curto; 2ST mostra 20–21; 2♣ é forte, 22+ (2♦ é a resposta de espera); 2♦ 2♥ 2♠ são fracas com um bom naipe de seis; três de um naipe é uma barragem com sete cartas. Um dobro de uma voz baixa de naipe pede ao parceiro que declare (informativo); 4ST pergunta ases (respostas 5♣ 0 ou 4, 5♦ 1, 5♥ 2, 5♠ 3). Toque em qualquer voz do leilão para ver o que ela mostrou.
+fr	Les bots jouent un système standard simple. Ouvertures : 1♥ ou 1♠ montre cinq cartes ou plus et 12+ points (A=4, R=3, D=2, V=1) ; 1SA montre 15–17 points sans couleur courte ; 2SA montre 20–21 ; 2♣ est fort, 22+ (2♦ est la réponse d'attente) ; 2♦ 2♥ 2♠ sont faibles avec une bonne couleur sixième ; trois dans une couleur est un barrage avec sept cartes. Un contre d'une enchère basse à la couleur demande au partenaire d'enchérir (contre d'appel) ; 4SA demande les as (réponses 5♣ 0 ou 4, 5♦ 1, 5♥ 2, 5♠ 3). Touchez n'importe quelle enchère pour voir ce qu'elle montrait.
+de	Die Bots spielen ein einfaches Standardsystem. Eröffnungen: 1♥ oder 1♠ zeigt fünf oder mehr Karten und 12+ Punkte (A=4, K=3, D=2, B=1); 1SA zeigt 15–17 Punkte ohne kurze Farbe; 2SA zeigt 20–21; 2♣ ist stark, 22+ (2♦ ist die Warteantwort); 2♦ 2♥ 2♠ sind schwach mit einer guten Sechserfarbe; drei in einer Farbe ist eine Sperransage mit sieben Karten. Ein Kontra auf ein niedriges Farbgebot bittet den Partner zu reizen (Informationskontra); 4SA fragt nach Assen (Antworten 5♣ 0 oder 4, 5♦ 1, 5♥ 2, 5♠ 3). Tippe auf ein Gebot in der Reizung, um zu sehen, was es zeigte.
+it	I bot giocano un sistema standard semplice. Aperture: 1♥ o 1♠ mostra cinque o più carte e 12+ punti (A=4, K=3, Q=2, J=1); 1SA mostra 15–17 punti senza semi corti; 2SA mostra 20–21; 2♣ è forte, 22+ (2♦ è la risposta d'attesa); 2♦ 2♥ 2♠ sono deboli con un buon seme sesto; tre in un seme è uno sbarramento con sette carte. Un contro su una dichiarazione bassa a colore chiede al compagno di dichiarare (contro informativo); 4SA chiede gli assi (risposte 5♣ 0 o 4, 5♦ 1, 5♥ 2, 5♠ 3). Tocca una dichiarazione della licitazione per vedere cosa mostrava.
+pl	Boty grają prosty standardowy system. Otwarcia: 1♥ lub 1♠ to pięć lub więcej kart i 12+ punktów (A=4, K=3, D=2, W=1); 1BA to 15–17 punktów bez krótkiego koloru; 2BA to 20–21; 2♣ to silna ręka 22+ (2♦ to odpowiedź wyczekująca); 2♦ 2♥ 2♠ są słabe z dobrym kolorem sześciokartowym; trzy w kolorze to blok z siedmioma kartami. Kontra niskiej odzywki kolorowej prosi partnera o licytację (wywoławcza); 4BA pyta o asy (odpowiedzi 5♣ 0 lub 4, 5♦ 1, 5♥ 2, 5♠ 3). Dotknij dowolnej odzywki w licytacji, aby zobaczyć, co pokazała.
+cs	Boti hrají jednoduchý standardní systém. Zahájení: 1♥ nebo 1♠ ukazuje pět a více karet a 12+ bodů (A=4, K=3, Q=2, J=1); 1BT ukazuje 15–17 bodů bez krátké barvy; 2BT ukazuje 20–21; 2♣ je silná ruka 22+ (2♦ je čekací odpověď); 2♦ 2♥ 2♠ jsou slabé s dobrou šestilistou barvou; tři v barvě je předražení se sedmi kartami. Kontra nízké barevné hlášky žádá partnera, aby hlásil (informativní); 4BT se ptá na esa (odpovědi 5♣ 0 nebo 4, 5♦ 1, 5♥ 2, 5♠ 3). Klepněte na libovolnou hlášku v dražbě a uvidíte, co ukázala.
+#Chicago: four deals with set vulnerability and duplicate-style scoring for each deal. A deal everyone passes scores nothing. When your bot partner wins the contract, you play its hand from the dummy, so you always play the cards for your side.
+ru	Чикаго: четыре сдачи с заранее заданной зоной, каждая сдача считается как в спортивном бридже. Сдача, в которой все спасовали, не приносит очков. Если контракт выиграл ваш партнёр-бот, вы разыгрываете его с руки болвана, так что карты своей пары всегда играете вы.
+uk	Чикаго: чотири роздачі з наперед заданою зоною, кожна роздача рахується як у спортивному бриджі. Роздача, у якій усі спасували, не дає очок. Якщо контракт виграв ваш партнер-бот, ви розігруєте його з руки болвана, тож карти своєї пари завжди граєте ви.
+es	Chicago: cuatro manos con vulnerabilidad fija y puntuación de duplicado en cada mano. Una mano en la que todos pasan no puntúa. Cuando tu compañero bot gana el contrato, juegas su mano desde el muerto, así que siempre juegas tú las cartas de tu pareja.
+pt	Chicago: quatro mãos com vulnerabilidade fixa e contagem de duplicado em cada mão. Uma mão em que todos passam não pontua. Quando seu parceiro bot ganha o contrato, você joga a mão dele a partir do morto, então é sempre você quem joga as cartas da sua dupla.
+fr	Chicago : quatre donnes avec une vulnérabilité fixée et une marque de type duplicate pour chaque donne. Une donne où tout le monde passe ne marque rien. Quand votre partenaire bot remporte le contrat, vous jouez sa main depuis le mort : c'est toujours vous qui jouez les cartes de votre équipe.
+de	Chicago: vier Austeilungen mit festgelegter Gefahrenlage und Turnierwertung für jede Austeilung. Eine Austeilung, in der alle passen, zählt nichts. Gewinnt dein Bot-Partner den Kontrakt, spielst du seine Hand vom Dummy aus – die Karten deines Paares spielst also immer du.
+it	Chicago: quattro smazzate con zona prestabilita e punteggio da duplicato per ogni smazzata. Una smazzata in cui tutti passano non dà punti. Quando il tuo compagno bot vince il contratto, giochi la sua mano dal morto: le carte della tua coppia le giochi sempre tu.
+pl	Chicago: cztery rozdania z ustalonymi założeniami i zapisem jak w brydżu porównawczym dla każdego rozdania. Rozdanie, w którym wszyscy spasowali, nie daje punktów. Gdy kontrakt wygra twój partner-bot, rozgrywasz jego rękę jako dziadka, więc karty swojej pary zawsze grasz ty.
+cs	Chicago: čtyři rozdání s pevně danou manší a sportovním bodováním každého rozdání. Rozdání, ve kterém všichni pasují, se nepočítá. Když závazek získá váš partner bot, hrajete jeho ruku ze stolu, takže karty svého páru hrajete vždy vy.
+#Contract kept
+ru	Слово сдержано
+uk	Слово дотримано
+es	Contrato cumplido
+pt	Contrato cumprido
+fr	Contrat tenu
+de	Kontrakt erfüllt
+it	Contratto mantenuto
+pl	Kontrakt dotrzymany
+cs	Závazek splněn
+#Make {n} contracts as declarer in Bridge.
+ru	Выполните {n} контрактов как разыгрывающий в Бридже.
+uk	Виконайте {n} контрактів як розігрувач у Бриджі.
+es	Cumple {n} contratos como declarante en Bridge.
+pt	Cumpra {n} contratos como declarante no Bridge.
+fr	Réalisez {n} contrats en tant que déclarant au Bridge.
+de	Erfülle {n} Kontrakte als Alleinspieler im Bridge.
+it	Realizza {n} contratti come dichiarante a Bridge.
+pl	Zrealizuj {n} kontraktów jako rozgrywający w brydżu.
+cs	Splňte {n} závazků jako hlavní hráč v bridži.
+#Game on
+ru	Гейм взят
+uk	Гейм взято
+es	Manga hecha
+pt	Partida feita
+fr	Manche gagnée
+de	Vollspiel!
+it	Manche fatta
+pl	Dograna!
+cs	Hra splněna
+#Make {n} game contracts with your partner in Bridge.
+ru	Выполните {n} контрактов на гейм вместе с партнёром в Бридже.
+uk	Виконайте {n} контрактів на гейм разом із партнером у Бриджі.
+es	Cumple {n} contratos de manga con tu compañero en Bridge.
+pt	Cumpra {n} contratos de partida com seu parceiro no Bridge.
+fr	Réalisez {n} contrats de manche avec votre partenaire au Bridge.
+de	Erfülle {n} Vollspiel-Kontrakte mit deinem Partner im Bridge.
+it	Realizza {n} contratti di manche con il tuo compagno a Bridge.
+pl	Zrealizuj {n} kontraktów dograniowych z partnerem w brydżu.
+cs	Splňte {n} herních závazků s partnerem v bridži.
+#Slam!
+ru	Шлем!
+uk	Шлем!
+es	¡Slam!
+pt	Slam!
+fr	Chelem !
+de	Schlemm!
+it	Slam!
+pl	Szlem!
+cs	Slem!
+#Make {n} slam contracts with your partner in Bridge.
+ru	Выполните {n} шлемов вместе с партнёром в Бридже.
+uk	Виконайте {n} шлемів разом із партнером у Бриджі.
+es	Cumple {n} slams con tu compañero en Bridge.
+pt	Cumpra {n} slams com seu parceiro no Bridge.
+fr	Réalisez {n} chelems avec votre partenaire au Bridge.
+de	Erfülle {n} Schlemm-Kontrakte mit deinem Partner im Bridge.
+it	Realizza {n} slam con il tuo compagno a Bridge.
+pl	Zrealizuj {n} szlemów z partnerem w brydżu.
+cs	Splňte {n} slemů s partnerem v bridži.
+#Doubled and down
+ru	Контра сработала
+uk	Контра спрацювала
+es	Doblado y multado
+pt	Dobrado e derrubado
+fr	Contré et chuté
+de	Kontriert und gefallen
+it	Contrato e battuto
+pl	Kontra i wpadka
+cs	Kontra a pád
+#Defeat {n} doubled contracts in Bridge.
+ru	Подсадите {n} контрактов с контрой в Бридже.
+uk	Підсадіть {n} контрактів із контрою у Бриджі.
+es	Derrota {n} contratos doblados en Bridge.
+pt	Derrube {n} contratos dobrados no Bridge.
+fr	Faites chuter {n} contrats contrés au Bridge.
+de	Lass {n} kontrierte Kontrakte im Bridge fallen.
+it	Batti {n} contratti contrati a Bridge.
+pl	Obłóż {n} skontrowanych kontraktów w brydżu.
+cs	Porazte {n} kontrovaných závazků v bridži.
+#South
+ru	Юг
+uk	Південь
+es	Sur
+pt	Sul
+fr	Sud
+de	Süd
+it	Sud
+pl	S
+cs	Jih
+#West
+ru	Запад
+uk	Захід
+es	Oeste
+pt	Oeste
+fr	Ouest
+de	West
+it	Ovest
+pl	W
+cs	Západ
+#North
+ru	Север
+uk	Північ
+es	Norte
+pt	Norte
+fr	Nord
+de	Nord
+it	Nord
+pl	N
+cs	Sever
+#East
+ru	Восток
+uk	Схід
+es	Este
+pt	Leste
+fr	Est
+de	Ost
+it	Est
+pl	E
+cs	Východ
+#Double
+ru	Контра
+uk	Контра
+es	Doblo
+pt	Dobro
+fr	Contre
+de	Kontra
+it	Contro
+pl	Kontra
+cs	Kontra
+#Redouble
+ru	Реконтра
+uk	Реконтра
+es	Redoblo
+pt	Redobro
+fr	Surcontre
+de	Rekontra
+it	Surcontro
+pl	Rekontra
+cs	Rekontra
+#1NT
+ru	1БК
+uk	1БК
+es	1ST
+pt	1ST
+fr	1SA
+de	1SA
+it	1SA
+pl	1BA
+cs	1BT
+#1NT X
+ru	1БК X
+uk	1БК X
+es	1ST X
+pt	1ST X
+fr	1SA X
+de	1SA X
+it	1SA X
+pl	1BA X
+cs	1BT X
+#1NT XX
+ru	1БК XX
+uk	1БК XX
+es	1ST XX
+pt	1ST XX
+fr	1SA XX
+de	1SA XX
+it	1SA XX
+pl	1BA XX
+cs	1BT XX
+#Blackwood: asks partner how many aces they hold
+ru	Блэквуд: вопрос партнёру о числе тузов
+uk	Блеквуд: питання партнерові про кількість тузів
+es	Blackwood: pregunta al compañero cuántos ases tiene
+pt	Blackwood: pergunta ao parceiro quantos ases ele tem
+fr	Blackwood : demande au partenaire combien d'as il a
+de	Blackwood: fragt den Partner, wie viele Asse er hat
+it	Blackwood: chiede al compagno quanti assi ha
+pl	Blackwood: pyta partnera, ile ma asów
+cs	Blackwood: ptá se partnera, kolik má es
+#Shows {0} aces (or 4 when the reply is 5♣)
+ru	Показывает тузов: {0} (или 4 при ответе 5♣)
+uk	Показує тузів: {0} (або 4 при відповіді 5♣)
+es	Muestra {0} ases (o 4 si la respuesta es 5♣)
+pt	Mostra {0} ases (ou 4 se a resposta for 5♣)
+fr	Montre {0} as (ou 4 si la réponse est 5♣)
+de	Zeigt {0} Asse (oder 4 bei der Antwort 5♣)
+it	Mostra {0} assi (o 4 se la risposta è 5♣)
+pl	Pokazuje asy: {0} (lub 4 przy odpowiedzi 5♣)
+cs	Ukazuje es: {0} (nebo 4 při odpovědi 5♣)
+#{0}–{1} points
+ru	{0}–{1} очков
+uk	{0}–{1} очок
+es	{0}–{1} puntos
+pt	{0}–{1} pontos
+fr	{0}–{1} points
+de	{0}–{1} Punkte
+it	{0}–{1} punti
+pl	{0}–{1} punktów
+cs	{0}–{1} bodů
+#{0}+ points
+ru	{0}+ очков
+uk	{0}+ очок
+es	{0}+ puntos
+pt	{0}+ pontos
+fr	{0}+ points
+de	{0}+ Punkte
+it	{0}+ punti
+pl	{0}+ punktów
+cs	{0}+ bodů
+#At most {0} points
+ru	Не больше {0} очков
+uk	Не більше {0} очок
+es	Como mucho {0} puntos
+pt	No máximo {0} pontos
+fr	Au plus {0} points
+de	Höchstens {0} Punkte
+it	Al massimo {0} punti
+pl	Najwyżej {0} punktów
+cs	Nejvýš {0} bodů
+#{0}+ cards in {1}
+ru	{0}+ карт в {1}
+uk	{0}+ карт у {1}
+es	{0}+ cartas de {1}
+pt	{0}+ cartas de {1}
+fr	{0}+ cartes à {1}
+de	{0}+ Karten in {1}
+it	{0}+ carte a {1}
+pl	{0}+ kart w {1}
+cs	{0}+ karet v {1}
+#Balanced hand
+ru	Ровная рука
+uk	Рівна рука
+es	Mano equilibrada
+pt	Mão equilibrada
+fr	Main régulière
+de	Ausgeglichene Hand
+it	Mano bilanciata
+pl	Ręka zrównoważona
+cs	Vyrovnaná ruka
+#Takeout double: asks partner to bid their best suit
+ru	Вызывная контра: партнёр называет свою лучшую масть
+uk	Виклична контра: партнер називає свою найкращу масть
+es	Doblo informativo: pide al compañero que declare su mejor palo
+pt	Dobro informativo: pede ao parceiro que declare seu melhor naipe
+fr	Contre d'appel : demande au partenaire d'annoncer sa meilleure couleur
+de	Informationskontra: der Partner soll seine beste Farbe reizen
+it	Contro informativo: chiede al compagno di dichiarare il suo seme migliore
+pl	Kontra wywoławcza: partner licytuje swój najlepszy kolor
+cs	Informativní kontra: partner má hlásit svou nejlepší barvu
+#Artificial: says nothing about the suit named
+ru	Условная: ничего не говорит о названной масти
+uk	Умовна: нічого не каже про названу масть
+es	Artificial: no dice nada del palo nombrado
+pt	Artificial: não diz nada sobre o naipe nomeado
+fr	Conventionnelle : ne dit rien de la couleur nommée
+de	Künstlich: sagt nichts über die genannte Farbe
+it	Convenzionale: non dice nulla sul seme nominato
+pl	Sztuczna: nic nie mówi o wymienionym kolorze
+cs	Umělá: o jmenované barvě nic neříká
+#No special meaning
+ru	Без особого значения
+uk	Без особливого значення
+es	Sin significado especial
+pt	Sem significado especial
+fr	Sans signification particulière
+de	Keine besondere Bedeutung
+it	Nessun significato particolare
+pl	Bez szczególnego znaczenia
+cs	Bez zvláštního významu
+#Bidding
+ru	Торговля
+uk	Торгівля
+es	Subasta
+pt	Leilão
+fr	Enchères
+de	Reizung
+it	Licitazione
+pl	Licytacja
+cs	Dražba
+#What does this call mean?
+ru	Что значит эта заявка?
+uk	Що означає ця заявка?
+es	¿Qué significa esta voz?
+pt	O que significa esta voz?
+fr	Que signifie cette enchère ?
+de	Was bedeutet dieses Gebot?
+it	Cosa significa questa dichiarazione?
+pl	Co znaczy ta odzywka?
+cs	Co znamená tato hláška?
+#Last trick
+ru	Последняя взятка
+uk	Остання взятка
+es	Última baza
+pt	Última vaza
+fr	Dernière levée
+de	Letzter Stich
+it	Ultima presa
+pl	Ostatnia lewa
+cs	Poslední zdvih
+#HCP
+ru	очк.
+uk	оч.
+es	PH
+pt	PH
+fr	H
+de	FP
+it	PO
+pl	PC
+cs	FB
+#Everyone passed. No score.
+ru	Все спасовали. Без очков.
+uk	Усі спасували. Без очок.
+es	Todos pasaron. Sin puntos.
+pt	Todos passaram. Sem pontos.
+fr	Tout le monde a passé. Aucun point.
+de	Alle haben gepasst. Keine Wertung.
+it	Tutti hanno passato. Nessun punto.
+pl	Wszyscy spasowali. Bez punktów.
+cs	Všichni pasovali. Bez bodů.
+#Made exactly
+ru	Ровно выполнен
+uk	Рівно виконано
+es	Cumplido justo
+pt	Cumprido exato
+fr	Réussi tout juste
+de	Genau erfüllt
+it	Mantenuto esatto
+pl	Wygrany na styk
+cs	Splněno přesně
+#Made with an overtrick
+ru	Выполнен, одна лишняя взятка
+uk	Виконано, одна зайва взятка
+es	Cumplido con una baza extra
+pt	Cumprido com uma vaza extra
+fr	Réussi avec une levée de mieux
+de	Erfüllt mit einem Überstich
+it	Mantenuto con una presa in più
+pl	Wygrany z jedną nadróbką
+cs	Splněno s jedním zdvihem navíc
+#Made with {0} overtricks
+ru	Выполнен, лишних взяток: {0}
+uk	Виконано, зайвих взяток: {0}
+es	Cumplido con {0} bazas extra
+pt	Cumprido com {0} vazas extras
+fr	Réussi avec {0} levées de mieux
+de	Erfüllt mit {0} Überstichen
+it	Mantenuto con {0} prese in più
+pl	Wygrany z nadróbkami: {0}
+cs	Splněno se zdvihy navíc: {0}
+#Down {0}
+ru	Без {0}
+uk	Без {0}
+es	Multa de {0}
+pt	Menos {0}
+fr	{0} de chute
+de	{0} down
+it	Sotto di {0}
+pl	Bez {0}
+cs	Pád o {0}
+#+{0} for us
+ru	+{0} нам
+uk	+{0} нам
+es	+{0} para nosotros
+pt	+{0} para nós
+fr	+{0} pour nous
+de	+{0} für uns
+it	+{0} per noi
+pl	+{0} dla nas
+cs	+{0} pro nás
+#+{0} for them
+ru	+{0} им
+uk	+{0} їм
+es	+{0} para ellos
+pt	+{0} para eles
+fr	+{0} pour eux
+de	+{0} für sie
+it	+{0} per loro
+pl	+{0} dla nich
+cs	+{0} pro ně
+#No score
+ru	Без очков
+uk	Без очок
+es	Sin puntos
+pt	Sem pontos
+fr	Aucun point
+de	Keine Wertung
+it	Nessun punto
+pl	Bez punktów
+cs	Bez bodů
+#Deal {0} of {1}
+ru	Сдача {0} из {1}
+uk	Роздача {0} з {1}
+es	Mano {0} de {1}
+pt	Mão {0} de {1}
+fr	Donne {0} sur {1}
+de	Austeilung {0} von {1}
+it	Smazzata {0} di {1}
+pl	Rozdanie {0} z {1}
+cs	Rozdání {0} z {1}
+#Dealer: {0}
+ru	Сдаёт: {0}
+uk	Здає: {0}
+es	Reparte: {0}
+pt	Dá as cartas: {0}
+fr	Donneur : {0}
+de	Geber: {0}
+it	Mazziere: {0}
+pl	Rozdaje: {0}
+cs	Rozdává: {0}
+#Declarer
+ru	Разыгрывающий
+uk	Розігрувач
+es	Declarante
+pt	Declarante
+fr	Déclarant
+de	Alleinspieler
+it	Dichiarante
+pl	Rozgrywający
+cs	Hlavní hráč
+#Dummy
+ru	Болван
+uk	Болван
+es	Muerto
+pt	Morto
+fr	Mort
+de	Dummy
+it	Morto
+pl	Dziadek
+cs	Stůl
+#Vul.
+ru	Зона
+uk	Зона
+es	Vuln.
+pt	Vuln.
+fr	Vuln.
+de	Gefahr
+it	Zona
+pl	Po partii
+cs	2. hra
+#Deal over · Next deal when you are ready
+ru	Сдача окончена · Следующая — когда будете готовы
+uk	Роздачу завершено · Наступна — коли будете готові
+es	Mano terminada · La siguiente cuando estés listo
+pt	Mão encerrada · A próxima quando você estiver pronto
+fr	Donne terminée · La suivante quand vous êtes prêt
+de	Austeilung beendet · Die nächste, wenn du bereit bist
+it	Smazzata finita · La prossima quando sei pronto
+pl	Rozdanie zakończone · Następne, gdy będziesz gotów
+cs	Rozdání skončilo · Další, až budete připraveni
+#Your call · tap a call in the bidding to see what it means
+ru	Ваша заявка · нажмите на заявку, чтобы узнать её смысл
+uk	Ваша заявка · торкніться заявки, щоб дізнатися її значення
+es	Te toca declarar · toca una voz de la subasta para ver qué significa
+pt	Sua vez de declarar · toque numa voz do leilão para ver o que significa
+fr	À vous d'enchérir · touchez une enchère pour voir sa signification
+de	Du bist dran · tippe auf ein Gebot, um seine Bedeutung zu sehen
+it	Tocca a te dichiarare · tocca una dichiarazione per vederne il significato
+pl	Twoja odzywka · dotknij odzywki, aby zobaczyć, co znaczy
+cs	Hlásíte vy · klepněte na hlášku v dražbě a uvidíte, co znamená
+#Your turn · follow suit if you can
+ru	Ваш ход · ходите в масть, если можете
+uk	Ваш хід · ходіть у масть, якщо можете
+es	Tu turno · sigue el palo si puedes
+pt	Sua vez · siga o naipe se puder
+fr	À vous · fournissez si vous le pouvez
+de	Du bist dran · bediene, wenn du kannst
+it	Tocca a te · rispondi al seme se puoi
+pl	Twój ruch · dokładaj do koloru, jeśli możesz
+cs	Jste na tahu · přiznejte barvu, pokud můžete
+#Your lead
+ru	Ваш ход первым
+uk	Ваш хід першим
+es	Te toca salir
+pt	Sua saída
+fr	À vous d'entamer
+de	Du spielst aus
+it	Tocca a te uscire
+pl	Twoje wyjście
+cs	Vynášíte vy
+#Play a card from {0}'s hand
+ru	Сыграйте карту из руки: {0}
+uk	Зіграйте карту з руки: {0}
+es	Juega una carta de la mano de {0}
+pt	Jogue uma carta da mão de {0}
+fr	Jouez une carte de la main de {0}
+de	Spiele eine Karte aus der Hand von {0}
+it	Gioca una carta dalla mano di {0}
+pl	Zagraj kartę z ręki: {0}
+cs	Zahrajte kartu z ruky: {0}
+#{0} makes the opening lead
+ru	{0} делает первый ход
+uk	{0} робить перший хід
+es	{0} hace la salida
+pt	{0} faz a saída
+fr	{0} entame
+de	{0} spielt aus
+it	{0} fa l'attacco
+pl	{0} wychodzi
+cs	{0} vynáší
+#Us
+ru	Мы
+uk	Ми
+es	Nosotros
+pt	Nós
+fr	Nous
+de	Wir
+it	Noi
+pl	My
+cs	My
+#Them
+ru	Они
+uk	Вони
+es	Ellos
+pt	Eles
+fr	Eux
+de	Sie
+it	Loro
+pl	Oni
+cs	Oni
+#vulnerable
+ru	в зоне
+uk	у зоні
+es	vulnerable
+pt	vulnerável
+fr	vulnérable
+de	in Gefahr
+it	in zona
+pl	po partii
+cs	ve 2. hře
+#by {0}
+ru	играет {0}
+uk	грає {0}
+es	juega {0}
+pt	joga {0}
+fr	joué par {0}
+de	spielt {0}
+it	gioca {0}
+pl	gra {0}
+cs	hraje {0}
+#by you
+ru	играете вы
+uk	граєте ви
+es	juegas tú
+pt	você joga
+fr	vous jouez
+de	du spielst
+it	giochi tu
+pl	grasz ty
+cs	hraješ ty
+#Us {0}
+ru	Мы {0}
+uk	Ми {0}
+es	Nosotros {0}
+pt	Nós {0}
+fr	Nous {0}
+de	Wir {0}
+it	Noi {0}
+pl	My {0}
+cs	My {0}
+#Them {0}
+ru	Они {0}
+uk	Вони {0}
+es	Ellos {0}
+pt	Eles {0}
+fr	Eux {0}
+de	Sie {0}
+it	Loro {0}
+pl	Oni {0}
+cs	Oni {0}
+#We need {0}
+ru	Нам нужно {0}
+uk	Нам треба {0}
+es	Necesitamos {0}
+pt	Precisamos de {0}
+fr	Il nous en faut {0}
+de	Wir brauchen {0}
+it	Ce ne servono {0}
+pl	Potrzebujemy {0}
+cs	Potřebujeme {0}
+#They need {0}
+ru	Им нужно {0}
+uk	Їм треба {0}
+es	Necesitan {0}
+pt	Precisam de {0}
+fr	Il leur en faut {0}
+de	Sie brauchen {0}
+it	Gliene servono {0}
+pl	Potrzebują {0}
+cs	Potřebují {0}
+#dummy
+ru	болван
+uk	болван
+es	muerto
+pt	morto
+fr	mort
+de	Dummy
+it	morto
+pl	dziadek
+cs	stůl
+#you play this hand
+ru	вы играете эту руку
+uk	ви граєте цю руку
+es	tú juegas esta mano
+pt	você joga esta mão
+fr	vous jouez cette main
+de	du spielst diese Hand
+it	giochi tu questa mano
+pl	ty grasz tą ręką
+cs	tuto ruku hrajete vy
+#Play from here
+ru	Ходите отсюда
+uk	Ходіть звідси
+es	Juega desde aquí
+pt	Jogue daqui
+fr	Jouez d'ici
+de	Spiele von hier
+it	Gioca da qui
+pl	Graj stąd
+cs	Hrajte odsud
+#Deal {0}
+ru	Сдача {0}
+uk	Роздача {0}
+es	Mano {0}
+pt	Mão {0}
+fr	Donne {0}
+de	Austeilung {0}
+it	Smazzata {0}
+pl	Rozdanie {0}
+cs	Rozdání {0}
+#Your hand — dummy
+ru	Ваша рука — болван
+uk	Ваша рука — болван
+es	Tu mano — muerto
+pt	Sua mão — morto
+fr	Votre main — le mort
+de	Deine Hand – Dummy
+it	La tua mano — morto
+pl	Twoja ręka — dziadek
+cs	Vaše ruka — stůl
+#Next deal ▶
+ru	Следующая сдача ▶
+uk	Наступна роздача ▶
+es	Siguiente mano ▶
+pt	Próxima mão ▶
+fr	Donne suivante ▶
+de	Nächste Austeilung ▶
+it	Smazzata successiva ▶
+pl	Następne rozdanie ▶
+cs	Další rozdání ▶
+#Bid {0}
+ru	Заявка {0}
+uk	Заявка {0}
+es	Declarar {0}
+pt	Declarar {0}
+fr	Annoncer {0}
+de	{0} bieten
+it	Dichiarare {0}
+pl	Licytuj {0}
+cs	Hlásit {0}
+#Your side wins the match!
+ru	Ваша пара выиграла матч!
+uk	Ваша пара виграла матч!
+es	¡Tu pareja gana la partida!
+pt	Sua dupla vence a partida!
+fr	Votre équipe gagne la partie !
+de	Dein Paar gewinnt die Partie!
+it	La tua coppia vince la partita!
+pl	Twoja para wygrywa mecz!
+cs	Váš pár vyhrává partii!
+#The other side wins the match
+ru	Матч выиграла другая пара
+uk	Матч виграла інша пара
+es	La otra pareja gana la partida
+pt	A outra dupla vence a partida
+fr	L'autre équipe gagne la partie
+de	Das andere Paar gewinnt die Partie
+it	L'altra coppia vince la partita
+pl	Mecz wygrywa druga para
+cs	Partii vyhrává druhý pár
+#Passed out
+ru	Все пас
+uk	Усі пас
+es	Todos pasan
+pt	Todos passam
+fr	Donne passée
+de	Alle passen
+it	Tutti passano
+pl	Wszyscy pas
+cs	Všichni pas
+#Contract
+ru	Контракт
+uk	Контракт
+es	Contrato
+pt	Contrato
+fr	Contrat
+de	Kontrakt
+it	Contratto
+pl	Kontrakt
+cs	Závazek
+#Result
+ru	Результат
+uk	Результат
+es	Resultado
+pt	Resultado
+fr	Résultat
+de	Ergebnis
+it	Risultato
+pl	Wynik
+cs	Výsledek
+#Total
+ru	Итого
+uk	Разом
+es	Total
+pt	Total
+fr	Total
+de	Gesamt
+it	Totale
+pl	Razem
+cs	Celkem
+#Next deal
+ru	Следующая сдача
+uk	Наступна роздача
+es	Siguiente mano
+pt	Próxima mão
+fr	Donne suivante
+de	Nächste Austeilung
+it	Smazzata successiva
+pl	Następne rozdanie
+cs	Další rozdání
+#Play a card
+ru	Сыграть карту
+uk	Зіграти карту
+es	Jugar una carta
+pt	Jogar uma carta
+fr	Jouer une carte
+de	Eine Karte spielen
+it	Giocare una carta
+pl	Zagraj kartę
+cs	Zahrát kartu
+#Cards played
+ru	Сыгранные карты
+uk	Зіграні карти
+es	Cartas jugadas
+pt	Cartas jogadas
+fr	Cartes jouées
+de	Gespielte Karten
+it	Carte giocate
+pl	Zagrane karty
+cs	Zahrané karty
+#Contract: {0} by {1}
+ru	Контракт: {0}, играет {1}
+uk	Контракт: {0}, грає {1}
+es	Contrato: {0}, juega {1}
+pt	Contrato: {0}, joga {1}
+fr	Contrat : {0}, joué par {1}
+de	Kontrakt: {0}, gespielt von {1}
+it	Contratto: {0}, gioca {1}
+pl	Kontrakt: {0}, gra {1}
+cs	Závazek: {0}, hraje {1}
+#Tricks: your side {0}, theirs {1}
+ru	Взятки: у вас {0}, у них {1}
+uk	Взятки: у вас {0}, у них {1}
+es	Bazas: vosotros {0}, ellos {1}
+pt	Vazas: vocês {0}, eles {1}
+fr	Levées : vous {0}, eux {1}
+de	Stiche: ihr {0}, sie {1}
+it	Prese: voi {0}, loro {1}
+pl	Lewy: wy {0}, oni {1}
+cs	Zdvihy: vy {0}, oni {1}
+#Bidding: {0}
+ru	Торговля: {0}
+uk	Торгівля: {0}
+es	Subasta: {0}
+pt	Leilão: {0}
+fr	Enchères : {0}
+de	Reizung: {0}
+it	Licitazione: {0}
+pl	Licytacja: {0}
+cs	Dražba: {0}
+#Bidding: you start
+ru	Торговля: вы начинаете
+uk	Торгівля: ви починаєте
+es	Subasta: empiezas tú
+pt	Leilão: você começa
+fr	Enchères : vous commencez
+de	Reizung: du beginnst
+it	Licitazione: inizi tu
+pl	Licytacja: zaczynasz ty
+cs	Dražba: začínáte vy
+#Dummy: {0}
+ru	Болван: {0}
+uk	Болван: {0}
+es	Muerto: {0}
+pt	Morto: {0}
+fr	Mort : {0}
+de	Dummy: {0}
+it	Morto: {0}
+pl	Dziadek: {0}
+cs	Stůl: {0}
+#Partner's hand: {0}
+ru	Рука партнёра: {0}
+uk	Рука партнера: {0}
+es	Mano del compañero: {0}
+pt	Mão do parceiro: {0}
+fr	Main du partenaire : {0}
+de	Hand des Partners: {0}
+it	Mano del compagno: {0}
+pl	Ręka partnera: {0}
+cs	Ruka partnera: {0}
+#This trick
+ru	Эта взятка
+uk	Ця взятка
+es	Esta baza
+pt	Esta vaza
+fr	Cette levée
+de	Dieser Stich
+it	Questa presa
+pl	Ta lewa
+cs	Tento zdvih
+#Open the bidding
+ru	Откройте торговлю
+uk	Відкрийте торгівлю
+es	Abre la subasta
+pt	Abra o leilão
+fr	Ouvrez les enchères
+de	Eröffne die Reizung
+it	Apri la licitazione
+pl	Otwórz licytację
+cs	Zahajte dražbu
+#You are the dealer with ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 points and five spades. What do you call?
+ru	Вы сдающий, у вас ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 очков и пять пик. Какая ваша заявка?
+uk	Ви здаєте, у вас ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 очок і п'ять пік. Яка ваша заявка?
+es	Eres el repartidor con ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 puntos y cinco picas. ¿Qué declaras?
+pt	Você é o carteador com ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 pontos e cinco espadas. O que você declara?
+fr	Vous êtes donneur avec ♠A R 9 7 4 ♥R 6 ♦D 8 3 ♣V 5 2 : 13 points et cinq piques. Que dites-vous ?
+de	Du bist Geber mit ♠A K 9 7 4 ♥K 6 ♦D 8 3 ♣B 5 2: 13 Punkte und fünf Pik. Was bietest du?
+it	Sei il mazziere con ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 punti e cinque picche. Cosa dichiari?
+pl	Rozdajesz i masz ♠A K 9 7 4 ♥K 6 ♦D 8 3 ♣W 5 2: 13 punktów i pięć pików. Jaka jest twoja odzywka?
+cs	Rozdáváte a máte ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 bodů a pět piků. Co hlásíte?
+#With 12 or more points you open. A five-card major is shown first: 1♠.
+ru	С 12 и более очками нужно открывать. Пятикартную старшую масть называют первой: 1♠.
+uk	З 12 і більше очками треба відкривати. П'ятикартну старшу масть називають першою: 1♠.
+es	Con 12 puntos o más se abre. Un palo mayor de cinco cartas se muestra primero: 1♠.
+pt	Com 12 pontos ou mais você abre. Um naipe nobre de cinco cartas é mostrado primeiro: 1♠.
+fr	Avec 12 points ou plus, on ouvre. Une majeure cinquième s'annonce en premier : 1♠.
+de	Mit 12 oder mehr Punkten eröffnest du. Eine Fünferoberfarbe wird zuerst gezeigt: 1♠.
+it	Con 12 o più punti si apre. Un nobile quinto si mostra per primo: 1♠.
+pl	Z 12 lub więcej punktami otwierasz. Pięciokartowy starszy kolor pokazuje się najpierw: 1♠.
+cs	S 12 a více body zahajujete. Pětilistá vyšší barva se hlásí jako první: 1♠.
+#Open 1NT
+ru	Откройте 1БК
+uk	Відкрийте 1БК
+es	Abre 1ST
+pt	Abra 1ST
+fr	Ouvrez de 1SA
+de	Eröffne 1SA
+it	Apri 1SA
+pl	Otwórz 1BA
+cs	Zahajte 1BT
+#You are the dealer with ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 points and no short suit. What do you call?
+ru	Вы сдающий, у вас ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 очков и нет коротких мастей. Какая ваша заявка?
+uk	Ви здаєте, у вас ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 очок і немає коротких мастей. Яка ваша заявка?
+es	Eres el repartidor con ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 puntos y ningún palo corto. ¿Qué declaras?
+pt	Você é o carteador com ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 pontos e nenhum naipe curto. O que você declara?
+fr	Vous êtes donneur avec ♠R D 4 ♥A V 7 3 ♦R 10 5 ♣D 6 2 : 15 points et aucune couleur courte. Que dites-vous ?
+de	Du bist Geber mit ♠K D 4 ♥A B 7 3 ♦K 10 5 ♣D 6 2: 15 Punkte und keine kurze Farbe. Was bietest du?
+it	Sei il mazziere con ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 punti e nessun seme corto. Cosa dichiari?
+pl	Rozdajesz i masz ♠K D 4 ♥A W 7 3 ♦K 10 5 ♣D 6 2: 15 punktów i żadnego krótkiego koloru. Jaka jest twoja odzywka?
+cs	Rozdáváte a máte ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 bodů a žádnou krátkou barvu. Co hlásíte?
+#15 to 17 points with an even shape (no singleton, at most one doubleton) opens 1NT. One bid tells partner almost everything.
+ru	15–17 очков и ровный расклад (без синглета, не больше одного дублета) — это открытие 1БК. Одна заявка рассказывает партнёру почти всё.
+uk	15–17 очок і рівний розклад (без синглета, не більше одного дублета) — це відкриття 1БК. Одна заявка розповідає партнерові майже все.
+es	De 15 a 17 puntos con distribución regular (sin semifallo y como mucho un doblete) se abre 1ST. Una sola voz le dice casi todo al compañero.
+pt	De 15 a 17 pontos com distribuição equilibrada (sem singleton e no máximo um doubleton) abre 1ST. Uma só voz conta quase tudo ao parceiro.
+fr	De 15 à 17 points avec une main régulière (sans singleton, au plus un doubleton), on ouvre de 1SA. Une seule enchère dit presque tout au partenaire.
+de	15 bis 17 Punkte mit ausgeglichener Verteilung (kein Single, höchstens ein Double) eröffnen 1SA. Ein Gebot sagt dem Partner fast alles.
+it	Da 15 a 17 punti con distribuzione bilanciata (niente singoli, al massimo un doubleton) si apre 1SA. Una sola dichiarazione dice quasi tutto al compagno.
+pl	15–17 punktów i ręka zrównoważona (bez singla, najwyżej jeden dubel) to otwarcie 1BA. Jedna odzywka mówi partnerowi prawie wszystko.
+cs	15 až 17 bodů s vyrovnaným rozložením (žádný singl, nejvýš jeden dubl) se zahajuje 1BT. Jediná hláška řekne partnerovi skoro všechno.
+#Raise your partner
+ru	Поддержите партнёра
+uk	Підтримайте партнера
+es	Apoya a tu compañero
+pt	Apoie seu parceiro
+fr	Soutenez votre partenaire
+de	Hebe deinen Partner
+it	Appoggia il compagno
+pl	Podnieś partnera
+cs	Podpořte partnera
+#Your partner opened 1♥. You hold ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 points and four hearts. What do you call?
+ru	Партнёр открыл 1♥. У вас ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 очков и четыре червы. Какая ваша заявка?
+uk	Партнер відкрив 1♥. У вас ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 очок і чотири черви. Яка ваша заявка?
+es	Tu compañero abrió 1♥. Tienes ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 puntos y cuatro corazones. ¿Qué declaras?
+pt	Seu parceiro abriu 1♥. Você tem ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 pontos e quatro copas. O que você declara?
+fr	Votre partenaire a ouvert de 1♥. Vous avez ♠8 5 ♥R 9 7 2 ♦A 6 4 3 ♣10 8 2 : 7 points et quatre cœurs. Que dites-vous ?
+de	Dein Partner hat 1♥ eröffnet. Du hast ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 Punkte und vier Herz. Was bietest du?
+it	Il tuo compagno ha aperto 1♥. Hai ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 punti e quattro cuori. Cosa dichiari?
+pl	Partner otworzył 1♥. Masz ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 punktów i cztery kiery. Jaka jest twoja odzywka?
+cs	Partner zahájil 1♥. Máte ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 bodů a čtyři srdce. Co hlásíte?
+#Four cards in partner's major and 6 to 9 points: raise to 2♥. Partner now knows you have a fit.
+ru	Четыре карты в старшей масти партнёра и 6–9 очков: поддержка до 2♥. Теперь партнёр знает, что у вас есть фит.
+uk	Чотири карти в старшій масті партнера і 6–9 очок: підтримка до 2♥. Тепер партнер знає, що у вас є фіт.
+es	Cuatro cartas en el mayor del compañero y de 6 a 9 puntos: apoya a 2♥. Ahora tu compañero sabe que tenéis fit.
+pt	Quatro cartas no nobre do parceiro e 6 a 9 pontos: apoie para 2♥. Agora o parceiro sabe que vocês têm fit.
+fr	Quatre cartes dans la majeure du partenaire et 6 à 9 points : soutenez à 2♥. Votre partenaire sait maintenant que vous avez un fit.
+de	Vier Karten in der Oberfarbe des Partners und 6 bis 9 Punkte: hebe auf 2♥. Jetzt weiß der Partner, dass ihr einen Fit habt.
+it	Quattro carte nel nobile del compagno e da 6 a 9 punti: appoggia a 2♥. Ora il compagno sa che avete un fit.
+pl	Cztery karty w starszym kolorze partnera i 6–9 punktów: podnieś do 2♥. Teraz partner wie, że macie fit.
+cs	Čtyři karty v partnerově vyšší barvě a 6 až 9 bodů: zvyšte na 2♥. Partner teď ví, že máte fit.
+#Bid game with enough points
+ru	Заказывайте гейм, когда хватает очков
+uk	Замовляйте гейм, коли вистачає очок
+es	Declara manga si tenéis puntos
+pt	Declare partida com pontos suficientes
+fr	Demandez la manche avec assez de points
+de	Reize das Vollspiel mit genug Punkten
+it	Dichiara manche con punti sufficienti
+pl	Licytuj dograną, gdy masz punkty
+cs	Hlaste hru, když máte body
+#Partner opened 1NT (15 to 17). You hold ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 points. What do you call?
+ru	Партнёр открыл 1БК (15–17). У вас ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 очков. Какая ваша заявка?
+uk	Партнер відкрив 1БК (15–17). У вас ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 очок. Яка ваша заявка?
+es	Tu compañero abrió 1ST (15 a 17). Tienes ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 puntos. ¿Qué declaras?
+pt	Seu parceiro abriu 1ST (15 a 17). Você tem ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 pontos. O que você declara?
+fr	Votre partenaire a ouvert de 1SA (15 à 17). Vous avez ♠D 7 3 ♥R V 5 ♦A 9 6 2 ♣8 4 3 : 10 points. Que dites-vous ?
+de	Dein Partner hat 1SA eröffnet (15 bis 17). Du hast ♠D 7 3 ♥K B 5 ♦A 9 6 2 ♣8 4 3: 10 Punkte. Was bietest du?
+it	Il tuo compagno ha aperto 1SA (da 15 a 17). Hai ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 punti. Cosa dichiari?
+pl	Partner otworzył 1BA (15–17). Masz ♠D 7 3 ♥K W 5 ♦A 9 6 2 ♣8 4 3: 10 punktów. Jaka jest twoja odzywka?
+cs	Partner zahájil 1BT (15 až 17). Máte ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 bodů. Co hlásíte?
+#10 plus partner's 15 to 17 makes at least 25: enough for game. Bid 3NT.
+ru	10 плюс 15–17 у партнёра дают минимум 25: хватает на гейм. Заказывайте 3БК.
+uk	10 плюс 15–17 у партнера дають щонайменше 25: вистачає на гейм. Замовляйте 3БК.
+es	10 más los 15 a 17 del compañero suman al menos 25: suficiente para manga. Declara 3ST.
+pt	10 mais os 15 a 17 do parceiro somam pelo menos 25: o bastante para partida. Declare 3ST.
+fr	10 plus les 15 à 17 du partenaire font au moins 25 : assez pour la manche. Annoncez 3SA.
+de	10 plus die 15 bis 17 des Partners ergeben mindestens 25: genug für das Vollspiel. Biete 3SA.
+it	10 più i 15–17 del compagno fanno almeno 25: abbastanza per la manche. Dichiara 3SA.
+pl	10 plus 15–17 partnera to co najmniej 25: wystarczy na dograną. Licytuj 3BA.
+cs	10 plus partnerových 15 až 17 dává aspoň 25: dost na hru. Hlaste 3BT.
+#Win cheaply
+ru	Берите взятку дёшево
+uk	Беріть взятку дешево
+es	Gana barato
+pt	Vença barato
+fr	Gagnez au moindre coût
+de	Gewinne billig
+it	Vinci con poco
+pl	Bierz tanio
+cs	Berte levně
+#You declare 1NT. West leads ♦4, dummy plays ♦2 and East plays ♦10. You are last to play and hold ♦A J 3. Which card do you play?
+ru	Вы разыгрываете 1БК. Запад ходит ♦4, болван кладёт ♦2, Восток — ♦10. Вы ходите последним и держите ♦A J 3. Какую карту сыграете?
+uk	Ви розігруєте 1БК. Захід ходить ♦4, болван кладе ♦2, Схід — ♦10. Ви ходите останнім і маєте ♦A J 3. Яку карту зіграєте?
+es	Juegas 1ST. Oeste sale con el ♦4, el muerto pone el ♦2 y Este el ♦10. Juegas el último y tienes ♦A J 3. ¿Qué carta juegas?
+pt	Você joga 1ST. Oeste sai com ♦4, o morto joga ♦2 e Leste ♦10. Você joga por último e tem ♦A J 3. Que carta joga?
+fr	Vous jouez 1SA. Ouest entame du ♦4, le mort fournit le ♦2 et Est le ♦10. Vous jouez en dernier avec ♦A V 3. Quelle carte jouez-vous ?
+de	Du spielst 1SA. West spielt ♦4 aus, der Dummy gibt ♦2 und Ost ♦10. Du spielst als Letzter und hast ♦A B 3. Welche Karte spielst du?
+it	Giochi 1SA. Ovest attacca di ♦4, il morto gioca ♦2 ed Est ♦10. Giochi per ultimo e hai ♦A J 3. Quale carta giochi?
+pl	Grasz 1BA. W wychodzi ♦4, dziadek dokłada ♦2, a E ♦10. Grasz ostatni i masz ♦A W 3. Którą kartę zagrasz?
+cs	Hrajete 1BT. Západ vynese ♦4, ze stolu jde ♦2 a Východ dá ♦10. Hrajete poslední a máte ♦A J 3. Kterou kartu zahrajete?
+#Both the ace and the jack win, so play the cheaper one: ♦J. Your ace still controls the suit later.
+ru	Берут и туз, и валет, поэтому играйте более дешёвую карту: ♦J. Туз и дальше контролирует масть.
+uk	Беруть і туз, і валет, тож грайте дешевшу карту: ♦J. Туз і далі контролює масть.
+es	Ganan tanto el as como la jota, así que juega la más barata: ♦J. Tu as sigue controlando el palo después.
+pt	Tanto o ás quanto o valete vencem, então jogue o mais barato: ♦J. Seu ás continua controlando o naipe depois.
+fr	L'as comme le valet gagnent : jouez le moins cher, le ♦V. Votre as contrôle encore la couleur ensuite.
+de	Ass und Bube gewinnen beide, also spiele die billigere Karte: ♦B. Dein Ass kontrolliert die Farbe auch später.
+it	Vincono sia l'asso sia il fante, quindi gioca la carta più economica: ♦J. Il tuo asso controlla ancora il seme dopo.
+pl	Wygrywa i as, i walet, więc zagraj tańszą kartę: ♦W. As nadal kontroluje kolor później.
+cs	Vezme to eso i kluk, takže zahrajte levnější kartu: ♦J. Eso pak barvu dál ovládá.
+#Do not beat your partner
+ru	Не перебивайте партнёра
+uk	Не перебивайте партнера
+es	No superes a tu compañero
+pt	Não supere seu parceiro
+fr	Ne surprenez pas votre partenaire
+de	Übertrumpfe nicht deinen Partner
+it	Non superare il compagno
+pl	Nie przebijaj partnera
+cs	Nepřebíjejte partnera
+#West declares 1♦. Your partner (North) leads ♣A and East follows with ♣4. You hold ♣K 8 5. Which card do you play?
+ru	Запад разыгрывает 1♦. Ваш партнёр (Север) ходит ♣A, Восток кладёт ♣4. У вас ♣K 8 5. Какую карту сыграете?
+uk	Захід розігрує 1♦. Ваш партнер (Північ) ходить ♣A, Схід кладе ♣4. У вас ♣K 8 5. Яку карту зіграєте?
+es	Oeste juega 1♦. Tu compañero (Norte) sale con el ♣A y Este pone el ♣4. Tienes ♣K 8 5. ¿Qué carta juegas?
+pt	Oeste joga 1♦. Seu parceiro (Norte) sai com ♣A e Leste joga ♣4. Você tem ♣K 8 5. Que carta joga?
+fr	Ouest joue 1♦. Votre partenaire (Nord) entame de l'♣A et Est fournit le ♣4. Vous avez ♣R 8 5. Quelle carte jouez-vous ?
+de	West spielt 1♦. Dein Partner (Nord) spielt ♣A aus, Ost gibt ♣4. Du hast ♣K 8 5. Welche Karte spielst du?
+it	Ovest gioca 1♦. Il tuo compagno (Nord) attacca di ♣A ed Est risponde ♣4. Hai ♣K 8 5. Quale carta giochi?
+pl	W gra 1♦. Twój partner (N) wychodzi ♣A, a E dokłada ♣4. Masz ♣K 8 5. Którą kartę zagrasz?
+cs	Západ hraje 1♦. Váš partner (Sever) vynese ♣A a Východ přizná ♣4. Máte ♣K 8 5. Kterou kartu zahrajete?
+#Partner's ace already wins the trick. Play low (♣5) and keep the king to win a trick of its own later.
+ru	Туз партнёра уже берёт взятку. Сыграйте младшую (♣5) и сохраните короля — он возьмёт свою взятку позже.
+uk	Туз партнера вже бере взятку. Зіграйте молодшу (♣5) і збережіть короля — він візьме свою взятку пізніше.
+es	El as de tu compañero ya gana la baza. Juega baja (♣5) y guarda el rey para ganar su propia baza más tarde.
+pt	O ás do parceiro já vence a vaza. Jogue baixo (♣5) e guarde o rei para vencer uma vaza própria depois.
+fr	L'as du partenaire gagne déjà la levée. Jouez petit (♣5) et gardez le roi pour qu'il fasse sa propre levée plus tard.
+de	Das Ass des Partners gewinnt den Stich schon. Spiele klein (♣5) und behalte den König für einen eigenen Stich später.
+it	L'asso del compagno vince già la presa. Gioca basso (♣5) e tieni il re per una presa tutta sua più tardi.
+pl	As partnera już bierze lewę. Zagraj nisko (♣5) i zachowaj króla, by później wziął własną lewę.
+cs	Partnerovo eso už zdvih bere. Zahrajte malou (♣5) a krále si nechte, později vezme vlastní zdvih.
+#Partner opened 1♠. You hold four spades and 14 points: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. What do you call?
+ru	Партнёр открыл 1♠. У вас четыре пики и 14 очков: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. Какая ваша заявка?
+uk	Партнер відкрив 1♠. У вас чотири піки і 14 очок: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. Яка ваша заявка?
+es	Tu compañero abrió 1♠. Tienes cuatro picas y 14 puntos: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. ¿Qué declaras?
+pt	Seu parceiro abriu 1♠. Você tem quatro espadas e 14 pontos: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. O que você declara?
+fr	Votre partenaire a ouvert de 1♠. Vous avez quatre piques et 14 points : ♠R 9 6 3 ♥A R 7 4 ♦A 7 2 ♣8 4. Que dites-vous ?
+de	Dein Partner hat 1♠ eröffnet. Du hast vier Pik und 14 Punkte: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. Was bietest du?
+it	Il tuo compagno ha aperto 1♠. Hai quattro picche e 14 punti: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. Cosa dichiari?
+pl	Partner otworzył 1♠. Masz cztery piki i 14 punktów: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. Jaka jest twoja odzywka?
+cs	Partner zahájil 1♠. Máte čtyři piky a 14 bodů: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. Co hlásíte?
+#Your side has at least 26 points and a spade fit: bid the game, 4♠. 2♠ would let partner pass in a partscore.
+ru	У вашей пары минимум 26 очков и фит в пиках: заказывайте гейм, 4♠. После 2♠ партнёр может спасовать в частичной записи.
+uk	У вашої пари щонайменше 26 очок і фіт у піках: замовляйте гейм, 4♠. Після 2♠ партнер може спасувати в частковій записі.
+es	Tu pareja tiene al menos 26 puntos y fit de picas: declara la manga, 4♠. Con 2♠ tu compañero podría pasar en un parcial.
+pt	Sua dupla tem pelo menos 26 pontos e fit em espadas: declare a partida, 4♠. Com 2♠ o parceiro poderia passar num parcial.
+fr	Votre camp a au moins 26 points et un fit à pique : demandez la manche, 4♠. Après 2♠, le partenaire pourrait passer en partielle.
+de	Ihr habt mindestens 26 Punkte und einen Pik-Fit: reize das Vollspiel, 4♠. Nach 2♠ könnte der Partner im Teilkontrakt passen.
+it	La tua coppia ha almeno 26 punti e un fit a picche: dichiara la manche, 4♠. Con 2♠ il compagno potrebbe passare in un parziale.
+pl	Wasza para ma co najmniej 26 punktów i fit pikowy: licytuj dograną, 4♠. Po 2♠ partner mógłby spasować w częściówce.
+cs	Váš pár má aspoň 26 bodů a pikový fit: hlaste hru, 4♠. Po 2♠ by partner mohl pasovat v částečném závazku.
+#Partner opened 1NT (15 to 17). You hold 5 points and no long suit: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. What do you call?
+ru	Партнёр открыл 1БК (15–17). У вас 5 очков и нет длинной масти: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. Какая ваша заявка?
+uk	Партнер відкрив 1БК (15–17). У вас 5 очок і немає довгої масті: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. Яка ваша заявка?
+es	Tu compañero abrió 1ST (15 a 17). Tienes 5 puntos y ningún palo largo: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. ¿Qué declaras?
+pt	Seu parceiro abriu 1ST (15 a 17). Você tem 5 pontos e nenhum naipe longo: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. O que você declara?
+fr	Votre partenaire a ouvert de 1SA (15 à 17). Vous avez 5 points et aucune couleur longue : ♠9 7 4 ♥D 8 5 ♦V 6 3 2 ♣R 7 4. Que dites-vous ?
+de	Dein Partner hat 1SA eröffnet (15 bis 17). Du hast 5 Punkte und keine lange Farbe: ♠9 7 4 ♥D 8 5 ♦B 6 3 2 ♣K 7 4. Was bietest du?
+it	Il tuo compagno ha aperto 1SA (da 15 a 17). Hai 5 punti e nessun seme lungo: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. Cosa dichiari?
+pl	Partner otworzył 1BA (15–17). Masz 5 punktów i żadnego długiego koloru: ♠9 7 4 ♥D 8 5 ♦W 6 3 2 ♣K 7 4. Jaka jest twoja odzywka?
+cs	Partner zahájil 1BT (15 až 17). Máte 5 bodů a žádnou dlouhou barvu: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. Co hlásíte?
+#Even with partner's best hand your side has 22 points at most. Pass: 1NT is the right contract.
+ru	Даже при лучшей руке партнёра у вашей пары не больше 22 очков. Пас: 1БК — правильный контракт.
+uk	Навіть за найкращої руки партнера у вашої пари не більше 22 очок. Пас: 1БК — правильний контракт.
+es	Incluso con la mejor mano del compañero, tu pareja tiene como mucho 22 puntos. Pasa: 1ST es el contrato correcto.
+pt	Mesmo com a melhor mão do parceiro, sua dupla tem no máximo 22 pontos. Passe: 1ST é o contrato certo.
+fr	Même avec la meilleure main du partenaire, votre camp a au plus 22 points. Passez : 1SA est le bon contrat.
+de	Selbst mit der besten Hand des Partners habt ihr höchstens 22 Punkte. Passe: 1SA ist der richtige Kontrakt.
+it	Anche con la mano migliore del compagno la tua coppia ha al massimo 22 punti. Passa: 1SA è il contratto giusto.
+pl	Nawet przy najlepszej ręce partnera wasza para ma najwyżej 22 punkty. Pas: 1BA to właściwy kontrakt.
+cs	I s nejlepší partnerovou rukou má váš pár nejvýš 22 bodů. Pas: 1BT je správný závazek.
+#You declare 4♠. West leads ♥8, dummy plays ♥2 and East plays ♥9. You are last to play with ♥A 10 3. Which card do you play?
+ru	Вы разыгрываете 4♠. Запад ходит ♥8, болван кладёт ♥2, Восток — ♥9. Вы ходите последним с ♥A 10 3. Какую карту сыграете?
+uk	Ви розігруєте 4♠. Захід ходить ♥8, болван кладе ♥2, Схід — ♥9. Ви ходите останнім з ♥A 10 3. Яку карту зіграєте?
+es	Juegas 4♠. Oeste sale con el ♥8, el muerto pone el ♥2 y Este el ♥9. Juegas el último con ♥A 10 3. ¿Qué carta juegas?
+pt	Você joga 4♠. Oeste sai com ♥8, o morto joga ♥2 e Leste ♥9. Você joga por último com ♥A 10 3. Que carta joga?
+fr	Vous jouez 4♠. Ouest entame du ♥8, le mort fournit le ♥2 et Est le ♥9. Vous jouez en dernier avec ♥A 10 3. Quelle carte jouez-vous ?
+de	Du spielst 4♠. West spielt ♥8 aus, der Dummy gibt ♥2 und Ost ♥9. Du spielst als Letzter mit ♥A 10 3. Welche Karte spielst du?
+it	Giochi 4♠. Ovest attacca di ♥8, il morto gioca ♥2 ed Est ♥9. Giochi per ultimo con ♥A 10 3. Quale carta giochi?
+pl	Grasz 4♠. W wychodzi ♥8, dziadek dokłada ♥2, a E ♥9. Grasz ostatni z ♥A 10 3. Którą kartę zagrasz?
+cs	Hrajete 4♠. Západ vynese ♥8, ze stolu jde ♥2 a Východ dá ♥9. Hrajete poslední s ♥A 10 3. Kterou kartu zahrajete?
+#♥10 already beats the 9. Winning with the ace would waste it; keep it to win another heart trick later.
+ru	♥10 уже бьёт девятку. Брать тузом — значит потратить его зря; сохраните туза, чтобы взять ещё одну червовую взятку позже.
+uk	♥10 вже б'є дев'ятку. Брати тузом — означає змарнувати його; збережіть туза, щоб узяти ще одну черву пізніше.
+es	El ♥10 ya supera al 9. Ganar con el as sería desperdiciarlo; guárdalo para ganar otra baza de corazones más tarde.
+pt	O ♥10 já vence o 9. Vencer com o ás seria desperdiçá-lo; guarde-o para vencer outra vaza de copas depois.
+fr	Le ♥10 bat déjà le 9. Prendre de l'as le gaspillerait ; gardez-le pour faire une autre levée à cœur plus tard.
+de	Die ♥10 schlägt die 9 schon. Mit dem Ass zu gewinnen wäre Verschwendung; behalte es für einen weiteren Herzstich später.
+it	Il ♥10 batte già il 9. Vincere con l'asso lo sprecherebbe; tienilo per fare un'altra presa a cuori più tardi.
+pl	♥10 już bije dziewiątkę. Branie asem byłoby jego zmarnowaniem; zachowaj go, by później wziąć kolejną lewę w kiery.
+cs	♥10 už devítku přebije. Brát esem by ho zbytečně spotřebovalo; nechte si ho na další srdcový zdvih později.
+#Ruff with {0}
+ru	Побить козырем {0}
+uk	Побити козирем {0}
+es	Fallar con {0}
+pt	Cortar com {0}
+fr	Couper du {0}
+de	Mit {0} stechen
+it	Tagliare con {0}
+pl	Przebij {0}
+cs	Přebít trumfem {0}
+#You declare 4♠ and have no clubs. West leads ♣5, dummy plays ♣2 and East's ♣K is winning. Your trumps are ♠A J 9 4 2. How do you win the trick?
+ru	Вы разыгрываете 4♠, и треф у вас нет. Запад ходит ♣5, болван кладёт ♣2, и ♣K Востока берёт взятку. Ваши козыри — ♠A J 9 4 2. Как взять взятку?
+uk	Ви розігруєте 4♠, і трефів у вас немає. Захід ходить ♣5, болван кладе ♣2, і ♣K Сходу бере взятку. Ваші козирі — ♠A J 9 4 2. Як узяти взятку?
+es	Juegas 4♠ y no tienes tréboles. Oeste sale con el ♣5, el muerto pone el ♣2 y el ♣K de Este va ganando. Tus triunfos son ♠A J 9 4 2. ¿Cómo ganas la baza?
+pt	Você joga 4♠ e não tem paus. Oeste sai com ♣5, o morto joga ♣2 e o ♣K de Leste está vencendo. Seus trunfos são ♠A J 9 4 2. Como você vence a vaza?
+fr	Vous jouez 4♠ et n'avez plus de trèfles. Ouest entame du ♣5, le mort fournit le ♣2 et le ♣R d'Est est maître. Vos atouts sont ♠A V 9 4 2. Comment gagnez-vous la levée ?
+de	Du spielst 4♠ und hast kein Kreuz. West spielt ♣5 aus, der Dummy gibt ♣2 und der ♣K von Ost liegt vorn. Deine Trümpfe sind ♠A B 9 4 2. Wie gewinnst du den Stich?
+it	Giochi 4♠ e non hai fiori. Ovest attacca di ♣5, il morto gioca ♣2 e il ♣K di Est sta vincendo. I tuoi atout sono ♠A J 9 4 2. Come vinci la presa?
+pl	Grasz 4♠ i nie masz trefli. W wychodzi ♣5, dziadek dokłada ♣2, a ♣K E bierze lewę. Twoje atuty to ♠A W 9 4 2. Jak weźmiesz lewę?
+cs	Hrajete 4♠ a nemáte žádné kříže. Západ vynese ♣5, ze stolu jde ♣2 a ♣K Východu bere. Vaše trumfy jsou ♠A J 9 4 2. Jak zdvih vezmete?
+#Any trump wins this trick, so ruff with the lowest, ♠2. The ace and jack still win tricks later.
+ru	Эту взятку берёт любой козырь, поэтому бейте самым младшим, ♠2. Туз и валет возьмут свои взятки позже.
+uk	Цю взятку бере будь-який козир, тож бийте наймолодшим, ♠2. Туз і валет візьмуть свої взятки пізніше.
+es	Cualquier triunfo gana esta baza, así que falla con el más bajo, el ♠2. El as y la jota ganarán bazas más tarde.
+pt	Qualquer trunfo vence esta vaza, então corte com o mais baixo, ♠2. O ás e o valete ainda vencem vazas depois.
+fr	N'importe quel atout gagne cette levée : coupez du plus petit, le ♠2. L'as et le valet feront encore des levées plus tard.
+de	Jeder Trumpf gewinnt diesen Stich, also stich mit dem kleinsten, ♠2. Ass und Bube machen später noch Stiche.
+it	Qualsiasi atout vince questa presa, quindi taglia con il più basso, ♠2. L'asso e il fante faranno prese più tardi.
+pl	Każdy atut bierze tę lewę, więc przebij najniższym, ♠2. As i walet wezmą lewy później.
+cs	Tento zdvih vezme jakýkoli trumf, přebijte tedy nejnižším, ♠2. Eso a kluk vezmou zdvihy později.
+#West declares 4♥. Your partner (North) leads ♠K and East follows with ♠8. You hold ♠A 6. Which card do you play?
+ru	Запад разыгрывает 4♥. Ваш партнёр (Север) ходит ♠K, Восток кладёт ♠8. У вас ♠A 6. Какую карту сыграете?
+uk	Захід розігрує 4♥. Ваш партнер (Північ) ходить ♠K, Схід кладе ♠8. У вас ♠A 6. Яку карту зіграєте?
+es	Oeste juega 4♥. Tu compañero (Norte) sale con el ♠K y Este pone el ♠8. Tienes ♠A 6. ¿Qué carta juegas?
+pt	Oeste joga 4♥. Seu parceiro (Norte) sai com ♠K e Leste joga ♠8. Você tem ♠A 6. Que carta joga?
+fr	Ouest joue 4♥. Votre partenaire (Nord) entame du ♠R et Est fournit le ♠8. Vous avez ♠A 6. Quelle carte jouez-vous ?
+de	West spielt 4♥. Dein Partner (Nord) spielt ♠K aus, Ost gibt ♠8. Du hast ♠A 6. Welche Karte spielst du?
+it	Ovest gioca 4♥. Il tuo compagno (Nord) attacca di ♠K ed Est risponde ♠8. Hai ♠A 6. Quale carta giochi?
+pl	W gra 4♥. Twój partner (N) wychodzi ♠K, a E dokłada ♠8. Masz ♠A 6. Którą kartę zagrasz?
+cs	Západ hraje 4♥. Váš partner (Sever) vynese ♠K a Východ přizná ♠8. Máte ♠A 6. Kterou kartu zahrajete?
+#Partner's king is already winning. Play ♠6 and keep your ace: it wins a spade trick of its own later.
+ru	Король партнёра уже берёт взятку. Сыграйте ♠6 и сохраните туза: позже он возьмёт свою пиковую взятку.
+uk	Король партнера вже бере взятку. Зіграйте ♠6 і збережіть туза: пізніше він візьме свою пікову взятку.
+es	El rey de tu compañero ya va ganando. Juega el ♠6 y guarda tu as: ganará su propia baza de picas más tarde.
+pt	O rei do parceiro já está vencendo. Jogue ♠6 e guarde seu ás: ele vence uma vaza de espadas própria depois.
+fr	Le roi du partenaire est déjà maître. Jouez le ♠6 et gardez votre as : il fera sa propre levée à pique plus tard.
+de	Der König des Partners liegt schon vorn. Spiele ♠6 und behalte dein Ass: es macht später einen eigenen Pikstich.
+it	Il re del compagno sta già vincendo. Gioca il ♠6 e tieni l'asso: farà una presa a picche tutta sua più tardi.
+pl	Król partnera już bierze. Zagraj ♠6 i zachowaj asa: później weźmie własną lewę pikową.
+cs	Partnerův král už bere. Zahrajte ♠6 a eso si nechte: později vezme vlastní pikový zdvih.
+#West declares 2♠. Your partner (North) leads ♦A and East follows with ♦7. You hold ♦K Q 5. Which card do you play?
+ru	Запад разыгрывает 2♠. Ваш партнёр (Север) ходит ♦A, Восток кладёт ♦7. У вас ♦K Q 5. Какую карту сыграете?
+uk	Захід розігрує 2♠. Ваш партнер (Північ) ходить ♦A, Схід кладе ♦7. У вас ♦K Q 5. Яку карту зіграєте?
+es	Oeste juega 2♠. Tu compañero (Norte) sale con el ♦A y Este pone el ♦7. Tienes ♦K Q 5. ¿Qué carta juegas?
+pt	Oeste joga 2♠. Seu parceiro (Norte) sai com ♦A e Leste joga ♦7. Você tem ♦K Q 5. Que carta joga?
+fr	Ouest joue 2♠. Votre partenaire (Nord) entame de l'♦A et Est fournit le ♦7. Vous avez ♦R D 5. Quelle carte jouez-vous ?
+de	West spielt 2♠. Dein Partner (Nord) spielt ♦A aus, Ost gibt ♦7. Du hast ♦K D 5. Welche Karte spielst du?
+it	Ovest gioca 2♠. Il tuo compagno (Nord) attacca di ♦A ed Est risponde ♦7. Hai ♦K Q 5. Quale carta giochi?
+pl	W gra 2♠. Twój partner (N) wychodzi ♦A, a E dokłada ♦7. Masz ♦K D 5. Którą kartę zagrasz?
+cs	Západ hraje 2♠. Váš partner (Sever) vynese ♦A a Východ přizná ♦7. Máte ♦K Q 5. Kterou kartu zahrajete?
+#Partner already wins the trick. Play ♦5 and keep the king and queen: they become winners now that the ace is gone.
+ru	Партнёр уже берёт взятку. Сыграйте ♦5 и сохраните короля и даму: теперь, когда туза нет, они стали старшими.
+uk	Партнер уже бере взятку. Зіграйте ♦5 і збережіть короля й даму: тепер, коли туза немає, вони стали старшими.
+es	Tu compañero ya gana la baza. Juega el ♦5 y guarda el rey y la dama: ahora que el as ha salido, son ganadoras.
+pt	O parceiro já vence a vaza. Jogue ♦5 e guarde o rei e a dama: agora que o ás saiu, elas são vencedoras.
+fr	Le partenaire gagne déjà la levée. Jouez le ♦5 et gardez le roi et la dame : maintenant que l'as est tombé, ils sont maîtres.
+de	Der Partner gewinnt den Stich schon. Spiele ♦5 und behalte König und Dame: jetzt, wo das Ass weg ist, sind sie hoch.
+it	Il compagno vince già la presa. Gioca il ♦5 e tieni re e donna: ora che l'asso è uscito, sono vincenti.
+pl	Partner już bierze lewę. Zagraj ♦5 i zachowaj króla i damę: teraz, gdy asa nie ma, są wygrywające.
+cs	Partner už zdvih bere. Zahrajte ♦5 a krále s dámou si nechte: teď, když eso padlo, jsou nejvyšší.
+#Two partnerships: you and your partner (North) against East and West. Bid for a contract, then try to win at least the number of tricks you promised.
+ru	Две пары: вы с партнёром (Север) против Востока и Запада. Закажите контракт, а потом постарайтесь взять не меньше обещанных взяток.
+uk	Дві пари: ви з партнером (Північ) проти Сходу і Заходу. Замовте контракт, а потім постарайтеся взяти не менше обіцяних взяток.
+es	Dos parejas: tú y tu compañero (Norte) contra Este y Oeste. Declara un contrato y luego intenta ganar al menos las bazas prometidas.
+pt	Duas duplas: você e seu parceiro (Norte) contra Leste e Oeste. Declare um contrato e depois tente vencer pelo menos as vazas prometidas.
+fr	Deux équipes : vous et votre partenaire (Nord) contre Est et Ouest. Annoncez un contrat, puis essayez de faire au moins le nombre de levées promis.
+de	Zwei Paare: du und dein Partner (Nord) gegen Ost und West. Reize einen Kontrakt und versuche dann, mindestens die versprochenen Stiche zu machen.
+it	Due coppie: tu e il tuo compagno (Nord) contro Est e Ovest. Dichiara un contratto, poi cerca di fare almeno le prese promesse.
+pl	Dwie pary: ty i twój partner (N) przeciwko E i W. Wylicytuj kontrakt, a potem spróbuj wziąć co najmniej obiecaną liczbę lew.
+cs	Dva páry: vy a váš partner (Sever) proti Východu a Západu. Vydražte závazek a pak se snažte vzít aspoň slíbený počet zdvihů.
+#52 cards, 13 each. In the auction each player bids a number of tricks above six and a trump suit or notrump (NT), or passes. The highest bid becomes the contract. Count points: ace 4, king 3, queen 2, jack 1.
+ru	52 карты, по 13 каждому. В торговле игрок называет число взяток сверх шести и козырную масть или «без козыря» (БК) либо пасует. Высшая заявка становится контрактом. Считайте очки: туз 4, король 3, дама 2, валет 1.
+uk	52 карти, по 13 кожному. У торгівлі гравець називає кількість взяток понад шість і козирну масть або «без козиря» (БК) чи пасує. Найвища заявка стає контрактом. Рахуйте очки: туз 4, король 3, дама 2, валет 1.
+es	52 cartas, 13 cada uno. En la subasta cada jugador declara un número de bazas por encima de seis y un palo de triunfo o sin triunfo (ST), o pasa. La declaración más alta es el contrato. Cuenta puntos: as 4, rey 3, dama 2, jota 1.
+pt	52 cartas, 13 para cada um. No leilão cada jogador declara um número de vazas acima de seis e um naipe de trunfo ou sem trunfo (ST), ou passa. A voz mais alta vira o contrato. Conte pontos: ás 4, rei 3, dama 2, valete 1.
+fr	52 cartes, 13 chacun. Aux enchères, chaque joueur annonce un nombre de levées au-delà de six et une couleur d'atout ou sans-atout (SA), ou passe. L'enchère la plus haute devient le contrat. Comptez les points : as 4, roi 3, dame 2, valet 1.
+de	52 Karten, je 13. In der Reizung bietet jeder eine Zahl von Stichen über sechs und eine Trumpffarbe oder Sans Atout (SA) oder passt. Das höchste Gebot wird der Kontrakt. Zähle Punkte: Ass 4, König 3, Dame 2, Bube 1.
+it	52 carte, 13 a testa. Nella licitazione ogni giocatore dichiara un numero di prese oltre le sei e un seme di atout o senza atout (SA), oppure passa. La dichiarazione più alta diventa il contratto. Conta i punti: asso 4, re 3, donna 2, fante 1.
+pl	52 karty, po 13 dla każdego. W licytacji gracz zgłasza liczbę lew ponad sześć i kolor atutowy lub bez atu (BA) albo pasuje. Najwyższa odzywka staje się kontraktem. Licz punkty: as 4, król 3, dama 2, walet 1.
+cs	52 karet, každý 13. V dražbě každý hlásí počet zdvihů nad šest a trumfovou barvu nebo bez trumfů (BT), nebo pasuje. Nejvyšší hláška se stane závazkem. Počítejte body: eso 4, král 3, dáma 2, kluk 1.
+#The player left of the declarer leads, then dummy's hand goes face up and the declarer plays it. Follow suit if you can; otherwise you may trump. The highest trump, or the highest card of the suit led, wins the trick.
+ru	Игрок слева от разыгрывающего делает первый ход, затем карты болвана открываются, и разыгрывающий играет за него. Ходите в масть, если можете; иначе можно бить козырем. Взятку берёт старший козырь или старшая карта масти хода.
+uk	Гравець ліворуч від розігрувача робить перший хід, потім карти болвана відкриваються, і розігрувач грає за нього. Ходіть у масть, якщо можете; інакше можна бити козирем. Взятку бере найстарший козир або найстарша карта масті ходу.
+es	Sale el jugador a la izquierda del declarante; después la mano del muerto se pone boca arriba y la juega el declarante. Sigue el palo si puedes; si no, puedes fallar. Gana la baza el triunfo más alto o la carta más alta del palo de salida.
+pt	Sai o jogador à esquerda do declarante; depois a mão do morto fica virada para cima e o declarante a joga. Siga o naipe se puder; senão, você pode cortar. Vence a vaza o trunfo mais alto ou a carta mais alta do naipe da saída.
+fr	Le joueur à gauche du déclarant entame, puis le jeu du mort est étalé et le déclarant le joue. Fournissez si vous le pouvez ; sinon, vous pouvez couper. L'atout le plus fort, ou la plus forte carte de la couleur demandée, remporte la levée.
+de	Der Spieler links vom Alleinspieler spielt aus, dann wird die Hand des Dummys aufgedeckt und der Alleinspieler spielt sie. Bediene, wenn du kannst; sonst darfst du stechen. Der höchste Trumpf oder die höchste Karte der ausgespielten Farbe gewinnt den Stich.
+it	Esce il giocatore alla sinistra del dichiarante, poi la mano del morto viene scoperta e la gioca il dichiarante. Rispondi al seme se puoi; altrimenti puoi tagliare. Vince la presa l'atout più alto o la carta più alta del seme di uscita.
+pl	Wychodzi gracz po lewej rozgrywającego, potem karty dziadka zostają odkryte, a rozgrywający nimi gra. Dokładaj do koloru, jeśli możesz; inaczej możesz przebić atutem. Lewę bierze najwyższy atut albo najwyższa karta w kolorze wyjścia.
+cs	Vynáší hráč vlevo od hlavního hráče, pak se karty stolu otočí lícem nahoru a hraje je hlavní hráč. Přiznávejte barvu, pokud můžete; jinak smíte trumfovat. Zdvih bere nejvyšší trumf nebo nejvyšší karta vynesené barvy.
+#With your partner: open with 12 or more points, raise partner's suit when you hold three or four cards of it, and aim for game (3NT, 4♥, 4♠) with 25 points between you. In play, win cheaply and do not beat your partner's winning card.
+ru	С партнёром: открывайте с 12 и более очками, поддерживайте масть партнёра, если у вас в ней три-четыре карты, и стремитесь к гейму (3БК, 4♥, 4♠), когда у вас на двоих 25 очков. В розыгрыше берите дёшево и не перебивайте выигрывающую карту партнёра.
+uk	З партнером: відкривайте з 12 і більше очками, підтримуйте масть партнера, якщо маєте в ній три-чотири карти, і прагніть гейму (3БК, 4♥, 4♠), коли у вас на двох 25 очок. У розіграші беріть дешево і не перебивайте виграшну карту партнера.
+es	Con tu compañero: abre con 12 puntos o más, apoya el palo del compañero si tienes tres o cuatro cartas de él y busca la manga (3ST, 4♥, 4♠) con 25 puntos entre los dos. En el carteo, gana barato y no superes la carta ganadora de tu compañero.
+pt	Com seu parceiro: abra com 12 pontos ou mais, apoie o naipe do parceiro quando tiver três ou quatro cartas dele e busque a partida (3ST, 4♥, 4♠) com 25 pontos somados. No carteio, vença barato e não supere a carta vencedora do parceiro.
+fr	Avec votre partenaire : ouvrez avec 12 points ou plus, soutenez sa couleur quand vous en avez trois ou quatre cartes, et visez la manche (3SA, 4♥, 4♠) avec 25 points à vous deux. Au jeu de la carte, gagnez au moindre coût et ne surprenez pas la carte maîtresse du partenaire.
+de	Mit deinem Partner: eröffne mit 12 oder mehr Punkten, hebe die Farbe des Partners mit drei oder vier Karten darin und strebe mit 25 gemeinsamen Punkten das Vollspiel an (3SA, 4♥, 4♠). Im Spiel gewinne billig und übernimm nicht die Gewinnkarte deines Partners.
+it	Con il compagno: apri con 12 o più punti, appoggia il seme del compagno quando ne hai tre o quattro carte e punta alla manche (3SA, 4♥, 4♠) con 25 punti in due. Nel gioco, vinci con poco e non superare la carta vincente del compagno.
+pl	Z partnerem: otwieraj z 12 lub więcej punktami, podnoś kolor partnera, gdy masz w nim trzy lub cztery karty, i celuj w dograną (3BA, 4♥, 4♠) przy 25 punktach razem. W rozgrywce bierz tanio i nie przebijaj wygrywającej karty partnera.
+cs	S partnerem: zahajujte s 12 a více body, zvyšujte partnerovu barvu, když v ní máte tři nebo čtyři karty, a mířte na hru (3BT, 4♥, 4♠) s 25 body dohromady. Při sehrávce berte levně a nepřebíjejte partnerovu vítěznou kartu.
+#Bid the contract your partnership can make, then take at least that many tricks. Score more points than the other side over four deals.
+ru	Закажите контракт, который ваша пара может выполнить, и возьмите не меньше взяток. Наберите больше очков, чем соперники, за четыре сдачи.
+uk	Замовте контракт, який ваша пара може виконати, і візьміть не менше взяток. Наберіть більше очок, ніж суперники, за чотири роздачі.
+es	Declara el contrato que tu pareja puede cumplir y gana al menos esas bazas. Suma más puntos que la otra pareja en cuatro manos.
+pt	Declare o contrato que sua dupla pode cumprir e vença pelo menos essas vazas. Faça mais pontos que a outra dupla em quatro mãos.
+fr	Annoncez le contrat que votre équipe peut réaliser, puis faites au moins autant de levées. Marquez plus de points que l'autre équipe en quatre donnes.
+de	Reize den Kontrakt, den dein Paar erfüllen kann, und mache mindestens so viele Stiche. Erziele in vier Austeilungen mehr Punkte als das andere Paar.
+it	Dichiara il contratto che la tua coppia può realizzare e fai almeno quelle prese. Fai più punti dell'altra coppia in quattro smazzate.
+pl	Wylicytuj kontrakt, który twoja para może zrealizować, i weź co najmniej tyle lew. Zdobądź więcej punktów niż przeciwnicy w czterech rozdaniach.
+cs	Vydražte závazek, který váš pár splní, a vezměte aspoň tolik zdvihů. Za čtyři rozdání získejte víc bodů než soupeři.
+#Start the next deal.
+ru	Начните следующую сдачу.
+uk	Почніть наступну роздачу.
+es	Empieza la siguiente mano.
+pt	Comece a próxima mão.
+fr	Lancez la donne suivante.
+de	Starte die nächste Austeilung.
+it	Inizia la smazzata successiva.
+pl	Rozpocznij następne rozdanie.
+cs	Začněte další rozdání.
+#Pass. With {0} points there is no better call here, and passing tells partner your hand is limited.
+ru	Пас. С {0} очками лучшей заявки здесь нет, а пас говорит партнёру, что ваша рука ограничена.
+uk	Пас. З {0} очками кращої заявки тут немає, а пас каже партнерові, що ваша рука обмежена.
+es	Paso. Con {0} puntos no hay mejor voz aquí, y pasar le dice al compañero que tu mano es limitada.
+pt	Passo. Com {0} pontos não há voz melhor aqui, e passar diz ao parceiro que sua mão é limitada.
+fr	Passe. Avec {0} points, il n'y a pas de meilleure enchère ici, et passer dit au partenaire que votre main est limitée.
+de	Passe. Mit {0} Punkten gibt es hier kein besseres Gebot, und Passen sagt dem Partner, dass deine Hand begrenzt ist.
+it	Passo. Con {0} punti qui non c'è dichiarazione migliore, e passare dice al compagno che la tua mano è limitata.
+pl	Pas. Z {0} punktami nie ma tu lepszej odzywki, a pas mówi partnerowi, że twoja ręka jest ograniczona.
+cs	Pas. S {0} body tu není lepší hláška a pas partnerovi říká, že vaše ruka je omezená.
+#Double. Either they bid too high for the points your side holds, or (right after their opening) you ask partner to choose a suit.
+ru	Контра. Либо соперники заказали слишком много при ваших очках, либо (сразу после их открытия) вы просите партнёра выбрать масть.
+uk	Контра. Або суперники замовили забагато з огляду на ваші очки, або (одразу після їхнього відкриття) ви просите партнера вибрати масть.
+es	Doblo. O han declarado demasiado alto para los puntos de tu pareja, o (justo tras su apertura) pides al compañero que elija un palo.
+pt	Dobro. Ou eles declararam alto demais para os pontos da sua dupla, ou (logo após a abertura deles) você pede ao parceiro que escolha um naipe.
+fr	Contre. Soit ils ont annoncé trop haut pour les points de votre camp, soit (juste après leur ouverture) vous demandez au partenaire de choisir une couleur.
+de	Kontra. Entweder haben sie für eure Punkte zu hoch gereizt, oder (direkt nach ihrer Eröffnung) bittest du den Partner, eine Farbe zu wählen.
+it	Contro. O hanno dichiarato troppo in alto per i punti della tua coppia, o (subito dopo la loro apertura) chiedi al compagno di scegliere un seme.
+pl	Kontra. Albo przeciwnicy zalicytowali za wysoko wobec waszych punktów, albo (zaraz po ich otwarciu) prosisz partnera o wybór koloru.
+cs	Kontra. Buď soupeři vydražili příliš vysoko na body vašeho páru, nebo (hned po jejich zahájení) žádáte partnera, aby vybral barvu.
+#Redouble. You expect to make the contract, so the score doubles again.
+ru	Реконтра. Вы рассчитываете выполнить контракт, поэтому счёт удваивается ещё раз.
+uk	Реконтра. Ви розраховуєте виконати контракт, тож рахунок подвоюється ще раз.
+es	Redoblo. Esperas cumplir el contrato, así que la puntuación se duplica otra vez.
+pt	Redobro. Você espera cumprir o contrato, então a pontuação dobra de novo.
+fr	Surcontre. Vous comptez réaliser le contrat, la marque double donc encore.
+de	Rekontra. Du erwartest, den Kontrakt zu erfüllen, also verdoppelt sich die Wertung noch einmal.
+it	Surcontro. Pensi di realizzare il contratto, quindi il punteggio raddoppia ancora.
+pl	Rekontra. Spodziewasz się wygrać kontrakt, więc zapis podwaja się jeszcze raz.
+cs	Rekontra. Čekáte, že závazek splníte, takže se skóre znovu zdvojnásobí.
+#Bid {0}. You have {1} points and stoppers, so notrump suits the hand.
+ru	Заявка {0}. У вас {1} очков и задержки, поэтому «без козыря» подходит руке.
+uk	Заявка {0}. У вас {1} очок і затримки, тож «без козиря» пасує руці.
+es	Declara {0}. Tienes {1} puntos y paradas, así que sin triunfo encaja con la mano.
+pt	Declare {0}. Você tem {1} pontos e paradas, então sem trunfo combina com a mão.
+fr	Annoncez {0}. Vous avez {1} points et des arrêts : le sans-atout convient à la main.
+de	Biete {0}. Du hast {1} Punkte und Stopper, also passt Sans Atout zur Hand.
+it	Dichiara {0}. Hai {1} punti e fermi, quindi il senza atout si adatta alla mano.
+pl	Licytuj {0}. Masz {1} punktów i zatrzymania, więc bez atu pasuje do ręki.
+cs	Hlaste {0}. Máte {1} bodů a zastavky, takže bez trumfů se k ruce hodí.
+#Bid {0}. With {1} points and {2} cards in {3}, this shows your hand to partner.
+ru	Заявка {0}. С {1} очками и {2} картами в {3} она показывает партнёру вашу руку.
+uk	Заявка {0}. З {1} очками і {2} картами в {3} вона показує партнерові вашу руку.
+es	Declara {0}. Con {1} puntos y {2} cartas de {3}, así muestras tu mano al compañero.
+pt	Declare {0}. Com {1} pontos e {2} cartas de {3}, isso mostra sua mão ao parceiro.
+fr	Annoncez {0}. Avec {1} points et {2} cartes à {3}, cela décrit votre main au partenaire.
+de	Biete {0}. Mit {1} Punkten und {2} Karten in {3} zeigt das dem Partner deine Hand.
+it	Dichiara {0}. Con {1} punti e {2} carte a {3}, così mostri la tua mano al compagno.
+pl	Licytuj {0}. Przy {1} punktach i {2} kartach w {3} pokazuje to partnerowi twoją rękę.
+cs	Hlaste {0}. S {1} body a {2} kartami v {3} tím partnerovi ukážete svou ruku.
+#Lead the {0}. Leading from your strongest or longest suit sets up tricks for your side.
+ru	Ходите {0}. Ход из самой сильной или длинной масти готовит взятки для вашей пары.
+uk	Ходіть {0}. Хід із найсильнішої чи найдовшої масті готує взятки для вашої пари.
+es	Sal con el {0}. Salir de tu palo más fuerte o más largo prepara bazas para tu pareja.
+pt	Saia com {0}. Sair do seu naipe mais forte ou mais longo prepara vazas para sua dupla.
+fr	Entamez du {0}. Entamer dans votre couleur la plus forte ou la plus longue prépare des levées pour votre camp.
+de	Spiele {0} aus. Ein Ausspiel aus deiner stärksten oder längsten Farbe bereitet Stiche für dein Paar vor.
+it	Attacca con {0}. Uscire dal seme più forte o più lungo prepara prese per la tua coppia.
+pl	Wyjdź {0}. Wyjście z najsilniejszego lub najdłuższego koloru przygotowuje lewy dla twojej pary.
+cs	Vyneste {0}. Výnos z nejsilnější nebo nejdelší barvy připraví zdvihy pro váš pár.
+#Ruff with the {0}. You have no {1} left, and a trump wins the trick.
+ru	Бейте козырем {0}. У вас не осталось {1}, а козырь берёт взятку.
+uk	Бийте козирем {0}. У вас не лишилося {1}, а козир бере взятку.
+es	Falla con el {0}. No te quedan {1} y un triunfo gana la baza.
+pt	Corte com {0}. Você não tem mais {1} e um trunfo vence a vaza.
+fr	Coupez du {0}. Vous n'avez plus de {1}, et un atout gagne la levée.
+de	Stich mit {0}. Du hast kein {1} mehr, und ein Trumpf gewinnt den Stich.
+it	Taglia con {0}. Non hai più {1} e un atout vince la presa.
+pl	Przebij {0}. Nie masz już {1}, a atut bierze lewę.
+cs	Přebijte trumfem {0}. Už nemáte {1} a trumf zdvih bere.
+#Discard the {0}. You cannot follow suit, and it is your least useful card.
+ru	Сбросьте {0}. Вы не можете ответить в масть, а это ваша наименее полезная карта.
+uk	Скиньте {0}. Ви не можете відповісти в масть, а це ваша найменш корисна карта.
+es	Descarta el {0}. No puedes seguir el palo y es tu carta menos útil.
+pt	Descarte {0}. Você não pode seguir o naipe e esta é sua carta menos útil.
+fr	Défaussez le {0}. Vous ne pouvez pas fournir, et c'est votre carte la moins utile.
+de	Wirf {0} ab. Du kannst nicht bedienen, und es ist deine unwichtigste Karte.
+it	Scarta {0}. Non puoi rispondere al seme ed è la tua carta meno utile.
+pl	Zrzuć {0}. Nie możesz dołożyć do koloru, a to twoja najmniej przydatna karta.
+cs	Odhoďte {0}. Barvu přiznat nemůžete a je to vaše nejméně užitečná karta.
+#Play the {0}. It is the cheapest card that does the job: win the trick when you can, and play low when your partner already wins it.
+ru	Сыграйте {0}. Это самая дешёвая карта, которая справляется: берите взятку, когда можете, и играйте младшую, когда её уже берёт партнёр.
+uk	Зіграйте {0}. Це найдешевша карта, яка впорається: беріть взятку, коли можете, і грайте молодшу, коли її вже бере партнер.
+es	Juega el {0}. Es la carta más barata que cumple: gana la baza cuando puedas y juega baja cuando tu compañero ya la gane.
+pt	Jogue {0}. É a carta mais barata que resolve: vença a vaza quando puder e jogue baixo quando o parceiro já a vencer.
+fr	Jouez le {0}. C'est la carte la moins chère qui fait l'affaire : gagnez la levée quand vous le pouvez, et jouez petit quand votre partenaire la gagne déjà.
+de	Spiele {0}. Es ist die billigste Karte, die reicht: gewinne den Stich, wenn du kannst, und spiele klein, wenn dein Partner ihn schon gewinnt.
+it	Gioca {0}. È la carta più economica che basta: vinci la presa quando puoi e gioca basso quando il compagno la vince già.
+pl	Zagraj {0}. To najtańsza karta, która wystarczy: bierz lewę, gdy możesz, i graj nisko, gdy partner już ją bierze.
+cs	Zahrajte {0}. Je to nejlevnější karta, která stačí: berte zdvih, když můžete, a hrajte malou, když ho už bere partner.
+#Count your points (ace 4, king 3, queen 2, jack 1) and your longest suit. What does that tell partner?
+ru	Посчитайте очки (туз 4, король 3, дама 2, валет 1) и самую длинную масть. Что это скажет партнёру?
+uk	Порахуйте очки (туз 4, король 3, дама 2, валет 1) і найдовшу масть. Що це скаже партнерові?
+es	Cuenta tus puntos (as 4, rey 3, dama 2, jota 1) y tu palo más largo. ¿Qué le dice eso al compañero?
+pt	Conte seus pontos (ás 4, rei 3, dama 2, valete 1) e seu naipe mais longo. O que isso diz ao parceiro?
+fr	Comptez vos points (as 4, roi 3, dame 2, valet 1) et votre couleur la plus longue. Qu'est-ce que cela dit au partenaire ?
+de	Zähle deine Punkte (Ass 4, König 3, Dame 2, Bube 1) und deine längste Farbe. Was sagt das dem Partner?
+it	Conta i tuoi punti (asso 4, re 3, donna 2, fante 1) e il seme più lungo. Cosa dice questo al compagno?
+pl	Policz punkty (as 4, król 3, dama 2, walet 1) i najdłuższy kolor. Co to mówi partnerowi?
+cs	Spočítejte body (eso 4, král 3, dáma 2, kluk 1) a nejdelší barvu. Co to řekne partnerovi?
+#Which suit gives your side the most tricks? Start with a strong sequence or your longest suit.
+ru	Какая масть даст вашей паре больше всего взяток? Начните с сильной последовательности или самой длинной масти.
+uk	Яка масть дасть вашій парі найбільше взяток? Почніть із сильної послідовності або найдовшої масті.
+es	¿Qué palo da más bazas a tu pareja? Empieza por una secuencia fuerte o por tu palo más largo.
+pt	Que naipe dá mais vazas à sua dupla? Comece por uma sequência forte ou pelo seu naipe mais longo.
+fr	Quelle couleur rapporte le plus de levées à votre camp ? Commencez par une séquence forte ou votre couleur la plus longue.
+de	Welche Farbe bringt deinem Paar die meisten Stiche? Beginne mit einer starken Folge oder deiner längsten Farbe.
+it	Quale seme dà più prese alla tua coppia? Inizia da una sequenza forte o dal seme più lungo.
+pl	Który kolor da twojej parze najwięcej lew? Zacznij od mocnej sekwencji albo najdłuższego koloru.
+cs	Která barva dá vašemu páru nejvíc zdvihů? Začněte silnou sekvencí nebo nejdelší barvou.
+#Who is winning the trick right now? If it is your partner, play low. If not, can you win it cheaply?
+ru	Кто сейчас берёт взятку? Если партнёр — играйте младшую. Если нет, можно ли взять её дёшево?
+uk	Хто зараз бере взятку? Якщо партнер — грайте молодшу. Якщо ні, чи можна взяти її дешево?
+es	¿Quién gana la baza ahora mismo? Si es tu compañero, juega baja. Si no, ¿puedes ganarla barato?
+pt	Quem está vencendo a vaza agora? Se for seu parceiro, jogue baixo. Se não, você consegue vencê-la barato?
+fr	Qui gagne la levée en ce moment ? Si c'est votre partenaire, jouez petit. Sinon, pouvez-vous la gagner à moindre coût ?
+de	Wer gewinnt den Stich gerade? Wenn es dein Partner ist, spiele klein. Wenn nicht: kannst du ihn billig gewinnen?
+it	Chi sta vincendo la presa adesso? Se è il tuo compagno, gioca basso. Se no, puoi vincerla con poco?
+pl	Kto teraz bierze lewę? Jeśli partner, zagraj nisko. Jeśli nie, czy możesz wziąć ją tanio?
+cs	Kdo teď zdvih bere? Pokud partner, hrajte malou. Pokud ne, dokážete ho vzít levně?
+#Your hand was worth a bid: {0}.
+ru	Ваша рука стоила заявки: {0}.
+uk	Ваша рука була варта заявки: {0}.
+es	Tu mano merecía una voz: {0}.
+pt	Sua mão valia uma voz: {0}.
+fr	Votre main valait une enchère : {0}.
+de	Deine Hand war ein Gebot wert: {0}.
+it	La tua mano valeva una dichiarazione: {0}.
+pl	Twoja ręka była warta odzywki: {0}.
+cs	Vaše ruka si zasloužila hlášku: {0}.
+#Passing was enough here. Bidding again risks going too high.
+ru	Здесь хватало паса. Новая заявка рискует завести слишком высоко.
+uk	Тут вистачало пасу. Нова заявка ризикує завести надто високо.
+es	Aquí bastaba con pasar. Volver a declarar arriesga subir demasiado.
+pt	Passar bastava aqui. Declarar de novo arrisca subir demais.
+fr	Passer suffisait ici. Enchérir encore risque de monter trop haut.
+de	Passen hätte hier gereicht. Weiterzureizen riskiert, zu hoch zu gehen.
+it	Qui bastava passare. Dichiarare ancora rischia di salire troppo.
+pl	Tu wystarczył pas. Kolejna odzywka grozi zbyt wysokim kontraktem.
+cs	Tady stačil pas. Další hláška hrozí, že vylezete příliš vysoko.
+#{0} goes higher than the hand needs. {1} was enough.
+ru	{0} — выше, чем нужно этой руке. Хватало {1}.
+uk	{0} — вище, ніж треба цій руці. Вистачало {1}.
+es	{0} sube más de lo que la mano necesita. Bastaba con {1}.
+pt	{0} sobe mais do que a mão precisa. {1} bastava.
+fr	{0} monte plus haut que la main ne l'exige. {1} suffisait.
+de	{0} geht höher, als die Hand braucht. {1} hätte gereicht.
+it	{0} sale più del necessario per questa mano. Bastava {1}.
+pl	{0} to wyżej, niż potrzeba tej ręce. Wystarczyło {1}.
+cs	{0} jde výš, než ruka potřebuje. Stačilo {1}.
+#Your side has enough points for more: {0}.
+ru	У вашей пары хватает очков на большее: {0}.
+uk	У вашої пари вистачає очок на більше: {0}.
+es	Tu pareja tiene puntos para más: {0}.
+pt	Sua dupla tem pontos para mais: {0}.
+fr	Votre camp a assez de points pour plus : {0}.
+de	Ihr habt genug Punkte für mehr: {0}.
+it	La tua coppia ha punti per qualcosa di più: {0}.
+pl	Wasza para ma punkty na więcej: {0}.
+cs	Váš pár má body na víc: {0}.
+#Your partner was already winning: the {0} saves your {1}.
+ru	Партнёр уже брал взятку: {0} сохраняет ваш {1}.
+uk	Партнер уже брав взятку: {0} зберігає ваш {1}.
+es	Tu compañero ya ganaba: el {0} salva tu {1}.
+pt	Seu parceiro já estava vencendo: o {0} poupa seu {1}.
+fr	Votre partenaire gagnait déjà : le {0} préserve votre {1}.
+de	Dein Partner lag schon vorn: {0} spart deine {1}.
+it	Il tuo compagno stava già vincendo: il {0} salva il tuo {1}.
+pl	Partner już brał lewę: {0} oszczędza twoją kartę {1}.
+cs	Partner už bral: {0} ušetří vaši kartu {1}.
+#The {0} was enough. Keep your higher cards for later tricks.
+ru	Хватало {0}. Старшие карты сберегите для следующих взяток.
+uk	Вистачало {0}. Старші карти збережіть для наступних взяток.
+es	Bastaba con el {0}. Guarda tus cartas altas para bazas posteriores.
+pt	O {0} bastava. Guarde suas cartas altas para vazas futuras.
+fr	Le {0} suffisait. Gardez vos cartes hautes pour les levées suivantes.
+de	{0} hätte gereicht. Behalte deine höheren Karten für spätere Stiche.
+it	Bastava il {0}. Tieni le carte alte per le prese successive.
+pl	Wystarczyło {0}. Zachowaj wyższe karty na kolejne lewy.
+cs	Stačila {0}. Vyšší karty si nechte na další zdvihy.

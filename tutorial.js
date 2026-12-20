@@ -298,7 +298,7 @@ function renderPractice(){
  },selected===c.id,!!(rec&&matchCard(rec,c))));if(a.length===1&&v.actor===0&&!practiceFinished&&(!guided||equalAction(a[0],rec)))window.CardHaptics?.mark(hand.lastChild)}
  if(!v.hand.length)hand.append(el('span','coach-empty',id==='war'?'Hidden stack: '+v.counts[0]:'No cards'));
  // Card actions are grouped by the selected card; non-card decisions are always shown.
- let available=actions.filter(a=>a.id===undefined||selected!==null&&v.hand.some(c=>c.id===selected&&matchCard(a,c)));
+ let available=actions.filter(a=>a.id===undefined||!v.hand.some(c=>matchCard(a,c))||selected!==null&&v.hand.some(c=>c.id===selected&&matchCard(a,c)));
  if(id==='akulina'&&v.actor===0){available=actions;for(let a of available)options.append(card(null,()=>practiceAction(a),false,!!rec&&equalAction(a,rec)));return}
  if(v.actor!==0||v.phase==='end'||practiceFinished)return;
  for(let a of available){let b=btn(labelAction(a,v),()=>practiceAction(a));if(rec&&equalAction(rec,a)){b.classList.add('correct','guide-focus');}options.append(b)}
