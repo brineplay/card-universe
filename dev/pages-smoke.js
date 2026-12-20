@@ -1,6 +1,6 @@
 // Load every page on desktop and phone; report page errors and horizontal overflow.
 const { chromium, newPage, sleep, BASE, OUT } = require('./lib');
-const pagesList = ['index', 'library', 'friend', 'uno', 'solitaire', 'poker', 'party', 'arena', 'club', 'puzzles', 'profile', 'settings', 'tutorial', 'account', 'admin'];
+const pagesList = ['index', 'library', 'friend', 'uno', 'solitaire', 'poker', 'party', 'arena', 'club', 'puzzles', 'pass', 'clubs', 'profile', 'settings', 'tutorial', 'account', 'admin'];
 (async () => {
   const browser = await chromium.launch();
   for (const [label, opts] of [['desktop', { viewport: { width: 1280, height: 900 } }], ['phone', { viewport: { width: 375, height: 740 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1 }]]) {
