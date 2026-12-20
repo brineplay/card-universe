@@ -25,6 +25,12 @@ const ROUTES = [
   [/^onlineTags\/([^/]+)$/, 'online_tags', ['id'], false],
   [/^onlineFriendLinks\/([^/]+)$/, 'online_friend_links', ['id'], false],
   [/^onlineRooms\/([^/]+)$/, 'online_rooms', ['id'], true],
+  // 7.0 player clubs (clubs/service.cjs, db/migrations/015_clubs.sql)
+  [/^clubs\/([^/]+)$/, 'clubs', ['id'], true],
+  [/^clubNames\/([^/]+)$/, 'club_names', ['id'], false],
+  [/^clubMembers\/([^/]+)$/, 'club_members', ['uid'], true],
+  [/^clubDays\/([^/]+)\/([^/]+)$/, 'club_days', ['uid', 'day'], false],
+  [/^clubWeeks\/([^/]+)$/, 'club_weeks', ['id'], false],
 ];
 
 function route(path) {

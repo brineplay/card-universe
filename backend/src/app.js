@@ -5,11 +5,12 @@ const { verifyAccessToken } = require('./tokens');
 const { googleOn } = require('./config');
 const { pickLang } = require('./mail-texts');
 const { dispatch, liveList, spectate, findPlayers, profile } = require('../arena/service.cjs');
+const clubs = require('../clubs/service.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessages, events, push = null, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, directMessages, events, push = null, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -274,7 +275,12 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
   // Quick reactions at a table (players only): shown as a bubble by the sender's seat.
   on('POST', '/v1/arena/emote/([0-9a-f-]{36})', 'verified', ctx => arenaChat.emote(ctx.token.sub, ctx.params[0], ctx.body.emote));
   // A player's public profile, by their public tag.
-  on('GET', '/v1/arena/profile/([0-9a-f]{12})', 'verified', arenaRead(async ctx => ({ exists: true, data: await profile(arenaStore, ctx.token.sub, ctx.params[0], now()) })));
+  on('GET', '/v1/arena/profile/([0-9a-f]{12})', 'verified', arenaRead(async ctx => {
+    const data = await profile(arenaStore, ctx.token.sub, ctx.params[0], now());
+    // 7.0: the player's club, shown with its emblem on the profile.
+    if (clubStore) data.club = await clubs.badgeFor(clubStore, ctx.params[0]).catch(() => null);
+    return { exists: true, data };
+  }));
 
   // Finding players by name, to message them or send a friend request.
   // Results carry the public tag and name only, never an account id or email.
@@ -292,11 +298,52 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, arenaChat, directMessa
   on('GET', '/v1/dm/' + TAG, 'verified', async ctx => ({ exists: true, data: await directMessages.thread(ctx.token.sub, ctx.params[0]) }));
   on('POST', '/v1/dm/' + TAG, 'verified', ctx => directMessages.send(ctx.token.sub, ctx.params[0], ctx.body.text));
 
+  // ---- player clubs (7.0) ------------------------------------------------------
+  // One POST for every club action; reads are combined per screen. Club data
+  // lives in server-only tables: a non-member never sees requests, invitations,
+  // bans or chat, and nobody writes them except through clubs/service.cjs.
+  const clubCall = fn => async ctx => {
+    if (!clubStore) throw new HttpError(404, 'not-found', 'Not found.');
+    try { return await fn(ctx); }
+    catch (e) {
+      if (ARENA_ERRORS[e.code]) throw new HttpError(ARENA_ERRORS[e.code], e.code, e.message);
+      if (e instanceof HttpError || fromDatabase(e)) throw e;
+      console.error('Club request failed', e);
+      throw new HttpError(500, 'internal', 'The club server could not save this. Try again.');
+    }
+  };
+  const query = ctx => new URL(ctx.req.url, 'http://x').searchParams;
+  on('POST', '/v1/clubs', 'verified', clubCall(ctx => {
+    const { op, data = {} } = ctx.body;
+    if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 12000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
+    return clubs.dispatch(clubStore, ctx.token.sub, op, data, now());
+  }));
+  on('GET', '/v1/clubs/home', 'verified', clubCall(async ctx => ({ exists: true, data: await clubs.home(clubStore, ctx.token.sub, now()) })));
+  on('GET', '/v1/clubs/view/([0-9a-f-]{36})', 'verified', clubCall(async ctx => ({ exists: true, data: await clubs.view(clubStore, ctx.token.sub, ctx.params[0], now()) })));
+  on('GET', '/v1/clubs/list', 'verified', clubCall(async ctx => ({ exists: true, data: await clubs.list(clubStore, ctx.token.sub, query(ctx).get('q') || '', query(ctx).get('f') || '', now()) })));
+  on('GET', '/v1/clubs/board', 'verified', clubCall(async ctx => ({ exists: true, data: await clubs.board(clubStore, ctx.token.sub, now()) })));
+  on('GET', '/v1/clubs/chat', 'verified', clubCall(async ctx => ({ exists: true, data: await clubs.chatList(clubStore, ctx.token.sub, now()) })));
+  on('GET', '/v1/clubs/players', 'verified', clubCall(async ctx => {
+    const n = (searchHits.get(ctx.token.sub) || 0) + 1; searchHits.set(ctx.token.sub, n);
+    if (n > 30) throw new HttpError(429, 'resource-exhausted', 'Too many searches. Wait a minute.');
+    return { exists: true, data: await clubs.people(clubStore, ctx.token.sub, String(query(ctx).get('q') || '').slice(0, 40)) };
+  }));
+  // Reports: administrators only (cu.admins, checked by the database).
+  on('GET', '/v1/clubs/reports', 'verified', clubCall(ctx => asPlayer(ctx, adminOnly)
+    .then(() => clubs.adminReports(clubStore, query(ctx).get('status') || 'open'))));
+  on('POST', '/v1/clubs/reports/(\\d{1,15})', 'verified', clubCall(ctx => asPlayer(ctx, adminOnly)
+    .then(() => clubs.adminAction(clubStore, ctx.token.email || ctx.token.sub, Number(ctx.params[0]), ctx.body || {}, now()))));
+
   // ---- realtime --------------------------------------------------------------
-  // ?topics=arena,match:<id> adds public Arena notices to the player's own.
-  const TOPIC = /^(arena|match:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/;
-  on('GET', '/v1/events', 'verified', ctx => {
-    const topics = String(new URL(ctx.req.url, 'http://x').searchParams.get('topics') || '').split(',').filter(t => TOPIC.test(t)).slice(0, 4);
+  // ?topics=arena,match:<id>,club:<id> adds public Arena notices (and the
+  // player's own club, members only) to the player's own.
+  const TOPIC = /^(arena|(match|club):[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/;
+  on('GET', '/v1/events', 'verified', async ctx => {
+    let topics = String(new URL(ctx.req.url, 'http://x').searchParams.get('topics') || '').split(',').filter(t => TOPIC.test(t)).slice(0, 4);
+    if (topics.some(t => t.startsWith('club:'))) {
+      const mine = clubStore ? (await clubStore.read(clubs.path.mem(ctx.token.sub)).catch(() => null))?.club : null;
+      topics = topics.filter(t => !t.startsWith('club:') || t === 'club:' + mine);
+    }
     events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin, topics });
     return undefined;
   });

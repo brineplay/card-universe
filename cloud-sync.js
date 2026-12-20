@@ -538,7 +538,9 @@ async function pollGifts(){
 window.addEventListener('cu-coin-gift',e=>{
  if(!document.body||!e.detail)return;
  const toast=document.createElement('div');toast.setAttribute('role','status');
- toast.textContent=e.detail.reward?'🏆 '+(e.detail.name||'Arena reward')+': +'+e.detail.amount.toLocaleString()+' coins'+(e.detail.items?.length?' and '+(e.detail.items.length===1?'a new table':e.detail.items.length+' new tables'):''):'🪙 +'+e.detail.amount.toLocaleString()+' coins from '+(e.detail.name||'a party player');
+ // 7.0: rewards can be coins only (club quests and podiums) or items of any kind, not only tables.
+ const gi=e.detail.items||[],tables=gi.length&&gi.every(i=>String(i).startsWith('table:')),gn=e.detail.name||'Arena reward';
+ toast.textContent=e.detail.reward?'🏆 '+(window.CardLocales?.t?.(gn)||gn)+': +'+e.detail.amount.toLocaleString()+' coins'+(gi.length?' and '+(tables?(gi.length===1?'a new table':gi.length+' new tables'):(gi.length===1?'a new item':gi.length+' new items')):''):'🪙 +'+e.detail.amount.toLocaleString()+' coins from '+(e.detail.name||'a party player');
  Object.assign(toast.style,{position:'fixed',top:'max(12px,env(safe-area-inset-top))',left:'50%',transform:'translateX(-50%)',maxWidth:'90vw',width:'max-content',padding:'14px 20px',border:'1px solid #eace84',borderRadius:'14px',background:'#243e30',color:'#ffe5a0',boxShadow:'0 8px 30px #0008',zIndex:99999,fontWeight:'800',pointerEvents:'none'});
  document.body.append(toast);setTimeout(()=>toast.remove(),5000);
 });
