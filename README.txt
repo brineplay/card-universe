@@ -1,6 +1,6 @@
 CARD UNIVERSE 7.0.0 — COMMUNITY & SEASONS: DAILY PUZZLES, PLAYER CLUBS AND A FREE SEASON PASS
 
-INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Database migration 015_clubs.sql runs with the usual migrate step (pre-deploy node db/migrate.js) and must be applied before the new api starts, because Arena results now also count for clubs. No new settings and no paid services. Asset versions are bumped (?v=700) and the language packs are rebuilt.
+INSTALL: test on staging first (https://web-staging-0ddf976b.up.railway.app). Database migrations 015_clubs.sql and 016_club_events.sql run with the usual migrate step (pre-deploy node db/migrate.js) and must be applied before the new api starts, because Arena results now also count for clubs. No new settings and no paid services. Asset versions are bumped (?v=700) and the language packs are rebuilt.
 
 HOME (requested by Restik):
 - A new "This season" row: the season pass (level, XP bar, time left, rewards waiting), today's daily puzzles (solved count, streak, time until new puzzles) and your club. It reads only data already on the device, so it adds no server requests.
