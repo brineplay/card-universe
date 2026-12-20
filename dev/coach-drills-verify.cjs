@@ -27,6 +27,9 @@ function load(root = ROOT, files = ["poker-engine.js", "party-engine.js", ...GAM
   const ctx = { console, Math, JSON, Date, crypto: require("crypto").webcrypto };
   ctx.window = ctx; ctx.globalThis = ctx; ctx.self = ctx;
   vm.createContext(ctx);
+  // Pages that load party-engine.js also load the registry and the game modules (party.html, tutorial.html).
+  const at = files.indexOf("party-engine.js");
+  if (at >= 0 && !files.some((f) => GAME_FILES.includes(f))) files = [...files.slice(0, at + 1), ...GAME_FILES, ...files.slice(at + 1)];
   for (const f of files) vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx, { filename: f });
   return ctx;
 }

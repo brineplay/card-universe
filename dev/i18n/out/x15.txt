@@ -1518,26 +1518,26 @@ de	K♥ ist die teuerste lose Karte. Sie abzulegen senkt deine Restpunkte um 10 
 it	Il K♥ è la carta sciolta che costa di più. Scartarlo taglia 10 punti morti e avvicina la bussata.
 pl	K♥ to najdroższa luźna karta. Jej odrzucenie zmniejsza martwe punkty o 10 i przybliża pukanie.
 cs	K♥ je nejdražší volná karta. Jejím odhozením ubude 10 mrtvých bodů a zaklepání se přiblíží.
-#Your run 7♦ 8♦ 9♦ 10♦ is complete. Which card do you discard: K♠, 10♦ or A♠?
-ru	Ваш ряд 7♦ 8♦ 9♦ 10♦ готов. Какую карту сбросите: K♠, 10♦ или A♠?
-uk	Ваш ряд 7♦ 8♦ 9♦ 10♦ готовий. Яку карту скинете: K♠, 10♦ чи A♠?
-es	Tu escalera 7♦ 8♦ 9♦ 10♦ está completa. ¿Qué carta descartas: K♠, 10♦ o A♠?
-pt	Sua sequência 7♦ 8♦ 9♦ 10♦ está completa. Qual carta você descarta: K♠, 10♦ ou A♠?
-fr	Votre suite 7♦ 8♦ 9♦ 10♦ est complète. Quelle carte défaussez-vous : K♠, 10♦ ou A♠ ?
-de	Deine Folge 7♦ 8♦ 9♦ 10♦ ist komplett. Welche Karte legst du ab: K♠, 10♦ oder A♠?
-it	La tua scala 7♦ 8♦ 9♦ 10♦ è completa. Quale carta scarti: K♠, 10♦ o A♠?
-pl	Twój sekwens 7♦ 8♦ 9♦ 10♦ jest gotowy. Którą kartę odrzucasz: K♠, 10♦ czy A♠?
-cs	Tvoje postupka 7♦ 8♦ 9♦ 10♦ je hotová. Kterou kartu odhodíš: K♠, 10♦, nebo A♠?
-#Keep the run together and throw K♠, the highest loose card. Breaking the run or throwing the Ace leaves more deadwood.
-ru	Не разбивайте ряд и сбросьте K♠ — самую старшую лишнюю карту. Если разбить ряд или сбросить туз, остаток будет больше.
-uk	Не розбивайте ряд і скиньте K♠ — найстаршу зайву карту. Якщо розбити ряд або скинути туза, залишок буде більшим.
-es	Mantén la escalera y descarta el K♠, la carta suelta más alta. Romper la escalera o descartar el as deja más puntos sueltos.
-pt	Mantenha a sequência e descarte o K♠, a carta solta mais alta. Quebrar a sequência ou descartar o ás deixa mais pontos mortos.
-fr	Gardez la suite et défaussez le K♠, la plus haute carte isolée. Casser la suite ou défausser l'as laisse plus de points morts.
-de	Halte die Folge zusammen und wirf K♠ ab, die höchste lose Karte. Die Folge zu brechen oder das Ass abzulegen lässt mehr Restpunkte übrig.
-it	Tieni unita la scala e scarta il K♠, la carta sciolta più alta. Rompere la scala o scartare l'asso lascia più punti morti.
-pl	Nie rozbijaj sekwensu i odrzuć K♠, najwyższą luźną kartę. Rozbicie sekwensu albo odrzucenie asa zostawia więcej martwych punktów.
-cs	Nech postupku pohromadě a odhoď K♠, nejvyšší volnou kartu. Rozbitím postupky nebo odhozením esa ti zůstane víc mrtvých bodů.
+#Your run 7♦ 8♦ 9♦ 10♦ is complete. Which card do you discard: K♠, 10♦ or J♣?
+ru	Ваш ряд 7♦ 8♦ 9♦ 10♦ готов. Какую карту сбросите: K♠, 10♦ или J♣?
+uk	Ваш ряд 7♦ 8♦ 9♦ 10♦ готовий. Яку карту скинете: K♠, 10♦ чи J♣?
+es	Tu escalera 7♦ 8♦ 9♦ 10♦ está completa. ¿Qué carta descartas: K♠, 10♦ o J♣?
+pt	Sua sequência 7♦ 8♦ 9♦ 10♦ está completa. Qual carta você descarta: K♠, 10♦ ou J♣?
+fr	Votre suite 7♦ 8♦ 9♦ 10♦ est complète. Quelle carte défaussez-vous : K♠, 10♦ ou J♣ ?
+de	Deine Folge 7♦ 8♦ 9♦ 10♦ ist komplett. Welche Karte legst du ab: K♠, 10♦ oder J♣?
+it	La tua scala 7♦ 8♦ 9♦ 10♦ è completa. Quale carta scarti: K♠, 10♦ o J♣?
+pl	Twój sekwens 7♦ 8♦ 9♦ 10♦ jest gotowy. Którą kartę odrzucasz: K♠, 10♦ czy J♣?
+cs	Tvoje postupka 7♦ 8♦ 9♦ 10♦ je hotová. Kterou kartu odhodíš: K♠, 10♦, nebo J♣?
+#Keep the run together and throw K♠, the highest loose card. Breaking the run or the pair of jacks leaves more deadwood.
+ru	Не разбивайте ряд и сбросьте K♠ — самую старшую лишнюю карту. Если разбить ряд или пару валетов, остаток будет больше.
+uk	Не розбивайте ряд і скиньте K♠ — найстаршу зайву карту. Якщо розбити ряд або пару валетів, залишок буде більшим.
+es	Mantén la escalera y descarta el K♠, la carta suelta más alta. Romper la escalera o la pareja de jotas deja más puntos sueltos.
+pt	Mantenha a sequência e descarte o K♠, a carta solta mais alta. Quebrar a sequência ou o par de valetes deixa mais pontos mortos.
+fr	Gardez la suite et défaussez le K♠, la plus haute carte isolée. Casser la suite ou la paire de valets laisse plus de points morts.
+de	Halte die Folge zusammen und wirf K♠ ab, die höchste lose Karte. Die Folge oder das Buben-Paar zu brechen lässt mehr Restpunkte übrig.
+it	Tieni unita la scala e scarta il K♠, la carta sciolta più alta. Rompere la scala o la coppia di fanti lascia più punti morti.
+pl	Nie rozbijaj sekwensu i odrzuć K♠, najwyższą luźną kartę. Rozbicie sekwensu albo pary waletów zostawia więcej martwych punktów.
+cs	Nech postupku pohromadě a odhoď K♠, nejvyšší volnou kartu. Rozbitím postupky nebo dvojice kluků ti zůstane víc mrtvých bodů.
 #Discarding K♠ leaves every other card in a meld. Discarding 4♣ lets you knock with 10. Which is better?
 ru	Если сбросить K♠, все остальные карты будут в комбинациях. Если сбросить 4♣, можно постучать с 10. Что лучше?
 uk	Якщо скинути K♠, усі інші карти будуть у комбінаціях. Якщо скинути 4♣, можна постукати з 10. Що краще?

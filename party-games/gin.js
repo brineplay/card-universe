@@ -764,6 +764,8 @@
     return policy(s, p, legal, cfg, H);
   }
   function bot(s, p, legal, H) {
+    // between hands any seat (or a driver with no seat, actor -1) may start the next hand
+    if (s.phase === "hand" || !(p >= 0 && p < 2)) return legal.find((a) => a.type === "next") || legal[0];
     const cfg = B.config(s, p);
     cfg.rand = H.rand;
     if (cfg.level === "rollout") {
@@ -1011,10 +1013,10 @@
         id: "dr-dw-gin2",
         tag: "deadwood",
         game: "gin",
-        ask: "Your run 7♦ 8♦ 9♦ 10♦ is complete. Which card do you discard: K♠, 10♦ or A♠?",
-        explain: "Keep the run together and throw K♠, the highest loose card. Breaking the run or throwing the Ace leaves more deadwood.",
+        ask: "Your run 7♦ 8♦ 9♦ 10♦ is complete. Which card do you discard: K♠, 10♦ or J♣?",
+        explain: "Keep the run together and throw K♠, the highest loose card. Breaking the run or the pair of jacks leaves more deadwood.",
         build: position({ seed: 32, phase: "discard", turns: 3, hand: ["7♦", "8♦", "9♦", "10♦", "J♣", "J♥", "5♠", "K♠", "4♥", "3♣", "A♠"] }),
-        options: [option("Discard 10♦", "discard", C("10♦")), option("Discard A♠", "discard", C("A♠")), option("Discard K♠", "discard", C("K♠"))],
+        options: [option("Discard 10♦", "discard", C("10♦")), option("Discard J♣", "discard", C("J♣")), option("Discard K♠", "discard", C("K♠"))],
         good: 2,
         check: "rollout",
       },
