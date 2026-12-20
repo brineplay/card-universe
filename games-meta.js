@@ -111,7 +111,7 @@
   // Script loader for pages that play the games: party.html ("engine ui"), tutorial.html ("engine").
   function files(parts = "engine") {
     const want = String(parts).split(/\s+/);
-    const out = ["party-games/bots.js"];
+    const out = ["party-games/bots.js", "party-games/classic-bots.js"];
     for (const m of META.values()) for (const k of want) if (m.files[k] && !out.includes(m.files[k])) out.push(m.files[k]);
     return out;
   }

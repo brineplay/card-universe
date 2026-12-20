@@ -4,6 +4,7 @@
 "use strict";
 for (const f of [
   "bots.js",
+  "classic-bots.js",
   "gin.js",
   "cribbage.js",
   "speed.js",

@@ -11,7 +11,7 @@ ASSETS.push('./stats.html','./stats.css?v=715','./stats.js?v=715','./stats-admin
 ASSETS.push('./reminders.js?v=715','./notify-badge.png');
 ASSETS.push('./haptics.js?v=715');
 // 7.2 game modules: registry, bot framework, engines and table UIs
-ASSETS.push('./games-meta.js?v=715','./party-games/bots.js?v=715','./party-games/gin.js?v=715','./party-games/gin-ui.js?v=715');
+ASSETS.push('./games-meta.js?v=715','./party-games/bots.js?v=715','./party-games/classic-bots.js?v=715','./party-games/gin.js?v=715','./party-games/gin-ui.js?v=715');
 ASSETS.push('./ui-style.js?v=715','./ui-styles.css?v=715','./inter-latin.woff2','./inter-cyrillic.woff2');
 ASSETS.push('./home-hub.js?v=715','./home-hub.css?v=715');
 ASSETS.push('./puzzles.html','./puzzles.css?v=715','./puzzles.js?v=715','./puzzle-solver.js?v=715','./puzzle-coach.js?v=715','./puzzle-bank.js?v=715');
