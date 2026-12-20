@@ -281,5 +281,121 @@
     coach: { tags: ["deadwood", "knock-timing", "meld-timing", "card-memory"] },
     cosmetics: { decks: true, backs: true, tables: true },
   });
+
+  /* ============================== bridge ============================== */
+  // ---- Contract Bridge (7.2) ----
+  define({
+    id: "bridge",
+    name: "Bridge",
+    nameRu: "Бридж",
+    family: "tricks",
+    players: { min: 4, max: 4, default: 4 },
+    icon: "🌉",
+    art: "1NT",
+    accent: "#28507a",
+    desc: ["Bid a contract, then make it with your partner · 4 players", "Закажите контракт и выполните его с партнёром · 4 игрока"],
+    files: { engine: "party-games/bridge.js", ui: "party-games/bridge-ui.js" },
+    rules: [
+      {
+        t: ["Goal", "Цель"],
+        x: [
+          "Four players in two partnerships: South and North against West and East. A match is four deals. The side with more points after the fourth deal wins.",
+          "Четыре игрока в двух парах: Юг и Север против Запада и Востока. Матч — четыре сдачи. Побеждает пара, набравшая больше очков после четвёртой сдачи.",
+        ],
+      },
+      {
+        t: ["The auction", "Торговля"],
+        x: [
+          "Each player gets 13 cards. Starting with the dealer and going clockwise, each player passes or bids a number of tricks above six (1 to 7) and a trump suit or No Trump. Every bid must be higher than the last: a higher level, or the same level in a higher strain (♣ ♦ ♥ ♠ NT). You may double the opponents' last bid and redouble their double. Three passes in a row after a bid end the auction. If all four players pass, the deal is thrown in and scores nothing.",
+          "Каждый получает 13 карт. Начиная со сдающего и по часовой стрелке, игрок пасует или называет число взяток сверх шести (от 1 до 7) и козырную масть или «без козыря». Каждая заявка должна быть выше предыдущей: выше уровнем или того же уровня в старшей деноминации (♣ ♦ ♥ ♠ БК). Можно контровать последнюю заявку соперников и реконтровать их контру. Три паса подряд после заявки завершают торговлю. Если пасуют все четверо, сдача не играется и не приносит очков.",
+        ],
+      },
+      {
+        t: ["Declarer and dummy", "Разыгрывающий и болван"],
+        x: [
+          "The last bid is the contract. The declarer is the player of the winning side who first named its strain. The player on the declarer's left leads the first card, then the declarer's partner lays their hand face up as the dummy, and the declarer plays both hands.",
+          "Последняя заявка становится контрактом. Разыгрывающий — тот игрок выигравшей пары, кто первым назвал эту деноминацию. Игрок слева от разыгрывающего делает первый ход, затем партнёр разыгрывающего открывает свои карты — это болван, и разыгрывающий играет за обе руки.",
+        ],
+      },
+      {
+        t: ["Tricks", "Взятки"],
+        x: [
+          "Follow the suit that was led if you can; otherwise play any card. The highest trump wins the trick, or the highest card of the suit led if no trump was played. The winner leads to the next trick. The declarer needs six tricks plus the contract level: 4♠ needs ten tricks.",
+          "Ходите в масть первой карты, если можете; иначе — любой картой. Взятку берёт старший козырь, а если козырей не было — старшая карта масти хода. Взявший взятку ходит следующим. Разыгрывающему нужно шесть взяток плюс уровень контракта: для 4♠ нужно десять взяток.",
+        ],
+      },
+      {
+        t: ["Scoring", "Подсчёт очков"],
+        x: [
+          "Each trick bid and made scores 20 in ♣ or ♦, 30 in ♥ or ♠, and in No Trump 40 for the first and 30 for each next one. Doubling multiplies these by 2, redoubling by 4. 100 or more trick points is a game: +300 bonus, or +500 when vulnerable; less is a part score: +50. A small slam (12 tricks) adds 500 or 750, a grand slam (13 tricks) 1000 or 1500. Overtricks score like the strain, or 100 each doubled (200 vulnerable), twice that redoubled; making a doubled contract adds 50, redoubled 100. Each undertrick gives the defenders 50 (100 vulnerable); doubled: 100, 200, 200, then 300 each (vulnerable 200, then 300 each); redoubled is twice that.",
+          "Каждая заказанная и взятая взятка стоит 20 в ♣ или ♦, 30 в ♥ или ♠, а в «без козыря» — 40 за первую и по 30 за следующие. Контра удваивает эти очки, реконтра умножает на 4. 100 и более очков за взятки — это гейм: бонус +300, или +500 в зоне; меньше — частичная запись: +50. Малый шлем (12 взяток) добавляет 500 или 750, большой шлем (13 взяток) — 1000 или 1500. Лишние взятки стоят как деноминация, а с контрой — по 100 (200 в зоне), с реконтрой вдвое больше; за выполненный контракт с контрой ещё 50, с реконтрой 100. Каждая недобранная взятка даёт защитникам 50 (100 в зоне); с контрой: 100, 200, 200, затем по 300 (в зоне 200, затем по 300); с реконтрой — вдвое больше.",
+        ],
+      },
+      {
+        t: ["Vulnerability", "Зона"],
+        x: [
+          "Being vulnerable raises both bonuses and penalties. Deal 1: nobody is vulnerable. Deals 2 and 3: the dealer's side. Deal 4: both sides. The dealer moves one seat to the left each deal.",
+          "В зоне выше и бонусы, и штрафы. Сдача 1: никто не в зоне. Сдачи 2 и 3: в зоне пара сдающего. Сдача 4: обе пары. Сдающий каждый раз сдвигается на одно место влево.",
+        ],
+      },
+      {
+        t: ["How the bots bid", "Как торгуются боты"],
+        x: [
+          "Bots play a simple standard system. Opening bids: 1♥ or 1♠ shows five or more cards and 12+ points (A=4, K=3, Q=2, J=1); 1NT shows 15–17 points with no short suit; 2NT shows 20–21; 2♣ is a strong 22+ (2♦ is the waiting reply); 2♦ 2♥ 2♠ are weak with a good six-card suit; three of a suit is a preempt with seven cards. A double of a low suit bid asks partner to bid (takeout); 4NT asks for aces (answers 5♣ 0 or 4, 5♦ 1, 5♥ 2, 5♠ 3). Tap any call in the auction to see what it showed.",
+          "Боты играют простую стандартную систему. Открытия: 1♥ или 1♠ — пять и более карт и 12+ очков (туз 4, король 3, дама 2, валет 1); 1БК — 15–17 очков без коротких мастей; 2БК — 20–21; 2♣ — сильная рука 22+ (2♦ — ожидающий ответ); 2♦ 2♥ 2♠ — слабые с хорошей шестикартной мастью; трёх в масти — заслон с семью картами. Контра низкой заявки в масти просит партнёра заявиться (вызывная); 4БК спрашивает тузы (ответы 5♣ 0 или 4, 5♦ 1, 5♥ 2, 5♠ 3). Нажмите любую заявку в торговле, чтобы увидеть, что она показала.",
+        ],
+      },
+    ],
+    variant: [
+      "Chicago: four deals with set vulnerability and duplicate-style scoring for each deal. A deal everyone passes scores nothing. When your bot partner wins the contract, you play its hand from the dummy, so you always play the cards for your side.",
+      "Чикаго: четыре сдачи с заранее заданной зоной, каждая сдача считается как в спортивном бридже. Сдача, в которой все спасовали, не приносит очков. Если контракт выиграл ваш партнёр-бот, вы разыгрываете его с руки болвана, так что карты своей пары всегда играете вы.",
+    ],
+    quest: { name: ["Bridge", "Бридж"] },
+    ach: {
+      icon: "🌉",
+      extra: [
+        {
+          metric: "bridgeMade",
+          icon: "📜",
+          name: ["Contract kept", "Слово сдержано"],
+          desc: ["Make {n} contracts as declarer in Bridge.", "Выполните {n} контрактов как разыгрывающий в Бридже."],
+          targets: [1, 5, 15, 30, 60, 100],
+        },
+        {
+          metric: "bridgeGames",
+          icon: "🏛️",
+          name: ["Game on", "Гейм взят"],
+          desc: ["Make {n} game contracts with your partner in Bridge.", "Выполните {n} контрактов на гейм вместе с партнёром в Бридже."],
+          targets: [1, 5, 15, 30, 60],
+        },
+        {
+          metric: "bridgeSlams",
+          icon: "🏔️",
+          name: ["Slam!", "Шлем!"],
+          desc: ["Make {n} slam contracts with your partner in Bridge.", "Выполните {n} шлемов вместе с партнёром в Бридже."],
+          targets: [1, 3, 6, 12],
+        },
+        {
+          metric: "bridgeSets",
+          icon: "🪓",
+          name: ["Doubled and down", "Контра сработала"],
+          desc: ["Defeat {n} doubled contracts in Bridge.", "Подсадите {n} контрактов с контрой в Бридже."],
+          targets: [1, 3, 6, 12],
+        },
+      ],
+    },
+    stats(v, seat) {
+      const all = v && v.stats ? v.stats : null;
+      if (!all) return { bridgeMade: 0, bridgeGames: 0, bridgeSlams: 0, bridgeSets: 0 };
+      return {
+        bridgeMade: all.made[seat] || 0,
+        bridgeGames: all.games[seat] || 0,
+        bridgeSlams: all.slams[seat] || 0,
+        bridgeSets: all.sets[seat] || 0,
+      };
+    },
+    coach: { tags: ["bid-accuracy", "cheap-win", "partner-overtake", "card-memory"] },
+    cosmetics: { decks: true, backs: true, tables: true },
+  });
 })(typeof window === "undefined" ? globalThis : window);
 if (typeof module !== "undefined" && module.exports) module.exports = globalThis.CUGames;

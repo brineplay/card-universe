@@ -5,4 +5,5 @@
 for (const f of [
   "bots.js",
   "gin.js",
+  "bridge.js",
 ]) require("./" + f);

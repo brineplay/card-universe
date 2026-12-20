@@ -1,15 +1,34 @@
-/* Contract Bridge engine (Card Universe 7.2).
-   Pure game logic with no DOM: deal, auction, play, duplicate-style scoring over a short match, bots.
-   Seats 0..3 go clockwise: 0 South, 1 West, 2 North, 3 East. Partners sit opposite (p and p+2), so side 0 is
-   North-South (seats 0 and 2) and side 1 is East-West (seats 1 and 3). In solo play the player sits South.
-   The whole state is plain JSON (it can be cloned, saved and sent to guests); randomness comes from a seeded
-   generator kept inside the state, so a seed replays the same match.
-   Interface (same shape as PartyEngine): create(opts), legal(s, p), apply(s, p, action), view(s, p), botAction(s, p).
-   Actions: {type:'bid', level, strain} | {type:'pass'} | {type:'double'} | {type:'redouble'} | {type:'play', id}.
-   During play, s.actor is the seat that decides (the declarer also plays dummy's cards) and s.seatToPlay is the hand
-   the card comes from. */
+/* Card Universe 7.2 — Contract Bridge, a PartyEngine game module (rules, scoring, bidding and card-play bots,
+   Coach Max content). Loaded after party-engine.js and party-games/bots.js (browser: games-meta.js load; Node:
+   party-games/index.js).
+
+   Rules (house variant shown in the rules modal, games-meta.js):
+   - 4 players in two partnerships: seats 0 and 2 against 1 and 3 (seat 0 sits South, 1 West, 2 North, 3 East).
+     52 cards, 13 each. The dealer calls first, then the auction goes clockwise.
+   - Calls: a bid (level 1-7 and a strain: ♣ < ♦ < ♥ < ♠ < NT), Pass, Double (an opponent's last bid) or Redouble (an
+     opponent's double of your side's bid). Every bid must be higher than the last. Three passes after a bid end the
+     auction; four passes at the start mean the deal is passed out (no score).
+   - The declarer is the player of the winning side who first named the final strain. The player to the declarer's
+     left leads, then the declarer's partner (dummy) lays their hand face up and the declarer plays both hands.
+   - Follow suit if you can. The highest trump wins a trick, otherwise the highest card of the suit led.
+   - Duplicate scoring per deal; a match is four deals with Chicago vulnerability (none, dealer's side, dealer's side,
+     both); the side with more points after four deals wins.
+   - When a bot partner wins the contract and the dummy is a human player, the human plays both hands (as declarer
+     in most bridge apps). With no bots in that partnership the real declarer plays.
+
+   State: {kind:'bridge', h, deck:[], discard:[], dealer, vul:[ns,ew], dealNo, deals, phase:'auction'|'play'|'hand'|
+   'end', auction:[{p, call:{type, level, strain}}], contract:{level, strain, declarer, doubled}|null, declarer,
+   dummy, seatToPlay, actor (who decides: the declarer also decides for dummy), trick:[{p,card}], lastTrick,
+   tricks:[ns,ew], played:[{p,card}], voids, original (the deal), totals, history, result (last deal), final,
+   handOnly (training & analysis: one deal is the match), ai (bot seats)}.
+   Moves: {type:'bid', bid:'1S'} | {type:'pass'} | {type:'double'} | {type:'redouble'} | {type:'play', id} |
+   {type:'next'} (start the next deal; any seat). */
 (function (root) {
   "use strict";
+  const req = (f) => (typeof require === "function" ? require(f) : null);
+  const B = root.CUBots || req("./bots.js");
+  const ENGINE = () => root.PartyEngine || req("../party-engine.js");
+
   const SU = ["♠", "♥", "♦", "♣"],
     R = ["2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K", "A"];
   const STRAINS = ["C", "D", "H", "S", "N"];
@@ -17,6 +36,7 @@
   const STRAIN_OF = { "♣": "C", "♦": "D", "♥": "H", "♠": "S" };
   const SUITS4 = ["C", "D", "H", "S"];
   const COMPASS = ["S", "W", "N", "E"];
+  const DEALS = 4;
   const clone = (x) => JSON.parse(JSON.stringify(x));
   const side = (p) => p % 2;
   const partnerOf = (p) => (p + 2) % 4;
@@ -26,24 +46,15 @@
   const bidRank = (level, strain) => (level - 1) * 5 + STRAINS.indexOf(strain);
   const strainName = { C: "♣", D: "♦", H: "♥", S: "♠", N: "NT" };
   const callText = (c) =>
-    c.type === "bid" ? c.level + strainName[c.strain] : c.type === "pass" ? "Pass" : c.type === "double" ? "X" : "XX";
-
-  /* ---------- seeded randomness kept in the state ---------- */
-  function rand(s) {
-    let x = (s.rng = (s.rng + 0x6d2b79f5) >>> 0);
-    let t = Math.imul(x ^ (x >>> 15), x | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  }
-  function shuffleWith(s, a) {
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(rand(s) * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
-  }
-  function deck52() {
-    return SU.flatMap((s, i) => R.map((r, v) => ({ s, r, v, id: i * 13 + v })));
+    c.type === "bid" ? c.level + strainName[c.strain] : c.type === "pass" ? "Pass" : c.type === "double" ? "Double" : c.type === "redouble" ? "Redouble" : "";
+  const label = (c) => (c ? c.r + c.s : "?");
+  const same = (a, b) => a && b && Object.keys(a).length === Object.keys(b).length && Object.keys(a).every((k) => a[k] === b[k]);
+  // Moves name a bid as a short code ("1S", "3N"); the auction keeps {type, level, strain}.
+  const toMove = (c) => (c.type === "bid" ? { type: "bid", bid: c.level + c.strain } : { type: c.type });
+  function fromMove(a) {
+    if (!a || a.type !== "bid") return a ? { type: a.type } : null;
+    const m = /^([1-7])([CDHSN])$/.exec(String(a.bid || ""));
+    return m ? { type: "bid", level: +m[1], strain: m[2] } : null;
   }
   function sortHand(h) {
     // Alternate colours on screen: spades, hearts, clubs, diamonds; high to low inside a suit.
@@ -52,9 +63,8 @@
   }
 
   /* ---------- match setup ---------- */
-  const DEAL_COUNTS = [1, 4, 8];
   function vulnerabilityFor(dealNo, dealer) {
-    // Chicago cycle: none, dealer's side, dealer's side, both. Dealer moves clockwise every deal.
+    // Chicago cycle: none, dealer's side, dealer's side, both. The dealer moves clockwise every deal.
     const k = dealNo % 4;
     if (k === 0) return [false, false];
     if (k === 3) return [true, true];
@@ -62,41 +72,37 @@
     v[side(dealer)] = true;
     return v;
   }
-  function create(opts = {}) {
-    const deals = DEAL_COUNTS.includes(+opts.deals) ? +opts.deals : 4;
-    const seed = opts.seed === undefined ? Math.floor(Math.random() * 4294967296) : Number(opts.seed) >>> 0;
+  function create(n, H) {
     const s = {
-      id: "bridge",
       kind: "bridge",
-      n: 4,
-      rev: 0,
-      rng: seed,
-      opts: {
-        deals,
-        // Seats listed here take over the declarer's job when their partner wins the contract, so a solo player
-        // always plays both hands when their side declares (as in most bridge apps).
-        alwaysDeclare: Array.isArray(opts.alwaysDeclare) ? opts.alwaysDeclare.filter((p) => p >= 0 && p < 4) : [],
-        level: ["easy", "normal", "hard"].includes(opts.level) ? opts.level : "normal",
-      },
-      firstDealer: Number.isInteger(opts.dealer) && opts.dealer >= 0 && opts.dealer < 4 ? opts.dealer : 0,
-      dealNo: 0,
-      totals: [0, 0],
-      history: [],
-      lastResult: null,
+      h: [[], [], [], []],
+      deck: [],
+      discard: [],
+      actor: 0,
+      phase: "auction",
       winners: [],
       reason: "",
-      last: null,
+      last: "",
       lastPlayer: -1,
+      firstDealer: Math.floor(H.rand() * 4),
+      dealNo: 0,
+      deals: DEALS,
+      totals: [0, 0],
+      history: [],
+      result: null,
+      final: null,
+      handOnly: false,
+      ai: null,
     };
-    startDeal(s);
+    startDeal(s, H);
     return s;
   }
-  function startDeal(s, hands) {
+  function startDeal(s, H, hands) {
     s.dealer = (s.firstDealer + s.dealNo) % 4;
     s.vul = vulnerabilityFor(s.dealNo, s.dealer);
     if (hands) s.h = hands.map((h) => sortHand(h));
     else {
-      const d = shuffleWith(s, deck52());
+      const d = H.deck52();
       s.h = [0, 1, 2, 3].map((p) => sortHand(d.slice(p * 13, p * 13 + 13)));
     }
     s.original = clone(s.h);
@@ -109,6 +115,7 @@
     s.lastTrick = null;
     s.tricks = [0, 0];
     s.played = [];
+    s.discard = [];
     s.voids = [0, 1, 2, 3].map(() => ({ C: false, D: false, H: false, S: false }));
     s.actor = s.dealer;
     s.seatToPlay = s.dealer;
@@ -135,11 +142,11 @@
     return null;
   }
   function auctionOver(auction) {
-    if (auction.length >= 4 && auction.slice(0, 4).every((x) => x.call.type === "pass") && !lastBidOf(auction)) return true;
-    if (!lastBidOf(auction)) return false;
+    if (!lastBidOf(auction)) return auction.length >= 4;
     const n = auction.length;
     return n >= 4 && auction.slice(n - 3).every((x) => x.call.type === "pass");
   }
+  // Calls in internal form ({type, level, strain}).
   function auctionCalls(auction, p) {
     const out = [{ type: "pass" }];
     const lb = lastBidOf(auction);
@@ -153,7 +160,7 @@
   function finishAuction(s) {
     const lb = lastBidOf(s.auction);
     if (!lb) {
-      // Passed out: the deal scores nothing and the match moves on.
+      // Passed out: the deal scores nothing.
       recordDeal(s, null, 0);
       return;
     }
@@ -167,10 +174,13 @@
     s.seatToPlay = nextSeat(declarer);
     s.actor = controllerOf(s, s.seatToPlay);
   }
+  // Who decides for a hand during play. The declarer plays dummy's cards; a human dummy whose partner is a bot
+  // plays both hands instead (a solo player always declares for the partnership).
   function controllerOf(s, seat) {
     if (s.phase !== "play") return seat;
     if (seat !== s.declarer && seat !== s.dummy) return seat;
-    return s.opts.alwaysDeclare.includes(s.dummy) && !s.opts.alwaysDeclare.includes(s.declarer) ? s.dummy : s.declarer;
+    const bot = (p) => !!(s.ai && s.ai[p]);
+    return bot(s.declarer) && !bot(s.dummy) ? s.dummy : s.declarer;
   }
 
   /* ---------- play ---------- */
@@ -197,14 +207,18 @@
   }
 
   /* ---------- scoring (duplicate scale, per deal) ---------- */
+  function trickPoints(c) {
+    // Contract trick points (no overtricks or bonuses); 100 or more is a game.
+    const base = c.strain === "N" ? 40 + 30 * (c.level - 1) : (isMinor(c.strain) ? 20 : 30) * c.level;
+    return base * [1, 2, 4][c.doubled];
+  }
   function contractScore(c, vul, taken) {
     // Score for the declaring side: positive when made, negative when set.
     const need = 6 + c.level,
       over = taken - need,
       minor = isMinor(c.strain);
     if (over >= 0) {
-      const mult = [1, 2, 4][c.doubled];
-      const trickPts = (c.strain === "N" ? 40 + 30 * (c.level - 1) : (minor ? 20 : 30) * c.level) * mult;
+      const trickPts = trickPoints(c);
       let score = trickPts + (trickPts >= 100 ? (vul ? 500 : 300) : 50);
       if (c.level === 6) score += vul ? 750 : 500;
       if (c.level === 7) score += vul ? 1500 : 1000;
@@ -220,12 +234,18 @@
     for (let i = 1; i <= down; i++) pen += vul ? (i === 1 ? 200 : 300) : i === 1 ? 100 : i <= 3 ? 200 : 300;
     return -pen * (c.doubled === 2 ? 2 : 1);
   }
+  function finish(s, winners, reason) {
+    s.phase = "end";
+    s.winners = winners;
+    s.reason = reason;
+    s.actor = -1;
+    s.seatToPlay = -1;
+  }
   function recordDeal(s, contract, taken) {
     const score = [0, 0];
-    let points = 0;
     if (contract) {
       const ds = side(contract.declarer);
-      points = contractScore(contract, s.vul[ds], taken);
+      const points = contractScore(contract, s.vul[ds], taken);
       if (points >= 0) score[ds] = points;
       else score[1 - ds] = -points;
     }
@@ -243,38 +263,55 @@
       hands: clone(s.original),
     };
     s.history.push(entry);
-    s.lastResult = entry;
+    s.result = entry;
     s.dealNo++;
-    if (s.dealNo >= s.opts.deals) {
-      s.phase = "end";
-      s.actor = -1;
-      s.seatToPlay = -1;
-      s.winners = s.totals[0] === s.totals[1] ? [] : s.totals[0] > s.totals[1] ? [0, 2] : [1, 3];
-      s.reason = s.winners.length ? "" : "draw";
-      return;
+    s.actor = -1;
+    s.seatToPlay = -1;
+    if (s.handOnly || s.dealNo >= s.deals) {
+      const w = s.totals[0] === s.totals[1] ? -1 : s.totals[0] > s.totals[1] ? 0 : 1;
+      s.final = { winner: w, totals: s.totals.slice(), deals: s.history.length };
+      return finish(s, w < 0 ? [] : w === 0 ? [0, 2] : [1, 3], w < 0 ? "draw" : "deals");
     }
-    startDeal(s);
+    s.phase = "hand";
   }
 
-  /* ---------- public rules interface ---------- */
+  /* ---------- PartyEngine interface ---------- */
   function legal(s, p) {
+    if (s.phase === "hand") return [{ type: "next" }];
     if (s.phase === "end" || s.actor !== p) return [];
-    if (s.phase === "auction") return auctionCalls(s.auction, p);
+    if (s.phase === "auction") return auctionCalls(s.auction, p).map(toMove);
     return playLegal(s).map((c) => ({ type: "play", id: c.id }));
   }
-  function same(a, b) {
-    return a && b && Object.keys(a).length === Object.keys(b).length && Object.keys(a).every((k) => a[k] === b[k]);
-  }
-  function apply(s, p, a) {
-    if (!a || !legal(s, p).some((x) => same(x, a))) return false;
-    s.rev++;
-    s.last = a.type;
-    s.lastPlayer = p;
+  // Fast validation (apply() uses it instead of enumerating legal()).
+  function valid(s, p, a) {
+    if (!a || typeof a.type !== "string") return false;
+    const keys = Object.keys(a).filter((k) => a[k] !== undefined);
+    const only = (...k) => keys.length === k.length && k.every((x) => keys.includes(x));
+    if (s.phase === "hand") return a.type === "next" && only("type");
+    if (s.phase === "end" || p !== s.actor) return false;
     if (s.phase === "auction") {
-      s.auction.push({ p, call: { ...a } });
+      if (a.type === "bid") {
+        const c = fromMove(a);
+        if (!c || !only("type", "bid")) return false;
+        const lb = lastBidOf(s.auction);
+        return !lb || bidRank(c.level, c.strain) > bidRank(lb.call.level, lb.call.strain);
+      }
+      if (!only("type")) return false;
+      return auctionCalls(s.auction, p).some((x) => x.type === a.type);
+    }
+    if (a.type !== "play" || !only("type", "id")) return false;
+    return playLegal(s).some((c) => c.id === a.id);
+  }
+  function act(s, p, a, H) {
+    if (a.type === "next") {
+      startDeal(s, H);
+      return;
+    }
+    if (s.phase === "auction") {
+      s.auction.push({ p, call: fromMove(a) });
       if (auctionOver(s.auction)) finishAuction(s);
       else s.actor = s.seatToPlay = nextSeat(p);
-      return true;
+      return;
     }
     const seat = s.seatToPlay,
       hand = s.h[seat],
@@ -287,79 +324,80 @@
     if (s.trick.length < 4) {
       s.seatToPlay = nextSeat(seat);
       s.actor = controllerOf(s, s.seatToPlay);
-      return true;
+      return;
     }
     const w = trickWinner(s.trick, trumpSuit(s));
     s.tricks[side(w)]++;
     s.lastTrick = { cards: s.trick, winner: w };
+    s.discard.push(...s.trick.map((x) => x.card));
     s.trick = [];
     if (s.tricks[0] + s.tricks[1] === 13) {
       recordDeal(s, s.contract, s.tricks[side(s.declarer)]);
-      return true;
+      return;
     }
     s.seatToPlay = w;
     s.actor = controllerOf(s, w);
-    return true;
+  }
+  function apply(s, p, a, H) {
+    act(s, p, a, H);
   }
   function dummyVisible(s) {
     return s.phase === "play" && s.played.length > 0;
   }
+  // Only what seat p may see: its own hand, dummy after the opening lead, and the declarer's hand when p plays it.
   function view(s, p) {
     const visible = {};
     if (s.phase === "play") {
       if (dummyVisible(s) && s.dummy !== p) visible[s.dummy] = sortHand(s.h[s.dummy]);
-      const ctl = controllerOf(s, s.declarer);
-      if (ctl === p && p === s.dummy) visible[s.declarer] = sortHand(s.h[s.declarer]);
+      if (controllerOf(s, s.declarer) === p && p === s.dummy) visible[s.declarer] = sortHand(s.h[s.declarer]);
     }
-    const v = {
-      id: s.id,
-      kind: s.kind,
-      n: 4,
-      seat: p,
-      phase: s.phase,
-      actor: s.actor,
-      seatToPlay: s.seatToPlay,
-      rev: s.rev,
-      dealNo: s.dealNo,
-      deals: s.opts.deals,
+    const open = s.phase === "hand" || s.phase === "end";
+    return clone({
+      hand: sortHand(s.h[p] || []),
       dealer: s.dealer,
       vul: s.vul,
+      dealNo: s.dealNo,
+      deals: s.handOnly ? 1 : s.deals,
       auction: s.auction,
       contract: s.contract,
       declarer: s.declarer,
       dummy: s.dummy,
-      hand: s.phase === "end" ? [] : sortHand(s.h[p]),
+      seatToPlay: s.seatToPlay,
       visible,
-      counts: s.h.map((h) => h.length),
       trick: s.trick,
+      played: s.played,
       lastTrick: s.lastTrick,
       tricks: s.tricks,
-      totals: s.totals,
-      history: s.history,
-      lastResult: s.lastResult,
-      winners: s.winners,
-      reason: s.reason,
-      last: s.last,
-      lastPlayer: s.lastPlayer,
-      legal: legal(s, p),
-    };
-    return clone(v);
+      sideScore: s.totals,
+      hcp: p >= 0 && p < 4 && s.original ? features(s.original[p]).hcp : 0,
+      result: open ? s.result : null,
+      history: open ? s.history : s.history.map((x) => ({ ...x, hands: null })),
+      final: s.final || null,
+      stats: statsOf(s),
+    });
   }
-
-  /* =====================================================================================
-     BOTS
-     Bidding: a small natural system that the rules page explains, so a human partner can read it.
-       Openings: 1NT 15-17 balanced, 2NT 20-21 balanced, 2♣ 22+ (artificial, 2♦ waiting reply),
-       one of a suit 12-21 (five-card majors, better minor), weak twos 2♦/2♥/2♠ (6 cards, 5-10),
-       three-level preempts (7 cards, 5-10).
-       Replies: raises 6-9 / 10-12 (limit) / 13-15 (game); new suits forcing; 1NT 6-10; 2NT 11-12; 3NT 13-15.
-       Over 1NT: 2♦/2♥/2♠ to play, 2NT invites, 3♥/3♠ five cards game forcing, 3NT / 4♥ / 4♠ to play, 4NT invites 6NT.
-       Competition: overcalls (5+ cards), 1NT overcall 15-18, takeout doubles, weak jump overcalls.
-       Slams: Blackwood 4NT (5♣ 0 or 4 aces, 5♦ 1, 5♥ 2, 5♠ 3).
-     Card play: sensible rules (second hand low, third hand high, cover, cash winners, ruff, draw trumps) plus,
-     on Normal and Hard, a look-ahead that deals the unseen cards many times (only from what this seat may know:
-     its hand, dummy, cards played, shown voids and the bidding) and picks the card that wins the most tricks.
-     ===================================================================================== */
+  // Per-seat counters for achievements (games-meta.js stats()).
+  function statsOf(s) {
+    // declared: contracts this seat played as declarer (or for a bot partner); made: of those, made;
+    // games / slams: game or slam contracts made by this seat's side; sets: doubled contracts this seat's side defeated.
+    const out = { declared: [0, 0, 0, 0], made: [0, 0, 0, 0], games: [0, 0, 0, 0], slams: [0, 0, 0, 0], sets: [0, 0, 0, 0] };
+    for (const h of s.history) {
+      if (!h.contract) continue;
+      const d = h.contract.declarer,
+        made = h.result >= 0;
+      const ctl = controllerOf({ phase: "play", ai: s.ai, declarer: d, dummy: partnerOf(d) }, d);
+      out.declared[ctl]++;
+      if (made) out.made[ctl]++;
+      for (const p of [0, 1, 2, 3]) {
+        if (side(p) === side(d) && made) {
+          if (trickPoints(h.contract) >= 100) out.games[p]++;
+          if (h.contract.level >= 6) out.slams[p]++;
+        }
+        if (side(p) !== side(d) && !made && h.contract.doubled) out.sets[p]++;
+      }
+    }
+    return out;
+  }
 
   function features(h) {
     const len = { C: 0, D: 0, H: 0, S: 0 },
@@ -637,9 +675,12 @@
     return strain === "N" ? 3 : isMajor(strain) ? 4 : 5;
   }
 
-  function chooseCall(s, me) {
+  function chooseCall(s, me, cfg = {}, rnd = Math.random) {
     const ctx = context(s.auction, me);
+    ctx.risk = cfg.risk || 0;
     const f = features(s.h[me]);
+    // A casual bot misjudges its hand a little.
+    if (cfg.level === "casual") f.hcp = Math.max(0, f.hcp + Math.round((rnd() - 0.5) * 4));
     const info = infer(s.auction);
     let c = decide(ctx, f, info, s);
     // A planned bid can be crowded out by the opponents: fall back to placing the contract.
@@ -1008,10 +1049,12 @@
       strain = own && (isMajor(own) || !stops) ? own : "N";
     }
     let level;
+    // Persona: a bold bot stretches for game, a cautious one wants a little more.
+    const r = ctx.risk || 0;
     if (combined >= 37 && combinedMin >= 33) level = 7;
-    else if (combined >= 33 && combinedMin >= 30) level = 6;
-    else if (combined >= 25) level = gameLevel(strain);
-    else if (combined >= 23) level = gameLevel(strain) - 1;
+    else if (combined >= 33 - r * 0.5 && combinedMin >= 30) level = 6;
+    else if (combined >= 25 - r) level = gameLevel(strain);
+    else if (combined >= 23 - r) level = gameLevel(strain) - 1;
     else level = 0;
     // Five of a minor needs real extra strength; otherwise prefer 3NT or a partscore.
     if (isMinor(strain) && level === 5 && combined < 28) level = stops ? ((strain = "N"), 3) : 0;
@@ -1115,7 +1158,7 @@
     known[seat] = s.h[seat].slice();
     return known;
   }
-  function sampleWorld(s, known, info, tries = 30) {
+  function sampleWorld(s, known, info, rnd, tries = 30) {
     const unknownSeats = [0, 1, 2, 3].filter((p) => !known[p]);
     const pool = [];
     const seen = new Set();
@@ -1123,7 +1166,11 @@
     for (const p of unknownSeats) for (const c of s.h[p]) pool.push(c);
     let fallback = null;
     for (let t = 0; t < tries; t++) {
-      const cards = shuffleWith(s, pool.slice());
+      const cards = pool.slice();
+      for (let i = cards.length - 1; i > 0; i--) {
+        const j = Math.floor(rnd() * (i + 1));
+        [cards[i], cards[j]] = [cards[j], cards[i]];
+      }
       const hands = {};
       for (const p of unknownSeats) hands[p] = [];
       let ok = true;
@@ -1136,7 +1183,7 @@
           ok = false;
           break;
         }
-        hands[open[Math.floor(rand(s) * open.length)]].push(c);
+        hands[open[Math.floor(rnd() * open.length)]].push(c);
       }
       if (!ok) continue;
       const world = [0, 1, 2, 3].map((p) => (known[p] ? known[p].slice() : hands[p]));
@@ -1169,11 +1216,11 @@
     const options = led && follow.length ? follow : hand;
     const low = (a) => a.reduce((x, y) => (y.v < x.v ? y : x));
     const high = (a) => a.reduce((x, y) => (y.v > x.v ? y : x));
+    // A card is "ours" when it is in this hand, already played, or in partner's hand when this seat can see it.
+    const friendly = (ctx && ctx.friendly) || null;
+    const ours = (id) => playedIds.has(id) || hand.some((x) => x.id === id) || (!!friendly && friendly.has(id));
     const isMaster = (c) => {
-      for (let v = c.v + 1; v <= 12; v++) {
-        const id = SU.indexOf(c.s) * 13 + v;
-        if (!playedIds.has(id) && !hand.some((x) => x.id === id)) return false;
-      }
+      for (let v = c.v + 1; v <= 12; v++) if (!ours(SU.indexOf(c.s) * 13 + v)) return false;
       return true;
     };
     if (!trick.length) {
@@ -1195,7 +1242,7 @@
       for (const st in bySuit) {
         const cs = bySuit[st].sort((a, b) => b.v - a.v);
         let sc = cs.length * 2;
-        if (st === trump) sc -= declaring ? 0 : 6;
+        if (st === trump) sc -= declaring ? (ctx && ctx.oppTrumps === 0 ? 10 : 0) : 6;
         if (ctx && ctx.partnerSuit === st) sc += 8;
         if (cs[0].v === 12 && !(cs[1] && cs[1].v === 11) && trump) sc -= 4;
         if (cs[0].v >= 10 && cs[1] && cs[1].v === cs[0].v - 1) sc += 5;
@@ -1225,6 +1272,23 @@
         const m = winners.filter(isMaster);
         return m.length && ctx && ctx.tricksLeft <= 4 ? low(m) : low(follow);
       }
+      if (trick.length === 2 && !(trump && winCard.s === trump && led !== trump)) {
+        // Third hand: the last player can still overtake, so beating the card on the table is not enough.
+        // Take a sure winner as cheaply as possible, else play high: the lowest of the cards equal to our top card.
+        const m = winners.filter(isMaster);
+        if (m.length) return low(m);
+        const top = follow.slice().sort((x, y) => y.v - x.v);
+        let pick = top[0];
+        for (let i = 1; i < top.length; i++) {
+          let gap = false;
+          for (let v = top[i].v + 1; v < pick.v; v++) {
+            if (!ours(SU.indexOf(led) * 13 + v)) gap = true;
+          }
+          if (gap) break;
+          pick = top[i];
+        }
+        return beats(pick) ? pick : low(winners);
+      }
       return low(winners);
     }
     // Cannot follow.
@@ -1239,17 +1303,25 @@
     const losers = pool.filter((c) => !isMaster(c));
     return low(losers.length ? losers : pool);
   }
-  function playContext(s, seat, hands) {
+  function playContext(s, seat, known) {
     const trump = trumpSuit(s);
     const declaringSide = side(s.declarer);
-    const opp = [0, 1, 2, 3].filter((p) => side(p) !== side(seat));
+    // Trumps the other side may still hold: all 13 minus those this seat can see and those already played.
+    let oppTrumps = 1;
+    if (trump) {
+      const seen = new Set();
+      for (const p of [seat, partnerOf(seat)]) if (known && known[p]) known[p].forEach((c) => c.s === trump && seen.add(c.id));
+      s.played.forEach((x) => x.card.s === trump && seen.add(x.card.id));
+      oppTrumps = known && known[partnerOf(seat)] ? 13 - seen.size : Math.max(1, 13 - seen.size - 3);
+    }
     const partnerCalls = s.auction.filter((x) => x.p === partnerOf(seat) && x.call.type === "bid" && x.call.strain !== "N");
     return {
       declaringSide,
-      oppTrumps: trump && hands ? opp.reduce((n, p) => n + hands[p].filter((c) => c.s === trump).length, 0) : 1,
+      oppTrumps,
       myTrumps: trump ? s.h[seat].filter((c) => c.s === trump).length : 0,
       partnerSuit: partnerCalls.length ? SUIT_OF[partnerCalls[0].call.strain] : null,
       tricksLeft: 13 - s.tricks[0] - s.tricks[1],
+      friendly: known && known[partnerOf(seat)] ? new Set(known[partnerOf(seat)].map((c) => c.id)) : null,
     };
   }
   function rollout(s, world, firstCard) {
@@ -1272,6 +1344,7 @@
         first = false;
       } else {
         baseCtx.tricksLeft = total - done;
+        baseCtx.friendly = new Set(hands[partnerOf(seat)].map((c) => c.id));
         if (trump) {
           const opp = [0, 1, 2, 3].filter((p) => side(p) !== side(seat));
           baseCtx.oppTrumps = opp.reduce((n, p) => n + hands[p].filter((c) => c.s === trump).length, 0);
@@ -1318,50 +1391,50 @@
     }
     return out;
   }
-  function choosePlay(s) {
+  // Card play by level. casual: the rule of thumb (heuristicCard), with another sensible card 30% of the time.
+  // normal: 8 deals of the hidden cards sampled at random, each played out by the rule of thumb; the card with the
+  // most tricks on average. expert: 40 to 60 sampled deals (400 ms budget) that also agree with the bidding.
+  // rollout (Coach Max play-outs and review): the rule of thumb alone.
+  function choosePlay(s, cfg, rnd) {
     const seat = s.seatToPlay,
       hand = s.h[seat];
     const options = playLegal(s);
     if (options.length === 1) return options[0];
-    const level = s.opts.level;
     const known = playKnowledge(s, seat);
     const playedIds = new Set(s.played.map((x) => x.card.id));
-    if (level === "easy") {
-      const hands = [0, 1, 2, 3].map((p) => known[p] || s.h[p]);
-      return heuristicCard(hand, s.trick, trumpSuit(s), playedIds, seat, playContext(s, seat, hands));
+    const hands = [0, 1, 2, 3].map((p) => known[p] || s.h[p].map(() => null));
+    const quick = () => heuristicCard(hand, s.trick, trumpSuit(s), playedIds, seat, playContext(s, seat, known));
+    if (cfg.level === "rollout") return quick();
+    if (cfg.level === "casual") {
+      // Plausible but simple: usually the rule of thumb, sometimes another sensible card.
+      if (rnd() < 0.3) {
+        const c = distinctCandidates(s, hand, options);
+        return c[Math.floor(rnd() * c.length)];
+      }
+      return quick();
     }
     const cands = distinctCandidates(s, hand, options);
     if (cands.length === 1) return cands[0];
-    const worlds = level === "hard" ? 60 : 24;
     const info = infer(s.auction);
-    const score = new Map(cands.map((c) => [c.id, 0]));
     const mySide = side(seat);
-    for (let w = 0; w < worlds; w++) {
-      const world = sampleWorld(s, known, info);
-      for (const c of cands) score.set(c.id, score.get(c.id) + rollout(s, world, c)[mySide]);
-    }
-    // Prefer the lowest card among equals (keeps honors).
-    let best = null,
-      bestScore = -1;
-    for (const c of cands.sort((a, b) => a.v - b.v)) {
-      const v = score.get(c.id);
-      if (v > bestScore + 1e-9) {
-        best = c;
-        bestScore = v;
-      }
-    }
+    const r = B.search({
+      cands,
+      worlds: cfg.level === "expert" ? 60 : 8,
+      min: cfg.level === "expert" ? 40 : 8,
+      budget: 400,
+      rand: rnd,
+      sample: (rand) => sampleWorld(s, known, cfg.level === "expert" ? info : null, rand),
+      value: (world, c) => rollout(s, world, c)[mySide],
+    });
+    // Equal scores: the lowest card keeps honors.
+    let best = r.best,
+      bestScore = r.scores[r.index];
+    cands.forEach((c, i) => {
+      if (r.scores[i] >= bestScore - 1e-9 && (c.s !== best.s ? false : c.v < best.v)) best = c;
+    });
+    void hands;
     return best;
   }
-
-  function botAction(s, p) {
-    const a = legal(s, p);
-    if (!a.length) return null;
-    if (s.phase === "auction") return chooseCall(s, p);
-    const c = choosePlay(s);
-    return { type: "play", id: c.id };
-  }
-
-  /* What a call shows in the bots' system (for the "what does this bid mean?" help on the table). */
   function explain(auction, i) {
     const x = auction[i];
     if (!x) return null;
@@ -1381,36 +1454,432 @@
   }
 
   /* Seeded training helpers: replay a deal with given hands (puzzles, tests). */
-  function createWithHands(hands, opts = {}) {
-    const s = create(opts);
-    s.dealNo = 0;
-    s.history = [];
-    s.totals = [0, 0];
-    startDeal(s, hands);
-    return s;
+
+  /* ---------- bot entry (CUBots levels and personas) ---------- */
+  function bot(s, p, legal, H) {
+    // Between deals any seat (or a driver with no seat) starts the next deal.
+    if (s.phase === "hand" || !(p >= 0 && p < 4)) return legal.find((a) => a.type === "next") || legal[0];
+    const cfg = B.config(s, p);
+    const rnd = H && H.rand ? H.rand : Math.random;
+    if (s.phase === "auction") {
+      const c = toMove(chooseCall(s, p, cfg, rnd));
+      return legal.find((a) => a.type === c.type && a.bid === c.bid) || legal.find((a) => a.type === "pass");
+    }
+    const c = choosePlay(s, cfg, rnd);
+    return legal.find((a) => a.id === c.id) || legal[0];
   }
 
-  const api = {
-    SEATS: COMPASS,
-    STRAINS,
-    SUIT_OF,
+  /* ---------- Coach Max (lessons, practice hints, drills, post-match review) ---------- */
+  // A state-like object rebuilt from what the player can see (view): the hand, the auction, dummy and played cards.
+  function fromView(v) {
+    const me = v.seat;
+    const h = [[], [], [], []];
+    h[me] = v.hand || [];
+    for (const k in v.visible || {}) h[+k] = v.visible[k];
+    return {
+      h,
+      auction: v.auction || [],
+      phase: v.phase,
+      contract: v.contract,
+      declarer: v.declarer,
+      dummy: v.dummy,
+      seatToPlay: v.seatToPlay,
+      actor: v.actor,
+      trick: v.trick || [],
+      tricks: v.tricks || [0, 0],
+      played: (v.played || []).map((x) => ({ p: x.p, card: x.card })),
+    };
+  }
+  function recommendView(v) {
+    const legal = (v && v.legal) || [];
+    if (!legal.length) return null;
+    if (v.phase === "hand") return legal[0];
+    const s = fromView(v);
+    if (v.phase === "auction") {
+      const c = toMove(chooseCall(s, v.seat, { level: "normal", risk: 0 }));
+      return legal.find((a) => a.type === c.type && a.bid === c.bid) || legal.find((a) => a.type === "pass");
+    }
+    const seat = v.seatToPlay,
+      hand = s.h[seat] || [];
+    const known = {};
+    for (let p = 0; p < 4; p++) if (s.h[p].length) known[p] = s.h[p];
+    const playedIds = new Set(s.played.map((x) => x.card.id));
+    const c = heuristicCard(hand, s.trick, trumpSuit(s), playedIds, seat, playContext(s, seat, known));
+    return legal.find((a) => a.id === c.id) || legal[0];
+  }
+  const cardOf = (v, id) => {
+    for (const c of v.hand || []) if (c.id === id) return c;
+    for (const k in v.visible || {}) for (const c of v.visible[k]) if (c.id === id) return c;
+    return null;
+  };
+  const bidName = (a) => {
+    const c = fromMove(a);
+    return c ? callText(c) : "";
+  };
+  function why(v, a) {
+    if (!a) return "";
+    if (a.type === "next") return "Start the next deal.";
+    if (v.phase === "auction") {
+      const f = features(v.hand || []);
+      const c = fromMove(a);
+      if (c.type === "pass") return "Pass. With " + f.hcp + " points there is no better call here, and passing tells partner your hand is limited.";
+      if (c.type === "double") return "Double. Either they bid too high for the points your side holds, or (right after their opening) you ask partner to choose a suit.";
+      if (c.type === "redouble") return "Redouble. You expect to make the contract, so the score doubles again.";
+      if (c.strain === "N") return "Bid " + bidName(a) + ". You have " + f.hcp + " points and stoppers, so notrump suits the hand.";
+      return "Bid " + bidName(a) + ". With " + f.hcp + " points and " + f.len[c.strain] + " cards in " + SUIT_OF[c.strain] + ", this shows your hand to partner.";
+    }
+    const c = cardOf(v, a.id);
+    if (!c) return "";
+    if (!v.trick.length) return "Lead the " + label(c) + ". Leading from your strongest or longest suit sets up tricks for your side.";
+    const lead = v.trick[0].card.s;
+    if (c.s !== lead) {
+      const trump = v.contract && SUIT_OF[v.contract.strain];
+      return c.s === trump ? "Ruff with the " + label(c) + ". You have no " + lead + " left, and a trump wins the trick." : "Discard the " + label(c) + ". You cannot follow suit, and it is your least useful card.";
+    }
+    return "Play the " + label(c) + ". It is the cheapest card that does the job: win the trick when you can, and play low when your partner already wins it.";
+  }
+  function nudge(v, a) {
+    if (v.phase === "auction") return "Count your points (ace 4, king 3, queen 2, jack 1) and your longest suit. What does that tell partner?";
+    if (!v.trick || !v.trick.length) return "Which suit gives your side the most tricks? Start with a strong sequence or your longest suit.";
+    return "Who is winning the trick right now? If it is your partner, play low. If not, can you win it cheaply?";
+  }
+  function judge(v, a) {
+    const rec = recommendView(v);
+    if (!rec || !a || (rec.type === a.type && rec.id === a.id && rec.bid === a.bid)) return null;
+    if (v.phase === "auction") {
+      if (rec.type === "bid" && a.type === "pass") return "Your hand was worth a bid: " + bidName(rec) + ".";
+      if (rec.type === "pass" && a.type === "bid") return "Passing was enough here. Bidding again risks going too high.";
+      if (rec.type === "bid" && a.type === "bid") {
+        const r = fromMove(rec),
+          x = fromMove(a);
+        if (x.level > r.level) return bidName(a) + " goes higher than the hand needs. " + bidName(rec) + " was enough.";
+        if (x.level < r.level) return "Your side has enough points for more: " + bidName(rec) + ".";
+      }
+      return null;
+    }
+    const c = cardOf(v, a.id),
+      b = cardOf(v, rec.id);
+    if (!c || !b || !v.trick.length) return null;
+    const win = trickWinner(v.trick, v.contract && SUIT_OF[v.contract.strain]);
+    if (side(win) === side(v.seatToPlay) && c.v > b.v && c.s === b.s) return "Your partner was already winning: the " + label(b) + " saves your " + label(c) + ".";
+    if (c.s === b.s && c.v > b.v) return "The " + label(b) + " was enough. Keep your higher cards for later tricks.";
+    return null;
+  }
+  // Positions for lessons and drills: exact cards for seat 0 and (optionally) partner, the rest dealt from a seeded
+  // shuffle, then the given calls and plays. The same spec always builds the same state.
+  const CODE = (x) => ({ r: x.slice(0, -1), s: x.slice(-1) });
+  const SUITCODE = { S: "♠", H: "♥", D: "♦", C: "♣" };
+  const parseCard = (x) => CODE(x.replace(/[SHDC]$/, (m) => SUITCODE[m]));
+  function position(spec) {
+    return () => {
+      const E = ENGINE();
+      const s = E.create("bridge", 4, spec.seed || 2026);
+      s.firstDealer = spec.dealer || 0;
+      s.dealNo = 0;
+      const pool = [];
+      for (const S of SU) for (let v = 0; v < 13; v++) pool.push({ s: S, r: R[v], v, id: SU.indexOf(S) * 13 + v });
+      const pick = (code) => {
+        const q = parseCard(code),
+          i = pool.findIndex((c) => c.r === q.r && c.s === q.s);
+        if (i < 0) throw Error("Bridge position: card unavailable " + code);
+        return pool.splice(i, 1)[0];
+      };
+      // A hand may name fewer than 13 cards: the rest come from the seeded deck.
+      const hands = [0, 1, 2, 3].map((p) => (spec.hands[p] ? spec.hands[p].split(/\s+/).filter(Boolean).map(pick) : []));
+      const r = B.rng(spec.seed || 2026);
+      for (let i = pool.length - 1; i > 0; i--) {
+        const j = Math.floor(r() * (i + 1));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      for (let p = 0; p < 4; p++) {
+        if (hands[p].length > 13) throw Error("Bridge position: more than 13 cards for seat " + p);
+        hands[p] = hands[p].concat(pool.splice(0, 13 - hands[p].length));
+      }
+      const H = { rand: r };
+      startDeal(s, H, hands);
+      Object.assign(s, { handOnly: true, ai: [0, 1, 2, 3].map(() => ({ level: "rollout", persona: "steady" })), rev: 0, totals: [0, 0], history: [] });
+      for (const x of spec.calls || []) {
+        const a = x === "P" ? { type: "pass" } : x === "X" ? { type: "double" } : x === "XX" ? { type: "redouble" } : { type: "bid", bid: x };
+        if (!valid(s, s.actor, a)) throw Error("Bridge position: call refused " + x);
+        act(s, s.actor, a, H);
+      }
+      for (const x of spec.plays || []) {
+        const q = parseCard(x),
+          c = s.h[s.seatToPlay].find((y) => y.r === q.r && y.s === q.s);
+        if (!c || !valid(s, s.actor, { type: "play", id: c.id })) throw Error("Bridge position: play refused " + x);
+        act(s, s.actor, { type: "play", id: c.id }, H);
+      }
+      if (spec.ai === "human") s.ai = [null, { level: "rollout" }, { level: "rollout" }, { level: "rollout" }];
+      return s;
+    };
+  }
+  const TOPICS = [
+    "Two partnerships: you and your partner (North) against East and West. Bid for a contract, then try to win at least the number of tricks you promised.",
+    "52 cards, 13 each. In the auction each player bids a number of tricks above six and a trump suit or notrump (NT), or passes. The highest bid becomes the contract. Count points: ace 4, king 3, queen 2, jack 1.",
+    "The player left of the declarer leads, then dummy's hand goes face up and the declarer plays it. Follow suit if you can; otherwise you may trump. The highest trump, or the highest card of the suit led, wins the trick.",
+    "With your partner: open with 12 or more points, raise partner's suit when you hold three or four cards of it, and aim for game (3NT, 4♥, 4♠) with 25 points between you. In play, win cheaply and do not beat your partner's winning card.",
+  ];
+  const GOAL = "Bid the contract your partnership can make, then take at least that many tricks. Score more points than the other side over four deals.";
+  function lessons(K) {
+    const { q, option } = K;
+    const B_ = (label, bid) => option(label, "bid", null, { bid });
+    const TAGS = ["bid-accuracy", "bid-accuracy", "bid-accuracy", "bid-accuracy", "cheap-win", "partner-overtake"];
+    return [
+      q(
+        "Open the bidding",
+        "You are the dealer with ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 points and five spades. What do you call?",
+        "With 12 or more points you open. A five-card major is shown first: 1♠.",
+        position({ seed: 41, dealer: 0, hands: { 0: "AS KS 9S 7S 4S KH 6H QD 8D 3D JC 5C 2C" } }),
+        [option("Pass", "pass"), B_("1♠", "1S"), B_("1NT", "1N")],
+        1,
+      ),
+      q(
+        "Open 1NT",
+        "You are the dealer with ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 points and no short suit. What do you call?",
+        "15 to 17 points with an even shape (no singleton, at most one doubleton) opens 1NT. One bid tells partner almost everything.",
+        position({ seed: 42, dealer: 0, hands: { 0: "KS QS 4S AH JH 7H 3H KD 10D 5D QC 6C 2C" } }),
+        [B_("1♥", "1H"), B_("1NT", "1N"), B_("2NT", "2N")],
+        1,
+      ),
+      q(
+        "Raise your partner",
+        "Your partner opened 1♥. You hold ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 points and four hearts. What do you call?",
+        "Four cards in partner's major and 6 to 9 points: raise to 2♥. Partner now knows you have a fit.",
+        position({ seed: 43, dealer: 2, hands: { 0: "8S 5S KH 9H 7H 2H AD 6D 4D 3D 10C 8C 2C", 2: "AS QS 4S AH QH JH 8H 3H KD 7D 5D 4C 3C" }, calls: ["1H", "P"] }),
+        [option("Pass", "pass"), B_("2♥", "2H"), B_("4♥", "4H")],
+        1,
+      ),
+      q(
+        "Bid game with enough points",
+        "Partner opened 1NT (15 to 17). You hold ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 points. What do you call?",
+        "10 plus partner's 15 to 17 makes at least 25: enough for game. Bid 3NT.",
+        position({ seed: 44, dealer: 2, hands: { 0: "QS 7S 3S KH JH 5H AD 9D 6D 2D 8C 4C 3C", 2: "AS JS 5S AH 9H 4H KD QD 3D KC 9C 7C 2C" }, calls: ["1N", "P"] }),
+        [option("Pass", "pass"), B_("2NT", "2N"), B_("3NT", "3N")],
+        2,
+      ),
+      q(
+        "Win cheaply",
+        "You declare 1NT. West leads ♦4, dummy plays ♦2 and East plays ♦10. You are last to play and hold ♦A J 3. Which card do you play?",
+        "Both the ace and the jack win, so play the cheaper one: ♦J. Your ace still controls the suit later.",
+        position({
+          seed: 45,
+          dealer: 0,
+          hands: { 0: "AD JD 3D KS QS 5S AH 9H 2H KC 6C 4C 3C", 1: "4D", 2: "2D", 3: "10D" },
+          calls: ["1N", "P", "P", "P"],
+          plays: ["4D", "2D", "10D"],
+        }),
+        [option("Play ♦A", "play", CODE("A♦")), option("Play ♦J", "play", CODE("J♦")), option("Play ♦3", "play", CODE("3♦"))],
+        1,
+      ),
+      q(
+        "Do not beat your partner",
+        "West declares 1♦. Your partner (North) leads ♣A and East follows with ♣4. You hold ♣K 8 5. Which card do you play?",
+        "Partner's ace already wins the trick. Play low (♣5) and keep the king to win a trick of its own later.",
+        position({
+          seed: 46,
+          dealer: 1,
+          hands: { 0: "KC 8C 5C KS 9S 6S 4S QH 10H 2H 8D 6D 2D", 2: "AC JC 7C 2C AS QS 3S 9H 8H 5H KD 9D 3D", 3: "4C" },
+          calls: ["1D", "P", "P", "P"],
+          plays: ["AC", "4C"],
+        }),
+        [option("Play ♣K", "play", CODE("K♣")), option("Play ♣5", "play", CODE("5♣"))],
+        1,
+      ),
+    ].map((x, i) => Object.assign(x, { tag: TAGS[i] }));
+  }
+  // Practice drills: dev/coach-drills-verify.cjs plays every option out many times with East's and West's cards
+  // reshuffled (partner's and dummy's cards are known); the answer must score more points on average.
+  function drills(K) {
+    const { option } = K;
+    const B_ = (label, bid) => option(label, "bid", null, { bid });
+    const knownOf = (build, seats) => {
+      const s = build();
+      return seats.flatMap((p) => s.h[p].map((c) => [p, { r: c.r, s: c.s }]));
+    };
+    const list = [
+      {
+        id: "dr-bid-br1",
+        tag: "bid-accuracy",
+        ask: "Partner opened 1♠. You hold four spades and 14 points: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. What do you call?",
+        explain: "Your side has at least 26 points and a spade fit: bid the game, 4♠. 2♠ would let partner pass in a partscore.",
+        spec: { seed: 51, dealer: 2, hands: { 0: "KS 9S 6S 3S AH KH 7H 4H AD 7D 2D 8C 4C", 2: "AS QS JS 8S 4S QH 3H KD 9D 5D 6C 3C 2C" }, calls: ["1S", "P"] },
+        options: [B_("2♠", "2S"), B_("4♠", "4S"), option("Pass", "pass")],
+        good: 1,
+        known: [2],
+      },
+      {
+        id: "dr-bid-br2",
+        tag: "bid-accuracy",
+        ask: "Partner opened 1NT (15 to 17). You hold 5 points and no long suit: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. What do you call?",
+        explain: "Even with partner's best hand your side has 22 points at most. Pass: 1NT is the right contract.",
+        spec: { seed: 52, dealer: 2, hands: { 0: "9S 7S 4S QH 8H 5H JD 6D 3D 2D KC 7C 4C", 2: "AS QS 3S AH JH 4H AD QD 5D QC 9C 3C 2C" }, calls: ["1N", "P"] },
+        options: [option("Pass", "pass"), B_("3NT", "3N"), B_("2NT", "2N")],
+        good: 0,
+        known: [2],
+      },
+      {
+        id: "dr-cw-br1",
+        tag: "cheap-win",
+        ask: "You declare 4♠. West leads ♥8, dummy plays ♥2 and East plays ♥9. You are last to play with ♥A 10 3. Which card do you play?",
+        explain: "♥10 already beats the 9. Winning with the ace would waste it; keep it to win another heart trick later.",
+        spec: {
+          seed: 53,
+          dealer: 0,
+          hands: { 0: "AH 10H 3H AS QS JS 9S 4S KD 9D 5D KC 4C", 1: "8H", 2: "2H KS 10S 7S 3S", 3: "9H" },
+          calls: ["1S", "P", "3S", "P", "4S", "P", "P", "P"],
+          plays: ["8H", "2H", "9H"],
+        },
+        options: [option("Play ♥A", "play", CODE("A♥")), option("Play ♥10", "play", CODE("10♥")), option("Play ♥3", "play", CODE("3♥"))],
+        good: 1,
+        known: [2],
+      },
+      {
+        id: "dr-cw-br2",
+        tag: "cheap-win",
+        ask: "You declare 4♠ and have no clubs. West leads ♣5, dummy plays ♣2 and East's ♣K is winning. Your trumps are ♠A J 9 4 2. How do you win the trick?",
+        explain: "Any trump wins this trick, so ruff with the lowest, ♠2. The ace and jack still win tricks later.",
+        spec: {
+          seed: 54,
+          dealer: 0,
+          hands: { 0: "AS JS 9S 4S 2S AH KH 8H KD QD 9D 5D 2D", 1: "5C", 2: "KS 10S 7S 3S 2C", 3: "KC" },
+          calls: ["1S", "P", "3S", "P", "4S", "P", "P", "P"],
+          plays: ["5C", "2C", "KC"],
+        },
+        options: [option("Ruff with ♠A", "play", CODE("A♠")), option("Ruff with ♠2", "play", CODE("2♠")), option("Discard ♦2", "play", CODE("2♦"))],
+        good: 1,
+        known: [2],
+      },
+      {
+        id: "dr-po-br1",
+        tag: "partner-overtake",
+        ask: "West declares 4♥. Your partner (North) leads ♠K and East follows with ♠8. You hold ♠A 6. Which card do you play?",
+        explain: "Partner's king is already winning. Play ♠6 and keep your ace: it wins a spade trick of its own later.",
+        spec: {
+          seed: 55,
+          dealer: 1,
+          hands: { 0: "AS 6S JH 9H QD 8D 5D 4D 2D KC 10C 3C 7H", 2: "KS QS JS 10S 4S 5H 3H KD 7D 9C 8C 6C 2C", 3: "8S" },
+          calls: ["1H", "P", "4H", "P", "P", "P"],
+          plays: ["KS", "8S"],
+        },
+        options: [option("Play ♠A", "play", CODE("A♠")), option("Play ♠6", "play", CODE("6♠"))],
+        good: 1,
+        known: [2],
+      },
+      {
+        id: "dr-po-br2",
+        tag: "partner-overtake",
+        ask: "West declares 2♠. Your partner (North) leads ♦A and East follows with ♦7. You hold ♦K Q 5. Which card do you play?",
+        explain: "Partner already wins the trick. Play ♦5 and keep the king and queen: they become winners now that the ace is gone.",
+        spec: {
+          seed: 56,
+          dealer: 1,
+          hands: { 0: "KD QD 5D 9S 7S 3S 10H 8H 4H QC 9C 6C 2C", 2: "AD 9D 8D 4D 2D AS 6S 2S 7H 6H 3H KC 4C", 3: "7D" },
+          calls: ["1S", "P", "2S", "P", "P", "P"],
+          plays: ["AD", "7D"],
+        },
+        options: [option("Play ♦K", "play", CODE("K♦")), option("Play ♦5", "play", CODE("5♦"))],
+        good: 1,
+        known: [2],
+      },
+    ];
+    return list.map((d) => {
+      const build = position(d.spec);
+      return { id: d.id, tag: d.tag, game: "bridge", ask: d.ask, explain: d.explain, build, options: d.options, good: d.good, check: "rollout", measure: "points", known: knownOf(build, d.known) };
+    });
+  }
+  // Post-match review: each deal is played out to its end; score = 0.5 + points margin of the deal / 1000.
+  const analyzer = {
+    labels: { visible: "Dummy", played: "Cards played" },
+    memory: true,
+    public: ["played", "trick", "lastTrick", "discard"],
+    maxSamples: 12,
+    scrub(s) {
+      s.handOnly = true;
+      s.ai = [0, 1, 2, 3].map(() => ({ level: "rollout" }));
+      s.history = (s.history || []).map((h) => ({ ...h, hands: null }));
+    },
+    score(s, seat) {
+      const r = s.result;
+      if (s.phase !== "end" || !r) return 0.5;
+      const m = r.score[side(seat)] - r.score[1 - side(seat)];
+      return Math.max(0, Math.min(1, 0.5 + m / 1000));
+    },
+    tag(ctx) {
+      const a = ctx.a || {},
+        v = ctx.view || {};
+      if (["bid", "pass", "double", "redouble"].includes(a.type)) return "bid-accuracy";
+      if (a.type === "play" && v.trick && v.trick.length) {
+        const win = trickWinner(v.trick, v.contract && SUIT_OF[v.contract.strain]);
+        if (side(win) === side(v.seatToPlay)) return "partner-overtake";
+        return "cheap-win";
+      }
+      return "card-memory";
+    },
+  };
+  // Coach Max practice table (tutorial.html): K = {row, pill, el, nameOf}
+  function practiceBoard(v, node, K) {
+    const m = K.el("div", "coach-metrics");
+    if (v.contract) {
+      K.pill(m, "Contract: {0} by {1}".replace("{0}", callText({ type: "bid", level: v.contract.level, strain: v.contract.strain }) + ["", " X", " XX"][v.contract.doubled]).replace("{1}", K.nameOf(v.contract.declarer)));
+      K.pill(m, "Tricks: your side {0}, theirs {1}".replace("{0}", v.tricks[side(v.seat)]).replace("{1}", v.tricks[1 - side(v.seat)]));
+    } else K.pill(m, "Your points: " + v.hcp);
+    if (v.phase === "auction")
+      K.pill(m, v.auction.length ? "Bidding: {0}".replace("{0}", v.auction.map((x) => K.nameOf(x.p) + " " + callText(x.call)).join(", ")) : "Bidding: you start");
+    node.append(m);
+    for (const k in v.visible || {}) K.row(node, (+k === v.dummy ? "Dummy: {0}" : "Partner's hand: {0}").replace("{0}", K.nameOf(+k)), v.visible[k]);
+    if (v.phase === "play") K.row(node, "This trick", (v.trick || []).map((x) => x.card));
+  }
+  function actionLabel(a, v, hide) {
+    if (a.type === "bid") return "Bid " + bidName(a);
+    if (a.type === "pass") return "Pass";
+    if (a.type === "double") return "Double";
+    if (a.type === "redouble") return "Redouble";
+    if (a.type === "next") return "Next deal";
+    if (a.type === "play") {
+      const c = cardOf(v, a.id);
+      // the declarer also plays the dummy's cards, which are not in v.hand
+      if (!hide && !(v.hand || []).some((h) => h.id === a.id)) return "Play {0} from your partner’s hand".replace("{0}", label(c));
+      return "Play " + (hide ? "a card" : label(c));
+    }
+    return "";
+  }
+  const coach = {
+    seats: 4,
+    board: practiceBoard,
+    label: actionLabel,
+    topics: TOPICS,
+    goal: GOAL,
+    // practice and lessons: one deal is one match
+    prepare(s) {
+      s.handOnly = true;
+    },
+    lessons,
+    drills,
+    recommend: recommendView,
+    why,
+    nudge,
+    judge,
+    position,
+  };
+
+  const mod = {
+    id: "bridge",
+    name: "Bridge",
+    nameRu: "Бридж",
+    compatible: (n) => n === 4,
     create,
-    createWithHands,
     legal,
     apply,
     view,
-    botAction,
-    contractScore,
-    trickWinner,
-    callText,
-    features,
-    infer,
-    vulnerabilityFor,
-    auctionOver,
-    sortHand,
-    explain,
-    hcp,
+    bot,
+    valid,
+    coach,
+    analyzer,
+    lib: { SEATS: COMPASS, STRAINS, SUIT_OF, contractScore, trickWinner, callText, features, infer, explain, vulnerabilityFor, auctionOver, sortHand, fromMove, toMove, chooseCall, heuristicCard, controllerOf, position, label },
   };
-  root.BridgeEngine = api;
-  if (typeof module !== "undefined") module.exports = api;
+  root.CUBridge = mod;
+  if (root.CUCoachAnalyzer && root.CUCoachAnalyzer.register) root.CUCoachAnalyzer.register("bridge", analyzer);
+  const E = ENGINE();
+  if (E && E.register && !(E.module && E.module("bridge"))) E.register(mod);
+  if (typeof module !== "undefined" && module.exports) module.exports = mod;
 })(typeof window === "undefined" ? globalThis : window);
