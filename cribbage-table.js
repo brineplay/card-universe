@@ -81,7 +81,7 @@ function mount(root,opts={}){
   $('.crib-top').innerHTML=names.map((nm,p)=>p===0?'':
    '<div class="crib-opp player'+(v.actor===p&&v.phase!=='end'?' current':'')+'" data-player="'+p+'"><span class="avatar">'+esc(avatars[p])+'</span><b data-user-text>'+esc(nm)+'</b>'+
    '<div class="backs">'+Array.from({length:v.counts[p]},()=>cardHTML(null,'mini')).join('')+'</div>'+
-   '<small>'+(v.phase==='discard'?esc(v.discarded[p]?T('Ready'):T('Choosing…')):v.go[p]&&v.phase==='peg'?esc(T('Go')):v.counts[p]+' '+esc(T('cards')))+'</small></div>').join('');
+   '<small>'+(v.phase==='discard'?esc(v.discarded[p]?T('Ready'):T('Choosing…')):v.go[p]&&v.phase==='peg'?esc(T('Go')):esc(T(v.counts[p]+(v.counts[p]===1?' card':' cards'))))+'</small></div>').join('');
  }
  function renderFelt(v){
   $('.crib-starter').innerHTML=v.starter?cardHTML(v.starter,'reveal'):cardHTML(null);
@@ -121,16 +121,16 @@ function mount(root,opts={}){
   const rules=add(T('Rules'),()=>showRules());rules.classList.add('crib-rules-btn');
  }
  function status(v){
-  if(v.phase==='end')return v.winners[0]===0?T('You win!'):names[v.winners[0]]+' '+T('wins');
+  if(v.phase==='end')return v.winners[0]===0?T('You win!'):T('Winner: '+names[v.winners[0]]);
   if(paused)return T('The show');
   if(v.phase==='discard'){
    if(!v.discarded[0])return v.dealer===0?(need()===1?T('Choose 1 card for your crib'):T('Choose 2 cards for your crib')):(need()===1?T('Choose 1 card for the crib'):T('Choose 2 cards for the crib'));
    return T('Waiting for the others…');
   }
-  if(v.phase==='cut')return v.actor===0?T('Cut the deck to turn up the starter'):names[v.actor]+' '+T('cuts the deck');
+  if(v.phase==='cut')return v.actor===0?T('Cut the deck to turn up the starter'):T(names[v.actor]+' cuts the deck');
   if(v.phase==='peg'){
    if(v.actor===0)return v.legal[0]?.type==='go'?T('No card fits under 31 — say Go'):T('Your turn — play a card');
-   return names[v.actor]+' '+T('is playing…');
+   return T(names[v.actor]+' is playing…');
   }
   return '';
  }
@@ -175,7 +175,7 @@ function mount(root,opts={}){
    const title=x.kind==='crib'?(x.p===0?T('Your crib'):T('Crib')+' · '+names[x.p]):(x.p===0?T('Your hand'):who(x.p));
    html+='<section class="crib-show" style="--who:'+COLORS[x.p]+'"><header><b data-user-text>'+esc(title)+'</b><strong>'+x.total+'</strong></header>'+
     '<div class="crib-show-cards">'+x.cards.map(id=>cardHTML(C.byId(id),'mini-face')).join('')+'</div>'+
-    (x.items.length?'<ul>'+x.items.map(it=>'<li><span>'+esc(T(LABEL[it.kind]||it.kind))+(it.kind==='run'?' '+it.cards.length:'')+'</span><span class="crib-show-ids">'+it.cards.map(id=>esc(id.slice(1)+id[0])).join(' ')+'</span><b>+'+it.pts+'</b></li>').join('')+'</ul>':'<p>'+esc(T('Nineteen — no points'))+'</p>')+
+    (x.items.length?'<ul>'+x.items.map(it=>'<li><span>'+esc(it.kind==='run'?T('Run of '+it.cards.length):T(LABEL[it.kind]||it.kind))+'</span><span class="crib-show-ids">'+it.cards.map(id=>esc(id.slice(1)+id[0])).join(' ')+'</span><b>+'+it.pts+'</b></li>').join('')+'</ul>':'<p>'+esc(T('Nineteen — no points'))+'</p>')+
    '</section>';
   }
   html+='<div class="actions"><button type="button" class="primary crib-continue">'+esc(isFinal?T('See result'):T('Next hand'))+'</button></div>';
@@ -191,7 +191,7 @@ function mount(root,opts={}){
   if(opts.hostEnd)return;
   const box=$('.crib-sheet-card');
   const skunk=v.skunk==='double'?T('Double skunk!'):v.skunk==='single'?T('Skunk!'):'';
-  box.innerHTML='<h2>'+esc(won?T('You win!'):names[v.winners[0]]+' '+T('wins'))+'</h2>'+(skunk?'<p class="crib-skunk">'+esc(skunk)+'</p>':'')+
+  box.innerHTML='<h2>'+esc(won?T('You win!'):T('Winner: '+names[v.winners[0]]))+'</h2>'+(skunk?'<p class="crib-skunk">'+esc(skunk)+'</p>':'')+
    '<div class="crib-final">'+v.score.map((x,p)=>'<div style="--who:'+COLORS[p]+'"><span data-user-text>'+esc(p===0?T('You'):names[p])+'</span><b>'+x+'</b></div>').join('')+'</div>'+
    '<div class="actions"><button type="button" class="primary crib-again">'+esc(T('Play again'))+'</button><button type="button" class="crib-exit">'+esc(T('All games'))+'</button></div>';
   $('.crib-sheet').hidden=false;

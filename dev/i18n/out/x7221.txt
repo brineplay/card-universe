@@ -1,0 +1,760 @@
+#Cribbage
+ru	Криббедж
+uk	Кріббедж
+es	Cribbage
+pt	Cribbage
+fr	Cribbage
+de	Cribbage
+it	Cribbage
+pl	Cribbage
+cs	Cribbage
+#Speed
+ru	Скорость
+uk	Швидкість
+es	Speed
+pt	Speed
+fr	Speed
+de	Speed
+it	Speed
+pl	Speed
+cs	Speed
+#Peg to 121
+ru	Набери 121 очко
+uk	Набери 121 очко
+es	Llega a 121
+pt	Chegue a 121
+fr	Atteignez 121
+de	Bis 121 stecken
+it	Arriva a 121
+pl	Dojdź do 121
+cs	Dojdi na 121
+#1–2 bots
+ru	1–2 бота
+uk	1–2 боти
+es	1–2 bots
+pt	1–2 bots
+fr	1–2 bots
+de	1–2 Bots
+it	1–2 bot
+pl	1–2 boty
+cs	1–2 boti
+#1 bot
+ru	1 бот
+uk	1 бот
+es	1 bot
+pt	1 bot
+fr	1 bot
+de	1 Bot
+it	1 bot
+pl	1 bot
+cs	1 bot
+#Race to empty your cards
+ru	Кто быстрее избавится от карт
+uk	Хто швидше позбудеться карт
+es	Carrera para quedarte sin cartas
+pt	Corrida para ficar sem cartas
+fr	Course pour vider vos cartes
+de	Wettlauf: Wer zuerst keine Karten hat
+it	Corsa a liberarsi delle carte
+pl	Wyścig o pozbycie się kart
+cs	Závod o zbavení se karet
+#Cribbage board
+ru	Доска для криббеджа
+uk	Дошка для кріббеджу
+es	Tablero de cribbage
+pt	Tabuleiro de cribbage
+fr	Planche de cribbage
+de	Cribbage-Brett
+it	Tabellone del cribbage
+pl	Plansza do cribbage
+cs	Cribbageová deska
+#Scores
+ru	Счёт
+uk	Рахунок
+es	Puntuación
+pt	Placar
+fr	Scores
+de	Punktestand
+it	Punteggi
+pl	Wyniki
+cs	Skóre
+#Starter
+ru	Стартовая карта
+uk	Стартова карта
+es	Carta inicial
+pt	Carta inicial
+fr	Carte de départ
+de	Startkarte
+it	Carta iniziale
+pl	Karta startowa
+cs	Startovní karta
+#Count
+ru	Сумма
+uk	Сума
+es	Cuenta
+pt	Contagem
+fr	Total
+de	Summe
+it	Conteggio
+pl	Suma
+cs	Součet
+#First to 121
+ru	До 121 очка
+uk	До 121 очка
+es	Gana quien llegue a 121
+pt	Vence quem chegar a 121
+fr	Premier à 121
+de	Wer zuerst 121 hat
+it	Vince chi arriva a 121
+pl	Wygrywa pierwszy do 121
+cs	Vyhrává první na 121
+#Choosing…
+ru	Выбирает…
+uk	Обирає…
+es	Eligiendo…
+pt	Escolhendo…
+fr	Choisit…
+de	Wählt…
+it	Sta scegliendo…
+pl	Wybiera…
+cs	Vybírá…
+#Go
+ru	Пас
+uk	Пас
+es	Paso
+pt	Passo
+fr	Go
+de	Go
+it	Passo
+pl	Pas
+cs	Pas
+#{0} cards left
+ru	{0|one:осталась # карта|few:осталось # карты|many:осталось # карт|other:осталось # карты}
+uk	{0|one:залишилася # карта|few:залишилося # карти|many:залишилося # карт|other:залишилося # карти}
+es	{0|one:queda # carta|other:quedan # cartas}
+pt	{0|one:resta # carta|other:restam # cartas}
+fr	{0|one:# carte restante|other:# cartes restantes}
+de	{0|one:noch # Karte|other:noch # Karten}
+it	{0|one:resta # carta|other:restano # carte}
+pl	{0|one:została # karta|few:zostały # karty|many:zostało # kart|other:zostało # karty}
+cs	{0|one:zbývá # karta|few:zbývají # karty|many:zbývá # karet|other:zbývá # karet}
+#Your crib
+ru	Ваш крибб
+uk	Ваш кріб
+es	Tu cuna
+pt	Seu crib
+fr	Votre crib
+de	Deine Krippe
+it	Il tuo crib
+pl	Twój krib
+cs	Tvůj krib
+#Crib
+ru	Крибб
+uk	Кріб
+es	Cuna
+pt	Crib
+fr	Crib
+de	Krippe
+it	Crib
+pl	Krib
+cs	Krib
+#Send 1 card to your crib
+ru	Отправить 1 карту в свой крибб
+uk	Надіслати 1 карту до свого кріба
+es	Enviar 1 carta a tu cuna
+pt	Enviar 1 carta para o seu crib
+fr	Mettre 1 carte dans votre crib
+de	1 Karte in deine Krippe legen
+it	Metti 1 carta nel tuo crib
+pl	Odłóż 1 kartę do swojego kribu
+cs	Odlož 1 kartu do svého kribu
+#Send 2 cards to your crib
+ru	Отправить 2 карты в свой крибб
+uk	Надіслати 2 карти до свого кріба
+es	Enviar 2 cartas a tu cuna
+pt	Enviar 2 cartas para o seu crib
+fr	Mettre 2 cartes dans votre crib
+de	2 Karten in deine Krippe legen
+it	Metti 2 carte nel tuo crib
+pl	Odłóż 2 karty do swojego kribu
+cs	Odlož 2 karty do svého kribu
+#Send 1 card to the crib
+ru	Отправить 1 карту в крибб
+uk	Надіслати 1 карту до кріба
+es	Enviar 1 carta a la cuna
+pt	Enviar 1 carta para o crib
+fr	Mettre 1 carte dans le crib
+de	1 Karte in die Krippe legen
+it	Metti 1 carta nel crib
+pl	Odłóż 1 kartę do kribu
+cs	Odlož 1 kartu do kribu
+#Send 2 cards to the crib
+ru	Отправить 2 карты в крибб
+uk	Надіслати 2 карти до кріба
+es	Enviar 2 cartas a la cuna
+pt	Enviar 2 cartas para o crib
+fr	Mettre 2 cartes dans le crib
+de	2 Karten in die Krippe legen
+it	Metti 2 carte nel crib
+pl	Odłóż 2 karty do kribu
+cs	Odlož 2 karty do kribu
+#1 card
+ru	1 карта
+uk	1 карта
+es	1 carta
+pt	1 carta
+fr	1 carte
+de	1 Karte
+it	1 carta
+pl	1 karta
+cs	1 karta
+#1 card left
+ru	осталась 1 карта
+uk	залишилася 1 карта
+es	queda 1 carta
+pt	resta 1 carta
+fr	1 carte restante
+de	noch 1 Karte
+it	resta 1 carta
+pl	została 1 karta
+cs	zbývá 1 karta
+#Winner: {0}
+ru	Победитель: {0}
+uk	Переможець: {0}
+es	Ganador: {0}
+pt	Vencedor: {0}
+fr	Gagnant : {0}
+de	Gewinner: {0}
+it	Vincitore: {0}
+pl	Zwycięzca: {0}
+cs	Vítěz: {0}
+#Cut the deck
+ru	Снять колоду
+uk	Зняти колоду
+es	Cortar la baraja
+pt	Cortar o baralho
+fr	Couper le paquet
+de	Abheben
+it	Taglia il mazzo
+pl	Przełóż talię
+cs	Sejmout balíček
+#The show
+ru	Подсчёт рук
+uk	Підрахунок рук
+es	El recuento
+pt	A contagem
+fr	Le décompte
+de	Die Auswertung
+it	Il conteggio
+pl	Liczenie rąk
+cs	Počítání rukou
+#Choose 1 card for your crib
+ru	Выберите 1 карту для своего крибба
+uk	Оберіть 1 карту для свого кріба
+es	Elige 1 carta para tu cuna
+pt	Escolha 1 carta para o seu crib
+fr	Choisissez 1 carte pour votre crib
+de	Wähle 1 Karte für deine Krippe
+it	Scegli 1 carta per il tuo crib
+pl	Wybierz 1 kartę do swojego kribu
+cs	Vyber 1 kartu do svého kribu
+#Choose 2 cards for your crib
+ru	Выберите 2 карты для своего крибба
+uk	Оберіть 2 карти для свого кріба
+es	Elige 2 cartas para tu cuna
+pt	Escolha 2 cartas para o seu crib
+fr	Choisissez 2 cartes pour votre crib
+de	Wähle 2 Karten für deine Krippe
+it	Scegli 2 carte per il tuo crib
+pl	Wybierz 2 karty do swojego kribu
+cs	Vyber 2 karty do svého kribu
+#Choose 1 card for the crib
+ru	Выберите 1 карту для крибба
+uk	Оберіть 1 карту для кріба
+es	Elige 1 carta para la cuna
+pt	Escolha 1 carta para o crib
+fr	Choisissez 1 carte pour le crib
+de	Wähle 1 Karte für die Krippe
+it	Scegli 1 carta per il crib
+pl	Wybierz 1 kartę do kribu
+cs	Vyber 1 kartu do kribu
+#Choose 2 cards for the crib
+ru	Выберите 2 карты для крибба
+uk	Оберіть 2 карти для кріба
+es	Elige 2 cartas para la cuna
+pt	Escolha 2 cartas para o crib
+fr	Choisissez 2 cartes pour le crib
+de	Wähle 2 Karten für die Krippe
+it	Scegli 2 carte per il crib
+pl	Wybierz 2 karty do kribu
+cs	Vyber 2 karty do kribu
+#Waiting for the others…
+ru	Ждём остальных…
+uk	Чекаємо на інших…
+es	Esperando a los demás…
+pt	Esperando os outros…
+fr	En attente des autres…
+de	Warte auf die anderen…
+it	In attesa degli altri…
+pl	Czekamy na pozostałych…
+cs	Čekáme na ostatní…
+#Cut the deck to turn up the starter
+ru	Снимите колоду, чтобы открыть стартовую карту
+uk	Зніміть колоду, щоб відкрити стартову карту
+es	Corta la baraja para descubrir la carta inicial
+pt	Corte o baralho para virar a carta inicial
+fr	Coupez le paquet pour retourner la carte de départ
+de	Hebe ab, um die Startkarte aufzudecken
+it	Taglia il mazzo per scoprire la carta iniziale
+pl	Przełóż talię, aby odkryć kartę startową
+cs	Sejmi balíček a otoč startovní kartu
+#{0} cuts the deck
+ru	{0} снимает колоду
+uk	{0} знімає колоду
+es	{0} corta la baraja
+pt	{0} corta o baralho
+fr	{0} coupe le paquet
+de	{0} hebt ab
+it	{0} taglia il mazzo
+pl	{0} przekłada talię
+cs	{0} snímá balíček
+#No card fits under 31 — say Go
+ru	Ни одна карта не укладывается в 31 — скажите «Пас»
+uk	Жодна карта не вкладається в 31 — скажіть «Пас»
+es	Ninguna carta cabe sin pasar de 31: di «Paso»
+pt	Nenhuma carta cabe sem passar de 31: diga «Passo»
+fr	Aucune carte ne passe sous 31 : dites « Go »
+de	Keine Karte passt unter 31 – sag „Go“
+it	Nessuna carta sta sotto il 31: di’ «Passo»
+pl	Żadna karta nie mieści się w 31 — powiedz „Pas”
+cs	Žádná karta se nevejde do 31 — řekni „Pas“
+#Your turn — play a card
+ru	Ваш ход — сыграйте карту
+uk	Ваш хід — зіграйте карту
+es	Tu turno: juega una carta
+pt	Sua vez: jogue uma carta
+fr	À vous : jouez une carte
+de	Du bist dran – spiel eine Karte
+it	Tocca a te: gioca una carta
+pl	Twoja kolej — zagraj kartę
+cs	Jsi na tahu — zahraj kartu
+#Your cards this hand
+ru	Ваши карты в этой раздаче
+uk	Ваші карти в цій роздачі
+es	Tus cartas de esta mano
+pt	Suas cartas nesta mão
+fr	Vos cartes pour cette donne
+de	Deine Karten in dieser Runde
+it	Le tue carte in questa mano
+pl	Twoje karty w tym rozdaniu
+cs	Tvoje karty v tomto kole
+#Nineteen — no points
+ru	«Девятнадцать» — ноль очков
+uk	«Дев’ятнадцять» — нуль очок
+es	«Diecinueve»: ningún punto
+pt	«Dezenove»: nenhum ponto
+fr	« Dix-neuf » : aucun point
+de	„Neunzehn“ – keine Punkte
+it	«Diciannove»: nessun punto
+pl	„Dziewiętnaście” — zero punktów
+cs	„Devatenáct“ — žádné body
+#See result
+ru	Результат
+uk	Результат
+es	Ver resultado
+pt	Ver resultado
+fr	Voir le résultat
+de	Ergebnis ansehen
+it	Vedi il risultato
+pl	Zobacz wynik
+cs	Zobrazit výsledek
+#Next hand
+ru	Следующая раздача
+uk	Наступна роздача
+es	Siguiente mano
+pt	Próxima mão
+fr	Donne suivante
+de	Nächste Runde
+it	Mano successiva
+pl	Następne rozdanie
+cs	Další kolo
+#Double skunk!
+ru	Двойной скунс!
+uk	Подвійний скунс!
+es	¡Doble skunk!
+pt	Duplo skunk!
+fr	Double capot !
+de	Doppelter Schneider!
+it	Doppio cappotto!
+pl	Podwójny skunks!
+cs	Dvojitý skunk!
+#Skunk!
+ru	Скунс!
+uk	Скунс!
+es	¡Skunk!
+pt	Skunk!
+fr	Capot !
+de	Schneider!
+it	Cappotto!
+pl	Skunks!
+cs	Skunk!
+#Cribbage rules
+ru	Правила криббеджа
+uk	Правила кріббеджу
+es	Reglas del cribbage
+pt	Regras do cribbage
+fr	Règles du cribbage
+de	Cribbage-Regeln
+it	Regole del cribbage
+pl	Zasady cribbage
+cs	Pravidla cribbage
+#Fifteen
+ru	Пятнадцать
+uk	П’ятнадцять
+es	Quince
+pt	Quinze
+fr	Quinze
+de	Fünfzehn
+it	Quindici
+pl	Piętnaście
+cs	Patnáct
+#Thirty-one
+ru	Тридцать один
+uk	Тридцять один
+es	Treinta y uno
+pt	Trinta e um
+fr	Trente et un
+de	Einunddreißig
+it	Trentuno
+pl	Trzydzieści jeden
+cs	Třicet jedna
+#Run of {0}
+ru	Серия из {0}
+uk	Серія з {0}
+es	Escalera de {0}
+pt	Sequência de {0}
+fr	Suite de {0}
+de	Folge aus {0}
+it	Scala di {0}
+pl	Sekwens z {0}
+cs	Postupka ze {0}
+#Run
+ru	Серия
+uk	Серія
+es	Escalera
+pt	Sequência
+fr	Suite
+de	Folge
+it	Scala
+pl	Sekwens
+cs	Postupka
+#Last card
+ru	Последняя карта
+uk	Остання карта
+es	Última carta
+pt	Última carta
+fr	Dernière carte
+de	Letzte Karte
+it	Ultima carta
+pl	Ostatnia karta
+cs	Poslední karta
+#His heels
+ru	Валет в стартере
+uk	Валет у стартері
+es	Jota de inicio
+pt	Valete inicial
+fr	Valet retourné
+de	Bube als Startkarte
+it	Fante iniziale
+pl	Walet startowy
+cs	Spodek na startu
+#Nobs
+ru	Валет масти стартера
+uk	Валет масті стартера
+es	Jota del palo
+pt	Valete do naipe
+fr	Valet de la couleur
+de	Bube der Startfarbe
+it	Fante del seme
+pl	Walet koloru
+cs	Spodek barvy
+#Flush
+ru	Флеш
+uk	Флеш
+es	Color
+pt	Flush
+fr	Couleur
+de	Flush
+it	Colore
+pl	Kolor
+cs	Barva
+#Cards left
+ru	Осталось карт
+uk	Залишилося карт
+es	Cartas restantes
+pt	Cartas restantes
+fr	Cartes restantes
+de	Karten übrig
+it	Carte rimaste
+pl	Pozostałe karty
+cs	Zbývající karty
+#It’s a draw
+ru	Ничья
+uk	Нічия
+es	Empate
+pt	Empate
+fr	Égalité
+de	Unentschieden
+it	Pareggio
+pl	Remis
+cs	Remíza
+#Left pile
+ru	Левая стопка
+uk	Ліва стопка
+es	Montón izquierdo
+pt	Monte da esquerda
+fr	Pile de gauche
+de	Linker Stapel
+it	Pila sinistra
+pl	Lewy stos
+cs	Levá hromádka
+#Right pile
+ru	Правая стопка
+uk	Права стопка
+es	Montón derecho
+pt	Monte da direita
+fr	Pile de droite
+de	Rechter Stapel
+it	Pila destra
+pl	Prawy stos
+cs	Pravá hromádka
+#Speed!
+ru	Старт!
+uk	Старт!
+es	¡Ya!
+pt	Já!
+fr	Partez !
+de	Los!
+it	Via!
+pl	Start!
+cs	Start!
+#Get ready…
+ru	Приготовьтесь…
+uk	Приготуйтеся…
+es	Prepárate…
+pt	Prepare-se…
+fr	Préparez-vous…
+de	Mach dich bereit…
+it	Preparati…
+pl	Przygotuj się…
+cs	Připrav se…
+#Nobody can play — turning new cards
+ru	Никто не может сходить — открываем новые карты
+uk	Ніхто не може піти — відкриваємо нові карти
+es	Nadie puede jugar: se giran cartas nuevas
+pt	Ninguém pode jogar: virando cartas novas
+fr	Personne ne peut jouer : on retourne de nouvelles cartes
+de	Keiner kann spielen – neue Karten werden aufgedeckt
+it	Nessuno può giocare: si girano nuove carte
+pl	Nikt nie może zagrać — odkrywamy nowe karty
+cs	Nikdo nemůže hrát — otáčíme nové karty
+#Tap a pile to play your card
+ru	Нажмите на стопку, чтобы сыграть карту
+uk	Натисніть на стопку, щоб зіграти карту
+es	Toca un montón para jugar tu carta
+pt	Toque em um monte para jogar sua carta
+fr	Touchez une pile pour jouer votre carte
+de	Tippe auf einen Stapel, um deine Karte zu spielen
+it	Tocca una pila per giocare la carta
+pl	Dotknij stosu, aby zagrać kartę
+cs	Klepni na hromádku a zahraj kartu
+#Play any card one higher or lower — ace and king connect
+ru	Кладите карту на одну выше или ниже — туз и король соседние
+uk	Кладіть карту на одну вищу або нижчу — туз і король сусідні
+es	Juega una carta un punto más alta o más baja: el as y el rey se enlazan
+pt	Jogue uma carta um ponto acima ou abaixo: ás e rei se ligam
+fr	Jouez une carte d’un rang au-dessus ou en dessous : l’as et le roi se suivent
+de	Spiel eine Karte einen Rang höher oder tiefer – Ass und König hängen zusammen
+it	Gioca una carta di un valore sopra o sotto: asso e re sono consecutivi
+pl	Zagraj kartę o jeden wyżej lub niżej — as i król łączą się
+cs	Zahraj kartu o jednu vyšší nebo nižší — eso a král na sebe navazují
+#No moves — flip!
+ru	Ходов нет — открываем!
+uk	Ходів немає — відкриваємо!
+es	Sin jugadas: ¡a girar!
+pt	Sem jogadas: virar!
+fr	Plus de coups : on retourne !
+de	Keine Züge – aufdecken!
+it	Nessuna mossa: si gira!
+pl	Brak ruchów — odkrywamy!
+cs	Žádné tahy — otáčíme!
+#Time
+ru	Время
+uk	Час
+es	Tiempo
+pt	Tempo
+fr	Temps
+de	Zeit
+it	Tempo
+pl	Czas
+cs	Čas
+#Cards played
+ru	Сыграно карт
+uk	Зіграно карт
+es	Cartas jugadas
+pt	Cartas jogadas
+fr	Cartes jouées
+de	Gespielte Karten
+it	Carte giocate
+pl	Zagrane karty
+cs	Zahrané karty
+#Speed rules
+ru	Правила игры «Скорость»
+uk	Правила гри «Швидкість»
+es	Reglas de Speed
+pt	Regras do Speed
+fr	Règles du Speed
+de	Speed-Regeln
+it	Regole di Speed
+pl	Zasady Speed
+cs	Pravidla hry Speed
+#Race to empty your cards · 1 bot
+ru	Кто быстрее избавится от карт · 1 бот
+uk	Хто швидше позбудеться карт · 1 бот
+es	Carrera para quedarte sin cartas · 1 bot
+pt	Corrida para ficar sem cartas · 1 bot
+fr	Course pour vider vos cartes · 1 bot
+de	Wettlauf: Wer zuerst keine Karten hat · 1 Bot
+it	Corsa a liberarsi delle carte · 1 bot
+pl	Wyścig o pozbycie się kart · 1 bot
+cs	Závod o zbavení se karet · 1 bot
+#Peg to 121 · 1–2 bots
+ru	Набери 121 очко · 1–2 бота
+uk	Набери 121 очко · 1–2 боти
+es	Llega a 121 · 1–2 bots
+pt	Chegue a 121 · 1–2 bots
+fr	Atteignez 121 · 1–2 bots
+de	Bis 121 stecken · 1–2 Bots
+it	Arriva a 121 · 1–2 bot
+pl	Dojdź do 121 · 1–2 boty
+cs	Dojdi na 121 · 1–2 boti
+#Two or three players race to 121 points around the board. Each hand has three parts: the discard, the play and the show.
+ru	Двое или трое игроков соревнуются, кто первым наберёт 121 очко на доске. Каждая раздача состоит из трёх частей: сброс, розыгрыш и подсчёт.
+uk	Двоє або троє гравців змагаються, хто першим набере 121 очко на дошці. Кожна роздача складається з трьох частин: скидання, розіграш і підрахунок.
+es	Dos o tres jugadores compiten por llegar a 121 puntos en el tablero. Cada mano tiene tres partes: el descarte, el juego y el recuento.
+pt	Dois ou três jogadores disputam quem chega primeiro a 121 pontos no tabuleiro. Cada mão tem três partes: o descarte, o jogo e a contagem.
+fr	Deux ou trois joueurs font la course jusqu’à 121 points sur la planche. Chaque donne a trois parties : l’écart, le jeu et le décompte.
+de	Zwei oder drei Spieler liefern sich ein Rennen bis 121 Punkte auf dem Brett. Jede Runde hat drei Teile: Abwerfen, Ausspielen und Auswertung.
+it	Due o tre giocatori corrono verso i 121 punti sul tabellone. Ogni mano ha tre parti: lo scarto, il gioco e il conteggio.
+pl	Dwóch lub trzech graczy ściga się do 121 punktów na planszy. Każde rozdanie ma trzy części: odrzucanie, rozgrywkę i liczenie.
+cs	Dva nebo tři hráči závodí o 121 bodů na desce. Každé kolo má tři části: odhoz, vynášení a počítání.
+#Discard: with two players each gets six cards and puts two face down in the crib; with three players each gets five, puts one in the crib, and one card from the deck joins it. The crib belongs to the dealer.
+ru	Сброс: при двух игроках каждый получает шесть карт и кладёт две рубашкой вверх в крибб; при трёх игроках каждый получает пять, кладёт одну в крибб, и к ним добавляется одна карта из колоды. Крибб принадлежит сдающему.
+uk	Скидання: при двох гравцях кожен отримує шість карт і кладе дві сорочкою догори в кріб; при трьох гравцях кожен отримує п’ять, кладе одну в кріб, і до них додається одна карта з колоди. Кріб належить тому, хто роздає.
+es	Descarte: con dos jugadores cada uno recibe seis cartas y pone dos boca abajo en la cuna; con tres jugadores cada uno recibe cinco, pone una en la cuna y se añade una carta del mazo. La cuna es del repartidor.
+pt	Descarte: com dois jogadores, cada um recebe seis cartas e coloca duas viradas para baixo no crib; com três jogadores, cada um recebe cinco, coloca uma no crib e uma carta do baralho se junta a elas. O crib pertence a quem dá as cartas.
+fr	Écart : à deux joueurs, chacun reçoit six cartes et en pose deux face cachée dans le crib ; à trois, chacun en reçoit cinq, en pose une dans le crib, et une carte du paquet les rejoint. Le crib appartient au donneur.
+de	Abwerfen: Bei zwei Spielern bekommt jeder sechs Karten und legt zwei verdeckt in die Krippe; bei drei Spielern bekommt jeder fünf, legt eine in die Krippe, und eine Karte vom Stapel kommt dazu. Die Krippe gehört dem Geber.
+it	Scarto: in due ognuno riceve sei carte e ne mette due coperte nel crib; in tre ognuno ne riceve cinque, ne mette una nel crib e vi si aggiunge una carta del mazzo. Il crib appartiene al mazziere.
+pl	Odrzucanie: przy dwóch graczach każdy dostaje sześć kart i kładzie dwie zakryte do kribu; przy trzech każdy dostaje pięć, kładzie jedną do kribu i dochodzi do nich jedna karta z talii. Krib należy do rozdającego.
+cs	Odhoz: ve dvou dostane každý šest karet a dvě odloží lícem dolů do kribu; ve třech dostane každý pět, jednu odloží do kribu a přidá se k nim jedna karta z balíčku. Krib patří rozdávajícímu.
+#Starter: the player on the dealer’s right cuts and the top card is turned up. A jack scores 2 for the dealer (“his heels”).
+ru	Стартовая карта: игрок справа от сдающего снимает колоду, и верхняя карта открывается. Если это валет, сдающий получает 2 очка («his heels»).
+uk	Стартова карта: гравець праворуч від того, хто роздає, знімає колоду, і верхня карта відкривається. Якщо це валет, той, хто роздає, отримує 2 очки («his heels»).
+es	Carta inicial: el jugador a la derecha del repartidor corta y se descubre la carta de arriba. Si es una jota, el repartidor suma 2 («his heels»).
+pt	Carta inicial: o jogador à direita de quem dá as cartas corta e a carta de cima é virada. Se for um valete, quem dá as cartas marca 2 («his heels»).
+fr	Carte de départ : le joueur à droite du donneur coupe et la carte du dessus est retournée. Si c’est un valet, le donneur marque 2 (« his heels »).
+de	Startkarte: Der Spieler rechts vom Geber hebt ab, und die oberste Karte wird aufgedeckt. Ist es ein Bube, bekommt der Geber 2 Punkte („his heels“).
+it	Carta iniziale: il giocatore alla destra del mazziere taglia e la prima carta viene scoperta. Se è un fante, il mazziere segna 2 («his heels»).
+pl	Karta startowa: gracz po prawej od rozdającego przekłada talię i odkrywa się wierzchnią kartę. Jeśli to walet, rozdający dostaje 2 punkty („his heels”).
+cs	Startovní karta: hráč vpravo od rozdávajícího sejme balíček a horní karta se otočí. Je-li to spodek, rozdávající získá 2 body („his heels“).
+#The play: starting left of the dealer, players lay cards one at a time and call the running total, which may not pass 31. Score 2 for making 15, 2 for exactly 31, 2 for a pair, 6 for three of a kind, 12 for four of a kind, and 1 point per card for a run of three or more in any order. If you cannot play without passing 31, say “Go”. The last player to lay a card scores 1 for the go (or 2 for 31), and the count starts again. The last card of the play scores 1.
+ru	Розыгрыш: начиная слева от сдающего, игроки по очереди кладут по одной карте и называют общую сумму, которая не может превышать 31. За сумму 2 очка при 15, 2 — ровно при 31, 2 — за пару, 6 — за тройку, 12 — за четыре одинаковые карты и 1 очко за карту за серию от трёх карт в любом порядке. Если нельзя сыграть, не превысив 31, скажите «Пас». Последний положивший карту получает 1 очко за пас (или 2 за 31), и счёт начинается заново. Последняя карта розыгрыша приносит 1 очко.
+uk	Розіграш: починаючи ліворуч від того, хто роздає, гравці по черзі кладуть по одній карті й називають загальну суму, яка не може перевищувати 31. Отримуйте 2 очки за суму 15, 2 — рівно за 31, 2 — за пару, 6 — за трійку, 12 — за чотири однакові карти та 1 очко за карту за серію від трьох карт у будь-якому порядку. Якщо не можна зіграти, не перевищивши 31, скажіть «Пас». Останній, хто поклав карту, отримує 1 очко за пас (або 2 за 31), і рахунок починається знову. Остання карта розіграшу приносить 1 очко.
+es	El juego: empezando a la izquierda del repartidor, cada jugador pone una carta por turno y dice el total acumulado, que no puede pasar de 31. Se suman 2 por llegar a 15, 2 por llegar justo a 31, 2 por una pareja, 6 por un trío, 12 por cuatro iguales y 1 punto por carta por una escalera de tres o más en cualquier orden. Si no puedes jugar sin pasar de 31, di «Paso». El último en poner carta suma 1 por el paso (o 2 por 31) y la cuenta vuelve a empezar. La última carta del juego suma 1.
+pt	O jogo: começando à esquerda de quem dá as cartas, cada jogador põe uma carta por vez e diz o total acumulado, que não pode passar de 31. Marque 2 por chegar a 15, 2 por chegar exatamente a 31, 2 por um par, 6 por uma trinca, 12 por uma quadra e 1 ponto por carta numa sequência de três ou mais em qualquer ordem. Se não puder jogar sem passar de 31, diga «Passo». O último a jogar uma carta marca 1 pelo passo (ou 2 por 31) e a contagem recomeça. A última carta do jogo marca 1.
+fr	Le jeu : en commençant à gauche du donneur, chacun pose une carte à son tour en annonçant le total, qui ne peut pas dépasser 31. Marquez 2 pour faire 15, 2 pour faire exactement 31, 2 pour une paire, 6 pour un brelan, 12 pour un carré et 1 point par carte pour une suite de trois cartes ou plus dans n’importe quel ordre. Si vous ne pouvez pas jouer sans dépasser 31, dites « Go ». Le dernier à poser une carte marque 1 pour le go (ou 2 pour 31), et le compte repart de zéro. La dernière carte du jeu marque 1.
+de	Ausspielen: Links vom Geber beginnend legt jeder reihum eine Karte und nennt die laufende Summe, die 31 nicht überschreiten darf. Es gibt 2 Punkte für genau 15, 2 für genau 31, 2 für ein Paar, 6 für einen Drilling, 12 für einen Vierling und 1 Punkt pro Karte für eine Folge aus drei oder mehr Karten in beliebiger Reihenfolge. Kannst du nicht spielen, ohne 31 zu überschreiten, sag „Go“. Wer zuletzt eine Karte gelegt hat, bekommt 1 Punkt für das Go (oder 2 für 31), und die Zählung beginnt von vorn. Die letzte Karte des Ausspielens bringt 1 Punkt.
+it	Il gioco: partendo da sinistra del mazziere, ognuno a turno cala una carta e dice il totale, che non può superare 31. Si segnano 2 punti per fare 15, 2 per fare esattamente 31, 2 per una coppia, 6 per un tris, 12 per un poker e 1 punto per carta per una scala di tre o più carte in qualsiasi ordine. Se non puoi giocare senza superare 31, di’ «Passo». L’ultimo a calare una carta segna 1 per il passo (o 2 per 31) e il conteggio riparte. L’ultima carta del gioco vale 1.
+pl	Rozgrywka: zaczynając od gracza po lewej od rozdającego, każdy po kolei kładzie jedną kartę i podaje bieżącą sumę, która nie może przekroczyć 31. Punkty: 2 za dojście do 15, 2 za dokładnie 31, 2 za parę, 6 za trójkę, 12 za czwórkę i 1 punkt za kartę za sekwens z trzech lub więcej kart w dowolnej kolejności. Jeśli nie możesz zagrać bez przekroczenia 31, powiedz „Pas”. Ostatni, kto położył kartę, dostaje 1 punkt za pas (lub 2 za 31), a liczenie zaczyna się od nowa. Ostatnia karta rozgrywki daje 1 punkt.
+cs	Vynášení: počínaje hráčem vlevo od rozdávajícího vykládá každý postupně jednu kartu a hlásí průběžný součet, který nesmí přesáhnout 31. Body: 2 za dosažení 15, 2 za přesně 31, 2 za pár, 6 za trojici, 12 za čtveřici a 1 bod za každou kartu postupky ze tří a více karet v libovolném pořadí. Když nemůžeš hrát bez překročení 31, řekni „Pas“. Kdo vyložil kartu poslední, získá 1 bod za pas (nebo 2 za 31) a počítá se znovu od nuly. Poslední karta vynášení dává 1 bod.
+#The show: each hand is counted with the starter, from the dealer’s left round to the dealer, then the dealer counts the crib. Score 2 for every combination that adds to 15, 2 for each pair, 1 per card for each run, 4 for a four-card flush in the hand (5 with the starter), 5 for a crib flush including the starter, and 1 for the jack of the starter’s suit (“nobs”). Face cards count 10 and aces 1.
+ru	Подсчёт: каждая рука считается вместе со стартовой картой, начиная слева от сдающего и заканчивая сдающим, затем сдающий считает крибб. 2 очка за каждую комбинацию с суммой 15, 2 за каждую пару, 1 за карту в каждой серии, 4 за четыре карты одной масти в руке (5 вместе со стартовой), 5 за крибб одной масти вместе со стартовой и 1 за валета масти стартовой карты («nobs»). Картинки стоят 10, тузы — 1.
+uk	Підрахунок: кожна рука рахується разом зі стартовою картою, починаючи ліворуч від того, хто роздає, і закінчуючи ним, потім той, хто роздає, рахує кріб. 2 очки за кожну комбінацію із сумою 15, 2 за кожну пару, 1 за карту в кожній серії, 4 за чотири карти однієї масті в руці (5 разом зі стартовою), 5 за кріб однієї масті разом зі стартовою та 1 за валета масті стартової карти («nobs»). Фігури коштують 10, тузи — 1.
+es	El recuento: cada mano se cuenta junto con la carta inicial, desde la izquierda del repartidor hasta el repartidor, y luego el repartidor cuenta la cuna. Se suman 2 por cada combinación que sume 15, 2 por cada pareja, 1 por carta de cada escalera, 4 por cuatro cartas del mismo palo en la mano (5 con la carta inicial), 5 por una cuna del mismo palo con la carta inicial y 1 por la jota del palo de la carta inicial («nobs»). Las figuras valen 10 y los ases 1.
+pt	A contagem: cada mão é contada com a carta inicial, da esquerda de quem dá as cartas até ele, e depois quem dá as cartas conta o crib. Marque 2 por cada combinação que some 15, 2 por cada par, 1 por carta de cada sequência, 4 por quatro cartas do mesmo naipe na mão (5 com a carta inicial), 5 por um crib do mesmo naipe com a carta inicial e 1 pelo valete do naipe da carta inicial («nobs»). Figuras valem 10 e ases 1.
+fr	Le décompte : chaque main est comptée avec la carte de départ, de la gauche du donneur jusqu’au donneur, puis le donneur compte le crib. Marquez 2 pour chaque combinaison qui fait 15, 2 pour chaque paire, 1 par carte de chaque suite, 4 pour quatre cartes de la même couleur en main (5 avec la carte de départ), 5 pour un crib d’une seule couleur avec la carte de départ et 1 pour le valet de la couleur de la carte de départ (« nobs »). Les figures valent 10 et les as 1.
+de	Auswertung: Jede Hand wird zusammen mit der Startkarte gezählt, links vom Geber beginnend bis zum Geber, dann zählt der Geber die Krippe. Es gibt 2 Punkte für jede Kombination mit der Summe 15, 2 für jedes Paar, 1 pro Karte jeder Folge, 4 für vier Karten derselben Farbe auf der Hand (5 mit der Startkarte), 5 für eine einfarbige Krippe samt Startkarte und 1 für den Buben in der Farbe der Startkarte („nobs“). Bildkarten zählen 10, Asse 1.
+it	Il conteggio: ogni mano si conta con la carta iniziale, da sinistra del mazziere fino al mazziere, poi il mazziere conta il crib. Si segnano 2 per ogni combinazione che fa 15, 2 per ogni coppia, 1 per carta di ogni scala, 4 per quattro carte dello stesso seme in mano (5 con la carta iniziale), 5 per un crib tutto dello stesso seme con la carta iniziale e 1 per il fante del seme della carta iniziale («nobs»). Le figure valgono 10 e gli assi 1.
+pl	Liczenie: każdą rękę liczy się razem z kartą startową, od gracza po lewej od rozdającego aż do rozdającego, a potem rozdający liczy krib. Punkty: 2 za każdą kombinację o sumie 15, 2 za każdą parę, 1 za kartę każdego sekwensu, 4 za cztery karty w jednym kolorze na ręce (5 z kartą startową), 5 za krib w jednym kolorze razem z kartą startową i 1 za waleta w kolorze karty startowej („nobs”). Figury liczą się za 10, asy za 1.
+cs	Počítání: každá ruka se počítá spolu se startovní kartou, od hráče vlevo od rozdávajícího až po rozdávajícího, a nakonec rozdávající spočítá krib. Body: 2 za každou kombinaci se součtem 15, 2 za každý pár, 1 za kartu v každé postupce, 4 za čtyři karty stejné barvy v ruce (5 i se startovní kartou), 5 za krib stejné barvy i se startovní kartou a 1 za spodka v barvě startovní karty („nobs“). Obrázky mají hodnotu 10, esa 1.
+#The deal passes to the left each hand. The first player to reach 121 wins at once, even in the middle of the play. Winning while an opponent has under 91 is a skunk; under 61 is a double skunk. The app counts every hand for you.
+ru	Сдача переходит к игроку слева после каждой раздачи. Первый, кто набрал 121 очко, сразу побеждает, даже посреди розыгрыша. Победа, когда у соперника меньше 91 очка, — это скунс; меньше 61 — двойной скунс. Приложение считает каждую руку за вас.
+uk	Роздача переходить до гравця ліворуч після кожної роздачі. Перший, хто набрав 121 очко, одразу перемагає, навіть посеред розіграшу. Перемога, коли в суперника менше 91 очка, — це скунс; менше 61 — подвійний скунс. Застосунок рахує кожну руку за вас.
+es	El reparto pasa a la izquierda en cada mano. El primero en llegar a 121 gana en el acto, incluso en mitad del juego. Ganar cuando un rival tiene menos de 91 es un skunk; menos de 61, un doble skunk. La app cuenta cada mano por ti.
+pt	A vez de dar as cartas passa para a esquerda a cada mão. O primeiro a chegar a 121 vence na hora, mesmo no meio do jogo. Vencer quando um adversário tem menos de 91 é um skunk; menos de 61 é um duplo skunk. O app conta cada mão para você.
+fr	La donne passe à gauche à chaque manche. Le premier à atteindre 121 gagne aussitôt, même en plein jeu. Gagner alors qu’un adversaire a moins de 91 est un capot ; moins de 61, un double capot. L’appli compte chaque main pour vous.
+de	Das Geben wandert jede Runde nach links. Wer zuerst 121 erreicht, gewinnt sofort, auch mitten im Ausspielen. Gewinnst du, während ein Gegner unter 91 hat, ist er Schneider; unter 61 doppelt Schneider. Die App zählt jede Hand für dich.
+it	La distribuzione passa a sinistra a ogni mano. Il primo che arriva a 121 vince subito, anche a metà del gioco. Vincere quando un avversario ha meno di 91 è un cappotto; meno di 61 è un doppio cappotto. L’app conta ogni mano per te.
+pl	Rozdawanie przechodzi w lewo po każdym rozdaniu. Pierwszy gracz, który dojdzie do 121, od razu wygrywa, nawet w środku rozgrywki. Wygrana, gdy rywal ma mniej niż 91, to skunks; mniej niż 61 — podwójny skunks. Aplikacja liczy każdą rękę za ciebie.
+cs	Rozdávání přechází po každém kole doleva. Kdo první dosáhne 121, okamžitě vyhrává, i uprostřed vynášení. Výhra, když má soupeř méně než 91, je skunk; méně než 61 je dvojitý skunk. Aplikace za tebe spočítá každou ruku.
+#Speed is a race for two players. There are no turns: both players play as fast as they can, at the same time.
+ru	«Скорость» — это гонка для двух игроков. Ходов по очереди нет: оба играют одновременно и как можно быстрее.
+uk	«Швидкість» — це перегони для двох гравців. Ходів по черзі немає: обидва грають одночасно і якомога швидше.
+es	Speed es una carrera para dos jugadores. No hay turnos: los dos juegan a la vez y lo más rápido que pueden.
+pt	Speed é uma corrida para dois jogadores. Não há turnos: os dois jogam ao mesmo tempo, o mais rápido que puderem.
+fr	Le Speed est une course à deux joueurs. Il n’y a pas de tours : les deux jouent en même temps, aussi vite que possible.
+de	Speed ist ein Wettrennen für zwei Spieler. Es gibt keine Züge: Beide spielen gleichzeitig, so schnell sie können.
+it	Speed è una corsa per due giocatori. Non ci sono turni: entrambi giocano insieme, più velocemente che possono.
+pl	Speed to wyścig dla dwóch graczy. Nie ma kolejek: obaj grają jednocześnie, najszybciej jak potrafią.
+cs	Speed je závod pro dva hráče. Nehraje se na tahy: oba hrají současně a co nejrychleji.
+#Setup: each player gets 20 cards face down as a draw pile and picks up 5 of them as a hand. Two side piles of 6 cards sit between the players, and the two center piles start empty.
+ru	Подготовка: каждый получает 20 карт рубашкой вверх как свою колоду и берёт из неё 5 карт в руку. Между игроками лежат две боковые стопки по 6 карт, а две центральные стопки сначала пусты.
+uk	Підготовка: кожен отримує 20 карт сорочкою догори як свою колоду й бере з неї 5 карт у руку. Між гравцями лежать дві бічні стопки по 6 карт, а дві центральні стопки спершу порожні.
+es	Preparación: cada jugador recibe 20 cartas boca abajo como mazo propio y toma 5 de ellas en la mano. Entre los jugadores hay dos montones laterales de 6 cartas, y los dos montones centrales empiezan vacíos.
+pt	Preparação: cada jogador recebe 20 cartas viradas para baixo como monte de compra e pega 5 delas na mão. Entre os jogadores ficam dois montes laterais de 6 cartas, e os dois montes centrais começam vazios.
+fr	Mise en place : chaque joueur reçoit 20 cartes face cachée comme pioche et en prend 5 en main. Deux piles latérales de 6 cartes sont posées entre les joueurs, et les deux piles centrales sont d’abord vides.
+de	Aufbau: Jeder Spieler bekommt 20 verdeckte Karten als Nachziehstapel und nimmt 5 davon auf die Hand. Zwischen den Spielern liegen zwei Seitenstapel mit je 6 Karten, die beiden Mittelstapel sind anfangs leer.
+it	Preparazione: ogni giocatore riceve 20 carte coperte come mazzo di pesca e ne prende 5 in mano. Tra i giocatori ci sono due pile laterali da 6 carte, e le due pile centrali all’inizio sono vuote.
+pl	Przygotowanie: każdy gracz dostaje 20 zakrytych kart jako swój stos i bierze z niego 5 kart na rękę. Między graczami leżą dwa boczne stosy po 6 kart, a dwa stosy środkowe są na początku puste.
+cs	Příprava: každý hráč dostane 20 karet lícem dolů jako dobírací balíček a vezme si z nich 5 do ruky. Mezi hráči leží dvě boční hromádky po 6 kartách a dvě prostřední hromádky jsou zpočátku prázdné.
+#Start: both players turn the top card of a side pile onto a center pile at the same time.
+ru	Старт: оба игрока одновременно переворачивают верхнюю карту боковой стопки на центральную стопку.
+uk	Старт: обидва гравці одночасно перевертають верхню карту бічної стопки на центральну стопку.
+es	Inicio: los dos jugadores giran a la vez la carta de arriba de un montón lateral sobre un montón central.
+pt	Início: os dois jogadores viram ao mesmo tempo a carta de cima de um monte lateral sobre um monte central.
+fr	Départ : les deux joueurs retournent en même temps la carte du dessus d’une pile latérale sur une pile centrale.
+de	Start: Beide Spieler decken gleichzeitig die oberste Karte eines Seitenstapels auf einen Mittelstapel auf.
+it	Inizio: i due giocatori girano nello stesso momento la prima carta di una pila laterale su una pila centrale.
+pl	Start: obaj gracze jednocześnie odkrywają wierzchnią kartę bocznego stosu na stos środkowy.
+cs	Start: oba hráči naráz otočí horní kartu boční hromádky na prostřední hromádku.
+#Play: put a card from your hand on either center pile if it is one rank higher or lower than the top card, in any suit. Ace and king are next to each other (K–A–2). After each card, draw from your own pile back up to 5. You may never hold more than 5.
+ru	Игра: кладите карту из руки на любую центральную стопку, если она на одно достоинство выше или ниже верхней карты, масть не важна. Туз и король соседние (K–A–2). После каждой карты добирайте из своей колоды до 5. Больше 5 карт держать нельзя.
+uk	Гра: кладіть карту з руки на будь-яку центральну стопку, якщо вона на одне значення вища або нижча за верхню карту, масть не важлива. Туз і король сусідні (K–A–2). Після кожної карти добирайте зі своєї колоди до 5. Тримати більше ніж 5 карт не можна.
+es	Juego: pon una carta de tu mano en cualquier montón central si es un punto más alta o más baja que la carta de arriba, sin importar el palo. El as y el rey son consecutivos (K–A–2). Después de cada carta, roba de tu mazo hasta tener 5. Nunca puedes tener más de 5.
+pt	Jogo: ponha uma carta da mão em qualquer monte central se ela for um ponto acima ou abaixo da carta de cima, de qualquer naipe. Ás e rei são vizinhos (K–A–2). Depois de cada carta, compre do seu monte até voltar a 5. Você nunca pode ter mais de 5.
+fr	Jeu : posez une carte de votre main sur l’une des piles centrales si elle est d’un rang au-dessus ou en dessous de la carte du dessus, quelle que soit la couleur. L’as et le roi se suivent (K–A–2). Après chaque carte, piochez dans votre pile pour revenir à 5. Vous ne pouvez jamais avoir plus de 5 cartes.
+de	Spiel: Leg eine Handkarte auf einen der Mittelstapel, wenn sie einen Rang höher oder tiefer als die oberste Karte ist, egal in welcher Farbe. Ass und König liegen nebeneinander (K–A–2). Zieh nach jeder Karte aus deinem Stapel wieder auf 5 auf. Du darfst nie mehr als 5 halten.
+it	Gioco: metti una carta della mano su una delle pile centrali se è di un valore sopra o sotto la carta in cima, di qualsiasi seme. Asso e re sono consecutivi (K–A–2). Dopo ogni carta, pesca dal tuo mazzo fino a tornare a 5. Non puoi mai averne più di 5.
+pl	Gra: połóż kartę z ręki na dowolnym stosie środkowym, jeśli jest o jeden wyższa lub niższa od wierzchniej karty, w dowolnym kolorze. As i król sąsiadują (K–A–2). Po każdej karcie dobierz ze swojego stosu do 5. Nigdy nie możesz mieć więcej niż 5.
+cs	Hra: polož kartu z ruky na kteroukoli prostřední hromádku, pokud je o jednu vyšší nebo nižší než horní karta, v jakékoli barvě. Eso a král na sebe navazují (K–A–2). Po každé kartě si dober ze svého balíčku zpět na 5. Nikdy nesmíš držet víc než 5.
+#Stuck: when neither player can play, both turn a new card from the side piles onto the center piles. When the side piles run out, the center piles (all except their top cards) are shuffled to make new side piles.
+ru	Нет ходов: когда никто не может сходить, оба переворачивают новую карту из боковых стопок на центральные. Когда боковые стопки заканчиваются, центральные стопки (кроме верхних карт) перемешиваются и становятся новыми боковыми.
+uk	Немає ходів: коли ніхто не може піти, обидва перевертають нову карту з бічних стопок на центральні. Коли бічні стопки закінчуються, центральні стопки (крім верхніх карт) перемішуються і стають новими бічними.
+es	Bloqueo: cuando ningún jugador puede jugar, los dos giran una carta nueva de los montones laterales sobre los centrales. Cuando se acaban los laterales, los montones centrales (salvo sus cartas de arriba) se barajan para formar nuevos montones laterales.
+pt	Travado: quando nenhum jogador pode jogar, os dois viram uma carta nova dos montes laterais sobre os centrais. Quando os laterais acabam, os montes centrais (menos as cartas de cima) são embaralhados para formar novos montes laterais.
+fr	Blocage : quand aucun joueur ne peut jouer, les deux retournent une nouvelle carte des piles latérales sur les piles centrales. Quand les piles latérales sont épuisées, les piles centrales (sauf leurs cartes du dessus) sont mélangées pour former de nouvelles piles latérales.
+de	Festgefahren: Kann keiner spielen, decken beide eine neue Karte von den Seitenstapeln auf die Mittelstapel auf. Sind die Seitenstapel leer, werden die Mittelstapel (bis auf ihre obersten Karten) gemischt und bilden neue Seitenstapel.
+it	Bloccati: quando nessuno può giocare, entrambi girano una nuova carta dalle pile laterali sulle pile centrali. Quando le pile laterali finiscono, le pile centrali (tranne le carte in cima) vengono mescolate per formare nuove pile laterali.
+pl	Brak ruchu: gdy nikt nie może zagrać, obaj odkrywają nową kartę z bocznych stosów na stosy środkowe. Gdy boczne stosy się skończą, stosy środkowe (poza wierzchnimi kartami) są tasowane i tworzą nowe stosy boczne.
+cs	Zaseknutí: když nikdo nemůže hrát, oba otočí novou kartu z bočních hromádek na prostřední. Když boční hromádky dojdou, prostřední hromádky (kromě horních karet) se zamíchají a vytvoří nové boční hromádky.
+#Winning: the first player to get rid of every card in their hand and draw pile wins. If no cards are left to turn over and nobody can play, the player with fewer cards left wins.
+ru	Победа: побеждает тот, кто первым избавится от всех карт в руке и в своей колоде. Если переворачивать больше нечего и никто не может сходить, побеждает игрок, у которого осталось меньше карт.
+uk	Перемога: перемагає той, хто першим позбудеться всіх карт у руці та у своїй колоді. Якщо перевертати більше нічого і ніхто не може піти, перемагає гравець, у якого залишилося менше карт.
+es	Victoria: gana el primero que se quede sin cartas en la mano y en su mazo. Si no quedan cartas que girar y nadie puede jugar, gana quien tenga menos cartas.
+pt	Vitória: vence quem primeiro ficar sem cartas na mão e no monte de compra. Se não houver mais cartas para virar e ninguém puder jogar, vence quem tiver menos cartas.
+fr	Victoire : le premier à se débarrasser de toutes les cartes de sa main et de sa pioche gagne. S’il n’y a plus de cartes à retourner et que personne ne peut jouer, le joueur avec le moins de cartes gagne.
+de	Sieg: Wer zuerst alle Karten auf der Hand und im Nachziehstapel los ist, gewinnt. Gibt es nichts mehr aufzudecken und kann keiner spielen, gewinnt der Spieler mit weniger Karten.
+it	Vittoria: vince il primo che si libera di tutte le carte in mano e nel mazzo di pesca. Se non ci sono più carte da girare e nessuno può giocare, vince chi ha meno carte.
+pl	Wygrana: wygrywa ten, kto pierwszy pozbędzie się wszystkich kart z ręki i ze swojego stosu. Jeśli nie ma już czego odkrywać i nikt nie może zagrać, wygrywa gracz z mniejszą liczbą kart.
+cs	Výhra: vyhrává ten, kdo se první zbaví všech karet v ruce i v dobíracím balíčku. Když už není co otáčet a nikdo nemůže hrát, vyhrává hráč s méně kartami.

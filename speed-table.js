@@ -44,7 +44,7 @@ function mount(root,opts={}){
   s=S.create(2,seed??opts.seed);opts.onStart?.(s);render();countdown();
  }
  function countdown(){
-  // "3, 2, 1, Speed!" — the first two centre cards are face down until the race starts.
+  // "3, 2, 1, Speed!" — the first two center cards are face down until the race starts.
   const e=epoch,banner=$('.speed-banner');let k=3;banner.hidden=false;banner.textContent=String(k);root.classList.add('speed-waiting');
   countTimer=setInterval(()=>{if(e!==epoch)return clearInterval(countTimer);k--;
    if(k>0){banner.textContent=String(k);return}
@@ -56,8 +56,8 @@ function mount(root,opts={}){
  function render(){
   if(destroyed)return;const v=V();
   $('.speed-opp-hand').innerHTML=Array.from({length:v.oppHand},()=>cardHTML(null,'mini')).join('');
-  $('.speed-left1').textContent=v.left[1]+' '+T('cards left');
-  $('.speed-left0').textContent=v.left[0]+' '+T('cards left');
+  $('.speed-left1').textContent=T(v.left[1]+(v.left[1]===1?' card left':' cards left'));
+  $('.speed-left0').textContent=T(v.left[0]+(v.left[0]===1?' card left':' cards left'));
   $('.speed-stock-stack').innerHTML=v.stock?cardHTML(null,'stack'):'<div class="speed-empty"></div>';
   root.querySelectorAll('.speed-side').forEach(el=>{const i=+el.dataset.side,k=v.side[i];el.querySelector('.speed-side-stack').innerHTML=k?cardHTML(null,'stack'):'<div class="speed-empty"></div>';el.querySelector('small').textContent=k});
   root.querySelectorAll('.speed-pile').forEach(el=>{
@@ -79,7 +79,7 @@ function mount(root,opts={}){
   if(v.phase==='end'&&!ended)finish(v);
  }
  function status(v){
-  if(v.phase==='end')return v.winners.length?(v.winners[0]===0?T('You win!'):names[1]+' '+T('wins')):T('Draw');
+  if(v.phase==='end')return v.winners.length?(v.winners[0]===0?T('You win!'):T('Winner: '+names[1])):T('It’s a draw');
   if(!live)return T('Get ready…');
   if(v.stuck)return T('Nobody can play — turning new cards');
   if(selected)return T('Tap a pile to play your card');
@@ -128,10 +128,10 @@ function mount(root,opts={}){
   const res={game:'speed',won,draw:!v.winners.length,winners:v.winners,seconds:secs,left:v.left.slice(),plays:v.plays.slice(),level,misses};
   opts.onEnd?.(res);if(opts.hostEnd)return;
   const box=$('.speed-sheet-card');
-  box.innerHTML='<h2>'+esc(res.draw?T('Draw'):won?T('You win!'):names[1]+' '+T('wins'))+'</h2>'+
+  box.innerHTML='<h2>'+esc(res.draw?T('It’s a draw'):won?T('You win!'):T('Winner: '+names[1]))+'</h2>'+
    '<div class="speed-final"><div><span>'+esc(T('Time'))+'</span><b>'+Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0')+'</b></div>'+
    '<div><span>'+esc(T('Cards played'))+'</span><b>'+v.plays[0]+'</b></div>'+
-   '<div><span data-user-text>'+esc(names[1])+'</span><b>'+v.left[1]+'</b><small>'+esc(T('cards left'))+'</small></div></div>'+
+   '<div><span data-user-text>'+esc(names[1])+'</span><b>'+v.left[1]+'</b><small>'+esc(T('Cards left'))+'</small></div></div>'+
    '<div class="actions"><button type="button" class="primary speed-again">'+esc(T('Play again'))+'</button><button type="button" class="speed-exit">'+esc(T('All games'))+'</button></div>';
   $('.speed-sheet').hidden=false;
   box.querySelector('.speed-again').onclick=()=>{$('.speed-sheet').hidden=true;start()};

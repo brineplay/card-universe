@@ -4,7 +4,7 @@
    they have a legal move. legal(s,p) therefore answers for either player at any moment, and the
    table calls botAction(s,p,level) on a timer (botDelay) instead of waiting for a turn.
    Layout: each player has a 20-card draw pile and a hand of up to 5; two 5-card side piles
-   ("replacement" piles) sit beside two centre piles that start with one card each. */
+   ("replacement" piles) sit beside two center piles that start with one card each. */
 (function(root){'use strict';
 const SU=['♠','♥','♦','♣'],R=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
 const PARTY_R=['2','3','4','5','6','7','8','9','10','J','Q','K','A'];
@@ -26,7 +26,7 @@ function create(n=2,seed,opts={}){
   stuck:false,flips:0,idleFlips:0,reshuffles:0,plays:[0,0],last:'',lastPlayer:-1,lastPile:-1,ready:[false,false]};
  const d=shuffle(s,fullDeck());
  for(let p=0;p<2;p++){s.stock[p]=d.splice(0,20);s.side[p]=d.splice(0,5)}
- // The last two cards go straight to the centre after the first flip; keep them on the side piles.
+ // The last two cards go straight to the center after the first flip; keep them on the side piles.
  s.side[0].push(d.pop());s.side[1].push(d.pop());
  for(let p=0;p<2;p++)refill(s,p);
  flip(s);return s;
@@ -35,10 +35,10 @@ function refill(s,p){while(s.h[p].length<HAND&&s.stock[p].length)s.h[p].push(s.s
 function top(s,i){return s.center[i][s.center[i].length-1]||null}
 function moves(s,p){const out=[];for(const c of s.h[p])for(let i=0;i<2;i++)if(fits(c,top(s,i)))out.push({type:'play',id:c.id,pile:i});return out}
 function anyMove(s){return moves(s,0).length>0||moves(s,1).length>0}
-// Both players turn a card from their side pile onto the centre at the same moment.
+// Both players turn a card from their side pile onto the center at the same moment.
 function flip(s){
  if(!s.side[0].length||!s.side[1].length){
-  // Side piles used up: the centre piles (all but their top cards) are shuffled into new side piles.
+  // Side piles used up: the center piles (all but their top cards) are shuffled into new side piles.
   const pool=[];for(let i=0;i<2;i++){const t=s.center[i].pop();pool.push(...s.center[i]);s.center[i]=t?[t]:[]}
   pool.push(...s.side[0],...s.side[1]);s.side=[[],[]];shuffle(s,pool);
   pool.forEach((c,i)=>s.side[i%2].push(c));s.reshuffles++;
@@ -113,10 +113,10 @@ const rules={
  name:'Speed',
  short:'Race to empty your cards · 1 bot',
  text:['Speed is a race for two players. There are no turns: both players play as fast as they can, at the same time.',
-  'Setup: each player gets 20 cards face down as a draw pile and picks up 5 of them as a hand. Two side piles of 6 cards sit between the players, and the two centre piles start empty.',
-  'Start: both players turn the top card of a side pile onto a centre pile at the same time.',
-  'Play: put a card from your hand on either centre pile if it is one rank higher or lower than the top card, in any suit. Ace and king are next to each other (K–A–2). After each card, draw from your own pile back up to 5. You may never hold more than 5.',
-  'Stuck: when neither player can play, both turn a new card from the side piles onto the centre piles. When the side piles run out, the centre piles (all except their top cards) are shuffled to make new side piles.',
+  'Setup: each player gets 20 cards face down as a draw pile and picks up 5 of them as a hand. Two side piles of 6 cards sit between the players, and the two center piles start empty.',
+  'Start: both players turn the top card of a side pile onto a center pile at the same time.',
+  'Play: put a card from your hand on either center pile if it is one rank higher or lower than the top card, in any suit. Ace and king are next to each other (K–A–2). After each card, draw from your own pile back up to 5. You may never hold more than 5.',
+  'Stuck: when neither player can play, both turn a new card from the side piles onto the center piles. When the side piles run out, the center piles (all except their top cards) are shuffled to make new side piles.',
   'Winning: the first player to get rid of every card in their hand and draw pile wins. If no cards are left to turn over and nobody can play, the player with fewer cards left wins.']
 };
 
