@@ -93,7 +93,7 @@ function rtWindow(){let w=0;for(const [id] of links)w=Math.max(w,rtOneWay(id));r
 function rtQueue(p,m){if(!m.action||typeof m.action!=='object'||!Number.isInteger(m.rev))return false;const pl=room.players[p],remote=role==='host'&&pl.id!=='host'&&!pl.bot;
  rt.queue.push({p,a:m.action,rev:m.rev,at:performance.now()-(remote?rtOneWay(pl.id):0),seq:rt.seq++});if(!rt.timer)rt.timer=setTimeout(rtFlush,role==='host'?rtWindow():0);return true}
 function rtFlush(){rt.timer=null;const q=rt.queue.sort((a,b)=>a.at-b.at||a.seq-b.seq);rt.queue=[];if(!state||room.phase!=='match')return;const M=gmMod(room.game);let changed=false;const late=new Set();
- for(const x of q){const fresh=x.rev===state.rev||(M&&M.stale&&M.stale(state,x.p,x.a,x.rev)===true);if(state.phase!=='end'&&fresh&&E.apply(state,x.p,x.a))changed=true;else late.add(x.p)}
+ if(window.CUBots?.arbitrate){const r=CUBots.arbitrate(E,state,q,M);changed=r.applied.length>0;r.late.forEach(x=>late.add(x.p))}else for(const x of q){const fresh=x.rev===state.rev||(M&&M.stale&&M.stale(state,x.p,x.a,x.rev)===true);if(state.phase!=='end'&&fresh&&E.apply(state,x.p,x.a))changed=true;else late.add(x.p)}
  if(changed){settle();broadcast()}else scheduleTurn();
  for(const p of late){const pl=room.players[p];if(!pl||pl.bot)continue;const c=links.get(pl.id);if(c)send(c,{type:'snapshot',data:{...pack(p),late:true}});else if(p===me){gmLate=Date.now();render(snapshot)}}}
 function rtBots(){if(!rt.ping&&role==='host')rt.ping=setInterval(()=>{if(!room||room.phase!=='match'){clearInterval(rt.ping);rt.ping=null;return}for(const [,c] of links)send(c,{type:'ping',t:performance.now()})},2000);

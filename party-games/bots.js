@@ -170,6 +170,20 @@
       return false;
     }
   }
+  // Real-time arbitration (party.js host, unit-tested in dev/games-check.cjs). queue: [{p, a, rev, at, seq}] where
+  // at = estimated press time (arrival minus half the measured round trip). Moves are applied in press order; a move
+  // made against an older state (rev) is refused unless the module's stale(s, p, a, seenRev) accepts it.
+  function arbitrate(E, s, queue, M) {
+    const q = queue.slice().sort((a, b) => a.at - b.at || a.seq - b.seq),
+      applied = [],
+      late = [];
+    for (const x of q) {
+      const fresh = x.rev === s.rev || !!(M && M.stale && M.stale(s, x.p, x.a, x.rev) === true);
+      if (s.phase !== "end" && fresh && E.apply(s, x.p, x.a)) applied.push(x);
+      else late.push(x);
+    }
+    return { applied, late };
+  }
   function text(key, lang = "en") {
     const x = LEVEL_TEXT[key] || PERSONAS[key]?.name;
     return x ? x[lang === "ru" ? 1 : 0] : String(key);
@@ -198,6 +212,7 @@
     unknown,
     adaptive,
     result,
+    arbitrate,
     text,
     rng,
   };
