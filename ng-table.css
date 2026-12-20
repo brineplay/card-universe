@@ -1,0 +1,38 @@
+/* Shared look for the Canasta and Egyptian Ratscrew tables: cards, buttons, dialogs. Scoped to .cu-ng. */
+.cu-ng{--ng-gold:#e9cc89;--ng-ink:#f4f4f9;--ng-muted:#a8b4c7;color:var(--ng-ink);font:14px system-ui,-apple-system,sans-serif;position:relative}
+.cu-ng button{font:inherit;color:inherit;border:1px solid #ffffff25;background:#252d3e;border-radius:10px;padding:10px 14px;cursor:pointer}
+.cu-ng button.primary{background:#e5c37c;color:#1c2028;font-weight:800;border-color:#f1d9a9}
+.cu-ng button:disabled{opacity:.42;cursor:default}
+.cu-ng button:focus-visible{outline:3px solid #ffe08a;outline-offset:2px}
+.cu-ng .card{flex:none;width:52px;height:75px;position:relative;display:inline-flex;align-items:center;justify-content:center;background:#faf6ec;border:1px solid #dbd6cb;border-radius:7px;color:#18212b;box-shadow:0 3px 7px #0005;padding:0;font-family:Georgia,serif;vertical-align:middle;overflow:hidden}
+.cu-ng .card.red{color:#bd2441}
+.cu-ng .card .pip{display:flex;flex-direction:column;align-items:center;line-height:1}
+.cu-ng .card .rank-mark{font-size:20px;font-weight:bold}
+.cu-ng .card .suit-mark{font-size:18px}
+.cu-ng .card .corner{position:absolute;left:4px;top:3px;font-size:11px;font-weight:bold;line-height:1;text-align:center}
+.cu-ng .card .br{top:auto;left:auto;right:4px;bottom:3px;transform:rotate(180deg)}
+.cu-ng .card.back{background:repeating-linear-gradient(135deg,#3c5176 0 5px,#253452 5px 10px);color:#f3e6c4;border:2px solid #e2d9c8}
+.cu-ng .card.back b{font-size:20px}
+.cu-ng .card.joker{color:#6a3fb5;background:linear-gradient(160deg,#fff8e6,#f1e5ff)}
+.cu-ng .card.joker .joker-word{font-size:8px;letter-spacing:1px;font-family:system-ui,sans-serif;font-weight:800;margin-top:3px}
+
+.cn-dialog{position:fixed;inset:0;background:#070a13bb;display:grid;place-items:center;padding:14px;z-index:60}
+.cn-dialog-box{width:100%;max-width:520px;max-height:86vh;overflow:auto;background:#202a3a;border:1px solid #ffffff30;border-radius:18px;padding:18px;box-shadow:0 10px 50px #0009}
+.cn-dialog h2{margin:0 0 8px;font-size:20px}
+.cn-dialog p{line-height:1.5;color:#cbd3e0;margin:8px 0}
+.cn-dialog .cn-big{font-size:21px;font-weight:800;color:#fff}
+.cn-dialog .cn-small{font-size:12px;color:var(--ng-muted)}
+.cn-dialog-actions{display:flex;gap:8px;margin-top:14px}
+.cn-dialog-actions button{flex:1}
+.cn-rules p{font-size:14px}
+.cn-score{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+.cn-score th,.cn-score td{padding:6px 4px;text-align:right;border-bottom:1px solid #ffffff14}
+.cn-score th:first-child,.cn-score td:first-child{text-align:left;color:#c4cddd}
+.cn-score tr.sum td{font-weight:800}
+.cn-score tr.total td{font-weight:900;color:var(--ng-gold);border-bottom:0}
+.ng-coach{display:flex;gap:10px;align-items:flex-start;background:#22304a;border:1px solid #88dbfd55;border-radius:14px;padding:10px 12px;position:relative}
+.ng-coach-pic{flex:none;width:44px;height:44px;border-radius:50%;background:#101522 url(coach-max.png) center/cover;border:2px solid #88dbfd}
+.ng-coach b{font-size:12px;color:#88dbfd}
+.ng-coach p{margin:3px 26px 6px 0;font-size:13.5px;line-height:1.45;color:#e7ecf5}
+.ng-coach .primary{padding:7px 18px}
+.ng-coach-exit{position:absolute;right:6px;top:6px;padding:2px 8px!important;font-size:13px;background:none!important;border:0!important;color:#a8b4c7!important}
