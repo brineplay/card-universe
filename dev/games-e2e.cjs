@@ -69,7 +69,8 @@ async function soloGin(browser, label, opts) {
   await p.goto(BASE + "/library.html");
   await sleep(800);
   ok(label + ": library has the Gin Rummy tile", !!(await p.$('[data-cu-game="gin"]')));
-  ok(label + ": library mode count includes it", /19/.test(await p.textContent("[data-cu-mode-count]")));
+  const modeN = await p.evaluate(() => window.CUGames.modes());
+  ok(label + ": library mode count includes it", modeN > 18 && (await p.textContent("[data-cu-mode-count]")).includes(String(modeN)));
   await p.click('[data-cu-game="gin"]');
   await p.waitForSelector("#directStart");
   await sleep(400);
