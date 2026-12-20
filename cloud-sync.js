@@ -122,12 +122,20 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  // Poker: chips move only through cloud-confirmed saves; practice stats are local.
  const lp=l.poker?.practice,bp=b.poker?.practice,rp=m.poker?.practice;
  if(lp&&rp){for(const k of ['hands','wins','holdem','draw'])rp[k]=mergeAdd(rp[k],lp[k],bp?.[k]);rp.lessons=[...new Set([...mergeArr(rp.lessons),...mergeArr(lp.lessons)])]}
-    // 7.0 Daily puzzles {v:1, days:{date:{level:{h,t,ms,at}}}, older:{counters}, best}: keep every puzzle
-    // solved on either device (the cloud entry wins for the same puzzle); counters add up, best keeps the higher.
+    // 7.0 Daily puzzles {v:1, days:{date:{b|i|a|e:[hints,tries,seconds]}}, older:{to,n,clean,tries,b,i,a,e,run,runTo}, best}
+    // (contract in puzzle-core.js): keep every puzzle solved on either device (the cloud entry wins for the
+    // same puzzle). A puzzle paid on both devices since the last sync is paid once: this device's coins and
+    // achievement counts for it are taken back. `older` covers trimmed days: the copy that reaches the later
+    // `to` wins, the same `to` keeps the higher counters. best keeps the higher.
     const lz=l.puzzles,bz=b.puzzles&&b.puzzles.v===1?b.puzzles:{};
     if(lz&&typeof lz==='object'&&lz.v===1){const rz=m.puzzles&&m.puzzles.v===1?m.puzzles:(m.puzzles={v:1,days:{},older:{},best:0});const days=rz.days&&typeof rz.days==='object'&&!Array.isArray(rz.days)?rz.days:(rz.days={});
-     for(const [d,x] of Object.entries(lz.days&&typeof lz.days==='object'?lz.days:{}))if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&x&&typeof x==='object'&&!Array.isArray(x))days[d]={...x,...(days[d]&&typeof days[d]==='object'?days[d]:{})};
-     const ro=rz.older&&typeof rz.older==='object'?rz.older:(rz.older={});for(const k of Object.keys(lz.older&&typeof lz.older==='object'?lz.older:{}))ro[k]=mergeAdd(ro[k],lz.older[k],bz.older?.[k]);
+     const bd=bz.days&&typeof bz.days==='object'?bz.days:{},pay={b:20,i:30,a:45,e:60},rc=m.achievements&&m.achievements.counts&&typeof m.achievements.counts==='object'?m.achievements.counts:null,less=(k)=>{if(rc&&mergeNum(rc[k])>0)rc[k]--};
+     for(const [d,x] of Object.entries(lz.days&&typeof lz.days==='object'?lz.days:{}))if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&x&&typeof x==='object'&&!Array.isArray(x)){
+      const rd=days[d]&&typeof days[d]==='object'?days[d]:{};
+      for(const k of Object.keys(x))if(pay[k]&&rd[k]&&!(bd[d]&&bd[d][k])){m.coins=Math.max(0,m.coins-pay[k]);less('puzzleSolve');if(k==='e')less('puzzleExpert');if(Array.isArray(x[k])&&x[k][0]===0)less('puzzleClean')}
+      days[d]={...x,...rd}}
+     const lo=lz.older&&typeof lz.older==='object'?lz.older:{},ro=rz.older&&typeof rz.older==='object'?rz.older:(rz.older={}),lt=String(lo.to||''),rt=String(ro.to||'');
+     if(lt>rt)rz.older={...lo};else if(lt===rt&&lt)for(const k of Object.keys(lo))if(k!=='to'&&k!=='runTo')ro[k]=Math.max(mergeNum(ro[k]),mergeNum(lo[k]));
      rz.best=Math.max(mergeNum(rz.best),mergeNum(lz.best))}
     // 7.0 Season pass {v:1, season, xp, claimed:[levels], past:{season:{xp}}}: XP adds up within a season,
     // claimed levels are united, a newer season wins and the older one is kept in past with its best XP.

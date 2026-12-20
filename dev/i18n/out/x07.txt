@@ -1,0 +1,2163 @@
+#spades
+ru	пики
+uk	піки
+es	picas
+pt	espadas
+fr	pique
+de	Pik
+it	picche
+pl	piki
+cs	piky
+#hearts
+ru	червы
+uk	чирви
+es	corazones
+pt	copas
+fr	cœur
+de	Herz
+it	cuori
+pl	kiery
+cs	srdce
+#diamonds
+ru	бубны
+uk	бубни
+es	diamantes
+pt	ouros
+fr	carreau
+de	Karo
+it	quadri
+pl	karo
+cs	káry
+#clubs
+ru	трефы
+uk	трефи
+es	tréboles
+pt	paus
+fr	trèfle
+de	Kreuz
+it	fiori
+pl	trefle
+cs	kříže
+#Beginner
+ru	Новичок
+uk	Новачок
+es	Principiante
+pt	Iniciante
+fr	Débutant
+de	Anfänger
+it	Principiante
+pl	Początkujący
+cs	Začátečník
+#Intermediate
+ru	Средний
+uk	Середній
+es	Intermedio
+pt	Intermediário
+fr	Intermédiaire
+de	Mittel
+it	Intermedio
+pl	Średni
+cs	Mírně pokročilý
+#Advanced
+ru	Продвинутый
+uk	Просунутий
+es	Avanzado
+pt	Avançado
+fr	Avancé
+de	Fortgeschritten
+it	Avanzato
+pl	Zaawansowany
+cs	Pokročilý
+#Durak
+ru	Дурак
+uk	Дурень
+es	Durak
+pt	Durak
+fr	Durak
+de	Durak
+it	Durak
+pl	Durak
+cs	Durak
+#Left opponent
+ru	Соперник слева
+uk	Суперник ліворуч
+es	Rival de la izquierda
+pt	Adversário da esquerda
+fr	Adversaire de gauche
+de	Linker Gegner
+it	Avversario a sinistra
+pl	Przeciwnik z lewej
+cs	Soupeř vlevo
+#Right opponent
+ru	Соперник справа
+uk	Суперник праворуч
+es	Rival de la derecha
+pt	Adversário da direita
+fr	Adversaire de droite
+de	Rechter Gegner
+it	Avversario a destra
+pl	Przeciwnik z prawej
+cs	Soupeř vpravo
+#Your partner
+ru	Ваш партнёр
+uk	Ваш партнер
+es	Tu compañero
+pt	Seu parceiro
+fr	Votre partenaire
+de	Dein Partner
+it	Il tuo compagno
+pl	Twój partner
+cs	Tvůj partner
+#Daily puzzles
+ru	Головоломки дня
+uk	Головоломки дня
+es	Rompecabezas diarios
+pt	Quebra-cabeças diários
+fr	Énigmes du jour
+de	Tägliche Rätsel
+it	Rompicapi del giorno
+pl	Codzienne łamigłówki
+cs	Denní hádanky
+#Card Universe · Daily puzzles
+ru	Card Universe · Головоломки дня
+uk	Card Universe · Головоломки дня
+es	Card Universe · Rompecabezas diarios
+pt	Card Universe · Quebra-cabeças diários
+fr	Card Universe · Énigmes du jour
+de	Card Universe · Tägliche Rätsel
+it	Card Universe · Rompicapi del giorno
+pl	Card Universe · Codzienne łamigłówki
+cs	Card Universe · Denní hádanky
+#Puzzles
+ru	Головоломки
+uk	Головоломки
+es	Rompecabezas
+pt	Quebra-cabeças
+fr	Énigmes
+de	Rätsel
+it	Rompicapi
+pl	Łamigłówki
+cs	Hádanky
+#Start over
+ru	Начать заново
+uk	Почати знову
+es	Empezar de nuevo
+pt	Recomeçar
+fr	Recommencer
+de	Neu anfangen
+it	Ricomincia
+pl	Zacznij od nowa
+cs	Začít znovu
+#All achievements
+ru	Все достижения
+uk	Усі досягнення
+es	Todos los logros
+pt	Todas as conquistas
+fr	Tous les succès
+de	Alle Erfolge
+it	Tutti i traguardi
+pl	Wszystkie osiągnięcia
+cs	Všechny úspěchy
+#Coach Max
+ru	Тренер Макс
+uk	Тренер Макс
+es	Entrenador Max
+pt	Treinador Max
+fr	Coach Max
+de	Coach Max
+it	Coach Max
+pl	Trener Max
+cs	Trenér Max
+#Win from here
+ru	Выиграйте отсюда
+uk	Виграйте звідси
+es	Gana desde aquí
+pt	Vença a partir daqui
+fr	Gagnez à partir d’ici
+de	Gewinne von hier aus
+it	Vinci da qui
+pl	Wygraj z tej pozycji
+cs	Vyhraj odsud
+#Get rid of all your cards. Whoever is left holding cards at the end loses.
+ru	Избавьтесь от всех своих карт. Тот, у кого в конце останутся карты, проигрывает.
+uk	Позбудьтеся всіх своїх карт. Хто наприкінці залишиться з картами, програє.
+es	Quédate sin cartas. Quien termine con cartas en la mano pierde.
+pt	Livre-se de todas as suas cartas. Quem terminar com cartas na mão perde.
+fr	Débarrassez-vous de toutes vos cartes. Celui qui en a encore à la fin perd.
+de	Werde alle deine Karten los. Wer am Ende noch Karten hält, verliert.
+it	Liberati di tutte le tue carte. Chi alla fine resta con carte in mano perde.
+pl	Pozbądź się wszystkich kart. Kto na końcu zostanie z kartami, przegrywa.
+cs	Zbav se všech svých karet. Kdo na konci zůstane s kartami v ruce, prohrává.
+#Go out first
+ru	Избавьтесь от карт первым
+uk	Позбудьтеся карт першим
+es	Quédate sin cartas primero
+pt	Fique sem cartas primeiro
+fr	Videz votre main en premier
+de	Werde als Erster alle Karten los
+it	Finisci le carte per primo
+pl	Pozbądź się kart pierwszy
+cs	Zbav se karet jako první
+#Play all your cards before Max plays all of his.
+ru	Сыграйте все свои карты раньше, чем Макс сыграет свои.
+uk	Зіграйте всі свої карти раніше, ніж Макс зіграє свої.
+es	Juega todas tus cartas antes de que Max juegue las suyas.
+pt	Jogue todas as suas cartas antes que o Max jogue as dele.
+fr	Jouez toutes vos cartes avant que Max ne joue les siennes.
+de	Spiele alle deine Karten, bevor Max alle seine spielt.
+it	Gioca tutte le tue carte prima che Max giochi le sue.
+pl	Zagraj wszystkie karty, zanim Max zagra swoje.
+cs	Zahraj všechny své karty dřív, než Max zahraje své.
+#Take {0} of the last {1} tricks
+ru	Возьмите {0} из последних {1} взяток
+uk	Візьміть {0} з останніх {1} взяток
+es	Gana {0} de las últimas {1} bazas
+pt	Faça {0} das últimas {1} vazas
+fr	Remportez {0} des {1} derniers plis
+de	Hol {0} der letzten {1} Stiche
+it	Prendi {0} delle ultime {1} prese
+pl	Weź {0} z ostatnich {1} lew
+cs	Získej {0} z posledních {1} štychů
+#You play your own cards and your partner’s cards. A trick is one card from each player; the highest card of the first card’s symbol wins it, unless someone plays a spade (♠).
+ru	Вы ходите своими картами и картами партнёра. Взятка — это по одной карте от каждого игрока; её забирает старшая карта масти первой карты, если только кто-то не сыграл пику (♠).
+uk	Ви ходите своїми картами й картами партнера. Взятка — це по одній карті від кожного гравця; її забирає старша карта масті першої карти, якщо тільки хтось не зіграв піку (♠).
+es	Juegas tus cartas y las de tu compañero. Una baza es una carta de cada jugador; la gana la carta más alta del palo de la primera carta, salvo que alguien juegue una pica (♠).
+pt	Você joga as suas cartas e as do seu parceiro. Uma vaza é uma carta de cada jogador; ganha a carta mais alta do naipe da primeira carta, a não ser que alguém jogue uma espada (♠).
+fr	Vous jouez vos cartes et celles de votre partenaire. Un pli, c’est une carte de chaque joueur ; la plus haute carte de la couleur de la première carte le remporte, sauf si quelqu’un joue un pique (♠).
+de	Du spielst deine Karten und die deines Partners. Ein Stich ist eine Karte von jedem Spieler; die höchste Karte der Farbe der ersten Karte gewinnt ihn, außer jemand spielt ein Pik (♠).
+it	Giochi le tue carte e quelle del tuo compagno. Una presa è una carta per giocatore; la vince la carta più alta del seme della prima carta, a meno che qualcuno giochi una picche (♠).
+pl	Grasz swoimi kartami i kartami partnera. Lewa to jedna karta od każdego gracza; bierze ją najwyższa karta w kolorze pierwszej karty, chyba że ktoś zagra pika (♠).
+cs	Hraješ svými kartami i kartami partnera. Štych je jedna karta od každého hráče; bere ho nejvyšší karta v barvě první karty, pokud někdo nezahraje piku (♠).
+#Stronger symbol (trump): {0}
+ru	Козырная масть: {0}
+uk	Козирна масть: {0}
+es	Palo más fuerte (triunfo): {0}
+pt	Naipe mais forte (trunfo): {0}
+fr	Couleur la plus forte (atout) : {0}
+de	Stärkere Farbe (Trumpf): {0}
+it	Seme più forte (briscola): {0}
+pl	Silniejszy kolor (atut): {0}
+cs	Silnější barva (trumf): {0}
+#No cards left to draw
+ru	Колода закончилась
+uk	Колода закінчилася
+es	No quedan cartas para robar
+pt	Não há cartas para comprar
+fr	Plus de cartes à piocher
+de	Keine Karten mehr zum Ziehen
+it	Non ci sono più carte da pescare
+pl	Nie ma już kart do dobrania
+cs	Už nejsou karty k líznutí
+#All cards are face up
+ru	Все карты открыты
+uk	Усі карти відкриті
+es	Todas las cartas están boca arriba
+pt	Todas as cartas estão viradas para cima
+fr	Toutes les cartes sont visibles
+de	Alle Karten liegen offen
+it	Tutte le carte sono scoperte
+pl	Wszystkie karty są odkryte
+cs	Všechny karty jsou odkryté
+#Match the symbol or the number
+ru	Совпадение по масти или значению
+uk	Збіг за мастю або значенням
+es	Coincide el palo o el número
+pt	Combine o naipe ou o número
+fr	Même couleur ou même valeur
+de	Gleiche Farbe oder gleicher Wert
+it	Stesso seme o stesso numero
+pl	Ten sam kolor lub ta sama wartość
+cs	Stejná barva nebo hodnota
+#An 8 can be played on anything
+ru	Восьмёрку можно положить на любую карту
+uk	Вісімку можна покласти на будь-яку карту
+es	Un 8 se puede jugar sobre cualquier carta
+pt	Um 8 pode ser jogado sobre qualquer carta
+fr	Un 8 se joue sur n’importe quelle carte
+de	Eine 8 passt auf jede Karte
+it	Un 8 si può giocare su qualsiasi carta
+pl	Ósemkę można zagrać na dowolną kartę
+cs	Osmičku lze zahrát na cokoli
+#Draw pile: {0} cards, shown in order
+ru	Колода: {0} карт, видны по порядку
+uk	Колода: {0} карт, видно по порядку
+es	Mazo: {0} cartas, a la vista y en orden
+pt	Monte: {0} cartas, visíveis e em ordem
+fr	Pioche : {0} cartes, visibles dans l’ordre
+de	Nachziehstapel: {0} Karten, offen in Reihenfolge
+it	Mazzo: {0} carte, visibili in ordine
+pl	Talia: {0} karty, widoczne po kolei
+cs	Balíček: {0} karty, odkryté popořadě
+#Follow the first card’s symbol if you can
+ru	Ходите в масть первой карты, если можете
+uk	Ходіть у масть першої карти, якщо можете
+es	Sigue el palo de la primera carta si puedes
+pt	Siga o naipe da primeira carta se puder
+fr	Fournissez la couleur de la première carte si possible
+de	Bediene die Farbe der ersten Karte, wenn du kannst
+it	Rispondi al seme della prima carta se puoi
+pl	Dokładaj do koloru pierwszej karty, jeśli możesz
+cs	Přiznávej barvu první karty, pokud můžeš
+#Spades (♠) beat other symbols
+ru	Пики (♠) бьют другие масти
+uk	Піки (♠) б’ють інші масті
+es	Las picas (♠) ganan a los demás palos
+pt	As espadas (♠) vencem os outros naipes
+fr	Les piques (♠) battent les autres couleurs
+de	Pik (♠) schlägt die anderen Farben
+it	Le picche (♠) battono gli altri semi
+pl	Piki (♠) biją inne kolory
+cs	Piky (♠) přebíjejí ostatní barvy
+#Spades cannot be led until one has been played
+ru	С пик нельзя начинать, пока пику не сыграли
+uk	З пік не можна починати, доки піку не зіграли
+es	No se puede salir con picas hasta que se haya jugado una
+pt	Não se pode abrir com espadas até que uma seja jogada
+fr	On ne peut pas entamer à pique avant qu’un pique ait été joué
+de	Pik darf erst ausgespielt werden, wenn schon ein Pik gefallen ist
+it	Non si può aprire con picche finché non ne è stata giocata una
+pl	Nie można wyjść pikiem, dopóki nie zagrano żadnego pika
+cs	Pikou nelze vynést, dokud nebyla zahrána žádná pika
+#You add {0} to the cards Max must pick up.
+ru	Вы подкидываете {0} к картам, которые Макс забирает.
+uk	Ви підкидаєте {0} до карт, які Макс забирає.
+es	Añades {0} a las cartas que Max debe recoger.
+pt	Você junta {0} às cartas que o Max tem de recolher.
+fr	Vous ajoutez {0} aux cartes que Max doit ramasser.
+de	Du legst {0} zu den Karten, die Max aufnehmen muss.
+it	Aggiungi {0} alle carte che Max deve raccogliere.
+pl	Dokładasz {0} do kart, które Max musi zebrać.
+cs	Přihazuješ {0} ke kartám, které Max musí sebrat.
+#Max adds {0} to the cards you must pick up.
+ru	Макс подкидывает {0} к картам, которые забираете вы.
+uk	Макс підкидає {0} до карт, які забираєте ви.
+es	Max añade {0} a las cartas que debes recoger.
+pt	O Max junta {0} às cartas que você tem de recolher.
+fr	Max ajoute {0} aux cartes que vous devez ramasser.
+de	Max legt {0} zu den Karten, die du aufnehmen musst.
+it	Max aggiunge {0} alle carte che devi raccogliere.
+pl	Max dokłada {0} do kart, które musisz zebrać.
+cs	Max přihazuje {0} ke kartám, které musíš sebrat.
+#You add {0} to the attack.
+ru	Вы подкидываете {0}.
+uk	Ви підкидаєте {0}.
+es	Añades {0} al ataque.
+pt	Você junta {0} ao ataque.
+fr	Vous ajoutez {0} à l’attaque.
+de	Du legst {0} zum Angriff dazu.
+it	Aggiungi {0} all’attacco.
+pl	Dokładasz {0} do ataku.
+cs	Přihazuješ {0} k útoku.
+#Max adds {0} to the attack.
+ru	Макс подкидывает {0}.
+uk	Макс підкидає {0}.
+es	Max añade {0} al ataque.
+pt	O Max junta {0} ao ataque.
+fr	Max ajoute {0} à l’attaque.
+de	Max legt {0} zum Angriff dazu.
+it	Max aggiunge {0} all’attacco.
+pl	Max dokłada {0} do ataku.
+cs	Max přihazuje {0} k útoku.
+#You attack with {0}.
+ru	Вы ходите картой {0}.
+uk	Ви ходите картою {0}.
+es	Atacas con {0}.
+pt	Você ataca com {0}.
+fr	Vous attaquez avec {0}.
+de	Du greifst mit {0} an.
+it	Attacchi con {0}.
+pl	Atakujesz kartą {0}.
+cs	Útočíš kartou {0}.
+#Max attacks with {0}.
+ru	Макс ходит картой {0}.
+uk	Макс ходить картою {0}.
+es	Max ataca con {0}.
+pt	O Max ataca com {0}.
+fr	Max attaque avec {0}.
+de	Max greift mit {0} an.
+it	Max attacca con {0}.
+pl	Max atakuje kartą {0}.
+cs	Max útočí kartou {0}.
+#You cover {0} with {1}.
+ru	Вы бьёте {0} картой {1}.
+uk	Ви б’єте {0} картою {1}.
+es	Cubres {0} con {1}.
+pt	Você cobre {0} com {1}.
+fr	Vous couvrez {0} avec {1}.
+de	Du deckst {0} mit {1}.
+it	Copri {0} con {1}.
+pl	Przebijasz {0} kartą {1}.
+cs	Přebíjíš {0} kartou {1}.
+#Max covers {0} with {1}.
+ru	Макс бьёт {0} картой {1}.
+uk	Макс б’є {0} картою {1}.
+es	Max cubre {0} con {1}.
+pt	O Max cobre {0} com {1}.
+fr	Max couvre {0} avec {1}.
+de	Max deckt {0} mit {1}.
+it	Max copre {0} con {1}.
+pl	Max przebija {0} kartą {1}.
+cs	Max přebíjí {0} kartou {1}.
+#You pick up the cards from the table.
+ru	Вы забираете карты со стола.
+uk	Ви забираєте карти зі столу.
+es	Recoges las cartas de la mesa.
+pt	Você recolhe as cartas da mesa.
+fr	Vous ramassez les cartes de la table.
+de	Du nimmst die Karten vom Tisch auf.
+it	Raccogli le carte dal tavolo.
+pl	Zbierasz karty ze stołu.
+cs	Sbíráš karty ze stolu.
+#Max picks up the cards from the table.
+ru	Макс забирает карты со стола.
+uk	Макс забирає карти зі столу.
+es	Max recoge las cartas de la mesa.
+pt	O Max recolhe as cartas da mesa.
+fr	Max ramasse les cartes de la table.
+de	Max nimmt die Karten vom Tisch auf.
+it	Max raccoglie le carte dal tavolo.
+pl	Max zbiera karty ze stołu.
+cs	Max sbírá karty ze stolu.
+#You stop adding cards.
+ru	Вы больше не подкидываете.
+uk	Ви більше не підкидаєте.
+es	Dejas de añadir cartas.
+pt	Você para de juntar cartas.
+fr	Vous arrêtez d’ajouter des cartes.
+de	Du legst keine Karten mehr dazu.
+it	Smetti di aggiungere carte.
+pl	Przestajesz dokładać karty.
+cs	Přestáváš přihazovat.
+#Max stops adding cards.
+ru	Макс больше не подкидывает.
+uk	Макс більше не підкидає.
+es	Max deja de añadir cartas.
+pt	O Max para de juntar cartas.
+fr	Max arrête d’ajouter des cartes.
+de	Max legt keine Karten mehr dazu.
+it	Max smette di aggiungere carte.
+pl	Max przestaje dokładać karty.
+cs	Max přestává přihazovat.
+#You end the attack. The covered cards leave the table.
+ru	Вы заканчиваете атаку. Отбитые карты уходят в отбой.
+uk	Ви завершуєте атаку. Відбиті карти йдуть у відбій.
+es	Terminas el ataque. Las cartas cubiertas salen de la mesa.
+pt	Você termina o ataque. As cartas cobertas saem da mesa.
+fr	Vous terminez l’attaque. Les cartes couvertes quittent la table.
+de	Du beendest den Angriff. Die gedeckten Karten verlassen den Tisch.
+it	Termini l’attacco. Le carte coperte lasciano il tavolo.
+pl	Kończysz atak. Przebite karty schodzą ze stołu.
+cs	Končíš útok. Přebité karty odcházejí ze stolu.
+#Max ends the attack. The covered cards leave the table.
+ru	Макс заканчивает атаку. Отбитые карты уходят в отбой.
+uk	Макс завершує атаку. Відбиті карти йдуть у відбій.
+es	Max termina el ataque. Las cartas cubiertas salen de la mesa.
+pt	O Max termina o ataque. As cartas cobertas saem da mesa.
+fr	Max termine l’attaque. Les cartes couvertes quittent la table.
+de	Max beendet den Angriff. Die gedeckten Karten verlassen den Tisch.
+it	Max termina l’attacco. Le carte coperte lasciano il tavolo.
+pl	Max kończy atak. Przebite karty schodzą ze stołu.
+cs	Max končí útok. Přebité karty odcházejí ze stolu.
+#You play {0} and choose {1}.
+ru	Вы кладёте {0} и выбираете масть: {1}.
+uk	Ви кладете {0} і обираєте масть: {1}.
+es	Juegas {0} y eliges {1}.
+pt	Você joga {0} e escolhe {1}.
+fr	Vous jouez {0} et choisissez {1}.
+de	Du spielst {0} und wählst {1}.
+it	Giochi {0} e scegli {1}.
+pl	Zagrywasz {0} i wybierasz {1}.
+cs	Hraješ {0} a volíš {1}.
+#Max plays {0} and chooses {1}.
+ru	Макс кладёт {0} и выбирает масть: {1}.
+uk	Макс кладе {0} і обирає масть: {1}.
+es	Max juega {0} y elige {1}.
+pt	O Max joga {0} e escolhe {1}.
+fr	Max joue {0} et choisit {1}.
+de	Max spielt {0} und wählt {1}.
+it	Max gioca {0} e sceglie {1}.
+pl	Max zagrywa {0} i wybiera {1}.
+cs	Max hraje {0} a volí {1}.
+#You play {0}.
+ru	Вы кладёте {0}.
+uk	Ви кладете {0}.
+es	Juegas {0}.
+pt	Você joga {0}.
+fr	Vous jouez {0}.
+de	Du spielst {0}.
+it	Giochi {0}.
+pl	Zagrywasz {0}.
+cs	Hraješ {0}.
+#Max plays {0}.
+ru	Макс кладёт {0}.
+uk	Макс кладе {0}.
+es	Max juega {0}.
+pt	O Max joga {0}.
+fr	Max joue {0}.
+de	Max spielt {0}.
+it	Max gioca {0}.
+pl	Max zagrywa {0}.
+cs	Max hraje {0}.
+#You draw {0}.
+ru	Вы берёте из колоды {0}.
+uk	Ви берете з колоди {0}.
+es	Robas {0}.
+pt	Você compra {0}.
+fr	Vous piochez {0}.
+de	Du ziehst {0}.
+it	Peschi {0}.
+pl	Dobierasz {0}.
+cs	Lízáš si {0}.
+#Max draws {0}.
+ru	Макс берёт из колоды {0}.
+uk	Макс бере з колоди {0}.
+es	Max roba {0}.
+pt	O Max compra {0}.
+fr	Max pioche {0}.
+de	Max zieht {0}.
+it	Max pesca {0}.
+pl	Max dobiera {0}.
+cs	Max si lízá {0}.
+#You cannot play and there is nothing to draw, so you pass.
+ru	Вам нечем ходить и брать нечего, поэтому вы пропускаете ход.
+uk	Вам нічим ходити і брати нічого, тож ви пропускаєте хід.
+es	No puedes jugar y no hay nada que robar, así que pasas.
+pt	Você não pode jogar e não há nada para comprar, então passa.
+fr	Vous ne pouvez pas jouer et il n’y a rien à piocher, donc vous passez.
+de	Du kannst nicht spielen und nichts ziehen, also passt du.
+it	Non puoi giocare e non c’è niente da pescare, quindi passi.
+pl	Nie możesz zagrać i nie ma czego dobrać, więc pasujesz.
+cs	Nemůžeš hrát a není co líznout, takže pasuješ.
+#Max cannot play and there is nothing to draw, so he passes.
+ru	Максу нечем ходить и брать нечего, поэтому он пропускает ход.
+uk	Максу нічим ходити і брати нічого, тож він пропускає хід.
+es	Max no puede jugar y no hay nada que robar, así que pasa.
+pt	O Max não pode jogar e não há nada para comprar, então passa.
+fr	Max ne peut pas jouer et il n’y a rien à piocher, donc il passe.
+de	Max kann nicht spielen und nichts ziehen, also passt er.
+it	Max non può giocare e non c’è niente da pescare, quindi passa.
+pl	Max nie może zagrać i nie ma czego dobrać, więc pasuje.
+cs	Max nemůže hrát a není co líznout, takže pasuje.
+#You keep the card you drew.
+ru	Вы оставляете взятую карту себе.
+uk	Ви залишаєте взяту карту собі.
+es	Te quedas con la carta que robaste.
+pt	Você fica com a carta que comprou.
+fr	Vous gardez la carte piochée.
+de	Du behältst die gezogene Karte.
+it	Tieni la carta che hai pescato.
+pl	Zatrzymujesz dobraną kartę.
+cs	Necháváš si líznutou kartu.
+#Max keeps the card he drew.
+ru	Макс оставляет взятую карту себе.
+uk	Макс залишає взяту карту собі.
+es	Max se queda con la carta que robó.
+pt	O Max fica com a carta que comprou.
+fr	Max garde la carte piochée.
+de	Max behält die gezogene Karte.
+it	Max tiene la carta che ha pescato.
+pl	Max zatrzymuje dobraną kartę.
+cs	Max si nechává líznutou kartu.
+#The left opponent plays {0}.
+ru	Соперник слева кладёт {0}.
+uk	Суперник ліворуч кладе {0}.
+es	El rival de la izquierda juega {0}.
+pt	O adversário da esquerda joga {0}.
+fr	L’adversaire de gauche joue {0}.
+de	Der linke Gegner spielt {0}.
+it	L’avversario a sinistra gioca {0}.
+pl	Przeciwnik z lewej zagrywa {0}.
+cs	Soupeř vlevo hraje {0}.
+#Your partner plays {0}.
+ru	Ваш партнёр кладёт {0}.
+uk	Ваш партнер кладе {0}.
+es	Tu compañero juega {0}.
+pt	Seu parceiro joga {0}.
+fr	Votre partenaire joue {0}.
+de	Dein Partner spielt {0}.
+it	Il tuo compagno gioca {0}.
+pl	Twój partner zagrywa {0}.
+cs	Tvůj partner hraje {0}.
+#The right opponent plays {0}.
+ru	Соперник справа кладёт {0}.
+uk	Суперник праворуч кладе {0}.
+es	El rival de la derecha juega {0}.
+pt	O adversário da direita joga {0}.
+fr	L’adversaire de droite joue {0}.
+de	Der rechte Gegner spielt {0}.
+it	L’avversario a destra gioca {0}.
+pl	Przeciwnik z prawej zagrywa {0}.
+cs	Soupeř vpravo hraje {0}.
+#You win the trick.
+ru	Вы берёте взятку.
+uk	Ви берете взятку.
+es	Ganas la baza.
+pt	Você ganha a vaza.
+fr	Vous remportez le pli.
+de	Du gewinnst den Stich.
+it	Vinci la presa.
+pl	Bierzesz lewę.
+cs	Bereš štych.
+#The left opponent wins the trick.
+ru	Взятку берёт соперник слева.
+uk	Взятку бере суперник ліворуч.
+es	El rival de la izquierda gana la baza.
+pt	O adversário da esquerda ganha a vaza.
+fr	L’adversaire de gauche remporte le pli.
+de	Der linke Gegner gewinnt den Stich.
+it	L’avversario a sinistra vince la presa.
+pl	Lewę bierze przeciwnik z lewej.
+cs	Štych bere soupeř vlevo.
+#Your partner wins the trick.
+ru	Взятку берёт ваш партнёр.
+uk	Взятку бере ваш партнер.
+es	Tu compañero gana la baza.
+pt	Seu parceiro ganha a vaza.
+fr	Votre partenaire remporte le pli.
+de	Dein Partner gewinnt den Stich.
+it	Il tuo compagno vince la presa.
+pl	Lewę bierze twój partner.
+cs	Štych bere tvůj partner.
+#The right opponent wins the trick.
+ru	Взятку берёт соперник справа.
+uk	Взятку бере суперник праворуч.
+es	El rival de la derecha gana la baza.
+pt	O adversário da direita ganha a vaza.
+fr	L’adversaire de droite remporte le pli.
+de	Der rechte Gegner gewinnt den Stich.
+it	L’avversario a destra vince la presa.
+pl	Lewę bierze przeciwnik z prawej.
+cs	Štych bere soupeř vpravo.
+#Max makes a move.
+ru	Макс делает ход.
+uk	Макс робить хід.
+es	Max hace una jugada.
+pt	O Max faz uma jogada.
+fr	Max joue un coup.
+de	Max macht einen Zug.
+it	Max fa una mossa.
+pl	Max wykonuje ruch.
+cs	Max táhne.
+#Give Max {0} as well
+ru	Подкиньте Максу ещё {0}
+uk	Підкиньте Максу ще {0}
+es	Dale también {0} a Max
+pt	Dê também {0} ao Max
+fr	Donnez aussi {0} à Max
+de	Gib Max auch {0}
+it	Dai anche {0} a Max
+pl	Daj Maxowi także {0}
+cs	Dej Maxovi i {0}
+#Add {0} to the attack
+ru	Подкиньте {0}
+uk	Підкиньте {0}
+es	Añade {0} al ataque
+pt	Junte {0} ao ataque
+fr	Ajoutez {0} à l’attaque
+de	Lege {0} zum Angriff dazu
+it	Aggiungi {0} all’attacco
+pl	Dołóż {0} do ataku
+cs	Přihoď {0} k útoku
+#Cover {0} with {1}
+ru	Побейте {0} картой {1}
+uk	Побийте {0} картою {1}
+es	Cubre {0} con {1}
+pt	Cubra {0} com {1}
+fr	Couvrez {0} avec {1}
+de	Decke {0} mit {1}
+it	Copri {0} con {1}
+pl	Przebij {0} kartą {1}
+cs	Přebij {0} kartou {1}
+#Pick up the cards
+ru	Взять карты
+uk	Взяти карти
+es	Recoger las cartas
+pt	Recolher as cartas
+fr	Ramasser les cartes
+de	Karten aufnehmen
+it	Raccogli le carte
+pl	Zbierz karty
+cs	Sebrat karty
+#Stop adding cards
+ru	Больше не подкидывать
+uk	Більше не підкидати
+es	Dejar de añadir cartas
+pt	Parar de juntar cartas
+fr	Arrêter d’ajouter
+de	Nichts mehr dazulegen
+it	Smetti di aggiungere
+pl	Przestań dokładać
+cs	Už nepřihazovat
+#End the attack
+ru	Бито
+uk	Відбій
+es	Terminar el ataque
+pt	Terminar o ataque
+fr	Terminer l’attaque
+de	Angriff beenden
+it	Termina l’attacco
+pl	Zakończ atak
+cs	Ukončit útok
+#Play {0} and choose {1}
+ru	Положите {0} и выберите масть: {1}
+uk	Покладіть {0} і оберіть масть: {1}
+es	Juega {0} y elige {1}
+pt	Jogue {0} e escolha {1}
+fr	Jouez {0} et choisissez {1}
+de	Spiele {0} und wähle {1}
+it	Gioca {0} e scegli {1}
+pl	Zagraj {0} i wybierz {1}
+cs	Zahraj {0} a zvol {1}
+#Keep the card you drew
+ru	Оставить взятую карту
+uk	Залишити взяту карту
+es	Quedarte con la carta robada
+pt	Ficar com a carta comprada
+fr	Garder la carte piochée
+de	Gezogene Karte behalten
+it	Tieni la carta pescata
+pl	Zatrzymaj dobraną kartę
+cs	Nechat si líznutou kartu
+#Play {0} from your partner’s hand
+ru	Сыграйте {0} из руки партнёра
+uk	Зіграйте {0} з руки партнера
+es	Juega {0} de la mano de tu compañero
+pt	Jogue {0} da mão do seu parceiro
+fr	Jouez {0} de la main de votre partenaire
+de	Spiele {0} aus der Hand deines Partners
+it	Gioca {0} dalla mano del tuo compagno
+pl	Zagraj {0} z ręki partnera
+cs	Zahraj {0} z ruky partnera
+#Make a move
+ru	Сделайте ход
+uk	Зробіть хід
+es	Haz una jugada
+pt	Faça uma jogada
+fr	Jouez un coup
+de	Mach einen Zug
+it	Fai una mossa
+pl	Wykonaj ruch
+cs	Táhni
+#Find an attack that Max cannot cover.
+ru	Найдите ход, который Макс не сможет побить.
+uk	Знайдіть хід, який Макс не зможе побити.
+es	Busca un ataque que Max no pueda cubrir.
+pt	Procure um ataque que o Max não consiga cobrir.
+fr	Trouvez une attaque que Max ne peut pas couvrir.
+de	Finde einen Angriff, den Max nicht decken kann.
+it	Trova un attacco che Max non può coprire.
+pl	Znajdź atak, którego Max nie przebije.
+cs	Najdi útok, který Max nedokáže přebít.
+#Max has no card that can cover {0}.
+ru	У Макса нет карты, которой можно побить {0}.
+uk	У Макса немає карти, якою можна побити {0}.
+es	Max no tiene ninguna carta que cubra {0}.
+pt	O Max não tem nenhuma carta que cubra {0}.
+fr	Max n’a aucune carte pour couvrir {0}.
+de	Max hat keine Karte, die {0} decken kann.
+it	Max non ha nessuna carta per coprire {0}.
+pl	Max nie ma karty, którą przebije {0}.
+cs	Max nemá kartu, kterou by přebil {0}.
+#Make Max use up his cards of the stronger symbol.
+ru	Заставьте Макса потратить козыри.
+uk	Змусьте Макса витратити козирі.
+es	Haz que Max gaste sus cartas del palo más fuerte.
+pt	Faça o Max gastar as cartas do naipe mais forte.
+fr	Obligez Max à utiliser ses cartes de la couleur la plus forte.
+de	Bring Max dazu, seine Karten der stärkeren Farbe zu verbrauchen.
+it	Costringi Max a usare le carte del seme più forte.
+pl	Zmuś Maxa do zużycia kart silniejszego koloru.
+cs	Donuť Maxe vypotřebovat karty silnější barvy.
+#Max can only cover {0} with a card of the stronger symbol.
+ru	Макс может побить {0} только козырем.
+uk	Макс може побити {0} лише козирем.
+es	Max solo puede cubrir {0} con una carta del palo más fuerte.
+pt	O Max só consegue cobrir {0} com uma carta do naipe mais forte.
+fr	Max ne peut couvrir {0} qu’avec une carte de la couleur la plus forte.
+de	Max kann {0} nur mit einer Karte der stärkeren Farbe decken.
+it	Max può coprire {0} solo con una carta del seme più forte.
+pl	Max może przebić {0} tylko kartą silniejszego koloru.
+cs	Max může {0} přebít jen kartou silnější barvy.
+#Cards with the same number or letter can go into the same attack.
+ru	Карты того же достоинства можно подкинуть в ту же атаку.
+uk	Карти того самого значення можна підкинути в ту саму атаку.
+es	Las cartas con el mismo número o letra pueden ir en el mismo ataque.
+pt	Cartas com o mesmo número ou letra podem entrar no mesmo ataque.
+fr	Les cartes de même valeur peuvent rejoindre la même attaque.
+de	Karten mit gleichem Wert dürfen in denselben Angriff.
+it	Le carte con lo stesso numero o lettera possono entrare nello stesso attacco.
+pl	Karty o tej samej wartości można dołożyć do tego samego ataku.
+cs	Karty se stejnou hodnotou můžeš přihodit do stejného útoku.
+#You hold another {0}, so you can add it to this attack.
+ru	У вас есть ещё одна карта {0}, её можно подкинуть в эту атаку.
+uk	У вас є ще одна карта {0}, її можна підкинути в цю атаку.
+es	Tienes otra carta {0}, así que puedes añadirla a este ataque.
+pt	Você tem outra carta {0}, então pode juntá-la a este ataque.
+fr	Vous avez une autre carte {0}, vous pouvez donc l’ajouter à cette attaque.
+de	Du hast noch eine {0}, also kannst du sie zu diesem Angriff legen.
+it	Hai un’altra carta {0}, quindi puoi aggiungerla a questo attacco.
+pl	Masz jeszcze jedną kartę {0}, więc możesz dołożyć ją do tego ataku.
+cs	Máš ještě jednu kartu {0}, takže ji můžeš přihodit k tomuto útoku.
+#When Max picks up, you can give him more cards with matching numbers.
+ru	Когда Макс берёт, можно подкинуть ему ещё карты того же достоинства.
+uk	Коли Макс бере, можна підкинути йому ще карти того самого значення.
+es	Cuando Max recoge, puedes darle más cartas con números iguales.
+pt	Quando o Max recolhe, você pode lhe dar mais cartas com números iguais.
+fr	Quand Max ramasse, vous pouvez lui donner d’autres cartes de même valeur.
+de	Wenn Max aufnimmt, kannst du ihm weitere Karten mit gleichem Wert geben.
+it	Quando Max raccoglie, puoi dargli altre carte con lo stesso numero.
+pl	Gdy Max zbiera, możesz dołożyć mu więcej kart o tej samej wartości.
+cs	Když Max sbírá, můžeš mu přihodit další karty se stejnou hodnotou.
+#Max is picking up anyway, so {0} goes to him and leaves your hand.
+ru	Макс всё равно берёт, так что {0} уходит к нему, а не остаётся у вас.
+uk	Макс однаково бере, тож {0} іде до нього, а не залишається у вас.
+es	Max recoge de todos modos, así que {0} se va con él y sale de tu mano.
+pt	O Max vai recolher de qualquer forma, então {0} vai para ele e sai da sua mão.
+fr	Max ramasse de toute façon, donc {0} va chez lui et quitte votre main.
+de	Max nimmt sowieso auf, also geht {0} zu ihm und verlässt deine Hand.
+it	Max raccoglie comunque, quindi {0} va a lui e lascia la tua mano.
+pl	Max i tak zbiera, więc {0} trafia do niego i opuszcza twoją rękę.
+cs	Max stejně sbírá, takže {0} jde k němu a zmizí ti z ruky.
+#When Max picks up, think about which cards you want to keep.
+ru	Когда Макс берёт, подумайте, какие карты лучше оставить себе.
+uk	Коли Макс бере, подумайте, які карти краще залишити собі.
+es	Cuando Max recoge, piensa qué cartas quieres guardar.
+pt	Quando o Max recolhe, pense em quais cartas quer guardar.
+fr	Quand Max ramasse, réfléchissez aux cartes que vous voulez garder.
+de	Wenn Max aufnimmt, überlege, welche Karten du behalten willst.
+it	Quando Max raccoglie, pensa a quali carte vuoi tenere.
+pl	Gdy Max zbiera, pomyśl, które karty chcesz zatrzymać.
+cs	Když Max sbírá, rozmysli si, které karty si chceš nechat.
+#Keep your remaining cards: giving them to Max now would help him later.
+ru	Оставьте остальные карты себе: если отдать их Максу сейчас, это поможет ему потом.
+uk	Залиште решту карт собі: якщо віддати їх Максу зараз, це допоможе йому потім.
+es	Guarda tus cartas restantes: dárselas ahora a Max le ayudaría después.
+pt	Guarde as cartas restantes: dá-las agora ao Max o ajudaria depois.
+fr	Gardez vos cartes restantes : les donner à Max maintenant l’aiderait plus tard.
+de	Behalte deine übrigen Karten: Würdest du sie Max jetzt geben, hülfe ihm das später.
+it	Tieni le carte che ti restano: darle ora a Max lo aiuterebbe dopo.
+pl	Zatrzymaj pozostałe karty: oddanie ich teraz Maxowi pomogłoby mu później.
+cs	Nech si zbylé karty: kdybys je teď dal Maxovi, později by mu pomohly.
+#Keep your cards of the stronger symbol for later.
+ru	Приберегите козыри на потом.
+uk	Збережіть козирі на потім.
+es	Guarda tus cartas del palo más fuerte para después.
+pt	Guarde as cartas do naipe mais forte para depois.
+fr	Gardez vos cartes de la couleur la plus forte pour plus tard.
+de	Hebe deine Karten der stärkeren Farbe für später auf.
+it	Tieni le carte del seme più forte per dopo.
+pl	Zachowaj karty silniejszego koloru na później.
+cs	Karty silnější barvy si nech na později.
+#You cover with an ordinary card and keep your stronger cards for later.
+ru	Вы бьёте обычной картой и бережёте козыри на потом.
+uk	Ви б’єте звичайною картою і бережете козирі на потім.
+es	Cubres con una carta normal y guardas las más fuertes para después.
+pt	Você cobre com uma carta comum e guarda as mais fortes para depois.
+fr	Vous couvrez avec une carte ordinaire et gardez les plus fortes pour plus tard.
+de	Du deckst mit einer gewöhnlichen Karte und hebst die stärkeren für später auf.
+it	Copri con una carta normale e tieni quelle più forti per dopo.
+pl	Przebijasz zwykłą kartą i zachowujesz silniejsze na później.
+cs	Přebíjíš obyčejnou kartou a silnější si necháváš na později.
+#Cover in a way that leaves Max nothing to add.
+ru	Отбивайтесь так, чтобы Максу нечего было подкинуть.
+uk	Відбивайтеся так, щоб Максу не було чого підкинути.
+es	Cubre de forma que Max no tenga nada que añadir.
+pt	Cubra de forma que o Max não tenha nada para juntar.
+fr	Couvrez de façon à ce que Max n’ait rien à ajouter.
+de	Decke so, dass Max nichts mehr dazulegen kann.
+it	Copri in modo che Max non abbia niente da aggiungere.
+pl	Przebijaj tak, by Max nie miał czego dołożyć.
+cs	Přebíjej tak, aby Max neměl co přihodit.
+#After this, Max has no card with a matching number or letter to add.
+ru	После этого Максу нечего подкинуть: у него нет карт того же достоинства.
+uk	Після цього Максу нічого підкинути: у нього немає карт того самого значення.
+es	Después de esto, Max no tiene ninguna carta con el mismo número o letra para añadir.
+pt	Depois disso, o Max não tem carta com o mesmo número ou letra para juntar.
+fr	Après cela, Max n’a plus de carte de même valeur à ajouter.
+de	Danach hat Max keine Karte mit passendem Wert mehr zum Dazulegen.
+it	Dopo questo, Max non ha carte con lo stesso numero o lettera da aggiungere.
+pl	Potem Max nie ma karty o pasującej wartości do dołożenia.
+cs	Potom Max nemá kartu se stejnou hodnotou, kterou by přihodil.
+#Picking up the cards can be the winning move.
+ru	Иногда выигрывает тот, кто берёт карты.
+uk	Іноді виграє той, хто бере карти.
+es	Recoger las cartas puede ser la jugada ganadora.
+pt	Recolher as cartas pode ser a jogada vencedora.
+fr	Ramasser les cartes peut être le coup gagnant.
+de	Die Karten aufzunehmen kann der Gewinnzug sein.
+it	Raccogliere le carte può essere la mossa vincente.
+pl	Zebranie kart może być ruchem wygrywającym.
+cs	Sebrat karty může být vítězný tah.
+#Picking up is right here: covering now would leave you without good answers later.
+ru	Здесь правильно взять: если отбиваться сейчас, потом не останется хороших ответов.
+uk	Тут правильно взяти: якщо відбиватися зараз, потім не залишиться добрих відповідей.
+es	Aquí lo correcto es recoger: cubrir ahora te dejaría sin buenas respuestas después.
+pt	Aqui o certo é recolher: cobrir agora deixaria você sem boas respostas depois.
+fr	Ici, il faut ramasser : couvrir maintenant vous laisserait sans bonne réponse ensuite.
+de	Hier ist Aufnehmen richtig: Jetzt zu decken ließe dich später ohne gute Antworten.
+it	Qui è giusto raccogliere: coprire ora ti lascerebbe senza buone risposte dopo.
+pl	Tu trzeba zebrać: przebijanie teraz zostawiłoby cię później bez dobrych odpowiedzi.
+cs	Tady je správné sebrat: přebíjení teď by tě později nechalo bez dobrých odpovědí.
+#You do not have to add every card you can.
+ru	Не обязательно подкидывать всё, что можно.
+uk	Не обов’язково підкидати все, що можна.
+es	No tienes que añadir todas las cartas que puedas.
+pt	Você não precisa juntar todas as cartas que puder.
+fr	Vous n’êtes pas obligé d’ajouter toutes les cartes possibles.
+de	Du musst nicht jede mögliche Karte dazulegen.
+it	Non devi aggiungere tutte le carte che puoi.
+pl	Nie musisz dokładać każdej karty, którą możesz.
+cs	Nemusíš přihodit každou kartu, kterou můžeš.
+#End the attack now and keep your other cards for later.
+ru	Скажите «бито» сейчас и сохраните остальные карты на потом.
+uk	Скажіть «відбій» зараз і збережіть решту карт на потім.
+es	Termina el ataque ahora y guarda las demás cartas para después.
+pt	Termine o ataque agora e guarde as outras cartas para depois.
+fr	Terminez l’attaque maintenant et gardez vos autres cartes pour plus tard.
+de	Beende den Angriff jetzt und hebe deine anderen Karten für später auf.
+it	Termina l’attacco ora e tieni le altre carte per dopo.
+pl	Zakończ teraz atak i zachowaj pozostałe karty na później.
+cs	Ukonči teď útok a ostatní karty si nech na později.
+#The order of your attacks matters. Think a few moves ahead.
+ru	Важен порядок ходов. Подумайте на несколько ходов вперёд.
+uk	Важливий порядок ходів. Подумайте на кілька ходів уперед.
+es	El orden de tus ataques importa. Piensa unas jugadas por adelantado.
+pt	A ordem dos seus ataques importa. Pense algumas jogadas à frente.
+fr	L’ordre de vos attaques compte. Réfléchissez quelques coups à l’avance.
+de	Die Reihenfolge deiner Angriffe zählt. Denk ein paar Züge voraus.
+it	L’ordine dei tuoi attacchi conta. Pensa qualche mossa avanti.
+pl	Kolejność ataków ma znaczenie. Myśl kilka ruchów do przodu.
+cs	Na pořadí útoků záleží. Mysli pár tahů dopředu.
+#An 8 can switch to a symbol Max does not have.
+ru	Восьмёркой можно заказать масть, которой у Макса нет.
+uk	Вісімкою можна замовити масть, якої в Макса немає.
+es	Un 8 puede cambiar a un palo que Max no tiene.
+pt	Um 8 pode mudar para um naipe que o Max não tem.
+fr	Un 8 peut passer à une couleur que Max n’a pas.
+de	Mit einer 8 kannst du zu einer Farbe wechseln, die Max nicht hat.
+it	Con un 8 puoi passare a un seme che Max non ha.
+pl	Ósemką możesz zmienić kolor na taki, którego Max nie ma.
+cs	Osmičkou můžeš změnit barvu na takovou, kterou Max nemá.
+#Apart from his 8, Max has no {0}.
+ru	Кроме восьмёрки, у Макса нет карт масти {0}.
+uk	Крім вісімки, у Макса немає карт масті {0}.
+es	Aparte de su 8, Max no tiene {0}.
+pt	Fora o 8, o Max não tem {0}.
+fr	À part son 8, Max n’a pas de {0}.
+de	Außer seiner 8 hat Max kein {0}.
+it	A parte il suo 8, Max non ha {0}.
+pl	Poza ósemką Max nie ma kart w kolorze {0}.
+cs	Kromě osmičky nemá Max žádné {0}.
+#Max has no {0}.
+ru	У Макса нет карт масти {0}.
+uk	У Макса немає карт масті {0}.
+es	Max no tiene {0}.
+pt	O Max não tem {0}.
+fr	Max n’a pas de {0}.
+de	Max hat kein {0}.
+it	Max non ha {0}.
+pl	Max nie ma kart w kolorze {0}.
+cs	Max nemá žádné {0}.
+#Save your 8 for when you really need it.
+ru	Приберегите восьмёрку для самого нужного момента.
+uk	Збережіть вісімку для найпотрібнішого моменту.
+es	Guarda tu 8 para cuando de verdad lo necesites.
+pt	Guarde o seu 8 para quando realmente precisar.
+fr	Gardez votre 8 pour le moment où vous en aurez vraiment besoin.
+de	Heb deine 8 für den Moment auf, in dem du sie wirklich brauchst.
+it	Tieni il tuo 8 per quando ti servirà davvero.
+pl	Zachowaj ósemkę na moment, gdy naprawdę jej potrzebujesz.
+cs	Osmičku si nech na chvíli, kdy ji opravdu budeš potřebovat.
+#You keep your 8 for later: it can be played on any card.
+ru	Вы бережёте восьмёрку на потом: её можно положить на любую карту.
+uk	Ви бережете вісімку на потім: її можна покласти на будь-яку карту.
+es	Guardas tu 8 para después: se puede jugar sobre cualquier carta.
+pt	Você guarda o 8 para depois: ele pode ser jogado sobre qualquer carta.
+fr	Vous gardez votre 8 pour plus tard : il se joue sur n’importe quelle carte.
+de	Du hebst deine 8 für später auf: Sie passt auf jede Karte.
+it	Tieni il tuo 8 per dopo: si può giocare su qualsiasi carta.
+pl	Zachowujesz ósemkę na później: można ją zagrać na każdą kartę.
+cs	Osmičku si necháváš na později: dá se zahrát na jakoukoli kartu.
+#A card with the same number can change the symbol.
+ru	Карта того же достоинства может сменить масть.
+uk	Карта того самого значення може змінити масть.
+es	Una carta con el mismo número puede cambiar el palo.
+pt	Uma carta com o mesmo número pode mudar o naipe.
+fr	Une carte de même valeur peut changer la couleur.
+de	Eine Karte mit gleichem Wert kann die Farbe wechseln.
+it	Una carta con lo stesso numero può cambiare il seme.
+pl	Karta o tej samej wartości może zmienić kolor.
+cs	Karta se stejnou hodnotou může změnit barvu.
+#Max has no {0}, so he cannot follow with that symbol.
+ru	У Макса нет карт масти {0}, поэтому он не сможет ответить в масть.
+uk	У Макса немає карт масті {0}, тому він не зможе відповісти в масть.
+es	Max no tiene {0}, así que no puede seguir con ese palo.
+pt	O Max não tem {0}, então não pode seguir com esse naipe.
+fr	Max n’a pas de {0}, il ne peut donc pas suivre dans cette couleur.
+de	Max hat kein {0}, also kann er diese Farbe nicht bedienen.
+it	Max non ha {0}, quindi non può rispondere con quel seme.
+pl	Max nie ma kart w kolorze {0}, więc nie może odpowiedzieć w tym kolorze.
+cs	Max nemá žádné {0}, takže nemůže pokračovat v této barvě.
+#Look for a symbol Max does not have.
+ru	Найдите масть, которой у Макса нет.
+uk	Знайдіть масть, якої в Макса немає.
+es	Busca un palo que Max no tenga.
+pt	Procure um naipe que o Max não tenha.
+fr	Cherchez une couleur que Max n’a pas.
+de	Such eine Farbe, die Max nicht hat.
+it	Cerca un seme che Max non ha.
+pl	Szukaj koloru, którego Max nie ma.
+cs	Hledej barvu, kterou Max nemá.
+#Look at the next card in the draw pile.
+ru	Посмотрите на следующую карту в колоде.
+uk	Подивіться на наступну карту в колоді.
+es	Mira la siguiente carta del mazo.
+pt	Veja a próxima carta do monte.
+fr	Regardez la prochaine carte de la pioche.
+de	Sieh dir die nächste Karte im Nachziehstapel an.
+it	Guarda la prossima carta del mazzo.
+pl	Spójrz na następną kartę w talii.
+cs	Podívej se na další kartu v balíčku.
+#The next card to draw is {0}.
+ru	Следующая карта в колоде — {0}.
+uk	Наступна карта в колоді — {0}.
+es	La siguiente carta para robar es {0}.
+pt	A próxima carta a comprar é {0}.
+fr	La prochaine carte à piocher est {0}.
+de	Die nächste Karte zum Ziehen ist {0}.
+it	La prossima carta da pescare è {0}.
+pl	Następna karta do dobrania to {0}.
+cs	Další karta k líznutí je {0}.
+#You do not have to play the card you drew.
+ru	Взятую карту не обязательно сразу класть.
+uk	Взяту карту не обов’язково одразу класти.
+es	No tienes que jugar la carta que robaste.
+pt	Você não precisa jogar a carta que comprou.
+fr	Vous n’êtes pas obligé de jouer la carte piochée.
+de	Du musst die gezogene Karte nicht spielen.
+it	Non devi per forza giocare la carta pescata.
+pl	Nie musisz zagrywać dobranej karty.
+cs	Líznutou kartu nemusíš hned zahrát.
+#Keeping the card you drew is better here.
+ru	Здесь лучше оставить взятую карту себе.
+uk	Тут краще залишити взяту карту собі.
+es	Aquí es mejor quedarte con la carta robada.
+pt	Aqui é melhor ficar com a carta comprada.
+fr	Ici, mieux vaut garder la carte piochée.
+de	Hier ist es besser, die gezogene Karte zu behalten.
+it	Qui è meglio tenere la carta pescata.
+pl	Tu lepiej zatrzymać dobraną kartę.
+cs	Tady je lepší si líznutou kartu nechat.
+#Plan the order of your cards so that your last card can always be played.
+ru	Спланируйте порядок карт так, чтобы последнюю всегда можно было сыграть.
+uk	Сплануйте порядок карт так, щоб останню завжди можна було зіграти.
+es	Planea el orden de tus cartas para que la última siempre se pueda jugar.
+pt	Planeje a ordem das cartas para que a última sempre possa ser jogada.
+fr	Planifiez l’ordre de vos cartes pour que la dernière puisse toujours être jouée.
+de	Plane die Reihenfolge so, dass deine letzte Karte immer spielbar ist.
+it	Pianifica l’ordine delle carte in modo che l’ultima si possa sempre giocare.
+pl	Zaplanuj kolejność kart tak, by ostatnią zawsze dało się zagrać.
+cs	Naplánuj pořadí karet tak, aby šla poslední karta vždy zahrát.
+#When you have no cards of the first symbol, a spade (♠) can win the trick.
+ru	Если у вас нет карт масти первой карты, пика (♠) может взять взятку.
+uk	Якщо у вас немає карт масті першої карти, піка (♠) може взяти взятку.
+es	Si no tienes cartas del palo de la primera carta, una pica (♠) puede ganar la baza.
+pt	Se você não tem cartas do naipe da primeira carta, uma espada (♠) pode ganhar a vaza.
+fr	Si vous n’avez pas de carte de la couleur de la première carte, un pique (♠) peut remporter le pli.
+de	Wenn du keine Karte in der Farbe der ersten Karte hast, kann ein Pik (♠) den Stich gewinnen.
+it	Se non hai carte del seme della prima carta, una picche (♠) può vincere la presa.
+pl	Jeśli nie masz kart w kolorze pierwszej karty, pik (♠) może wziąć lewę.
+cs	Když nemáš kartu v barvě první karty, může štych vzít pika (♠).
+#You have no {0}, so you can play a spade, and spades beat other symbols.
+ru	У вас нет масти {0}, поэтому можно сыграть пику, а пики бьют другие масти.
+uk	У вас немає масті {0}, тому можна зіграти піку, а піки б’ють інші масті.
+es	No tienes {0}, así que puedes jugar una pica, y las picas ganan a los otros palos.
+pt	Você não tem {0}, então pode jogar uma espada, e espadas vencem os outros naipes.
+fr	Vous n’avez pas de {0}, vous pouvez donc jouer un pique, et les piques battent les autres couleurs.
+de	Du hast kein {0}, also darfst du ein Pik spielen, und Pik schlägt die anderen Farben.
+it	Non hai {0}, quindi puoi giocare una picche, e le picche battono gli altri semi.
+pl	Nie masz koloru {0}, więc możesz zagrać pika, a piki biją inne kolory.
+cs	Nemáš barvu {0}, takže můžeš zahrát piku, a piky přebíjejí ostatní barvy.
+#Do not waste a high card when your partner is already winning.
+ru	Не тратьте старшую карту, если партнёр уже берёт взятку.
+uk	Не витрачайте старшу карту, якщо партнер уже бере взятку.
+es	No gastes una carta alta si tu compañero ya va ganando.
+pt	Não gaste uma carta alta se o seu parceiro já está ganhando.
+fr	Ne gaspillez pas une carte haute quand votre partenaire gagne déjà.
+de	Verschwende keine hohe Karte, wenn dein Partner schon gewinnt.
+it	Non sprecare una carta alta se il tuo compagno sta già vincendo.
+pl	Nie marnuj wysokiej karty, gdy partner już wygrywa lewę.
+cs	Neplýtvej vysokou kartou, když už tvůj partner vyhrává.
+#Your partner is already winning this trick, so you save your high cards.
+ru	Ваш партнёр уже берёт эту взятку, поэтому вы бережёте старшие карты.
+uk	Ваш партнер уже бере цю взятку, тому ви бережете старші карти.
+es	Tu compañero ya gana esta baza, así que guardas tus cartas altas.
+pt	Seu parceiro já está ganhando esta vaza, então você guarda as cartas altas.
+fr	Votre partenaire gagne déjà ce pli, vous gardez donc vos cartes hautes.
+de	Dein Partner gewinnt diesen Stich schon, also sparst du deine hohen Karten.
+it	Il tuo compagno sta già vincendo questa presa, quindi tieni le carte alte.
+pl	Partner już wygrywa tę lewę, więc oszczędzasz wysokie karty.
+cs	Tvůj partner už tenhle štych vyhrává, takže si vysoké karty šetříš.
+#Sometimes it is better to let a trick go and win later.
+ru	Иногда лучше отдать взятку и выиграть позже.
+uk	Іноді краще віддати взятку й виграти пізніше.
+es	A veces es mejor dejar pasar una baza y ganar después.
+pt	Às vezes é melhor deixar uma vaza passar e ganhar depois.
+fr	Parfois, il vaut mieux laisser passer un pli pour gagner plus tard.
+de	Manchmal ist es besser, einen Stich abzugeben und später zu gewinnen.
+it	A volte è meglio lasciare una presa e vincere più tardi.
+pl	Czasem lepiej oddać lewę i wygrać później.
+cs	Někdy je lepší štych pustit a vyhrát později.
+#You could win this trick, but your high card is worth more later.
+ru	Вы могли бы взять эту взятку, но старшая карта пригодится позже.
+uk	Ви могли б узяти цю взятку, але старша карта знадобиться пізніше.
+es	Podrías ganar esta baza, pero tu carta alta vale más después.
+pt	Você poderia ganhar esta vaza, mas sua carta alta vale mais depois.
+fr	Vous pourriez remporter ce pli, mais votre carte haute vaudra plus tard davantage.
+de	Du könntest diesen Stich gewinnen, aber deine hohe Karte ist später mehr wert.
+it	Potresti vincere questa presa, ma la tua carta alta vale di più dopo.
+pl	Możesz wziąć tę lewę, ale wysoka karta przyda się bardziej później.
+cs	Tenhle štych bys mohl vzít, ale vysoká karta má později větší cenu.
+#Count the high cards that are left in each symbol.
+ru	Посчитайте, какие старшие карты остались в каждой масти.
+uk	Порахуйте, які старші карти залишилися в кожній масті.
+es	Cuenta las cartas altas que quedan en cada palo.
+pt	Conte as cartas altas que restam em cada naipe.
+fr	Comptez les cartes hautes qui restent dans chaque couleur.
+de	Zähle die hohen Karten, die in jeder Farbe noch übrig sind.
+it	Conta le carte alte rimaste in ogni seme.
+pl	Policz wysokie karty, które zostały w każdym kolorze.
+cs	Spočítej vysoké karty, které v každé barvě zbývají.
+#{0} is the highest {1} card still in play.
+ru	{0} — старшая карта масти {1} из оставшихся в игре.
+uk	{0} — найстарша карта масті {1} серед тих, що лишилися в грі.
+es	{0} es la carta de {1} más alta que queda en juego.
+pt	{0} é a carta de {1} mais alta ainda em jogo.
+fr	{0} est la plus haute carte de {1} encore en jeu.
+de	{0} ist die höchste {1}-Karte, die noch im Spiel ist.
+it	{0} è la carta di {1} più alta ancora in gioco.
+pl	{0} to najwyższa karta w kolorze {1}, jaka jeszcze jest w grze.
+cs	{0} je nejvyšší karta barvy {1}, která je ještě ve hře.
+#Think about which hand should start the next trick.
+ru	Подумайте, чья рука должна начать следующую взятку.
+uk	Подумайте, чия рука має почати наступну взятку.
+es	Piensa qué mano debería empezar la siguiente baza.
+pt	Pense em qual mão deve começar a próxima vaza.
+fr	Réfléchissez à la main qui doit commencer le pli suivant.
+de	Überlege, welche Hand den nächsten Stich beginnen soll.
+it	Pensa a quale mano dovrebbe iniziare la prossima presa.
+pl	Zastanów się, która ręka powinna zacząć następną lewę.
+cs	Přemýšlej, která ruka má začít další štych.
+#Look at Max’s cards. Which of your cards can he cover, and does he still have cards of the stronger symbol ({0})?
+ru	Посмотрите на карты Макса. Какие ваши карты он может побить и остались ли у него козыри ({0})?
+uk	Подивіться на карти Макса. Які ваші карти він може побити і чи лишилися в нього козирі ({0})?
+es	Mira las cartas de Max. ¿Cuáles de tus cartas puede cubrir y le quedan cartas del palo más fuerte ({0})?
+pt	Veja as cartas do Max. Quais das suas cartas ele consegue cobrir e ainda tem cartas do naipe mais forte ({0})?
+fr	Regardez les cartes de Max. Lesquelles de vos cartes peut-il couvrir, et lui reste-t-il des cartes de la couleur la plus forte ({0}) ?
+de	Sieh dir die Karten von Max an. Welche deiner Karten kann er überdecken, und hat er noch Karten der stärkeren Farbe ({0})?
+it	Guarda le carte di Max. Quali delle tue carte può coprire, e ha ancora carte del seme più forte ({0})?
+pl	Spójrz na karty Maxa. Które twoje karty może przebić i czy ma jeszcze karty mocniejszego koloru ({0})?
+cs	Podívej se na Maxovy karty. Které tvoje karty dokáže přebít a má ještě karty silnější barvy ({0})?
+#Look at which symbols Max is missing, and check the next cards in the draw pile.
+ru	Посмотрите, каких мастей нет у Макса, и проверьте следующие карты в колоде.
+uk	Подивіться, яких мастей немає в Макса, і перевірте наступні карти в колоді.
+es	Mira qué palos le faltan a Max y revisa las siguientes cartas del mazo.
+pt	Veja quais naipes faltam ao Max e confira as próximas cartas do monte.
+fr	Regardez quelles couleurs manquent à Max et vérifiez les prochaines cartes de la pioche.
+de	Sieh nach, welche Farben Max fehlen, und prüfe die nächsten Karten im Nachziehstapel.
+it	Guarda quali semi mancano a Max e controlla le prossime carte del mazzo.
+pl	Sprawdź, których kolorów brakuje Maxowi, i zobacz następne karty w talii.
+cs	Podívej se, které barvy Maxovi chybí, a zkontroluj další karty v balíčku.
+#Look at which symbols Max is missing. Which of your cards can he not answer?
+ru	Посмотрите, каких мастей нет у Макса. На какие ваши карты ему нечем ответить?
+uk	Подивіться, яких мастей немає в Макса. На які ваші карти йому нічим відповісти?
+es	Mira qué palos le faltan a Max. ¿A cuáles de tus cartas no puede responder?
+pt	Veja quais naipes faltam ao Max. A quais das suas cartas ele não consegue responder?
+fr	Regardez quelles couleurs manquent à Max. À quelles cartes ne peut-il pas répondre ?
+de	Sieh nach, welche Farben Max fehlen. Auf welche deiner Karten kann er nicht antworten?
+it	Guarda quali semi mancano a Max. A quali tue carte non può rispondere?
+pl	Sprawdź, których kolorów brakuje Maxowi. Na które twoje karty nie może odpowiedzieć?
+cs	Podívej se, které barvy Maxovi chybí. Na které tvoje karty nemůže odpovědět?
+#Look at all four hands. Who can still win a trick in each symbol, and who has run out of a symbol?
+ru	Посмотрите на все четыре руки. Кто ещё может взять взятку в каждой масти и у кого какая масть закончилась?
+uk	Подивіться на всі чотири руки. Хто ще може взяти взятку в кожній масті й у кого яка масть закінчилася?
+es	Mira las cuatro manos. ¿Quién puede ganar todavía una baza en cada palo y a quién se le ha acabado algún palo?
+pt	Veja as quatro mãos. Quem ainda pode ganhar uma vaza em cada naipe e quem já não tem algum naipe?
+fr	Regardez les quatre mains. Qui peut encore gagner un pli dans chaque couleur, et à qui manque-t-il une couleur ?
+de	Sieh dir alle vier Hände an. Wer kann in jeder Farbe noch einen Stich gewinnen, und wem fehlt schon eine Farbe?
+it	Guarda tutte e quattro le mani. Chi può ancora vincere una presa in ogni seme e chi ha finito un seme?
+pl	Spójrz na wszystkie cztery ręce. Kto może jeszcze wziąć lewę w każdym kolorze i komu skończył się jakiś kolor?
+cs	Podívej se na všechny čtyři ruce. Kdo ještě může vzít štych v každé barvě a komu už nějaká barva došla?
+#Max suggests: {0}.
+ru	Макс советует: {0}.
+uk	Макс радить: {0}.
+es	Max sugiere: {0}.
+pt	Max sugere: {0}.
+fr	Max suggère : {0}.
+de	Max schlägt vor: {0}.
+it	Max suggerisce: {0}.
+pl	Max podpowiada: {0}.
+cs	Max radí: {0}.
+#From here Max can always leave you holding cards.
+ru	Отсюда Макс всегда сможет оставить вас с картами.
+uk	Звідси Макс завжди зможе залишити вас із картами.
+es	Desde aquí Max siempre puede dejarte con cartas en la mano.
+pt	Daqui o Max sempre consegue deixar você com cartas na mão.
+fr	À partir d’ici, Max peut toujours vous laisser avec des cartes.
+de	Von hier aus kann Max dich immer mit Karten sitzen lassen.
+it	Da qui Max può sempre lasciarti con delle carte in mano.
+pl	Od tej chwili Max zawsze może zostawić cię z kartami.
+cs	Odsud tě Max může vždycky nechat s kartami v ruce.
+#From here Max can always play all his cards before you.
+ru	Отсюда Макс всегда сможет сыграть все свои карты раньше вас.
+uk	Звідси Макс завжди зможе зіграти всі свої карти раніше за вас.
+es	Desde aquí Max siempre puede jugar todas sus cartas antes que tú.
+pt	Daqui o Max sempre consegue jogar todas as cartas antes de você.
+fr	À partir d’ici, Max peut toujours jouer toutes ses cartes avant vous.
+de	Von hier aus kann Max immer alle seine Karten vor dir spielen.
+it	Da qui Max può sempre giocare tutte le sue carte prima di te.
+pl	Od tej chwili Max zawsze może zagrać wszystkie karty przed tobą.
+cs	Odsud může Max vždycky zahrát všechny karty dřív než ty.
+#From here your team can no longer take {0} tricks.
+ru	Отсюда ваша команда уже не сможет взять {0} взятки.
+uk	Звідси ваша команда вже не зможе взяти {0} взятки.
+es	Desde aquí tu equipo ya no puede ganar {0} bazas.
+pt	Daqui sua equipe já não consegue fazer {0} vazas.
+fr	À partir d’ici, votre équipe ne peut plus remporter {0} plis.
+de	Von hier aus kann dein Team keine {0} Stiche mehr holen.
+it	Da qui la tua squadra non può più fare {0} prese.
+pl	Od tej chwili twoja drużyna nie weźmie już {0} lew.
+cs	Odsud už tvůj tým nemůže získat {0} štychy.
+#“{0}” lets the opponents escape.
+ru	Ход «{0}» позволяет соперникам выкрутиться.
+uk	Хід «{0}» дає суперникам викрутитися.
+es	«{0}» deja escapar a los rivales.
+pt	“{0}” deixa os adversários escaparem.
+fr	« {0} » laisse les adversaires s’en sortir.
+de	„{0}“ lässt die Gegner entkommen.
+it	«{0}» lascia scappare gli avversari.
+pl	„{0}” pozwala przeciwnikom się wywinąć.
+cs	„{0}“ nechá soupeře vyklouznout.
+#This is the only possible move.
+ru	Это единственный возможный ход.
+uk	Це єдиний можливий хід.
+es	Es la única jugada posible.
+pt	É a única jogada possível.
+fr	C’est le seul coup possible.
+de	Das ist der einzig mögliche Zug.
+it	È l’unica mossa possibile.
+pl	To jedyny możliwy ruch.
+cs	Je to jediný možný tah.
+#Any move works here.
+ru	Здесь подходит любой ход.
+uk	Тут підходить будь-який хід.
+es	Aquí sirve cualquier jugada.
+pt	Aqui qualquer jogada serve.
+fr	Ici, n’importe quel coup convient.
+de	Hier funktioniert jeder Zug.
+it	Qui va bene qualsiasi mossa.
+pl	Tu każdy ruch jest dobry.
+cs	Tady funguje jakýkoli tah.
+#Careful: “{0}” would lose.
+ru	Осторожно: ход «{0}» проиграл бы.
+uk	Обережно: хід «{0}» програв би.
+es	Cuidado: «{0}» perdería.
+pt	Cuidado: “{0}” perderia.
+fr	Attention : « {0} » perdrait.
+de	Vorsicht: „{0}“ würde verlieren.
+it	Attenzione: «{0}» perderebbe.
+pl	Uwaga: „{0}” by przegrało.
+cs	Pozor: „{0}“ by prohrálo.
+#Then: {0}
+ru	Дальше: {0}
+uk	Далі: {0}
+es	Después: {0}
+pt	Depois: {0}
+fr	Ensuite : {0}
+de	Danach: {0}
+it	Poi: {0}
+pl	Potem: {0}
+cs	Potom: {0}
+#You both run out of cards at the same time, so nobody loses. Puzzle solved!
+ru	У вас обоих карты кончаются одновременно, поэтому никто не проигрывает. Головоломка решена!
+uk	У вас обох карти закінчуються одночасно, тож ніхто не програє. Головоломку розв’язано!
+es	Os quedáis sin cartas a la vez, así que nadie pierde. ¡Rompecabezas resuelto!
+pt	Vocês dois ficam sem cartas ao mesmo tempo, então ninguém perde. Quebra-cabeça resolvido!
+fr	Vous videz vos mains en même temps, personne ne perd. Énigme résolue !
+de	Ihr werdet beide gleichzeitig alle Karten los, also verliert niemand. Rätsel gelöst!
+it	Finite le carte nello stesso momento, quindi nessuno perde. Rompicapo risolto!
+pl	Oboje zostajecie bez kart w tej samej chwili, więc nikt nie przegrywa. Łamigłówka rozwiązana!
+cs	Oběma vám dojdou karty zároveň, takže nikdo neprohrává. Hádanka vyřešena!
+#Max is left holding cards. You win!
+ru	У Макса остались карты. Вы выиграли!
+uk	У Макса залишилися карти. Ви виграли!
+es	Max se queda con cartas. ¡Ganas tú!
+pt	O Max ficou com cartas. Você venceu!
+fr	Max reste avec des cartes. Vous gagnez !
+de	Max bleibt auf seinen Karten sitzen. Du gewinnst!
+it	Max resta con le carte in mano. Hai vinto!
+pl	Max zostaje z kartami. Wygrywasz!
+cs	Maxovi zůstaly karty. Vyhráváš!
+#You played all your cards first. You win!
+ru	Вы первым сыграли все свои карты. Вы выиграли!
+uk	Ви першим зіграли всі свої карти. Ви виграли!
+es	Jugaste todas tus cartas primero. ¡Ganas tú!
+pt	Você jogou todas as suas cartas primeiro. Você venceu!
+fr	Vous avez joué toutes vos cartes en premier. Vous gagnez !
+de	Du hast als Erster alle Karten gespielt. Du gewinnst!
+it	Hai giocato tutte le tue carte per primo. Hai vinto!
+pl	Zagrałeś wszystkie karty jako pierwszy. Wygrywasz!
+cs	Zahrál jsi všechny karty jako první. Vyhráváš!
+#Your team took {0} of the {1} tricks. Goal reached!
+ru	Ваша команда взяла {0} из {1} взяток. Цель достигнута!
+uk	Ваша команда взяла {0} з {1} взяток. Мету досягнуто!
+es	Tu equipo ganó {0} de las {1} bazas. ¡Objetivo cumplido!
+pt	Sua equipe fez {0} das {1} vazas. Objetivo alcançado!
+fr	Votre équipe a remporté {0} des {1} plis. Objectif atteint !
+de	Dein Team hat {0} der {1} Stiche geholt. Ziel erreicht!
+it	La tua squadra ha fatto {0} delle {1} prese. Obiettivo raggiunto!
+pl	Twoja drużyna wzięła {0} z {1} lew. Cel osiągnięty!
+cs	Tvůj tým získal {0} z {1} štychů. Cíl splněn!
+#New puzzles in {0} h {1} min
+ru	Новые головоломки через {0} ч {1} мин
+uk	Нові головоломки через {0} год {1} хв
+es	Nuevos rompecabezas en {0} h {1} min
+pt	Novos quebra-cabeças em {0} h {1} min
+fr	Nouvelles énigmes dans {0} h {1} min
+de	Neue Rätsel in {0} Std. {1} Min.
+it	Nuovi rompicapi tra {0} h {1} min
+pl	Nowe łamigłówki za {0} godz. {1} min
+cs	Nové hádanky za {0} h {1} min
+#{0|one:# hint|other:# hints}
+ru	{0|one:# подсказка|few:# подсказки|many:# подсказок|other:# подсказки}
+uk	{0|one:# підказка|few:# підказки|many:# підказок|other:# підказки}
+es	{0|one:# pista|other:# pistas}
+pt	{0|one:# dica|other:# dicas}
+fr	{0|one:# indice|other:# indices}
+de	{0|one:# Tipp|other:# Tipps}
+it	{0|one:# suggerimento|other:# suggerimenti}
+pl	{0|one:# podpowiedź|few:# podpowiedzi|many:# podpowiedzi|other:# podpowiedzi}
+cs	{0|one:# nápověda|few:# nápovědy|many:# nápovědy|other:# nápověd}
+#No hints
+ru	Без подсказок
+uk	Без підказок
+es	Sin pistas
+pt	Sem dicas
+fr	Sans indice
+de	Ohne Tipps
+it	Senza suggerimenti
+pl	Bez podpowiedzi
+cs	Bez nápovědy
+#{0|one:# try|other:# tries}
+ru	{0|one:# попытка|few:# попытки|many:# попыток|other:# попытки}
+uk	{0|one:# спроба|few:# спроби|many:# спроб|other:# спроби}
+es	{0|one:# intento|other:# intentos}
+pt	{0|one:# tentativa|other:# tentativas}
+fr	{0|one:# essai|other:# essais}
+de	{0|one:# Versuch|other:# Versuche}
+it	{0|one:# tentativo|other:# tentativi}
+pl	{0|one:# próba|few:# próby|many:# prób|other:# próby}
+cs	{0|one:# pokus|few:# pokusy|many:# pokusu|other:# pokusů}
+#Reward waiting: tap to send it again
+ru	Награда ждёт: нажмите, чтобы отправить её снова
+uk	Нагорода чекає: натисніть, щоб надіслати її знову
+es	Recompensa pendiente: toca para enviarla de nuevo
+pt	Recompensa pendente: toque para enviar de novo
+fr	Récompense en attente : touchez pour la renvoyer
+de	Belohnung wartet: tippe, um sie erneut zu senden
+it	Ricompensa in attesa: tocca per inviarla di nuovo
+pl	Nagroda czeka: dotknij, aby wysłać ją ponownie
+cs	Odměna čeká: klepni a pošli ji znovu
+#Solved
+ru	Решено
+uk	Розв’язано
+es	Resuelto
+pt	Resolvido
+fr	Résolue
+de	Gelöst
+it	Risolto
+pl	Rozwiązane
+cs	Vyřešeno
+#Not solved yet
+ru	Ещё не решено
+uk	Ще не розв’язано
+es	Aún sin resolver
+pt	Ainda não resolvido
+fr	Pas encore résolue
+de	Noch nicht gelöst
+it	Non ancora risolto
+pl	Jeszcze nierozwiązane
+cs	Zatím nevyřešeno
+#Puzzles solved
+ru	Решено головоломок
+uk	Розв’язано головоломок
+es	Rompecabezas resueltos
+pt	Quebra-cabeças resolvidos
+fr	Énigmes résolues
+de	Gelöste Rätsel
+it	Rompicapi risolti
+pl	Rozwiązane łamigłówki
+cs	Vyřešené hádanky
+#Solved without hints
+ru	Решено без подсказок
+uk	Розв’язано без підказок
+es	Resueltos sin pistas
+pt	Resolvidos sem dicas
+fr	Résolues sans indice
+de	Ohne Tipps gelöst
+it	Risolti senza suggerimenti
+pl	Rozwiązane bez podpowiedzi
+cs	Vyřešeno bez nápovědy
+#Average tries
+ru	Среднее число попыток
+uk	Середня кількість спроб
+es	Intentos de media
+pt	Média de tentativas
+fr	Essais en moyenne
+de	Versuche im Schnitt
+it	Tentativi in media
+pl	Średnia liczba prób
+cs	Průměr pokusů
+#Current streak
+ru	Текущая серия
+uk	Поточна серія
+es	Racha actual
+pt	Sequência atual
+fr	Série en cours
+de	Aktuelle Serie
+it	Serie attuale
+pl	Obecna seria
+cs	Aktuální série
+#Best streak
+ru	Лучшая серия
+uk	Найкраща серія
+es	Mejor racha
+pt	Melhor sequência
+fr	Meilleure série
+de	Beste Serie
+it	Serie migliore
+pl	Najlepsza seria
+cs	Nejlepší série
+#{0|one:# day|other:# days} in a row
+ru	{0|one:# день|few:# дня|many:# дней|other:# дня} подряд
+uk	{0|one:# день|few:# дні|many:# днів|other:# дня} поспіль
+es	{0|one:# día|other:# días} seguidos
+pt	{0|one:# dia|other:# dias} seguidos
+fr	{0|one:# jour|other:# jours} d’affilée
+de	{0|one:# Tag|other:# Tage} in Folge
+it	{0|one:# giorno|other:# giorni} di fila
+pl	{0|one:# dzień|few:# dni|many:# dni|other:# dnia} z rzędu
+cs	{0|one:# den|few:# dny|many:# dne|other:# dní} v řadě
+#best {0}
+ru	лучшая {0}
+uk	найкраща {0}
+es	mejor {0}
+pt	melhor {0}
+fr	record {0}
+de	Bestwert {0}
+it	record {0}
+pl	najlepsza {0}
+cs	nejlepší {0}
+#Solve a puzzle to start a streak
+ru	Решите головоломку, чтобы начать серию
+uk	Розв’яжіть головоломку, щоб почати серію
+es	Resuelve un rompecabezas para empezar una racha
+pt	Resolva um quebra-cabeça para começar uma sequência
+fr	Résolvez une énigme pour lancer une série
+de	Löse ein Rätsel, um eine Serie zu starten
+it	Risolvi un rompicapo per iniziare una serie
+pl	Rozwiąż łamigłówkę, aby zacząć serię
+cs	Vyřeš hádanku a začni sérii
+#{0} of 4 solved
+ru	Решено {0} из 4
+uk	Розв’язано {0} з 4
+es	{0} de 4 resueltos
+pt	{0} de 4 resolvidos
+fr	{0} sur 4 résolues
+de	{0} von 4 gelöst
+it	{0} su 4 risolti
+pl	Rozwiązano {0} z 4
+cs	Vyřešeno {0} ze 4
+#Today
+ru	Сегодня
+uk	Сьогодні
+es	Hoy
+pt	Hoje
+fr	Aujourd’hui
+de	Heute
+it	Oggi
+pl	Dziś
+cs	Dnes
+#Not solved
+ru	Не решено
+uk	Не розв’язано
+es	Sin resolver
+pt	Não resolvido
+fr	Non résolue
+de	Nicht gelöst
+it	Non risolto
+pl	Nierozwiązane
+cs	Nevyřešeno
+#Practise
+ru	Потренироваться
+uk	Потренуватися
+es	Practicar
+pt	Praticar
+fr	S’entraîner
+de	Üben
+it	Allenati
+pl	Ćwicz
+cs	Procvičit
+#A solved puzzle’s reward has not reached your cloud save yet.
+ru	Награда за решённую головоломку ещё не попала в облачное сохранение.
+uk	Нагорода за розв’язану головоломку ще не потрапила до хмарного збереження.
+es	La recompensa de un rompecabezas resuelto aún no ha llegado a tu partida en la nube.
+pt	A recompensa de um quebra-cabeça resolvido ainda não chegou ao seu salvamento na nuvem.
+fr	La récompense d’une énigme résolue n’a pas encore atteint votre sauvegarde en ligne.
+de	Die Belohnung für ein gelöstes Rätsel ist noch nicht in deinem Cloud-Speicherstand angekommen.
+it	La ricompensa di un rompicapo risolto non è ancora arrivata al tuo salvataggio nel cloud.
+pl	Nagroda za rozwiązaną łamigłówkę nie dotarła jeszcze do zapisu w chmurze.
+cs	Odměna za vyřešenou hádanku se ještě nedostala do cloudového uložení.
+#Send again
+ru	Отправить снова
+uk	Надіслати знову
+es	Enviar de nuevo
+pt	Enviar de novo
+fr	Renvoyer
+de	Erneut senden
+it	Invia di nuovo
+pl	Wyślij ponownie
+cs	Odeslat znovu
+#+{0} coins
+ru	+{0} монет
+uk	+{0} монет
+es	+{0} monedas
+pt	+{0} moedas
+fr	+{0} pièces
+de	+{0} Münzen
+it	+{0} monete
+pl	+{0} monet
+cs	+{0} mincí
+#The reward could not be saved. Try again later.
+ru	Не удалось сохранить награду. Попробуйте позже.
+uk	Не вдалося зберегти нагороду. Спробуйте пізніше.
+es	No se pudo guardar la recompensa. Inténtalo más tarde.
+pt	Não foi possível salvar a recompensa. Tente mais tarde.
+fr	La récompense n’a pas pu être enregistrée. Réessayez plus tard.
+de	Die Belohnung konnte nicht gespeichert werden. Versuche es später erneut.
+it	Impossibile salvare la ricompensa. Riprova più tardi.
+pl	Nie udało się zapisać nagrody. Spróbuj później.
+cs	Odměnu se nepodařilo uložit. Zkus to později.
+#Practice: no coins
+ru	Тренировка: без монет
+uk	Тренування: без монет
+es	Práctica: sin monedas
+pt	Treino: sem moedas
+fr	Entraînement : sans pièces
+de	Übung: keine Münzen
+it	Allenamento: niente monete
+pl	Trening: bez monet
+cs	Trénink: bez mincí
+#You play your hand and your partner’s hand. Every card is face up. Find the line that works against any defence.
+ru	Вы играете своей рукой и рукой партнёра. Все карты открыты. Найдите ходы, которые сработают при любой защите.
+uk	Ви граєте своєю рукою та рукою партнера. Усі карти відкриті. Знайдіть ходи, що спрацюють за будь-якого захисту.
+es	Juegas tu mano y la de tu compañero. Todas las cartas están boca arriba. Encuentra la secuencia que funciona contra cualquier defensa.
+pt	Você joga a sua mão e a do parceiro. Todas as cartas estão viradas para cima. Encontre a sequência que funciona contra qualquer defesa.
+fr	Vous jouez votre main et celle de votre partenaire. Toutes les cartes sont visibles. Trouvez la suite de coups qui marche contre toute défense.
+de	Du spielst deine Hand und die deines Partners. Alle Karten liegen offen. Finde den Weg, der gegen jede Verteidigung funktioniert.
+it	Giochi la tua mano e quella del compagno. Tutte le carte sono scoperte. Trova la sequenza che funziona contro qualsiasi difesa.
+pl	Grasz swoją ręką i ręką partnera. Wszystkie karty są odkryte. Znajdź sposób, który działa przy każdej obronie.
+cs	Hraješ svou rukou i rukou partnera. Všechny karty jsou odkryté. Najdi postup, který vyjde proti jakékoli obraně.
+#Every card is face up. Find the line that works against any answer Max can choose.
+ru	Все карты открыты. Найдите ходы, которые сработают при любом ответе Макса.
+uk	Усі карти відкриті. Знайдіть ходи, що спрацюють за будь-якої відповіді Макса.
+es	Todas las cartas están boca arriba. Encuentra la secuencia que funciona responda lo que responda Max.
+pt	Todas as cartas estão viradas para cima. Encontre a sequência que funciona contra qualquer resposta do Max.
+fr	Toutes les cartes sont visibles. Trouvez la suite de coups qui marche quelle que soit la réponse de Max.
+de	Alle Karten liegen offen. Finde den Weg, der bei jeder Antwort von Max funktioniert.
+it	Tutte le carte sono scoperte. Trova la sequenza che funziona qualunque cosa risponda Max.
+pl	Wszystkie karty są odkryte. Znajdź sposób, który działa przy każdej odpowiedzi Maxa.
+cs	Všechny karty jsou odkryté. Najdi postup, který vyjde, ať Max odpoví jakkoli.
+#Strong move! That keeps the win.
+ru	Сильный ход! Победа сохраняется.
+uk	Сильний хід! Перемога зберігається.
+es	¡Gran jugada! Sigues en camino de ganar.
+pt	Ótima jogada! A vitória continua garantida.
+fr	Beau coup ! La victoire reste à portée.
+de	Starker Zug! Der Sieg bleibt sicher.
+it	Mossa forte! La vittoria resta tua.
+pl	Mocny ruch! Wygrana nadal w zasięgu.
+cs	Silný tah! Výhra zůstává.
+#Good. That keeps the win.
+ru	Хорошо. Победа сохраняется.
+uk	Добре. Перемога зберігається.
+es	Bien. Sigues en camino de ganar.
+pt	Bom. A vitória continua garantida.
+fr	Bien. La victoire reste à portée.
+de	Gut. Der Sieg bleibt sicher.
+it	Bene. La vittoria resta tua.
+pl	Dobrze. Wygrana nadal w zasięgu.
+cs	Dobře. Výhra zůstává.
+#Your move: there is only one choice.
+ru	Ваш ход: вариант только один.
+uk	Ваш хід: варіант лише один.
+es	Te toca: solo hay una opción.
+pt	Sua vez: só há uma opção.
+fr	À vous : il n’y a qu’un seul choix.
+de	Du bist dran: Es gibt nur eine Möglichkeit.
+it	Tocca a te: c’è una sola scelta.
+pl	Twój ruch: jest tylko jedna możliwość.
+cs	Jsi na tahu: je jen jedna možnost.
+#Your move.
+ru	Ваш ход.
+uk	Ваш хід.
+es	Te toca.
+pt	Sua vez.
+fr	À vous.
+de	Du bist dran.
+it	Tocca a te.
+pl	Twój ruch.
+cs	Jsi na tahu.
+#Back to the position before that move. Look again!
+ru	Возвращаемся к позиции до этого хода. Посмотрите ещё раз!
+uk	Повертаємося до позиції перед цим ходом. Подивіться ще раз!
+es	Volvemos a la posición antes de esa jugada. ¡Míralo otra vez!
+pt	De volta à posição antes dessa jogada. Olhe de novo!
+fr	Retour à la position avant ce coup. Regardez encore !
+de	Zurück zur Stellung vor diesem Zug. Sieh noch einmal hin!
+it	Torniamo alla posizione prima di quella mossa. Guarda di nuovo!
+pl	Wracamy do pozycji sprzed tego ruchu. Przyjrzyj się jeszcze raz!
+cs	Zpátky do pozice před tím tahem. Podívej se znovu!
+#Puzzle solved!
+ru	Головоломка решена!
+uk	Головоломку розв’язано!
+es	¡Rompecabezas resuelto!
+pt	Quebra-cabeça resolvido!
+fr	Énigme résolue !
+de	Rätsel gelöst!
+it	Rompicapo risolto!
+pl	Łamigłówka rozwiązana!
+cs	Hádanka vyřešena!
+#{0} min {1} s
+ru	{0} мин {1} с
+uk	{0} хв {1} с
+es	{0} min {1} s
+pt	{0} min {1} s
+fr	{0} min {1} s
+de	{0} Min. {1} s
+it	{0} min {1} s
+pl	{0} min {1} s
+cs	{0} min {1} s
+#Practice puzzles give no coins. Today’s puzzles pay once each.
+ru	Тренировочные головоломки не дают монет. Сегодняшние награждаются один раз каждая.
+uk	Тренувальні головоломки не дають монет. Сьогоднішні нагороджуються один раз кожна.
+es	Los rompecabezas de práctica no dan monedas. Los de hoy pagan una vez cada uno.
+pt	Quebra-cabeças de treino não dão moedas. Os de hoje pagam uma vez cada.
+fr	Les énigmes d’entraînement ne rapportent pas de pièces. Celles du jour paient une fois chacune.
+de	Übungsrätsel geben keine Münzen. Die heutigen Rätsel zahlen je einmal.
+it	I rompicapi di allenamento non danno monete. Quelli di oggi pagano una volta ciascuno.
+pl	Łamigłówki treningowe nie dają monet. Dzisiejsze płacą raz każda.
+cs	Tréninkové hádanky mince nedávají. Dnešní hádanky platí každá jednou.
+#Saving your reward…
+ru	Сохраняем награду…
+uk	Зберігаємо нагороду…
+es	Guardando tu recompensa…
+pt	Salvando sua recompensa…
+fr	Enregistrement de votre récompense…
+de	Deine Belohnung wird gespeichert…
+it	Salvataggio della ricompensa…
+pl	Zapisywanie nagrody…
+cs	Ukládám odměnu…
+#Your solve is kept on this device. Send the reward again from the puzzle list.
+ru	Решение сохранено на этом устройстве. Отправьте награду снова из списка головоломок.
+uk	Розв’язок збережено на цьому пристрої. Надішліть нагороду знову зі списку головоломок.
+es	Tu solución se guarda en este dispositivo. Envía la recompensa de nuevo desde la lista de rompecabezas.
+pt	Sua solução fica salva neste dispositivo. Envie a recompensa de novo pela lista de quebra-cabeças.
+fr	Votre solution est gardée sur cet appareil. Renvoyez la récompense depuis la liste des énigmes.
+de	Deine Lösung bleibt auf diesem Gerät gespeichert. Sende die Belohnung erneut aus der Rätselliste.
+it	La tua soluzione resta su questo dispositivo. Invia di nuovo la ricompensa dall’elenco dei rompicapi.
+pl	Rozwiązanie zostaje na tym urządzeniu. Wyślij nagrodę ponownie z listy łamigłówek.
+cs	Řešení zůstává v tomto zařízení. Odměnu pošli znovu ze seznamu hádanek.
+#Show the solution
+ru	Показать решение
+uk	Показати розв’язок
+es	Ver la solución
+pt	Mostrar a solução
+fr	Voir la solution
+de	Lösung zeigen
+it	Mostra la soluzione
+pl	Pokaż rozwiązanie
+cs	Ukázat řešení
+#Watch it on the table
+ru	Показать на столе
+uk	Показати на столі
+es	Verlo en la mesa
+pt	Ver na mesa
+fr	Voir sur la table
+de	Am Tisch ansehen
+it	Guardala sul tavolo
+pl	Zobacz na stole
+cs	Přehrát na stole
+#Next: {0}
+ru	Дальше: {0}
+uk	Далі: {0}
+es	Siguiente: {0}
+pt	Próximo: {0}
+fr	Suivante : {0}
+de	Weiter: {0}
+it	Prossimo: {0}
+pl	Dalej: {0}
+cs	Další: {0}
+#Back to puzzles
+ru	К головоломкам
+uk	До головоломок
+es	Volver a los rompecabezas
+pt	Voltar aos quebra-cabeças
+fr	Retour aux énigmes
+de	Zurück zu den Rätseln
+it	Torna ai rompicapi
+pl	Wróć do łamigłówek
+cs	Zpět k hádankám
+#Step {0} of {1}
+ru	Шаг {0} из {1}
+uk	Крок {0} з {1}
+es	Paso {0} de {1}
+pt	Passo {0} de {1}
+fr	Étape {0} sur {1}
+de	Schritt {0} von {1}
+it	Passo {0} di {1}
+pl	Krok {0} z {1}
+cs	Krok {0} z {1}
+#Back to the start. The tries and hints you used still count.
+ru	Начинаем сначала. Использованные попытки и подсказки по-прежнему учитываются.
+uk	Починаємо спочатку. Використані спроби й підказки досі враховуються.
+es	Volvemos al principio. Los intentos y pistas usados siguen contando.
+pt	De volta ao início. As tentativas e dicas usadas continuam contando.
+fr	Retour au début. Les essais et indices utilisés comptent toujours.
+de	Zurück zum Anfang. Benutzte Versuche und Tipps zählen weiterhin.
+it	Si ricomincia. I tentativi e i suggerimenti usati contano ancora.
+pl	Od początku. Wykorzystane próby i podpowiedzi nadal się liczą.
+cs	Zpátky na začátek. Použité pokusy a nápovědy se dál počítají.
+#Try {0}
+ru	Попытка {0}
+uk	Спроба {0}
+es	Intento {0}
+pt	Tentativa {0}
+fr	Essai {0}
+de	Versuch {0}
+it	Tentativo {0}
+pl	Próba {0}
+cs	Pokus {0}
+#Hints {0}/3
+ru	Подсказки {0}/3
+uk	Підказки {0}/3
+es	Pistas {0}/3
+pt	Dicas {0}/3
+fr	Indices {0}/3
+de	Tipps {0}/3
+it	Suggerimenti {0}/3
+pl	Podpowiedzi {0}/3
+cs	Nápovědy {0}/3
+#Show the move
+ru	Показать ход
+uk	Показати хід
+es	Ver la jugada
+pt	Mostrar a jogada
+fr	Voir le coup
+de	Zug zeigen
+it	Mostra la mossa
+pl	Pokaż ruch
+cs	Ukázat tah
+#Hint ({0} left)
+ru	Подсказка (осталось {0})
+uk	Підказка (залишилось {0})
+es	Pista (quedan {0})
+pt	Dica (restam {0})
+fr	Indice (encore {0})
+de	Tipp (noch {0})
+it	Suggerimento (ne restano {0})
+pl	Podpowiedź (zostało {0})
+cs	Nápověda (zbývá {0})
+#{0|one:# card|other:# cards}
+ru	{0|one:# карта|few:# карты|many:# карт|other:# карты}
+uk	{0|one:# карта|few:# карти|many:# карт|other:# карти}
+es	{0|one:# carta|other:# cartas}
+pt	{0|one:# carta|other:# cartas}
+fr	{0|one:# carte|other:# cartes}
+de	{0|one:# Karte|other:# Karten}
+it	{0|one:# carta|other:# carte}
+pl	{0|one:# karta|few:# karty|many:# kart|other:# karty}
+cs	{0|one:# karta|few:# karty|many:# karty|other:# karet}
+#Now tap the card on the table that you want to cover.
+ru	Теперь нажмите на карту на столе, которую хотите побить.
+uk	Тепер натисніть на карту на столі, яку хочете побити.
+es	Ahora toca la carta de la mesa que quieres cubrir.
+pt	Agora toque na carta da mesa que você quer cobrir.
+fr	Touchez maintenant la carte de la table que vous voulez couvrir.
+de	Tippe jetzt auf die Karte auf dem Tisch, die du überdecken willst.
+it	Ora tocca la carta sul tavolo che vuoi coprire.
+pl	Teraz dotknij karty na stole, którą chcesz przebić.
+cs	Teď klepni na kartu na stole, kterou chceš přebít.
+#Max is thinking…
+ru	Макс думает…
+uk	Макс думає…
+es	Max está pensando…
+pt	Max está pensando…
+fr	Max réfléchit…
+de	Max überlegt…
+it	Max sta pensando…
+pl	Max myśli…
+cs	Max přemýšlí…
+#stronger
+ru	козырь
+uk	козир
+es	triunfo
+pt	trunfo
+fr	atout
+de	Trumpf
+it	briscola
+pl	atut
+cs	trumf
+#You are picking up
+ru	Вы забираете карты
+uk	Ви забираєте карти
+es	Recoges las cartas
+pt	Você recolhe as cartas
+fr	Vous ramassez
+de	Du nimmst auf
+it	Raccogli le carte
+pl	Zbierasz karty
+cs	Bereš karty
+#Max is picking up
+ru	Макс забирает карты
+uk	Макс забирає карти
+es	Max recoge las cartas
+pt	Max recolhe as cartas
+fr	Max ramasse
+de	Max nimmt auf
+it	Max raccoglie le carte
+pl	Max zbiera karty
+cs	Max bere karty
+#You defend
+ru	Вы отбиваетесь
+uk	Ви відбиваєтеся
+es	Te defiendes
+pt	Você defende
+fr	Vous défendez
+de	Du verteidigst
+it	Ti difendi
+pl	Bronisz się
+cs	Bráníš se
+#You attack
+ru	Вы ходите
+uk	Ви ходите
+es	Atacas
+pt	Você ataca
+fr	Vous attaquez
+de	Du greifst an
+it	Attacchi
+pl	Atakujesz
+cs	Útočíš
+#The table is empty
+ru	Стол пуст
+uk	Стіл порожній
+es	La mesa está vacía
+pt	A mesa está vazia
+fr	La table est vide
+de	Der Tisch ist leer
+it	Il tavolo è vuoto
+pl	Stół jest pusty
+cs	Stůl je prázdný
+#match
+ru	масть
+uk	масть
+es	palo
+pt	naipe
+fr	couleur
+de	Farbe
+it	seme
+pl	kolor
+cs	barva
+#Symbol to match: {0}
+ru	Нужная масть: {0}
+uk	Потрібна масть: {0}
+es	Palo que hay que seguir: {0}
+pt	Naipe a seguir: {0}
+fr	Couleur à suivre : {0}
+de	Zu bedienende Farbe: {0}
+it	Seme da seguire: {0}
+pl	Kolor do dołożenia: {0}
+cs	Barva k přiznání: {0}
+#Next to draw
+ru	Следующие в колоде
+uk	Наступні в колоді
+es	Próximas del mazo
+pt	Próximas do monte
+fr	Prochaines à piocher
+de	Als Nächstes zu ziehen
+it	Prossime da pescare
+pl	Następne do dobrania
+cs	Další k líznutí
+#Draw pile empty
+ru	Колода пуста
+uk	Колода порожня
+es	Mazo vacío
+pt	Monte vazio
+fr	Pioche vide
+de	Nachziehstapel leer
+it	Mazzo vuoto
+pl	Talia pusta
+cs	Balíček je prázdný
+#You & partner: {0}
+ru	Вы и партнёр: {0}
+uk	Ви й партнер: {0}
+es	Tú y tu compañero: {0}
+pt	Você e parceiro: {0}
+fr	Vous et partenaire : {0}
+de	Du & Partner: {0}
+it	Tu e compagno: {0}
+pl	Ty i partner: {0}
+cs	Ty a partner: {0}
+#Goal: {0} of {1}
+ru	Цель: {0} из {1}
+uk	Мета: {0} з {1}
+es	Objetivo: {0} de {1}
+pt	Objetivo: {0} de {1}
+fr	Objectif : {0} sur {1}
+de	Ziel: {0} von {1}
+it	Obiettivo: {0} su {1}
+pl	Cel: {0} z {1}
+cs	Cíl: {0} z {1}
+#Opponents: {0}
+ru	Соперники: {0}
+uk	Суперники: {0}
+es	Rivales: {0}
+pt	Adversários: {0}
+fr	Adversaires : {0}
+de	Gegner: {0}
+it	Avversari: {0}
+pl	Przeciwnicy: {0}
+cs	Soupeři: {0}
+#Spades not played yet
+ru	Пики ещё не сыграны
+uk	Піки ще не зіграні
+es	Aún no se han jugado picas
+pt	Espadas ainda não jogadas
+fr	Aucun pique joué pour l’instant
+de	Noch kein Pik gespielt
+it	Picche non ancora giocate
+pl	Piki jeszcze nie zagrane
+cs	Piky ještě nebyly zahrány
+#CARD UNIVERSE
+ru	CARD UNIVERSE
+uk	CARD UNIVERSE
+es	CARD UNIVERSE
+pt	CARD UNIVERSE
+fr	CARD UNIVERSE
+de	CARD UNIVERSE
+it	CARD UNIVERSE
+pl	CARD UNIVERSE
+cs	CARD UNIVERSE
+#Four new puzzles every day
+ru	Четыре новые головоломки каждый день
+uk	Чотири нові головоломки щодня
+es	Cuatro rompecabezas nuevos cada día
+pt	Quatro quebra-cabeças novos todo dia
+fr	Quatre nouvelles énigmes chaque jour
+de	Jeden Tag vier neue Rätsel
+it	Quattro nuovi rompicapi ogni giorno
+pl	Cztery nowe łamigłówki każdego dnia
+cs	Každý den čtyři nové hádanky
+#Everyone gets the same puzzles. Each one has a winning line that Coach Max has checked move by move.
+ru	У всех игроков одинаковые головоломки. В каждой есть выигрышное решение, которое тренер Макс проверил ход за ходом.
+uk	У всіх гравців однакові головоломки. У кожній є виграшний розв’язок, який тренер Макс перевірив хід за ходом.
+es	Todos reciben los mismos rompecabezas. Cada uno tiene una solución ganadora que el entrenador Max ha comprobado jugada a jugada.
+pt	Todos recebem os mesmos quebra-cabeças. Cada um tem uma solução vencedora que o treinador Max conferiu jogada a jogada.
+fr	Tout le monde reçoit les mêmes énigmes. Chacune a une solution gagnante que Coach Max a vérifiée coup par coup.
+de	Alle bekommen dieselben Rätsel. Jedes hat einen Gewinnweg, den Coach Max Zug für Zug geprüft hat.
+it	Tutti ricevono gli stessi rompicapi. Ognuno ha una soluzione vincente che Coach Max ha controllato mossa per mossa.
+pl	Wszyscy dostają te same łamigłówki. Każda ma zwycięskie rozwiązanie, które trener Max sprawdził ruch po ruchu.
+cs	Všichni dostávají stejné hádanky. Každá má vítězné řešení, které trenér Max ověřil tah po tahu.
+#Your statistics
+ru	Ваша статистика
+uk	Ваша статистика
+es	Tus estadísticas
+pt	Suas estatísticas
+fr	Vos statistiques
+de	Deine Statistik
+it	Le tue statistiche
+pl	Twoje statystyki
+cs	Tvoje statistiky
+#Last 30 days
+ru	Последние 30 дней
+uk	Останні 30 днів
+es	Últimos 30 días
+pt	Últimos 30 dias
+fr	30 derniers jours
+de	Letzte 30 Tage
+it	Ultimi 30 giorni
+pl	Ostatnie 30 dni
+cs	Posledních 30 dní
+#Tap a day to practise its puzzles. Practice gives no coins.
+ru	Нажмите на день, чтобы потренироваться на его головоломках. Тренировка не даёт монет.
+uk	Натисніть на день, щоб потренуватися на його головоломках. Тренування не дає монет.
+es	Toca un día para practicar sus rompecabezas. La práctica no da monedas.
+pt	Toque em um dia para praticar os quebra-cabeças dele. O treino não dá moedas.
+fr	Touchez un jour pour vous entraîner sur ses énigmes. L’entraînement ne rapporte pas de pièces.
+de	Tippe auf einen Tag, um seine Rätsel zu üben. Üben gibt keine Münzen.
+it	Tocca un giorno per allenarti sui suoi rompicapi. L’allenamento non dà monete.
+pl	Dotknij dnia, aby poćwiczyć jego łamigłówki. Trening nie daje monet.
+cs	Klepni na den a procvič si jeho hádanky. Trénink mince nedává.
+#Puzzle achievements
+ru	Достижения головоломок
+uk	Досягнення головоломок
+es	Logros de rompecabezas
+pt	Conquistas de quebra-cabeças
+fr	Succès des énigmes
+de	Rätsel-Erfolge
+it	Traguardi dei rompicapi
+pl	Osiągnięcia łamigłówek
+cs	Úspěchy z hádanek
+#All achievements →
+ru	Все достижения →
+uk	Усі досягнення →
+es	Todos los logros →
+pt	Todas as conquistas →
+fr	Tous les succès →
+de	Alle Erfolge →
+it	Tutti i traguardi →
+pl	Wszystkie osiągnięcia →
+cs	Všechny úspěchy →
+#← Puzzles
+ru	← Головоломки
+uk	← Головоломки
+es	← Rompecabezas
+pt	← Quebra-cabeças
+fr	← Énigmes
+de	← Rätsel
+it	← Rompicapi
+pl	← Łamigłówki
+cs	← Hádanky
+#↺ Start over
+ru	↺ Начать заново
+uk	↺ Почати знову
+es	↺ Empezar de nuevo
+pt	↺ Recomeçar
+fr	↺ Recommencer
+de	↺ Neu anfangen
+it	↺ Ricomincia
+pl	↺ Zacznij od nowa
+cs	↺ Začít znovu
+#Puzzle rewards: Beginner 20, Intermediate 30, Advanced 45, Expert 60 coins. Each of today’s puzzles pays once. Hints are optional; solving without one counts toward the “No hints needed” achievements.
+ru	Награды: новичок — 20, средний — 30, продвинутый — 45, эксперт — 60 монет. Каждая сегодняшняя головоломка награждается один раз. Подсказки необязательны; решения без них идут в зачёт достижений «Без подсказок».
+uk	Нагороди: новачок — 20, середній — 30, просунутий — 45, експерт — 60 монет. Кожна сьогоднішня головоломка нагороджується один раз. Підказки необов’язкові; розв’язки без них зараховуються до досягнень «Без підказок».
+es	Recompensas: Principiante 20, Intermedio 30, Avanzado 45, Experto 60 monedas. Cada rompecabezas de hoy paga una vez. Las pistas son opcionales; resolver sin ellas cuenta para los logros «Sin pistas».
+pt	Recompensas: Iniciante 20, Intermediário 30, Avançado 45, Especialista 60 moedas. Cada quebra-cabeça de hoje paga uma vez. As dicas são opcionais; resolver sem elas conta para as conquistas “Sem dicas”.
+fr	Récompenses : Débutant 20, Intermédiaire 30, Avancé 45, Expert 60 pièces. Chaque énigme du jour paie une fois. Les indices sont facultatifs ; résoudre sans indice compte pour les succès « Sans indice ».
+de	Belohnungen: Anfänger 20, Mittel 30, Fortgeschritten 45, Experte 60 Münzen. Jedes heutige Rätsel zahlt einmal. Tipps sind freiwillig; Lösungen ohne Tipp zählen für die Erfolge „Ohne Tipps“.
+it	Ricompense: Principiante 20, Intermedio 30, Avanzato 45, Esperto 60 monete. Ogni rompicapo di oggi paga una volta. I suggerimenti sono facoltativi; risolvere senza conta per i traguardi «Senza suggerimenti».
+pl	Nagrody: Początkujący 20, Średni 30, Zaawansowany 45, Ekspert 60 monet. Każda dzisiejsza łamigłówka płaci raz. Podpowiedzi są opcjonalne; rozwiązania bez nich liczą się do osiągnięć „Bez podpowiedzi”.
+cs	Odměny: Začátečník 20, Mírně pokročilý 30, Pokročilý 45, Expert 60 mincí. Každá dnešní hádanka platí jednou. Nápovědy jsou dobrovolné; řešení bez nich se počítá do úspěchů „Bez nápovědy“.
+#Choose the new symbol
+ru	Выберите новую масть
+uk	Виберіть нову масть
+es	Elige el nuevo palo
+pt	Escolha o novo naipe
+fr	Choisissez la nouvelle couleur
+de	Wähle die neue Farbe
+it	Scegli il nuovo seme
+pl	Wybierz nowy kolor
+cs	Vyber novou barvu
+#Solve {n} daily puzzles.
+ru	Решите {n} головоломок дня.
+uk	Розв’яжіть {n} головоломок дня.
+es	Resuelve {n} rompecabezas diarios.
+pt	Resolva {n} quebra-cabeças diários.
+fr	Résolvez {n} énigmes du jour.
+de	Löse {n} tägliche Rätsel.
+it	Risolvi {n} rompicapi del giorno.
+pl	Rozwiąż {n} codziennych łamigłówek.
+cs	Vyřeš {n} denních hádanek.
+#Solve {n} expert daily puzzles.
+ru	Решите {n} экспертных головоломок дня.
+uk	Розв’яжіть {n} експертних головоломок дня.
+es	Resuelve {n} rompecabezas diarios de nivel experto.
+pt	Resolva {n} quebra-cabeças diários de nível especialista.
+fr	Résolvez {n} énigmes du jour de niveau expert.
+de	Löse {n} tägliche Expertenrätsel.
+it	Risolvi {n} rompicapi del giorno di livello esperto.
+pl	Rozwiąż {n} codziennych łamigłówek eksperckich.
+cs	Vyřeš {n} denních hádanek pro experty.
+#Solve {n} daily puzzles without a hint.
+ru	Решите {n} головоломок дня без подсказок.
+uk	Розв’яжіть {n} головоломок дня без підказок.
+es	Resuelve {n} rompecabezas diarios sin pistas.
+pt	Resolva {n} quebra-cabeças diários sem dicas.
+fr	Résolvez {n} énigmes du jour sans indice.
+de	Löse {n} tägliche Rätsel ohne Tipp.
+it	Risolvi {n} rompicapi del giorno senza suggerimenti.
+pl	Rozwiąż {n} codziennych łamigłówek bez podpowiedzi.
+cs	Vyřeš {n} denních hádanek bez nápovědy.
+#Solve a daily puzzle {n} days in a row.
+ru	Решайте головоломку дня {n} дней подряд.
+uk	Розв’язуйте головоломку дня {n} днів поспіль.
+es	Resuelve un rompecabezas diario {n} días seguidos.
+pt	Resolva um quebra-cabeça diário {n} dias seguidos.
+fr	Résolvez une énigme du jour {n} jours d’affilée.
+de	Löse an {n} Tagen in Folge ein tägliches Rätsel.
+it	Risolvi un rompicapo del giorno per {n} giorni di fila.
+pl	Rozwiązuj codzienną łamigłówkę {n} dni z rzędu.
+cs	Vyřeš denní hádanku {n} dní v řadě.
+#Puzzle solver
+ru	Решатель головоломок
+uk	Розв’язувач головоломок
+es	Solucionador de rompecabezas
+pt	Solucionador de quebra-cabeças
+fr	Résolveur d’énigmes
+de	Rätsellöser
+it	Risolutore di rompicapi
+pl	Pogromca łamigłówek
+cs	Luštitel hádanek
+#Daily thinker
+ru	Мыслитель
+uk	Мислитель
+es	Pensador diario
+pt	Pensador diário
+fr	Penseur du jour
+de	Täglicher Denker
+it	Pensatore quotidiano
+pl	Codzienny myśliciel
+cs	Denní myslitel
+#Expert solver
+ru	Эксперт головоломок
+uk	Експерт головоломок
+es	Solucionador experto
+pt	Solucionador especialista
+fr	Résolveur expert
+de	Experten-Löser
+it	Risolutore esperto
+pl	Ekspert łamigłówek
+cs	Expert na hádanky
+#No hints needed
+ru	Без подсказок
+uk	Без підказок
+es	Sin pistas
+pt	Sem dicas
+fr	Sans indice
+de	Ohne Tipps
+it	Senza suggerimenti
+pl	Bez podpowiedzi
+cs	Bez nápovědy
+#Puzzle streak
+ru	Серия головоломок
+uk	Серія головоломок
+es	Racha de rompecabezas
+pt	Sequência de quebra-cabeças
+fr	Série d’énigmes
+de	Rätselserie
+it	Serie di rompicapi
+pl	Seria łamigłówek
+cs	Série hádanek
+#Expert
+ru	Эксперт
+uk	Експерт
