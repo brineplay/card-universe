@@ -1,0 +1,29 @@
+/* 7.0 Home "This season" hub */
+.cu-hub[hidden]{display:none}
+.cu-hub-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:12px;margin:4px 0 18px}
+.cu-hub-card{position:relative;display:flex;flex-direction:column;gap:6px;min-height:132px;padding:14px 16px;border-radius:18px;color:inherit;text-decoration:none;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);overflow:hidden;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.cu-hub-card:hover,.cu-hub-card:focus-visible{transform:translateY(-2px);border-color:rgba(229,197,130,.6);box-shadow:0 10px 26px #0005}
+.cu-hub-card strong{font-size:1.08rem;line-height:1.25;overflow-wrap:anywhere}
+.cu-hub-kicker{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.78;font-weight:700}
+.cu-hub-meta{opacity:.8;font-size:.8rem;line-height:1.35;margin-top:auto}
+.cu-hub-pass{background:radial-gradient(120% 140% at 100% 0%,color-mix(in srgb,var(--s-main) 45%,transparent),transparent 60%),linear-gradient(150deg,var(--s-bg2),var(--s-bg));border-color:color-mix(in srgb,var(--s-acc) 55%,transparent);padding-right:86px}
+.cu-hub-pass::after{content:"";position:absolute;inset:auto -30px -40px auto;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--s-acc) 40%,transparent),transparent 70%);pointer-events:none}
+.cu-hub-level{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--s-acc) 85%,#fff),var(--s-acc) 55%,color-mix(in srgb,var(--s-acc) 60%,#000));color:#1d1608;box-shadow:0 0 0 3px #0004,0 6px 16px #0006;z-index:1}
+.cu-hub-level{grid-template-rows:auto auto;align-content:center;gap:1px}.cu-hub-level b{font-size:1.25rem;line-height:1}
+.cu-hub-level small{font-size:.52rem;text-transform:uppercase;letter-spacing:.05em;font-weight:700;line-height:1}
+.cu-hub-bar{display:block;height:8px;border-radius:99px;background:#0006;overflow:hidden;margin-top:4px}
+.cu-hub-bar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--s-main),var(--s-acc))}
+.cu-hub-badge{align-self:flex-start;padding:3px 10px;border-radius:99px;background:var(--s-acc);color:#1d1608;font-size:.75rem;font-weight:700;z-index:1}
+.cu-hub-dots{display:flex;gap:6px;margin:2px 0}
+.cu-hub-dots i{width:22px;height:8px;border-radius:99px;background:#ffffff1f;border:1px solid #ffffff26}
+.cu-hub-dots i.on.lv-beginner{background:#7fc8a0}.cu-hub-dots i.on.lv-intermediate{background:#6fa6e6}.cu-hub-dots i.on.lv-advanced{background:#b48ae8}.cu-hub-dots i.on.lv-expert{background:#e5c582}
+.cu-hub-club-row{display:flex;align-items:center;gap:10px}
+.cu-hub-emblem{display:grid;place-items:center;width:44px;height:44px;flex:none;font-size:1.8rem}
+.cu-hub-emblem svg{width:44px;height:44px}
+@media (max-width:759px){.cu-hub-grid{grid-template-columns:1fr 1fr}.cu-hub-pass{grid-column:1/-1;min-height:118px}.cu-hub-card{min-height:118px;padding:12px 14px}}
+@media (max-width:359px){.cu-hub-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.cu-hub-card{transition:none}.cu-hub-card:hover{transform:none}}
+html[data-card-motion=reduced] .cu-hub-card{transition:none}
+html[data-ui-style] .cu-hub-card:not(.cu-hub-pass){background:var(--ui-surface);border-color:var(--ui-line);border-radius:var(--ui-r-lg,18px);font-family:var(--ui-font,inherit)}
+html[data-ui-style] .cu-hub-card:hover{border-color:var(--ui-accent-line,var(--ui-accent))}
+html[data-ui-style] .cu-hub-meta{color:var(--ui-muted)}

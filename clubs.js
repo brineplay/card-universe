@@ -125,7 +125,7 @@
       const r = await call('GET', '/v1/clubs/home');
       const was = home?.club?.id || null;
       home = r.data;
-      window.CUClubCore?.setClub(home.club?.id || null, home.stats);
+      window.CUClubCore?.setClub(home.club?.id || null, home.stats, home.club ? { name: home.club.name, emblem: home.club.emblem, colors: home.club.colors, level: home.club.level, members: Array.isArray(home.club.members) ? home.club.members.length : undefined } : null);
       const id = home.club?.id || null;
       if (id !== topicClub) { releaseTopic?.(); releaseTopic = id ? sdk.api.events.topic('club:' + id) : null; topicClub = id; }
       if (id !== was) { chat = null; chatUnread = 0; inviteList = null; }

@@ -1,0 +1,142 @@
+#{0} d {1} h
+ru	{0} д {1} ч
+uk	{0} д {1} год
+es	{0} d {1} h
+pt	{0} d {1} h
+fr	{0} j {1} h
+de	{0} T. {1} Std.
+it	{0} g {1} h
+pl	{0} d {1} godz.
+cs	{0} d {1} h
+
+#{0} h {1} min
+ru	{0} ч {1} мин
+uk	{0} год {1} хв
+es	{0} h {1} min
+pt	{0} h {1} min
+fr	{0} h {1} min
+de	{0} Std. {1} Min.
+it	{0} h {1} min
+pl	{0} godz. {1} min
+cs	{0} h {1} min
+
+#50 levels of free rewards
+ru	50 уровней бесплатных наград
+uk	50 рівнів безкоштовних нагород
+es	50 niveles de recompensas gratis
+pt	50 níveis de recompensas grátis
+fr	50 niveaux de récompenses gratuites
+de	50 Stufen mit Gratis-Belohnungen
+it	50 livelli di ricompense gratuite
+pl	50 poziomów darmowych nagród
+cs	50 úrovní odměn zdarma
+
+#Rewards to claim
+ru	Награды к получению
+uk	Нагороди до отримання
+es	Recompensas por reclamar
+pt	Recompensas para resgatar
+fr	Récompenses à récupérer
+de	Belohnungen abholen
+it	Ricompense da riscattare
+pl	Nagrody do odebrania
+cs	Odměny k vyzvednutí
+
+#All four solved!
+ru	Все четыре решены!
+uk	Усі чотири розв’язано!
+es	¡Las cuatro resueltas!
+pt	Os quatro resolvidos!
+fr	Les quatre sont résolus !
+de	Alle vier gelöst!
+it	Tutti e quattro risolti!
+pl	Wszystkie cztery rozwiązane!
+cs	Všechny čtyři vyřešeny!
+
+#Streak
+ru	Серия
+uk	Серія
+es	Racha
+pt	Sequência
+fr	Série
+de	Serie
+it	Serie
+pl	Seria
+cs	Série
+
+#New puzzles in
+ru	Новые через
+uk	Нові через
+es	Nuevos en
+pt	Novos em
+fr	Nouveaux dans
+de	Neue in
+it	Nuovi tra
+pl	Nowe za
+cs	Nové za
+
+#Clubs
+ru	Клубы
+uk	Клуби
+es	Clubes
+pt	Clubes
+fr	Clubs
+de	Clubs
+it	Club
+pl	Kluby
+cs	Kluby
+
+#Team up, share quests and climb the weekly ranking.
+ru	Объединяйтесь, выполняйте общие задания и поднимайтесь в недельном рейтинге.
+uk	Об’єднуйтеся, виконуйте спільні завдання та піднімайтеся в тижневому рейтингу.
+es	Únete a otros, comparte misiones y sube en la clasificación semanal.
+pt	Junte-se a outros, partilhe missões e suba no ranking semanal.
+fr	Faites équipe, partagez des quêtes et grimpez au classement hebdomadaire.
+de	Schließt euch zusammen, teilt Aufgaben und steigt im Wochenranking auf.
+it	Fai squadra, condividi missioni e scala la classifica settimanale.
+pl	Łączcie siły, dzielcie zadania i wspinajcie się w rankingu tygodnia.
+cs	Spojte se, plňte společné úkoly a stoupejte v týdenním žebříčku.
+
+#Join a club or start your own.
+ru	Вступите в клуб или создайте свой.
+uk	Вступіть до клубу або створіть свій.
+es	Únete a un club o crea el tuyo.
+pt	Entre num clube ou crie o seu.
+fr	Rejoignez un club ou créez le vôtre.
+de	Tritt einem Club bei oder gründe deinen eigenen.
+it	Unisciti a un club o creane uno tuo.
+pl	Dołącz do klubu albo załóż własny.
+cs	Přidejte se ke klubu, nebo založte vlastní.
+
+#This season
+ru	Этот сезон
+uk	Цей сезон
+es	Esta temporada
+pt	Esta temporada
+fr	Cette saison
+de	Diese Saison
+it	Questa stagione
+pl	Ten sezon
+cs	Tato sezóna
+
+#Find your club
+ru	Найдите свой клуб
+uk	Знайдіть свій клуб
+es	Encuentra tu club
+pt	Encontre o seu clube
+fr	Trouvez votre club
+de	Finde deinen Club
+it	Trova il tuo club
+pl	Znajdź swój klub
+cs	Najděte svůj klub
+
+#Quests & collection
+ru	Задания и коллекция
+uk	Завдання й колекція
+es	Misiones y colección
+pt	Missões e coleção
+fr	Quêtes et collection
+de	Aufgaben & Sammlung
+it	Missioni e collezione
+pl	Zadania i kolekcja
+cs	Úkoly a sbírka

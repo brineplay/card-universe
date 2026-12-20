@@ -1,5 +1,5 @@
 // Browser checks for individual fixes.
-const { chromium, newPage, sleep } = require('./lib');
+const { chromium, newPage, sleep , GUEST_CONFIG } = require('./lib');
 const ok = (name, cond, extra = '') => console.log(cond ? 'PASS' : 'FAIL', name, extra);
 const ORIG_BASE = process.env.BASE;
 (async () => {
@@ -42,6 +42,7 @@ const ORIG_BASE = process.env.BASE;
   // B31: profile save keeps economy/progress fields written by other tabs
   {
     const ctx = await browser.newContext();
+    await ctx.route('**/*', r => { const u = r.request().url(); if (u.startsWith(BASE) && /\/account-config\.js(\?|$)/.test(u)) return r.fulfill({ status: 200, contentType: 'application/javascript', body: GUEST_CONFIG }); return u.startsWith(BASE) ? r.continue() : r.abort(); });
     const a = await ctx.newPage(), b = await ctx.newPage();
     await a.goto(BASE + '/profile.html'); await b.goto(BASE + '/index.html');
     await b.evaluate(() => { const p = JSON.parse(localStorage.getItem('cu-profile') || '{}'); p.games = 41; p.wins = 17; localStorage.setItem('cu-profile', JSON.stringify(p)); });

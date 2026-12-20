@@ -2,8 +2,8 @@
 const doc=document,root=doc.body,$=id=>doc.getElementById(id);
 const page=location.pathname.split('/').pop()||'index.html',query=new URLSearchParams(location.search);
 const solo=page==='party.html'&&query.get('solo')==='1',unoModes=new Set(['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos']);
-const playPages=new Set(['library.html','uno.html','poker.html','solitaire.html','friend.html','tutorial.html','party.html']);
-const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'profile':'quests'):playPages.has(page)?'play':page==='arena.html'?'arena':'profile';
+const playPages=new Set(['library.html','uno.html','poker.html','solitaire.html','friend.html','tutorial.html','party.html','puzzles.html']);
+const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'profile':'quests'):playPages.has(page)?'play':page==='arena.html'||page==='clubs.html'?'arena':page==='pass.html'?'quests':'profile';
 const icons={
  home:'<path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/>',
  play:'<rect x="7" y="3" width="13" height="18" rx="2.5"/><path d="m7 5-4 1.5a2 2 0 0 0-1 2.5l4 12"/><path d="M13.5 8 10 12l3.5 4 3.5-4z"/>',
@@ -29,5 +29,5 @@ function init(){if($('cuBottomNav'))return;root.classList.add('cu-app-nav');dock
 }
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
-if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=6100';s.async=true;doc.head.append(s)}
+if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=700';s.async=true;doc.head.append(s)}
 })();

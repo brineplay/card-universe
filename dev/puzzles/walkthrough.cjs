@@ -27,6 +27,9 @@ async function open(page, level, date = today) {
 (async () => {
   const browser = await chromium.launch();
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, serviceWorkers: "block" });
+  // Offline like the other dev checks: only the local site loads (the account server and the
+  // game's home address are blocked, so move-home.js keeps the page here).
+  await ctx.route("**/*", (r) => { const u = r.request().url(); if (u.startsWith(BASE) && /\/account-config\.js(\?|$)/.test(u)) return r.fulfill({ status: 200, contentType: "application/javascript", body: 'window.CARD_UNIVERSE_API = {"url": "", "home": ""};' }); return u.startsWith(BASE) ? r.continue() : r.abort(); });
   const page = await ctx.newPage();
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));

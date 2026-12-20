@@ -89,12 +89,14 @@
     } finally { busy = false; }
   }
   // The clubs page knows the membership for sure.
-  function setClub(id, stats) {
+  function setClub(id, stats, summary) {
     const uid = sessionUid();
     if (!uid) return;
     const x = load();
     if (x.uid !== uid) { x.uid = uid; x.q = []; }
     x.club = id || null; x.checked = Date.now();
+    // A small summary for the Home card (name, emblem, colours, level); no extra server reads.
+    x.summary = id && summary && typeof summary.name === 'string' ? { name: summary.name.slice(0, 24), emblem: summary.emblem, colors: summary.colors, level: summary.level, members: summary.members } : null;
     store(x);
     if (stats) syncStats(stats);
   }
@@ -102,5 +104,5 @@
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush(true); });
   window.addEventListener('pagehide', () => flush(true));
   setTimeout(() => flush(false), 8000);
-  window.CUClubCore = { flush: () => flush(true), setClub, syncStats, queued: () => load().q.length, KEY };
+  window.CUClubCore = { flush: () => flush(true), setClub, syncStats, queued: () => load().q.length, KEY, mine: () => { const x = load(), uid = sessionUid(); return uid && x.uid === uid ? { club: x.club, summary: x.summary || null } : null; } };
 })();
