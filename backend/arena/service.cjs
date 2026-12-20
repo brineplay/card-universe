@@ -28,6 +28,9 @@ const cleanName=n=>typeof n==='string'?n.normalize('NFC').replace(/[\u0000-\u001
 const nameOf=(u,p)=>cleanName(p?.name)||aliasFor(u);
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
 function check(x,msg,code){if(!x)fail(msg,code)}
+// Phone notifications (src/push.js): queued with the change that causes them; the in-memory test store has none.
+// Delays give a player who has the app open time to see it there first; src/push.js checks it still matters.
+function notify(tx,u,topic,key,data,delay=0,pause=0){if(typeof tx.notify==='function')tx.notify(u,topic,key,data,delay,pause)}
 function score(u,now){return {alias:aliasFor(u),points:1000,played:0,wins:0,losses:0,draws:0,ranked:0,rankedWins:0,tournaments:0,season:season(now)}}
 function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,room:null,weekend:null,games:{},lastMatch:null,friends:[],requests:[],invites:[],blocked:[],dm:'everyone',badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
 function key(mode,g){return mode+'_'+g}
@@ -174,11 +177,11 @@ async function social(tx,u,p,op,d,now){
   check(to!==u,'That’s you.');check(!blockedBy(p,to),'Unblock this player first.');
   let target=await ensure(tx,to);check(!target.friends.some(x=>x.uid===u),'Already friends.');
   // They already asked to be friends: this answers their request.
-  if(p.requests.some(x=>x.uid===to)){befriend(tx,u,p,to,target);return {ok:true,friends:true}}
+  if(p.requests.some(x=>x.uid===to)){befriend(tx,u,p,to,target);notify(tx,to,'friends','ok:'+u,{t:'friendAccepted',from:u,name:nameOf(u,p)});return {ok:true,friends:true}}
   // A player who blocked you never sees your requests; you are not told.
   if(!blockedBy(target,u)){
    check(target.requests.length<30,'That player has too many pending requests.');
-   if(!target.requests.some(x=>x.uid===u))target.requests.push({uid:u,...label(u,p),at:now});
+   if(!target.requests.some(x=>x.uid===u)){target.requests.push({uid:u,...label(u,p),at:now});notify(tx,to,'friends','req:'+u,{t:'friendRequest',from:u,name:nameOf(u,p)},15,3600)}
    tx.set(path.p(to),target)}
   tx.set(path.p(u),p);return {ok:true}
  }
@@ -190,7 +193,7 @@ async function social(tx,u,p,op,d,now){
   if(op==='friendLinkInfo'||info.self||friend)return info;
   check(!blockedBy(owner,u),'This invite link no longer works.');
   p.blocked=(p.blocked||[]).filter(x=>x.uid!==link.uid);
-  befriend(tx,u,p,link.uid,owner);return {...info,friend:true,added:true}
+  befriend(tx,u,p,link.uid,owner);notify(tx,link.uid,'friends','ok:'+u,{t:'friendAccepted',from:u,name:nameOf(u,p)});return {...info,friend:true,added:true}
  }
  if(op==='block'||op==='unblock'){
   p.blocked=p.blocked||[];
@@ -209,14 +212,15 @@ async function social(tx,u,p,op,d,now){
  if(op==='respondFriend'){
   check(p.requests.some(x=>x.uid===target),'Request is no longer available.');
   p.requests=p.requests.filter(x=>x.uid!==target);
-  if(d.accept===true){let other=await ensure(tx,target);befriend(tx,u,p,target,other)}
+  if(d.accept===true){let other=await ensure(tx,target);befriend(tx,u,p,target,other);notify(tx,target,'friends','ok:'+u,{t:'friendAccepted',from:u,name:nameOf(u,p)})}
  }else if(op==='removeFriend'){
   check(p.friends.some(x=>x.uid===target),'Not on your friend list.');let other=await ensure(tx,target);p.friends=p.friends.filter(x=>x.uid!==target);p.invites=p.invites.filter(x=>x.uid!==target);other.friends=other.friends.filter(x=>x.uid!==u);other.invites=other.invites.filter(x=>x.uid!==u);tx.set(path.p(target),other)
  }else if(op==='invite'){
   check(gameOk(d.game)&&available(p)&&p.friends.some(x=>x.uid===target),'Choose an available friend and a game.');let other=await ensure(tx,target);clearExpired(other,now);
   check(available(other)&&other.friends.some(x=>x.uid===u),'Your friend is currently busy.');
   check(!other.invites.some(x=>x.uid===u),'Invitation already sent.');check(other.invites.length<15,'Friend has too many invitations.');
-  other.invites.push({uid:u,...label(u,p),game:d.game,expires:now+INVITE});tx.set(path.p(target),other)
+  other.invites.push({uid:u,...label(u,p),game:d.game,expires:now+INVITE});tx.set(path.p(target),other);
+  notify(tx,target,'challenges','inv:'+u,{t:'invite',from:u,name:nameOf(u,p),game:d.game},5,60)
  }else if(op==='respondInvite'){
   let inv=p.invites.find(x=>x.uid===target);check(inv,'Invitation expired.');
   p.invites=p.invites.filter(x=>x!==inv);
@@ -352,6 +356,7 @@ async function roomOp(tx,u,p,op,d,now){
   check(!room.players.includes(to),'Already at your table.');check(room.players.length<room.seats,'Your table is full. Add a seat first.');
   clearExpired(other,now);other.invites=other.invites.filter(x=>x.uid!==u);check(other.invites.length<15,'Your friend has too many invitations.');
   other.invites.push({uid:u,...label(u,p),game:room.game,room:room.code,seats:room.seats,expires:room.expires});tx.set(path.p(to),other);
+  notify(tx,to,'challenges','inv:'+u,{t:'room',from:u,name:nameOf(u,p),game:room.game,room:room.code},5,60);
   room.expires=now+ROOM_TTL;await syncRoom(tx,room);return {ok:true}
  }
  if(op==='roomStart'){

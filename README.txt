@@ -1,3 +1,53 @@
+CARD UNIVERSE 7.1.4 — LIFELIKE AVATARS
+
+INSTALL: web-only release on top of 7.1.3. No database migrations, no new settings. Asset versions are bumped (?v=714) so phones replace the avatar renderer cached by 7.1.3.
+
+NEW (requested by Restik):
+- Player avatars are redrawn as lit studio portraits instead of flat cartoons: soft light from the upper left with warm skin shadows, eyes with lids, crease, a detailed iris and a catchlight, eyebrows and beards drawn hair by hair, hair with volume, shine and a shadow on the forehead, a nose and lips shaped by light rather than outlines, a visible neck, shaded clothing and a softly blurred background.
+- Every avatar looks the same as before in its choices: the same face shape, hair, colours, clothing, accessories, frames and backgrounds, only drawn more realistically. Nothing has to be bought again and no save changes.
+
+CHECKED: every combination of parts renders (800 random avatars, full and small size), season pass accessories and frames, saves from 6.10 and 7.0, every page on phone and desktop without errors, the avatar creator, home and profile on a phone.
+
+CARD UNIVERSE 7.1.3 — TEAR THE ACE
+
+INSTALL: web-only release on top of 7.1.2. No database migrations, no new settings. Asset versions are bumped (?v=713) so phones load the new end-of-match button. Two new files: ace-tear.js and ace-tear.css (cached for offline play).
+
+NEW (requested by Restik):
+- "Tear the ace" ("Порвать туза") on every end-of-match screen: card games, UNO, party games, friend games, poker hands, Solitaire wins and Arena results (players and spectators).
+- It opens the ace of spades in the card design you have equipped. Swipe across the card and it rips along your swipe with a ragged paper edge; the two halves fly apart and fall, bits of paper scatter, with a ripping sound and a short vibration on phones that support it. A short swipe says to go all the way across. A tap (or Enter / Space) rips it along a random line.
+- "Tear another" deals another ace. Sound on/off, Close and Escape. With reduced motion the halves simply fade.
+- Just for fun: no coins, quests, stats or saves change. Only the sound on/off choice is kept on the device.
+
+CHECKED: phone (iPhone 13 size) and desktop: a full blackjack match on the card games page with the original and Gold Luxury decks in English and Russian, party solo in Russian (swipe, short swipe, tap, keyboard, Escape), UNO to the end (the results stay open behind), a poker practice hand, reduced motion, every game page loads without errors, language packs gain 11 lines and change none.
+
+CARD UNIVERSE 7.1.2 — PHONE NOTIFICATIONS FOR MESSAGES, FRIENDS, CHALLENGES, CLUBS AND NEW QUESTS
+
+INSTALL: database migration 017_push_social.sql runs with the usual pre-deploy step (node db/migrate.js) and must be applied before the new api starts. It uses the same API settings as the 6.10 reminders (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, optional VAPID_SUBJECT); keep the same keys, or every saved notification stops until players turn it on again. No paid services and no Firebase: Web Push goes through Apple's and Google's own free push services. Asset versions are bumped (?v=712) and the language packs are rebuilt.
+
+NOTIFICATIONS (requested by Restik):
+- Messages: when someone sends you a private message that you haven't read 20 seconds later. Several messages in a row make one notification ("3 new messages"), and a tap opens that conversation. Never from a player you blocked.
+- Friend requests: a new request (if it is still open), and when someone accepts yours.
+- Game invitations: when a friend invites you to a game or to their private table, while the invitation is still open.
+- Club: when a clubmate finishes a club quest ("Claim your 40 coins" if you helped), when a club invites you, when someone asks to join your club (owners and moderators), and when your request to join is accepted.
+- New quests: once a day between noon and 10 PM on your clock, when new daily quests are ready (and weekly quests on Mondays). Skipped if you already claimed today's daily reward.
+- Season pass: when a new season starts, and about 3 days before the season ends.
+- The daily reward and weekend Arena cup reminders are unchanged.
+- Notifications are written in the player's app language (all 10 languages) and open the right page when tapped. On Android a new card-suit badge shows in the status bar.
+
+SETTINGS → NOTIFICATIONS:
+- A "Turn on" button, then an On/Off switch for each type in two groups (People and Game), and "Send a test notification".
+- Guests get the Game types; messages, friends, invitations and club need a signed-in account with a verified email.
+- Signing out unlinks the device from the account, so a shared phone stops getting the previous player's messages.
+
+A FRIENDLY PROMPT:
+- On Home, Arena and Clubs a short card explains what notifications are for before the phone asks for permission. It never shows on a player's first day (unless signed in) or during the app tour, waits two weeks after "Not now", stops after three tries, and never shows once notifications are on or blocked.
+
+IPHONE AND IPAD:
+- Apple only allows notifications for web apps added to the Home Screen (iOS 16.4 or later). In Safari the prompt shows a 3-step guide (Share → Add to Home Screen → open it from there and turn notifications on), and Settings explains it too. Android works straight from Chrome.
+
+CHECKED: 115 API tests (6 new for notifications), a new phone end-to-end test (Settings, the prompt in German, the iPhone guide, a message notification opening its conversation), the clubs end-to-end test, and every page on phone and desktop sizes.
+
+
 CARD UNIVERSE 7.1.1 — FIXES BEFORE THE 7.0/7.1 RELEASE
 
 INSTALL: web-only fix release on top of 7.1.0. No database migrations, no new settings. Asset versions are bumped (?v=711) so phones replace files cached by 7.1.0.

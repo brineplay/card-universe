@@ -1,0 +1,56 @@
+/* Card Universe 7.2 — "Tear the ace" after a match. Button: .cu-tear-btn (cosmetics.js). Table: ace-tear.js. Prefix: cut- */
+.cu-tear-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:linear-gradient(180deg,#5a2430,#3f1821);color:#ffe9d6;border:1px solid #d98a7a;border-radius:12px;padding:10px 16px;min-height:44px;font-weight:800;letter-spacing:.1px;cursor:pointer;box-shadow:0 3px 0 #23090f,inset 0 1px 0 #ffffff1c;white-space:nowrap;font-family:inherit;font-size:inherit}
+.cu-tear-btn:hover:not(:disabled){background:linear-gradient(180deg,#6c2b39,#4c1d28);border-color:#f0a594}
+.cu-tear-btn:focus-visible{outline:2px solid var(--gold,#e5c582);outline-offset:3px}
+.cu-tear-btn .cu-tear-icon{font-size:1.15em;line-height:1}
+.cu-tear-slot{display:flex;justify-content:center;margin:10px 0 4px}
+.cu-tear-slot:empty{display:none}
+
+html.cut-lock,html.cut-lock body{overflow:hidden}
+.cut-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));box-sizing:border-box;background:radial-gradient(ellipse at 50% 38%,#2b4a3a 0,#14241c 48%,#070d0a 100%);color:#f7f1e3;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;z-index:10060}
+.cut-dialog[open]{display:flex;flex-direction:column;align-items:center}
+.cut-dialog::backdrop{background:#000a}
+.cut-top{align-self:stretch;display:flex;justify-content:space-between;gap:8px}
+.cut-chip{background:#ffffff14;color:#f3ead6;border:1px solid #ffffff2e;border-radius:999px;padding:7px 14px;min-height:38px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.cut-chip:hover{background:#ffffff22}
+.cut-chip:focus-visible,.cut-btn:focus-visible,.cut-card:focus-visible{outline:2px solid #e5c582;outline-offset:3px}
+.cut-title{margin:clamp(6px,2.4vh,22px) 0 4px;font-size:clamp(24px,6.6vw,34px);letter-spacing:-.6px;font-weight:850;color:#ffe3b0;text-align:center;text-shadow:0 2px 12px #0008}
+.cut-hint{position:relative;z-index:8;margin:0;min-height:1.5em;font-size:15px;color:#cfdccd;text-align:center;font-weight:600}
+.cut-hint.cut-pop{color:#ffd36b;text-shadow:0 2px 0 #3a2a08,0 0 14px #000c;font-size:clamp(28px,8vw,40px);font-weight:900;letter-spacing:-.5px;animation:cut-pop .5s cubic-bezier(.2,1.6,.4,1) both}
+.cut-hint.cut-nudge{color:#ffcf9e;animation:cut-nudge .42s ease both}
+.cut-stage{position:relative;flex:1;align-self:stretch;display:grid;place-items:center;min-height:0;perspective:900px;touch-action:none;cursor:crosshair}
+.cut-card{position:relative;width:min(64vw,250px,calc((100vh - 290px)*.68));aspect-ratio:192/282;border-radius:9% / 6.2%;outline:none;transition:transform .12s ease-out;filter:drop-shadow(0 16px 26px #000a);touch-action:none}
+.cut-card[hidden]{display:none}
+.cut-face,.cut-half-in{position:absolute;inset:0;border-radius:inherit}
+.cut-face{background:#fbf8ef;border-radius:9% / 6.2%;overflow:hidden;color:#1d2320;font-family:Georgia,"Times New Roman",serif;box-shadow:inset 0 0 0 1px #0002}
+.cut-face.cu-skinned{background:transparent;box-shadow:none}
+.cut-face.cut-red{color:#b3202f}
+.cut-corner{position:absolute;display:flex;flex-direction:column;align-items:center;line-height:.95;font-size:clamp(22px,7vw,30px)}
+.cut-corner b{font-weight:800}.cut-corner i{font-style:normal;font-size:.85em}
+.cut-corner.tl{left:7%;top:5%}.cut-corner.br{right:7%;bottom:5%;transform:rotate(180deg)}
+.cut-pip{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(86px,30vw,128px);line-height:1}
+.cut-crack{position:absolute;inset:0;pointer-events:none;z-index:6}
+.cut-crack svg{position:absolute;inset:0;overflow:visible}
+.cut-crack path{fill:none;stroke:#fffdf3;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 2 3 2}
+.cut-crack path.cut-crack-shadow{stroke:#0007;stroke-width:6;stroke-dasharray:none}
+.cut-half{position:absolute;pointer-events:none;filter:drop-shadow(0 12px 18px #0009);will-change:transform;z-index:3}
+.cut-half-in{width:100%;height:100%;border-radius:9% / 6.2%;overflow:hidden}
+.cut-half-in .cut-face{border-radius:inherit}
+.cut-fibre{position:absolute;inset:0;overflow:visible;z-index:7}
+.cut-fibre path{fill:none;stroke:#fbf6e8;stroke-width:3.6;stroke-linejoin:round;stroke-linecap:round;opacity:.96}
+.cut-bit{position:absolute;z-index:4;pointer-events:none;border-radius:1px;clip-path:polygon(0 20%,70% 0,100% 80%,25% 100%);box-shadow:0 1px 2px #0005}
+.cut-after{display:flex;flex-direction:column;align-items:center;gap:8px;margin:0 0 6px}
+.cut-after[hidden]{display:none}
+.cut-count{margin:0;color:#b9c9b9;font-size:13px;font-weight:650}
+.cut-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.cut-btn{min-height:48px;min-width:140px;padding:10px 18px;border-radius:12px;font:inherit;font-weight:850;font-size:15px;cursor:pointer;border:1px solid #405047;background:#24312a;color:#f5f3e9}
+.cut-again{background:#e5c582;border-color:#efd49e;color:#1e271e;box-shadow:0 4px 0 #a38751}
+.cut-again:hover{background:#f2d89e}
+.cut-foot{margin:2px 0 0;font-size:11.5px;color:#8fa293;text-align:center}
+@keyframes cut-pop{0%{transform:scale(.4);opacity:0}100%{transform:none;opacity:1}}
+@keyframes cut-nudge{0%,100%{transform:none}25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+@media (prefers-reduced-motion:reduce){.cut-hint.cut-pop,.cut-hint.cut-nudge{animation:none}}
+html[data-card-motion="reduced"] .cut-hint.cut-pop,html[data-card-motion="reduced"] .cut-hint.cut-nudge{animation:none}
+/* Party results: full width, like the other result buttons. */
+#result .cu-tear-slot{display:block;margin:10px 0 0}
+#result .cu-tear-btn{width:100%}

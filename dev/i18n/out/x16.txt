@@ -1,0 +1,110 @@
+#Tear the ace
+ru	Порвать туза
+uk	Порвати туза
+es	Romper el as
+pt	Rasgar o ás
+fr	Déchirer l’as
+de	Das Ass zerreißen
+it	Strappa l’asso
+pl	Podrzyj asa
+cs	Roztrhnout eso
+#Swipe across the card to tear it.
+ru	Проведите пальцем через карту, чтобы порвать её.
+uk	Проведіть пальцем через карту, щоб порвати її.
+es	Desliza el dedo de lado a lado de la carta para romperla.
+pt	Deslize o dedo de um lado ao outro da carta para rasgá-la.
+fr	Faites glisser votre doigt d’un bord à l’autre de la carte pour la déchirer.
+de	Wische quer über die Karte, um sie zu zerreißen.
+it	Scorri il dito da un lato all’altro della carta per strapparla.
+pl	Przeciągnij palcem przez kartę, aby ją podrzeć.
+cs	Přejeď prstem přes kartu a roztrhni ji.
+#Not quite. Swipe all the way across.
+ru	Почти! Проведите через всю карту.
+uk	Майже! Проведіть через усю карту.
+es	Casi. Desliza de un borde al otro.
+pt	Quase. Deslize de uma borda à outra.
+fr	Presque. Glissez jusqu’au bord opposé.
+de	Fast. Wische ganz bis zum anderen Rand.
+it	Quasi. Scorri fino al bordo opposto.
+pl	Prawie. Przeciągnij przez całą kartę.
+cs	Skoro. Přejeď přes celou kartu.
+#Torn!
+ru	Порван!
+uk	Порвано!
+es	¡Roto!
+pt	Rasgado!
+fr	Déchiré !
+de	Zerrissen!
+it	Strappato!
+pl	Podarty!
+cs	Roztrženo!
+#Tear another
+ru	Порвать ещё
+uk	Порвати ще
+es	Romper otro
+pt	Rasgar outro
+fr	En déchirer un autre
+de	Noch eins zerreißen
+it	Strappane un altro
+pl	Podrzyj kolejnego
+cs	Roztrhnout další
+#Aces torn: 1
+ru	Порвано тузов: 1
+uk	Порвано тузів: 1
+es	Ases rotos: 1
+pt	Ases rasgados: 1
+fr	As déchirés : 1
+de	Zerrissene Asse: 1
+it	Assi strappati: 1
+pl	Podarte asy: 1
+cs	Roztrhaná esa: 1
+#Just for fun: nothing is saved or rewarded.
+ru	Просто для удовольствия: ничего не сохраняется и не начисляется.
+uk	Просто для розваги: нічого не зберігається і не нараховується.
+es	Solo por diversión: no se guarda nada ni da recompensas.
+pt	Só por diversão: nada é salvo nem dá recompensas.
+fr	Juste pour le plaisir : rien n’est enregistré ni récompensé.
+de	Nur zum Spaß: Nichts wird gespeichert oder belohnt.
+it	Solo per divertimento: non viene salvato né premiato nulla.
+pl	Tylko dla zabawy: nic nie jest zapisywane ani nagradzane.
+cs	Jen pro zábavu: nic se neukládá ani neodměňuje.
+#Ace of spades
+ru	Туз пик
+uk	Туз пік
+es	As de picas
+pt	Ás de espadas
+fr	As de pique
+de	Pik-Ass
+it	Asso di picche
+pl	As pik
+cs	Pikové eso
+#Ace of hearts
+ru	Туз червей
+uk	Туз чирви
+es	As de corazones
+pt	Ás de copas
+fr	As de cœur
+de	Herz-Ass
+it	Asso di cuori
+pl	As kier
+cs	Srdcové eso
+#Ace of diamonds
+ru	Туз бубен
+uk	Туз бубна
+es	As de diamantes
+pt	Ás de ouros
+fr	As de carreau
+de	Karo-Ass
+it	Asso di quadri
+pl	As karo
+cs	Kárové eso
+#Ace of clubs
+ru	Туз треф
+uk	Туз треф
+es	As de tréboles
+pt	Ás de paus
+fr	As de trèfle
+de	Kreuz-Ass
+it	Asso di fiori
+pl	As trefl
+cs	Křížové eso

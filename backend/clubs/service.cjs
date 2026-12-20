@@ -139,6 +139,13 @@ function touch(m, now) {
   check(now - (m.lastSocial || 0) >= 650, 'Please wait a moment.', 'resource-exhausted');
   m.lastSocial = now;
 }
+// Phone notifications (src/push.js), queued in the same transaction; the in-memory test store has none.
+function notify(tx, u, topic, key, data, delay = 0, pause = 0) { if (tx && typeof tx.notify === 'function') tx.notify(u, topic, key, data, delay, pause); }
+// A club quest is finished: every other member hears about it (helpers can claim coins).
+function notifyQuest(tx, c, u, period, q) {
+  const by = c.members.find(x => x.uid === u)?.name || '';
+  for (const x of c.members) if (x.uid !== u) notify(tx, x.uid, 'club', 'quest:' + period.id + ':' + q.id, { t: 'clubQuest', club: c.id, clubName: c.name, name: by, coins: q.coins, helped: (q.by[x.uid] || 0) > 0 });
+}
 const roleOf = (c, u) => c.members.find(x => x.uid === u)?.role || null;
 const isMod = (c, u) => ['owner', 'moderator'].includes(roleOf(c, u));
 const active = c => c && (c.status || 'active') === 'active';
@@ -412,7 +419,7 @@ async function myClub(tx, m, now) {
 
 // ---- contributions ------------------------------------------------------------------
 // One counted event (a finished match or a solved puzzle) for player u in club c.
-function credit(c, u, ev, day, today, thisWeek, now) {
+function credit(c, u, ev, day, today, thisWeek, now, tx = null) {
   c.stats = c.stats || {};
   let xp = 0;
   if (ev.k === 'p') { c.stats.puzzles = (c.stats.puzzles || 0) + 1; xp += XP.puzzle; }
@@ -443,6 +450,7 @@ function credit(c, u, ev, day, today, thisWeek, now) {
       q.done = true; q.doneAt = now;
       c.stats.quests = (c.stats.quests || 0) + 1;
       xp += q.xp;
+      notifyQuest(tx, c, u, x, q);
     }
   }
   addXp(c, xp, u);
@@ -475,7 +483,7 @@ async function contribute(tx, u, m, d, now) {
     if (win && (NO_DECISION.has(g) || doc.w >= CAPS.w)) win = false;
     doc.ids.push(id);
     if (k === 'p') doc.p++; else { doc.m++; if (win) doc.w++; }
-    credit(c, u, { k, g, win }, day, today, thisWeek, now);
+    credit(c, u, { k, g, win }, day, today, thisWeek, now, tx);
     counted++;
   }
   for (const [day, doc] of Object.entries(days)) tx.set(path.day(u, day), doc);
@@ -495,7 +503,7 @@ async function creditArena(tx, u, game, won, matchId, now) {
   if (doc.ids.includes(id) || doc.m >= CAPS.m) return false;
   const win = !!won && doc.w < CAPS.w && !NO_DECISION.has(g);
   doc.ids.push(id); doc.m++; if (win) doc.w++;
-  credit(c, u, { k: 'm', g, win, arena: true }, day, day, weekOf(now), now);
+  credit(c, u, { k: 'm', g, win, arena: true }, day, day, weekOf(now), now, tx);
   tx.set(path.day(u, day), doc);
   tx.set(path.club(c.id), c);
   return true;
@@ -551,6 +559,7 @@ async function dispatch(store, u, op, d = {}, now = Date.now()) {
       check(c.members.length < slotsFor(c.level || 1), 'This club is full.');
       c.requests.push({ uid: u, tag: m.tag, name: m.name, at: now, expires: now + REQUEST_TTL });
       m.requests.push({ club: card(c), at: now, expires: now + REQUEST_TTL });
+      for (const x of c.members) if (x.role === 'owner' || x.role === 'moderator') notify(tx, x.uid, 'club', 'req:' + c.id + ':' + u, { t: 'clubRequest', club: c.id, clubName: c.name, from: u, name: m.name }, 15, 3600);
       tx.set(path.club(c.id), c); save();
       return { ok: true, requested: true };
     }
@@ -671,6 +680,7 @@ async function dispatch(store, u, op, d = {}, now = Date.now()) {
         tm.invites = tm.invites.filter(x => x.club.id !== c.id).slice(-(MAX_MY_INVITES - 1));
         tm.invites.push({ club: card(c), by: u, byName: m.name, at: now, expires: now + INVITE_TTL });
         tx.set(path.mem(t), tm);
+        notify(tx, t, 'club', 'inv:' + c.id, { t: 'clubInvite', club: c.id, clubName: c.name, name: m.name }, 15, 3600);
       }
       return done();
     }
@@ -695,6 +705,7 @@ async function dispatch(store, u, op, d = {}, now = Date.now()) {
         const pending = [...tm.requests];
         addMember(tx, c, t, tm, now);
         await withdrawRequests(tx, t, pending, c.id);
+        notify(tx, t, 'club', 'in:' + c.id, { t: 'clubAccepted', club: c.id, clubName: c.name });
       }
       tx.set(path.mem(t), tm);
       return done({ ok: true, joined: d.accept === true });

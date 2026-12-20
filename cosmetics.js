@@ -132,7 +132,26 @@ function apply(){
 function setContext(isUno=false,side=false){context={uno:!!isUno,side:!!side};apply()}
 function frame(i){if(typeof i==='string'&&!/^\d+$/.test(i))return window.CUPassArt?.frame(i)||frame(0);i=Math.max(0,Math.min(11,Number(i)||0));return '<span class="cu-frame-art" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
 function icon(i){return '<span class="cu-reward-icon" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
-window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape,material,surface,tablePreview,TILE_SIZE};
+// 7.2 "Tear the ace" after a match: the end screen gets the button here; ace-tear.js loads on the first tap.
+const TEAR_V=(()=>{try{return (document.currentScript?.src.match(/[?&]v=([^&]+)/)||[])[1]||''}catch(_){return ''}})();
+const tearAsset=f=>'./'+f+(TEAR_V?'?v='+TEAR_V:'');
+let tearLoad=null;
+function tearCss(){if(!document.querySelector('link[href*="ace-tear.css"]')){const l=document.createElement('link');l.rel='stylesheet';l.href=tearAsset('ace-tear.css');document.head.append(l)}}
+function tearLoadUI(){if(window.CUAceTear)return Promise.resolve(window.CUAceTear);if(tearLoad)return tearLoad;
+ tearLoad=new Promise((res,rej)=>{const s=document.createElement('script');s.src=tearAsset('ace-tear.js');s.onload=()=>window.CUAceTear?res(window.CUAceTear):rej(Error('ace-tear'));s.onerror=()=>rej(Error('ace-tear'));document.head.append(s)}).catch(e=>{tearLoad=null;throw e});return tearLoad}
+function tearAce(container,opts={}){
+ if(!container)return null;let b=container.querySelector(':scope > .cu-tear-btn');
+ if(opts.show===false){b?.remove();return null}
+ tearCss();
+ if(!b){b=document.createElement('button');b.type='button';b.className='cu-tear-btn '+(opts.className||'');
+  const i=document.createElement('span');i.className='cu-tear-icon';i.setAttribute('aria-hidden','true');i.textContent='🂡';
+  const t=document.createElement('span');t.textContent='Tear the ace';b.append(i,t);
+  if(opts.before&&opts.before.parentNode===container)container.insertBefore(b,opts.before);else container.append(b)}
+ b.onclick=()=>{b.disabled=true;tearLoadUI().then(m=>{
+  // A results <dialog> sits in the top layer: the tearing table opens above it as its own modal dialog.
+  m.open({onClose(){if(b.isConnected)b.focus({preventScroll:true})}})}).catch(()=>{}).finally(()=>{b.disabled=false})};
+ return b}
+window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape,material,surface,tablePreview,TILE_SIZE,tearAce};
 apply();
 window.addEventListener('cu-economy-change',apply);
 window.addEventListener('storage',e=>{if(!e.key||[E.KEY,'cu-profile'].includes(e.key))apply()});
