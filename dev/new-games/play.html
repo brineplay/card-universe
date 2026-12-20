@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>New games test table</title><script src="../../locales.js"></script>
+<link rel="stylesheet" href="../../ng-table.css"><link rel="stylesheet" href="../../canasta.css"><link rel="stylesheet" href="../../ratscrew.css">
+<style>body{margin:0;background:#101522;color:#f4f4f9;font:15px system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:12px}</style></head>
+<body><main id="host"></main>
+<script src="../../canasta-engine.js"></script><script src="../../canasta-table.js"></script>
+<script src="../../ratscrew-engine.js"></script><script src="../../ratscrew-table.js"></script>
+<script>
+const q=new URLSearchParams(location.search),g=q.get('game')||'canasta';
+window.ended=null;
+const T=g==='canasta'?CUCanastaTable:CUErsTable;window.table=T[q.get('tutorial')?'tutorial':'mount'](document.getElementById('host'),{players:Number(q.get('players')||4),level:q.get('level')||'normal',seed:q.get('seed')?Number(q.get('seed')):undefined,target:Number(q.get('target')||5000),pace:Number(q.get('pace')||1),onEnd:r=>{window.ended=r},onExit:()=>{window.exited=true}});
+</script></body></html>
