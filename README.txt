@@ -1,3 +1,13 @@
+CARD UNIVERSE 7.1.4 — LIFELIKE AVATARS
+
+INSTALL: web-only release on top of 7.1.3. No database migrations, no new settings. Asset versions are bumped (?v=714) so phones replace the avatar renderer cached by 7.1.3.
+
+NEW (requested by Restik):
+- Player avatars are redrawn as lit studio portraits instead of flat cartoons: soft light from the upper left with warm skin shadows, eyes with lids, crease, a detailed iris and a catchlight, eyebrows and beards drawn hair by hair, hair with volume, shine and a shadow on the forehead, a nose and lips shaped by light rather than outlines, a visible neck, shaded clothing and a softly blurred background.
+- Every avatar looks the same as before in its choices: the same face shape, hair, colours, clothing, accessories, frames and backgrounds, only drawn more realistically. Nothing has to be bought again and no save changes.
+
+CHECKED: every combination of parts renders (800 random avatars, full and small size), season pass accessories and frames, saves from 6.10 and 7.0, every page on phone and desktop without errors, the avatar creator, home and profile on a phone.
+
 CARD UNIVERSE 7.1.3 — TEAR THE ACE
 
 INSTALL: web-only release on top of 7.1.2. No database migrations, no new settings. Asset versions are bumped (?v=713) so phones load the new end-of-match button. Two new files: ace-tear.js and ace-tear.css (cached for offline play).
