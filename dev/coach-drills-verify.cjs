@@ -44,6 +44,8 @@ function value(s) {
   else if (s.id === "spades") metric = s.points[0] + s.points[2];
   else if (s.id === "thousand") metric = s.points[0] - Math.max(...s.points.slice(1));
   else if (s.id === "gin" && s.result && s.result.winner !== null && s.result.winner !== undefined) metric = s.result.winner === 0 ? s.result.points : -s.result.points;
+  // partnership modules (Euchre, Pinochle): the hand result's team points, seat 0's team first
+  else if (s.result && Array.isArray(s.result.points) && s.result.points.length === 2) metric = s.result.points[0] - s.result.points[1];
   return { win, metric };
 }
 const score = (v) => v.win * 1000 + v.metric;
@@ -82,7 +84,8 @@ function sureTricks(hand) {
 // Shuffle every card the player cannot see, keeping hand sizes (and known cards in place).
 function determinize(s, r, known) {
   const keep = new Set((known || []).map((k) => k.id));
-  const trumpId = s.kind === "durak" && s.trumpCard ? s.trumpCard.id : null;
+  // cards face up on the table stay put: Durak's trump under the deck, Euchre's turned card on the kitty
+  const trumpId = s.kind === "durak" && s.trumpCard ? s.trumpCard.id : s.kind === "euchre" && s.up ? s.up.id : null;
   const slots = [];
   for (let p = 1; p < s.n; p++) s.h[p].forEach((c, i) => { if (!keep.has(c.id)) slots.push([s.h[p], i]); });
   s.deck.forEach((c, i) => { if (c.id !== trumpId) slots.push([s.deck, i]); });

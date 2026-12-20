@@ -8,7 +8,7 @@
      who picks it up discards one card face down. Round 2: the card is turned down; name any other suit or pass. Stick
      the dealer: the dealer must name a suit when the other three pass.
    - The maker may go alone: the partner sits out. If the dealer's partner goes alone, the dealer does not pick up.
-   - Jack of trump (right bower), jack of the same colour (left bower, a trump), then A K Q 10 9 of trump. Follow the
+   - Jack of trump (right bower), jack of the same color (left bower, a trump), then A K Q 10 9 of trump. Follow the
      suit led if you can (the left bower belongs to trump).
    - Makers: 3-4 tricks 1 point, 5 tricks 2, alone 5 tricks 4. Fewer than 3: euchred, defenders 2. Game to 10.
 
@@ -25,7 +25,6 @@
   /* ---------- cards ---------- */
   const SU = ["♠", "♥", "♦", "♣"];
   const SAME = { "♠": "♣", "♣": "♠", "♥": "♦", "♦": "♥" };
-  const SUIT_NAME = { "♠": "spades", "♥": "hearts", "♦": "diamonds", "♣": "clubs" };
   const RANKS = ["9", "10", "J", "Q", "K", "A"];
   const ri = (c) => c.v - 7; // 9 → 0 … A → 5 (party-engine deck52 values)
   const label = (c) => (c ? c.r + c.s : "?");
@@ -498,7 +497,7 @@
   /* ---------- expert: determinised search ---------- */
   const ROLL_H = { rand: Math.random, deck52: () => [] };
   const clone = (x) => JSON.parse(JSON.stringify(x));
-  // Deal the cards seat p cannot see to the other seats, honouring the suits they showed out of.
+  // Deal the cards seat p cannot see to the other seats, honoring the suits they showed out of.
   function sampleWorld(s, p, rand) {
     const w = clone(s);
     const known = new Set([...s.h[p], ...s.played, ...s.trick.map((x) => x.card)].map((c) => c.id));
@@ -620,7 +619,6 @@
     return find(legal, policyK(knowView(v), { risk: 0 })) || legal[0];
   }
   const cardIn = (v, id) => (v.hand || []).find((c) => c.id === id) || null;
-  const suitWord = (x) => SUIT_NAME[x] || x;
   function why(v, a) {
     if (!a) return "";
     const K = knowView(v),
@@ -638,7 +636,7 @@
           : "Pass. None of the remaining suits gives you enough trump cards.";
       case "call":
       case "callAlone":
-        return "Name " + a.color + " as trump. You hold the most strength in " + suitWord(a.color) + ", especially the jacks, which become the two best cards.";
+        return "Name " + a.color + " as trump. Your hand is strongest in that suit, and its jacks become the two best cards.";
       case "discard":
         return "Discard the " + label(c) + ". It is your weakest card, and giving up a short suit lets you trump that suit later.";
       case "play": {
@@ -660,7 +658,7 @@
     return "";
   }
   function nudge(v, a) {
-    if (!a) return "Count your trump cards, and remember that both jacks of the trump colour are trumps.";
+    if (!a) return "Count your trump cards, and remember that both jacks of the trump color are trumps.";
     if (["order", "alone", "pass", "call", "callAlone"].includes(a.type)) return "If this suit were trump, how many tricks could you and your partner take? You need three.";
     if (a.type === "discard") return "Which card is least likely to win a trick? Throwing a lone card of a suit also lets you trump it later.";
     return "Who is winning the trick right now? If it is your partner, you can save your good cards.";
@@ -745,7 +743,6 @@
         lastPlayer: -1,
       });
       if (spec.phase === "play") {
-        // Earlier tricks of the hand: spread so every hand has the same size again.
         // Earlier tricks of the hand (n cards left): alternately won by your side and the opponents.
         for (let k = 0; k < 5 - n; k++) {
           s.tricks[k % 2]++;
@@ -758,7 +755,7 @@
   }
   const TOPICS = [
     "Win the game by reaching 10 points with your partner, who sits across the table. Each hand you try to take at least three of the five tricks.",
-    "Only 24 cards are used: nine, ten, jack, queen, king and ace. One suit becomes trump. The jack of trump is the best card, the other jack of the same colour is second best and counts as trump, then ace, king, queen, ten and nine.",
+    "Only 24 cards are used: nine, ten, jack, queen, king and ace. One suit becomes trump. The jack of trump is the best card, the other jack of the same color is second best and counts as trump, then ace, king, queen, ten and nine.",
     "First everyone may order up the turned card to make its suit trump. If all pass, anyone may name another suit. You may go alone for extra points. Then follow the suit led if you can; the highest trump, or the highest card of the suit led, wins.",
     "Choose trump only with three good trump cards or two plus a side ace. Lead trump when your side chose it. When your partner is winning, play low; when you must win, win cheaply.",
   ];
@@ -816,7 +813,6 @@
         id: "dr-bid-euchre1",
         tag: "bid-accuracy",
         game: "euchre",
-        measure: "points",
         ask: "The turned card is 10♣. You hold J♣, J♠, A♣, K♣ and A♦. Order up or pass?",
         explain: "Both bowers and the ace and king of clubs: you hold the four best trumps. Ordering up wins the hand almost every time.",
         build: position({ seed: 51, phase: "bid1", hand: ["J♣", "J♠", "A♣", "K♣", "A♦"], up: "10♣" }),
@@ -829,9 +825,9 @@
         tag: "bid-accuracy",
         game: "euchre",
         measure: "points",
-        ask: "The turned card is J♦ and an opponent is dealing. You hold 9♦, 10♠, Q♠, 9♣ and K♥. Order up or pass?",
-        explain: "Ordering up gives the dealer the right bower, and you hold almost no diamonds. Pass.",
-        build: position({ seed: 52, phase: "bid1", hand: ["9♦", "10♠", "Q♠", "9♣", "K♥"], up: "J♦", dealer: 3 }),
+        ask: "The turned card is J♦ and an opponent is dealing. You hold J♠, A♠, K♠, 10♠ and 9♣. Order up or pass?",
+        explain: "You hold no diamonds, and ordering up hands the dealer the right bower. Pass: if everyone passes, you can name spades in the second round.",
+        build: position({ seed: 52, phase: "bid1", hand: ["J♠", "A♠", "K♠", "10♠", "9♣"], up: "J♦", dealer: 3 }),
         options: [option("Order up", "order"), option("Pass", "pass")],
         good: 1,
         check: "rollout",
@@ -840,7 +836,6 @@
         id: "dr-po-euchre1",
         tag: "partner-overtake",
         game: "euchre",
-        measure: "points",
         ask: "Diamonds are trump. Your partner's A♠ is winning and you are last. You hold K♠ and 9♠. Which card?",
         explain: "The trick is already yours. Play the 9♠ and keep the K♠, now the best spade.",
         build: position({ seed: 53, phase: "play", trump: "♦", maker: 0, hand: ["K♠", "9♠", "Q♣"], trick: [[1, "10♠"], [2, "A♠"], [3, "Q♠"]], dealer: 0 }),
@@ -849,26 +844,13 @@
         check: "rollout",
       },
       {
-        id: "dr-po-euchre2",
-        tag: "partner-overtake",
-        game: "euchre",
-        measure: "points",
-        ask: "Spades are trump. Your partner's J♠ (the right bower) is winning and you are last. You hold A♠ and 9♠. Which trump do you play?",
-        explain: "Nothing beats the right bower. Save the A♠ and play the 9♠.",
-        build: position({ seed: 54, phase: "play", trump: "♠", maker: 2, hand: ["A♠", "9♠", "K♥"], trick: [[1, "10♠"], [2, "J♠"], [3, "Q♠"]], dealer: 0 }),
-        options: [option("Play A♠", "play", CODE("A♠")), option("Play 9♠", "play", CODE("9♠"))],
-        good: 1,
-        check: "rollout",
-      },
-      {
         id: "dr-cw-euchre1",
         tag: "cheap-win",
         game: "euchre",
-        measure: "points",
         ask: "Hearts are trump. You are last to play and nobody followed with a heart: the trick holds Q♣, 10♣ and 9♣. You have no clubs. Which trump wins it best?",
-        explain: "Any trump wins. Use the 9♥ and keep the J♥ and A♥ for the tricks that matter.",
+        explain: "Any trump wins. Use the 9♥ and keep the J♥, the best card in the game, for a trick that matters.",
         build: position({ seed: 55, phase: "play", trump: "♥", maker: 0, hand: ["J♥", "A♥", "9♥"], trick: [[1, "Q♣"], [2, "10♣"], [3, "9♣"]], dealer: 0 }),
-        options: [option("Play J♥", "play", CODE("J♥")), option("Play 9♥", "play", CODE("9♥")), option("Play A♥", "play", CODE("A♥"))],
+        options: [option("Play J♥", "play", CODE("J♥")), option("Play 9♥", "play", CODE("9♥"))],
         good: 1,
         check: "rollout",
       },
@@ -876,7 +858,6 @@
         id: "dr-cw-euchre2",
         tag: "cheap-win",
         game: "euchre",
-        measure: "points",
         ask: "Clubs are trump. You are last and have no diamonds; the best card in the trick is K♦. You hold J♣ (the right bower), 9♣ and A♠. Which trump?",
         explain: "The 9♣ wins the trick just as well. Spending the right bower on it would waste your best card.",
         build: position({ seed: 56, phase: "play", trump: "♣", maker: 0, hand: ["J♣", "9♣", "A♠"], trick: [[1, "K♦"], [2, "9♦"], [3, "10♦"]], dealer: 0 }),
@@ -892,8 +873,8 @@
         ask: "Diamonds are trump. Your partner's A♣ is winning and you have no clubs. You hold J♦, 10♦ and 9♠. What do you play?",
         explain: "Your partner already wins. Throw the 9♠ and keep both trumps.",
         build: position({ seed: 57, phase: "play", trump: "♦", maker: 0, hand: ["J♦", "10♦", "9♠"], trick: [[1, "9♣"], [2, "A♣"], [3, "10♣"]], dealer: 0 }),
-        options: [option("Play J♦", "play", CODE("J♦")), option("Play 10♦", "play", CODE("10♦")), option("Play 9♠", "play", CODE("9♠"))],
-        good: 2,
+        options: [option("Play J♦", "play", CODE("J♦")), option("Play 9♠", "play", CODE("9♠"))],
+        good: 1,
         check: "rollout",
       },
       {
@@ -901,7 +882,7 @@
         tag: "trump-waste",
         game: "euchre",
         measure: "points",
-        ask: "Spades are trump. An opponent led K♣ and the next opponent trumped it with J♠, the right bower. You have no clubs: A♠, K♥ and 9♦. Which card?",
+        ask: "Spades are trump. An opponent led K♣, your partner followed with 9♣ and the other opponent trumped with J♠, the right bower. You have no clubs: A♠, K♥ and 9♦. Which card?",
         explain: "Nothing beats the right bower. Keep the A♠ for a later trick and throw the 9♦.",
         build: position({ seed: 58, phase: "play", trump: "♠", maker: 1, hand: ["A♠", "K♥", "9♦"], trick: [[1, "K♣"], [2, "9♣"], [3, "J♠"]], dealer: 0 }),
         options: [option("Play A♠", "play", CODE("A♠")), option("Play 9♦", "play", CODE("9♦"))],

@@ -28,7 +28,6 @@
 
   /* ---------- cards ---------- */
   const SU = ["♠", "♥", "♦", "♣"];
-  const SUIT_NAME = { "♠": "spades", "♥": "hearts", "♦": "diamonds", "♣": "clubs" };
   const RANKS = ["9", "J", "Q", "K", "10", "A"]; // low → high
   const V52 = { 9: 7, 10: 8, J: 9, Q: 10, K: 11, A: 12 };
   const pr = (c) => RANKS.indexOf(c.r);
@@ -388,6 +387,7 @@
       made: [0, 1, 2, 3].map((p) => h.filter((x) => x.bidder === p && x.made).length),
       bestMeld: [0, 1, 2, 3].map((p) => Math.max(0, ...h.map((x) => (x.bestBy ? x.bestBy[p] : 0)))),
       set: [0, 1].map((t) => h.filter((x) => team(x.bidder) !== t && !x.made).length),
+      big: [0, 1, 2, 3].map((p) => h.filter((x) => x.bestBy && x.bestBy[p] >= 100).length),
     };
   }
 
@@ -538,7 +538,7 @@
   /* ---------- expert: determinised search ---------- */
   const ROLL_H = { rand: Math.random, deck52: () => [], shuffle: (a) => a };
   const clone = (x) => JSON.parse(JSON.stringify(x));
-  // Cards seat p cannot see go to the other seats, honouring shown voids, cards shown in meld and passed cards.
+  // Cards seat p cannot see go to the other seats, honoring shown voids, cards shown in meld and passed cards.
   function sampleWorld(s, p, rand) {
     const w = clone(s);
     const mine = new Set(s.h[p].map((c) => c.id));
@@ -815,9 +815,9 @@
       ),
       q(
         "Trump when you are out of a suit",
-        "Spades are trump. An opponent led 10♦ and you have no diamonds. You hold 9♠, A♠ and K♣. You must trump: which card?",
-        "Any trump wins here. The 9♠ is enough; keep the A♠, the best trump, for later.",
-        position({ seed: 65, phase: "play", trump: "♠", bidder: 0, bid: 250, hand: ["9♠", "A♠", "K♣", "Q♣"], trick: [[3, "10♦"]], dealer: 2 }),
+        "Spades are trump and you have no diamonds. You are last; the trick holds 10♦, 9♦ and K♦. You hold 9♠, A♠ and K♣. Which trump?",
+        "You play last, so any trump wins the trick. The 9♠ is enough; keep the A♠, the best trump, for later.",
+        position({ seed: 65, phase: "play", trump: "♠", bidder: 0, bid: 250, hand: ["9♠", "A♠", "K♣", "Q♣"], trick: [[1, "10♦"], [2, "9♦"], [3, "K♦"]], dealer: 0 }),
         [option("Play A♠", "play", CODE("A♠")), option("Play 9♠", "play", CODE("9♠"))],
         1,
       ),
@@ -867,10 +867,10 @@
         tag: "cheap-win",
         game: "pinochle",
         measure: "points",
-        ask: "Spades are trump. You are last; an opponent's K♣ leads the trick. You hold A♣ and 10♣. Which card wins it best?",
-        explain: "Both beat the king. The 10♣ wins just as well and keeps the A♣ to win a later club trick.",
-        build: position({ seed: 74, phase: "play", trump: "♠", bidder: 0, bid: 250, hand: ["A♣", "10♣", "J♥", "9♦"], trick: [[1, "K♣"], [2, "9♣"], [3, "J♣"]], dealer: 0 }),
-        options: [option("Play A♣", "play", CODE("A♣")), option("Play 10♣", "play", CODE("10♣"))],
+        ask: "Spades are trump and you have no hearts. You are last; the trick holds A♥, 9♥ and 10♥. You hold A♠ and J♠. Which trump?",
+        explain: "Any trump wins the trick and its counters. The J♠ does it cheaply and keeps the A♠, your best trump, for later.",
+        build: position({ seed: 74, phase: "play", trump: "♠", bidder: 0, bid: 250, hand: ["A♠", "J♠", "K♦", "Q♣"], trick: [[1, "A♥"], [2, "9♥"], [3, "10♥"]], dealer: 0 }),
+        options: [option("Play A♠", "play", CODE("A♠")), option("Play J♠", "play", CODE("J♠"))],
         good: 1,
         check: "rollout",
       },
