@@ -13,12 +13,12 @@ html.classList.add('cu-ux');
 const visible=e=>!!e&&!e.hidden&&e.style.display!=='none'&&!e.closest('[hidden]');
 
 // ---- Play switcher -------------------------------------------------------
-const PLAY=[['library.html','♠','Card games','Карты'],['uno.html','🌈','UNO','UNO'],['poker.html','♦','Poker','Покер'],['solitaire.html','♣','Solitaire','Косынка'],['party.html','👥','With friends','С друзьями'],['tutorial.html','🎓','Learn','Обучение']];
+const PLAY=[['library.html','♠','Card games','Карты'],['uno.html','🌈','UNO','UNO'],['poker.html','♦','Poker','Покер'],['solitaire.html','♣','Solitaire','Косынка'],['party.html','👥','With friends','С друзьями'],['puzzles.html','🧩','Puzzles','Головоломки'],['tutorial.html','🎓','Learn','Обучение']];
 const unoGames=new Set(['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos']);
 function activePlay(){if(page==='party.html'&&solo)return unoGames.has(query.get('game'))?'uno.html':'library.html';return page}
 let switcher=null;
 function buildSwitcher(){
- if(!['library.html','uno.html','poker.html','party.html','tutorial.html'].includes(page))return;
+ if(!['library.html','uno.html','poker.html','party.html','tutorial.html','puzzles.html'].includes(page))return;
  const main=doc.querySelector('main');if(!main)return;
  switcher=doc.createElement('nav');switcher.className='cu-play-switch';switcher.dataset.noTranslate='';switcher.setAttribute('aria-label','Games');
  for(const [href,icon,en,r] of PLAY){const a=doc.createElement('a');a.href=href;a.dataset.href=href;a.innerHTML=`<span class="cu-ps-icon" aria-hidden="true">${icon}</span><span class="cu-ps-label"></span>`;a.querySelector('.cu-ps-label').textContent=en;a.dataset.en=en;a.dataset.ru=r;if(href===activePlay())a.setAttribute('aria-current','page');switcher.append(a)}
@@ -70,7 +70,9 @@ function arenaTabs(){
 
 // Elements with both data-en and data-ru show the text for the chosen language.
 function bilingual(){for(const e of doc.querySelectorAll('[data-en][data-ru]')){if(e.closest('.cu-play-switch'))continue;const t=ru()?e.dataset.ru:(window.CardLocales?CardLocales.t(e.dataset.en):e.dataset.en);if(e.textContent!==t)e.textContent=t}}
-function init(){bilingual();window.addEventListener('app-language',bilingual);buildSwitcher();setupSheet();arenaTabs();
+// 7.1: library.html#rules (Menu › Game rules, Settings › Game rules) opens the rules straight away.
+function rulesLink(){if(page!=='library.html'||location.hash!=='#rules')return;const b=$('rules');if(!b)return;history.replaceState(null,'',location.pathname+location.search);setTimeout(()=>b.click(),0)}
+function init(){bilingual();rulesLink();window.addEventListener('hashchange',rulesLink);window.addEventListener('app-language',bilingual);buildSwitcher();setupSheet();arenaTabs();
  const dock=$('cuBottomNav');const mo=new MutationObserver(refreshSwitcher);if(dock)mo.observe(dock,{attributes:true,attributeFilter:['hidden']});
  if(page==='party.html'){const e=$('entry');if(e)mo.observe(e,{attributes:true,attributeFilter:['hidden','style']})}
  window.addEventListener('app-language',refreshSwitcher);window.addEventListener('pageshow',refreshSwitcher);

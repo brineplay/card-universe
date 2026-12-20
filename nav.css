@@ -66,3 +66,57 @@
 
 .cu-reminder-note{margin:6px 14px 12px;font-size:13px;line-height:1.4;opacity:.8}
 .cu-setting-row button[aria-pressed="true"]{font-weight:700}
+
+/* 7.1 Menu tab and sheet: every page and section in one place (built by nav.js on first tap). */
+button.cu-nav-item{-webkit-appearance:none;appearance:none;margin:0;border:0;background:transparent;box-shadow:none;width:auto;min-width:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cu-nav-svg-close,.cu-nav-item[aria-expanded=true] .cu-nav-svg-menu{display:none!important}
+.cu-nav-item[aria-expanded=true] .cu-nav-svg-close{display:block!important}
+.cu-nav-item[aria-expanded=true]{color:#f4dca3!important;background:#3b4933;box-shadow:inset 0 0 0 1px #a78f5b50}
+.cu-nav-badge.cu-nav-dot{min-width:10px;width:10px;height:10px;padding:0;top:-1px;right:-1px;font-size:0;line-height:0}
+html.cu-menu-open,html.cu-menu-open body{overflow:hidden!important}
+.cu-menu{position:fixed;inset:0;z-index:990;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.cu-menu[hidden]{display:none!important}
+.cu-menu-backdrop{position:absolute;inset:0;background:#000000a8;opacity:0;transition:opacity .22s}
+.cu-menu.open .cu-menu-backdrop{opacity:1}
+.cu-menu-sheet{position:absolute;left:0;right:0;bottom:0;margin:0 auto;width:min(100%,560px);max-height:calc(100% - max(10px,env(safe-area-inset-top,0px) + 8px));display:flex;flex-direction:column;box-sizing:border-box;background:linear-gradient(180deg,#1f3429,#14221b 70%);border:1px solid #47604e;border-bottom:0;border-radius:24px 24px 0 0;box-shadow:0 -16px 44px #000c;color:#f5f3e9;transform:translateY(100%);transition:transform .26s cubic-bezier(.2,.8,.2,1);will-change:transform;padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.cu-menu.open .cu-menu-sheet{transform:none}
+.cu-menu-bar{position:relative;flex:0 0 auto;display:flex;align-items:center;gap:10px;padding:16px 10px 6px 18px;touch-action:none}
+.cu-menu-grip{position:absolute;top:7px;left:50%;width:42px;height:5px;margin-left:-21px;border-radius:3px;background:#6d7f71}
+.cu-menu-bar h2{flex:1;min-width:0;margin:4px 0 0;font:800 22px/1.15 system-ui,-apple-system,sans-serif;letter-spacing:-.3px;color:#f4dca3}
+.cu-menu .cu-menu-close{flex:0 0 44px;width:44px;height:44px;min-height:44px;padding:0!important;margin:0;display:grid;place-items:center;border-radius:50%!important;border:1px solid #48614e;background:#23342b;color:#f0d79a;cursor:pointer}
+.cu-menu-close svg{width:20px;height:20px}
+.cu-menu-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:4px 14px calc(var(--cu-menu-bottom,0px) + 30px)}
+.cu-menu-me{display:flex;gap:8px;margin:2px 0 14px}
+.cu-menu-profile{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:11px;min-height:58px;padding:7px 12px 7px 8px;box-sizing:border-box;border-radius:18px;border:1px solid #47604e;background:#22372c;color:#f5f3e9!important;text-decoration:none!important}
+.cu-menu-profile[aria-current=page]{border-color:#e8cc8d}
+.cu-menu-face{flex:0 0 44px;width:44px;height:44px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#0c1c18;border:1px solid #ffffff2a;font-size:22px}
+.cu-menu-face>*{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important}
+.cu-menu-who{min-width:0;display:flex;flex-direction:column;gap:2px}
+.cu-menu-who strong{font:800 15.5px/1.2 system-ui,-apple-system,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cu-menu-who small{font:600 12px/1.2 system-ui,-apple-system,sans-serif;color:#b1c1b6}
+.cu-menu-coins{flex:0 0 auto;display:flex;align-items:center;gap:6px;min-height:58px;padding:0 14px;box-sizing:border-box;border-radius:18px;border:1px solid #846e44;background:#2e3627;color:#f0d498!important;font:800 15px/1 system-ui,-apple-system,sans-serif;text-decoration:none!important;white-space:nowrap}
+.cu-menu-coins>:first-child{width:22px;height:22px;flex:0 0 22px}
+.cu-menu-group{margin:0 0 14px}
+.cu-menu-group h3{margin:0 2px 7px;font:800 11.5px/1.2 system-ui,-apple-system,sans-serif;letter-spacing:.9px;text-transform:uppercase;color:#c9b27a}
+.cu-menu-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cu-menu-group[data-group=play]{--g:#2a634c}.cu-menu-group[data-group=season]{--g:#7a5c25}.cu-menu-group[data-group=community]{--g:#3b4f7a}.cu-menu-group[data-group=learn]{--g:#245a7d}.cu-menu-group[data-group=me]{--g:#5a4472}
+.cu-menu .cu-menu-tile{position:relative;min-width:0;min-height:80px;margin:0;padding:9px 2px 8px!important;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;border-radius:16px!important;border:1px solid #ffffff22;background:linear-gradient(165deg,var(--g),#1a2a21 92%);color:#fff7e6!important;text-decoration:none!important;text-align:center;font:inherit;box-shadow:0 4px 12px #0004;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cu-menu .cu-menu-tile:active{transform:scale(.97)}
+.cu-menu a:focus-visible,.cu-menu button:focus-visible{outline:2px solid #f5d895;outline-offset:2px}
+.cu-menu .cu-menu-tile[aria-current=page]{border-color:#e8cc8d;box-shadow:inset 0 0 0 1px #e8cc8d,0 4px 12px #0004}
+.cu-menu-ico{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;border-radius:11px;background:#0c1c1880;border:1px solid #ffffff2a;font:850 19px/1 system-ui,-apple-system,sans-serif;color:#fff4df}
+.cu-menu-label{max-width:100%;font:700 11.5px/1.2 system-ui,-apple-system,sans-serif;letter-spacing:-.15px;overflow-wrap:normal;-webkit-hyphens:auto;hyphens:auto;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.cu-menu .cu-menu-label.cu-fit{font-size:10px;letter-spacing:-.35px}
+.cu-menu-badge{position:absolute;top:4px;right:4px;min-width:19px;height:19px;padding:0 5px;box-sizing:border-box;border-radius:10px;background:#e5484d;color:#fff;font:800 10.5px/19px system-ui,-apple-system,sans-serif;text-align:center;box-shadow:0 0 0 2px #17261e}
+.cu-menu-badge.soft{background:#f0d498;color:#1b2a20}
+.cu-menu-badge.ok{background:#4cc38a;color:#06130f}
+.cu-menu-langs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:10px}
+.cu-menu-langs[hidden]{display:none!important}
+.cu-menu .cu-menu-langs button{min-height:46px;margin:0;padding:8px 10px!important;border-radius:12px!important;border:1px solid #48614e;background:#23342b;color:#f5f3e9;font:700 14px/1.2 system-ui,-apple-system,sans-serif;text-align:left;cursor:pointer}
+.cu-menu .cu-menu-langs button[aria-pressed=true]{background:linear-gradient(180deg,#f3d896,#d1a65a);border-color:#e7c77f;color:#1b2a20}
+@media(max-width:374px){.cu-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cu-menu-body{padding-left:11px;padding-right:11px}}
+@media(prefers-reduced-motion:reduce){.cu-menu-sheet,.cu-menu-backdrop{transition:none!important}}
+html[data-card-motion=reduced] .cu-menu-sheet,html[data-card-motion=reduced] .cu-menu-backdrop{transition:none!important}
+/* 7.1 Profile is no longer a tab: a Home button sits left of its title. */
+.cu-profile-shell .cu-profile-header h1{flex:1;min-width:0}
+.cu-profile-home{font:700 22px/1 system-ui,-apple-system,sans-serif}

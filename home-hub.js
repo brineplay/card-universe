@@ -58,7 +58,41 @@
       <small class="cu-hub-meta">${esc(text)}</small></a>`;
   }
   let last = '';
+  // 7.1 Quick-access row under the header (phones): puzzles solved today and season pass rewards to claim.
+  function quick() {
+    const set = (k, text, label, cls) => {
+      const b = document.querySelector(`#cuQuick [data-quick="${k}"]`);
+      if (!b) return;
+      b.hidden = !text;
+      b.className = 'cu-quick-badge' + (cls ? ' ' + cls : '');
+      if (b.textContent !== text) b.textContent = text;
+      if (label) b.setAttribute('aria-label', label);
+      else b.removeAttribute('aria-label');
+    };
+    try {
+      const Z = window.CUPuzzles, E = window.CUEconomy;
+      if (Z && E) {
+        const s = E.read(), d = Z.today(), n = Z.LEVELS.filter((l) => Z.solved(s, d, l)).length;
+        set('puzzles', n >= Z.LEVELS.length ? '✓' : n + '/' + Z.LEVELS.length, T('{0} of 4 solved').replace('{0}', n), n >= Z.LEVELS.length ? 'ok' : 'soft');
+      }
+    } catch (_) {}
+    try {
+      const n = window.CUPass?.info?.().claimable.length || 0;
+      set('pass', n ? (n > 9 ? '9+' : String(n)) : '', n ? T('Rewards to claim') + ': ' + n : '', '');
+    } catch (_) {}
+  }
+  // A label word longer than its box (and not hyphenated by the browser) gets a smaller font instead of being cut.
+  function fitQuick() {
+    for (const e of document.querySelectorAll('#cuQuick strong')) {
+      e.classList.remove('cu-fit');
+      if (e.scrollWidth > e.clientWidth + 0.5) e.classList.add('cu-fit');
+    }
+  }
+  addEventListener('resize', fitQuick);
+  document.fonts?.ready.then(fitQuick);
   function render() {
+    quick();
+    fitQuick();
     const html = passCard() + puzzleCard() + clubCard();
     if (html === last) return;
     last = html;
