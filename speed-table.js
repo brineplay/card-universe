@@ -30,6 +30,7 @@ function mount(root,opts={}){
    '<div class="speed-banner" aria-live="assertive" hidden></div>'+
   '</section>'+
   '<div class="speed-status status" aria-live="polite"></div>'+
+  '<div class="speed-coach" hidden><img src="coach-max.png" alt="" width="36" height="36"><p aria-live="polite"></p></div>'+
   '<div class="speed-me"><div class="speed-hand hand" role="group" aria-label="'+esc(T('Your hand'))+'"></div>'+
   '<div class="speed-mystock"><div class="speed-stock-stack"></div><small class="speed-left0"></small></div></div>'+
   '<div class="speed-actions actions"><button type="button" class="speed-rules">'+esc(T('Rules'))+'</button></div>'+
@@ -38,7 +39,7 @@ function mount(root,opts={}){
  root.querySelectorAll('.speed-pile').forEach(b=>b.onclick=()=>tapPile(+b.dataset.pile));
  $('.speed-rules').onclick=()=>showRules();
 
- function stopTimers(){clearTimeout(botTimer);clearTimeout(flipTimer);clearInterval(countTimer)}
+ function stopTimers(){clearTimeout(botTimer);clearTimeout(flipTimer);clearInterval(countTimer);clearTimeout(tipTimer)}
  function start(seed){
   epoch++;stopTimers();ended=false;live=false;selected=null;misses=0;
   s=S.create(2,seed??opts.seed);opts.onStart?.(s);render();countdown();
@@ -48,11 +49,21 @@ function mount(root,opts={}){
   const e=epoch,banner=$('.speed-banner');let k=3;banner.hidden=false;banner.textContent=String(k);root.classList.add('speed-waiting');
   countTimer=setInterval(()=>{if(e!==epoch)return clearInterval(countTimer);k--;
    if(k>0){banner.textContent=String(k);return}
-   clearInterval(countTimer);banner.textContent=T('Speed!');root.classList.remove('speed-waiting');live=true;startedAt=now();
+   clearInterval(countTimer);banner.textContent=T('Speed!');root.classList.remove('speed-waiting');live=true;startedAt=lastMoveAt=now();
    setTimeout(()=>{if(e===epoch&&!s.stuck)banner.hidden=true},600);render();botLoop();
   },700);
  }
  const V=()=>S.view(s,0);
+ // Tutorial: Coach Max explains the race, and points at a playable card when the player waits (opts.tutorial only).
+ let lastMoveAt=0,tipTimer=null,hintId='';
+ function coachTip(v){
+  hintId='';
+  if(!opts.tutorial||v.phase==='end')return '';
+  if(!live)return T('Watch the two center cards. When they turn over, play any card one rank higher or lower. Suits do not matter.');
+  if(v.stuck)return T('Nobody can play, so both players turn a new card from the side piles.');
+  if(now()-lastMoveAt>3500){for(const c of v.hand)for(let i=0;i<2;i++)if(S.fits(c,v.tops[i])){hintId=c.id;return T('Your '+c.r+c.s+' fits on the '+v.tops[i].r+v.tops[i].s+'.')}}
+  return T('Be quick: the bot plays too. After each card your hand fills back up to 5 from your pile.');
+ }
  function render(){
   if(destroyed)return;const v=V();
   $('.speed-opp-hand').innerHTML=Array.from({length:v.oppHand},()=>cardHTML(null,'mini')).join('');
@@ -76,6 +87,9 @@ function mount(root,opts={}){
   }
   for(let i=v.hand.length;i<5;i++)hand.insertAdjacentHTML('beforeend','<div class="speed-slot"></div>');
   $('.speed-status').textContent=status(v);
+  const tip=coachTip(v),coach=$('.speed-coach');coach.hidden=!tip;coach.querySelector('p').textContent=tip;
+  if(hintId){const b=$('.speed-hand [data-id="'+CSS.escape(hintId)+'"]');if(b)b.classList.add('hint')}
+  if(opts.tutorial&&live&&v.phase==='play'){clearTimeout(tipTimer);tipTimer=setTimeout(()=>{if(!destroyed&&live)render()},3600)}
   if(v.phase==='end'&&!ended)finish(v);
  }
  function status(v){
@@ -88,7 +102,7 @@ function mount(root,opts={}){
  function play(c,pile){
   const a={type:'play',id:c.id,pile};
   if(!S.apply(s,0,a)){miss();return false}
-  selected=null;opts.onAction?.(S.view(s,0),a,0);afterMove();return true;
+  selected=null;lastMoveAt=now();opts.onAction?.(S.view(s,0),a,0);afterMove();return true;
  }
  function miss(card){misses++;const b=card&&$('.speed-hand [data-id="'+CSS.escape(card.id)+'"]');if(b){b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake')}}
  function tapCard(c,btn){
@@ -120,12 +134,12 @@ function mount(root,opts={}){
     if(selected&&!V().tops.some(t=>S.fits(selected,t)))selected=null;
     opts.onAction?.(S.view(s,1),a,1);afterMove()}}
    botLoop();
-  },S.botDelay(s,level));
+  },S.botDelay(s,level)*(opts.tutorial?2:1));
  }
  function finish(v){
   ended=true;live=false;stopTimers();$('.speed-banner').hidden=true;
   const won=v.winners[0]===0,secs=Math.round((now()-startedAt)/1000);
-  const res={game:'speed',won,draw:!v.winners.length,winners:v.winners,seconds:secs,left:v.left.slice(),plays:v.plays.slice(),level,misses};
+  const res={game:'speed',won,draw:!v.winners.length,winners:v.winners,seconds:secs,left:v.left.slice(),plays:v.plays.slice(),level,misses,tutorial:!!opts.tutorial};
   opts.onEnd?.(res);if(opts.hostEnd)return;
   const box=$('.speed-sheet-card');
   box.innerHTML='<h2>'+esc(res.draw?T('It’s a draw'):won?T('You win!'):T('Winner: '+names[1]))+'</h2>'+

@@ -52,6 +52,7 @@ function mount(root,opts={}){
    '<div class="crib-toasts" aria-live="polite"></div>'+
   '</section>'+
   '<div class="crib-status status" aria-live="polite"></div>'+
+  '<div class="crib-coach" hidden><img src="coach-max.png" alt="" width="36" height="36"><p aria-live="polite"></p></div>'+
   '<div class="crib-hand hand" role="group" aria-label="'+esc(T('Your hand'))+'"></div>'+
   '<div class="crib-actions actions"></div>'+
   '<div class="crib-sheet" hidden><div class="crib-sheet-card" role="dialog" aria-modal="true"></div></div>';
@@ -134,10 +135,35 @@ function mount(root,opts={}){
   }
   return '';
  }
+ const cardName=c=>c.r+c.s;
+ // Tutorial: Coach Max explains each step and suggests a good move (opts.tutorial only; never in online or ranked play).
+ let hintIds=new Set();
+ function coachTip(v){
+  hintIds=new Set();
+  if(!opts.tutorial||paused||v.phase==='end')return '';
+  if(v.phase==='discard'&&!v.discarded[0]){
+   const best=C.discardScores(s,0).sort((a,b)=>b.value-a.value)[0];best.ids.forEach(id=>hintIds.add(id));
+   const intro=v.dealer===0?T('You deal, so the crib is yours: good cards there score for you.'):T('The other player deals, so the crib scores for them: avoid giving away fives and pairs.');
+   const ids=best.ids.map(id=>cardName(C.byId(id)));
+   return intro+' '+(ids.length===2?T('Try sending '+ids[0]+' and '+ids[1]+' to the crib.'):T('Try sending '+ids[0]+' to the crib.'));
+  }
+  if(v.phase==='cut'&&v.actor===0)return T('The starter card counts in every hand and in the crib. A jack turned up scores 2 for the dealer.');
+  if(v.phase==='peg'&&v.actor===0){
+   if(v.legal[0]?.type==='go')return T('Every card in your hand would take the count past 31, so say Go. The other player keeps playing, and the last to play scores 1.');
+   let best=null,pts=0;
+   for(const a of v.legal){const c=v.myHand.find(k=>k.id===a.id),items=C.pegPoints(v.seq.concat([c]),v.count+C.pips(c)),p=items.reduce((t,x)=>t+x.pts,0);if(p>pts){pts=p;best=c}}
+   if(best){hintIds.add(best.id);return T('Play '+cardName(best)+': it scores '+pts+'.')}
+   if(v.count===0)return T('Lead a card below 5: the next player cannot make 15 with one card.');
+   return T('Try not to leave the count at 5 or 21: a 10, jack, queen or king would make 15 or 31.');
+  }
+  return '';
+ }
  function render(){
   if(destroyed)return;const v=V();
   renderOpponents(v);renderBoard(v);renderFelt(v);renderHand(v);renderActions(v);
   $('.crib-status').textContent=status(v);
+  const tip=coachTip(v),coach=$('.crib-coach');coach.hidden=!tip;coach.querySelector('p').textContent=tip;
+  root.querySelectorAll('.crib-hand .card').forEach(b=>b.classList.toggle('hint',hintIds.has(b.dataset.id)));
   // A finished hand: show the counting before the next deal.
   if(v.lastShow&&v.lastShow.hand>shownHand&&!paused){shownHand=v.lastShow.hand;openShow(v.lastShow,v,v.phase==='end');return}
   if(v.phase==='end'&&!ended){ended=true;finish(v);return}
@@ -178,6 +204,7 @@ function mount(root,opts={}){
     (x.items.length?'<ul>'+x.items.map(it=>'<li><span>'+esc(it.kind==='run'?T('Run of '+it.cards.length):T(LABEL[it.kind]||it.kind))+'</span><span class="crib-show-ids">'+it.cards.map(id=>esc(id.slice(1)+id[0])).join(' ')+'</span><b>+'+it.pts+'</b></li>').join('')+'</ul>':'<p>'+esc(T('Nineteen — no points'))+'</p>')+
    '</section>';
   }
+  if(opts.tutorial)html+='<div class="crib-coach"><img src="coach-max.png" alt="" width="36" height="36"><p>'+esc(T('Each hand is counted with the starter: 2 for every fifteen, 2 for each pair, 1 per card in a run, plus flushes and the jack of the starter’s suit.'))+'</p></div>';
   html+='<div class="actions"><button type="button" class="primary crib-continue">'+esc(isFinal?T('See result'):T('Next hand'))+'</button></div>';
   box.innerHTML=html;$('.crib-sheet').hidden=false;
   const go=box.querySelector('.crib-continue');go.focus();
@@ -185,7 +212,7 @@ function mount(root,opts={}){
  }
  function finish(v){
   clearTimeout(timer);ended=true;
-  const won=v.winners[0]===0,res={game:'cribbage',won,draw:false,winners:v.winners,score:v.score.slice(),skunk:v.skunk,players:n,level,
+  const won=v.winners[0]===0,res={game:'cribbage',won,draw:false,winners:v.winners,score:v.score.slice(),skunk:v.skunk,players:n,level,tutorial:!!opts.tutorial,
    bestHand};
   opts.onEnd?.(res);
   if(opts.hostEnd)return;

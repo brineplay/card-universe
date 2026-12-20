@@ -77,6 +77,13 @@
 .cu-crib button:disabled{opacity:.45;cursor:default}
 .cu-crib button:focus-visible{outline:3px solid #ffe08a;outline-offset:2px}
 
+/* Coach Max (tutorial) */
+.cu-crib .crib-coach{display:flex;gap:10px;align-items:flex-start;background:#26324a;border:1px solid #88dbfd55;border-radius:12px;padding:8px 10px}
+.cu-crib .crib-coach[hidden]{display:none}
+.cu-crib .crib-coach img{width:36px;height:36px;border-radius:50%;flex:none;object-fit:cover;background:#101522}
+.cu-crib .crib-coach p{margin:0;font-size:13px;line-height:1.45;color:#dfe8f5}
+.cu-crib .card.hint{box-shadow:0 0 0 3px #88dbfd,0 4px 12px #88dbfd88}
+
 /* show / end sheet */
 .cu-crib .crib-sheet{position:fixed;inset:0;background:#070a13bb;display:grid;place-items:end center;padding:12px;z-index:40}
 .cu-crib .crib-sheet[hidden]{display:none}
