@@ -192,6 +192,38 @@ test('a large save still reaches the cloud when the tab closes (only the changed
   await d.ctx.close();
 });
 
+test('a mystery box opened from the shop is rolled on the server and lands in the cloud save', async () => {
+  const d = await device();
+  // Its own account: e2e-a signs in often enough in this file to reach the per-email sign-in limit.
+  await register(d.page, 'e2e-box@example.test', 'e2e password box');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page);
+  // Coins earned on this device just before opening (not yet synced) must not be lost by the opening.
+  const start = await d.page.evaluate(() => { const E = window.CUEconomy, s = E.state(); s.coins += 3000; localStorage.setItem(E.KEY, JSON.stringify(s)); return s.coins; });
+  await d.page.goto(siteUrl + 'club.html#boxes');
+  await waitCloud(d.page, 'saved');
+  await d.page.click('.cbx-box-mystery .cbx-open');
+  await d.page.waitForSelector('.cbx-stage.done', { timeout: 20000 });
+  const r = await adminQuery(database.adminUrl, 'select box, cost, refund, result from cu.box_opens where uid = $1', [uid]);
+  assert.equal(r.rows.length, 1);
+  assert.equal(r.rows[0].box, 'mystery');
+  const got = r.rows[0].result.results[0];
+  const expect = start - 400 + r.rows[0].refund;
+  assert.equal(await coins(d.page), expect, 'the device shows the server\'s result');
+  assert.equal(await serverCoins(uid), expect);
+  const saved = await adminQuery(database.adminUrl, 'select items from cu.player_saves where uid = $1', [uid]);
+  const owned = JSON.parse(saved.rows[0].items.find(x => x.k === 'cu-economy-v1').v).owned;
+  if (got.id) assert.ok(owned.includes(got.id), 'the item is in the cloud save');
+  const audit = await adminQuery(database.adminUrl, "select count(*)::int n from cu.economy_audit where subject_uid = $1 and kind = 'box-opened'", [uid]);
+  assert.equal(audit.rows[0].n, 1);
+  // The shop never sells it: buying it directly is refused.
+  if (got.id) assert.equal(await d.page.evaluate(id => window.CUEconomy.byId[id].exclusive ? 'exclusive' : 'shop', got.id), 'exclusive');
+  await d.page.click('.cbx-stage-actions .club-btn:last-child');
+  await d.page.waitForSelector('.cbx-stage', { state: 'detached' });
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close();
+});
+
 test('a save that landed without an answer is not counted twice', async () => {
   const d = await device();
   await signIn(d.page, 'e2e-a@example.test', 'e2e password A');

@@ -396,6 +396,7 @@ const api = {
   claimGift: (id, expectedRevision) => call('POST', '/v1/gifts/' + encodeURIComponent(id) + '/claim', { expectedRevision }),
   pendingGifts: () => call('GET', '/v1/gifts/pending'),
   giftStatus: id => call('GET', '/v1/gifts/' + encodeURIComponent(id)),
+  openBox: (box, id, expectedRevision) => call('POST', '/v1/boxes/open', { box, id, expectedRevision }),
   arena: (op, data) => call('POST', '/v1/arena', { op, data }),
   arenaHistory: () => call('GET', '/v1/arena/history'),
   arenaChat: (room, text) => call('POST', '/v1/arena/chat/' + encodeURIComponent(room), { text }),

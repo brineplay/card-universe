@@ -146,6 +146,6 @@ function art(a={},compact=false){
  ${hairArt}${eyebrow}${eye(70)}${eye(130)}${nose}${details}${beard}${lips}${accessories}
  </svg>`;
 }
-function portrait(a,frame=0,small=false){return `<span class="cu-portrait${small?' small':''}">${art(a,small)}${window.CUCosmetics?.frame(typeof frame==='string'&&/^s\d+-\d$/.test(frame)?frame:clamp(frame,12))||''}</span>`}
+function portrait(a,frame=0,small=false){return `<span class="cu-portrait${small?' small':''}">${art(a,small)}${window.CUCosmetics?.frame(typeof frame==='string'&&/^(s\d+|x\d{1,3})-\d$/.test(frame)?frame:clamp(frame,12))||''}</span>`}
 window.CUAvatar={art,portrait};
 })();
