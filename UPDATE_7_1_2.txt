@@ -1,6 +1,6 @@
-CARD UNIVERSE 7.1.4 — PHONE NOTIFICATIONS FOR MESSAGES, FRIENDS, CHALLENGES, CLUBS AND NEW QUESTS
+CARD UNIVERSE 7.1.2 — PHONE NOTIFICATIONS FOR MESSAGES, FRIENDS, CHALLENGES, CLUBS AND NEW QUESTS
 
-INSTALL: database migration 017_push_social.sql runs with the usual pre-deploy step (node db/migrate.js) and must be applied before the new api starts. It uses the same API settings as the 6.10 reminders (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, optional VAPID_SUBJECT); keep the same keys, or every saved notification stops until players turn it on again. No paid services and no Firebase: Web Push goes through Apple's and Google's own free push services. Asset versions are bumped (?v=714) and the language packs are rebuilt.
+INSTALL: database migration 017_push_social.sql runs with the usual pre-deploy step (node db/migrate.js) and must be applied before the new api starts. It uses the same API settings as the 6.10 reminders (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, optional VAPID_SUBJECT); keep the same keys, or every saved notification stops until players turn it on again. No paid services and no Firebase: Web Push goes through Apple's and Google's own free push services. Asset versions are bumped (?v=712) and the language packs are rebuilt.
 
 NOTIFICATIONS (requested by Restik):
 - Messages: when someone sends you a private message that you haven't read 20 seconds later. Several messages in a row make one notification ("3 new messages"), and a tap opens that conversation. Never from a player you blocked.
