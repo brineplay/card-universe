@@ -9,4 +9,6 @@ for (const f of [
   "cribbage.js",
   "speed.js",
   "bridge.js",
+  "euchre.js",
+  "pinochle.js",
 ]) require("./" + f);

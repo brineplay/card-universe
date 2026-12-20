@@ -21,6 +21,7 @@ ASSETS.push('./ace-tear.js?v=715','./ace-tear.css?v=715');
 ASSETS.push('./coach-hints.js?v=715','./coach-adapt.js?v=715','./coach-drills.js?v=715','./coach-academy.js?v=715','./coach-academy.css?v=715');
 ASSETS.push('./party-games/cribbage.js?v=715','./party-games/cribbage-ui.js?v=715','./party-games/speed.js?v=715','./party-games/speed-ui.js?v=715'); // Cribbage, Speed (7.2)
 ASSETS.push('./party-games/bridge.js?v=715','./party-games/bridge-ui.js?v=715');
+ASSETS.push('./party-games/euchre.js?v=715','./party-games/pinochle.js?v=715','./party-games/euchre-pinochle-ui.js?v=715');
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).

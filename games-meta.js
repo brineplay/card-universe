@@ -586,5 +586,211 @@
     coach: { tags: ["bid-accuracy", "cheap-win", "partner-overtake", "card-memory"] },
     cosmetics: { decks: true, backs: true, tables: true },
   });
+
+  /* ---- Euchre and Pinochle (7.2): ids euchre, pinochle · engines party-games/euchre.js, party-games/pinochle.js ·
+     one shared table file party-games/euchre-pinochle-ui.js ---- */
+  define({
+    id: "euchre",
+    name: "Euchre",
+    nameRu: "Юкер",
+    family: "tricks",
+    players: { min: 4, max: 4, default: 4 },
+    icon: "🎩",
+    art: "J♣",
+    accent: "#3a5a8c",
+    desc: ["Trump, bowers and partners · 4 players", "Козыри, валеты и партнёры · 4 игрока"],
+    files: { engine: "party-games/euchre.js", ui: "party-games/euchre-pinochle-ui.js" },
+    rules: [
+      {
+        t: ["Goal", "Цель"],
+        x: [
+          "Two teams of two; partners sit across from each other. The team that names trump must take at least three of the five tricks. The first team to 10 points wins.",
+          "Две команды по двое, партнёры сидят друг напротив друга. Команда, назначившая козырь, должна взять не меньше трёх из пяти взяток. Первая команда, набравшая 10 очков, побеждает.",
+        ],
+      },
+      {
+        t: ["Cards", "Карты"],
+        x: [
+          "24 cards: nine, ten, jack, queen, king and ace of each suit. In trump the jack is highest (the right bower), then the other jack of the same color (the left bower, which counts as a trump), then ace, king, queen, ten and nine. In the other suits the ace is high.",
+          "24 карты: девятка, десятка, валет, дама, король и туз каждой масти. В козыре старший — валет (правый бауэр), за ним второй валет того же цвета (левый бауэр, он считается козырем), затем туз, король, дама, десятка и девятка. В остальных мастях старший — туз.",
+        ],
+      },
+      {
+        t: ["The upcard", "Открытая карта"],
+        x: [
+          "Everyone gets five cards and the next card is turned up. Starting left of the dealer, each player may order the dealer to pick it up, which makes its suit trump, or pass. A dealer who picks it up buries one card face down.",
+          "Каждый получает пять карт, следующая карта открывается. Начиная слева от сдающего, каждый может заказать её — сдающий забирает карту, и её масть становится козырем, — или спасовать. Сдающий, взявший карту, сбрасывает одну карту рубашкой вверх.",
+        ],
+      },
+      {
+        t: ["Naming trump", "Выбор козыря"],
+        x: [
+          "If all four pass, the upcard is turned down. Each player in turn may name any other suit as trump or pass. The dealer cannot pass in this round and must name a suit (stick the dealer).",
+          "Если все четверо спасовали, карта переворачивается. По очереди каждый может назвать козырем любую другую масть или спасовать. Сдающий в этом круге пасовать не может и обязан назвать масть.",
+        ],
+      },
+      {
+        t: ["Going alone", "Игра в одиночку"],
+        x: [
+          "The player who orders up or names trump may go alone. Their partner puts their cards down and sits out the hand, and a lone march is worth 4 points.",
+          "Игрок, который заказал карту или назвал козырь, может играть один. Его партнёр откладывает карты и пропускает раздачу, а марш в одиночку приносит 4 очка.",
+        ],
+      },
+      {
+        t: ["Playing tricks", "Взятки"],
+        x: [
+          "The player left of the dealer leads. Follow the suit led if you can; the left bower belongs to the trump suit. If you cannot follow, play any card. The highest trump wins the trick, otherwise the highest card of the suit led, and the winner leads next.",
+          "Первым ходит игрок слева от сдающего. Ходите в масть, если можете; левый бауэр относится к козырной масти. Если масти нет, кладите любую карту. Взятку берёт старший козырь, иначе старшая карта масти хода, и взявший ходит следующим.",
+        ],
+      },
+      {
+        t: ["Scoring", "Очки"],
+        x: [
+          "Makers who take three or four tricks score 1 point; all five tricks (a march) score 2, or 4 when going alone. If the makers take fewer than three tricks they are euchred and the defenders score 2.",
+          "Назначившие, взявшие три или четыре взятки, получают 1 очко; все пять взяток (марш) — 2, а в одиночку — 4. Если назначившие взяли меньше трёх взяток, это юкер, и защитники получают 2 очка.",
+        ],
+      },
+    ],
+    variant: [
+      "Stick the dealer: the dealer must name trump in the second round. When the dealer's partner goes alone, the dealer sits out and does not pick up the upcard. Defenders cannot go alone. Game to 10.",
+      "Дилер обязан назвать козырь во втором круге. Если партнёр сдающего играет один, сдающий пропускает раздачу и не берёт открытую карту. Защитники не могут играть в одиночку. Игра до 10.",
+    ],
+    quest: { name: ["Euchre", "Юкер"] },
+    ach: {
+      icon: "🎩",
+      extra: [
+        {
+          metric: "euchreMarch",
+          icon: "🥁",
+          name: ["March!", "Марш!"],
+          desc: ["Take all five tricks as makers {n} times in Euchre.", "Возьмите все пять взяток, назначив козырь, {n} раз в Юкере."],
+          targets: [1, 3, 6, 12, 25, 40],
+        },
+        {
+          metric: "euchreAlone",
+          icon: "🦅",
+          name: ["Lone wolf", "Одиночка"],
+          desc: ["Win all five tricks going alone {n} times in Euchre.", "Возьмите все пять взяток в одиночку {n} раз в Юкере."],
+          targets: [1, 3, 6, 12],
+        },
+        {
+          metric: "euchreEuchre",
+          icon: "🛡️",
+          name: ["Euchred them", "Защита"],
+          desc: ["Euchre the makers {n} times in Euchre.", "Оставьте назначивших без нужных взяток {n} раз в Юкере."],
+          targets: [1, 3, 6, 12, 25],
+        },
+      ],
+    },
+    stats(v, seat) {
+      const st = v && v.stats;
+      if (!st) return {};
+      const t = seat % 2;
+      return { euchreMarch: st.march[t] || 0, euchreAlone: st.alone[seat] || 0, euchreEuchre: st.euchre[t] || 0 };
+    },
+    coach: { tags: ["bid-accuracy", "partner-overtake", "cheap-win", "trump-waste"] },
+    cosmetics: { decks: true, backs: true, tables: true },
+  });
+  define({
+    id: "pinochle",
+    name: "Pinochle",
+    nameRu: "Пинокль",
+    family: "tricks",
+    players: { min: 4, max: 4, default: 4 },
+    icon: "👑",
+    art: "Q♠J♦",
+    accent: "#7a4a2a",
+    desc: ["Bid, meld and count points with a partner · 4 players", "Торг, комбинации и очки с партнёром · 4 игрока"],
+    files: { engine: "party-games/pinochle.js", ui: "party-games/euchre-pinochle-ui.js" },
+    rules: [
+      {
+        t: ["Goal", "Цель"],
+        x: [
+          "Two teams of two; partners sit across from each other. Score points for meld (card combinations in your hand) and for counters taken in tricks. The first team to 1500 points wins.",
+          "Две команды по двое, партнёры сидят друг напротив друга. Очки дают комбинации в руке и ценные карты во взятках. Первая команда, набравшая 1500 очков, побеждает.",
+        ],
+      },
+      {
+        t: ["Cards", "Карты"],
+        x: [
+          "48 cards: two of each ace, ten, king, queen, jack and nine in every suit, ranked A, 10, K, Q, J, 9. Everyone gets 12 cards. When two identical cards fall in one trick, the one played first wins.",
+          "48 карт: по две каждой из карт туз, десятка, король, дама, валет и девятка в каждой масти, по старшинству A, 10, K, Q, J, 9. Каждый получает 12 карт. Если во взятке две одинаковые карты, сильнее та, что сыграна первой.",
+        ],
+      },
+      {
+        t: ["Bidding", "Торг"],
+        x: [
+          "Starting left of the dealer, bid how many points your team will make, at least 250 and in steps of 10, or pass. A pass is final. If the first three players pass, the dealer must bid 250. The highest bidder names trump.",
+          "Начиная слева от сдающего, заявите, сколько очков наберёт ваша команда, — не меньше 250 и с шагом 10, — или спасуйте. Пас окончательный. Если первые трое спасовали, сдающий обязан заявить 250. Выигравший торг называет козырь.",
+        ],
+      },
+      {
+        t: ["Passing cards", "Передача карт"],
+        x: [
+          "After trump is named, the bidder's partner passes four cards to the bidder, then the bidder passes four cards back.",
+          "После выбора козыря партнёр выигравшего торг передаёт ему четыре карты, затем выигравший возвращает четыре карты партнёру.",
+        ],
+      },
+      {
+        t: ["Meld", "Комбинации"],
+        x: [
+          "Meld is shown to everyone. Run (A 10 K Q J of trump) 150, double run 1500. Royal marriage (K Q of trump) 40, marriage (K Q of another suit) 20, dix (9 of trump) 10. Aces around (one ace of each suit) 100, kings 80, queens 60, jacks 40; double arounds 1000, 800, 600, 400. Pinochle (Q♠ J♦) 40, double pinochle 300.",
+          "Комбинации показываются всем. Последовательность (A 10 K Q J козыря) 150, двойная — 1500. Королевский брак (K Q козыря) 40, брак (K Q другой масти) 20, дикс (девятка козыря) 10. Тузы по кругу (по тузу каждой масти) 100, короли 80, дамы 60, валеты 40; двойные — 1000, 800, 600, 400. Пинокль (Q♠ J♦) 40, двойной пинокль 300.",
+        ],
+      },
+      {
+        t: ["Playing tricks", "Взятки"],
+        x: [
+          "The bidder leads. Follow the suit led and play higher than the best card so far if you can. If you cannot follow, play a trump, higher than any trump already played if you can. Otherwise play any card.",
+          "Первым ходит выигравший торг. Ходите в масть и старше лучшей карты во взятке, если можете. Если масти нет, кладите козырь, старше уже сыгранных козырей, если можете. Иначе — любую карту.",
+        ],
+      },
+      {
+        t: ["Scoring", "Очки"],
+        x: [
+          "Aces, tens and kings in your tricks are counters worth 10 each, and the last trick is worth 10: 250 points in a hand. A team keeps its meld only if it takes at least one trick. If the bidding team's meld and counters reach the bid, it scores them all; otherwise it loses the amount of the bid. The other team always scores what it made.",
+          "Тузы, десятки и короли во взятках стоят по 10 очков, последняя взятка — ещё 10: всего 250 очков за раздачу. Комбинации засчитываются, только если команда взяла хотя бы одну взятку. Если у торговавшейся команды комбинации и очки взяток достигли ставки, она получает их все, иначе теряет размер ставки. Другая команда всегда получает то, что набрала.",
+        ],
+      },
+    ],
+    variant: [
+      "Partnership auction with a four-card pass. If both teams reach 1500 on the same hand, the bidding team wins. A match ends after 60 hands at most.",
+      "Парный торг с передачей четырёх карт. Если обе команды достигли 1500 в одной раздаче, побеждает торговавшаяся команда. Матч длится не больше 60 раздач.",
+    ],
+    quest: { name: ["Pinochle", "Пинокль"] },
+    ach: {
+      icon: "👑",
+      extra: [
+        {
+          metric: "pinochleMade",
+          icon: "📈",
+          name: ["Bid and made", "Ставка сыграна"],
+          desc: ["Win the bid and make it {n} times in Pinochle.", "Выиграйте торг и сыграйте ставку {n} раз в Пинокле."],
+          targets: [1, 3, 6, 12, 25, 40],
+        },
+        {
+          metric: "pinochleMeld",
+          icon: "💍",
+          name: ["Big meld", "Большие комбинации"],
+          desc: ["Meld 100 points or more in one hand {n} times in Pinochle.", "Соберите комбинаций на 100 очков и больше {n} раз в Пинокле."],
+          targets: [1, 3, 6, 12, 25],
+        },
+        {
+          metric: "pinochleSet",
+          icon: "🧱",
+          name: ["Set them", "Недобор соперникам"],
+          desc: ["Set the bidding team {n} times in Pinochle.", "Не дайте торговавшейся команде сыграть ставку {n} раз в Пинокле."],
+          targets: [1, 3, 6, 12],
+        },
+      ],
+    },
+    stats(v, seat) {
+      const st = v && v.stats;
+      if (!st) return {};
+      return { pinochleMade: st.made[seat] || 0, pinochleMeld: (st.big && st.big[seat]) || 0, pinochleSet: st.set[seat % 2] || 0 };
+    },
+    coach: { tags: ["bid-accuracy", "cheap-win", "high-card-loss", "card-memory"] },
+    cosmetics: { decks: true, backs: true, tables: true },
+  });
 })(typeof window === "undefined" ? globalThis : window);
 if (typeof module !== "undefined" && module.exports) module.exports = globalThis.CUGames;
