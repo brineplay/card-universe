@@ -8,6 +8,7 @@ const { createGoogle } = require('./google');
 const { createMailer } = require('./mailer');
 const { createArenaStore } = require('./arena-store');
 const { createClubStore } = require('./club-store');
+const { createChampionshipStore } = require('./championship-store');
 const { createEventHub } = require('./events');
 const { createApp } = require('./app');
 const { createArenaChat } = require('./arena-chat');
@@ -18,19 +19,20 @@ function build(cfg, overrides = {}) {
   const db = overrides.db || new Db(cfg.databaseUrl);
   const mailer = overrides.mailer || createMailer(cfg.mail);
   const google = overrides.google || createGoogle(cfg.google);
-  const auth = createAuthService({ db, cfg, mailer, google });
+  const auth = createAuthService({ db, cfg, mailer, google, ...(overrides.now ? { now: overrides.now } : {}) });
   const passkeys = createPasskeyService({ db, cfg, mailer, issueSession: auth.issueSession, limit: auth.limit });
   const arenaStore = createArenaStore(db);
   const clubStore = createClubStore(db, arenaStore);
+  const champStore = createChampionshipStore(db, arenaStore);
   const events = overrides.events || createEventHub(cfg.databaseUrl);
   const arenaChat = createArenaChat(db, arenaStore);
   const directMessages = createDirectMessages(db, arenaStore);
   const push = createPush({ cfg, db, sender: overrides.pushSender });
-  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, directMessages, events, push, now: overrides.now });
+  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore, arenaChat, directMessages, events, push, now: overrides.now });
   const server = http.createServer(handler);
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;
-  return { server, db, events, mailer, auth, passkeys, push };
+  return { server, db, events, mailer, auth, passkeys, push, champStore };
 }
 
 module.exports = { build };
@@ -90,5 +92,16 @@ if (require.main === module) (async () => {
     }),
   ]).catch(e => console.error('housekeeping failed', e.message));
   setInterval(housekeeping, 3600_000).unref();
+  // 7.3 championships: closes qualification, starts the finals and settles timed-out final matches even when
+  // nobody has the page open. Looks every minute around a close or finals weekend, otherwise every 15 minutes.
+  const champs = require('../arena/championship.cjs');
+  let champScan = 0, champClean = 0;
+  setInterval(() => {
+    const t = Date.now();
+    if (!champs.busyWindow(t) && t - champScan < 15 * 60_000) return;
+    champScan = t;
+    champs.tick(app.champStore, t, { testing: !!cfg.arenaTesting }).catch(e => console.error('championship tick failed', e.message));
+    if (t - champClean > 3600_000) { champClean = t; app.champStore.cleanup().catch(e => console.error('championship cleanup failed', e.message)); }
+  }, 60_000).unref();
   startFirebaseSync(cfg);
 })().catch(e => { console.error(e.message); process.exit(1); });

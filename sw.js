@@ -15,12 +15,13 @@ ASSETS.push('./ui-style.js?v=711','./ui-styles.css?v=711','./inter-latin.woff2',
 ASSETS.push('./home-hub.js?v=711','./home-hub.css?v=711');
 ASSETS.push('./puzzles.html','./puzzles.css?v=711','./puzzles.js?v=711','./puzzle-solver.js?v=711','./puzzle-coach.js?v=711','./puzzle-bank.js?v=711');
 ASSETS.push('./clubs.html','./clubs.js?v=711','./clubs.css?v=711','./club-emblem.js?v=711','./admin-clubs.js?v=711');
+ASSETS.push('./championships.html','./championship.js?v=711','./championship.css?v=711','./champ-art.js?v=711','./admin-champ.js?v=711');
 ASSETS.push('./review.html','./review.js?v=711','./review.css?v=711','./coach-analyzer.js?v=711');
 ASSETS.push('./coach-hints.js?v=711','./coach-adapt.js?v=711','./coach-drills.js?v=711','./coach-academy.js?v=711','./coach-academy.css?v=711');
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).
-const OFFLINE_PAGES=['review','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index'];
+const OFFLINE_PAGES=['review','arena','poker','settings','tutorial','admin','stats','club','clubs','championships','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 // Only old app-resource caches are removed. Never clear sign-in or game storage.
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('uno-universe-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
