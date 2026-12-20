@@ -34,7 +34,7 @@ const faceShapes=[
 ];
 function art(a={},compact=false){
  const id='av'+(++serial),p=(k,n)=>clamp(a[k],n);
- const f=p('face',8),hstyle=p('hair',16),acc=p('accessory',13),cl=p('clothes',13),bc=p('background',14),br=p('brows',6),no=p('nose',5),li=p('lips',5),fh=p('facialHair',6),de=p('details',6);
+ const f=p('face',8),hstyle=p('hair',16),acc=p('accessory',Math.max(13,window.CUEconomy?.parts?.accessory?.length||13)),cl=p('clothes',13),bc=p('background',14),br=p('brows',6),no=p('nose',5),li=p('lips',5),fh=p('facialHair',6),de=p('details',6);
  const s=skins[p('skin',10)],h=hairColors[p('hairColor',12)],e=eyes[p('eyes',10)],b=backgrounds[bc],c=outfitColors[p('clothesColor',10)]||outfits[cl];
  const [left,right,jaw,jawY,cx,chin]=faceShapes[f],far=200-jaw;
  const faceD=`M${left} 64C${left} 38 72 27 100 27C128 27 ${right} 38 ${right} 64L${right-2} 104C${right-3} 117 ${far+8} 130 ${far} ${jawY}Q116 ${chin} 100 ${chin}Q84 ${chin} ${jaw} ${jawY}C${jaw-8} 130 ${left+3} 117 ${left+2} 104Z`;
@@ -121,6 +121,8 @@ function art(a={},compact=false){
  else if(acc===5||acc===9)accessories=path(acc===5?'M40 59Q40 14 100 13Q160 14 160 59Z':'M38 63Q38 9 100 7Q162 9 162 63Z',url('cloth'))+path(acc===5?'M29 61Q99 48 174 61L174 68H29Z':'M36 51H164V66H36Z',dark(c,.24))+stroke('M43 53Q101 43 157 53',light(c,.2),1.2);
  else if(acc===10||acc===11)accessories=stroke('M73 151Q100 184 127 151','#c9aa68',2.1,'stroke-dasharray="2 1"')+(acc===11?path('M100 173L106 180L100 188L94 180Z',url('gold')):'');
  else if(acc===12)accessories=path('M44 58Q100 36 156 58L155 67Q100 45 45 67Z',light(c,.32));
+ // 7.0 season pass accessories (index 40 and up) are drawn by pass-core.js.
+ else if(acc>=40)accessories=window.CUPassArt?.accessory(acc)||'';
  return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Custom avatar"><defs>
  ${radial('bg',[[0,light(b,.24)],[1,dark(b,.48)]])}
  ${radial('skin',[[0,skLight],[.46,s],[.87,skMid],[1,skDark]],'42%','37%','74%')}
@@ -144,6 +146,6 @@ function art(a={},compact=false){
  ${hairArt}${eyebrow}${eye(70)}${eye(130)}${nose}${details}${beard}${lips}${accessories}
  </svg>`;
 }
-function portrait(a,frame=0,small=false){return `<span class="cu-portrait${small?' small':''}">${art(a,small)}${window.CUCosmetics?.frame(clamp(frame,12))||''}</span>`}
+function portrait(a,frame=0,small=false){return `<span class="cu-portrait${small?' small':''}">${art(a,small)}${window.CUCosmetics?.frame(typeof frame==='string'&&/^s\d+-\d$/.test(frame)?frame:clamp(frame,12))||''}</span>`}
 window.CUAvatar={art,portrait};
 })();

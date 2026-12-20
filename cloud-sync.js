@@ -129,14 +129,43 @@ function mergeEconomy(bRaw,lRaw,rRaw){
      for(const [d,x] of Object.entries(lz.days&&typeof lz.days==='object'?lz.days:{}))if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&x&&typeof x==='object'&&!Array.isArray(x))days[d]={...x,...(days[d]&&typeof days[d]==='object'?days[d]:{})};
      const ro=rz.older&&typeof rz.older==='object'?rz.older:(rz.older={});for(const k of Object.keys(lz.older&&typeof lz.older==='object'?lz.older:{}))ro[k]=mergeAdd(ro[k],lz.older[k],bz.older?.[k]);
      rz.best=Math.max(mergeNum(rz.best),mergeNum(lz.best))}
-    // 7.0 Season pass {v:1, season, xp, claimed:[levels], past:{season:{xp}}}: XP adds up within a season,
-    // claimed levels are united, a newer season wins and the older one is kept in past with its best XP.
-    const lq=l.pass,bq=b.pass,rq=m.pass,pastMax=(...ps)=>{const o={};for(const p of ps)for(const [k,v] of Object.entries(p&&typeof p==='object'?p:{}))if(v&&typeof v==='object'&&(!o[k]||mergeNum(v.xp)>mergeNum(o[k].xp)))o[k]={...v};return o};
-    if(lq&&lq.v===1&&Number.isSafeInteger(lq.season)){
-     if(!rq||rq.v!==1||!Number.isSafeInteger(rq.season)||lq.season>rq.season)m.pass={...lq,past:pastMax(rq&&rq.v===1?rq.past:null,lq.past,rq&&rq.v===1&&Number.isSafeInteger(rq.season)?{[rq.season]:{xp:mergeNum(rq.xp)}}:null)};
-     else if(lq.season===rq.season){rq.xp=mergeAdd(rq.xp,lq.xp,bq&&bq.v===1&&bq.season===lq.season?bq.xp:0);rq.claimed=[...new Set([...mergeArr(rq.claimed),...mergeArr(lq.claimed)])].filter(Number.isSafeInteger).sort((x,y)=>x-y);rq.past=pastMax(rq.past,lq.past)}
-     else rq.past=pastMax(rq.past,lq.past,{[lq.season]:{xp:mergeNum(lq.xp)}})}
+    // 7.0 Season pass: merged season by season in mergePass (below).
+    const mp=mergePass(b.pass,l.pass,m.pass);if(mp)m.pass=mp;
  return JSON.stringify(m);
+}
+// 7.0 Season pass (shape in pass-core.js): {v:1, season, xp, done:[challenge ids], prog:{id: n | [dates|games]},
+// claimed:[levels], day:{id, m, g}, log:[…], past:{<season>: {xp, done, claimed}}}. Every season, current or
+// past, is merged on its own: XP adds up (what this device earned since the base is added to the cloud value),
+// finished challenges and claimed levels are united. The newest season is the current one and every other
+// season goes to past, so a device that was offline across a season boundary keeps the XP it earned in the old
+// season. Open challenge progress and today's soft-cap counters add up the same way; the XP log is united.
+function mergePass(bq,lq,rq){
+ const ok=q=>!!q&&typeof q==='object'&&q.v===1&&Number.isSafeInteger(q.season)&&q.season>=0,obj=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
+ if(!ok(lq))return null;
+ if(!ok(rq))return lq;
+ const B=ok(bq)?bq:null,unite=(...a)=>[...new Set(a.flatMap(mergeArr))];
+ const view=q=>{const o={};for(const [k,v] of Object.entries(obj(q.past)))if(/^\d{1,4}$/.test(k)&&v&&typeof v==='object')o[k]=v;o[q.season]={xp:q.xp,done:q.done,claimed:q.claimed};return o};
+ const vb=B?view(B):{},vl=view(lq),vr=view(rq),season=Math.max(lq.season,rq.season),seasons={};
+ for(const k of new Set([...Object.keys(vl),...Object.keys(vr)])){
+  const x=vl[k],y=vr[k],z=vb[k];
+  seasons[k]={xp:x&&y?mergeAdd(y.xp,x.xp,z?z.xp:0):mergeNum((x||y).xp),done:unite(y&&y.done,x&&x.done).filter(v=>typeof v==='string'),claimed:unite(y&&y.claimed,x&&x.claimed).filter(Number.isSafeInteger).sort((p,q)=>p-q)};
+ }
+ const cur=seasons[season]||{xp:0,done:[],claimed:[]};delete seasons[season];
+ const L=lq.season===season?lq:null,R=rq.season===season?rq:null,S=B&&B.season===season?B:null;
+ const out={...(R||L),v:1,season,xp:cur.xp,done:cur.done,claimed:cur.claimed,past:seasons};
+ if(L&&R){
+  const lp=obj(L.prog),rp=obj(R.prog),bp=S?obj(S.prog):{},prog={};
+  for(const k of new Set([...Object.keys(lp),...Object.keys(rp)])){const a=lp[k],c=rp[k];prog[k]=Array.isArray(a)||Array.isArray(c)?unite(c,a):mergeAdd(c,a,bp[k])}
+  out.prog=prog;
+  const ld=obj(L.day),rd=obj(R.day),bd=S?obj(S.day):{},same=bd.id&&bd.id===ld.id;
+  if(ld.id&&ld.id===rd.id){const g={...obj(rd.g)};for(const k of Object.keys(obj(ld.g)))g[k]=mergeAdd(obj(rd.g)[k],ld.g[k],same?obj(bd.g)[k]:0);out.day={id:ld.id,m:mergeAdd(rd.m,ld.m,same?bd.m:0),g}}
+  else out.day=String(ld.id||'')>String(rd.id||'')?L.day:R.day;
+  const seen=new Set(),log=[];for(const e of [...mergeArr(R.log),...mergeArr(L.log)])if(e&&typeof e==='object'&&!seen.has(e.t+'|'+e.k+'|'+e.g+'|'+e.x)){seen.add(e.t+'|'+e.k+'|'+e.g+'|'+e.x);log.push(e)}
+  out.log=log.sort((p,q)=>p.t-q.t).slice(-12);
+ }
+ const keys=Object.keys(out.past).map(Number).sort((p,q)=>q-p).slice(0,24).sort((p,q)=>p-q);
+ out.past=Object.fromEntries(keys.map(k=>[k,out.past[k]]));
+ return out;
 }
 function mergeProfile(bRaw,lRaw,rRaw){
  const b=bRaw===undefined?{}:mergeJSON(bRaw),l=mergeJSON(lRaw),r=mergeJSON(rRaw);
