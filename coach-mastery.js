@@ -18,7 +18,7 @@
     MAX_ACC = 20,
     MAX_LESSONS = 300;
   // Mistake tags. Each tag has a plain-language title and tip (English text is the translation key)
-  // and the games whose lessons practise it. Analysers may only emit tags listed here.
+  // and the games whose lessons practice it. Analysers may only emit tags listed here.
   const TAGS = {
     "trump-waste": { title: "Saving your strongest cards", tip: "Keep trumps and wild cards for when nothing else works.", games: ["durak-throw", "durak-transfer", "durak-combined", "spades", "thousand", "nine", "akulina", "eights", "classic"] },
     "partner-overtake": { title: "Helping your partner", tip: "If your partner is already winning the trick, play a low card instead of beating them.", games: ["spades"] },

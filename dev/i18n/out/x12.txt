@@ -3438,7 +3438,7 @@ de	Max hat deine größten Schwachstellen gefunden und einen Übungsplan dafür 
 it	Max ha scelto i tuoi punti deboli principali e ha preparato un piano di allenamento.
 pl	Max wybrał twoje główne słabe punkty i ułożył dla nich plan treningu.
 cs	Max vybral tvoje hlavní slabá místa a sestavil na ně plán tréninku.
-#Keep playing and Max will spot what to practise next.
+#Keep playing and Max will spot what to practice next.
 ru	Играйте дальше, и Макс подскажет, что потренировать.
 uk	Грайте далі, і Макс підкаже, що потренувати.
 es	Sigue jugando y Max verá qué practicar después.
@@ -3548,7 +3548,7 @@ de	{0} pro Partie
 it	{0} a partita
 pl	{0} na mecz
 cs	{0} na zápas
-#Practise this
+#Practice this
 ru	Потренировать
 uk	Потренувати
 es	Practicar esto
@@ -3868,7 +3868,7 @@ de	Gute Züge, Fehler und warum.
 it	Mosse buone, errori e perché.
 pl	Dobre ruchy, błędy i dlaczego.
 cs	Dobré tahy, chyby a proč.
-#Practise your weak spots
+#Practice your weak spots
 ru	Тренируйте слабые места
 uk	Тренуйте слабкі місця
 es	Practica tus puntos débiles
@@ -3968,7 +3968,7 @@ de	Alle Fähigkeiten
 it	Tutte le abilità
 pl	Wszystkie umiejętności
 cs	Všechny dovednosti
-#Pick any skill to practise it.
+#Pick any skill to practice it.
 ru	Выберите любой навык, чтобы потренировать его.
 uk	Оберіть будь-яку навичку, щоб потренувати її.
 es	Elige cualquier habilidad para practicarla.
@@ -4248,7 +4248,7 @@ de	Deine erledigten Übungen werden in deinem Profil gespeichert.
 it	I tuoi esercizi completati vengono salvati nel profilo.
 pl	Ukończone ćwiczenia zapisują się w twoim profilu.
 cs	Hotová cvičení se ukládají do tvého profilu.
-#Practise again
+#Practice again
 ru	Ещё раз
 uk	Ще раз
 es	Practicar de nuevo

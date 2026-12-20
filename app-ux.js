@@ -59,6 +59,9 @@ function setupSheet(){
  let y0=null;bar.addEventListener('touchstart',e=>{y0=e.touches[0].clientY},{passive:true});bar.addEventListener('touchend',e=>{if(y0!==null&&e.changedTouches[0].clientY-y0>60)close();y0=null},{passive:true});
  // A hint under the list on phones.
  const list=page==='library.html'?doc.querySelector('.tiles'):$('editions');
+ // 7.1.1: a quest opened from Quests (?quest=) on a phone opens its match setup straight away;
+ // the game list stays under the sheet, so closing the sheet never leaves an empty page.
+ const questOpen=()=>{if(html.classList.contains('cu-quest-launch'))open()};if(doc.readyState==='complete')setTimeout(questOpen,0);else window.addEventListener('load',()=>setTimeout(questOpen,0),{once:true});
  if(list){const hint=doc.createElement('p');hint.className='cu-sheet-hint';const h=()=>{hint.textContent=T('Tap a game to set up your match.','Нажмите на игру, чтобы настроить партию.')};h();window.addEventListener('app-language',h);list.before(hint)}
 }
 

@@ -92,7 +92,7 @@ async function reviewOnce(p, label) {
 
 async function mainFlow(browser, label, device, game) {
   const p = await newPage(browser, label, device);
-  // 1–2: matches until one review has mistake tags (a perfect match has no weak spots to practise).
+  // 1–2: matches until one review has mistake tags (a perfect match has no weak spots to practice).
   let info = null;
   for (let i = 0; i < 3 && !(info && Object.keys(info.tags).length); i++) {
     const t = Date.now(), n = await playLibraryMatch(p, game);

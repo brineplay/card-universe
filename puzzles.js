@@ -222,7 +222,7 @@
       const row = el("div", "pz-dayrow pz-lv-" + level);
       const copy = el("div");
       copy.append(el("strong", "", levelName(level) + " · " + gameName(p.g)), el("small", "", st.done ? "✓ " + t("Solved") + " · " + st.text : t("Not solved")));
-      row.append(copy, button(isToday && !st.done ? t("Play") : t("Practise"), () => go(date, level)));
+      row.append(copy, button(isToday && !st.done ? t("Play") : t("Practice"), () => go(date, level)));
       box.append(row);
     }
   }

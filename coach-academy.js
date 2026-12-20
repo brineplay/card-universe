@@ -100,7 +100,7 @@
     const intro = el("div", "ca-hero-copy");
     intro.append(el("p", "ca-eyebrow", "Your coach"), el("h2", "", "Your progress with Max"));
     intro.querySelector("h2").id = "caTitle";
-    intro.append(para("p", "ca-lead", weak.length ? "Here is how you are doing. Max picked your top weak spots and built a practice plan for them." : "Here is how you are doing. Keep playing and Max will spot what to practise next."));
+    intro.append(para("p", "ca-lead", weak.length ? "Here is how you are doing. Max picked your top weak spots and built a practice plan for them." : "Here is how you are doing. Keep playing and Max will spot what to practice next."));
     const stats = el("div", "ca-stats");
     stats.append(stat("Matches analysed", total), stat("Best game", gameName(best.id), "ca-stat-wide"), stat("Drills done", drillsDone));
     const sub = el("p", "ca-best-level");
@@ -129,7 +129,7 @@
       tip.append(el("b", "", "Max’s tip:"), document.createTextNode(" "), el("span", "", w.tip));
       const foot = el("div", "ca-weak-foot");
       foot.append(el("small", "ca-muted", w.perMatch + " per match"));
-      if (D.forTag(w.tag).length) foot.append(btn("Practise this", () => startSession(D.plan([w.tag], { done: [...doneSet()], games: games.map((x) => x.id) })[0].drills, w.tag), "ca-small"));
+      if (D.forTag(w.tag).length) foot.append(btn("Practice this", () => startSession(D.plan([w.tag], { done: [...doneSet()], games: games.map((x) => x.id) })[0].drills, w.tag), "ca-small"));
       item.append(head, meter, tip, foot);
       wk.append(item);
     });
@@ -204,7 +204,7 @@
     const bottom = el("div", "ca-game-actions");
     bottom.append(el("small", "ca-muted", "Matches analysed: " + g.n));
     const weak = M.weaknesses(id, 3).filter((w) => D.forTag(w.tag).length);
-    if (weak.length) bottom.append(btn("Practise", () => startSession(D.plan(weak, { done: [...doneSet()], games: [id] }).flatMap((p) => p.drills).slice(0, 6), weak[0].tag), "ca-small"));
+    if (weak.length) bottom.append(btn("Practice", () => startSession(D.plan(weak, { done: [...doneSet()], games: [id] }).flatMap((p) => p.drills).slice(0, 6), weak[0].tag), "ca-small"));
     const lessonId = lessonFor(id);
     if (lessonId) bottom.append(btn("Lesson", () => T.open(lessonId, "lesson"), "ca-small ca-ghost"));
     else if (/^poker-(holdem|draw)$/.test(id)) {
@@ -234,7 +234,7 @@
     copy.querySelector("h2").id = "caTitle";
     copy.append(para("p", "ca-lead", "I haven’t seen you play yet. After your matches I review your moves and build a practice plan just for you."));
     const steps = el("ol", "ca-steps");
-    [["🃏", "Play any match", "Against bots or friends."], ["🔍", "Max reviews your moves", "Good moves, mistakes and why."], ["🎯", "Practise your weak spots", "Short drills, no coins at stake."]].forEach(([icon, t, s]) => {
+    [["🃏", "Play any match", "Against bots or friends."], ["🔍", "Max reviews your moves", "Good moves, mistakes and why."], ["🎯", "Practice your weak spots", "Short drills, no coins at stake."]].forEach(([icon, t, s]) => {
       const li = el("li", "");
       li.append(el("span", "ca-step-icon", icon), el("strong", "", t), el("small", "", s));
       steps.append(li);
@@ -284,13 +284,13 @@
         if (x.n > 1) chip.append(el("small", "", " ×" + x.n));
         chips.append(chip);
       }
-      card.append(chips, btn("Practise this", () => startSession(p.drills, p.tag), "ca-small"));
+      card.append(chips, btn("Practice this", () => startSession(p.drills, p.tag), "ca-small"));
       groups.append(card);
     });
     planArea.append(groups);
-    // every skill, so any of them can be practised
+    // every skill, so any of them can be practiced
     const lib = el("div", "ca-section-head");
-    lib.append(el("h3", "", "All skills"), el("p", "ca-muted", "Pick any skill to practise it."));
+    lib.append(el("h3", "", "All skills"), el("p", "ca-muted", "Pick any skill to practice it."));
     planArea.append(lib);
     const grid = el("div", "ca-skills");
     for (const t of Object.keys(tags())) {
@@ -513,7 +513,7 @@
     const card = el("div", "ca-summary");
     card.append(stat("Drills solved", s.solved), stat("First try", s.first), stat("Coins at stake", 0));
     body.append(card, para("p", "ca-muted", "Practice never changes coins, quests or rankings. Your finished drills are saved with your profile."));
-    actions.append(btn("← My progress", () => T.catalog(), "primary"), btn("Practise again", () => startSession(s.base, s.label)));
+    actions.append(btn("← My progress", () => T.catalog(), "primary"), btn("Practice again", () => startSession(s.base, s.label)));
     speak(s.solved ? (s.first === s.solved ? "Perfect! Every drill right on the first try." : "Nice work. Each drill you finish makes these moves feel natural in real games.") : "Come back any time. Short practice often works best.", "good");
   }
 
