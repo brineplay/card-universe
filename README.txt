@@ -1,3 +1,15 @@
+CARD UNIVERSE 7.1.3 — TEAR THE ACE
+
+INSTALL: web-only release on top of 7.1.2. No database migrations, no new settings. Asset versions are bumped (?v=713) so phones load the new end-of-match button. Two new files: ace-tear.js and ace-tear.css (cached for offline play).
+
+NEW (requested by Restik):
+- "Tear the ace" ("Порвать туза") on every end-of-match screen: card games, UNO, party games, friend games, poker hands, Solitaire wins and Arena results (players and spectators).
+- It opens the ace of spades in the card design you have equipped. Swipe across the card and it rips along your swipe with a ragged paper edge; the two halves fly apart and fall, bits of paper scatter, with a ripping sound and a short vibration on phones that support it. A short swipe says to go all the way across. A tap (or Enter / Space) rips it along a random line.
+- "Tear another" deals another ace. Sound on/off, Close and Escape. With reduced motion the halves simply fade.
+- Just for fun: no coins, quests, stats or saves change. Only the sound on/off choice is kept on the device.
+
+CHECKED: phone (iPhone 13 size) and desktop: a full blackjack match on the card games page with the original and Gold Luxury decks in English and Russian, party solo in Russian (swipe, short swipe, tap, keyboard, Escape), UNO to the end (the results stay open behind), a poker practice hand, reduced motion, every game page loads without errors, language packs gain 11 lines and change none.
+
 CARD UNIVERSE 7.1.2 — PHONE NOTIFICATIONS FOR MESSAGES, FRIENDS, CHALLENGES, CLUBS AND NEW QUESTS
 
 INSTALL: database migration 017_push_social.sql runs with the usual pre-deploy step (node db/migrate.js) and must be applied before the new api starts. It uses the same API settings as the 6.10 reminders (VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY, optional VAPID_SUBJECT); keep the same keys, or every saved notification stops until players turn it on again. No paid services and no Firebase: Web Push goes through Apple's and Google's own free push services. Asset versions are bumped (?v=712) and the language packs are rebuilt.
