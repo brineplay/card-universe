@@ -8,7 +8,7 @@ ASSETS.push('./favicon.ico','./settings.html','./nav.css?v=715','./nav.js?v=715'
 ASSETS.push('./poker.html','./poker.css?v=715','./poker-engine.js?v=715','./poker-wallet.js?v=715','./poker.js?v=715');
 ASSETS.push('./arena.html','./arena.css?v=715','./arena.js?v=715');
 ASSETS.push('./stats.html','./stats.css?v=715','./stats.js?v=715','./stats-admin.js?v=715');
-ASSETS.push('./locales.js?v=715','./reminders.js?v=715','./notify-badge.png');
+ASSETS.push('./reminders.js?v=715','./notify-badge.png');
 ASSETS.push('./haptics.js?v=715');
 // 7.2 game modules: registry, bot framework, engines and table UIs
 ASSETS.push('./games-meta.js?v=715','./party-games/bots.js?v=715','./party-games/gin.js?v=715','./party-games/gin-ui.js?v=715');
