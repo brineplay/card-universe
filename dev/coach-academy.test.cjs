@@ -6,7 +6,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const V = require("./coach-drills-verify.cjs");
 
-const ctx = V.load(undefined, ["poker-engine.js", "party-engine.js", "coach-lessons.js", "coach-beginner.js", "coach-mastery.js", "coach-hints.js", "coach-adapt.js", "coach-drills.js"]);
+const ctx = V.load(undefined, ["poker-engine.js", "party-engine.js", "coach-lessons.js", "coach-beginner.js", "coach-mastery.js", "coach-analyzer.js", "coach-hints.js", "coach-adapt.js", "coach-drills.js"]);
 const { PartyEngine: E, CUCoachAdapt: AD, CUCoachDrills: D, CUCoachHints: H, CUMastery: M, CUCoachLessons: L } = ctx;
 // Objects made inside the vm context have that context's prototypes: compare them as plain data.
 const plain = (x) => JSON.parse(JSON.stringify(x));
@@ -92,7 +92,8 @@ test("drill registry: shapes, unique ids valid for CUMastery.lessonDone, known s
     assert.ok(!ids.has(d.id), "duplicate " + d.id);
     ids.add(d.id);
     assert.ok(M.TAGS[d.tag], d.id + " tag " + d.tag);
-    assert.ok(L.entries[d.game] && E.catalog.some((c) => c[0] === d.game), d.id + " game " + d.game);
+    if (d.kind) assert.ok(M.TAGS[d.tag].games.includes(d.game) && ["solitaire", "poker"].includes(d.kind) && D.table(d), d.id + " game " + d.game);
+    else assert.ok(L.entries[d.game] && E.catalog.some((c) => c[0] === d.game), d.id + " game " + d.game);
     assert.ok(d.ask && d.explain && d.options.length >= 2, d.id);
     assert.ok(D.STEPS[d.tag], "simple re-explanation for " + d.tag);
   }
@@ -113,6 +114,48 @@ test("practice plan: weak spots in order, unfinished first, games you play first
   assert.deepEqual(plain(starter.map((p) => p.tag)), plain(D.STARTER));
   assert.ok(starter.every((p) => p.starter));
   assert.equal(D.plan(["no-such-skill"]).length, 0, "unknown skills are skipped");
+});
+
+test("Solitaire and Poker skills: real drills in the plan when they are the weak spots", () => {
+  const own = { "reveal-cards": "solitaire", "foundation-timing": "solitaire", "pot-odds": "poker", "value-bet": "poker", "draw-choice": "poker" };
+  for (const [tag, kind] of Object.entries(own)) {
+    const list = D.forTag(tag);
+    assert.ok(list.length >= 2 && list.every((d) => d.kind === kind), tag + " has at least 2 " + kind + " drills");
+  }
+  // The plan follows CUMastery.weaknesses(): a Solitaire and Poker player's weak spots get these drills.
+  for (const k of Object.keys(store)) delete store[k];
+  M.record("solitaire", { id: "sol-a", acc: 60, mv: 30, best: 20, good: 4, inacc: 3, mist: 3, blun: 0, tags: { "reveal-cards": 4, "foundation-timing": 2 }, won: false });
+  M.record("poker-draw", { id: "pk-a", acc: 70, mv: 8, best: 5, good: 1, inacc: 1, mist: 1, blun: 0, tags: { "draw-choice": 3 }, won: true });
+  const weak = M.weaknesses(null, 3);
+  assert.deepEqual(plain(weak.map((w) => w.tag)), ["reveal-cards", "draw-choice", "foundation-timing"]);
+  const plan = D.plan(weak, { done: [], games: Object.keys(M.read().g) });
+  assert.deepEqual(plain(plan.map((p) => p.tag)), ["reveal-cards", "draw-choice", "foundation-timing"]);
+  for (const p of plan) assert.ok(p.drills.length >= 2 && p.drills.every((id) => D.byId[id].tag === p.tag), p.tag + " drills in the plan");
+  // A drill shows real cards: Klondike columns with face-down counts, Poker hand, shared cards, pot and price.
+  const t = D.table(D.byId["dr-rc-sol1"]);
+  assert.equal(t.columns.length, 7);
+  assert.equal(t.columns[0].down, 2);
+  assert.deepEqual(plain(t.columns[0].up), [{ r: "7", s: "♣" }]);
+  const pt = D.table(D.byId["dr-po-holdem1"]);
+  assert.equal(pt.hand.length, 2);
+  assert.equal(pt.groups[0].cards.length, 5);
+  assert.equal(pt.info, "Pot 60 · To call: 20");
+  for (const k of Object.keys(store)) delete store[k];
+});
+
+test("the drill checker rejects wrong Solitaire and Poker answers", () => {
+  for (const id of ["dr-rc-sol1", "dr-rc-sol2", "dr-ft-sol1", "dr-ft-sol2", "dr-po-holdem1", "dr-po-holdem2", "dr-vb-holdem1", "dr-vb-draw1", "dr-dc-draw1", "dr-dc-draw2"]) {
+    const d = D.byId[id];
+    assert.ok(V.verify(ctx, d).ok, id + " is fine as written");
+    for (let i = 0; i < d.options.length; i++) if (i !== d.good) assert.ok(!V.verify(ctx, { ...d, good: i }).ok, id + ": option " + i + " as the answer is rejected");
+  }
+  // An illegal Klondike move and a wrong amount in a label are caught too.
+  const sol = D.byId["dr-rc-sol1"];
+  assert.ok(!V.verify(ctx, { ...sol, options: [sol.options[0], { label: "Move 7♣ onto 3♠", move: { type: "col", from: { type: "col", i: 0, j: 2 }, to: 6 } }] }).ok);
+  const pk = D.byId["dr-po-holdem1"];
+  assert.ok(!V.verify(ctx, { ...pk, options: [pk.options[0], { label: "Call 10", act: "call" }] }).ok);
+  assert.ok(!V.verify(ctx, { ...pk, poker: { ...pk.poker, pot: 80 } }).ok, "pot in the text must match the table");
+  assert.equal(V.solLegal({ cols: [[0], [1, "Q♥"]], st: 0, f: [0, 0, 0, 0] }, { type: "col", from: { type: "col", i: 1, j: 1 }, to: 0 }), false, "only a King fills an empty column");
 });
 
 test("similar example: same skill and game first, never repeats", () => {

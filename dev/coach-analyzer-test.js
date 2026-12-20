@@ -348,6 +348,43 @@ test("a new PartyEngine-style game gets a review automatically", () => {
   assert.strictEqual(rev.moves[0].g, "blun");
 });
 
+test("rateMove with a state uses only what the player can see (hidden cards are re-dealt)", () => {
+  // Coach Max's practice page passes the real state before the move. Two states that differ only in the cards the
+  // player cannot see (other hands and the draw pile) must give exactly the same rating, so the true hidden cards
+  // never matter. Cards seen earlier stay in place only for games with memory, as in the post-match review.
+  let tried = 0;
+  for (const [id, n, seed] of [["durak-throw", 3, 11], ["hearts", 4, 5], ["classic", 3, 3], ["rummy", 3, 8], ["fish", 3, 21]]) {
+    let s = E.create(id, n, seed), steps = 0;
+    while (s.phase !== "end" && steps++ < 400 && !(s.actor === 0 && E.legal(s, 0).length > 2)) E.apply(s, s.actor, E.botAction(s, s.actor) || E.legal(s, s.actor)[0]);
+    if (s.actor !== 0) continue;
+    const v = E.view(s, 0), mine = A.visibleIds(v);
+    // Shuffle every card the player does not see between the other hands and the draw pile.
+    const t = clone(s), slots = [];
+    for (let p = 1; p < t.n; p++) t.h[p].forEach((c, i) => !mine.has(c.id) && slots.push([t.h[p], i]));
+    t.deck.forEach((c, i) => !mine.has(c.id) && slots.push([t.deck, i]));
+    const cards = slots.map(([a, i]) => a[i]).reverse();
+    slots.forEach(([a, i], k) => (a[i] = cards[k]));
+    assert.deepStrictEqual(E.view(t, 0), v, id + ": same view for the player");
+    for (const a of v.legal.slice(0, 3)) {
+      const r1 = A.rateMove(id, v, v.legal, a, { state: s, seat: 0, samples: 10 });
+      const r2 = A.rateMove(id, v, v.legal, a, { state: t, seat: 0, samples: 10 });
+      assert.deepStrictEqual(r2, r1, id + ": rating must not depend on hidden cards " + JSON.stringify(a));
+      assert.ok(["best", "good", "inacc", "mist", "blun"].includes(r1.grade) && "best" in r1 && "tag" in r1 && typeof r1.why === "string", "shape {grade, best, tag, why}");
+      assert.strictEqual(r1.method === "rollout" || r1.method === "forced", true);
+    }
+    // A misleading caller view cannot add knowledge: the analyser builds the player's view itself.
+    const peek = { ...v, hand: [...v.hand, ...t.h[1]] };
+    assert.deepStrictEqual(A.rateMove(id, peek, v.legal, v.legal[0], { state: t, seat: 0, samples: 10 }), A.rateMove(id, v, v.legal, v.legal[0], { state: s, seat: 0, samples: 10 }), id + ": caller view ignored");
+    // "seen" cards are kept in place only in games with memory.
+    const hidden = t.h[1].map((c) => c.id);
+    const withSeen = A.rateMove(id, v, v.legal, v.legal[0], { state: s, seat: 0, samples: 10, seen: hidden });
+    const withSeenT = A.rateMove(id, v, v.legal, v.legal[0], { state: t, seat: 0, samples: 10, seen: hidden });
+    if (!A.plugins[id]?.memory) assert.deepStrictEqual(withSeen, withSeenT, id + ": seen ignored without memory");
+    tried++;
+  }
+  assert.ok(tried >= 4, "positions with a real choice found: " + tried);
+});
+
 test("rateMove without a state uses quick rule checks", () => {
   const v = { id: "blackjack", total: 20, hand: [], legal: [{ type: "hit" }, { type: "stand" }] };
   const r = A.rateMove("blackjack", v, v.legal, { type: "hit" });

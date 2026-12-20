@@ -2641,11 +2641,11 @@ cs	Vyber tah, který tě hned přiblíží k výhře, ne jen ten bezpečný.
 #Saving your strongest cards
 ru	Берегите сильные карты
 uk	Бережіть сильні карти
-es	Guardar tus cartas más fuertes
-pt	Guardar suas cartas mais fortes
-fr	Garder vos cartes les plus fortes
+es	Guardar tus mejores cartas
+pt	Guardar suas melhores cartas
+fr	Garder vos meilleures cartes
 de	Starke Karten aufheben
-it	Tenere le carte più forti
+it	Conservare le carte più forti
 pl	Oszczędzanie najsilniejszych kart
 cs	Šetření nejsilnějších karet
 #Keep trumps and wild cards for when nothing else works.
@@ -2659,10 +2659,10 @@ it	Tieni briscole e jolly per quando nient’altro funziona.
 pl	Zachowaj atuty i dzikie karty na chwilę, gdy nic innego nie działa.
 cs	Trumfy a žolíky si nech, až nic jiného nepůjde.
 #Helping your partner
-ru	Помогайте партнёру
-uk	Допомагайте партнерові
+ru	Помощь партнёру
+uk	Допомога партнеру
 es	Ayudar a tu compañero
-pt	Ajudar seu parceiro
+pt	Ajudar o parceiro
 fr	Aider votre partenaire
 de	Dem Partner helfen
 it	Aiutare il compagno
@@ -2683,9 +2683,9 @@ ru	Потеря старших карт
 uk	Втрата старших карт
 es	Perder cartas altas
 pt	Perder cartas altas
-fr	Perdre des cartes fortes
+fr	Perdre des cartes hautes
 de	Hohe Karten verschenken
-it	Sprecare carte alte
+it	Perdere carte alte
 pl	Tracenie wysokich kart
 cs	Ztráta vysokých karet
 #Do not throw a high card into a trick you cannot win.
@@ -2709,15 +2709,15 @@ it	Gioca invece la carta più bassa.
 pl	Zagraj zamiast tego najniższą kartę.
 cs	Zahraj radši nejnižší kartu.
 #Winning cheaply
-ru	Дешёвые взятки
-uk	Дешеві взятки
-es	Ganar barato
+ru	Брать взятку дёшево
+uk	Брати взятку дешево
+es	Ganar con poco
 pt	Ganhar barato
 fr	Gagner à moindre coût
 de	Günstig gewinnen
-it	Vincere spendendo poco
-pl	Tanie wygrywanie
-cs	Levné výhry
+it	Vincere con poco
+pl	Wygrywanie tanio
+cs	Levné vítězství
 #When you must win, win with the lowest card that is enough.
 ru	Если нужно взять, берите самой младшей картой, которой хватает.
 uk	Якщо треба взяти, беріть наймолодшою картою, якої досить.
@@ -2729,13 +2729,13 @@ it	Quando devi vincere, vinci con la carta più bassa che basta.
 pl	Gdy musisz wygrać, wygraj najniższą wystarczającą kartą.
 cs	Když musíš vyhrát, vyhraj nejnižší kartou, která stačí.
 #Avoiding penalty cards
-ru	Не берите штрафные карты
-uk	Не беріть штрафні карти
+ru	Как избегать штрафных карт
+uk	Як уникати штрафних карт
 es	Evitar cartas de castigo
 pt	Evitar cartas de penalidade
 fr	Éviter les cartes de pénalité
 de	Strafkarten vermeiden
-it	Evitare le carte di penalità
+it	Evitare le carte penalità
 pl	Unikanie kart karnych
 cs	Vyhýbání se trestným kartám
 #Get rid of dangerous cards like the Queen of spades and hearts when you cannot follow suit.
@@ -2749,14 +2749,14 @@ it	Liberati delle carte pericolose come la regina di picche e i cuori quando non
 pl	Pozbywaj się groźnych kart, jak dama pik i kiery, gdy nie musisz dokładać do koloru.
 cs	Zbavuj se nebezpečných karet jako piková dáma a srdce, když nemůžeš přiznat barvu.
 #Changing the suit at the right time
-ru	Смена масти вовремя
-uk	Зміна масті вчасно
+ru	Смена масти в нужный момент
+uk	Зміна масті в потрібний момент
 es	Cambiar de palo en el momento justo
 pt	Mudar o naipe na hora certa
 fr	Changer de couleur au bon moment
-de	Farbe im richtigen Moment wechseln
+de	Die Farbe zur richtigen Zeit wechseln
 it	Cambiare seme al momento giusto
-pl	Zmiana koloru we właściwej chwili
+pl	Zmiana koloru we właściwym momencie
 cs	Změna barvy ve správnou chvíli
 #Change the suit or colour to one your opponents are short of.
 ru	Меняйте масть или цвет на тот, которого мало у соперников.
@@ -2769,15 +2769,15 @@ it	Cambia seme o colore con uno che manca agli avversari.
 pl	Zmieniaj kolor na taki, którego brakuje rywalom.
 cs	Měň barvu na tu, která soupeřům chybí.
 #Timing action cards
-ru	Особые карты вовремя
-uk	Особливі карти вчасно
-es	El momento de las cartas de acción
-pt	A hora certa das cartas de ação
+ru	Когда играть карты действий
+uk	Коли грати карти дій
+es	Cuándo usar cartas de acción
+pt	Quando usar cartas de ação
 fr	Le bon moment pour les cartes action
 de	Aktionskarten richtig timen
-it	Il momento giusto per le carte azione
-pl	Karty akcji w odpowiednim momencie
-cs	Akční karty ve správnou chvíli
+it	Quando usare le carte azione
+pl	Moment na karty akcji
+cs	Kdy hrát akční karty
 #Save draw and skip cards for when the next player is close to winning.
 ru	Берегите карты «возьми» и «пропуск» на момент, когда следующий игрок близок к победе.
 uk	Бережіть карти «візьми» і «пропуск» на момент, коли наступний гравець близький до перемоги.
@@ -2794,10 +2794,10 @@ uk	Як позбутися карт
 es	Vaciar tu mano
 pt	Esvaziar a mão
 fr	Vider votre main
-de	Die Hand leer spielen
+de	Die Hand leeren
 it	Svuotare la mano
 pl	Pozbywanie się kart
-cs	Vyprazdňování ruky
+cs	Vyprázdnění ruky
 #Play the cards that are hardest to get rid of first.
 ru	Сначала играйте карты, от которых труднее всего избавиться.
 uk	Спочатку грайте карти, яких найважче позбутися.
@@ -2809,15 +2809,15 @@ it	Gioca prima le carte più difficili da scartare.
 pl	Najpierw zagrywaj karty, których najtrudniej się pozbyć.
 cs	Nejdřív hraj karty, kterých se zbavíš nejhůř.
 #Drawing too much
-ru	Слишком много карт
-uk	Забагато карт
+ru	Перебор
+uk	Перебір
 es	Pedir demasiado
 pt	Pedir demais
-fr	Tirer trop de cartes
+fr	Tirer trop
 de	Zu viel ziehen
-it	Chiedere troppe carte
+it	Chiedere troppo
 pl	Dobieranie za dużo
-cs	Braní příliš mnoha karet
+cs	Příliš mnoho karet
 #Count your points before you take another card.
 ru	Посчитайте очки, прежде чем брать ещё карту.
 uk	Порахуйте очки, перш ніж брати ще карту.
@@ -2840,13 +2840,13 @@ pl	Zatrzymaj się, gdy ryzyko jest za duże.
 cs	Přestaň, když je riziko moc velké.
 #Stopping too early
 ru	Слишком ранняя остановка
-uk	Зарання зупинка
+uk	Передчасна зупинка
 es	Plantarse demasiado pronto
 pt	Parar cedo demais
 fr	S’arrêter trop tôt
 de	Zu früh aufhören
 it	Fermarsi troppo presto
-pl	Zatrzymywanie się za wcześnie
+pl	Zbyt wczesne zatrzymanie
 cs	Příliš brzké zastavení
 #With a low total, one more card is usually safe.
 ru	Когда очков мало, ещё одна карта обычно безопасна.
@@ -2861,10 +2861,10 @@ cs	S nízkým součtem je další karta obvykle bezpečná.
 #Defending efficiently
 ru	Экономная защита
 uk	Ощадливий захист
-es	Defenderse bien
+es	Defender con eficacia
 pt	Defender com eficiência
 fr	Défendre efficacement
-de	Sparsam verteidigen
+de	Effizient verteidigen
 it	Difendersi bene
 pl	Oszczędna obrona
 cs	Úsporná obrana
@@ -2881,13 +2881,13 @@ cs	Útok přebij nejnižší kartou, která stačí, a neplýtvej trumfy na níz
 #When to take the cards
 ru	Когда брать карты
 uk	Коли брати карти
-es	Cuándo recoger las cartas
+es	Cuándo tomar las cartas
 pt	Quando pegar as cartas
-fr	Quand ramasser les cartes
-de	Wann man Karten aufnimmt
+fr	Quand prendre les cartes
+de	Wann man die Karten nimmt
 it	Quando prendere le carte
 pl	Kiedy wziąć karty
-cs	Kdy si karty vzít
+cs	Kdy vzít karty
 #Sometimes taking cards now is cheaper than giving away your best cards.
 ru	Иногда взять карты сейчас дешевле, чем отдать свои лучшие карты.
 uk	Іноді взяти карти зараз дешевше, ніж віддати свої найкращі карти.
@@ -2903,7 +2903,7 @@ ru	Выбор атаки
 uk	Вибір атаки
 es	Elegir el ataque
 pt	Escolher o ataque
-fr	Choisir son attaque
+fr	Choisir l’attaque
 de	Den Angriff wählen
 it	Scegliere l’attacco
 pl	Wybór ataku
@@ -2921,9 +2921,9 @@ cs	Útoč nízkými kartami a hodnotami, které máš víckrát.
 #Remembering cards
 ru	Запоминание карт
 uk	Запам’ятовування карт
-es	Recordar las cartas
+es	Recordar cartas
 pt	Lembrar as cartas
-fr	Se souvenir des cartes
+fr	Mémoriser les cartes
 de	Karten merken
 it	Ricordare le carte
 pl	Zapamiętywanie kart
@@ -2941,11 +2941,11 @@ cs	Podle karet, které už se hrály, odhaduj, co ještě zbývá.
 #Asking smart questions
 ru	Умные вопросы
 uk	Розумні запитання
-es	Pedir con cabeza
-pt	Pedir com inteligência
+es	Preguntar con cabeza
+pt	Perguntar com inteligência
 fr	Poser les bonnes questions
 de	Klug fragen
-it	Chiedere con astuzia
+it	Fare domande furbe
 pl	Mądre pytania
 cs	Chytré otázky
 #Ask for ranks you hold most, and for cards someone recently asked for.
@@ -2959,10 +2959,10 @@ it	Chiedi i valori che hai di più e le carte che qualcuno ha chiesto da poco.
 pl	Proś o wartości, których masz najwięcej, i o karty, o które ktoś niedawno prosił.
 cs	Ptej se na hodnoty, kterých máš nejvíc, a na karty, které někdo nedávno chtěl.
 #Calling bluffs
-ru	Ловите на блефе
-uk	Ловіть на блефі
+ru	Ловля на блефе
+uk	Ловля на блефі
 es	Descubrir faroles
-pt	Desmascarar blefes
+pt	Pegar blefes
 fr	Démasquer les bluffs
 de	Bluffs aufdecken
 it	Smascherare i bluff
@@ -2979,15 +2979,15 @@ it	Contesta quando, con le carte che hai, la dichiarazione è impossibile o molt
 pl	Sprawdzaj, gdy po twoich kartach widać, że to niemożliwe albo bardzo mało prawdopodobne.
 cs	Zpochybni to, když je tvrzení podle tvých karet nemožné nebo velmi nepravděpodobné.
 #Laying down sets
-ru	Выкладывание комбинаций
+ru	Выкладка комбинаций
 uk	Викладання комбінацій
 es	Bajar combinaciones
 pt	Baixar combinações
-fr	Poser ses combinaisons
+fr	Poser les combinaisons
 de	Kombinationen auslegen
 it	Calare le combinazioni
 pl	Wykładanie układów
-cs	Vykládání sestav
+cs	Vykládání kombinací
 #Lay down sets and runs before you get caught with many points in your hand.
 ru	Выкладывайте группы и ряды, пока у вас на руках не осталось много очков.
 uk	Викладайте групи й ряди, поки у вас на руках не залишилося багато очок.
@@ -3001,10 +3001,10 @@ cs	Vykládej skupiny a postupky dřív, než tě někdo načapá s mnoha body v 
 #Bidding well
 ru	Точный заказ
 uk	Точне замовлення
-es	Pujar bien
+es	Apostar bien
 pt	Apostar bem
 fr	Bien annoncer
-de	Gut ansagen
+de	Gut reizen
 it	Dichiarare bene
 pl	Dobra licytacja
 cs	Dobré hlášení
@@ -3019,15 +3019,15 @@ it	Conta le prese sicure prima di dichiarare.
 pl	Policz pewne lewy, zanim zalicytujesz.
 cs	Než budeš hlásit, spočítej si jisté štychy.
 #Making progress every turn
-ru	Продвижение каждым ходом
-uk	Поступ щоходу
+ru	Продвигаться каждый ход
+uk	Просуватися щоходу
 es	Avanzar en cada turno
-pt	Avançar a cada jogada
+pt	Avançar a cada turno
 fr	Progresser à chaque tour
 de	In jedem Zug vorankommen
 it	Avanzare a ogni turno
 pl	Postęp w każdej turze
-cs	Pokrok v každém tahu
+cs	Postup v každém tahu
 #Prefer moves that bring you closer to winning, not only safe ones.
 ru	Выбирайте ходы, которые приближают к победе, а не только безопасные.
 uk	Обирайте ходи, що наближають до перемоги, а не лише безпечні.
@@ -3063,11 +3063,11 @@ ru	Умелый
 uk	Вправний
 es	Hábil
 pt	Habilidoso
-fr	Doué
+fr	Habile
 de	Geübt
 it	Abile
 pl	Wprawny
-cs	Zkušený
+cs	Zručný
 #Master
 ru	Мастер
 uk	Майстер
@@ -3606,7 +3606,7 @@ pt	Precisão
 fr	Précision
 de	Genauigkeit
 it	Precisione
-pl	Celność
+pl	Dokładność
 cs	Přesnost
 #Open review
 ru	Открыть разбор
@@ -3646,7 +3646,7 @@ pt	Os níveis exigem experiência e precisão, então treinar vale a pena.
 fr	Les niveaux demandent de l’expérience et de la précision : l’entraînement paie.
 de	Für Stufen brauchst du Erfahrung und Genauigkeit, Üben lohnt sich also.
 it	I livelli richiedono esperienza e precisione, quindi allenarsi conviene.
-pl	Poziomy wymagają doświadczenia i celności, więc trening się opłaca.
+pl	Poziomy wymagają doświadczenia i dokładności, więc trening się opłaca.
 cs	Úrovně chtějí zkušenosti i přesnost, takže se trénink vyplatí.
 #Level {0} of {1}
 ru	Уровень {0} из {1}
@@ -3706,7 +3706,7 @@ pt	{0}% de precisão
 fr	{0} % de précision
 de	{0} % Genauigkeit
 it	{0}% di precisione
-pl	{0}% celności
+pl	{0}% dokładności
 cs	přesnost {0} %
 #Accuracy counts after 3 analysed matches.
 ru	Точность учитывается после 3 разобранных матчей.
@@ -3716,7 +3716,7 @@ pt	A precisão conta depois de 3 partidas analisadas.
 fr	La précision compte après 3 parties analysées.
 de	Die Genauigkeit zählt ab 3 analysierten Partien.
 it	La precisione conta dopo 3 partite analizzate.
-pl	Celność liczy się po 3 przeanalizowanych meczach.
+pl	Dokładność liczy się po 3 przeanalizowanych meczach.
 cs	Přesnost se počítá po 3 rozebraných zápasech.
 #Top level reached
 ru	Достигнут высший уровень
@@ -3786,7 +3786,7 @@ pt	A precisão é a média das suas últimas 10 partidas analisadas.
 fr	La précision est la moyenne de vos 10 dernières parties analysées.
 de	Die Genauigkeit ist der Durchschnitt deiner letzten 10 analysierten Partien.
 it	La precisione è la media delle tue ultime 10 partite analizzate.
-pl	Celność to średnia z twoich ostatnich 10 przeanalizowanych meczów.
+pl	Dokładność to średnia z twoich ostatnich 10 przeanalizowanych meczów.
 cs	Přesnost je průměr tvých posledních 10 rozebraných zápasů.
 #Accuracy trend: {0}
 ru	Динамика точности: {0}
@@ -3796,7 +3796,7 @@ pt	Evolução da precisão: {0}
 fr	Évolution de la précision : {0}
 de	Verlauf der Genauigkeit: {0}
 it	Andamento della precisione: {0}
-pl	Zmiana celności: {0}
+pl	Zmiana dokładności: {0}
 cs	Vývoj přesnosti: {0}
 #Let’s get you started.
 ru	Давайте начнём.

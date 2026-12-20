@@ -40,6 +40,11 @@
     "meld-timing": "Put down a finished group as soon as you have it. Cards left in your hand only slow you down.",
     "bid-accuracy": "Count the cards that will surely win, like Aces and high cards of the stronger symbol. Promise about that many.",
     "tempo": "Choose the move that brings you closer to winning right now, not just a safe one.",
+    "reveal-cards": "Look for a move that turns over a face-down card. Make that move before you turn a new card from the pile.",
+    "foundation-timing": "Aces and twos can always go home. Other cards can go home once no card still needs them in the columns.",
+    "pot-odds": "Compare what you must add with what you can win. A weak hand that rarely wins is not worth the chips.",
+    "value-bet": "When your hand is very strong, add chips. A bigger pot means a bigger win.",
+    "draw-choice": "Keep the cards that already work together, like pairs. Swap the single cards that do not help.",
   };
   // ---------- building positions ----------
   // spec: { opp: {seat: [cards]}, oppCount: n | {seat:n}, trick: [[seat, card]...], played: [cards],
@@ -453,6 +458,102 @@
     build("nine", { hand: [C(10, "♦"), C("J", "♦"), C(6, "♣")], opponentCount: 40 }, { played: [C(9, "♦")], set: (s) => { s.rows["♦"] = [7]; } }),
     [play(C("J", "♦")), play(C(10, "♦")), opt("Pass", "pass")], 1);
 
+  // ===== Games with their own engines: Klondike Solitaire and Poker =====
+  // These drills carry a small description of the position instead of a PartyEngine state. The page shows it
+  // as cards; dev/coach-drills-verify.cjs checks every move against the Klondike rules and the post-match
+  // review's Solitaire checks, and builds a real CUPokerEngine table for every Poker drill to check that each
+  // option is legal and that the answer is right by hand-strength and pot-odds arithmetic.
+  // sol: { cols: [[face-down count, face-up cards...]], w: top of the turned-over pile, wn: its size,
+  //        st: cards left to turn, f: cards on the home piles in the order ♠ ♥ ♦ ♣ }
+  // poker: { variant, street, hand, board, pot (chips in the middle now), call (chips you must add),
+  //          outs: { n, made } when the text counts the cards that complete a hand }
+  //        or { variant: "draw", phase: "draw", hand, pot }
+  const solDraw = { label: "Turn a new card from the pile", move: { type: "draw" } };
+  const solMove = (from, k, to, label, sol) => ({ label, move: { type: "col", from: { type: "col", i: from, j: sol.cols[from][0] + k }, to } });
+  const pk = (label, act) => ({ label, act });
+  const swap = (cards) => ({ label: cards.length ? "Exchange " + cards.join(" ") : "Keep my cards", swap: cards });
+  function addOwn(id, tag, game, ask, explain, kind, spec, options, good) {
+    add(id, tag, game, ask, explain, null, options, good, kind, { kind, [kind === "solitaire" ? "sol" : "poker"]: spec });
+  }
+  // Uncovering hidden cards (reveal-cards)
+  const SOL_RC1 = { cols: [[2, "7♣"], [0, "8♥"], [1, "K♦"], [3, "4♠"], [1, "J♥"], [2, "10♦"], [5, "3♠"]], w: "5♣", wn: 7, st: 24, f: [0, 0, 0, 0] };
+  addOwn("dr-rc-sol1", "reveal-cards", "solitaire",
+    "Two face-down cards lie under 7♣. You can move 7♣ onto 8♥, or turn a new card from the pile. What should you do?",
+    "Moving 7♣ uncovers a face-down card, and every uncovered card gives you new moves. Turn the pile only when nothing better is left.",
+    "solitaire", SOL_RC1, [solDraw, solMove(0, 0, 1, "Move 7♣ onto 8♥", SOL_RC1)], 1);
+  const SOL_RC2 = { cols: [[2, "9♣"], [0, "10♥"], [0, "9♠"], [1, "10♦"], [2, "K♣"], [3, "5♥"], [4, "2♠"]], w: "J♦", wn: 13, st: 20, f: [0, 0, 0, 0] };
+  addOwn("dr-rc-sol2", "reveal-cards", "solitaire",
+    "Both 9♠ and 9♣ can go onto a red 10. Which move helps you most?",
+    "9♣ lies on two face-down cards, so moving it uncovers one. Nothing is hidden under 9♠, so moving it uncovers nothing.",
+    "solitaire", SOL_RC2, [solMove(2, 0, 1, "Move 9♠ onto 10♥", SOL_RC2), solMove(0, 0, 3, "Move 9♣ onto 10♦", SOL_RC2), solDraw], 1);
+  // Building the home piles (foundation-timing)
+  const SOL_FT1 = { cols: [[3, "Q♥"], [0, "K♥"], [2, "6♣"], [1, "9♥"], [4, "4♦"], [2, "J♦"], [5, "7♠"]], w: "A♦", wn: 10, st: 18, f: [0, 0, 0, 0] };
+  addOwn("dr-ft-sol1", "foundation-timing", "solitaire",
+    "You just turned A♦ from the pile. No column move uncovers a card. What should you do?",
+    "An Ace can always go home at once: no other card can ever be placed on it in the columns.",
+    "solitaire", SOL_FT1, [solDraw, { label: "Move A♦ to its home pile", move: { type: "found", from: { type: "waste" } } }], 1);
+  const SOL_FT2 = { cols: [[0, "3♠"], [2, "K♣"], [3, "8♦"], [1, "J♥"], [4, "5♣"], [2, "6♠"], [3, "10♥"]], w: "9♦", wn: 8, st: 15, f: [2, 2, 2, 1] };
+  addOwn("dr-ft-sol2", "foundation-timing", "solitaire",
+    "The spade home pile has A♠ and 2♠, and both red 2s are already home. What should you do with 3♠?",
+    "No red 2 is left in the game, so no card will need 3♠ to land on. It is safe to move it home, and its column becomes free for a King.",
+    "solitaire", SOL_FT2, [solDraw, { label: "Move 3♠ to its home pile", move: { type: "found", from: { type: "col", i: 0, j: 0 } } }], 1);
+  // Calling the right bets (pot-odds)
+  addOwn("dr-po-holdem1", "pot-odds", "poker-holdem",
+    "All five shared cards are out. You have only 7 high, no pair. Max bets 20 chips and the pot is now 60. What should you do?",
+    "You must add 20 chips to win 80, so you need to win at least 1 time in 4. Seven high almost never wins at the end, so fold and keep your chips.",
+    "poker", { variant: "holdem", street: 3, hand: ["7♣", "2♦"], board: ["K♠", "Q♥", "9♦", "5♣", "3♥"], pot: 60, call: 20 },
+    [pk("Fold", "fold"), pk("Call 20", "call")], 0);
+  addOwn("dr-po-holdem2", "pot-odds", "poker-holdem",
+    "You hold A♥ 8♥ and two hearts are on the table. One more heart makes a flush. Max bets 20 chips and the pot is now 120. What should you do?",
+    "Nine hearts are left, so the last card gives you a flush about 1 time in 5. You only need to win 1 time in 7 (20 chips to win 140), so calling pays off.",
+    "poker", { variant: "holdem", street: 2, hand: ["A♥", "8♥"], board: ["K♥", "7♥", "2♣", "4♠"], pot: 120, call: 20, outs: { n: 9, made: "Flush" } },
+    [pk("Fold", "fold"), pk("Call 20", "call")], 1);
+  // Playing strong hands (value-bet)
+  addOwn("dr-vb-holdem1", "value-bet", "poker-holdem",
+    "You have three Aces and a pair of 7s: a full house. Nobody has bet yet and it is your turn. What should you do?",
+    "A full house almost always wins here. Bet so the pot grows. If you check, Max sees the end for free.",
+    "poker", { variant: "holdem", street: 3, hand: ["A♠", "A♦"], board: ["A♣", "K♦", "7♠", "7♥", "2♣"], pot: 60, call: 0 },
+    [pk("Check", "check"), pk("Bet 20", "raise")], 1);
+  addOwn("dr-vb-draw1", "value-bet", "poker-draw",
+    "After the exchange you hold three 6s and two Jacks: a full house. Max bets 20 chips. What should you do?",
+    "A full house is very strong. Raise so more chips go into a pot you will probably win. Folding would throw that pot away.",
+    "poker", { variant: "draw", street: 2, hand: ["6♠", "6♥", "6♦", "J♣", "J♠"], board: [], pot: 60, call: 20 },
+    [pk("Fold", "fold"), pk("Call 20", "call"), pk("Raise · 40", "raise")], 2);
+  // Choosing cards to exchange (draw-choice), Five-Card Draw
+  addOwn("dr-dc-draw1", "draw-choice", "poker-draw",
+    "Time to exchange cards. You hold K♠ K♥ 9♦ 6♣ 3♠. Which cards should you swap?",
+    "Keep the pair of Kings and swap the three lonely cards. Each new card could bring a third King or a second pair.",
+    "poker", { variant: "draw", phase: "draw", hand: ["K♠", "K♥", "9♦", "6♣", "3♠"], pot: 20 },
+    [swap(["9♦", "6♣", "3♠"]), swap(["K♠", "K♥"]), swap([])], 0);
+  addOwn("dr-dc-draw2", "draw-choice", "poker-draw",
+    "You hold two pairs, J♥ J♣ and 4♠ 4♦, plus K♣. Which cards should you swap?",
+    "Two pairs already beat most hands. Keep both pairs and swap only K♣: the new card could even give you a full house.",
+    "poker", { variant: "draw", phase: "draw", hand: ["J♥", "J♣", "4♠", "4♦", "K♣"], pot: 20 },
+    [swap(["K♣"]), swap(["4♠", "4♦", "K♣"])], 0);
+  // Cards shown on the page for these drills: [{label, cards, backs, note}], card = {r, s} or null (face down).
+  const parse = (code) => ({ r: code.slice(0, -1), s: code.slice(-1) });
+  const SOL_RANKS = ["", "A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"];
+  function table(d) {
+    if (d.kind === "solitaire") {
+      const p = d.sol;
+      return {
+        groups: [
+          { label: "Home piles", cards: p.f.map((n, i) => (n ? { r: SOL_RANKS[n], s: SU[i] } : null)), empty: p.f.map((n) => !n) },
+          { label: "Pile", cards: [null, p.w ? parse(p.w) : null].filter((c, i) => i || p.st), note: "Face-down cards left: " + p.st },
+        ],
+        columns: p.cols.map(([down, ...up]) => ({ down, up: up.map(parse) })),
+        hand: [],
+      };
+    }
+    const x = d.poker;
+    const groups = [];
+    if (x.board?.length) groups.push({ label: "Shared cards", cards: x.board.map(parse) });
+    const info = ["Pot " + x.pot];
+    if (x.phase === "draw") info.push("Exchange up to 3 cards");
+    else info.push(x.call ? "To call: " + x.call : "Nobody has bet yet");
+    return { groups, hand: x.hand.map(parse), info: info.join(" · ") };
+  }
+
   // ---------- registry ----------
   const byId = Object.fromEntries(drills.map((d) => [d.id, d]));
   const TAGS = () => root.CUMastery?.TAGS || {};
@@ -495,6 +596,6 @@
   function title(d) {
     return TAGS()[d.tag]?.title || d.tag;
   }
-  root.CUCoachDrills = { drills, byId, forTag, forGame, family, similar, plan, title, STEPS, FAMILY, STARTER, arrange };
+  root.CUCoachDrills = { drills, byId, forTag, forGame, family, similar, plan, title, table, STEPS, FAMILY, STARTER, arrange };
   if (typeof module !== "undefined") module.exports = root.CUCoachDrills;
 })(typeof window === "undefined" ? globalThis : window);

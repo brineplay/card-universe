@@ -248,16 +248,6 @@ de	Ein ordentlicher Zug. In den Wiederholungen war ein anderer Zug etwas besser,
 it	Una mossa discreta. Nelle ripetizioni un’altra mossa è andata un po’ meglio, ma è una scelta difficile.
 pl	Niezły ruch. W powtórkach inny ruch wypadł nieco lepiej, ale różnica jest niewielka.
 cs	Slušný tah. V opakováních vyšel o něco lépe jiný tah, ale rozdíl je těsný.
-#Accuracy
-ru	Точность
-uk	Точність
-es	Precisión
-pt	Precisão
-fr	Précision
-de	Genauigkeit
-it	Precisione
-pl	Dokładność
-cs	Přesnost
 #Your mastery
 ru	Ваше мастерство
 uk	Ваша майстерність
@@ -338,26 +328,6 @@ de	COACH MAX
 it	COACH MAX
 pl	TRENER MAX
 cs	TRENÉR MAX
-#Won
-ru	Победа
-uk	Перемога
-es	Ganada
-pt	Vitória
-fr	Gagnée
-de	Gewonnen
-it	Vinta
-pl	Wygrana
-cs	Výhra
-#Lost
-ru	Поражение
-uk	Поразка
-es	Perdida
-pt	Derrota
-fr	Perdue
-de	Verloren
-it	Persa
-pl	Przegrana
-cs	Prohra
 #Close
 ru	Закрыть
 uk	Закрити
@@ -688,26 +658,6 @@ de	Nichts zu analysieren.
 it	Niente da analizzare.
 pl	Nie ma czego analizować.
 cs	Není co rozebírat.
-#Red
-ru	Красный
-uk	Червоний
-es	Rojo
-pt	Vermelho
-fr	Rouge
-de	Rot
-it	Rosso
-pl	Czerwony
-cs	Červená
-#Yellow
-ru	Жёлтый
-uk	Жовтий
-es	Amarillo
-pt	Amarelo
-fr	Jaune
-de	Gelb
-it	Giallo
-pl	Żółty
-cs	Žlutá
 #Pink
 ru	Розовый
 uk	Рожевий
@@ -728,36 +678,6 @@ de	Orange
 it	Arancione
 pl	Pomarańczowy
 cs	Oranžová
-#Newcomer
-ru	Новичок
-uk	Новачок
-es	Principiante
-pt	Iniciante
-fr	Débutant
-de	Neuling
-it	Principiante
-pl	Nowicjusz
-cs	Nováček
-#Learner
-ru	Ученик
-uk	Учень
-es	Aprendiz
-pt	Aprendiz
-fr	Apprenti
-de	Lernender
-it	Apprendista
-pl	Uczeń
-cs	Učeň
-#Skilled
-ru	Умелый
-uk	Вправний
-es	Hábil
-pt	Habilidoso
-fr	Habile
-de	Geübt
-it	Abile
-pl	Wprawny
-cs	Zručný
 #Advanced
 ru	Продвинутый
 uk	Просунутий
@@ -778,16 +698,6 @@ de	Experte
 it	Esperto
 pl	Ekspert
 cs	Expert
-#Master
-ru	Мастер
-uk	Майстер
-es	Maestro
-pt	Mestre
-fr	Maître
-de	Meister
-it	Maestro
-pl	Mistrz
-cs	Mistr
 #play the {0} and choose {1} for {2}
 ru	сыграть {0}, выбрать {1} и указать на {2}
 uk	зіграти {0}, вибрати {1} і вказати на {2}
@@ -1427,7 +1337,7 @@ fr	Les coups qui retournent une carte face cachée aident le plus. Jouez-les ava
 de	Züge, die eine verdeckte Karte aufdecken, helfen meist am meisten. Mach sie, bevor du eine neue Karte vom Stapel aufdeckst.
 it	Le mosse che girano una carta coperta di solito aiutano di più. Falle prima di girare una nuova carta dal mazzo.
 pl	Ruchy odkrywające zakrytą kartę zwykle pomagają najbardziej. Wykonuj je, zanim odkryjesz nową kartę ze stosu.
-cs	Tahy, které otočí skrytou kartu, obvykle pomohou nejvíc. Udělejte je dřív, než otočíte novou kartu z balíčku.
+cs	Tahy, které otočí skrytou kartu, obvykle pomohou nejvíc. Udělej je dřív, než otočíš novou kartu z balíčku.
 #Building the home piles
 ru	Сборка домашних стопок
 uk	Збирання домашніх стосів
@@ -1447,7 +1357,7 @@ fr	Placez les As, les deux et les autres cartes sûres sur les piles de base dè
 de	Lege Asse, Zweien und andere sichere Karten so früh wie möglich auf die Ablagestapel.
 it	Sposta Assi, due e altre carte sicure sulle pile base appena puoi.
 pl	Przekładaj asy, dwójki i inne bezpieczne karty na stosy bazowe jak najszybciej.
-cs	Přesouvejte esa, dvojky a další bezpečné karty na odkládací hromádky co nejdřív.
+cs	Přesouvej esa, dvojky a další bezpečné karty na odkládací hromádky co nejdřív.
 #Calling the right bets
 ru	Правильные уравнивания
 uk	Правильні зрівнювання
@@ -1467,7 +1377,7 @@ fr	Comparez les jetons à ajouter avec ceux que vous pouvez gagner. Abandonnez l
 de	Vergleiche die Chips, die du setzen musst, mit denen, die du gewinnen kannst. Gib schwache Hände auf, wenn der Einsatz hoch ist.
 it	Confronta le fiches da aggiungere con quelle che puoi vincere. Lascia le mani deboli quando la puntata è alta.
 pl	Porównaj żetony, które musisz dołożyć, z tymi, które możesz wygrać. Odpuszczaj słabe ręce, gdy zakład jest duży.
-cs	Porovnejte žetony, které musíte přidat, s těmi, které můžete vyhrát. Slabé karty při velké sázce zahoďte.
+cs	Porovnej žetony, které musíš přidat, s těmi, které můžeš vyhrát. Slabé karty při velké sázce zahoď.
 #Playing strong hands
 ru	Игра сильными руками
 uk	Гра сильними руками
@@ -1487,7 +1397,7 @@ fr	Avec une main forte, misez ou relancez pour faire grossir le pot, et n’aban
 de	Mit einer starken Hand setze oder erhöhe, damit der Pot wächst, und gib keine Hand auf, die wahrscheinlich gewinnt.
 it	Con una mano forte, punta o rilancia per far crescere il piatto, e non lasciare una mano che probabilmente vince.
 pl	Z silną ręką stawiaj lub podbijaj, żeby pula rosła, i nie odpuszczaj ręki, która prawdopodobnie wygra.
-cs	Se silnými kartami sázejte nebo zvyšujte, aby bank rostl, a nevzdávejte karty, které nejspíš vyhrají.
+cs	Se silnými kartami sázej nebo zvyšuj, aby bank rostl, a nevzdávej karty, které nejspíš vyhrají.
 #Choosing cards to exchange
 ru	Выбор карт для обмена
 uk	Вибір карт для обміну
@@ -1507,47 +1417,7 @@ fr	Gardez les paires et les cartes qui vont ensemble. Échangez les petites cart
 de	Behalte Paare und Karten, die zusammenpassen. Tausche einzelne niedrige Karten.
 it	Tieni le coppie e le carte che stanno bene insieme. Cambia le carte basse isolate.
 pl	Zatrzymuj pary i karty, które do siebie pasują. Wymieniaj pojedyncze niskie karty.
-cs	Nechte si páry a karty, které spolu ladí. Vyměňte osamělé nízké karty.
-#clubs (♣)
-ru	трефы (♣)
-uk	трефи (♣)
-es	tréboles (♣)
-pt	paus (♣)
-fr	trèfle (♣)
-de	Kreuz (♣)
-it	fiori (♣)
-pl	trefle (♣)
-cs	kříže (♣)
-#spades (♠)
-ru	пики (♠)
-uk	піки (♠)
-es	picas (♠)
-pt	espadas (♠)
-fr	pique (♠)
-de	Pik (♠)
-it	picche (♠)
-pl	piki (♠)
-cs	piky (♠)
-#hearts (♥)
-ru	червы (♥)
-uk	чирви (♥)
-es	corazones (♥)
-pt	copas (♥)
-fr	cœur (♥)
-de	Herz (♥)
-it	cuori (♥)
-pl	kiery (♥)
-cs	srdce (♥)
-#diamonds (♦)
-ru	бубны (♦)
-uk	бубни (♦)
-es	diamantes (♦)
-pt	ouros (♦)
-fr	carreau (♦)
-de	Karo (♦)
-it	quadri (♦)
-pl	kara (♦)
-cs	kára (♦)
+cs	Nech si páry a karty, které spolu ladí. Vyměň osamělé nízké karty.
 #fold
 ru	сбросить карты
 uk	скинути карти
@@ -1578,56 +1448,6 @@ de	passen
 it	passare
 pl	pas
 cs	pas
-#Saving your strongest cards
-ru	Берегите сильные карты
-uk	Бережіть сильні карти
-es	Guardar tus mejores cartas
-pt	Guardar suas melhores cartas
-fr	Garder vos meilleures cartes
-de	Starke Karten aufheben
-it	Conservare le carte più forti
-pl	Oszczędzanie najsilniejszych kart
-cs	Šetření nejsilnějších karet
-#Keep trumps and wild cards for when nothing else works.
-ru	Приберегайте козыри и джокеры на случай, когда ничего другого не подойдёт.
-uk	Бережіть козирі та джокери на випадок, коли нічого іншого не підійде.
-es	Guarda los triunfos y comodines para cuando nada más funcione.
-pt	Guarde trunfos e coringas para quando nada mais funcionar.
-fr	Gardez atouts et jokers pour quand rien d’autre ne marche.
-de	Heb Trümpfe und Joker für Momente auf, in denen nichts anderes hilft.
-it	Tieni briscole e jolly per quando nient’altro funziona.
-pl	Zachowuj atuty i dżokery na chwilę, gdy nic innego nie działa.
-cs	Trumfy a žolíky si nechte na chvíli, kdy nic jiného nepomůže.
-#Helping your partner
-ru	Помощь партнёру
-uk	Допомога партнеру
-es	Ayudar a tu compañero
-pt	Ajudar o parceiro
-fr	Aider votre partenaire
-de	Dem Partner helfen
-it	Aiutare il compagno
-pl	Pomaganie partnerowi
-cs	Pomoc spoluhráči
-#If your partner is already winning the trick, play a low card instead of beating them.
-ru	Если взятку уже берёт партнёр, сыграйте младшую карту, а не перебивайте его.
-uk	Якщо взятку вже бере партнер, зіграйте молодшу карту, а не перебивайте його.
-es	Si tu compañero ya gana la baza, juega una carta baja en lugar de superarlo.
-pt	Se o parceiro já está ganhando a vaza, jogue uma carta baixa em vez de superá-lo.
-fr	Si votre partenaire remporte déjà le pli, jouez une petite carte au lieu de le dépasser.
-de	Wenn dein Partner den Stich schon gewinnt, spiel eine niedrige Karte, statt ihn zu überstechen.
-it	Se il compagno sta già vincendo la presa, gioca una carta bassa invece di superarlo.
-pl	Jeśli partner już bierze lewę, zagraj niską kartę zamiast go przebijać.
-cs	Pokud štych už bere spoluhráč, zahrajte nízkou kartu místo přebití.
-#Losing high cards
-ru	Потеря старших карт
-uk	Втрата старших карт
-es	Perder cartas altas
-pt	Perder cartas altas
-fr	Perdre des cartes hautes
-de	Hohe Karten verschenken
-it	Perdere carte alte
-pl	Tracenie wysokich kart
-cs	Ztráta vysokých karet
 #Do not throw a high card into a trick you cannot win. Play your lowest card instead.
 ru	Не бросайте старшую карту во взятку, которую не взять. Лучше сыграйте самую младшую.
 uk	Не кидайте старшу карту у взятку, яку не взяти. Краще зіграйте наймолодшу.
@@ -1637,117 +1457,7 @@ fr	Ne jetez pas une carte haute dans un pli que vous ne pouvez pas gagner. Jouez
 de	Wirf keine hohe Karte in einen Stich, den du nicht gewinnen kannst. Spiel lieber deine niedrigste Karte.
 it	Non buttare una carta alta in una presa che non puoi vincere. Gioca la tua carta più bassa.
 pl	Nie wrzucaj wysokiej karty do lewy, której nie wygrasz. Zagraj najniższą.
-cs	Nedávejte vysokou kartu do štychu, který nevyhrajete. Zahrajte raději nejnižší.
-#Winning cheaply
-ru	Брать взятку дёшево
-uk	Брати взятку дешево
-es	Ganar con poco
-pt	Ganar barato
-fr	Gagner à moindre coût
-de	Günstig gewinnen
-it	Vincere con poco
-pl	Wygrywanie tanio
-cs	Levné vítězství
-#When you must win, win with the lowest card that is enough.
-ru	Если нужно взять взятку, берите самой младшей подходящей картой.
-uk	Якщо треба взяти взятку, беріть наймолодшою картою, якої достатньо.
-es	Cuando debas ganar, gana con la carta más baja que baste.
-pt	Quando precisar ganhar, ganhe com a carta mais baixa que baste.
-fr	Quand vous devez gagner, gagnez avec la plus petite carte suffisante.
-de	Wenn du gewinnen musst, dann mit der niedrigsten Karte, die reicht.
-it	Quando devi vincere, vinci con la carta più bassa che basta.
-pl	Gdy musisz wygrać, wygraj najniższą wystarczającą kartą.
-cs	Když musíte vyhrát, vyhrajte nejnižší kartou, která stačí.
-#Avoiding penalty cards
-ru	Как избегать штрафных карт
-uk	Як уникати штрафних карт
-es	Evitar cartas de castigo
-pt	Evitar cartas de penalidade
-fr	Éviter les cartes de pénalité
-de	Strafkarten vermeiden
-it	Evitare le carte penalità
-pl	Unikanie kart karnych
-cs	Vyhýbání se trestným kartám
-#Get rid of dangerous cards like the Queen of spades and hearts when you cannot follow suit.
-ru	Сбрасывайте опасные карты — даму пик и червы, — когда нечем ходить в масть.
-uk	Скидайте небезпечні карти — даму пік і чирви, — коли нема чим ходити в масть.
-es	Deshazte de cartas peligrosas como la Reina de picas y los corazones cuando no puedas seguir el palo.
-pt	Livre-se de cartas perigosas como a Dama de espadas e as copas quando não puder seguir o naipe.
-fr	Débarrassez-vous des cartes dangereuses comme la Dame de pique et les cœurs quand vous ne pouvez pas fournir.
-de	Werde gefährliche Karten wie die Pik-Dame und Herzen los, wenn du nicht bedienen kannst.
-it	Liberati delle carte pericolose come la Donna di picche e i cuori quando non puoi rispondere al seme.
-pl	Pozbywaj się groźnych kart, jak Dama pik i kiery, gdy nie możesz dołożyć do koloru.
-cs	Zbavte se nebezpečných karet, jako je pikový svršek a srdce, když nemůžete přiznat barvu.
-#Changing the suit at the right time
-ru	Смена масти в нужный момент
-uk	Зміна масті в потрібний момент
-es	Cambiar de palo en el momento justo
-pt	Mudar o naipe na hora certa
-fr	Changer de couleur au bon moment
-de	Die Farbe zur richtigen Zeit wechseln
-it	Cambiare seme al momento giusto
-pl	Zmiana koloru we właściwym momencie
-cs	Změna barvy ve správnou chvíli
-#Change the suit or colour to one your opponents are short of.
-ru	Меняйте масть или цвет на тот, которого мало у соперников.
-uk	Змінюйте масть або колір на той, якого мало в суперників.
-es	Cambia el palo o color a uno que les falte a tus rivales.
-pt	Mude o naipe ou a cor para um que falte aos adversários.
-fr	Passez à une couleur qui manque à vos adversaires.
-de	Wechsle zu einer Farbe, die deinen Gegnern fehlt.
-it	Passa a un seme o colore che manca agli avversari.
-pl	Zmieniaj kolor na taki, którego brakuje rywalom.
-cs	Změňte barvu na takovou, které mají soupeři málo.
-#Timing action cards
-ru	Когда играть карты действий
-uk	Коли грати карти дій
-es	Cuándo usar cartas de acción
-pt	Quando usar cartas de ação
-fr	Le bon moment pour les cartes action
-de	Aktionskarten richtig timen
-it	Quando usare le carte azione
-pl	Moment na karty akcji
-cs	Kdy hrát akční karty
-#Save draw and skip cards for when the next player is close to winning.
-ru	Берегите карты «возьми» и «пропуск» на момент, когда следующий игрок близок к победе.
-uk	Бережіть карти «візьми» та «пропуск» на момент, коли наступний гравець близький до перемоги.
-es	Guarda las cartas de robar y saltar para cuando el siguiente jugador esté cerca de ganar.
-pt	Guarde as cartas de comprar e pular para quando o próximo jogador estiver perto de vencer.
-fr	Gardez les cartes +2 et Passe pour quand le joueur suivant est près de gagner.
-de	Heb Zieh- und Aussetzkarten auf, bis der nächste Spieler kurz vor dem Sieg steht.
-it	Tieni le carte pesca e salta per quando il prossimo giocatore sta per vincere.
-pl	Zachowaj karty dobierania i stopu na chwilę, gdy następny gracz jest blisko wygranej.
-cs	Karty lízni si a stop si nechte na chvíli, kdy je další hráč blízko výhry.
-#Emptying your hand
-ru	Как избавиться от карт
-uk	Як позбутися карт
-es	Vaciar tu mano
-pt	Esvaziar a mão
-fr	Vider votre main
-de	Die Hand leeren
-it	Svuotare la mano
-pl	Pozbywanie się kart
-cs	Vyprázdnění ruky
-#Play the cards that are hardest to get rid of first.
-ru	Сначала играйте карты, от которых труднее всего избавиться.
-uk	Спочатку грайте карти, яких найважче позбутися.
-es	Juega primero las cartas más difíciles de soltar.
-pt	Jogue primeiro as cartas mais difíceis de descartar.
-fr	Jouez d’abord les cartes les plus difficiles à placer.
-de	Spiel zuerst die Karten, die am schwersten loszuwerden sind.
-it	Gioca prima le carte più difficili da scartare.
-pl	Najpierw zagrywaj karty, których najtrudniej się pozbyć.
-cs	Nejdřív hrajte karty, kterých se nejhůř zbavíte.
-#Drawing too much
-ru	Перебор
-uk	Перебір
-es	Pedir demasiado
-pt	Pedir demais
-fr	Tirer trop
-de	Zu viel ziehen
-it	Chiedere troppo
-pl	Dobieranie za dużo
-cs	Příliš mnoho karet
+cs	Nedávej vysokou kartu do štychu, který nevyhraješ. Zahraj raději nejnižší.
 #Count your points before you take another card. Stop when the risk is too high.
 ru	Посчитайте очки, прежде чем брать ещё карту. Остановитесь, когда риск слишком велик.
 uk	Порахуйте очки, перш ніж брати ще карту. Зупиніться, коли ризик завеликий.
@@ -1757,204 +1467,4 @@ fr	Comptez vos points avant de prendre une carte. Arrêtez-vous quand le risque 
 de	Zähl deine Punkte, bevor du noch eine Karte nimmst. Hör auf, wenn das Risiko zu groß ist.
 it	Conta i punti prima di prendere un’altra carta. Fermati quando il rischio è troppo alto.
 pl	Policz punkty, zanim weźmiesz kolejną kartę. Zatrzymaj się, gdy ryzyko jest za duże.
-cs	Než si vezmete další kartu, spočítejte body. Zastavte, když je riziko moc velké.
-#Stopping too early
-ru	Слишком ранняя остановка
-uk	Передчасна зупинка
-es	Plantarse demasiado pronto
-pt	Parar cedo demais
-fr	S’arrêter trop tôt
-de	Zu früh aufhören
-it	Fermarsi troppo presto
-pl	Zbyt wczesne zatrzymanie
-cs	Příliš brzké zastavení
-#With a low total, one more card is usually safe.
-ru	При маленькой сумме ещё одна карта обычно безопасна.
-uk	При малій сумі ще одна карта зазвичай безпечна.
-es	Con un total bajo, otra carta suele ser segura.
-pt	Com um total baixo, mais uma carta costuma ser segura.
-fr	Avec un petit total, une carte de plus est en général sans risque.
-de	Bei einer niedrigen Summe ist eine weitere Karte meist sicher.
-it	Con un totale basso, un’altra carta di solito è sicura.
-pl	Przy niskiej sumie kolejna karta jest zwykle bezpieczna.
-cs	Při nízkém součtu je další karta obvykle bezpečná.
-#Defending efficiently
-ru	Экономная защита
-uk	Ощадливий захист
-es	Defender con eficacia
-pt	Defender com eficiência
-fr	Défendre efficacement
-de	Effizient verteidigen
-it	Difendersi bene
-pl	Oszczędna obrona
-cs	Úsporná obrana
-#Beat an attack with the smallest card that works, and avoid using trumps on low cards.
-ru	Бейте атаку самой младшей подходящей картой и не тратьте козыри на мелкие карты.
-uk	Бийте атаку наймолодшою картою, що підходить, і не витрачайте козирі на дрібні карти.
-es	Cubre un ataque con la carta más baja que sirva y no gastes triunfos en cartas bajas.
-pt	Cubra o ataque com a menor carta que sirva e não gaste trunfos em cartas baixas.
-fr	Couvrez une attaque avec la plus petite carte possible et n’utilisez pas d’atout sur les petites cartes.
-de	Schlag einen Angriff mit der kleinsten passenden Karte und verschwende keine Trümpfe auf niedrige Karten.
-it	Copri un attacco con la carta più bassa che basta ed evita le briscole sulle carte basse.
-pl	Odbijaj atak najmniejszą pasującą kartą i nie marnuj atutów na niskie karty.
-cs	Přebíjejte útok nejmenší vhodnou kartou a neplýtvejte trumfy na nízké karty.
-#When to take the cards
-ru	Когда брать карты
-uk	Коли брати карти
-es	Cuándo tomar las cartas
-pt	Quando pegar as cartas
-fr	Quand prendre les cartes
-de	Wann man die Karten nimmt
-it	Quando prendere le carte
-pl	Kiedy wziąć karty
-cs	Kdy vzít karty
-#Sometimes taking cards now is cheaper than giving away your best cards.
-ru	Иногда взять карты сейчас дешевле, чем отдать лучшие карты.
-uk	Іноді взяти карти зараз дешевше, ніж віддати найкращі.
-es	A veces tomar las cartas ahora cuesta menos que gastar tus mejores cartas.
-pt	Às vezes pegar as cartas agora custa menos que gastar suas melhores.
-fr	Parfois, prendre les cartes maintenant coûte moins que de sacrifier vos meilleures.
-de	Manchmal ist es günstiger, die Karten jetzt zu nehmen, als die besten herzugeben.
-it	A volte prendere le carte ora costa meno che sprecare le migliori.
-pl	Czasem wzięcie kart teraz kosztuje mniej niż oddanie najlepszych.
-cs	Někdy je levnější karty vzít, než vydat ty nejlepší.
-#Choosing an attack
-ru	Выбор атаки
-uk	Вибір атаки
-es	Elegir el ataque
-pt	Escolher o ataque
-fr	Choisir l’attaque
-de	Den Angriff wählen
-it	Scegliere l’attacco
-pl	Wybór ataku
-cs	Volba útoku
-#Attack with low cards and with ranks you hold more than once.
-ru	Атакуйте младшими картами и теми, что есть у вас в нескольких экземплярах.
-uk	Атакуйте молодшими картами й тими, що маєте в кількох екземплярах.
-es	Ataca con cartas bajas y con valores que tengas repetidos.
-pt	Ataque com cartas baixas e com valores que você tem repetidos.
-fr	Attaquez avec des petites cartes et avec les valeurs que vous avez en double.
-de	Greif mit niedrigen Karten und mit Werten an, die du mehrfach hast.
-it	Attacca con carte basse e con i valori che hai più volte.
-pl	Atakuj niskimi kartami i figurami, które masz kilka razy.
-cs	Útočte nízkými kartami a hodnotami, které máte víckrát.
-#Remembering cards
-ru	Запоминание карт
-uk	Запам’ятовування карт
-es	Recordar cartas
-pt	Lembrar as cartas
-fr	Mémoriser les cartes
-de	Karten merken
-it	Ricordare le carte
-pl	Zapamiętywanie kart
-cs	Pamatování karet
-#Use the cards that have already been played to guess what is still out there.
-ru	По уже сыгранным картам угадывайте, что ещё осталось в игре.
-uk	За вже зіграними картами вгадуйте, що ще лишилося в грі.
-es	Usa las cartas ya jugadas para adivinar cuáles quedan.
-pt	Use as cartas já jogadas para adivinhar quais ainda faltam.
-fr	Servez-vous des cartes déjà jouées pour deviner celles qui restent.
-de	Nutze die bereits gespielten Karten, um zu erraten, was noch im Spiel ist.
-it	Usa le carte già giocate per indovinare cosa resta in gioco.
-pl	Na podstawie zagranych kart zgaduj, co jeszcze zostało.
-cs	Podle zahraných karet odhadněte, co ještě zbývá.
-#Asking smart questions
-ru	Умные вопросы
-uk	Розумні запитання
-es	Preguntar con cabeza
-pt	Perguntar com inteligência
-fr	Poser les bonnes questions
-de	Klug fragen
-it	Fare domande furbe
-pl	Mądre pytania
-cs	Chytré otázky
-#Ask for ranks you hold most, and for cards someone recently asked for.
-ru	Спрашивайте карты, которых у вас больше всего, и те, что недавно просил кто-то другой.
-uk	Питайте карти, яких у вас найбільше, і ті, що нещодавно просив хтось інший.
-es	Pide los valores que más tienes y las cartas que alguien pidió hace poco.
-pt	Peça os valores que você mais tem e as cartas que alguém pediu há pouco.
-fr	Demandez les valeurs que vous avez le plus et les cartes qu’un autre a demandées récemment.
-de	Frag nach Werten, die du am häufigsten hast, und nach Karten, nach denen gerade jemand gefragt hat.
-it	Chiedi i valori che hai di più e le carte che qualcuno ha chiesto di recente.
-pl	Pytaj o figury, których masz najwięcej, i o karty, o które ktoś niedawno pytał.
-cs	Ptejte se na hodnoty, kterých máte nejvíc, a na karty, o které nedávno někdo žádal.
-#Calling bluffs
-ru	Ловля на блефе
-uk	Ловля на блефі
-es	Descubrir faroles
-pt	Pegar blefes
-fr	Démasquer les bluffs
-de	Bluffs aufdecken
-it	Smascherare i bluff
-pl	Łapanie na blefie
-cs	Odhalování blafů
-#Call when the claim is impossible or very unlikely from the cards you hold.
-ru	Не верьте, когда по вашим картам заявка невозможна или очень маловероятна.
-uk	Не вірте, коли з ваших карт заявка неможлива або дуже малоймовірна.
-es	Desconfía cuando, según tus cartas, la jugada es imposible o muy poco probable.
-pt	Duvide quando, pelas suas cartas, a jogada é impossível ou muito improvável.
-fr	Contestez quand l’annonce est impossible ou très improbable vu vos cartes.
-de	Widersprich, wenn die Ansage nach deinen Karten unmöglich oder sehr unwahrscheinlich ist.
-it	Contesta quando, dalle tue carte, la dichiarazione è impossibile o molto improbabile.
-pl	Sprawdzaj, gdy według twoich kart deklaracja jest niemożliwa lub bardzo mało prawdopodobna.
-cs	Nevěřte, když je podle vašich karet ohlášení nemožné nebo velmi nepravděpodobné.
-#Laying down sets
-ru	Выкладка комбинаций
-uk	Викладання комбінацій
-es	Bajar combinaciones
-pt	Baixar combinações
-fr	Poser les combinaisons
-de	Kombinationen auslegen
-it	Calare le combinazioni
-pl	Wykładanie układów
-cs	Vykládání kombinací
-#Lay down sets and runs before you get caught with many points in your hand.
-ru	Выкладывайте наборы и ряды, пока на руке не осталось много очков.
-uk	Викладайте набори та ряди, поки на руці не лишилося багато очок.
-es	Baja tríos y escaleras antes de quedarte con muchos puntos en la mano.
-pt	Baixe trincas e sequências antes de ficar com muitos pontos na mão.
-fr	Posez brelans et suites avant de rester avec beaucoup de points en main.
-de	Leg Sätze und Folgen aus, bevor du mit vielen Punkten auf der Hand erwischt wirst.
-it	Cala tris e scale prima di restare con molti punti in mano.
-pl	Wykładaj zestawy i sekwensy, zanim zostaniesz z wieloma punktami w ręce.
-cs	Vykládejte trojice a postupky dřív, než vám v ruce zůstane hodně bodů.
-#Bidding well
-ru	Точный заказ
-uk	Точне замовлення
-es	Apostar bien
-pt	Apostar bem
-fr	Bien annoncer
-de	Gut reizen
-it	Dichiarare bene
-pl	Dobra licytacja
-cs	Dobré hlášení
-#Count your sure winners before you bid.
-ru	Перед заказом посчитайте верные взятки.
-uk	Перед замовленням порахуйте певні взятки.
-es	Cuenta tus bazas seguras antes de apostar.
-pt	Conte suas vazas garantidas antes de apostar.
-fr	Comptez vos levées sûres avant d’annoncer.
-de	Zähl deine sicheren Stiche, bevor du reizt.
-it	Conta le prese sicure prima di dichiarare.
-pl	Policz pewne lewy, zanim zalicytujesz.
-cs	Před hlášením si spočítejte jisté štychy.
-#Making progress every turn
-ru	Продвигаться каждый ход
-uk	Просуватися щоходу
-es	Avanzar en cada turno
-pt	Avançar a cada turno
-fr	Progresser à chaque tour
-de	In jedem Zug vorankommen
-it	Avanzare a ogni turno
-pl	Postęp w każdej turze
-cs	Postup v každém tahu
-#Prefer moves that bring you closer to winning, not only safe ones.
-ru	Выбирайте ходы, которые приближают к победе, а не только безопасные.
-uk	Обирайте ходи, що наближають до перемоги, а не лише безпечні.
-es	Prefiere jugadas que te acerquen a ganar, no solo las seguras.
-pt	Prefira jogadas que aproximem da vitória, não só as seguras.
-fr	Préférez les coups qui vous rapprochent de la victoire, pas seulement les coups sûrs.
-de	Bevorzuge Züge, die dich dem Sieg näher bringen, nicht nur sichere.
-it	Preferisci mosse che ti avvicinano alla vittoria, non solo quelle sicure.
-pl	Wybieraj ruchy, które przybliżają do wygranej, a nie tylko bezpieczne.
-cs	Volte tahy, které vás přiblíží k výhře, ne jen ty bezpečné.
+cs	Než si vezmeš další kartu, spočítej body. Zastav, když je riziko moc velké.

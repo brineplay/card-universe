@@ -161,3 +161,6 @@ html[data-ui-style] .crv-chose{color:var(--ui-text-2)}
 html[data-ui-style] .crv-tag{background:var(--ui-accent-soft,#3a3220);border-color:var(--ui-accent-line,#8b7a4c);color:var(--ui-text)}
 html[data-ui-style] .crv-bar{background:var(--ui-bg);border-color:var(--ui-line)}
 html[data-ui-style] .crv-bar i{background:var(--ui-accent)}
+/* While the review overlay is open, achievement/quest toasts (quest-hud.css, top of the screen) move to the bottom
+   edge so they never cover the review's title and close button; they stay visible and let taps pass through. */
+html.crv-lock .cu-quest-toast{top:auto!important;bottom:calc(env(safe-area-inset-bottom,0px) + 12px)!important}

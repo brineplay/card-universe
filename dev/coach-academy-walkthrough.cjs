@@ -31,7 +31,8 @@ const MASTERY = {
   l: { done: [], at: {} },
 };
 // Reviews stored on this device by the post-match analyser: only these get an "Open review" link.
-const REVIEWS = [{ id: "rv-durak-1" }, { id: "rv-uno-1" }];
+// Reviews kept on this device, in the post-match analyser's format (CUCoachAnalyzer.saveReview / loadReviews).
+const REVIEWS = { v: 1, list: [{ id: "rv-durak-1", g: "durak-throw", at: Date.now() - 3600e3, acc: 83, moves: [] }, { id: "rv-uno-1", g: "classic", at: Date.now() - 7200e3, acc: 74, moves: [] }] };
 
 async function context(browser, w, h, lang = "en") {
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, serviceWorkers: "block" });
@@ -74,7 +75,10 @@ async function playerMove(page, weak) {
     const T = CUTutorial, E = PartyEngine, H = CUCoachHints, s = T.practice;
     if (!s || s.phase === "end" || s.actor !== 0) return null;
     const v = E.view(s, 0), single = (x) => x.id !== undefined && v.legal.filter((y) => y.id === x.id).length === 1;
-    let a = weak ? v.legal.find((x) => single(x) && H.judge(T.game, v, x)) : null;
+    // A move Max's analyser rates as a mistake, asked exactly as the practice page asks it (real state before the
+    // move, hidden cards re-dealt, cards seen so far): the page then offers "Undo and explain".
+    const An = window.CUCoachAnalyzer;
+    let a = weak ? v.legal.find((x) => single(x) && /^(mist|blun)$/.test(An.rateMove(T.game, v, v.legal, x, { state: JSON.parse(JSON.stringify(s)), seat: 0, seen: T.seen, samples: 12 }).grade)) : null;
     if (weak && !a) return { skip: true };
     a = a || H.recommend(T.game, v);
     return { idx: a.id === undefined ? -1 : v.hand.findIndex((c) => c.id === a.id), label: T.labelAction(a, v), single: single(a) };

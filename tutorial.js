@@ -9,7 +9,7 @@ const icons={skip:'⊘',reverse:'⇄',all:'↻',discard:'▤',d1:'+1',d2:'+2',d4
 const actionNames={skip:'Skip',reverse:'Reverse',all:'Skip everyone',discard:'Discard all',d1:'Draw one',d2:'Draw two',d4:'Draw four',d5:'Draw five',d6:'Draw six',d10:'Draw ten',r4:'Reverse +4',roulette:'Color Roulette',wild:'Wild',flip:'Flip',skip2:'Skip two',swap:'Swap hands',target:'Target +2',hit:'Hit twice',attack:'Attack',power:'Power flip',powerall:'All power flip',point:'Point Taken',pile:'Pile Up',link:'Drawn Together',team:'Team Exchange',partner:'Partner Discard'};
 const colors={red:'#a5273d',blue:'#2259a0',green:'#23734c',yellow:'#b18213',pink:'#a43175',teal:'#147d83',orange:'#b45724',purple:'#75449a',wild:'#29312e'};
 const colorText=c=>c?String(c).replace(/^./,a=>a.toUpperCase()):'';
-let id=q.get('game')==='durak-combined'?'durak-transfer':ids.includes(q.get('game'))&&q.get('game')!=='durak-combined'?q.get('game'):'classic',step=0,exerciseState=null,answered=false,question=null,practice=null,seed=2026,token=0,selected=null,hint=false,log=[],practiceFinished=false,stage='lesson',guided=false,route=null,guideIndex=0,guideIntro=false,bonus=null,pendingExtra=null,usedExtra=[],tries=0,askedAt=0,botLvl=1,hintStage=0,hintAction=null,pendingUndo=null,gate=null;
+let id=q.get('game')==='durak-combined'?'durak-transfer':ids.includes(q.get('game'))&&q.get('game')!=='durak-combined'?q.get('game'):'classic',step=0,exerciseState=null,answered=false,question=null,practice=null,seed=2026,token=0,selected=null,hint=false,log=[],practiceFinished=false,stage='lesson',guided=false,route=null,guideIndex=0,guideIntro=false,bonus=null,pendingExtra=null,usedExtra=[],tries=0,askedAt=0,botLvl=1,hintStage=0,hintAction=null,pendingUndo=null,gate=null,seenCards=new Set();
 const clone=x=>JSON.parse(JSON.stringify(x)),adapt=()=>AD?AD.read():null,saveAdapt=st=>AD&&AD.write(st);
 function setStage(name){stage=name;window.dispatchEvent(new CustomEvent('cu-coach-stage',{detail:{stage:name,game:id}}))}
 // Synced mastery for a game: the engine id first, then the economy group (durak, uno) the analyser may use.
@@ -145,7 +145,7 @@ function renderLesson(){
  actions.append(btn('Play guided match',()=>startPractice(true)));
 }
 // Practice is deliberately separate from the game leaderboard and economy. It uses only the in-memory engine.
-function stopPractice(){token++;practice=null;selected=null;hint=false;practiceFinished=false;guided=false;route=null;guideIndex=0;guideIntro=false;hintStage=0;hintAction=null;pendingUndo=null;gate=null;$('undoBox')&&($('undoBox').hidden=true)}
+function stopPractice(){token++;practice=null;selected=null;hint=false;practiceFinished=false;guided=false;route=null;guideIndex=0;guideIntro=false;hintStage=0;hintAction=null;pendingUndo=null;gate=null;seenCards=new Set();$('undoBox')&&($('undoBox').hidden=true)}
 function actionCard(v,a){return v.hand.find(c=>c.id===a.id)}
 function labelAction(a,v,hide=false){
  let c=hide?'a face-down card':cardName(actionCard(v,a));let target=a.target!==null&&a.target!==undefined?' → '+nameOf(a.target):'',color=a.color?' → '+colorText(a.color):'';
@@ -196,7 +196,7 @@ function practiceAction(a,p=0){
  let v=E.view(practice,p),name=nameOf(p),label=labelAction(a,v,id==='cheat'&&p!==0&&a.type==='play');
  if(guided&&p===0&&!equalAction(a,guideAction(v))){showGuide(v,'That is another possible move, but let’s follow the highlighted one in this training round. ');return}
  if(p===0&&pendingUndo)keepMove(false);
- const before=!guided&&p===0?clone(practice):null;
+ const before=!guided&&p===0?clone(practice):null,seenBefore=before?[...seenCards]:null;
  try{if(!(guided?E.trainingApply(practice,p,a):E.apply(practice,p,a))){speak('That move is not allowed right now. Look at the highlighted choice.','retry',true);return}}
  catch(e){endPractice('This training round could not continue. Restart the deal.');return}
  if(guided&&p===0)guideIndex++;
@@ -205,7 +205,7 @@ function practiceAction(a,p=0){
  renderPractice();
  if(practice&&practice.rev>=3000&&practice.phase!=='end'){endPractice('This very long practice round ended in a draw.');return}
  if(practice?.phase==='end'){endPractice();return}
- if(before)gate=checkMove(before,v,a,label);
+ if(before)gate=checkMove(before,v,a,label,seenBefore);
  if(guided){
   if(practice.actor===0)showGuide(E.view(practice,0));
   else speak((p===0?'Nice! ':name+' just played. ')+ 'Watch the table while '+nameOf(practice.actor)+' takes a turn.','good',true)
@@ -244,20 +244,22 @@ function recommendFor(v){return H.recommend(id,v)}
 // ---------- Undo and explain (free practice only) ----------
 // Max rates the player's last move: with the post-match analyser (CUCoachAnalyzer.rateMove) when it is loaded,
 // otherwise with the coach's advice rules. A clearly weaker move pauses the bots and offers to take it back.
-function weakVerdict(v,a){
+// rateMove(gameId, view, legal, action, {state, seat, seen, samples}) is synchronous and returns {grade, best, tag, why}.
+// It gets a copy of the real state before the move, but masks every card the player's view does not show and
+// re-deals those cards at random (the same determinisation as the post-match review), so it only uses what the
+// player could know. It runs after the move is drawn so the page stays responsive.
+function weakVerdict(v,a,before,seen){
  const An=window.CUCoachAnalyzer;
  const fallback=()=>{const j=H.judge(id,v,a);return j?{tag:j.tag,better:j.better,why:''}:null};
  if(An&&typeof An.rateMove==='function'){
-  let r;try{r=An.rateMove(id,v,v.legal,a,{practice:true})}catch{return fallback()}
-  const read=r=>{if(!r)return fallback();if(!/mist|blun/i.test(String(r.grade||'')))return null;const better=r.best&&v.legal.find(x=>equalAction(x,r.best));return better&&!equalAction(better,a)?{tag:r.tag||null,better,why:r.why||''}:null};
-  if(r&&typeof r.then==='function')return Promise.race([r.then(read,fallback),new Promise(ok=>setTimeout(()=>ok(fallback()),1500))]);
-  return read(r);
+  const read=r=>{if(!r)return fallback();if(!/^(mist|blun)$/.test(String(r.grade||'')))return null;const better=r.best&&v.legal.find(x=>equalAction(x,r.best));return better&&!equalAction(better,a)?{tag:r.tag||null,better,why:r.why||''}:null};
+  return new Promise(ok=>setTimeout(()=>{let r;try{r=An.rateMove(id,v,v.legal,a,{state:before?clone(before):undefined,seat:0,seen,samples:12})}catch{return ok(fallback())}ok(r&&typeof r.then==='function'?Promise.race([r.then(read,fallback),new Promise(x=>setTimeout(()=>x(fallback()),1500))]):read(r))},30));
  }
  return fallback();
 }
-function checkMove(before,v,a,label){
+function checkMove(before,v,a,label,seen){
  const t=token;
- return Promise.resolve(weakVerdict(v,a)).then(verdict=>{
+ return Promise.resolve(weakVerdict(v,a,before,seen)).then(verdict=>{
   if(!verdict||token!==t||practiceFinished)return;
   pendingUndo={before,v,a,label,verdict};
   $('undoText').textContent='Max noticed a weaker move: '+label+'. Do you want to take it back?';
@@ -278,7 +280,7 @@ function undoMove(){
  speak(['Move taken back.',parts(steps),parts(u.verdict.why),'A better move here:',parts(B.why(id,v,better,nameOf))],'retry',true);
 }
 function renderPractice(){
- if(!practice)return;let v=E.view(practice,0);$('opponents').replaceChildren();
+ if(!practice)return;let v=E.view(practice,0);if(!guided&&window.CUCoachAnalyzer?.visibleIds)CUCoachAnalyzer.visibleIds(v,seenCards);$('opponents').replaceChildren();
  for(let p=1;p<v.n;p++){let e=el('div','coach-seat'+(v.actor===p?' active':''));if(p===1){let im=el('img');im.src='./coach-max.png';im.alt='';e.append(im)}let t=el('span','',nameOf(p)+(v.kind==='uno'&&id==='teams'&&v.partner?.seat===p?' · Partner':''));t.append(el('small','',v.counts[p]+' cards'));e.append(t);$('opponents').append(e)}
  board(v,$('practiceBoard'));$('practiceStatus').textContent=promptFor(v);$('history').textContent=log.join('\n');
  let hand=$('practiceHand'),options=$('practiceOptions');hand.replaceChildren();options.replaceChildren();$('hintBtn').disabled=v.actor!==0||v.phase==='end'||practiceFinished;if(!guided)$('hintBtn').textContent=hintStage===0?'💡 Hint':hintStage===1?'💡 Show me the card':hintStage===2?'💡 Explain why':'💡 Hint again';
@@ -328,7 +330,7 @@ $('undoBtn').onclick=undoMove;$('keepBtn').onclick=()=>keepMove(true);
 $('restartPractice').onclick=()=>startPractice(guided);$('replayGuide').onclick=()=>startPractice(true);$('exitPractice').onclick=()=>{step=0;renderLesson()};$('guideAuto').onclick=()=>{if(practice&&guided&&practice.actor===0){let a=guideAction(E.view(practice,0));if(a)practiceAction(a)}};
 window.addEventListener('cu-cloud-applied',()=>{if(stage==='catalog')catalog()});
 // Shared with coach-academy.js (mastery dashboard, practice plan and drills on this page).
-window.CUTutorial={el,btn,card,row,board,speak,nameOf,labelAction,catalog,ids,setStage,stop:stopPractice,get stage(){return stage},get game(){return id},get practice(){return practice},get botLevel(){return botLvl},
+window.CUTutorial={el,btn,card,row,board,speak,nameOf,labelAction,catalog,ids,setStage,stop:stopPractice,get stage(){return stage},get game(){return id},get practice(){return practice},get botLevel(){return botLvl},get seen(){return [...seenCards]},
  open(g,mode){if(g&&ids.includes(g)){id=g;$('gameSelect').value=id;coach.mark(id);historyReplace()}if(mode==='lesson'){step=0;renderLesson()}else startPractice(mode!=='free')}};window.addEventListener('pagehide',stopPractice);
 if(q.has('game')){if(q.get('review')==='1'){coach.mark(id);$('gameSelect').value=id;renderLesson()}else choose(id);}else{$('gameSelect').value=id;catalog()}
 if('serviceWorker'in navigator&&window.isSecureContext)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});

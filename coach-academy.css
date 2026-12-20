@@ -133,6 +133,19 @@ p.ca-muted{margin:6px 0 0}
 .ca-undo p{margin:0;font-size:14px;line-height:1.45;color:#fbefd5}
 .ca-undo-actions{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
 .ca-undo-actions>button{flex:1 1 150px}
+/* Solitaire and Poker drills: Klondike columns as overlapping stacks that fit 7 across on a phone */
+.ca-sol-cols{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;align-items:start;margin:7px 0;max-width:380px}
+.ca-sol-col{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.ca-sol-col .coach-card{width:100%;height:auto;aspect-ratio:50/72;flex:0 0 auto}
+.ca-sol-col .coach-card.back+.coach-card{margin-top:-118%}
+.ca-sol-col .coach-card:not(.back)+.coach-card{margin-top:-95%}
+.ca-sol-col .coach-card-center{font-size:clamp(14px,4.4vw,22px)}
+.ca-own-board .ca-slot{min-width:50px;height:72px;font-size:20px}
+.ca-sol-col .ca-slot{min-width:0;width:100%;height:auto;aspect-ratio:50/72}
+#drillArea .coach-options button{overflow-wrap:break-word}
+#drillArea .ca-own-board+.coach-options{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.ca-own-info{margin:6px 0;font-weight:800;color:#f2d081}
+a.ca-link-btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 12px;font-size:13px;border-radius:10px;border:1px solid #6f7d6a;text-decoration:none}
 /* phone */
 @media (max-width:640px){
   .ca-hero{flex-direction:column;align-items:stretch;padding:16px;gap:12px}

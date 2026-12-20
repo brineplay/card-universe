@@ -966,18 +966,22 @@
   }
 
   /* ---------- single move rating (for in-practice feedback) ---------- */
-  // rateMove(gameId, view, legal, action, opts) -> {grade, best, tag, why, loss, method}
-  // opts.state: the engine state (only the player's view is trusted: every card the view does not show is
-  // re-dealt at random). Without a state, quick rule checks are used.
+  // rateMove(gameId, view, legal, action, opts) -> {grade, best, tag, why, loss, method}   (synchronous)
+  // opts.state: the engine state BEFORE the move. Only what the player could see is kept: the player's own view
+  // is computed here from the state and seat, every card it does not show is masked and re-dealt at random
+  // (determinisation), exactly as in the post-match review. opts.seen: ids of cards the player saw earlier
+  // in the match; like the review, they stay in place only for games whose plugin has memory (Durak, Fish,
+  // Hearts...). opts.samples (default 16) sets the number of re-deals. Without a state, quick rule checks are used.
   function rateMove(gameId, view, legal, action, opts = {}) {
     const plugin = plugins[gameId] || {},
       seat = opts.seat ?? view?.seat ?? 0;
     const chosen = match(legal || view?.legal || [], action) || action;
     if ((legal || view?.legal || []).length < 2) return { grade: "best", best: null, tag: null, why: "", loss: 0, method: "forced" };
     if (opts.state && !plugin.skip && !plugin.analyze) {
-      const fixed = visibleIds(view || engine(gameId).view(opts.state, seat));
-      (opts.seen || []).forEach((id) => fixed.add(id));
-      const d = { m: mask(opts.state, seat, { fixed }), a: chosen, view: slim(view || engine(gameId).view(opts.state, seat)) };
+      const own = engine(gameId).view(opts.state, seat);
+      const fixed = visibleIds(own);
+      if (plugin.memory) (opts.seen || []).forEach((id) => fixed.add(id));
+      const d = { m: mask(opts.state, seat, { fixed }), a: chosen, view: slim(own) };
       const g = evalDecision(gameId, d, seat, opts.seed ?? hash(gameId + ":" + (view?.rev ?? 0)), opts.samples || 16, STEP_CAP, { steps: 0, done: 0 });
       let r;
       while (!(r = g.next()).done);

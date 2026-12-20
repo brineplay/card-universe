@@ -21,16 +21,21 @@
   }
   const para = (tag, cls, text) => fill(el(tag, cls), text);
   const home = $("academy"), planArea = $("planArea"), drillArea = $("drillArea");
-  const gameName = (g) => coach?.names?.[g] || L.entries[g]?.name || { durak: "Durak", uno: "UNO" }[g] || g;
+  const gameName = (g) => coach?.names?.[g] || L.entries[g]?.name || window.CUCoachAnalyzer?.NAMES?.[g] || { durak: "Durak", uno: "UNO" }[g] || g;
   const mastery = () => (M ? M.read() : { g: {}, r: [], l: { done: [], at: {} } });
   const tags = () => (M ? M.TAGS : {});
   const tagTitle = (t) => tags()[t]?.title || t;
   // Reviews kept on this device by the post-match analyser (part A); links appear only for ids stored here.
+  // Shape (coach-analyzer.js): { v: 1, list: [review, ...] }; CUCoachAnalyzer.loadReviews() reads it.
   function reviewIds() {
     try {
-      const x = JSON.parse(localStorage.getItem(REVIEWS) || "null");
-      const list = Array.isArray(x) ? x : Array.isArray(x?.reviews) ? x.reviews : Array.isArray(x?.r) ? x.r : x && typeof x === "object" ? Object.keys(x).map((id) => ({ id })) : [];
-      return new Set(list.map((r) => (typeof r === "string" ? r : r?.id)).filter((id) => typeof id === "string"));
+      const A = window.CUCoachAnalyzer;
+      let list = typeof A?.loadReviews === "function" ? A.loadReviews() : null;
+      if (!list) {
+        const x = JSON.parse(localStorage.getItem(REVIEWS) || "null");
+        list = x && x.v === 1 && Array.isArray(x.list) ? x.list : [];
+      }
+      return new Set(list.map((r) => r?.id).filter((id) => typeof id === "string" && id));
     } catch { return new Set(); }
   }
   function svg(tag, attrs = {}) {
@@ -202,6 +207,11 @@
     if (weak.length) bottom.append(btn("Practise", () => startSession(D.plan(weak, { done: [...doneSet()], games: [id] }).flatMap((p) => p.drills).slice(0, 6), weak[0].tag), "ca-small"));
     const lessonId = lessonFor(id);
     if (lessonId) bottom.append(btn("Lesson", () => T.open(lessonId, "lesson"), "ca-small ca-ghost"));
+    else if (/^poker-(holdem|draw)$/.test(id)) {
+      const a = el("a", "ca-small ca-ghost ca-link-btn", "Lesson");
+      a.href = "./poker.html?coach=1&variant=" + id.slice(6);
+      bottom.append(a);
+    }
     c.append(bottom);
     return c;
   }
@@ -314,7 +324,7 @@
   function renderDrill() {
     const s = session;
     if (s.i >= s.queue.length) return summary();
-    const d = D.byId[s.queue[s.i]], st = d.build();
+    const d = D.byId[s.queue[s.i]], st = d.kind ? null : d.build();
     s.cur = { d, st, tries: 0, at: Date.now(), answered: false };
     const n = s.queue.length;
     $("drillLabel").textContent = "Drill " + (s.i + 1) + " of " + n;
@@ -329,6 +339,7 @@
     const choices = el("div", "coach-options");
     body.append(boardEl, choices);
     const goodIndex = d.good < 0 ? 0 : d.good;
+    if (d.kind) return renderOwn(d, boardEl, choices, actions, goodIndex);
     const draw = () => {
       boardEl.replaceChildren();
       const v = E.view(s.cur.st, 0);
@@ -364,32 +375,99 @@
     actions.append(show, next, btn("End practice", () => summary()));
     speak((s.extra.has(d.id) ? "Here is a similar example. " : "") + d.ask);
   }
+  // Solitaire and Poker drills: the position is shown as cards (it was checked offline against the Klondike
+  // rules and a real Poker table, see dev/coach-drills-verify.cjs); the answer is the verified option.
+  function ownBoard(d, boardEl) {
+    const t = D.table(d);
+    boardEl.replaceChildren();
+    boardEl.classList.add("ca-own-board", "ca-own-" + d.kind);
+    for (const g of t.groups) {
+      const group = el("div", "coach-table-group");
+      group.append(el("h3", "", g.label));
+      const row = el("div", "coach-card-row");
+      g.cards.forEach((c, i) => row.append(g.empty?.[i] ? el("span", "coach-empty ca-slot", ["♠", "♥", "♦", "♣"][i]) : T.card(c)));
+      if (!g.cards.length) row.append(el("span", "coach-empty", "Empty"));
+      group.append(row);
+      if (g.note) group.append(el("p", "coach-quiet", g.note));
+      boardEl.append(group);
+    }
+    if (t.columns) {
+      const group = el("div", "coach-table-group");
+      group.append(el("h3", "", "Columns"));
+      const cols = el("div", "ca-sol-cols");
+      t.columns.forEach((col, i) => {
+        const c = el("div", "ca-sol-col");
+        c.setAttribute("aria-label", "Column " + (i + 1) + " · Face-down: " + col.down);
+        for (let k = 0; k < col.down; k++) c.append(T.card(null));
+        col.up.forEach((x) => c.append(T.card(x)));
+        if (!col.down && !col.up.length) c.append(el("span", "coach-empty ca-slot", ""));
+        cols.append(c);
+      });
+      group.append(cols);
+      boardEl.append(group);
+    }
+    if (t.info) boardEl.append(el("p", "ca-own-info", t.info));
+    if (t.hand.length) {
+      const group = el("div", "coach-table-group");
+      group.append(el("h3", "", "Your hand"));
+      const row = el("div", "coach-card-row");
+      t.hand.forEach((c) => row.append(T.card(c)));
+      group.append(row);
+      boardEl.append(group);
+    }
+  }
+  function renderOwn(d, boardEl, choices, actions, goodIndex) {
+    const s = session;
+    ownBoard(d, boardEl);
+    d.options.forEach((o, i) => {
+      const b = btn(o.label, () => answer(i, b, null, choices, goodIndex));
+      choices.append(b);
+    });
+    const show = btn("Show me", () => {
+      if (s.cur.answered) return;
+      s.cur.tries = Math.max(1, s.cur.tries);
+      speak(["Look at the highlighted answer.", D.STEPS[d.tag] || ""]);
+      choices.children[goodIndex].classList.add("guide-focus");
+      choices.children[goodIndex].focus();
+    });
+    const next = btn(s.i === s.queue.length - 1 ? "Finish" : "Next drill", () => { s.i++; renderDrill(); }, "primary");
+    next.disabled = true;
+    next.id = "drillNext";
+    actions.append(show, next, btn("End practice", () => summary()));
+    speak((s.extra.has(d.id) ? "Here is a similar example. " : "") + d.ask);
+  }
   function answer(i, button, draw, choices, goodIndex) {
     const s = session, c = s.cur, d = c.d;
     if (c.answered) return;
     const st = AD ? AD.read() : null;
-    if (!L.checkLesson(d.game, d, i, c.st)) {
+    if (d.kind ? i !== goodIndex : !L.checkLesson(d.game, d, i, c.st)) {
       c.tries++;
       button.classList.add("retry");
       st && AD.answer(st, "drill:" + d.tag, { correct: false });
       AD && AD.write(st);
-      const legal = L.legalOption(c.st, d.options[i]);
+      // Every option of a Solitaire or Poker drill is an allowed move (checked by the drill verifier).
+      const legal = d.kind ? true : L.legalOption(c.st, d.options[i]);
       const pre = legal ? "That move is allowed, but it is not the best choice here." : "That move is not allowed here.";
       if (c.tries < 2) speak(pre + " Let me say it more simply. " + (D.STEPS[d.tag] || ""), "retry");
       else {
-        const v = E.view(c.st, 0), g = L.legalOption(c.st, d.options[goodIndex]);
-        speak(pre + " Here is the answer, step by step. " + B.why(d.game, v, g, T.nameOf), "retry");
+        if (d.kind) speak(pre + " Here is the answer, step by step. " + d.explain, "retry");
+        else {
+          const v = E.view(c.st, 0), g = L.legalOption(c.st, d.options[goodIndex]);
+          speak(pre + " Here is the answer, step by step. " + B.why(d.game, v, g, T.nameOf), "retry");
+        }
         choices.children[goodIndex].classList.add("guide-focus");
       }
       return;
     }
-    const a = L.legalOption(c.st, d.options[i]);
-    if (!E.apply(c.st, 0, a)) return speak("Try another move.", "retry");
+    if (!d.kind) {
+      const a = L.legalOption(c.st, d.options[i]);
+      if (!E.apply(c.st, 0, a)) return speak("Try another move.", "retry");
+    }
     c.answered = true;
     for (const b of choices.children) b.disabled = true;
     button.classList.remove("retry", "guide-focus");
     button.classList.add("correct");
-    draw();
+    if (draw) draw();
     s.solved++;
     if (!c.tries) s.first++;
     if (M) M.lessonDone(d.id);
