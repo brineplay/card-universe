@@ -1,7 +1,7 @@
 'use strict';
 // Postgres implementation of the small document store interface the trusted
 // Arena service (arena/service.cjs) was written against:
-//   read(path), top(path, n), transaction(fn(tx: {get(path), set(path, data)}))
+//   read(path), top(path, n), transaction(fn(tx: {get(path), set(path, data), reward(...), notify(...)}))
 // plus two lists for the Arena's current matches screen:
 //   queues() -> [{id, data}] every matchmaking queue
 //   liveMatches(n) -> the n most recently moved unfinished matches
@@ -97,17 +97,21 @@ function createArenaStore(db, { maxAttempts = 12 } = {}) {
       for (let attempt = 1; ; attempt++) {
         try {
           return await db.arena(async c => {
-            const pending = new Map(), rewards = [];
+            const pending = new Map(), rewards = [], notices = [];
             const tx = {
               async get(p) { return pending.has(p) ? clone(pending.get(p)) : readWith(c, p); },
               set(p, d) { route(p); pending.set(p, clone(d)); },
               // Coins and items paid into a player's cloud save (season rewards,
               // tournament prizes), in the same transaction as the Arena change.
               reward(uid, coins, items, name, ref) { rewards.push([uid, coins, items, name, ref]); },
+              // A phone or browser notification for a player (src/push.js), queued in the
+              // same transaction, so a change that rolls back notifies nobody.
+              notify(uid, topic, key, data, delay = 0, pause = 0) { notices.push([uid, topic, key, JSON.stringify(data || {}), delay, pause]); },
             };
             const result = await fn(tx);
             for (const [p, d] of pending) await writeWith(c, p, d);
             for (const r of rewards) await c.query('select cu.reward_grant($1, $2, $3::text[], $4, $5)', r);
+            for (const n of notices) await c.query('select cu.push_queue($1, $2, $3, $4::jsonb, $5, $6)', n);
             return result;
           }, { isolation: 'serializable' });
         } catch (e) {
