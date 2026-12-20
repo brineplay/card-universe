@@ -77,7 +77,7 @@ function award(s,p,items,why){
  // items: [{kind,pts}] ; adds to score, records the event, ends the match at 121.
  const pts=items.reduce((t,x)=>t+x.pts,0);if(!pts)return false;
  s.prevScore[p]=s.score[p];s.score[p]=Math.min(GOAL,s.score[p]+pts);
- s.events.push({p,pts,why,items:items.map(x=>x.kind)});if(s.events.length>40)s.events.shift();
+ s.events.push({n:++s.evn,p,pts,why,items:items.map(x=>x.kind)});if(s.events.length>40)s.events.shift();
  if(s.score[p]>=GOAL){finish(s,p);return true}
  return false;
 }
@@ -98,7 +98,7 @@ function deal(s){
 function create(n=2,seed,opts={}){
  n=Number(n)===3?3:2;
  const s={id:'cribbage',kind:'cribbage',n,rng:(seed===undefined?(Math.random()*4294967296):Number(seed))>>>0,
-  score:Array(n).fill(0),prevScore:Array(n).fill(0),hand:0,dealer:0,events:[],shows:[],lastShow:null,
+  score:Array(n).fill(0),prevScore:Array(n).fill(0),hand:0,dealer:0,events:[],evn:0,shows:[],lastShow:null,
   rev:0,phase:'discard',actor:0,winners:[],reason:'',skunk:'',last:'',lastPlayer:-1,cutForDeal:[]};
  // Cut for first deal: lowest card deals (ace low); ties cut again.
  for(let t=0;t<20;t++){const d=shuffle(s,fullDeck()),cuts=Array.from({length:n},(_,i)=>d[i*7]);const lo=Math.min(...cuts.map(rank));s.cutForDeal=cuts.map(c=>c.id);if(cuts.filter(c=>rank(c)===lo).length===1){s.dealer=cuts.findIndex(c=>rank(c)===lo);break}}

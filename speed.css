@@ -1,0 +1,85 @@
+/* Card Universe — Speed table (7.2). Phone-first; scoped to .cu-speed. Uses the app's card look. */
+.cu-speed{--gold:#e9cc89;display:flex;flex-direction:column;gap:10px;color:#f4f4f9;max-width:720px;margin:0 auto;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.cu-speed .card{flex:none;width:62px;height:90px;position:relative;display:inline-flex;align-items:center;justify-content:center;background:#faf6ec;border:1px solid #dbd6cb;border-radius:8px;color:#18212b;box-shadow:0 4px 8px #0005;padding:0;font-family:Georgia,serif;vertical-align:middle;transition:transform .14s}
+.cu-speed .card.red{color:#bd2441}
+.cu-speed .card .pip{font-size:32px;font-weight:bold;display:flex;flex-direction:column;align-items:center;line-height:1}
+.cu-speed .card .pip .rank-mark{display:none}
+.cu-speed .card .corner{position:absolute;left:5px;top:4px;font-size:13px;font-weight:bold;line-height:1;text-align:center}
+.cu-speed .card .corner.br{top:auto;left:auto;right:5px;bottom:4px;transform:rotate(180deg)}
+.cu-speed .card.back{background:repeating-linear-gradient(135deg,#3c5176 0 5px,#253452 5px 10px);color:#f3e6c4;border:2px solid #e2d9c8}
+.cu-speed .card.back b{font-size:22px}
+.cu-speed .card.mini{width:22px;height:32px;margin-left:-9px;border-radius:4px}
+.cu-speed .card.mini b{display:none}
+.cu-speed .card.stack{box-shadow:2px 2px 0 #e2d9c8,4px 4px 0 #253452,5px 5px 8px #0007}
+.cu-speed button.card{cursor:pointer;font:inherit;font-family:Georgia,serif}
+.cu-speed .card.legal{outline:2px solid #e9da89;outline-offset:2px}
+.cu-speed .card[aria-disabled="true"]{filter:brightness(.75)}
+.cu-speed .card.selected{outline:3px solid #88dbfd;transform:translateY(-12px)}
+.cu-speed .card.reveal{animation:speed-pop .18s ease both}
+.cu-speed .card.shake{animation:speed-shake .3s ease}
+@keyframes speed-pop{from{transform:scale(.85) rotate(-4deg);opacity:.2}to{transform:none;opacity:1}}
+@keyframes speed-shake{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+.cu-speed .speed-opp{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid #ffffff14;border-radius:12px;background:#1b2332}
+.cu-speed .speed-opp .avatar{font-size:24px}
+.cu-speed .speed-who{min-width:0}
+.cu-speed .speed-who b{display:block;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cu-speed .speed-who small,.cu-speed .speed-mystock small{font-size:11px;color:#a8b4c7}
+.cu-speed .speed-opp-hand{display:flex;margin-left:auto;padding-left:9px;height:32px}
+
+.cu-speed .speed-felt{position:relative;display:grid;grid-template-columns:1fr auto auto 1fr;gap:10px;align-items:center;justify-items:center;background:radial-gradient(ellipse at 50% 40%,#2d6150,#16332e 75%);border:1px solid #77928255;border-radius:20px;padding:22px 10px;min-height:170px}
+.cu-speed .speed-side{display:flex;flex-direction:column;align-items:center;gap:4px}
+.cu-speed .speed-side .card{width:42px;height:61px}.cu-speed .speed-side .card b{font-size:16px}
+.cu-speed .speed-side small{font-size:11px;color:#d1e2d7}
+.cu-speed .speed-pile{border:0;background:none;padding:6px;border-radius:14px;cursor:pointer;font:inherit;color:inherit}
+.cu-speed .speed-pile:disabled{cursor:default}
+.cu-speed .speed-pile .card{width:74px;height:106px}
+.cu-speed .speed-pile .card .pip{font-size:40px}.cu-speed .speed-pile .card .corner{font-size:15px}
+.cu-speed .speed-pile.target{outline:3px dashed #88dbfd;outline-offset:2px;background:#88dbfd22}
+.cu-speed .speed-empty{width:42px;height:61px;border:1px dashed #ffffff40;border-radius:6px}
+.cu-speed .speed-pile .speed-empty{width:74px;height:106px}
+.cu-speed .speed-banner{position:absolute;inset:auto 0 50% 0;transform:translateY(50%);text-align:center;font-size:30px;font-weight:900;letter-spacing:-.5px;color:#fff;text-shadow:0 2px 12px #000;pointer-events:none;animation:speed-pop .25s ease both}
+.cu-speed .speed-banner[hidden]{display:none}
+.cu-speed.speed-waiting .speed-pile{opacity:.75}
+
+.cu-speed .speed-status{text-align:center;background:#0003;border-radius:10px;padding:9px;min-height:38px;font-weight:650;font-size:13px}
+.cu-speed .speed-me{display:flex;align-items:flex-end;gap:8px}
+.cu-speed .speed-hand{flex:1;display:flex;gap:6px;justify-content:center;padding:14px 2px 6px;min-height:112px}
+.cu-speed .speed-slot{width:62px;height:90px;border:1px dashed #ffffff1f;border-radius:8px;flex:none}
+.cu-speed .speed-mystock{display:flex;flex-direction:column;align-items:center;gap:4px;padding-bottom:6px}
+.cu-speed .speed-mystock .card{width:38px;height:55px}.cu-speed .speed-mystock .card b{font-size:14px}
+.cu-speed .speed-mystock .speed-empty{width:38px;height:55px}
+.cu-speed .speed-mystock small{max-width:60px;text-align:center;line-height:1.2}
+
+.cu-speed .speed-actions{display:flex;justify-content:center;gap:8px}
+.cu-speed .speed-actions button,.cu-speed .speed-sheet button{font:inherit;color:inherit;border:1px solid #ffffff25;background:#252d3e;border-radius:10px;padding:11px 15px;cursor:pointer;font-weight:700;font-size:14px;min-height:44px}
+.cu-speed button.primary{background:#e5c37c;color:#1c2028;border-color:#f1d9a9}
+.cu-speed button:focus-visible{outline:3px solid #ffe08a;outline-offset:2px}
+
+.cu-speed .speed-sheet{position:fixed;inset:0;background:#070a13bb;display:grid;place-items:end center;padding:12px;z-index:40}
+.cu-speed .speed-sheet[hidden]{display:none}
+.cu-speed .speed-sheet-card{width:100%;max-width:520px;max-height:88vh;overflow:auto;background:#202a3a;border:1px solid #ffffff30;border-radius:18px;padding:16px 16px max(16px,env(safe-area-inset-bottom));box-shadow:0 10px 50px #0009}
+.cu-speed .speed-sheet-card h2{margin:0 0 10px;font-size:20px}
+.cu-speed .speed-sheet-card p{line-height:1.55;color:#cbd3e0;margin:8px 0}
+.cu-speed .speed-final{display:flex;gap:8px;margin:12px 0}
+.cu-speed .speed-final div{flex:1;text-align:center;border:1px solid #ffffff18;border-radius:12px;padding:10px 4px}
+.cu-speed .speed-final span,.cu-speed .speed-final small{display:block;font-size:11px;color:#a8b4c7}
+.cu-speed .speed-final b{display:block;font-size:24px}
+.cu-speed .speed-sheet .actions{display:flex;gap:8px;margin-top:12px}
+.cu-speed .speed-sheet .actions button{flex:1}
+
+@media (max-width:420px){
+ .cu-speed .card{width:54px;height:78px}
+ .cu-speed .card .pip{font-size:28px}
+ .cu-speed .card .corner{font-size:11px;left:4px;top:3px}.cu-speed .card .corner.br{right:4px;bottom:3px}
+ .cu-speed .speed-slot{width:54px;height:78px}
+ .cu-speed .speed-hand{gap:4px}
+ .cu-speed .speed-me{flex-direction:column;align-items:stretch}
+ .cu-speed .speed-mystock{flex-direction:row;justify-content:center}
+ .cu-speed .speed-mystock small{max-width:none}
+ .cu-speed .speed-felt{gap:6px;padding:18px 6px}
+ .cu-speed .speed-pile .card,.cu-speed .speed-pile .speed-empty{width:68px;height:98px}
+}
+@media (max-width:340px){.cu-speed .card{width:48px;height:70px}.cu-speed .speed-slot{width:48px;height:70px}.cu-speed .speed-side .card,.cu-speed .speed-side .speed-empty{width:32px;height:46px}}
+@media (min-width:700px){.cu-speed .speed-sheet{place-items:center}}
+@media (prefers-reduced-motion:reduce){.cu-speed *{animation:none!important;transition:none!important}}
