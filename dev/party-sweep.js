@@ -9,6 +9,10 @@ const step = p => p.evaluate(() => {
   const ch = [...document.querySelectorAll('#choices button')].filter(vis).filter(b => !/cancel/i.test(b.textContent));
   if (ch.length) { pick(ch).click(); return 1; }
   const c = [...document.querySelectorAll('#friendHand .legal')].filter(vis), a = [...document.querySelectorAll('#actions button')].filter(vis);
+  // Random clicks almost never end a Gin Rummy hand (every hand runs the stock out and scores nothing, so a
+  // match lasts until the 60-hand limit): finish a hand whenever Knock or Gin is offered, as a player would.
+  const end = a.filter(b => /^(Knock|Gin!)/.test(b.textContent.trim()));
+  if (end.length) { end[0].click(); return 1; }
   if (c.length && (!a.length || Math.random() < .8)) { pick(c).click(); return 1; }
   if (a.length) { pick(a).click(); return 1; }
   const h = [...document.querySelectorAll('.draw-stack button')].filter(vis);
@@ -37,6 +41,11 @@ const step = p => p.evaluate(() => {
     const only = process.env.ONLY ? process.env.ONLY.split(',') : null;
     for (const [game, allowed] of games) {
       if (only && !only.includes(game)) continue;
+      // Random clicks can't finish these matches in reasonable time: random Gin Rummy discards almost never allow a
+      // knock, so every hand runs the stock out and scores nothing until the 60-hand limit (about 7,000 moves), and
+      // Canasta plays to 5,000 points. Their own e2e tests play full online matches instead
+      // (dev/games-e2e.cjs party, dev/games-canasta-e2e.cjs party). Name them in ONLY to sweep them anyway.
+      if (!only && ['gin', 'canasta'].includes(game)) { summary.push([game, 'SKIP', 'covered by its own e2e test']); console.log(game, 'SKIP (own e2e)'); continue; }
       if (!allowed) { summary.push([game, 'SKIP', 'not allowed with ' + N + ' players']); console.log(game, 'SKIP'); continue; }
       if ((await screen(host)) !== 'select') {
         // from end screen -> New game
