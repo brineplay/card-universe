@@ -1,0 +1,22 @@
+CARD UNIVERSE 7.5.3 — EASIER TO FIND YOUR WAY AROUND
+
+INSTALL: release on top of 7.5.2. No database migration, no new server settings and no paid services; every existing account, coin, purchase and save is kept. Asset versions are bumped (?v=753) and the language packs carry the new text (language pack version 753).
+
+EASIER TO FIND YOUR WAY AROUND:
+- Back buttons take you back where you came from, like in other mobile games. Before, every page had its own fixed target: Settings always went to Profile, Help & feedback and What's new went to Settings and the Shop went to Profile, wherever you had opened them from. The back button now says where it goes ("← Arena", "← Card games") and returns you to the page as you left it. The bottom bar's tabs start fresh.
+- The game opens in your phone's or computer's language the first time, when the game has it (Русский, Українська, Español, Português, Français, Deutsch, Italiano, Polski, Čeština), instead of always starting in English. A language you choose yourself stays.
+- Arena for guests: instead of a short "Online play" box with a "Try again" button, the Arena now shows what it offers (ranked matches, seasons from Bronze to Champion, monthly championships, live tables), a clear "Sign in or create a free account" button, and quick links to play with friends or bots without an account.
+- Match history is in the Menu (Learn section).
+- In Card games and UNO the button that leaves a match says "All games" instead of "Menu" or "Main menu", so it isn't mixed up with the Menu tab in the bottom bar.
+- The shop's tabs are in the same order as in the Menu: Shop, Avatar, Inventory, Achievements.
+
+FIXED:
+- Solo games against bots no longer show a "Nearby · no internet" button in their setup; it belongs to Play with friends.
+- The Durak for two page showed its title in Russian ("ДУРАК") in every language.
+- On a computer, the card games page showed a "Home" bar across the whole width above the games.
+- Trick-taking games (Hearts, Spades and others) no longer show a meaningless "Stock: 0" under the table.
+- The card games header no longer has a "Motion: on" switch; animations are in Settings → Accessibility.
+- "Match history →" and the tour's "Not now" were hard to tap on a phone; they are bigger now.
+- Profile: the name field says "Your name" when it is empty.
+
+CHECKED: every page loaded on phone and desktop sizes as a guest and signed in (no page errors); back buttons from the Menu, sub-tabs, the bottom bar and pages opened directly, in English and Russian; first visit in German, Russian, Belarusian, Japanese and British English; the game engine check, bots, custom games, play hub, phone navigation, every newer game, online party, nearby play and the server's site tests.
