@@ -138,6 +138,33 @@ function mergeEconomy(bRaw,lRaw,rRaw){
   rr.badges=[...new Set([...mergeArr(rr.badges),...mergeArr(lr.badges)])];higher(obj(rr,'collections'),lr.collections);
   if(lr.ext&&typeof lr.ext==='object'){const re=obj(rr,'ext');re.badges=[...new Set([...mergeArr(re.badges),...mergeArr(lr.ext.badges)])];higher(obj(re,'collections'),lr.ext.collections)}
  }else if(lr&&lr.schema===1&&!rr)m.rewardReceipts=JSON.parse(JSON.stringify(lr));
+ // 7.5.2: rewards are also claimed without internet, on this device's save. A reward claimed on both sides since
+ // the base (here offline, on another device online) was paid twice by the coin sum above: this device's copy is
+ // taken back. A quest claimed only here stays claimed in the merged save, so it can't be claimed again.
+ {
+  const A=window.CUEconomy?.Achievements,take=n=>{if(Number.isSafeInteger(n)&&n>0)m.coins=Math.max(0,m.coins-n)};
+  const bl=b.login||{},ll=l.login||{},rl=r.login||{};
+  if(typeof ll.last==='string'&&ll.last===rl.last&&ll.last!==bl.last)take(ll.got);
+  const bClaimed=new Set(mergeArr(b.achievements?.claimed)),rClaimed=new Set(mergeArr(r.achievements?.claimed));
+  const badgeReward=id=>(A?.badges||[]).find(x=>x.id===id)?.reward;
+  for(const id of new Set(mergeArr(l.achievements?.claimed)))if(!bClaimed.has(id)&&rClaimed.has(id))take(badgeReward(id));
+  const bCol=obj0(b.achievements?.collections),rCol=obj0(r.achievements?.collections);
+  for(const id of Object.keys(obj0(l.achievements?.collections)))if(!bCol[id]&&rCol[id]){const x=(A?.sets||[]).find(x=>x.id===id);if(x&&A.setReward)take(A.setReward(x))}
+  for(const p of ['day','week']){
+   const lp=l[p],bp=b[p],rp=m[p];
+   if(!lp||!rp||lp.id!==rp.id||!Array.isArray(lp.quests)||!Array.isArray(rp.quests))continue;
+   const was=new Set(bp&&bp.id===lp.id&&Array.isArray(bp.quests)?bp.quests.filter(q=>q&&q.claimed).map(q=>q.id):[]);
+   for(const q of lp.quests){
+    if(!q||!q.claimed||was.has(q.id))continue;
+    const rq=rp.quests.find(x=>x&&x.id===q.id);if(!rq)continue;
+    if(rq.claimed)take(q.reward);else rq.claimed=true;
+   }
+  }
+  if(typeof l.lastDaily==='string'&&l.lastDaily!==b.lastDaily){
+   if(l.lastDaily===r.lastDaily)take(50);
+   else if(!(typeof r.lastDaily==='string'&&r.lastDaily>l.lastDaily)){m.lastDaily=l.lastDaily;if(Number.isSafeInteger(l.streak))m.streak=l.streak}
+  }
+ }
  // Daily login reward: keep the most recent claim (the coins already merged above).
  if(l.login&&typeof l.login==='object'&&typeof l.login.last==='string'&&(!m.login||!(m.login.last>=l.login.last)))m.login=l.login;
  // App tour: once seen on any device, it stays seen.
@@ -381,8 +408,9 @@ async function connectUser(u){
  const g=generation;emit('loading');await inspect();
  if(same(u,g)){listen(u,g);schedule(0)}
 }
-// 7.5.1: a reward claimed without internet (daily reward, quests, badges, collections, season pass, puzzles) is
-// kept on this device and claimed for you as soon as the account is back online and synced. The claim then runs
+// 7.5.1: a reward claimed without internet (daily reward, quests, badges, collections, season pass, puzzles) was
+// kept on this device and claimed for you as soon as the account is back online and synced (7.5.2: claimed on
+// the device at once instead, see claimOffline; entries an older version queued are still claimed here). The claim then runs
 // exactly like one made online, on top of the cloud copy and with the server's clock, so going offline can't pay
 // a reward twice or early. Poker chips are never queued: they belong to a table that is open now.
 const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle']);
@@ -393,6 +421,14 @@ function queueReward(op,uid){
  if(!list.some(x=>x.uid===uid&&JSON.stringify(x.op)===key))list.push({uid,op,at:Date.now()});
  try{localStorage.setItem(REWARD_QUEUE,JSON.stringify(list.slice(-60)))}catch(_){return {ok:false,message:'Could not save the reward. Try again when connected.'}}
  return {ok:false,queued:true,message:QUEUED_MSG};
+}
+// 7.5.2: the coins of a reward claimed without internet are yours at once: the claim is made on this device's
+// save, like any other progress made offline, and synced with it when the connection is back (mergeEconomy
+// takes back a reward that another device claimed too in the meantime). Rewards queued by 7.5.1 are still
+// claimed by flushRewardQueue below.
+function claimOffline(op,local){
+ const r=local(op);
+ return r&&r.ok?{...r,offline:true}:r;
 }
 let rewardFlushing=false;
 async function flushRewardQueue(){
@@ -422,12 +458,12 @@ async function claimReward(op){
  const queueable=QUEUE_TYPES.has(op?.type),noNet=()=>navigator.onLine===false||state.kind==='offline';
  if(!user){
   if(state.kind==='guest'||state.kind==='offline'&&!meta()?.uid)return local(op);
-  if(queueable&&noNet()&&meta()?.uid)return queueReward(op,meta().uid);
+  if(queueable&&noNet()&&meta()?.uid)return claimOffline(op,local);
   return {ok:false,message:'Your account is still connecting. Wait for the cloud save, then try again.'};
  }
  if(!user.emailVerified)return {ok:false,message:'Verify your account before claiming cloud rewards.'};
- if(queueable&&navigator.onLine===false)return queueReward(op,user.uid);
- if(!ready||sdk?.auth.currentUser?.uid!==user.uid)return queueable&&noNet()?queueReward(op,user.uid):{ok:false,message:'Your account is not ready. Open Account to reconnect.'};
+ if(queueable&&navigator.onLine===false)return claimOffline(op,local);
+ if(!ready||sdk?.auth.currentUser?.uid!==user.uid)return queueable&&noNet()?claimOffline(op,local):{ok:false,message:'Your account is not ready. Open Account to reconnect.'};
  const u=user,g=generation;rewardBusy=true;let locked=false,committed=null;
  try{
   // Reserve priority before waiting, so timers, gifts and admin writes cannot
@@ -667,8 +703,8 @@ async function openBox(box){
  if(!user){
   const owner=meta()?.uid;
   if(state.kind==='guest'||!owner)return {local:true};
-  // The account could not be restored (no connection while the page loaded): offline, with this device's draws.
-  if(boxDraws(owner).length)return openOffline(box,owner);
+  // The account could not be restored (no connection while the page loaded): open offline (7.5.2: always possible).
+  if(boxDraws(owner).length||navigator.onLine===false||state.kind==='offline')return openOffline(box,owner);
   return {ok:false,message:'Your account is still connecting. Wait for the cloud save, then try again.'};
  }
  if(!user.emailVerified)return {local:true};
@@ -723,7 +759,8 @@ async function openBox(box){
    Each offline opening is kept in BOX_OFFLINE (this device only, never replaced by a cloud copy) and its id in
    the save's boxes.pending. Back online, after the save is synced, every opening is sent to the server, which
    checks it against its draw and the box rules, makes sure the cloud save holds it exactly once (it applies it
-   if a reloaded cloud copy dropped it) and records it. Without draws left, boxes wait for a connection. */
+   if a reloaded cloud copy dropped it) and records it. 7.5.2: there is no limit. Without sealed draws left (or
+   before any were fetched), the device rolls the box itself with the box's odds (draw null). */
 const BOX_DRAWS='cu-box-draws-v1',BOX_OFFLINE='cu-box-offline-v1';
 function readJSON(k,d){try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??d}catch(_){return d}}
 function boxLedger(){const a=readJSON(BOX_OFFLINE,[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.id==='string'&&typeof x.uid==='string'):[]}
@@ -739,17 +776,15 @@ function openOffline(box,uid){
  const E=window.CUEconomy,D=window.CUBoxData;
  if(!E||!D?.open)return {ok:false,message:'Could not open the box. Try again.'};
  if(boxPending&&boxPending.uid===uid)return {ok:false,offline:true,message:'Your last box is still waiting for the connection. Connect to the internet to finish opening it.'};
- const next=boxDraws(uid,box)[0];
- if(!next){
-  const any=readJSON(BOX_DRAWS,null)?.uid===uid;
-  return {ok:false,offline:true,message:any?'You have opened all of these you can without internet. Connect to open more.':'Connect to the internet once to get boxes and packs ready to open without internet.'};
- }
- const id=uuid4(),at=Date.now(),r=D.open(E.state(),box,cryptoRand,at,{rarities:next.rarities,id});
+ // 7.5.2: no limit. The sealed draws are used first; once they run out, this device rolls the box itself with
+ // the box's odds (draw null), and the server accepts it back online if it is a possible outcome of the box.
+ const next=boxDraws(uid,box)[0]||null;
+ const id=uuid4(),at=Date.now(),r=D.open(E.state(),box,cryptoRand,at,next?{rarities:next.rarities,id}:{id});
  if(!r.ok)return {ok:false,message:r.message};
  r.state.boxes={...r.state.boxes,pending:[...(Array.isArray(r.state.boxes.pending)?r.state.boxes.pending:[]),id]};
  // Keep the opening on the device before the save shows it: if this fails, nothing was opened.
  const ledger=boxLedger();
- try{localStorage.setItem(BOX_OFFLINE,JSON.stringify([...ledger,{uid,id,draw:next.id,box,at,results:r.results}]))}
+ try{localStorage.setItem(BOX_OFFLINE,JSON.stringify([...ledger,{uid,id,draw:next?next.id:null,box,at,results:r.results}]))}
  catch(_){return {ok:false,message:'Free some storage on this device, then try again.'}}
  try{E.write(r.state)}catch(_){try{localStorage.setItem(BOX_OFFLINE,JSON.stringify(ledger))}catch(_){}return {ok:false,message:'Free some storage on this device, then try again.'}}
  return {ok:true,cloud:false,offline:true,results:r.results,cost:r.cost,refund:r.refund};
@@ -836,7 +871,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=751');
+  const B=await import('./cu-backend.js?v=752');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;

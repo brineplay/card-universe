@@ -1,0 +1,120 @@
+#Without internet you can open as many as your coins allow, with the same chances. They are added to your account when you’re back online.
+ru	Без интернета можно открыть столько, сколько позволяют монеты, с теми же шансами. Они попадут в аккаунт, когда интернет вернётся.
+uk	Без інтернету можна відкрити стільки, скільки дозволяють монети, з тими самими шансами. Вони потраплять до акаунта, коли інтернет повернеться.
+es	Sin internet puedes abrir todas las que te permitan tus monedas, con las mismas probabilidades. Se añaden a tu cuenta cuando vuelvas a estar en línea.
+pt	Sem internet você pode abrir quantas suas moedas permitirem, com as mesmas chances. Elas são adicionadas à sua conta quando você voltar a ficar online.
+fr	Sans internet, tu peux en ouvrir autant que tes pièces le permettent, avec les mêmes chances. Elles sont ajoutées à ton compte dès que tu es de nouveau en ligne.
+de	Ohne Internet kannst du so viele öffnen, wie deine Münzen erlauben, mit denselben Chancen. Sie kommen in dein Konto, sobald du wieder online bist.
+it	Senza internet puoi aprirne quante ti permettono le monete, con le stesse probabilità. Vengono aggiunte al tuo account quando torni online.
+pl	Bez internetu możesz otworzyć tyle, na ile pozwalają monety, z tymi samymi szansami. Trafią na twoje konto, gdy znów będziesz online.
+cs	Bez internetu můžeš otevřít tolik, kolik ti mince dovolí, se stejnými šancemi. Přidají se k tvému účtu, až budeš znovu online.
+#✓ No internet right now: your report is saved on this device and sent as soon as you’re back online.
+ru	✓ Сейчас нет интернета: сообщение сохранено на этом устройстве и будет отправлено, как только интернет вернётся.
+uk	✓ Зараз немає інтернету: повідомлення збережено на цьому пристрої й буде надіслано, щойно інтернет повернеться.
+es	✓ Ahora no hay internet: tu informe se guardó en este dispositivo y se enviará en cuanto vuelvas a estar en línea.
+pt	✓ Sem internet agora: seu relato foi salvo neste dispositivo e será enviado assim que você voltar a ficar online.
+fr	✓ Pas d’internet pour le moment : ton signalement est enregistré sur cet appareil et sera envoyé dès que tu seras de nouveau en ligne.
+de	✓ Gerade kein Internet: Deine Meldung ist auf diesem Gerät gespeichert und wird gesendet, sobald du wieder online bist.
+it	✓ Al momento niente internet: la segnalazione è salvata su questo dispositivo e verrà inviata appena torni online.
+pl	✓ Brak internetu: zgłoszenie zapisano na tym urządzeniu i zostanie wysłane, gdy tylko będziesz online.
+cs	✓ Teď není internet: hlášení je uložené v tomto zařízení a odešle se, jakmile budeš znovu online.
+#Without internet
+ru	Без интернета
+uk	Без інтернету
+es	Sin internet
+pt	Sem internet
+fr	Sans internet
+de	Ohne Internet
+it	Senza internet
+pl	Bez internetu
+cs	Bez internetu
+#Keep everything on this device
+ru	Сохранить всё на этом устройстве
+uk	Зберегти все на цьому пристрої
+es	Guardar todo en este dispositivo
+pt	Guardar tudo neste dispositivo
+fr	Tout garder sur cet appareil
+de	Alles auf diesem Gerät behalten
+it	Tieni tutto su questo dispositivo
+pl	Zachowaj wszystko na tym urządzeniu
+cs	Uložit vše do tohoto zařízení
+#Every card design and every language, so nothing is missing without internet (about 38 MB).
+ru	Все дизайны карт и все языки, чтобы без интернета ничего не пропадало (около 38 МБ).
+uk	Усі дизайни карт і всі мови, щоб без інтернету нічого не бракувало (близько 38 МБ).
+es	Todos los diseños de cartas y todos los idiomas, para que no falte nada sin internet (unos 38 MB).
+pt	Todos os designs de cartas e todos os idiomas, para que nada falte sem internet (cerca de 38 MB).
+fr	Tous les designs de cartes et toutes les langues, pour que rien ne manque sans internet (environ 38 Mo).
+de	Alle Kartendesigns und alle Sprachen, damit ohne Internet nichts fehlt (etwa 38 MB).
+it	Tutti i design delle carte e tutte le lingue, così senza internet non manca niente (circa 38 MB).
+pl	Wszystkie wzory kart i wszystkie języki, żeby bez internetu niczego nie brakowało (około 38 MB).
+cs	Všechny vzhledy karet a všechny jazyky, aby bez internetu nic nechybělo (asi 38 MB).
+#Keep
+ru	Сохранить
+uk	Зберегти
+es	Guardar
+pt	Guardar
+fr	Garder
+de	Behalten
+it	Tieni
+pl	Zachowaj
+cs	Uložit
+#Not available in this browser.
+ru	Недоступно в этом браузере.
+uk	Недоступно в цьому браузері.
+es	No disponible en este navegador.
+pt	Não disponível neste navegador.
+fr	Non disponible dans ce navigateur.
+de	In diesem Browser nicht verfügbar.
+it	Non disponibile in questo browser.
+pl	Niedostępne w tej przeglądarce.
+cs	V tomto prohlížeči není k dispozici.
+#Saving on this device…
+ru	Сохраняем на этом устройстве…
+uk	Зберігаємо на цьому пристрої…
+es	Guardando en este dispositivo…
+pt	Salvando neste dispositivo…
+fr	Enregistrement sur cet appareil…
+de	Wird auf diesem Gerät gespeichert…
+it	Salvataggio su questo dispositivo…
+pl	Zapisywanie na tym urządzeniu…
+cs	Ukládá se do tohoto zařízení…
+#Everything is kept on this device. The whole game works without internet.
+ru	Всё сохранено на этом устройстве. Вся игра работает без интернета.
+uk	Усе збережено на цьому пристрої. Уся гра працює без інтернету.
+es	Todo está guardado en este dispositivo. Todo el juego funciona sin internet.
+pt	Tudo está guardado neste dispositivo. O jogo inteiro funciona sem internet.
+fr	Tout est gardé sur cet appareil. Tout le jeu fonctionne sans internet.
+de	Alles ist auf diesem Gerät gespeichert. Das ganze Spiel funktioniert ohne Internet.
+it	Tutto è salvato su questo dispositivo. L’intero gioco funziona senza internet.
+pl	Wszystko jest zapisane na tym urządzeniu. Cała gra działa bez internetu.
+cs	Vše je uložené v tomto zařízení. Celá hra funguje bez internetu.
+#Some files could not be saved. Connect to the internet and try again.
+ru	Некоторые файлы не удалось сохранить. Подключитесь к интернету и попробуйте ещё раз.
+uk	Деякі файли не вдалося зберегти. Підключіться до інтернету й спробуйте ще раз.
+es	No se pudieron guardar algunos archivos. Conéctate a internet e inténtalo de nuevo.
+pt	Não foi possível salvar alguns arquivos. Conecte-se à internet e tente novamente.
+fr	Certains fichiers n’ont pas pu être enregistrés. Connecte-toi à internet et réessaie.
+de	Einige Dateien konnten nicht gespeichert werden. Verbinde dich mit dem Internet und versuch es noch einmal.
+it	Alcuni file non sono stati salvati. Connettiti a internet e riprova.
+pl	Nie udało się zapisać niektórych plików. Połącz się z internetem i spróbuj ponownie.
+cs	Některé soubory se nepodařilo uložit. Připoj se k internetu a zkus to znovu.
+#Connect to the internet to save everything on this device.
+ru	Подключитесь к интернету, чтобы сохранить всё на этом устройстве.
+uk	Підключіться до інтернету, щоб зберегти все на цьому пристрої.
+es	Conéctate a internet para guardar todo en este dispositivo.
+pt	Conecte-se à internet para guardar tudo neste dispositivo.
+fr	Connecte-toi à internet pour tout garder sur cet appareil.
+de	Verbinde dich mit dem Internet, um alles auf diesem Gerät zu speichern.
+it	Connettiti a internet per salvare tutto su questo dispositivo.
+pl	Połącz się z internetem, aby zapisać wszystko na tym urządzeniu.
+cs	Připoj se k internetu, abys mohl uložit vše do tohoto zařízení.
+#Bots, nearby play, boxes, packs and rewards all still work. Your progress syncs when you reconnect.
+ru	Боты, игра рядом, шкатулки, наборы и награды — всё работает. Прогресс синхронизируется, когда интернет вернётся.
+uk	Боти, гра поруч, скриньки, набори й нагороди — усе працює. Прогрес синхронізується, коли інтернет повернеться.
+es	Los bots, el juego cercano, las cajas, los sobres y las recompensas siguen funcionando. Tu progreso se sincroniza al volver a conectarte.
+pt	Bots, jogo por perto, caixas, pacotes e recompensas continuam funcionando. Seu progresso sincroniza quando você se reconectar.
+fr	Les bots, le jeu à proximité, les coffrets, les paquets et les récompenses fonctionnent toujours. Ta progression se synchronise dès que tu te reconnectes.
+de	Bots, Spielen in der Nähe, Boxen, Packs und Belohnungen funktionieren weiter. Dein Fortschritt wird synchronisiert, sobald du wieder verbunden bist.
+it	Bot, gioco vicino, scrigni, pacchetti e premi funzionano ancora. I tuoi progressi si sincronizzano quando ti riconnetti.
+pl	Boty, gra w pobliżu, skrzynki, paczki i nagrody nadal działają. Postępy zsynchronizują się po ponownym połączeniu.
+cs	Boti, hra poblíž, truhly, balíčky a odměny dál fungují. Postup se synchronizuje, až se znovu připojíš.

@@ -20,7 +20,7 @@
   const shown = new Map(); // key -> element
 
   if (!doc.querySelector('link[href^="social-live.css"]')) {
-    const l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = 'social-live.css?v=751'; doc.head.append(l);
+    const l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = 'social-live.css?v=752'; doc.head.append(l);
   }
   // Friends see "In a party · <game>" rather than just "In a party".
   if (page === 'party') {

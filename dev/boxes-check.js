@@ -157,6 +157,34 @@ test('7.5.1 cloud merge keeps a box opened offline on this device (coins, item, 
   assert.strictEqual(m2.boxes.pending, undefined);
 });
 
+test('7.5.2 rewards claimed without internet: paid once when another device claimed them too, and never claimable again', () => {
+  const w = sandbox(), { E } = w;
+  const items = (e) => [{ k: E.KEY, v: JSON.stringify(e) }];
+  const clone = (x) => JSON.parse(JSON.stringify(x));
+  const base = E.state(); base.coins = 1000; base.history = [{ id: 'h1', date: '2099-01-01' }];
+  const raw = JSON.stringify(base);
+  // Daily reward claimed on this device (offline) and on another one (online): paid once.
+  const here = E.prepareRewardClaim({ type: 'login' }, raw), there = E.prepareRewardClaim({ type: 'login' }, raw);
+  assert.ok(here.ok && there.ok && here.reward > 0);
+  assert.strictEqual(here.state.login.got, here.reward, 'the claim keeps its amount');
+  const both = JSON.parse(w.CUCloud._merge3(raw ? JSON.stringify(items(base)) : null, items(here.state), items(there.state)).find((x) => x.k === E.KEY).v);
+  assert.strictEqual(both.coins, 1000 + there.reward, 'the daily reward is paid once');
+  // Only here: kept.
+  const other = clone(base); other.coins += 7; other.history.push({ id: 'h2', date: '2099-01-02' });
+  const one = JSON.parse(w.CUCloud._merge3(JSON.stringify(items(base)), items(here.state), items(other)).find((x) => x.k === E.KEY).v);
+  assert.strictEqual(one.coins, 1000 + 7 + here.reward, 'a reward claimed only here is kept');
+  assert.strictEqual(one.login.last, here.state.login.last);
+  // A quest claimed here is claimed in the merged save, so it can't be claimed again online.
+  const q = base.day.quests[0], done = clone(base);
+  done.coins += q.reward; done.day.quests[0].claimed = true;
+  const merged = JSON.parse(w.CUCloud._merge3(JSON.stringify(items(base)), items(done), items(other)).find((x) => x.k === E.KEY).v);
+  assert.strictEqual(merged.coins, 1000 + 7 + q.reward);
+  assert.strictEqual(merged.day.quests[0].claimed, true, 'the quest stays claimed');
+  const twice = clone(other); twice.coins += q.reward; twice.day.quests[0].claimed = true;
+  const m2 = JSON.parse(w.CUCloud._merge3(JSON.stringify(items(base)), items(done), items(twice)).find((x) => x.k === E.KEY).v);
+  assert.strictEqual(m2.coins, 1000 + 7 + q.reward, 'a quest claimed on both devices is paid once');
+});
+
 (async () => {
   for (const [name, fn] of tests) {
     try { await fn(); passed++; console.log('ok   ' + name); } catch (e) { failures++; console.log('FAIL ' + name + '\n     ' + (e && e.stack || e).split('\n').slice(0, 3).join('\n     ')); }

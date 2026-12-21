@@ -385,7 +385,7 @@
         text.innerHTML = '';
         const b = doc.createElement('strong');
         b.textContent = T('You are offline.');
-        text.append(b, ' ', T('Games with bots still work. Online play and cloud saves continue when you reconnect.'));
+        text.append(b, ' ', T('Bots, nearby play, boxes, packs and rewards all still work. Your progress syncs when you reconnect.'));
         const x = doc.createElement('button');
         x.type = 'button';
         x.className = 'cu-netbar-close';

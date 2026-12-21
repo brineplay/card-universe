@@ -657,13 +657,20 @@ test('without internet a signed-in player opens boxes with sealed draws; the ser
   await d.page.waitForSelector('.cbx-stage', { state: 'detached' });
   const second = await d.page.evaluate(() => window.CUBoxes.open('cards'));
   assert.ok(second.ok && second.offline, JSON.stringify(second));
+  assert.equal(await d.page.evaluate(() => window.CUBoxes.offlineLeft('royal')), 4);
+  // 7.5.2: no limit. The 4 sealed royal draws left are used, then the device rolls the 5th itself.
+  for (let i = 0; i < 5; i++) {
+    const r = await d.page.evaluate(() => window.CUBoxes.open('royal'));
+    assert.ok(r.ok && r.offline, JSON.stringify(r));
+  }
   const dev = await d.page.evaluate(() => ({ ledger: JSON.parse(localStorage.getItem('cu-box-offline-v1')), econ: window.CUEconomy.state(), left: window.CUBoxes.offlineLeft('royal') }));
-  assert.equal(dev.ledger.length, 2);
-  assert.equal(dev.econ.boxes.pending.length, 2);
-  assert.equal(dev.left, 4);
-  // The draws decide the rarities: the device cannot pick another result.
+  assert.equal(dev.ledger.length, 7);
+  assert.equal(dev.econ.boxes.pending.length, 7);
+  assert.equal(dev.left, 0);
+  assert.equal(dev.ledger[6].draw, null, 'rolled on the device once the sealed draws ran out');
+  // The draws decide the rarities: the device cannot pick another result while it has sealed draws.
   const draws = JSON.parse(await d.page.evaluate(() => localStorage.getItem('cu-box-draws-v1'))).draws;
-  for (const x of dev.ledger) assert.deepEqual(x.results.map(r => r.rarity), draws.find(dr => dr.id === x.draw).rarities);
+  for (const x of dev.ledger.filter(x => x.draw)) assert.deepEqual(x.results.map(r => r.rarity), draws.find(dr => dr.id === x.draw).rarities);
   // A reloaded cloud copy drops one opening from the device: the server adds it back when it confirms it.
   const lost = await d.page.evaluate(() => localStorage.getItem('cu-economy-v1'));
   const third = await d.page.evaluate(() => window.CUBoxes.open('mystery'));
@@ -674,19 +681,20 @@ test('without internet a signed-in player opens boxes with sealed draws; the ser
   await d.page.waitForFunction(() => !(JSON.parse(localStorage.getItem('cu-box-offline-v1') || '[]').length), null, { timeout: 60000 });
   await waitCloud(d.page, 'saved');
   const opens = (await adminQuery(database.adminUrl, "select result from cu.box_opens where uid = $1 and (result->>'offline')::boolean", [uid])).rows;
-  assert.equal(opens.length, 3);
+  assert.equal(opens.length, 8);
   assert.equal(opens.filter(x => x.result.applied).length, 1, 'only the lost opening was applied by the server');
+  assert.equal(opens.filter(x => x.result.device).length, 1, 'the opening rolled on the device is accepted');
   const expect = dev.econ.coins - 400 + (third.refund || 0);
   assert.equal(await coins(d.page), expect, 'every box paid exactly once');
   assert.equal(await serverReaches(uid, expect), expect);
   assert.equal(await d.page.evaluate(() => window.CUEconomy.state().boxes.pending), undefined);
   const audit = await adminQuery(database.adminUrl, "select count(*)::int n from cu.economy_audit where subject_uid = $1 and kind = 'box-opened-offline'", [uid]);
-  assert.equal(audit.rows[0].n, 3);
+  assert.equal(audit.rows[0].n, 8);
   assert.deepEqual(d.errors, []);
   await d.ctx.close();
 });
 
-test('a reward claimed without internet is claimed once the player is back online', async () => {
+test('a reward claimed without internet pays its coins at once and is in the cloud once back online', async () => {
   const d = await device();
   await register(d.page, 'e2e-reward-offline@example.test', 'e2e password reward');
   await d.page.goto(siteUrl + 'index.html');
@@ -694,15 +702,39 @@ test('a reward claimed without internet is claimed once the player is back onlin
   const uid = await uidOf(d.page), before = await coins(d.page);
   await d.ctx.setOffline(true);
   await d.page.click('.cu-daily-claim');
-  await d.page.waitForFunction(() => /back online/.test(document.getElementById('cuDaily').innerText));
-  await d.page.click('.cu-daily-claim');
-  assert.equal(await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-reward-queue-v1')).length), 1, 'kept once');
+  await d.page.waitForFunction(b => window.CUEconomy.state().coins > b, before, { timeout: 10000 });
+  const after = await coins(d.page);
+  assert.equal(await d.page.evaluate(() => window.CUEconomy.loginInfo().claimed), true, 'claimed right away, without internet');
+  const again = await d.page.evaluate(() => window.CUCloud.claimReward({ type: 'login' }));
+  assert.equal(again.ok, false, 'only once');
+  assert.equal(await coins(d.page), after);
   await d.ctx.setOffline(false);
   await d.page.evaluate(() => window.dispatchEvent(new Event('online')));
-  await d.page.waitForFunction(b => window.CUEconomy.state().coins > b, before, { timeout: 40000 });
-  const after = await coins(d.page);
-  assert.equal(await serverReaches(uid, after), after);
-  assert.equal(await d.page.evaluate(() => window.CUEconomy.loginInfo().claimed), true);
+  assert.equal(await serverReaches(uid, after, 40000), after, 'the coins reach the cloud save');
+  assert.equal(await coins(d.page), after);
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close();
+});
+
+test('7.5.2: a help report written without internet is kept and sent once back online', async () => {
+  const d = await device();
+  await d.page.goto(siteUrl + 'support.html');
+  await d.page.waitForSelector('#spForm');
+  await d.ctx.setOffline(true);
+  await d.page.evaluate(() => { const c = document.getElementById('spCategory'); c.value = 'games'; c.dispatchEvent(new Event('change', { bubbles: true })); });
+  await d.page.fill('#spText', 'Written on a plane without internet, e2e outbox check.');
+  await d.page.click('#spSend');
+  await d.page.waitForFunction(() => document.getElementById('spStatus').dataset.kind === 'ok');
+  assert.match(await d.page.textContent('#spStatus'), /sent as soon as you’re back online/);
+  assert.equal(await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-support-outbox-v1')).length), 1);
+  assert.equal(await d.page.inputValue('#spText'), '', 'the form is cleared');
+  await d.ctx.setOffline(false);
+  await d.page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await d.page.waitForFunction(() => !JSON.parse(localStorage.getItem('cu-support-outbox-v1') || '[]').length, null, { timeout: 20000 });
+  const sent = async () => (await adminQuery(database.adminUrl, "select count(*)::int n from cu.support_messages where body like 'Written on a plane%'")).rows[0].n;
+  for (let i = 0; i < 50 && !(await sent()); i++) await new Promise(r => setTimeout(r, 200));
+  await new Promise(r => setTimeout(r, 2000));
+  assert.equal(await sent(), 1, 'sent exactly once');
   assert.deepEqual(d.errors, []);
   await d.ctx.close();
 });

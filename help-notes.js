@@ -104,7 +104,36 @@ background:linear-gradient(160deg,var(--ui-surface-2,#22352a),var(--ui-surface,#
     } catch (_) { /* offline or server busy: try on a later visit */ }
   }
 
+  // ---- 3. reports written without internet (7.5.2, support.js outbox) --------------------
+  const OUTBOX = 'cu-support-outbox-v1';
+  let sending = false;
+  async function sendOutbox() {
+    let list; try { list = JSON.parse(get(OUTBOX) || '[]'); } catch (_) { list = []; }
+    if (sending || !Array.isArray(list) || !list.length || !navigator.onLine || !(window.CARD_UNIVERSE_API && window.CARD_UNIVERSE_API.url)) return;
+    sending = true;
+    try {
+      let sdk = null;
+      try { sdk = await window.CUCloud?.connection; } catch (_) { sdk = null; }
+      if (!sdk || !sdk.api || !sdk.api.send || window.CUCloud?.state?.kind === 'loading') return;
+      for (const r of list.filter(x => x && typeof x.text === 'string')) {
+        let now; try { now = JSON.parse(get(OUTBOX) || '[]'); } catch (_) { now = []; }
+        set(OUTBOX, JSON.stringify(now.filter(x => x && x.at !== r.at)));
+        let key = get(DEVICE);
+        if (!window.CUCloud?.user && !/^[0-9a-f]{64}$/.test(key || '')) { key = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2, '0')).join(''); set(DEVICE, key); }
+        try {
+          await sdk.api.send('POST', '/v1/support/reports', { kind: r.kind, category: r.category, text: r.text, website: r.website || '', info: r.info, device: window.CUCloud?.user ? undefined : key });
+          set(UNREAD, JSON.stringify({ ...cache(), has: true, at: Date.now() }));
+        } catch (err) {
+          if (!err || err.code === 'unavailable' || err.status === 429 || err.status >= 500) { let back; try { back = JSON.parse(get(OUTBOX) || '[]'); } catch (_) { back = []; } set(OUTBOX, JSON.stringify([r, ...back])); return; }
+        }
+      }
+    } finally { sending = false; }
+  }
+  addEventListener('online', () => setTimeout(sendOutbox, 2000));
+  window.addEventListener('cu-cloud-status', e => { if (e.detail && e.detail.kind !== 'loading') setTimeout(sendOutbox, 800); });
+
   function start() {
+    setTimeout(sendOutbox, 3000);
     let tries = 0;
     const run = () => {
       const shown = updateNote();
