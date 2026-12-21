@@ -101,14 +101,6 @@ html[data-card-motion="reduced"] *::after {
   transition: background-color var(--cu-fast) ease, border-color var(--cu-fast) ease, color var(--cu-fast) ease,
     box-shadow var(--cu-fast) ease, transform var(--cu-fast) var(--cu-ease), opacity var(--cu-fast) ease;
 }
-/* Pages change with a short cross-fade in browsers that support it; the bottom bar stays put. */
-@view-transition { navigation: auto; }
-::view-transition-old(root), ::view-transition-new(root) { animation-duration: 160ms; animation-timing-function: ease; }
-.cu-bottom-nav { view-transition-name: cu-dock; }
-html[data-card-motion="reduced"]::view-transition-group(*),
-html[data-card-motion="reduced"]::view-transition-old(*),
-html[data-card-motion="reduced"]::view-transition-new(*) { animation: none !important; }
-@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 
 /* ------------------------------------------------------------------------- line icons */
 .cu-ico { width: 1.15em; height: 1.15em; flex: none; display: inline-block; vertical-align: -.2em;
@@ -144,9 +136,11 @@ dialog.cu-picker[open] .cu-picker-panel { animation: cu-sheet-in var(--cu-mid) v
 .cu-picker-head button .cu-ico { width: 18px; height: 18px; vertical-align: -4px; }
 
 /* ------------------------------------------------------------- settings: new controls */
-.cu-setting-row input[type="range"] { flex: 0 1 150px; min-width: 96px; accent-color: #e3c47e; height: 32px; margin: 0; }
-.cu-setting-row output { min-width: 3.2em; text-align: right; color: #ecd59b; font-weight: 700; font-variant-numeric: tabular-nums; }
-.cu-setting-row.cu-setting-off :is(input, output) { opacity: .45; }
+.cu-volume { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+.cu-volume input[type="range"] { flex: 1; min-width: 0; max-width: 360px; accent-color: #e3c47e; height: 36px; margin: 0; }
+.cu-volume output { min-width: 3.2em; text-align: right; color: #ecd59b; font-weight: 700; font-variant-numeric: tabular-nums; }
+#cuAccessGroup .cu-setting-row .cu-select { max-width: 150px; }
+.cu-setting-row.cu-setting-off .cu-volume { opacity: .45; }
 .cu-swatches { display: inline-flex; gap: 4px; margin-top: 6px; }
 .cu-swatches i { font-style: normal; font-weight: 900; font-size: 13px; width: 22px; height: 30px; border-radius: 4px; display: grid; place-items: center; color: #fff; border: 2px solid #111419; font-variant-emoji: text; }
 .cu-swatches .sw-h { background: #ca3040; } .cu-swatches .sw-d { background: #a62843; }

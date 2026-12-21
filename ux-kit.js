@@ -357,8 +357,10 @@
 
   const Offline = (() => {
     let box = null, hideTimer = 0, dismissed = false;
+    // The Arena shows its own reconnecting notice (social-arena.js); one notice is enough there.
+    const ownNotice = () => !!window.CUSocialArena;
     function render(online) {
-      if (!doc.body) return;
+      if (!doc.body || ownNotice()) return;
       clearTimeout(hideTimer);
       if (online && !box) return;
       if (!box) {

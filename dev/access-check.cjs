@@ -11,7 +11,7 @@
 //  offline  - offline banner and "Back online"; the service worker's offline page for a page not cached
 //  loading  - loading bar for a slow page and for slow first data, quiet for fast ones
 "use strict";
-const { chromium, newPage, sleep, waitFor, BASE, OUT } = require("./lib");
+const { chromium, newPage, sleep, waitFor, BASE, OUT, GUEST_CONFIG } = require("./lib");
 const want = process.argv.slice(2);
 const run = (k) => !want.length || want.includes(k);
 let failures = 0;
@@ -326,7 +326,7 @@ function family(c) {
     // Service worker: a page missing from the cache opens the offline page instead of an error.
     const q = await newPage(browser, "sw", phone);
     await q.goto(BASE + "/index.html");
-    const ready = await q.evaluate(async () => {
+    const ready = await q.evaluate(async (guest) => {
       if (!("serviceWorker" in navigator)) return "no sw";
       navigator.serviceWorker.register("./sw.js").catch(() => {});
       const reg = await navigator.serviceWorker.ready;
@@ -335,8 +335,10 @@ function family(c) {
       const c = await caches.open(keys.find((k) => k.startsWith("uno-universe-")));
       for (let i = 0; i < 100 && !(await c.match("./offline.html")); i++) await new Promise((r) => setTimeout(r, 100));
       await c.delete("./party.html");
+      // The test serves the site in guest mode; the worker's cached account-config.js is the real one.
+      for (const k of await c.keys()) if (/account-config\.js/.test(k.url)) await c.put(k, new Response(guest, { headers: { "content-type": "application/javascript" } }));
       return !!(await c.match("./offline.html")) && !!reg.active;
-    });
+    }, GUEST_CONFIG);
     ok("offline: offline page cached by the service worker", ready === true, String(ready));
     await q.reload();
     await sleep(500);
@@ -352,8 +354,9 @@ function family(c) {
   }
 
   if (run("loading")) {
-    const p = await newPage(browser, "loading", phone);
-    await p.goto(BASE + "/index.html");
+    // Without the service worker, so the slow page comes from the (delayed) network.
+    const p = await newPage(browser, "loading", Object.assign({ serviceWorkers: "block" }, phone));
+    await p.goto(BASE + "/account.html");
     await sleep(600);
     const fast = await p.evaluate(async () => { const done = window.CULoading.begin(); await new Promise((r) => setTimeout(r, 150)); done(); await new Promise((r) => setTimeout(r, 400)); return !!document.querySelector(".cu-loadbar.on"); });
     ok("loading: quick waits show no bar", fast === false);
@@ -362,9 +365,11 @@ function family(c) {
     // A slow next page: the bar shows while the browser waits for it.
     await p.route("**/settings.html", async (route) => { await new Promise((r) => setTimeout(r, 1500)); route.continue(); });
     const a = await p.evaluate(() => { const l = document.createElement("a"); l.href = "settings.html"; l.id = "slowLink"; l.textContent = "go"; document.querySelector("main").append(l); return true; });
+    // The old page cannot be inspected while the browser waits; it notes the bar in sessionStorage, which survives the navigation.
+    await p.evaluate(() => { sessionStorage.removeItem("cu-test-bar"); new MutationObserver(() => { if (document.querySelector(".cu-loadbar.on")) sessionStorage.setItem("cu-test-bar", "shown"); }).observe(document.body, { subtree: true, attributes: true, childList: true }); });
     await p.click("#slowLink", { noWaitAfter: true });
-    await sleep(600);
-    ok("loading: slow page navigation shows the bar", a && (await p.evaluate(() => !!document.querySelector(".cu-loadbar.on")).catch(() => false)));
+    await p.waitForURL("**/settings.html", { timeout: 10000 });
+    ok("loading: slow page navigation shows the bar", a && (await p.evaluate(() => sessionStorage.getItem("cu-test-bar"))) === "shown");
     await p.context().close();
   }
 
