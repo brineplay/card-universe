@@ -146,12 +146,19 @@ const overflow = p => p.evaluate(() => document.documentElement.scrollWidth - in
     await p.evaluate(() => {
       const e = CUPlayHub.all().find(x => x.g === 'blackjack' && x.rv);
       if (e) localStorage.setItem('cu-coach-reviews-v1', JSON.stringify({ v: 1, list: [{ id: e.rv, g: 'blackjack', at: Date.now(), moves: [] }] }));
+      // A finished Arena match, as arena.js records it (7.3 replays link to it).
+      const info = { key: 'arena:m-e2e-1', game: 'durak', label: 'Durak', href: 'arena.html', mode: 'ranked' };
+      CUPlayHub.begin('arena', info);
+      CUPlayHub.finish('arena', { ...info, id: info.key, result: 'w', opponents: [['Rival', 0]] });
     });
     await p.goto(BASE + '/history.html');
     await sleep(900);
     const rows = await p.$$eval('.cu-mh-item', li => li.length);
     ok('history page: lists every recorded match', rows === (await hubState(p)).h.length, rows);
     ok('history page: a Coach Max review link where a review exists', (await p.$$eval('.cu-mh-actions a', a => a.map(x => x.getAttribute('href')))).some(h => /^review\.html\?id=/.test(h)));
+    const hrefs = await p.$$eval('.cu-mh-item a, .cu-mh-links a', a => a.map(x => x.getAttribute('href')));
+    ok('history page: Arena match links to its replay', hrefs.includes('replay.html?id=m-e2e-1'), hrefs.join(' '));
+    ok('history page: links to recent Arena opponents and replays', hrefs.includes('friends.html#recent') && hrefs.includes('replay.html'));
     ok('history page: Play again links', (await p.$$eval('.cu-mh-actions a.primary', a => a.length)) >= 3);
     ok('history page: phone layout has no horizontal overflow', (await overflow(p)) <= 1);
     await p.screenshot({ path: OUT + '/play-hub-history-phone.png', fullPage: true });
