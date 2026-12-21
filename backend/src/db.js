@@ -8,6 +8,9 @@ const ISOLATION = new Set(['read committed', 'repeatable read', 'serializable'])
 class Db {
   constructor(connectionString, options = {}) {
     this.pool = new Pool({ connectionString, max: options.max || 10, ...options.pool });
+    // An idle connection can be closed by the server (a restart, a failover, a dropped test database).
+    // The pool removes it by itself; without a listener the 'error' event would crash the whole process.
+    this.pool.on('error', e => console.error('database pool: idle connection closed:', e.message));
   }
 
   // Run fn(client) in one transaction as `role`, with the verified token claims

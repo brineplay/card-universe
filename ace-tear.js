@@ -132,7 +132,8 @@
 
   /* ---------- sound and vibration ---------- */
   function ripSound() {
-    if (!soundOn()) return;
+    // 7.4: the master switch and volume in Settings > Sound apply here too.
+    if (!soundOn() || (window.CUSound && !window.CUSound.enabled())) return;
     try {
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return;
@@ -157,7 +158,7 @@
       high.type = 'highpass';
       high.frequency.value = 350;
       const gain = audio.createGain();
-      gain.gain.value = 0.6;
+      gain.gain.value = 0.6 * (window.CUSound ? Math.min(2, Math.pow(window.CUSound.get().volume, 2) / 0.36) : 1);
       src.connect(band).connect(high).connect(gain).connect(audio.destination);
       src.start();
     } catch (e) {}

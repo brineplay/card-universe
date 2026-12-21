@@ -194,7 +194,8 @@
   // level → [slot, index]; every other level pays coins. Milestones every 10 levels pay extra coins.
   const SLOTS = { 1: [['title', 0]], 3: [['banner', 0]], 5: [['frame', 0]], 7: [['back', 0]], 10: [['acc', 0]], 12: [['title', 1]], 14: [['banner', 1]], 17: [['table', 0]], 20: [['frame', 1]], 23: [['back', 1]], 25: [['title', 2]], 28: [['table', 1]], 30: [['acc', 1]], 40: [['frame', 2]], 45: [['banner', 2]], 50: [['deck', 0], ['title', 3]] };
   const RARITY = { title: ['common', 'rare', 'epic', 'mythic'], banner: ['common', 'rare', 'mythic'], frame: ['rare', 'epic', 'legendary'], back: ['rare', 'epic'], table: ['rare', 'epic'], acc: ['epic', 'legendary'], deck: ['legendary'] };
-  const RARITIES = ['common', 'rare', 'epic', 'legendary', 'mythic'];
+  // 7.3: the tiers, their colours and labels live in rarity.js (window.CURarity); RARITY above only picks each slot's tier.
+  const RARITIES = (window.CURarity && window.CURarity.TIERS) || E.RARITIES || ['common', 'rare', 'epic', 'legendary', 'mythic'];
   const MILESTONE = { 10: 250, 20: 350, 30: 450, 40: 600, 50: 1000 };
   const KIND = { title: 'title', banner: 'banner', frame: 'frame', back: 'back', table: 'table', acc: 'part', deck: 'deck' };
   function itemId(n, slot, i) {
@@ -656,7 +657,7 @@
   /* --- titles (title:s<n>-<i>) --- */
   function title(id) {
     const x = E.byId['title:' + id];
-    return x ? { text: T(x.name, x.ru), rarity: x.rarity || 'common' } : null;
+    return x ? { text: T(x.name, x.ru), rarity: window.CURarity ? window.CURarity.of(x) : x.rarity || 'common' } : null;
   }
   function titleHtml(id, cls = '') {
     const t = title(id);

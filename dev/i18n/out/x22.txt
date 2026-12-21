@@ -1,0 +1,2336 @@
+#just now
+ru	только что
+uk	щойно
+es	justo ahora
+pt	agora mesmo
+fr	à l’instant
+de	gerade eben
+it	proprio ora
+pl	przed chwilą
+cs	právě teď
+#Appear offline
+ru	Невидимка
+uk	Невидимка
+es	Aparecer desconectado
+pt	Aparecer offline
+fr	Apparaître hors ligne
+de	Offline erscheinen
+it	Appari offline
+pl	Wyglądaj na offline
+cs	Zobrazit jako offline
+#Online
+ru	В сети
+uk	У мережі
+es	En línea
+fr	En ligne
+#CLUB COMPETITION
+ru	КЛУБНОЕ СОРЕВНОВАНИЕ
+uk	КЛУБНЕ ЗМАГАННЯ
+es	COMPETICIÓN DE CLUBES
+pt	COMPETIÇÃO DE CLUBES
+fr	COMPÉTITION DES CLUBS
+de	CLUB-WETTBEWERB
+it	SFIDA TRA CLUB
+pl	RYWALIZACJA KLUBÓW
+cs	KLUBOVÁ SOUTĚŽ
+#Join a club and climb the weekly ranking together
+ru	Вступите в клуб и поднимайтесь в недельном рейтинге вместе
+uk	Вступіть до клубу й піднімайтеся в тижневому рейтингу разом
+es	Únete a un club y sube juntos en la clasificación semanal
+pt	Entre num clube e subam juntos no ranking semanal
+fr	Rejoignez un club et grimpez ensemble au classement de la semaine
+de	Tritt einem Club bei und klettert gemeinsam in der Wochenwertung
+it	Entra in un club e scalate insieme la classifica settimanale
+pl	Dołącz do klubu i pnijcie się razem w tygodniowym rankingu
+cs	Přidej se ke klubu a stoupejte spolu v týdenním žebříčku
+#Open your club
+ru	Открыть ваш клуб
+uk	Відкрити ваш клуб
+es	Abrir tu club
+pt	Abrir o seu clube
+fr	Ouvrir votre club
+de	Deinen Club öffnen
+it	Apri il tuo club
+pl	Otwórz swój klub
+cs	Otevřít tvůj klub
+#YOUR CLUB THIS WEEK
+ru	ВАШ КЛУБ НА ЭТОЙ НЕДЕЛЕ
+uk	ВАШ КЛУБ ЦЬОГО ТИЖНЯ
+es	TU CLUB ESTA SEMANA
+pt	O SEU CLUBE ESTA SEMANA
+fr	VOTRE CLUB CETTE SEMAINE
+de	DEIN CLUB DIESE WOCHE
+it	IL TUO CLUB QUESTA SETTIMANA
+pl	TWÓJ KLUB W TYM TYGODNIU
+cs	TVŮJ KLUB TENTO TÝDEN
+#You: {0} XP
+ru	Вы: {0} XP
+uk	Ви: {0} XP
+es	Tú: {0} XP
+pt	Você: {0} XP
+fr	Vous : {0} XP
+de	Du: {0} XP
+it	Tu: {0} XP
+pl	Ty: {0} XP
+cs	Ty: {0} XP
+#{0} XP ahead of your club
+ru	на {0} XP впереди вашего клуба
+uk	на {0} XP попереду вашого клубу
+es	{0} XP por delante de tu club
+pt	{0} XP à frente do seu clube
+fr	{0} XP devant votre club
+de	{0} XP vor deinem Club
+it	{0} XP davanti al tuo club
+pl	{0} XP przed twoim klubem
+cs	{0} XP před tvým klubem
+#Your club leads this week!
+ru	Ваш клуб лидирует на этой неделе!
+uk	Ваш клуб лідирує цього тижня!
+es	¡Tu club va primero esta semana!
+pt	O seu clube lidera esta semana!
+fr	Votre club mène cette semaine !
+de	Dein Club führt diese Woche!
+it	Il tuo club è in testa questa settimana!
+pl	Twój klub prowadzi w tym tygodniu!
+cs	Tvůj klub tento týden vede!
+#Finish matches and quests to score XP for your club.
+ru	Завершайте матчи и задания, чтобы приносить клубу XP.
+uk	Завершуйте матчі й завдання, щоб приносити клубу XP.
+es	Termina partidas y misiones para sumar XP a tu club.
+pt	Termine partidas e missões para somar XP ao seu clube.
+fr	Terminez des parties et des quêtes pour gagner de l’XP pour votre club.
+de	Beende Partien und Aufgaben, um XP für deinen Club zu holen.
+it	Completa partite e missioni per guadagnare XP per il tuo club.
+pl	Kończ mecze i zadania, aby zdobywać XP dla klubu.
+cs	Dokončuj zápasy a úkoly a získávej XP pro svůj klub.
+#Solving puzzles
+ru	Решает задачи
+uk	Розв’язує задачі
+es	Resolviendo puzles
+pt	Resolvendo puzzles
+fr	Résout des puzzles
+de	Löst Rätsel
+it	Risolve puzzle
+pl	Rozwiązuje łamigłówki
+cs	Řeší hádanky
+#Learning a game
+ru	Изучает игру
+uk	Вивчає гру
+es	Aprendiendo un juego
+pt	Aprendendo um jogo
+fr	Apprend un jeu
+de	Lernt ein Spiel
+it	Impara un gioco
+pl	Uczy się gry
+cs	Učí se hru
+#Ranked Arena
+ru	Рейтинговая Арена
+uk	Рейтингова Арена
+es	Arena clasificatoria
+pt	Arena ranqueada
+fr	Arène classée
+de	Ranglisten-Arena
+it	Arena classificata
+pl	Arena rankingowa
+cs	Hodnocená aréna
+#Arena cup
+ru	Кубок Арены
+uk	Кубок Арени
+es	Copa de la Arena
+pt	Taça da Arena
+fr	Coupe de l’Arène
+de	Arena-Pokal
+it	Coppa dell’Arena
+pl	Puchar Areny
+cs	Pohár arény
+#Party room
+ru	Комната
+uk	Кімната
+es	Sala de fiesta
+pt	Sala de festa
+fr	Salon de jeu
+de	Party-Raum
+it	Stanza party
+pl	Pokój imprezowy
+cs	Herní místnost
+#Playing {0}
+ru	Играет в {0}
+uk	Грає в {0}
+es	Jugando a {0}
+pt	Jogando {0}
+fr	Joue à {0}
+de	Spielt {0}
+it	Gioca a {0}
+pl	Gra w {0}
+cs	Hraje {0}
+#In a game
+ru	В игре
+uk	У грі
+es	En una partida
+pt	Em uma partida
+fr	En partie
+de	Im Spiel
+it	In partita
+pl	W grze
+cs	Ve hře
+#Offline
+ru	Не в сети
+uk	Не в мережі
+es	Desconectado
+fr	Hors ligne
+#{0} Arena matches
+ru	матчей на Арене: {0}
+uk	матчів на Арені: {0}
+es	{0} partidas en la Arena
+pt	{0} partidas na Arena
+fr	{0} parties dans l’Arène
+de	{0} Arena-Partien
+it	{0} partite nell’Arena
+pl	{0} meczów na Arenie
+cs	{0} zápasů v aréně
+#Pinned
+ru	Закреплённые
+uk	Закріплені
+es	Fijados
+pt	Fixados
+fr	Épinglés
+de	Angeheftet
+it	Fissati
+pl	Przypięci
+cs	Připnutí
+#More for {0}
+ru	Ещё для {0}
+uk	Ще для {0}
+es	Más para {0}
+pt	Mais para {0}
+fr	Plus pour {0}
+de	Mehr für {0}
+it	Altro per {0}
+pl	Więcej dla {0}
+cs	Více pro {0}
+#No friends yet
+ru	Пока нет друзей
+uk	Поки немає друзів
+es	Aún no tienes amigos
+pt	Ainda sem amigos
+fr	Pas encore d’amis
+de	Noch keine Freunde
+it	Ancora nessun amico
+pl	Nie masz jeszcze znajomych
+cs	Zatím žádní přátelé
+#Add players by name or friend code, or share your invite link. Friends see when you are online and can challenge you.
+ru	Добавляйте игроков по имени или коду друга либо поделитесь ссылкой-приглашением. Друзья видят, когда вы в сети, и могут вызвать вас на матч.
+uk	Додавайте гравців за ім’ям або кодом друга чи поділіться посиланням-запрошенням. Друзі бачать, коли ви в мережі, і можуть викликати вас на матч.
+es	Añade jugadores por nombre o código de amigo, o comparte tu enlace de invitación. Tus amigos ven cuándo estás en línea y pueden desafiarte.
+pt	Adicione jogadores pelo nome ou código de amigo, ou partilhe o seu link de convite. Os amigos veem quando está online e podem desafiá-lo.
+fr	Ajoutez des joueurs par nom ou code ami, ou partagez votre lien d’invitation. Vos amis voient quand vous êtes en ligne et peuvent vous défier.
+de	Füge Spieler per Name oder Freundescode hinzu oder teile deinen Einladungslink. Freunde sehen, wann du online bist, und können dich herausfordern.
+it	Aggiungi giocatori per nome o codice amico, oppure condividi il tuo link di invito. Gli amici vedono quando sei online e possono sfidarti.
+pl	Dodawaj graczy po nazwie lub kodzie znajomego albo udostępnij link z zaproszeniem. Znajomi widzą, kiedy jesteś online, i mogą cię wyzwać.
+cs	Přidávej hráče podle jména nebo kódu přítele, nebo sdílej svůj odkaz s pozvánkou. Přátelé vidí, když jsi online, a mohou tě vyzvat.
+#No friend matches your search.
+ru	Никто из друзей не найден.
+uk	Нікого з друзів не знайдено.
+es	Ningún amigo coincide con tu búsqueda.
+pt	Nenhum amigo corresponde à pesquisa.
+fr	Aucun ami ne correspond à votre recherche.
+de	Kein Freund passt zu deiner Suche.
+it	Nessun amico corrisponde alla ricerca.
+pl	Żaden znajomy nie pasuje do wyszukiwania.
+cs	Hledání neodpovídá žádný přítel.
+#Challenge to a match
+ru	Вызвать на матч
+uk	Викликати на матч
+es	Desafiar a una partida
+pt	Desafiar para uma partida
+fr	Défier en partie
+de	Zu einer Partie herausfordern
+it	Sfida a una partita
+pl	Wyzwij na mecz
+cs	Vyzvat na zápas
+#Invite to a party room
+ru	Пригласить в комнату
+uk	Запросити до кімнати
+es	Invitar a una sala
+pt	Convidar para uma sala
+fr	Inviter dans un salon
+de	In einen Party-Raum einladen
+it	Invita in una stanza
+pl	Zaproś do pokoju
+cs	Pozvat do místnosti
+#View profile
+ru	Профиль
+uk	Профіль
+es	Ver perfil
+pt	Ver perfil
+fr	Voir le profil
+de	Profil ansehen
+it	Vedi profilo
+pl	Zobacz profil
+cs	Zobrazit profil
+#Unpin
+ru	Открепить
+uk	Відкріпити
+es	Desfijar
+pt	Desafixar
+fr	Désépingler
+de	Lösen
+it	Rimuovi fissaggio
+pl	Odepnij
+cs	Odepnout
+#Pin to the top
+ru	Закрепить вверху
+uk	Закріпити вгорі
+es	Fijar arriba
+pt	Fixar no topo
+fr	Épingler en haut
+de	Oben anheften
+it	Fissa in alto
+pl	Przypnij na górze
+cs	Připnout nahoru
+#Remove friend
+ru	Удалить из друзей
+uk	Видалити з друзів
+es	Eliminar amigo
+pt	Remover amigo
+fr	Retirer l’ami
+de	Freund entfernen
+it	Rimuovi amico
+pl	Usuń znajomego
+cs	Odebrat přítele
+#Block {0}? You will no longer be friends, and they can’t message, challenge or invite you.
+ru	Заблокировать {0}? Вы перестанете быть друзьями, и этот игрок не сможет писать вам, вызывать или приглашать вас.
+uk	Заблокувати {0}? Ви перестанете бути друзями, і цей гравець не зможе писати вам, викликати чи запрошувати вас.
+es	¿Bloquear a {0}? Dejaréis de ser amigos y no podrá escribirte, desafiarte ni invitarte.
+pt	Bloquear {0}? Deixarão de ser amigos e não poderá enviar-lhe mensagens, desafiá-lo nem convidá-lo.
+fr	Bloquer {0} ? Vous ne serez plus amis et ce joueur ne pourra plus vous écrire, vous défier ni vous inviter.
+de	{0} blockieren? Ihr seid dann keine Freunde mehr, und diese Person kann dir nicht schreiben, dich nicht herausfordern und nicht einladen.
+it	Bloccare {0}? Non sarete più amici e non potrà scriverti, sfidarti o invitarti.
+pl	Zablokować {0}? Nie będziecie już znajomymi i ta osoba nie będzie mogła pisać do ciebie, wyzywać ani zapraszać.
+cs	Zablokovat {0}? Přestanete být přáteli a nebude ti moci psát, vyzývat ani zvát.
+#CHALLENGE
+ru	ВЫЗОВ
+uk	ВИКЛИК
+es	DESAFÍO
+pt	DESAFIO
+fr	DÉFI
+de	HERAUSFORDERUNG
+it	SFIDA
+pl	WYZWANIE
+cs	VÝZVA
+#Your friend has {0} to answer.
+ru	У друга есть {0}, чтобы ответить.
+uk	У друга є {0}, щоб відповісти.
+es	Tu amigo tiene {0} para responder.
+pt	O seu amigo tem {0} para responder.
+fr	Votre ami a {0} pour répondre.
+de	Dein Freund hat {0} Zeit zu antworten.
+it	Il tuo amico ha {0} per rispondere.
+pl	Znajomy ma {0} na odpowiedź.
+cs	Přítel má {0} na odpověď.
+#Arena duel
+ru	Дуэль на Арене
+uk	Дуель на Арені
+es	Duelo en la Arena
+pt	Duelo na Arena
+fr	Duel dans l’Arène
+de	Arena-Duell
+it	Duello nell’Arena
+pl	Pojedynek na Arenie
+cs	Duel v aréně
+#Finish your current Arena match or search first.
+ru	Сначала завершите текущий матч или поиск на Арене.
+uk	Спершу завершіть поточний матч або пошук на Арені.
+es	Primero termina tu partida o búsqueda actual en la Arena.
+pt	Primeiro termine a sua partida ou pesquisa atual na Arena.
+fr	Terminez d’abord votre partie ou recherche en cours dans l’Arène.
+de	Beende zuerst deine aktuelle Arena-Partie oder Suche.
+it	Prima termina la partita o la ricerca in corso nell’Arena.
+pl	Najpierw zakończ bieżący mecz lub wyszukiwanie na Arenie.
+cs	Nejdřív dokonči aktuální zápas nebo hledání v aréně.
+#Opens a private room with every party game, up to 6 players. Your friend gets the room code.
+ru	Откроет закрытую комнату со всеми играми для компании, до 6 игроков. Друг получит код комнаты.
+uk	Відкриє закриту кімнату з усіма іграми для компанії, до 6 гравців. Друг отримає код кімнати.
+es	Abre una sala privada con todos los juegos de grupo, hasta 6 jugadores. Tu amigo recibe el código de la sala.
+pt	Abre uma sala privada com todos os jogos de grupo, até 6 jogadores. O seu amigo recebe o código da sala.
+fr	Ouvre un salon privé avec tous les jeux de groupe, jusqu’à 6 joueurs. Votre ami reçoit le code du salon.
+de	Öffnet einen privaten Raum mit allen Party-Spielen für bis zu 6 Spieler. Dein Freund bekommt den Raumcode.
+it	Apre una stanza privata con tutti i giochi di gruppo, fino a 6 giocatori. Il tuo amico riceve il codice della stanza.
+pl	Otwiera prywatny pokój ze wszystkimi grami imprezowymi, do 6 graczy. Znajomy dostanie kod pokoju.
+cs	Otevře soukromou místnost se všemi společenskými hrami až pro 6 hráčů. Přítel dostane kód místnosti.
+#Open a room and invite
+ru	Открыть комнату и пригласить
+uk	Відкрити кімнату й запросити
+es	Abrir sala e invitar
+pt	Abrir sala e convidar
+fr	Ouvrir un salon et inviter
+de	Raum öffnen und einladen
+it	Apri una stanza e invita
+pl	Otwórz pokój i zaproś
+cs	Otevřít místnost a pozvat
+#Challenge sent to {0}.
+ru	Вызов отправлен: {0}.
+uk	Виклик надіслано: {0}.
+es	Desafío enviado a {0}.
+pt	Desafio enviado a {0}.
+fr	Défi envoyé à {0}.
+de	Herausforderung an {0} gesendet.
+it	Sfida inviata a {0}.
+pl	Wysłano wyzwanie do {0}.
+cs	Výzva odeslána: {0}.
+#Find a player by name
+ru	Найти игрока по имени
+uk	Знайти гравця за ім’ям
+es	Buscar un jugador por nombre
+pt	Procurar jogador pelo nome
+fr	Trouver un joueur par son nom
+de	Spieler nach Namen suchen
+it	Trova un giocatore per nome
+pl	Znajdź gracza po nazwie
+cs	Najít hráče podle jména
+#At least 2 letters
+ru	Минимум 2 буквы
+uk	Щонайменше 2 літери
+es	Al menos 2 letras
+pt	Pelo menos 2 letras
+fr	Au moins 2 lettres
+de	Mindestens 2 Buchstaben
+it	Almeno 2 lettere
+pl	Co najmniej 2 litery
+cs	Alespoň 2 písmena
+#Or enter their friend code
+ru	Или введите код друга
+uk	Або введіть код друга
+es	O escribe su código de amigo
+pt	Ou introduza o código de amigo
+fr	Ou saisissez son code ami
+de	Oder gib den Freundescode ein
+it	Oppure inserisci il codice amico
+pl	Albo wpisz kod znajomego
+cs	Nebo zadej kód přítele
+#YOUR INVITE
+ru	ВАШЕ ПРИГЛАШЕНИЕ
+uk	ВАШЕ ЗАПРОШЕННЯ
+es	TU INVITACIÓN
+pt	O SEU CONVITE
+fr	VOTRE INVITATION
+de	DEINE EINLADUNG
+it	IL TUO INVITO
+pl	TWOJE ZAPROSZENIE
+cs	TVOJE POZVÁNKA
+#Friends who open your link or scan the code are added right away.
+ru	Друзья, открывшие вашу ссылку или отсканировавшие код, добавляются сразу.
+uk	Друзі, які відкрили ваше посилання або відсканували код, додаються одразу.
+es	Los amigos que abran tu enlace o escaneen el código se añaden al instante.
+pt	Os amigos que abrirem o seu link ou lerem o código são adicionados de imediato.
+fr	Les amis qui ouvrent votre lien ou scannent le code sont ajoutés aussitôt.
+de	Freunde, die deinen Link öffnen oder den Code scannen, werden sofort hinzugefügt.
+it	Gli amici che aprono il tuo link o scansionano il codice vengono aggiunti subito.
+pl	Znajomi, którzy otworzą twój link lub zeskanują kod, zostaną dodani od razu.
+cs	Přátelé, kteří otevřou tvůj odkaz nebo naskenují kód, se přidají hned.
+#Friend code
+ru	Код друга
+uk	Код друга
+es	Código de amigo
+pt	Código de amigo
+fr	Code ami
+de	Freundescode
+it	Codice amico
+pl	Kod znajomego
+cs	Kód přítele
+#Share invite link
+ru	Поделиться приглашением
+uk	Поділитися запрошенням
+es	Compartir invitación
+pt	Partilhar convite
+fr	Partager l’invitation
+de	Einladung teilen
+it	Condividi invito
+pl	Udostępnij zaproszenie
+cs	Sdílet pozvánku
+#Invite QR code
+ru	QR-код приглашения
+uk	QR-код запрошення
+es	Código QR de invitación
+pt	Código QR do convite
+fr	Code QR d’invitation
+de	Einladungs-QR-Code
+it	Codice QR di invito
+pl	Kod QR zaproszenia
+cs	QR kód pozvánky
+#Sent
+ru	Отправлено
+uk	Надіслано
+es	Enviado
+pt	Enviado
+fr	Envoyé
+de	Gesendet
+it	Inviato
+pl	Wysłano
+cs	Odesláno
+#Enter a valid 12-character friend code.
+ru	Введите правильный код друга из 12 символов.
+uk	Введіть правильний код друга з 12 символів.
+es	Escribe un código de amigo válido de 12 caracteres.
+pt	Introduza um código de amigo válido de 12 caracteres.
+fr	Saisissez un code ami valide de 12 caractères.
+de	Gib einen gültigen 12-stelligen Freundescode ein.
+it	Inserisci un codice amico valido di 12 caratteri.
+pl	Wpisz poprawny 12-znakowy kod znajomego.
+cs	Zadej platný 12místný kód přítele.
+#Works until {0}. Share it only with people you know.
+ru	Действует до {0}. Делитесь только со знакомыми.
+uk	Діє до {0}. Діліться лише зі знайомими.
+es	Válido hasta el {0}. Compártelo solo con personas que conozcas.
+pt	Válido até {0}. Partilhe apenas com pessoas que conhece.
+fr	Valable jusqu’au {0}. Ne le partagez qu’avec des personnes que vous connaissez.
+de	Gültig bis {0}. Teile ihn nur mit Leuten, die du kennst.
+it	Valido fino al {0}. Condividilo solo con persone che conosci.
+pl	Działa do {0}. Udostępniaj tylko znajomym.
+cs	Platí do {0}. Sdílej jen s lidmi, které znáš.
+#Your invite link isn’t available right now.
+ru	Ссылка-приглашение сейчас недоступна.
+uk	Посилання-запрошення зараз недоступне.
+es	Tu enlace de invitación no está disponible ahora.
+pt	O seu link de convite não está disponível agora.
+fr	Votre lien d’invitation n’est pas disponible pour le moment.
+de	Dein Einladungslink ist gerade nicht verfügbar.
+it	Il tuo link di invito non è disponibile ora.
+pl	Link z zaproszeniem jest teraz niedostępny.
+cs	Odkaz s pozvánkou teď není k dispozici.
+#{0} invited you to be friends in Card Universe.
+ru	{0} приглашает вас в друзья в Card Universe.
+uk	{0} запрошує вас у друзі в Card Universe.
+es	{0} te invita a ser amigos en Card Universe.
+pt	{0} convidou-o para ser amigo no Card Universe.
+fr	{0} vous invite à devenir amis sur Card Universe.
+de	{0} lädt dich ein, in Card Universe Freunde zu werden.
+it	{0} ti invita a diventare amici su Card Universe.
+pl	{0} zaprasza cię do znajomych w Card Universe.
+cs	{0} tě zve mezi přátele v Card Universe.
+#Copy your invite link
+ru	Скопируйте ссылку-приглашение
+uk	Скопіюйте посилання-запрошення
+es	Copia tu enlace de invitación
+pt	Copie o seu link de convite
+fr	Copiez votre lien d’invitation
+de	Kopiere deinen Einladungslink
+it	Copia il tuo link di invito
+pl	Skopiuj link z zaproszeniem
+cs	Zkopíruj odkaz s pozvánkou
+#Party room · {0}
+ru	Комната · {0}
+uk	Кімната · {0}
+es	Sala · {0}
+pt	Sala · {0}
+fr	Salon · {0}
+de	Party-Raum · {0}
+it	Stanza · {0}
+pl	Pokój · {0}
+cs	Místnost · {0}
+#Arena duel · {0}
+ru	Дуэль на Арене · {0}
+uk	Дуель на Арені · {0}
+es	Duelo en la Arena · {0}
+pt	Duelo na Arena · {0}
+fr	Duel dans l’Arène · {0}
+de	Arena-Duell · {0}
+it	Duello nell’Arena · {0}
+pl	Pojedynek na Arenie · {0}
+cs	Duel v aréně · {0}
+#Sent challenges
+ru	Отправленные вызовы
+uk	Надіслані виклики
+es	Desafíos enviados
+pt	Desafios enviados
+fr	Défis envoyés
+de	Gesendete Herausforderungen
+it	Sfide inviate
+pl	Wysłane wyzwania
+cs	Odeslané výzvy
+#Withdraw
+ru	Отозвать
+uk	Відкликати
+es	Retirar
+pt	Retirar
+fr	Retirer
+de	Zurückziehen
+it	Ritira
+pl	Wycofaj
+cs	Stáhnout
+#Friend requests
+ru	Заявки в друзья
+uk	Запити в друзі
+es	Solicitudes de amistad
+pt	Pedidos de amizade
+fr	Demandes d’ami
+de	Freundschaftsanfragen
+it	Richieste di amicizia
+pl	Zaproszenia do znajomych
+cs	Žádosti o přátelství
+#Requests you sent
+ru	Ваши заявки
+uk	Ваші запити
+es	Solicitudes que enviaste
+pt	Pedidos que enviou
+fr	Demandes envoyées
+de	Von dir gesendete Anfragen
+it	Richieste inviate
+pl	Wysłane zaproszenia
+cs	Odeslané žádosti
+#Blocked players ({0})
+ru	Заблокированные игроки ({0})
+uk	Заблоковані гравці ({0})
+es	Jugadores bloqueados ({0})
+pt	Jogadores bloqueados ({0})
+fr	Joueurs bloqués ({0})
+de	Blockierte Spieler ({0})
+it	Giocatori bloccati ({0})
+pl	Zablokowani gracze ({0})
+cs	Zablokovaní hráči ({0})
+#Nothing waiting
+ru	Ничего нет
+uk	Нічого немає
+es	Nada pendiente
+pt	Nada pendente
+fr	Rien en attente
+de	Nichts offen
+it	Niente in attesa
+pl	Nic nie czeka
+cs	Nic nečeká
+#Challenges, party invitations and friend requests appear here. Challenges expire after 5 minutes.
+ru	Здесь появляются вызовы, приглашения в комнаты и заявки в друзья. Вызов действует 5 минут.
+uk	Тут з’являються виклики, запрошення до кімнат і запити в друзі. Виклик діє 5 хвилин.
+es	Aquí aparecen los desafíos, invitaciones a salas y solicitudes de amistad. Los desafíos caducan a los 5 minutos.
+pt	Aqui aparecem desafios, convites para salas e pedidos de amizade. Os desafios expiram após 5 minutos.
+fr	Les défis, invitations de salon et demandes d’ami apparaissent ici. Les défis expirent après 5 minutes.
+de	Hier erscheinen Herausforderungen, Raum-Einladungen und Freundschaftsanfragen. Herausforderungen laufen nach 5 Minuten ab.
+it	Qui compaiono sfide, inviti alle stanze e richieste di amicizia. Le sfide scadono dopo 5 minuti.
+pl	Tu pojawiają się wyzwania, zaproszenia do pokojów i zaproszenia do znajomych. Wyzwania wygasają po 5 minutach.
+cs	Zde se objeví výzvy, pozvánky do místností a žádosti o přátelství. Výzvy vyprší po 5 minutách.
+#Block this player? They can’t send you requests or messages.
+ru	Заблокировать игрока? Он не сможет отправлять вам заявки и сообщения.
+uk	Заблокувати гравця? Він не зможе надсилати вам запити й повідомлення.
+es	¿Bloquear a este jugador? No podrá enviarte solicitudes ni mensajes.
+pt	Bloquear este jogador? Não poderá enviar-lhe pedidos nem mensagens.
+fr	Bloquer ce joueur ? Il ne pourra plus vous envoyer de demandes ni de messages.
+de	Diesen Spieler blockieren? Er kann dir keine Anfragen oder Nachrichten mehr senden.
+it	Bloccare questo giocatore? Non potrà inviarti richieste o messaggi.
+pl	Zablokować tego gracza? Nie będzie mógł wysyłać ci zaproszeń ani wiadomości.
+cs	Zablokovat hráče? Nebude ti moci posílat žádosti ani zprávy.
+#Private messages with players. Links, emails and phone numbers can’t be sent. Messages are kept for 30 days.
+ru	Личные сообщения с игроками. Ссылки, почту и номера телефонов отправлять нельзя. Сообщения хранятся 30 дней.
+uk	Особисті повідомлення з гравцями. Посилання, пошту й номери телефонів надсилати не можна. Повідомлення зберігаються 30 днів.
+es	Mensajes privados con jugadores. No se pueden enviar enlaces, correos ni teléfonos. Los mensajes se guardan 30 días.
+pt	Mensagens privadas com jogadores. Não é possível enviar links, e-mails nem telefones. As mensagens ficam guardadas 30 dias.
+fr	Messages privés avec des joueurs. Liens, e-mails et numéros de téléphone sont interdits. Les messages sont conservés 30 jours.
+de	Private Nachrichten mit Spielern. Links, E-Mails und Telefonnummern können nicht gesendet werden. Nachrichten bleiben 30 Tage.
+it	Messaggi privati con i giocatori. Non si possono inviare link, email o numeri di telefono. I messaggi restano 30 giorni.
+pl	Prywatne wiadomości z graczami. Nie można wysyłać linków, e-maili ani numerów telefonów. Wiadomości są przechowywane 30 dni.
+cs	Soukromé zprávy s hráči. Odkazy, e-maily a telefonní čísla nelze posílat. Zprávy se uchovávají 30 dní.
+#No messages yet
+ru	Пока нет сообщений
+uk	Поки немає повідомлень
+es	Aún no hay mensajes
+pt	Ainda sem mensagens
+fr	Pas encore de messages
+de	Noch keine Nachrichten
+it	Ancora nessun messaggio
+pl	Brak wiadomości
+cs	Zatím žádné zprávy
+#Open a friend and choose Message to start a conversation.
+ru	Откройте друга и выберите «Написать», чтобы начать разговор.
+uk	Відкрийте друга й виберіть «Написати», щоб почати розмову.
+es	Abre un amigo y elige Mensaje para empezar a hablar.
+pt	Abra um amigo e escolha Mensagem para começar a conversar.
+fr	Ouvrez un ami et choisissez Message pour commencer à discuter.
+de	Öffne einen Freund und wähle „Nachricht“, um ein Gespräch zu beginnen.
+it	Apri un amico e scegli Messaggio per iniziare a parlare.
+pl	Otwórz znajomego i wybierz „Wiadomość”, aby zacząć rozmowę.
+cs	Otevři přítele a zvol Zpráva, abys začal konverzaci.
+#Say hello!
+ru	Поздоровайтесь!
+uk	Привітайтеся!
+es	¡Saluda!
+pt	Diga olá!
+fr	Dites bonjour !
+de	Sag hallo!
+it	Saluta!
+pl	Przywitaj się!
+cs	Pozdrav!
+#Players from your latest Arena matches. Rematch within a minute of the end, add them as friends or report bad behaviour.
+ru	Игроки из ваших последних матчей на Арене. Реванш — в течение минуты после конца; можно добавить в друзья или пожаловаться.
+uk	Гравці з ваших останніх матчів на Арені. Реванш — протягом хвилини після кінця; можна додати в друзі або поскаржитися.
+es	Jugadores de tus últimas partidas en la Arena. Pide la revancha en el minuto siguiente, añádelos como amigos o denuncia mal comportamiento.
+pt	Jogadores das suas últimas partidas na Arena. Peça a desforra até um minuto após o fim, adicione-os como amigos ou denuncie mau comportamento.
+fr	Joueurs de vos dernières parties dans l’Arène. Revanche dans la minute qui suit la fin, ajoutez-les en ami ou signalez un mauvais comportement.
+de	Spieler aus deinen letzten Arena-Partien. Revanche innerhalb einer Minute nach dem Ende, als Freund hinzufügen oder schlechtes Verhalten melden.
+it	Giocatori delle tue ultime partite nell’Arena. Rivincita entro un minuto dalla fine, aggiungili agli amici o segnala comportamenti scorretti.
+pl	Gracze z twoich ostatnich meczów na Arenie. Rewanż w ciągu minuty od końca, dodaj ich do znajomych lub zgłoś złe zachowanie.
+cs	Hráči z tvých posledních zápasů v aréně. Odveta do minuty po konci, přidej je mezi přátele nebo nahlas špatné chování.
+#My replays
+ru	Мои повторы
+uk	Мої повтори
+es	Mis repeticiones
+pt	As minhas repetições
+fr	Mes rediffusions
+de	Meine Wiederholungen
+it	I miei replay
+pl	Moje powtórki
+cs	Moje záznamy
+#No recent opponents
+ru	Нет недавних соперников
+uk	Немає нещодавніх суперників
+es	Sin rivales recientes
+pt	Sem adversários recentes
+fr	Aucun adversaire récent
+de	Keine letzten Gegner
+it	Nessun avversario recente
+pl	Brak ostatnich przeciwników
+cs	Žádní nedávní soupeři
+#Play an Arena match and your opponents appear here.
+ru	Сыграйте матч на Арене — здесь появятся ваши соперники.
+uk	Зіграйте матч на Арені — тут з’являться ваші суперники.
+es	Juega una partida en la Arena y aquí aparecerán tus rivales.
+pt	Jogue uma partida na Arena e os seus adversários aparecem aqui.
+fr	Jouez une partie dans l’Arène et vos adversaires apparaîtront ici.
+de	Spiele eine Arena-Partie, dann erscheinen hier deine Gegner.
+it	Gioca una partita nell’Arena e qui compariranno i tuoi avversari.
+pl	Zagraj mecz na Arenie, a tu pojawią się twoi przeciwnicy.
+cs	Zahraj si zápas v aréně a tady se objeví tví soupeři.
+#Open Arena
+ru	Открыть Арену
+uk	Відкрити Арену
+es	Abrir la Arena
+pt	Abrir a Arena
+fr	Ouvrir l’Arène
+de	Arena öffnen
+it	Apri l’Arena
+pl	Otwórz Arenę
+cs	Otevřít arénu
+#Rematch
+ru	Реванш
+uk	Реванш
+es	Revancha
+pt	Desforra
+fr	Revanche
+de	Revanche
+it	Rivincita
+pl	Rewanż
+cs	Odveta
+#Replay
+ru	Повтор
+uk	Повтор
+es	Repetición
+pt	Repetição
+fr	Rediffusion
+de	Wiederholung
+pl	Powtórka
+cs	Záznam
+#Party and local games on this device
+ru	Игры в компании и на этом устройстве
+uk	Ігри в компанії та на цьому пристрої
+es	Partidas en grupo y locales en este dispositivo
+pt	Partidas em grupo e locais neste dispositivo
+fr	Parties de groupe et locales sur cet appareil
+de	Party- und lokale Spiele auf diesem Gerät
+it	Partite di gruppo e locali su questo dispositivo
+pl	Gry imprezowe i lokalne na tym urządzeniu
+cs	Společné a místní hry na tomto zařízení
+#With
+ru	С
+uk	З
+es	Con
+pt	Com
+fr	Avec
+de	Mit
+it	Con
+pl	Z
+cs	S
+#Review
+ru	Разбор
+uk	Розбір
+es	Análisis
+pt	Análise
+fr	Analyse
+de	Analyse
+it	Analisi
+pl	Analiza
+cs	Rozbor
+#Tell the moderators what happened. They see the game and time of your last match together. The player is not told who reported them.
+ru	Расскажите модераторам, что произошло. Они увидят игру и время вашего последнего матча. Игрок не узнает, кто на него пожаловался.
+uk	Розкажіть модераторам, що сталося. Вони побачать гру й час вашого останнього матчу. Гравець не дізнається, хто на нього поскаржився.
+es	Cuenta a los moderadores qué pasó. Verán el juego y la hora de vuestra última partida. El jugador no sabrá quién lo denunció.
+pt	Conte aos moderadores o que aconteceu. Eles veem o jogo e a hora da vossa última partida. O jogador não saberá quem o denunciou.
+fr	Dites aux modérateurs ce qui s’est passé. Ils voient le jeu et l’heure de votre dernière partie ensemble. Le joueur ne saura pas qui l’a signalé.
+de	Erzähl den Moderatoren, was passiert ist. Sie sehen Spiel und Zeit eurer letzten gemeinsamen Partie. Der Spieler erfährt nicht, wer ihn gemeldet hat.
+it	Racconta ai moderatori cosa è successo. Vedranno il gioco e l’ora della vostra ultima partita. Il giocatore non saprà chi lo ha segnalato.
+pl	Opisz moderatorom, co się stało. Zobaczą grę i czas waszego ostatniego meczu. Gracz nie dowie się, kto go zgłosił.
+cs	Popiš moderátorům, co se stalo. Uvidí hru a čas vašeho posledního zápasu. Hráč se nedozví, kdo ho nahlásil.
+#Details (optional)
+ru	Подробности (необязательно)
+uk	Подробиці (необов’язково)
+es	Detalles (opcional)
+pt	Detalhes (opcional)
+fr	Détails (facultatif)
+it	Dettagli (facoltativo)
+pl	Szczegóły (opcjonalnie)
+cs	Podrobnosti (nepovinné)
+#won a {0} match in the Arena
+ru	выиграл(а) матч «{0}» на Арене
+uk	виграв(ла) матч «{0}» на Арені
+es	ganó una partida de {0} en la Arena
+pt	ganhou uma partida de {0} na Arena
+fr	a gagné une partie de {0} dans l’Arène
+de	hat eine Partie {0} in der Arena gewonnen
+it	ha vinto una partita a {0} nell’Arena
+pl	wygrał(a) mecz {0} na Arenie
+cs	vyhrál(a) zápas {0} v aréně
+#won a game of {0}
+ru	выиграл(а) партию в «{0}»
+uk	виграв(ла) партію в «{0}»
+es	ganó una partida de {0}
+pt	ganhou uma partida de {0}
+fr	a gagné une partie de {0}
+de	hat eine Runde {0} gewonnen
+it	ha vinto una partita a {0}
+pl	wygrał(a) partię {0}
+cs	vyhrál(a) hru {0}
+#unlocked “{0}”
+ru	открыл(а) «{0}»
+uk	відкрив(ла) «{0}»
+es	desbloqueó «{0}»
+pt	desbloqueou «{0}»
+fr	a débloqué « {0} »
+de	hat „{0}“ freigeschaltet
+it	ha sbloccato «{0}»
+pl	odblokował(a) „{0}”
+cs	odemkl(a) „{0}“
+#unlocked an achievement
+ru	получил(а) достижение
+uk	отримав(ла) досягнення
+es	desbloqueó un logro
+pt	desbloqueou uma conquista
+fr	a débloqué un succès
+de	hat einen Erfolg freigeschaltet
+it	ha sbloccato un obiettivo
+pl	zdobył(a) osiągnięcie
+cs	získal(a) úspěch
+#joined the club
+ru	вступил(а) в клуб
+uk	вступив(ла) до клубу
+es	se unió al club
+pt	entrou no clube
+fr	a rejoint le club
+de	ist dem Club beigetreten
+it	è entrato/a nel club
+pl	dołączył(a) do klubu
+cs	vstoupil(a) do klubu
+#Your activity is hidden. Friends don’t see your wins and achievements.
+ru	Ваша активность скрыта. Друзья не видят ваших побед и достижений.
+uk	Вашу активність приховано. Друзі не бачать ваших перемог і досягнень.
+es	Tu actividad está oculta. Tus amigos no ven tus victorias ni logros.
+pt	A sua atividade está oculta. Os amigos não veem as suas vitórias nem conquistas.
+fr	Votre activité est masquée. Vos amis ne voient pas vos victoires ni vos succès.
+de	Deine Aktivität ist verborgen. Freunde sehen deine Siege und Erfolge nicht.
+it	La tua attività è nascosta. Gli amici non vedono vittorie e obiettivi.
+pl	Twoja aktywność jest ukryta. Znajomi nie widzą twoich wygranych ani osiągnięć.
+cs	Tvoje aktivita je skrytá. Přátelé nevidí tvé výhry ani úspěchy.
+#What your friends did this week. Your friends see your wins and achievements too; you can hide them in your status settings.
+ru	Чем занимались ваши друзья на этой неделе. Друзья тоже видят ваши победы и достижения; скрыть их можно в настройках статуса.
+uk	Чим займалися ваші друзі цього тижня. Друзі теж бачать ваші перемоги й досягнення; приховати їх можна в налаштуваннях статусу.
+es	Lo que hicieron tus amigos esta semana. Ellos también ven tus victorias y logros; puedes ocultarlos en los ajustes de estado.
+pt	O que os seus amigos fizeram esta semana. Eles também veem as suas vitórias e conquistas; pode ocultá-las nas definições de estado.
+fr	Ce que vos amis ont fait cette semaine. Ils voient aussi vos victoires et vos succès ; vous pouvez les masquer dans les réglages de statut.
+de	Was deine Freunde diese Woche gemacht haben. Sie sehen auch deine Siege und Erfolge; in den Status-Einstellungen kannst du sie verbergen.
+it	Cosa hanno fatto i tuoi amici questa settimana. Anche loro vedono vittorie e obiettivi tuoi; puoi nasconderli nelle impostazioni di stato.
+pl	Co robili twoi znajomi w tym tygodniu. Oni też widzą twoje wygrane i osiągnięcia; możesz je ukryć w ustawieniach statusu.
+cs	Co tento týden dělali tví přátelé. I oni vidí tvé výhry a úspěchy; skrýt je můžeš v nastavení stavu.
+#All quiet for now
+ru	Пока тихо
+uk	Поки тихо
+es	Todo tranquilo por ahora
+pt	Tudo calmo por agora
+fr	Calme plat pour l’instant
+de	Noch alles ruhig
+it	Tutto tranquillo per ora
+pl	Na razie cisza
+cs	Zatím klid
+#When friends win matches, join clubs or unlock achievements, you’ll see it here.
+ru	Когда друзья выигрывают матчи, вступают в клубы или получают достижения, это появится здесь.
+uk	Коли друзі вигравають матчі, вступають до клубів чи отримують досягнення, це з’явиться тут.
+es	Cuando tus amigos ganen partidas, se unan a clubes o desbloqueen logros, lo verás aquí.
+pt	Quando os amigos ganharem partidas, entrarem em clubes ou desbloquearem conquistas, verá aqui.
+fr	Quand vos amis gagnent des parties, rejoignent des clubs ou débloquent des succès, vous le verrez ici.
+de	Wenn Freunde Partien gewinnen, Clubs beitreten oder Erfolge freischalten, siehst du es hier.
+it	Quando i tuoi amici vincono partite, entrano in club o sbloccano obiettivi, lo vedrai qui.
+pl	Gdy znajomi wygrywają mecze, dołączają do klubów lub zdobywają osiągnięcia, zobaczysz to tutaj.
+cs	Až přátelé vyhrají zápas, vstoupí do klubu nebo získají úspěch, uvidíš to tady.
+#Your status
+ru	Ваш статус
+uk	Ваш статус
+es	Tu estado
+pt	O seu estado
+fr	Votre statut
+de	Dein Status
+it	Il tuo stato
+pl	Twój status
+cs	Tvůj stav
+#Only your friends ever see your status. Blocked players and other players never do.
+ru	Ваш статус видят только друзья. Заблокированные и другие игроки — никогда.
+uk	Ваш статус бачать лише друзі. Заблоковані та інші гравці — ніколи.
+es	Solo tus amigos ven tu estado. Los jugadores bloqueados y los demás, nunca.
+pt	Só os seus amigos veem o seu estado. Jogadores bloqueados e outros, nunca.
+fr	Seuls vos amis voient votre statut. Les joueurs bloqués et les autres, jamais.
+de	Nur deine Freunde sehen deinen Status. Blockierte und andere Spieler nie.
+it	Solo i tuoi amici vedono il tuo stato. I giocatori bloccati e gli altri mai.
+pl	Twój status widzą tylko znajomi. Zablokowani i pozostali gracze — nigdy.
+cs	Tvůj stav vidí jen přátelé. Zablokovaní a ostatní hráči nikdy.
+#Online status
+ru	Статус в сети
+uk	Статус у мережі
+es	Estado en línea
+pt	Estado online
+fr	Statut en ligne
+de	Online-Status
+it	Stato online
+pl	Status online
+cs	Stav online
+#Activity
+ru	Активность
+uk	Активність
+es	Actividad
+pt	Atividade
+fr	Activité
+de	Aktivität
+it	Attività
+pl	Aktywność
+cs	Aktivita
+#Challenge notifications
+ru	Уведомления о вызовах
+uk	Сповіщення про виклики
+es	Avisos de desafíos
+pt	Notificações de desafios
+fr	Notifications de défis
+de	Benachrichtigungen bei Herausforderungen
+it	Notifiche delle sfide
+pl	Powiadomienia o wyzwaniach
+cs	Oznámení o výzvách
+#Notifications reach this device when push notifications are switched on in Settings.
+ru	Уведомления приходят на это устройство, если в настройках включены push-уведомления.
+uk	Сповіщення надходять на цей пристрій, якщо в налаштуваннях увімкнено push-сповіщення.
+es	Los avisos llegan a este dispositivo si las notificaciones push están activadas en Ajustes.
+pt	As notificações chegam a este dispositivo quando as notificações push estão ativas nas Definições.
+fr	Les notifications arrivent sur cet appareil si les notifications push sont activées dans les Réglages.
+de	Benachrichtigungen kommen auf diesem Gerät an, wenn Push-Mitteilungen in den Einstellungen aktiviert sind.
+it	Le notifiche arrivano su questo dispositivo se le notifiche push sono attive nelle Impostazioni.
+pl	Powiadomienia trafiają na to urządzenie, gdy w Ustawieniach są włączone powiadomienia push.
+cs	Oznámení přijdou na toto zařízení, když máš v Nastavení zapnutá push oznámení.
+#Your friend code
+ru	Ваш код друга
+uk	Ваш код друга
+es	Tu código de amigo
+pt	O seu código de amigo
+fr	Votre code ami
+de	Dein Freundescode
+it	Il tuo codice amico
+pl	Twój kod znajomego
+cs	Tvůj kód přítele
+#Friends need the Card Universe account server.
+ru	Для друзей нужен сервер аккаунтов Card Universe.
+uk	Для друзів потрібен сервер акаунтів Card Universe.
+es	Los amigos necesitan el servidor de cuentas de Card Universe.
+pt	Os amigos precisam do servidor de contas do Card Universe.
+fr	Les amis nécessitent le serveur de comptes Card Universe.
+de	Freunde brauchen den Card-Universe-Kontoserver.
+it	Gli amici richiedono il server account di Card Universe.
+pl	Znajomi wymagają serwera kont Card Universe.
+cs	Přátelé potřebují server účtů Card Universe.
+#Sign in to see which friends are online, challenge them and watch your replays.
+ru	Войдите, чтобы видеть друзей в сети, вызывать их на матч и смотреть повторы.
+uk	Увійдіть, щоб бачити друзів у мережі, викликати їх на матч і дивитися повтори.
+es	Inicia sesión para ver qué amigos están en línea, desafiarlos y ver tus repeticiones.
+pt	Inicie sessão para ver que amigos estão online, desafiá-los e ver as suas repetições.
+fr	Connectez-vous pour voir vos amis en ligne, les défier et revoir vos parties.
+de	Melde dich an, um zu sehen, welche Freunde online sind, sie herauszufordern und deine Wiederholungen anzusehen.
+it	Accedi per vedere quali amici sono online, sfidarli e guardare i tuoi replay.
+pl	Zaloguj się, aby widzieć znajomych online, wyzywać ich i oglądać powtórki.
+cs	Přihlas se a uvidíš, kdo z přátel je online, můžeš je vyzvat a sledovat záznamy.
+#Verify your email to use friends. Open the link we sent you, then come back.
+ru	Подтвердите почту, чтобы пользоваться друзьями. Откройте ссылку из письма и вернитесь.
+uk	Підтвердьте пошту, щоб користуватися друзями. Відкрийте посилання з листа й поверніться.
+es	Verifica tu correo para usar los amigos. Abre el enlace que te enviamos y vuelve.
+pt	Verifique o seu e-mail para usar os amigos. Abra o link que enviámos e volte.
+fr	Vérifiez votre e-mail pour utiliser les amis. Ouvrez le lien envoyé, puis revenez.
+de	Bestätige deine E-Mail, um Freunde zu nutzen. Öffne den gesendeten Link und komm zurück.
+it	Verifica la tua email per usare gli amici. Apri il link che ti abbiamo inviato, poi torna qui.
+pl	Potwierdź e-mail, aby korzystać ze znajomych. Otwórz wysłany link i wróć.
+cs	Ověř svůj e-mail, abys mohl používat přátele. Otevři odkaz, který jsme poslali, a vrať se.
+#Rematch offered. It starts when your opponent accepts.
+ru	Реванш предложен. Он начнётся, когда соперник согласится.
+uk	Реванш запропоновано. Він почнеться, коли суперник погодиться.
+es	Revancha ofrecida. Empieza cuando tu rival acepte.
+pt	Desforra proposta. Começa quando o adversário aceitar.
+fr	Revanche proposée. Elle commence quand votre adversaire accepte.
+de	Revanche angeboten. Sie startet, wenn dein Gegner annimmt.
+it	Rivincita proposta. Inizia quando l’avversario accetta.
+pl	Zaproponowano rewanż. Zacznie się, gdy przeciwnik się zgodzi.
+cs	Odveta nabídnuta. Začne, až soupeř přijme.
+#Friend removed.
+ru	Друг удалён.
+uk	Друга видалено.
+es	Amigo eliminado.
+pt	Amigo removido.
+fr	Ami retiré.
+de	Freund entfernt.
+it	Amico rimosso.
+pl	Usunięto znajomego.
+cs	Přítel odebrán.
+#Challenge withdrawn.
+ru	Вызов отозван.
+uk	Виклик відкликано.
+es	Desafío retirado.
+pt	Desafio retirado.
+fr	Défi retiré.
+de	Herausforderung zurückgezogen.
+it	Sfida ritirata.
+pl	Wyzwanie wycofane.
+cs	Výzva stažena.
+#Player unblocked.
+ru	Игрок разблокирован.
+uk	Гравця розблоковано.
+es	Jugador desbloqueado.
+pt	Jogador desbloqueado.
+fr	Joueur débloqué.
+de	Spieler freigegeben.
+it	Giocatore sbloccato.
+pl	Gracz odblokowany.
+cs	Hráč odblokován.
+#Friends see what I play
+ru	Друзья видят, во что я играю
+uk	Друзі бачать, у що я граю
+es	Mis amigos ven a qué juego
+pt	Os amigos veem o que jogo
+fr	Mes amis voient à quoi je joue
+de	Freunde sehen, was ich spiele
+it	Gli amici vedono a cosa gioco
+pl	Znajomi widzą, w co gram
+cs	Přátelé vidí, co hraju
+#Hide my activity
+ru	Скрыть мою активность
+uk	Приховати мою активність
+es	Ocultar mi actividad
+pt	Ocultar a minha atividade
+fr	Masquer mon activité
+de	Meine Aktivität verbergen
+it	Nascondi la mia attività
+pl	Ukryj moją aktywność
+cs	Skrýt mou aktivitu
+#In the Arena lobby
+ru	В лобби Арены
+uk	У лобі Арени
+es	En el vestíbulo de la Arena
+pt	No lobby da Arena
+fr	Dans le hall de l’Arène
+de	In der Arena-Lobby
+it	Nella lobby dell’Arena
+pl	W lobby Areny
+cs	V lobby arény
+#Looking at clubs
+ru	Смотрит клубы
+uk	Переглядає клуби
+es	Mirando clubes
+pt	A ver clubes
+fr	Consulte les clubs
+de	Schaut sich Clubs an
+it	Guarda i club
+pl	Przegląda kluby
+cs	Prohlíží kluby
+#Choosing a game
+ru	Выбирает игру
+uk	Обирає гру
+es	Eligiendo un juego
+pt	A escolher um jogo
+fr	Choisit un jeu
+de	Wählt ein Spiel
+it	Sceglie un gioco
+pl	Wybiera grę
+cs	Vybírá hru
+#Reviewing a match
+ru	Разбирает матч
+uk	Розбирає матч
+es	Analizando una partida
+pt	A analisar uma partida
+fr	Analyse une partie
+de	Analysiert eine Partie
+it	Analizza una partita
+pl	Analizuje mecz
+cs	Rozebírá zápas
+#Active
+ru	Активно
+uk	Активно
+es	Activo
+pt	Ativo
+fr	Actif
+de	Aktiv
+it	Attivo
+pl	Aktywne
+cs	Aktivní
+#Draw penalty
+ru	Штраф взятия
+uk	Штраф добору
+es	Penalización de robo
+pt	Penalização de compra
+fr	Pénalité de pioche
+de	Zieh-Strafe
+it	Penalità di pesca
+pl	Kara dobierania
+cs	Trest líznutí
+#Sets
+ru	Наборы
+uk	Набори
+es	Juegos
+pt	Conjuntos
+fr	Séries
+de	Sätze
+it	Set
+pl	Zestawy
+cs	Sady
+#Set {0}
+ru	Набор {0}
+uk	Набір {0}
+es	Juego {0}
+pt	Conjunto {0}
+fr	Série {0}
+de	Satz {0}
+pl	Zestaw {0}
+cs	Sada {0}
+#a card
+ru	карту
+uk	карту
+es	una carta
+pt	uma carta
+fr	une carte
+de	eine Karte
+it	una carta
+pl	kartę
+cs	kartu
+#on pair {0}
+ru	на пару {0}
+uk	на пару {0}
+es	en la pareja {0}
+pt	no par {0}
+fr	sur la paire {0}
+de	auf Paar {0}
+it	sulla coppia {0}
+pl	na parę {0}
+cs	na pár {0}
+#on set {0}
+ru	к набору {0}
+uk	до набору {0}
+es	al juego {0}
+pt	ao conjunto {0}
+fr	sur la série {0}
+de	an Satz {0}
+it	al set {0}
+pl	do zestawu {0}
+cs	k sadě {0}
+#Opponent
+ru	Соперник
+uk	Суперник
+es	Rival
+pt	Adversário
+fr	Adversaire
+de	Gegner
+it	Avversario
+pl	Przeciwnik
+cs	Soupeř
+#No cards left
+ru	Карт не осталось
+uk	Карт не залишилось
+es	Sin cartas
+pt	Sem cartas
+fr	Plus de cartes
+de	Keine Karten mehr
+it	Nessuna carta
+pl	Brak kart
+cs	Žádné karty
+#Cards dealt. Press play to watch the match.
+ru	Карты розданы. Нажмите «Воспроизвести», чтобы смотреть матч.
+uk	Карти роздано. Натисніть «Відтворити», щоб дивитися матч.
+es	Cartas repartidas. Pulsa reproducir para ver la partida.
+pt	Cartas distribuídas. Toque em reproduzir para ver a partida.
+fr	Cartes distribuées. Appuyez sur lecture pour regarder la partie.
+de	Karten verteilt. Drücke Play, um die Partie anzusehen.
+it	Carte distribuite. Premi play per guardare la partita.
+pl	Karty rozdane. Naciśnij odtwórz, aby obejrzeć mecz.
+cs	Karty rozdány. Stiskni přehrát a sleduj zápas.
+#Deal
+ru	Раздача
+uk	Роздача
+es	Reparto
+pt	Distribuição
+fr	Donne
+de	Austeilen
+it	Distribuzione
+pl	Rozdanie
+cs	Rozdání
+#Pause
+ru	Пауза
+uk	Пауза
+es	Pausa
+pt	Pausa
+it	Pausa
+pl	Pauza
+cs	Pauza
+#Shared replay: you see the cards of the player who shared it. Other hands stay hidden.
+ru	Общий повтор: видны карты игрока, который им поделился. Остальные руки скрыты.
+uk	Спільний повтор: видно карти гравця, який ним поділився. Інші руки приховано.
+es	Repetición compartida: ves las cartas del jugador que la compartió. Las demás manos siguen ocultas.
+pt	Repetição partilhada: vê as cartas do jogador que a partilhou. As outras mãos ficam ocultas.
+fr	Rediffusion partagée : vous voyez les cartes du joueur qui l’a partagée. Les autres mains restent cachées.
+de	Geteilte Wiederholung: Du siehst die Karten des Spielers, der sie geteilt hat. Andere Hände bleiben verdeckt.
+it	Replay condiviso: vedi le carte del giocatore che l’ha condiviso. Le altre mani restano nascoste.
+pl	Udostępniona powtórka: widzisz karty gracza, który ją udostępnił. Inne ręce pozostają ukryte.
+cs	Sdílený záznam: vidíš karty hráče, který ho sdílel. Ostatní ruce zůstávají skryté.
+#This replay link is not valid.
+ru	Ссылка на повтор недействительна.
+uk	Посилання на повтор недійсне.
+es	Este enlace de repetición no es válido.
+pt	Este link de repetição não é válido.
+fr	Ce lien de rediffusion n’est pas valide.
+de	Dieser Wiederholungslink ist ungültig.
+it	Questo link al replay non è valido.
+pl	Ten link do powtórki jest nieprawidłowy.
+cs	Tento odkaz na záznam není platný.
+#Replays need the Card Universe account server.
+ru	Для повторов нужен сервер аккаунтов Card Universe.
+uk	Для повторів потрібен сервер акаунтів Card Universe.
+es	Las repeticiones necesitan el servidor de cuentas de Card Universe.
+pt	As repetições precisam do servidor de contas do Card Universe.
+fr	Les rediffusions nécessitent le serveur de comptes Card Universe.
+de	Wiederholungen brauchen den Card-Universe-Kontoserver.
+it	I replay richiedono il server account di Card Universe.
+pl	Powtórki wymagają serwera kont Card Universe.
+cs	Záznamy potřebují server účtů Card Universe.
+#This replay link is no longer available.
+ru	Ссылка на повтор больше не работает.
+uk	Посилання на повтор більше не працює.
+es	Este enlace de repetición ya no está disponible.
+pt	Este link de repetição já não está disponível.
+fr	Ce lien de rediffusion n’est plus disponible.
+de	Dieser Wiederholungslink ist nicht mehr verfügbar.
+it	Questo link al replay non è più disponibile.
+pl	Ten link do powtórki nie jest już dostępny.
+cs	Tento odkaz na záznam už není k dispozici.
+#The game engine could not load.
+ru	Не удалось загрузить игровой движок.
+uk	Не вдалося завантажити ігровий рушій.
+es	No se pudo cargar el motor del juego.
+pt	Não foi possível carregar o motor do jogo.
+fr	Le moteur de jeu n’a pas pu se charger.
+de	Die Spiel-Engine konnte nicht geladen werden.
+it	Impossibile caricare il motore di gioco.
+pl	Nie udało się wczytać silnika gry.
+cs	Herní engine se nepodařilo načíst.
+#Verified replay
+ru	Проверенный повтор
+uk	Перевірений повтор
+es	Repetición verificada
+pt	Repetição verificada
+fr	Rediffusion vérifiée
+de	Geprüfte Wiederholung
+it	Replay verificato
+pl	Zweryfikowana powtórka
+cs	Ověřený záznam
+#This replay may not match the match exactly.
+ru	Повтор может не совпадать с матчем полностью.
+uk	Повтор може не повністю збігатися з матчем.
+es	Esta repetición puede no coincidir exactamente con la partida.
+pt	Esta repetição pode não corresponder exatamente à partida.
+fr	Cette rediffusion peut ne pas correspondre exactement à la partie.
+de	Diese Wiederholung stimmt eventuell nicht genau mit der Partie überein.
+it	Questo replay potrebbe non corrispondere esattamente alla partita.
+pl	Ta powtórka może nie odpowiadać dokładnie meczowi.
+cs	Tento záznam nemusí přesně odpovídat zápasu.
+#Rebuilt from the dealing seed and every move; the final position matches the server’s.
+ru	Восстановлен по зерну раздачи и всем ходам; финальная позиция совпадает с серверной.
+uk	Відновлено за зерном роздачі та всіма ходами; фінальна позиція збігається із серверною.
+es	Reconstruida a partir de la semilla del reparto y cada jugada; la posición final coincide con la del servidor.
+pt	Reconstruída a partir da semente da distribuição e de cada jogada; a posição final coincide com a do servidor.
+fr	Reconstruite à partir de la graine de la donne et de chaque coup ; la position finale correspond à celle du serveur.
+de	Aus dem Mischwert und jedem Zug neu aufgebaut; die Endstellung stimmt mit der des Servers überein.
+it	Ricostruito dal seme della distribuzione e da ogni mossa; la posizione finale coincide con quella del server.
+pl	Odtworzona z ziarna rozdania i każdego ruchu; pozycja końcowa zgadza się z serwerem.
+cs	Sestaveno ze semínka rozdání a všech tahů; konečná pozice odpovídá serveru.
+#All my replays
+ru	Все мои повторы
+uk	Усі мої повтори
+es	Todas mis repeticiones
+pt	Todas as minhas repetições
+fr	Toutes mes rediffusions
+de	Alle meine Wiederholungen
+it	Tutti i miei replay
+pl	Wszystkie moje powtórki
+cs	Všechny mé záznamy
+#Share this replay
+ru	Поделиться повтором
+uk	Поділитися повтором
+es	Compartir esta repetición
+pt	Partilhar esta repetição
+fr	Partager cette rediffusion
+de	Diese Wiederholung teilen
+it	Condividi questo replay
+pl	Udostępnij tę powtórkę
+cs	Sdílet tento záznam
+#Anyone with the link sees the match from your seat only: other hands and names stay hidden. You can stop sharing at any time.
+ru	Любой со ссылкой увидит матч только с вашего места: чужие руки и имена скрыты. Доступ можно закрыть в любой момент.
+uk	Будь-хто з посиланням побачить матч лише з вашого місця: чужі руки й імена приховано. Доступ можна закрити будь-коли.
+es	Quien tenga el enlace verá la partida solo desde tu asiento: las demás manos y nombres siguen ocultos. Puedes dejar de compartir cuando quieras.
+pt	Quem tiver o link vê a partida só do seu lugar: outras mãos e nomes ficam ocultos. Pode deixar de partilhar a qualquer momento.
+fr	Toute personne disposant du lien voit la partie depuis votre place seulement : les autres mains et noms restent cachés. Vous pouvez arrêter le partage à tout moment.
+de	Wer den Link hat, sieht die Partie nur von deinem Platz aus: andere Hände und Namen bleiben verborgen. Du kannst das Teilen jederzeit beenden.
+it	Chi ha il link vede la partita solo dal tuo posto: le altre mani e i nomi restano nascosti. Puoi smettere di condividere in qualsiasi momento.
+pl	Każdy z linkiem zobaczy mecz tylko z twojego miejsca: inne ręce i nazwy pozostają ukryte. Możesz w każdej chwili przestać udostępniać.
+cs	Kdokoli s odkazem uvidí zápas jen z tvého místa: ostatní ruce a jména zůstanou skryté. Sdílení můžeš kdykoli ukončit.
+#Replay link
+ru	Ссылка на повтор
+uk	Посилання на повтор
+es	Enlace de la repetición
+pt	Link da repetição
+fr	Lien de la rediffusion
+de	Wiederholungslink
+it	Link al replay
+pl	Link do powtórki
+cs	Odkaz na záznam
+#Copied
+ru	Скопировано
+uk	Скопійовано
+es	Copiado
+pt	Copiado
+fr	Copié
+de	Kopiert
+it	Copiato
+pl	Skopiowano
+cs	Zkopírováno
+#Stop sharing
+ru	Закрыть доступ
+uk	Закрити доступ
+es	Dejar de compartir
+pt	Deixar de partilhar
+fr	Arrêter le partage
+de	Teilen beenden
+it	Smetti di condividere
+pl	Przestań udostępniać
+cs	Ukončit sdílení
+#Create a share link
+ru	Создать ссылку
+uk	Створити посилання
+es	Crear un enlace
+pt	Criar um link
+fr	Créer un lien de partage
+de	Link zum Teilen erstellen
+it	Crea un link
+pl	Utwórz link
+cs	Vytvořit odkaz
+#Your last {0} Arena matches are kept as replays. Party and solo games keep a move review on this device.
+ru	Последние {0} матчей на Арене сохраняются как повторы. Для игр в компании и соло разбор ходов хранится на этом устройстве.
+uk	Останні {0} матчів на Арені зберігаються як повтори. Для ігор у компанії та соло розбір ходів зберігається на цьому пристрої.
+es	Tus últimas {0} partidas de la Arena se guardan como repeticiones. Las partidas en grupo y en solitario guardan un análisis en este dispositivo.
+pt	As suas últimas {0} partidas na Arena ficam guardadas como repetições. Partidas em grupo e a solo guardam uma análise neste dispositivo.
+fr	Vos {0} dernières parties d’Arène sont conservées en rediffusion. Les parties de groupe et en solo gardent une analyse sur cet appareil.
+de	Deine letzten {0} Arena-Partien werden als Wiederholungen gespeichert. Party- und Solospiele behalten eine Zuganalyse auf diesem Gerät.
+it	Le tue ultime {0} partite nell’Arena restano come replay. Le partite di gruppo e in solitario conservano un’analisi su questo dispositivo.
+pl	Twoje ostatnie {0} meczów na Arenie są zapisywane jako powtórki. Gry imprezowe i solo zachowują analizę ruchów na tym urządzeniu.
+cs	Tvých posledních {0} zápasů v aréně se ukládá jako záznamy. Společné a sólo hry si nechávají rozbor tahů na tomto zařízení.
+#Reviews on this device
+ru	Разборы на этом устройстве
+uk	Розбори на цьому пристрої
+es	Análisis en este dispositivo
+pt	Análises neste dispositivo
+fr	Analyses sur cet appareil
+de	Analysen auf diesem Gerät
+it	Analisi su questo dispositivo
+pl	Analizy na tym urządzeniu
+cs	Rozbory na tomto zařízení
+#No replays yet. Finish an Arena match and it appears here.
+ru	Повторов пока нет. Завершите матч на Арене — и он появится здесь.
+uk	Повторів поки немає. Завершіть матч на Арені — і він з’явиться тут.
+es	Aún no hay repeticiones. Termina una partida en la Arena y aparecerá aquí.
+pt	Ainda sem repetições. Termine uma partida na Arena e ela aparece aqui.
+fr	Pas encore de rediffusion. Terminez une partie d’Arène et elle apparaîtra ici.
+de	Noch keine Wiederholungen. Beende eine Arena-Partie, dann erscheint sie hier.
+it	Ancora nessun replay. Termina una partita nell’Arena e comparirà qui.
+pl	Brak powtórek. Zakończ mecz na Arenie, a pojawi się tutaj.
+cs	Zatím žádné záznamy. Dokonči zápas v aréně a objeví se tady.
+#Loading replay…
+ru	Загрузка повтора…
+uk	Завантаження повтору…
+es	Cargando repetición…
+pt	A carregar repetição…
+fr	Chargement de la rediffusion…
+de	Wiederholung wird geladen…
+it	Caricamento del replay…
+pl	Wczytywanie powtórki…
+cs	Načítání záznamu…
+#Loading replays…
+ru	Загрузка повторов…
+uk	Завантаження повторів…
+es	Cargando repeticiones…
+pt	A carregar repetições…
+fr	Chargement des rediffusions…
+de	Wiederholungen werden geladen…
+it	Caricamento dei replay…
+pl	Wczytywanie powtórek…
+cs	Načítání záznamů…
+#Sign in with a verified account to watch your replays.
+ru	Войдите в подтверждённый аккаунт, чтобы смотреть повторы.
+uk	Увійдіть у підтверджений акаунт, щоб дивитися повтори.
+es	Inicia sesión con una cuenta verificada para ver tus repeticiones.
+pt	Inicie sessão numa conta verificada para ver as suas repetições.
+fr	Connectez-vous avec un compte vérifié pour voir vos rediffusions.
+de	Melde dich mit einem bestätigten Konto an, um deine Wiederholungen anzusehen.
+it	Accedi con un account verificato per guardare i tuoi replay.
+pl	Zaloguj się na zweryfikowane konto, aby oglądać powtórki.
+cs	Přihlas se ověřeným účtem a sleduj své záznamy.
+#This replay is not available.
+ru	Этот повтор недоступен.
+uk	Цей повтор недоступний.
+es	Esta repetición no está disponible.
+pt	Esta repetição não está disponível.
+fr	Cette rediffusion n’est pas disponible.
+de	Diese Wiederholung ist nicht verfügbar.
+it	Questo replay non è disponibile.
+pl	Ta powtórka jest niedostępna.
+cs	Tento záznam není k dispozici.
+#Friend match
+ru	Матч с другом
+uk	Матч із другом
+es	Partida con amigo
+pt	Partida com amigo
+fr	Match entre amis
+de	Freundesmatch
+it	Partita tra amici
+pl	Mecz ze znajomym
+cs	Zápas s přítelem
+#Cup match
+ru	Кубковый матч
+uk	Кубковий матч
+es	Partida de copa
+pt	Partida da taça
+fr	Match de coupe
+de	Pokalspiel
+it	Partita di coppa
+pl	Mecz pucharowy
+cs	Pohárový zápas
+#Weekend cup
+ru	Кубок выходных
+uk	Кубок вихідних
+es	Copa de fin de semana
+pt	Taça de fim de semana
+fr	Coupe du week-end
+de	Wochenend-Pokal
+it	Coppa del weekend
+pl	Puchar weekendowy
+cs	Víkendový pohár
+#MATCH READY
+ru	МАТЧ ГОТОВ
+uk	МАТЧ ГОТОВИЙ
+es	PARTIDA LISTA
+pt	PARTIDA PRONTA
+fr	MATCH PRÊT
+de	MATCH BEREIT
+it	PARTITA PRONTA
+pl	MECZ GOTOWY
+cs	ZÁPAS PŘIPRAVEN
+#{0} in the Arena
+ru	{0} на Арене
+uk	{0} на Арені
+es	{0} en la Arena
+pt	{0} na Arena
+fr	{0} dans l’Arène
+de	{0} in der Arena
+it	{0} nell’Arena
+pl	{0} na Arenie
+cs	{0} v Aréně
+#Later
+ru	Позже
+uk	Пізніше
+es	Más tarde
+pt	Mais tarde
+fr	Plus tard
+de	Später
+it	Più tardi
+pl	Później
+cs	Později
+#Arena match · {0}
+ru	Матч на Арене · {0}
+uk	Матч на Арені · {0}
+es	Partida de Arena · {0}
+pt	Partida na Arena · {0}
+fr	Match d’Arène · {0}
+de	Arena-Match · {0}
+it	Partita nell’Arena · {0}
+pl	Mecz na Arenie · {0}
+cs	Zápas v Aréně · {0}
+#INVITATION
+ru	ПРИГЛАШЕНИЕ
+uk	ЗАПРОШЕННЯ
+es	INVITACIÓN
+pt	CONVITE
+de	EINLADUNG
+it	INVITO
+pl	ZAPROSZENIE
+cs	POZVÁNKA
+#invites you
+ru	приглашает вас
+uk	запрошує вас
+es	te invita
+pt	convida-te
+fr	vous invite
+de	lädt dich ein
+it	ti invita
+pl	zaprasza cię
+cs	tě zve
+#challenges you
+ru	вызывает вас
+uk	викликає вас
+es	te desafía
+pt	desafia-te
+fr	vous défie
+de	fordert dich heraus
+it	ti sfida
+pl	wyzywa cię
+cs	tě vyzývá
+#Invitation sent to {0}. They have 5 minutes to join.
+ru	Приглашение отправлено: {0}. У него есть 5 минут, чтобы присоединиться.
+uk	Запрошення надіслано: {0}. Має 5 хвилин, щоб приєднатися.
+es	Invitación enviada a {0}. Tiene 5 minutos para unirse.
+pt	Convite enviado a {0}. Tem 5 minutos para entrar.
+fr	Invitation envoyée à {0}. Il a 5 minutes pour rejoindre.
+de	Einladung an {0} gesendet. Es bleiben 5 Minuten zum Beitreten.
+it	Invito inviato a {0}. Ha 5 minuti per entrare.
+pl	Zaproszenie wysłane do: {0}. Ma 5 minut, by dołączyć.
+cs	Pozvánka odeslána: {0}. Na připojení má 5 minut.
+#your friend
+ru	ваш друг
+uk	ваш друг
+es	tu amigo
+pt	o teu amigo
+fr	votre ami
+de	dein Freund
+it	il tuo amico
+pl	twój znajomy
+cs	tvůj přítel
+#You’re offline. We’ll reconnect as soon as the internet is back. Your seat is reserved.
+ru	Нет сети. Мы переподключимся, как только интернет вернётся. Ваше место сохранено.
+uk	Немає мережі. Ми перепідключимося, щойно інтернет повернеться. Ваше місце збережено.
+es	Sin conexión. Volveremos a conectar en cuanto vuelva internet. Tu asiento está reservado.
+pt	Sem ligação. Voltamos a ligar assim que a internet voltar. O teu lugar está reservado.
+fr	Vous êtes hors ligne. Reconnexion dès le retour d’internet. Votre place est réservée.
+de	Du bist offline. Wir verbinden neu, sobald das Internet zurück ist. Dein Platz bleibt reserviert.
+it	Sei offline. Ci ricollegheremo appena torna internet. Il tuo posto è riservato.
+pl	Jesteś offline. Połączymy ponownie, gdy wróci internet. Twoje miejsce jest zarezerwowane.
+cs	Jsi offline. Znovu se připojíme, jakmile bude internet zpět. Tvé místo je rezervováno.
+#They get a notification with room {0}. Invitations expire in 5 minutes.
+ru	Друг получит уведомление с комнатой {0}. Приглашения действуют 5 минут.
+uk	Друг отримає сповіщення з кімнатою {0}. Запрошення діють 5 хвилин.
+es	Recibirá un aviso con la sala {0}. Las invitaciones caducan en 5 minutos.
+pt	Recebe uma notificação com a sala {0}. Os convites expiram em 5 minutos.
+fr	Il reçoit une notification avec le salon {0}. Les invitations expirent après 5 minutes.
+de	Es kommt eine Benachrichtigung mit Raum {0}. Einladungen laufen nach 5 Minuten ab.
+it	Riceverà una notifica con la stanza {0}. Gli inviti scadono dopo 5 minuti.
+pl	Otrzyma powiadomienie z pokojem {0}. Zaproszenia wygasają po 5 minutach.
+cs	Dostane upozornění s místností {0}. Pozvánky vyprší za 5 minut.
+#Loading friends…
+ru	Загрузка друзей…
+uk	Завантаження друзів…
+es	Cargando amigos…
+pt	A carregar amigos…
+fr	Chargement des amis…
+de	Freunde werden geladen…
+it	Caricamento amici…
+pl	Wczytywanie znajomych…
+cs	Načítám přátele…
+#Add friends in Arena or on the Friends page to invite them here.
+ru	Добавьте друзей на Арене или на странице «Друзья», чтобы приглашать их сюда.
+uk	Додайте друзів на Арені або на сторінці «Друзі», щоб запрошувати їх сюди.
+es	Añade amigos en la Arena o en la página Amigos para invitarlos aquí.
+pt	Adiciona amigos na Arena ou na página Amigos para os convidares aqui.
+fr	Ajoutez des amis dans l’Arène ou sur la page Amis pour les inviter ici.
+de	Füge Freunde in der Arena oder auf der Freunde-Seite hinzu, um sie hierher einzuladen.
+it	Aggiungi amici nell’Arena o nella pagina Amici per invitarli qui.
+pl	Dodaj znajomych na Arenie lub na stronie Znajomi, aby ich tu zapraszać.
+cs	Přidej si přátele v Aréně nebo na stránce Přátelé a zvi je sem.
+#Open Friends
+ru	Открыть «Друзья»
+uk	Відкрити «Друзі»
+es	Abrir Amigos
+pt	Abrir Amigos
+fr	Ouvrir Amis
+de	Freunde öffnen
+it	Apri Amici
+pl	Otwórz Znajomych
+cs	Otevřít Přátele
+#Ochko
+ru	Очко
+uk	Очко
+pl	Oczko
+cs	Očko
+#Thousand
+ru	Тысяча
+uk	Тисяча
+es	Mil
+pt	Mil
+fr	Mille
+de	Tausend
+it	Mille
+pl	Tysiąc
+cs	Tisíc
+#Waiting for your opponent… {0}
+ru	Ждём соперника… {0}
+uk	Чекаємо на суперника… {0}
+es	Esperando a tu rival… {0}
+pt	À espera do adversário… {0}
+fr	En attente de votre adversaire… {0}
+de	Warte auf deinen Gegner… {0}
+it	In attesa dell’avversario… {0}
+pl	Czekamy na przeciwnika… {0}
+cs	Čekáme na soupeře… {0}
+#Your opponent wants a rematch! {0}
+ru	Соперник хочет реванш! {0}
+uk	Суперник хоче реванш! {0}
+es	¡Tu rival quiere la revancha! {0}
+pt	O adversário quer desforra! {0}
+fr	Votre adversaire veut une revanche ! {0}
+de	Dein Gegner will eine Revanche! {0}
+it	L’avversario vuole la rivincita! {0}
+pl	Przeciwnik chce rewanżu! {0}
+cs	Soupeř chce odvetu! {0}
+#You’re offline. Reconnecting when the internet is back — your seat is kept for the turn timer.
+ru	Нет сети. Переподключимся, когда интернет вернётся, — место сохраняется на время таймера хода.
+uk	Немає мережі. Перепідключимося, коли інтернет повернеться, — місце зберігається на час таймера ходу.
+es	Sin conexión. Reconectaremos cuando vuelva internet: tu asiento se guarda mientras dure el temporizador del turno.
+pt	Sem ligação. Voltamos a ligar quando a internet voltar — o teu lugar fica guardado durante o tempo da jogada.
+fr	Vous êtes hors ligne. Reconnexion au retour d’internet — votre place est gardée pendant le minuteur du tour.
+de	Du bist offline. Neuverbindung, sobald das Internet zurück ist — dein Platz bleibt für die Zugzeit erhalten.
+it	Sei offline. Ci ricollegheremo quando torna internet: il posto resta tuo per il tempo del turno.
+pl	Jesteś offline. Połączymy ponownie, gdy wróci internet — miejsce czeka przez czas tury.
+cs	Jsi offline. Znovu se připojíme, až bude internet zpět — místo ti zůstane po dobu tahu.
+#Reconnecting… Your seat is kept for the turn timer.
+ru	Переподключение… Место сохраняется на время таймера хода.
+uk	Перепідключення… Місце зберігається на час таймера ходу.
+es	Reconectando… Tu asiento se guarda mientras dure el temporizador del turno.
+pt	A voltar a ligar… O teu lugar fica guardado durante o tempo da jogada.
+fr	Reconnexion… Votre place est gardée pendant le minuteur du tour.
+de	Verbinde neu… Dein Platz bleibt für die Zugzeit erhalten.
+it	Riconnessione… Il posto resta tuo per il tempo del turno.
+pl	Ponowne łączenie… Miejsce czeka przez czas tury.
+cs	Znovu se připojuji… Místo ti zůstane po dobu tahu.
+#Back online
+ru	Снова в сети
+uk	Знову в мережі
+es	De nuevo en línea
+pt	De volta online
+fr	De retour en ligne
+de	Wieder online
+it	Di nuovo online
+pl	Znów online
+cs	Opět online
+#Rematch starting…
+ru	Реванш начинается…
+uk	Реванш починається…
+es	Empieza la revancha…
+pt	A desforra vai começar…
+fr	La revanche commence…
+de	Revanche startet…
+it	La rivincita sta per iniziare…
+pl	Rewanż się zaczyna…
+cs	Odveta začíná…
+#No rematch this time.
+ru	В этот раз без реванша.
+uk	Цього разу без реваншу.
+es	Esta vez no hay revancha.
+pt	Desta vez não há desforra.
+fr	Pas de revanche cette fois.
+de	Diesmal keine Revanche.
+it	Niente rivincita questa volta.
+pl	Tym razem bez rewanżu.
+cs	Tentokrát bez odvety.
+#Watch replay
+ru	Смотреть повтор
+uk	Дивитися повтор
+es	Ver repetición
+pt	Ver repetição
+fr	Voir le replay
+de	Wiederholung ansehen
+it	Guarda il replay
+pl	Obejrzyj powtórkę
+cs	Přehrát záznam
+#FRIENDS
+ru	ДРУЗЬЯ
+uk	ДРУЗІ
+es	AMIGOS
+pt	AMIGOS
+fr	AMIS
+de	FREUNDE
+it	AMICI
+pl	ZNAJOMI
+cs	PŘÁTELÉ
+#Play with your friends
+ru	Играйте с друзьями
+uk	Грайте з друзями
+es	Juega con tus amigos
+pt	Joga com os teus amigos
+fr	Jouez avec vos amis
+de	Spiel mit deinen Freunden
+it	Gioca con i tuoi amici
+pl	Graj ze znajomymi
+cs	Hraj s přáteli
+#See who is online, challenge friends to a match, invite them to a party room and watch your replays.
+ru	Смотрите, кто в сети, вызывайте друзей на матч, приглашайте их в комнату и пересматривайте свои партии.
+uk	Дивіться, хто в мережі, викликайте друзів на матч, запрошуйте їх до кімнати й переглядайте свої партії.
+es	Mira quién está en línea, desafía a tus amigos, invítalos a una sala y mira tus repeticiones.
+pt	Vê quem está online, desafia amigos para uma partida, convida-os para uma sala e vê as tuas repetições.
+fr	Voyez qui est en ligne, défiez vos amis, invitez-les dans un salon et regardez vos replays.
+de	Sieh, wer online ist, fordere Freunde heraus, lade sie in einen Partyraum ein und sieh dir deine Wiederholungen an.
+it	Guarda chi è online, sfida gli amici, invitali in una stanza e rivedi i tuoi replay.
+pl	Zobacz, kto jest online, wyzywaj znajomych na mecz, zapraszaj ich do pokoju i oglądaj powtórki.
+cs	Podívej se, kdo je online, vyzvi přátele k zápasu, pozvi je do místnosti a sleduj své záznamy.
+#Sign in to see your friends
+ru	Войдите, чтобы увидеть друзей
+uk	Увійдіть, щоб побачити друзів
+es	Inicia sesión para ver a tus amigos
+pt	Inicia sessão para veres os teus amigos
+fr	Connectez-vous pour voir vos amis
+de	Melde dich an, um deine Freunde zu sehen
+it	Accedi per vedere i tuoi amici
+pl	Zaloguj się, aby zobaczyć znajomych
+cs	Přihlas se a uvidíš své přátele
+#Inbox
+ru	Входящие
+uk	Вхідні
+es	Bandeja
+pt	Caixa de entrada
+fr	Boîte de réception
+de	Posteingang
+it	In arrivo
+pl	Skrzynka
+cs	Doručené
+#Recent
+ru	Недавние
+uk	Нещодавні
+es	Recientes
+pt	Recentes
+fr	Récents
+de	Zuletzt
+it	Recenti
+pl	Ostatnie
+cs	Nedávné
+#Your status and privacy
+ru	Ваш статус и приватность
+uk	Ваш статус і приватність
+es	Tu estado y privacidad
+pt	O teu estado e privacidade
+fr	Votre statut et confidentialité
+de	Dein Status und Datenschutz
+it	Il tuo stato e la privacy
+pl	Twój status i prywatność
+cs	Tvůj stav a soukromí
+#Friends sections
+ru	Разделы друзей
+uk	Розділи друзів
+es	Secciones de amigos
+pt	Secções de amigos
+fr	Sections des amis
+de	Freunde-Bereiche
+it	Sezioni amici
+pl	Sekcje znajomych
+cs	Sekce přátel
+#Search friends
+ru	Поиск друзей
+uk	Пошук друзів
+es	Buscar amigos
+pt	Procurar amigos
+fr	Rechercher des amis
+de	Freunde suchen
+it	Cerca amici
+pl	Szukaj znajomych
+cs	Hledat přátele
+#All conversations
+ru	Все диалоги
+uk	Усі розмови
+es	Todas las conversaciones
+pt	Todas as conversas
+fr	Toutes les conversations
+de	Alle Unterhaltungen
+it	Tutte le conversazioni
+pl	Wszystkie rozmowy
+cs	Všechny konverzace
+#More
+ru	Ещё
+uk	Ще
+es	Más
+pt	Mais
+fr	Plus
+de	Mehr
+it	Altro
+pl	Więcej
+cs	Více
+#Replays
+ru	Повторы
+uk	Повтори
+es	Repeticiones
+pt	Repetições
+de	Wiederholungen
+it	Replay
+pl	Powtórki
+cs	Záznamy
+#Seat
+ru	Место
+uk	Місце
+es	Asiento
+pt	Lugar
+fr	Place
+de	Platz
+it	Posto
+pl	Miejsce
+cs	Místo
+#Replay controls
+ru	Управление повтором
+uk	Керування повтором
+es	Controles de repetición
+pt	Controlos da repetição
+fr	Commandes du replay
+de	Wiedergabesteuerung
+it	Controlli del replay
+pl	Sterowanie powtórką
+cs	Ovládání záznamu
+#First move
+ru	Первый ход
+uk	Перший хід
+es	Primera jugada
+pt	Primeira jogada
+fr	Premier coup
+de	Erster Zug
+it	Prima mossa
+pl	Pierwszy ruch
+cs	První tah
+#Previous move
+ru	Предыдущий ход
+uk	Попередній хід
+es	Jugada anterior
+pt	Jogada anterior
+fr	Coup précédent
+de	Vorheriger Zug
+it	Mossa precedente
+pl	Poprzedni ruch
+cs	Předchozí tah
+#Next move
+ru	Следующий ход
+uk	Наступний хід
+es	Siguiente jugada
+pt	Jogada seguinte
+fr	Coup suivant
+de	Nächster Zug
+it	Mossa successiva
+pl	Następny ruch
+cs	Další tah
+#Last move
+ru	Последний ход
+uk	Останній хід
+es	Última jugada
+pt	Última jogada
+fr	Dernier coup
+de	Letzter Zug
+it	Ultima mossa
+pl	Ostatni ruch
+cs	Poslední tah
+#Speed
+ru	Скорость
+uk	Швидкість
+es	Velocidad
+pt	Velocidade
+fr	Vitesse
+de	Tempo
+it	Velocità
+pl	Prędkość
+cs	Rychlost
+#Unpinned.
+ru	Откреплено.
+uk	Відкріплено.
+es	Desfijado.
+pt	Desafixado.
+fr	Désépinglé.
+de	Losgelöst.
+it	Sbloccato dall’alto.
+pl	Odpięto.
+cs	Odepnuto.
+#Pinned to the top.
+ru	Закреплено наверху.
+uk	Закріплено вгорі.
+es	Fijado arriba.
+pt	Afixado no topo.
+fr	Épinglé en haut.
+de	Oben angeheftet.
+it	Fissato in alto.
+pl	Przypięto na górze.
+cs	Připnuto nahoru.
+#You are now friends!
+ru	Теперь вы друзья!
+uk	Тепер ви друзі!
+es	¡Ahora sois amigos!
+pt	Agora são amigos!
+fr	Vous êtes maintenant amis !
+de	Ihr seid jetzt Freunde!
+it	Ora siete amici!
+pl	Jesteście teraz znajomymi!
+cs	Teď jste přátelé!
+#Declined.
+ru	Отклонено.
+uk	Відхилено.
+es	Rechazado.
+pt	Recusado.
+fr	Refusé.
+de	Abgelehnt.
+it	Rifiutato.
+pl	Odrzucono.
+cs	Odmítnuto.
+#You already reported this player. Moderators will look at it.
+ru	Вы уже пожаловались на этого игрока. Модераторы посмотрят.
+uk	Ви вже поскаржилися на цього гравця. Модератори перевірять.
+es	Ya denunciaste a este jugador. Los moderadores lo revisarán.
+pt	Já denunciaste este jogador. Os moderadores vão analisar.
+fr	Vous avez déjà signalé ce joueur. Les modérateurs vont regarder.
+de	Du hast diesen Spieler bereits gemeldet. Die Moderation sieht es sich an.
+it	Hai già segnalato questo giocatore. I moderatori controlleranno.
+pl	Już zgłoszono tego gracza. Moderatorzy to sprawdzą.
+cs	Tohoto hráče už jsi nahlásil. Moderátoři to prověří.
+#Thank you. Moderators will look at your report.
+ru	Спасибо. Модераторы рассмотрят вашу жалобу.
+uk	Дякуємо. Модератори розглянуть вашу скаргу.
+es	Gracias. Los moderadores revisarán tu denuncia.
+pt	Obrigado. Os moderadores vão analisar a tua denúncia.
+fr	Merci. Les modérateurs examineront votre signalement.
+de	Danke. Die Moderation prüft deine Meldung.
+it	Grazie. I moderatori esamineranno la tua segnalazione.
+pl	Dziękujemy. Moderatorzy sprawdzą zgłoszenie.
+cs	Děkujeme. Moderátoři tvé nahlášení prověří.
+#Could not load replays.
+ru	Не удалось загрузить повторы.
+uk	Не вдалося завантажити повтори.
+es	No se pudieron cargar las repeticiones.
+pt	Não foi possível carregar as repetições.
+fr	Impossible de charger les replays.
+de	Wiederholungen konnten nicht geladen werden.
+it	Impossibile caricare i replay.
+pl	Nie udało się wczytać powtórek.
+cs	Záznamy se nepodařilo načíst.
+#Could not send the invitation.
+ru	Не удалось отправить приглашение.
+uk	Не вдалося надіслати запрошення.
+es	No se pudo enviar la invitación.
+pt	Não foi possível enviar o convite.
+fr	Impossible d’envoyer l’invitation.
+de	Die Einladung konnte nicht gesendet werden.
+it	Impossibile inviare l’invito.
+pl	Nie udało się wysłać zaproszenia.
+cs	Pozvánku se nepodařilo odeslat.
+#Can’t reach your account right now.
+ru	Сейчас не удаётся связаться с вашим аккаунтом.
+uk	Зараз не вдається зв’язатися з вашим акаунтом.
+es	Ahora no se puede acceder a tu cuenta.
+pt	Neste momento não é possível aceder à tua conta.
+fr	Votre compte est injoignable pour le moment.
+de	Dein Konto ist gerade nicht erreichbar.
+it	Al momento non riusciamo a raggiungere il tuo account.
+pl	Nie można teraz połączyć się z kontem.
+cs	K tvému účtu se teď nelze připojit.
+#Accept rematch
+ru	Принять реванш
+uk	Прийняти реванш
+es	Aceptar revancha
+pt	Aceitar desforra
+fr	Accepter la revanche
+de	Revanche annehmen
+it	Accetta la rivincita
+pl	Przyjmij rewanż
+cs	Přijmout odvetu
+#Arena opponent
+ru	Соперник на Арене
+uk	Суперник на Арені
+es	Rival de la Arena
+pt	Adversário da Arena
+fr	Adversaire d’Arène
+de	Arena-Gegner
+it	Avversario nell’Arena
+pl	Przeciwnik z Areny
+cs	Soupeř z Arény
+#Invalid match.
+ru	Неверный матч.
+uk	Неправильний матч.
+es	Partida no válida.
+pt	Partida inválida.
+fr	Match invalide.
+de	Ungültiges Match.
+it	Partita non valida.
+pl	Nieprawidłowy mecz.
+cs	Neplatný zápas.
+#Not your match.
+ru	Это не ваш матч.
+uk	Це не ваш матч.
+es	No es tu partida.
+pt	Não é a tua partida.
+fr	Ce n’est pas votre match.
+de	Nicht dein Match.
+it	Non è la tua partita.
+pl	To nie twój mecz.
+cs	To není tvůj zápas.
+#This match is still being played.
+ru	Этот матч ещё идёт.
+uk	Цей матч ще триває.
+es	Esta partida aún se está jugando.
+pt	Esta partida ainda está a decorrer.
+fr	Ce match est encore en cours.
+de	Dieses Match läuft noch.
+it	Questa partita è ancora in corso.
+pl	Ten mecz jeszcze trwa.
+cs	Tento zápas ještě probíhá.
+#Cup matches can’t be replayed with a rematch.
+ru	Для кубковых матчей реванш недоступен.
+uk	Для кубкових матчів реванш недоступний.
+es	Las partidas de copa no admiten revancha.
+pt	As partidas da taça não permitem desforra.
+fr	Pas de revanche pour les matchs de coupe.
+de	Pokalspiele haben keine Revanche.
+it	Le partite di coppa non prevedono rivincita.
+pl	Mecze pucharowe nie mają rewanżu.
+cs	Pohárové zápasy nemají odvetu.
+#The rematch offer has expired.
+ru	Предложение реванша истекло.
+uk	Пропозиція реваншу закінчилася.
+es	La oferta de revancha ha caducado.
+pt	A proposta de desforra expirou.
+fr	L’offre de revanche a expiré.
+de	Das Revanche-Angebot ist abgelaufen.
+it	L’offerta di rivincita è scaduta.
+pl	Propozycja rewanżu wygasła.
+cs	Nabídka odvety vypršela.
+#Your opponent declined the rematch.
+ru	Соперник отказался от реванша.
+uk	Суперник відмовився від реваншу.
+es	Tu rival rechazó la revancha.
+pt	O adversário recusou a desforra.
+fr	Votre adversaire a refusé la revanche.
+de	Dein Gegner hat die Revanche abgelehnt.
+it	L’avversario ha rifiutato la rivincita.
+pl	Przeciwnik odrzucił rewanż.
+cs	Soupeř odvetu odmítl.
+#Finish your current online match or search first.
+ru	Сначала завершите текущий онлайн-матч или поиск.
+uk	Спершу завершіть поточний онлайн-матч або пошук.
+es	Primero termina tu partida en línea o búsqueda actual.
+pt	Termina primeiro a partida online ou a procura atual.
+fr	Terminez d’abord votre match en ligne ou votre recherche.
+de	Beende zuerst dein aktuelles Online-Match oder deine Suche.
+it	Prima termina la partita online o la ricerca in corso.
+pl	Najpierw zakończ obecny mecz online lub wyszukiwanie.
+cs	Nejdřív dokonči aktuální online zápas nebo hledání.
+#Your opponent is busy right now.
+ru	Соперник сейчас занят.
+uk	Суперник зараз зайнятий.
+es	Tu rival está ocupado ahora.
+pt	O adversário está ocupado agora.
+fr	Votre adversaire est occupé pour le moment.
+de	Dein Gegner ist gerade beschäftigt.
+it	L’avversario è occupato in questo momento.
+pl	Przeciwnik jest teraz zajęty.
+cs	Soupeř je teď zaneprázdněn.
+#Challenge a friend.
+ru	Вызовите друга.
+uk	Викличте друга.
+es	Desafía a un amigo.
+pt	Desafia um amigo.
+fr	Défiez un ami.
+de	Fordere einen Freund heraus.
+it	Sfida un amico.
+pl	Wyzwij znajomego.
+cs	Vyzvi přítele.
+#Choose a game.
+ru	Выберите игру.
+uk	Оберіть гру.
+es	Elige un juego.
+pt	Escolhe um jogo.
+fr	Choisissez un jeu.
+de	Wähle ein Spiel.
+it	Scegli un gioco.
+pl	Wybierz grę.
+cs	Vyber hru.
+#Leave your private table first.
+ru	Сначала покиньте частный стол.
+uk	Спершу залиште приватний стіл.
+es	Primero sal de tu mesa privada.
+pt	Sai primeiro da tua mesa privada.
+fr	Quittez d’abord votre table privée.
+de	Verlasse zuerst deinen privaten Tisch.
+it	Prima lascia il tuo tavolo privato.
+pl	Najpierw opuść prywatny stół.
+cs	Nejdřív opusť soukromý stůl.
+#Your friend is busy right now.
+ru	Ваш друг сейчас занят.
+uk	Ваш друг зараз зайнятий.
+es	Tu amigo está ocupado ahora.
+pt	O teu amigo está ocupado agora.
+fr	Votre ami est occupé pour le moment.
+de	Dein Freund ist gerade beschäftigt.
+it	Il tuo amico è occupato in questo momento.
+pl	Twój znajomy jest teraz zajęty.
+cs	Tvůj přítel je teď zaneprázdněn.
+#Your friend has too many invitations.
+ru	У вашего друга слишком много приглашений.
+uk	У вашого друга забагато запрошень.
+es	Tu amigo tiene demasiadas invitaciones.
+pt	O teu amigo tem demasiados convites.
+fr	Votre ami a trop d’invitations.
+de	Dein Freund hat zu viele Einladungen.
+it	Il tuo amico ha troppi inviti.
+pl	Twój znajomy ma za dużo zaproszeń.
+cs	Tvůj přítel má příliš mnoho pozvánek.
+#Open a party room first.
+ru	Сначала откройте комнату.
+uk	Спершу відкрийте кімнату.
+es	Primero abre una sala.
+pt	Abre primeiro uma sala.
+fr	Ouvrez d’abord un salon.
+de	Öffne zuerst einen Partyraum.
+it	Prima apri una stanza.
+pl	Najpierw otwórz pokój.
+cs	Nejdřív otevři místnost.
+#Invalid game.
+ru	Неверная игра.
+uk	Неправильна гра.
+es	Juego no válido.
+pt	Jogo inválido.
+fr	Jeu invalide.
+de	Ungültiges Spiel.
+it	Gioco non valido.
+pl	Nieprawidłowa gra.
+cs	Neplatná hra.
+#Choose how to play.
+ru	Выберите, как играть.
+uk	Оберіть, як грати.
+es	Elige cómo jugar.
+pt	Escolhe como jogar.
+fr	Choisissez comment jouer.
+de	Wähle, wie du spielen willst.
+it	Scegli come giocare.
+pl	Wybierz, jak grać.
+cs	Vyber, jak hrát.
+#Invitation expired.
+ru	Приглашение истекло.
+uk	Запрошення закінчилося.
+es	La invitación ha caducado.
+pt	O convite expirou.
+fr	L’invitation a expiré.
+de	Die Einladung ist abgelaufen.
+it	L’invito è scaduto.
+pl	Zaproszenie wygasło.
+cs	Pozvánka vypršela.
+#Replay not found.
+ru	Повтор не найден.
+uk	Повтор не знайдено.
+es	Repetición no encontrada.
+pt	Repetição não encontrada.
+fr	Replay introuvable.
+de	Wiederholung nicht gefunden.
+it	Replay non trovato.
+pl	Nie znaleziono powtórki.
+cs	Záznam nenalezen.
+#Could not make a link. Try again.
+ru	Не удалось создать ссылку. Попробуйте ещё раз.
+uk	Не вдалося створити посилання. Спробуйте ще раз.
+es	No se pudo crear el enlace. Inténtalo de nuevo.
+pt	Não foi possível criar a ligação. Tenta de novo.
+fr	Impossible de créer le lien. Réessayez.
+de	Link konnte nicht erstellt werden. Versuch es noch einmal.
+it	Impossibile creare il link. Riprova.
+pl	Nie udało się utworzyć linku. Spróbuj ponownie.
+cs	Odkaz se nepodařilo vytvořit. Zkus to znovu.
+#Invalid settings.
+ru	Неверные настройки.
+uk	Неправильні налаштування.
+es	Ajustes no válidos.
+pt	Definições inválidas.
+fr	Réglages invalides.
+de	Ungültige Einstellungen.
+it	Impostazioni non valide.
+pl	Nieprawidłowe ustawienia.
+cs	Neplatné nastavení.
+#Invalid activity.
+ru	Неверное событие.
+uk	Неправильна подія.
+es	Actividad no válida.
+pt	Atividade inválida.
+fr	Activité invalide.
+de	Ungültige Aktivität.
+it	Attività non valida.
+pl	Nieprawidłowa aktywność.
+cs	Neplatná aktivita.
+#Pin a friend.
+ru	Закрепите друга.
+uk	Закріпіть друга.
+es	Fija a un amigo.
+pt	Afixa um amigo.
+fr	Épinglez un ami.
+de	Hefte einen Freund an.
+it	Fissa un amico.
+pl	Przypnij znajomego.
+cs	Připni přítele.
+#You can pin up to 12 friends.
+ru	Можно закрепить до 12 друзей.
+uk	Можна закріпити до 12 друзів.
+es	Puedes fijar hasta 12 amigos.
+pt	Podes afixar até 12 amigos.
+fr	Vous pouvez épingler jusqu’à 12 amis.
+de	Du kannst bis zu 12 Freunde anheften.
+it	Puoi fissare fino a 12 amici.
+pl	Możesz przypiąć do 12 znajomych.
+cs	Můžeš připnout až 12 přátel.
+#You sent many friend requests. Try again later.
+ru	Вы отправили много заявок в друзья. Попробуйте позже.
+uk	Ви надіслали багато запитів у друзі. Спробуйте пізніше.
+es	Has enviado muchas solicitudes de amistad. Inténtalo más tarde.
+pt	Enviaste muitos pedidos de amizade. Tenta mais tarde.
+fr	Vous avez envoyé beaucoup de demandes d’ami. Réessayez plus tard.
+de	Du hast viele Freundschaftsanfragen gesendet. Versuch es später.
+it	Hai inviato molte richieste di amicizia. Riprova più tardi.
+pl	Wysłano wiele zaproszeń do znajomych. Spróbuj później.
+cs	Poslal jsi mnoho žádostí o přátelství. Zkus to později.
+#Request is no longer available.
+ru	Заявка больше недоступна.
+uk	Запит більше недоступний.
+es	La solicitud ya no está disponible.
+pt	O pedido já não está disponível.
+fr	Cette demande n’est plus disponible.
+de	Die Anfrage ist nicht mehr verfügbar.
+it	La richiesta non è più disponibile.
+pl	Zaproszenie jest już niedostępne.
+cs	Žádost už není dostupná.
+#Not on your friend list.
+ru	Нет в вашем списке друзей.
+uk	Немає у вашому списку друзів.
+es	No está en tu lista de amigos.
+pt	Não está na tua lista de amigos.
+fr	Pas dans votre liste d’amis.
+de	Nicht in deiner Freundesliste.
+it	Non è nella tua lista amici.
+pl	Nie ma na liście znajomych.
+cs	Není v seznamu přátel.
+#You sent many challenges. Try again in a few minutes.
+ru	Вы отправили много вызовов. Попробуйте через несколько минут.
+uk	Ви надіслали багато викликів. Спробуйте за кілька хвилин.
+es	Has enviado muchos desafíos. Inténtalo en unos minutos.
+pt	Enviaste muitos desafios. Tenta daqui a uns minutos.
+fr	Vous avez envoyé beaucoup de défis. Réessayez dans quelques minutes.
+de	Du hast viele Herausforderungen gesendet. Versuch es in ein paar Minuten.
+it	Hai inviato molte sfide. Riprova tra qualche minuto.
+pl	Wysłano wiele wyzwań. Spróbuj za kilka minut.
+cs	Poslal jsi mnoho výzev. Zkus to za pár minut.
+#Not found.
+ru	Не найдено.
+uk	Не знайдено.
+es	No encontrado.
+pt	Não encontrado.
+fr	Introuvable.
+de	Nicht gefunden.
+it	Non trovato.
+pl	Nie znaleziono.
+cs	Nenalezeno.
+#You can report players from your recent matches.
+ru	Пожаловаться можно на игроков из ваших недавних матчей.
+uk	Поскаржитися можна на гравців із ваших нещодавніх матчів.
+es	Puedes denunciar a jugadores de tus partidas recientes.
+pt	Podes denunciar jogadores das tuas partidas recentes.
+fr	Vous pouvez signaler les joueurs de vos matchs récents.
+de	Du kannst Spieler aus deinen letzten Matches melden.
+it	Puoi segnalare i giocatori delle tue partite recenti.
+pl	Możesz zgłaszać graczy z ostatnich meczów.
+cs	Nahlásit můžeš hráče ze svých nedávných zápasů.
+#Ranked
+ru	Рейтинговый
+uk	Рейтинговий
+es	Clasificatoria
+pt	Ranqueada
+fr	Classé
+de	Gewertet
+it	Classificata
+pl	Rankingowy
+cs	Hodnocený
+#Show all hands
+ru	Показать все руки
+uk	Показати всі руки
+es	Mostrar todas las manos
+pt	Mostrar todas as mãos
+fr	Montrer toutes les mains
+de	Alle Hände zeigen
+it	Mostra tutte le mani
+pl	Pokaż wszystkie ręce
+cs	Ukázat všechny ruce
+#Show when I’m online
+ru	Показывать, когда я в сети
+uk	Показувати, коли я в мережі
+es	Mostrar cuando estoy en línea
+pt	Mostrar quando estou online
+fr	Montrer quand je suis en ligne
+de	Zeigen, wenn ich online bin
+it	Mostra quando sono online
+pl	Pokazuj, kiedy jestem online
+cs	Ukázat, když jsem online
+#place
+ru	место
+uk	місце
+es	puesto
+pt	lugar
+de	Platz
+it	posto
+pl	miejsce
+cs	místo
+#waiting
+ru	ожидание
+uk	очікування
+es	esperando
+pt	à espera
+fr	en attente
+de	wartet
+it	in attesa
+pl	oczekuje
+cs	čeká
+#Friends · Card Universe
+ru	Друзья · Card Universe
+uk	Друзі · Card Universe
+es	Amigos · Card Universe
+pt	Amigos · Card Universe
+fr	Amis · Card Universe
+de	Freunde · Card Universe
+it	Amici · Card Universe
+pl	Znajomi · Card Universe
+cs	Přátelé · Card Universe
+#Replays · Card Universe
+ru	Повторы · Card Universe
+uk	Повтори · Card Universe
+es	Repeticiones · Card Universe
+pt	Repetições · Card Universe
+de	Wiederholungen · Card Universe
+it	Replay · Card Universe
+pl	Powtórki · Card Universe
+cs	Záznamy · Card Universe
+#Member removed
+ru	Участник удалён
+uk	Учасника видалено
+es	Miembro expulsado
+pt	Membro removido
+fr	Membre retiré
+de	Mitglied entfernt
+it	Membro rimosso
+pl	Członek usunięty
+cs	Člen odebrán

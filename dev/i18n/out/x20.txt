@@ -1,0 +1,10 @@
+#Bots play at this level in every game except poker. Adaptive follows the host’s recent solo results.
+ru	Боты играют на этом уровне во всех играх, кроме покера. Адаптивный уровень подстраивается под недавние результаты хозяина в одиночных играх.
+uk	Боти грають на цьому рівні в усіх іграх, крім покеру. Адаптивний рівень підлаштовується під недавні результати господаря в одиночних іграх.
+es	Los bots juegan a este nivel en todos los juegos excepto el póquer. El nivel adaptativo sigue los resultados recientes del anfitrión en partidas en solitario.
+pt	Os bots jogam neste nível em todos os jogos, exceto no pôquer. O nível adaptativo acompanha os resultados recentes do anfitrião em partidas individuais.
+fr	Les bots jouent à ce niveau dans tous les jeux sauf le poker. Le niveau adaptatif suit les résultats récents de l’hôte en solo.
+de	Bots spielen in allen Spielen außer Poker auf dieser Stufe. Adaptiv richtet sich nach den letzten Solo-Ergebnissen des Gastgebers.
+it	I bot giocano a questo livello in tutti i giochi tranne il poker. Il livello adattivo segue i risultati recenti dell’host in solitario.
+pl	Boty grają na tym poziomie we wszystkich grach oprócz pokera. Poziom adaptacyjny dopasowuje się do ostatnich wyników gospodarza w grach solo.
+cs	Boti hrají na této úrovni ve všech hrách kromě pokeru. Adaptivní úroveň se řídí nedávnými sólovými výsledky hostitele.

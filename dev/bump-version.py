@@ -35,7 +35,7 @@ def main():
     print(f"{old} -> {new}: {len(changed)} files changed, {sum(changed.values())} cache-busting queries")
     if left:
         sys.exit("Still contains " + old_q + ": " + ", ".join(left))
-    print("Remember: add UPDATE_" + new.replace(".", "_") + ".txt and a README.txt entry.")
+    print("Remember: add UPDATE_" + new.replace(".", "_") + ".txt and a README.txt entry, then run node dev/build-whats-new.cjs (What's new page and the Home note).")
 
 if __name__ == "__main__":
     main()

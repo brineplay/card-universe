@@ -31,13 +31,16 @@ function appLang() { try { return (window.CardLocales && window.CardLocales.get(
 async function http(method, path, body, token, { keepalive = false } = {}) {
   let res;
   const sent = Date.now();
+  // 7.4: a page's first load of each address shows the loading bar if it takes a while (ux-kit.js).
+  const loading = method === 'GET' && !keepalive && window.CULoading ? window.CULoading.first(path) : null;
   try {
     res = await fetch(BASE + path, {
       method, keepalive, cache: 'no-store',
       headers: { ...(body !== undefined ? { 'content-type': 'application/json' } : {}), ...(token ? { authorization: 'Bearer ' + token } : {}), ...(path.startsWith('/v1/auth/') ? { 'x-cu-lang': appLang() } : {}) },
       body: body !== undefined ? JSON.stringify(body) : undefined,
     });
-  } catch (e) { throw authError('unavailable', 'Network error. Check your connection.'); }
+  } catch (e) { if (loading) loading(); throw authError('unavailable', 'Network error. Check your connection.'); }
+  if (loading) loading();
   learnClock(res, sent);
   let data = null;
   try { data = await res.json(); } catch (_) {}
@@ -121,6 +124,14 @@ async function call(method, path, body, opts) {
     if (!t) throw authError('unauthenticated', 'Sign in first.');
     return http(method, path, body, t, opts);
   }
+}
+
+// 7.4 support center: requests that work signed in or as a guest. The access
+// token goes along when there is one; an expired one is renewed first.
+async function send(method, path, body) {
+  let t = null;
+  try { t = await token(); } catch (_) { t = null; }
+  return http(method, path, body, t || undefined);
 }
 
 window.addEventListener('storage', e => {
@@ -309,7 +320,11 @@ const snapshot = d => ({ exists: () => !!d.exists, data: () => (d.exists ? d.dat
 // stream reopens with ?topics= whenever the set of watched topics changes.
 const events = (() => {
   const subs = new Set(), topics = new Map();
-  let ctrl = null, running = false, backoff = 1000, openTopics = '', switching = false;
+  let ctrl = null, running = false, backoff = 1000, openTopics = '', switching = false, wake = null, openPage = '';
+  const pageContext = () => String(window.CUPresencePage || (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index').slice(0, 40);
+  // Back online: reconnect at once instead of waiting out the backoff; gone offline: drop the dead stream now.
+  window.addEventListener('online', () => { backoff = 1000; wake?.(); });
+  window.addEventListener('offline', () => { if (running) ctrl?.abort(); });
   const topicList = () => [...topics.keys()].sort().slice(0, 4).join(',');
   function dispatch(ev) { for (const fn of [...subs]) { try { fn(ev); } catch (e) { console.error(e); } } }
   async function loop() {
@@ -320,7 +335,9 @@ const events = (() => {
         const t = await token();
         if (!t) break;
         openTopics = topicList();
-        const res = await fetch(BASE + '/v1/events' + (openTopics ? '?topics=' + encodeURIComponent(openTopics) : ''), { headers: { authorization: 'Bearer ' + t }, signal: ctrl.signal, cache: 'no-store' });
+        // 7.3: ?p= tells friends which page this tab shows (online status; see social-live.js).
+        openPage = pageContext();
+        const res = await fetch(BASE + '/v1/events?p=' + encodeURIComponent(openPage) + (openTopics ? '&topics=' + encodeURIComponent(openTopics) : ''), { headers: { authorization: 'Bearer ' + t }, signal: ctrl.signal, cache: 'no-store' });
         if (res.status === 401) { await token(true).catch(() => {}); continue; }
         if (!res.ok || !res.body) throw Error('stream ' + res.status);
         const reader = res.body.getReader(), dec = new TextDecoder();
@@ -342,7 +359,8 @@ const events = (() => {
       if (switching) { switching = false; continue; }
       dispatch({ t: 'offline' });
       if (!subs.size) break;
-      await new Promise(r => setTimeout(r, backoff));
+      await new Promise(r => { wake = r; setTimeout(r, backoff); });
+      wake = null;
       backoff = Math.min(backoff * 2, 30000);
     }
     running = false;
@@ -350,6 +368,8 @@ const events = (() => {
   return {
     subscribe(fn) { subs.add(fn); if (!running) loop(); return () => { subs.delete(fn); if (!subs.size) ctrl?.abort(); }; },
     restart() { ctrl?.abort(); if (!running && subs.size) loop(); },
+    // The page now shows something else (a party game was picked): reopen the stream with the new ?p=.
+    context() { if (running && pageContext() !== openPage) { switching = true; ctrl?.abort(); } },
     // Count a watcher of a public topic; returns its release function.
     topic(name) {
       topics.set(name, (topics.get(name) || 0) + 1);
@@ -384,7 +404,7 @@ function watch(path, match, onNext, onError, topic) {
 const api = {
   base: BASE,
   now: serverNow,
-  call, events, watch,
+  call, send, events, watch,
   getSave: () => call('GET', '/v1/save'),
   putSave: (items, expectedRevision, opts) => call('PUT', '/v1/save', { items, expectedRevision }, opts),
   patchSave: (set, remove, expectedRevision, opts) => call('POST', '/v1/save/patch', { set, remove, expectedRevision }, opts),

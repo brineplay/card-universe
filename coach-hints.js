@@ -26,7 +26,10 @@
     return { lead, trump, w, best, last: t.length === v.n - 1 };
   }
   // ---------- recommendation ----------
+  // 7.2 game modules bring their own hints (module.coach.recommend / nudge / judge), from the player's view only.
+  const modCoach = (id) => root.PartyEngine && root.PartyEngine.module && root.PartyEngine.module(id) && root.PartyEngine.module(id).coach || null;
   function recommend(id, v) {
+    if (modCoach(id) && modCoach(id).recommend) return modCoach(id).recommend(v);
     const a = v.legal || [];
     if (!a.length) return null;
     const hand = v.hand || [],
@@ -165,6 +168,7 @@
   }
   // ---------- gentle first hint (no card named) ----------
   function nudge(id, v, a) {
+    if (modCoach(id) && modCoach(id).nudge) return modCoach(id).nudge(v, a);
     if (!a) return "Look at the cards on the table and in your hand. Which move brings you closer to winning?";
     if (["blackjack", "ochko"].includes(id)) return "Count your points first. How far are you from 21?";
     if (isDurak(id)) {
@@ -193,6 +197,7 @@
   }
   // ---------- weak move detection (fallback when the post-match analyser is not loaded) ----------
   function judge(id, v, a) {
+    if (modCoach(id) && modCoach(id).judge) return modCoach(id).judge(v, a);
     const rec = recommend(id, v);
     if (!rec || !a || same(rec, a)) return null;
     const hand = v.hand || [],

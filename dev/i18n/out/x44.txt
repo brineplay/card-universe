@@ -1,0 +1,1130 @@
+#Help & feedback
+ru	Помощь и отзывы
+uk	Допомога й відгуки
+es	Ayuda y comentarios
+pt	Ajuda e feedback
+fr	Aide et avis
+de	Hilfe & Feedback
+it	Aiuto e feedback
+pl	Pomoc i opinie
+cs	Pomoc a zpětná vazba
+#Send a report
+ru	Отправить обращение
+uk	Надіслати звернення
+es	Enviar un reporte
+pt	Enviar um relato
+fr	Envoyer un signalement
+de	Meldung senden
+it	Invia una segnalazione
+pl	Wyślij zgłoszenie
+cs	Poslat hlášení
+#My reports
+ru	Мои обращения
+uk	Мої звернення
+es	Mis reportes
+pt	Meus relatos
+fr	Mes signalements
+de	Meine Meldungen
+it	Le mie segnalazioni
+pl	Moje zgłoszenia
+cs	Moje hlášení
+#Quick help
+ru	Быстрая помощь
+uk	Швидка допомога
+es	Ayuda rápida
+pt	Ajuda rápida
+fr	Aide rapide
+de	Schnelle Hilfe
+it	Aiuto rapido
+pl	Szybka pomoc
+cs	Rychlá pomoc
+#What’s new
+ru	Что нового
+uk	Що нового
+es	Novedades
+pt	Novidades
+fr	Nouveautés
+de	Neuigkeiten
+it	Novità
+pl	Co nowego
+cs	Co je nového
+#Tell us what’s up
+ru	Расскажите, что случилось
+uk	Розкажіть, що сталося
+es	Cuéntanos qué pasa
+pt	Conte o que está acontecendo
+fr	Dites-nous ce qui se passe
+de	Erzähl uns, was los ist
+it	Raccontaci cosa succede
+pl	Powiedz nam, co się dzieje
+cs	Napiš nám, co se děje
+#What would you like to send?
+ru	Что вы хотите отправить?
+uk	Що ви хочете надіслати?
+es	¿Qué quieres enviar?
+pt	O que você quer enviar?
+fr	Que souhaitez-vous envoyer ?
+de	Was möchtest du senden?
+it	Cosa vuoi inviare?
+pl	Co chcesz wysłać?
+cs	Co chceš poslat?
+#Something’s wrong
+ru	Что-то не так
+uk	Щось не так
+es	Algo va mal
+pt	Algo deu errado
+fr	Quelque chose ne va pas
+de	Etwas stimmt nicht
+it	Qualcosa non va
+pl	Coś jest nie tak
+cs	Něco nefunguje
+#Bug report
+ru	Сообщение об ошибке
+uk	Повідомлення про помилку
+es	Reporte de error
+pt	Relato de erro
+fr	Signalement de bug
+de	Fehlermeldung
+it	Segnalazione di bug
+pl	Zgłoszenie błędu
+cs	Hlášení chyby
+#Feedback or idea
+ru	Отзыв или идея
+uk	Відгук або ідея
+es	Comentario o idea
+pt	Feedback ou ideia
+fr	Avis ou idée
+de	Feedback oder Idee
+it	Feedback o idea
+pl	Opinia lub pomysł
+cs	Názor nebo nápad
+#Tell us what you think
+ru	Расскажите, что вы думаете
+uk	Розкажіть, що ви думаєте
+es	Dinos qué opinas
+pt	Diga o que você acha
+fr	Dites-nous ce que vous en pensez
+de	Sag uns deine Meinung
+it	Dicci cosa ne pensi
+pl	Powiedz nam, co myślisz
+cs	Řekni nám, co si myslíš
+#What is it about?
+ru	О чём это?
+uk	Про що це?
+es	¿De qué se trata?
+pt	Sobre o que é?
+fr	De quoi s’agit-il ?
+de	Worum geht es?
+it	Di cosa si tratta?
+pl	Czego to dotyczy?
+cs	Čeho se to týká?
+#Choose a topic
+ru	Выберите тему
+uk	Виберіть тему
+es	Elige un tema
+pt	Escolha um assunto
+fr	Choisissez un sujet
+de	Thema wählen
+it	Scegli un argomento
+pl	Wybierz temat
+cs	Vyber téma
+#Games & bots
+ru	Игры и боты
+uk	Ігри та боти
+es	Juegos y bots
+pt	Jogos e bots
+fr	Jeux et bots
+de	Spiele & Bots
+it	Giochi e bot
+pl	Gry i boty
+cs	Hry a boti
+#Online play, Arena & friends
+ru	Игра онлайн, Арена и друзья
+uk	Гра онлайн, Арена й друзі
+es	Juego en línea, Arena y amigos
+pt	Jogo online, Arena e amigos
+fr	Jeu en ligne, Arène et amis
+de	Online-Spiel, Arena & Freunde
+it	Gioco online, Arena e amici
+pl	Gra online, Arena i znajomi
+cs	Hra online, Aréna a přátelé
+#Coins, shop & rewards
+ru	Монеты, магазин и награды
+uk	Монети, магазин і нагороди
+es	Monedas, tienda y recompensas
+pt	Moedas, loja e recompensas
+fr	Pièces, boutique et récompenses
+de	Münzen, Shop & Belohnungen
+it	Monete, negozio e premi
+pl	Monety, sklep i nagrody
+cs	Mince, obchod a odměny
+#Coach Max & lessons
+ru	Тренер Макс и уроки
+uk	Тренер Макс і уроки
+es	Entrenador Max y lecciones
+pt	Treinador Max e lições
+fr	Coach Max et leçons
+de	Coach Max & Lektionen
+it	Coach Max e lezioni
+pl	Trener Max i lekcje
+cs	Trenér Max a lekce
+#Screen, sound & settings
+ru	Экран, звук и настройки
+uk	Екран, звук і налаштування
+es	Pantalla, sonido y ajustes
+pt	Tela, som e configurações
+fr	Écran, son et paramètres
+de	Bildschirm, Ton & Einstellungen
+it	Schermo, audio e impostazioni
+pl	Ekran, dźwięk i ustawienia
+cs	Obrazovka, zvuk a nastavení
+#What happened?
+ru	Что произошло?
+uk	Що сталося?
+es	¿Qué pasó?
+pt	O que aconteceu?
+fr	Que s’est-il passé ?
+de	Was ist passiert?
+it	Cosa è successo?
+pl	Co się stało?
+cs	Co se stalo?
+#What did you do, what did you expect, and what happened instead?
+ru	Что вы сделали, чего ожидали и что произошло вместо этого?
+uk	Що ви зробили, чого очікували і що сталося натомість?
+es	¿Qué hiciste, qué esperabas y qué pasó en su lugar?
+pt	O que você fez, o que esperava e o que aconteceu?
+fr	Qu’avez-vous fait, à quoi vous attendiez-vous et que s’est-il passé à la place ?
+de	Was hast du gemacht, was hast du erwartet und was ist stattdessen passiert?
+it	Cosa hai fatto, cosa ti aspettavi e cosa è successo invece?
+pl	Co zrobiłeś, czego oczekiwałeś i co się stało zamiast tego?
+cs	Co jsi udělal, co jsi čekal a co se stalo místo toho?
+#Please leave out emails, phone numbers and other personal details. We answer here, in the app.
+ru	Не указывайте почту, номера телефонов и другие личные данные. Мы ответим здесь, в приложении.
+uk	Не вказуйте пошту, номери телефонів та інші особисті дані. Ми відповімо тут, у застосунку.
+es	No incluyas correos, teléfonos ni otros datos personales. Te respondemos aquí, en la app.
+pt	Não inclua e-mails, telefones nem outros dados pessoais. Respondemos aqui, no app.
+fr	N’indiquez ni e-mail, ni numéro de téléphone, ni autre donnée personnelle. Nous répondons ici, dans l’application.
+de	Bitte keine E-Mail-Adressen, Telefonnummern oder anderen persönlichen Daten. Wir antworten hier in der App.
+it	Non inserire email, numeri di telefono o altri dati personali. Rispondiamo qui, nell’app.
+pl	Nie podawaj e-maili, numerów telefonów ani innych danych osobowych. Odpowiadamy tutaj, w aplikacji.
+cs	Neuváděj e-maily, telefonní čísla ani jiné osobní údaje. Odpovíme tady, v aplikaci.
+#Include device info
+ru	Добавить данные об устройстве
+uk	Додати дані про пристрій
+es	Incluir datos del dispositivo
+pt	Incluir dados do dispositivo
+fr	Inclure les infos de l’appareil
+de	Geräteinfos mitsenden
+it	Includi info sul dispositivo
+pl	Dołącz dane urządzenia
+cs	Přiložit údaje o zařízení
+#Helps us find the problem faster
+ru	Помогает быстрее найти проблему
+uk	Допомагає швидше знайти проблему
+es	Nos ayuda a encontrar el problema más rápido
+pt	Ajuda a encontrar o problema mais rápido
+fr	Nous aide à trouver le problème plus vite
+de	Hilft uns, das Problem schneller zu finden
+it	Ci aiuta a trovare il problema più in fretta
+pl	Pomaga nam szybciej znaleźć problem
+cs	Pomůže nám problém najít rychleji
+#We keep only what you write and the device info above, never your email, name or location.
+ru	Мы храним только ваш текст и данные об устройстве выше — никогда почту, имя или местоположение.
+uk	Ми зберігаємо лише ваш текст і дані про пристрій вище — ніколи пошту, ім’я чи місцезнаходження.
+es	Solo guardamos lo que escribes y los datos del dispositivo de arriba, nunca tu correo, nombre ni ubicación.
+pt	Guardamos só o que você escreve e os dados do dispositivo acima, nunca seu e-mail, nome ou localização.
+fr	Nous ne gardons que ce que vous écrivez et les infos de l’appareil ci-dessus, jamais votre e-mail, votre nom ni votre position.
+de	Wir speichern nur deinen Text und die Geräteinfos oben, nie deine E-Mail, deinen Namen oder Standort.
+it	Conserviamo solo ciò che scrivi e le info sul dispositivo qui sopra, mai email, nome o posizione.
+pl	Zapisujemy tylko to, co napiszesz, i dane urządzenia powyżej, nigdy e-mail, imię ani lokalizację.
+cs	Uchováme jen to, co napíšeš, a údaje o zařízení výše, nikdy e-mail, jméno ani polohu.
+#New replies
+ru	Новые ответы
+uk	Нові відповіді
+es	Respuestas nuevas
+pt	Novas respostas
+fr	Nouvelles réponses
+de	Neue Antworten
+it	Nuove risposte
+pl	Nowe odpowiedzi
+cs	Nové odpovědi
+#Can’t reach the Card Universe server right now. Your report is kept on this device. Try again when you’re online.
+ru	Сервер Card Universe сейчас недоступен. Обращение сохранено на этом устройстве. Попробуйте снова, когда будете в сети.
+uk	Сервер Card Universe зараз недоступний. Звернення збережено на цьому пристрої. Спробуйте знову, коли будете в мережі.
+es	No se puede conectar con el servidor de Card Universe. Tu reporte se guarda en este dispositivo. Inténtalo de nuevo cuando tengas conexión.
+pt	Não foi possível acessar o servidor da Card Universe agora. Seu relato fica guardado neste dispositivo. Tente de novo quando estiver online.
+fr	Impossible de joindre le serveur Card Universe pour le moment. Votre signalement est gardé sur cet appareil. Réessayez une fois en ligne.
+de	Der Card-Universe-Server ist gerade nicht erreichbar. Deine Meldung bleibt auf diesem Gerät. Versuch es erneut, wenn du online bist.
+it	Al momento il server di Card Universe non è raggiungibile. La segnalazione resta su questo dispositivo. Riprova quando sei online.
+pl	Serwer Card Universe jest teraz niedostępny. Zgłoszenie zostaje na tym urządzeniu. Spróbuj ponownie, gdy będziesz online.
+cs	Server Card Universe teď není dostupný. Hlášení zůstane v tomto zařízení. Zkus to znovu, až budeš online.
+#Can’t reach the Card Universe server right now.
+ru	Сервер Card Universe сейчас недоступен.
+uk	Сервер Card Universe зараз недоступний.
+es	No se puede conectar con el servidor de Card Universe.
+pt	Não foi possível acessar o servidor da Card Universe agora.
+fr	Impossible de joindre le serveur Card Universe pour le moment.
+de	Der Card-Universe-Server ist gerade nicht erreichbar.
+it	Al momento il server di Card Universe non è raggiungibile.
+pl	Serwer Card Universe jest teraz niedostępny.
+cs	Server Card Universe teď není dostupný.
+#Can’t reach the Card Universe server right now. Try again when you’re online.
+ru	Сервер Card Universe сейчас недоступен. Попробуйте снова, когда будете в сети.
+uk	Сервер Card Universe зараз недоступний. Спробуйте знову, коли будете в мережі.
+es	No se puede conectar con el servidor de Card Universe. Inténtalo de nuevo cuando tengas conexión.
+pt	Não foi possível acessar o servidor da Card Universe agora. Tente de novo quando estiver online.
+fr	Impossible de joindre le serveur Card Universe pour le moment. Réessayez une fois en ligne.
+de	Der Card-Universe-Server ist gerade nicht erreichbar. Versuch es erneut, wenn du online bist.
+it	Al momento il server di Card Universe non è raggiungibile. Riprova quando sei online.
+pl	Serwer Card Universe jest teraz niedostępny. Spróbuj ponownie, gdy będziesz online.
+cs	Server Card Universe teď není dostupný. Zkus to znovu, až budeš online.
+#Sending reports isn’t available on this copy of the game.
+ru	В этой версии игры отправка обращений недоступна.
+uk	У цій версії гри надсилання звернень недоступне.
+es	En esta copia del juego no se pueden enviar reportes.
+pt	Nesta cópia do jogo não é possível enviar relatos.
+fr	L’envoi de signalements n’est pas disponible sur cette copie du jeu.
+de	Meldungen senden ist in dieser Kopie des Spiels nicht möglich.
+it	In questa copia del gioco non è possibile inviare segnalazioni.
+pl	W tej kopii gry nie można wysyłać zgłoszeń.
+cs	V této kopii hry nelze posílat hlášení.
+#App version
+ru	Версия приложения
+uk	Версія застосунку
+es	Versión de la app
+pt	Versão do app
+fr	Version de l’app
+de	App-Version
+it	Versione dell’app
+pl	Wersja aplikacji
+cs	Verze aplikace
+#Browser
+ru	Браузер
+uk	Браузер
+es	Navegador
+pt	Navegador
+fr	Navigateur
+de	Browser
+it	Browser
+pl	Przeglądarka
+cs	Prohlížeč
+#System
+ru	Система
+uk	Система
+es	Sistema
+pt	Sistema
+fr	Système
+de	System
+it	Sistema
+pl	System
+cs	Systém
+#Screen
+ru	Экран
+uk	Екран
+es	Pantalla
+pt	Tela
+fr	Écran
+de	Bildschirm
+it	Schermo
+pl	Ekran
+cs	Obrazovka
+#Page
+ru	Страница
+uk	Сторінка
+es	Página
+pt	Página
+fr	Page
+de	Seite
+it	Pagina
+pl	Strona
+cs	Stránka
+#Opened in
+ru	Открыто в
+uk	Відкрито в
+es	Abierto en
+pt	Aberto em
+fr	Ouvert dans
+de	Geöffnet in
+it	Aperto in
+pl	Otwarte w
+cs	Otevřeno v
+#Phone
+ru	Телефон
+uk	Телефон
+es	Teléfono
+pt	Celular
+fr	Téléphone
+de	Smartphone
+it	Telefono
+pl	Telefon
+cs	Telefon
+#Tablet
+ru	Планшет
+uk	Планшет
+es	Tableta
+pt	Tablet
+fr	Tablette
+de	Tablet
+it	Tablet
+pl	Tablet
+cs	Tablet
+#Computer
+ru	Компьютер
+uk	Комп’ютер
+es	Ordenador
+pt	Computador
+fr	Ordinateur
+de	Computer
+it	Computer
+pl	Komputer
+cs	Počítač
+#What would you like to tell us?
+ru	Что вы хотите нам сказать?
+uk	Що ви хочете нам сказати?
+es	¿Qué quieres contarnos?
+pt	O que você quer nos contar?
+fr	Que voulez-vous nous dire ?
+de	Was möchtest du uns sagen?
+it	Cosa vuoi dirci?
+pl	Co chcesz nam powiedzieć?
+cs	Co nám chceš říct?
+#What do you like, what would you change, or what should we add?
+ru	Что вам нравится, что бы вы изменили или что нам добавить?
+uk	Що вам подобається, що б ви змінили або що нам додати?
+es	¿Qué te gusta, qué cambiarías o qué deberíamos añadir?
+pt	Do que você gosta, o que mudaria ou o que devemos adicionar?
+fr	Qu’aimez-vous, que changeriez-vous ou que devrions-nous ajouter ?
+de	Was gefällt dir, was würdest du ändern oder was sollen wir hinzufügen?
+it	Cosa ti piace, cosa cambieresti o cosa dovremmo aggiungere?
+pl	Co ci się podoba, co byś zmienił albo co powinniśmy dodać?
+cs	Co se ti líbí, co bys změnil nebo co bychom měli přidat?
+#Choose what it is about.
+ru	Выберите, о чём обращение.
+uk	Виберіть, про що звернення.
+es	Elige de qué se trata.
+pt	Escolha sobre o que é.
+fr	Choisissez de quoi il s’agit.
+de	Wähle aus, worum es geht.
+it	Scegli di cosa si tratta.
+pl	Wybierz, czego to dotyczy.
+cs	Vyber, čeho se to týká.
+#Tell us a little more (at least 10 characters).
+ru	Расскажите чуть подробнее (не меньше 10 символов).
+uk	Розкажіть трохи детальніше (щонайменше 10 символів).
+es	Cuéntanos un poco más (al menos 10 caracteres).
+pt	Conte um pouco mais (pelo menos 10 caracteres).
+fr	Dites-nous-en un peu plus (au moins 10 caractères).
+de	Erzähl uns etwas mehr (mindestens 10 Zeichen).
+it	Raccontaci qualcosa in più (almeno 10 caratteri).
+pl	Napisz trochę więcej (co najmniej 10 znaków).
+cs	Napiš nám trochu víc (aspoň 10 znaků).
+#Thanks! Your report was sent. The team’s reply will show under My reports.
+ru	Спасибо! Обращение отправлено. Ответ команды появится в разделе «Мои обращения».
+uk	Дякуємо! Звернення надіслано. Відповідь команди з’явиться в розділі «Мої звернення».
+es	¡Gracias! Tu reporte se envió. La respuesta del equipo aparecerá en Mis reportes.
+pt	Obrigado! Seu relato foi enviado. A resposta da equipe aparecerá em Meus relatos.
+fr	Merci ! Votre signalement a été envoyé. La réponse de l’équipe apparaîtra dans Mes signalements.
+de	Danke! Deine Meldung wurde gesendet. Die Antwort des Teams erscheint unter Meine Meldungen.
+it	Grazie! La segnalazione è stata inviata. La risposta del team comparirà in Le mie segnalazioni.
+pl	Dzięki! Zgłoszenie zostało wysłane. Odpowiedź zespołu pojawi się w Moich zgłoszeniach.
+cs	Díky! Hlášení bylo odesláno. Odpověď týmu najdeš v Moje hlášení.
+#Could not send. Try again.
+ru	Не удалось отправить. Попробуйте снова.
+uk	Не вдалося надіслати. Спробуйте знову.
+es	No se pudo enviar. Inténtalo de nuevo.
+pt	Não foi possível enviar. Tente de novo.
+fr	Envoi impossible. Réessayez.
+de	Senden fehlgeschlagen. Versuch es erneut.
+it	Invio non riuscito. Riprova.
+pl	Nie udało się wysłać. Spróbuj ponownie.
+cs	Odeslání se nepovedlo. Zkus to znovu.
+#Team replied
+ru	Команда ответила
+uk	Команда відповіла
+es	El equipo respondió
+pt	A equipe respondeu
+fr	L’équipe a répondu
+de	Team hat geantwortet
+it	Il team ha risposto
+pl	Zespół odpowiedział
+cs	Tým odpověděl
+#Waiting for the team
+ru	Ждёт ответа команды
+uk	Чекає відповіді команди
+es	Esperando al equipo
+pt	Aguardando a equipe
+fr	En attente de l’équipe
+de	Wartet auf das Team
+it	In attesa del team
+pl	Czeka na zespół
+cs	Čeká na tým
+#Signed in: your reports and the team’s replies follow your account to every device.
+ru	Вы вошли: обращения и ответы команды привязаны к аккаунту и видны на всех устройствах.
+uk	Ви увійшли: звернення та відповіді команди прив’язані до акаунта й видні на всіх пристроях.
+es	Sesión iniciada: tus reportes y las respuestas del equipo siguen a tu cuenta en todos tus dispositivos.
+pt	Conectado: seus relatos e as respostas da equipe acompanham sua conta em todos os dispositivos.
+fr	Connecté : vos signalements et les réponses de l’équipe suivent votre compte sur tous vos appareils.
+de	Angemeldet: Deine Meldungen und die Antworten des Teams folgen deinem Konto auf jedes Gerät.
+it	Accesso eseguito: le tue segnalazioni e le risposte del team seguono il tuo account su ogni dispositivo.
+pl	Zalogowano: zgłoszenia i odpowiedzi zespołu są przypisane do konta na każdym urządzeniu.
+cs	Přihlášeno: hlášení a odpovědi týmu jsou u tvého účtu na každém zařízení.
+#You’re playing as a guest: replies show on this device only.
+ru	Вы играете как гость: ответы видны только на этом устройстве.
+uk	Ви граєте як гість: відповіді видно лише на цьому пристрої.
+es	Juegas como invitado: las respuestas solo se ven en este dispositivo.
+pt	Você está jogando como convidado: as respostas aparecem só neste dispositivo.
+fr	Vous jouez en invité : les réponses ne s’affichent que sur cet appareil.
+de	Du spielst als Gast: Antworten erscheinen nur auf diesem Gerät.
+it	Stai giocando come ospite: le risposte compaiono solo su questo dispositivo.
+pl	Grasz jako gość: odpowiedzi widać tylko na tym urządzeniu.
+cs	Hraješ jako host: odpovědi uvidíš jen v tomto zařízení.
+#No reports yet.
+ru	Обращений пока нет.
+uk	Звернень поки немає.
+es	Todavía no hay reportes.
+pt	Ainda não há relatos.
+fr	Aucun signalement pour l’instant.
+de	Noch keine Meldungen.
+it	Ancora nessuna segnalazione.
+pl	Brak zgłoszeń.
+cs	Zatím žádná hlášení.
+#When you send one, the team’s replies show up here.
+ru	Когда вы отправите обращение, ответы команды появятся здесь.
+uk	Коли ви надішлете звернення, відповіді команди з’являться тут.
+es	Cuando envíes uno, las respuestas del equipo aparecerán aquí.
+pt	Quando você enviar um, as respostas da equipe aparecerão aqui.
+fr	Quand vous en enverrez un, les réponses de l’équipe s’afficheront ici.
+de	Wenn du eine sendest, erscheinen die Antworten des Teams hier.
+it	Quando ne invii una, le risposte del team compariranno qui.
+pl	Gdy wyślesz zgłoszenie, odpowiedzi zespołu pojawią się tutaj.
+cs	Až nějaké pošleš, odpovědi týmu se objeví tady.
+#Card Universe team
+ru	Команда Card Universe
+uk	Команда Card Universe
+es	Equipo de Card Universe
+pt	Equipe da Card Universe
+fr	Équipe Card Universe
+de	Card-Universe-Team
+it	Team di Card Universe
+pl	Zespół Card Universe
+cs	Tým Card Universe
+#Add a message
+ru	Добавить сообщение
+uk	Додати повідомлення
+es	Añadir un mensaje
+pt	Adicionar uma mensagem
+fr	Ajouter un message
+de	Nachricht hinzufügen
+it	Aggiungi un messaggio
+pl	Dodaj wiadomość
+cs	Přidat zprávu
+#Mark as solved
+ru	Отметить как решённое
+uk	Позначити як вирішене
+es	Marcar como resuelto
+pt	Marcar como resolvido
+fr	Marquer comme résolu
+de	Als gelöst markieren
+it	Segna come risolto
+pl	Oznacz jako rozwiązane
+cs	Označit jako vyřešené
+#This report is closed. Send a new report if you still need help.
+ru	Обращение закрыто. Если помощь ещё нужна, отправьте новое.
+uk	Звернення закрито. Якщо допомога ще потрібна, надішліть нове.
+es	Este reporte está cerrado. Envía uno nuevo si aún necesitas ayuda.
+pt	Este relato está encerrado. Envie um novo se ainda precisar de ajuda.
+fr	Ce signalement est fermé. Envoyez-en un nouveau si vous avez encore besoin d’aide.
+de	Diese Meldung ist geschlossen. Sende eine neue, wenn du noch Hilfe brauchst.
+it	Questa segnalazione è chiusa. Inviane una nuova se hai ancora bisogno di aiuto.
+pl	To zgłoszenie jest zamknięte. Wyślij nowe, jeśli nadal potrzebujesz pomocy.
+cs	Toto hlášení je uzavřené. Pokud ještě potřebuješ pomoc, pošli nové.
+#Feedback
+ru	Отзыв
+uk	Відгук
+es	Comentario
+pt	Feedback
+fr	Avis
+de	Feedback
+it	Feedback
+pl	Opinia
+cs	Zpětná vazba
+#New reply
+ru	Новый ответ
+uk	Нова відповідь
+es	Respuesta nueva
+pt	Nova resposta
+fr	Nouvelle réponse
+de	Neue Antwort
+it	Nuova risposta
+pl	Nowa odpowiedź
+cs	Nová odpověď
+#Could not load your reports.
+ru	Не удалось загрузить обращения.
+uk	Не вдалося завантажити звернення.
+es	No se pudieron cargar tus reportes.
+pt	Não foi possível carregar seus relatos.
+fr	Impossible de charger vos signalements.
+de	Deine Meldungen konnten nicht geladen werden.
+it	Impossibile caricare le tue segnalazioni.
+pl	Nie udało się wczytać zgłoszeń.
+cs	Hlášení se nepodařilo načíst.
+#Mark this report as solved? It will be closed. You can send a new one any time.
+ru	Отметить обращение как решённое? Оно будет закрыто. Новое можно отправить в любой момент.
+uk	Позначити звернення як вирішене? Його буде закрито. Нове можна надіслати будь-коли.
+es	¿Marcar este reporte como resuelto? Se cerrará. Puedes enviar uno nuevo cuando quieras.
+pt	Marcar este relato como resolvido? Ele será encerrado. Você pode enviar um novo quando quiser.
+fr	Marquer ce signalement comme résolu ? Il sera fermé. Vous pouvez en envoyer un nouveau à tout moment.
+de	Diese Meldung als gelöst markieren? Sie wird geschlossen. Du kannst jederzeit eine neue senden.
+it	Segnare questa segnalazione come risolta? Verrà chiusa. Puoi inviarne una nuova quando vuoi.
+pl	Oznaczyć zgłoszenie jako rozwiązane? Zostanie zamknięte. Nowe możesz wysłać w każdej chwili.
+cs	Označit hlášení jako vyřešené? Uzavře se. Nové můžeš poslat kdykoli.
+#Sent
+ru	Отправлено
+uk	Надіслано
+es	Enviado
+pt	Enviado
+fr	Envoyé
+de	Gesendet
+it	Inviato
+pl	Wysłano
+cs	Odesláno
+#Write a few words first.
+ru	Сначала напишите пару слов.
+uk	Спершу напишіть кілька слів.
+es	Escribe unas palabras primero.
+pt	Escreva algumas palavras primeiro.
+fr	Écrivez d’abord quelques mots.
+de	Schreib zuerst ein paar Worte.
+it	Scrivi prima qualche parola.
+pl	Najpierw napisz kilka słów.
+cs	Nejdřív napiš pár slov.
+#Keep it under 2000 characters.
+ru	Не больше 2000 символов.
+uk	Не більше 2000 символів.
+es	Máximo 2000 caracteres.
+pt	No máximo 2000 caracteres.
+fr	2000 caractères maximum.
+de	Höchstens 2000 Zeichen.
+it	Massimo 2000 caratteri.
+pl	Maksymalnie 2000 znaków.
+cs	Nejvýš 2000 znaků.
+#Write your message in your own words.
+ru	Напишите сообщение своими словами.
+uk	Напишіть повідомлення своїми словами.
+es	Escribe el mensaje con tus propias palabras.
+pt	Escreva a mensagem com suas próprias palavras.
+fr	Écrivez votre message avec vos propres mots.
+de	Schreib deine Nachricht in eigenen Worten.
+it	Scrivi il messaggio con parole tue.
+pl	Napisz wiadomość własnymi słowami.
+cs	Napiš zprávu vlastními slovy.
+#Please leave out email addresses. We answer here, in the app.
+ru	Не указывайте адреса почты. Мы ответим здесь, в приложении.
+uk	Не вказуйте адреси пошти. Ми відповімо тут, у застосунку.
+es	No incluyas direcciones de correo. Te respondemos aquí, en la app.
+pt	Não inclua endereços de e-mail. Respondemos aqui, no app.
+fr	N’indiquez pas d’adresse e-mail. Nous répondons ici, dans l’application.
+de	Bitte keine E-Mail-Adressen. Wir antworten hier in der App.
+it	Non inserire indirizzi email. Rispondiamo qui, nell’app.
+pl	Nie podawaj adresów e-mail. Odpowiadamy tutaj, w aplikacji.
+cs	Neuváděj e-mailové adresy. Odpovíme tady, v aplikaci.
+#Please leave out phone numbers. We answer here, in the app.
+ru	Не указывайте номера телефонов. Мы ответим здесь, в приложении.
+uk	Не вказуйте номери телефонів. Ми відповімо тут, у застосунку.
+es	No incluyas números de teléfono. Te respondemos aquí, en la app.
+pt	Não inclua números de telefone. Respondemos aqui, no app.
+fr	N’indiquez pas de numéro de téléphone. Nous répondons ici, dans l’application.
+de	Bitte keine Telefonnummern. Wir antworten hier in der App.
+it	Non inserire numeri di telefono. Rispondiamo qui, nell’app.
+pl	Nie podawaj numerów telefonów. Odpowiadamy tutaj, w aplikacji.
+cs	Neuváděj telefonní čísla. Odpovíme tady, v aplikaci.
+#Links and social accounts can’t be included. Describe where it happened instead.
+ru	Ссылки и соцсети добавлять нельзя. Лучше опишите, где это случилось.
+uk	Посилання й соцмережі додавати не можна. Краще опишіть, де це сталося.
+es	No se pueden incluir enlaces ni redes sociales. Describe dónde pasó.
+pt	Não é possível incluir links nem redes sociais. Descreva onde aconteceu.
+fr	Les liens et réseaux sociaux ne sont pas acceptés. Décrivez plutôt où c’est arrivé.
+de	Links und Social-Media-Konten sind nicht erlaubt. Beschreib stattdessen, wo es passiert ist.
+it	Non si possono inserire link o account social. Descrivi invece dove è successo.
+pl	Nie można dodawać linków ani kont społecznościowych. Opisz, gdzie to się stało.
+cs	Odkazy a sociální sítě nelze přidat. Popiš raději, kde se to stalo.
+#Invalid device info.
+ru	Неверные данные об устройстве.
+uk	Невірні дані про пристрій.
+es	Datos del dispositivo no válidos.
+pt	Dados do dispositivo inválidos.
+fr	Infos de l’appareil non valides.
+de	Ungültige Geräteinfos.
+it	Info sul dispositivo non valide.
+pl	Nieprawidłowe dane urządzenia.
+cs	Neplatné údaje o zařízení.
+#Invalid device key.
+ru	Неверный ключ устройства.
+uk	Невірний ключ пристрою.
+es	Clave del dispositivo no válida.
+pt	Chave do dispositivo inválida.
+fr	Clé de l’appareil non valide.
+de	Ungültiger Geräteschlüssel.
+it	Chiave del dispositivo non valida.
+pl	Nieprawidłowy klucz urządzenia.
+cs	Neplatný klíč zařízení.
+#Choose bug report or feedback.
+ru	Выберите: ошибка или отзыв.
+uk	Виберіть: помилка чи відгук.
+es	Elige reporte de error o comentario.
+pt	Escolha relato de erro ou feedback.
+fr	Choisissez signalement de bug ou avis.
+de	Wähle Fehlermeldung oder Feedback.
+it	Scegli segnalazione di bug o feedback.
+pl	Wybierz zgłoszenie błędu lub opinię.
+cs	Vyber hlášení chyby nebo zpětnou vazbu.
+#You’ve sent a lot of reports. Try again in an hour.
+ru	Вы отправили много обращений. Попробуйте через час.
+uk	Ви надіслали багато звернень. Спробуйте через годину.
+es	Has enviado muchos reportes. Inténtalo de nuevo en una hora.
+pt	Você enviou muitos relatos. Tente de novo em uma hora.
+fr	Vous avez envoyé beaucoup de signalements. Réessayez dans une heure.
+de	Du hast viele Meldungen gesendet. Versuch es in einer Stunde erneut.
+it	Hai inviato molte segnalazioni. Riprova tra un’ora.
+pl	Wysłałeś wiele zgłoszeń. Spróbuj ponownie za godzinę.
+cs	Poslal jsi hodně hlášení. Zkus to znovu za hodinu.
+#You already sent this report. You’ll find it under My reports.
+ru	Вы уже отправили это обращение. Оно в разделе «Мои обращения».
+uk	Ви вже надіслали це звернення. Воно в розділі «Мої звернення».
+es	Ya enviaste este reporte. Lo encontrarás en Mis reportes.
+pt	Você já enviou este relato. Ele está em Meus relatos.
+fr	Vous avez déjà envoyé ce signalement. Il se trouve dans Mes signalements.
+de	Diese Meldung hast du schon gesendet. Du findest sie unter Meine Meldungen.
+it	Hai già inviato questa segnalazione. La trovi in Le mie segnalazioni.
+pl	To zgłoszenie zostało już wysłane. Znajdziesz je w Moich zgłoszeniach.
+cs	Toto hlášení už jsi poslal. Najdeš ho v Moje hlášení.
+#You have 5 open reports. Close one you no longer need, or wait for a reply.
+ru	У вас 5 открытых обращений. Закройте ненужное или дождитесь ответа.
+uk	У вас 5 відкритих звернень. Закрийте непотрібне або дочекайтеся відповіді.
+es	Tienes 5 reportes abiertos. Cierra uno que ya no necesites o espera una respuesta.
+pt	Você tem 5 relatos abertos. Encerre um que não precise mais ou aguarde uma resposta.
+fr	Vous avez 5 signalements ouverts. Fermez-en un dont vous n’avez plus besoin ou attendez une réponse.
+de	Du hast 5 offene Meldungen. Schließ eine, die du nicht mehr brauchst, oder warte auf eine Antwort.
+it	Hai 5 segnalazioni aperte. Chiudine una che non ti serve più o attendi una risposta.
+pl	Masz 5 otwartych zgłoszeń. Zamknij niepotrzebne albo poczekaj na odpowiedź.
+cs	Máš 5 otevřených hlášení. Uzavři to, které už nepotřebuješ, nebo počkej na odpověď.
+#You’ve sent a lot of reports today. Try again tomorrow.
+ru	Сегодня вы отправили много обращений. Попробуйте завтра.
+uk	Сьогодні ви надіслали багато звернень. Спробуйте завтра.
+es	Hoy has enviado muchos reportes. Inténtalo mañana.
+pt	Você enviou muitos relatos hoje. Tente amanhã.
+fr	Vous avez envoyé beaucoup de signalements aujourd’hui. Réessayez demain.
+de	Du hast heute viele Meldungen gesendet. Versuch es morgen erneut.
+it	Oggi hai inviato molte segnalazioni. Riprova domani.
+pl	Dziś wysłałeś wiele zgłoszeń. Spróbuj jutro.
+cs	Dnes jsi poslal hodně hlášení. Zkus to zítra.
+#Support is very busy right now. Try again later, or sign in to send your report.
+ru	Поддержка сейчас очень загружена. Попробуйте позже или войдите, чтобы отправить обращение.
+uk	Підтримка зараз дуже завантажена. Спробуйте пізніше або увійдіть, щоб надіслати звернення.
+es	Soporte está muy ocupado ahora. Inténtalo más tarde o inicia sesión para enviar tu reporte.
+pt	O suporte está muito ocupado agora. Tente mais tarde ou entre na conta para enviar seu relato.
+fr	Le support est très sollicité. Réessayez plus tard ou connectez-vous pour envoyer votre signalement.
+de	Der Support ist gerade sehr ausgelastet. Versuch es später oder melde dich an, um deine Meldung zu senden.
+it	L’assistenza è molto occupata ora. Riprova più tardi o accedi per inviare la segnalazione.
+pl	Pomoc jest teraz bardzo obciążona. Spróbuj później albo zaloguj się, aby wysłać zgłoszenie.
+cs	Podpora je teď velmi vytížená. Zkus to později, nebo se přihlas a hlášení pošli.
+#Sign in, or open the support center from this device.
+ru	Войдите в аккаунт или откройте поддержку с этого устройства.
+uk	Увійдіть в акаунт або відкрийте підтримку з цього пристрою.
+es	Inicia sesión o abre el centro de ayuda desde este dispositivo.
+pt	Entre na conta ou abra a central de ajuda neste dispositivo.
+fr	Connectez-vous ou ouvrez le centre d’aide depuis cet appareil.
+de	Melde dich an oder öffne die Hilfe auf diesem Gerät.
+it	Accedi o apri il centro assistenza da questo dispositivo.
+pl	Zaloguj się albo otwórz centrum pomocy na tym urządzeniu.
+cs	Přihlas se, nebo otevři centrum podpory v tomto zařízení.
+#This report was not found.
+ru	Обращение не найдено.
+uk	Звернення не знайдено.
+es	No se encontró este reporte.
+pt	Este relato não foi encontrado.
+fr	Ce signalement est introuvable.
+de	Diese Meldung wurde nicht gefunden.
+it	Segnalazione non trovata.
+pl	Nie znaleziono zgłoszenia.
+cs	Hlášení nebylo nalezeno.
+#You’re sending messages too fast. Try again later.
+ru	Вы отправляете сообщения слишком часто. Попробуйте позже.
+uk	Ви надсилаєте повідомлення занадто часто. Спробуйте пізніше.
+es	Estás enviando mensajes demasiado rápido. Inténtalo más tarde.
+pt	Você está enviando mensagens rápido demais. Tente mais tarde.
+fr	Vous envoyez des messages trop vite. Réessayez plus tard.
+de	Du sendest zu schnell Nachrichten. Versuch es später erneut.
+it	Stai inviando messaggi troppo in fretta. Riprova più tardi.
+pl	Wysyłasz wiadomości za szybko. Spróbuj później.
+cs	Posíláš zprávy příliš rychle. Zkus to později.
+#You’ve sent a lot of messages today. Try again tomorrow.
+ru	Сегодня вы отправили много сообщений. Попробуйте завтра.
+uk	Сьогодні ви надіслали багато повідомлень. Спробуйте завтра.
+es	Hoy has enviado muchos mensajes. Inténtalo mañana.
+pt	Você enviou muitas mensagens hoje. Tente amanhã.
+fr	Vous avez envoyé beaucoup de messages aujourd’hui. Réessayez demain.
+de	Du hast heute viele Nachrichten gesendet. Versuch es morgen erneut.
+it	Oggi hai inviato molti messaggi. Riprova domani.
+pl	Dziś wysłałeś wiele wiadomości. Spróbuj jutro.
+cs	Dnes jsi poslal hodně zpráv. Zkus to zítra.
+#This conversation is full. Send a new report if you still need help.
+ru	В этом обращении больше нет места. Если помощь ещё нужна, отправьте новое.
+uk	У цьому зверненні більше немає місця. Якщо допомога ще потрібна, надішліть нове.
+es	Esta conversación está llena. Envía un reporte nuevo si aún necesitas ayuda.
+pt	Esta conversa está cheia. Envie um novo relato se ainda precisar de ajuda.
+fr	Cette conversation est pleine. Envoyez un nouveau signalement si vous avez encore besoin d’aide.
+de	Dieses Gespräch ist voll. Sende eine neue Meldung, wenn du noch Hilfe brauchst.
+it	Questa conversazione è piena. Invia una nuova segnalazione se hai ancora bisogno di aiuto.
+pl	Ta rozmowa jest pełna. Wyślij nowe zgłoszenie, jeśli nadal potrzebujesz pomocy.
+cs	Tato konverzace je plná. Pokud ještě potřebuješ pomoc, pošli nové hlášení.
+#Please wait for the team to reply before you add more.
+ru	Дождитесь ответа команды, прежде чем добавлять ещё.
+uk	Дочекайтеся відповіді команди, перш ніж додавати ще.
+es	Espera la respuesta del equipo antes de añadir más.
+pt	Aguarde a resposta da equipe antes de adicionar mais.
+fr	Attendez la réponse de l’équipe avant d’ajouter autre chose.
+de	Warte bitte auf die Antwort des Teams, bevor du mehr hinzufügst.
+it	Attendi la risposta del team prima di aggiungere altro.
+pl	Poczekaj na odpowiedź zespołu, zanim dodasz więcej.
+cs	Než přidáš další zprávu, počkej na odpověď týmu.
+#Every update, newest first. Tap one to read it.
+ru	Все обновления, сначала новые. Нажмите, чтобы прочитать.
+uk	Усі оновлення, спершу нові. Натисніть, щоб прочитати.
+es	Todas las actualizaciones, de la más nueva a la más antigua. Toca una para leerla.
+pt	Todas as atualizações, das mais novas às mais antigas. Toque em uma para ler.
+fr	Toutes les mises à jour, des plus récentes aux plus anciennes. Touchez-en une pour la lire.
+de	Alle Updates, die neuesten zuerst. Tippe auf eins, um es zu lesen.
+it	Tutti gli aggiornamenti, dal più recente. Toccane uno per leggerlo.
+pl	Wszystkie aktualizacje, od najnowszej. Stuknij, aby przeczytać.
+cs	Všechny aktualizace, od nejnovější. Klepnutím si je přečteš.
+#Release notes are written in English.
+ru	Описания обновлений написаны на английском.
+uk	Описи оновлень написані англійською.
+es	Las notas de la versión están en inglés.
+pt	As notas de versão estão em inglês.
+fr	Les notes de version sont rédigées en anglais.
+de	Die Versionshinweise sind auf Englisch.
+it	Le note di rilascio sono in inglese.
+pl	Opisy aktualizacji są po angielsku.
+cs	Poznámky k verzím jsou v angličtině.
+#Update
+ru	Обновление
+uk	Оновлення
+es	Actualización
+pt	Atualização
+fr	Mise à jour
+de	Update
+it	Aggiornamento
+pl	Aktualizacja
+cs	Aktualizace
+#Earlier versions
+ru	Ранние версии
+uk	Ранні версії
+es	Versiones anteriores
+pt	Versões anteriores
+fr	Versions précédentes
+de	Frühere Versionen
+it	Versioni precedenti
+pl	Wcześniejsze wersje
+cs	Starší verze
+#Your version
+ru	Ваша версия
+uk	Ваша версія
+es	Tu versión
+pt	Sua versão
+fr	Votre version
+de	Deine Version
+it	La tua versione
+pl	Twoja wersja
+cs	Tvoje verze
+#No release notes yet.
+ru	Описаний обновлений пока нет.
+uk	Описів оновлень поки немає.
+es	Todavía no hay notas de la versión.
+pt	Ainda não há notas de versão.
+fr	Pas encore de notes de version.
+de	Noch keine Versionshinweise.
+it	Ancora nessuna nota di rilascio.
+pl	Brak opisów aktualizacji.
+cs	Zatím žádné poznámky k verzím.
+#Every update and what it brought
+ru	Все обновления и что в них нового
+uk	Усі оновлення і що в них нового
+es	Todas las actualizaciones y sus novedades
+pt	Todas as atualizações e suas novidades
+fr	Toutes les mises à jour et leurs nouveautés
+de	Alle Updates und was sie gebracht haben
+it	Tutti gli aggiornamenti e le loro novità
+pl	Wszystkie aktualizacje i ich nowości
+cs	Všechny aktualizace a co přinesly
+#Report a bug or send us an idea
+ru	Сообщите об ошибке или предложите идею
+uk	Повідомте про помилку або запропонуйте ідею
+es	Reporta un error o envíanos una idea
+pt	Relate um erro ou envie uma ideia
+fr	Signalez un bug ou envoyez-nous une idée
+de	Melde einen Fehler oder schick uns eine Idee
+it	Segnala un bug o inviaci un’idea
+pl	Zgłoś błąd lub wyślij nam pomysł
+cs	Nahlas chybu nebo nám pošli nápad
+#The team replied to your report
+ru	Команда ответила на ваше обращение
+uk	Команда відповіла на ваше звернення
+es	El equipo respondió a tu reporte
+pt	A equipe respondeu ao seu relato
+fr	L’équipe a répondu à votre signalement
+de	Das Team hat auf deine Meldung geantwortet
+it	Il team ha risposto alla tua segnalazione
+pl	Zespół odpowiedział na twoje zgłoszenie
+cs	Tým odpověděl na tvé hlášení
+#The team replied to your reports
+ru	Команда ответила на ваши обращения
+uk	Команда відповіла на ваші звернення
+es	El equipo respondió a tus reportes
+pt	A equipe respondeu aos seus relatos
+fr	L’équipe a répondu à vos signalements
+de	Das Team hat auf deine Meldungen geantwortet
+it	Il team ha risposto alle tue segnalazioni
+pl	Zespół odpowiedział na twoje zgłoszenia
+cs	Tým odpověděl na tvá hlášení
+#New in this version
+ru	Новое в этой версии
+uk	Нове в цій версії
+es	Novedades de esta versión
+pt	Novidades desta versão
+fr	Nouveau dans cette version
+de	Neu in dieser Version
+it	Novità di questa versione
+pl	Nowość w tej wersji
+cs	Novinky v této verzi
+#See what’s new
+ru	Что нового
+uk	Що нового
+es	Ver novedades
+pt	Ver novidades
+fr	Voir les nouveautés
+de	Neuigkeiten ansehen
+it	Scopri le novità
+pl	Zobacz nowości
+cs	Zobrazit novinky
+#Later
+ru	Позже
+uk	Пізніше
+es	Más tarde
+pt	Depois
+fr	Plus tard
+de	Später
+it	Più tardi
+pl	Później
+cs	Později
+#Open My reports to read it.
+ru	Откройте «Мои обращения», чтобы прочитать.
+uk	Відкрийте «Мої звернення», щоб прочитати.
+es	Abre Mis reportes para leerla.
+pt	Abra Meus relatos para ler.
+fr	Ouvrez Mes signalements pour la lire.
+de	Öffne Meine Meldungen, um sie zu lesen.
+it	Apri Le mie segnalazioni per leggerla.
+pl	Otwórz Moje zgłoszenia, aby przeczytać.
+cs	Otevři Moje hlášení a přečti si ji.
+#Read
+ru	Читать
+uk	Читати
+es	Leer
+pt	Ler
+fr	Lire
+de	Lesen
+it	Leggi
+pl	Czytaj
+cs	Číst
+#Bug reports and feedback from players. Replies show in the player’s My reports, and signed-in players with message notifications get one on their phone.
+ru	Сообщения об ошибках и отзывы игроков. Ответы появляются в «Моих обращениях» игрока, а вошедшие игроки с уведомлениями о сообщениях получают уведомление на телефон.
+uk	Повідомлення про помилки й відгуки гравців. Відповіді з’являються в «Моїх зверненнях» гравця, а гравці з акаунтом і сповіщеннями про повідомлення отримують сповіщення на телефон.
+es	Reportes de errores y comentarios de los jugadores. Las respuestas aparecen en Mis reportes del jugador, y quienes tienen sesión iniciada y avisos de mensajes reciben uno en el teléfono.
+pt	Relatos de erros e feedback dos jogadores. As respostas aparecem em Meus relatos do jogador, e quem está conectado com notificações de mensagens recebe uma no celular.
+fr	Signalements de bugs et avis des joueurs. Les réponses s’affichent dans Mes signalements du joueur, et les joueurs connectés avec les notifications de messages en reçoivent une sur leur téléphone.
+de	Fehlermeldungen und Feedback von Spielern. Antworten erscheinen unter Meine Meldungen des Spielers, und angemeldete Spieler mit Nachrichten-Benachrichtigungen bekommen eine aufs Handy.
+it	Segnalazioni di bug e feedback dei giocatori. Le risposte compaiono in Le mie segnalazioni del giocatore, e chi ha effettuato l’accesso con le notifiche dei messaggi ne riceve una sul telefono.
+pl	Zgłoszenia błędów i opinie graczy. Odpowiedzi pojawiają się w Moich zgłoszeniach gracza, a zalogowani gracze z powiadomieniami o wiadomościach dostają je na telefon.
+cs	Hlášení chyb a zpětná vazba od hráčů. Odpovědi se zobrazí v Moje hlášení hráče a přihlášení hráči se zapnutými upozorněními na zprávy dostanou upozornění do telefonu.
+#Answered
+ru	Отвечено
+uk	Відповіли
+es	Respondidos
+pt	Respondidos
+fr	Répondus
+de	Beantwortet
+it	Con risposta
+pl	Z odpowiedzią
+cs	Zodpovězené
+#Nothing waiting for a reply.
+ru	Ничего не ждёт ответа.
+uk	Нічого не чекає відповіді.
+es	Nada espera respuesta.
+pt	Nada aguardando resposta.
+fr	Rien n’attend de réponse.
+de	Nichts wartet auf eine Antwort.
+it	Niente in attesa di risposta.
+pl	Nic nie czeka na odpowiedź.
+cs	Nic nečeká na odpověď.
+#No answered reports waiting for the player.
+ru	Нет отвеченных обращений, ждущих игрока.
+uk	Немає звернень із відповіддю, що чекають гравця.
+es	No hay reportes respondidos esperando al jugador.
+pt	Nenhum relato respondido aguardando o jogador.
+fr	Aucun signalement répondu en attente du joueur.
+de	Keine beantworteten Meldungen, die auf den Spieler warten.
+it	Nessuna segnalazione con risposta in attesa del giocatore.
+pl	Brak zgłoszeń z odpowiedzią czekających na gracza.
+cs	Žádná zodpovězená hlášení nečekají na hráče.
+#Signed-in player
+ru	Игрок с аккаунтом
+uk	Гравець з акаунтом
+es	Jugador con sesión iniciada
+pt	Jogador conectado
+fr	Joueur connecté
+de	Angemeldeter Spieler
+it	Giocatore con accesso
+pl	Zalogowany gracz
+cs	Přihlášený hráč
+#{0} reports from this player
+ru	Обращений от этого игрока: {0}
+uk	Звернень від цього гравця: {0}
+es	{0} reportes de este jugador
+pt	{0} relatos deste jogador
+fr	{0} signalements de ce joueur
+de	{0} Meldungen von diesem Spieler
+it	{0} segnalazioni da questo giocatore
+pl	Zgłoszenia od tego gracza: {0}
+cs	Hlášení od tohoto hráče: {0}
+#Team
+ru	Команда
+uk	Команда
+es	Equipo
+pt	Equipe
+fr	Équipe
+de	Team
+it	Team
+pl	Zespół
+cs	Tým
+#Reply to the player
+ru	Ответить игроку
+uk	Відповісти гравцеві
+es	Responder al jugador
+pt	Responder ao jogador
+fr	Répondre au joueur
+de	Dem Spieler antworten
+it	Rispondi al giocatore
+pl	Odpowiedz graczowi
+cs	Odpovědět hráči
+#Write a reply…
+ru	Напишите ответ…
+uk	Напишіть відповідь…
+es	Escribe una respuesta…
+pt	Escreva uma resposta…
+fr	Écrivez une réponse…
+de	Antwort schreiben…
+it	Scrivi una risposta…
+pl	Napisz odpowiedź…
+cs	Napiš odpověď…
+#Send reply
+ru	Отправить ответ
+uk	Надіслати відповідь
+es	Enviar respuesta
+pt	Enviar resposta
+fr	Envoyer la réponse
+de	Antwort senden
+it	Invia risposta
+pl	Wyślij odpowiedź
+cs	Odeslat odpověď
+#Delete as spam
+ru	Удалить как спам
+uk	Видалити як спам
+es	Eliminar como spam
+pt	Excluir como spam
+fr	Supprimer comme spam
+de	Als Spam löschen
+it	Elimina come spam
+pl	Usuń jako spam
+cs	Smazat jako spam
+#Reopen
+ru	Открыть снова
+uk	Відкрити знову
+es	Reabrir
+pt	Reabrir
+fr	Rouvrir
+de	Wieder öffnen
+it	Riapri
+pl	Otwórz ponownie
+cs	Znovu otevřít
+#Delete
+ru	Удалить
+uk	Видалити
+es	Eliminar
+pt	Excluir
+fr	Supprimer
+de	Löschen
+it	Elimina
+pl	Usuń
+cs	Smazat
+#Write a reply first.
+ru	Сначала напишите ответ.
+uk	Спершу напишіть відповідь.
+es	Escribe una respuesta primero.
+pt	Escreva uma resposta primeiro.
+fr	Écrivez d’abord une réponse.
+de	Schreib zuerst eine Antwort.
+it	Scrivi prima una risposta.
+pl	Najpierw napisz odpowiedź.
+cs	Nejdřív napiš odpověď.
+#Delete this report and its messages for good?
+ru	Удалить обращение и все его сообщения навсегда?
+uk	Видалити звернення та всі його повідомлення назавжди?
+es	¿Eliminar este reporte y sus mensajes para siempre?
+pt	Excluir este relato e suas mensagens para sempre?
+fr	Supprimer définitivement ce signalement et ses messages ?
+de	Diese Meldung und ihre Nachrichten endgültig löschen?
+it	Eliminare per sempre questa segnalazione e i suoi messaggi?
+pl	Usunąć to zgłoszenie i jego wiadomości na zawsze?
+cs	Smazat toto hlášení a jeho zprávy natrvalo?
+#Reply sent.
+ru	Ответ отправлен.
+uk	Відповідь надіслано.
+es	Respuesta enviada.
+pt	Resposta enviada.
+fr	Réponse envoyée.
+de	Antwort gesendet.
+it	Risposta inviata.
+pl	Odpowiedź wysłana.
+cs	Odpověď odeslána.
+#Closed.
+ru	Закрыто.
+uk	Закрито.
+es	Cerrado.
+pt	Encerrado.
+fr	Fermé.
+de	Geschlossen.
+it	Chiusa.
+pl	Zamknięto.
+cs	Uzavřeno.
+#Reopened.
+ru	Открыто снова.
+uk	Відкрито знову.
+es	Reabierto.
+pt	Reaberto.
+fr	Rouvert.
+de	Wieder geöffnet.
+it	Riaperta.
+pl	Otwarto ponownie.
+cs	Znovu otevřeno.
+#Deleted.
+ru	Удалено.
+uk	Видалено.
+es	Eliminado.
+pt	Excluído.
+fr	Supprimé.
+de	Gelöscht.
+it	Eliminata.
+pl	Usunięto.
+cs	Smazáno.

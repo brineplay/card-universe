@@ -1,0 +1,2200 @@
+#Fewest players
+ru	Минимум игроков
+uk	Мінімум гравців
+es	Mínimo de jugadores
+pt	Mínimo de jogadores
+fr	Joueurs minimum
+de	Mindestens Spieler
+it	Giocatori minimi
+pl	Najmniej graczy
+cs	Nejméně hráčů
+#Most players
+ru	Максимум игроков
+uk	Максимум гравців
+es	Máximo de jugadores
+pt	Máximo de jogadores
+fr	Joueurs maximum
+de	Höchstens Spieler
+it	Giocatori massimi
+pl	Najwięcej graczy
+cs	Nejvíce hráčů
+#Deck
+ru	Колода
+uk	Колода
+es	Baraja
+pt	Baralho
+fr	Paquet
+de	Kartendeck
+it	Mazzo
+pl	Talia
+cs	Balíček
+#Starting hand
+ru	Карт на руке в начале
+uk	Карт на руці на початку
+es	Mano inicial
+pt	Mão inicial
+fr	Main de départ
+de	Starthand
+it	Mano iniziale
+pl	Karty na start
+cs	Počáteční ruka
+#Transfers
+ru	Перевод
+uk	Переведення
+es	Pases
+pt	Repasses
+fr	Transferts
+de	Weiterschieben
+it	Passaggi
+pl	Przekazywanie
+cs	Přehazování
+#Cards per bout
+ru	Карт за один ход
+uk	Карт за один хід
+es	Cartas por ataque
+pt	Cartas por ataque
+fr	Cartes par attaque
+de	Karten pro Angriff
+it	Carte per attacco
+pl	Kart na atak
+cs	Karet na útok
+#Who may throw in
+ru	Кто может подкидывать
+uk	Хто може підкидати
+es	Quién puede añadir cartas
+pt	Quem pode jogar cartas extras
+fr	Qui peut relancer
+de	Wer zuwerfen darf
+it	Chi può aggiungere carte
+pl	Kto może dorzucać
+cs	Kdo smí přihazovat
+#Wild card
+ru	Дикая карта
+uk	Дика карта
+es	Comodín
+pt	Curinga
+fr	Carte joker
+de	Joker-Karte
+it	Carta jolly
+pl	Karta dzika
+cs	Žolíková karta
+#Skip card
+ru	Карта пропуска хода
+uk	Карта пропуску ходу
+es	Carta de salto
+pt	Carta de pular
+fr	Carte « passe »
+de	Aussetzen-Karte
+it	Carta salta turno
+pl	Karta stopu
+cs	Karta stop
+#Reverse card
+ru	Карта смены направления
+uk	Карта зміни напрямку
+es	Carta de reversa
+pt	Carta de inverter
+fr	Carte « inversion »
+de	Richtungswechsel-Karte
+it	Carta inverti
+pl	Karta zmiany kierunku
+cs	Karta otočení směru
+#Draw-two card
+ru	Карта «возьми две»
+uk	Карта «візьми дві»
+es	Carta de robar dos
+pt	Carta de comprar duas
+fr	Carte « +2 »
+de	Zieh-zwei-Karte
+it	Carta pesca due
+pl	Karta „weź dwie”
+cs	Karta „lízni dvě“
+#Play-again card
+ru	Карта «ходи ещё»
+uk	Карта «ходи ще»
+es	Carta de jugar otra vez
+pt	Carta de jogar de novo
+fr	Carte « rejouer »
+de	Nochmal-Karte
+it	Carta gioca ancora
+pl	Karta „graj jeszcze”
+cs	Karta „hraj znovu“
+#Jokers
+ru	Джокеры
+uk	Джокери
+es	Comodines
+pt	Coringas
+fr	Jokers
+de	Joker
+it	Jolly
+pl	Jokery
+cs	Žolíci
+#Stack draw cards
+ru	Складывать штрафные карты
+uk	Складати штрафні карти
+es	Acumular cartas de robo
+pt	Acumular cartas de compra
+fr	Cumuler les cartes à piocher
+de	Ziehkarten stapeln
+it	Accumulare carte pesca
+pl	Łączenie kart karnych
+cs	Skládat trestné karty
+#When you can't play
+ru	Если нечем ходить
+uk	Якщо нема чим ходити
+es	Si no puedes jugar
+pt	Se não puder jogar
+fr	Si vous ne pouvez pas jouer
+de	Wenn du nicht spielen kannst
+it	Se non puoi giocare
+pl	Gdy nie możesz zagrać
+cs	Když nemůžeš hrát
+#Game length
+ru	Длина игры
+uk	Тривалість гри
+es	Duración de la partida
+pt	Duração da partida
+fr	Durée de la partie
+de	Spiellänge
+it	Durata della partita
+pl	Długość gry
+cs	Délka hry
+#Sevens and zeros
+ru	Семёрки и нули
+uk	Сімки й нулі
+es	Sietes y ceros
+pt	Setes e zeros
+fr	Sept et zéro
+de	Siebener und Nullen
+it	Sette e zero
+pl	Siódemki i zera
+cs	Sedmičky a nuly
+#Wild Draw Four any time
+ru	«Возьми четыре» в любой момент
+uk	«Візьми чотири» будь-коли
+es	Comodín +4 en cualquier momento
+pt	Curinga +4 a qualquer momento
+fr	Joker +4 à tout moment
+de	Zieh-vier jederzeit
+it	Jolly +4 in qualsiasi momento
+pl	Dzika +4 w dowolnej chwili
+cs	Žolík +4 kdykoli
+#Passing
+ru	Передача карт
+uk	Передача карт
+es	Pase de cartas
+pt	Passe de cartas
+fr	Échange de cartes
+de	Karten weitergeben
+it	Passaggio di carte
+pl	Przekazywanie kart
+cs	Předávání karet
+#Queen of spades scores 13
+ru	Дама пик — 13 очков
+uk	Дама пік — 13 очок
+es	La reina de picas vale 13
+pt	A dama de espadas vale 13
+fr	La dame de pique vaut 13
+de	Pik-Dame zählt 13
+it	La donna di picche vale 13
+pl	Dama pik to 13 punktów
+cs	Piková dáma za 13 bodů
+#Jack of diamonds scores −10
+ru	Валет бубен — минус 10 очков
+uk	Валет бубон — мінус 10 очок
+es	La jota de diamantes vale −10
+pt	O valete de ouros vale −10
+fr	Le valet de carreau vaut −10
+de	Karo-Bube zählt −10
+it	Il fante di quadri vale −10
+pl	Walet karo to −10 punktów
+cs	Kárový spodek za −10 bodů
+#Shooting the moon
+ru	Забрать все очки
+uk	Забрати всі очки
+es	Disparar a la luna
+pt	Atirar na lua
+fr	Grand chelem
+de	Alle Herzen sammeln
+it	Cappotto
+pl	Zebranie wszystkiego
+cs	Sebrat vše
+#Hearts must be broken
+ru	Червы только после первой червы
+uk	Чирви лише після першої чирви
+es	Los corazones deben romperse
+pt	Copas precisam ser quebradas
+fr	Les cœurs doivent être ouverts
+de	Herz muss erst gebrochen werden
+it	I cuori vanno aperti
+pl	Kiery muszą być przełamane
+cs	Srdce se musí nejdřív otevřít
+#No points on the first trick
+ru	Без очков в первой взятке
+uk	Без очок у першій взятці
+es	Sin puntos en la primera baza
+pt	Sem pontos na primeira vaza
+fr	Pas de points au premier pli
+de	Keine Punkte im ersten Stich
+it	Niente punti nella prima presa
+pl	Bez punktów w pierwszej lewie
+cs	Žádné body v prvním štychu
+#Knock with deadwood up to
+ru	Стучать с остатком до
+uk	Стукати із залишком до
+es	Cerrar con hasta
+pt	Bater com até
+fr	Frapper avec au plus
+de	Klopfen mit Restpunkten bis
+it	Bussare con al massimo
+pl	Pukanie z resztą do
+cs	Klepat se zbytkem do
+#Gin bonus
+ru	Бонус за джин
+uk	Бонус за джин
+es	Bono por gin
+pt	Bônus de gin
+fr	Bonus de gin
+de	Gin-Bonus
+it	Bonus gin
+pl	Premia za gin
+cs	Bonus za gin
+#Undercut bonus
+ru	Бонус за подрез
+uk	Бонус за підріз
+es	Bono por contraataque
+pt	Bônus de corte
+fr	Bonus de contre
+de	Unterbietungs-Bonus
+it	Bonus sottotaglio
+pl	Premia za podcięcie
+cs	Bonus za podseknutí
+#Box and game bonuses
+ru	Бонусы за раздачи и за игру
+uk	Бонуси за роздачі й за гру
+es	Bonos por mano y por partida
+pt	Bônus por mão e por partida
+fr	Bonus de manche et de partie
+de	Box- und Spielbonus
+it	Bonus per mano e partita
+pl	Premie za rozdania i grę
+cs	Bonusy za kola a hru
+#Play to
+ru	Играть до
+uk	Грати до
+es	Jugar hasta
+pt	Jogar até
+fr	Jouer jusqu’à
+de	Spielen bis
+it	Giocare fino a
+pl	Gra do
+cs	Hrát do
+#Cards in hand
+ru	Карт на руке
+uk	Карт на руці
+es	Cartas en la mano
+pt	Cartas na mão
+fr	Cartes en main
+de	Karten auf der Hand
+it	Carte in mano
+pl	Kart w ręce
+cs	Karet v ruce
+#Cards in each draw pile
+ru	Карт в каждой колоде
+uk	Карт у кожній колоді
+es	Cartas en cada mazo
+pt	Cartas em cada monte
+fr	Cartes dans chaque pioche
+de	Karten in jedem Nachziehstapel
+it	Carte in ogni mazzo
+pl	Kart w każdym stosie
+cs	Karet v každém balíčku
+#Cards in each side pile
+ru	Карт в каждой запасной стопке
+uk	Карт у кожній запасній стопці
+es	Cartas en cada pila lateral
+pt	Cartas em cada pilha lateral
+fr	Cartes dans chaque pile de côté
+de	Karten in jedem Seitenstapel
+it	Carte in ogni pila laterale
+pl	Kart w każdym stosie bocznym
+cs	Karet v každé boční hromádce
+#King and ace connect
+ru	Король и туз соседние
+uk	Король і туз сусідні
+es	El rey y el as se conectan
+pt	Rei e ás se conectam
+fr	Le roi et l’as se suivent
+de	König und Ass hängen zusammen
+it	Re e asso sono vicini
+pl	Król i as się łączą
+cs	Král a eso navazují
+#Same rank also plays
+ru	Можно класть ту же карту
+uk	Можна класти ту саму карту
+es	También vale el mismo valor
+pt	O mesmo valor também vale
+fr	La même valeur est aussi jouable
+de	Gleicher Rang geht auch
+it	Vale anche lo stesso valore
+pl	Ta sama wartość też pasuje
+cs	Platí i stejná hodnota
+#Players and time
+ru	Игроки и время
+uk	Гравці й час
+es	Jugadores y tiempo
+pt	Jogadores e tempo
+fr	Joueurs et temps
+de	Spieler und Zeit
+it	Giocatori e tempo
+pl	Gracze i czas
+cs	Hráči a čas
+#Deck and deal
+ru	Колода и раздача
+uk	Колода й роздача
+es	Baraja y reparto
+pt	Baralho e distribuição
+fr	Paquet et donne
+de	Karten und Geben
+it	Mazzo e distribuzione
+pl	Talia i rozdanie
+cs	Balíček a rozdávání
+#Attack and defense
+ru	Атака и защита
+uk	Атака й захист
+es	Ataque y defensa
+pt	Ataque e defesa
+fr	Attaque et défense
+de	Angriff und Verteidigung
+it	Attacco e difesa
+pl	Atak i obrona
+cs	Útok a obrana
+#Card effects
+ru	Действия карт
+uk	Дії карт
+es	Efectos de las cartas
+pt	Efeitos das cartas
+fr	Effets des cartes
+de	Karteneffekte
+it	Effetti delle carte
+pl	Efekty kart
+cs	Účinky karet
+#Drawing
+ru	Добор
+uk	Добирання
+es	Robar
+pt	Compra
+fr	Pioche
+de	Ziehen
+it	Pescare
+pl	Dobieranie
+cs	Lízání
+#Knocking
+ru	Стук
+uk	Стук
+es	Cerrar
+pt	Bater
+fr	Frapper
+de	Klopfen
+it	Bussare
+pl	Pukanie
+cs	Klepání
+#{0} seconds
+ru	{0|one:# секунда|few:# секунды|many:# секунд|other:# секунды}
+uk	{0|one:# секунда|few:# секунди|many:# секунд|other:# секунди}
+es	{0} segundos
+pt	{0} segundos
+fr	{0} secondes
+de	{0} Sekunden
+it	{0} secondi
+pl	{0|one:# sekunda|few:# sekundy|many:# sekund|other:# sekundy}
+cs	{0|one:# sekunda|few:# sekundy|many:# sekund|other:# sekundy}
+#36 cards (6 to ace)
+ru	36 карт (от шестёрки до туза)
+uk	36 карт (від шістки до туза)
+es	36 cartas (del 6 al as)
+pt	36 cartas (do 6 ao ás)
+fr	36 cartes (du 6 à l’as)
+de	36 Karten (6 bis Ass)
+it	36 carte (dal 6 all’asso)
+pl	36 kart (od 6 do asa)
+cs	36 karet (od 6 po eso)
+#52 cards (2 to ace)
+ru	52 карты (от двойки до туза)
+uk	52 карти (від двійки до туза)
+es	52 cartas (del 2 al as)
+pt	52 cartas (do 2 ao ás)
+fr	52 cartes (du 2 à l’as)
+de	52 Karten (2 bis Ass)
+it	52 carte (dal 2 all’asso)
+pl	52 karty (od 2 do asa)
+cs	52 karet (od 2 po eso)
+#52 cards and 2 jokers
+ru	52 карты и 2 джокера
+uk	52 карти і 2 джокери
+es	52 cartas y 2 comodines
+pt	52 cartas e 2 coringas
+fr	52 cartes et 2 jokers
+de	52 Karten und 2 Joker
+it	52 carte e 2 jolly
+pl	52 karty i 2 jokery
+cs	52 karet a 2 žolíci
+#Up to the defender's cards
+ru	Не больше карт у отбивающегося
+uk	Не більше карт у того, хто відбивається
+es	Hasta las cartas del defensor
+pt	Até as cartas do defensor
+fr	Jusqu’aux cartes du défenseur
+de	Bis zur Kartenzahl des Verteidigers
+it	Fino alle carte del difensore
+pl	Do liczby kart obrońcy
+cs	Do počtu karet obránce
+#At most 6
+ru	Не больше 6
+uk	Не більше 6
+es	Como máximo 6
+pt	No máximo 6
+fr	6 au maximum
+de	Höchstens 6
+it	Al massimo 6
+pl	Najwyżej 6
+cs	Nejvýš 6
+#5 in the first bout, then 6
+ru	5 в первом ходу, потом 6
+uk	5 у першому ході, потім 6
+es	5 en el primer ataque, luego 6
+pt	5 no primeiro ataque, depois 6
+fr	5 à la première attaque, puis 6
+de	5 im ersten Angriff, dann 6
+it	5 nel primo attacco, poi 6
+pl	5 w pierwszym ataku, potem 6
+cs	5 v prvním útoku, pak 6
+#Every other player
+ru	Все остальные игроки
+uk	Усі інші гравці
+es	Todos los demás jugadores
+pt	Todos os outros jogadores
+fr	Tous les autres joueurs
+de	Alle anderen Spieler
+it	Tutti gli altri giocatori
+pl	Wszyscy pozostali gracze
+cs	Všichni ostatní hráči
+#Only the defender's neighbors
+ru	Только соседи отбивающегося
+uk	Лише сусіди того, хто відбивається
+es	Solo los vecinos del defensor
+pt	Só os vizinhos do defensor
+fr	Seulement les voisins du défenseur
+de	Nur die Nachbarn des Verteidigers
+it	Solo i vicini del difensore
+pl	Tylko sąsiedzi obrońcy
+cs	Jen sousedé obránce
+#Wild only
+ru	Только дикая карта
+uk	Лише дика карта
+es	Solo comodín
+pt	Só curinga
+fr	Joker seulement
+de	Nur Joker
+it	Solo jolly
+pl	Tylko dzika
+cs	Jen žolík
+#Wild, next player draws 2
+ru	Дикая, следующий берёт 2
+uk	Дика, наступний бере 2
+es	Comodín, el siguiente roba 2
+pt	Curinga, o próximo compra 2
+fr	Joker, le suivant pioche 2
+de	Joker, der Nächste zieht 2
+it	Jolly, il prossimo pesca 2
+pl	Dzika, następny bierze 2
+cs	Žolík, další líže 2
+#Draw one card
+ru	Взять одну карту
+uk	Узяти одну карту
+es	Robar una carta
+pt	Comprar uma carta
+fr	Piocher une carte
+de	Eine Karte ziehen
+it	Pescare una carta
+pl	Dobrać jedną kartę
+cs	Líznout jednu kartu
+#Draw until you can play
+ru	Брать, пока не появится ход
+uk	Брати, доки не з’явиться хід
+es	Robar hasta poder jugar
+pt	Comprar até poder jogar
+fr	Piocher jusqu’à pouvoir jouer
+de	Ziehen, bis du spielen kannst
+it	Pescare finché puoi giocare
+pl	Dobierać, aż możesz zagrać
+cs	Lízat, dokud nemůžeš hrát
+#One hand
+ru	Одна раздача
+uk	Одна роздача
+es	Una mano
+pt	Uma mão
+fr	Une manche
+de	Eine Runde
+it	Una mano
+pl	Jedno rozdanie
+cs	Jedno kolo
+#First to 50 points
+ru	До 50 очков
+uk	До 50 очок
+es	Hasta 50 puntos
+pt	Até 50 pontos
+fr	Premier à 50 points
+de	Wer zuerst 50 Punkte hat
+it	Primo a 50 punti
+pl	Do 50 punktów
+cs	Kdo první získá 50 bodů
+#No passing
+ru	Без передачи
+uk	Без передачі
+es	Sin pasar cartas
+pt	Sem passar cartas
+fr	Sans échange
+de	Ohne Weitergeben
+it	Nessun passaggio
+pl	Bez przekazywania
+cs	Bez předávání
+#3 cards to the left
+ru	3 карты налево
+uk	3 карти ліворуч
+es	3 cartas a la izquierda
+pt	3 cartas para a esquerda
+fr	3 cartes à gauche
+de	3 Karten nach links
+it	3 carte a sinistra
+pl	3 karty w lewo
+cs	3 karty doleva
+#3 cards to the right
+ru	3 карты направо
+uk	3 карти праворуч
+es	3 cartas a la derecha
+pt	3 cartas para a direita
+fr	3 cartes à droite
+de	3 Karten nach rechts
+it	3 carte a destra
+pl	3 karty w prawo
+cs	3 karty doprava
+#3 cards across
+ru	3 карты напротив
+uk	3 карти навпроти
+es	3 cartas al de enfrente
+pt	3 cartas para a frente
+fr	3 cartes en face
+de	3 Karten nach gegenüber
+it	3 carte di fronte
+pl	3 karty na wprost
+cs	3 karty naproti
+#Left, right, across, keep
+ru	Налево, направо, напротив, без передачи
+uk	Ліворуч, праворуч, навпроти, без передачі
+es	Izquierda, derecha, enfrente, sin pasar
+pt	Esquerda, direita, frente, sem passar
+fr	Gauche, droite, en face, sans échange
+de	Links, rechts, gegenüber, behalten
+it	Sinistra, destra, di fronte, tenere
+pl	W lewo, w prawo, na wprost, bez
+cs	Doleva, doprava, naproti, bez předání
+#Until someone reaches 50
+ru	Пока кто-то не наберёт 50
+uk	Доки хтось не набере 50
+es	Hasta que alguien llegue a 50
+pt	Até alguém chegar a 50
+fr	Jusqu’à ce que quelqu’un atteigne 50
+de	Bis jemand 50 erreicht
+it	Finché qualcuno arriva a 50
+pl	Aż ktoś osiągnie 50
+cs	Dokud někdo nedosáhne 50
+#house rules
+ru	свои правила
+uk	свої правила
+es	reglas de la casa
+pt	regras da casa
+fr	règles maison
+de	Hausregeln
+it	regole della casa
+pl	własne zasady
+cs	domácí pravidla
+#When time runs out, the app plays a move for the player.
+ru	Когда время выходит, приложение ходит за игрока.
+uk	Коли час спливає, застосунок ходить за гравця.
+es	Cuando se acaba el tiempo, la app juega por el jugador.
+pt	Quando o tempo acaba, o app joga pelo jogador.
+fr	Quand le temps est écoulé, l’app joue à la place du joueur.
+de	Wenn die Zeit abläuft, spielt die App einen Zug für den Spieler.
+it	Quando il tempo scade, l’app gioca una mossa per il giocatore.
+pl	Gdy czas się skończy, aplikacja wykona ruch za gracza.
+cs	Když vyprší čas, aplikace zahraje tah za hráče.
+#Players also refill to this many cards after each bout.
+ru	После каждого хода игроки добирают до этого числа карт.
+uk	Після кожного ходу гравці добирають до цієї кількості карт.
+es	Tras cada ataque, los jugadores roban hasta tener esta cantidad.
+pt	Após cada ataque, os jogadores compram até ter esta quantidade.
+fr	Après chaque attaque, les joueurs complètent leur main à ce nombre.
+de	Nach jedem Angriff ziehen alle wieder auf diese Kartenzahl nach.
+it	Dopo ogni attacco i giocatori pescano fino a questo numero.
+pl	Po każdym ataku gracze dobierają do tej liczby kart.
+cs	Po každém útoku si hráči doberou na tento počet karet.
+#The defender may pass the attack on with a card of the same rank.
+ru	Отбивающийся может перевести атаку картой того же достоинства.
+uk	Той, хто відбивається, може перевести атаку картою того ж значення.
+es	El defensor puede pasar el ataque con una carta del mismo valor.
+pt	O defensor pode repassar o ataque com uma carta do mesmo valor.
+fr	Le défenseur peut transférer l’attaque avec une carte de même valeur.
+de	Der Verteidiger darf den Angriff mit einer Karte gleichen Rangs weiterschieben.
+it	Il difensore può passare l’attacco con una carta dello stesso valore.
+pl	Obrońca może przekazać atak kartą o tej samej wartości.
+cs	Obránce může útok přehodit kartou stejné hodnoty.
+#Plays on anything; you name the next suit.
+ru	Кладётся на любую карту; вы называете следующую масть.
+uk	Кладеться на будь-яку карту; ви називаєте наступну масть.
+es	Se juega sobre cualquier carta; eliges el siguiente palo.
+pt	Vale sobre qualquer carta; você escolhe o próximo naipe.
+fr	Se joue sur tout ; vous choisissez la couleur suivante.
+de	Passt auf alles; du bestimmst die nächste Farbe.
+it	Si gioca su tutto; scegli il seme successivo.
+pl	Pasuje na wszystko; wybierasz następny kolor.
+cs	Hraje se na cokoli; určíš další barvu.
+#The next player misses a turn.
+ru	Следующий игрок пропускает ход.
+uk	Наступний гравець пропускає хід.
+es	El siguiente jugador pierde el turno.
+pt	O próximo jogador perde a vez.
+fr	Le joueur suivant passe son tour.
+de	Der nächste Spieler setzt aus.
+it	Il giocatore successivo salta il turno.
+pl	Następny gracz traci kolejkę.
+cs	Další hráč stojí.
+#Play changes direction.
+ru	Направление игры меняется.
+uk	Напрямок гри змінюється.
+es	Cambia el sentido del juego.
+pt	O sentido do jogo muda.
+fr	Le sens du jeu change.
+de	Die Spielrichtung wechselt.
+it	Il senso di gioco cambia.
+pl	Kierunek gry się zmienia.
+cs	Směr hry se otočí.
+#The next player draws two cards and misses a turn.
+ru	Следующий игрок берёт две карты и пропускает ход.
+uk	Наступний гравець бере дві карти й пропускає хід.
+es	El siguiente jugador roba dos cartas y pierde el turno.
+pt	O próximo jogador compra duas cartas e perde a vez.
+fr	Le joueur suivant pioche deux cartes et passe son tour.
+de	Der nächste Spieler zieht zwei Karten und setzt aus.
+it	Il giocatore successivo pesca due carte e salta il turno.
+pl	Następny gracz bierze dwie karty i traci kolejkę.
+cs	Další hráč líže dvě karty a stojí.
+#You play another card right away.
+ru	Вы сразу кладёте ещё одну карту.
+uk	Ви одразу кладете ще одну карту.
+es	Juegas otra carta enseguida.
+pt	Você joga outra carta na hora.
+fr	Vous jouez une autre carte tout de suite.
+de	Du spielst sofort noch eine Karte.
+it	Giochi subito un’altra carta.
+pl	Od razu zagrywasz kolejną kartę.
+cs	Hned zahraješ další kartu.
+#Answer a draw card with another one and the next player draws them all.
+ru	Ответьте на штрафную карту своей, и следующий игрок возьмёт всё.
+uk	Дайте відповідь на штрафну карту своєю, і наступний гравець візьме все.
+es	Responde a una carta de robo con otra y el siguiente roba todas.
+pt	Responda a uma carta de compra com outra e o próximo compra todas.
+fr	Répondez à une carte à piocher par une autre : le suivant pioche le tout.
+de	Beantworte eine Ziehkarte mit einer weiteren, dann zieht der Nächste alle.
+it	Rispondi a una carta pesca con un’altra e il prossimo pesca tutto.
+pl	Odpowiedz kartą karną na kartę karną, a następny bierze wszystko.
+cs	Odpověz na trestnou kartu další a další hráč líže všechno.
+#The player who goes out scores the cards left in the other hands: wild cards 50, action cards 20, J Q K 10, ace 1, others their number.
+ru	Вышедший игрок получает очки за карты на руках у других: дикие 50, карты действий 20, В Д К 10, туз 1, остальные по номиналу.
+uk	Гравець, що вийшов, отримує очки за карти в руках інших: дикі 50, карти дій 20, В Д К 10, туз 1, решта за номіналом.
+es	Quien se queda sin cartas suma las de los demás: comodines 50, cartas de acción 20, J Q K 10, as 1, el resto su número.
+pt	Quem zera a mão soma as cartas dos outros: curingas 50, cartas de ação 20, J Q K 10, ás 1, as demais o seu número.
+fr	Celui qui se débarrasse de ses cartes marque celles des autres : jokers 50, cartes d’action 20, V D R 10, as 1, les autres leur valeur.
+de	Wer zuerst fertig ist, erhält die Karten der anderen: Joker 50, Aktionskarten 20, B D K 10, Ass 1, sonst der Zahlenwert.
+it	Chi chiude segna le carte rimaste agli altri: jolly 50, carte azione 20, J Q K 10, asso 1, le altre il loro numero.
+pl	Kto pierwszy pozbędzie się kart, liczy karty innych: dzikie 50, akcji 20, W D K 10, as 1, reszta swoją wartość.
+cs	Kdo se první zbaví karet, sčítá karty ostatních: žolíky 50, akční karty 20, J Q K 10, eso 1, ostatní svou hodnotu.
+#Draw Two on Draw Two, Wild Draw Four on either; the next player draws them all.
+ru	+2 на +2, +4 на любую из них; следующий игрок берёт всё.
+uk	+2 на +2, +4 на будь-яку з них; наступний гравець бере все.
+es	+2 sobre +2, +4 sobre cualquiera; el siguiente roba todas.
+pt	+2 sobre +2, +4 sobre qualquer uma; o próximo compra todas.
+fr	+2 sur +2, +4 sur l’une ou l’autre ; le suivant pioche le tout.
+de	+2 auf +2, +4 auf beide; der Nächste zieht alle.
+it	+2 su +2, +4 su entrambe; il prossimo pesca tutto.
+pl	+2 na +2, +4 na każdą z nich; następny bierze wszystko.
+cs	+2 na +2, +4 na kteroukoli; další hráč líže všechno.
+#A 7 swaps hands with a player you choose; a 0 passes every hand to the next player.
+ru	Семёрка меняет вашу руку с выбранным игроком; ноль передаёт все руки следующему.
+uk	Сімка міняє вашу руку з обраним гравцем; нуль передає всі руки наступному.
+es	Un 7 cambia tu mano con el jugador que elijas; un 0 pasa todas las manos al siguiente.
+pt	Um 7 troca sua mão com o jogador escolhido; um 0 passa todas as mãos ao próximo.
+fr	Un 7 échange votre main avec le joueur choisi ; un 0 fait passer toutes les mains au suivant.
+de	Eine 7 tauscht deine Hand mit einem Spieler deiner Wahl; eine 0 gibt alle Hände weiter.
+it	Un 7 scambia la tua mano con chi scegli; uno 0 passa tutte le mani al prossimo.
+pl	Siódemka zamienia twoją rękę z wybranym graczem; zero przekazuje wszystkie ręce dalej.
+cs	Sedmička vymění tvou ruku s vybraným hráčem; nula posune všechny ruce dalšímu.
+#Play it even when you hold a card of the current color.
+ru	Её можно сыграть, даже если у вас есть карта текущего цвета.
+uk	Її можна зіграти, навіть якщо у вас є карта поточного кольору.
+es	Se puede jugar aunque tengas una carta del color actual.
+pt	Pode ser jogada mesmo com uma carta da cor atual.
+fr	Jouable même si vous avez une carte de la couleur en cours.
+de	Auch spielbar, wenn du die aktuelle Farbe hast.
+it	Si gioca anche se hai una carta del colore attuale.
+pl	Można ją zagrać, nawet mając kartę w bieżącym kolorze.
+cs	Lze ji zahrát, i když máš kartu aktuální barvy.
+#The player who goes out scores the cards left in the other hands: numbers face value, action cards 20, wild cards 50.
+ru	Вышедший игрок получает очки за карты на руках у других: числа по номиналу, карты действий 20, дикие 50.
+uk	Гравець, що вийшов, отримує очки за карти в руках інших: числа за номіналом, карти дій 20, дикі 50.
+es	Quien se queda sin cartas suma las de los demás: números su valor, cartas de acción 20, comodines 50.
+pt	Quem zera a mão soma as cartas dos outros: números o seu valor, cartas de ação 20, curingas 50.
+fr	Celui qui se débarrasse de ses cartes marque celles des autres : chiffres leur valeur, cartes d’action 20, jokers 50.
+de	Wer zuerst fertig ist, erhält die Karten der anderen: Zahlen ihren Wert, Aktionskarten 20, Joker 50.
+it	Chi chiude segna le carte rimaste agli altri: numeri il loro valore, carte azione 20, jolly 50.
+pl	Kto pierwszy pozbędzie się kart, liczy karty innych: liczby swoją wartość, akcji 20, dzikie 50.
+cs	Kdo se první zbaví karet, sčítá karty ostatních: čísla svou hodnotu, akční karty 20, žolíky 50.
+#With 3, 5 or 6 players the lowest diamonds and clubs leave the deck so everyone gets the same number of cards.
+ru	При 3, 5 или 6 игроках младшие бубны и трефы убираются, чтобы у всех было поровну карт.
+uk	При 3, 5 або 6 гравцях молодші бубни й трефи прибираються, щоб у всіх було порівну карт.
+es	Con 3, 5 o 6 jugadores se quitan los diamantes y tréboles más bajos para que todos tengan las mismas cartas.
+pt	Com 3, 5 ou 6 jogadores, os ouros e paus mais baixos saem do baralho para todos terem o mesmo número de cartas.
+fr	À 3, 5 ou 6 joueurs, les plus petits carreaux et trèfles sont retirés pour que chacun ait autant de cartes.
+de	Bei 3, 5 oder 6 Spielern fliegen die niedrigsten Karo und Kreuz raus, damit alle gleich viele Karten haben.
+it	Con 3, 5 o 6 giocatori si tolgono i quadri e i fiori più bassi, così tutti hanno lo stesso numero di carte.
+pl	Przy 3, 5 lub 6 graczach najniższe karo i trefle odpadają, by każdy miał tyle samo kart.
+cs	Při 3, 5 nebo 6 hráčích se nejnižší kára a kříže vyřadí, aby měl každý stejně karet.
+#Take every heart (and the queen) and everyone else scores them instead.
+ru	Соберите все червы (и даму), и очки получат все остальные.
+uk	Зберіть усі чирви (і даму), і очки отримають усі інші.
+es	Llévate todos los corazones (y la reina) y los demás se los apuntan.
+pt	Pegue todas as copas (e a dama) e os outros marcam os pontos.
+fr	Prenez tous les cœurs (et la dame) et ce sont les autres qui marquent.
+de	Nimm alle Herzen (und die Dame), dann bekommen die anderen die Punkte.
+it	Prendi tutti i cuori (e la donna) e i punti vanno agli altri.
+pl	Weź wszystkie kiery (i damę), a punkty dostaną pozostali.
+cs	Seber všechna srdce (i dámu) a body dostanou ostatní.
+#Nobody may lead a heart until a heart has been played.
+ru	Нельзя заходить с червы, пока червы не сыграны.
+uk	Не можна заходити з чирви, доки чирви не зіграні.
+es	Nadie puede salir con corazones hasta que se haya jugado uno.
+pt	Ninguém pode abrir com copas até uma copa ser jogada.
+fr	Personne ne peut entamer à cœur avant qu’un cœur ait été joué.
+de	Niemand darf Herz ausspielen, bevor ein Herz gefallen ist.
+it	Nessuno può aprire a cuori finché non è stato giocato un cuore.
+pl	Nie można wyjść w kiera, dopóki kier nie padł.
+cs	Srdcem nelze vynést, dokud nepadlo srdce.
+#0 means you can only go gin.
+ru	0 — можно выходить только джином.
+uk	0 — можна виходити лише джином.
+es	0 significa que solo puedes hacer gin.
+pt	0 significa que só pode bater gin.
+fr	0 signifie que vous ne pouvez finir que par un gin.
+de	0 heißt: nur Gin beendet die Runde.
+it	0 significa che puoi chiudere solo con gin.
+pl	0 oznacza, że możesz skończyć tylko ginem.
+cs	0 znamená, že můžeš skončit jen ginem.
+#25 points for every hand won and 100 for the game (200 for a shutout).
+ru	25 очков за каждую выигранную раздачу и 100 за игру (200 всухую).
+uk	25 очок за кожну виграну роздачу і 100 за гру (200 усуху).
+es	25 puntos por mano ganada y 100 por la partida (200 si el rival no suma).
+pt	25 pontos por mão vencida e 100 pela partida (200 se o rival zerar).
+fr	25 points par manche gagnée et 100 pour la partie (200 si l’adversaire est blanchi).
+de	25 Punkte pro gewonnener Runde und 100 für das Spiel (200 bei Zu-null).
+it	25 punti per ogni mano vinta e 100 per la partita (200 a cappotto).
+pl	25 punktów za każde wygrane rozdanie i 100 za grę (200 do zera).
+cs	25 bodů za každé vyhrané kolo a 100 za hru (200 při čistém vítězství).
+#Your hand is dealt from this pile.
+ru	Ваша рука раздаётся из этой колоды.
+uk	Ваша рука роздається з цієї колоди.
+es	Tu mano se reparte de este mazo.
+pt	Sua mão vem deste monte.
+fr	Votre main est tirée de cette pioche.
+de	Deine Hand wird aus diesem Stapel gegeben.
+it	La tua mano viene da questo mazzo.
+pl	Twoja ręka pochodzi z tego stosu.
+cs	Tvá ruka se rozdává z tohoto balíčku.
+#A 7 may go on a 7 as well as on a 6 or an 8.
+ru	Семёрку можно положить на семёрку, а не только на шестёрку или восьмёрку.
+uk	Сімку можна покласти на сімку, а не лише на шістку чи вісімку.
+es	Un 7 puede ir sobre un 7, además de sobre un 6 o un 8.
+pt	Um 7 pode ir sobre um 7, além de um 6 ou um 8.
+fr	Un 7 peut aller sur un 7 comme sur un 6 ou un 8.
+de	Eine 7 darf auf eine 7 wie auf eine 6 oder 8.
+it	Un 7 può andare su un 7 oltre che su un 6 o un 8.
+pl	Siódemka może iść na siódemkę, a nie tylko na szóstkę lub ósemkę.
+cs	Sedmička může jít na sedmičku stejně jako na šestku nebo osmičku.
+#Beat the attack or take the cards. The last player holding cards is the fool.
+ru	Отбейтесь или заберите карты. Последний с картами на руках — дурак.
+uk	Відбийтеся або заберіть карти. Останній з картами в руках — дурень.
+es	Rechaza el ataque o llévate las cartas. El último con cartas es el tonto.
+pt	Defenda o ataque ou pegue as cartas. O último com cartas é o bobo.
+fr	Repoussez l’attaque ou ramassez les cartes. Le dernier à avoir des cartes est l’idiot.
+de	Wehre den Angriff ab oder nimm die Karten. Wer zuletzt Karten hat, ist der Narr.
+it	Respingi l’attacco o prendi le carte. L’ultimo con carte in mano è lo sciocco.
+pl	Odbij atak albo weź karty. Ostatni z kartami zostaje durniem.
+cs	Odraz útok, nebo vezmi karty. Kdo zůstane s kartami poslední, je hlupák.
+#Match the suit or rank and be the first to empty your hand.
+ru	Кладите карту той же масти или достоинства и первым избавьтесь от карт.
+uk	Кладіть карту тієї ж масті чи значення й першим позбудьтеся карт.
+es	Iguala el palo o el valor y sé el primero en vaciar la mano.
+pt	Combine naipe ou valor e seja o primeiro a zerar a mão.
+fr	Jouez la même couleur ou valeur et videz votre main le premier.
+de	Bediene Farbe oder Rang und werde als Erster deine Karten los.
+it	Rispondi a seme o valore e svuota per primo la mano.
+pl	Dopasuj kolor lub wartość i pierwszy pozbądź się kart.
+cs	Přizpůsob barvu nebo hodnotu a zbav se karet jako první.
+#Classic UNO with your own house rules.
+ru	Классический UNO с вашими правилами.
+uk	Класичний UNO з вашими правилами.
+es	UNO clásico con tus reglas de la casa.
+pt	UNO clássico com suas regras da casa.
+fr	UNO classique avec vos règles maison.
+de	Klassisches UNO mit deinen Hausregeln.
+it	UNO classico con le tue regole della casa.
+pl	Klasyczne UNO z twoimi zasadami.
+cs	Klasické UNO s vašimi domácími pravidly.
+#Avoid hearts and the queen of spades. The fewest points wins.
+ru	Избегайте черв и дамы пик. Побеждает тот, у кого меньше очков.
+uk	Уникайте чирв і дами пік. Перемагає той, у кого менше очок.
+es	Evita los corazones y la reina de picas. Gana quien tenga menos puntos.
+pt	Evite copas e a dama de espadas. Vence quem tiver menos pontos.
+fr	Évitez les cœurs et la dame de pique. Le moins de points l’emporte.
+de	Meide Herzen und die Pik-Dame. Die wenigsten Punkte gewinnen.
+it	Evita i cuori e la donna di picche. Vince chi ha meno punti.
+pl	Unikaj kierów i damy pik. Wygrywa najmniej punktów.
+cs	Vyhýbej se srdcím a pikové dámě. Vyhrává nejméně bodů.
+#Build sets and runs, then knock or go gin.
+ru	Собирайте наборы и последовательности, потом стучите или выходите джином.
+uk	Збирайте набори й послідовності, потім стукайте або виходьте джином.
+es	Forma tríos y escaleras, luego cierra o haz gin.
+pt	Forme trincas e sequências, depois bata ou faça gin.
+fr	Formez des brelans et des suites, puis frappez ou faites gin.
+de	Bilde Sätze und Reihen, dann klopfe oder mach Gin.
+it	Forma tris e scale, poi bussa o fai gin.
+pl	Układaj grupy i sekwensy, potem pukaj albo zrób gin.
+cs	Skládej trojice a postupky, pak klepni nebo udělej gin.
+#A race with no turns: play a card one higher or lower than a center pile.
+ru	Гонка без очереди: кладите карту на одну выше или ниже центральной.
+uk	Перегони без черги: кладіть карту на одну вище або нижче центральної.
+es	Una carrera sin turnos: juega una carta uno más o uno menos que una pila central.
+pt	Uma corrida sem turnos: jogue uma carta um acima ou abaixo de uma pilha central.
+fr	Une course sans tours : jouez une carte juste au-dessus ou en dessous d’une pile centrale.
+de	Ein Rennen ohne Züge: Lege eine Karte eins höher oder tiefer als ein Mittelstapel.
+it	Una corsa senza turni: gioca una carta di uno più alta o più bassa di una pila centrale.
+pl	Wyścig bez kolejek: kładź kartę o jeden wyższą lub niższą od stosu na środku.
+cs	Závod bez tahů: hraj kartu o jednu vyšší nebo nižší než prostřední hromádka.
+#wild card
+ru	дикой картой
+uk	дикою картою
+es	comodín
+pt	curinga
+fr	carte joker
+de	Joker-Karte
+it	carta jolly
+pl	kartą dziką
+cs	žolíkem
+#skip card
+ru	картой пропуска
+uk	картою пропуску
+es	carta de salto
+pt	carta de pular
+fr	carte « passe »
+de	Aussetzen-Karte
+it	carta salta turno
+pl	kartą stopu
+cs	kartou stop
+#reverse card
+ru	картой смены направления
+uk	картою зміни напрямку
+es	carta de reversa
+pt	carta de inverter
+fr	carte « inversion »
+de	Richtungswechsel-Karte
+it	carta inverti
+pl	kartą zmiany kierunku
+cs	kartou otočení
+#draw-two card
+ru	картой «возьми две»
+uk	картою «візьми дві»
+es	carta de robar dos
+pt	carta de comprar duas
+fr	carte « +2 »
+de	Zieh-zwei-Karte
+it	carta pesca due
+pl	kartą „weź dwie”
+cs	kartou „lízni dvě“
+#play-again card
+ru	картой «ходи ещё»
+uk	картою «ходи ще»
+es	carta de jugar otra vez
+pt	carta de jogar de novo
+fr	carte « rejouer »
+de	Nochmal-Karte
+it	carta gioca ancora
+pl	kartą „graj jeszcze”
+cs	kartou „hraj znovu“
+#The fewest players can't be more than the most players.
+ru	Минимум игроков не может быть больше максимума.
+uk	Мінімум гравців не може бути більшим за максимум.
+es	El mínimo de jugadores no puede superar el máximo.
+pt	O mínimo de jogadores não pode passar do máximo.
+fr	Le minimum de joueurs ne peut pas dépasser le maximum.
+de	Die Mindestzahl der Spieler darf nicht über der Höchstzahl liegen.
+it	Il minimo di giocatori non può superare il massimo.
+pl	Najmniej graczy nie może być więcej niż najwięcej.
+cs	Nejméně hráčů nemůže být víc než nejvíce.
+#Too many cards: {0} players with {1} cards each need {2} cards, but the deck has {3}.
+ru	Слишком много карт: {0} игроков по {1} карт — это {2} карт, а в колоде {3}.
+uk	Забагато карт: {0} гравців по {1} карт — це {2} карт, а в колоді {3}.
+es	Demasiadas cartas: {0} jugadores con {1} cartas necesitan {2}, pero la baraja tiene {3}.
+pt	Cartas demais: {0} jogadores com {1} cartas precisam de {2}, mas o baralho tem {3}.
+fr	Trop de cartes : {0} joueurs à {1} cartes en demandent {2}, mais le paquet en a {3}.
+de	Zu viele Karten: {0} Spieler mit je {1} Karten brauchen {2}, das Deck hat aber {3}.
+it	Troppe carte: {0} giocatori con {1} carte ne servono {2}, ma il mazzo ne ha {3}.
+pl	Za dużo kart: {0} graczy po {1} kart to {2} karty, a talia ma {3}.
+cs	Příliš mnoho karet: {0} hráčů po {1} kartách potřebuje {2}, ale balíček jich má {3}.
+#Only the neighbors throwing in changes nothing with fewer than 4 players.
+ru	Подкидывание только соседями ничего не меняет, если игроков меньше 4.
+uk	Підкидання лише сусідами нічого не змінює, якщо гравців менше 4.
+es	Que solo añadan los vecinos no cambia nada con menos de 4 jugadores.
+pt	Só os vizinhos jogarem extras não muda nada com menos de 4 jogadores.
+fr	Limiter la relance aux voisins ne change rien à moins de 4 joueurs.
+de	Nur Nachbarn zuwerfen ändert bei weniger als 4 Spielern nichts.
+it	Far aggiungere solo i vicini non cambia nulla con meno di 4 giocatori.
+pl	Dorzucanie tylko przez sąsiadów nic nie zmienia przy mniej niż 4 graczach.
+cs	Přihazování jen sousedy nic nemění při méně než 4 hráčích.
+#The {0} can't be both the {1} and the {2}.
+ru	{0} не может быть одновременно {1} и {2}.
+uk	{0} не може бути водночас {1} і {2}.
+es	El {0} no puede ser a la vez {1} y {2}.
+pt	O {0} não pode ser {1} e {2} ao mesmo tempo.
+fr	Le {0} ne peut pas être à la fois {1} et {2}.
+de	Die {0} kann nicht zugleich {1} und {2} sein.
+it	Il {0} non può essere sia {1} sia {2}.
+pl	{0} nie może być jednocześnie {1} i {2}.
+cs	{0} nemůže být zároveň {1} a {2}.
+#A 36-card deck has no {0}s. Pick a rank from 6 to ace.
+ru	В колоде из 36 карт нет карт {0}. Выберите от шестёрки до туза.
+uk	У колоді з 36 карт немає карт {0}. Оберіть від шістки до туза.
+es	Una baraja de 36 cartas no tiene {0}. Elige del 6 al as.
+pt	Um baralho de 36 cartas não tem {0}. Escolha do 6 ao ás.
+fr	Un paquet de 36 cartes n’a pas de {0}. Choisissez du 6 à l’as.
+de	Ein 36er-Deck hat keine {0}. Wähle 6 bis Ass.
+it	Un mazzo da 36 carte non ha {0}. Scegli dal 6 all’asso.
+pl	Talia 36 kart nie ma kart {0}. Wybierz od 6 do asa.
+cs	Balíček 36 karet nemá {0}. Vyber od 6 po eso.
+#Stacking needs a draw card: pick a draw-two card or jokers that make the next player draw.
+ru	Для складывания нужна штрафная карта: выберите карту «возьми две» или джокеров, после которых берут карты.
+uk	Для складання потрібна штрафна карта: оберіть карту «візьми дві» або джокерів, після яких беруть карти.
+es	Para acumular hace falta una carta de robo: elige una carta de robar dos o comodines que hagan robar.
+pt	Para acumular é preciso uma carta de compra: escolha a carta de comprar duas ou coringas que façam comprar.
+fr	Pour cumuler, il faut une carte à piocher : choisissez une carte +2 ou des jokers qui font piocher.
+de	Zum Stapeln braucht es eine Ziehkarte: Wähle eine Zieh-zwei-Karte oder Joker, die ziehen lassen.
+it	Per accumulare serve una carta pesca: scegli una carta pesca due o jolly che fanno pescare.
+pl	Łączenie wymaga karty karnej: wybierz kartę „weź dwie” lub jokery, po których się dobiera.
+cs	Skládání potřebuje trestnou kartu: vyber kartu „lízni dvě“ nebo žolíky, po kterých se líže.
+#With 2 players, a reverse card works like a skip card.
+ru	При 2 игроках смена направления работает как пропуск хода.
+uk	При 2 гравцях зміна напрямку працює як пропуск ходу.
+es	Con 2 jugadores, la reversa funciona como un salto.
+pt	Com 2 jogadores, inverter funciona como pular.
+fr	À 2 joueurs, l’inversion fonctionne comme un « passe ».
+de	Bei 2 Spielern wirkt der Richtungswechsel wie Aussetzen.
+it	In 2 giocatori, inverti funziona come salta turno.
+pl	Przy 2 graczach zmiana kierunku działa jak stop.
+cs	Při 2 hráčích funguje otočení směru jako stop.
+#Without a wild card, players will draw more often.
+ru	Без дикой карты придётся брать карты чаще.
+uk	Без дикої карти доведеться брати карти частіше.
+es	Sin comodín, los jugadores robarán más a menudo.
+pt	Sem curinga, os jogadores vão comprar mais vezes.
+fr	Sans joker, les joueurs piocheront plus souvent.
+de	Ohne Joker-Karte wird öfter gezogen.
+it	Senza jolly, si pescherà più spesso.
+pl	Bez dzikiej karty gracze będą częściej dobierać.
+cs	Bez žolíka budou hráči lízat častěji.
+#With 3 or 5 players, cards are passed to the left instead of across.
+ru	При 3 или 5 игроках карты передаются налево, а не напротив.
+uk	При 3 або 5 гравцях карти передаються ліворуч, а не навпроти.
+es	Con 3 o 5 jugadores, las cartas se pasan a la izquierda en vez de enfrente.
+pt	Com 3 ou 5 jogadores, as cartas vão para a esquerda em vez da frente.
+fr	À 3 ou 5 joueurs, les cartes passent à gauche au lieu d’en face.
+de	Bei 3 oder 5 Spielern wird nach links statt nach gegenüber gegeben.
+it	Con 3 o 5 giocatori, le carte passano a sinistra invece che di fronte.
+pl	Przy 3 lub 5 graczach karty idą w lewo zamiast na wprost.
+cs	Při 3 nebo 5 hráčích se karty předávají doleva místo naproti.
+#Passing only rotates between hands. In a one-hand game, cards go to the left.
+ru	Направление передачи меняется между раздачами. В игре на одну раздачу карты идут налево.
+uk	Напрямок передачі змінюється між роздачами. У грі на одну роздачу карти йдуть ліворуч.
+es	El pase solo rota entre manos. En una partida de una mano, las cartas van a la izquierda.
+pt	A passagem só gira entre mãos. Numa partida de uma mão, as cartas vão para a esquerda.
+fr	L’échange ne tourne qu’entre les manches. En une seule manche, les cartes vont à gauche.
+de	Die Richtung wechselt nur zwischen Runden. Bei nur einer Runde geht es nach links.
+it	Il passaggio ruota solo tra le mani. In una partita di una mano, le carte vanno a sinistra.
+pl	Kierunek zmienia się tylko między rozdaniami. W grze na jedno rozdanie karty idą w lewo.
+cs	Směr se mění jen mezi koly. Ve hře na jedno kolo jdou karty doleva.
+#Without the queen of spades, shooting the moon means taking all 13 hearts.
+ru	Без дамы пик забрать все очки — значит собрать все 13 черв.
+uk	Без дами пік забрати всі очки — означає зібрати всі 13 чирв.
+es	Sin la reina de picas, disparar a la luna es llevarse los 13 corazones.
+pt	Sem a dama de espadas, atirar na lua é pegar as 13 copas.
+fr	Sans la dame de pique, le grand chelem consiste à prendre les 13 cœurs.
+de	Ohne Pik-Dame heißt alle sammeln: alle 13 Herzen nehmen.
+it	Senza la donna di picche, il cappotto significa prendere tutti i 13 cuori.
+pl	Bez damy pik zebranie wszystkiego oznacza wzięcie 13 kierów.
+cs	Bez pikové dámy znamená sebrat vše získat všech 13 srdcí.
+#With a knock limit of 0, every hand ends with gin or a draw.
+ru	При пределе стука 0 каждая раздача заканчивается джином или ничьей.
+uk	При межі стуку 0 кожна роздача закінчується джином або нічиєю.
+es	Con un límite de 0, cada mano termina en gin o en empate.
+pt	Com limite de batida 0, toda mão termina em gin ou empate.
+fr	Avec une limite de 0, chaque manche se termine par un gin ou une nulle.
+de	Mit Klopfgrenze 0 endet jede Runde mit Gin oder unentschieden.
+it	Con limite di bussata 0, ogni mano finisce con gin o in parità.
+pl	Przy limicie pukania 0 każde rozdanie kończy się ginem lub remisem.
+cs	S limitem klepání 0 skončí každé kolo ginem nebo remízou.
+#The hand can't hold more cards than the draw pile.
+ru	На руке не может быть больше карт, чем в колоде.
+uk	У руці не може бути більше карт, ніж у колоді.
+es	La mano no puede tener más cartas que el mazo.
+pt	A mão não pode ter mais cartas que o monte.
+fr	La main ne peut pas compter plus de cartes que la pioche.
+de	Die Hand kann nicht mehr Karten haben als der Nachziehstapel.
+it	La mano non può avere più carte del mazzo.
+pl	Ręka nie może mieć więcej kart niż stos.
+cs	Ruka nemůže mít víc karet než balíček.
+#Too many cards: the piles need {0} cards, but the deck has 52.
+ru	Слишком много карт: стопкам нужно {0} карт, а в колоде 52.
+uk	Забагато карт: стопкам потрібно {0} карт, а в колоді 52.
+es	Demasiadas cartas: las pilas necesitan {0}, pero la baraja tiene 52.
+pt	Cartas demais: as pilhas precisam de {0}, mas o baralho tem 52.
+fr	Trop de cartes : les piles en demandent {0}, mais le paquet en a 52.
+de	Zu viele Karten: Die Stapel brauchen {0}, das Deck hat aber 52.
+it	Troppe carte: le pile ne richiedono {0}, ma il mazzo ne ha 52.
+pl	Za dużo kart: stosy potrzebują {0}, a talia ma 52.
+cs	Příliš mnoho karet: hromádky potřebují {0}, ale balíček má 52.
+#Without king and ace connecting, the piles get stuck more often.
+ru	Если король и туз не соседние, стопки чаще застревают.
+uk	Якщо король і туз не сусідні, стопки частіше застрягають.
+es	Si el rey y el as no se conectan, las pilas se atascan más.
+pt	Sem rei e ás conectados, as pilhas travam mais.
+fr	Si le roi et l’as ne se suivent pas, les piles bloquent plus souvent.
+de	Ohne König-Ass-Verbindung stocken die Stapel öfter.
+it	Se re e asso non sono vicini, le pile si bloccano più spesso.
+pl	Bez łączenia króla i asa stosy częściej się blokują.
+cs	Když král a eso nenavazují, hromádky se častěji zaseknou.
+#Standard rules
+ru	Стандартные правила
+uk	Стандартні правила
+es	Reglas estándar
+pt	Regras padrão
+fr	Règles standard
+de	Standardregeln
+it	Regole standard
+pl	Standardowe zasady
+cs	Standardní pravidla
+#Custom
+ru	Свои
+uk	Свої
+es	Personalizados
+pt	Personalizados
+fr	Perso
+de	Eigene
+it	Personalizzati
+pl	Własne
+cs	Vlastní
+#Custom game
+ru	Своя игра
+uk	Своя гра
+es	Juego personalizado
+pt	Jogo personalizado
+fr	Jeu perso
+de	Eigenes Spiel
+it	Gioco personalizzato
+pl	Własna gra
+cs	Vlastní hra
+#Custom games
+ru	Свои игры
+uk	Свої ігри
+es	Juegos personalizados
+pt	Jogos personalizados
+fr	Jeux perso
+de	Eigene Spiele
+it	Giochi personalizzati
+pl	Własne gry
+cs	Vlastní hry
+#Edit custom game
+ru	Изменить свою игру
+uk	Змінити свою гру
+es	Editar juego personalizado
+pt	Editar jogo personalizado
+fr	Modifier le jeu perso
+de	Eigenes Spiel bearbeiten
+it	Modifica gioco personalizzato
+pl	Edytuj własną grę
+cs	Upravit vlastní hru
+#Shared custom game
+ru	Присланная своя игра
+uk	Надіслана своя гра
+es	Juego personalizado compartido
+pt	Jogo personalizado compartilhado
+fr	Jeu perso partagé
+de	Geteiltes eigenes Spiel
+it	Gioco personalizzato condiviso
+pl	Udostępniona własna gra
+cs	Sdílená vlastní hra
+#New custom game
+ru	Новая своя игра
+uk	Нова своя гра
+es	Nuevo juego personalizado
+pt	Novo jogo personalizado
+fr	Nouveau jeu perso
+de	Neues eigenes Spiel
+it	Nuovo gioco personalizzato
+pl	Nowa własna gra
+cs	Nová vlastní hra
+#My custom games
+ru	Мои игры
+uk	Мої ігри
+es	Mis juegos personalizados
+pt	Meus jogos personalizados
+fr	Mes jeux perso
+de	Meine eigenen Spiele
+it	I miei giochi personalizzati
+pl	Moje własne gry
+cs	Moje vlastní hry
+#← My custom games
+ru	← Мои игры
+uk	← Мої ігри
+es	← Mis juegos personalizados
+pt	← Meus jogos personalizados
+fr	← Mes jeux perso
+de	← Meine eigenen Spiele
+it	← I miei giochi personalizzati
+pl	← Moje własne gry
+cs	← Moje vlastní hry
+#Unranked
+ru	Без рейтинга
+uk	Без рейтингу
+es	Sin clasificación
+pt	Sem ranking
+fr	Non classé
+de	Ohne Wertung
+it	Non classificata
+pl	Bez rankingu
+cs	Bez hodnocení
+#Edit
+ru	Изменить
+uk	Змінити
+es	Editar
+pt	Editar
+fr	Modifier
+de	Bearbeiten
+it	Modifica
+pl	Edytuj
+cs	Upravit
+#Share
+ru	Поделиться
+uk	Поділитися
+es	Compartir
+pt	Compartilhar
+fr	Partager
+de	Teilen
+it	Condividi
+pl	Udostępnij
+cs	Sdílet
+#Share…
+ru	Поделиться…
+uk	Поділитися…
+es	Compartir…
+pt	Compartilhar…
+fr	Partager…
+de	Teilen…
+it	Condividi…
+pl	Udostępnij…
+cs	Sdílet…
+#Rename
+ru	Переименовать
+uk	Перейменувати
+es	Renombrar
+pt	Renomear
+fr	Renommer
+de	Umbenennen
+it	Rinomina
+pl	Zmień nazwę
+cs	Přejmenovat
+#Delete
+ru	Удалить
+uk	Видалити
+es	Eliminar
+pt	Excluir
+fr	Supprimer
+de	Löschen
+it	Elimina
+pl	Usuń
+cs	Smazat
+#Use
+ru	Выбрать
+uk	Обрати
+es	Usar
+pt	Usar
+fr	Utiliser
+de	Verwenden
+it	Usa
+pl	Użyj
+cs	Použít
+#Copied.
+ru	Скопировано.
+uk	Скопійовано.
+es	Copiado.
+pt	Copiado.
+fr	Copié.
+de	Kopiert.
+it	Copiato.
+pl	Skopiowano.
+cs	Zkopírováno.
+#Pick a game, change its rules and play it with bots or friends. Custom games are just for fun: they are never ranked.
+ru	Выберите игру, измените правила и играйте с ботами или друзьями. Свои игры — просто для удовольствия: они не идут в рейтинг.
+uk	Оберіть гру, змініть правила й грайте з ботами чи друзями. Свої ігри — просто для задоволення: вони не йдуть у рейтинг.
+es	Elige un juego, cambia sus reglas y juega con bots o amigos. Los juegos personalizados son solo por diversión: nunca puntúan.
+pt	Escolha um jogo, mude as regras e jogue com bots ou amigos. Jogos personalizados são só diversão: nunca contam para ranking.
+fr	Choisissez un jeu, changez ses règles et jouez avec des bots ou des amis. Les jeux perso sont juste pour le plaisir : jamais classés.
+de	Wähle ein Spiel, ändere die Regeln und spiele mit Bots oder Freunden. Eigene Spiele sind nur zum Spaß: Sie werden nie gewertet.
+it	Scegli un gioco, cambiane le regole e gioca con bot o amici. I giochi personalizzati sono solo per divertimento: non contano mai in classifica.
+pl	Wybierz grę, zmień zasady i graj z botami lub znajomymi. Własne gry są dla zabawy: nigdy nie liczą się do rankingu.
+cs	Vyber hru, změň pravidla a hraj s boty nebo přáteli. Vlastní hry jsou jen pro zábavu: nikdy se nehodnotí.
+#Create a custom game
+ru	Создать свою игру
+uk	Створити свою гру
+es	Crear un juego personalizado
+pt	Criar um jogo personalizado
+fr	Créer un jeu perso
+de	Eigenes Spiel erstellen
+it	Crea un gioco personalizzato
+pl	Stwórz własną grę
+cs	Vytvořit vlastní hru
+#✎ Create a custom game
+ru	✎ Создать свою игру
+uk	✎ Створити свою гру
+es	✎ Crear un juego personalizado
+pt	✎ Criar um jogo personalizado
+fr	✎ Créer un jeu perso
+de	✎ Eigenes Spiel erstellen
+it	✎ Crea un gioco personalizzato
+pl	✎ Stwórz własną grę
+cs	✎ Vytvořit vlastní hru
+#Open a shared game
+ru	Открыть присланную игру
+uk	Відкрити надіслану гру
+es	Abrir un juego compartido
+pt	Abrir um jogo compartilhado
+fr	Ouvrir un jeu partagé
+de	Geteiltes Spiel öffnen
+it	Apri un gioco condiviso
+pl	Otwórz udostępnioną grę
+cs	Otevřít sdílenou hru
+#Share code or link
+ru	Код или ссылка
+uk	Код або посилання
+es	Código o enlace
+pt	Código ou link
+fr	Code ou lien
+de	Code oder Link
+it	Codice o link
+pl	Kod lub link
+cs	Kód nebo odkaz
+#Paste a share code or link
+ru	Вставьте код или ссылку
+uk	Вставте код або посилання
+es	Pega un código o enlace
+pt	Cole um código ou link
+fr	Collez un code ou un lien
+de	Code oder Link einfügen
+it	Incolla un codice o un link
+pl	Wklej kod lub link
+cs	Vlož kód nebo odkaz
+#Paste a share code or link first.
+ru	Сначала вставьте код или ссылку.
+uk	Спершу вставте код або посилання.
+es	Primero pega un código o enlace.
+pt	Primeiro cole um código ou link.
+fr	Collez d’abord un code ou un lien.
+de	Füge zuerst einen Code oder Link ein.
+it	Prima incolla un codice o un link.
+pl	Najpierw wklej kod lub link.
+cs	Nejdřív vlož kód nebo odkaz.
+#This code doesn't work. Check that it was copied completely.
+ru	Этот код не работает. Проверьте, что он скопирован полностью.
+uk	Цей код не працює. Перевірте, що його скопійовано повністю.
+es	Este código no funciona. Comprueba que se copió entero.
+pt	Este código não funciona. Verifique se foi copiado inteiro.
+fr	Ce code ne fonctionne pas. Vérifiez qu’il a été copié en entier.
+de	Dieser Code funktioniert nicht. Prüfe, ob er vollständig kopiert wurde.
+it	Questo codice non funziona. Controlla che sia stato copiato tutto.
+pl	Ten kod nie działa. Sprawdź, czy skopiowano go w całości.
+cs	Tento kód nefunguje. Zkontroluj, že je zkopírovaný celý.
+#Saved games sync with your account on all your devices.
+ru	Сохранённые игры синхронизируются с аккаунтом на всех устройствах.
+uk	Збережені ігри синхронізуються з акаунтом на всіх пристроях.
+es	Los juegos guardados se sincronizan con tu cuenta en todos tus dispositivos.
+pt	Os jogos salvos sincronizam com sua conta em todos os dispositivos.
+fr	Les jeux enregistrés se synchronisent avec votre compte sur tous vos appareils.
+de	Gespeicherte Spiele werden mit deinem Konto auf allen Geräten synchronisiert.
+it	I giochi salvati si sincronizzano con il tuo account su tutti i dispositivi.
+pl	Zapisane gry synchronizują się z kontem na wszystkich urządzeniach.
+cs	Uložené hry se synchronizují s účtem na všech zařízeních.
+#No custom games yet. Pick a game above to make your first one.
+ru	Своих игр пока нет. Выберите игру выше, чтобы создать первую.
+uk	Своїх ігор поки немає. Оберіть гру вище, щоб створити першу.
+es	Aún no hay juegos personalizados. Elige un juego arriba para crear el primero.
+pt	Ainda não há jogos personalizados. Escolha um jogo acima para criar o primeiro.
+fr	Pas encore de jeu perso. Choisissez un jeu ci-dessus pour créer le premier.
+de	Noch keine eigenen Spiele. Wähle oben ein Spiel für dein erstes.
+it	Nessun gioco personalizzato. Scegli un gioco qui sopra per crearne uno.
+pl	Nie masz jeszcze własnych gier. Wybierz grę powyżej, by stworzyć pierwszą.
+cs	Zatím žádné vlastní hry. Vyber hru nahoře a vytvoř první.
+#You can keep up to 40 custom games. Delete one to save another.
+ru	Можно хранить до 40 своих игр. Удалите одну, чтобы сохранить новую.
+uk	Можна зберігати до 40 своїх ігор. Видаліть одну, щоб зберегти нову.
+es	Puedes guardar hasta 40 juegos personalizados. Elimina uno para guardar otro.
+pt	Você pode guardar até 40 jogos personalizados. Exclua um para salvar outro.
+fr	Vous pouvez garder jusqu’à 40 jeux perso. Supprimez-en un pour en enregistrer un autre.
+de	Du kannst bis zu 40 eigene Spiele behalten. Lösche eines, um ein neues zu speichern.
+it	Puoi tenere fino a 40 giochi personalizzati. Eliminane uno per salvarne un altro.
+pl	Możesz mieć do 40 własnych gier. Usuń jedną, by zapisać nową.
+cs	Můžeš mít až 40 vlastních her. Smaž jednu, abys mohl uložit další.
+#Rename custom game
+ru	Переименовать свою игру
+uk	Перейменувати свою гру
+es	Renombrar juego personalizado
+pt	Renomear jogo personalizado
+fr	Renommer le jeu perso
+de	Eigenes Spiel umbenennen
+it	Rinomina gioco personalizzato
+pl	Zmień nazwę własnej gry
+cs	Přejmenovat vlastní hru
+#Delete this custom game?
+ru	Удалить эту игру?
+uk	Видалити цю гру?
+es	¿Eliminar este juego personalizado?
+pt	Excluir este jogo personalizado?
+fr	Supprimer ce jeu perso ?
+de	Dieses eigene Spiel löschen?
+it	Eliminare questo gioco personalizzato?
+pl	Usunąć tę własną grę?
+cs	Smazat tuto vlastní hru?
+#This game is for exactly 2 players.
+ru	В эту игру играют ровно 2 игрока.
+uk	У цю гру грають рівно 2 гравці.
+es	Este juego es exactamente para 2 jugadores.
+pt	Este jogo é para exatamente 2 jogadores.
+fr	Ce jeu se joue à 2 joueurs exactement.
+de	Dieses Spiel ist für genau 2 Spieler.
+it	Questo gioco è per esattamente 2 giocatori.
+pl	Ta gra jest dokładnie dla 2 graczy.
+cs	Tato hra je přesně pro 2 hráče.
+#Bots fill the empty seats.
+ru	Пустые места займут боты.
+uk	Порожні місця займуть боти.
+es	Los bots ocupan los asientos libres.
+pt	Bots ocupam os lugares vazios.
+fr	Des bots prennent les places libres.
+de	Bots füllen freie Plätze.
+it	I bot occupano i posti liberi.
+pl	Boty zajmują wolne miejsca.
+cs	Volná místa obsadí boti.
+#Fix these rules before you play:
+ru	Исправьте правила перед игрой:
+uk	Виправте правила перед грою:
+es	Corrige estas reglas antes de jugar:
+pt	Corrija estas regras antes de jogar:
+fr	Corrigez ces règles avant de jouer :
+de	Korrigiere diese Regeln vor dem Spiel:
+it	Correggi queste regole prima di giocare:
+pl	Popraw te zasady przed grą:
+cs	Před hrou oprav tato pravidla:
+#Saved to My custom games.
+ru	Сохранено в «Мои игры».
+uk	Збережено в «Мої ігри».
+es	Guardado en Mis juegos personalizados.
+pt	Salvo em Meus jogos personalizados.
+fr	Enregistré dans Mes jeux perso.
+de	In Meine eigenen Spiele gespeichert.
+it	Salvato in I miei giochi personalizzati.
+pl	Zapisano w Moich własnych grach.
+cs	Uloženo do Mých vlastních her.
+#Leave without saving?
+ru	Выйти без сохранения?
+uk	Вийти без збереження?
+es	¿Salir sin guardar?
+pt	Sair sem salvar?
+fr	Quitter sans enregistrer ?
+de	Ohne Speichern verlassen?
+it	Uscire senza salvare?
+pl	Wyjść bez zapisywania?
+cs	Odejít bez uložení?
+#Your changes to this custom game will be lost.
+ru	Изменения в этой игре будут потеряны.
+uk	Зміни в цій грі буде втрачено.
+es	Se perderán los cambios de este juego.
+pt	As alterações deste jogo serão perdidas.
+fr	Les modifications de ce jeu seront perdues.
+de	Deine Änderungen an diesem Spiel gehen verloren.
+it	Le modifiche a questo gioco andranno perse.
+pl	Zmiany w tej grze zostaną utracone.
+cs	Změny v této hře se ztratí.
+#Share this game
+ru	Поделиться игрой
+uk	Поділитися грою
+es	Compartir este juego
+pt	Compartilhar este jogo
+fr	Partager ce jeu
+de	Dieses Spiel teilen
+it	Condividi questo gioco
+pl	Udostępnij tę grę
+cs	Sdílet tuto hru
+#Friends open the link and play these rules right away. They can also type the code on the Custom games page.
+ru	Друзья открывают ссылку и сразу играют по этим правилам. Код можно ввести и на странице «Свои игры».
+uk	Друзі відкривають посилання й одразу грають за цими правилами. Код можна ввести й на сторінці «Свої ігри».
+es	Tus amigos abren el enlace y juegan con estas reglas al instante. También pueden escribir el código en la página de juegos personalizados.
+pt	Os amigos abrem o link e jogam com estas regras na hora. Também podem digitar o código na página de jogos personalizados.
+fr	Vos amis ouvrent le lien et jouent tout de suite avec ces règles. Ils peuvent aussi saisir le code sur la page Jeux perso.
+de	Freunde öffnen den Link und spielen sofort mit diesen Regeln. Den Code kann man auch auf der Seite Eigene Spiele eingeben.
+it	Gli amici aprono il link e giocano subito con queste regole. Possono anche digitare il codice nella pagina dei giochi personalizzati.
+pl	Znajomi otwierają link i od razu grają według tych zasad. Kod można też wpisać na stronie Własne gry.
+cs	Přátelé otevřou odkaz a hned hrají podle těchto pravidel. Kód mohou zadat i na stránce Vlastní hry.
+#Link to share
+ru	Ссылка
+uk	Посилання
+es	Enlace para compartir
+pt	Link para compartilhar
+fr	Lien à partager
+de	Link zum Teilen
+it	Link da condividere
+pl	Link do udostępnienia
+cs	Odkaz ke sdílení
+#Code to type
+ru	Код для ввода
+uk	Код для введення
+es	Código para escribir
+pt	Código para digitar
+fr	Code à saisir
+de	Code zum Eintippen
+it	Codice da digitare
+pl	Kod do wpisania
+cs	Kód k zadání
+#QR code with the link
+ru	QR-код со ссылкой
+uk	QR-код із посиланням
+es	Código QR con el enlace
+pt	QR code com o link
+fr	QR code avec le lien
+de	QR-Code mit dem Link
+it	Codice QR con il link
+pl	Kod QR z linkiem
+cs	QR kód s odkazem
+#Copy did not work. Select the text and copy it yourself.
+ru	Не удалось скопировать. Выделите текст и скопируйте вручную.
+uk	Не вдалося скопіювати. Виділіть текст і скопіюйте вручну.
+es	No se pudo copiar. Selecciona el texto y cópialo tú.
+pt	Não deu para copiar. Selecione o texto e copie você mesmo.
+fr	La copie n’a pas marché. Sélectionnez le texte et copiez-le vous-même.
+de	Kopieren hat nicht geklappt. Markiere den Text und kopiere ihn selbst.
+it	La copia non è riuscita. Seleziona il testo e copialo tu.
+pl	Kopiowanie nie zadziałało. Zaznacz tekst i skopiuj go sam.
+cs	Kopírování nefungovalo. Označ text a zkopíruj ho sám.
+#This link doesn't work
+ru	Эта ссылка не работает
+uk	Це посилання не працює
+es	Este enlace no funciona
+pt	Este link não funciona
+fr	Ce lien ne fonctionne pas
+de	Dieser Link funktioniert nicht
+it	Questo link non funziona
+pl	Ten link nie działa
+cs	Tento odkaz nefunguje
+#The share code is incomplete or comes from a newer version of Card Universe. Ask your friend to send it again.
+ru	Код неполный или из более новой версии Card Universe. Попросите друга прислать его ещё раз.
+uk	Код неповний або з новішої версії Card Universe. Попросіть друга надіслати його ще раз.
+es	El código está incompleto o viene de una versión más nueva de Card Universe. Pide a tu amigo que lo envíe de nuevo.
+pt	O código está incompleto ou vem de uma versão mais nova do Card Universe. Peça ao seu amigo para enviar de novo.
+fr	Le code est incomplet ou vient d’une version plus récente de Card Universe. Demandez à votre ami de le renvoyer.
+de	Der Code ist unvollständig oder stammt aus einer neueren Version von Card Universe. Bitte deinen Freund, ihn erneut zu senden.
+it	Il codice è incompleto o viene da una versione più recente di Card Universe. Chiedi al tuo amico di rimandarlo.
+pl	Kod jest niepełny albo pochodzi z nowszej wersji Card Universe. Poproś znajomego o ponowne wysłanie.
+cs	Kód je neúplný nebo pochází z novější verze Card Universe. Požádej přítele, ať ho pošle znovu.
+#Save to my games
+ru	Сохранить в мои игры
+uk	Зберегти в мої ігри
+es	Guardar en mis juegos
+pt	Salvar nos meus jogos
+fr	Enregistrer dans mes jeux
+de	In meinen Spielen speichern
+it	Salva nei miei giochi
+pl	Zapisz w moich grach
+cs	Uložit do mých her
+#Edit a copy
+ru	Изменить копию
+uk	Змінити копію
+es	Editar una copia
+pt	Editar uma cópia
+fr	Modifier une copie
+de	Kopie bearbeiten
+it	Modifica una copia
+pl	Edytuj kopię
+cs	Upravit kopii
+#This game is already in My custom games.
+ru	Эта игра уже есть в «Мои игры».
+uk	Ця гра вже є в «Мої ігри».
+es	Este juego ya está en Mis juegos personalizados.
+pt	Este jogo já está em Meus jogos personalizados.
+fr	Ce jeu est déjà dans Mes jeux perso.
+de	Dieses Spiel ist schon in Meine eigenen Spiele.
+it	Questo gioco è già in I miei giochi personalizzati.
+pl	Ta gra jest już w Moich własnych grach.
+cs	Tato hra už je v Mých vlastních hrách.
+#New in 7.4
+ru	Новое в 7.4
+uk	Нове у 7.4
+es	Novedad en 7.4
+pt	Novo na 7.4
+fr	Nouveau dans 7.4
+de	Neu in 7.4
+it	Novità della 7.4
+pl	Nowość w 7.4
+cs	Novinka ve verzi 7.4
+#Change the rules of Durak, Crazy Eights, UNO, Hearts, Gin Rummy and Speed, then play with bots or friends.
+ru	Меняйте правила Дурака, Безумных восьмёрок, UNO, Червей, Джин рамми и Скорости и играйте с ботами или друзьями.
+uk	Змінюйте правила Дурня, Божевільних вісімок, UNO, Чирв, Джин рамі та Швидкості й грайте з ботами чи друзями.
+es	Cambia las reglas de Durak, Ochos locos, UNO, Corazones, Gin Rummy y Speed, y juega con bots o amigos.
+pt	Mude as regras de Durak, Oito Maluco, UNO, Copas, Gin Rummy e Speed, e jogue com bots ou amigos.
+fr	Changez les règles du Durak, du 8 américain, du UNO, de la Dame de pique, du Gin Rummy et du Speed, puis jouez avec des bots ou des amis.
+de	Ändere die Regeln von Durak, Verrückte Achten, UNO, Herz, Gin Rommé und Speed und spiele mit Bots oder Freunden.
+it	Cambia le regole di Durak, Otto matti, UNO, Cuori, Gin Rummy e Speed, poi gioca con bot o amici.
+pl	Zmieniaj zasady Duraka, Szalonych ósemek, UNO, Kierek, Gin Rummy i Speeda, a potem graj z botami lub znajomymi.
+cs	Měň pravidla Duraka, Bláznivých osmiček, UNO, Srdcí, Gin Rummy a Speedu a hraj s boty nebo přáteli.
+#All custom games →
+ru	Все свои игры →
+uk	Усі свої ігри →
+es	Todos los juegos personalizados →
+pt	Todos os jogos personalizados →
+fr	Tous les jeux perso →
+de	Alle eigenen Spiele →
+it	Tutti i giochi personalizzati →
+pl	Wszystkie własne gry →
+cs	Všechny vlastní hry →
+#Based on {0}
+ru	На основе: {0}
+uk	На основі: {0}
+es	Basado en {0}
+pt	Baseado em {0}
+fr	Basé sur {0}
+de	Basiert auf {0}
+it	Basato su {0}
+pl	Na bazie: {0}
+cs	Založeno na: {0}
+#Custom game based on {0}
+ru	Своя игра на основе: {0}
+uk	Своя гра на основі: {0}
+es	Juego personalizado basado en {0}
+pt	Jogo personalizado baseado em {0}
+fr	Jeu perso basé sur {0}
+de	Eigenes Spiel auf Basis von {0}
+it	Gioco personalizzato basato su {0}
+pl	Własna gra na bazie: {0}
+cs	Vlastní hra založená na: {0}
+#Custom rules: {0}
+ru	Свои правила: {0}
+uk	Свої правила: {0}
+es	Reglas personalizadas: {0}
+pt	Regras personalizadas: {0}
+fr	Règles perso : {0}
+de	Eigene Regeln: {0}
+it	Regole personalizzate: {0}
+pl	Własne zasady: {0}
+cs	Vlastní pravidla: {0}
+#First to {0}:
+ru	До {0} очков:
+uk	До {0} очок:
+es	Hasta {0}:
+pt	Até {0}:
+fr	Premier à {0} :
+de	Bis {0} Punkte:
+it	Primo a {0}:
+pl	Do {0} pkt:
+cs	Do {0} bodů:
+#Game ends at {0}:
+ru	Игра до {0} очков:
+uk	Гра до {0} очок:
+es	Termina en {0}:
+pt	Termina em {0}:
+fr	Fin à {0} :
+de	Ende bei {0} Punkten:
+it	Finisce a {0}:
+pl	Koniec przy {0} pkt:
+cs	Konec při {0} bodech:
+#Last hand
+ru	Прошлая раздача
+uk	Минула роздача
+es	Última mano
+pt	Última mão
+fr	Dernière manche
+de	Letzte Runde
+it	Ultima mano
+pl	Ostatnie rozdanie
+cs	Poslední kolo
+#Direction ↺
+ru	Направление ↺
+uk	Напрямок ↺
+es	Sentido ↺
+pt	Sentido ↺
+fr	Sens ↺
+de	Richtung ↺
+it	Senso ↺
+pl	Kierunek ↺
+cs	Směr ↺
+#Direction ↻
+ru	Направление ↻
+uk	Напрямок ↻
+es	Sentido ↻
+pt	Sentido ↻
+fr	Sens ↻
+de	Richtung ↻
+it	Senso ↻
+pl	Kierunek ↻
+cs	Směr ↻
+#Draw 2 or stack
+ru	Возьмите 2 или ответьте
+uk	Візьміть 2 або дайте відповідь
+es	Roba 2 o acumula
+pt	Compre 2 ou acumule
+fr	Piochez 2 ou cumulez
+de	Zieh 2 oder stapel
+it	Pesca 2 o accumula
+pl	Weź 2 albo dołóż
+cs	Lízni 2, nebo přilož
+#Pass 3 cards to
+ru	Передайте 3 карты игроку
+uk	Передайте 3 карти гравцеві
+es	Pasa 3 cartas a
+pt	Passe 3 cartas para
+fr	Passez 3 cartes à
+de	Gib 3 Karten an
+it	Passa 3 carte a
+pl	Przekaż 3 karty do
+cs	Předej 3 karty hráči
+#Custom games never count for the Arena, championships, ratings, achievements or quests. Each finished game pays 5 coins, up to 10 games a day.
+ru	Свои игры не идут в Арену, чемпионаты, рейтинг, достижения и задания. За каждую законченную игру — 5 монет, до 10 игр в день.
+uk	Свої ігри не йдуть в Арену, чемпіонати, рейтинг, досягнення й завдання. За кожну завершену гру — 5 монет, до 10 ігор на день.
+es	Los juegos personalizados nunca cuentan para la Arena, campeonatos, clasificaciones, logros ni misiones. Cada partida terminada da 5 monedas, hasta 10 partidas al día.
+pt	Jogos personalizados nunca contam para a Arena, campeonatos, ranking, conquistas ou missões. Cada partida terminada dá 5 moedas, até 10 partidas por dia.
+fr	Les jeux perso ne comptent jamais pour l’Arène, les championnats, le classement, les succès ou les quêtes. Chaque partie terminée rapporte 5 pièces, jusqu’à 10 parties par jour.
+de	Eigene Spiele zählen nie für Arena, Meisterschaften, Wertungen, Erfolge oder Aufgaben. Jedes beendete Spiel bringt 5 Münzen, bis zu 10 Spiele am Tag.
+it	I giochi personalizzati non contano mai per Arena, campionati, classifiche, obiettivi o missioni. Ogni partita finita dà 5 monete, fino a 10 partite al giorno.
+pl	Własne gry nigdy nie liczą się do Areny, mistrzostw, rankingów, osiągnięć ani zadań. Każda ukończona gra daje 5 monet, do 10 gier dziennie.
+cs	Vlastní hry se nikdy nepočítají do Arény, šampionátů, hodnocení, úspěchů ani úkolů. Každá dohraná hra dá 5 mincí, až 10 her denně.
+#You have no custom games yet. Make one in the editor, or paste a share code below.
+ru	Своих игр пока нет. Создайте игру в редакторе или вставьте код ниже.
+uk	Своїх ігор поки немає. Створіть гру в редакторі або вставте код нижче.
+es	Aún no tienes juegos personalizados. Crea uno en el editor o pega un código abajo.
+pt	Você ainda não tem jogos personalizados. Crie um no editor ou cole um código abaixo.
+fr	Vous n’avez pas encore de jeu perso. Créez-en un dans l’éditeur ou collez un code ci-dessous.
+de	Du hast noch keine eigenen Spiele. Erstelle eines im Editor oder füge unten einen Code ein.
+it	Non hai ancora giochi personalizzati. Creane uno nell’editor o incolla un codice qui sotto.
+pl	Nie masz jeszcze własnych gier. Stwórz grę w edytorze lub wklej kod poniżej.
+cs	Zatím nemáš vlastní hry. Vytvoř hru v editoru nebo vlož kód níže.
+#Fix the rules in the editor first.
+ru	Сначала исправьте правила в редакторе.
+uk	Спершу виправте правила в редакторі.
+es	Primero corrige las reglas en el editor.
+pt	Primeiro corrija as regras no editor.
+fr	Corrigez d’abord les règles dans l’éditeur.
+de	Korrigiere zuerst die Regeln im Editor.
+it	Prima correggi le regole nell’editor.
+pl	Najpierw popraw zasady w edytorze.
+cs	Nejdřív oprav pravidla v editoru.
+#Not available in championships.
+ru	Недоступно в чемпионатах.
+uk	Недоступно в чемпіонатах.
+es	No disponible en campeonatos.
+pt	Indisponível em campeonatos.
+fr	Indisponible en championnat.
+de	In Meisterschaften nicht verfügbar.
+it	Non disponibile nei campionati.
+pl	Niedostępne w mistrzostwach.
+cs	V šampionátech nedostupné.
+#Add or remove players to play it.
+ru	Добавьте или уберите игроков, чтобы сыграть.
+uk	Додайте або приберіть гравців, щоб зіграти.
+es	Añade o quita jugadores para jugarlo.
+pt	Adicione ou remova jogadores para jogar.
+fr	Ajoutez ou retirez des joueurs pour y jouer.
+de	Füge Spieler hinzu oder entferne welche, um es zu spielen.
+it	Aggiungi o togli giocatori per giocarlo.
+pl	Dodaj lub usuń graczy, by w to zagrać.
+cs	Přidej nebo uber hráče, abys to mohl hrát.
+#Opens the editor in a new tab
+ru	Откроет редактор в новой вкладке
+uk	Відкриє редактор у новій вкладці
+es	Abre el editor en una pestaña nueva
+pt	Abre o editor numa nova aba
+fr	Ouvre l’éditeur dans un nouvel onglet
+de	Öffnet den Editor in einem neuen Tab
+it	Apre l’editor in una nuova scheda
+pl	Otwiera edytor w nowej karcie
+cs	Otevře editor v nové kartě
+#Custom game ready
+ru	Своя игра готова
+uk	Своя гра готова
+es	Juego personalizado listo
+pt	Jogo personalizado pronto
+fr	Jeu perso prêt
+de	Eigenes Spiel bereit
+it	Gioco personalizzato pronto
+pl	Własna gra gotowa
+cs	Vlastní hra je připravená
+#Create a room or play on one device; the game is already chosen.
+ru	Создайте комнату или играйте на одном устройстве; игра уже выбрана.
+uk	Створіть кімнату або грайте на одному пристрої; гру вже обрано.
+es	Crea una sala o juega en un dispositivo; el juego ya está elegido.
+pt	Crie uma sala ou jogue num dispositivo; o jogo já está escolhido.
+fr	Créez un salon ou jouez sur un appareil ; le jeu est déjà choisi.
+de	Erstelle einen Raum oder spiele auf einem Gerät; das Spiel ist schon gewählt.
+it	Crea una stanza o gioca su un dispositivo; il gioco è già scelto.
+pl	Utwórz pokój lub graj na jednym urządzeniu; gra jest już wybrana.
+cs	Vytvoř místnost nebo hraj na jednom zařízení; hra je už vybraná.
+#This custom game is for {0}.
+ru	Эта своя игра — для: {0}.
+uk	Ця своя гра — для: {0}.
+es	Este juego personalizado es para {0}.
+pt	Este jogo personalizado é para {0}.
+fr	Ce jeu perso se joue à {0}.
+de	Dieses eigene Spiel ist für {0}.
+it	Questo gioco personalizzato è per {0}.
+pl	Ta własna gra jest dla: {0}.
+cs	Tato vlastní hra je pro: {0}.
+#Play a card one higher, lower or the same — ace and king connect
+ru	Кладите карту на одну выше, ниже или такую же — туз и король соседние
+uk	Кладіть карту на одну вищу, нижчу або таку саму — туз і король сусідні
+es	Juega una carta uno más, uno menos o igual — el as y el rey se conectan
+pt	Jogue uma carta um acima, abaixo ou igual — ás e rei se conectam
+fr	Jouez une carte juste au-dessus, en dessous ou égale — l’as et le roi se suivent
+de	Lege eine Karte eins höher, tiefer oder gleich — Ass und König hängen zusammen
+it	Gioca una carta di uno più alta, più bassa o uguale — asso e re sono vicini
+pl	Kładź kartę o jeden wyższą, niższą lub taką samą — as i król się łączą
+cs	Hraj kartu o jednu vyšší, nižší nebo stejnou — eso a král navazují
+#Play a card one higher, lower or the same — ace and king don’t connect
+ru	Кладите карту на одну выше, ниже или такую же — туз и король не соседние
+uk	Кладіть карту на одну вищу, нижчу або таку саму — туз і король не сусідні
+es	Juega una carta uno más, uno menos o igual — el as y el rey no se conectan
+pt	Jogue uma carta um acima, abaixo ou igual — ás e rei não se conectam
+fr	Jouez une carte juste au-dessus, en dessous ou égale — l’as et le roi ne se suivent pas
+de	Lege eine Karte eins höher, tiefer oder gleich — Ass und König hängen nicht zusammen
+it	Gioca una carta di uno più alta, più bassa o uguale — asso e re non sono vicini
+pl	Kładź kartę o jeden wyższą, niższą lub taką samą — as i król się nie łączą
+cs	Hraj kartu o jednu vyšší, nižší nebo stejnou — eso a král nenavazují
+#Play any card one higher or lower — ace and king don’t connect
+ru	Кладите карту на одну выше или ниже — туз и король не соседние
+uk	Кладіть карту на одну вищу або нижчу — туз і король не сусідні
+es	Juega una carta uno más o uno menos — el as y el rey no se conectan
+pt	Jogue uma carta um acima ou abaixo — ás e rei não se conectam
+fr	Jouez une carte juste au-dessus ou en dessous — l’as et le roi ne se suivent pas
+de	Lege eine Karte eins höher oder tiefer — Ass und König hängen nicht zusammen
+it	Gioca una carta di uno più alta o più bassa — asso e re non sono vicini
+pl	Kładź kartę o jeden wyższą lub niższą — as i król się nie łączą
+cs	Hraj kartu o jednu vyšší nebo nižší — eso a král nenavazují
+#Players: {0}
+ru	Игроки: {0}
+uk	Гравці: {0}
+es	Jugadores: {0}
+pt	Jogadores: {0}
+fr	Joueurs : {0}
+de	Spieler: {0}
+it	Giocatori: {0}
+pl	Gracze: {0}
+cs	Hráči: {0}
+#Fewest players: {0}
+ru	Минимум игроков: {0}
+uk	Мінімум гравців: {0}
+es	Mínimo de jugadores: {0}
+pt	Mínimo de jogadores: {0}
+fr	Joueurs minimum : {0}
+de	Mindestens Spieler: {0}
+it	Giocatori minimi: {0}
+pl	Najmniej graczy: {0}
+cs	Nejméně hráčů: {0}
+#Most players: {0}
+ru	Максимум игроков: {0}
+uk	Максимум гравців: {0}
+es	Máximo de jugadores: {0}
+pt	Máximo de jogadores: {0}
+fr	Joueurs maximum : {0}
+de	Höchstens Spieler: {0}
+it	Giocatori massimi: {0}
+pl	Najwięcej graczy: {0}
+cs	Nejvíce hráčů: {0}
+#Turn timer: {0}
+ru	Таймер хода: {0}
+uk	Таймер ходу: {0}
+es	Temporizador de turno: {0}
+pt	Cronômetro de turno: {0}
+fr	Minuteur de tour : {0}
+de	Zugtimer: {0}
+it	Timer del turno: {0}
+pl	Limit czasu tury: {0}
+cs	Časovač tahu: {0}
+#Deck: {0}
+ru	Колода: {0}
+uk	Колода: {0}
+es	Baraja: {0}
+pt	Baralho: {0}
+fr	Paquet : {0}
+de	Kartendeck: {0}
+it	Mazzo: {0}
+pl	Talia: {0}
+cs	Balíček: {0}
+#Starting hand: {0}
+ru	Карт на руке в начале: {0}
+uk	Карт на руці на початку: {0}
+es	Mano inicial: {0}
+pt	Mão inicial: {0}
+fr	Main de départ : {0}
+de	Starthand: {0}
+it	Mano iniziale: {0}
+pl	Karty na start: {0}
+cs	Počáteční ruka: {0}
+#Transfers: {0}
+ru	Перевод: {0}
+uk	Переведення: {0}
+es	Pases: {0}
+pt	Repasses: {0}
+fr	Transferts : {0}
+de	Weiterschieben: {0}
+it	Passaggi: {0}
+pl	Przekazywanie: {0}
+cs	Přehazování: {0}
+#Cards per bout: {0}
+ru	Карт за один ход: {0}
+uk	Карт за один хід: {0}
+es	Cartas por ataque: {0}
+pt	Cartas por ataque: {0}
+fr	Cartes par attaque : {0}
+de	Karten pro Angriff: {0}
+it	Carte per attacco: {0}
+pl	Kart na atak: {0}
+cs	Karet na útok: {0}
+#Who may throw in: {0}
+ru	Кто может подкидывать: {0}
+uk	Хто може підкидати: {0}
+es	Quién puede añadir cartas: {0}
+pt	Quem pode jogar cartas extras: {0}
+fr	Qui peut relancer : {0}
+de	Wer zuwerfen darf: {0}
+it	Chi può aggiungere carte: {0}
+pl	Kto może dorzucać: {0}
+cs	Kdo smí přihazovat: {0}
+#Wild card: {0}
+ru	Дикая карта: {0}
+uk	Дика карта: {0}
+es	Comodín: {0}
+pt	Curinga: {0}
+fr	Carte joker : {0}
+de	Joker-Karte: {0}
+it	Carta jolly: {0}
+pl	Karta dzika: {0}
+cs	Žolíková karta: {0}
+#Skip card: {0}
+ru	Карта пропуска хода: {0}
+uk	Карта пропуску ходу: {0}
+es	Carta de salto: {0}
+pt	Carta de pular: {0}
+fr	Carte « passe » : {0}
+de	Aussetzen-Karte: {0}
+it	Carta salta turno: {0}
+pl	Karta stopu: {0}
+cs	Karta stop: {0}
+#Reverse card: {0}
+ru	Карта смены направления: {0}
+uk	Карта зміни напрямку: {0}
+es	Carta de reversa: {0}
+pt	Carta de inverter: {0}
+fr	Carte « inversion » : {0}
+de	Richtungswechsel-Karte: {0}
+it	Carta inverti: {0}
+pl	Karta zmiany kierunku: {0}
+cs	Karta otočení směru: {0}
+#Draw-two card: {0}
+ru	Карта «возьми две»: {0}
+uk	Карта «візьми дві»: {0}
+es	Carta de robar dos: {0}
+pt	Carta de comprar duas: {0}
+fr	Carte « +2 » : {0}
+de	Zieh-zwei-Karte: {0}
+it	Carta pesca due: {0}
+pl	Karta „weź dwie”: {0}
+cs	Karta „lízni dvě“: {0}
+#Play-again card: {0}
+ru	Карта «ходи ещё»: {0}
+uk	Карта «ходи ще»: {0}
+es	Carta de jugar otra vez: {0}
+pt	Carta de jogar de novo: {0}
+fr	Carte « rejouer » : {0}
+de	Nochmal-Karte: {0}
+it	Carta gioca ancora: {0}
+pl	Karta „graj jeszcze”: {0}
+cs	Karta „hraj znovu“: {0}
+#Jokers: {0}
+ru	Джокеры: {0}
+uk	Джокери: {0}
+es	Comodines: {0}
+pt	Coringas: {0}
+fr	Jokers : {0}
+de	Joker: {0}
+it	Jolly: {0}
+pl	Jokery: {0}
+cs	Žolíci: {0}
+#Stack draw cards: {0}
+ru	Складывать штрафные карты: {0}
+uk	Складати штрафні карти: {0}
+es	Acumular cartas de robo: {0}
+pt	Acumular cartas de compra: {0}
+fr	Cumuler les cartes à piocher : {0}
+de	Ziehkarten stapeln: {0}
+it	Accumulare carte pesca: {0}
+pl	Łączenie kart karnych: {0}
+cs	Skládat trestné karty: {0}
+#When you can't play: {0}
+ru	Если нечем ходить: {0}
+uk	Якщо нема чим ходити: {0}
+es	Si no puedes jugar: {0}
+pt	Se não puder jogar: {0}
+fr	Si vous ne pouvez pas jouer : {0}
+de	Wenn du nicht spielen kannst: {0}
+it	Se non puoi giocare: {0}
+pl	Gdy nie możesz zagrać: {0}
+cs	Když nemůžeš hrát: {0}
+#Game length: {0}
+ru	Длина игры: {0}
+uk	Тривалість гри: {0}
+es	Duración de la partida: {0}
+pt	Duração da partida: {0}
+fr	Durée de la partie : {0}
+de	Spiellänge: {0}
+it	Durata della partita: {0}
+pl	Długość gry: {0}
+cs	Délka hry: {0}
+#Sevens and zeros: {0}
+ru	Семёрки и нули: {0}
+uk	Сімки й нулі: {0}
+es	Sietes y ceros: {0}
+pt	Setes e zeros: {0}
+fr	Sept et zéro : {0}
+de	Siebener und Nullen: {0}
+it	Sette e zero: {0}
+pl	Siódemki i zera: {0}
+cs	Sedmičky a nuly: {0}
+#Wild Draw Four any time: {0}
+ru	«Возьми четыре» в любой момент: {0}
+uk	«Візьми чотири» будь-коли: {0}
+es	Comodín +4 en cualquier momento: {0}
+pt	Curinga +4 a qualquer momento: {0}
+fr	Joker +4 à tout moment : {0}
+de	Zieh-vier jederzeit: {0}
+it	Jolly +4 in qualsiasi momento: {0}
+pl	Dzika +4 w dowolnej chwili: {0}
+cs	Žolík +4 kdykoli: {0}
+#Passing: {0}
+ru	Передача карт: {0}
+uk	Передача карт: {0}
+es	Pase de cartas: {0}
+pt	Passe de cartas: {0}
+fr	Échange de cartes : {0}
+de	Karten weitergeben: {0}
+it	Passaggio di carte: {0}
+pl	Przekazywanie kart: {0}
+cs	Předávání karet: {0}
+#Queen of spades scores 13: {0}
+ru	Дама пик — 13 очков: {0}
+uk	Дама пік — 13 очок: {0}
+es	La reina de picas vale 13: {0}
+pt	A dama de espadas vale 13: {0}
+fr	La dame de pique vaut 13 : {0}
+de	Pik-Dame zählt 13: {0}
+it	La donna di picche vale 13: {0}
+pl	Dama pik to 13 punktów: {0}
+cs	Piková dáma za 13 bodů: {0}
+#Jack of diamonds scores −10: {0}
+ru	Валет бубен — минус 10 очков: {0}
+uk	Валет бубон — мінус 10 очок: {0}
+es	La jota de diamantes vale −10: {0}
+pt	O valete de ouros vale −10: {0}
+fr	Le valet de carreau vaut −10 : {0}
+de	Karo-Bube zählt −10: {0}
+it	Il fante di quadri vale −10: {0}
+pl	Walet karo to −10 punktów: {0}
+cs	Kárový spodek za −10 bodů: {0}
+#Shooting the moon: {0}
+ru	Забрать все очки: {0}
+uk	Забрати всі очки: {0}
+es	Disparar a la luna: {0}
+pt	Atirar na lua: {0}
+fr	Grand chelem : {0}
+de	Alle Herzen sammeln: {0}
+it	Cappotto: {0}
+pl	Zebranie wszystkiego: {0}
+cs	Sebrat vše: {0}
+#Hearts must be broken: {0}
+ru	Червы только после первой червы: {0}
+uk	Чирви лише після першої чирви: {0}
+es	Los corazones deben romperse: {0}
+pt	Copas precisam ser quebradas: {0}
+fr	Les cœurs doivent être ouverts : {0}
+de	Herz muss erst gebrochen werden: {0}
+it	I cuori vanno aperti: {0}
+pl	Kiery muszą być przełamane: {0}
+cs	Srdce se musí nejdřív otevřít: {0}
+#No points on the first trick: {0}
+ru	Без очков в первой взятке: {0}
+uk	Без очок у першій взятці: {0}
+es	Sin puntos en la primera baza: {0}
+pt	Sem pontos na primeira vaza: {0}
+fr	Pas de points au premier pli : {0}
+de	Keine Punkte im ersten Stich: {0}
+it	Niente punti nella prima presa: {0}
+pl	Bez punktów w pierwszej lewie: {0}
+cs	Žádné body v prvním štychu: {0}
+#Knock with deadwood up to: {0}
+ru	Стучать с остатком до: {0}
+uk	Стукати із залишком до: {0}
+es	Cerrar con hasta: {0}
+pt	Bater com até: {0}
+fr	Frapper avec au plus : {0}
+de	Klopfen mit Restpunkten bis: {0}
+it	Bussare con al massimo: {0}
+pl	Pukanie z resztą do: {0}
+cs	Klepat se zbytkem do: {0}
+#Gin bonus: {0}
+ru	Бонус за джин: {0}
+uk	Бонус за джин: {0}
+es	Bono por gin: {0}
+pt	Bônus de gin: {0}
+fr	Bonus de gin : {0}
+de	Gin-Bonus: {0}
+it	Bonus gin: {0}
+pl	Premia za gin: {0}
+cs	Bonus za gin: {0}
+#Undercut bonus: {0}
+ru	Бонус за подрез: {0}
+uk	Бонус за підріз: {0}
+es	Bono por contraataque: {0}
+pt	Bônus de corte: {0}
+fr	Bonus de contre : {0}
+de	Unterbietungs-Bonus: {0}
+it	Bonus sottotaglio: {0}
+pl	Premia za podcięcie: {0}
+cs	Bonus za podseknutí: {0}
+#Box and game bonuses: {0}
+ru	Бонусы за раздачи и за игру: {0}
+uk	Бонуси за роздачі й за гру: {0}
+es	Bonos por mano y por partida: {0}
+pt	Bônus por mão e por partida: {0}
+fr	Bonus de manche et de partie : {0}
+de	Box- und Spielbonus: {0}
+it	Bonus per mano e partita: {0}
+pl	Premie za rozdania i grę: {0}
+cs	Bonusy za kola a hru: {0}
+#Play to: {0}
+ru	Играть до: {0}
+uk	Грати до: {0}
+es	Jugar hasta: {0}
+pt	Jogar até: {0}
+fr	Jouer jusqu’à : {0}
+de	Spielen bis: {0}
+it	Giocare fino a: {0}
+pl	Gra do: {0}
+cs	Hrát do: {0}
+#Cards in hand: {0}
+ru	Карт на руке: {0}
+uk	Карт на руці: {0}
+es	Cartas en la mano: {0}
+pt	Cartas na mão: {0}
+fr	Cartes en main : {0}
+de	Karten auf der Hand: {0}
+it	Carte in mano: {0}
+pl	Kart w ręce: {0}
+cs	Karet v ruce: {0}
+#Cards in each draw pile: {0}
+ru	Карт в каждой колоде: {0}
+uk	Карт у кожній колоді: {0}
+es	Cartas en cada mazo: {0}
+pt	Cartas em cada monte: {0}
+fr	Cartes dans chaque pioche : {0}
+de	Karten in jedem Nachziehstapel: {0}
+it	Carte in ogni mazzo: {0}
+pl	Kart w każdym stosie: {0}
+cs	Karet v každém balíčku: {0}
+#Cards in each side pile: {0}
+ru	Карт в каждой запасной стопке: {0}
+uk	Карт у кожній запасній стопці: {0}
+es	Cartas en cada pila lateral: {0}
+pt	Cartas em cada pilha lateral: {0}
+fr	Cartes dans chaque pile de côté : {0}
+de	Karten in jedem Seitenstapel: {0}
+it	Carte in ogni pila laterale: {0}
+pl	Kart w każdym stosie bocznym: {0}
+cs	Karet v každé boční hromádce: {0}
+#King and ace connect: {0}
+ru	Король и туз соседние: {0}
+uk	Король і туз сусідні: {0}
+es	El rey y el as se conectan: {0}
+pt	Rei e ás se conectam: {0}
+fr	Le roi et l’as se suivent : {0}
+de	König und Ass hängen zusammen: {0}
+it	Re e asso sono vicini: {0}
+pl	Król i as się łączą: {0}
+cs	Král a eso navazují: {0}
+#Same rank also plays: {0}
+ru	Можно класть ту же карту: {0}
+uk	Можна класти ту саму карту: {0}
+es	También vale el mismo valor: {0}
+pt	O mesmo valor também vale: {0}
+fr	La même valeur est aussi jouable : {0}
+de	Gleicher Rang geht auch: {0}
+it	Vale anche lo stesso valore: {0}
+pl	Ta sama wartość też pasuje: {0}
+cs	Platí i stejná hodnota: {0}
+#Deck: 36 cards (6 to ace)
+ru	Колода: 36 карт (от шестёрки до туза)
+uk	Колода: 36 карт (від шістки до туза)
+es	Baraja: 36 cartas (del 6 al as)
+pt	Baralho: 36 cartas (do 6 ao ás)
+fr	Paquet : 36 cartes (du 6 à l’as)
+de	Kartendeck: 36 Karten (6 bis Ass)
+it	Mazzo: 36 carte (dal 6 all’asso)
+pl	Talia: 36 kart (od 6 do asa)
+cs	Balíček: 36 karet (od 6 po eso)
+#Deck: 52 cards (2 to ace)
+ru	Колода: 52 карты (от двойки до туза)
+uk	Колода: 52 карти (від двійки до туза)
+es	Baraja: 52 cartas (del 2 al as)
+pt	Baralho: 52 cartas (do 2 ao ás)
+fr	Paquet : 52 cartes (du 2 à l’as)
+de	Kartendeck: 52 Karten (2 bis Ass)
+it	Mazzo: 52 carte (dal 2 all’asso)
+pl	Talia: 52 karty (od 2 do asa)
+cs	Balíček: 52 karet (od 2 po eso)
+#Deck: 52 cards and 2 jokers
+ru	Колода: 52 карты и 2 джокера
+uk	Колода: 52 карти і 2 джокери
+es	Baraja: 52 cartas y 2 comodines
+pt	Baralho: 52 cartas e 2 coringas
+fr	Paquet : 52 cartes et 2 jokers
+de	Kartendeck: 52 Karten und 2 Joker
+it	Mazzo: 52 carte e 2 jolly
+pl	Talia: 52 karty i 2 jokery
+cs	Balíček: 52 karet a 2 žolíci

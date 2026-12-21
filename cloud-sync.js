@@ -195,14 +195,19 @@ function mergePass(bq,lq,rq){
  const P=window.CUPass;
  return P&&typeof P.fold==='function'?P.fold(out)||out:out;
 }
+// 7.4 play hub (play-hub.js): favorites keep each game's newest change (a removal is a negative time),
+// recent games and matches are joined by id, newest first, and capped; c is when the history was last cleared.
+function mergeHub(b,l,r){const o=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{},L=o(l),R=o(r),f={...o(R.f)};for(const [k,v] of Object.entries(o(L.f)))if(Number.isFinite(v)&&Math.abs(v)>Math.abs(Number(f[k])||0))f[k]=v;const join=(a,c,key,n)=>{const seen=new Set(),out=[];for(const x of [...mergeArr(a),...mergeArr(c)].filter(x=>x&&typeof x==='object'&&Number.isFinite(x.t)).sort((x,y)=>y.t-x.t)){const k=key(x);if(seen.has(k))continue;seen.add(k);out.push(x)}return out.slice(0,n)};const c=Math.max(Number(L.c)||0,Number(R.c)||0);return {f,r:join(L.r,R.r,x=>x.g+'|'+x.n,8),h:join(L.h,R.h,x=>x.i,25).filter(x=>x.t>c),...(c?{c}:{})}}
 function mergeProfile(bRaw,lRaw,rRaw){
  const b=bRaw===undefined?{}:mergeJSON(bRaw),l=mergeJSON(lRaw),r=mergeJSON(rRaw);
  if(!b||!l||!r)return null;
  const m={...r};
  for(const k of ['games','wins'])m[k]=mergeAdd(r[k],l[k],b[k]);
- for(const k of Object.keys(l))if(!['games','wins','seen','coach',...(window.CUMastery?['mastery']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];
+ for(const k of Object.keys(l))if(!['games','wins','seen','coach','hub',...(window.CUMastery?['mastery']:[]),...(window.CUCustom?['customGames']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];if(l.hub||r.hub)m.hub=mergeHub(b.hub,l.hub,r.hub);
  if(Array.isArray(l.seen)||Array.isArray(r.seen))m.seen=[...new Set([...mergeArr(r.seen),...mergeArr(l.seen)])].slice(-200);
- if(window.CUMastery&&(l.mastery||r.mastery))m.mastery=CUMastery.merge(b.mastery,l.mastery,r.mastery);if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
+ if(window.CUMastery&&(l.mastery||r.mastery))m.mastery=CUMastery.merge(b.mastery,l.mastery,r.mastery);
+  // 7.4 custom game presets: per preset, the newest change (or delete) wins (custom-rules.js merge).
+  if(window.CUCustom&&(l.customGames||r.customGames))m.customGames=CUCustom.merge(b.customGames,l.customGames,r.customGames);if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
  return JSON.stringify(m);
 }
 function mergeScore(bRaw,lRaw,rRaw){
@@ -671,7 +676,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=715');
+  const B=await import('./cu-backend.js?v=741');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;

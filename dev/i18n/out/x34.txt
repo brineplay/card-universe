@@ -1,0 +1,270 @@
+#bid {0}
+ru	заказать {0}
+uk	замовити {0}
+es	declarar {0}
+pt	declarar {0}
+fr	annoncer {0}
+de	{0} reizen
+it	dichiarare {0}
+pl	zalicytować {0}
+cs	vydražit {0}
+#double the contract
+ru	удвоить контракт
+uk	подвоїти контракт
+es	doblar el contrato
+pt	dobrar o contrato
+fr	contrer le contrat
+de	den Kontrakt kontrieren
+it	contrare il contratto
+pl	skontrować kontrakt
+cs	kontrovat závazek
+#redouble
+ru	реконтра
+uk	реконтра
+es	redoblar
+pt	redobrar
+fr	surcontrer
+de	rekontrieren
+it	surcontrare
+pl	rekontrować
+cs	rekontrovat
+#name {0} as trump
+ru	назначить козырем {0}
+uk	призначити козирем {0}
+es	elegir {0} como triunfo
+pt	escolher {0} como trunfo
+fr	choisir {0} comme atout
+de	{0} als Trumpf wählen
+it	scegliere {0} come briscola
+pl	wybrać {0} na atut
+cs	zvolit {0} jako trumf
+#name {0} as trump and go alone
+ru	назначить козырем {0} и играть одному
+uk	призначити козирем {0} і грати самому
+es	elegir {0} como triunfo y jugar solo
+pt	escolher {0} como trunfo e jogar sozinho
+fr	choisir {0} comme atout et jouer seul
+de	{0} als Trumpf wählen und allein spielen
+it	scegliere {0} come briscola e giocare da solo
+pl	wybrać {0} na atut i grać samemu
+cs	zvolit {0} jako trumf a hrát sám
+#order up the turned card as trump
+ru	сделать козырем открытую карту
+uk	зробити козирем відкриту карту
+es	aceptar la carta descubierta como triunfo
+pt	aceitar a carta virada como trunfo
+fr	prendre la carte retournée comme atout
+de	die aufgedeckte Karte zum Trumpf machen
+it	accettare la carta scoperta come briscola
+pl	przyjąć odkrytą kartę jako atut
+cs	přijmout otočenou kartu jako trumf
+#order up the turned card and go alone
+ru	сделать козырем открытую карту и играть одному
+uk	зробити козирем відкриту карту і грати самому
+es	aceptar la carta descubierta y jugar solo
+pt	aceitar a carta virada e jogar sozinho
+fr	prendre la carte retournée et jouer seul
+de	die aufgedeckte Karte zum Trumpf machen und allein spielen
+it	accettare la carta scoperta e giocare da solo
+pl	przyjąć odkrytą kartę i grać samemu
+cs	přijmout otočenou kartu a hrát sám
+#bury the {0}
+ru	сбросить {0}
+uk	скинути {0}
+es	descartar {0}
+pt	descartar {0}
+fr	écarter {0}
+de	{0} ablegen
+it	scartare {0}
+pl	odrzucić {0}
+cs	odhodit {0}
+#pass the {0} to your partner
+ru	передать {0} партнёру
+uk	передати {0} партнерові
+es	pasar {0} a tu compañero
+pt	passar {0} ao seu parceiro
+fr	passer {0} à votre partenaire
+de	{0} an deinen Partner geben
+it	passare {0} al tuo compagno
+pl	przekazać {0} partnerowi
+cs	předat {0} spoluhráči
+#put the {0} and the {1} in the crib
+ru	положить {0} и {1} в криб
+uk	покласти {0} і {1} у криб
+es	poner {0} y {1} en la cuna
+pt	colocar {0} e {1} no crib
+fr	mettre {0} et {1} dans le crib
+de	{0} und {1} in die Krippe legen
+it	mettere {0} e {1} nel crib
+pl	odłożyć {0} i {1} do cribu
+cs	dát {0} a {1} do cribu
+#put the {0} in the crib
+ru	положить {0} в криб
+uk	покласти {0} у криб
+es	poner {0} en la cuna
+pt	colocar {0} no crib
+fr	mettre {0} dans le crib
+de	{0} in die Krippe legen
+it	mettere {0} nel crib
+pl	odłożyć {0} do cribu
+cs	dát {0} do cribu
+#say go
+ru	сказать «го»
+uk	сказати «го»
+es	decir «go»
+pt	dizer «go»
+fr	dire « go »
+de	„Go“ sagen
+it	dire «go»
+pl	powiedzieć „go”
+cs	říct „go“
+#cut the deck
+ru	снять колоду
+uk	зняти колоду
+es	cortar el mazo
+pt	cortar o baralho
+fr	couper le paquet
+de	abheben
+it	tagliare il mazzo
+pl	przełożyć talię
+cs	sejmout balíček
+#play the {0} on pile {1}
+ru	сыграть {0} на стопку {1}
+uk	зіграти {0} на стос {1}
+es	jugar {0} en la pila {1}
+pt	jogar {0} na pilha {1}
+fr	jouer {0} sur la pile {1}
+de	{0} auf Stapel {1} spielen
+it	giocare {0} sulla pila {1}
+pl	zagrać {0} na stos {1}
+cs	zahrát {0} na hromádku {1}
+#turn new side cards
+ru	открыть новые запасные карты
+uk	відкрити нові запасні карти
+es	voltear nuevas cartas laterales
+pt	virar novas cartas laterais
+fr	retourner de nouvelles cartes de côté
+de	neue Seitenkarten aufdecken
+it	girare nuove carte laterali
+pl	odkryć nowe karty boczne
+cs	otočit nové boční karty
+#wait
+ru	подождать
+uk	зачекати
+es	esperar
+pt	esperar
+fr	attendre
+de	warten
+it	aspettare
+pl	poczekać
+cs	počkat
+#draw from the stock
+ru	взять из колоды
+uk	взяти з колоди
+es	robar del mazo
+pt	comprar do monte
+fr	piocher dans la pioche
+de	vom Stapel ziehen
+it	pescare dal mazzo
+pl	dobrać z talii
+cs	líznout si z balíčku
+#take the discard pile
+ru	забрать сброс
+uk	забрати скид
+es	tomar el pozo
+pt	pegar o lixo
+fr	prendre la défausse
+de	den Ablagestapel nehmen
+it	prendere il pozzo
+pl	wziąć stos odrzuconych
+cs	vzít odhazovací balíček
+#make your first meld
+ru	выложить первую комбинацию
+uk	викласти першу комбінацію
+es	bajar tu primera combinación
+pt	baixar seu primeiro jogo
+fr	poser votre première combinaison
+de	deine erste Meldung auslegen
+it	calare la tua prima combinazione
+pl	wyłożyć pierwszy układ
+cs	vyložit první postupku
+#meld your {0} cards
+ru	выложить ваши карты {0}
+uk	викласти ваші карти {0}
+es	bajar tus cartas {0}
+pt	baixar suas cartas {0}
+fr	poser vos cartes {0}
+de	deine {0}-Karten auslegen
+it	calare le tue carte {0}
+pl	wyłożyć swoje karty {0}
+cs	vyložit své karty {0}
+#put down melds
+ru	выложить комбинации
+uk	викласти комбінації
+es	bajar combinaciones
+pt	baixar jogos
+fr	poser des combinaisons
+de	Meldungen auslegen
+it	calare combinazioni
+pl	wyłożyć układy
+cs	vyložit postupky
+#add the {0} to a meld
+ru	добавить {0} к комбинации
+uk	додати {0} до комбінації
+es	añadir {0} a una combinación
+pt	adicionar {0} a um jogo
+fr	ajouter {0} à une combinaison
+de	{0} an eine Meldung anlegen
+it	aggiungere {0} a una combinazione
+pl	dołożyć {0} do układu
+cs	přiložit {0} k postupce
+#go out
+ru	выйти (закончить раздачу)
+uk	вийти (завершити роздачу)
+es	cerrar la mano
+pt	bater
+fr	sortir
+de	ausmachen
+it	chiudere
+pl	wyjść z gry
+cs	jít ven
+#end the hand
+ru	завершить раздачу
+uk	завершити роздачу
+es	terminar la mano
+pt	encerrar a mão
+fr	terminer la donne
+de	die Runde beenden
+it	terminare la mano
+pl	zakończyć rozdanie
+cs	ukončit rozdání
+#slap the pile
+ru	хлопнуть по стопке
+uk	ляснути по стосу
+es	golpear la pila
+pt	bater na pilha
+fr	taper sur la pile
+de	auf den Stapel schlagen
+it	colpire la pila
+pl	klepnąć w stos
+cs	plácnout na hromádku
+#flip your top card
+ru	открыть верхнюю карту
+uk	відкрити верхню карту
+es	voltear tu carta de arriba
+pt	virar sua carta de cima
+fr	retourner votre carte du dessus
+de	deine oberste Karte aufdecken
+it	girare la tua carta in cima
+pl	odkryć swoją wierzchnią kartę
+cs	otočit svou horní kartu
+#collect the pile
+ru	забрать стопку
+uk	забрати стос
+es	recoger la pila
+pt	recolher a pilha
+fr	ramasser la pile
+de	den Stapel einsammeln
+it	raccogliere la pila
+pl	zebrać stos
+cs	sebrat hromádku
