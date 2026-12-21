@@ -128,6 +128,9 @@
 .wn-body ul { margin: 6px 0; padding-left: 20px; }
 .wn-body li { margin: 4px 0; }
 .wn-note { color: var(--sp-muted); font-size: 13px; margin: 0 0 6px; }
+.wn-play { display: inline-flex; align-items: center; min-height: 44px; margin: 4px 0 8px; padding: 0 14px; border-radius: 12px; font-weight: 750; font-size: 14px; text-decoration: none; color: var(--sp-accent-ink); background: var(--sp-accent); }
+.wn-play.wn-all { display: flex; justify-content: center; margin: 0 0 14px; background: transparent; color: var(--sp-accent); border: 1px solid var(--sp-line); }
+.wn-body .wn-play + h3 { margin-top: 10px; }
 .wn-older { margin: 16px 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--sp-muted); }
 @media (prefers-reduced-motion: reduce) { .wn-arrow { transition: none; } }
 html[data-card-motion="reduced"] .wn-arrow { transition: none; }

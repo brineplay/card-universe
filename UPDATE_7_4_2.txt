@@ -1,4 +1,4 @@
-CARD UNIVERSE 7.4.2 — MYSTERY BOXES AND CARD PACKS
+CARD UNIVERSE 7.4.2 — MYSTERY BOXES, CARD PACKS AND EVERY VERSION ONLINE
 
 INSTALL: release on top of 7.4.1. One database migration runs automatically when the server starts (018_mystery_boxes.sql: a new table of box openings and an audit entry for each one); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=742) and the language packs carry the new text (language pack version 742).
 
@@ -15,3 +15,13 @@ MYSTERY BOXES AND CARD PACKS:
 
 FAIR AND SAFE:
 - Signed in, the box is rolled on the game server and saved to your account in one step. A box can't be opened twice, re-rolled or paid twice, even if the connection drops.
+
+EVERY VERSION, PLAYABLE ONLINE:
+- Every version page (carduniverse.app/v/): play 7.0, 7.1, 7.2 or 7.3 exactly as they were released, on phone, tablet or computer.
+- Your real game is safe: an older version keeps its own progress on your device, apart from your account. Coins, items, purchases and your Arena rating are never touched, and the Arena, cloud save and online rooms with the newest version only work in the newest version.
+- A small badge in an older version shows which one it is and leads back to the newest.
+- The What's new page links to the versions you can play.
+
+FIXED:
+- Opening the game offline showed an old version (often 6.8.1). Since 6.9.0 one file was listed twice in the offline copy, so the browser refused every update of it. The offline copy now updates with every release, and one missing file can no longer block an update. Your phone gets the newest version the first time it opens the game online after this update.
+- Offline, the Custom games, Match history, Help, What's new, Championships, Friends and Replay pages open from the offline copy instead of falling back to Home.

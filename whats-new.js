@@ -46,6 +46,23 @@
     try { localStorage.setItem(SEEN, list[0].v); } catch (_) {}
   }
   render();
+  // Versions that can still be played (the version archive, /v/ on the hosted site): a link on their release
+  // and one to the list of every version. Nothing shows where the archive isn't served.
+  fetch('/v/versions.json', { cache: 'no-cache' }).then(r => (r.ok ? r.json() : [])).then(vs => {
+    if (!Array.isArray(vs) || !vs.length) return;
+    for (const x of vs) {
+      const body = document.getElementById(anchor(x.full))?.querySelector('.wn-body');
+      if (!body || !/^\d+\.\d+$/.test(x.v)) continue;
+      const a = document.createElement('a');
+      a.className = 'wn-play'; a.href = '/v/' + x.v + '/';
+      a.textContent = t('Play this version') + ' →';
+      body.prepend(a);
+    }
+    const all = document.createElement('a');
+    all.className = 'wn-play wn-all'; all.href = '/v/';
+    all.textContent = t('Play earlier versions') + ' →';
+    $('wnList').before(all);
+  }).catch(() => {});
   addEventListener('hashchange', () => {
     const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView({ block: 'start' }); }
