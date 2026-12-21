@@ -11,7 +11,7 @@ const champs = require('../arena/championship.cjs');
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore = null, arenaChat, directMessages, events, push = null, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore = null, arenaChat, directMessages, events, push = null, presence = null, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -403,6 +403,8 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
     if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 2000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
     return champs.admin(champStore, ctx.token.email || ctx.token.sub, op, data, now(), champOpts());
   })));
+  // ---- 7.3 social: friends, presence, challenges, rematch, replays (src/social-api.js) ----
+  require('./social-api').mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now });
 
   // ---- realtime --------------------------------------------------------------
   // ?topics=arena,match:<id>,club:<id>,champ:<YYYY-MM> adds public Arena notices (and the
@@ -414,7 +416,9 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
       const mine = clubStore ? (await clubStore.read(clubs.path.mem(ctx.token.sub)).catch(() => null))?.club : null;
       topics = topics.filter(t => !t.startsWith('club:') || t === 'club:' + mine);
     }
-    events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin, topics });
+    // ?p= names the page the stream belongs to (7.3 presence activity; src/presence.js keeps an allow-list).
+    const page = String(new URL(ctx.req.url, 'http://x').searchParams.get('p') || '').slice(0, 40);
+    events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin, topics, page });
     return undefined;
   });
 

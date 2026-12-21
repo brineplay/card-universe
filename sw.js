@@ -24,6 +24,7 @@ ASSETS.push('./party-games/bridge.js?v=720','./party-games/bridge-ui.js?v=720');
 ASSETS.push('./party-games/euchre.js?v=720','./party-games/pinochle.js?v=720','./party-games/euchre-pinochle-ui.js?v=720');
 ASSETS.push('./party-games/canasta.js?v=720','./party-games/canasta-ui.js?v=720','./party-games/ratscrew.js?v=720','./party-games/ratscrew-ui.js?v=720');
 ASSETS.push('./championships.html','./championship.js?v=720','./championship.css?v=720','./champ-art.js?v=720','./admin-champ.js?v=720');
+ASSETS.push('./friends.html','./friends.js?v=720','./friends.css?v=720','./replay.html','./replay.js?v=720','./replay.css?v=720','./social-live.js?v=720','./social-live.css?v=720','./social-arena.js?v=720')
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).

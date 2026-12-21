@@ -15,6 +15,7 @@
     "test:arena-logic": "node --test arena/service.test.cjs",
     "test:clubs-logic": "node --test clubs/service.test.cjs",
     "test:champ-logic": "node --test arena/championship.test.cjs",
+    "test:social-logic": "node --test arena/social.test.cjs",
     "test:e2e": "node --test --test-concurrency=1 \"test/e2e/*.e2e.cjs\""
   },
   "dependencies": {

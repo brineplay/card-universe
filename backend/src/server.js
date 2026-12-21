@@ -14,6 +14,7 @@ const { createApp } = require('./app');
 const { createArenaChat } = require('./arena-chat');
 const { createDirectMessages } = require('./direct-messages');
 const { createPush } = require('./push');
+const { createPresence } = require('./presence');
 
 function build(cfg, overrides = {}) {
   const db = overrides.db || new Db(cfg.databaseUrl);
@@ -24,15 +25,18 @@ function build(cfg, overrides = {}) {
   const arenaStore = createArenaStore(db);
   const clubStore = createClubStore(db, arenaStore);
   const champStore = createChampionshipStore(db, arenaStore);
-  const events = overrides.events || createEventHub(cfg.databaseUrl);
+  const presence = overrides.presence || createPresence({ db, now: overrides.now, grace: overrides.presenceGrace });
+  const events = overrides.events || createEventHub(cfg.databaseUrl, { presence });
+  presence.attach(events);
+
   const arenaChat = createArenaChat(db, arenaStore);
   const directMessages = createDirectMessages(db, arenaStore);
   const push = createPush({ cfg, db, arenaStore, clubStore, sender: overrides.pushSender });
-  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore, arenaChat, directMessages, events, push, now: overrides.now });
+  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore, arenaChat, directMessages, events, push, presence, now: overrides.now });
   const server = http.createServer(handler);
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;
-  return { server, db, events, mailer, auth, passkeys, push, champStore };
+  return { server, db, events, mailer, auth, passkeys, push, champStore, presence };
 }
 
 module.exports = { build };

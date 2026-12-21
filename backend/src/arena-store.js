@@ -38,6 +38,9 @@ const ROUTES = [
   [/^champLimits\/([^/]+)$/, 'champ_limits', ['id'], false],
   [/^champLog\/([^/]+)$/, 'champ_log', ['id'], false],
   [/^champDisputes\/([^/]+)$/, 'champ_disputes', ['id'], true],
+  // 7.3 social: finished-match replays and their share links (arena/social.cjs, db/migrations/020_social.sql)
+  [/^onlineReplays\/([^/]+)\/([^/]+)$/, 'arena_replays', ['uid', 'match_id'], false],
+  [/^replayShares\/([^/]+)$/, 'replay_shares', ['id'], false],
 ];
 
 function route(path) {
