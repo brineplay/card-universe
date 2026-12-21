@@ -73,9 +73,9 @@ html.cu-ux #menu .cu-fav-wrap>.tile{padding-right:50px!important}
 .cu-mh-meta{display:block;font-size:12.5px;line-height:1.45;margin-top:2px}
 .cu-mh-who,.cu-mh-score{display:block;font-size:13px;line-height:1.45;color:#d7dccd;overflow-wrap:anywhere}
 .cu-mh-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
-.cu-mh-actions a{display:inline-flex;align-items:center;min-height:38px;padding:7px 12px;border-radius:10px;font-size:13px;font-weight:750;text-decoration:none;border:1px solid #ffffff2b;color:var(--ink,#f5f3e9);background:#24312a}
+.cu-mh-actions a,.cu-mh-links a{display:inline-flex;align-items:center;min-height:38px;padding:7px 12px;border-radius:10px;font-size:13px;font-weight:750;text-decoration:none;border:1px solid #ffffff2b;color:var(--ink,#f5f3e9);background:#24312a}
 .cu-mh-actions a.primary{background:#e5c37c;color:#1c2028;border-color:#f1d9a9}
-.cu-mh-actions a:focus-visible{outline:3px solid #ffe08a;outline-offset:2px}
+.cu-mh-actions a:focus-visible,.cu-mh-links a:focus-visible{outline:3px solid #ffe08a;outline-offset:2px}
 .cu-hub-result{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid}
 .cu-hub-result.r-w{color:#9fe0b4;border-color:#9fe0b466;background:#9fe0b414}
 .cu-hub-result.r-l{color:#f0a3a8;border-color:#f0a3a866;background:#f0a3a814}
@@ -84,6 +84,7 @@ html.cu-ux #menu .cu-fav-wrap>.tile{padding-right:50px!important}
 .cu-mh-empty a{color:#e7d19a;font-weight:700}
 .cu-mh-more{display:block;width:100%;margin-top:12px}
 .cu-mh-foot{margin:20px 0 0;font-size:12.5px;color:var(--muted,#a9b8ac);line-height:1.5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.cu-mh-links{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px}
 .cu-mh-foot button{font-size:13px;min-height:38px}
 @media(max-width:520px){.cu-mh-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.cu-mh-filters{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.cu-fav-star,.cu-fav-tile,.cu-recent{transition:none}.cu-fav-tile:hover,.cu-recent:hover{transform:none}}

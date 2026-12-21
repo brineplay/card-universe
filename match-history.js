@@ -66,6 +66,13 @@
       a.href = rv;
       actions.append(a);
     }
+    const arenaId = /^arena:(.+)$/.exec(e.i || "");
+    if (arenaId) {
+      // 7.3 Arena replays: the server keeps each player's last 20 matches.
+      const a = el("a", "", "🎬 " + T("Replay"));
+      a.href = "replay.html?id=" + encodeURIComponent(arenaId[1]);
+      actions.append(a);
+    }
     if (actions.children.length) body.append(actions);
     li.append(art, body);
     return li;
@@ -166,6 +173,13 @@
       }
     }
     const foot = el("div", "cu-mh-foot");
+    const links = el("div", "cu-mh-links");
+    const opp = el("a", "", "⚔️ " + T("Recent Arena opponents"));
+    opp.href = "friends.html#recent";
+    const rp = el("a", "", "🎬 " + T("Arena replays"));
+    rp.href = "replay.html";
+    links.append(opp, rp);
+    foot.append(links);
     foot.append(el("span", "", fill("This device keeps your last {0} matches. The last {1} sync to your account, with your favorites and recent games.", H.MAX_LOCAL, H.MAX_SYNC)));
     if (everything.length) {
       const clear = el("button", "", T("Clear history"));

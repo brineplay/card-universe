@@ -1,3 +1,30 @@
+CARD UNIVERSE 7.3.0 — CHAMPIONSHIPS, FRIENDS 2.0 AND RARITIES
+
+INSTALL: release on top of 7.2.0. Two database migrations run automatically when the server starts (019_championships.sql and 020_social.sql); they only add new tables and keep every existing account, coin, purchase and save. No new server settings and no paid services. Asset versions are bumped (?v=730) and the language packs carry the new text (language pack version 730). New pages: championships.html, friends.html and replay.html (all cached for offline use).
+
+MONTHLY CHAMPIONSHIPS:
+- A championship every month for the Arena games. Qualify during the month by playing Arena matches (up to 8 counted matches a day, and the same two players count at most twice a day and 5 times in the whole championship, so nobody can farm points with a friend).
+- Four divisions by Arena rating (Bronze, Silver, Gold and Champion), so you play people at your level.
+- The best players of each division reach a seeded knockout final with check-in, deadlines and byes.
+- Every result is decided by the server, never by a phone. Disputes go to an administrator, who can pause, disqualify or replay.
+- Spectating is fair: watchers never see cards in hand.
+- Trophies, a trophy cabinet on your profile and in the Arena, coin prizes, and exclusive championship titles (never sold).
+
+FRIENDS 2.0 AND SOCIAL:
+- A new Friends page: friends grouped by online, in a game and offline, pinned favorites, search, requests, challenges and blocks in one inbox, messages, recent opponents and a friends-only activity feed. You choose who sees your status.
+- Challenge a friend, see when a match is ready, and accept a rematch from the result screen.
+- Replays of finished Arena matches, rebuilt and checked by the server. Each player sees only their own cards, and a share link shows one seat.
+- Party rooms reconnect by themselves after a lost connection, with a banner while they do.
+- Club week standings on the Friends page.
+
+RARITIES:
+- Every card design, card back, table, frame, accessory, banner and title now has a rarity: Common (gray), Rare (blue), Epic (purple), Legendary (gold) and Mythic (animated red and multicolor).
+- Rarity shows in the shop, the inventory, the avatar editor, the season pass, your profile, in games and on championship titles. Each tier also has its own shape, so it is clear without color.
+- Shop and inventory: filter and sort by rarity, see how many of each you own, and read the rarity guide.
+- A special reveal when you get a new Legendary or Mythic item.
+- New Collector achievements for owning items of each rarity.
+- Everything you already own is kept exactly as it is. Rarity is worked out from the item, never stored in your save.
+
 CARD UNIVERSE 7.2.0 — EIGHT NEW GAMES AND SMARTER BOTS
 
 INSTALL: web-only release on top of 7.1.5. No database migrations, no new server settings, no paid services. Asset versions are bumped (?v=720) and the language packs carry the new text (language pack version 720). New files: games-meta.js, party-games/*.js (the game modules, their tables and the shared bot framework); all of them are in the service-worker cache list.

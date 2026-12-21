@@ -1,5 +1,7 @@
 'use strict';
-const crypto=require('node:crypto'), E=require('./party-engine.js');
+const crypto=require('node:crypto'), E=require('./party-engine.js'), S=require('./social.cjs');
+// 7.3 monthly championships (championship.cjs): qualifier queue, results, spectator snapshots, busy finalists.
+const champ=()=>require('./championship.cjs');
 const GAMES=['durak-throw','durak-transfer','durak-combined','classic','eights','fish','nine','101','rummy'];
 const MODES=['casual','ranked','tournament'];
 const TURN=180000,QUEUE=120000,INVITE=600000,MAX_FRIENDS=50,MAX_BLOCKED=200,LINK_TTL=7*86400000,LINK_MISSES=20;
@@ -43,13 +45,13 @@ function bounded(a,n){return a.slice(-n)}
 // Every seat except `seat`: who wins when one player forfeits or runs out of time.
 const others=(m,seat)=>m.players.map((_,i)=>i).filter(i=>i!==seat);
 function rewardBadges(s,ss){return [['first','First steps',s.played>=3],['winner','Season champion',s.wins>=5],['regular','Ten tables',s.played>=10],['rank','Ranked contender',s.ranked>=5],['cup','Cup champion',s.tournaments>=1]].map(([k,name,unlocked])=>({id:ss+':'+k,name,unlocked}))}
-function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,weekend:m.weekend||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),tags:m.players.map(tagFor),looks:m.players.map((x,i)=>m.looks?.[i]||null),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
-function writeViews(tx,m){for(const u of m.players)tx.set(path.v(u,m.id),privateView(m,u));tx.set(path.m(m.id),m)}
+function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,weekend:m.weekend||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),tags:m.players.map(tagFor),looks:m.players.map((x,i)=>m.looks?.[i]||null),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null,rematch:S.rematchView(m,seat)}}
+function writeViews(tx,m){if(m.champ)champ().snapshot(m);for(const u of m.players)tx.set(path.v(u,m.id),privateView(m,u));tx.set(path.m(m.id),m)}
 async function ensure(tx,u){let p=await tx.get(path.p(u));if(p)return p;p=player(u);let c=await tx.get(path.c(p.code));check(!c||c.uid===u,'Unable to create player code. Contact support.');tx.set(path.c(p.code),{uid:u});tx.set(path.p(u),p);return p}
 function touch(p,now){check(now-p.lastSocial>=650,'Please wait a moment.','resource-exhausted');p.lastSocial=now}
 function clearExpired(p,now){if(p.queue&&p.queue.until<=now)p.queue=null;p.invites=p.invites.filter(x=>x.expires>now)}
 async function newMatch(tx,players,game,mode,now,tournament=null,stage=null,round=1,weekend=null){
- const state=E.create(game,players.length,crypto.randomInt(0,4294967296));let m={id:id(),players,names:[],game,mode,season:season(now),tournament,stage,round,weekend,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,lastSeat:-1,result:null};
+ const seed=crypto.randomInt(0,4294967296),state=E.create(game,players.length,seed);let m={id:id(),players,names:[],game,mode,season:season(now),tournament,stage,round,weekend,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,lastSeat:-1,result:null};S.begin(m,seed);// 7.3 replays: the seed stays in the server-only match document
  m.looks=[];for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));m.looks.push(p.look||null);p.queue=null;p.active=m.id;if(!weekend)p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
 }
 async function finalize(tx,m,state,now){
@@ -82,12 +84,14 @@ async function finalize(tx,m,state,now){
   for(const b of rewardBadges(s,m.season))if(b.unlocked&&!p.badges.includes(b.id))p.badges=bounded([...p.badges,b.id],100);
   if(p.active===m.id)p.active=null;p.lastMatch=m.id;
   tx.set(path.p(u),p);tx.set(path.s(m.season,u),s);if(rated)tx.set('onlineSeasons/'+m.season+'/ranked/'+u,s);
-  tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:players.map((x,j)=>j===i?null:m.names?.[j]||aliasFor(x)).filter(Boolean).join(', '),points:delta,at:now,reason:m.result.reason,stage:m.stage||null});
+  tx.set(path.h(u,m.id),{id:m.id,game:m.game,mode:m.mode,season:m.season,outcome,opponent:players.map((x,j)=>j===i?null:m.names?.[j]||aliasFor(x)).filter(Boolean).join(', '),points:delta,at:now,reason:m.result.reason,stage:m.stage||null,vs:players.filter((x,j)=>j!==i).map(tagFor)});
   // 7.0: a finished Arena match counts for the player's club quests (not friend matches). Credited after the
   // match transaction commits (dispatch → creditClubs), so a club problem can never stop a match from finishing.
   if(m.mode!=='friend')(tx.clubCredits||(tx.clubCredits=[])).push([u,m.game,outcome==='win',m.id]);
  }
+ S.record(tx,m,state,now,tagFor);// 7.3: each player's replay, written once the match is over
  writeViews(tx,m);
+ if(m.champ){await champ().result(tx,m,winner===null?null:players[winner],now);return}
  if(m.weekend){await weekendResult(tx,m,winner===null?null:players[winner],now);return}
  if(m.mode!=='tournament')return;
  const t=await tx.get(path.t(m.tournament));
@@ -107,6 +111,7 @@ async function finalize(tx,m,state,now){
  tx.set(path.t(t.id),t)
 }
 async function enterQueue(tx,u,p,d,now){
+ if(d.mode==='champ')return champ().queue(tx,u,p,d,now);
  check(MODES.includes(d.mode)&&gameOk(d.game),'Choose a supported game and mode.');
  check(d.host===undefined||typeof d.host==='string'&&/^[0-9a-f]{12}$/.test(d.host),'Invalid table.','invalid-argument');
  clearExpired(p,now);check(!p.active&&!p.tournament&&!p.weekend,'Finish your current online match first.');check(!p.room,'Leave your private table first.');weekendSoon(p,now);
@@ -256,13 +261,14 @@ async function liveList(store,u,now){
   if(mode==='tournament')open.push({key:k,game,mode,need:4,have:waiting.length,players:waiting.map(w=>names[w]),host:null,mine:waiting.includes(u)});
   else for(const w of waiting)open.push({key:k,game,mode,need:2,have:1,players:[names[w]],host:tagFor(w),mine:w===u});
  }
- const live=(await store.liveMatches(40)).filter(m=>!m.finished&&m.mode!=='friend'&&m.deadline>now-LIVE_STALE).slice(0,30).map(m=>liveRow(m,u));
+ const live=(await store.liveMatches(40)).filter(m=>!m.finished&&m.mode!=='friend'&&m.deadline>now-LIVE_STALE).slice(0,30).map(m=>m.champ?champ().liveRow(m,u,now):liveRow(m,u));
  return {open:open.slice(0,30),live,at:now}
 }
 async function spectate(store,u,id,now){
  check(typeof id==='string'&&/^[0-9a-f-]{36}$/.test(id),'Invalid match.','invalid-argument');
  let m=await store.read(path.m(id));
  if(!m||(m.mode==='friend'&&!m.players.includes(u)))return null;
+ if(m.champ)return champ().spectate(m,u,now);
  let state=JSON.parse(m.state);
  return {id:m.id,game:m.game,mode:m.mode,season:m.season,stage:m.stage||null,round:m.round,players:tableNames(m),deadline:m.deadline,finished:m.finished,updated:m.updated,result:m.result||null,mine:m.players.includes(u),view:JSON.stringify(publicView(state)),at:now}
 }
@@ -270,7 +276,8 @@ async function spectate(store,u,id,now){
 async function chatAllowed(store,u,room){
  if(room==='lobby')return true;
  let m=await store.read(path.m(room));
- return !!m&&(m.mode!=='friend'||m.players.includes(u))
+ // 7.3: spectators can't read or write the chat of a running championship match.
+ return !!m&&(m.mode!=='friend'||m.players.includes(u))&&(!m.champ||m.finished||m.players.includes(u))
 }
 // ---- Finding players and private messages ---------------------------------
 // Who is behind `tag`, as seen by player u: name, friendship, and whether u
@@ -417,7 +424,7 @@ const weekendGame=start=>WEEKEND_GAMES[Math.floor(start/86400000)%WEEKEND_GAMES.
 function weekendNext(now){return weekendStarts(now).find(t=>t>now)}
 function weekendCurrent(now){return weekendStarts(now).filter(t=>t<=now&&now-t<WEEKEND_RUN).at(-1)||null}
 async function weekendDoc(tx,start){const id=weekendId(start);return await tx.get(path.t(id))||{id,kind:'weekend',game:weekendGame(start),start,status:'open',entrants:[],names:{},rounds:[],places:{},pool:0}}
-function weekendSoon(p,now){const r=p.weekendReg;if(r&&!p.weekend&&now>=r.start-WEEKEND_SOON&&now<r.start)fail('Your weekend tournament starts soon. Stay free for your first match.')}
+function weekendSoon(p,now){const r=p.weekendReg;if(r&&!p.weekend&&now>=r.start-WEEKEND_SOON&&now<r.start)fail('Your weekend tournament starts soon. Stay free for your first match.');champ().busySoon(p,now)}
 async function weekendStart(tx,t,now,opts){
  const min=opts.testing?2:WEEKEND_MIN;
  if(t.entrants.length<min){t.status='cancelled';for(const x of t.entrants){let q=await ensure(tx,x);if(q.weekendReg?.id===t.id){q.weekendReg=null;tx.set(path.p(x),q)}}tx.set(path.t(t.id),t);return}
@@ -574,7 +581,7 @@ async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
    check(d.rev===state.rev,'The table changed. Wait for the latest cards.');
    check(m.lastSeat!==seat||now-m.lastAction>=180,'Slow down.','resource-exhausted');
    check(d.action&&JSON.stringify(d.action).length<=400,'Invalid move.','invalid-argument');
-   check(E.apply(state,seat,d.action),'That move is not allowed.','invalid-argument');
+   check(S.apply(E,m,state,seat,d.action),'That move is not allowed.','invalid-argument');
    m.lastAction=now;m.lastSeat=seat;m.deadline=now+TURN
   }else{
    if(op==='timeout')check(now>m.deadline,'The turn timer is still running.');
@@ -598,4 +605,6 @@ async function creditClubs(store,credits,now){
   catch(e){console.error('club credit failed',id,e&&e.message)}
  }
 }
-module.exports={creditClubs,profile,SEASON_REWARDS,weekendStarts,weekendId,previousSeason,dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN};
+module.exports={_social:{social,ensure,newMatch,writeViews,label,available,clearExpired,gameOk,touch,resolveTag,nameOf,tagFor,blockedBy,path},creditClubs,profile,SEASON_REWARDS,weekendStarts,weekendId,previousSeason,dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN,
+ // 7.3 for championship.cjs
+ gameOk,newMatch,finalize,writeViews,weekendSoon};

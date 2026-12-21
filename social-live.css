@@ -1,0 +1,64 @@
+/* Card Universe 7.3 — challenge toasts, the invite sheet and reconnect banners (social-live.js, social-arena.js). */
+.cu-social-toasts{position:fixed;z-index:2147483000;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(440px,calc(100vw - 20px));display:grid;gap:8px;pointer-events:none}
+.cu-social-toast{pointer-events:auto;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;padding:12px 12px 12px 14px;border-radius:18px;color:#f5f3e9;font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:radial-gradient(ellipse at 0% 0%,#3e6a4c,transparent 65%),linear-gradient(135deg,#21402f,#12231a);border:1px solid #d8bb77;box-shadow:0 18px 42px #000a,inset 0 0 0 1px #ffffff10;
+  opacity:0;transform:translateY(18px) scale(.97);transition:opacity .25s ease,transform .3s cubic-bezier(.2,1.3,.4,1)}
+.cu-social-toast.on{opacity:1;transform:none}
+.cu-social-toast.bad{border-color:#b0605a}
+.cu-st-ring{position:relative;width:46px;height:46px;display:grid;place-items:center}
+.cu-st-ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.cu-st-ring circle{fill:none;stroke:#ffffff1f;stroke-width:3}
+.cu-st-ring .cu-st-left{stroke:#f0d38f;stroke-linecap:round;stroke-dasharray:106.8;transition:stroke-dashoffset 1s linear}
+.cu-st-ring b{font-size:21px;animation:cuStPulse 1.6s ease-in-out infinite}
+@keyframes cuStPulse{50%{transform:scale(1.13)}}
+.cu-st-copy{display:grid;gap:2px;min-width:0}
+.cu-st-copy small{font-size:10px;letter-spacing:2px;font-weight:800;color:#e7ce95}
+.cu-st-copy strong{overflow-wrap:anywhere}
+.cu-st-copy>span{font-size:13px;color:#c7d5ca;font-variant-numeric:tabular-nums}
+.cu-st-actions{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cu-st-actions button{font:inherit;font-weight:800;min-height:42px;border-radius:12px;border:1px solid #54695b;background:#21372c;color:#f5f3e9;cursor:pointer;touch-action:manipulation}
+.cu-st-actions .cu-st-yes{background:linear-gradient(180deg,#f0d593,#d3ac5d);border-color:#f4dda0;color:#1d2a20;box-shadow:0 3px 0 #9d7f45}
+.cu-st-actions button:disabled{opacity:.5}
+.cu-st-actions button:focus-visible{outline:3px solid #f2d28a;outline-offset:2px}
+@media (min-width:900px){.cu-social-toasts{left:auto;right:22px;transform:none;bottom:22px}}
+.cu-social-sheet{border:1px solid #6b7c5c;border-radius:22px;background:#172a21;color:#f5f3e9;width:min(440px,calc(100vw - 24px));padding:20px;box-shadow:0 24px 60px #000b;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cu-social-sheet::backdrop{background:#020806b3;backdrop-filter:blur(2px)}
+.cu-social-sheet h2{margin:0 0 4px;font:700 22px Georgia,serif;color:#f4dba0}
+.cu-ss-x{position:absolute;right:10px;top:8px;width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:#ead19a;font-size:26px;cursor:pointer}
+.cu-ss-muted{color:#b4c6b7;font-size:13px;margin:0 0 10px}
+.cu-ss-list{display:grid;gap:8px;max-height:min(60vh,420px);overflow:auto}
+.cu-ss-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:#21372c;border:1px solid #3d5545}
+.cu-ss-row span{flex:1;min-width:0;display:grid}
+.cu-ss-row small{color:#b4c6b7;font-size:12px}
+.cu-ss-row button{font:inherit;font-weight:800;min-height:40px;padding:6px 14px;border-radius:12px;border:1px solid #f4dda0;background:linear-gradient(180deg,#f0d593,#d3ac5d);color:#1d2a20;cursor:pointer}
+.cu-ss-row button:disabled{opacity:.6}
+.cu-ss-link{color:#ead19a;font-weight:700}
+.cu-dot{width:10px;height:10px;border-radius:50%;background:#6c7a70;flex:none;box-shadow:0 0 0 3px #0003}
+.cu-dot.online{background:#5fd38a;box-shadow:0 0 0 3px #5fd38a33,0 0 10px #5fd38a88}
+.cu-dot.playing{background:#f0c766;box-shadow:0 0 0 3px #f0c76633,0 0 10px #f0c76688}
+.cu-reconnect{position:fixed;z-index:2147482999;left:50%;top:calc(10px + env(safe-area-inset-top));transform:translate(-50%,-140%);max-width:calc(100vw - 20px);padding:10px 16px 10px 40px;border-radius:99px;
+  background:#2c2617;border:1px solid #d8bb77;color:#f6e3b0;font:700 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 10px 28px #0009;transition:transform .3s ease;pointer-events:none}
+.cu-reconnect:before{content:"";position:absolute;left:14px;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;border:2px solid #f0d38f;border-right-color:transparent;animation:cuSpin .9s linear infinite}
+.cu-reconnect.on{transform:translate(-50%,0)}
+.cu-reconnect.ok{background:#1f3a2b;border-color:#73b48c;color:#d6f3df}
+.cu-reconnect.ok:before{border:0;content:"✓";animation:none;width:auto;height:auto;margin-top:-9px;color:#8fe0a8}
+@keyframes cuSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.cu-social-toast,.cu-reconnect{transition:none}.cu-st-ring b,.cu-reconnect:before{animation:none}}
+html[data-card-motion=reduced] .cu-social-toast,html[data-card-motion=reduced] .cu-reconnect{transition:none}
+/* Arena result: rematch and replay (social-arena.js) */
+.ar-social-result{display:grid;gap:8px}
+.ar-social-result:empty{display:none}
+.ar-rematch{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;padding:10px;border-radius:14px;background:#1d3226;border:1px solid #4d654f}
+.ar-rematch-hot{border-color:#f0d38f;background:radial-gradient(ellipse at 50% 0%,#4a5f37,transparent 70%),#1d3226;animation:cuRematch 1.4s ease-in-out infinite}
+@keyframes cuRematch{50%{box-shadow:0 0 0 4px #f0d38f33}}
+.ar-rematch-text{flex:1 1 100%;font-weight:700;color:#f6e3b0;font-variant-numeric:tabular-nums}
+.arena .ar-rematch-yes{flex:1;min-width:150px}
+.arena .ar-rematch-yes small{font-weight:600;font-variant-numeric:tabular-nums;opacity:.8}
+.arena .ar-rematch-no{min-height:44px}
+.arena .ar-replay-link{display:flex;align-items:center;justify-content:center;gap:6px}
+@media (prefers-reduced-motion:reduce){.ar-rematch-hot{animation:none}}
+.cu-reconnect.bad{background:#41262a;border-color:#a45a5f;color:#ffe2df}
+.cu-reconnect.bad:before{border:0;content:"!";animation:none;width:auto;height:auto;margin-top:-9px;color:#ffb4a8;font-weight:900}
+.cu-st-actions a{display:grid;place-items:center;text-decoration:none;font-weight:800;min-height:42px;border-radius:12px}
+.cu-st-ready{border-color:#8fd0a2}
+.cu-st-ready .cu-st-ring{border-radius:50%;background:#0f1d16;border:2px solid #8fd0a2;box-shadow:0 0 14px #8fd0a266}

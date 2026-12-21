@@ -47,6 +47,9 @@ function material(id){
 function surface(el,id){
  if(!el)return;
  const t=material(id);
+ // 7.3: the table's rarity drives its living effect in rarity.css (sheen; animated felt for Mythic).
+ const rar=window.CURarity?window.CURarity.slot('table',id):'common';
+ if(el.dataset.cuRarity!==rar)el.dataset.cuRarity=rar;
  if(el.dataset.cuTexture===t.key)return;
  el.dataset.cuTexture=t.key;
  const style=el.style;
@@ -99,7 +102,9 @@ function uno(c,mode){
  return (c.flex&&sprite(style,'f/'+k+'-'+c.flex,alt+' / '+c.flex))||
  (['mercy','chaos'].includes(mode)&&sprite(style,'m/'+k,alt))||sprite(style,'u/'+k,alt);
 }
-function back(isUno=context.uno,dark=context.side){return sprite(selected.back,isUno?'u/'+(dark?'back-flip-dark':'back'):'p/back','Card back')}
+function back(isUno=context.uno,dark=context.side){const h=sprite(selected.back,isUno?'u/'+(dark?'back-flip-dark':'back'):'p/back','Card back'),R=window.CURarity,r=R?R.slot('back',selected.back):'common';
+ // 7.3: Epic and higher backs get a gentle in-game sheen (rarity.css .cu-back-fx).
+ return h&&R&&R.rank(r)>=2?h.replace('class="cu-card-art','class="cu-card-art cu-back-fx cu-rarity-'+r):h}
 function append(e,c,opts={}){
  const x=c?(c.c?uno(c,opts.mode):hand(c)):back(opts.uno??context.uno,opts.dark??context.side);
  if(x){e.insertAdjacentHTML('beforeend',x);e.classList.add('cu-skinned')}
@@ -133,7 +138,9 @@ function apply(){
  if(changed)window.dispatchEvent(new CustomEvent('cu-style-change'));
 }
 function setContext(isUno=false,side=false){context={uno:!!isUno,side:!!side};apply()}
-function frame(i){if(typeof i==='string'&&!/^\d+$/.test(i))return window.CUPassArt?.frame(i)||frame(0);i=Math.max(0,Math.min(11,Number(i)||0));return '<span class="cu-frame-art" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
+// 7.3: a rarity aura sits under the frame art (rarity.css .cu-frame-aura); Common frames have none.
+function frame(i){const R=window.CURarity,r=R?R.slot('frame',String(i??0)):'common';return (R&&R.rank(r)>=1?'<span class="cu-frame-aura cu-rarity-'+r+'" aria-hidden="true"></span>':'')+frameArt(i)}
+function frameArt(i){if(typeof i==='string'&&!/^\d+$/.test(i))return window.CUPassArt?.frame(i)||frameArt(0);i=Math.max(0,Math.min(11,Number(i)||0));return '<span class="cu-frame-art" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
 function icon(i){return '<span class="cu-reward-icon" style="background-position:'+(i%4)*100/3+'% '+Math.floor(i/4)*50+'%"></span>'}
 // 7.2 "Tear the ace" after a match: the end screen gets the button here; ace-tear.js loads on the first tap.
 const TEAR_V=(()=>{try{return (document.currentScript?.src.match(/[?&]v=([^&]+)/)||[])[1]||''}catch(_){return ''}})();
@@ -181,12 +188,12 @@ function badge(mount,lk,opts={}){
  if(mount.dataset.cuBadge===key)return mount;
  mount.dataset.cuBadge=key;
  mount.querySelectorAll(':scope>.cu-badge-title,:scope>.cu-badge-banner').forEach(e=>e.remove());
- mount.classList.remove('cu-has-banner');
+ mount.classList.remove('cu-has-banner');delete mount.dataset.bannerRarity;
  if(!lk)return mount;
  const chip=titleChip(lk.title,'cu-badge-chip');
  if(chip){const t=document.createElement('span');t.className='cu-badge-title';t.innerHTML=chip;mount.append(t)}
  const art=opts.banner?bannerArt(lk.banner):'';
- if(art){const b=document.createElement('span');b.className='cu-badge-banner';b.setAttribute('aria-hidden','true');b.innerHTML=art;mount.prepend(b);mount.classList.add('cu-has-banner')}
+ if(art){const b=document.createElement('span');b.className='cu-badge-banner';b.setAttribute('aria-hidden','true');b.innerHTML=art;mount.prepend(b);mount.classList.add('cu-has-banner');if(window.CURarity)mount.dataset.bannerRarity=window.CURarity.of('banner:'+lk.banner)}
  return mount;
 }
 window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape,material,surface,tablePreview,TILE_SIZE,tearAce,look,cleanLook,titleChip,bannerArt,badge};

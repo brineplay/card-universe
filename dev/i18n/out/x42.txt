@@ -388,3 +388,23 @@ de	Einzelspieler
 it	Giocatore singolo
 pl	Jeden gracz
 cs	Jeden hráč
+#Recent Arena opponents
+ru	Недавние соперники на Арене
+uk	Недавні суперники на Арені
+es	Rivales recientes en la Arena
+pt	Adversários recentes na Arena
+fr	Adversaires récents dans l’Arène
+de	Letzte Gegner in der Arena
+it	Avversari recenti nell’Arena
+pl	Ostatni przeciwnicy na Arenie
+cs	Nedávní soupeři v Aréně
+#Arena replays
+ru	Повторы матчей Арены
+uk	Повтори матчів Арени
+es	Repeticiones de la Arena
+pt	Replays da Arena
+fr	Rediffusions de l’Arène
+de	Arena-Wiederholungen
+it	Replay dell’Arena
+pl	Powtórki z Areny
+cs	Záznamy z Arény

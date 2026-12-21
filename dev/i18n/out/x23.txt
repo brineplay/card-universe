@@ -1,0 +1,360 @@
+#Avatar item
+ru	Деталь аватара
+uk	Деталь аватара
+es	Objeto de avatar
+pt	Item de avatar
+fr	Objet d’avatar
+de	Avatar-Element
+it	Oggetto avatar
+pl	Element awatara
+cs	Prvek avatara
+#Rarity
+ru	Редкость
+uk	Рідкісність
+es	Rareza
+pt	Raridade
+fr	Rareté
+de	Seltenheit
+it	Rarità
+pl	Rzadkość
+cs	Vzácnost
+#Collected
+ru	Собрано
+uk	Зібрано
+es	Conseguidos
+pt	Coletados
+fr	Obtenus
+de	Gesammelt
+it	Raccolti
+pl	Zebrane
+cs	Získáno
+#Rarity guide
+ru	Редкость предметов
+uk	Рідкісність предметів
+es	Guía de rarezas
+pt	Guia de raridades
+fr	Guide des raretés
+de	Seltenheitsstufen
+it	Guida alle rarità
+pl	Poziomy rzadkości
+cs	Průvodce vzácností
+#New in your collection
+ru	Новое в коллекции
+uk	Нове в колекції
+es	Nuevo en tu colección
+pt	Novo na sua coleção
+fr	Nouveau dans ta collection
+de	Neu in deiner Sammlung
+it	Nuovo nella tua collezione
+pl	Nowość w kolekcji
+cs	Nově ve sbírce
+#Skip animation
+ru	Пропустить анимацию
+uk	Пропустити анімацію
+es	Saltar animación
+pt	Pular animação
+fr	Passer l’animation
+de	Animation überspringen
+it	Salta animazione
+pl	Pomiń animację
+cs	Přeskočit animaci
+#Close all
+ru	Закрыть все
+uk	Закрити всі
+es	Cerrar todo
+pt	Fechar tudo
+fr	Tout fermer
+de	Alle schließen
+it	Chiudi tutto
+pl	Zamknij wszystkie
+cs	Zavřít vše
+#Filter by rarity
+ru	Фильтр по редкости
+uk	Фільтр за рідкісністю
+es	Filtrar por rareza
+pt	Filtrar por raridade
+fr	Filtrer par rareté
+de	Nach Seltenheit filtern
+it	Filtra per rarità
+pl	Filtruj według rzadkości
+cs	Filtrovat podle vzácnosti
+#Shop order
+ru	Как в магазине
+uk	Як у магазині
+es	Orden de la tienda
+pt	Ordem da loja
+fr	Ordre de la boutique
+de	Shop-Reihenfolge
+it	Ordine del negozio
+pl	Kolejność sklepu
+cs	Pořadí obchodu
+#Rarity: highest first
+ru	Редкость: сначала высокая
+uk	Рідкісність: спочатку висока
+es	Rareza: mayor primero
+pt	Raridade: maior primeiro
+fr	Rareté : la plus haute d’abord
+de	Seltenheit: höchste zuerst
+it	Rarità: prima la più alta
+pl	Rzadkość: najwyższa najpierw
+cs	Vzácnost: nejvyšší první
+#Rarity: lowest first
+ru	Редкость: сначала низкая
+uk	Рідкісність: спочатку низька
+es	Rareza: menor primero
+pt	Raridade: menor primeiro
+fr	Rareté : la plus basse d’abord
+de	Seltenheit: niedrigste zuerst
+it	Rarità: prima la più bassa
+pl	Rzadkość: najniższa najpierw
+cs	Vzácnost: nejnižší první
+#Price: highest first
+ru	Цена: сначала высокая
+uk	Ціна: спочатку висока
+es	Precio: mayor primero
+pt	Preço: maior primeiro
+fr	Prix : le plus élevé d’abord
+de	Preis: höchster zuerst
+it	Prezzo: prima il più alto
+pl	Cena: najwyższa najpierw
+cs	Cena: nejvyšší první
+#Collector
+ru	Коллекционер
+uk	Колекціонер
+es	Coleccionista
+pt	Colecionador
+fr	Collectionneur
+de	Sammler
+it	Collezionista
+pl	Kolekcjoner
+cs	Sběratel
+#Common collector
+ru	Собиратель обычных
+uk	Збирач звичайних
+es	Coleccionista común
+pt	Colecionador comum
+fr	Collectionneur commun
+de	Gewöhnlicher Sammler
+it	Collezionista comune
+pl	Kolekcjoner zwykłych
+cs	Sběratel běžných
+#Common collector 1
+ru	Собиратель обычных 1
+uk	Збирач звичайних 1
+es	Coleccionista común 1
+pt	Colecionador comum 1
+fr	Collectionneur commun 1
+de	Gewöhnlicher Sammler 1
+it	Collezionista comune 1
+pl	Kolekcjoner zwykłych 1
+cs	Sběratel běžných 1
+#Rare collector
+ru	Собиратель редких
+uk	Збирач рідкісних
+es	Coleccionista raro
+pt	Colecionador raro
+fr	Collectionneur rare
+de	Seltener Sammler
+it	Collezionista raro
+pl	Kolekcjoner rzadkich
+cs	Sběratel vzácných
+#Rare collector 1
+ru	Собиратель редких 1
+uk	Збирач рідкісних 1
+es	Coleccionista raro 1
+pt	Colecionador raro 1
+fr	Collectionneur rare 1
+de	Seltener Sammler 1
+it	Collezionista raro 1
+pl	Kolekcjoner rzadkich 1
+cs	Sběratel vzácných 1
+#Epic collector
+ru	Собиратель эпических
+uk	Збирач епічних
+es	Coleccionista épico
+pt	Colecionador épico
+fr	Collectionneur épique
+de	Epischer Sammler
+it	Collezionista epico
+pl	Kolekcjoner epickich
+cs	Sběratel epických
+#Epic collector 1
+ru	Собиратель эпических 1
+uk	Збирач епічних 1
+es	Coleccionista épico 1
+pt	Colecionador épico 1
+fr	Collectionneur épique 1
+de	Epischer Sammler 1
+it	Collezionista epico 1
+pl	Kolekcjoner epickich 1
+cs	Sběratel epických 1
+#Legendary collector
+ru	Собиратель легендарных
+uk	Збирач легендарних
+es	Coleccionista legendario
+pt	Colecionador lendário
+fr	Collectionneur légendaire
+de	Legendärer Sammler
+it	Collezionista leggendario
+pl	Kolekcjoner legendarnych
+cs	Sběratel legendárních
+#Legendary collector 1
+ru	Собиратель легендарных 1
+uk	Збирач легендарних 1
+es	Coleccionista legendario 1
+pt	Colecionador lendário 1
+fr	Collectionneur légendaire 1
+de	Legendärer Sammler 1
+it	Collezionista leggendario 1
+pl	Kolekcjoner legendarnych 1
+cs	Sběratel legendárních 1
+#Mythic collector
+ru	Собиратель мифических
+uk	Збирач міфічних
+es	Coleccionista mítico
+pt	Colecionador mítico
+fr	Collectionneur mythique
+de	Mythischer Sammler
+it	Collezionista mitico
+pl	Kolekcjoner mitycznych
+cs	Sběratel mýtických
+#Mythic collector 1
+ru	Собиратель мифических 1
+uk	Збирач міфічних 1
+es	Coleccionista mítico 1
+pt	Colecionador mítico 1
+fr	Collectionneur mythique 1
+de	Mythischer Sammler 1
+it	Collezionista mitico 1
+pl	Kolekcjoner mitycznych 1
+cs	Sběratel mýtických 1
+#Full spectrum
+ru	Полный спектр
+uk	Повний спектр
+es	Espectro completo
+pt	Espectro completo
+fr	Spectre complet
+de	Volles Spektrum
+it	Spettro completo
+pl	Pełne spektrum
+cs	Celé spektrum
+#Own {n} Common items.
+ru	Соберите {n} обычных предметов.
+uk	Зберіть {n} звичайних предметів.
+es	Consigue {n} objetos comunes.
+pt	Tenha {n} itens comuns.
+fr	Possède {n} objets communs.
+de	Besitze {n} gewöhnliche Gegenstände.
+it	Possiedi {n} oggetti comuni.
+pl	Zdobądź {n} zwykłych przedmiotów.
+cs	Získej {n} běžných předmětů.
+#Own {n} Rare items.
+ru	Соберите {n} редких предметов.
+uk	Зберіть {n} рідкісних предметів.
+es	Consigue {n} objetos raros.
+pt	Tenha {n} itens raros.
+fr	Possède {n} objets rares.
+de	Besitze {n} seltene Gegenstände.
+it	Possiedi {n} oggetti rari.
+pl	Zdobądź {n} rzadkich przedmiotów.
+cs	Získej {n} vzácných předmětů.
+#Own {n} Epic items.
+ru	Соберите {n} эпических предметов.
+uk	Зберіть {n} епічних предметів.
+es	Consigue {n} objetos épicos.
+pt	Tenha {n} itens épicos.
+fr	Possède {n} objets épiques.
+de	Besitze {n} epische Gegenstände.
+it	Possiedi {n} oggetti epici.
+pl	Zdobądź {n} epickich przedmiotów.
+cs	Získej {n} epických předmětů.
+#Own {n} Legendary items.
+ru	Соберите {n} легендарных предметов.
+uk	Зберіть {n} легендарних предметів.
+es	Consigue {n} objetos legendarios.
+pt	Tenha {n} itens lendários.
+fr	Possède {n} objets légendaires.
+de	Besitze {n} legendäre Gegenstände.
+it	Possiedi {n} oggetti leggendari.
+pl	Zdobądź {n} legendarnych przedmiotów.
+cs	Získej {n} legendárních předmětů.
+#Own {n} Mythic items.
+ru	Соберите {n} мифических предметов.
+uk	Зберіть {n} міфічних предметів.
+es	Consigue {n} objetos míticos.
+pt	Tenha {n} itens míticos.
+fr	Possède {n} objets mythiques.
+de	Besitze {n} mythische Gegenstände.
+it	Possiedi {n} oggetti mitici.
+pl	Zdobądź {n} mitycznych przedmiotów.
+cs	Získej {n} mýtických předmětů.
+#Own an item of each of the {n} rarities.
+ru	Соберите по предмету каждой из {n} редкостей.
+uk	Зберіть по предмету кожної з {n} рідкісностей.
+es	Consigue un objeto de cada una de las {n} rarezas.
+pt	Tenha um item de cada uma das {n} raridades.
+fr	Possède un objet de chacune des {n} raretés.
+de	Besitze einen Gegenstand jeder der {n} Seltenheitsstufen.
+it	Possiedi un oggetto per ciascuna delle {n} rarità.
+pl	Zdobądź przedmiot z każdego z {n} poziomów rzadkości.
+cs	Získej předmět z každé z {n} úrovní vzácnosti.
+#Starter and low-cost items.
+ru	Стартовые и недорогие предметы.
+uk	Стартові та недорогі предмети.
+es	Objetos iniciales y económicos.
+pt	Itens iniciais e baratos.
+fr	Objets de départ et bon marché.
+de	Start- und günstige Gegenstände.
+it	Oggetti iniziali ed economici.
+pl	Przedmioty startowe i tanie.
+cs	Začáteční a levné předměty.
+#Shop items from 300 coins and early season rewards.
+ru	Предметы магазина от 300 монет и первые награды сезона.
+uk	Предмети магазину від 300 монет і перші нагороди сезону.
+es	Objetos de la tienda desde 300 monedas y primeras recompensas de temporada.
+pt	Itens da loja a partir de 300 moedas e primeiras recompensas da temporada.
+fr	Objets de la boutique dès 300 pièces et premières récompenses de saison.
+de	Shop-Gegenstände ab 300 Münzen und frühe Saisonbelohnungen.
+it	Oggetti del negozio da 300 monete e prime ricompense stagionali.
+pl	Przedmioty ze sklepu od 300 monet i pierwsze nagrody sezonu.
+cs	Předměty z obchodu od 300 mincí a první odměny sezóny.
+#Shop items from 600 coins and exclusive rewards.
+ru	Предметы магазина от 600 монет и эксклюзивные награды.
+uk	Предмети магазину від 600 монет та ексклюзивні нагороди.
+es	Objetos de la tienda desde 600 monedas y recompensas exclusivas.
+pt	Itens da loja a partir de 600 moedas e recompensas exclusivas.
+fr	Objets de la boutique dès 600 pièces et récompenses exclusives.
+de	Shop-Gegenstände ab 600 Münzen und exklusive Belohnungen.
+it	Oggetti del negozio da 600 monete e ricompense esclusive.
+pl	Przedmioty ze sklepu od 600 monet i ekskluzywne nagrody.
+cs	Předměty z obchodu od 600 mincí a exkluzivní odměny.
+#Shop items from 900 coins, top season and Arena rewards.
+ru	Предметы магазина от 900 монет, лучшие награды сезона и Арены.
+uk	Предмети магазину від 900 монет, найкращі нагороди сезону та Арени.
+es	Objetos de la tienda desde 900 monedas y las mejores recompensas de temporada y de la Arena.
+pt	Itens da loja a partir de 900 moedas e as melhores recompensas da temporada e da Arena.
+fr	Objets de la boutique dès 900 pièces, meilleures récompenses de saison et d’Arène.
+de	Shop-Gegenstände ab 900 Münzen, Top-Saison- und Arena-Belohnungen.
+it	Oggetti del negozio da 900 monete, migliori ricompense stagionali e dell’Arena.
+pl	Przedmioty ze sklepu od 900 monet, najlepsze nagrody sezonu i Areny.
+cs	Předměty z obchodu od 900 mincí, nejlepší odměny sezóny a Arény.
+#The rarest: flagship items, season finales and Diamond Arena.
+ru	Самые редкие: флагманские предметы, финалы сезонов и Бриллиантовая арена.
+uk	Найрідкісніші: флагманські предмети, фінали сезонів і Діамантова арена.
+es	Los más raros: objetos insignia, finales de temporada y la Arena de Diamante.
+pt	Os mais raros: itens principais, finais de temporada e Arena de Diamante.
+fr	Les plus rares : objets phares, finales de saison et Arène de diamant.
+de	Die seltensten: Spitzenstücke, Saisonfinale und Diamant-Arena.
+it	I più rari: oggetti di punta, finali di stagione e Arena di diamante.
+pl	Najrzadsze: flagowe przedmioty, finały sezonów i Diamentowa Arena.
+cs	Nejvzácnější: vlajkové předměty, finále sezón a Diamantová aréna.
+#Rarity never changes what you own. Higher rarities have richer effects.
+ru	Редкость не меняет то, что у вас есть. Чем выше редкость, тем богаче эффекты.
+uk	Рідкісність не змінює того, що у вас є. Чим вища рідкісність, тим багатші ефекти.
+es	La rareza nunca cambia lo que tienes. Las rarezas más altas tienen efectos más vistosos.
+pt	A raridade nunca muda o que você tem. Raridades maiores têm efeitos mais ricos.
+fr	La rareté ne change jamais ce que tu possèdes. Les raretés plus hautes ont des effets plus riches.
+de	Die Seltenheit ändert nie, was du besitzt. Höhere Stufen haben prächtigere Effekte.
+it	La rarità non cambia mai ciò che possiedi. Le rarità più alte hanno effetti più ricchi.
+pl	Rzadkość nigdy nie zmienia tego, co posiadasz. Wyższe poziomy mają bogatsze efekty.
+cs	Vzácnost nikdy nemění, co vlastníš. Vyšší úrovně mají bohatší efekty.
