@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f2219">
+<title>Card Universe · Every version</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+@font-face{font-family:Inter;src:url(/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#0c1a13;--card:#15291f;--card2:#1b3326;--line:#e5c58240;--gold:#e5c582;--ink:#1b1405;--text:#f6efdf;--muted:#b9c8bb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text);background:radial-gradient(1200px 600px at 50% -10%,#1f4a33 0,transparent 60%),var(--bg)}
+main{max-width:720px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 28px) 18px calc(env(safe-area-inset-bottom) + 40px)}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);color:var(--gold);text-decoration:none;font-weight:700;background:#ffffff08}
+.kicker{margin:26px 0 4px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+h1{margin:0 0 8px;font-size:clamp(28px,7vw,40px);line-height:1.1;letter-spacing:-.02em}
+.lead{margin:0 0 22px;color:var(--muted)}
+.note{display:flex;gap:12px;align-items:flex-start;margin:0 0 22px;padding:14px 16px;border-radius:16px;background:#e5c5820f;border:1px solid var(--line);color:var(--muted);font-size:14px}
+.note b{color:var(--text)}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+li a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;padding:16px;border-radius:18px;text-decoration:none;color:inherit;background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid #ffffff14;box-shadow:0 10px 26px #0006;transition:transform .15s,border-color .15s}
+li a:hover,li a:focus-visible{transform:translateY(-2px);border-color:var(--gold);outline:none}
+.v{min-width:64px;padding:8px 10px;border-radius:12px;text-align:center;font-weight:800;font-size:18px;background:#0b1711;border:1px solid var(--line);color:var(--gold)}
+.t{display:block;font-weight:750;line-height:1.3}
+.s{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+.go{font-weight:800;color:var(--gold);white-space:nowrap}
+li.latest a{border-color:var(--gold);background:linear-gradient(160deg,#2a4a32,#173022)}
+li.latest .v{background:var(--gold);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){li a{transition:none}li a:hover{transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="/">← Back to the game</a>
+  <p class="kicker">Card Universe</p>
+  <h1>Every version</h1>
+  <p class="lead">Play any earlier version of Card Universe, exactly as it was released.</p>
+  <p class="note"><span aria-hidden="true">🛡️</span><span><b>Your real game is safe.</b> Older versions keep their own progress on this device, separate from your account. Coins, items and your Arena rating are never touched, and online features like the Arena and cloud save only work in the newest version.</span></p>
+  <ol id="list"><li class="latest"><a href="/"><span class="v" id="latestV">New</span><span><span class="t">Newest version</span><span class="s">The main game, with your account and progress</span></span><span class="go">Play →</span></a></li></ol>
+</main>
+<script>
+(function () {
+  var list = document.getElementById('list');
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
+  fetch('/whats-new-latest.js', { cache: 'no-cache' }).then(function (r) { return r.text(); }).then(function (t) {
+    var m = t.match(/"v":"(\d+\.\d+\.\d+)"/);
+    if (m) document.getElementById('latestV').textContent = m[1];
+  }).catch(function () {});
+  fetch('/v/versions.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (vs) {
+    vs.slice().reverse().forEach(function (x) {
+      var li = document.createElement('li');
+      li.innerHTML = '<a href="/v/' + esc(x.v) + '/"><span class="v">' + esc(x.full) + '</span><span><span class="t">' + esc(x.title) + '</span><span class="s">Version ' + esc(x.v) + ' · separate progress</span></span><span class="go">Play →</span></a>';
+      list.appendChild(li);
+    });
+  }).catch(function () {
+    var li = document.createElement('li');
+    li.innerHTML = '<p class="note">The list of versions could not be loaded. Check your connection and try again.</p>';
+    list.appendChild(li);
+  });
+})();
+</script>
+</body>
+</html>

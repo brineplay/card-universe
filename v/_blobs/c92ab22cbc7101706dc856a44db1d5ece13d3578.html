@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><script src="./locales.js?v=730"></script><script src="./ui-style.js?v=730"></script><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="icon-192.png"><meta name="referrer" content="no-referrer"><title>Card Universe · Signing in</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0f1a14;color:#f3e3b0;font:600 17px system-ui,sans-serif;text-align:center}p{padding:24px}</style><link rel="stylesheet" href="./ui-styles.css?v=730"></head>
+<body><p id="msg">Connecting to Google…</p>
+<script>
+(function(){
+ 'use strict';
+ // Google sends the browser back here with ?code=…&state=…. Hand the result to
+ // the Card Universe page that started sign-in, on this same origin only.
+ var q=new URLSearchParams(location.search),msg=document.getElementById('msg');
+ if(location.hash==='#start'&&!q.has('code')&&!q.has('error'))return;
+ var result={type:'cu-oauth',code:q.get('code'),state:q.get('state'),error:q.get('error')};
+ history.replaceState(null,'',location.pathname);
+ if(window.opener&&!window.opener.closed){
+  try{window.opener.postMessage(result,location.origin)}catch(e){}
+  msg.textContent='Signed in. You can close this window.';
+  setTimeout(function(){window.close()},300);
+  return;
+ }
+ // Redirect fallback (popup blocked or installed app): finish on the account page.
+ var back='account.html';
+ try{
+  var pending=JSON.parse(sessionStorage.getItem('cu-oauth-pending-v1')||'null');
+  sessionStorage.setItem('cu-oauth-result-v1',JSON.stringify(result));
+  if(pending&&typeof pending.back==='string'&&new URL(pending.back).origin===location.origin)back=pending.back;
+ }catch(e){}
+ location.replace(back);
+})();
+</script></body></html>

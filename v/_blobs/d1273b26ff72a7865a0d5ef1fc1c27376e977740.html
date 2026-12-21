@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><script src="./account-config.js?v=720"></script><script src="./move-home.js?v=720"></script><meta charset="utf-8"><script src="./locales.js?v=720"></script><script src="./ui-style.js?v=720"></script><script src="./haptics.js?v=720"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="icon-192.png"><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#10231b"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>Card Universe · Daily puzzles</title><link rel="stylesheet" href="design.css?v=720"><link rel="stylesheet" href="cosmetics.css?v=720"><link rel="stylesheet" href="club.css?v=720"><link rel="stylesheet" href="puzzles.css?v=720"></head>
+<body class="club pz-body"><main class="club-shell pz-shell" id="pzMain">
+<header class="club-header pz-header"><a class="club-back" id="pzBack" href="index.html" aria-label="Home">←</a><div style="flex:1;min-width:0"><small>CARD UNIVERSE</small><h1 id="pzTitle">Daily puzzles</h1></div><a class="wallet" href="club.html#shop" id="pzWallet" aria-label="Coins"></a></header>
+
+<section id="pzHome" aria-labelledby="pzTitle">
+ <section class="club-panel pz-hero">
+  <img class="pz-max" src="coach-max.png" alt="Coach Max" width="88" height="88">
+  <div class="pz-hero-copy"><h2>Four new puzzles every day</h2><p>Everyone gets the same puzzles. Each one has a winning line that Coach Max has checked move by move.</p>
+   <div class="pz-hero-chips"><span class="pz-chip pz-streak" id="pzStreak"></span><span class="pz-chip" id="pzCountdown" aria-live="off"></span></div></div>
+ </section>
+ <div class="pz-pending" id="pzPending" hidden></div>
+ <h2 class="pz-section-title">Today</h2>
+ <div class="pz-today" id="pzToday"></div>
+ <section class="club-panel" aria-labelledby="pzStatsTitle"><h2 id="pzStatsTitle">Your statistics</h2><div class="pz-stats" id="pzStats"></div><div class="pz-levels" id="pzLevels"></div></section>
+ <section class="club-panel" aria-labelledby="pzHistTitle"><div class="club-row"><h2 id="pzHistTitle">Last 30 days</h2><small class="pz-legend">Tap a day to practice its puzzles. Practice gives no coins.</small></div><div class="pz-cal" id="pzCal" role="grid"></div><div class="pz-day" id="pzDay" hidden></div></section>
+ <section class="club-panel" aria-labelledby="pzAchTitle"><div class="club-row"><h2 id="pzAchTitle">Puzzle achievements</h2><a class="club-btn" href="club.html#achievements">All achievements →</a></div><div class="pz-ach" id="pzAch"></div></section>
+</section>
+
+<section id="pzPlay" hidden>
+ <div class="pz-playbar"><button class="club-btn" type="button" id="pzLeave">← Puzzles</button><div class="pz-playtitle"><strong id="pzPlayName"></strong><small id="pzPlayMeta"></small></div><span class="pz-chip" id="pzTries"></span></div>
+ <div class="pz-goal" id="pzGoal"></div>
+ <div class="pz-stage">
+  <div class="pz-table cu-table-surface" id="pzTable" aria-live="polite"></div>
+  <aside class="pz-side">
+   <div class="pz-coach" id="pzCoach" data-tone=""><img src="coach-max.png" alt="" width="64" height="64"><div><strong>Coach Max</strong><p id="pzSpeech" role="status"></p><div class="pz-coach-actions" id="pzCoachActions"></div></div></div>
+   <div class="pz-tools"><button class="club-btn pz-hint" type="button" id="pzHint">💡 Hint</button><button class="club-btn" type="button" id="pzRestart">↺ Start over</button></div>
+   <div class="pz-result" id="pzResult" hidden></div>
+   <ol class="pz-solution" id="pzSolution" hidden></ol>
+  </aside>
+ </div>
+</section>
+<p class="club-note" id="pzNote">Puzzle rewards: Beginner 20, Intermediate 30, Advanced 45, Expert 60 coins. Each of today’s puzzles pays once. Hints are optional; solving without one counts toward the “No hints needed” achievements.</p>
+</main>
+<dialog class="club-dialog pz-suits" id="pzSuits"><h2>Choose the new symbol</h2><div class="pz-suit-row" id="pzSuitRow"></div><button class="club-btn" type="button" id="pzSuitCancel">Cancel</button></dialog>
+<div class="club-toast" role="status" id="pzToast"></div>
+<script src="economy.js?v=720"></script><script src="puzzle-core.js?v=720"></script><script src="pass-core.js?v=720"></script><script src="club-core.js?v=720"></script><script src="cosmetic-assets.js?v=720"></script><script src="cosmetics.js?v=720"></script><script src="avatar-art.js?v=720"></script><script src="motion.js?v=720"></script><script src="./coach-mastery.js?v=720"></script><script src="cloud-sync.js?v=720"></script><script src="party-engine.js?v=720"></script><script src="coach-beginner.js?v=720"></script><script src="puzzle-solver.js?v=720"></script><script src="puzzle-coach.js?v=720"></script><script src="puzzle-bank.js?v=720"></script><script src="puzzles.js?v=720"></script><link rel="stylesheet" href="./polish.css?v=720"><script src="./polish.js?v=720"></script><link rel="stylesheet" href="./nav.css?v=720"><link rel="stylesheet" href="./app-ux.css?v=720"><link rel="stylesheet" href="./ui-styles.css?v=720"><script src="./nav.js?v=720"></script><script src="./app-ux.js?v=720"></script><script>if('serviceWorker'in navigator&&window.isSecureContext)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});</script></body></html>

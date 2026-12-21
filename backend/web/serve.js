@@ -35,6 +35,64 @@ function send(res, status, type, body, extra = {}) {
   res.end(body);
 }
 
+// Version archive (/v/): older releases stay playable at /v/<version>/, built by dev/build-archive.cjs.
+// v/<version>/files.json maps each path to a file in v/_blobs/. Every archived page gets v/guard.js first
+// (its own saved data, no service worker, an "older version" badge) and a guest account config, so an
+// older version can never change a player's real game, account or Arena rating.
+const ARCHIVE = path.join(ROOT, 'v');
+const archive = new Map();
+function archived(v) {
+  if (!archive.has(v)) {
+    let files = null;
+    try { files = JSON.parse(fs.readFileSync(path.join(ARCHIVE, v, 'files.json'), 'utf8')); } catch {}
+    archive.set(v, files);
+  }
+  return archive.get(v);
+}
+let LATEST = '';
+try { LATEST = (fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/VERSION ([0-9]+\.[0-9]+)/) || [])[1] || ''; } catch {}
+const esc = s => String(s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+
+function serveArchive(req, res, p) {
+  if (p === '/v') return send(res, 301, 'text/plain', 'Moved', { location: '/v/' });
+  if (p === '/v/guard.js' || p === '/v/versions.json' || p === '/v/' || p === '/v/index.html') return false; // plain files in v/
+  const m = p.match(/^\/v\/(\d+\.\d+)(\/.*)?$/);
+  if (!m) return send(res, 404, 'text/plain', 'Not found'), true;
+  const [, v, rest] = m;
+  if (v === LATEST) return send(res, 302, 'text/plain', 'Moved', { location: '/' + (rest || '/').slice(1) }), true;
+  const files = archived(v);
+  if (!files) return send(res, 404, 'text/plain', 'Not found'), true;
+  if (!rest) return send(res, 301, 'text/plain', 'Moved', { location: `/v/${v}/` }), true;
+  let rel = rest.slice(1);
+  if (rel === '' || rel.endsWith('/')) rel += 'index.html';
+  if (rel === 'account-config.js') {
+    return send(res, 200, TYPES['.js'], 'window.CARD_UNIVERSE_API = {"url": "", "home": ""};\n', { 'cache-control': 'no-cache' }), true;
+  }
+  const blob = rel !== 'sw.js' && Object.prototype.hasOwnProperty.call(files, rel) && files[rel];
+  if (!blob || !/^[0-9a-f]{40}\.[a-z0-9]+$/i.test(blob)) return send(res, 404, 'text/plain', 'Not found'), true;
+  const file = path.join(ARCHIVE, '_blobs', blob);
+  const ext = path.extname(rel).toLowerCase();
+  const type = TYPES[ext] || 'application/octet-stream';
+  if (ext === '.html') {
+    fs.readFile(file, 'utf8', (e, text) => {
+      if (e) return send(res, 500, 'text/plain', 'Error');
+      const full = (text.match(/VERSION ([0-9.]+)/) || [])[1] || v;
+      const guard = `<meta name="robots" content="${NOINDEX}"><script src="/v/guard.js" data-v="${esc(v)}" data-full="${esc(full)}"></script>`;
+      const html = text.replace(/<meta name="robots"[^>]*>/i, '').replace(/<head([^>]*)>/i, `<head$1>${guard}`).replace(/<link rel="manifest"[^>]*>/gi, '');
+      send(res, 200, type, req.method === 'HEAD' ? '' : html, { 'cache-control': 'no-cache' });
+    });
+    return true;
+  }
+  fs.stat(file, (err, st) => {
+    if (err || !st.isFile()) return send(res, 404, 'text/plain', 'Not found');
+    // Archived files never change, but their names do not say so (old ?v= queries): cache for a day.
+    res.writeHead(200, { 'content-type': type, 'content-length': st.size, 'cache-control': 'public, max-age=86400', 'x-robots-tag': NOINDEX, 'x-content-type-options': 'nosniff' });
+    if (req.method === 'HEAD') return res.end();
+    fs.createReadStream(file).pipe(res);
+  });
+  return true;
+}
+
 const server = http.createServer((req, res) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'text/plain', 'Method not allowed');
   // www.example.com -> example.com, keeping the path, so players have one address (and one set of saved data).
@@ -50,6 +108,8 @@ const server = http.createServer((req, res) => {
   if (p === '/account-config.js') {
     return send(res, 200, TYPES['.js'], `window.CARD_UNIVERSE_API = ${JSON.stringify({ url: API_URL })};\n`, { 'cache-control': 'no-cache' });
   }
+  if ((p === '/v' || p.startsWith('/v/')) && serveArchive(req, res, p) !== false) return;
+  if (p.startsWith('/v/_blobs/') || /^\/v\/[^/]+\/files\.json$/.test(p)) return send(res, 404, 'text/plain', 'Not found');
   if (p.endsWith('/')) p += 'index.html';
   const file = path.join(ROOT, p);
   if (BLOCKED.test(p) || !file.startsWith(ROOT + path.sep)) return send(res, 404, 'text/plain', 'Not found');

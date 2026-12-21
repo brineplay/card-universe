@@ -1,0 +1,178 @@
+/* Card Universe 7.0 — season pass page. Layout from club.css; accents from the season palette (--p-*). */
+body.pass-page{--p-bg:#0a1830;--p-bg2:#16406a;--p-main:#6cc8f5;--p-soft:#dff4ff;--p-acc:#f2d27c;--p-hot:#b9a2ff}
+.pass-shell{max-width:1080px}
+.pass-hero{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,360px);align-items:end;gap:18px;min-height:300px;padding:24px;border-radius:24px;border:1px solid color-mix(in srgb,var(--p-acc) 55%,transparent);background:var(--p-bg);color:#fff;box-shadow:0 18px 44px #0007,inset 0 1px 0 #fff2}
+.pass-hero-art{position:absolute;inset:0;z-index:-2}
+.pass-hero-art svg{width:100%;height:100%}
+.pass-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,color-mix(in srgb,var(--p-bg) 82%,transparent) 0%,color-mix(in srgb,var(--p-bg) 35%,transparent) 55%,transparent 80%),linear-gradient(0deg,#000a,transparent 55%)}
+.pass-kicker{display:inline-block;font-size:11px;font-weight:850;letter-spacing:1.6px;text-transform:uppercase;color:var(--p-acc);padding:4px 10px;border-radius:99px;background:#0007;border:1px solid color-mix(in srgb,var(--p-acc) 45%,transparent)}
+.pass-hero h2{margin:12px 0 6px;font-size:clamp(30px,6vw,50px);line-height:1;letter-spacing:-.02em;text-shadow:0 2px 0 #0006,0 0 30px color-mix(in srgb,var(--p-main) 50%,transparent)}
+.pass-tagline{margin:0 0 14px;max-width:440px;color:#f2f5ff;opacity:.9;text-shadow:0 1px 3px #000a}
+.pass-countdown{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:7px;padding:8px 13px;border-radius:13px;background:#000a;border:1px solid #ffffff26;font-size:13px;font-variant-numeric:tabular-nums}
+.pass-countdown b{font-size:17px;color:var(--p-soft)}
+.pass-countdown small{opacity:.75}
+.pass-progress{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:color-mix(in srgb,var(--p-bg) 72%,transparent);border:1px solid #ffffff22;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pass-medal{flex:none;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;align-content:center;color:#21170a;background:radial-gradient(circle at 34% 28%,#fffbe8,var(--p-acc) 55%,color-mix(in srgb,var(--p-acc) 55%,#3a2608));box-shadow:0 0 0 3px #0005,0 0 0 5px color-mix(in srgb,var(--p-acc) 60%,transparent),0 0 26px color-mix(in srgb,var(--p-acc) 55%,transparent)}
+.pass-medal small{font-size:9.5px;font-weight:900;letter-spacing:1px;text-transform:uppercase;line-height:1}
+.pass-medal b{font-size:32px;line-height:1;font-variant-numeric:tabular-nums}
+.pass-medal i{font-style:normal;font-size:10px;font-weight:800;opacity:.7;line-height:1}
+.pass-xp{flex:1;min-width:0}
+.pass-xpbar{position:relative;height:13px;border-radius:99px;background:#ffffff1f;overflow:hidden;box-shadow:inset 0 1px 3px #0008}
+.pass-xpbar i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:linear-gradient(90deg,var(--p-main),var(--p-acc));box-shadow:0 0 12px var(--p-main);transition:width .5s ease}
+.pass-xpbar i::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,#fff7 50%,transparent 70%);background-size:220% 100%;animation:passShine 3.2s linear infinite}
+.pass-xpline{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:13px;color:#e8edf7;font-variant-numeric:tabular-nums}
+.pass-xpline b{color:#fff}
+.pass-claim-all{width:100%;margin-top:11px;animation:passPulse 2.4s ease-in-out infinite}
+@keyframes passShine{from{background-position:120% 0}to{background-position:-120% 0}}
+@keyframes passPulse{50%{box-shadow:0 0 0 4px #ffe6a533,0 0 22px #ffd36e88}}
+.pass-pre{border-color:color-mix(in srgb,var(--p-acc) 55%,#516a59)}
+.pass-pre p{margin:6px 0 0}
+
+/* reward track */
+.pass-track-panel h2,.pass-milestones h2{margin:0}
+.pass-track-nav{display:flex;gap:6px}
+.pass-track-nav .club-btn{padding:7px 12px;min-width:40px}
+.pass-track{position:relative;align-items:flex-start;list-style:none;margin:6px -4px 0;padding:6px 6px 16px;display:flex;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-left:12px;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--p-acc) 60%,#333) transparent}
+.pass-track:focus-visible{outline:2px solid var(--p-acc);outline-offset:2px;border-radius:12px}
+.pass-node{flex:none;width:138px;display:flex;flex-direction:column;gap:8px;scroll-snap-align:start}
+.pass-node.milestone{width:164px}
+.pass-node.multi{width:300px}
+.pass-node.multi .pass-node-body{display:grid;grid-template-columns:1fr 1fr}
+.pass-node.multi .pass-node-body>.pass-coins{grid-column:1/-1}
+.pass-node-lv{position:relative;height:42px;display:grid;place-items:center}
+.pass-node-lv::before,.pass-node-lv::after{content:"";position:absolute;top:50%;height:4px;margin-top:-2px;background:#ffffff1c;z-index:0}
+.pass-node-lv::before{left:-5px;right:50%}
+.pass-node-lv::after{left:50%;right:-5px}
+.pass-node:first-child .pass-node-lv::before,.pass-node:last-child .pass-node-lv::after{display:none}
+.pass-node.reached .pass-node-lv::before,.pass-node.passed .pass-node-lv::after{background:linear-gradient(90deg,var(--p-main),var(--p-acc))}
+.pass-node.next .pass-node-lv::before{background:linear-gradient(90deg,var(--p-acc) calc(var(--part,0)*100%),#ffffff1c 0)}
+.pass-node-lv span{position:relative;z-index:1;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:850;font-size:14px;color:#dfe8e0;background:#15261e;border:2px solid #ffffff30;font-variant-numeric:tabular-nums}
+.pass-node.milestone .pass-node-lv span{width:42px;height:42px;font-size:16px;border-color:color-mix(in srgb,var(--p-acc) 70%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--p-acc) 40%,transparent)}
+.pass-node.reached .pass-node-lv span{color:#21170a;border-color:#fff8;background:radial-gradient(circle at 35% 30%,#fffbe8,var(--p-acc) 60%,color-mix(in srgb,var(--p-acc) 60%,#3a2608))}
+.pass-node.ready .pass-node-lv span{animation:passPulse 2.4s ease-in-out infinite}
+.pass-node-body{display:flex;flex-direction:column;gap:6px}
+.pass-node.claimed .pass-node-body{opacity:.6}
+.pass-node-action{min-height:40px;display:flex;align-items:center;justify-content:center;text-align:center}
+.pass-node-action .club-gold{width:100%}
+.pass-state{font-size:12px;font-weight:700;color:#b9c8b8;font-variant-numeric:tabular-nums}
+.pass-state.done{color:#a9e6b3}
+.pass-reward{display:flex;flex-direction:column;gap:6px;width:100%;padding:7px;border-radius:14px;text-align:left;border:1px solid color-mix(in srgb,var(--rar) 55%,#ffffff1a);background:linear-gradient(165deg,color-mix(in srgb,var(--rar2) 50%,#14251d),#0f1c16 75%);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--rar) 40%,transparent);transition:transform .15s ease,box-shadow .15s ease}
+.pass-reward:hover,.pass-reward:focus-visible{transform:translateY(-2px);box-shadow:inset 0 1px 0 color-mix(in srgb,var(--rar) 40%,transparent),0 8px 20px #0007,0 0 0 1px var(--rar)}
+.pass-reward.cu-rarity-legendary{box-shadow:inset 0 1px 0 #f5d06e88,0 0 14px #f5c45a2e}
+.pass-reward.cu-rarity-mythic{border-color:#ff6178aa;box-shadow:inset 0 1px 0 #ff6178,0 0 16px #ff4d6d40}
+.pass-reward .item-art{height:84px;width:100%;margin:0}
+.pass-reward.big .item-art{height:108px}
+.pass-reward .item-art .cu-preview-card{width:40px}
+.pass-reward.big .item-art .cu-preview-card{width:48px}
+.item-art.cu-pass-frame .cu-portrait .cu-frame-art{width:100%;height:100%;inset:0}
+.pass-reward .item-art.cu-pass-frame .cu-portrait{width:84px}
+.pass-reward.big .item-art.cu-pass-frame .cu-portrait{width:104px}
+.pass-reward .item-art>svg{height:100%;width:auto}
+.pass-reward .item-art.cu-pass-banner>svg{width:100%;height:100%}
+.pass-reward .cu-title-chip{font-size:12px;padding:4px 9px}
+.pass-reward-name{font-size:12.5px;font-weight:780;line-height:1.25;color:#f7f2e2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.pass-reward-meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.pass-eq{font-size:10.5px;font-weight:800;color:#a9e6b3}
+.pass-coins{display:flex;align-items:center;justify-content:center;gap:6px;padding:8px;border-radius:12px;background:#0003;border:1px dashed #e9ca8355;font-weight:850;color:#f6dc97;font-variant-numeric:tabular-nums}
+.pass-coins .cu-reward-icon{width:30px;height:30px}
+.pass-coins.big{font-size:17px}
+.pass-coins.big .cu-reward-icon{width:36px;height:36px}
+.pass-node:not(.milestone) .pass-node-body>.pass-coins:only-child{min-height:132px;flex-direction:column;font-size:16px}
+.pass-node:not(.milestone) .pass-node-body>.pass-coins:only-child .cu-reward-icon{width:52px;height:52px}
+
+/* milestones */
+.pass-milestone-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(176px,1fr));gap:10px;margin-top:8px}
+.pass-milestone{display:flex;flex-direction:column;gap:8px;padding:11px;border-radius:17px;border:1px solid color-mix(in srgb,var(--p-acc) 40%,#516a59);background:linear-gradient(160deg,color-mix(in srgb,var(--p-bg2) 55%,#1d3328),#12221b)}
+.pass-milestone.ready{border-color:var(--p-acc);box-shadow:0 0 0 1px var(--p-acc),0 0 22px color-mix(in srgb,var(--p-acc) 35%,transparent)}
+.pass-milestone.claimed{opacity:.75}
+.pass-milestone-lv{display:flex;align-items:baseline;gap:7px}
+.pass-milestone-lv small{font-size:11px;font-weight:850;letter-spacing:1px;text-transform:uppercase;color:#cbd6c9}
+.pass-milestone-lv b{font-size:30px;line-height:1;color:var(--p-acc);text-shadow:0 0 16px color-mix(in srgb,var(--p-acc) 50%,transparent)}
+.pass-milestone-items{display:flex;flex-direction:column;gap:6px;flex:1}
+.pass-milestone>.pass-state,.pass-milestone>.club-gold{text-align:center}
+
+/* challenges, guide, log, history */
+.pass-challenge .pass-ch-icon{width:40px;height:40px;display:grid;place-items:center;font-size:21px;border-radius:12px;background:color-mix(in srgb,var(--p-bg2) 60%,#16281f);border:1px solid color-mix(in srgb,var(--p-main) 35%,#ffffff1a)}
+.pass-challenge.done .pass-ch-icon{background:#1f4a30;border-color:#7fd39a;color:#bff2cc;font-weight:900}
+.pass-challenge .quest-track i{background:linear-gradient(90deg,var(--p-main),var(--p-acc))}
+.pass-challenge.done strong{color:#cfe9d5}
+.pass-xp-list,.pass-log ul{list-style:none;margin:6px 0 10px;padding:0}
+.pass-xp-list li,.pass-log li{display:grid;grid-template-columns:30px minmax(0,1fr) auto;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #a4bea02c}
+.pass-log li{grid-template-columns:minmax(0,1fr) auto auto}
+.pass-xp-list b,.pass-log b{color:#f6dc97;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pass-xp-list span:first-child{font-size:19px;text-align:center}
+.pass-today{padding:10px 12px;border-radius:12px;background:#0002;border:1px solid #ffffff14}
+.pass-today .quest-track i{background:linear-gradient(90deg,var(--p-main),var(--p-acc))}
+.pass-past{display:grid;grid-template-columns:132px minmax(0,1fr) auto;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #a4bea02c}
+.pass-past-art{height:64px;border-radius:11px;overflow:hidden;border:1px solid #ffffff22}
+.pass-past-art svg{width:100%;height:100%}
+.pass-past-body{display:grid;gap:3px;min-width:0}
+.pass-past-action{display:grid;gap:4px;justify-items:end;text-align:right}
+.pass-past.upcoming{opacity:.85}
+.pass-past.upcoming .pass-past-art{filter:saturate(.8) brightness(.85)}
+
+/* item dialog */
+.pass-dialog{width:min(92%,460px)}
+.pass-detail-art .item-art{height:200px;width:100%}
+.pass-detail-art .item-art .cu-preview-card{width:70px}
+.pass-detail-art .item-art.cu-pass-frame .cu-portrait{width:180px}
+.pass-detail-art .item-art>svg{height:100%;width:auto}
+.pass-detail-art .item-art.cu-pass-banner>svg{width:100%;height:100%}
+.pass-detail-art .cu-title-chip{font-size:16px;padding:8px 18px}
+.pass-dialog #detailText{display:grid;gap:6px;margin:14px 0 0}
+.pass-detail-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.pass-dialog .club-row button{flex:1}
+
+/* milestone celebration */
+.pass-celebrate{border:0;padding:0;margin:0;background:transparent;color:#fff;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden}
+.pass-celebrate[open]{display:grid;place-items:center}
+.pass-celebrate::backdrop{background:radial-gradient(circle at 50% 40%,#0008,#000d)}
+.pass-celebrate-card{position:relative;z-index:1;width:min(92vw,460px);max-height:92vh;overflow:auto;text-align:center;padding:24px 20px;border-radius:26px;border:1px solid var(--p-acc);background:radial-gradient(ellipse at 50% 0%,var(--p-bg2),var(--p-bg) 70%);box-shadow:0 0 0 1px #0008,0 0 70px color-mix(in srgb,var(--p-main) 45%,transparent);animation:passPop .55s cubic-bezier(.2,1.4,.4,1)}
+.pass-celebrate-card small{font-size:11px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase;color:var(--p-acc)}
+.pass-celebrate-card h2{margin:6px 0 14px;font-size:38px;text-shadow:0 0 24px var(--p-main)}
+.pass-celebrate-items{display:grid;gap:10px}
+.pass-celebrate-item{display:grid;justify-items:center;gap:6px;padding:10px;border-radius:16px;background:#0004;border:1px solid color-mix(in srgb,var(--rar) 60%,transparent)}
+.pass-celebrate-item .item-art{height:130px;width:100%}
+.pass-celebrate-item .item-art .cu-preview-card{width:56px}
+.pass-celebrate-item .item-art.cu-pass-frame .cu-portrait{width:124px}
+.pass-celebrate-item .item-art>svg{height:100%;width:auto}
+.pass-celebrate-item .item-art.cu-pass-banner>svg{width:100%;height:100%}
+.pass-celebrate-card p{color:#e8eef8;line-height:1.45}
+.pass-celebrate-card .club-gold{min-width:60%}
+.pass-confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.pass-confetti i{position:absolute;top:-24px;left:var(--x);width:9px;height:15px;border-radius:2px;background:hsl(var(--h) 90% 64%);transform:rotate(var(--r));animation:passFall 3.2s var(--d) cubic-bezier(.3,.6,.5,1) forwards}
+@keyframes passPop{from{transform:scale(.7);opacity:0}}
+@keyframes passFall{to{transform:translate(calc(var(--r) / 12),105vh) rotate(calc(var(--r) * 3));opacity:.2}}
+.pass-celebrate.still .pass-celebrate-card{animation:none}
+body.pass-busy .pass-claim,body.pass-busy .pass-claim-all,body.pass-busy [data-past]{pointer-events:none;opacity:.6}
+
+@media (max-width:760px){
+  .pass-hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:18px;gap:14px}
+  .pass-hero::after{background:linear-gradient(0deg,color-mix(in srgb,var(--p-bg) 90%,transparent) 30%,color-mix(in srgb,var(--p-bg) 30%,transparent) 75%,transparent)}
+  .pass-hero-body{padding-top:40px}
+}
+@media (max-width:420px){
+  .pass-hero{padding:14px;border-radius:20px}
+  .pass-medal{width:70px;height:70px}
+  .pass-medal b{font-size:26px}
+  .pass-progress{padding:11px;gap:11px}
+  .pass-node{width:124px}
+  .pass-node.milestone{width:146px}
+  .pass-node.multi{width:270px}
+  .pass-track-nav #trackNow{display:none}
+  .pass-past{grid-template-columns:88px minmax(0,1fr)}
+  .pass-past-action{grid-column:1/-1;justify-items:stretch;text-align:left}
+  .pass-past-art{height:52px}
+  .pass-milestone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){.pass-xpbar i::after,.pass-claim-all,.pass-node.ready .pass-node-lv span,.pass-celebrate-card,.pass-confetti i{animation:none!important}.pass-reward,.pass-xpbar i{transition:none}}
+html[data-card-motion=reduced] .pass-xpbar i::after,html[data-card-motion=reduced] .pass-claim-all,html[data-card-motion=reduced] .pass-node.ready .pass-node-lv span,html[data-card-motion=reduced] .pass-celebrate-card,html[data-card-motion=reduced] .pass-confetti i{animation:none!important}
+
+/* paid UI styles: keep the season colours, follow the style's type and surfaces */
+html[data-ui-style] body.pass-page .pass-reward,html[data-ui-style] body.pass-page .pass-milestone{font-family:var(--ui-font)}
+html[data-ui-style] body.pass-page .pass-node-lv span{background:var(--ui-surface-2)}
+html[data-ui-style] body.pass-page .pass-node.reached .pass-node-lv span{background:radial-gradient(circle at 35% 30%,#fffbe8,var(--p-acc) 60%,color-mix(in srgb,var(--p-acc) 60%,#3a2608))}
+html[data-ui-style] body.pass-page .pass-milestone{background:linear-gradient(160deg,color-mix(in srgb,var(--p-bg2) 40%,var(--ui-surface-2)),var(--ui-surface))}
+html[data-ui-style] body.pass-page .pass-challenge .pass-ch-icon{background:var(--ui-surface-3);border-color:var(--ui-line-2)}
+@media (min-width:900px){.pass-milestone-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.pass-reward .cu-title-chip>span{white-space:normal;text-align:center;line-height:1.15}
