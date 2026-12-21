@@ -1,0 +1,177 @@
+/* Card Universe 7.4: accessibility, the shared dropdown, icons, transitions, loading and offline.
+   Loaded after every other stylesheet. The preferences come from access.js as attributes on <html>:
+   data-cu-deck="four", data-cu-text="large|larger", data-cu-contrast="high" and, from motion.js,
+   data-card-motion="reduced". With no preference set, this file changes only focus rings, the
+   dropdown on pages without polish.css, the line icons and the loading and offline bars. */
+
+/* ------------------------------------------------------------------ four-color deck */
+/* Hearts red, diamonds blue, clubs green, spades black: the four suits never share a color.
+   Card faces with colored backgrounds (the original deck) change the background; white faces
+   (poker, solitaire, Arena, puzzles, review, Coach Max) change the ink. */
+html[data-cu-deck="four"] {
+  --cu4-h: #cf2638; --cu4-d: #1762d0; --cu4-c: #128043; --cu4-s: #1d2027;
+  --cu4-h-ink: #c11a2c; --cu4-d-ink: #1150b8; --cu4-c-ink: #0b7035; --cu4-s-ink: #111317;
+}
+html[data-cu-deck="four"] .suit-heart { --suit-color: var(--cu4-h); }
+html[data-cu-deck="four"] .suit-diamond { --suit-color: var(--cu4-d); }
+html[data-cu-deck="four"] .suit-club { --suit-color: var(--cu4-c); }
+html[data-cu-deck="four"] .suit-spade { --suit-color: var(--cu4-s); }
+html[data-cu-deck="four"] .fcard:is(.hearts, .cu-s-h):not(.back):not(.uno) { background: var(--cu4-h) !important; }
+html[data-cu-deck="four"] .fcard:is(.diamonds, .cu-s-d):not(.back):not(.uno) { background: var(--cu4-d) !important; }
+html[data-cu-deck="four"] .fcard:is(.clubs, .cu-s-c):not(.back):not(.uno) { background: var(--cu4-c) !important; }
+html[data-cu-deck="four"] .fcard:is(.spades, .cu-s-s):not(.back):not(.uno) { background: var(--cu4-s) !important; }
+html[data-cu-deck="four"] .cu-sequence-card.filled.cu-s-d { background: var(--cu4-d) !important; color: #fff !important; }
+html[data-cu-deck="four"] .cu-sequence-card.filled.cu-s-c { background: var(--cu4-c) !important; color: #fff !important; }
+html[data-cu-deck="four"] .cu-sequence-card.filled.cu-s-h { background: var(--cu4-h) !important; color: #fff !important; }
+html[data-cu-deck="four"] .cu-sequence-card.filled.cu-s-s { background: var(--cu4-s) !important; color: #fff !important; }
+/* White faces: ink color, including the corner and pip parts that set their own color. */
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-h,
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-h * { color: var(--cu4-h-ink) !important; }
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-d,
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-d * { color: var(--cu4-d-ink) !important; }
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-c,
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-c * { color: var(--cu4-c-ink) !important; }
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-s,
+html[data-cu-deck="four"] :is(.pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .solitaire-page .card, .cu-solitaire .card).cu-s-s * { color: var(--cu4-s-ink) !important; }
+/* Suit markers beside the table (trump, active suit): light ink on the dark felt. */
+html[data-cu-deck="four"] .cu-s-h:is(.trump-emblem, b, span, i):not(.card *):not(.fcard *) { color: #ff7f8a !important; }
+html[data-cu-deck="four"] .cu-s-d:is(.trump-emblem, b, span, i):not(.card *):not(.fcard *) { color: #7fb4ff !important; }
+html[data-cu-deck="four"] .cu-s-c:is(.trump-emblem, b, span, i):not(.card *):not(.fcard *) { color: #6fdc9a !important; }
+html[data-cu-deck="four"] .cu-s-s:is(.trump-emblem, b, span, i):not(.card *):not(.fcard *) { color: #f4f1e8 !important; }
+/* Bought card designs paint the face as a picture; the four-color deck shows the standard faces
+   instead (backs keep the design). Shop previews are not cards and keep their art. */
+html[data-cu-deck="four"] :is(.fcard, .card, .pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .cu-sequence-card) > .cu-card-art[data-cu-art^="p/"]:not([data-cu-art="p/back"]) { display: none !important; }
+/* Clear suit shapes: always draw the suit symbols as text glyphs, never as color emoji. */
+:is(.fcard, .card, .pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .cu-sequence-card, .trump-emblem) { font-variant-emoji: text; }
+html[data-cu-deck="four"] .fcard:not(.uno) .pip { font-weight: 900; }
+
+/* ----------------------------------------------------------------------- larger text */
+/* The page content is zoomed, so text, buttons and cards grow together and layouts reflow to the
+   narrower space. Overlays outside <main> keep their own size and positions. */
+html[data-cu-text="large"] body > main,
+html[data-cu-text="large"] .cu-picker-panel,
+html[data-cu-text="large"] body > dialog:not(.cu-picker) > *,
+html[data-cu-text="large"] body > .dialog > * { zoom: 1.12; }
+html[data-cu-text="larger"] body > main,
+html[data-cu-text="larger"] .cu-picker-panel,
+html[data-cu-text="larger"] body > dialog:not(.cu-picker) > *,
+html[data-cu-text="larger"] body > .dialog > * { zoom: 1.25; }
+html[data-cu-text="large"] .cu-nav-label { font-size: 11px; }
+html[data-cu-text="larger"] .cu-nav-label { font-size: 12px; }
+
+/* ---------------------------------------------------------------------- high contrast */
+html[data-cu-contrast="high"] body { color: #fff; }
+html[data-cu-contrast="high"] :is(small, figcaption, .muted, .quiet, .hint, .note, .sub, .subtitle, .meta,
+  [class*="-muted"], [class*="-hint"], [class*="-note"], [class*="-sub"], [class*="-meta"], [class*="-quiet"],
+  .cu-setting-copy small, .cu-nav-label, label, p, li, dd, td, th):not(:is(.fcard, .card, .pk-card, .ar-card, .crv-card, .pz-c, .coach-card) *) {
+  color: #fbf8ef !important; opacity: 1 !important;
+}
+html[data-cu-contrast="high"] :is(input, textarea)::placeholder { color: #d9d4c4 !important; opacity: 1; }
+html[data-cu-contrast="high"] :is(button, .cu-select, input, textarea, a.btn, .club-btn, .cu-setting-row button):not(:is(.fcard, .card, .pk-card, .ar-card, .crv-card, .pz-c, .coach-card, .cu-nav-item, .cu-haptic-hit)) {
+  border-color: #f1dfaa !important; border-style: solid;
+}
+html[data-cu-contrast="high"] :is(.cu-settings-group, .panel, .setup, .club-panel, .club-item, .cu-picker-panel, dialog) { border-color: #d9c89a !important; }
+html[data-cu-contrast="high"] :is(.fcard, .card, .pk-card, .ar-card, .pz-c, .coach-card) { border-color: #000 !important; text-shadow: none; }
+html[data-cu-contrast="high"] :is(.fcard, .card, .pk-card, .ar-card, .pz-c, .coach-card).legal:not(:disabled) { outline: 2px solid #fff3c4; outline-offset: 1px; }
+html[data-cu-contrast="high"] main a:not([class]) { text-decoration: underline; }
+html[data-cu-contrast="high"] :disabled { opacity: .55 !important; }
+html[data-cu-contrast="high"] .cu-nav-item[aria-current="page"] { outline: 2px solid #f1dfaa; outline-offset: -3px; }
+
+/* ------------------------------------------------------------------------ focus rings */
+:where(a[href], button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 3px solid #f5d895; outline-offset: 2px;
+}
+button:is(.fcard, .card, .pk-card, .ar-card, .pz-c, .coach-card, .crv-card):focus-visible {
+  outline: 3px solid #f5d895 !important; outline-offset: 2px !important; z-index: 5;
+}
+html[data-cu-contrast="high"] :focus-visible { outline: 3px solid #fff !important; outline-offset: 2px !important; box-shadow: 0 0 0 6px #000 !important; }
+
+/* ---------------------------------------------------------------------- reduced motion */
+/* data-card-motion follows the device setting until the player picks one in Settings. */
+html[data-card-motion="reduced"] *,
+html[data-card-motion="reduced"] *::before,
+html[data-card-motion="reduced"] *::after {
+  animation-duration: 1ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important;
+  transition-duration: 1ms !important; transition-delay: 0s !important; scroll-behavior: auto !important;
+}
+
+/* ------------------------------------------------------------- smooth, short transitions */
+:root { --cu-ease: cubic-bezier(.22, .75, .25, 1); --cu-fast: 140ms; --cu-mid: 200ms; }
+:where(button, a, .cu-select, input, select, textarea, summary) {
+  transition: background-color var(--cu-fast) ease, border-color var(--cu-fast) ease, color var(--cu-fast) ease,
+    box-shadow var(--cu-fast) ease, transform var(--cu-fast) var(--cu-ease), opacity var(--cu-fast) ease;
+}
+/* Pages change with a short cross-fade in browsers that support it; the bottom bar stays put. */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 160ms; animation-timing-function: ease; }
+.cu-bottom-nav { view-transition-name: cu-dock; }
+html[data-card-motion="reduced"]::view-transition-group(*),
+html[data-card-motion="reduced"]::view-transition-old(*),
+html[data-card-motion="reduced"]::view-transition-new(*) { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+/* ------------------------------------------------------------------------- line icons */
+.cu-ico { width: 1.15em; height: 1.15em; flex: none; display: inline-block; vertical-align: -.2em;
+  fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.cu-has-ico { display: inline-flex; align-items: center; justify-content: center; gap: .4em; }
+.cu-has-ico > .cu-ico:only-child { width: 1.3em; height: 1.3em; }
+
+/* --------------------------------------------------------------------- the dropdown */
+/* The control itself is styled in polish.css. Pages without polish.css (Arena, Poker) get the
+   same look from here; ux-kit.js marks them with html.cu-kit-select. */
+html.cu-kit-select select.cu-native-select { display: none !important; }
+html.cu-kit-select .cu-select { display: inline-flex !important; align-items: center; justify-content: space-between; gap: 9px; text-align: left; min-height: 44px; border-radius: 11px !important; padding: 10px 12px !important; background: #23342b !important; border: 1px solid #53675a !important; color: #f4efe6 !important; box-shadow: none !important; font: inherit !important; font-size: 13px !important; max-width: 100%; min-width: 0; cursor: pointer; vertical-align: middle; }
+html.cu-kit-select .cu-select .cu-selected-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+html.cu-kit-select .cu-select .cu-chevron { font-size: 14px; color: #d5c28e; flex: none; }
+html.cu-kit-select .cu-select:disabled { opacity: .45; }
+html.cu-kit-select .cu-select[hidden] { display: none !important; }
+html.cu-kit-select dialog.cu-picker { position: fixed; z-index: 15000; background: #06100bc7; display: grid; justify-items: center; box-sizing: border-box !important; inset: 0 !important; width: 100% !important; height: 100% !important; max-width: 100% !important; max-height: 100% !important; padding: 12px !important; margin: 0 !important; overflow: hidden !important; align-content: end; justify-content: center; overscroll-behavior: contain; }
+html.cu-kit-select dialog.cu-picker:not([open]) { display: none !important; }
+html.cu-kit-select dialog.cu-picker::backdrop { background: transparent !important; }
+html.cu-kit-select .cu-picker-panel { box-sizing: border-box; width: 460px; max-width: calc(100vw - 24px); min-width: 0; background: #1b2c23; color: #f7f0df; border: 1px solid #68765b; border-radius: 23px; padding: 16px; box-shadow: 0 15px 65px #000a; max-height: min(76dvh, 650px); display: flex; flex-direction: column; gap: 10px; overflow: hidden; margin-bottom: env(safe-area-inset-bottom, 0px); }
+html.cu-kit-select .cu-picker-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 800; font-size: 19px; min-width: 0; }
+html.cu-kit-select .cu-picker-head button { padding: 8px 13px !important; min-height: 40px !important; }
+html.cu-kit-select .cu-picker-list { display: grid; gap: 7px; overflow-y: auto; overscroll-behavior: contain; padding: 3px; min-width: 0; }
+html.cu-kit-select .cu-picker-option { display: flex !important; align-items: center; justify-content: space-between; text-align: left; gap: 9px; min-height: 48px; width: 100%; min-width: 0; white-space: normal; background: #263b2f !important; color: #f8f1e5 !important; border: 1px solid #ffffff14 !important; border-radius: 11px !important; padding: 11px 12px !important; box-shadow: none !important; font: inherit !important; cursor: pointer; }
+html.cu-kit-select .cu-picker-option[aria-selected=true] { border-color: #e3cb91 !important; background: #3a4a32 !important; }
+html.cu-kit-select .cu-picker-option span:last-child { color: #e8d294; }
+html.cu-kit-select .cu-picker-option:disabled { opacity: .45; }
+@media (min-width: 650px) { html.cu-kit-select dialog.cu-picker { align-content: center; } }
+/* Every page: the sheet slides in briefly, options show where the keyboard is. */
+dialog.cu-picker[open] .cu-picker-panel { animation: cu-sheet-in var(--cu-mid) var(--cu-ease); }
+@keyframes cu-sheet-in { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
+.cu-picker-option:focus-visible { outline: 3px solid #f5d895 !important; outline-offset: 1px !important; }
+.cu-picker-head button .cu-ico { width: 18px; height: 18px; vertical-align: -4px; }
+
+/* ------------------------------------------------------------- settings: new controls */
+.cu-setting-row input[type="range"] { flex: 0 1 150px; min-width: 96px; accent-color: #e3c47e; height: 32px; margin: 0; }
+.cu-setting-row output { min-width: 3.2em; text-align: right; color: #ecd59b; font-weight: 700; font-variant-numeric: tabular-nums; }
+.cu-setting-row.cu-setting-off :is(input, output) { opacity: .45; }
+.cu-swatches { display: inline-flex; gap: 4px; margin-top: 6px; }
+.cu-swatches i { font-style: normal; font-weight: 900; font-size: 13px; width: 22px; height: 30px; border-radius: 4px; display: grid; place-items: center; color: #fff; border: 2px solid #111419; font-variant-emoji: text; }
+.cu-swatches .sw-h { background: #ca3040; } .cu-swatches .sw-d { background: #a62843; }
+.cu-swatches .sw-c { background: #385365; } .cu-swatches .sw-s { background: #303641; }
+html[data-cu-deck="four"] .cu-swatches .sw-h { background: var(--cu4-h); } html[data-cu-deck="four"] .cu-swatches .sw-d { background: var(--cu4-d); }
+html[data-cu-deck="four"] .cu-swatches .sw-c { background: var(--cu4-c); } html[data-cu-deck="four"] .cu-swatches .sw-s { background: var(--cu4-s); }
+
+/* ---------------------------------------------------------------------- loading bar */
+.cu-loadbar { position: fixed; left: 0; right: 0; top: 0; height: 3px; z-index: 20000; pointer-events: none; overflow: hidden; opacity: 0; transition: opacity 160ms ease; }
+.cu-loadbar.on { opacity: 1; }
+.cu-loadbar i { position: absolute; top: 0; bottom: 0; left: -40%; width: 40%; background: linear-gradient(90deg, transparent, #f3d58d, #fff3c9, #f3d58d, transparent); animation: cu-load 1.1s var(--cu-ease) infinite; }
+@keyframes cu-load { to { left: 100%; } }
+html[data-card-motion="reduced"] .cu-loadbar i { left: 0; width: 100%; animation: none !important; background: #f3d58d; opacity: .8; }
+main[aria-busy="true"] { cursor: progress; }
+
+/* ------------------------------------------------------------------------- offline */
+.cu-netbar { position: fixed; z-index: 19000; left: 50%; top: max(10px, env(safe-area-inset-top)); transform: translateX(-50%);
+  width: min(560px, calc(100vw - 20px)); box-sizing: border-box; display: flex; align-items: center; gap: 10px;
+  padding: 10px 8px 10px 14px; border-radius: 14px; background: #2b2114f2; color: #fff4dc; border: 1px solid #c49a4f;
+  box-shadow: 0 10px 30px #0008; font-size: 13px; line-height: 1.35; animation: cu-net-in var(--cu-mid) var(--cu-ease); }
+.cu-netbar > .cu-ico { width: 22px; height: 22px; color: #f3c56a; }
+.cu-netbar span { flex: 1; min-width: 0; }
+.cu-netbar strong { color: #ffe2a3; }
+.cu-netbar.cu-netbar-ok { background: #173323f2; border-color: #5fae7c; padding-right: 14px; }
+.cu-netbar.cu-netbar-ok > .cu-ico { color: #8fe0ab; }
+.cu-netbar-close { flex: none; width: 40px; height: 40px; min-height: 40px !important; padding: 0 !important; display: grid !important; place-items: center; border-radius: 10px !important; background: transparent !important; border: 1px solid #ffffff2a !important; color: inherit !important; }
+.cu-netbar-close .cu-ico { width: 18px; height: 18px; }
+@keyframes cu-net-in { from { opacity: 0; transform: translate(-50%, -8px); } to { opacity: 1; transform: translateX(-50%); } }

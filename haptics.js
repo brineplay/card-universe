@@ -38,10 +38,12 @@ function mark(el){if(!el||el.nodeType!==1)return el;if(!on||!tick)return el;if(e
 // pick, Go Fish's ask and Blackjack/21's hit and stand.
 const CARD_MOVES=new Set(['reveal','pick','ask','hit','stand']);
 function isPlay(a){return !!a&&(a.id!==undefined&&a.id!==null||CARD_MOVES.has(a.type))}
-function move(a){return isPlay(a)?vibrate():false}
+function move(a){if(!isPlay(a))return false;window.CUSound?.play('card');return vibrate()}
+// 7.4: every card you play also makes the shared card sound (sound.js). The vibration itself is unchanged.
+function played(ms){window.CUSound?.play('card');return vibrate(ms)}
 function set(v){on=!!v;try{localStorage.setItem(KEY,on?'on':'off')}catch(e){}if(!on)document.querySelectorAll('.cu-haptic-hit').forEach(l=>l.remove());sync();if(on)vibrate(30)}
 function sync(){let b=document.getElementById('cuHaptics');if(!b)return;let st=document.getElementById('cuHapticsState'),note=document.getElementById('cuHapticsNote');b.setAttribute('aria-pressed',String(on));if(st)st.textContent=on?'On':'Off';if(note){note.textContent=support==='vibrate'?'A short vibration when you play a card':support==='tap'?'iPhone: a light tap when you tap a card to play it':'This device can’t vibrate from a web app';}}
-window.CardHaptics={play:vibrate,move,mark,isPlay,set,enabled:()=>on,support};
+window.CardHaptics={play:played,move,mark,isPlay,set,enabled:()=>on,support};
 function init(){let b=document.getElementById('cuHaptics');if(b){sync();b.addEventListener('click',()=>set(!on))}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
