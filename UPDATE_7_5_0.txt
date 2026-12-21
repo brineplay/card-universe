@@ -1,0 +1,16 @@
+CARD UNIVERSE 7.5.0 — PLAY WITH FRIENDS NEARBY, NO INTERNET NEEDED
+
+INSTALL: release on top of 7.4.2. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=750) and the language packs carry the new text (language pack version 750). New files: nearby.js, nearby.css and qr-scan-lib.js (all cached for offline use).
+
+PLAY NEARBY WITHOUT INTERNET:
+- A new "Nearby · no internet" option in Play with friends. Phones next to each other play together with no internet: join the same Wi-Fi, or turn on a hotspot on one phone and join it with the others.
+- Connect by scanning QR codes: the host shows a code, a friend scans it and shows a code back, and the host scans that. Up to six players, with computer players for the empty seats.
+- Every party game works the same as online: game voting, chat, turn timer, championship rounds and bots.
+- If a phone loses the connection, its seat is kept: the host taps "Add player nearby" and the friend scans the new code to get back into the game.
+- No camera? Copy or send the code and paste it on the other phone.
+- The screen stays on while a nearby game is connected.
+- Bluetooth isn't possible in a web app: iPhone browsers have no Bluetooth, and Android browsers can't connect two phones over it. Nearby play uses Wi-Fi or a hotspot instead; no data is used and nothing goes over the internet.
+- The offline page now links to nearby play.
+
+CHECKED: a host and two guests connected by QR code only, with every outside address blocked and the pages opened from the offline copy; one guest read the host's code with the camera; a match was played and a guest who dropped got the same seat back. The online party, reconnect and page checks still pass.
+
