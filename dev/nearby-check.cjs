@@ -73,7 +73,7 @@ async function clickButton(p, re) {
   try {
     const host = await open(b1, 'host', true), g1 = await open(b1, 'g1', true);
     all.push(host, g1);
-    const cached = await host.evaluate(async () => { const keys = await caches.keys(); const c = await caches.open(keys.find(k => k.startsWith('uno-universe-'))); return Promise.all(['./nearby.js?v=742', './nearby.css?v=742', './qr-scan-lib.js?v=742'].map(async f => !!(await c.match(f)))); });
+    const cached = await host.evaluate(async () => { const keys = await caches.keys(); const c = await caches.open(keys.find(k => k.startsWith('uno-universe-'))); const urls = (await c.keys()).map(r => new URL(r.url).pathname); return ['/nearby.js', '/nearby.css', '/qr-scan-lib.js'].map(f => urls.includes(f)); });
     ok('offline copy holds nearby.js, nearby.css and the QR reader', cached.every(Boolean), JSON.stringify(cached));
     ok('party page opens from the offline copy', host.offlineLoad && g1.offlineLoad);
 

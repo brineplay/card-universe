@@ -418,3 +418,23 @@ de	Mit Freunden in der Nähe spielen
 it	Gioca con amici vicini
 pl	Graj ze znajomymi w pobliżu
 cs	Hrát s přáteli poblíž
+#Play with friends nearby, no internet needed
+ru	Играйте с друзьями рядом, без интернета
+uk	Грайте з друзями поруч, без інтернету
+es	Juega con amigos cerca, sin internet
+pt	Jogue com amigos por perto, sem internet
+fr	Jouez avec des amis à proximité, sans internet
+de	Mit Freunden in der Nähe spielen, ohne Internet
+it	Gioca con amici vicini, senza internet
+pl	Graj ze znajomymi w pobliżu, bez internetu
+cs	Hrajte s přáteli poblíž, bez internetu
+#Play nearby without internet
+ru	Игра рядом без интернета
+uk	Гра поруч без інтернету
+es	Juega cerca sin internet
+pt	Jogue por perto sem internet
+fr	Jouer à proximité sans internet
+de	In der Nähe ohne Internet spielen
+it	Gioca vicino senza internet
+pl	Graj w pobliżu bez internetu
+cs	Hrajte poblíž bez internetu
