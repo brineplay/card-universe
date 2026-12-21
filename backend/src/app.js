@@ -11,7 +11,7 @@ const champs = require('../arena/championship.cjs');
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore = null, arenaChat, directMessages, events, push = null, presence = null, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore = null, arenaChat, directMessages, events, push = null, presence = null, support = null, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -405,6 +405,22 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
   })));
   // ---- 7.3 social: friends, presence, challenges, rematch, replays (src/social-api.js) ----
   require('./social-api').mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now });
+
+  // ---- support center (7.4) ------------------------------------------------------
+  // Feedback and bug reports (src/support.js). Guests can use it too: their
+  // reports belong to a random key kept on their device (body.device), sent in
+  // the body so it never appears in a URL. Signed-in players' reports belong to
+  // their account. Administrators answer them in admin.html.
+  const supportCall = fn => ctx => { if (!support) throw new HttpError(404, 'not-found', 'Not found.'); return fn(ctx, ctx.token ? ctx.token.sub : null); };
+  on('POST', '/v1/support/reports', 'optional', supportCall((ctx, uid) => support.create({ uid, ip: ctx.ip, body: ctx.body })));
+  on('POST', '/v1/support/mine', 'optional', supportCall((ctx, uid) => support.list({ uid, body: ctx.body })));
+  on('POST', '/v1/support/unread', 'optional', supportCall((ctx, uid) => support.unread({ uid, body: ctx.body })));
+  on('POST', '/v1/support/reports/(\\d{1,15})/(reply|close|seen)', 'optional', supportCall((ctx, uid) =>
+    support[ctx.params[1]]({ uid, ip: ctx.ip, id: Number(ctx.params[0]), body: ctx.body })));
+  on('GET', '/v1/support/admin', 'verified', supportCall(ctx => asPlayer(ctx, adminOnly)
+    .then(() => support.adminList(['waiting', 'answered', 'closed'].includes(query(ctx).get('view')) ? query(ctx).get('view') : 'waiting'))));
+  on('POST', '/v1/support/admin/(\\d{1,15})', 'verified', supportCall(ctx => asPlayer(ctx, adminOnly)
+    .then(() => support.adminAction(ctx.token.email || ctx.token.sub, Number(ctx.params[0]), ctx.body))));
 
   // ---- realtime --------------------------------------------------------------
   // ?topics=arena,match:<id>,club:<id>,champ:<YYYY-MM> adds public Arena notices (and the
