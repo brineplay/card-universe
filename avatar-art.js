@@ -292,6 +292,6 @@ function art(a={},compact=false){
  ${blur(12,`<ellipse cx="100" cy="100" rx="130" ry="130" fill="none" stroke="#000" stroke-width="40" opacity=".35"/>`)}
  </svg>`;
 }
-function portrait(a,frame=0,small=false){return `<span class="cu-portrait${small?' small':''}">${art(a,small)}${window.CUCosmetics?.frame(typeof frame==='string'&&/^s\d+-\d$/.test(frame)?frame:clamp(frame,12))||''}</span>`}
+function portrait(a,frame=0,small=false){return `<span class="cu-portrait${small?' small':''}">${art(a,small)}${window.CUCosmetics?.frame(typeof frame==='string'&&/^(s\d+|x\d{1,3})-\d$/.test(frame)?frame:clamp(frame,12))||''}</span>`}
 window.CUAvatar={art,portrait};
 })();

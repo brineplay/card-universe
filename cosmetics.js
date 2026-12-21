@@ -166,7 +166,7 @@ function tearAce(container,opts={}){
 // cleanLook(x): a look received from someone else, keeping only well-formed ids (unknown seasons draw nothing).
 // titleChip(id) / bannerArt(id): the chip and the banner scene for anyone's ids; '' when there is nothing to show.
 // badge(mount, look, opts): puts the title chip (and with opts.banner the banner behind it) into a seat or a row.
-const LOOK_TITLE=/^s\d{1,4}-[1-4]$/,LOOK_BANNER=/^s\d{1,4}-[123]$/;
+const LOOK_TITLE=/^(?:s\d{1,4}|x\d{1,3})-[1-4]$/,LOOK_BANNER=/^(?:s\d{1,4}|x\d{1,3})-[123]$/;
 function cleanLook(x){
  if(!x||typeof x!=='object')return null;
  const o={};

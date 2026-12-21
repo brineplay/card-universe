@@ -597,6 +597,47 @@ async function pollGifts(){
  }catch(e){/* offline or another device won the claim: retry independently of autosave. */}
  finally{giftPolling=false}
 }
+// Mystery boxes and card packs (boxes-core.js). A verified account opens on the server, which rolls and
+// writes the coins and items into the cloud save in one step; like a gift it is serialized with autosave and
+// only sent on top of the revision this device last synced. A request whose answer was lost is sent again
+// with the same id and the server returns the same opening (nothing is paid twice). Guests and accounts that
+// are not verified yet (their save stays on this device) get {local:true} and open on the device.
+let boxPending=null;
+// crypto.randomUUID needs a secure page; getRandomValues works on plain-HTTP LAN pages too.
+const uuid4=()=>{const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;const h=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');return h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20)};
+async function openBox(box){
+ if(!user){
+  if(state.kind==='guest'||state.kind==='offline'&&!meta()?.uid)return {local:true};
+  return {ok:false,message:'Your account is still connecting. Wait for the cloud save, then try again.'};
+ }
+ if(!user.emailVerified)return {local:true};
+ if(!ready||sdk?.auth.currentUser?.uid!==user.uid||!sdk.api.openBox)return {ok:false,message:'Your account is not ready. Open Account to reconnect.'};
+ const u=user,g=generation;
+ if(working||rewardBusy)return {ok:false,message:'Cloud save in progress. Try again in a moment.'};
+ if(!await tick(true)||!same(u,g)||working||rewardBusy||state.kind!=='saved')return {ok:false,message:'Wait for your account to finish syncing, then try again.'};
+ const m=meta(),before=canonical(snapshot());
+ if(!m||m.uid!==u.uid||m.base!==before||!Number.isSafeInteger(m.rev))return {ok:false,message:'Your account is still syncing.'};
+ if(!boxPending||boxPending.uid!==u.uid||boxPending.box!==box)boxPending={uid:u.uid,box,id:uuid4()};
+ const id=boxPending.id;
+ working=true;
+ try{
+  let r;
+  try{r=await sdk.api.openBox(box,id,m.rev)}
+  catch(e){
+   if(isConflict(e)){needsPull=true;return {ok:false,message:'Your account changed on another device. Try again in a moment.'}}
+   if(e?.status===400){boxPending=null;return {ok:false,message:e.message||'This box is not available.'}}
+   needsPull=true;
+   return {ok:false,message:e?.code==='unavailable'?'Connection interrupted. The box was not confirmed. Try again: you will not be charged twice.':e?.message||'Could not open the box. Try again.'};
+  }
+  boxPending=null;
+  if(r?.items&&same(u,g)){
+   const next=canonical(r.items);
+   if(canonical(snapshot())===before)applied(r.items,u,next,r.revision);
+   else{backup(snapshot(),u.uid,'box-concurrent-progress');localStorage.setItem(META,JSON.stringify({uid:u.uid,base:next,rev:r.revision,conflict:true}));needsPull=true;emit('conflict')}
+  }
+  return {ok:true,cloud:true,results:r.results,cost:r.cost,refund:r.refund,replayed:!!r.replayed};
+ }finally{finish(g);if(needsPull)schedule(0)}
+}
 window.addEventListener('cu-coin-gift',e=>{
  if(!document.body||!e.detail)return;
  const toast=document.createElement('div');toast.setAttribute('role','status');
@@ -635,7 +676,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=741');
+  const B=await import('./cu-backend.js?v=742');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;
@@ -661,7 +702,7 @@ function ensureConnection(force=false){
  return trackAuthConnection(start());
 }
 setTimeout(()=>{if(!ready&&state.kind==='loading')emit('offline','Account connection is taking longer than expected. Your saved sign-in has not been cleared.')},12000);
-window.CUCloud={get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},get rewardPhase(){return rewardPhase},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,signOut,isAdminClaims,get state(){return state},get user(){return user},check:()=>tick(false),_merge3:merge3};
+window.CUCloud={openBox,get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},get rewardPhase(){return rewardPhase},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,signOut,isAdminClaims,get state(){return state},get user(){return user},check:()=>tick(false),_merge3:merge3};
 setInterval(()=>{if(document.visibilityState!=='hidden'){lastCheck=Date.now();if(!ready){ensureConnection();return}if(!listening){needsPull=true;if(!unsub&&user?.emailVerified)listen(user,generation)}tick(false)}},10000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){lastCheck=Date.now();resume()}else{flushOnLeave();tick(false)}});
 window.addEventListener('pagehide',flushOnLeave);

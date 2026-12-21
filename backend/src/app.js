@@ -6,6 +6,7 @@ const { googleOn } = require('./config');
 const { pickLang } = require('./mail-texts');
 const { dispatch, liveList, spectate, findPlayers, profile } = require('../arena/service.cjs');
 const clubs = require('../clubs/service.cjs');
+const { openBox } = require('./boxes');
 const champs = require('../arena/championship.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
@@ -257,6 +258,17 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
     const g = r.rows[0];
     return g ? { exists: true, amount: g.amount, mode: g.mode, createdAt: new Date(g.created_at).getTime(), claimed: !!g.claimed_at } : { exists: false };
   })));
+
+  // ---- mystery boxes and card packs (src/boxes.js) --------------------------
+  // The server rolls and writes the result into the save in one transaction; the device sends a random
+  // request id and the save revision it last synced, so a retried request returns the same opening.
+  const boxHits = new Map();
+  setInterval(() => boxHits.clear(), 60 * 1000).unref();
+  on('POST', '/v1/boxes/open', 'verified', ctx => {
+    const n = (boxHits.get(ctx.token.sub) || 0) + 1; boxHits.set(ctx.token.sub, n);
+    if (n > 40) throw new HttpError(429, 'resource-exhausted', 'Too many boxes at once. Wait a minute.');
+    return asPlayer(ctx, c => openBox(c, ctx.body, { now }));
+  });
 
   // ---- Arena (replaces the 'arena' callable Cloud Function) ----------------
   on('POST', '/v1/arena', 'verified', async ctx => {
