@@ -1,3 +1,33 @@
+CARD UNIVERSE 7.4.0 — CUSTOM GAMES, PLAY HUB, ACCESSIBILITY AND HELP CENTER
+
+INSTALL: release on top of 7.3.0. One database migration runs automatically when the server starts (022_support.sql, new tables for the help center only); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=740) and the language packs carry the new text (language pack version 740). New pages: custom.html, history.html, support.html, whats-new.html and offline.html (all cached for offline use).
+
+CUSTOM GAME EDITOR:
+- Make your own version of Durak, Crazy Eights, UNO, Hearts, Gin Rummy or Speed: deck size, starting hand, players, turn timer, what each card does (wild, skip, reverse, draw two, play again), stacking, passing, scoring target and more. Every option really changes the game.
+- The editor checks your rules before you play and explains any problem, for example more cards than the deck holds or one card with two effects.
+- Save up to 40 games, rename or copy them, and share them by link, short code or QR code. A friend opens the link and can play, save or edit a copy.
+- Play a custom game with bots or in a party room with friends (bots fill empty seats). Bots understand the custom rules.
+- Custom games are never ranked: they don't count for the Arena, championships, rating, achievements or quests. Each finished game pays 5 coins, up to 10 games a day.
+
+PLAY HUB:
+- Favorites: star any game. Your favorites come first in the library and in a new "Your games" row on Home.
+- Recently played: your last games with their settings, and "Play again" starts the same setup in one tap.
+- Match history: every finished match in every mode (solo, party, friend games, poker, solitaire, Arena), with result, opponents, score, duration and date, filters, stats and links to the Coach Max review or the replay.
+- Your equipped banner and title now show at party seats, on your name in games, for Arena opponents and friends, and on the Friends page.
+
+ACCESSIBILITY, SOUND AND POLISH:
+- Four-color deck for colorblind players (hearts red, diamonds blue, clubs green, spades black), in every game.
+- Text size (Normal, Large, Larger), high contrast and an animation setting that can follow your device's reduced-motion setting.
+- Screen readers announce every card by name, in every language, and every control has a clear keyboard focus ring.
+- Sound settings: effects on or off, volume and a test button, with one consistent set of card sounds across the games.
+- One dropdown style everywhere, matching Back and Home icons, and short, smooth transitions.
+- A slim loading bar when a page is slow, an offline banner, and a friendly offline page that links to the games that work without internet.
+
+HELP CENTER AND UPDATE HISTORY:
+- What's new: every release with its highlights, and a short "New in this version" note once after an update.
+- Send feedback or report a bug from Settings or the Menu, follow your reports and the team's replies, and get a notification when the team answers. You decide whether to attach device details; nothing else is collected.
+- Spam protection and rate limits keep the inbox clean. Administrators answer and close reports in the admin page.
+
 CARD UNIVERSE 7.3.0 — CHAMPIONSHIPS, FRIENDS 2.0 AND RARITIES
 
 INSTALL: release on top of 7.2.0. Two database migrations run automatically when the server starts (019_championships.sql and 020_social.sql); they only add new tables and keep every existing account, coin, purchase and save. No new server settings and no paid services. Asset versions are bumped (?v=730) and the language packs carry the new text (language pack version 730). New pages: championships.html, friends.html and replay.html (all cached for offline use).
