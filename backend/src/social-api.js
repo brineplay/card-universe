@@ -1,0 +1,358 @@
+'use strict';
+// Card Universe 7.3 — the social endpoints (friends screen, challenges,
+// rematch, replays, recent opponents, club week widget). Mounted by app.js.
+//
+//   GET  /v1/social/friends        friends with presence, requests, challenges, feed
+//   GET  /v1/social/inbox          challenges waiting for this player (for the toast)
+//   GET  /v1/social/recent         recent Arena opponents
+//   GET  /v1/social/replays        this player's replays (newest 20)
+//   GET  /v1/social/replays/<id>   one replay, whole (participants only)
+//   GET  /v1/social/club           "your club this week"
+//   POST /v1/social {op, data}     settings, pin, request, cancel, answer, remove,
+//                                  block, unblock, challenge, respond, withdraw,
+//                                  rematch, share, report, feed
+//   GET  /v1/replay/<token>        a shared replay, from the sharer's seat only (no sign-in)
+//
+// Account ids never leave the server: players are addressed by public tag.
+const S = require('../arena/social.cjs');
+const A = require('../arena/service.cjs');
+const E = require('../arena/party-engine.js');
+const clubs = require('../clubs/service.cjs');
+const { HttpError } = require('./errors');
+const { createSocialStore } = require('./social-store');
+
+const ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
+const H = A._social;
+const DAY = 86400000;
+const REASONS = ['offensive', 'spam', 'cheating', 'harassment', 'other'];
+
+// Challenge notifications in the ten app languages ({0} = the friend's name).
+const PUSH = {
+  en: [['{0} challenges you', 'Open Card Universe to accept. The challenge expires in 5 minutes.'], ['{0} invites you to a party room', 'Open Card Universe to join. The invitation expires in 5 minutes.']],
+  ru: [['{0} вызывает вас на матч', 'Откройте Card Universe, чтобы принять. Вызов действует 5 минут.'], ['{0} зовёт вас в комнату', 'Откройте Card Universe, чтобы войти. Приглашение действует 5 минут.']],
+  uk: [['{0} викликає вас на матч', 'Відкрийте Card Universe, щоб прийняти. Виклик діє 5 хвилин.'], ['{0} кличе вас до кімнати', 'Відкрийте Card Universe, щоб увійти. Запрошення діє 5 хвилин.']],
+  es: [['{0} te desafía', 'Abre Card Universe para aceptar. El desafío caduca en 5 minutos.'], ['{0} te invita a una sala', 'Abre Card Universe para entrar. La invitación caduca en 5 minutos.']],
+  pt: [['{0} desafia-o para um jogo', 'Abra o Card Universe para aceitar. O desafio expira em 5 minutos.'], ['{0} convida-o para uma sala', 'Abra o Card Universe para entrar. O convite expira em 5 minutos.']],
+  fr: [['{0} vous défie', 'Ouvrez Card Universe pour accepter. Le défi expire dans 5 minutes.'], ['{0} vous invite dans un salon', 'Ouvrez Card Universe pour rejoindre. L’invitation expire dans 5 minutes.']],
+  de: [['{0} fordert dich heraus', 'Öffne Card Universe, um anzunehmen. Die Herausforderung läuft in 5 Minuten ab.'], ['{0} lädt dich in einen Raum ein', 'Öffne Card Universe, um beizutreten. Die Einladung läuft in 5 Minuten ab.']],
+  it: [['{0} ti sfida', 'Apri Card Universe per accettare. La sfida scade tra 5 minuti.'], ['{0} ti invita in una stanza', 'Apri Card Universe per entrare. L’invito scade tra 5 minuti.']],
+  pl: [['{0} wyzywa cię na mecz', 'Otwórz Card Universe, aby przyjąć. Wyzwanie wygasa za 5 minut.'], ['{0} zaprasza cię do pokoju', 'Otwórz Card Universe, aby dołączyć. Zaproszenie wygasa za 5 minut.']],
+  cs: [['{0} tě vyzývá', 'Otevři Card Universe a přijmi výzvu. Platí 5 minut.'], ['{0} tě zve do místnosti', 'Otevři Card Universe a připoj se. Pozvánka platí 5 minut.']],
+};
+
+function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now }) {
+  const store = createSocialStore(db);
+  const hits = new Map();
+  setInterval(() => {
+    const t = now();
+    for (const [k, a] of hits) if (!a.some((x) => t - x < 3600000)) hits.delete(k);
+  }, 600000).unref();
+  // In-memory sliding window: at most n requests per window for this key.
+  // With count = false it only checks; the caller counts the request once it succeeded.
+  function limit(key, n, ms, msg = 'Please wait a moment.', count = true) {
+    const t = now(),
+      a = (hits.get(key) || []).filter((x) => t - x < ms);
+    if (a.length >= n) throw new HttpError(429, 'resource-exhausted', msg);
+    if (count) a.push(t);
+    hits.set(key, a);
+  }
+  const call = (fn) => async (ctx) => {
+    try {
+      return await fn(ctx);
+    } catch (e) {
+      if (ERRORS[e.code] && !(e instanceof HttpError)) throw new HttpError(ERRORS[e.code], e.code, e.message);
+      throw e;
+    }
+  };
+  const inArena = (u, fn) => arenaStore.transaction(async (tx) => fn(tx, await H.ensure(tx, u)));
+  const favorite = (doc) => Object.entries(doc?.games || {}).filter(([, x]) => x && x.p > 0).sort((a, b) => b[1].p - a[1].p || b[1].w - a[1].w)[0]?.[0] || null;
+  const tagOk = (t) => typeof t === 'string' && S.TAG_RE.test(t);
+  const arenaGames = () => A.GAMES.filter((g) => E.compatible(g, 2));
+
+  // ---- the friends screen ------------------------------------------------------------
+  on('GET', '/v1/social/friends', 'verified', call(async (ctx) => {
+    const u = ctx.token.sub,
+      t = now();
+    const [me, prof] = await Promise.all([arenaStore.read(A.path.p(u)), store.profile(u)]);
+    const settings = S.settingsOf(prof.settings),
+      pins = Array.isArray(prof.pins) ? prof.pins : [];
+    const base = { me: { tag: A.tagFor(u), settings, pins }, games: arenaGames(), challengeTtl: S.CHALLENGE_TTL, now: t };
+    if (!me) return { ...base, missing: true, friends: [], requests: [], sent: [], challenges: [], outgoing: [], blocked: [], feed: [] };
+    const sent = (Array.isArray(prof.sent) ? prof.sent : []).filter((x) => x && typeof x.uid === 'string');
+    const uids = [...new Set([...me.friends.map((x) => x.uid), ...me.requests.map((x) => x.uid), ...sent.map((x) => x.uid)])].slice(0, 120);
+    const { docs, profiles, clubs: clubOf } = await store.people(uids);
+    const friendUids = me.friends.map((x) => x.uid).filter((f) => S.mutual(u, me, f, docs.get(f), H.blockedBy));
+    const active = friendUids.map((f) => docs.get(f)?.active).filter(Boolean);
+    const feedUids = friendUids.filter((f) => S.settingsOf(profiles.get(f)?.data?.settings).activity !== 'nobody');
+    const [matches, wins] = await Promise.all([store.matches(active), store.wins(feedUids, t - 7 * DAY)]);
+    const friends = friendUids.map((f) => {
+      const doc = docs.get(f),
+        pr = profiles.get(f),
+        fs = S.settingsOf(pr?.data?.settings),
+        raw = presence ? presence.get(f) : { on: false, a: null, seen: null },
+        tag = A.tagFor(f);
+      const pres = S.presenceOf(raw, fs, doc.active ? matches.get(doc.active) : null);
+      const club = clubOf.get(f);
+      return {
+        tag, name: A.nameOf(f, doc), ...pres,
+        lastSeen: pres.status === 'offline' ? (!fs.offline && raw.seen) || pr?.lastSeen || null : null,
+        favorite: favorite(doc), club: club ? { id: club.id, name: club.name, emblem: club.emblem, colors: club.colors, level: club.level } : null,
+        pinned: pins.includes(tag), played: doc.lifetime?.played || 0,
+      };
+    });
+    const nameOf = (x) => A.nameOf(x, docs.get(x));
+    const feed = [];
+    const byUid = new Map(friendUids.map((f) => [f, { tag: A.tagFor(f), name: nameOf(f) }]));
+    for (const w of wins) if (byUid.has(w.uid)) feed.push({ ...byUid.get(w.uid), k: 'arena', g: w.data.game, at: w.data.at });
+    for (const f of feedUids) {
+      const club = clubOf.get(f);
+      if (club && club.joined > t - 7 * DAY) feed.push({ ...byUid.get(f), k: 'club', club: { id: club.id, name: club.name, emblem: club.emblem, colors: club.colors }, at: club.joined });
+      for (const x of profiles.get(f)?.data?.feed || []) if (x && x.at > t - 7 * DAY) feed.push({ ...byUid.get(f), k: x.k, g: x.g || null, x: x.x || null, at: x.at });
+    }
+    feed.sort((a, b) => b.at - a.at);
+    const outgoing = [];
+    for (const f of friendUids) {
+      const doc = docs.get(f);
+      for (const x of doc.invites || []) if (x.uid === u && !x.room && x.expires > t) outgoing.push({ tag: A.tagFor(f), kind: 'arena', game: x.game, expires: x.expires });
+      for (const x of doc.party || []) if (x.uid === u && x.expires > t) outgoing.push({ tag: A.tagFor(f), kind: 'party', game: x.game, expires: x.expires });
+    }
+    return {
+      ...base,
+      me: { ...base.me, name: A.nameOf(u, me), code: me.code, dm: me.dm || 'everyone', busy: !!(me.active || me.queue || me.room || me.weekend || me.tournament) },
+      friends,
+      requests: me.requests.filter((x) => !H.blockedBy(me, x.uid)).map((x) => ({ tag: x.tag || A.tagFor(x.uid), name: docs.get(x.uid) ? nameOf(x.uid) : x.alias, at: x.at || null })),
+      sent: sent.filter((x) => (docs.get(x.uid)?.requests || []).some((r) => r.uid === u) && !me.friends.some((f) => f.uid === x.uid)).map((x) => ({ tag: x.tag, name: nameOf(x.uid), at: x.at })),
+      challenges: S.inbox(me, t, A.tagFor),
+      outgoing,
+      blocked: (me.blocked || []).map((x) => ({ tag: x.tag, name: x.alias })),
+      feed: feed.slice(0, 25),
+    };
+  }));
+  on('GET', '/v1/social/inbox', 'verified', call(async (ctx) => {
+    const u = ctx.token.sub, t = now();
+    const me = await arenaStore.read(A.path.p(u));
+    // A match that just started (a challenge, rematch or private table was accepted): "Your match is ready".
+    let ready = null;
+    if (me?.active) {
+      const m = await arenaStore.read(A.path.m(me.active));
+      if (m && !m.finished && !m.lastAction && m.updated > t - 120000)
+        ready = { id: m.id, game: m.game, mode: m.mode, vs: m.players.map((x, i) => (x === u ? null : (m.names || [])[i] || 'Player')).filter(Boolean) };
+    }
+    return { rows: S.inbox(me, t, A.tagFor), ready, now: t };
+  }));
+
+  // ---- recent opponents ------------------------------------------------------------------
+  on('GET', '/v1/social/recent', 'verified', call(async (ctx) => {
+    const u = ctx.token.sub,
+      t = now(),
+      myTag = A.tagFor(u);
+    const [me, rows, prof] = await Promise.all([arenaStore.read(A.path.p(u)), store.recent(u), store.profile(u)]);
+    const out = [],
+      seen = new Set();
+    const pending = new Set((prof.sent || []).map((x) => x.tag));
+    for (const r of rows) {
+      const h = r.data,
+        players = Array.isArray(r.players) ? r.players : null;
+      let opp = [];
+      if (players) opp = players.map((x, i) => ({ tag: A.tagFor(x), name: (r.names || [])[i] || A.aliasFor(x) })).filter((x) => x.tag !== myTag);
+      else if (Array.isArray(h.vs)) opp = h.vs.map((tag, i) => ({ tag, name: h.vs.length === 1 ? h.opponent : String(h.opponent || '').split(', ')[i] || 'Player' }));
+      const rv = r.rematch || {};
+      const canRematch = S.REMATCH_MODES.includes(h.mode) && !h.stage && r.finished && Number(r.updated) + S.REMATCH_WINDOW > t && !rv.next && !rv.declined;
+      for (const o of opp) {
+        if (!tagOk(o.tag) || seen.has(o.tag)) continue;
+        seen.add(o.tag);
+        out.push({
+          tag: o.tag, name: o.name, game: h.game, mode: h.mode, outcome: h.outcome, at: h.at, match: h.id,
+          replay: !!r.replay, rematch: canRematch ? { until: Number(r.updated) + S.REMATCH_WINDOW, mine: (rv.want || []).includes((players || []).indexOf(u)) } : null,
+          friend: !!me?.friends.some((x) => (x.tag || A.tagFor(x.uid)) === o.tag),
+          requested: pending.has(o.tag), blocked: !!me?.blocked?.some((x) => x.tag === o.tag),
+        });
+        if (out.length >= 15) break;
+      }
+      if (out.length >= 15) break;
+    }
+    return { rows: out, now: t };
+  }));
+
+  // ---- replays -----------------------------------------------------------------------------
+  on('GET', '/v1/social/replays', 'verified', call(async (ctx) => ({ rows: (await store.replays(ctx.token.sub)).map(S.replayMeta), cap: S.REPLAY_CAP })));
+  on('GET', '/v1/social/replays/([0-9a-f-]{36})', 'verified', call(async (ctx) => {
+    const doc = await store.replay(ctx.token.sub, ctx.params[0]);
+    if (!doc) throw new HttpError(404, 'not-found', 'This replay is not available.');
+    return S.replayFull(doc);
+  }));
+  const shareHits = new Map();
+  setInterval(() => shareHits.clear(), 600000).unref();
+  on('GET', '/v1/replay/([A-Za-z0-9]{12})', 'none', call(async (ctx) => {
+    const n = (shareHits.get(ctx.ip) || 0) + 1;
+    shareHits.set(ctx.ip, n);
+    if (n > 120) throw new HttpError(429, 'resource-exhausted', 'Too many requests. Try again in a few minutes.');
+    const share = await arenaStore.read(S.path.share(ctx.params[0]));
+    const doc = share && !share.revoked ? await arenaStore.read(S.path.replay(share.uid, share.id)) : null;
+    if (!doc || doc.share !== ctx.params[0]) throw new HttpError(404, 'not-found', 'This replay link is no longer available.');
+    const full = S.replayFull(doc),
+      f = S.frames(E, full, doc.seat);
+    // The sharer's own seat only: other hands stay hidden and other players stay anonymous.
+    return {
+      shared: true, id: null, game: doc.game, mode: doc.mode, at: doc.at, n: doc.n, seat: doc.seat,
+      names: doc.names.map((x, i) => (i === doc.seat ? x : 'Opponent')), winners: doc.winners, reason: doc.reason,
+      frames: f.frames, ok: f.ok,
+    };
+  }));
+
+  // ---- club week widget --------------------------------------------------------------------
+  on('GET', '/v1/social/club', 'verified', call(async (ctx) => {
+    if (!clubStore) return { club: null };
+    const u = ctx.token.sub,
+      t = now();
+    const b = await clubs.board(clubStore, u, t);
+    const out = { week: b.week, weekEnds: b.weekEnds, top: b.weekly.slice(0, 3), last: b.last, club: null };
+    if (!b.mine) return out;
+    const c = await clubStore.read(clubs.path.club(b.mine));
+    const meIn = c && (c.status || 'active') === 'active' && c.members.find((x) => x.uid === u);
+    if (!meIn) return out;
+    const i = b.weekly.findIndex((x) => x.id === c.id),
+      weekXp = c.week?.id === b.week ? c.week.xp : 0,
+      above = i > 0 ? b.weekly[i - 1] : null,
+      below = i >= 0 ? b.weekly[i + 1] || null : null;
+    return {
+      ...out,
+      club: { id: c.id, name: c.name, emblem: c.emblem, colors: c.colors, level: c.level || 1, count: c.members.length },
+      place: i >= 0 ? i + 1 : null, weekXp, myXp: meIn.wk?.id === b.week ? meIn.wk.xp : 0,
+      above: above ? { name: above.name, weekXp: above.weekXp, gap: Math.max(0, above.weekXp - weekXp) } : null,
+      below: below ? { name: below.name, weekXp: below.weekXp, lead: Math.max(0, weekXp - below.weekXp) } : null,
+    };
+  }));
+
+  // ---- actions --------------------------------------------------------------------------------
+  const OPS = {
+    async settings(u, d) {
+      S.cleanSettings(d);
+      const next = await store.updateProfile(u, (p) => ({ ...p, settings: { ...S.settingsOf(p.settings), ...pick(d, ['offline', 'activity', 'push']) } }));
+      const s = S.settingsOf(next.settings);
+      presence?.setSettings(u, s);
+      return { settings: s };
+    },
+    async pin(u, d) {
+      if (!tagOk(d.tag)) throw new HttpError(400, 'invalid-argument', 'Player not found.');
+      const me = await arenaStore.read(A.path.p(u));
+      if (d.on !== false && !me?.friends.some((x) => (x.tag || A.tagFor(x.uid)) === d.tag)) throw new HttpError(400, 'failed-precondition', 'Pin a friend.');
+      const next = await store.updateProfile(u, (p) => {
+        const pins = (Array.isArray(p.pins) ? p.pins : []).filter((x) => x !== d.tag);
+        if (d.on !== false) {
+          if (pins.length >= 12) throw new HttpError(400, 'failed-precondition', 'You can pin up to 12 friends.');
+          pins.unshift(d.tag);
+        }
+        return { ...p, pins };
+      });
+      return { pins: next.pins };
+    },
+    async request(u, d) {
+      limit('req:' + u, 20, 3600000, 'You sent many friend requests. Try again later.');
+      let to = null;
+      const r = await inArena(u, async (tx, p) => {
+        to = await H.resolveTag(tx, p, d.tag);
+        return H.social(tx, u, p, 'friendRequest', { tag: d.tag }, now());
+      });
+      if (!r.friends) await store.updateProfile(u, (p) => ({ ...p, sent: [{ uid: to, tag: d.tag, at: now() }, ...(p.sent || []).filter((x) => x.uid !== to)].slice(0, 30) }));
+      return r;
+    },
+    async cancel(u, d) {
+      await inArena(u, async (tx, p) => {
+        const to = await H.resolveTag(tx, p, d.tag);
+        const other = await tx.get(A.path.p(to));
+        if (other) {
+          other.requests = other.requests.filter((x) => x.uid !== u);
+          tx.set(A.path.p(to), other);
+        }
+      });
+      await store.updateProfile(u, (p) => ({ ...p, sent: (p.sent || []).filter((x) => x.tag !== d.tag) }));
+      return { ok: true };
+    },
+    answer: (u, d) => inArena(u, (tx, p) => {
+      const x = p.requests.find((r) => (r.tag || A.tagFor(r.uid)) === d.tag);
+      if (!x) throw Object.assign(new Error('Request is no longer available.'), { code: 'failed-precondition' });
+      return H.social(tx, u, p, 'respondFriend', { uid: x.uid, accept: d.accept === true }, now());
+    }),
+    async remove(u, d) {
+      const r = await inArena(u, (tx, p) => {
+        const x = p.friends.find((f) => (f.tag || A.tagFor(f.uid)) === d.tag);
+        if (!x) throw Object.assign(new Error('Not on your friend list.'), { code: 'failed-precondition' });
+        return H.social(tx, u, p, 'removeFriend', { uid: x.uid }, now());
+      });
+      await store.updateProfile(u, (p) => (Array.isArray(p.pins) && p.pins.includes(d.tag) ? { ...p, pins: p.pins.filter((x) => x !== d.tag) } : null));
+      return r;
+    },
+    block: (u, d) => inArena(u, (tx, p) => H.social(tx, u, p, 'block', { tag: d.tag }, now())),
+    unblock: (u, d) => inArena(u, (tx, p) => H.social(tx, u, p, 'unblock', { tag: d.tag }, now())),
+    async challenge(u, d) {
+      const many = 'You sent many challenges. Try again in a few minutes.';
+      limit('ch1:' + u, 1, 3000, undefined, false);
+      limit('ch:' + u, 12, 600000, many, false);
+      const r = await inArena(u, (tx, p) => S.challenge(tx, u, p, d, now(), H));
+      limit('ch1:' + u, 99, 3000);
+      limit('ch:' + u, 99, 600000, many);
+      // A push notification too, unless the friend switched them off. Never delays the answer.
+      if (push?.enabled)
+        store.profile(r.to).then((pr) => {
+          if (S.settingsOf(pr.settings).push === false) return;
+          const k = d.kind === 'party' ? 1 : 0;
+          return push.toUser(r.to, (lang) => {
+            const t = (PUSH[lang] || PUSH.en)[k];
+            return { title: t[0].replace('{0}', r.from), body: t[1], url: (cfg.siteUrl || '') + 'friends.html#inbox', tag: 'cu-challenge' };
+          });
+        }).catch((e) => console.error('challenge push failed', e.message));
+      return { ok: true, expires: r.expires };
+    },
+    respond: (u, d) => inArena(u, (tx, p) => S.respond(tx, u, p, d, now(), H)),
+    withdraw: (u, d) => inArena(u, (tx, p) => S.withdraw(tx, u, p, d, now(), H)),
+    rematch: (u, d) => inArena(u, async (tx, p) => {
+      H.touch(p, now());
+      tx.set(A.path.p(u), p);
+      return S.rematch(tx, u, p, d, now(), H);
+    }),
+    share: (u, d) => arenaStore.transaction((tx) => S.share(tx, u, d, now())),
+    async report(u, d) {
+      if (!clubStore) throw new HttpError(404, 'not-found', 'Not found.');
+      if (!tagOk(d.tag) || !REASONS.includes(d.reason)) throw new HttpError(400, 'invalid-argument', 'Choose a reason.');
+      limit('rep:' + u, 5, 60000);
+      const recent = await store.recent(u);
+      const row = recent.find((r) => (Array.isArray(r.data.vs) && r.data.vs.includes(d.tag)) || (Array.isArray(r.players) && r.players.some((x) => A.tagFor(x) === d.tag)));
+      if (!row) throw new HttpError(400, 'failed-precondition', 'You can report players from your recent matches.');
+      const t = await arenaStore.read('onlineTags/' + d.tag);
+      if (!t || typeof t.uid !== 'string' || t.uid === u) throw new HttpError(400, 'failed-precondition', 'Player not found.');
+      if ((await clubStore.reportCount(u, now() - DAY)) >= 10) throw new HttpError(429, 'resource-exhausted', 'You sent many reports today. Thank you — we’ll review them.');
+      const other = await arenaStore.read(A.path.p(t.uid));
+      const clean = require('./arena-chat.js').clean;
+      const note = typeof d.note === 'string' && d.note.trim() ? clean(d.note.slice(0, 200)).text || '' : '';
+      const id = await clubStore.report({
+        reporter: u, club_id: null, kind: 'player', target_uid: t.uid, target_tag: d.tag, target_name: A.nameOf(t.uid, other).slice(0, 40),
+        message_id: null, excerpt: ('Arena · ' + row.data.game + ' · ' + row.data.mode + ' · ' + new Date(row.data.at).toISOString().slice(0, 16).replace('T', ' ') + ' UTC · ' + row.data.id).slice(0, 400),
+        reason: d.reason, note: note.slice(0, 200),
+      });
+      return { ok: true, duplicate: id === null };
+    },
+    async feed(u, d) {
+      limit('feed:' + u, 30, 3600000);
+      const item = S.feedItem(d, now());
+      let added = false;
+      await store.updateProfile(u, (p) => {
+        if (S.settingsOf(p.settings).activity === 'nobody') return null;
+        const feed = S.addFeed(p.feed, item);
+        if (!feed) return null;
+        added = true;
+        return { ...p, feed };
+      });
+      return { ok: true, added };
+    },
+  };
+  on('POST', '/v1/social', 'verified', call(async (ctx) => {
+    const { op, data = {} } = ctx.body;
+    if (typeof op !== 'string' || !Object.hasOwn(OPS, op) || !data || typeof data !== 'object' || JSON.stringify(data).length > 2000)
+      throw new HttpError(400, 'invalid-argument', 'Invalid request.');
+    return OPS[op](ctx.token.sub, data);
+  }));
+}
+const pick = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] !== undefined).map((k) => [k, o[k]]));
+
+module.exports = { mountSocial, PUSH };

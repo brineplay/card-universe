@@ -3,7 +3,7 @@ const doc=document,root=doc.body,$=id=>doc.getElementById(id);
 const page=location.pathname.split('/').pop()||'index.html',query=new URLSearchParams(location.search);
 const solo=page==='party.html'&&query.get('solo')==='1',unoModes=new Set(['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos']);
 const playPages=new Set(['library.html','uno.html','poker.html','solitaire.html','friend.html','tutorial.html','party.html','puzzles.html']);
-const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'menu':'quests'):playPages.has(page)?'play':page==='arena.html'?'arena':page==='pass.html'?'quests':'menu';
+const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'menu':'quests'):playPages.has(page)?'play':(page==='arena.html'||page==='championships.html')?'arena':page==='pass.html'?'quests':'menu';
 const icons={
  home:'<path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/>',
  play:'<rect x="7" y="3" width="13" height="18" rx="2.5"/><path d="m7 5-4 1.5a2 2 0 0 0-1 2.5l4 12"/><path d="M13.5 8 10 12l3.5 4 3.5-4z"/>',
@@ -43,7 +43,7 @@ const T=s=>window.CardLocales?CardLocales.t(s):s,esc=s=>String(s).replace(/[&<>"
 const MENU=[
  ['play','Play',[['library.html','♠','Card games'],['uno.html','🌈','UNO'],['poker.html','♦','Poker'],['solitaire.html','♣','Solitaire'],['party.html','👥','Play with friends'],['friend.html','🃏','Durak for two'],['arena.html','⚔️','Arena'],['puzzles.html','🧩','Daily puzzles','puzzles']]],
  ['season','Season',[['pass.html','🎟️','Season pass','pass'],['club.html#quests','🎯','Quests','quests'],['index.html#cuDaily','🎁','Daily reward','daily']]],
- ['community','Community',[['clubs.html','🛡️','Clubs'],['arena.html#friends','👫','Friends'],['arena.html#messages','💬','Messages']]],
+ ['community','Community',[['clubs.html','🛡️','Clubs'],['championships.html','👑','Championships'],['friends.html','👫','Friends'],['friends.html#messages','💬','Messages']]],
  ['learn','Learn',[['tutorial.html','🎓','Coach Max'],['review.html','📊','Match reviews'],['library.html#rules','📖','Game rules'],['index.html?tour=1','🧭','App tour'],['support.html','💬','Help & feedback','support'],['whats-new.html','✨','What’s new']]],
  ['me','Profile & settings',[['club.html#shop','🛍️','Shop'],['club.html#avatar','👤','Avatar'],['club.html#inventory','🎒','Inventory'],['club.html#achievements','🏆','Achievements'],['settings.html','⚙️','Settings'],['account.html','☁️','Account'],['','🌐','Language','lang']]]
 ];
@@ -102,5 +102,7 @@ function closeMenu(restore=true,now=false){if(!menu||menu.hidden)return;menu.cla
 window.CUMenu={open:openMenu,close:closeMenu,info:menuInfo};
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
-if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=720';s.async=true;doc.head.append(s)}
+if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=730';s.async=true;doc.head.append(s)}
+// 7.3: challenge toasts, friends' activity and party invitations on every page (social-live.js).
+if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=730';s.async=true;doc.head.append(s)}
 })();

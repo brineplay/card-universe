@@ -6,11 +6,12 @@ const { googleOn } = require('./config');
 const { pickLang } = require('./mail-texts');
 const { dispatch, liveList, spectate, findPlayers, profile } = require('../arena/service.cjs');
 const clubs = require('../clubs/service.cjs');
+const champs = require('../arena/championship.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, unauthenticated: 401, 'resource-exhausted': 429 };
 
-function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, directMessages, events, push = null, support = null, now = () => Date.now() }) {
+function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore = null, arenaChat, directMessages, events, push = null, presence = null, support = null, now = () => Date.now() }) {
   const routes = [];
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
@@ -298,6 +299,8 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, 
     const data = await profile(arenaStore, ctx.token.sub, ctx.params[0], now());
     // 7.0: the player's club, shown with its emblem on the profile.
     if (clubStore) data.club = await clubs.badgeFor(clubStore, ctx.params[0]).catch(() => null);
+    // 7.3: the player's championship trophies and record.
+    if (champStore) data.champ = await champs.cabinet(champStore, ctx.params[0]).catch(() => null);
     return { exists: true, data };
   }));
 
@@ -353,6 +356,56 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, 
   on('POST', '/v1/clubs/reports/(\\d{1,15})', 'verified', clubCall(ctx => asPlayer(ctx, adminOnly)
     .then(() => clubs.adminAction(clubStore, ctx.token.email || ctx.token.sub, Number(ctx.params[0]), ctx.body || {}, now()))));
 
+  // ---- monthly championships (7.3) ----------------------------------------------
+  // Reads are combined per screen (home, standings, bracket, history); writes go
+  // through POST /v1/champ (enter, check in, report) and Arena's own queue/move
+  // ops. Answers carry names and public tags only, never account ids.
+  const champCall = fn => async ctx => {
+    if (!champStore) throw new HttpError(404, 'not-found', 'Not found.');
+    try { return await fn(ctx); }
+    catch (e) {
+      if (ARENA_ERRORS[e.code]) throw new HttpError(ARENA_ERRORS[e.code], e.code, e.message);
+      if (e instanceof HttpError || fromDatabase(e)) throw e;
+      console.error('Championship request failed', e);
+      throw new HttpError(500, 'internal', 'The championship server could not save this. Try again.');
+    }
+  };
+  const champHits = new Map();
+  setInterval(() => champHits.clear(), 60 * 1000).unref();
+  const champLimit = (ctx, max) => {
+    const n = (champHits.get(ctx.token.sub) || 0) + 1; champHits.set(ctx.token.sub, n);
+    if (n > max) throw new HttpError(429, 'resource-exhausted', 'Too many requests. Wait a minute.');
+  };
+  const champOpts = () => ({ testing: !!cfg.arenaTesting });
+  const CHAMP_ID = '(\\d{4}-\\d{2}_[a-z0-9-]{1,24})';
+  on('GET', '/v1/champ/home', 'verified', champCall(async ctx => ({ exists: true, data: await champs.home(champStore, ctx.token.sub, query(ctx).get('game') || '', now(), champOpts()) })));
+  on('GET', '/v1/champ/standings/' + CHAMP_ID + '/(bronze|silver|gold|champion)', 'verified', champCall(async ctx => ({ exists: true, data: await champs.standings(champStore, ctx.token.sub, ctx.params[0], ctx.params[1], now(), champOpts()) })));
+  on('GET', '/v1/champ/view/' + CHAMP_ID, 'verified', champCall(async ctx => ({ exists: true, data: await champs.view(champStore, ctx.token.sub, ctx.params[0], now(), champOpts()) })));
+  on('GET', '/v1/champ/history', 'verified', champCall(async ctx => ({ exists: true, data: await champs.history(champStore, ctx.token.sub, query(ctx).get('game') || '', now()) })));
+  // The player's own cabinet and entries, read through row-level security (owner rows only).
+  on('GET', '/v1/champ/me', 'verified', champCall(ctx => asPlayer(ctx, async c => {
+    const cp = (await c.query('select data from cu.champ_players where uid = cu.uid()')).rows[0]?.data || null;
+    const entries = (await c.query('select champ_id, data from cu.champ_entries where uid = cu.uid() order by champ_id desc limit 36')).rows;
+    return { exists: true, data: { ...champs.cabinetOut(cp), entries: entries.map(r => ({ champ: r.champ_id, division: r.data.division, points: r.data.points, counted: r.data.counted, wins: r.data.wins, draws: r.data.draws, losses: r.data.losses, qualified: !!r.data.qualified, place: r.data.place || null, dq: !!r.data.dq })) } };
+  })));
+  on('POST', '/v1/champ', 'verified', champCall(ctx => {
+    champLimit(ctx, 30);
+    const { op, data = {} } = ctx.body;
+    if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 2000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
+    return champs.dispatch(champStore, ctx.token.sub, op, data, now(), champOpts());
+  }));
+  // Referee tools: administrators only (cu.admins, checked by the database).
+  on('GET', '/v1/champ/admin', 'verified', champCall(ctx => asPlayer(ctx, adminOnly)
+    .then(() => champs.adminView(champStore, query(ctx).get('month') || new Date(now()).toISOString().slice(0, 7), now()))
+    .then(data => ({ exists: true, data }))));
+  on('POST', '/v1/champ/admin', 'verified', champCall(ctx => asPlayer(ctx, adminOnly).then(() => {
+    const { op, data = {} } = ctx.body;
+    if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 2000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
+    return champs.admin(champStore, ctx.token.email || ctx.token.sub, op, data, now(), champOpts());
+  })));
+  // ---- 7.3 social: friends, presence, challenges, rematch, replays (src/social-api.js) ----
+  require('./social-api').mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now });
+
   // ---- support center (7.4) ------------------------------------------------------
   // Feedback and bug reports (src/support.js). Guests can use it too: their
   // reports belong to a random key kept on their device (body.device), sent in
@@ -370,16 +423,18 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, 
     .then(() => support.adminAction(ctx.token.email || ctx.token.sub, Number(ctx.params[0]), ctx.body))));
 
   // ---- realtime --------------------------------------------------------------
-  // ?topics=arena,match:<id>,club:<id> adds public Arena notices (and the
+  // ?topics=arena,match:<id>,club:<id>,champ:<YYYY-MM> adds public Arena notices (and the
   // player's own club, members only) to the player's own.
-  const TOPIC = /^(arena|(match|club):[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/;
+  const TOPIC = /^(arena|(match|club):[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|champ:\d{4}-\d{2})$/;
   on('GET', '/v1/events', 'verified', async ctx => {
     let topics = String(new URL(ctx.req.url, 'http://x').searchParams.get('topics') || '').split(',').filter(t => TOPIC.test(t)).slice(0, 4);
     if (topics.some(t => t.startsWith('club:'))) {
       const mine = clubStore ? (await clubStore.read(clubs.path.mem(ctx.token.sub)).catch(() => null))?.club : null;
       topics = topics.filter(t => !t.startsWith('club:') || t === 'club:' + mine);
     }
-    events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin, topics });
+    // ?p= names the page the stream belongs to (7.3 presence activity; src/presence.js keeps an allow-list).
+    const page = String(new URL(ctx.req.url, 'http://x').searchParams.get('p') || '').slice(0, 40);
+    events.open(ctx.token.sub, ctx.req, ctx.res, { expiresAt: ctx.token.exp * 1000, origin: ctx.origin, topics, page });
     return undefined;
   });
 

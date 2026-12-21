@@ -21,7 +21,7 @@ const PAGES = [
   ['index.html', 'home'], ['library.html', 'play'], ['uno.html', 'play'], ['poker.html', 'play'], ['party.html', 'play'],
   ['friend.html', 'play'], ['puzzles.html', 'play'], ['tutorial.html', 'play'], ['arena.html', 'arena'],
   ['club.html', 'quests'], ['pass.html', 'quests'], ['clubs.html', 'menu'], ['review.html', 'menu'],
-  ['profile.html', 'menu'], ['settings.html', 'menu'], ['account.html', 'menu'],
+  ['profile.html', 'menu'], ['settings.html', 'menu'], ['account.html', 'menu'], ['friends.html', 'menu'], ['replay.html', 'menu'], ['championships.html', 'arena'],
   ['support.html', 'menu'], ['whats-new.html', 'menu'],
 ];
 // Every tile: where it must land, which tab is then highlighted, and an extra check on the section.
@@ -29,7 +29,7 @@ const TILES = {
   'library.html': ['play'], 'uno.html': ['play'], 'poker.html': ['play'], 'solitaire.html': [null],
   'party.html': ['play'], 'friend.html': ['play'], 'arena.html': ['arena'], 'puzzles.html': ['play'],
   'pass.html': ['quests'], 'club.html#quests': ['quests', 'quests'], 'index.html#cuDaily': ['home', 'daily'],
-  'clubs.html': ['menu'], 'arena.html#friends': ['arena', 'arenaTab'], 'arena.html#messages': ['arena', 'arenaTab'],
+  'clubs.html': ['menu'], 'championships.html': ['arena'], 'friends.html': ['menu', 'friendsTab'], 'friends.html#messages': ['menu', 'friendsTab'],
   'tutorial.html': ['play'], 'review.html': ['menu'], 'library.html#rules': [null, 'rules'], 'index.html?tour=1': [null, 'tour'],
   'club.html#shop': ['menu', 'club'], 'club.html#avatar': ['menu', 'club'], 'club.html#inventory': ['menu', 'club'],
   'club.html#achievements': ['menu', 'club'], 'settings.html': ['menu'], 'account.html': ['menu'],
@@ -195,6 +195,11 @@ async function run(browser, setup) {
       const v = await p.evaluate(() => ({ h: location.hash, on: document.querySelector('.club-tabs .on, .cu-collection-tabs .on')?.textContent || '', title: document.querySelector('h1')?.textContent || '' }));
       const word = { '#shop': /shop|laden|obchod|магазин/i, '#avatar': /avatar|аватар/i, '#inventory': /invent|sammlung|kolekc|sbírk|коллекц/i, '#achievements': /achiev|erfolg|úspěch|достижен/i }[v.h];
       ok(!word || word.test(v.on + ' ' + v.title), where, `section not shown: ${JSON.stringify(v)}`);
+    } else if (extra === 'friendsTab') {
+      await p.waitForFunction(() => !document.getElementById('frGuest')?.hidden || document.querySelector('#frTabs [aria-selected=true]'), null, { timeout: 6000 }).catch(() => {});
+      // Signed out, the page shows its sign-in card; signed in, the section named by the hash.
+      const v = await p.evaluate(() => ({ h: location.hash, on: document.querySelector('#frTabs [aria-selected=true]')?.dataset.tab || '', guest: !document.getElementById('frGuest')?.hidden }));
+      ok(v.guest || v.on === (hash || 'friends'), where, `friends section not shown: ${JSON.stringify(v)}`);
     } else if (extra === 'arenaTab') {
       const v = await p.evaluate(() => location.hash);
       ok(v === '#' + hash, where, 'arena section hash lost: ' + v);
@@ -231,8 +236,10 @@ async function run(browser, setup) {
   // Claim the daily reward: the badge and the tab dot go away.
   await p.tap('.cu-daily-claim').catch(() => {}); await sleep(800);
   await openMenu(p);
-  const after = await p.evaluate(() => ({ daily: !!document.querySelector('#cuMenu a[href="index.html#cuDaily"] .cu-menu-badge'), dot: !document.querySelector('#cuBottomNav [data-tab=menu] .cu-nav-badge').hidden }));
-  ok(!after.daily && !after.dot, where, 'daily badge still shown after claiming: ' + JSON.stringify(after));
+  // The daily badge goes; the tab dot stays only while another item still has something to claim
+  // (claiming the daily reward also gives season pass XP, which can unlock a pass reward).
+  const after = await p.evaluate(() => ({ daily: !!document.querySelector('#cuMenu a[href="index.html#cuDaily"] .cu-menu-badge'), dot: !document.querySelector('#cuBottomNav [data-tab=menu] .cu-nav-badge').hidden, other: [...document.querySelectorAll('#cuMenu a:not([href="index.html#cuDaily"]) .cu-menu-badge')].filter(b => /^\d+$/.test(b.textContent.trim())).length }));
+  ok(!after.daily && after.dot === after.other > 0, where, 'daily badge still shown after claiming: ' + JSON.stringify(after));
   await p.keyboard.press('Escape'); await sleep(350);
   // Offline: the sheet needs nothing from the network.
   await p.context().setOffline(true);
