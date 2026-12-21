@@ -580,7 +580,7 @@
       for (const [k, val] of Object.entries(v))
         if (!used.has(k) && Array.isArray(val) && val.length && val.every(isCard)) add((plugins[v.id] && plugins[v.id].labels && plugins[v.id].labels[k]) || k, val.slice(-6));
     }
-    if (v.stock) info.push(["stock", v.stock]);
+    if (v.stock && !["euchre", "bridge", "pinochle"].includes(v.id)) info.push(["stock", v.stock]);
     const o = (v.counts || []).map((n, i) => [i, n]).filter(([i]) => i !== v.seat);
     return { h: (v.hand || []).map(code), g, i: info, o, s: v.seat };
   }
