@@ -18,6 +18,11 @@
 // 10 000). The item is picked at random among the items of that rarity the player does NOT own yet, so a box
 // never gives a duplicate while that rarity still has new items. Only when every item of the rolled rarity is
 // already owned does the pull pay coins back instead (REFUND). A box whose whole pool is owned cannot be opened.
+//
+// Offline (7.5.1): draw() rolls only the rarities of one future opening. The account server hands a signed-in
+// device a few of these sealed draws while it is online; an opening made without a connection must use the
+// next one (open(..., {rarities})), so going offline can never re-roll a box. The server checks the opening
+// against its draw when the device is back online.
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -170,14 +175,27 @@
     for (const r of RARITIES) { if (x < weights[r]) return r; x -= weights[r]; }
     return RARITIES[RARITIES.length - 1];
   }
+  // The rarities of one opening of a box, one per pull, rolled with the box's odds (a sealed offline draw).
+  function draw(boxId, rand) {
+    const b = BOX[boxId];
+    return b ? b.pulls.map((w) => pick(w, rand)) : null;
+  }
+  // Whether rarities is a possible draw of the box: one known rarity per pull, each with a chance above 0.
+  function validDraw(boxId, rarities) {
+    const b = BOX[boxId];
+    return !!b && Array.isArray(rarities) && rarities.length === b.pulls.length && rarities.every((r, i) => RARITIES.includes(r) && b.pulls[i][r] > 0);
+  }
   // Open one box on the economy save s (the parsed cu-economy-v1 object; not changed). rand(n) must return a
   // uniformly random whole number from 0 to n−1. Returns {ok:true, state, results, cost, refund} where state is
   // the new save and results lists each pull as {id, rarity} (a new item) or {rarity, refund} (coins back);
-  // or {ok:false, code, message}.
-  function open(s, boxId, rand, now = 0) {
+  // or {ok:false, code, message}. opts.rarities: use these rarities (a sealed draw) instead of rolling them;
+  // opts.id: the opening's id, kept in the log entry.
+  function open(s, boxId, rand, now = 0, opts = {}) {
     const b = BOX[boxId];
     const fail = (code, message) => ({ ok: false, code, message });
     if (!b) return fail('unknown', 'This box is not available.');
+    const forced = opts && opts.rarities;
+    if (forced && !validDraw(boxId, forced)) return fail('unknown', 'This box is not available.');
     if (!s || typeof s !== 'object' || s.version !== 1) return fail('invalid', 'Your save could not be read.');
     const coins = s.coins;
     if (!Number.isSafeInteger(coins) || coins < 0) return fail('invalid', 'Invalid coin balance. Check your account save.');
@@ -186,8 +204,8 @@
     if (coins < b.price) return fail('coins', 'Not enough coins.');
     const results = [], added = [];
     let refund = 0;
-    for (const w of b.pulls) {
-      const rarity = pick(w, rand), fresh = POOLS[b.pool][rarity].filter((id) => !own.has(id));
+    for (const [i, w] of b.pulls.entries()) {
+      const rarity = forced ? forced[i] : pick(w, rand), fresh = POOLS[b.pool][rarity].filter((id) => !own.has(id));
       if (fresh.length) {
         const id = fresh[rand(fresh.length)];
         own.add(id); added.push(id); results.push({ id, rarity });
@@ -200,9 +218,9 @@
     const n = old.n && typeof old.n === 'object' && !Array.isArray(old.n) ? { ...old.n } : {};
     n[boxId] = (Number.isSafeInteger(n[boxId]) && n[boxId] >= 0 ? n[boxId] : 0) + 1;
     const log = (Array.isArray(old.log) ? old.log : []).filter((e) => e && typeof e === 'object').slice(-(LOG - 1));
-    log.push({ b: boxId, t: Number.isSafeInteger(now) ? now : 0, r: results.map((x) => (x.id ? x.id : '+' + x.refund)) });
+    log.push({ b: boxId, t: Number.isSafeInteger(now) ? now : 0, r: results.map((x) => (x.id ? x.id : '+' + x.refund)), ...(opts && typeof opts.id === 'string' ? { i: opts.id } : {}) });
     next.boxes = { ...old, v: 1, n, log };
     return { ok: true, state: next, results, cost: b.price, refund };
   }
-  return { RARITIES, COLLECTIONS, ITEMS, BY_ID, POOLS, BOXES, BOX, REFUND, ACC_BASE, progress, odds, open };
+  return { RARITIES, COLLECTIONS, ITEMS, BY_ID, POOLS, BOXES, BOX, REFUND, ACC_BASE, progress, odds, open, draw, validDraw };
 });

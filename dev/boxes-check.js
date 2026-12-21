@@ -123,6 +123,40 @@ test('equip puts each kind into its slot', () => {
   assert.ok(!B.equip('deck:x7'), 'cannot equip unowned');
 });
 
+test('7.5.1 sealed draws: open() uses the draw\'s rarities, draw() only possible rarities', () => {
+  const { E, Dt } = sandbox();
+  for (const b of Dt.BOXES) for (let i = 0; i < 200; i++) assert.ok(Dt.validDraw(b.id, Dt.draw(b.id, (n) => Math.floor(Math.random() * n))), b.id);
+  assert.ok(!Dt.validDraw('royal', ['common']), 'a royal box has no commons');
+  assert.ok(!Dt.validDraw('cards', ['rare', 'rare', 'rare']), 'the third card is Epic or better');
+  const s = E.state(); s.coins = 5000;
+  const r = Dt.open(s, 'cards', (n) => 0, 1, { rarities: ['mythic', 'legendary', 'epic'], id: 'o1' });
+  assert.strictEqual(r.results.map((x) => x.rarity).join(), 'mythic,legendary,epic');
+  assert.strictEqual(r.state.boxes.log.at(-1).i, 'o1');
+  assert.strictEqual(Dt.open(s, 'royal', (n) => 0, 1, { rarities: ['common'] }).ok, false, 'an impossible draw is refused');
+});
+
+test('7.5.1 cloud merge keeps a box opened offline on this device (coins, item, pending mark, log)', () => {
+  const w = sandbox(), { E, Dt } = w;
+  const base = E.state(); base.coins = 3000; base.history = [{ id: 'h1', date: '2099-01-01' }];
+  const local = Dt.open(base, 'mystery', (n) => 0, 5, { rarities: ['rare'], id: 'off-1' }).state;
+  local.boxes.pending = ['off-1'];
+  const remote = JSON.parse(JSON.stringify(base)); remote.coins += 100; remote.boxes = { v: 1, n: { royal: 1 }, log: [{ b: 'royal', t: 3, r: ['+100'] }], pending: ['other-device'] };
+  const items = (e) => [{ k: E.KEY, v: JSON.stringify(e) }];
+  const merged = w.CUCloud._merge3(JSON.stringify(items(base)), items(local), items(remote));
+  assert.ok(merged, 'merge succeeds');
+  const m = JSON.parse(merged.find((x) => x.k === E.KEY).v);
+  assert.strictEqual(m.coins, 3000 + 100 - 400, 'the box is paid once on top of the cloud copy');
+  assert.ok(m.owned.includes(local.owned.at(-1)), 'the item is kept');
+  assert.strictEqual(m.boxes.pending.sort().join(), 'off-1,other-device');
+  assert.strictEqual(JSON.stringify(m.boxes.n), JSON.stringify({ royal: 1, mystery: 1 }));
+  assert.strictEqual(m.boxes.log.map((e) => e.b).join(), 'royal,mystery');
+  // Confirmed by the server (mark gone from the cloud copy) after this device synced: it does not come back.
+  const synced = JSON.parse(JSON.stringify(local)), cloud = JSON.parse(JSON.stringify(local)); delete cloud.boxes.pending;
+  const again = w.CUCloud._merge3(JSON.stringify(items(synced)), items(synced), items(cloud));
+  const m2 = again ? JSON.parse(again.find((x) => x.k === E.KEY).v) : cloud;
+  assert.strictEqual(m2.boxes.pending, undefined);
+});
+
 (async () => {
   for (const [name, fn] of tests) {
     try { await fn(); passed++; console.log('ok   ' + name); } catch (e) { failures++; console.log('FAIL ' + name + '\n     ' + (e && e.stack || e).split('\n').slice(0, 3).join('\n     ')); }

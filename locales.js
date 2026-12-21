@@ -4,7 +4,7 @@
    CardLocales.t(text) translates one string; the page translator below also translates
    everything that reaches the screen (text, placeholders, tooltips, alerts and confirms). */
 (function(){if(window.CardLocales)return;
-const KEY='card-universe-app-language',V='750';
+const KEY='card-universe-app-language',V='751';
 const options=[['en','English'],['ru','Русский'],['uk','Українська'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['pl','Polski'],['cs','Čeština']];
 const names={"es":["Carlos","Miguel","Alejandro","Daniel","David"],"uk":["Іван","Дмитро","Олександр","Андрій","Максим"],"cs":["Jan","Michal","Tomáš","Petr","Martin"],"de":["Lukas","Michael","Alexander","Daniel","David"],"fr":["Jean","Michel","Alexandre","Louis","Hugo"],"pt":["João","Miguel","Alexandre","Daniel","Pedro"],"pl":["Jan","Michał","Aleksander","Piotr","Adam"],"it":["Giovanni","Michele","Alessandro","Luca","Marco"]};
 function get(){try{let x=localStorage.getItem(KEY);return options.some(a=>a[0]===x)?x:'en'}catch(e){return'en'}}
@@ -57,7 +57,11 @@ if(lang!=='en'){
  if(!S&&document.readyState==='loading'&&document.currentScript&&!document.currentScript.async&&!document.currentScript.defer){document.write('<script src="'+src+'"><\/script>');document.write('<script>window.CardLocales&&CardLocales.__boot()<\/script>')}
  else if(!S){const s=document.createElement('script');s.src=src;s.onload=()=>{load(window.CU_LANG_PACK);ready()};document.head.append(s)}
  else ready();
- wrapDialogs()}
+ wrapDialogs();
+ // 7.5.1 offline: keep this language pack for offline play right away (sw.js 'cu-keep-offline'), not only from
+ // the second visit on.
+ try{if('serviceWorker'in navigator&&window.isSecureContext)window.addEventListener('load',()=>setTimeout(()=>navigator.serviceWorker.ready.then(r=>r.active&&r.active.postMessage({type:'cu-keep-offline',files:['lang/'+lang+'.js?v='+V]})).catch(()=>{}),3000),{once:true})}catch(_){}
+}
 function mount(button,callback){if(!button)return;button.hidden=true;button.style.display='none';let select=document.getElementById(button.id+'Select');const change=()=>{const v=select.value;if(v===lang)return;set(v);location.reload()};if(select?.tagName==='SELECT'){select.value=get();select.onchange=change;return select}select=document.createElement('select');select.setAttribute('aria-label','Language');select.setAttribute('data-no-translate','');select.className='locale-picker';select.id=button.id+'Select';select.style.cssText='max-width:125px;min-width:0;font:inherit;font-size:12px;padding:8px;border-radius:8px;';for(let [v,n]of options){let o=document.createElement('option');o.value=v;o.textContent=n;select.append(o)}select.value=get();select.onchange=change;button.after(select);return select}
 window.CardLocales={get,set,t,tr,mount,names,options,lang,__boot(){if(window.CU_LANG_PACK&&!S)load(window.CU_LANG_PACK);ready()}};
 })();

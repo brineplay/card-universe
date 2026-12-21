@@ -1,3 +1,22 @@
+CARD UNIVERSE 7.5.1 — BOXES THAT ALWAYS OPEN, AND MORE WITHOUT INTERNET
+
+INSTALL: release on top of 7.5.0. One database migration runs automatically when the server starts (023_offline_boxes.sql: a new table of sealed box draws and an audit function for offline openings); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=751) and the language packs carry the new text (language pack version 751).
+
+FIXED:
+- Mystery boxes and card packs sometimes didn't open when you were signed in. Tapping Open right after the shop loaded, while the game was saving your progress, or on "Open another" showed "still connecting" or "cloud save in progress" instead. The box now waits a moment for your account and opens every time.
+- A new Legendary or Mythic item from a box no longer pops up a second "New in your collection" window over the box while it is still opening.
+
+BOXES AND PACKS WITHOUT INTERNET:
+- Signed in, you can now open mystery boxes and card packs without internet: up to 5 of each kind until you reconnect. What you find is yours right away, and it is added to your account when you're back online.
+- Fair and safe: the results of these openings are sealed by the game server in advance, while you are online. Turning the internet off, closing the app or reinstalling it can't change what you get, and every offline opening is checked and recorded by the server when you reconnect. Your coins are paid once, never twice.
+- The Boxes tab shows when you're offline and how many of each box you can still open.
+
+MORE WITHOUT INTERNET:
+- Rewards you claim without internet (daily reward, quests, badges, collections, season pass and puzzles) are kept and claimed for you as soon as you're back online.
+- Icons, profile frames, your language and the card design and card back you play with now stay available offline from the start, not only after you have seen them online.
+
+CHECKED: on a local server with a fresh database, in Chromium on phone and desktop sizes: opening right after the page loads, while saving and with "Open another" (all open); offline openings of every box kind, confirmed after reconnecting with the coins matching on the device and the server; an offline opening lost by reloading the cloud copy is added back by the server and paid once; a skipped or reused sealed draw is refused; rewards claimed offline are claimed after reconnecting; pages, icons, frames, card art and the language pack load offline.
+
 CARD UNIVERSE 7.5.0 — PLAY WITH FRIENDS NEARBY, NO INTERNET NEEDED
 
 INSTALL: release on top of 7.4.2. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=750) and the language packs carry the new text (language pack version 750). New files: nearby.js, nearby.css and qr-scan-lib.js (all cached for offline use).

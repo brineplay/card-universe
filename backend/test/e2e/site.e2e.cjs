@@ -608,3 +608,101 @@ test('Friends: invite link and QR code accepted without typing a code, find a pl
   assert.deepEqual([...a.errors, ...b.errors, ...c.errors], []);
   for (const x of [a, b, c]) await x.ctx.close();
 });
+
+// ---- 7.5.1: boxes always open, offline openings, rewards claimed offline ---------------------------------
+const tries = (page, fn, arg) => page.evaluate(fn, arg);
+test('a box opens right after the page loads, while the game is saving and on "Open another"', async () => {
+  const d = await device();
+  await register(d.page, 'e2e-box2@example.test', 'e2e password box2');
+  await waitCloud(d.page, 'saved');
+  await d.page.evaluate(() => { const E = window.CUEconomy, s = E.state(); s.coins = 50000; localStorage.setItem(E.KEY, JSON.stringify(s)); window.dispatchEvent(new CustomEvent('cu-economy-change')); });
+  await waitCloud(d.page, 'saved');
+  const results = [];
+  for (let i = 0; i < 3; i++) {
+    // 7.4.2 answered "Your account is still connecting" here: the saved sign-in is restored a moment later.
+    await d.page.goto(siteUrl + 'index.html');
+    await d.page.goto(siteUrl + 'club.html#boxes', { waitUntil: 'commit' });
+    await d.page.waitForFunction(() => window.CUBoxes, null, { timeout: 15000 });
+    results.push(await tries(d.page, async () => { const a = await window.CUBoxes.open('cards'); await new Promise(r => setTimeout(r, 280)); const b = await window.CUBoxes.open('cards'); return [a.ok || a.message, b.ok || b.message]; }));
+  }
+  // 7.4.2 answered "Cloud save in progress" while autosave was running.
+  for (const delay of [0, 0, 50, 150]) results.push(await tries(d.page, async delay => {
+    const E = window.CUEconomy, s = E.state(); s.coins += 10; localStorage.setItem(E.KEY, JSON.stringify(s)); window.dispatchEvent(new CustomEvent('cu-economy-change'));
+    await new Promise(r => setTimeout(r, delay)); const a = await window.CUBoxes.open('mystery'); return [a.ok || a.message];
+  }, delay));
+  assert.deepEqual(results.flat().filter(x => x !== true), [], 'every opening went through');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page);
+  const n = await adminQuery(database.adminUrl, 'select count(*)::int n from cu.box_opens where uid = $1', [uid]);
+  assert.equal(n.rows[0].n, 10);
+  assert.equal(await serverCoins(uid), await coins(d.page));
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close();
+});
+
+test('without internet a signed-in player opens boxes with sealed draws; the server confirms them once back online', async () => {
+  const d = await device();
+  await register(d.page, 'e2e-offline@example.test', 'e2e password offline');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page);
+  await d.page.evaluate(() => { const E = window.CUEconomy, s = E.state(); s.coins = 20000; localStorage.setItem(E.KEY, JSON.stringify(s)); window.dispatchEvent(new CustomEvent('cu-economy-change')); });
+  await d.page.goto(siteUrl + 'club.html#boxes');
+  await d.page.waitForFunction(() => JSON.parse(localStorage.getItem('cu-box-draws-v1') || 'null')?.draws?.length === 15, null, { timeout: 40000 });
+  await waitCloud(d.page, 'saved');
+  await d.ctx.setOffline(true);
+  await d.page.waitForSelector('.cbx-offline-note');
+  await d.page.click('.cbx-box-royal .cbx-open');
+  await d.page.waitForSelector('.cbx-stage.done', { timeout: 20000 });
+  await d.page.click('.cbx-stage-actions .club-btn:last-child');
+  await d.page.waitForSelector('.cbx-stage', { state: 'detached' });
+  const second = await d.page.evaluate(() => window.CUBoxes.open('cards'));
+  assert.ok(second.ok && second.offline, JSON.stringify(second));
+  const dev = await d.page.evaluate(() => ({ ledger: JSON.parse(localStorage.getItem('cu-box-offline-v1')), econ: window.CUEconomy.state(), left: window.CUBoxes.offlineLeft('royal') }));
+  assert.equal(dev.ledger.length, 2);
+  assert.equal(dev.econ.boxes.pending.length, 2);
+  assert.equal(dev.left, 4);
+  // The draws decide the rarities: the device cannot pick another result.
+  const draws = JSON.parse(await d.page.evaluate(() => localStorage.getItem('cu-box-draws-v1'))).draws;
+  for (const x of dev.ledger) assert.deepEqual(x.results.map(r => r.rarity), draws.find(dr => dr.id === x.draw).rarities);
+  // A reloaded cloud copy drops one opening from the device: the server adds it back when it confirms it.
+  const lost = await d.page.evaluate(() => localStorage.getItem('cu-economy-v1'));
+  const third = await d.page.evaluate(() => window.CUBoxes.open('mystery'));
+  assert.ok(third.ok && third.offline);
+  await d.page.evaluate(v => localStorage.setItem('cu-economy-v1', v), lost);
+  await d.ctx.setOffline(false);
+  await d.page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await d.page.waitForFunction(() => !(JSON.parse(localStorage.getItem('cu-box-offline-v1') || '[]').length), null, { timeout: 60000 });
+  await waitCloud(d.page, 'saved');
+  const opens = (await adminQuery(database.adminUrl, "select result from cu.box_opens where uid = $1 and (result->>'offline')::boolean", [uid])).rows;
+  assert.equal(opens.length, 3);
+  assert.equal(opens.filter(x => x.result.applied).length, 1, 'only the lost opening was applied by the server');
+  const expect = dev.econ.coins - 400 + (third.refund || 0);
+  assert.equal(await coins(d.page), expect, 'every box paid exactly once');
+  assert.equal(await serverReaches(uid, expect), expect);
+  assert.equal(await d.page.evaluate(() => window.CUEconomy.state().boxes.pending), undefined);
+  const audit = await adminQuery(database.adminUrl, "select count(*)::int n from cu.economy_audit where subject_uid = $1 and kind = 'box-opened-offline'", [uid]);
+  assert.equal(audit.rows[0].n, 3);
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close();
+});
+
+test('a reward claimed without internet is claimed once the player is back online', async () => {
+  const d = await device();
+  await register(d.page, 'e2e-reward-offline@example.test', 'e2e password reward');
+  await d.page.goto(siteUrl + 'index.html');
+  await waitCloud(d.page, 'saved');
+  const uid = await uidOf(d.page), before = await coins(d.page);
+  await d.ctx.setOffline(true);
+  await d.page.click('.cu-daily-claim');
+  await d.page.waitForFunction(() => /back online/.test(document.getElementById('cuDaily').innerText));
+  await d.page.click('.cu-daily-claim');
+  assert.equal(await d.page.evaluate(() => JSON.parse(localStorage.getItem('cu-reward-queue-v1')).length), 1, 'kept once');
+  await d.ctx.setOffline(false);
+  await d.page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await d.page.waitForFunction(b => window.CUEconomy.state().coins > b, before, { timeout: 40000 });
+  const after = await coins(d.page);
+  assert.equal(await serverReaches(uid, after), after);
+  assert.equal(await d.page.evaluate(() => window.CUEconomy.loginInfo().claimed), true);
+  assert.deepEqual(d.errors, []);
+  await d.ctx.close();
+});

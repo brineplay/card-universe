@@ -30,6 +30,9 @@
 .cbx-got i{width:7px;height:7px;border-radius:2px;transform:rotate(45deg);background:var(--rar)}
 .cbx-refund{color:#f3d27a;font-weight:700;font-size:13.5px}
 .cbx-foot{text-align:center;font-size:12.5px}
+/* 7.5.1 without internet: a note above the boxes and how many of each can still be opened on this device */
+.cbx-offline-note{margin:0 0 12px!important;padding:10px 14px!important;font-size:13px;border-color:#62b0ff66!important;background:linear-gradient(#62b0ff14,#62b0ff08)!important}
+.cbx-offline-left{font-size:12px!important;color:#9cc9ff;margin:8px 0 0!important}
 @media (max-width:430px){.cbx-card{grid-template-columns:104px 1fr;gap:10px;padding:12px}.cbx-card-art{height:126px}.cbx-card-art .cu-box-svg{width:104px}.cbx-card h3{font-size:17.5px}}
 
 /* odds and items sheet */

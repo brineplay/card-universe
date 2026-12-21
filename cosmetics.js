@@ -206,3 +206,25 @@ document.addEventListener?.('DOMContentLoaded',apply,{once:true});
 document.addEventListener?.('error',e=>{const target=e.target;if(target?.classList?.contains('cu-atlas')){const art=target.closest('.cu-card-art');art?.parentElement?.classList.remove('cu-skinned');art?.remove()}},true);
 window.addEventListener('cu-cloud-status',e=>{if(e.detail?.kind==='saved')apply()});
 })();
+// 7.5.1 offline: ask the service worker (sw.js, 'cu-keep-offline') to keep the card art of the deck and the
+// card back you play with, so your cards look the same without internet. Other art is kept once it has shown.
+(()=>{
+const E=window.CUEconomy,ART=window.CUArt;
+if(!E||!ART||!('serviceWorker'in navigator)||!window.isSecureContext)return;
+let last='',timer=0;
+function files(){
+ const s=E.read(),eq=s.equip||{},out=new Set();
+ const deck=ART[eq.deck],back=ART[eq.back];
+ if(deck)for(const v of Object.values(deck))out.add(v[0]);
+ if(back)for(const [k,v] of Object.entries(back))if(/back/.test(k))out.add(v[0]);
+ return [...out].sort();
+}
+function send(){
+ let list;try{list=files()}catch(_){return}
+ const key=list.join(',');if(!list.length||key===last)return;
+ navigator.serviceWorker.ready.then(r=>{if(r.active){r.active.postMessage({type:'cu-keep-offline',files:list});last=key}}).catch(()=>{});
+}
+const later=()=>{clearTimeout(timer);timer=setTimeout(()=>(window.requestIdleCallback||setTimeout)(send),4000)};
+window.addEventListener('cu-economy-change',later);
+if(document.readyState==='complete')later();else window.addEventListener('load',later,{once:true});
+})();

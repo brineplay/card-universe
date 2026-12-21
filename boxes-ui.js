@@ -13,6 +13,7 @@
   const RAR = { common: ['Common', 'Обычный'], rare: ['Rare', 'Редкий'], epic: ['Epic', 'Эпический'], legendary: ['Legendary', 'Легендарный'], mythic: ['Mythic', 'Мифический'] };
   const RCOL = { common: '#b5bdc0', rare: '#62b0ff', epic: '#c38bff', legendary: '#f5d06e', mythic: '#ff6178' };
   const KIND = { deck: ['Card design', 'Дизайн карт'], back: ['Card back', 'Рубашка'], table: ['Table', 'Стол'], frame: ['Profile frame', 'Рамка профиля'], banner: ['Profile banner', 'Баннер профиля'], title: ['Title', 'Титул'], part: ['Avatar accessory', 'Аксессуар аватара'] };
+  const isOffline = () => navigator.onLine === false || (window.CUCloud && window.CUCloud.state && window.CUCloud.state.kind === 'offline');
   const rarityName = (r) => T(...(RAR[r] || RAR.common));
   const badge = (r) => `<span class="cu-rarity-badge cu-rarity-${r}">${esc(rarityName(r))}</span>`;
   const pct = (p) => { const v = p * 100; return (v >= 10 || Number.isInteger(v) ? v.toFixed(v % 1 ? 1 : 0) : v.toFixed(v < 1 ? 2 : 1)).replace(/\.0+$/, '') + '%'; };
@@ -72,6 +73,17 @@
     const wrap = document.createElement('section');
     wrap.className = 'cbx-tab';
     wrap.innerHTML = `<div class="club-panel cbx-intro"><h2>✨ ${esc(T('Mystery boxes & card packs', 'Таинственные шкатулки и наборы карт'))}</h2><p>${esc(T('Exclusive designs you can’t buy in the shop: 136 items from 8 new collections. Every box shows its odds, and you never get an item you already own while new ones of that rarity are left.', 'Эксклюзивные дизайны, которых нет в магазине: 136 предметов из 8 новых коллекций. У каждой шкатулки указаны шансы, и вы не получите то, что у вас уже есть, пока остались новые предметы той же редкости.'))}</p></div>`;
+    // 7.5.1: without internet a signed-in account opens with the draws kept on this device (offlineLeft).
+    const offline = isOffline(), signedIn = offline && B.offlineLeft && B.offlineLeft(B.boxes[0].id) !== null;
+    if (offline) {
+      const note = document.createElement('p');
+      note.className = 'club-panel cbx-offline-note';
+      note.setAttribute('role', 'status');
+      note.textContent = signedIn
+        ? T('No internet: you can still open boxes and packs. What you find is yours right away and is added to your account when you’re back online.', 'Нет интернета: шкатулки и наборы всё равно можно открывать. Найденное сразу ваше и попадёт в аккаунт, когда интернет вернётся.')
+        : T('No internet: boxes and packs still open on this device.', 'Нет интернета: шкатулки и наборы всё равно открываются на этом устройстве.');
+      wrap.append(note);
+    }
     const grid = document.createElement('div');
     grid.className = 'cbx-grid';
     for (const b of B.boxes) {
@@ -86,6 +98,14 @@
       go.type = 'button';
       if (p.complete) { go.textContent = T('Collection complete ✓', 'Коллекция собрана ✓'); go.disabled = true; }
       else { go.innerHTML = `${esc(T('Open', 'Открыть'))} · ${money(b.price)} 🪙`; go.disabled = s.coins < b.price; if (go.disabled) go.title = T('Not enough coins', 'Недостаточно монет'); }
+      const left = signedIn ? B.offlineLeft(b.id) : null;
+      if (left !== null && !p.complete) {
+        const chip = document.createElement('p');
+        chip.className = 'cbx-offline-left';
+        chip.textContent = '📴 ' + (left ? T(`Without internet: ${left} left`, `Без интернета: осталось ${left}`) : T('Connect to the internet to open more', 'Подключитесь к интернету, чтобы открыть ещё'));
+        if (!left) go.disabled = true;
+        card.querySelector('.cbx-card-body').append(chip);
+      }
       go.onclick = () => start(b.id, go);
       const info = document.createElement('button');
       info.className = 'club-btn cbx-info';
@@ -141,6 +161,7 @@
 <table class="cbx-table"><thead><tr><th>${esc(T('Rarity', 'Редкость'))}</th><th>${esc(T('Chance', 'Шанс'))}</th><th>${esc(T('Collected', 'Собрано'))}</th><th>${esc(T('Coins back', 'Возврат'))}</th></tr></thead><tbody>${rows}</tbody></table>
 <p class="cbx-rule">🛡️ ${esc(T('No duplicates: you always get an item you don’t own yet from the rarity you roll. Only when you already own every item of that rarity do you get the coins back shown above instead.', 'Без повторов: вы всегда получаете предмет выпавшей редкости, которого у вас ещё нет. Только если у вас уже есть все предметы этой редкости, вместо него возвращаются монеты, указанные выше.'))}</p>
 <p class="cbx-rule">🔒 ${esc(T('Signed in, the box is opened on the game server and saved to your account at once, so it can’t be opened twice or rolled again.', 'Если вы вошли в аккаунт, шкатулка открывается на сервере игры и сразу сохраняется в аккаунте: её нельзя открыть дважды или перевыбрать результат.'))}</p>
+<p class="cbx-rule">📴 ${esc(T('Without internet, a signed-in account opens boxes with results the game server sealed in advance, so going offline can’t change what you get.', 'Без интернета аккаунт открывает шкатулки с результатами, заранее запечатанными сервером игры, поэтому отключение интернета не меняет то, что выпадет.'))}</p>
 ${groups}`);
     d.querySelector('.cbx-x').onclick = () => d.close();
   }
@@ -164,7 +185,14 @@ ${groups}`);
       ctx.render();
       return;
     }
-    stage.reveal(r);
+    // A drawing problem must never leave the stage up (it would block every later opening): the box is
+    // opened and saved at this point, so close the stage and say so.
+    try { await stage.reveal(r); }
+    catch (e) {
+      stage.close();
+      ctx.toast(T('Opened! Find your new items in your collection.', 'Открыто! Новые предметы — в вашей коллекции.'));
+      ctx.render();
+    }
   }
   // The full-screen stage. Phases: the box drops in and shakes (while the server answers), glows in the colour of
   // the best rarity, bursts open, then the item (or the three cards of a pack) is revealed.
@@ -219,7 +247,8 @@ ${groups}`);
       await wait(450);
       el.classList.add('done');
       const coinsBack = r.refund ? ` · +${money(r.refund)} 🪙 ${T('back', 'возврат')}` : '';
-      el.querySelector('.cbx-status').textContent = (r.results.filter((x) => x.id).length ? T('Added to your collection', 'Добавлено в коллекцию') : '') + coinsBack;
+      el.querySelector('.cbx-status').textContent = (r.results.filter((x) => x.id).length ? T('Added to your collection', 'Добавлено в коллекцию') : '') + coinsBack
+        + (r.offline ? ' · ' + T('Saved on this device until you’re back online', 'Сохранено на устройстве до подключения к интернету') : '');
       // Actions: equip (one item), open another, done.
       const acts = el.querySelector('.cbx-stage-actions');
       const btn = (label, cls, fn) => { const x = document.createElement('button'); x.type = 'button'; x.className = cls; x.innerHTML = label; x.onclick = fn; acts.append(x); return x; };
@@ -247,5 +276,9 @@ ${groups}`);
     return { ready: calm ? Promise.resolve() : new Promise((res) => setTimeout(res, 700)), reveal, close };
   }
 
+  // The offline note and counts follow the connection while the tab is open.
+  const refresh = () => { if (!opening && document.querySelector('.cbx-tab')) ctx.render(); };
+  window.addEventListener('online', refresh);
+  window.addEventListener('offline', refresh);
   window.CUBoxesUI = { render, sheet, open: start, art, boxSvg };
 })();
