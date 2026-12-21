@@ -50,7 +50,7 @@
     store.set(UNREAD, JSON.stringify({ n, has: rows.length > 0, at: Date.now() }));
     const b = $('spUnread');
     b.hidden = !n; b.textContent = n ? String(n) : '';
-    b.setAttribute('aria-label', n ? t('{0} new replies').replace('{0}', n) : '');
+    b.setAttribute('aria-label', n ? t('New replies') + ': ' + n : '');
   }
 
   // ---- device info: short, readable, and shown to the player before it is sent ------
@@ -87,10 +87,11 @@
   const PAGE = fromPage();
   function deviceInfo() {
     const ua = navigator.userAgent || '';
-    const coarse = matchMedia('(pointer: coarse)').matches, short = Math.min(screen.width || innerWidth, screen.height || innerHeight);
+    const touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0, short = Math.min(screen.width || innerWidth, screen.height || innerHeight);
+    const kind = /iPad|Tablet/.test(ua) || (/Android/.test(ua) && !/Mobile/.test(ua)) ? 'tablet' : /Mobi|iPhone|iPod/.test(ua) ? 'phone' : touch ? (short < 600 ? 'phone' : 'tablet') : 'desktop';
     const info = {
       app: appVersion(), browser: browserName(ua), os: systemName(ua),
-      device: coarse ? (short < 600 ? 'phone' : 'tablet') : 'desktop',
+      device: kind,
       screen: innerWidth + '×' + innerHeight,
       page: PAGE, lang: (window.CardLocales?.get?.() || document.documentElement.lang || 'en').slice(0, 5),
       mode: matchMedia('(display-mode: standalone)').matches || navigator.standalone ? 'installed' : 'browser',

@@ -22,6 +22,7 @@ const PAGES = [
   ['friend.html', 'play'], ['puzzles.html', 'play'], ['tutorial.html', 'play'], ['arena.html', 'arena'],
   ['club.html', 'quests'], ['pass.html', 'quests'], ['clubs.html', 'menu'], ['review.html', 'menu'],
   ['profile.html', 'menu'], ['settings.html', 'menu'], ['account.html', 'menu'],
+  ['support.html', 'menu'], ['whats-new.html', 'menu'],
 ];
 // Every tile: where it must land, which tab is then highlighted, and an extra check on the section.
 const TILES = {
@@ -33,6 +34,7 @@ const TILES = {
   'club.html#shop': ['menu', 'club'], 'club.html#avatar': ['menu', 'club'], 'club.html#inventory': ['menu', 'club'],
   'club.html#achievements': ['menu', 'club'], 'settings.html': ['menu'], 'account.html': ['menu'],
   'profile.html': ['menu'], // the profile card at the top of the sheet
+  'support.html': ['menu'], 'whats-new.html': ['menu'],
 };
 
 let failures = 0, checks = 0;
