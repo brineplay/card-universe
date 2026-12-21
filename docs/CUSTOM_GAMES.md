@@ -18,7 +18,8 @@ Custom games are just for fun. They are never ranked.
 ## What can be changed
 
 Every base game has a turn timer (off, 15, 30, 60 or 90 seconds; Speed has no turns) and the fewest and most
-players. Bots fill empty seats.
+players. Bots fill empty seats. In a party room the custom game's timer replaces the room's turn timer
+setting, which is locked while a custom game is chosen. When the timer runs out, the app plays a move for the player.
 
 | Base | Options |
 | --- | --- |
@@ -100,7 +101,7 @@ A game without a rules object takes exactly the old code path, so standard games
 - `node --test dev/custom-check.cjs`: validation, share codes, saved games and their merge, the deal for every
   base, every option changing the game, random valid rules played to the end by every bot level
   (`CUSTOM_N=300` for the long run), and the Arena engine copy.
-- `node dev/custom-e2e.cjs [editor|shared|library|solo|party|lang]`: the editor on a phone, a shared link, the
-  library panel, each base game played solo with bots to the result and the reward, an online room with a guest
-  and a bot, and the new screens in Russian, Ukrainian and German. Serve the repo on port 8080 and run
+- `node dev/custom-e2e.cjs [editor|shared|library|solo|party|timer|lang]`: the editor on a phone, a shared link,
+  the library panel, each base game played solo with bots to the result and the reward, an online room with a guest
+  and a bot, the custom turn timer, and the new screens in Russian, Ukrainian and German. Serve the repo on port 8080 and run
   `node dev/peer-server.cjs` first.

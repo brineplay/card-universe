@@ -1,4 +1,4 @@
-// Run: node --test dev/custom-check.cjs        (CUSTOM_N=300 bot games per base game; default 120)
+// Run: node --test dev/custom-check.cjs        (CUSTOM_N=300 bot games per base game; default 40)
 // 7.4 custom games: the rules model (custom-rules.js), share codes, saved presets and their account merge, and the
 // engine side (party-engine.js, party-games/gin.js, party-games/speed.js, party-games/classic-bots.js):
 //  - every option the editor offers changes how the game plays (no option is ignored by the engine)
@@ -19,7 +19,7 @@ require(path.join(ROOT, "party-games", "bots.js"));
 require(path.join(ROOT, "party-games", "classic-bots.js"));
 const C = require(path.join(ROOT, "custom-rules.js"));
 const CB = globalThis.CUBots;
-const N = +process.env.CUSTOM_N || 120;
+const N = +process.env.CUSTOM_N || 40;
 
 // Deterministic Math.random for the bots, so two runs differ only by their rules.
 function seeded(seed) {

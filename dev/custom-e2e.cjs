@@ -1,5 +1,5 @@
 // 7.4 custom games in the browser (Playwright). Serve the repo (BASE, default http://127.0.0.1:8080) and run
-// dev/peer-server.cjs (port 9000) first. Usage: node dev/custom-e2e.cjs [editor|shared|library|solo|party|lang ...]
+// dev/peer-server.cjs (port 9000) first. Usage: node dev/custom-e2e.cjs [editor|shared|library|solo|party|timer|lang ...]
 // SHOTS=<dir> keeps screenshots (default dev/out).
 //  editor  - custom.html on a phone: make a game, see a rules error, fix it, save, rename, copy, delete, share dialog
 //  shared  - a friend opens a share link: rules shown, Save, Edit a copy; a broken link explains itself
@@ -8,6 +8,7 @@
 //            the custom strip shows, the result pays the flat custom reward and nothing else is recorded
 //  party   - an online room: the host picks a custom game from the Custom filter (share code), a guest joins,
 //            a bot fills the third seat, the game is played to the end on both devices; championships refuse it
+//  timer   - a custom turn timer counts down and plays a move for a player who waits too long
 //  lang    - the editor and a custom match in ru, uk and de: no English left in the new screens
 "use strict";
 const fs = require("fs"),
@@ -285,6 +286,7 @@ async function party(browser) {
   // a bot fills the seat
   await host.click("#backLobby");
   await sleep(300);
+  ok("party: the room's turn timer gives way to the custom game's", await host.$eval("#turnSeconds", (e) => e.disabled));
   await host.evaluate(() => {
     const r = document.getElementById("botCount");
     r.value = 1;
@@ -322,6 +324,29 @@ async function party(browser) {
   ok("party: no page errors", !host.errors.length && !guest.errors.length, [...host.errors, ...guest.errors].slice(0, 3).join(" ; "));
   await host.context().close();
   await guest.context().close();
+}
+
+async function timer(browser) {
+  const p = await newPage(browser, "timer", phone);
+  await p.addInitScript(quiet);
+  const rules = C.normalize({ base: "eights", name: "Hurry up", timer: 15, max: 2 });
+  await p.goto(BASE + "/party.html?solo=1&custom=" + C.encode(rules));
+  await p.waitForSelector("#directStart");
+  await p.click("#directStart");
+  await waitFor(async () => (await screen(p)) === "match", 15000);
+  const hand = () => p.$$eval("#friendHand .legal, #friendHand button, #friendHand .card", (a) => a.map((e) => e.textContent).join("|")).catch(() => "");
+  await waitFor(async () => /Your turn/.test(await p.textContent(".party-app").catch(() => "")), 20000);
+  const clock = await waitFor(async () => {
+    const t = await p.textContent("#turnClock").catch(() => "");
+    return /\d/.test(t) && t;
+  }, 5000).catch(() => "");
+  const secs = +(clock.match(/\d+/) || [99])[0];
+  ok("timer: the custom 15-second clock runs on your turn", secs > 0 && secs <= 15, clock);
+  const before = await hand();
+  await sleep(18000);
+  ok("timer: the app plays for a player who waits", (await hand()) !== before);
+  ok("timer: no page errors", !p.errors.length, p.errors.slice(0, 3).join(" ; "));
+  await p.context().close();
 }
 
 async function lang(browser) {
@@ -380,6 +405,7 @@ async function lang(browser) {
     if (run("library")) await library(browser);
     if (run("solo")) await solo(browser);
     if (run("party")) await party(browser);
+    if (run("timer")) await timer(browser);
     if (run("lang")) await lang(browser);
   } catch (e) {
     failures++;
