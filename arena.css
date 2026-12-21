@@ -49,3 +49,15 @@ html body .arena button.ar-name.ar-name{all:unset;cursor:pointer;font-weight:800
 .ar-champion{font-weight:800;color:#f3dba3}
 .ar-profile .ar-statgrid b{font-size:19px;overflow-wrap:anywhere}
 .ar-profile-club{display:flex;align-items:center;gap:12px;margin:12px 0 4px;padding:10px 12px;border-radius:14px;background:#14231c;border:1px solid #3c5445;color:inherit;text-decoration:none}.ar-profile-club span[data-user-text]{display:block;font-weight:800;color:#f3dfa6;overflow-wrap:anywhere}.ar-profile-club small{display:block;color:#b9cbbd;font-size:12px;margin-top:2px}.ar-profile-club:hover{border-color:#c9a95e}
+
+/* 7.6.1: a guest sees what the Arena is and how to start, instead of a bare "Online play" box with "Try again". */
+#arLocked .ar-gate-guest{display:none}#arLocked.ar-guest .ar-gate-guest{display:revert}#arLocked.ar-guest .ar-gate-other{display:none}
+#arLocked.ar-guest{text-align:center;padding:22px 17px;background:radial-gradient(120% 80% at 50% 0,#3a3a1f 0,#192b23 60%)}
+#arLocked.ar-guest .ar-gate-art{display:flex;justify-content:center;align-items:flex-end;gap:6px;font-size:40px;line-height:1}
+#arLocked.ar-guest .ar-gate-art span:nth-child(2){font-size:58px}
+#arLocked.ar-guest h2{font-size:22px;margin:0;color:#f3dc9f}
+#arLocked.ar-guest .ar-gate-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;text-align:left}
+#arLocked.ar-guest .ar-gate-list li{display:flex;gap:10px;align-items:center;background:#ffffff0a;border:1px solid #ffffff14;border-radius:13px;padding:10px 12px;font-size:14px;line-height:1.35}
+#arLocked.ar-guest .ar-gate-main{background:linear-gradient(#f2d790,#d9b45e);color:#1d2219;border-color:#f2d790;display:block}
+#arLocked.ar-guest .ar-gate-note{margin:4px 0 -6px;font-size:12px}
+#arLocked.ar-guest .ar-gate-alt{display:grid;grid-template-columns:1fr 1fr;gap:10px}

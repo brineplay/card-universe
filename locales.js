@@ -7,7 +7,10 @@
 const KEY='card-universe-app-language',V='751';
 const options=[['en','English'],['ru','Русский'],['uk','Українська'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['pl','Polski'],['cs','Čeština']];
 const names={"es":["Carlos","Miguel","Alejandro","Daniel","David"],"uk":["Іван","Дмитро","Олександр","Андрій","Максим"],"cs":["Jan","Michal","Tomáš","Petr","Martin"],"de":["Lukas","Michael","Alexander","Daniel","David"],"fr":["Jean","Michel","Alexandre","Louis","Hugo"],"pt":["João","Miguel","Alexandre","Daniel","Pedro"],"pl":["Jan","Michał","Aleksander","Piotr","Adam"],"it":["Giovanni","Michele","Alessandro","Luca","Marco"]};
-function get(){try{let x=localStorage.getItem(KEY);return options.some(a=>a[0]===x)?x:'en'}catch(e){return'en'}}
+// 7.6.1: a first visit opens in the phone's or computer's language when the game has it (English otherwise),
+// like other mobile games, instead of always starting in English. The choice is saved, so it stays until changed.
+function detect(){try{for(const l of navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'']){const c=String(l).toLowerCase().split(/[-_]/)[0],m=c==='be'||c==='kk'?'ru':c;if(options.some(a=>a[0]===m))return m}}catch(e){}return'en'}
+function get(){try{let x=localStorage.getItem(KEY);if(options.some(a=>a[0]===x))return x;if(x===null){const d=detect();if(d!=='en')set(d);return d}return'en'}catch(e){return'en'}}
 function set(x){try{localStorage.setItem(KEY,x);localStorage.setItem('card-universe-rules-language',x==='ru'?'ru':'en')}catch(e){}}
 const lang=get();try{document.documentElement.lang=lang}catch(e){}
 let S=null,N=null,P=[],cache=new Map(),plural=null;
