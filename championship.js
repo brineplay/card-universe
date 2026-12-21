@@ -428,7 +428,7 @@
     const owns = id => { try { return !!(s && E.owns(s, id)); } catch (_) { return false; } };
     const titles = TITLES.map(([id, name, how]) => {
       const x = E?.byId?.[id], has = owns(id);
-      return `<li class="ch-title-row${has ? ' got' : ''}"><span class="ch-title-art">${window.CUPassArt?.titleHtml && x ? window.CUPassArt.titleHtml(id.slice(6)) : esc(t(name))}</span><small>${esc(t(how))}</small><b>${has ? '✓ ' + esc(t('Owned')) : '🔒'}</b></li>`;
+      return `<li class="ch-title-row${has ? ' got' : ''}"><span class="ch-title-art">${window.CUPassArt?.titleHtml && x ? window.CUPassArt.titleHtml(id.slice(6)) : esc(t(name))}</span><small>${esc(t(how))}${x && window.CURarity ? ' ' + window.CURarity.badge(x, { short: true }) : ''}</small><b>${has ? '✓ ' + esc(t('Owned')) : '🔒'}</b></li>`;
     }).join('');
     const entries = (mine.entries || []).slice(0, 12).map(e => {
       const [m, g] = [e.champ.slice(0, 7), e.champ.slice(8)];
