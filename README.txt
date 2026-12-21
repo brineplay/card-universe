@@ -1,3 +1,21 @@
+CARD UNIVERSE 7.4.2 — MYSTERY BOXES AND CARD PACKS
+
+INSTALL: release on top of 7.4.1. One database migration runs automatically when the server starts (018_mystery_boxes.sql: a new table of box openings and an audit entry for each one); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=742) and the language packs carry the new text (language pack version 742).
+
+MYSTERY BOXES AND CARD PACKS:
+- A new "Boxes & packs" tab opens the shop. Every box is paid with coins only, never real money.
+- Mystery Box (400 coins): one exclusive table, avatar frame, profile banner, title or avatar accessory.
+- Royal Box (1,000 coins): one exclusive item, always Rare or better, with much better odds for Legendary and Mythic.
+- Card Pack (600 coins): three cards, new card designs and card backs. The third card is always Epic or better.
+- 136 new exclusive items in 8 collections: Lucky Clover, Clockwork, Thunder Rush, Moonlit Masquerade, Royal Hearts, Phoenix Plume, Crystal Cavern and Starlit Compass. They can't be bought in the shop; you only get them from boxes and packs.
+- Clear odds: every box shows the exact chance of each rarity, your collection progress and the coins you get back.
+- No duplicates: you always get an item you don't own yet from the rarity you roll. Once you own every item of that rarity, you get coins back instead (60 to 500). A box whose collection is complete can't be opened.
+- An opening animation made for phones: the box shakes, bursts open in the color of its best rarity and reveals your items. Tap to skip; calm when your device or the app asks for less motion. Equip a new item right from the result.
+- Box titles and banners show to other players at party seats and in the Arena, like season ones.
+
+FAIR AND SAFE:
+- Signed in, the box is rolled on the game server and saved to your account in one step. A box can't be opened twice, re-rolled or paid twice, even if the connection drops.
+
 CARD UNIVERSE 7.4.1 — ONLINE PARTY FIX
 
 INSTALL: release on top of 7.4.0, or straight from 7.1.5 together with 7.2.0, 7.3.0 and 7.4.0 (their database migrations run automatically when the server starts). No new migration, no new server settings and no paid services. Asset versions are bumped (?v=741).

@@ -113,8 +113,8 @@ body.cbx-locked{overflow:hidden}
 .cbx-cards-row.pack .cbx-front .cbx-art .cu-preview-card{width:clamp(30px,11vw,54px)}
 .cbx-front .cbx-art .cu-preview-card:only-child{width:42%}
 .cbx-cards-row.pack .cbx-front .cbx-art .cu-preview-card:only-child{width:64%}
-.cbx-front .cbx-frame .cu-portrait{width:min(130px,70%)}
-.cbx-cards-row.pack .cbx-front .cbx-frame .cu-portrait{width:80%}
+.cbx-front .cbx-frame .cu-portrait{width:min(130px,70%);height:auto;max-height:92%}
+.cbx-cards-row.pack .cbx-front .cbx-frame .cu-portrait{width:80%;height:auto}
 .cbx-meta{display:grid;gap:3px;justify-items:center;text-align:center;padding:10px 10px 12px;position:relative}
 .cbx-meta b{font-size:17px;line-height:1.2}
 .cbx-meta small{font-size:12px;opacity:.78}

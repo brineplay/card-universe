@@ -81,6 +81,11 @@ test('every collection item renders (cards, backs, tables, frames, banners, titl
   assert.ok(w.CUCosmetics.frame('x2-1').includes('cu-season-frame'));
   assert.strictEqual(w.CUCosmetics.material('x3-1').key, 'x3-1');
   assert.ok(w.CUAvatar.portrait(E.read().avatar, 'x4-2').includes('cu-season-frame'));
+  // Other players see box titles and banners too (party seats, Arena rows).
+  const lk = w.CUCosmetics.cleanLook({ title: 'x3-4', banner: 'x8-1' });
+  assert.ok(lk && lk.title === 'x3-4' && lk.banner === 'x8-1', 'box look is kept');
+  assert.ok(w.CUCosmetics.titleChip('x3-4').includes('cu-title-chip'));
+  wellFormed(w.CUCosmetics.bannerArt('x8-1'), 'look banner');
 });
 
 test('local opening: charges once, no duplicates, rarity refunds, complete box refused', async () => {

@@ -29,7 +29,7 @@ const rank=n=>LADDER.find(([min])=>n>=min)[1];
 const cleanName=n=>typeof n==='string'?n.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g,'').replace(/\s+/g,' ').trim().slice(0,24):'';
 const nameOf=(u,p)=>cleanName(p?.name)||aliasFor(u);
 // 7.4: the season-pass title and banner a player shows (ids like 's3-2'; the client sends only what it owns).
-const cleanLook=x=>{if(!x||typeof x!=='object'||Array.isArray(x))return null;const o={};if(typeof x.title==='string'&&/^s\d{1,4}-[1-4]$/.test(x.title))o.title=x.title;if(typeof x.banner==='string'&&/^s\d{1,4}-[123]$/.test(x.banner))o.banner=x.banner;return o.title||o.banner?o:null};
+const cleanLook=x=>{if(!x||typeof x!=='object'||Array.isArray(x))return null;const o={};if(typeof x.title==='string'&&/^(?:s\d{1,4}|x\d{1,3})-[1-4]$/.test(x.title))o.title=x.title;if(typeof x.banner==='string'&&/^(?:s\d{1,4}|x\d{1,3})-[123]$/.test(x.banner))o.banner=x.banner;return o.title||o.banner?o:null};
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
 function check(x,msg,code){if(!x)fail(msg,code)}
 // Phone notifications (src/push.js): queued with the change that causes them; the in-memory test store has none.

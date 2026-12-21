@@ -88,7 +88,7 @@
     const t = of(x);
     return t === 'legendary' || t === 'mythic' ? `<i class="cu-rar-fx" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></i>` : '';
   };
-  const frameClass = (x) => 'cu-rar-frame cu-rarity-' + (typeof x === 'string' && !E.byId[x] && /^(s\d+-\d|\d+)$/.test(x) ? slot('frame', x) : of(x));
+  const frameClass = (x) => 'cu-rar-frame cu-rarity-' + (typeof x === 'string' && !E.byId[x] && /^(s\d+-\d|x\d{1,3}-\d|\d+)$/.test(x) ? slot('frame', x) : of(x));
   // Add tile classes and the sparkle layer to an existing element (other modules' item tiles).
   function decorate(el, x) {
     if (!el || !el.classList) return el;
