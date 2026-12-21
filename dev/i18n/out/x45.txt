@@ -1,0 +1,420 @@
+#Nearby · no internet
+ru	Рядом · без интернета
+uk	Поруч · без інтернету
+es	Cerca · sin internet
+pt	Por perto · sem internet
+fr	À proximité · sans internet
+de	In der Nähe · ohne Internet
+it	Vicino · senza internet
+pl	W pobliżu · bez internetu
+cs	Poblíž · bez internetu
+#Play on phones next to each other with no internet: join the same Wi-Fi, or turn on a hotspot on one phone and join it with the others. You connect by scanning QR codes.
+ru	Играйте на телефонах рядом без интернета: подключитесь к одной сети Wi-Fi или включите точку доступа на одном телефоне и подключите к ней остальные. Подключение — сканированием QR-кодов.
+uk	Грайте на телефонах поруч без інтернету: підключіться до однієї мережі Wi-Fi або увімкніть точку доступу на одному телефоні й підключіть до неї інші. Підключення — скануванням QR-кодів.
+es	Jugad con los móviles uno al lado del otro sin internet: conectaos a la misma wifi o activad un punto de acceso en un móvil y conectad los demás. Os conectáis escaneando códigos QR.
+pt	Joguem em celulares lado a lado sem internet: entrem na mesma rede Wi-Fi ou ativem o roteador em um celular e conectem os outros a ele. A conexão é feita lendo códigos QR.
+fr	Jouez sur des téléphones côte à côte sans internet : connectez-vous au même Wi-Fi, ou activez un partage de connexion sur un téléphone et connectez-y les autres. Vous vous connectez en scannant des codes QR.
+de	Spielt auf Handys nebeneinander ohne Internet: Verbindet euch mit demselben WLAN oder schaltet auf einem Handy einen Hotspot ein und verbindet die anderen damit. Ihr verbindet euch durch das Scannen von QR-Codes.
+it	Giocate su telefoni vicini senza internet: collegatevi alla stessa Wi-Fi, oppure attivate l'hotspot su un telefono e collegate gli altri. Vi collegate scansionando codici QR.
+pl	Grajcie na telefonach obok siebie bez internetu: połączcie się z tą samą siecią Wi-Fi albo włączcie hotspot na jednym telefonie i podłączcie do niego pozostałe. Łączycie się, skanując kody QR.
+cs	Hrajte na telefonech vedle sebe bez internetu: připojte se ke stejné Wi-Fi, nebo na jednom telefonu zapněte hotspot a připojte k němu ostatní. Připojíte se naskenováním QR kódů.
+#Host nearby game
+ru	Создать игру рядом
+uk	Створити гру поруч
+es	Crear partida cercana
+pt	Criar partida por perto
+fr	Créer une partie à proximité
+de	Spiel in der Nähe hosten
+it	Ospita partita vicina
+pl	Utwórz grę w pobliżu
+cs	Založit hru poblíž
+#Join a nearby game
+ru	Присоединиться
+uk	Приєднатися до гри поруч
+es	Unirse a una partida cercana
+pt	Entrar em uma partida por perto
+fr	Rejoindre une partie à proximité
+de	Spiel in der Nähe beitreten
+it	Unisciti a una partita vicina
+pl	Dołącz do gry w pobliżu
+cs	Připojit se ke hře poblíž
+#Add player nearby
+ru	Добавить игрока рядом
+uk	Додати гравця поруч
+es	Añadir jugador cercano
+pt	Adicionar jogador por perto
+fr	Ajouter un joueur à proximité
+de	Spieler in der Nähe hinzufügen
+it	Aggiungi giocatore vicino
+pl	Dodaj gracza w pobliżu
+cs	Přidat hráče poblíž
+#Add a player nearby
+ru	Добавить игрока рядом
+uk	Додати гравця поруч
+es	Añadir un jugador cercano
+pt	Adicionar um jogador por perto
+fr	Ajouter un joueur à proximité
+de	Spieler in der Nähe hinzufügen
+it	Aggiungi un giocatore vicino
+pl	Dodaj gracza w pobliżu
+cs	Přidat hráče poblíž
+#Add another player
+ru	Добавить ещё игрока
+uk	Додати ще гравця
+es	Añadir otro jugador
+pt	Adicionar outro jogador
+fr	Ajouter un autre joueur
+de	Weiteren Spieler hinzufügen
+it	Aggiungi un altro giocatore
+pl	Dodaj kolejnego gracza
+cs	Přidat dalšího hráče
+#NEARBY PARTY · NO INTERNET
+ru	ИГРА РЯДОМ · БЕЗ ИНТЕРНЕТА
+uk	ГРА ПОРУЧ · БЕЗ ІНТЕРНЕТУ
+es	PARTIDA CERCANA · SIN INTERNET
+pt	PARTIDA POR PERTO · SEM INTERNET
+fr	PARTIE À PROXIMITÉ · SANS INTERNET
+de	SPIEL IN DER NÄHE · OHNE INTERNET
+it	PARTITA VICINA · SENZA INTERNET
+pl	GRA W POBLIŻU · BEZ INTERNETU
+cs	HRA POBLÍŽ · BEZ INTERNETU
+#Nearby game
+ru	Игра рядом
+uk	Гра поруч
+es	Partida cercana
+pt	Partida por perto
+fr	Partie à proximité
+de	Spiel in der Nähe
+it	Partita vicina
+pl	Gra w pobliżu
+cs	Hra poblíž
+#Connection lost. Your seat is reserved.
+ru	Связь потеряна. Место сохранено.
+uk	Зв’язок втрачено. Ваше місце збережено.
+es	Conexión perdida. Tu asiento está reservado.
+pt	Conexão perdida. Seu lugar está reservado.
+fr	Connexion perdue. Votre place est gardée.
+de	Verbindung verloren. Dein Platz bleibt reserviert.
+it	Connessione persa. Il tuo posto è riservato.
+pl	Utracono połączenie. Twoje miejsce jest zarezerwowane.
+cs	Spojení ztraceno. Vaše místo zůstává rezervované.
+#Connection lost
+ru	Связь потеряна
+uk	Зв’язок втрачено
+es	Conexión perdida
+pt	Conexão perdida
+fr	Connexion perdue
+de	Verbindung verloren
+it	Connessione persa
+pl	Utracono połączenie
+cs	Spojení ztraceno
+#This browser can’t make direct connections. Update it, or use Chrome or Safari.
+ru	Этот браузер не поддерживает прямое соединение. Обновите его или используйте Chrome или Safari.
+uk	Цей браузер не підтримує пряме з’єднання. Оновіть його або скористайтеся Chrome чи Safari.
+es	Este navegador no puede hacer conexiones directas. Actualízalo o usa Chrome o Safari.
+pt	Este navegador não faz conexões diretas. Atualize-o ou use o Chrome ou o Safari.
+fr	Ce navigateur ne permet pas de connexion directe. Mettez-le à jour ou utilisez Chrome ou Safari.
+de	Dieser Browser kann keine direkten Verbindungen herstellen. Aktualisiere ihn oder nutze Chrome oder Safari.
+it	Questo browser non può creare connessioni dirette. Aggiornalo o usa Chrome o Safari.
+pl	Ta przeglądarka nie obsługuje połączeń bezpośrednich. Zaktualizuj ją albo użyj Chrome lub Safari.
+cs	Tento prohlížeč neumí přímé spojení. Aktualizujte ho, nebo použijte Chrome či Safari.
+#1. On your friend’s phone: Play with friends → Nearby · no internet → Join a nearby game, then scan this code. 2. Tap “Scan their code” and scan the code on their phone.
+ru	1. На телефоне друга: Играть с друзьями → Рядом · без интернета → Присоединиться, затем отсканируйте этот код. 2. Нажмите «Сканировать их код» и отсканируйте код на его телефоне.
+uk	1. На телефоні друга: Грати з друзями → Поруч · без інтернету → Приєднатися до гри поруч, потім відскануйте цей код. 2. Натисніть «Сканувати їхній код» і відскануйте код на його телефоні.
+es	1. En el móvil de tu amigo: Jugar con amigos → Cerca · sin internet → Unirse a una partida cercana, y que escanee este código. 2. Toca «Escanear su código» y escanea el código de su móvil.
+pt	1. No celular do seu amigo: Jogar com amigos → Por perto · sem internet → Entrar em uma partida por perto, e leia este código. 2. Toque em “Ler o código dele” e leia o código no celular dele.
+fr	1. Sur le téléphone de votre ami : Jouer avec des amis → À proximité · sans internet → Rejoindre une partie à proximité, puis scannez ce code. 2. Touchez « Scanner son code » et scannez le code sur son téléphone.
+de	1. Auf dem Handy deines Freundes: Mit Freunden spielen → In der Nähe · ohne Internet → Spiel in der Nähe beitreten, dann diesen Code scannen. 2. Tippe auf „Ihren Code scannen“ und scanne den Code auf seinem Handy.
+it	1. Sul telefono del tuo amico: Gioca con gli amici → Vicino · senza internet → Unisciti a una partita vicina, poi scansiona questo codice. 2. Tocca “Scansiona il suo codice” e scansiona il codice sul suo telefono.
+pl	1. Na telefonie znajomego: Graj ze znajomymi → W pobliżu · bez internetu → Dołącz do gry w pobliżu, a potem zeskanuj ten kod. 2. Stuknij „Skanuj jego kod” i zeskanuj kod na jego telefonie.
+cs	1. Na telefonu kamaráda: Hrát s přáteli → Poblíž · bez internetu → Připojit se ke hře poblíž a naskenujte tento kód. 2. Klepněte na „Naskenovat jeho kód“ a naskenujte kód na jeho telefonu.
+#Scan their code →
+ru	Сканировать их код →
+uk	Сканувати їхній код →
+es	Escanear su código →
+pt	Ler o código dele →
+fr	Scanner son code →
+de	Ihren Code scannen →
+it	Scansiona il suo codice →
+pl	Skanuj jego kod →
+cs	Naskenovat jeho kód →
+#← Show my code
+ru	← Показать мой код
+uk	← Показати мій код
+es	← Mostrar mi código
+pt	← Mostrar meu código
+fr	← Afficher mon code
+de	← Meinen Code zeigen
+it	← Mostra il mio codice
+pl	← Pokaż mój kod
+cs	← Ukázat můj kód
+#Both phones on the same Wi-Fi or one phone’s hotspot. No internet needed.
+ru	Оба телефона в одной сети Wi-Fi или на точке доступа одного из них. Интернет не нужен.
+uk	Обидва телефони в одній мережі Wi-Fi або на точці доступу одного з них. Інтернет не потрібен.
+es	Ambos móviles en la misma wifi o en el punto de acceso de uno de ellos. No hace falta internet.
+pt	Os dois celulares na mesma Wi-Fi ou no roteador de um deles. Não precisa de internet.
+fr	Les deux téléphones sur le même Wi-Fi ou sur le partage de connexion de l’un d’eux. Pas besoin d’internet.
+de	Beide Handys im selben WLAN oder im Hotspot eines Handys. Kein Internet nötig.
+it	Entrambi i telefoni sulla stessa Wi-Fi o sull'hotspot di uno dei due. Non serve internet.
+pl	Oba telefony w tej samej sieci Wi-Fi lub na hotspocie jednego z nich. Internet nie jest potrzebny.
+cs	Oba telefony na stejné Wi-Fi nebo na hotspotu jednoho z nich. Internet není potřeba.
+#Both phones on the same Wi-Fi or one phone’s hotspot. The host taps “Host nearby game”. Scan the code on their phone.
+ru	Оба телефона в одной сети Wi-Fi или на точке доступа одного из них. Хозяин нажимает «Создать игру рядом». Отсканируйте код на его телефоне.
+uk	Обидва телефони в одній мережі Wi-Fi або на точці доступу одного з них. Господар натискає «Створити гру поруч». Відскануйте код на його телефоні.
+es	Ambos móviles en la misma wifi o en el punto de acceso de uno de ellos. El anfitrión toca «Crear partida cercana». Escanea el código de su móvil.
+pt	Os dois celulares na mesma Wi-Fi ou no roteador de um deles. O anfitrião toca em “Criar partida por perto”. Leia o código no celular dele.
+fr	Les deux téléphones sur le même Wi-Fi ou sur le partage de connexion de l’un d’eux. L’hôte touche « Créer une partie à proximité ». Scannez le code sur son téléphone.
+de	Beide Handys im selben WLAN oder im Hotspot eines Handys. Der Gastgeber tippt auf „Spiel in der Nähe hosten“. Scanne den Code auf seinem Handy.
+it	Entrambi i telefoni sulla stessa Wi-Fi o sull'hotspot di uno dei due. Chi ospita tocca “Ospita partita vicina”. Scansiona il codice sul suo telefono.
+pl	Oba telefony w tej samej sieci Wi-Fi lub na hotspocie jednego z nich. Gospodarz stuka „Utwórz grę w pobliżu”. Zeskanuj kod na jego telefonie.
+cs	Oba telefony na stejné Wi-Fi nebo na hotspotu jednoho z nich. Hostitel klepne na „Založit hru poblíž“. Naskenujte kód na jeho telefonu.
+#Can’t scan? Paste a code
+ru	Не сканируется? Вставьте код
+uk	Не сканується? Вставте код
+es	¿No se escanea? Pega un código
+pt	Não consegue ler? Cole um código
+fr	Impossible de scanner ? Collez un code
+de	Scannen klappt nicht? Code einfügen
+it	Non riesci a scansionare? Incolla un codice
+pl	Nie da się zeskanować? Wklej kod
+cs	Nejde naskenovat? Vložte kód
+#Code copied.
+ru	Код скопирован.
+uk	Код скопійовано.
+es	Código copiado.
+pt	Código copiado.
+fr	Code copié.
+de	Code kopiert.
+it	Codice copiato.
+pl	Kod skopiowany.
+cs	Kód zkopírován.
+#Connected!
+ru	Подключено!
+uk	Підключено!
+es	¡Conectado!
+pt	Conectado!
+fr	Connecté !
+de	Verbunden!
+it	Connesso!
+pl	Połączono!
+cs	Připojeno!
+#Connected! Add another player, or close.
+ru	Подключено! Добавьте ещё игрока или закройте.
+uk	Підключено! Додайте ще гравця або закрийте.
+es	¡Conectado! Añade otro jugador o cierra.
+pt	Conectado! Adicione outro jogador ou feche.
+fr	Connecté ! Ajoutez un autre joueur ou fermez.
+de	Verbunden! Füge einen weiteren Spieler hinzu oder schließe.
+it	Connesso! Aggiungi un altro giocatore o chiudi.
+pl	Połączono! Dodaj kolejnego gracza albo zamknij.
+cs	Připojeno! Přidejte dalšího hráče, nebo zavřete.
+#Leave game
+ru	Выйти из игры
+uk	Вийти з гри
+es	Salir de la partida
+pt	Sair da partida
+fr	Quitter la partie
+de	Spiel verlassen
+it	Esci dalla partita
+pl	Opuść grę
+cs	Opustit hru
+#No Wi-Fi found. Connect both phones to the same Wi-Fi, or turn on a hotspot on one phone and join it with the other. Internet is not needed.
+ru	Нет Wi-Fi. Подключите оба телефона к одной сети Wi-Fi или включите точку доступа на одном телефоне и подключитесь к ней с другого. Интернет не нужен.
+uk	Немає Wi-Fi. Підключіть обидва телефони до однієї мережі Wi-Fi або увімкніть точку доступу на одному телефоні й підключіться до неї з іншого. Інтернет не потрібен.
+es	No hay wifi. Conecta ambos móviles a la misma wifi, o activa un punto de acceso en uno y conecta el otro. No hace falta internet.
+pt	Nenhuma Wi-Fi encontrada. Conecte os dois celulares à mesma Wi-Fi, ou ative o roteador em um e conecte o outro a ele. Não precisa de internet.
+fr	Aucun Wi-Fi trouvé. Connectez les deux téléphones au même Wi-Fi, ou activez un partage de connexion sur l’un et connectez-y l’autre. Pas besoin d’internet.
+de	Kein WLAN gefunden. Verbinde beide Handys mit demselben WLAN oder schalte auf einem einen Hotspot ein und verbinde das andere damit. Internet ist nicht nötig.
+it	Nessuna Wi-Fi trovata. Collega entrambi i telefoni alla stessa Wi-Fi, oppure attiva l'hotspot su uno e collega l'altro. Non serve internet.
+pl	Nie znaleziono Wi-Fi. Połącz oba telefony z tą samą siecią Wi-Fi albo włącz hotspot na jednym i podłącz do niego drugi. Internet nie jest potrzebny.
+cs	Wi-Fi nenalezena. Připojte oba telefony ke stejné Wi-Fi, nebo na jednom zapněte hotspot a připojte k němu druhý. Internet není potřeba.
+#Now show this code to the host. They tap “Scan their code”.
+ru	Теперь покажите этот код хозяину. Он нажимает «Сканировать их код».
+uk	Тепер покажіть цей код господарю. Він натискає «Сканувати їхній код».
+es	Ahora enseña este código al anfitrión. Toca «Escanear su código».
+pt	Agora mostre este código ao anfitrião. Ele toca em “Ler o código dele”.
+fr	Montrez maintenant ce code à l’hôte. Il touche « Scanner son code ».
+de	Zeig diesen Code jetzt dem Gastgeber. Er tippt auf „Ihren Code scannen“.
+it	Ora mostra questo codice a chi ospita. Tocca “Scansiona il suo codice”.
+pl	Teraz pokaż ten kod gospodarzowi. Stuka „Skanuj jego kod”.
+cs	Teď ukažte tento kód hostiteli. Klepne na „Naskenovat jeho kód“.
+#Paste their reply instead
+ru	Вставить их ответ
+uk	Вставити їхню відповідь
+es	Pegar su respuesta
+pt	Colar a resposta dele
+fr	Coller sa réponse
+de	Stattdessen Antwort einfügen
+it	Incolla la sua risposta
+pl	Wklej jego odpowiedź
+cs	Vložit jeho odpověď
+#Point the camera at the host’s code
+ru	Наведите камеру на код хозяина
+uk	Наведіть камеру на код господаря
+es	Apunta la cámara al código del anfitrión
+pt	Aponte a câmera para o código do anfitrião
+fr	Pointez l’appareil photo vers le code de l’hôte
+de	Richte die Kamera auf den Code des Gastgebers
+it	Inquadra il codice di chi ospita
+pl	Skieruj aparat na kod gospodarza
+cs	Namiřte fotoaparát na kód hostitele
+#Point the camera at your friend’s code
+ru	Наведите камеру на код друга
+uk	Наведіть камеру на код друга
+es	Apunta la cámara al código de tu amigo
+pt	Aponte a câmera para o código do seu amigo
+fr	Pointez l’appareil photo vers le code de votre ami
+de	Richte die Kamera auf den Code deines Freundes
+it	Inquadra il codice del tuo amico
+pl	Skieruj aparat na kod znajomego
+cs	Namiřte fotoaparát na kód kamaráda
+#Preparing invite…
+ru	Готовим приглашение…
+uk	Готуємо запрошення…
+es	Preparando invitación…
+pt	Preparando convite…
+fr	Préparation de l’invitation…
+de	Einladung wird vorbereitet…
+it	Preparazione dell'invito…
+pl	Przygotowywanie zaproszenia…
+cs	Připravuji pozvánku…
+#QR code
+ru	QR-код
+uk	QR-код
+es	Código QR
+pt	Código QR
+fr	Code QR
+de	QR-Code
+it	Codice QR
+pl	Kod QR
+cs	QR kód
+#Scan the code on your friend’s phone.
+ru	Отсканируйте код на телефоне друга.
+uk	Відскануйте код на телефоні друга.
+es	Escanea el código del móvil de tu amigo.
+pt	Leia o código no celular do seu amigo.
+fr	Scannez le code sur le téléphone de votre ami.
+de	Scanne den Code auf dem Handy deines Freundes.
+it	Scansiona il codice sul telefono del tuo amico.
+pl	Zeskanuj kod na telefonie znajomego.
+cs	Naskenujte kód na telefonu kamaráda.
+#Send code
+ru	Отправить код
+uk	Надіслати код
+es	Enviar código
+pt	Enviar código
+fr	Envoyer le code
+de	Code senden
+it	Invia codice
+pl	Wyślij kod
+cs	Poslat kód
+#Starting camera…
+ru	Включаем камеру…
+uk	Вмикаємо камеру…
+es	Abriendo la cámara…
+pt	Abrindo a câmera…
+fr	Ouverture de l’appareil photo…
+de	Kamera wird gestartet…
+it	Avvio della fotocamera…
+pl	Uruchamianie aparatu…
+cs	Spouštím fotoaparát…
+#That code is for the other phone. The host scans the guest’s code, the guest scans the host’s.
+ru	Это код для другого телефона. Хозяин сканирует код гостя, гость — код хозяина.
+uk	Це код для іншого телефона. Господар сканує код гостя, гість — код господаря.
+es	Ese código es para el otro móvil. El anfitrión escanea el del invitado y el invitado, el del anfitrión.
+pt	Esse código é para o outro celular. O anfitrião lê o código do convidado, e o convidado, o do anfitrião.
+fr	Ce code est pour l’autre téléphone. L’hôte scanne le code de l’invité, l’invité celui de l’hôte.
+de	Dieser Code ist für das andere Handy. Der Gastgeber scannt den Code des Gasts, der Gast den des Gastgebers.
+it	Questo codice è per l'altro telefono. Chi ospita scansiona il codice dell'ospite, l'ospite quello di chi ospita.
+pl	Ten kod jest dla drugiego telefonu. Gospodarz skanuje kod gościa, a gość kod gospodarza.
+cs	Tento kód je pro druhý telefon. Hostitel skenuje kód hosta, host kód hostitele.
+#That code is from another game. Scan the code of the host you were playing with.
+ru	Это код другой игры. Отсканируйте код хозяина вашей игры.
+uk	Це код іншої гри. Відскануйте код господаря вашої гри.
+es	Ese código es de otra partida. Escanea el código del anfitrión con quien jugabas.
+pt	Esse código é de outra partida. Leia o código do anfitrião com quem você estava jogando.
+fr	Ce code vient d’une autre partie. Scannez le code de l’hôte avec qui vous jouiez.
+de	Dieser Code gehört zu einem anderen Spiel. Scanne den Code des Gastgebers, mit dem du gespielt hast.
+it	Questo codice è di un'altra partita. Scansiona il codice di chi ospitava la tua partita.
+pl	Ten kod jest z innej gry. Zeskanuj kod gospodarza, z którym grałeś.
+cs	Tento kód je z jiné hry. Naskenujte kód hostitele, se kterým jste hráli.
+#That is not a Card Universe nearby code. Make sure both phones have the newest version.
+ru	Это не код Card Universe для игры рядом. Обновите игру на обоих телефонах.
+uk	Це не код Card Universe для гри поруч. Оновіть гру на обох телефонах.
+es	Ese no es un código de partida cercana de Card Universe. Asegúrate de que ambos móviles tengan la última versión.
+pt	Esse não é um código de partida por perto do Card Universe. Verifique se os dois celulares têm a versão mais nova.
+fr	Ce n’est pas un code de partie à proximité Card Universe. Vérifiez que les deux téléphones ont la dernière version.
+de	Das ist kein Card-Universe-Code für Spiele in der Nähe. Achte darauf, dass beide Handys die neueste Version haben.
+it	Questo non è un codice di Card Universe per partite vicine. Assicurati che entrambi i telefoni abbiano l'ultima versione.
+pl	To nie jest kod Card Universe do gry w pobliżu. Upewnij się, że oba telefony mają najnowszą wersję.
+cs	Tohle není kód Card Universe pro hru poblíž. Zkontrolujte, že oba telefony mají nejnovější verzi.
+#That reply belongs to another invite. Ask your friend to scan the code shown now.
+ru	Этот ответ к другому приглашению. Попросите друга отсканировать текущий код.
+uk	Ця відповідь до іншого запрошення. Попросіть друга відсканувати поточний код.
+es	Esa respuesta es de otra invitación. Pide a tu amigo que escanee el código que se muestra ahora.
+pt	Essa resposta é de outro convite. Peça ao seu amigo para ler o código mostrado agora.
+fr	Cette réponse correspond à une autre invitation. Demandez à votre ami de scanner le code affiché maintenant.
+de	Diese Antwort gehört zu einer anderen Einladung. Bitte deinen Freund, den jetzt angezeigten Code zu scannen.
+it	Questa risposta è di un altro invito. Chiedi al tuo amico di scansionare il codice mostrato ora.
+pl	Ta odpowiedź dotyczy innego zaproszenia. Poproś znajomego, by zeskanował kod widoczny teraz.
+cs	Tato odpověď patří k jiné pozvánce. Požádejte kamaráda, ať naskenuje kód, který je vidět teď.
+#The camera is not available. Allow camera access, or copy the code and paste it on the other phone.
+ru	Камера недоступна. Разрешите доступ к камере или скопируйте код и вставьте его на другом телефоне.
+uk	Камера недоступна. Дозвольте доступ до камери або скопіюйте код і вставте його на іншому телефоні.
+es	La cámara no está disponible. Permite el acceso a la cámara, o copia el código y pégalo en el otro móvil.
+pt	A câmera não está disponível. Permita o acesso à câmera, ou copie o código e cole no outro celular.
+fr	L’appareil photo n’est pas disponible. Autorisez l’accès à l’appareil photo, ou copiez le code et collez-le sur l’autre téléphone.
+de	Die Kamera ist nicht verfügbar. Erlaube den Kamerazugriff oder kopiere den Code und füge ihn auf dem anderen Handy ein.
+it	La fotocamera non è disponibile. Consenti l'accesso alla fotocamera, oppure copia il codice e incollalo sull'altro telefono.
+pl	Aparat jest niedostępny. Zezwól na dostęp do aparatu albo skopiuj kod i wklej go na drugim telefonie.
+cs	Fotoaparát není dostupný. Povolte přístup k fotoaparátu, nebo kód zkopírujte a vložte na druhém telefonu.
+#The phones could not reach each other. Check that both are on the same Wi-Fi or hotspot, then try again.
+ru	Телефоны не видят друг друга. Проверьте, что они в одной сети Wi-Fi или на одной точке доступа, и попробуйте снова.
+uk	Телефони не бачать один одного. Перевірте, що вони в одній мережі Wi-Fi або на одній точці доступу, і спробуйте знову.
+es	Los móviles no se encuentran. Comprueba que ambos estén en la misma wifi o punto de acceso y vuelve a intentarlo.
+pt	Os celulares não se encontraram. Verifique se os dois estão na mesma Wi-Fi ou roteador e tente de novo.
+fr	Les téléphones ne se trouvent pas. Vérifiez qu’ils sont sur le même Wi-Fi ou partage de connexion, puis réessayez.
+de	Die Handys finden sich nicht. Prüfe, ob beide im selben WLAN oder Hotspot sind, und versuche es erneut.
+it	I telefoni non si trovano. Controlla che siano sulla stessa Wi-Fi o hotspot e riprova.
+pl	Telefony nie mogą się połączyć. Sprawdź, czy oba są w tej samej sieci Wi-Fi lub na tym samym hotspocie, i spróbuj ponownie.
+cs	Telefony se nenašly. Zkontrolujte, že jsou oba na stejné Wi-Fi nebo hotspotu, a zkuste to znovu.
+#Use this code
+ru	Использовать код
+uk	Використати код
+es	Usar este código
+pt	Usar este código
+fr	Utiliser ce code
+de	Diesen Code verwenden
+it	Usa questo codice
+pl	Użyj tego kodu
+cs	Použít tento kód
+#Waiting for the host…
+ru	Ждём хозяина…
+uk	Чекаємо на господаря…
+es	Esperando al anfitrión…
+pt	Esperando o anfitrião…
+fr	En attente de l’hôte…
+de	Warte auf den Gastgeber…
+it	In attesa di chi ospita…
+pl	Czekanie na gospodarza…
+cs	Čekám na hostitele…
+#Your seat is kept. Ask the host to tap “Add player nearby”, then scan their code.
+ru	Ваше место сохранено. Попросите хозяина нажать «Добавить игрока рядом» и отсканируйте его код.
+uk	Ваше місце збережено. Попросіть господаря натиснути «Додати гравця поруч», потім відскануйте його код.
+es	Tu asiento se mantiene. Pide al anfitrión que toque «Añadir jugador cercano» y escanea su código.
+pt	Seu lugar está guardado. Peça ao anfitrião para tocar em “Adicionar jogador por perto” e leia o código dele.
+fr	Votre place est gardée. Demandez à l’hôte de toucher « Ajouter un joueur à proximité », puis scannez son code.
+de	Dein Platz bleibt frei. Bitte den Gastgeber, auf „Spieler in der Nähe hinzufügen“ zu tippen, und scanne dann seinen Code.
+it	Il tuo posto è conservato. Chiedi a chi ospita di toccare “Aggiungi giocatore vicino”, poi scansiona il suo codice.
+pl	Twoje miejsce jest zachowane. Poproś gospodarza, by stuknął „Dodaj gracza w pobliżu”, a potem zeskanuj jego kod.
+cs	Vaše místo zůstává. Požádejte hostitele, ať klepne na „Přidat hráče poblíž“, a pak naskenujte jeho kód.
+#Play with friends nearby
+ru	Играть с друзьями рядом
+uk	Грати з друзями поруч
+es	Jugar con amigos cerca
+pt	Jogar com amigos por perto
+fr	Jouer avec des amis à proximité
+de	Mit Freunden in der Nähe spielen
+it	Gioca con amici vicini
+pl	Graj ze znajomymi w pobliżu
+cs	Hrát s přáteli poblíž

@@ -33,6 +33,7 @@ The browser tests reroute the PeerJS CDN script to the local copy and point it a
 | `npm run saves` | Cloud-save scenarios on a fake Firebase with two devices: guest to new account, offline play on one device while another plays (merge), damaged local save, reward claimed on one device, account switching, closing the tab right after a win, purchases on two devices, large save size |
 | `npm run stats` | Statistics on the 6.1.x Firebase release only. From 6.2.0 statistics run on the account server: see `backend/test/stats.test.js` and the statistics check in `backend/test/e2e/site.e2e.cjs` |
 | `node support-check.cjs` | 7.4 Help & feedback and What's new without a server: the What's new data matches the release notes, pages on phone and desktop, the draft is kept, Menu and Settings links and badges, the Home note once after an update |
+| `node nearby-check.cjs` | 7.5 nearby play without internet: host and two guests connect by QR code only (no signalling server, every outside address blocked, pages loaded from the offline copy), one guest scans with a fake camera (jsQR), a match runs, and a dropped guest gets their seat back |
 | `node host-vanish.js` | A guest notices when the host disappears without closing |
 | `PEERPID=<pid> node signal-restart.js` | Host keeps accepting guests after the signalling server restarts (kills and restarts `peer-server.cjs`) |
 

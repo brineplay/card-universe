@@ -28,6 +28,7 @@ ASSETS.push('./friends.html','./friends.js?v=742','./friends.css?v=742','./repla
 ASSETS.push('./support.html','./support.js?v=742','./support.css?v=742','./whats-new.html','./whats-new.js?v=742','./whats-new-data.js?v=742','./whats-new-latest.js?v=742','./help-notes.js?v=742','./admin-support.js?v=742'); // 7.4 Help & feedback, What's new
 ASSETS.push('./history.html','./play-hub.js?v=742','./play-hub.css?v=742','./match-history.js?v=742'); // 7.4 play hub
 ASSETS.push('./access.js?v=742','./access.css?v=742','./sound.js?v=742','./ux-kit.js?v=742','./offline.html');
+ASSETS.push('./nearby.js?v=742','./nearby.css?v=742','./qr-scan-lib.js?v=742'); // 7.5 nearby play without internet
 ASSETS.push('./custom.html','./custom.js?v=742','./custom.css?v=742','./custom-rules.js?v=742','./custom-party.js?v=742');
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
