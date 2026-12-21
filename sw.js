@@ -23,10 +23,11 @@ ASSETS.push('./party-games/cribbage.js?v=720','./party-games/cribbage-ui.js?v=72
 ASSETS.push('./party-games/bridge.js?v=720','./party-games/bridge-ui.js?v=720');
 ASSETS.push('./party-games/euchre.js?v=720','./party-games/pinochle.js?v=720','./party-games/euchre-pinochle-ui.js?v=720');
 ASSETS.push('./party-games/canasta.js?v=720','./party-games/canasta-ui.js?v=720','./party-games/ratscrew.js?v=720','./party-games/ratscrew-ui.js?v=720');
+ASSETS.push('./history.html','./play-hub.js?v=720','./play-hub.css?v=720','./match-history.js?v=720'); // 7.4 play hub
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).
-const OFFLINE_PAGES=['review','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index'];
+const OFFLINE_PAGES=['history','review','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 // Only old app-resource caches are removed. Never clear sign-in or game storage.
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('uno-universe-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

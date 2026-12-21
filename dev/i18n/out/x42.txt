@@ -1,0 +1,390 @@
+#Mode
+ru	Режим
+uk	Режим
+es	Modo
+pt	Modo
+fr	Mode
+de	Modus
+it	Modalità
+pl	Tryb
+cs	Režim
+#Score
+ru	Счёт
+uk	Рахунок
+es	Puntuación
+pt	Placar
+fr	Score
+de	Punktestand
+it	Punteggio
+pl	Wynik
+cs	Skóre
+#Opponent
+ru	Соперник
+uk	Суперник
+es	Rival
+pt	Adversário
+fr	Adversaire
+de	Gegner
+it	Avversario
+pl	Przeciwnik
+cs	Soupeř
+#Favorites
+ru	Избранное
+uk	Обране
+es	Favoritos
+pt	Favoritos
+fr	Favoris
+de	Favoriten
+it	Preferiti
+pl	Ulubione
+cs	Oblíbené
+#Favorite
+ru	В избранном
+uk	В обраному
+es	Favorito
+pt	Favorito
+fr	Favori
+de	Favorit
+it	Preferito
+pl	Ulubiona
+cs	Oblíbená
+#Add to favorites
+ru	В избранное
+uk	До обраного
+es	Añadir a favoritos
+pt	Adicionar aos favoritos
+fr	Ajouter aux favoris
+de	Zu Favoriten hinzufügen
+it	Aggiungi ai preferiti
+pl	Dodaj do ulubionych
+cs	Přidat do oblíbených
+#Add {0} to favorites
+ru	Добавить «{0}» в избранное
+uk	Додати «{0}» до обраного
+es	Añadir {0} a favoritos
+pt	Adicionar {0} aos favoritos
+fr	Ajouter {0} aux favoris
+de	{0} zu Favoriten hinzufügen
+it	Aggiungi {0} ai preferiti
+pl	Dodaj {0} do ulubionych
+cs	Přidat {0} do oblíbených
+#Remove {0} from favorites
+ru	Убрать «{0}» из избранного
+uk	Прибрати «{0}» з обраного
+es	Quitar {0} de favoritos
+pt	Remover {0} dos favoritos
+fr	Retirer {0} des favoris
+de	{0} aus Favoriten entfernen
+it	Rimuovi {0} dai preferiti
+pl	Usuń {0} z ulubionych
+cs	Odebrat {0} z oblíbených
+#Cards home
+ru	Карт в домах
+uk	Карт у будинках
+es	Cartas en casa
+pt	Cartas na base
+fr	Cartes rangées
+de	Karten abgelegt
+it	Carte in base
+pl	Karty na stosach
+cs	Karet v domečcích
+#Summary
+ru	Итоги
+uk	Підсумки
+es	Resumen
+pt	Resumo
+fr	Résumé
+de	Übersicht
+it	Riepilogo
+pl	Podsumowanie
+cs	Souhrn
+#Your games
+ru	Ваши игры
+uk	Ваші ігри
+es	Tus juegos
+pt	Seus jogos
+fr	Vos jeux
+de	Deine Spiele
+it	I tuoi giochi
+pl	Twoje gry
+cs	Vaše hry
+#Match history
+ru	История матчей
+uk	Історія матчів
+es	Historial de partidas
+pt	Histórico de partidas
+fr	Historique des parties
+de	Spielverlauf
+it	Cronologia partite
+pl	Historia meczów
+cs	Historie zápasů
+#📜 Match history
+ru	📜 История матчей
+uk	📜 Історія матчів
+es	📜 Historial de partidas
+pt	📜 Histórico de partidas
+fr	📜 Historique des parties
+de	📜 Spielverlauf
+it	📜 Cronologia partite
+pl	📜 Historia meczów
+cs	📜 Historie zápasů
+#★ Favorites and recent games
+ru	★ Избранное и недавние игры
+uk	★ Обране й нещодавні ігри
+es	★ Favoritos y juegos recientes
+pt	★ Favoritos e jogos recentes
+fr	★ Favoris et jeux récents
+de	★ Favoriten und letzte Spiele
+it	★ Preferiti e giochi recenti
+pl	★ Ulubione i ostatnie gry
+cs	★ Oblíbené a nedávné hry
+#Card Universe · Match history
+ru	Card Universe · История матчей
+uk	Card Universe · Історія матчів
+es	Card Universe · Historial de partidas
+pt	Card Universe · Histórico de partidas
+fr	Card Universe · Historique des parties
+de	Card Universe · Spielverlauf
+it	Card Universe · Cronologia partite
+pl	Card Universe · Historia meczów
+cs	Card Universe · Historie zápasů
+#Recently played
+ru	Недавние игры
+uk	Нещодавні ігри
+es	Jugado recientemente
+pt	Jogados recentemente
+fr	Joués récemment
+de	Zuletzt gespielt
+it	Giocati di recente
+pl	Ostatnio grane
+cs	Naposledy hrané
+#Coach Max review
+ru	Разбор с тренером Максом
+uk	Розбір із тренером Максом
+es	Análisis del entrenador Max
+pt	Análise do treinador Max
+fr	Analyse du coach Max
+de	Analyse von Coach Max
+it	Analisi del coach Max
+pl	Analiza trenera Maxa
+cs	Rozbor trenéra Maxe
+#All modes
+ru	Все режимы
+uk	Усі режими
+es	Todos los modos
+pt	Todos os modos
+fr	Tous les modes
+de	Alle Modi
+it	Tutte le modalità
+pl	Wszystkie tryby
+cs	Všechny režimy
+#Solo vs bots
+ru	Один против ботов
+uk	Сам проти ботів
+es	Solo contra bots
+pt	Solo contra bots
+fr	Solo contre des bots
+de	Allein gegen Bots
+it	Da solo contro i bot
+pl	Solo z botami
+cs	Sólo proti botům
+#Online party
+ru	Онлайн-комната
+uk	Онлайн-кімната
+es	Partida en línea
+pt	Partida online
+fr	Partie en ligne
+de	Online-Runde
+it	Partita online
+pl	Gra online
+cs	Online hra
+#Friend game
+ru	Игра с другом
+uk	Гра з другом
+es	Partida con un amigo
+pt	Partida com um amigo
+fr	Partie entre amis
+de	Spiel mit Freund
+it	Partita con un amico
+pl	Gra ze znajomym
+cs	Hra s přítelem
+#Arena · Ranked
+ru	Арена · Рейтинг
+uk	Арена · Рейтинг
+es	Arena · Clasificatoria
+pt	Arena · Ranqueada
+fr	Arène · Classée
+de	Arena · Gewertet
+it	Arena · Classificata
+pl	Arena · Rankingowa
+cs	Aréna · Hodnocená
+#Arena · Tournament
+ru	Арена · Турнир
+uk	Арена · Турнір
+es	Arena · Torneo
+pt	Arena · Torneio
+fr	Arène · Tournoi
+de	Arena · Turnier
+it	Arena · Torneo
+pl	Arena · Turniej
+cs	Aréna · Turnaj
+#Chip table
+ru	Стол на фишки
+uk	Стіл на фішки
+es	Mesa con fichas
+pt	Mesa com fichas
+fr	Table à jetons
+de	Chip-Tisch
+it	Tavolo a fiches
+pl	Stół z żetonami
+cs	Stůl o žetony
+#Practice chips
+ru	Учебные фишки
+uk	Навчальні фішки
+es	Fichas de práctica
+pt	Fichas de treino
+fr	Jetons d’entraînement
+de	Übungschips
+it	Fiches di allenamento
+pl	Żetony treningowe
+cs	Cvičné žetony
+#Star your favorite games in the library and they will show up here, with your recent matches.
+ru	Отмечайте любимые игры звёздочкой в библиотеке — они появятся здесь вместе с последними матчами.
+uk	Позначайте улюблені ігри зірочкою в бібліотеці — вони з’являться тут разом з останніми матчами.
+es	Marca con una estrella tus juegos favoritos en la biblioteca y aparecerán aquí, junto con tus partidas recientes.
+pt	Marque com estrela seus jogos favoritos na biblioteca e eles aparecerão aqui, com suas partidas recentes.
+fr	Ajoutez une étoile à vos jeux préférés dans la bibliothèque : ils apparaîtront ici, avec vos dernières parties.
+de	Markiere deine Lieblingsspiele in der Bibliothek mit einem Stern, dann erscheinen sie hier mit deinen letzten Spielen.
+it	Aggiungi una stella ai tuoi giochi preferiti nella libreria e compariranno qui, con le tue partite recenti.
+pl	Oznacz ulubione gry gwiazdką w bibliotece, a pojawią się tutaj razem z ostatnimi meczami.
+cs	Označte své oblíbené hry v knihovně hvězdičkou a objeví se tady spolu s posledními zápasy.
+#Open the library
+ru	Открыть библиотеку
+uk	Відкрити бібліотеку
+es	Abrir la biblioteca
+pt	Abrir a biblioteca
+fr	Ouvrir la bibliothèque
+de	Bibliothek öffnen
+it	Apri la libreria
+pl	Otwórz bibliotekę
+cs	Otevřít knihovnu
+#Your last games will show up here, ready to play again with the same settings.
+ru	Здесь появятся ваши последние игры — их можно сразу повторить с теми же настройками.
+uk	Тут з’являться ваші останні ігри — їх можна одразу повторити з тими самими налаштуваннями.
+es	Aquí aparecerán tus últimos juegos, listos para volver a jugar con la misma configuración.
+pt	Seus últimos jogos aparecerão aqui, prontos para jogar de novo com as mesmas configurações.
+fr	Vos derniers jeux apparaîtront ici, prêts à être relancés avec les mêmes réglages.
+de	Deine letzten Spiele erscheinen hier und lassen sich mit denselben Einstellungen neu starten.
+it	Qui compariranno i tuoi ultimi giochi, pronti da rigiocare con le stesse impostazioni.
+pl	Tutaj pojawią się Twoje ostatnie gry, gotowe do ponownej rozgrywki z tymi samymi ustawieniami.
+cs	Tady se objeví vaše poslední hry, připravené znovu se stejným nastavením.
+#{0} s
+ru	{0} с
+uk	{0} с
+es	{0} s
+pt	{0} s
+fr	{0} s
+de	{0} s
+it	{0} s
+pl	{0} s
+cs	{0} s
+#{0} h {1} min
+ru	{0} ч {1} мин
+uk	{0} год {1} хв
+es	{0} h {1} min
+pt	{0} h {1} min
+fr	{0} h {1} min
+de	{0} Std. {1} Min.
+it	{0} h {1} min
+pl	{0} godz. {1} min
+cs	{0} h {1} min
+#{0} min {1} s
+ru	{0} мин {1} с
+uk	{0} хв {1} с
+es	{0} min {1} s
+pt	{0} min {1} s
+fr	{0} min {1} s
+de	{0} Min. {1} s
+it	{0} min {1} s
+pl	{0} min {1} s
+cs	{0} min {1} s
+#Your finished matches in every mode, newest first.
+ru	Ваши завершённые матчи во всех режимах, сначала новые.
+uk	Ваші завершені матчі в усіх режимах, спершу нові.
+es	Tus partidas terminadas en todos los modos, las más recientes primero.
+pt	Suas partidas concluídas em todos os modos, as mais recentes primeiro.
+fr	Vos parties terminées dans tous les modes, les plus récentes d’abord.
+de	Deine beendeten Spiele in allen Modi, die neuesten zuerst.
+it	Le tue partite concluse in tutte le modalità, dalle più recenti.
+pl	Twoje zakończone mecze we wszystkich trybach, od najnowszych.
+cs	Vaše dokončené zápasy ve všech režimech, nejnovější nahoře.
+#No matches match these filters.
+ru	Нет матчей с такими фильтрами.
+uk	Немає матчів із такими фільтрами.
+es	Ninguna partida coincide con estos filtros.
+pt	Nenhuma partida corresponde a esses filtros.
+fr	Aucune partie ne correspond à ces filtres.
+de	Keine Spiele passen zu diesen Filtern.
+it	Nessuna partita corrisponde a questi filtri.
+pl	Żaden mecz nie pasuje do tych filtrów.
+cs	Těmto filtrům neodpovídá žádný zápas.
+#No finished matches yet. Play a game and it will show up here.
+ru	Завершённых матчей пока нет. Сыграйте партию — и она появится здесь.
+uk	Завершених матчів поки немає. Зіграйте партію — і вона з’явиться тут.
+es	Aún no hay partidas terminadas. Juega una partida y aparecerá aquí.
+pt	Ainda não há partidas concluídas. Jogue uma partida e ela aparecerá aqui.
+fr	Aucune partie terminée pour l’instant. Jouez une partie et elle apparaîtra ici.
+de	Noch keine beendeten Spiele. Spiel eine Runde, dann erscheint sie hier.
+it	Ancora nessuna partita conclusa. Gioca una partita e comparirà qui.
+pl	Nie ma jeszcze zakończonych meczów. Zagraj, a mecz pojawi się tutaj.
+cs	Zatím žádné dokončené zápasy. Zahrajte si hru a objeví se tady.
+#Show more ({0} left)
+ru	Показать ещё (осталось {0})
+uk	Показати ще (залишилося {0})
+es	Mostrar más (quedan {0})
+pt	Mostrar mais (restam {0})
+fr	Afficher plus ({0} restantes)
+de	Mehr anzeigen (noch {0})
+it	Mostra altro (ne restano {0})
+pl	Pokaż więcej (zostało {0})
+cs	Zobrazit další (zbývá {0})
+#This device keeps your last {0} matches. The last {1} sync to your account, with your favorites and recent games.
+ru	На этом устройстве хранятся последние {0} матчей. Последние {1} синхронизируются с аккаунтом вместе с избранным и недавними играми.
+uk	На цьому пристрої зберігаються останні {0} матчів. Останні {1} синхронізуються з акаунтом разом з обраним і нещодавніми іграми.
+es	Este dispositivo guarda tus últimas {0} partidas. Las últimas {1} se sincronizan con tu cuenta, junto con tus favoritos y juegos recientes.
+pt	Este dispositivo guarda suas últimas {0} partidas. As últimas {1} são sincronizadas com sua conta, com seus favoritos e jogos recentes.
+fr	Cet appareil conserve vos {0} dernières parties. Les {1} dernières sont synchronisées avec votre compte, avec vos favoris et jeux récents.
+de	Dieses Gerät speichert deine letzten {0} Spiele. Die letzten {1} werden mit deinem Konto synchronisiert, zusammen mit Favoriten und letzten Spielen.
+it	Questo dispositivo conserva le tue ultime {0} partite. Le ultime {1} si sincronizzano con il tuo account, insieme a preferiti e giochi recenti.
+pl	To urządzenie przechowuje ostatnie {0} meczów. Ostatnie {1} synchronizują się z kontem razem z ulubionymi i ostatnimi grami.
+cs	Toto zařízení uchovává posledních {0} zápasů. Posledních {1} se synchronizuje s vaším účtem spolu s oblíbenými a nedávnými hrami.
+#Clear history
+ru	Очистить историю
+uk	Очистити історію
+es	Borrar historial
+pt	Limpar histórico
+fr	Effacer l’historique
+de	Verlauf löschen
+it	Cancella cronologia
+pl	Wyczyść historię
+cs	Vymazat historii
+#Clear your match history on this device and your account? Favorites and recent games stay.
+ru	Очистить историю матчей на этом устройстве и в аккаунте? Избранное и недавние игры останутся.
+uk	Очистити історію матчів на цьому пристрої та в акаунті? Обране й нещодавні ігри залишаться.
+es	¿Borrar tu historial de partidas en este dispositivo y en tu cuenta? Los favoritos y juegos recientes se conservan.
+pt	Limpar seu histórico de partidas neste dispositivo e na sua conta? Favoritos e jogos recentes continuam.
+fr	Effacer votre historique des parties sur cet appareil et votre compte ? Les favoris et jeux récents restent.
+de	Spielverlauf auf diesem Gerät und in deinem Konto löschen? Favoriten und letzte Spiele bleiben erhalten.
+it	Cancellare la cronologia partite su questo dispositivo e nel tuo account? Preferiti e giochi recenti restano.
+pl	Wyczyścić historię meczów na tym urządzeniu i na koncie? Ulubione i ostatnie gry zostaną.
+cs	Vymazat historii zápasů na tomto zařízení i v účtu? Oblíbené a nedávné hry zůstanou.
+#Single player
+ru	Одиночная игра
+uk	Одиночна гра
+es	Un jugador
+pt	Um jogador
+fr	Solo
+de	Einzelspieler
+it	Giocatore singolo
+pl	Jeden gracz
+cs	Jeden hráč

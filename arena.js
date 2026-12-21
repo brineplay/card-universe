@@ -34,7 +34,7 @@ async function start(){
  if(connecting)return;connecting=true;notice('Connecting to your account…');clearSubs();authSub?.();authSub=null;
  try{
   sdk=await (window.CUCloud?.ensureConnection?.()||window.CUCloud?.connection);if(!sdk)throw Error('Can’t reach your account right now. Check your internet and try again.');
-  invoke=({op,data})=>sdk.api.arena(op,{...data,name:myName()}).then(data=>({data}));
+  invoke=({op,data})=>sdk.api.arena(op,{...data,name:myName(),look:C?.look?.()||null}).then(data=>({data}));
   authSub=sdk.A.onAuthStateChanged(sdk.auth,async u=>{
    clearSubs();if(!u||!u.emailVerified){notice('');locked(pendingLink()?'Sign in with a verified email or Google account, then come back here to accept your friend invitation.':'Sign in with a verified email or Google account to play online.');return}
    uid=u.uid;locked('Connecting to the competitive server…');notice('');let owner=uid;
@@ -65,12 +65,14 @@ function nameLink(name,tag,tagName='b'){const b=node('button','ar-name '+tagName
 const empty=(root,msg)=>root.append(node('p','ar-empty',msg));
 async function loadBoard(){if(!account||busy)return;const want=boardFriends;for(const [id,b] of [['arGlobal',!want],['arFriendBoard',want]])$(id).classList.toggle('on',b);let list=$('arLeaderList');list.replaceChildren(node('p','ar-empty','Loading standings…'));let r=await request('leaderboard',{friends:want},true);if(want!==boardFriends)return;list.replaceChildren();if(!r){empty(list,'Leaderboard unavailable.');return}if(!r.rows.length){empty(list,'No ranked results yet.');return}r.rows.forEach((r,i)=>list.append(row((i+1)+'. '+r.alias,r.rank+' · '+r.wins+' / '+r.played+' ranked wins',node('b','',fmt(r.points)),r.tag)))}
 function actions(...items){let a=node('div','ar-row-actions');a.append(...items);return a}
+// 7.4: a friend's season-pass title under their name and their banner behind the row.
+function friendRow(x,r){const l=C?.cleanLook?.(x.look);if(l){C.badge(r.firstChild,{title:l.title});C.badge(r,{banner:l.banner},{banner:true})}return r}
 function renderFriends(){if(!account)return;txt('arCode',account.code);let r=$('arRequests'),f=$('arFriendList'),bl=$('arBlockedList');r.replaceChildren();f.replaceChildren();bl.replaceChildren();
  txt('arMyId',(myName()?'Others find you as '+myName()+' '+shortTag(account.tag)+'.':'Set a profile name so others can find you by name.')+' Arena never shows your email address.');
  for(const x of account.requests)r.append(row(x.alias,'Friend request',actions(btn('Accept',()=>request('respondFriend',{uid:x.uid,accept:true}),'ar-primary'),btn('Decline',()=>request('respondFriend',{uid:x.uid,accept:false})),...(x.tag?[btn('Message',()=>openDm(x.tag,x.alias))]:[]))));
  for(const x of account.invites.filter(x=>x.expires>now()))r.append(row(x.alias,x.room?'Private table · '+gameName(x.game)+(x.seats?' · '+x.seats+' seats':''):gameName(x.game)+' invitation',actions(btn(x.room?'Join':'Play',()=>acceptInvite(x),'ar-primary'),btn('Decline',()=>request('respondInvite',{uid:x.uid,accept:false}))),x.tag));
  if(!r.children.length)empty(r,'No pending requests.');
- for(const x of account.friends)f.append(row(x.alias,'Friend',actions(...(x.tag?[btn('Message',()=>openDm(x.tag,x.alias),'ar-primary')]:[]),btn('Invite to table',()=>inviteFriend(x)),btn('Remove',()=>{if(confirm('Remove '+x.alias+' from your friends?'))request('removeFriend',{uid:x.uid})})),x.tag));
+ for(const x of account.friends)f.append(friendRow(x,row(x.alias,'Friend',actions(...(x.tag?[btn('Message',()=>openDm(x.tag,x.alias),'ar-primary')]:[]),btn('Invite to table',()=>inviteFriend(x)),btn('Remove',()=>{if(confirm('Remove '+x.alias+' from your friends?'))request('removeFriend',{uid:x.uid})})),x.tag)));
  if(!f.children.length)empty(f,'Share your invite link, or search for a player above.');
  const blocked=account.blocked||[];txt('arBlockedCount',blocked.length?'('+blocked.length+')':'');for(const x of blocked)bl.append(row(x.alias,'Can’t message you or send you requests',actions(btn('Unblock',()=>request('unblock',{tag:x.tag})))));if(!blocked.length)empty(bl,'You haven’t blocked anyone.');
  drawInvite();if(!inviteLink||inviteLink.expires<=now())loadInvite()
@@ -125,8 +127,10 @@ function drawBoard(v,seat,opp){
  if(v.melds){v.melds.forEach((meld,i)=>{let g=node('div','ar-group');g.append(node('small','','Set '+(i+1)),...meld.cards.map(c=>card(c)));board.append(g)})}
  if(!board.children.length)board.append(node('p','ar-muted',v.kind==='fish'?'Ask for a card to collect four of a kind.':'The table is ready.'));
 }
-function drawMatch(){if(!match)return;const m=match,v=m.view,opp=(m.seat+1)%m.players.length;
- txt('arMatchGame',gameName(m.game));txt('arMatchMode',modeName(m.mode)+(m.stage?' · '+stageName(m.stage):''));drawOpponents(m.players,v.counts,m.seat,v.actor,m.tags);txt('arHandCount',v.hand.length+' cards');C?.identity($('arMe'),m.players[m.seat]+' (you)',true);
+// 7.4 play hub: recently played and match history (play-hub.js) for the player's own Arena matches.
+function hubArena(m){const H=window.CUPlayHub;if(!H||!m||screen!=='match'||!Number.isInteger(m.seat))return;const info={key:'arena:'+m.id,game:m.game,label:gameName(m.game),href:'arena.html',mode:m.mode==='ranked'?'ranked':m.mode==='tournament'?'cup':'arena'};if(!m.finished)H.begin('arena',info);else{const w=m.result?.winners||[];H.finish('arena',{...info,id:info.key,result:w.includes(m.seat)?'w':w.length?'l':'d',opponents:m.players.filter((_,i)=>i!==m.seat).map(n=>[n,0])})}}
+function drawMatch(){if(!match)return;const m=match,v=m.view,opp=(m.seat+1)%m.players.length;try{hubArena(m)}catch(e){}
+ txt('arMatchGame',gameName(m.game));txt('arMatchMode',modeName(m.mode)+(m.stage?' · '+stageName(m.stage):''));drawOpponents(m.players,v.counts,m.seat,v.actor,m.tags,m.looks);txt('arHandCount',v.hand.length+' cards');C?.identity($('arMe'),m.players[m.seat]+' (you)',true);
  drawBoard(v,m.seat,opp);
  txt('arTurn',m.finished?'Round complete':m.cached?'Offline · waiting for connection':v.actor===m.seat?'Your turn · '+(v.phase==='defend'?'defend against the attack':'choose a legal move'):m.players.length>2&&m.players[v.actor]?'Waiting for '+m.players[v.actor]:'Waiting for opponent');
  const hand=$('arHand');hand.replaceChildren();for(const c of sortedHand(v)){let legal=v.legal.some(a=>a.id===c.id);let element=card(c,legal&&!m.finished?()=>{selected=selected===c.id?null:c.id;drawMatch()}:null,legal);hand.append(element)}
@@ -291,8 +295,8 @@ $('arDmBack').onclick=()=>{closeDm();renderMessages()};
 // ---- 6.7: opponents, reactions, profiles, private tables, seasons, weekend tournaments ----
 const stageName=s=>({final:'Final',semi:'Semifinal',semi1:'Semifinal',semi2:'Semifinal',round:'Knockout round'})[s]||s;
 // Every other player at the table, in turn order after you.
-function drawOpponents(players,counts,seat,actor,tags){const box=$('arOppList');box.replaceChildren();const n=players.length;
- for(let k=1;k<n;k++){const i=(seat+k)%n,line=node('div','ar-opp'+(actor===i?' turn':''));line.append(tags?.[i]?nameLink(players[i],tags[i]):node('b','',players[i]),node('small','',(counts?.[i]??0)+' cards'+(actor===i&&n>2?' · to play':'')));box.append(line)}
+function drawOpponents(players,counts,seat,actor,tags,looks){const box=$('arOppList');box.replaceChildren();const n=players.length;
+ for(let k=1;k<n;k++){const i=(seat+k)%n,line=node('div','ar-opp'+(actor===i?' turn':''));line.append(tags?.[i]?nameLink(players[i],tags[i]):node('b','',players[i]),node('small','',(counts?.[i]??0)+' cards'+(actor===i&&n>2?' · to play':'')));C?.badge?.(line,looks?.[i]);box.append(line)}
  box.classList.toggle('many',n>2)}
 const EMOTES={gg:'GG',nice:'👍',lol:'😂',wow:'😮',oops:'😅',think:'🤔',angry:'😠',love:'❤️',hi:'👋',thanks:'🙏'},EMOTE_BAR=['gg','nice','lol','wow','oops','think','angry','thanks'];
 let emoteWait=0;
@@ -310,7 +314,7 @@ function showEmote(r){const face=EMOTES[r.emote];if(!face)return;
 let profileTag=null;
 async function openProfile(tag){if(!sdk||!tag)return;profileTag=tag;const d=$('arProfile');txt('arProfileName','Loading…');txt('arProfileSub','');$('arProfileBody').replaceChildren(node('p','ar-empty','Loading profile…'));$('arProfileActions').replaceChildren();if(!d.open)d.showModal();
  try{const r=await sdk.api.arenaProfile(tag);if(profileTag!==tag)return;drawProfile(r.data)}catch(e){if(profileTag===tag)$('arProfileBody').replaceChildren(node('p','ar-empty',errorText(e)))}}
-function drawProfile(p){txt('arProfileName',p.name);txt('arProfileSub',shortTag(p.tag)+(p.self?' · You':p.friend?' · Friend':p.blocked?' · Blocked':''));
+function drawProfile(p){txt('arProfileName',p.name);{const head=document.querySelector('#arProfile .ar-profile-head'),l=C?.cleanLook?.(p.self?C.look():p.look);if(head&&C?.badge){C.badge(head.lastElementChild,l&&{title:l.title});C.badge(head,l&&{banner:l.banner},{banner:true})}}txt('arProfileSub',shortTag(p.tag)+(p.self?' · You':p.friend?' · Friend':p.blocked?' · Blocked':''));
  const sh=$('arProfileShield');sh.dataset.rank=p.rank.split(' ')[0];const em=p.equipped?.split(':')[1];sh.textContent=badgeIcons[em]||'♜';
  const body=$('arProfileBody');body.replaceChildren();const grid=node('div','ar-statgrid');
  for(const [v,k] of [[p.rank,'Season '+p.season],[p.winRate===null?'—':p.winRate+'%','Win rate'],[fmt(p.lifetime.played),'Matches'],[fmt(p.lifetime.wins),'Wins'],[fmt(p.weekendWins),'Weekend wins'],[fmt(p.lifetime.tournaments),'Cup wins']]){const a=node('div');a.append(node('b','',v),node('small','',k));grid.append(a)}

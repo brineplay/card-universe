@@ -26,6 +26,8 @@ const rank=n=>LADDER.find(([min])=>n>=min)[1];
 // The player's own profile name, cleaned; the code-based alias is the fallback.
 const cleanName=n=>typeof n==='string'?n.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g,'').replace(/\s+/g,' ').trim().slice(0,24):'';
 const nameOf=(u,p)=>cleanName(p?.name)||aliasFor(u);
+// 7.4: the season-pass title and banner a player shows (ids like 's3-2'; the client sends only what it owns).
+const cleanLook=x=>{if(!x||typeof x!=='object'||Array.isArray(x))return null;const o={};if(typeof x.title==='string'&&/^s\d{1,4}-[1-4]$/.test(x.title))o.title=x.title;if(typeof x.banner==='string'&&/^s\d{1,4}-[123]$/.test(x.banner))o.banner=x.banner;return o.title||o.banner?o:null};
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
 function check(x,msg,code){if(!x)fail(msg,code)}
 // Phone notifications (src/push.js): queued with the change that causes them; the in-memory test store has none.
@@ -35,20 +37,20 @@ function score(u,now){return {alias:aliasFor(u),points:1000,played:0,wins:0,loss
 function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,room:null,weekend:null,games:{},lastMatch:null,friends:[],requests:[],invites:[],blocked:[],dm:'everyone',badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
 function key(mode,g){return mode+'_'+g}
 function available(p){return !p.active&&!p.tournament&&!p.queue&&!p.room&&!p.weekend}
-function label(u,p){return {code:codeFor(u),alias:nameOf(u,p),tag:tagFor(u)}}
+function label(u,p){return {code:codeFor(u),alias:nameOf(u,p),tag:tagFor(u),...(p?.look?{look:p.look}:{})}}
 const blockedBy=(p,u)=>(p?.blocked||[]).some(x=>x.uid===u);
 function bounded(a,n){return a.slice(-n)}
 // Every seat except `seat`: who wins when one player forfeits or runs out of time.
 const others=(m,seat)=>m.players.map((_,i)=>i).filter(i=>i!==seat);
 function rewardBadges(s,ss){return [['first','First steps',s.played>=3],['winner','Season champion',s.wins>=5],['regular','Ten tables',s.played>=10],['rank','Ranked contender',s.ranked>=5],['cup','Cup champion',s.tournaments>=1]].map(([k,name,unlocked])=>({id:ss+':'+k,name,unlocked}))}
-function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,weekend:m.weekend||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),tags:m.players.map(tagFor),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
+function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,weekend:m.weekend||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),tags:m.players.map(tagFor),looks:m.players.map((x,i)=>m.looks?.[i]||null),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null}}
 function writeViews(tx,m){for(const u of m.players)tx.set(path.v(u,m.id),privateView(m,u));tx.set(path.m(m.id),m)}
 async function ensure(tx,u){let p=await tx.get(path.p(u));if(p)return p;p=player(u);let c=await tx.get(path.c(p.code));check(!c||c.uid===u,'Unable to create player code. Contact support.');tx.set(path.c(p.code),{uid:u});tx.set(path.p(u),p);return p}
 function touch(p,now){check(now-p.lastSocial>=650,'Please wait a moment.','resource-exhausted');p.lastSocial=now}
 function clearExpired(p,now){if(p.queue&&p.queue.until<=now)p.queue=null;p.invites=p.invites.filter(x=>x.expires>now)}
 async function newMatch(tx,players,game,mode,now,tournament=null,stage=null,round=1,weekend=null){
  const state=E.create(game,players.length,crypto.randomInt(0,4294967296));let m={id:id(),players,names:[],game,mode,season:season(now),tournament,stage,round,weekend,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,lastSeat:-1,result:null};
- for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));p.queue=null;p.active=m.id;if(!weekend)p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
+ m.looks=[];for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));m.looks.push(p.look||null);p.queue=null;p.active=m.id;if(!weekend)p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
 }
 async function finalize(tx,m,state,now){
  m.finished=true;m.deadline=0;m.updated=now;m.state=JSON.stringify(state);
@@ -521,7 +523,7 @@ async function profile(store,u,tag,now){
  return {tag,name:nameOf(to,p),self:to===u,friend:me.friends.some(x=>x.uid===to),blocked:blockedBy(me,to),
   season:ss,rank:rank(s?.points??1000),points:s?.points??1000,ranked:s?.ranked||0,rankedWins:s?.rankedWins||0,
   lifetime:life,winRate:life.played?Math.round(life.wins/life.played*100):null,games,favorite:games[0]?.game||null,
-  badges:(p.badges||[]).slice(-40),equipped:p.equipped||'',weekendWins:p.weekendWins||0}
+  badges:(p.badges||[]).slice(-40),equipped:p.equipped||'',look:p.look||null,weekendWins:p.weekendWins||0}
 }
 async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
  check(typeof u==='string'&&u.length>0&&u.length<=128&&!u.includes('/'),'Sign in first.','unauthenticated');
@@ -539,6 +541,9 @@ async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
   if(p.tag!==tagFor(u)||[...p.friends,...p.requests].some(x=>!x.tag)){p.tag=tagFor(u);p.blocked=p.blocked||[];p.dm=p.dm||'everyone';tx.set(path.g(p.tag),{uid:u});
    for(const x of [...p.friends,...p.requests])if(!x.tag){x.tag=tagFor(x.uid);tx.set(path.g(x.tag),{uid:x.uid})}tx.set(path.p(u),p)}
   if(typeof d.name==='string'){const n=cleanName(d.name);if(n!==(p.name||'')){p.name=n;tx.set(path.p(u),p)}}
+  // A changed title or banner is stored once and copied to the friends' lists (at most MAX_FRIENDS documents, only on a change).
+  if(d.look!==undefined){const l=cleanLook(d.look);if(JSON.stringify(l)!==JSON.stringify(p.look||null)){if(l)p.look=l;else delete p.look;tx.set(path.p(u),p);
+   for(const f of p.friends){const o=await tx.get(path.p(f.uid)),x=o?.friends?.find(y=>y.uid===u);if(!x)continue;if(l)x.look=l;else delete x.look;x.alias=nameOf(u,p);tx.set(path.p(f.uid),o)}}}
   // A registered player's tournament starts (or is called off) at its start time,
   // whichever request comes first, so nobody can be pulled out of another match.
   if(p.weekendReg&&!p.weekend&&now>=p.weekendReg.start&&!['weekend','weekendJoin','weekendLeave','weekendStart'].includes(op)){await weekendOp(tx,u,p,'weekend',{},now,opts);p=await ensure(tx,u)}
