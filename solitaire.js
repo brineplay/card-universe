@@ -42,11 +42,14 @@ function practiceHint(){
 }
 function coachLog(m){if(!practiceMode)window.CUCoachAnalyzer?.noteSolitaire({cols,stock,waste,found},m)}
 function coachOffer(){let box=$('solReview');if(!box){box=document.createElement('div');box.id='solReview';box.className='cu-review-slot';$('status').after(box)}window.CUCoachAnalyzer?.offer(box)}
+// 7.4 play hub: a won deal, or a deal left unsolved for a new one after at least one move, goes into the match history.
+function hubDone(won){if(practiceMode||!window.CUPlayHub||!found)return;const home=found.reduce((n,a)=>n+a.length,0);CUPlayHub.finish('sol',{id:'solitaire:'+cuRound,result:won?'w':'l',score:'Cards home '+home+'/52 · Moves '+moves})}
 function start(){
+ if(!practiceMode&&cuRound&&cuRecorded!==cuRound&&moves>0)hubDone(false);
  if(!practiceMode&&window.CUCoachAnalyzer){if(CUCoachAnalyzer.current()?.game==='solitaire'&&CUCoachAnalyzer.end({won:false,result:'unfinished'}))coachOffer();CUCoachAnalyzer.begin('solitaire',{source:'solitaire'})}
  cuRound=(globalThis.crypto?.randomUUID?.()||(Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)));let deck=guided?trainingDeck():suits.flatMap(s=>ranks.slice(1).map((r,i)=>({s,v:i+1,up:false})));
  if(!guided)for(let i=deck.length-1;i>0;i--){let j=Math.random()*(i+1)|0;[deck[i],deck[j]]=[deck[j],deck[i]]}
- cols=Array.from({length:7},(_,i)=>{let a=deck.splice(0,i+1);a.at(-1).up=true;return a});stock=deck;waste=[];found=suits.map(()=>[]);foundationHigh=[0,0,0,0];sel=null;moves=0;document.getElementById('coachFreeLink')?.remove();draw()
+ cols=Array.from({length:7},(_,i)=>{let a=deck.splice(0,i+1);a.at(-1).up=true;return a});stock=deck;waste=[];found=suits.map(()=>[]);foundationHigh=[0,0,0,0];sel=null;moves=0;if(!practiceMode)window.CUPlayHub?.begin('sol',{key:'sol:'+cuRound,game:'solitaire',label:'Solitaire',href:'solitaire.html',mode:'single'});document.getElementById('coachFreeLink')?.remove();draw()
 }
 function source(){if(!sel)return [];return sel.type==='waste'?waste.slice(-1):sel.type==='found'?found[sel.i].slice(-1):cols[sel.i].slice(sel.j)}
 function remove(){if(sel.type==='waste')waste.pop();else if(sel.type==='found')found[sel.i].pop();else{let a=cols[sel.i];a.splice(sel.j);if(a.length)a.at(-1).up=true}}
@@ -68,7 +71,7 @@ function draw(){
  found.forEach((a,i)=>t.append(b(a.at(-1),()=>{if(move('found',i))return;sel=a.length?{type:'found',i}:null;draw()},sel?.type==='found'&&sel.i===i,suits[i],{type:'found',i})));
  table.replaceChildren();cols.forEach((a,i)=>{let d=document.createElement('div');d.className='column';if(!a.length)d.append(b(null,()=>move('col',i),false,'K',{type:'col',i,j:0}));a.forEach((c,j)=>d.append(b(c,()=>{if(move('col',i))return;if(c.up){sel={type:'col',i,j};draw()}},sel?.type==='col'&&sel.i===i&&sel.j===j,'',{type:'col',i,j})));table.append(d)});
  if(!practiceMode&&found.every(a=>a.length===13)&&window.CUCoachAnalyzer?.current()?.game==='solitaire'&&CUCoachAnalyzer.end({won:true}))coachOffer();
- if(!practiceMode&&found.every(a=>a.length===13)&&cuRecorded!==cuRound){cuRecorded=cuRound;window.CUEconomy?.record('solitaire',true,'solitaire:'+cuRound)}
+ if(!practiceMode&&found.every(a=>a.length===13)&&cuRecorded!==cuRound){cuRecorded=cuRound;window.CUEconomy?.record('solitaire',true,'solitaire:'+cuRound);hubDone(true)}
  {let won=!practiceMode&&found.every(a=>a.length===13),box=$('solTear');if(won&&!box){box=document.createElement('div');box.id='solTear';box.className='cu-tear-slot';$('status').after(box)}if(box)window.CUCosmetics?.tearAce?.(box,{show:won})}
  $('status').textContent=found.every(a=>a.length===13)?'You won! '+moves+' moves':'Moves: '+moves+' · Cards to draw: '+stock.length+' · Home piles: '+found.reduce((n,a)=>n+a.length,0)+'/52';practiceHint()
 }

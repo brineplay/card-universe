@@ -115,7 +115,7 @@ function profileName(fallback='You'){
 }
 function identity(mount,name=profileName(),own=true){
  if(!mount)return;
- const s=E.read(),key=JSON.stringify([name,own,s.avatar,s.equip.frame]);
+ const s=E.read(),key=JSON.stringify([name,own,s.avatar,s.equip.frame,own?look():null]);
  if(mount.dataset.cuIdentity===key)return;
  mount.dataset.cuIdentity=key;mount.classList.add('cu-player-id');
  // Only the device owner's seat uses the saved avatar in local pass-and-play.
@@ -125,6 +125,9 @@ function identity(mount,name=profileName(),own=true){
  else {pic.classList.add('cu-guest-picture');pic.textContent='👤'}
  const label=document.createElement('span');label.className='cu-player-name';label.textContent=name;
  mount.append(pic,label);
+ // 7.4: the equipped title under the player's name, as on the profile.
+ const chip=own?titleChip(look()?.title,'cu-badge-chip'):'';
+ if(chip){const box=document.createElement('span');box.className='cu-player-text';const tt=document.createElement('span');tt.className='cu-badge-title';tt.innerHTML=chip;label.replaceWith(box);box.append(label,tt)}
 }
 function apply(){
  const s=E.read(),root=document.documentElement;
@@ -158,7 +161,42 @@ function tearAce(container,opts={}){
   // A results <dialog> sits in the top layer: the tearing table opens above it as its own modal dialog.
   m.open({onClose(){if(b.isConnected)b.focus({preventScroll:true})}})}).catch(()=>{}).finally(()=>{b.disabled=false})};
  return b}
-window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape,material,surface,tablePreview,TILE_SIZE,tearAce};
+// 7.4 banners and titles wherever a player is shown (profile, Arena, friends, party seats), drawn by pass-core.js.
+// look(): this player's equipped and owned {title, banner} season ids ('s3-2'), the part other players may see.
+// cleanLook(x): a look received from someone else, keeping only well-formed ids (unknown seasons draw nothing).
+// titleChip(id) / bannerArt(id): the chip and the banner scene for anyone's ids; '' when there is nothing to show.
+// badge(mount, look, opts): puts the title chip (and with opts.banner the banner behind it) into a seat or a row.
+const LOOK_TITLE=/^s\d{1,4}-[1-4]$/,LOOK_BANNER=/^s\d{1,4}-[123]$/;
+function cleanLook(x){
+ if(!x||typeof x!=='object')return null;
+ const o={};
+ if(typeof x.title==='string'&&LOOK_TITLE.test(x.title))o.title=x.title;
+ if(typeof x.banner==='string'&&LOOK_BANNER.test(x.banner))o.banner=x.banner;
+ return o.title||o.banner?o:null;
+}
+function look(){
+ try{const s=E.read(),q=s.equip||{};
+  return cleanLook({title:q.title&&q.title!=='original'&&E.owns(s,'title:'+q.title)?q.title:'',banner:q.banner&&q.banner!=='original'&&E.owns(s,'banner:'+q.banner)?q.banner:''});
+ }catch(_){return null}
+}
+function titleChip(id,cls=''){return typeof id==='string'&&LOOK_TITLE.test(id)&&window.CUPassArt?window.CUPassArt.titleHtml(id,cls):''}
+function bannerArt(id,opts={}){return typeof id==='string'&&LOOK_BANNER.test(id)&&window.CUPassArt?window.CUPassArt.banner(id,{animate:false,...opts}):''}
+function badge(mount,lk,opts={}){
+ if(!mount)return mount;
+ lk=cleanLook(lk);
+ const key=JSON.stringify([lk,!!opts.banner]);
+ if(mount.dataset.cuBadge===key)return mount;
+ mount.dataset.cuBadge=key;
+ mount.querySelectorAll(':scope>.cu-badge-title,:scope>.cu-badge-banner').forEach(e=>e.remove());
+ mount.classList.remove('cu-has-banner');delete mount.dataset.bannerRarity;
+ if(!lk)return mount;
+ const chip=titleChip(lk.title,'cu-badge-chip');
+ if(chip){const t=document.createElement('span');t.className='cu-badge-title';t.innerHTML=chip;mount.append(t)}
+ const art=opts.banner?bannerArt(lk.banner):'';
+ if(art){const b=document.createElement('span');b.className='cu-badge-banner';b.setAttribute('aria-hidden','true');b.innerHTML=art;mount.prepend(b);mount.classList.add('cu-has-banner');if(window.CURarity)mount.dataset.bannerRarity=window.CURarity.of('banner:'+lk.banner)}
+ return mount;
+}
+window.CUCosmetics={sprite,hand,uno,back,append,setContext,frame,icon,apply,identity,profileName,escape,material,surface,tablePreview,TILE_SIZE,tearAce,look,cleanLook,titleChip,bannerArt,badge};
 apply();
 window.addEventListener('cu-economy-change',apply);
 window.addEventListener('storage',e=>{if(!e.key||[E.KEY,'cu-profile'].includes(e.key))apply()});

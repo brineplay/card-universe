@@ -291,3 +291,18 @@ test('club week widget: no club, then the player’s club with its place this we
   assert.ok(w.weekEnds > Date.now());
   assert.equal(w.myXp, 0);
 });
+
+test('7.4 banners and titles: a friend’s equipped title and banner reach the friends screen, checked and only while equipped', async () => {
+  // Social writes are rate limited per player; wait out the limit left by the tests above.
+  const calm = async (fn) => { let r; for (let i = 0; i < 20; i++) { r = await fn(); if (r.status !== 429) break; await pause(200); } return r; };
+  if (!(await friendOf(ann, cy.tag))) {
+    assert.equal((await calm(() => social(ann, 'request', { tag: cy.tag }))).status, 200);
+    assert.equal((await calm(() => social(cy, 'answer', { tag: ann.tag, accept: true }))).status, 200);
+  }
+  assert.ok(await friendOf(ann, cy.tag), 'Ann and Cy are friends');
+  assert.equal((await friendOf(ann, cy.tag)).look, undefined, 'nothing equipped yet');
+  assert.equal((await calm(() => arena(cy, 'init', { name: 'Cy', look: { title: 's3-2', banner: 's3-1', frame: '<b>x</b>' } }))).status, 200);
+  assert.deepEqual((await friendOf(ann, cy.tag)).look, { title: 's3-2', banner: 's3-1' }, 'only valid title and banner ids are kept');
+  assert.equal((await calm(() => arena(cy, 'init', { name: 'Cy', look: { title: '<script>', banner: 's3-9' } }))).status, 200);
+  assert.equal((await friendOf(ann, cy.tag)).look, undefined, 'invalid ids clear the look');
+});

@@ -98,6 +98,7 @@ function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now }
         lastSeen: pres.status === 'offline' ? (!fs.offline && raw.seen) || pr?.lastSeen || null : null,
         favorite: favorite(doc), club: club ? { id: club.id, name: club.name, emblem: club.emblem, colors: club.colors, level: club.level } : null,
         pinned: pins.includes(tag), played: doc.lifetime?.played || 0,
+        ...(doc.look ? { look: doc.look } : {}), // 7.4: equipped title and banner (validated when saved)
       };
     });
     const nameOf = (x) => A.nameOf(x, docs.get(x));

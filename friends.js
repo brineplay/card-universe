@@ -223,8 +223,13 @@
     if (f.club) chips.push(`<span class="fr-chip">${M ? M.svg(f.club.emblem, f.club.colors, { level: f.club.level, size: 18 }) : '🛡️'} ${user(f.club.name)}</span>`);
     if (f.played) chips.push(`<span class="fr-chip fr-chip-dim">${esc(fmt('{0} Arena matches', num(f.played)))}</span>`);
     const line = f.status === 'offline' ? statusLine(f) : esc(statusLine(f));
-    return `<article class="fr-card ${f.status}" data-tag="${esc(f.tag)}">${face(f)}
-      <div class="fr-card-copy"><strong>${user(f.name)}${f.pinned ? ' <span class="fr-pin" title="' + esc(t('Pinned')) + '">📌</span>' : ''}</strong><small class="fr-line">${line}</small>${chips.length ? `<div class="fr-chips">${chips.join('')}</div>` : ''}</div>
+    // 7.4: the friend's equipped title under the name and banner behind the card (cosmetics.js).
+    const C = window.CUCosmetics, look = C?.cleanLook?.(f.look);
+    const title = look && C.titleChip ? C.titleChip(look.title, 'cu-badge-chip') : '';
+    const banner = look && C.bannerArt ? C.bannerArt(look.banner) : '';
+    const rarity = banner && window.CURarity ? ` data-banner-rarity="${esc(window.CURarity.of('banner:' + look.banner))}"` : '';
+    return `<article class="fr-card ${f.status}${banner ? ' cu-has-banner' : ''}" data-tag="${esc(f.tag)}"${rarity}>${banner ? `<span class="cu-badge-banner" aria-hidden="true">${banner}</span>` : ''}${face(f)}
+      <div class="fr-card-copy"><strong>${user(f.name)}${f.pinned ? ' <span class="fr-pin" title="' + esc(t('Pinned')) + '">📌</span>' : ''}</strong>${title ? `<span class="cu-badge-title">${title}</span>` : ''}<small class="fr-line">${line}</small>${chips.length ? `<div class="fr-chips">${chips.join('')}</div>` : ''}</div>
       <div class="fr-card-actions"><button type="button" class="fr-btn fr-gold" data-act="challenge">⚔️ <span>${esc(t('Challenge'))}</span></button><button type="button" class="fr-btn fr-icon" data-act="more" aria-label="${esc(fmt('More for {0}', f.name))}">⋯</button></div></article>`;
   }
   function renderFriends() {
