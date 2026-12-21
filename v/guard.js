@@ -59,7 +59,8 @@
   try {
     var sw = navigator.serviceWorker;
     if (sw) {
-      var none = function () { return Promise.reject(new Error('Not used in the version archive')); };
+      // A promise that never settles: older pages show "Offline setup failed" on a refusal.
+      var none = function () { return new Promise(function () {}); };
       Object.defineProperty(sw, 'register', { configurable: true, value: none });
     }
   } catch (e) {}
@@ -70,17 +71,29 @@
   function badge() {
     if (document.getElementById('cuArchiveBadge')) return;
     var css = document.createElement('style');
-    css.textContent = '#cuArchiveBadge{position:fixed;z-index:2147483000;top:calc(env(safe-area-inset-top) + 6px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:calc(100vw - 16px);padding:4px 5px 4px 12px;border-radius:999px;background:#10261ccc;border:1px solid #e5c58288;color:#f6efdf;font:700 12px/1.2 Inter,system-ui,sans-serif;box-shadow:0 6px 18px #0008;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);white-space:nowrap}'
-      + '#cuArchiveBadge span{overflow:hidden;text-overflow:ellipsis}#cuArchiveBadge a{color:#1b1405;background:#e5c582;border-radius:999px;padding:5px 10px;text-decoration:none;font-weight:800}'
-      + '#cuArchiveBadge button{all:unset;cursor:pointer;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;color:#c9d6c9;font-size:15px}'
-      + '@media print{#cuArchiveBadge{display:none}}';
+    // !important throughout: older pages style every link and button, and the badge must look the same on all of them.
+    css.textContent = '#cuArchiveBadge{all:initial;position:fixed!important;z-index:2147483000!important;display:flex!important;align-items:center;gap:6px;box-sizing:border-box;font:700 12px/1.2 Inter,system-ui,-apple-system,sans-serif!important;color:#f6efdf!important;background:#0f2219f0!important;border:1px solid #e5c58299!important;box-shadow:0 6px 18px #0009!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);white-space:nowrap;opacity:1!important;filter:none!important;pointer-events:auto!important;transition:all .25s ease}'
+      + '#cuArchiveBadge.open{top:calc(env(safe-area-inset-top) + 8px);left:50%;transform:translateX(-50%);max-width:calc(100vw - 16px);padding:4px 4px 4px 12px;border-radius:999px}'
+      + '#cuArchiveBadge.chip{bottom:calc(env(safe-area-inset-bottom) + 96px);left:max(8px,env(safe-area-inset-left));padding:0 10px;height:30px;border-radius:999px;cursor:pointer}'
+      + '#cuArchiveBadge .t{all:unset;font:inherit;color:#f6efdf!important}'
+      + '#cuArchiveBadge a{all:unset;cursor:pointer;font:800 12px/1 Inter,system-ui,sans-serif!important;color:#1b1405!important;background:#e5c582!important;border-radius:999px;padding:7px 11px;opacity:1!important}'
+      + '#cuArchiveBadge a.ghost{background:transparent!important;color:#e5c582!important;border:1px solid #e5c58280}'
+      + '#cuArchiveBadge button{all:unset;cursor:pointer;width:26px;height:26px;display:grid;place-items:center;border-radius:50%;color:#c9d6c9!important;font:400 16px/1 system-ui,sans-serif!important}'
+      + '#cuArchiveBadge.chip a,#cuArchiveBadge.chip button{display:none}'
+      + '@media (prefers-reduced-motion:reduce){#cuArchiveBadge{transition:none}}@media print{#cuArchiveBadge{display:none!important}}';
     var b = document.createElement('div');
     b.id = 'cuArchiveBadge';
+    b.className = 'open';
     b.setAttribute('role', 'note');
-    b.innerHTML = '<span title="Progress here is kept apart from your real game">Version ' + FULL + ' · archive</span><a href="/v/">Versions</a><a href="/">Latest</a><button type="button" aria-label="Hide">×</button>';
-    b.querySelector('button').addEventListener('click', function () { b.remove(); });
-    document.body.appendChild(css);
-    document.body.appendChild(b);
+    b.innerHTML = '<span class="t">Version ' + FULL + ' · archive</span><a class="ghost" href="/v/">Versions</a><a href="/">Latest</a><button type="button" aria-label="Make smaller">×</button>';
+    var timer = 0;
+    function chip() { clearTimeout(timer); b.className = 'chip'; b.querySelector('.t').textContent = V + ' archive'; b.setAttribute('title', 'Version ' + FULL + ': tap for the newest version'); }
+    function open() { b.className = 'open'; b.querySelector('.t').textContent = 'Version ' + FULL + ' · archive'; clearTimeout(timer); timer = setTimeout(chip, 6000); }
+    b.querySelector('button').addEventListener('click', function (e) { e.stopPropagation(); chip(); });
+    b.addEventListener('click', function () { if (b.className === 'chip') open(); });
+    document.documentElement.appendChild(css);
+    document.documentElement.appendChild(b);
+    timer = setTimeout(chip, 6000);
   }
   if (document.body) badge(); else document.addEventListener('DOMContentLoaded', badge);
 })();
