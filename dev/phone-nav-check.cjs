@@ -23,11 +23,12 @@ const PAGES = [
   ['club.html', 'quests'], ['pass.html', 'quests'], ['clubs.html', 'menu'], ['review.html', 'menu'],
   ['profile.html', 'menu'], ['settings.html', 'menu'], ['account.html', 'menu'], ['friends.html', 'menu'], ['replay.html', 'menu'], ['championships.html', 'arena'],
   ['support.html', 'menu'], ['whats-new.html', 'menu'],
+  ['custom.html', 'play'],
 ];
 // Every tile: where it must land, which tab is then highlighted, and an extra check on the section.
 const TILES = {
   'library.html': ['play'], 'uno.html': ['play'], 'poker.html': ['play'], 'solitaire.html': [null],
-  'party.html': ['play'], 'friend.html': ['play'], 'arena.html': ['arena'], 'puzzles.html': ['play'],
+  'party.html': ['play'], 'custom.html': ['play'], 'friend.html': ['play'], 'arena.html': ['arena'], 'puzzles.html': ['play'],
   'pass.html': ['quests'], 'club.html#quests': ['quests', 'quests'], 'index.html#cuDaily': ['home', 'daily'],
   'clubs.html': ['menu'], 'championships.html': ['arena'], 'friends.html': ['menu', 'friendsTab'], 'friends.html#messages': ['menu', 'friendsTab'],
   'tutorial.html': ['play'], 'review.html': ['menu'], 'library.html#rules': [null, 'rules'], 'index.html?tour=1': [null, 'tour'],

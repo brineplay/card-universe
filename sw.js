@@ -28,6 +28,7 @@ ASSETS.push('./friends.html','./friends.js?v=730','./friends.css?v=730','./repla
 ASSETS.push('./support.html','./support.js?v=730','./support.css?v=730','./whats-new.html','./whats-new.js?v=730','./whats-new-data.js?v=730','./whats-new-latest.js?v=730','./help-notes.js?v=730','./admin-support.js?v=730'); // 7.4 Help & feedback, What's new
 ASSETS.push('./history.html','./play-hub.js?v=730','./play-hub.css?v=730','./match-history.js?v=730'); // 7.4 play hub
 ASSETS.push('./access.js?v=730','./access.css?v=730','./sound.js?v=730','./ux-kit.js?v=730','./offline.html');
+ASSETS.push('./custom.html','./custom.js?v=730','./custom.css?v=730','./custom-rules.js?v=730','./custom-party.js?v=730');
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).

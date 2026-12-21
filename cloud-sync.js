@@ -203,9 +203,11 @@ function mergeProfile(bRaw,lRaw,rRaw){
  if(!b||!l||!r)return null;
  const m={...r};
  for(const k of ['games','wins'])m[k]=mergeAdd(r[k],l[k],b[k]);
- for(const k of Object.keys(l))if(!['games','wins','seen','coach','hub',...(window.CUMastery?['mastery']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];if(l.hub||r.hub)m.hub=mergeHub(b.hub,l.hub,r.hub);
+ for(const k of Object.keys(l))if(!['games','wins','seen','coach','hub',...(window.CUMastery?['mastery']:[]),...(window.CUCustom?['customGames']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];if(l.hub||r.hub)m.hub=mergeHub(b.hub,l.hub,r.hub);
  if(Array.isArray(l.seen)||Array.isArray(r.seen))m.seen=[...new Set([...mergeArr(r.seen),...mergeArr(l.seen)])].slice(-200);
- if(window.CUMastery&&(l.mastery||r.mastery))m.mastery=CUMastery.merge(b.mastery,l.mastery,r.mastery);if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
+ if(window.CUMastery&&(l.mastery||r.mastery))m.mastery=CUMastery.merge(b.mastery,l.mastery,r.mastery);
+  // 7.4 custom game presets: per preset, the newest change (or delete) wins (custom-rules.js merge).
+  if(window.CUCustom&&(l.customGames||r.customGames))m.customGames=CUCustom.merge(b.customGames,l.customGames,r.customGames);if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
  return JSON.stringify(m);
 }
 function mergeScore(bRaw,lRaw,rRaw){

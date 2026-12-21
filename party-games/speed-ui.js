@@ -87,6 +87,12 @@
       }
       if (v.stuck) return T("Nobody can play — turning new cards", "Ходов нет — открываем новые карты");
       if (!ctx.legal.length) return T("No card fits — watch the piles", "Ни одна карта не подходит — следите за стопками");
+      // 7.4 custom games: the hint follows the house rules (king and ace connecting, same rank playing).
+      const r = v.rules || {},
+        wrap = r.wrap !== false;
+      if (r.same)
+        return T("Speed!", "Быстрее!") + " · " + (wrap ? T("Play a card one higher, lower or the same — ace and king connect", "Кладите карту на одну выше, ниже или такую же — туз и король соседние") : T("Play a card one higher, lower or the same — ace and king don’t connect", "Кладите карту на одну выше, ниже или такую же — туз и король не соседние"));
+      if (!wrap) return T("Speed!", "Быстрее!") + " · " + T("Play any card one higher or lower — ace and king don’t connect", "Кладите карту на одну выше или ниже — туз и король не соседние");
       return T("Speed!", "Быстрее!") + " · " + T("Play any card one higher or lower — ace and king connect", "Кладите карту на одну выше или ниже — туз и король соседние");
     },
     board(v, ctx) {

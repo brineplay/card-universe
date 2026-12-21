@@ -237,8 +237,12 @@
   function shedding(v, cfg) {
     const hand = v.hand,
       card = (a) => hand.find((c) => c.id === a.id);
-    const wildRank = v.id === "eights" ? "8" : "Q";
-    const nx = nextSeat(v, v.seat, 1);
+    // Custom Crazy Eights (7.4): the wild rank, jokers and action cards come from v.rules.
+    const R = v.id === "eights" && v.rules ? v.rules : null;
+    const wildRank = R ? R.wild || "-" : v.id === "eights" ? "8" : "Q";
+    const isWild = (c) => c.r === wildRank || c.r === "JK";
+    const action = (c) => (!R ? "" : c.r === "JK" ? (R.jokerDraw ? "draw" : "") : c.r === R.skip ? "skip" : c.r === R.reverse ? "reverse" : c.r === R.draw2 ? "draw" : c.r === R.again ? "again" : "");
+    const nx = nextSeat(v, v.seat, R ? v.dir || 1 : 1);
     const nextCount = v.counts[nx] ?? 5;
     const out = [];
     for (const a of v.legal) {
@@ -253,11 +257,16 @@
         continue;
       }
       let val = 10;
-      const wild = c.r === wildRank;
+      const wild = isWild(c);
       const suit = a.color || c.s;
       if (wild) val -= nextCount <= 2 || after.length <= 2 ? 0 : 7 + cfg.patience * 4;
-      val += 2.2 * count(after, (x) => x.s === suit && x.r !== wildRank) + 0.6 * count(after, (x) => x.r === c.r && x.r !== wildRank);
-      if (after.length === 1 && after[0].r === wildRank && !wild) val += 6;
+      val += 2.2 * count(after, (x) => x.s === suit && !isWild(x)) + 0.6 * count(after, (x) => x.r === c.r && !isWild(x));
+      if (after.length === 1 && isWild(after[0]) && !wild) val += 6;
+      const act = action(c);
+      // Attack cards hurt most when the next player is close to going out; "play again" keeps the turn.
+      if (act === "draw") val += v.pen ? 40 : nextCount <= 2 ? 12 : 3 + cfg.risk * 2;
+      else if (act === "skip" || act === "reverse") val += nextCount <= 2 ? 9 : 2;
+      else if (act === "again") val += 4 + count(after, (x) => x.s === suit || isWild(x));
       if (v.id === "101") {
         const hit = c.r === "7" ? 2 : c.r === "6" ? 1.5 : c.r === "A" ? 1 : 0;
         if (hit) val += nextCount <= 2 ? 18 * hit : (2 + 2 * cfg.risk) * hit;
@@ -430,10 +439,20 @@
     const hand = v.hand,
       card = (a) => hand.find((c) => c.id === a.id);
     const trick = v.trick || [];
-    const isQ = (c) => c.s === "♠" && c.r === "Q";
+    // Custom Hearts (7.4) may score the queen of spades as 0.
+    const queen = !(v.rules && v.rules.queen === false);
+    const isQ = (c) => queen && c.s === "♠" && c.r === "Q";
     const pts = (c) => (c.s === "♥" ? 1 : isQ(c) ? 13 : 0);
     const out = [];
     const haveQ = hand.some(isQ);
+    if (v.phase === "pass") {
+      // Pass the cards that take points: the queen and high spades first, then high hearts, then other high cards.
+      for (const a of v.legal) {
+        const c = card(a);
+        out.push({ a, v: c.v + (isQ(c) ? 60 : 0) + (queen && c.s === "♠" && c.v >= 11 ? 30 : 0) + (c.s === "♥" ? 12 : 0) });
+      }
+      return out;
+    }
     if (!trick.length) {
       for (const a of v.legal) {
         const c = card(a),

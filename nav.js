@@ -2,7 +2,7 @@
 const doc=document,root=doc.body,$=id=>doc.getElementById(id);
 const page=location.pathname.split('/').pop()||'index.html',query=new URLSearchParams(location.search);
 const solo=page==='party.html'&&query.get('solo')==='1',unoModes=new Set(['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos']);
-const playPages=new Set(['library.html','uno.html','poker.html','solitaire.html','friend.html','tutorial.html','party.html','puzzles.html']);
+const playPages=new Set(['library.html','uno.html','poker.html','solitaire.html','friend.html','tutorial.html','party.html','puzzles.html','custom.html']);
 const currentTab=()=>page==='index.html'?'home':page==='club.html'?(['#shop','#avatar','#inventory','#achievements'].includes(location.hash)?'menu':'quests'):playPages.has(page)?'play':(page==='arena.html'||page==='championships.html')?'arena':page==='pass.html'?'quests':'menu';
 const icons={
  home:'<path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/>',
@@ -41,7 +41,7 @@ function init(){if($('cuBottomNav'))return;root.classList.add('cu-app-nav');dock
 // device (the save, the season pass and today's puzzles), so it opens instantly offline.
 const T=s=>window.CardLocales?CardLocales.t(s):s,esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const MENU=[
- ['play','Play',[['library.html','♠','Card games'],['uno.html','🌈','UNO'],['poker.html','♦','Poker'],['solitaire.html','♣','Solitaire'],['party.html','👥','Play with friends'],['friend.html','🃏','Durak for two'],['arena.html','⚔️','Arena'],['puzzles.html','🧩','Daily puzzles','puzzles']]],
+ ['play','Play',[['library.html','♠','Card games'],['uno.html','🌈','UNO'],['poker.html','♦','Poker'],['solitaire.html','♣','Solitaire'],['party.html','👥','Play with friends'],['custom.html','✎','Custom games'],['friend.html','🃏','Durak for two'],['arena.html','⚔️','Arena'],['puzzles.html','🧩','Daily puzzles','puzzles']]],
  ['season','Season',[['pass.html','🎟️','Season pass','pass'],['club.html#quests','🎯','Quests','quests'],['index.html#cuDaily','🎁','Daily reward','daily']]],
  ['community','Community',[['clubs.html','🛡️','Clubs'],['championships.html','👑','Championships'],['friends.html','👫','Friends'],['friends.html#messages','💬','Messages']]],
  ['learn','Learn',[['tutorial.html','🎓','Coach Max'],['review.html','📊','Match reviews'],['library.html#rules','📖','Game rules'],['index.html?tour=1','🧭','App tour'],['support.html','💬','Help & feedback','support'],['whats-new.html','✨','What’s new']]],
