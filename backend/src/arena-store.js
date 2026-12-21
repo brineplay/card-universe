@@ -31,6 +31,13 @@ const ROUTES = [
   [/^clubMembers\/([^/]+)$/, 'club_members', ['uid'], true],
   [/^clubDays\/([^/]+)\/([^/]+)$/, 'club_days', ['uid', 'day'], false],
   [/^clubWeeks\/([^/]+)$/, 'club_weeks', ['id'], false],
+  // 7.3 monthly championships (arena/championship.cjs, db/migrations/019_championships.sql)
+  [/^champs\/([^/]+)$/, 'champ_events', ['id'], true],
+  [/^champEntries\/([^/]+)\/([^/]+)$/, 'champ_entries', ['champ_id', 'uid'], true],
+  [/^champPlayers\/([^/]+)$/, 'champ_players', ['uid'], true],
+  [/^champLimits\/([^/]+)$/, 'champ_limits', ['id'], false],
+  [/^champLog\/([^/]+)$/, 'champ_log', ['id'], false],
+  [/^champDisputes\/([^/]+)$/, 'champ_disputes', ['id'], true],
 ];
 
 function route(path) {
