@@ -31,13 +31,16 @@ function appLang() { try { return (window.CardLocales && window.CardLocales.get(
 async function http(method, path, body, token, { keepalive = false } = {}) {
   let res;
   const sent = Date.now();
+  // 7.4: a page's first load of each address shows the loading bar if it takes a while (ux-kit.js).
+  const loading = method === 'GET' && !keepalive && window.CULoading ? window.CULoading.first(path) : null;
   try {
     res = await fetch(BASE + path, {
       method, keepalive, cache: 'no-store',
       headers: { ...(body !== undefined ? { 'content-type': 'application/json' } : {}), ...(token ? { authorization: 'Bearer ' + token } : {}), ...(path.startsWith('/v1/auth/') ? { 'x-cu-lang': appLang() } : {}) },
       body: body !== undefined ? JSON.stringify(body) : undefined,
     });
-  } catch (e) { throw authError('unavailable', 'Network error. Check your connection.'); }
+  } catch (e) { if (loading) loading(); throw authError('unavailable', 'Network error. Check your connection.'); }
+  if (loading) loading();
   learnClock(res, sent);
   let data = null;
   try { data = await res.json(); } catch (_) {}

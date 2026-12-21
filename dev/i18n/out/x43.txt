@@ -1,0 +1,754 @@
+#Accessibility
+ru	Специальные возможности
+uk	Спеціальні можливості
+es	Accesibilidad
+pt	Acessibilidade
+fr	Accessibilité
+de	Barrierefreiheit
+it	Accessibilità
+pl	Dostępność
+cs	Přístupnost
+#Four-color deck
+ru	Четырёхцветная колода
+uk	Чотириколірна колода
+es	Baraja de cuatro colores
+pt	Baralho de quatro cores
+fr	Jeu à quatre couleurs
+de	Vierfarbiges Deck
+it	Mazzo a quattro colori
+pl	Talia czterokolorowa
+cs	Čtyřbarevný balíček
+#Hearts red, diamonds blue, clubs green, spades black. Card designs show the standard faces.
+ru	Червы — красные, бубны — синие, трефы — зелёные, пики — чёрные. Оформление карт показывает стандартные лицевые стороны.
+uk	Чирви — червоні, бубни — сині, трефи — зелені, піки — чорні. Оформлення карт показує стандартні лицьові сторони.
+es	Corazones rojos, diamantes azules, tréboles verdes y picas negras. Los diseños de cartas muestran las caras estándar.
+pt	Copas vermelhas, ouros azuis, paus verdes e espadas pretas. Os designs de cartas mostram as faces padrão.
+fr	Cœurs rouges, carreaux bleus, trèfles verts, piques noirs. Les designs de cartes affichent les faces standard.
+de	Herz rot, Karo blau, Kreuz grün, Pik schwarz. Kartendesigns zeigen die Standardvorderseiten.
+it	Cuori rossi, quadri blu, fiori verdi, picche neri. I design delle carte mostrano le facce standard.
+pl	Kiery czerwone, kara niebieskie, trefle zielone, piki czarne. Wzory kart pokazują standardowe awersy.
+cs	Srdce červená, káry modré, kříže zelené, piky černé. Vzhledy karet ukazují standardní líce.
+#Text size
+ru	Размер текста
+uk	Розмір тексту
+es	Tamaño del texto
+pt	Tamanho do texto
+fr	Taille du texte
+de	Textgröße
+it	Dimensione del testo
+pl	Rozmiar tekstu
+cs	Velikost textu
+#Bigger text, buttons and cards
+ru	Крупнее текст, кнопки и карты
+uk	Більший текст, кнопки й карти
+es	Texto, botones y cartas más grandes
+pt	Texto, botões e cartas maiores
+fr	Texte, boutons et cartes plus grands
+de	Größere Texte, Schaltflächen und Karten
+it	Testo, pulsanti e carte più grandi
+pl	Większy tekst, przyciski i karty
+cs	Větší text, tlačítka a karty
+#Normal size
+ru	Обычный
+uk	Звичайний
+es	Normal
+pt	Normal
+fr	Normale
+de	Normal
+it	Normale
+pl	Normalny
+cs	Normální
+#Large
+ru	Крупный
+uk	Великий
+es	Grande
+pt	Grande
+fr	Grande
+de	Groß
+it	Grande
+pl	Duży
+cs	Velký
+#Larger
+ru	Очень крупный
+uk	Дуже великий
+es	Más grande
+pt	Maior
+fr	Plus grande
+de	Größer
+it	Più grande
+pl	Większy
+cs	Větší
+#High contrast
+ru	Высокий контраст
+uk	Висока контрастність
+es	Alto contraste
+pt	Alto contraste
+fr	Contraste élevé
+de	Hoher Kontrast
+it	Contrasto elevato
+pl	Wysoki kontrast
+cs	Vysoký kontrast
+#Brighter text, stronger outlines and focus rings
+ru	Ярче текст, чётче контуры и рамка фокуса
+uk	Яскравіший текст, чіткіші контури й рамка фокуса
+es	Texto más brillante, contornos y marcos de foco más marcados
+pt	Texto mais claro, contornos e anéis de foco mais fortes
+fr	Texte plus lumineux, contours et anneaux de focus plus marqués
+de	Hellerer Text, kräftigere Umrisse und Fokusrahmen
+it	Testo più luminoso, contorni e indicatori di focus più marcati
+pl	Jaśniejszy tekst, wyraźniejsze obramowania i ramki fokusu
+cs	Jasnější text, výraznější obrysy a rámečky fokusu
+#Match device
+ru	Как на устройстве
+uk	Як на пристрої
+es	Según el dispositivo
+pt	Igual ao dispositivo
+fr	Comme l’appareil
+de	Wie das Gerät
+it	Come il dispositivo
+pl	Jak w urządzeniu
+cs	Podle zařízení
+#This device asks for reduced motion
+ru	Устройство просит меньше анимации
+uk	Пристрій просить менше анімації
+es	Este dispositivo pide menos movimiento
+pt	Este dispositivo pede menos movimento
+fr	Cet appareil demande moins d’animations
+de	Dieses Gerät wünscht weniger Bewegung
+it	Questo dispositivo chiede meno movimento
+pl	To urządzenie prosi o ograniczenie ruchu
+cs	Toto zařízení žádá omezení pohybu
+#This device allows animations
+ru	Устройство разрешает анимации
+uk	Пристрій дозволяє анімації
+es	Este dispositivo permite animaciones
+pt	Este dispositivo permite animações
+fr	Cet appareil autorise les animations
+de	Dieses Gerät erlaubt Animationen
+it	Questo dispositivo consente le animazioni
+pl	To urządzenie pozwala na animacje
+cs	Toto zařízení povoluje animace
+#Sound effects
+ru	Звуковые эффекты
+uk	Звукові ефекти
+es	Efectos de sonido
+pt	Efeitos sonoros
+fr	Effets sonores
+de	Soundeffekte
+it	Effetti sonori
+pl	Efekty dźwiękowe
+cs	Zvukové efekty
+#The same card sounds in every game, plus wins and special cards
+ru	Одинаковые звуки карт во всех играх, а также победы и особые карты
+uk	Однакові звуки карт у всіх іграх, а також перемоги й особливі карти
+es	Los mismos sonidos de cartas en todos los juegos, además de victorias y cartas especiales
+pt	Os mesmos sons de cartas em todos os jogos, além de vitórias e cartas especiais
+fr	Les mêmes sons de cartes dans tous les jeux, plus les victoires et les cartes spéciales
+de	Dieselben Kartengeräusche in jedem Spiel, dazu Siege und Sonderkarten
+it	Gli stessi suoni delle carte in ogni gioco, più vittorie e carte speciali
+pl	Te same dźwięki kart w każdej grze oraz wygrane i karty specjalne
+cs	Stejné zvuky karet ve všech hrách, k tomu výhry a speciální karty
+#Volume
+ru	Громкость
+uk	Гучність
+es	Volumen
+pt	Volume
+fr	Volume
+de	Lautstärke
+it	Volume
+pl	Głośność
+cs	Hlasitost
+#Master volume for all sounds
+ru	Общая громкость всех звуков
+uk	Загальна гучність усіх звуків
+es	Volumen general de todos los sonidos
+pt	Volume geral de todos os sons
+fr	Volume général de tous les sons
+de	Gesamtlautstärke für alle Töne
+it	Volume generale di tutti i suoni
+pl	Główna głośność wszystkich dźwięków
+cs	Celková hlasitost všech zvuků
+#Try the sounds
+ru	Проверить звук
+uk	Перевірити звук
+es	Probar los sonidos
+pt	Testar os sons
+fr	Essayer les sons
+de	Töne testen
+it	Prova i suoni
+pl	Wypróbuj dźwięki
+cs	Vyzkoušet zvuky
+#Plays the win sound at this volume
+ru	Играет звук победы с этой громкостью
+uk	Відтворює звук перемоги з цією гучністю
+es	Reproduce el sonido de victoria con este volumen
+pt	Toca o som de vitória neste volume
+fr	Joue le son de victoire à ce volume
+de	Spielt den Siegton in dieser Lautstärke
+it	Riproduce il suono di vittoria a questo volume
+pl	Odtwarza dźwięk wygranej z tą głośnością
+cs	Přehraje zvuk výhry v této hlasitosti
+#Back online
+ru	Снова в сети
+uk	Знову в мережі
+es	Conexión recuperada
+pt	Conexão restabelecida
+fr	De retour en ligne
+de	Wieder online
+it	Di nuovo online
+pl	Znów online
+cs	Opět online
+#You are offline.
+ru	Нет подключения к интернету.
+uk	Немає підключення до інтернету.
+es	Estás sin conexión.
+pt	Você está offline.
+fr	Vous êtes hors ligne.
+de	Du bist offline.
+it	Sei offline.
+pl	Jesteś offline.
+cs	Jste offline.
+#Games with bots still work. Online play and cloud saves continue when you reconnect.
+ru	Игры с ботами работают. Онлайн-игра и облачные сохранения продолжатся после подключения.
+uk	Ігри з ботами працюють. Онлайн-гра й хмарні збереження продовжаться після підключення.
+es	Los juegos con bots siguen funcionando. El juego en línea y los guardados en la nube continúan al reconectarte.
+pt	Os jogos com bots continuam funcionando. O jogo online e os salvamentos na nuvem continuam quando você reconectar.
+fr	Les parties contre les bots fonctionnent toujours. Le jeu en ligne et les sauvegardes cloud reprennent à la reconnexion.
+de	Spiele mit Bots funktionieren weiter. Online-Spiele und Cloud-Speicherstände laufen weiter, sobald du wieder verbunden bist.
+it	I giochi con i bot funzionano ancora. Il gioco online e i salvataggi nel cloud riprendono quando ti riconnetti.
+pl	Gry z botami nadal działają. Gra online i zapisy w chmurze wrócą po ponownym połączeniu.
+cs	Hry s boty dál fungují. Hra online a ukládání do cloudu pokračují po opětovném připojení.
+#Card Universe · Offline
+ru	Card Universe · Нет сети
+uk	Card Universe · Немає мережі
+es	Card Universe · Sin conexión
+pt	Card Universe · Offline
+fr	Card Universe · Hors ligne
+de	Card Universe · Offline
+it	Card Universe · Offline
+pl	Card Universe · Offline
+cs	Card Universe · Offline
+#You are offline
+ru	Нет подключения
+uk	Немає підключення
+es	Sin conexión
+pt	Você está offline
+fr	Vous êtes hors ligne
+de	Du bist offline
+it	Sei offline
+pl	Jesteś offline
+cs	Jste offline
+#This page needs a connection the first time you open it. Games with bots are saved on this device and still work.
+ru	Этой странице нужен интернет при первом открытии. Игры с ботами сохранены на устройстве и работают.
+uk	Цій сторінці потрібен інтернет під час першого відкриття. Ігри з ботами збережено на пристрої, і вони працюють.
+es	Esta página necesita conexión la primera vez que la abres. Los juegos con bots están guardados en este dispositivo y siguen funcionando.
+pt	Esta página precisa de conexão na primeira vez que você a abre. Os jogos com bots estão salvos neste dispositivo e continuam funcionando.
+fr	Cette page a besoin d’une connexion la première fois que vous l’ouvrez. Les parties contre les bots sont enregistrées sur cet appareil et fonctionnent toujours.
+de	Diese Seite braucht beim ersten Öffnen eine Verbindung. Spiele mit Bots sind auf diesem Gerät gespeichert und funktionieren weiter.
+it	Questa pagina richiede una connessione la prima volta che la apri. I giochi con i bot sono salvati su questo dispositivo e funzionano ancora.
+pl	Ta strona przy pierwszym otwarciu wymaga połączenia. Gry z botami są zapisane na tym urządzeniu i nadal działają.
+cs	Tato stránka při prvním otevření potřebuje připojení. Hry s boty jsou uložené v tomto zařízení a dál fungují.
+#Your progress is kept on this device and syncs when you are back online.
+ru	Прогресс хранится на устройстве и синхронизируется, когда появится сеть.
+uk	Прогрес зберігається на пристрої й синхронізується, коли з’явиться мережа.
+es	Tu progreso se guarda en este dispositivo y se sincroniza cuando vuelvas a estar en línea.
+pt	Seu progresso fica salvo neste dispositivo e sincroniza quando você voltar a ficar online.
+fr	Votre progression est conservée sur cet appareil et se synchronise à votre retour en ligne.
+de	Dein Fortschritt bleibt auf diesem Gerät und wird synchronisiert, sobald du wieder online bist.
+it	I tuoi progressi restano su questo dispositivo e si sincronizzano quando torni online.
+pl	Postęp jest zapisany na tym urządzeniu i zsynchronizuje się, gdy wrócisz online.
+cs	Postup zůstává v tomto zařízení a synchronizuje se, až budete znovu online.
+#Wild card
+ru	Дикая карта
+uk	Дика карта
+es	Comodín
+pt	Coringa
+fr	Joker
+de	Joker
+it	Jolly
+pl	Dzika karta
+cs	Žolík
+#Joker
+fr	Joker
+de	Joker
+pl	Joker
+#2 of hearts
+ru	2 червей
+uk	2 чирви
+es	2 de corazones
+pt	2 de copas
+fr	2 de cœur
+de	Herz 2
+it	2 di cuori
+pl	2 kier
+cs	Srdcová 2
+#3 of hearts
+ru	3 червей
+uk	3 чирви
+es	3 de corazones
+pt	3 de copas
+fr	3 de cœur
+de	Herz 3
+it	3 di cuori
+pl	3 kier
+cs	Srdcová 3
+#4 of hearts
+ru	4 червей
+uk	4 чирви
+es	4 de corazones
+pt	4 de copas
+fr	4 de cœur
+de	Herz 4
+it	4 di cuori
+pl	4 kier
+cs	Srdcová 4
+#5 of hearts
+ru	5 червей
+uk	5 чирви
+es	5 de corazones
+pt	5 de copas
+fr	5 de cœur
+de	Herz 5
+it	5 di cuori
+pl	5 kier
+cs	Srdcová 5
+#6 of hearts
+ru	6 червей
+uk	6 чирви
+es	6 de corazones
+pt	6 de copas
+fr	6 de cœur
+de	Herz 6
+it	6 di cuori
+pl	6 kier
+cs	Srdcová 6
+#7 of hearts
+ru	7 червей
+uk	7 чирви
+es	7 de corazones
+pt	7 de copas
+fr	7 de cœur
+de	Herz 7
+it	7 di cuori
+pl	7 kier
+cs	Srdcová 7
+#8 of hearts
+ru	8 червей
+uk	8 чирви
+es	8 de corazones
+pt	8 de copas
+fr	8 de cœur
+de	Herz 8
+it	8 di cuori
+pl	8 kier
+cs	Srdcová 8
+#9 of hearts
+ru	9 червей
+uk	9 чирви
+es	9 de corazones
+pt	9 de copas
+fr	9 de cœur
+de	Herz 9
+it	9 di cuori
+pl	9 kier
+cs	Srdcová 9
+#10 of hearts
+ru	10 червей
+uk	10 чирви
+es	10 de corazones
+pt	10 de copas
+fr	10 de cœur
+de	Herz 10
+it	10 di cuori
+pl	10 kier
+cs	Srdcová 10
+#Jack of hearts
+ru	Валет червей
+uk	Валет чирви
+es	Jota de corazones
+pt	Valete de copas
+fr	Valet de cœur
+de	Herz-Bube
+it	Fante di cuori
+pl	Walet kier
+cs	Srdcový kluk
+#Queen of hearts
+ru	Дама червей
+uk	Дама чирви
+es	Reina de corazones
+pt	Dama de copas
+fr	Dame de cœur
+de	Herz-Dame
+it	Regina di cuori
+pl	Dama kier
+cs	Srdcová dáma
+#King of hearts
+ru	Король червей
+uk	Король чирви
+es	Rey de corazones
+pt	Rei de copas
+fr	Roi de cœur
+de	Herz-König
+it	Re di cuori
+pl	Król kier
+cs	Srdcový král
+#2 of diamonds
+ru	2 бубен
+uk	2 бубна
+es	2 de diamantes
+pt	2 de ouros
+fr	2 de carreau
+de	Karo 2
+it	2 di quadri
+pl	2 karo
+cs	Kárová 2
+#3 of diamonds
+ru	3 бубен
+uk	3 бубна
+es	3 de diamantes
+pt	3 de ouros
+fr	3 de carreau
+de	Karo 3
+it	3 di quadri
+pl	3 karo
+cs	Kárová 3
+#4 of diamonds
+ru	4 бубен
+uk	4 бубна
+es	4 de diamantes
+pt	4 de ouros
+fr	4 de carreau
+de	Karo 4
+it	4 di quadri
+pl	4 karo
+cs	Kárová 4
+#5 of diamonds
+ru	5 бубен
+uk	5 бубна
+es	5 de diamantes
+pt	5 de ouros
+fr	5 de carreau
+de	Karo 5
+it	5 di quadri
+pl	5 karo
+cs	Kárová 5
+#6 of diamonds
+ru	6 бубен
+uk	6 бубна
+es	6 de diamantes
+pt	6 de ouros
+fr	6 de carreau
+de	Karo 6
+it	6 di quadri
+pl	6 karo
+cs	Kárová 6
+#7 of diamonds
+ru	7 бубен
+uk	7 бубна
+es	7 de diamantes
+pt	7 de ouros
+fr	7 de carreau
+de	Karo 7
+it	7 di quadri
+pl	7 karo
+cs	Kárová 7
+#8 of diamonds
+ru	8 бубен
+uk	8 бубна
+es	8 de diamantes
+pt	8 de ouros
+fr	8 de carreau
+de	Karo 8
+it	8 di quadri
+pl	8 karo
+cs	Kárová 8
+#9 of diamonds
+ru	9 бубен
+uk	9 бубна
+es	9 de diamantes
+pt	9 de ouros
+fr	9 de carreau
+de	Karo 9
+it	9 di quadri
+pl	9 karo
+cs	Kárová 9
+#10 of diamonds
+ru	10 бубен
+uk	10 бубна
+es	10 de diamantes
+pt	10 de ouros
+fr	10 de carreau
+de	Karo 10
+it	10 di quadri
+pl	10 karo
+cs	Kárová 10
+#Jack of diamonds
+ru	Валет бубен
+uk	Валет бубна
+es	Jota de diamantes
+pt	Valete de ouros
+fr	Valet de carreau
+de	Karo-Bube
+it	Fante di quadri
+pl	Walet karo
+cs	Kárový kluk
+#Queen of diamonds
+ru	Дама бубен
+uk	Дама бубна
+es	Reina de diamantes
+pt	Dama de ouros
+fr	Dame de carreau
+de	Karo-Dame
+it	Regina di quadri
+pl	Dama karo
+cs	Kárová dáma
+#King of diamonds
+ru	Король бубен
+uk	Король бубна
+es	Rey de diamantes
+pt	Rei de ouros
+fr	Roi de carreau
+de	Karo-König
+it	Re di quadri
+pl	Król karo
+cs	Kárový král
+#2 of clubs
+ru	2 треф
+uk	2 треф
+es	2 de tréboles
+pt	2 de paus
+fr	2 de trèfle
+de	Kreuz 2
+it	2 di fiori
+pl	2 trefl
+cs	Křížová 2
+#3 of clubs
+ru	3 треф
+uk	3 треф
+es	3 de tréboles
+pt	3 de paus
+fr	3 de trèfle
+de	Kreuz 3
+it	3 di fiori
+pl	3 trefl
+cs	Křížová 3
+#4 of clubs
+ru	4 треф
+uk	4 треф
+es	4 de tréboles
+pt	4 de paus
+fr	4 de trèfle
+de	Kreuz 4
+it	4 di fiori
+pl	4 trefl
+cs	Křížová 4
+#5 of clubs
+ru	5 треф
+uk	5 треф
+es	5 de tréboles
+pt	5 de paus
+fr	5 de trèfle
+de	Kreuz 5
+it	5 di fiori
+pl	5 trefl
+cs	Křížová 5
+#6 of clubs
+ru	6 треф
+uk	6 треф
+es	6 de tréboles
+pt	6 de paus
+fr	6 de trèfle
+de	Kreuz 6
+it	6 di fiori
+pl	6 trefl
+cs	Křížová 6
+#7 of clubs
+ru	7 треф
+uk	7 треф
+es	7 de tréboles
+pt	7 de paus
+fr	7 de trèfle
+de	Kreuz 7
+it	7 di fiori
+pl	7 trefl
+cs	Křížová 7
+#8 of clubs
+ru	8 треф
+uk	8 треф
+es	8 de tréboles
+pt	8 de paus
+fr	8 de trèfle
+de	Kreuz 8
+it	8 di fiori
+pl	8 trefl
+cs	Křížová 8
+#9 of clubs
+ru	9 треф
+uk	9 треф
+es	9 de tréboles
+pt	9 de paus
+fr	9 de trèfle
+de	Kreuz 9
+it	9 di fiori
+pl	9 trefl
+cs	Křížová 9
+#10 of clubs
+ru	10 треф
+uk	10 треф
+es	10 de tréboles
+pt	10 de paus
+fr	10 de trèfle
+de	Kreuz 10
+it	10 di fiori
+pl	10 trefl
+cs	Křížová 10
+#Jack of clubs
+ru	Валет треф
+uk	Валет треф
+es	Jota de tréboles
+pt	Valete de paus
+fr	Valet de trèfle
+de	Kreuz-Bube
+it	Fante di fiori
+pl	Walet trefl
+cs	Křížový kluk
+#Queen of clubs
+ru	Дама треф
+uk	Дама треф
+es	Reina de tréboles
+pt	Dama de paus
+fr	Dame de trèfle
+de	Kreuz-Dame
+it	Regina di fiori
+pl	Dama trefl
+cs	Křížová dáma
+#King of clubs
+ru	Король треф
+uk	Король треф
+es	Rey de tréboles
+pt	Rei de paus
+fr	Roi de trèfle
+de	Kreuz-König
+it	Re di fiori
+pl	Król trefl
+cs	Křížový král
+#2 of spades
+ru	2 пик
+uk	2 пік
+es	2 de picas
+pt	2 de espadas
+fr	2 de pique
+de	Pik 2
+it	2 di picche
+pl	2 pik
+cs	Piková 2
+#3 of spades
+ru	3 пик
+uk	3 пік
+es	3 de picas
+pt	3 de espadas
+fr	3 de pique
+de	Pik 3
+it	3 di picche
+pl	3 pik
+cs	Piková 3
+#4 of spades
+ru	4 пик
+uk	4 пік
+es	4 de picas
+pt	4 de espadas
+fr	4 de pique
+de	Pik 4
+it	4 di picche
+pl	4 pik
+cs	Piková 4
+#5 of spades
+ru	5 пик
+uk	5 пік
+es	5 de picas
+pt	5 de espadas
+fr	5 de pique
+de	Pik 5
+it	5 di picche
+pl	5 pik
+cs	Piková 5
+#6 of spades
+ru	6 пик
+uk	6 пік
+es	6 de picas
+pt	6 de espadas
+fr	6 de pique
+de	Pik 6
+it	6 di picche
+pl	6 pik
+cs	Piková 6
+#7 of spades
+ru	7 пик
+uk	7 пік
+es	7 de picas
+pt	7 de espadas
+fr	7 de pique
+de	Pik 7
+it	7 di picche
+pl	7 pik
+cs	Piková 7
+#8 of spades
+ru	8 пик
+uk	8 пік
+es	8 de picas
+pt	8 de espadas
+fr	8 de pique
+de	Pik 8
+it	8 di picche
+pl	8 pik
+cs	Piková 8
+#9 of spades
+ru	9 пик
+uk	9 пік
+es	9 de picas
+pt	9 de espadas
+fr	9 de pique
+de	Pik 9
+it	9 di picche
+pl	9 pik
+cs	Piková 9
+#10 of spades
+ru	10 пик
+uk	10 пік
+es	10 de picas
+pt	10 de espadas
+fr	10 de pique
+de	Pik 10
+it	10 di picche
+pl	10 pik
+cs	Piková 10
+#Jack of spades
+ru	Валет пик
+uk	Валет пік
+es	Jota de picas
+pt	Valete de espadas
+fr	Valet de pique
+de	Pik-Bube
+it	Fante di picche
+pl	Walet pik
+cs	Pikový kluk
+#Queen of spades
+ru	Дама пик
+uk	Дама пік
+es	Reina de picas
+pt	Dama de espadas
+fr	Dame de pique
+de	Pik-Dame
+it	Regina di picche
+pl	Dama pik
+cs	Piková dáma
+#King of spades
+ru	Король пик
+uk	Король пік
+es	Rey de picas
+pt	Rei de espadas
+fr	Roi de pique
+de	Pik-König
+it	Re di picche
+pl	Król pik
+cs	Pikový král
