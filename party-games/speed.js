@@ -22,24 +22,34 @@
   const label = (c) => (c ? c.r + c.s : "");
   const cardOfId = (id) => ({ s: SU[Math.floor(id / 13)], r: R[id % 13], v: id % 13, id });
   const idOf = (code) => SU.indexOf(code.slice(-1)) * 13 + R.indexOf(code.slice(0, -1));
+  /* 7.4 custom games: s.rules (custom-rules.js) may set the hand size, the cards in each draw pile and each side pile,
+     whether king and ace connect (wrap) and whether a card of the same rank also plays (same). Every entry point below
+     sets RU from the state or view it gets, so fits() always follows the rules of the match at hand. */
+  let RU = null;
+  const use = (x) => (RU = (x && x.rules) || null);
+  const rule = (r, k, d) => (r && r[k] != null ? r[k] : d);
   // One rank up or down; ace (v 12) and king (v 11) are neighbours, and so are ace and two (v 0): K–A–2.
   function fits(c, top) {
     if (!c || !top) return false;
+    if (RU && RU.same && c.v === top.v) return true;
     const d = Math.abs(c.v - top.v);
-    return d === 1 || d === 12;
+    return d === 1 || (d === 12 && !(RU && RU.wrap === false));
   }
   const top = (s, i) => s.center[i][s.center[i].length - 1] || null;
   const left = (s, p) => s.h[p].length + s.piles[p].length;
 
-  function create(n, H) {
-    const d = H.deck52();
+  function create(n, H, rules) {
+    use({ rules });
+    const d = H.deck52(),
+      stock = rule(rules, "stock", STOCK),
+      side = rule(rules, "side", SIDE);
     const s = {
       kind: "speed",
       h: [[], []],
       deck: [],
       discard: [],
-      piles: [d.splice(0, STOCK), d.splice(0, STOCK)],
-      side: [d.splice(0, SIDE), d.splice(0, SIDE)],
+      piles: [d.splice(0, stock), d.splice(0, stock)],
+      side: [d.splice(0, side), d.splice(0, side)],
       center: [[], []],
       phase: "play",
       actor: -1,
@@ -56,12 +66,13 @@
       alt: false,
       ai: null,
     };
+    if (rules) s.rules = rules;
     for (let p = 0; p < 2; p++) refill(s, p);
     flip(s, H);
     return s;
   }
   function refill(s, p) {
-    while (s.h[p].length < HAND && s.piles[p].length) s.h[p].push(s.piles[p].pop());
+    while (s.h[p].length < rule(s.rules, "hand", HAND) && s.piles[p].length) s.h[p].push(s.piles[p].pop());
   }
   function moves(s, p) {
     const out = [];
@@ -464,6 +475,9 @@
     position,
   };
 
+  // Entry points set the rules first (see RU above).
+  const withRules = (fn) => (x, ...rest) => (use(x), fn(x, ...rest));
+  for (const k of ["recommend", "why", "nudge", "judge"]) if (typeof coach[k] === "function") coach[k] = withRules(coach[k]);
   const mod = {
     id: "speed",
     name: "Speed",
@@ -471,12 +485,12 @@
     realtime: true,
     compatible: (n) => n === 2,
     create,
-    legal,
-    apply,
-    view,
-    bot,
-    valid,
-    stale,
+    legal: withRules(legal),
+    apply: withRules(apply),
+    view: withRules(view),
+    bot: withRules(bot),
+    valid: withRules(valid),
+    stale: withRules(stale),
     coach,
     analyzer,
     lib: { fits, chain, rate, label, idOf, cardOfId, moves, left, HAND, STOCK, SIDE },

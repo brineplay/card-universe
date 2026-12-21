@@ -30,6 +30,10 @@
   const RN = ["", "A", "2", "3", "4", "5", "6", "7", "8", "9", "10", "J", "Q", "K"];
   const label = (c) => (c ? c.r + c.s : "?");
   const byOrder = (a, b) => SU.indexOf(a.s) - SU.indexOf(b.s) || rank(a) - rank(b);
+  /* 7.4 custom games: s.rules (custom-rules.js) may set the hand size, the knock limit (0 = gin only), the gin and
+     undercut bonuses, the target score and whether box and game bonuses count. Without s.rules: 10, 10, 25, 25, 100, on. */
+  const R_ = (s, k, d) => (s && s.rules && s.rules[k] != null ? s.rules[k] : d);
+  const KNOCK = (s) => R_(s, "knock", 10);
 
   /* ---------- optimal melds ---------- */
   // Every possible meld as a bitmask over the hand: sets of 3 and 4 (and each 3-subset of a 4-set), every run of 3+.
@@ -181,7 +185,7 @@
     s.deck = H.deck52();
     s.h = [[], []];
     s.discard = [];
-    for (let i = 0; i < 10; i++) for (let p = 0; p < 2; p++) s.h[p].push(s.deck.pop());
+    for (let i = 0, n = R_(s, "hand", 10); i < n; i++) for (let p = 0; p < 2; p++) s.h[p].push(s.deck.pop());
     s.discard.push(s.deck.pop());
     s.phase = "offer";
     s.offer = 0;
@@ -194,7 +198,7 @@
     s.turns = 0;
     s.result = null;
   }
-  function create(n, H) {
+  function create(n, H, rules) {
     const s = {
       kind: "gin",
       h: [[], []],
@@ -210,12 +214,13 @@
       score: [0, 0],
       boxes: [0, 0],
       hand: 0,
-      target: 100,
+      target: R_({ rules }, "target", 100),
       history: [],
       final: null,
       handOnly: false,
       ai: null,
     };
+    if (rules) s.rules = rules;
     deal(s, H);
     return s;
   }
@@ -241,7 +246,7 @@
         a.push({ type: "discard", id: c.id });
         const dw = knockOptions(hand, c);
         if (dw === 0) a.push({ type: "gin", id: c.id });
-        else if (dw <= 10) a.push({ type: "knock", id: c.id });
+        else if (dw <= KNOCK(s)) a.push({ type: "knock", id: c.id });
       }
       return a;
     }
@@ -271,7 +276,7 @@
       if (!["discard", "knock", "gin"].includes(a.type) || !only("type", "id") || !has(a.id) || a.id === s.taken) return false;
       if (a.type === "discard") return true;
       const dw = knockOptions(s.h[p], s.h[p].find((c) => c.id === a.id));
-      return a.type === "gin" ? dw === 0 : dw > 0 && dw <= 10;
+      return a.type === "gin" ? dw === 0 : dw > 0 && dw <= KNOCK(s);
     }
     if (s.phase === "layoff") {
       if (a.type === "done") return only("type");
@@ -366,11 +371,11 @@
     let winner, points, kind;
     if (k.gin) {
       winner = kp;
-      points = 25 + dd;
+      points = R_(s, "ginBonus", 25) + dd;
       kind = "gin";
     } else if (dd <= kd) {
       winner = dp;
-      points = 25 + (kd - dd);
+      points = R_(s, "undercut", 25) + (kd - dd);
       kind = "undercut";
     } else {
       winner = kp;
@@ -403,14 +408,15 @@
     if (w >= 0 || s.hand >= 60) {
       const g = w >= 0 ? w : s.score[0] === s.score[1] ? -1 : s.score[0] > s.score[1] ? 0 : 1;
       const shut = g >= 0 && s.score[1 - g] === 0;
-      const bonus = g >= 0 ? (shut ? 200 : 100) : 0;
+      const box = R_(s, "boxes", true) ? 25 : 0,
+        bonus = g >= 0 && box ? (shut ? 200 : 100) : 0;
       s.final = {
         winner: g,
         shutout: shut,
         bonus,
         points: s.score.slice(),
-        boxes: s.boxes.map((b) => b * 25),
-        totals: s.score.map((x, i) => x + s.boxes[i] * 25 + (i === g ? bonus : 0)),
+        boxes: s.boxes.map((b) => b * box),
+        totals: s.score.map((x, i) => x + s.boxes[i] * box + (i === g ? bonus : 0)),
       };
       return finish(s, g >= 0 ? [g] : [], w >= 0 ? (shut ? "shutout" : "game") : "hand limit");
     }
@@ -530,7 +536,7 @@
   // Knock with dw (after the planned discard)? Persona and level change the waiting game a little.
   function wantKnock(s, p, dw, cfg) {
     if (dw === 0) return true;
-    if (dw > 10) return false;
+    if (dw > KNOCK(s)) return false;
     if (cfg.L <= 0) return true;
     const stock = s.deck.length;
     if (cfg.persona === "bold" && dw > 4 && stock > 14 && s.turns < 10) return false;
@@ -641,7 +647,7 @@
         c = best.x;
         dw = best.d;
       }
-      return { type: dw === 0 ? "gin" : dw <= 10 ? "knock" : "discard", id: c.id };
+      return { type: dw === 0 ? "gin" : dw <= KNOCK(w) ? "knock" : "discard", id: c.id };
     }
     if (w.phase === "layoff") {
       for (const c of arrange(hand).dead)
@@ -668,7 +674,7 @@
     return out;
   }
   // Expected best deadwood after drawing one unseen card and discarding the best card.
-  function lookahead(hand10, pool) {
+  function lookahead(hand10, pool, limit = 10) {
     let sum = 0,
       knock = 0;
     for (const u of pool) {
@@ -677,7 +683,7 @@
       // best discard of 11: the highest unmatched card (exact when one exists), else the best melded card
       let d = ar.dead.length ? ar.dw - pts(ar.dead[0]) : Math.min(...h.map((x) => knockOptions(h, x)));
       sum += d;
-      if (d <= 10) knock++;
+      if (d <= limit) knock++;
     }
     return { dw: sum / Math.max(1, pool.length), knock: knock / Math.max(1, pool.length) };
   }
@@ -698,9 +704,9 @@
       }
       const opp = [...K.opp, ...bag.slice(0, need)];
       const dd = ar.dw === 0 ? deadwood(opp) : bestLayoff(opp, ar.melds.map((m) => m.slice())).dw;
-      if (ar.dw === 0) total += 25 + dd;
+      if (ar.dw === 0) total += R_(s, "ginBonus", 25) + dd;
       else if (dd <= ar.dw) {
-        total -= 25 + ar.dw - dd;
+        total -= R_(s, "undercut", 25) + ar.dw - dd;
         under++;
       } else total += dd - ar.dw;
     }
@@ -740,7 +746,7 @@
         .sort((a, b) => a.dw - b.dw)
         .slice(0, 5)
         .map((x) => {
-          const la = lookahead(x.rest, pool.filter((u) => u.id !== x.c.id));
+          const la = lookahead(x.rest, pool.filter((u) => u.id !== x.c.id), KNOCK(s));
           return { ...x, la, score: -la.dw + 8 * la.knock - 1.3 * wd * Math.max(0, danger(x.c, K)) - 0.15 * x.dw };
         })
         .sort((a, b) => b.score - a.score);
@@ -748,7 +754,7 @@
       // knock / gin with the best knocking discard if it pays
       const knocks = opts
         .map((c) => ({ c, dw: knockOptions(hand, c) }))
-        .filter((x) => x.dw <= 10)
+        .filter((x) => x.dw <= KNOCK(s))
         .sort((a, b) => a.dw - b.dw);
       if (knocks.length) {
         const k = knocks[0];
