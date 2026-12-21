@@ -29,7 +29,9 @@ const ok = (name, cond, info = '') => { console.log((cond ? 'PASS ' : 'FAIL ') +
       localStorage.setItem('cu-economy-v1', JSON.stringify(e));
       localStorage.setItem('cu-real-check', 'real');
     });
-    await page.waitForTimeout(2500);
+    await page.waitForTimeout(1000);
+    // The live service worker installs the whole offline copy first: wait until it is active.
+    for (let i = 0; i < 120 && !(await page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())?.active)); i++) await page.waitForTimeout(500);
     const real = () => page.evaluate(() => { const o = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!k.startsWith('cu-archive-')) o[k] = localStorage.getItem(k); } return o; });
     const before = await real();
     const sw = () => page.evaluate(async () => (await navigator.serviceWorker.getRegistrations()).map(r => new URL(r.scope).pathname + ':' + (r.active && new URL(r.active.scriptURL).pathname)).join(','));
