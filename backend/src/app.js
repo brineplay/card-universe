@@ -6,7 +6,7 @@ const { googleOn } = require('./config');
 const { pickLang } = require('./mail-texts');
 const { dispatch, liveList, spectate, findPlayers, profile } = require('../arena/service.cjs');
 const clubs = require('../clubs/service.cjs');
-const { openBox } = require('./boxes');
+const { openBox, issueDraws, confirmOffline } = require('./boxes');
 const champs = require('../arena/championship.cjs');
 
 const SMALL = 16 * 1024, SAVE = 640 * 1024;
@@ -268,6 +268,17 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
     const n = (boxHits.get(ctx.token.sub) || 0) + 1; boxHits.set(ctx.token.sub, n);
     if (n > 40) throw new HttpError(429, 'resource-exhausted', 'Too many boxes at once. Wait a minute.');
     return asPlayer(ctx, c => openBox(c, ctx.body, { now }));
+  });
+  // Offline openings (7.4.3): sealed draws for the device to keep, and confirming an opening made offline.
+  on('POST', '/v1/boxes/draws', 'verified', ctx => {
+    const n = (boxHits.get(ctx.token.sub) || 0) + 1; boxHits.set(ctx.token.sub, n);
+    if (n > 40) throw new HttpError(429, 'resource-exhausted', 'Too many requests. Wait a minute.');
+    return asPlayer(ctx, c => issueDraws(c));
+  });
+  on('POST', '/v1/boxes/offline', 'verified', ctx => {
+    const n = (boxHits.get(ctx.token.sub) || 0) + 1; boxHits.set(ctx.token.sub, n);
+    if (n > 40) throw new HttpError(429, 'resource-exhausted', 'Too many boxes at once. Wait a minute.');
+    return asPlayer(ctx, c => confirmOffline(c, ctx.body));
   });
 
   // ---- Arena (replaces the 'arena' callable Cloud Function) ----------------

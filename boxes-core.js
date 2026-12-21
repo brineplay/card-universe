@@ -8,6 +8,8 @@
 // in one step (CUCloud.openBox → POST /v1/boxes/open), so a box cannot be re-rolled, paid twice or opened on
 // top of an out-of-date save. Guests and not yet verified accounts (whose save stays on the device) open
 // locally with the same rules and a cryptographic random source.
+// 7.4.3: without a connection a verified account opens with the next sealed draw the server gave this device
+// (CUCloud, "Offline openings"); the server checks and records it when the device is back online.
 (() => {
   'use strict';
   const E = window.CUEconomy, A = window.CUPassArt, D = window.CUBoxData;
@@ -44,11 +46,16 @@
     busy = true;
     try {
       const C = window.CUCloud;
+      let r = null;
       if (C && C.openBox) {
-        const r = await C.openBox(boxId);
-        if (!r || !r.local) return r || { ok: false, message: E.T('Could not open the box. Try again.') };
+        r = await C.openBox(boxId);
+        if (r && !r.local && !r.ok) return { ...r, message: E.T(r.message || 'Could not open the box. Try again.') };
+        if (!r) return { ok: false, message: E.T('Could not open the box. Try again.') };
       }
-      return local(boxId);
+      if (!r || r.local) r = local(boxId);
+      // The box shows its own reveal: the general "new Legendary item" reveal must not pop up over it.
+      if (r.ok && window.CURarity && window.CURarity.ack) window.CURarity.ack(r.results.filter((x) => x.id).map((x) => x.id));
+      return r;
     } catch (e) {
       return { ok: false, message: (e && e.message) || E.T('Could not open the box. Try again.') };
     } finally { busy = false; }
@@ -71,6 +78,8 @@
   window.CUBoxes = {
     data: D, boxes: D.BOXES, items, rarities: D.RARITIES, refund: D.REFUND,
     progress: (boxId, s) => D.progress(s || E.read(), boxId), odds: D.odds, open, equip, equipped,
+    // How many of a box a signed-in device can still open without internet (null for guests).
+    offlineLeft: (boxId) => { const C = window.CUCloud; return C && C.offlineLeft ? C.offlineLeft(boxId) : null; },
     pool: (boxId) => { const b = D.BOX[boxId]; return b ? items.filter((x) => x.pool === b.pool) : []; },
   };
 })();

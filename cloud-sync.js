@@ -97,6 +97,20 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  if(added.length){const cutoff=new Date(Date.now()-35*86400000).toISOString().slice(0,10);m.history=[...mergeArr(r.history),...added].filter(e=>!e||!e.date||e.date>=cutoff).sort((x,y)=>String(x?.date).localeCompare(String(y?.date))).slice(-700)}
  const baseOwned=new Set(mergeArr(b.owned));
  m.owned=[...new Set([...mergeArr(r.owned),...mergeArr(l.owned).filter(id=>!baseOwned.has(id))])];
+ // Box openings (7.4.3) this device made since the base: their counts, log entries and the ids of offline
+ // openings the server still has to confirm (boxes.pending) are kept on top of the cloud copy.
+ const obj0=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
+ const bb=obj0(b.boxes),lb=obj0(l.boxes);
+ if(JSON.stringify(lb)!==JSON.stringify(bb)){
+  const out={...obj0(r.boxes),v:1},bn=obj0(bb.n),ln=obj0(lb.n),n={...obj0(out.n)};
+  for(const k of Object.keys(ln))n[k]=mergeAdd(n[k],ln[k],bn[k]);
+  out.n=n;
+  const key=e=>JSON.stringify(e),baseLog=new Set(mergeArr(bb.log).map(key)),cloudLog=mergeArr(out.log),cloudKeys=new Set(cloudLog.map(key));
+  out.log=[...cloudLog,...mergeArr(lb.log).filter(e=>!baseLog.has(key(e))&&!cloudKeys.has(key(e)))].sort((x,y)=>(Number(x?.t)||0)-(Number(y?.t)||0)).slice(-12);
+  const basePending=new Set(mergeArr(bb.pending)),pending=[...new Set([...mergeArr(out.pending),...mergeArr(lb.pending).filter(id=>!basePending.has(id))])];
+  if(pending.length)out.pending=pending;else delete out.pending;
+  m.boxes=out;
+ }
  if(l.equip&&b.equip){m.equip={...(r.equip||{})};for(const k of Object.keys(l.equip))if(l.equip[k]!==b.equip[k])m.equip[k]=l.equip[k]}
  if(JSON.stringify(l.avatar)!==JSON.stringify(b.avatar))m.avatar=l.avatar;
  // 7.0 avatarKeep (economy.js keepAccessory) follows the avatar it belongs to.
@@ -367,6 +381,36 @@ async function connectUser(u){
  const g=generation;emit('loading');await inspect();
  if(same(u,g)){listen(u,g);schedule(0)}
 }
+// 7.4.3: a reward claimed without internet (daily reward, quests, badges, collections, season pass, puzzles) is
+// kept on this device and claimed for you as soon as the account is back online and synced. The claim then runs
+// exactly like one made online, on top of the cloud copy and with the server's clock, so going offline can't pay
+// a reward twice or early. Poker chips are never queued: they belong to a table that is open now.
+const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle']);
+const QUEUED_MSG='No internet. This reward is claimed for you as soon as you’re back online.';
+function rewardQueue(){const a=readJSON(REWARD_QUEUE,[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.uid==='string'&&x.op&&QUEUE_TYPES.has(x.op.type)):[]}
+function queueReward(op,uid){
+ const key=JSON.stringify(op),list=rewardQueue();
+ if(!list.some(x=>x.uid===uid&&JSON.stringify(x.op)===key))list.push({uid,op,at:Date.now()});
+ try{localStorage.setItem(REWARD_QUEUE,JSON.stringify(list.slice(-60)))}catch(_){return {ok:false,message:'Could not save the reward. Try again when connected.'}}
+ return {ok:false,queued:true,message:QUEUED_MSG};
+}
+let rewardFlushing=false;
+async function flushRewardQueue(){
+ if(rewardFlushing||rewardBusy||working||!verified()||state.kind!=='saved')return;
+ const u=user,mine=rewardQueue().filter(x=>x.uid===u.uid);
+ if(!mine.length)return;
+ rewardFlushing=true;
+ try{
+  for(const x of mine){
+   if(user?.uid!==u.uid||state.kind!=='saved')break;
+   const key=JSON.stringify(x.op);
+   try{localStorage.setItem(REWARD_QUEUE,JSON.stringify(rewardQueue().filter(y=>!(y.uid===u.uid&&JSON.stringify(y.op)===key))))}catch(_){}
+   let r;try{r=await claimReward(x.op)}catch(_){r=null}
+   if(r?.queued)break; // offline again: it is back in the queue
+   if(r?.ok&&r.reward)window.dispatchEvent(new CustomEvent('cu-coin-gift',{detail:{amount:r.reward,name:'Reward claimed',reward:true,items:[]}}));
+  }
+ }finally{rewardFlushing=false}
+}
 // A signed-in claim is acknowledged only after the server atomically stores
 // the new coin balance and the receipt in the same owner-scoped save.
 async function claimReward(op){
@@ -375,12 +419,15 @@ async function claimReward(op){
  const prepare=P?P.prepare:E?.prepareRewardClaim,local=P?P.local:E?.claimRewardLocal;
  if(!prepare)return {ok:false,message:'Update Card Universe before claiming rewards.'};
  if(rewardBusy)return {ok:false,message:'A reward request is already in progress.'};
+ const queueable=QUEUE_TYPES.has(op?.type),noNet=()=>navigator.onLine===false||state.kind==='offline';
  if(!user){
   if(state.kind==='guest'||state.kind==='offline'&&!meta()?.uid)return local(op);
+  if(queueable&&noNet()&&meta()?.uid)return queueReward(op,meta().uid);
   return {ok:false,message:'Your account is still connecting. Wait for the cloud save, then try again.'};
  }
  if(!user.emailVerified)return {ok:false,message:'Verify your account before claiming cloud rewards.'};
- if(!ready||sdk?.auth.currentUser?.uid!==user.uid)return {ok:false,message:'Your account is not ready. Open Account to reconnect.'};
+ if(queueable&&navigator.onLine===false)return queueReward(op,user.uid);
+ if(!ready||sdk?.auth.currentUser?.uid!==user.uid)return queueable&&noNet()?queueReward(op,user.uid):{ok:false,message:'Your account is not ready. Open Account to reconnect.'};
  const u=user,g=generation;rewardBusy=true;let locked=false,committed=null;
  try{
   // Reserve priority before waiting, so timers, gifts and admin writes cannot
@@ -430,6 +477,8 @@ async function claimReward(op){
    if(committed){needsPull=true;emit('pending');return {...committed,message:'Reward saved to your account. Local synchronization will recover it.'}}
    needsPull=true;if(state.kind==='saving'||e.code==='permission-denied'||e.code==='unavailable')failure(e);
   }
+  // No connection: keep it for later (if this write did land after all, the later claim finds it paid).
+  if(e?.code==='unavailable'&&queueable&&same(u,g))return queueReward(op,u.uid);
   return {ok:false,message:e?.code==='permission-denied'?'Cloud access denied. Check Account verification.':e?.code==='unavailable'?'Cloud connection interrupted. Reward not confirmed. Stay online and retry; any saved reward will not be paid twice.':e?.message||'Could not save the reward. Try again when connected.'};
  }finally{
   rewardBusy=false;rewardStatus('');
@@ -602,21 +651,49 @@ async function pollGifts(){
 // only sent on top of the revision this device last synced. A request whose answer was lost is sent again
 // with the same id and the server returns the same opening (nothing is paid twice). Guests and accounts that
 // are not verified yet (their save stays on this device) get {local:true} and open on the device.
+// 7.4.3: right after a page opens the saved sign-in is still being restored, and autosave or a cloud check
+// often runs for a moment: opening now waits for them (it used to fail with "still connecting" or "cloud save
+// in progress", which is why a box sometimes did not open). Without a connection a verified account opens with
+// the next sealed draw the server gave this device (see "Offline openings" below).
 let boxPending=null;
 // crypto.randomUUID needs a secure page; getRandomValues works on plain-HTTP LAN pages too.
 const uuid4=()=>{const b=crypto.getRandomValues(new Uint8Array(16));b[6]=b[6]&15|64;b[8]=b[8]&63|128;const h=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');return h.slice(0,8)+'-'+h.slice(8,12)+'-'+h.slice(12,16)+'-'+h.slice(16,20)+'-'+h.slice(20)};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const BOX_WAIT=20000;
 async function openBox(box){
+ // The saved sign-in is restored a moment after the page opens: wait for it instead of failing.
+ const until=Date.now()+BOX_WAIT;
+ while(!user&&state.kind==='loading'&&Date.now()<until)await sleep(100);
  if(!user){
-  if(state.kind==='guest'||state.kind==='offline'&&!meta()?.uid)return {local:true};
+  const owner=meta()?.uid;
+  if(state.kind==='guest'||!owner)return {local:true};
+  // The account could not be restored (no connection while the page loaded): offline, with this device's draws.
+  if(boxDraws(owner).length)return openOffline(box,owner);
   return {ok:false,message:'Your account is still connecting. Wait for the cloud save, then try again.'};
  }
  if(!user.emailVerified)return {local:true};
- if(!ready||sdk?.auth.currentUser?.uid!==user.uid||!sdk.api.openBox)return {ok:false,message:'Your account is not ready. Open Account to reconnect.'};
  const u=user,g=generation;
- if(working||rewardBusy)return {ok:false,message:'Cloud save in progress. Try again in a moment.'};
- if(!await tick(true)||!same(u,g)||working||rewardBusy||state.kind!=='saved')return {ok:false,message:'Wait for your account to finish syncing, then try again.'};
- const m=meta(),before=canonical(snapshot());
- if(!m||m.uid!==u.uid||m.base!==before||!Number.isSafeInteger(m.rev))return {ok:false,message:'Your account is still syncing.'};
+ if(!ready||sdk?.auth.currentUser?.uid!==u.uid||!sdk.api.openBox)return openOffline(box,u.uid);
+ // Sync first: the box is opened on top of exactly the save the server has. Wait for a save, a cloud check or a
+ // reward claim that is already running, then try a few times (progress made meanwhile is saved first).
+ let m,before;
+ for(let attempt=0;;attempt++){
+  const deadline=Date.now()+BOX_WAIT;
+  while((working||rewardBusy)&&same(u,g)&&Date.now()<deadline)await sleep(100);
+  if(!same(u,g))return {ok:false,message:'The account changed. Try again.'};
+  if(working||rewardBusy)return {ok:false,message:'Cloud save in progress. Try again in a moment.'};
+  const ok=await tick(true);
+  if(!same(u,g))return {ok:false,message:'The account changed. Try again.'};
+  if(ok&&!working&&!rewardBusy&&state.kind==='saved'){
+   m=meta();before=canonical(snapshot());
+   if(m&&m.uid===u.uid&&m.base===before&&Number.isSafeInteger(m.rev))break;
+  }
+  if(!working&&!rewardBusy&&(state.kind==='offline'||navigator.onLine===false))return openOffline(box,u.uid);
+  if(state.kind==='conflict')return {ok:false,message:'Your progress on this device and in the cloud need a look first. Open Account.'};
+  if(state.kind==='denied')return {ok:false,message:'Your account is not ready. Open Account to reconnect.'};
+  if(attempt>=3)return {ok:false,message:'Wait for your account to finish syncing, then try again.'};
+  await sleep(250*(attempt+1));
+ }
  if(!boxPending||boxPending.uid!==u.uid||boxPending.box!==box)boxPending={uid:u.uid,box,id:uuid4()};
  const id=boxPending.id;
  working=true;
@@ -638,6 +715,88 @@ async function openBox(box){
   return {ok:true,cloud:true,results:r.results,cost:r.cost,refund:r.refund,replayed:!!r.replayed};
  }finally{finish(g);if(needsPull)schedule(0)}
 }
+
+/* Offline openings (7.4.3). While online, a verified account keeps a few sealed draws per box on this device
+   (BOX_DRAWS): the rarities of its next openings, rolled by the server. Offline, a box opens with the next
+   unused draw of that box, so switching the connection off, closing the app or clearing it and signing in
+   again never re-rolls anything: the server hands out the same unused draws until they are used, oldest first.
+   Each offline opening is kept in BOX_OFFLINE (this device only, never replaced by a cloud copy) and its id in
+   the save's boxes.pending. Back online, after the save is synced, every opening is sent to the server, which
+   checks it against its draw and the box rules, makes sure the cloud save holds it exactly once (it applies it
+   if a reloaded cloud copy dropped it) and records it. Without draws left, boxes wait for a connection. */
+const BOX_DRAWS='cu-box-draws-v1',BOX_OFFLINE='cu-box-offline-v1';
+function readJSON(k,d){try{const v=JSON.parse(localStorage.getItem(k)||'null');return v??d}catch(_){return d}}
+function boxLedger(){const a=readJSON(BOX_OFFLINE,[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.id==='string'&&typeof x.uid==='string'):[]}
+function boxDraws(uid,box){
+ const d=readJSON(BOX_DRAWS,null);
+ if(!d||d.uid!==uid||!Array.isArray(d.draws))return [];
+ const used=new Set(boxLedger().map(x=>x.draw));
+ return d.draws.filter(x=>x&&typeof x.id==='string'&&!used.has(x.id)&&(!box||x.box===box)&&window.CUBoxData?.validDraw?.(x.box,x.rarities));
+}
+// Uniform whole number 0…n−1 from the browser's cryptographic source (no modulo bias).
+function cryptoRand(n){const lim=Math.floor(0x100000000/n)*n,a=new Uint32Array(1);do crypto.getRandomValues(a);while(a[0]>=lim);return a[0]%n}
+function openOffline(box,uid){
+ const E=window.CUEconomy,D=window.CUBoxData;
+ if(!E||!D?.open)return {ok:false,message:'Could not open the box. Try again.'};
+ if(boxPending&&boxPending.uid===uid)return {ok:false,offline:true,message:'Your last box is still waiting for the connection. Connect to the internet to finish opening it.'};
+ const next=boxDraws(uid,box)[0];
+ if(!next){
+  const any=readJSON(BOX_DRAWS,null)?.uid===uid;
+  return {ok:false,offline:true,message:any?'You have opened all of these you can without internet. Connect to open more.':'Connect to the internet once to get boxes and packs ready to open without internet.'};
+ }
+ const id=uuid4(),at=Date.now(),r=D.open(E.state(),box,cryptoRand,at,{rarities:next.rarities,id});
+ if(!r.ok)return {ok:false,message:r.message};
+ r.state.boxes={...r.state.boxes,pending:[...(Array.isArray(r.state.boxes.pending)?r.state.boxes.pending:[]),id]};
+ // Keep the opening on the device before the save shows it: if this fails, nothing was opened.
+ const ledger=boxLedger();
+ try{localStorage.setItem(BOX_OFFLINE,JSON.stringify([...ledger,{uid,id,draw:next.id,box,at,results:r.results}]))}
+ catch(_){return {ok:false,message:'Free some storage on this device, then try again.'}}
+ try{E.write(r.state)}catch(_){try{localStorage.setItem(BOX_OFFLINE,JSON.stringify(ledger))}catch(_){}return {ok:false,message:'Free some storage on this device, then try again.'}}
+ return {ok:true,cloud:false,offline:true,results:r.results,cost:r.cost,refund:r.refund};
+}
+// How many of a box this device can still open without internet (null: not a signed-in account).
+function offlineLeft(box){const uid=user?.emailVerified?user.uid:!user?meta()?.uid:null;return uid?boxDraws(uid,box).length:null}
+let boxSyncing=false,lastDrawFetch=0;
+async function syncOfflineBoxes(){
+ if(boxSyncing||working||rewardBusy||!verified()||state.kind!=='saved'||!sdk.api.confirmBox)return;
+ const u=user,g=generation;boxSyncing=true;
+ try{
+  let changed=false;
+  for(const x of boxLedger().filter(x=>x.uid===u.uid)){
+   if(!same(u,g)||working||rewardBusy||state.kind!=='saved')return;
+   const m=meta(),before=canonical(snapshot());
+   // Only on top of a fully synced save: autosave carries this device's progress first.
+   if(!m||m.uid!==u.uid||m.conflict||m.base!==before||!Number.isSafeInteger(m.rev))return;
+   working=true;
+   try{
+    let r;
+    try{r=await sdk.api.confirmBox({id:x.id,draw:x.draw,box:x.box,at:x.at,results:x.results,expectedRevision:m.rev})}
+    catch(e){
+     if(isConflict(e)){needsPull=true;return}
+     // Refused for good (a draw another device used first): the opening stays in the save as it is.
+     if(e?.status===400){dropOffline(x.id);changed=true;continue}
+     return;
+    }
+    dropOffline(x.id);changed=true;
+    if(r?.items&&same(u,g)){
+     if(canonical(snapshot())===before)applied(r.items,u,canonical(r.items),r.revision);else needsPull=true;
+    }
+    if(r?.applied)window.dispatchEvent(new CustomEvent('cu-box-restored',{detail:{box:x.box,results:r.results}}));
+   }finally{finish(g)}
+  }
+  if(changed||Date.now()-lastDrawFetch>30*60000||boxDraws(u.uid).length<(window.CUBoxData?.BOXES?.length||3)*5)await refreshDraws(u,g);
+ }finally{boxSyncing=false;if(needsPull)schedule(0)}
+}
+function dropOffline(id){try{localStorage.setItem(BOX_OFFLINE,JSON.stringify(boxLedger().filter(x=>x.id!==id)))}catch(_){}}
+async function refreshDraws(u,g){
+ if(!sdk.api.boxDraws||Date.now()-lastDrawFetch<15000)return;
+ lastDrawFetch=Date.now();
+ try{
+  const r=await sdk.api.boxDraws();
+  if(same(u,g)&&Array.isArray(r?.draws))localStorage.setItem(BOX_DRAWS,JSON.stringify({uid:u.uid,at:Date.now(),draws:r.draws}));
+ }catch(_){/* offline: keep the draws this device has */}
+}
+window.addEventListener('cu-cloud-status',e=>{if(e.detail?.kind==='saved')setTimeout(()=>{syncOfflineBoxes();flushRewardQueue()},300)});
 window.addEventListener('cu-coin-gift',e=>{
  if(!document.body||!e.detail)return;
  const toast=document.createElement('div');toast.setAttribute('role','status');
@@ -649,6 +808,7 @@ window.addEventListener('cu-coin-gift',e=>{
 });
 // Gifts arrive through the change feed; this slow poll is only a fallback.
 setInterval(()=>{if(document.visibilityState!=='hidden'&&Date.now()-lastGiftPoll>(listening?120000:30000))pollGifts()},10000);
+setInterval(()=>{if(document.visibilityState!=='hidden'){syncOfflineBoxes();flushRewardQueue()}},15000);
 
 // Leaving the page right after a purchase or a match: send the latest save
 // with keepalive so the browser finishes the request after the page closes.
@@ -676,7 +836,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=742');
+  const B=await import('./cu-backend.js?v=743');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;
@@ -702,7 +862,7 @@ function ensureConnection(force=false){
  return trackAuthConnection(start());
 }
 setTimeout(()=>{if(!ready&&state.kind==='loading')emit('offline','Account connection is taking longer than expected. Your saved sign-in has not been cleared.')},12000);
-window.CUCloud={openBox,get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},get rewardPhase(){return rewardPhase},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,signOut,isAdminClaims,get state(){return state},get user(){return user},check:()=>tick(false),_merge3:merge3};
+window.CUCloud={openBox,offlineLeft,syncOfflineBoxes,get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},get rewardPhase(){return rewardPhase},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,signOut,isAdminClaims,get state(){return state},get user(){return user},check:()=>tick(false),_merge3:merge3};
 setInterval(()=>{if(document.visibilityState!=='hidden'){lastCheck=Date.now();if(!ready){ensureConnection();return}if(!listening){needsPull=true;if(!unsub&&user?.emailVerified)listen(user,generation)}tick(false)}},10000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){lastCheck=Date.now();resume()}else{flushOnLeave();tick(false)}});
 window.addEventListener('pagehide',flushOnLeave);

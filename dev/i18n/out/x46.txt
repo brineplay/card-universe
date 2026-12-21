@@ -1,0 +1,150 @@
+#The account changed. Try again.
+ru	Аккаунт изменился. Попробуйте ещё раз.
+uk	Акаунт змінився. Спробуйте ще раз.
+es	La cuenta cambió. Inténtalo de nuevo.
+pt	A conta mudou. Tente novamente.
+fr	Le compte a changé. Réessaie.
+de	Das Konto hat sich geändert. Versuch es noch einmal.
+it	L’account è cambiato. Riprova.
+pl	Konto się zmieniło. Spróbuj ponownie.
+cs	Účet se změnil. Zkus to znovu.
+#Your progress on this device and in the cloud need a look first. Open Account.
+ru	Сначала нужно разобраться с прогрессом на этом устройстве и в облаке. Откройте «Аккаунт».
+uk	Спершу треба розібратися з прогресом на цьому пристрої та в хмарі. Відкрийте «Акаунт».
+es	Primero hay que revisar tu progreso en este dispositivo y en la nube. Abre Cuenta.
+pt	Primeiro é preciso revisar seu progresso neste dispositivo e na nuvem. Abra Conta.
+fr	Ta progression sur cet appareil et dans le cloud doit d’abord être vérifiée. Ouvre Compte.
+de	Dein Fortschritt auf diesem Gerät und in der Cloud muss zuerst geprüft werden. Öffne Konto.
+it	Prima bisogna controllare i tuoi progressi su questo dispositivo e nel cloud. Apri Account.
+pl	Najpierw trzeba sprawdzić postępy na tym urządzeniu i w chmurze. Otwórz Konto.
+cs	Nejdřív je potřeba zkontrolovat postup na tomto zařízení a v cloudu. Otevři Účet.
+#Your last box is still waiting for the connection. Connect to the internet to finish opening it.
+ru	Последняя шкатулка ещё ждёт подключения. Подключитесь к интернету, чтобы открыть её до конца.
+uk	Остання скринька ще чекає на з’єднання. Підключіться до інтернету, щоб завершити відкриття.
+es	Tu última caja sigue esperando la conexión. Conéctate a internet para terminar de abrirla.
+pt	Sua última caixa ainda está esperando a conexão. Conecte-se à internet para terminar de abri-la.
+fr	Ta dernière boîte attend encore la connexion. Connecte-toi à Internet pour finir de l’ouvrir.
+de	Deine letzte Box wartet noch auf die Verbindung. Verbinde dich mit dem Internet, um sie fertig zu öffnen.
+it	La tua ultima scatola aspetta ancora la connessione. Connettiti a internet per finire di aprirla.
+pl	Twoje ostatnie pudełko wciąż czeka na połączenie. Połącz się z internetem, aby dokończyć otwieranie.
+cs	Tvoje poslední krabice ještě čeká na připojení. Připoj se k internetu a dokonči otevření.
+#You have opened all of these you can without internet. Connect to open more.
+ru	Вы открыли всё, что можно без интернета. Подключитесь, чтобы открыть ещё.
+uk	Ви відкрили все, що можна без інтернету. Підключіться, щоб відкрити ще.
+es	Ya abriste todas las que puedes sin internet. Conéctate para abrir más.
+pt	Você já abriu todas as que pode sem internet. Conecte-se para abrir mais.
+fr	Tu as ouvert tout ce que tu peux sans Internet. Connecte-toi pour en ouvrir d’autres.
+de	Du hast alle geöffnet, die ohne Internet gehen. Verbinde dich, um mehr zu öffnen.
+it	Hai aperto tutte quelle che puoi senza internet. Connettiti per aprirne altre.
+pl	Otworzyłeś wszystkie, które można bez internetu. Połącz się, aby otworzyć więcej.
+cs	Otevřel jsi všechny, které jdou bez internetu. Připoj se a otevři další.
+#Connect to the internet once to get boxes and packs ready to open without internet.
+ru	Подключитесь к интернету один раз, чтобы шкатулки и наборы можно было открывать без интернета.
+uk	Підключіться до інтернету один раз, щоб скриньки й набори можна було відкривати без інтернету.
+es	Conéctate a internet una vez para dejar listas las cajas y los sobres para abrirlos sin internet.
+pt	Conecte-se à internet uma vez para deixar caixas e pacotes prontos para abrir sem internet.
+fr	Connecte-toi une fois à Internet pour préparer les boîtes et les paquets à s’ouvrir sans Internet.
+de	Verbinde dich einmal mit dem Internet, damit sich Boxen und Packs auch ohne Internet öffnen lassen.
+it	Connettiti a internet una volta per preparare scatole e pacchetti da aprire senza internet.
+pl	Połącz się raz z internetem, aby pudełka i paczki dało się otwierać bez internetu.
+cs	Jednou se připoj k internetu, aby šly krabice a balíčky otevírat i bez internetu.
+#Free some storage on this device, then try again.
+ru	Освободите место на этом устройстве и попробуйте ещё раз.
+uk	Звільніть місце на цьому пристрої та спробуйте ще раз.
+es	Libera espacio en este dispositivo e inténtalo de nuevo.
+pt	Libere espaço neste dispositivo e tente novamente.
+fr	Libère de l’espace sur cet appareil, puis réessaie.
+de	Gib auf diesem Gerät Speicher frei und versuch es dann noch einmal.
+it	Libera spazio su questo dispositivo e riprova.
+pl	Zwolnij miejsce na tym urządzeniu i spróbuj ponownie.
+cs	Uvolni místo na tomto zařízení a zkus to znovu.
+#No internet. This reward is claimed for you as soon as you’re back online.
+ru	Нет интернета. Награда будет получена автоматически, как только интернет вернётся.
+uk	Немає інтернету. Нагороду буде отримано автоматично, щойно інтернет повернеться.
+es	Sin internet. Esta recompensa se reclamará por ti en cuanto vuelvas a estar en línea.
+pt	Sem internet. Esta recompensa será resgatada para você assim que voltar a ficar online.
+fr	Pas d’Internet. Cette récompense sera récupérée pour toi dès que tu seras de nouveau en ligne.
+de	Kein Internet. Diese Belohnung wird für dich abgeholt, sobald du wieder online bist.
+it	Niente internet. Questa ricompensa verrà riscattata per te appena torni online.
+pl	Brak internetu. Ta nagroda zostanie odebrana za ciebie, gdy tylko wrócisz online.
+cs	Žádný internet. Tuhle odměnu za tebe vyzvedneme, jakmile budeš zase online.
+#Reward claimed
+ru	Награда получена
+uk	Нагороду отримано
+es	Recompensa reclamada
+pt	Recompensa resgatada
+fr	Récompense récupérée
+de	Belohnung abgeholt
+it	Ricompensa riscattata
+pl	Nagroda odebrana
+cs	Odměna vyzvednuta
+#No internet: you can still open boxes and packs. What you find is yours right away and is added to your account when you’re back online.
+ru	Нет интернета: шкатулки и наборы всё равно можно открывать. Найденное сразу ваше и попадёт в аккаунт, когда интернет вернётся.
+uk	Немає інтернету: скриньки й набори все одно можна відкривати. Знайдене одразу ваше і потрапить до акаунта, коли інтернет повернеться.
+es	Sin internet: aún puedes abrir cajas y sobres. Lo que encuentres es tuyo al instante y se añade a tu cuenta cuando vuelvas a estar en línea.
+pt	Sem internet: você ainda pode abrir caixas e pacotes. O que encontrar é seu na hora e entra na sua conta quando voltar a ficar online.
+fr	Pas d’Internet : tu peux quand même ouvrir des boîtes et des paquets. Ce que tu trouves est à toi tout de suite et s’ajoute à ton compte dès que tu es de nouveau en ligne.
+de	Kein Internet: Du kannst trotzdem Boxen und Packs öffnen. Was du findest, gehört sofort dir und kommt in dein Konto, sobald du wieder online bist.
+it	Niente internet: puoi comunque aprire scatole e pacchetti. Ciò che trovi è subito tuo e viene aggiunto al tuo account quando torni online.
+pl	Brak internetu: nadal możesz otwierać pudełka i paczki. To, co znajdziesz, od razu jest twoje i trafi na konto, gdy wrócisz online.
+cs	Žádný internet: krabice a balíčky můžeš otevírat i tak. Co najdeš, je hned tvoje a přidá se k účtu, až budeš zase online.
+#No internet: boxes and packs still open on this device.
+ru	Нет интернета: шкатулки и наборы всё равно открываются на этом устройстве.
+uk	Немає інтернету: скриньки й набори все одно відкриваються на цьому пристрої.
+es	Sin internet: las cajas y los sobres se siguen abriendo en este dispositivo.
+pt	Sem internet: caixas e pacotes continuam abrindo neste dispositivo.
+fr	Pas d’Internet : les boîtes et les paquets s’ouvrent quand même sur cet appareil.
+de	Kein Internet: Boxen und Packs öffnen sich trotzdem auf diesem Gerät.
+it	Niente internet: scatole e pacchetti si aprono comunque su questo dispositivo.
+pl	Brak internetu: pudełka i paczki nadal otwierają się na tym urządzeniu.
+cs	Žádný internet: krabice a balíčky se na tomto zařízení otevírají i tak.
+#Without internet: 5 left
+ru	Без интернета: осталось 5
+uk	Без інтернету: залишилося 5
+es	Sin internet: quedan 5
+pt	Sem internet: restam 5
+fr	Sans Internet : encore 5
+de	Ohne Internet: noch 5
+it	Senza internet: ne restano 5
+pl	Bez internetu: zostało 5
+cs	Bez internetu: zbývá 5
+#Connect to the internet to open more
+ru	Подключитесь к интернету, чтобы открыть ещё
+uk	Підключіться до інтернету, щоб відкрити ще
+es	Conéctate a internet para abrir más
+pt	Conecte-se à internet para abrir mais
+fr	Connecte-toi à Internet pour en ouvrir d’autres
+de	Verbinde dich mit dem Internet, um mehr zu öffnen
+it	Connettiti a internet per aprirne altre
+pl	Połącz się z internetem, aby otworzyć więcej
+cs	Připoj se k internetu a otevři další
+#Opened! Find your new items in your collection.
+ru	Открыто! Новые предметы — в вашей коллекции.
+uk	Відкрито! Нові предмети — у вашій колекції.
+es	¡Abierto! Encontrarás tus nuevos objetos en tu colección.
+pt	Aberto! Seus novos itens estão na sua coleção.
+fr	Ouvert ! Tes nouveaux objets sont dans ta collection.
+de	Geöffnet! Deine neuen Gegenstände findest du in deiner Sammlung.
+it	Aperto! Trovi i nuovi oggetti nella tua collezione.
+pl	Otwarte! Nowe przedmioty znajdziesz w swojej kolekcji.
+cs	Otevřeno! Nové předměty najdeš ve své sbírce.
+#Saved on this device until you’re back online
+ru	Сохранено на устройстве до подключения к интернету
+uk	Збережено на пристрої до підключення до інтернету
+es	Guardado en este dispositivo hasta que vuelvas a estar en línea
+pt	Salvo neste dispositivo até você voltar a ficar online
+fr	Enregistré sur cet appareil jusqu’à ton retour en ligne
+de	Auf diesem Gerät gespeichert, bis du wieder online bist
+it	Salvato su questo dispositivo finché non torni online
+pl	Zapisano na tym urządzeniu do czasu powrotu online
+cs	Uloženo na tomto zařízení, dokud nebudeš zase online
+#Without internet, a signed-in account opens boxes with results the game server sealed in advance, so going offline can’t change what you get.
+ru	Без интернета аккаунт открывает шкатулки с результатами, заранее запечатанными сервером игры, поэтому отключение интернета не меняет то, что выпадет.
+uk	Без інтернету акаунт відкриває скриньки з результатами, які сервер гри заздалегідь запечатав, тож вимкнення інтернету не змінює того, що випаде.
+es	Sin internet, una cuenta con sesión iniciada abre las cajas con resultados que el servidor del juego selló de antemano, así que desconectarte no cambia lo que te toca.
+pt	Sem internet, uma conta conectada abre caixas com resultados que o servidor do jogo lacrou antes, então ficar offline não muda o que você ganha.
+fr	Sans Internet, un compte connecté ouvre les boîtes avec des résultats scellés à l’avance par le serveur du jeu : se déconnecter ne change pas ce que tu obtiens.
+de	Ohne Internet öffnet ein angemeldetes Konto Boxen mit Ergebnissen, die der Spielserver vorher versiegelt hat. Offline gehen ändert also nicht, was du bekommst.
+it	Senza internet, un account connesso apre le scatole con risultati sigillati in anticipo dal server del gioco, quindi andare offline non cambia ciò che ottieni.
+pl	Bez internetu zalogowane konto otwiera pudełka z wynikami zapieczętowanymi wcześniej przez serwer gry, więc wyłączenie internetu nie zmienia tego, co dostaniesz.
+cs	Bez internetu otevírá přihlášený účet krabice s výsledky, které server hry předem zapečetil, takže odpojení nezmění, co dostaneš.
