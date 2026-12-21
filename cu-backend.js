@@ -123,6 +123,14 @@ async function call(method, path, body, opts) {
   }
 }
 
+// 7.4 support center: requests that work signed in or as a guest. The access
+// token goes along when there is one; an expired one is renewed first.
+async function send(method, path, body) {
+  let t = null;
+  try { t = await token(); } catch (_) { t = null; }
+  return http(method, path, body, t || undefined);
+}
+
 window.addEventListener('storage', e => {
   if (e.key !== SESSION) return;
   const s = readSession();
@@ -384,7 +392,7 @@ function watch(path, match, onNext, onError, topic) {
 const api = {
   base: BASE,
   now: serverNow,
-  call, events, watch,
+  call, send, events, watch,
   getSave: () => call('GET', '/v1/save'),
   putSave: (items, expectedRevision, opts) => call('PUT', '/v1/save', { items, expectedRevision }, opts),
   patchSave: (set, remove, expectedRevision, opts) => call('POST', '/v1/save/patch', { set, remove, expectedRevision }, opts),

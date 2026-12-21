@@ -36,7 +36,8 @@ const TEXTS = {
     friendRequest: ['New friend request', '{name} wants to be your friend.'], friendAccepted: ['New friend', '{name} is now your friend.'],
     invite: ['{name} challenges you', '{name} invites you to play {game}. The invitation lasts 10 minutes.'], room: ['{name} invites you to their table', 'Join {name}’s private {game} table.'],
     clubQuest: ['Club quest complete', '{name} finished a {club} quest. Claim your {coins} coins.'], clubQuestOther: ['Club quest complete', '{name} finished a {club} quest. Help with the next one to earn coins.'],
-    clubInvite: ['Club invitation', '{name} invites you to join {club}.'], clubRequest: ['Request to join {club}', '{name} wants to join your club.'], clubAccepted: ['Welcome to {club}', 'Your request to join was accepted.'] },
+    clubInvite: ['Club invitation', '{name} invites you to join {club}.'], clubRequest: ['Request to join {club}', '{name} wants to join your club.'], clubAccepted: ['Welcome to {club}', 'Your request to join was accepted.'],
+    support: ['Reply from Card Universe', 'The team answered your report. Tap to read it.'] },
   ru: { test: ['Уведомления включены', 'Так Card Universe сообщит вам о сообщениях, друзьях и новых заданиях.'], daily: ['Ежедневная награда ждёт', 'Заберите сегодняшние монеты и не прерывайте серию.'], weekend: ['Скоро кубок выходного дня', 'Турнир на выбывание в Арене начнётся через 10 минут. Участие бесплатное.'],
     quests: ['Новые задания готовы', 'Вас ждут три новых ежедневных задания. Выполняйте их ради монет и опыта сезона.'], questsWeek: ['Новые задания готовы', 'Вас ждут новые ежедневные и еженедельные задания. Выполняйте их ради монет и опыта сезона.'],
     seasonStart: ['Начался новый сезон', 'Новый бесплатный сезонный пропуск уже здесь, с новыми наградами.'], seasonEnd: ['Сезон закончится через 3 дня', 'Заберите награды сезонного пропуска, пока сезон не закончился.'],
@@ -44,7 +45,8 @@ const TEXTS = {
     friendRequest: ['Новая заявка в друзья', '{name} хочет добавить вас в друзья.'], friendAccepted: ['Новый друг', '{name} теперь ваш друг.'],
     invite: ['{name} вызывает вас', '{name} приглашает вас сыграть: {game}. Приглашение действует 10 минут.'], room: ['{name} зовёт вас за свой стол', 'Присоединяйтесь к закрытому столу {name}: {game}.'],
     clubQuest: ['Задание клуба выполнено', '{name} выполнил(а) задание клуба «{club}». Заберите {coins} монет.'], clubQuestOther: ['Задание клуба выполнено', '{name} выполнил(а) задание клуба «{club}». Помогите со следующим, чтобы получить монеты.'],
-    clubInvite: ['Приглашение в клуб', '{name} приглашает вас в клуб «{club}».'], clubRequest: ['Заявка в клуб «{club}»', '{name} хочет вступить в ваш клуб.'], clubAccepted: ['Добро пожаловать в «{club}»', 'Вашу заявку на вступление приняли.'] },
+    clubInvite: ['Приглашение в клуб', '{name} приглашает вас в клуб «{club}».'], clubRequest: ['Заявка в клуб «{club}»', '{name} хочет вступить в ваш клуб.'], clubAccepted: ['Добро пожаловать в «{club}»', 'Вашу заявку на вступление приняли.'],
+    support: ['Ответ от Card Universe', 'Команда ответила на ваше обращение. Нажмите, чтобы прочитать.'] },
   uk: { test: ['Сповіщення увімкнено', 'Так Card Universe повідомить вас про повідомлення, друзів і нові завдання.'], daily: ['Щоденна нагорода чекає', 'Заберіть сьогоднішні монети й не переривайте серію.'], weekend: ['Скоро кубок вихідного дня', 'Турнір на вибування в Арені почнеться за 10 хвилин. Участь безкоштовна.'],
     quests: ['Нові завдання готові', 'На вас чекають три нові щоденні завдання. Виконуйте їх заради монет і досвіду сезону.'], questsWeek: ['Нові завдання готові', 'На вас чекають нові щоденні й щотижневі завдання. Виконуйте їх заради монет і досвіду сезону.'],
     seasonStart: ['Почався новий сезон', 'Новий безкоштовний сезонний пропуск уже тут, з новими нагородами.'], seasonEnd: ['Сезон закінчиться за 3 дні', 'Заберіть нагороди сезонного пропуску, поки сезон не закінчився.'],
@@ -52,7 +54,8 @@ const TEXTS = {
     friendRequest: ['Новий запит у друзі', '{name} хоче додати вас у друзі.'], friendAccepted: ['Новий друг', '{name} тепер ваш друг.'],
     invite: ['{name} викликає вас', '{name} запрошує вас зіграти: {game}. Запрошення діє 10 хвилин.'], room: ['{name} кличе вас за свій стіл', 'Приєднуйтеся до закритого столу {name}: {game}.'],
     clubQuest: ['Завдання клубу виконано', '{name} виконав(-ла) завдання клубу «{club}». Заберіть {coins} монет.'], clubQuestOther: ['Завдання клубу виконано', '{name} виконав(-ла) завдання клубу «{club}». Допоможіть із наступним, щоб отримати монети.'],
-    clubInvite: ['Запрошення до клубу', '{name} запрошує вас до клубу «{club}».'], clubRequest: ['Заявка до клубу «{club}»', '{name} хоче вступити до вашого клубу.'], clubAccepted: ['Ласкаво просимо до «{club}»', 'Вашу заявку на вступ прийняли.'] },
+    clubInvite: ['Запрошення до клубу', '{name} запрошує вас до клубу «{club}».'], clubRequest: ['Заявка до клубу «{club}»', '{name} хоче вступити до вашого клубу.'], clubAccepted: ['Ласкаво просимо до «{club}»', 'Вашу заявку на вступ прийняли.'],
+    support: ['Відповідь від Card Universe', 'Команда відповіла на ваше звернення. Натисніть, щоб прочитати.'] },
   es: { test: ['Las notificaciones están activadas', 'Así te avisará Card Universe de mensajes, amigos y nuevas misiones.'], daily: ['Tu recompensa diaria está lista', 'Reclama las monedas de hoy y mantén tu racha.'], weekend: ['La copa del fin de semana empieza pronto', 'La copa eliminatoria de la Arena empieza en 10 minutos. Únete gratis.'],
     quests: ['Nuevas misiones listas', 'Te esperan tres nuevas misiones diarias. Complétalas para ganar monedas y XP de temporada.'], questsWeek: ['Nuevas misiones listas', 'Te esperan nuevas misiones diarias y semanales. Complétalas para ganar monedas y XP de temporada.'],
     seasonStart: ['Ha empezado una nueva temporada', 'Ya está aquí un nuevo pase de temporada gratis, con nuevas recompensas.'], seasonEnd: ['La temporada termina en 3 días', 'Reclama las recompensas del pase antes de que termine la temporada.'],
@@ -60,7 +63,8 @@ const TEXTS = {
     friendRequest: ['Nueva solicitud de amistad', '{name} quiere ser tu amigo.'], friendAccepted: ['Nuevo amigo', '{name} ahora es tu amigo.'],
     invite: ['{name} te desafía', '{name} te invita a jugar a {game}. La invitación dura 10 minutos.'], room: ['{name} te invita a su mesa', 'Únete a la mesa privada de {name}: {game}.'],
     clubQuest: ['Misión del club completada', '{name} completó una misión de {club}. Reclama tus {coins} monedas.'], clubQuestOther: ['Misión del club completada', '{name} completó una misión de {club}. Ayuda con la próxima para ganar monedas.'],
-    clubInvite: ['Invitación a un club', '{name} te invita a unirte a {club}.'], clubRequest: ['Solicitud para unirse a {club}', '{name} quiere unirse a tu club.'], clubAccepted: ['Bienvenido a {club}', 'Se aceptó tu solicitud para unirte.'] },
+    clubInvite: ['Invitación a un club', '{name} te invita a unirte a {club}.'], clubRequest: ['Solicitud para unirse a {club}', '{name} quiere unirse a tu club.'], clubAccepted: ['Bienvenido a {club}', 'Se aceptó tu solicitud para unirte.'],
+    support: ['Respuesta de Card Universe', 'El equipo respondió a tu reporte. Toca para leerlo.'] },
   pt: { test: ['As notificações estão ativadas', 'É assim que o Card Universe avisa você sobre mensagens, amigos e novas missões.'], daily: ['A sua recompensa diária está pronta', 'Receba as moedas de hoje e mantenha a sequência.'], weekend: ['A taça de fim de semana começa em breve', 'A taça eliminatória da Arena começa daqui a 10 minutos. Entre já, é grátis.'],
     quests: ['Novas missões prontas', 'Três novas missões diárias esperam por você. Conclua-as para ganhar moedas e XP da temporada.'], questsWeek: ['Novas missões prontas', 'Novas missões diárias e semanais esperam por você. Conclua-as para ganhar moedas e XP da temporada.'],
     seasonStart: ['Começou uma nova temporada', 'Chegou um novo passe de temporada grátis, com novas recompensas.'], seasonEnd: ['A temporada termina em 3 dias', 'Receba as recompensas do passe antes de a temporada terminar.'],
@@ -68,7 +72,8 @@ const TEXTS = {
     friendRequest: ['Novo pedido de amizade', '{name} quer ser seu amigo.'], friendAccepted: ['Novo amigo', '{name} agora é seu amigo.'],
     invite: ['{name} desafia você', '{name} convida você para jogar {game}. O convite vale por 10 minutos.'], room: ['{name} convida você para a mesa', 'Entre na mesa privada de {name}: {game}.'],
     clubQuest: ['Missão do clube concluída', '{name} concluiu uma missão de {club}. Receba as suas {coins} moedas.'], clubQuestOther: ['Missão do clube concluída', '{name} concluiu uma missão de {club}. Ajude na próxima para ganhar moedas.'],
-    clubInvite: ['Convite para um clube', '{name} convida você para entrar em {club}.'], clubRequest: ['Pedido para entrar em {club}', '{name} quer entrar no seu clube.'], clubAccepted: ['Bem-vindo a {club}', 'O seu pedido para entrar foi aceito.'] },
+    clubInvite: ['Convite para um clube', '{name} convida você para entrar em {club}.'], clubRequest: ['Pedido para entrar em {club}', '{name} quer entrar no seu clube.'], clubAccepted: ['Bem-vindo a {club}', 'O seu pedido para entrar foi aceito.'],
+    support: ['Resposta da Card Universe', 'A equipe respondeu ao seu relato. Toque para ler.'] },
   fr: { test: ['Les notifications sont activées', 'Voici comment Card Universe vous préviendra des messages, des amis et des nouvelles quêtes.'], daily: ['Votre récompense du jour est prête', 'Récupérez les pièces du jour et gardez votre série.'], weekend: ['La coupe du week-end commence bientôt', 'La coupe à élimination de l’Arène commence dans 10 minutes. Inscription gratuite.'],
     quests: ['De nouvelles quêtes sont prêtes', 'Trois nouvelles quêtes du jour vous attendent. Terminez-les pour gagner des pièces et de l’XP de saison.'], questsWeek: ['De nouvelles quêtes sont prêtes', 'De nouvelles quêtes du jour et de la semaine vous attendent. Terminez-les pour gagner des pièces et de l’XP de saison.'],
     seasonStart: ['Une nouvelle saison commence', 'Un nouveau passe de saison gratuit est arrivé, avec de nouvelles récompenses.'], seasonEnd: ['La saison se termine dans 3 jours', 'Récupérez les récompenses du passe avant la fin de la saison.'],
@@ -76,7 +81,8 @@ const TEXTS = {
     friendRequest: ['Nouvelle demande d’ami', '{name} veut devenir votre ami.'], friendAccepted: ['Nouvel ami', '{name} est maintenant votre ami.'],
     invite: ['{name} vous défie', '{name} vous invite à jouer à {game}. L’invitation dure 10 minutes.'], room: ['{name} vous invite à sa table', 'Rejoignez la table privée de {name} : {game}.'],
     clubQuest: ['Quête de club terminée', '{name} a terminé une quête de {club}. Récupérez vos {coins} pièces.'], clubQuestOther: ['Quête de club terminée', '{name} a terminé une quête de {club}. Aidez pour la prochaine afin de gagner des pièces.'],
-    clubInvite: ['Invitation dans un club', '{name} vous invite à rejoindre {club}.'], clubRequest: ['Demande pour rejoindre {club}', '{name} veut rejoindre votre club.'], clubAccepted: ['Bienvenue dans {club}', 'Votre demande d’adhésion a été acceptée.'] },
+    clubInvite: ['Invitation dans un club', '{name} vous invite à rejoindre {club}.'], clubRequest: ['Demande pour rejoindre {club}', '{name} veut rejoindre votre club.'], clubAccepted: ['Bienvenue dans {club}', 'Votre demande d’adhésion a été acceptée.'],
+    support: ['Réponse de Card Universe', 'L’équipe a répondu à votre signalement. Touchez pour le lire.'] },
   de: { test: ['Benachrichtigungen sind an', 'So meldet sich Card Universe bei Nachrichten, Freunden und neuen Aufgaben.'], daily: ['Deine Tagesbelohnung ist bereit', 'Hol dir die Münzen von heute und halte deine Serie.'], weekend: ['Der Wochenend-Cup beginnt gleich', 'Der K.-o.-Cup in der Arena beginnt in 10 Minuten. Mach kostenlos mit.'],
     quests: ['Neue Aufgaben sind da', 'Drei neue Tagesaufgaben warten auf dich. Erledige sie für Münzen und Saison-EP.'], questsWeek: ['Neue Aufgaben sind da', 'Neue Tages- und Wochenaufgaben warten auf dich. Erledige sie für Münzen und Saison-EP.'],
     seasonStart: ['Eine neue Saison hat begonnen', 'Ein neuer kostenloser Saisonpass ist da, mit neuen Belohnungen.'], seasonEnd: ['Die Saison endet in 3 Tagen', 'Hol dir deine Saisonpass-Belohnungen, bevor die Saison endet.'],
@@ -84,7 +90,8 @@ const TEXTS = {
     friendRequest: ['Neue Freundschaftsanfrage', '{name} möchte mit dir befreundet sein.'], friendAccepted: ['Neuer Freund', '{name} ist jetzt dein Freund.'],
     invite: ['{name} fordert dich heraus', '{name} lädt dich zu {game} ein. Die Einladung gilt 10 Minuten.'], room: ['{name} lädt dich an den Tisch ein', 'Setz dich an den privaten Tisch von {name}: {game}.'],
     clubQuest: ['Club-Aufgabe geschafft', '{name} hat eine Aufgabe von {club} erledigt. Hol dir deine {coins} Münzen.'], clubQuestOther: ['Club-Aufgabe geschafft', '{name} hat eine Aufgabe von {club} erledigt. Hilf bei der nächsten mit, um Münzen zu verdienen.'],
-    clubInvite: ['Club-Einladung', '{name} lädt dich in den Club {club} ein.'], clubRequest: ['Beitrittsanfrage für {club}', '{name} möchte deinem Club beitreten.'], clubAccepted: ['Willkommen bei {club}', 'Deine Beitrittsanfrage wurde angenommen.'] },
+    clubInvite: ['Club-Einladung', '{name} lädt dich in den Club {club} ein.'], clubRequest: ['Beitrittsanfrage für {club}', '{name} möchte deinem Club beitreten.'], clubAccepted: ['Willkommen bei {club}', 'Deine Beitrittsanfrage wurde angenommen.'],
+    support: ['Antwort von Card Universe', 'Das Team hat auf deine Meldung geantwortet. Tippe, um sie zu lesen.'] },
   it: { test: ['Le notifiche sono attive', 'Così Card Universe ti avviserà di messaggi, amici e nuove missioni.'], daily: ['La ricompensa giornaliera è pronta', 'Riscatta le monete di oggi e mantieni la serie.'], weekend: ['La coppa del weekend inizia a breve', 'La coppa a eliminazione dell’Arena inizia tra 10 minuti. Partecipa gratis.'],
     quests: ['Nuove missioni pronte', 'Ti aspettano tre nuove missioni giornaliere. Completale per monete e XP stagionali.'], questsWeek: ['Nuove missioni pronte', 'Ti aspettano nuove missioni giornaliere e settimanali. Completale per monete e XP stagionali.'],
     seasonStart: ['È iniziata una nuova stagione', 'È arrivato un nuovo pass stagionale gratuito, con nuove ricompense.'], seasonEnd: ['La stagione finisce tra 3 giorni', 'Riscatta le ricompense del pass prima che la stagione finisca.'],
@@ -92,7 +99,8 @@ const TEXTS = {
     friendRequest: ['Nuova richiesta di amicizia', '{name} vuole essere tuo amico.'], friendAccepted: ['Nuovo amico', '{name} ora è tuo amico.'],
     invite: ['{name} ti sfida', '{name} ti invita a giocare a {game}. L’invito dura 10 minuti.'], room: ['{name} ti invita al suo tavolo', 'Unisciti al tavolo privato di {name}: {game}.'],
     clubQuest: ['Missione del club completata', '{name} ha completato una missione di {club}. Riscatta le tue {coins} monete.'], clubQuestOther: ['Missione del club completata', '{name} ha completato una missione di {club}. Aiuta nella prossima per guadagnare monete.'],
-    clubInvite: ['Invito in un club', '{name} ti invita a entrare in {club}.'], clubRequest: ['Richiesta di entrare in {club}', '{name} vuole entrare nel tuo club.'], clubAccepted: ['Benvenuto in {club}', 'La tua richiesta di entrare è stata accettata.'] },
+    clubInvite: ['Invito in un club', '{name} ti invita a entrare in {club}.'], clubRequest: ['Richiesta di entrare in {club}', '{name} vuole entrare nel tuo club.'], clubAccepted: ['Benvenuto in {club}', 'La tua richiesta di entrare è stata accettata.'],
+    support: ['Risposta da Card Universe', 'Il team ha risposto alla tua segnalazione. Tocca per leggerla.'] },
   pl: { test: ['Powiadomienia są włączone', 'Tak Card Universe da ci znać o wiadomościach, znajomych i nowych zadaniach.'], daily: ['Dzienna nagroda czeka', 'Odbierz dzisiejsze monety i nie przerywaj serii.'], weekend: ['Weekendowy puchar zaraz się zacznie', 'Turniej pucharowy na Arenie zaczyna się za 10 minut. Udział jest darmowy.'],
     quests: ['Nowe zadania są gotowe', 'Czekają trzy nowe zadania dzienne. Wykonaj je, aby zdobyć monety i XP sezonu.'], questsWeek: ['Nowe zadania są gotowe', 'Czekają nowe zadania dzienne i tygodniowe. Wykonaj je, aby zdobyć monety i XP sezonu.'],
     seasonStart: ['Zaczął się nowy sezon', 'Jest już nowa darmowa przepustka sezonowa z nowymi nagrodami.'], seasonEnd: ['Sezon kończy się za 3 dni', 'Odbierz nagrody z przepustki, zanim sezon się skończy.'],
@@ -100,7 +108,8 @@ const TEXTS = {
     friendRequest: ['Nowe zaproszenie do znajomych', '{name} chce zostać twoim znajomym.'], friendAccepted: ['Nowy znajomy', '{name} jest teraz twoim znajomym.'],
     invite: ['{name} rzuca ci wyzwanie', '{name} zaprasza cię do gry: {game}. Zaproszenie jest ważne 10 minut.'], room: ['{name} zaprasza cię do stołu', 'Dołącz do prywatnego stołu gracza {name}: {game}.'],
     clubQuest: ['Zadanie klubu wykonane', '{name} wykonał(a) zadanie klubu {club}. Odbierz {coins} monet.'], clubQuestOther: ['Zadanie klubu wykonane', '{name} wykonał(a) zadanie klubu {club}. Pomóż przy następnym, aby zdobyć monety.'],
-    clubInvite: ['Zaproszenie do klubu', '{name} zaprasza cię do klubu {club}.'], clubRequest: ['Prośba o dołączenie do {club}', '{name} chce dołączyć do twojego klubu.'], clubAccepted: ['Witaj w {club}', 'Twoja prośba o dołączenie została przyjęta.'] },
+    clubInvite: ['Zaproszenie do klubu', '{name} zaprasza cię do klubu {club}.'], clubRequest: ['Prośba o dołączenie do {club}', '{name} chce dołączyć do twojego klubu.'], clubAccepted: ['Witaj w {club}', 'Twoja prośba o dołączenie została przyjęta.'],
+    support: ['Odpowiedź od Card Universe', 'Zespół odpowiedział na twoje zgłoszenie. Stuknij, aby przeczytać.'] },
   cs: { test: ['Oznámení jsou zapnutá', 'Takhle tě Card Universe upozorní na zprávy, přátele a nové úkoly.'], daily: ['Denní odměna je připravená', 'Vyzvedni si dnešní mince a udrž svou sérii.'], weekend: ['Víkendový pohár brzy začne', 'Vyřazovací pohár v Aréně začne za 10 minut. Účast je zdarma.'],
     quests: ['Nové úkoly jsou připravené', 'Čekají tě tři nové denní úkoly. Splň je a získej mince a sezónní XP.'], questsWeek: ['Nové úkoly jsou připravené', 'Čekají tě nové denní a týdenní úkoly. Splň je a získej mince a sezónní XP.'],
     seasonStart: ['Začala nová sezóna', 'Je tu nová bezplatná sezónní permanentka s novými odměnami.'], seasonEnd: ['Sezóna končí za 3 dny', 'Vyzvedni si odměny z permanentky, než sezóna skončí.'],
@@ -108,7 +117,8 @@ const TEXTS = {
     friendRequest: ['Nová žádost o přátelství', '{name} se s tebou chce přátelit.'], friendAccepted: ['Nový přítel', '{name} je teď tvůj přítel.'],
     invite: ['{name} tě vyzývá', '{name} tě zve ke hře {game}. Pozvánka platí 10 minut.'], room: ['{name} tě zve ke stolu', 'Přidej se k soukromému stolu hráče {name}: {game}.'],
     clubQuest: ['Klubový úkol splněn', '{name} splnil(a) úkol klubu {club}. Vyzvedni si {coins} mincí.'], clubQuestOther: ['Klubový úkol splněn', '{name} splnil(a) úkol klubu {club}. Pomoz s dalším a získej mince.'],
-    clubInvite: ['Pozvánka do klubu', '{name} tě zve do klubu {club}.'], clubRequest: ['Žádost o vstup do {club}', '{name} chce vstoupit do tvého klubu.'], clubAccepted: ['Vítej v klubu {club}', 'Tvoje žádost o vstup byla přijata.'] },
+    clubInvite: ['Pozvánka do klubu', '{name} tě zve do klubu {club}.'], clubRequest: ['Žádost o vstup do {club}', '{name} chce vstoupit do tvého klubu.'], clubAccepted: ['Vítej v klubu {club}', 'Tvoje žádost o vstup byla přijata.'],
+    support: ['Odpověď od Card Universe', 'Tým odpověděl na tvé hlášení. Klepni a přečti si ji.'] },
 };
 
 // Arena game names as the app shows them in each language.
@@ -141,6 +151,7 @@ const PAGES = {
   dm: v => 'arena.html?dm=' + v.tag + '#messages', dmMany: v => 'arena.html?dm=' + v.tag + '#messages',
   friendRequest: () => 'arena.html#friends', friendAccepted: () => 'arena.html#friends', invite: () => 'arena.html#friends', room: () => 'arena.html#friends',
   clubQuest: () => 'clubs.html#quests', clubQuestOther: () => 'clubs.html#quests', clubInvite: () => 'clubs.html#find', clubRequest: () => 'clubs.html#members', clubAccepted: () => 'clubs.html#club',
+  support: v => 'support.html#report-' + v.id,
 };
 // Notifications with the same tag replace each other on the device.
 const TAGS = {
@@ -148,6 +159,7 @@ const TAGS = {
   dm: v => 'cu-dm-' + v.tag, dmMany: v => 'cu-dm-' + v.tag, friendRequest: v => 'cu-friend-' + v.tag, friendAccepted: v => 'cu-friend-' + v.tag,
   invite: v => 'cu-invite-' + v.tag, room: v => 'cu-invite-' + v.tag, clubQuest: v => 'cu-clubq-' + v.key, clubQuestOther: v => 'cu-clubq-' + v.key,
   clubInvite: v => 'cu-club-' + v.clubId, clubRequest: v => 'cu-clubreq-' + v.clubId, clubAccepted: v => 'cu-club-' + v.clubId,
+  support: v => 'cu-support-' + v.id,
 };
 
 function message(kind, lang, siteUrl, vars = {}) {
@@ -225,6 +237,11 @@ function createPush({ cfg, db, arenaStore = null, clubStore = null, sender = nul
   const read = async p => (arenaStore ? arenaStore.read(p) : null);
   async function prepare(n) {
     const d = n.data || {};
+    if (n.topic === 'messages' && d.t === 'support') {
+      // 7.4: a reply from the team to the player's report (src/support.js), while still unread.
+      const r = (await db.arena(c => c.query('select 1 from cu.support_reports where id = $1 and uid = $2 and player_unread', [Number(d.id) || 0, n.uid]))).rows[0];
+      return r ? { kind: 'support', vars: { id: Number(d.id) }, opts: { ttl: 7 * 86400 } } : null;
+    }
     if (n.topic === 'messages') {
       const me = await read(path.p(n.uid));
       if (me && blockedBy(me, d.from)) return null;

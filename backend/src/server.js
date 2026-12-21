@@ -13,6 +13,7 @@ const { createApp } = require('./app');
 const { createArenaChat } = require('./arena-chat');
 const { createDirectMessages } = require('./direct-messages');
 const { createPush } = require('./push');
+const { createSupport } = require('./support');
 
 function build(cfg, overrides = {}) {
   const db = overrides.db || new Db(cfg.databaseUrl);
@@ -26,7 +27,8 @@ function build(cfg, overrides = {}) {
   const arenaChat = createArenaChat(db, arenaStore);
   const directMessages = createDirectMessages(db, arenaStore);
   const push = createPush({ cfg, db, arenaStore, clubStore, sender: overrides.pushSender });
-  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, directMessages, events, push, now: overrides.now });
+  const support = createSupport(db);
+  const handler = createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, arenaChat, directMessages, events, push, support, now: overrides.now });
   const server = http.createServer(handler);
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;
