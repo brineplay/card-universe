@@ -5,11 +5,13 @@
 // changes nothing. Reads the same save the shop writes (cu-economy-v1).
 // One style per card design, so STYLES maps each id to its browser bar colour.
 (function(){
-  var KEY='cu-economy-v1',STYLES={'gold-luxury':'#0b0d10','matte-black':'#050505','classic-casino':'#06130f','neon-cyber':'#05060b','dark-marble':'#0c0e10','rustic-engraving':'#140e09','frosted-silver':'#0b1015','royal-sapphire':'#070c1a','rose-gold':'#13090c','aurora-prism':'#061018'};
+  var KEY='cu-economy-v1',STYLES={'gold-luxury':'#0b0d10','matte-black':'#050505','classic-casino':'#06130f','neon-cyber':'#05060b','dark-marble':'#0c0e10','rustic-engraving':'#140e09','frosted-silver':'#0b1015','royal-sapphire':'#070c1a','rose-gold':'#13090c','aurora-prism':'#061018','admin-command':'#100308'};
   function current(){
     try{
       var s=JSON.parse(localStorage.getItem(KEY)||'null'),id=s&&s.equip&&s.equip.ui;
       if(!id||!STYLES[id])return '';
+      // 7.6: the administrators' style, while this device knows an administrator is signed in (admin-items.js).
+      if(id==='admin-command')return localStorage.getItem('cu-admin-v1')?id:'';
       // Paid styles count only when owned (a copied or damaged save cannot switch one on).
       return Array.isArray(s.owned)&&s.owned.indexOf('ui:'+id)>=0?id:'';
     }catch(e){return ''}

@@ -82,6 +82,13 @@ html[data-ui-style=aurora-prism]{
 }
 html[data-ui-style=aurora-prism] body .primary,html[data-ui-style=aurora-prism] body .cu-hero-button,html[data-ui-style=aurora-prism] body #start,html[data-ui-style=aurora-prism] body .club-gold,html[data-ui-style=aurora-prism] body .cu-nav-item[data-tab=arena] .cu-nav-icon{background:linear-gradient(120deg,#53e0c8,#7aa8ff 55%,#d57bff)!important;border-color:transparent!important}
 html[data-ui-style=aurora-prism] body .cu-nav-item[aria-current=page]::after{background:linear-gradient(90deg,#53e0c8,#d57bff)!important}
+/* 7.6 Admin Command: the administrators' own style (admin-items.js), crimson and gold on black leather */
+html[data-ui-style=admin-command]{
+  --ui-bg:#100308;--ui-bg-raise:#16050b;--ui-surface:#1d0910;--ui-surface-2:#260c15;--ui-surface-3:#33111c;--ui-line:#3a1420;--ui-line-2:#4e1b2b;--ui-line-3:#6a2639;--ui-text:#fff4ec;--ui-text-2:#e7c9c4;--ui-muted:#b48b8b;--ui-accent:#f3c766;--ui-accent-hi:#ffd987;--ui-accent-ink:#2a0a10;--ui-accent-soft:#f3c7661f;--ui-accent-line:#f3c76670;--ui-bar:#16050beb;--ui-scrim:#050103b3;--ui-status:#100308d9;--ui-dock-a:#1d0910f2;--ui-dock-b:#100308f7;--ui-tint-a:#2a0c14;--ui-tint-b:#3d0a17;--ui-glow:#e8364f26;--ui-texture:url(./cu-texture-black-leather.webp);--ui-r-lg:18px;--ui-r:13px;--ui-r-sm:10px;
+}
+html[data-ui-style=admin-command] body .primary,html[data-ui-style=admin-command] body .cu-hero-button,html[data-ui-style=admin-command] body #start,html[data-ui-style=admin-command] body .club-gold{background:linear-gradient(120deg,#b3172f,#e8364f 50%,#c98f25)!important;border-color:#f3c766!important;color:#fff8ea!important;box-shadow:0 0 16px #e8364f55!important}
+html[data-ui-style=admin-command] body .cu-nav-item[aria-current=page]::after{background:linear-gradient(90deg,#e8364f,#f3c766)!important}
+html[data-ui-style=admin-command] body .cu-nav-item[aria-current=page] .cu-nav-icon{color:#f3c766!important;filter:drop-shadow(0 0 6px #e8364f88)}
 
 /* ---------- Base ---------- */
 html[data-ui-style]{background:var(--ui-bg)}
@@ -320,6 +327,7 @@ html[data-ui-style] body #handover{background:var(--ui-bg)!important}
 .ui-preview[data-preview=royal-sapphire]{--p-bg:#070c1a;--p-s:#0e1630;--p-s2:#131d3b;--p-l:#283768;--p-t:#eef2ff;--p-m:#8592bd;--p-a:#5b8cff;--p-tex:url(./cu-texture-blue-felt.webp)}
 .ui-preview[data-preview=rose-gold]{--p-bg:#13090c;--p-s:#201117;--p-s2:#29161e;--p-l:#4a2a37;--p-t:#fbeef0;--p-m:#b0939b;--p-a:#eeac95;--p-tex:url(./cu-texture-burgundy-felt.webp)}
 .ui-preview[data-preview=aurora-prism]{--p-bg:#061018;--p-s:#0c1b27;--p-s2:#102331;--p-l:#213e53;--p-t:#ebf6fb;--p-m:#7f9db0;--p-a:linear-gradient(120deg,#53e0c8,#7aa8ff 55%,#d57bff);--p-tex:url(./cu-texture-midnight-denim.webp)}
+.ui-preview[data-preview=admin-command]{--p-bg:#100308;--p-s:#1d0910;--p-s2:#260c15;--p-l:#4e1b2b;--p-t:#fff4ec;--p-m:#b48b8b;--p-a:linear-gradient(120deg,#b3172f,#e8364f 50%,#c98f25);--p-tex:url(./cu-texture-black-leather.webp)}
 .ui-preview i{display:block;font-style:normal;border-radius:5px}
 .ui-preview .uip-bar{background:linear-gradient(90deg,var(--p-t) 0 28%,transparent 28% 70%,var(--p-s2) 70%);height:6px;align-self:center;opacity:.85}
 .ui-preview .uip-hero{background:linear-gradient(color-mix(in srgb,var(--p-s) 82%,transparent),color-mix(in srgb,var(--p-s) 92%,transparent)),var(--p-tex) center/140px;border:1px solid var(--p-l);padding:8px;display:flex!important;flex-direction:column;gap:5px;justify-content:center}
@@ -359,3 +367,8 @@ html[data-ui-style] body .cu-nav-item[aria-expanded=true]{background:var(--ui-ac
    text: the original design's dark label colour was left on the style's dark chip. */
 html[data-ui-style] body .cu-play-switch.cu-play-switch a[href][aria-current=page]{background:var(--ui-accent)!important;border-color:var(--ui-accent)!important;color:var(--ui-accent-ink)!important}
 html[data-ui-style] body .cu-play-switch.cu-play-switch a[href][aria-current=page] *{color:var(--ui-accent-ink)!important}
+
+/* 7.6: playable cards in the Arena keep their own face colours under every UI style (the general button
+   colours above made playable UNO cards dark). */
+html[data-ui-style] body .arena button.ar-card{background:#f3ead6!important;color:#181e18!important;border-color:#c6bd9f!important}
+html[data-ui-style] body .arena button.ar-card.uno{background:var(--ar-color,#8d4338)!important;color:#fff!important;border-color:#e6e4d5!important}

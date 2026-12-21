@@ -455,7 +455,9 @@ $('giftForm').onsubmit=async e=>{
 // An explicitly advertised, opt-in mode for the verified administrator's own hosted party.
 // Private hands are rendered locally on the host; no extra hand data is broadcast.
 let sandboxReveal=false,sandboxDeckOpen=false,sandboxBusy=false,sandboxWant=['adminTools','adminSandbox'].some(key=>new URLSearchParams(location.search).get(key)==='1');
-const sandboxSignedIn=()=>role==='host'&&isGiftAdmin();
+// 7.6: also in games against bots only (role 'local' with every other seat a bot), where nobody else is affected.
+const botsOnly=()=>role==='local'&&!!room&&room.players.length>1&&room.players.every((p,i)=>i===0||p.bot);
+const sandboxSignedIn=()=>(role==='host'||botsOnly())&&isGiftAdmin();
 async function sandboxVerify(){
  if(!sandboxSignedIn())return false;
  try{let sdk=await window.CUCloud.connection,u=sdk?.auth.currentUser;
@@ -479,8 +481,8 @@ function renderSandbox(r){
  if(!playing||!compatible){sandboxReveal=false;sandboxDeckOpen=false}
  show('sandboxPicker',playing&&compatible&&sandboxDeckOpen);
  if(!playing)return;
- txt('sandboxAccessNote',compatible?'Using either tool makes this round unranked.':'Admin tools require all players to use version 5.5.11 or later. Normal play is unaffected.');
- $('sandboxReveal').textContent=sandboxReveal?'Hide other hands':'👁 See other hands';
+ txt('sandboxAccessNote',compatible?(botsOnly()?'Game against bots: see the bots’ cards or take a card from the deck. After you use a tool, this game gives no rewards or stats.':'Using either tool makes this round unranked.'):'Admin tools require all players to use version 5.5.11 or later. Normal play is unaffected.');
+ $('sandboxReveal').textContent=sandboxReveal?(botsOnly()?'Hide bots’ cards':'Hide other hands'):(botsOnly()?'👁 See bots’ cards':'👁 See other hands');
  $('sandboxReveal').disabled=sandboxBusy||!compatible;
  if(sandboxReveal)r.players.forEach((p,i)=>{if(i===0)return;let box=el('div','sandbox-hand');box.append(el('strong','',p.name+' · '+state.h[i].length+' cards'));let cells=el('div','sandbox-cards');for(let c of state.h[i])cells.append(el('span','sandbox-card',sandboxCard(c)));box.append(cells);hands.append(box)});
  let deck=compatible?E.sandboxAvailable(state,0):[];

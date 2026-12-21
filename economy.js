@@ -66,7 +66,8 @@ function read(raw){let s=init();const stored=raw===undefined?localStorage.getIte
 // chosen season accessory is also remembered in avatarKeep (a top-level key 6.10 keeps) and put back while it is
 // still owned, unless the player changed the accessory in this version (saveAvatar) or picked another one in 6.10.
 function keepAccessory(s){const k=s.avatarKeep&&s.avatarKeep.accessory;if(Number.isInteger(k)&&k>=40&&k<1000&&s.avatar.accessory!==k&&s.avatar.accessory!==0)delete s.avatarKeep;else if(Number.isInteger(k)&&k>=40&&k<1000){if(s.avatar.accessory===0&&s.owned.includes('part:accessory:'+k))s.avatar.accessory=k}else delete s.avatarKeep}
-function write(s){if(s.avatar&&Number.isInteger(s.avatar.accessory)&&s.avatar.accessory>=40)s.avatarKeep={accessory:s.avatar.accessory};rewardReceipts(s);localStorage.setItem(KEY,JSON.stringify(s));window.dispatchEvent(new CustomEvent('cu-economy-change'))}const owns=(s,id)=>!!byId[id]&&(byId[id].price===0&&!byId[id].exclusive||s.owned.includes(id));function preferred(s){let counts={};for(let e of s.history)if(e.kind==='match')counts[e.game]=(counts[e.game]||0)+1;if(!Object.keys(counts).length){for(let i=0;i<localStorage.length;i++){let k=localStorage.key(i),m=/^card-universe-score-v1:([a-z0-9-]+):/.exec(k||'');if(m)try{counts[group(m[1])]=(counts[group(m[1])]||0)+(Number(JSON.parse(localStorage.getItem(k)).rounds)||0)}catch(e){}}}return Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0]||'durak'}const RU_GAME={durak:'Дурак',eights:'Безумные восьмёрки',fish:'Рыбалка',war:'Пьяница',blackjack:'Блэкджек',nine:'Девятка',akulina:'Акулина',solitaire:'Косынка',cheat:'Верю — не верю',president:'Президент',hearts:'Червы',spades:'Пики',rummy:'Рамми'};
+function write(s){if(s.avatar&&Number.isInteger(s.avatar.accessory)&&s.avatar.accessory>=40)s.avatarKeep={accessory:s.avatar.accessory};rewardReceipts(s);localStorage.setItem(KEY,JSON.stringify(s));window.dispatchEvent(new CustomEvent('cu-economy-change'))}// 7.6: administrators' own items (admin-items.js, admin:true) are owned only while an administrator is signed in.
+const owns=(s,id)=>!!byId[id]&&(byId[id].admin?!!window.CUAdmin?.active():byId[id].price===0&&!byId[id].exclusive||s.owned.includes(id));function preferred(s){let counts={};for(let e of s.history)if(e.kind==='match')counts[e.game]=(counts[e.game]||0)+1;if(!Object.keys(counts).length){for(let i=0;i<localStorage.length;i++){let k=localStorage.key(i),m=/^card-universe-score-v1:([a-z0-9-]+):/.exec(k||'');if(m)try{counts[group(m[1])]=(counts[group(m[1])]||0)+(Number(JSON.parse(localStorage.getItem(k)).rounds)||0)}catch(e){}}}return Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0]||'durak'}const RU_GAME={durak:'Дурак',eights:'Безумные восьмёрки',fish:'Рыбалка',war:'Пьяница',blackjack:'Блэкджек',nine:'Девятка',akulina:'Акулина',solitaire:'Косынка',cheat:'Верю — не верю',president:'Президент',hearts:'Червы',spades:'Пики',rummy:'Рамми'};
 const ruN=(n,one,few,many)=>{const a=Math.abs(n)%100,b=a%10;return a>10&&a<20?many:b===1?one:b>=2&&b<=4?few:many};
 const GAME_EXT={};// 7.2: games added through games-meta.js (CUGames.define -> addGame)
 const prettyRu=g=>RU_GAME[g]||GAME_EXT[g]?.nameRu||pretty(g);
@@ -496,6 +497,7 @@ function loginInfo(s=state()){
 }
 // Pure preparation only: the cloud layer verifies the administrator and commits
 // the resulting snapshot. This helper never writes local or remote data.
+const ADMIN_COINS=10000000;
 function prepareAdminChange(op){
  if(!op||typeof op!=='object')throw Error('Invalid admin action.');
  let s=reset(read()),before=s.coins,label='';
@@ -516,6 +518,16 @@ function prepareAdminChange(op){
    if(!q||q.claimed)throw Error('This quest is not available or has already been claimed.');
    label=(op.period==='day'?'Daily: ':'Weekly: ')+questText(q);creditQuest(s,op.period,q);
   }else throw Error('Invalid quest category.');
+ }else if(op.type==='topup'){
+  // 7.6 unlimited coins: fill the administrator's wallet up to ADMIN_COINS (never lowers it).
+  if(s.coins>=ADMIN_COINS)throw Error('Your coins are already full.');
+  s.coins=ADMIN_COINS;label='Coins filled up';
+ }else if(op.type==='unlockAll'){
+  // 7.6: every item in the game (shop, seasons, boxes, Arena rewards) joins the administrator's collection.
+  // Trophies stay earned-only; the administrators' own items need no unlocking.
+  const add=catalog.filter(x=>!x.admin&&x.kind!=='trophy'&&!owns(s,x.id)).map(x=>x.id);
+  if(!add.length)throw Error('You already own everything.');
+  s.owned=[...s.owned,...add];label='Unlocked '+add.length+' items';
  }else throw Error('Invalid admin action.');
  if(!Number.isSafeInteger(s.coins)||s.coins<before)throw Error('Coin balance exceeds the supported limit.');
  rewardReceipts(s);return {state:s,added:s.coins-before,label};
@@ -538,7 +550,7 @@ let clockApi=null,clockBound=false;
 function bindClock(){clockBound=true;try{const c=window.CUCloud&&window.CUCloud.connection;if(c&&typeof c.then==='function')c.then(sdk=>{if(sdk&&sdk.api&&typeof sdk.api.now==='function')clockApi=sdk.api},()=>{})}catch(_){}}
 function serverNow(){if(!clockApi&&!clockBound&&window.CUCloud)bindClock();try{if(clockApi){const t=Number(clockApi.now());if(Number.isFinite(t))return t}}catch(_){}return Date.now()}
 try{window.addEventListener('cu-auth-connection',bindClock);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bindClock,{once:true})}catch(_){}
-window.CUEconomy={now:serverNow,addGame,countMetric,games:()=>GAMES.slice(),extend,fire,achEvent,write,tourDone,markTour,loginInfo,LOGIN_REWARDS,Achievements,prepareRewardClaim,claimRewardLocal,recoverRewardReceipts,notifyReward:achNotify,KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,RARITIES,rarityOf,rarityCount,read,state,owns,buy,equip,uiStyles,bundles,bundlePrice,bundleMissing,buyBundle,saveAvatar,record,recordCustom,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange};if(window.CUGames&&CUGames.all)for(const m of CUGames.all())addGame(m);})();
+window.CUEconomy={now:serverNow,addGame,countMetric,games:()=>GAMES.slice(),extend,fire,achEvent,write,tourDone,markTour,loginInfo,LOGIN_REWARDS,Achievements,prepareRewardClaim,claimRewardLocal,recoverRewardReceipts,notifyReward:achNotify,KEY,styles,tables,parts,partRU,partLabels,free,catalog,byId,RARITIES,rarityOf,rarityCount,read,state,owns,buy,equip,uiStyles,bundles,bundlePrice,bundleMissing,buyBundle,saveAvatar,record,recordCustom,claim,progress,questText,T,day,week,pretty,policy,chainGoal,chainSpec,chainText,chainHint,chainIcon,chainLink,questDestination,activeQuest,action,prepareAdminChange,ADMIN_COINS};if(window.CUGames&&CUGames.all)for(const m of CUGames.all())addGame(m);})();
 
 // Ask the browser once to keep this site's storage, so saved progress is not cleared when the device runs low on space.
 (()=>{try{if(!navigator.storage?.persist||localStorage.getItem('cu-storage-persist'))return;const ask=()=>{try{if(localStorage.getItem('cu-storage-persist'))return;localStorage.setItem('cu-storage-persist','1');navigator.storage.persisted().then(p=>p||navigator.storage.persist()).catch(()=>{})}catch(_){}};window.addEventListener('cu-economy-change',ask,{once:true})}catch(_){}})();

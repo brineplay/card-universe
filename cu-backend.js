@@ -425,6 +425,8 @@ const api = {
   arenaChat: (room, text) => call('POST', '/v1/arena/chat/' + encodeURIComponent(room), { text }),
   arenaEmote: (id, emote) => call('POST', '/v1/arena/emote/' + encodeURIComponent(id), { emote }),
   arenaProfile: tag => call('GET', '/v1/arena/profile/' + encodeURIComponent(tag)),
+  // 7.6 moderation (administrators only): remove one Arena chat message.
+  arenaChatRemove: id => call('POST', '/v1/arena/chat-remove/' + encodeURIComponent(id), {}),
   findPlayers: q => call('GET', '/v1/arena/players?q=' + encodeURIComponent(q)),
   sendMessage: (tag, text) => call('POST', '/v1/dm/' + encodeURIComponent(tag), { text }),
 };
