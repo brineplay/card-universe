@@ -1,3 +1,13 @@
+CARD UNIVERSE 7.4.1 — ONLINE PARTY FIX
+
+INSTALL: release on top of 7.4.0, or straight from 7.1.5 together with 7.2.0, 7.3.0 and 7.4.0 (their database migrations run automatically when the server starts). No new migration, no new server settings and no paid services. Asset versions are bumped (?v=741).
+
+FIXED:
+- Online party: on a big table, for example Bridge late in a match with four people, one player could silently drop out of the room. Their screen froze and the host was asked to replace them with a bot. Large table updates are now sent in parts and joined again, so every player stays in the game to the end.
+- Online party: when the host's connection to a player fails, the player's device now notices it right away and reconnects to their seat on its own.
+
+CHECKED: full check on staging of every page (phone and desktop), all 26 game modes solo and online, Coach Max, custom games, play hub, rarities, championships, friends and the help center. Four people played Teams, Hearts, Spades, Bridge, Euchre and Pinochle online to the end.
+
 CARD UNIVERSE 7.4.0 — CUSTOM GAMES, PLAY HUB, ACCESSIBILITY AND HELP CENTER
 
 INSTALL: release on top of 7.3.0. One database migration runs automatically when the server starts (022_support.sql, new tables for the help center only); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=740) and the language packs carry the new text (language pack version 740). New pages: custom.html, history.html, support.html, whats-new.html and offline.html (all cached for offline use).

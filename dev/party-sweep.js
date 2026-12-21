@@ -8,7 +8,7 @@ const step = p => p.evaluate(() => {
   const pick = a => a[Math.random() * a.length | 0];
   const ch = [...document.querySelectorAll('#choices button')].filter(vis).filter(b => !/cancel/i.test(b.textContent));
   if (ch.length) { pick(ch).click(); return 1; }
-  const c = [...document.querySelectorAll('#friendHand .legal')].filter(vis), a = [...document.querySelectorAll('#actions button')].filter(vis);
+  const c = [...document.querySelectorAll('#friendHand .legal, .bridge-chip.legal')].filter(vis), a = [...document.querySelectorAll('#actions button')].filter(vis);
   // Random clicks almost never end a Gin Rummy hand (every hand runs the stock out and scores nothing, so a
   // match lasts until the 60-hand limit): finish a hand whenever Knock or Gin is offered, as a player would.
   const end = a.filter(b => /^(Knock|Gin!)/.test(b.textContent.trim()));
