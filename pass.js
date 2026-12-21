@@ -14,6 +14,8 @@
   const lang = () => (window.CardLocales && CardLocales.get ? CardLocales.get() : 'en') || 'en';
   const reduced = () => document.documentElement.dataset.cardMotion === 'reduced' || matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // 7.3: rarity labels, shapes and tile effects come from rarity.js (window.CURarity).
+  const R = window.CURarity;
   const RARITY = { common: ['Common', 'Обычный'], rare: ['Rare', 'Редкий'], epic: ['Epic', 'Эпический'], legendary: ['Legendary', 'Легендарный'], mythic: ['Mythic', 'Мифический'] };
   const KIND = { deck: ['Card design', 'Дизайн карт'], back: ['Card back', 'Рубашка'], table: ['Table', 'Стол'], frame: ['Avatar frame', 'Рамка аватара'],
     banner: ['Profile banner', 'Баннер профиля'], title: ['Profile title', 'Титул профиля'], part: ['Avatar accessory', 'Аксессуар аватара'] };
@@ -21,7 +23,9 @@
   const kindOf = (x) => x.id.slice(0, x.id.indexOf(':'));
   const keyOf = (x) => x.id.slice(x.id.indexOf(':') + 1);
   const itemName = (x) => T(x.name, x.ru || x.name);
-  const rarityBadge = (r) => `<span class="cu-rarity-badge cu-rarity-${esc(r)}">${esc(T(...(RARITY[r] || RARITY.common)))}</span>`;
+  const rarityBadge = (r) => (R ? R.badge(r) : `<span class="cu-rarity-badge cu-rarity-${esc(r)}">${esc(T(...(RARITY[r] || RARITY.common)))}</span>`);
+  const tile = (x) => (R ? R.cardClass(x) : 'cu-rarity-' + esc(x.rarity));
+  const sparkle = (x) => (R ? R.fx(x) : '');
 
   let view = null, busy = false, toastTimer = 0, firstPaint = true, lastSeason = 0;
 
@@ -97,10 +101,10 @@
   /* ------------------------------------------------------------ reward track */
   function rewardButton(x, L, s, small = true) {
     const owned = E.owns(s, x.id), eq = owned && isEquipped(s, x);
-    return `<button class="pass-reward cu-rarity-${esc(x.rarity)}${small ? '' : ' big'}" type="button" data-item="${esc(x.id)}" data-level="${L}" aria-label="${esc(itemName(x))} · ${esc(T(...KIND[kindOf(x)]))}">
+    return `<button class="pass-reward ${tile(x)}${small ? '' : ' big'}" type="button" data-item="${esc(x.id)}" data-level="${L}" aria-label="${esc(itemName(x))} · ${esc(T(...KIND[kindOf(x)]))}">
       ${A.preview(x, { animate: false })}
       <span class="pass-reward-name">${esc(itemName(x))}</span>
-      <span class="pass-reward-meta">${rarityBadge(x.rarity)}${eq ? `<span class="pass-eq">✓ ${esc(T('Equipped'))}</span>` : ''}</span>
+      <span class="pass-reward-meta">${rarityBadge(x.rarity)}${eq ? `<span class="pass-eq">✓ ${esc(T('Equipped'))}</span>` : ''}</span>${sparkle(x)}
     </button>`;
   }
   function coinBlock(coins, milestone) {
@@ -197,7 +201,7 @@
     if (!x || !view) return;
     const s = E.read(), owned = E.owns(s, x.id), eq = owned && isEquipped(s, x), L = x.level, n = x.season;
     $('detailTitle').textContent = itemName(x);
-    $('detailArt').innerHTML = `<div class="pass-detail-art cu-rarity-${esc(x.rarity)}">${A.preview(x, { animate: true })}</div>`;
+    $('detailArt').innerHTML = `<div class="pass-detail-art ${tile(x)}">${A.preview(x, { animate: true })}${sparkle(x)}</div>`;
     const where = T('Season') + ' ' + n + ' · ' + T(...P.theme(n).name) + ' · ' + T('Level') + ' ' + L;
     $('detailText').innerHTML = `<span class="pass-detail-meta">${rarityBadge(x.rarity)} <span>${esc(T(...KIND[kindOf(x)]))}</span></span><span class="quiet">${esc(where)}</span>${owned ? `<span>✓ ${esc(T('In your collection'))}</span>` : ''}`;
     const btn = $('detailAction'), ready = n === view.season && view.claimable.includes(L);
@@ -213,10 +217,11 @@
   function celebrate(level, season) {
     const r = P.rewards(season)[level];
     if (!r) return;
+    if (R) R.ack(r.items.map((x) => x.id));
     const d = $('celebrate');
     $('celebrateKicker').textContent = T('Milestone reached');
     $('celebrateTitle').textContent = T('Level') + ' ' + level + '!';
-    $('celebrateArt').innerHTML = `<div class="pass-celebrate-items">${r.items.map((x) => `<div class="pass-celebrate-item cu-rarity-${esc(x.rarity)}">${A.preview(x, { animate: true })}<strong>${esc(itemName(x))}</strong>${rarityBadge(x.rarity)}</div>`).join('')}${coinBlock(r.coins, true)}</div>`;
+    $('celebrateArt').innerHTML = `<div class="pass-celebrate-items">${r.items.map((x) => `<div class="pass-celebrate-item ${tile(x)}">${A.preview(x, { animate: true })}<strong>${esc(itemName(x))}</strong>${rarityBadge(x.rarity)}${sparkle(x)}</div>`).join('')}${coinBlock(r.coins, true)}</div>`;
     $('celebrateText').textContent = level >= P.MAX ? T('You completed the season pass. Legendary!') : T('Your rewards are in your collection. Equip them from Inventory or from here.');
     $('celebrateClose').textContent = T('Awesome!');
     $('celebrateClose').onclick = () => d.close();

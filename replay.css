@@ -1,0 +1,67 @@
+/* Card Universe 7.3 — Arena replays (replay.html). Builds on arena.css (cards, table, hand). */
+.rp{padding-bottom:130px}
+.rp-header{padding-bottom:12px}
+.rp-title{flex:1;min-width:0}
+.rp-list{display:grid;gap:10px}
+.rp-local,.rp-all-link{display:flex;align-items:center;justify-content:center;gap:6px;margin:8px 0}
+.rp-items{display:grid;gap:8px}
+@media (min-width:760px){.rp-items{grid-template-columns:1fr 1fr}}
+.rp-item{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,#21372c,#1a2c23);border:1px solid #3d5545;text-decoration:none;color:#f5f3e9;transition:border-color .2s,transform .15s}
+.rp-item:hover{border-color:#e4c683;transform:translateY(-1px)}
+.rp-item.win{border-left:4px solid #8fd0a2}
+.rp-item.loss{border-left:4px solid #b0605a}
+.rp-item.draw{border-left:4px solid #e4c683}
+.rp-item-icon{font-size:26px;width:36px;text-align:center}
+.rp-item-copy{flex:1;min-width:0;display:grid;gap:2px}
+.rp-item-copy small{color:#b4c6b7;font-size:12.5px;overflow-wrap:anywhere}
+.rp-item-out{font-size:20px}
+.rp-item-shared{font-size:14px;opacity:.8}
+.rp-viewer{display:grid;gap:10px}
+.rp-meta{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.rp-meta h2{font:700 26px Georgia,serif;color:#f4dba0}
+.rp-meta small{color:#b4c6b7;font-size:12.5px}
+.rp-verified{align-self:center;font-size:12px;font-weight:800;padding:6px 11px;border-radius:99px;background:#1f3a2b;border:1px solid #73b48c;color:#bdf0cd;cursor:help}
+.rp-verified.bad{background:#3d2a1e;border-color:#c48a4b;color:#ffd9a8}
+.rp-seatbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.arena .rp-seatbar button{min-height:40px;padding:6px 12px;font-size:13px}
+.arena .rp-seatbar button.on{border-color:#e4c683;background:#434c32;color:#f5d995}
+.arena .rp-seatbar .rp-all{margin-left:auto}
+.rp-table{position:relative}
+.rp-opponents{display:grid;gap:8px}
+.rp-opp{flex-wrap:wrap;transition:box-shadow .25s,border-color .25s}
+.rp-opp.rp-turn{border-color:#f0d38f;box-shadow:0 0 0 2px #f0d38f44}
+.rp-opp.rp-won{border-color:#8fd0a2}
+.rp-who{display:flex;align-items:center;gap:10px;min-width:0;flex-shrink:0;max-width:55%}
+.rp-who strong{display:block;max-width:10em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rp-opp-cards{display:flex;flex-wrap:wrap;gap:3px;flex:1;justify-content:flex-end;min-width:0}
+.ar-card.rp-small{width:clamp(26px,7vw,40px);font-size:12px;border-radius:5px;border-width:1px}
+.rp-opp-cards .ar-card{box-shadow:0 2px 4px #0005}
+/* Face-down cards: a dark felt back with a gold frame, fanned to save room. */
+.ar-card.rp-back{background:repeating-linear-gradient(45deg,#7a2131 0 4px,#8c2a3b 4px 8px);border:2px solid #e6c98a;box-shadow:inset 0 0 0 2px #3d0f18,0 2px 5px #0006}
+.ar-card.rp-back:after{content:"";position:absolute;inset:18% 22%;border-radius:50%;border:1.5px solid #f1d89acc;background:radial-gradient(circle,#f1d89a55,transparent 70%)}
+.rp-fan{--cw:clamp(26px,7vw,40px);gap:0;flex-wrap:nowrap;justify-content:flex-end}
+/* The overlap grows with the number of cards (--n), so a big hand still fits beside the name. */
+.rp-fan .rp-back{margin-left:max(calc(var(--cw) * -.86),min(calc(var(--cw) * -.62),calc((100% - var(--cw)) / max(var(--n,2) - 1,1) - var(--cw))))}
+.rp-fan .rp-back:first-child{margin-left:0}
+.rp-caption{min-height:44px;display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:center;text-align:center;padding:9px 12px;border-radius:12px;background:#0d1f16c9;border:1px solid #8ea47c;font-size:14px}
+.rp-caption b{color:#f0d38f}
+.rp-caption.flash{animation:rpFlash .5s ease-out}
+@keyframes rpFlash{from{background:#4a5f37;transform:scale(1.02)}}
+.rp-hand{min-height:96px}
+.rp-controls{position:sticky;bottom:calc(72px + env(safe-area-inset-bottom));z-index:6;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 10px;padding:8px 12px;border-radius:18px;background:#13251ce6;border:1px solid #6b7c5c;box-shadow:0 12px 30px #0008;backdrop-filter:blur(6px)}
+.rp-controls input[type=range]{width:100%;accent-color:#e4c683;min-height:26px}
+.rp-controls .rp-buttons{grid-column:1/-1}
+.rp-buttons{display:flex;gap:6px;justify-content:center}
+.arena .rp-buttons button{min-height:46px;min-width:46px;padding:6px 10px;font-size:16px}
+.arena .rp-buttons .rp-play{min-width:72px;font-size:20px}
+.arena .rp-buttons .rp-speed{font-size:13px;font-variant-numeric:tabular-nums;min-width:52px}
+.rp-step{grid-row:1;grid-column:2;font-size:12px;color:#b4c6b7;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (max-width:420px){.arena .rp-buttons button{min-width:40px;min-height:42px;padding:4px 8px}.arena .rp-buttons .rp-play{min-width:60px}}
+.rp-result{padding:16px;background:#283c2f;border:1px solid #baa26d;border-radius:17px;display:grid;gap:6px;text-align:center;animation:rpRise .4s ease-out}
+.rp-result h3{margin:0;font:700 22px Georgia,serif;color:#f4dba0}
+@keyframes rpRise{from{opacity:0;transform:translateY(8px)}}
+.rp-share{display:grid;gap:8px;padding:14px;border:1px dashed #bca16c;border-radius:16px}
+.rp-share-head{display:grid;gap:4px}
+.rp-share-row{display:flex;gap:8px;flex-wrap:wrap}
+.arena .rp-share-row input{flex:1 1 220px;min-width:0;font-size:13px;font-family:ui-monospace,monospace;background:#14251d}
+@media (prefers-reduced-motion:reduce){.rp-caption.flash,.rp-result{animation:none}}

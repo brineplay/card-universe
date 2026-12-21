@@ -312,7 +312,11 @@ const snapshot = d => ({ exists: () => !!d.exists, data: () => (d.exists ? d.dat
 // stream reopens with ?topics= whenever the set of watched topics changes.
 const events = (() => {
   const subs = new Set(), topics = new Map();
-  let ctrl = null, running = false, backoff = 1000, openTopics = '', switching = false;
+  let ctrl = null, running = false, backoff = 1000, openTopics = '', switching = false, wake = null, openPage = '';
+  const pageContext = () => String(window.CUPresencePage || (location.pathname.split('/').pop() || 'index.html').replace(/\.html$/, '') || 'index').slice(0, 40);
+  // Back online: reconnect at once instead of waiting out the backoff; gone offline: drop the dead stream now.
+  window.addEventListener('online', () => { backoff = 1000; wake?.(); });
+  window.addEventListener('offline', () => { if (running) ctrl?.abort(); });
   const topicList = () => [...topics.keys()].sort().slice(0, 4).join(',');
   function dispatch(ev) { for (const fn of [...subs]) { try { fn(ev); } catch (e) { console.error(e); } } }
   async function loop() {
@@ -323,7 +327,9 @@ const events = (() => {
         const t = await token();
         if (!t) break;
         openTopics = topicList();
-        const res = await fetch(BASE + '/v1/events' + (openTopics ? '?topics=' + encodeURIComponent(openTopics) : ''), { headers: { authorization: 'Bearer ' + t }, signal: ctrl.signal, cache: 'no-store' });
+        // 7.3: ?p= tells friends which page this tab shows (online status; see social-live.js).
+        openPage = pageContext();
+        const res = await fetch(BASE + '/v1/events?p=' + encodeURIComponent(openPage) + (openTopics ? '&topics=' + encodeURIComponent(openTopics) : ''), { headers: { authorization: 'Bearer ' + t }, signal: ctrl.signal, cache: 'no-store' });
         if (res.status === 401) { await token(true).catch(() => {}); continue; }
         if (!res.ok || !res.body) throw Error('stream ' + res.status);
         const reader = res.body.getReader(), dec = new TextDecoder();
@@ -345,7 +351,8 @@ const events = (() => {
       if (switching) { switching = false; continue; }
       dispatch({ t: 'offline' });
       if (!subs.size) break;
-      await new Promise(r => setTimeout(r, backoff));
+      await new Promise(r => { wake = r; setTimeout(r, backoff); });
+      wake = null;
       backoff = Math.min(backoff * 2, 30000);
     }
     running = false;
@@ -353,6 +360,8 @@ const events = (() => {
   return {
     subscribe(fn) { subs.add(fn); if (!running) loop(); return () => { subs.delete(fn); if (!subs.size) ctrl?.abort(); }; },
     restart() { ctrl?.abort(); if (!running && subs.size) loop(); },
+    // The page now shows something else (a party game was picked): reopen the stream with the new ?p=.
+    context() { if (running && pageContext() !== openPage) { switching = true; ctrl?.abort(); } },
     // Count a watcher of a public topic; returns its release function.
     topic(name) {
       topics.set(name, (topics.get(name) || 0) + 1);
