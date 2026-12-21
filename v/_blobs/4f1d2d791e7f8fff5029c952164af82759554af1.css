@@ -1,0 +1,38 @@
+/* User-selected layouts only affect the local player's hand, never a hidden opponent hand. */
+.hand-layout-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 8px;min-width:0;color:#b6c7bb;font-size:11px;letter-spacing:.2px}
+.hand-layout-bar .hand-layout-options{display:flex;gap:3px;padding:3px;background:#111b16;border:1px solid #405345;border-radius:10px;min-width:0}
+.hand-layout-bar button{display:flex;align-items:center;justify-content:center;gap:5px;background:transparent;border:1px solid transparent;border-radius:7px;min-height:34px;padding:5px 9px;color:#c3d2c5;font:650 11px system-ui,-apple-system,sans-serif;white-space:nowrap;box-shadow:none}
+.hand-layout-bar button[aria-pressed=true]{background:#394d3d;border-color:#bca66d;color:#f6dfaa}
+.hand-layout-bar svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.hand-layout-note{color:#aabdad;font-size:10px;text-align:center;margin:5px 0 8px;line-height:1.35}
+#hand[data-hand-layout]+.hand-hint{display:none!important}
+#hand[data-hand-layout],#friendHand[data-hand-layout]{display:flex;min-width:0;max-width:100%;box-sizing:border-box;align-content:flex-start;align-items:center;justify-content:flex-start!important;scrollbar-width:thin;scrollbar-color:#647f69 transparent;touch-action:pan-x pan-y}
+#hand[data-hand-layout=row],#friendHand[data-hand-layout=row]{flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important}
+#hand[data-hand-layout=row]>:first-child,#friendHand[data-hand-layout=row]>:first-child{margin-inline-start:auto}
+#hand[data-hand-layout=row]>:last-child,#friendHand[data-hand-layout=row]>:last-child{margin-inline-end:auto}
+#hand[data-hand-layout=rows],#friendHand[data-hand-layout=rows]{flex-wrap:wrap!important;justify-content:center!important;overflow-x:hidden!important;overflow-y:auto!important;max-height:clamp(165px,43vh,365px);row-gap:12px!important;padding-block:15px!important;overscroll-behavior-y:contain;align-content:flex-start}
+#hand[data-hand-layout=fan],#friendHand[data-hand-layout=fan]{flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;gap:0!important;padding:24px 22px 30px!important;overscroll-behavior-x:contain;align-items:center!important;min-height:0!important}
+#hand[data-hand-layout=fan]>:is(.card,.fcard),#friendHand[data-hand-layout=fan]>:is(.card,.fcard){flex:none;margin-inline-start:var(--fan-margin,0px);rotate:var(--fan-angle,0deg);translate:0 var(--fan-drop,0px);position:relative;transform-origin:center 85%;z-index:var(--fan-z,0)}
+#hand[data-hand-layout=fan]>:first-child,#friendHand[data-hand-layout=fan]>:first-child{margin-inline-start:auto}
+#hand[data-hand-layout=fan]>:last-child,#friendHand[data-hand-layout=fan]>:last-child{margin-inline-end:auto}
+#hand[data-hand-layout=fan]>:focus-visible,#friendHand[data-hand-layout=fan]>:focus-visible{z-index:1000;outline-offset:3px}
+@media(hover:hover) and (pointer:fine){#hand[data-hand-layout=fan]>.card.legal:hover,#friendHand[data-hand-layout=fan]>.fcard.legal:hover{z-index:1000;transform:translateY(-6px)!important}}
+@media(max-width:365px){.hand-layout-bar{gap:4px}.hand-layout-bar button{padding-inline:6px;gap:3px}.hand-layout-bar svg{width:13px;height:13px}.hand-layout-bar .hand-layout-options{gap:1px}.hand-layout-bar{letter-spacing:0}}
+#hand[data-hand-layout]~.hand-hint{display:none!important}
+
+/* 6.2.1: phones held upright keep the hand and its buttons at the bottom of the screen (hand-layout.js groups them). */
+@media (max-width:700px) and (orientation:portrait){
+.cu-hand-dock{position:sticky;bottom:0;z-index:30;margin:10px -6px 0;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,#152a20,#0c1813);border:1px solid #f0d49838;border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -12px 28px #000a}
+.cu-dock-visible .cu-hand-dock{bottom:calc(var(--cu-nav-height,70px) + env(safe-area-inset-bottom,0px))}
+.cu-hand-dock>.hand-heading,.cu-hand-dock>.hand-head{margin:0 0 6px!important}
+.cu-hand-dock>.actions,.cu-hand-dock>#choices{margin-top:8px;margin-bottom:0}
+.cu-hand-dock>.actions:empty,.cu-hand-dock>#choices:empty{display:none}
+.cu-hand-dock+.activity,.cu-hand-dock~details{margin-top:14px}
+}
+@media (max-width:700px) and (orientation:portrait){.cu-hand-docked .party-app .chat-open{bottom:calc(var(--cu-hand-dock-h,0px) + 12px)}.cu-hand-docked .party-app .reaction-dock{bottom:calc(var(--cu-hand-dock-h,0px) + 86px)}.cu-hand-docked .cu-coach-notice{bottom:calc(var(--cu-hand-dock-h,0px) + 12px)}}
+/* 6.3.2: in-game choices (colour, suit, move) sit at the top of the screen
+   without blurring the table, so the player can still read their hand. */
+dialog.cu-choice-sheet::backdrop{background:#04080640!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+dialog.cu-choice-sheet[open]{position:fixed!important;inset:max(10px,env(safe-area-inset-top,0px)) 0 auto 0!important;margin:0 auto!important;transform:none!important;width:min(520px,calc(100vw - 20px))!important;max-height:46vh!important;max-height:46dvh!important;overflow:auto!important;box-shadow:0 14px 40px #000c!important}
+.dialog.cu-choice-sheet{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#04080640!important;place-items:start center!important;align-items:start!important;padding-top:max(10px,env(safe-area-inset-top,0px))!important}
+.dialog.cu-choice-sheet>div{max-height:46vh;max-height:46dvh;overflow:auto;box-shadow:0 14px 40px #000c}

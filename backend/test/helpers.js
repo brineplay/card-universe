@@ -59,10 +59,10 @@ function testConfig(apiUrl, env = {}) {
   });
 }
 
-async function startApi(database, { env = {}, google, now, pushSender } = {}) {
+async function startApi(database, { env = {}, google, now, pushSender, presenceGrace } = {}) {
   const cfg = testConfig(database.apiUrl, env);
   const mailer = createMailer(cfg.mail);
-  const app = build(cfg, { mailer, google, now, pushSender });
+  const app = build(cfg, { mailer, google, now, pushSender, presenceGrace });
   await app.events.start();
   await new Promise(r => app.server.listen(0, '127.0.0.1', r));
   const base = 'http://127.0.0.1:' + app.server.address().port;

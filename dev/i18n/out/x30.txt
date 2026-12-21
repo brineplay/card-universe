@@ -1,0 +1,1850 @@
+#Mystery boxes & card packs
+ru	Таинственные шкатулки и наборы карт
+uk	Таємничі скриньки та набори карт
+es	Cajas misteriosas y sobres de cartas
+pt	Caixas misteriosas e pacotes de cartas
+fr	Boîtes mystère et paquets de cartes
+de	Mysteryboxen und Kartenpacks
+it	Scatole misteriose e bustine di carte
+pl	Tajemnicze skrzynki i paczki kart
+cs	Tajemné boxy a balíčky karet
+#Exclusive designs you can’t buy in the shop: 136 items from 8 new collections. Every box shows its odds, and you never get an item you already own while new ones of that rarity are left.
+ru	Эксклюзивные дизайны, которых нет в магазине: 136 предметов из 8 новых коллекций. У каждой шкатулки указаны шансы, и вы не получите то, что у вас уже есть, пока остались новые предметы той же редкости.
+uk	Ексклюзивні дизайни, яких немає в магазині: 136 предметів із 8 нових колекцій. У кожної скриньки вказано шанси, і ви не отримаєте те, що вже маєте, поки лишилися нові предмети тієї ж рідкості.
+es	Diseños exclusivos que no se venden en la tienda: 136 objetos de 8 colecciones nuevas. Cada caja muestra sus probabilidades y nunca te toca un objeto que ya tienes mientras queden nuevos de esa rareza.
+pt	Designs exclusivos que não estão à venda na loja: 136 itens de 8 novas coleções. Cada caixa mostra as suas chances, e você nunca recebe um item que já tem enquanto houver novos dessa raridade.
+fr	Des designs exclusifs introuvables en boutique : 136 objets issus de 8 nouvelles collections. Chaque boîte affiche ses chances, et vous n’obtenez jamais un objet déjà possédé tant qu’il en reste de nouveaux de cette rareté.
+de	Exklusive Designs, die es im Shop nicht zu kaufen gibt: 136 Gegenstände aus 8 neuen Kollektionen. Jede Box zeigt ihre Chancen, und du bekommst nie etwas, das du schon hast, solange es von dieser Seltenheit noch Neues gibt.
+it	Design esclusivi che non si comprano nel negozio: 136 oggetti da 8 nuove collezioni. Ogni scatola mostra le sue probabilità e non ricevi mai un oggetto che hai già finché ne restano di nuovi di quella rarità.
+pl	Ekskluzywne wzory, których nie kupisz w sklepie: 136 przedmiotów z 8 nowych kolekcji. Każda skrzynka pokazuje szanse i nigdy nie dostaniesz przedmiotu, który już masz, dopóki zostały nowe tej rzadkości.
+cs	Exkluzivní vzhledy, které v obchodě nekoupíš: 136 předmětů z 8 nových kolekcí. Každý box ukazuje své šance a nikdy nedostaneš předmět, který už máš, dokud zbývají nové té vzácnosti.
+#3rd card: Epic or better
+ru	3-я карта: эпическая или лучше
+uk	3-тя карта: епічна або краща
+es	3.ª carta: épica o mejor
+pt	3.ª carta: épica ou melhor
+fr	3e carte : épique ou mieux
+de	3. Karte: episch oder besser
+it	3ª carta: epica o migliore
+pl	3. karta: epicka lub lepsza
+cs	3. karta: epická nebo lepší
+#Collected
+ru	Собрано
+uk	Зібрано
+es	Conseguidos
+pt	Coletados
+fr	Obtenus
+de	Gesammelt
+it	Raccolti
+pl	Zebrane
+cs	Získáno
+#Collection complete ✓
+ru	Коллекция собрана ✓
+uk	Колекцію зібрано ✓
+es	Colección completa ✓
+pt	Coleção completa ✓
+fr	Collection complète ✓
+de	Sammlung komplett ✓
+it	Collezione completa ✓
+pl	Kolekcja kompletna ✓
+cs	Sbírka kompletní ✓
+#Odds & items
+ru	Шансы и предметы
+uk	Шанси й предмети
+es	Probabilidades y objetos
+pt	Chances e itens
+fr	Chances et objets
+de	Chancen & Gegenstände
+it	Probabilità e oggetti
+pl	Szanse i przedmioty
+cs	Šance a předměty
+#Your last openings
+ru	Последние открытия
+uk	Останні відкриття
+es	Tus últimas aperturas
+pt	Suas últimas aberturas
+fr	Vos dernières ouvertures
+de	Deine letzten Öffnungen
+it	Le tue ultime aperture
+pl	Twoje ostatnie otwarcia
+cs	Tvá poslední otevření
+#Boxes and packs are opened with coins you earn by playing. No real-money purchases. Everything you find is yours for good.
+ru	Шкатулки и наборы открываются за монеты, заработанные в игре. Без реальных покупок. Всё найденное остаётся у вас навсегда.
+uk	Скриньки й набори відкриваються за монети, зароблені в грі. Без справжніх покупок. Усе знайдене залишається у вас назавжди.
+es	Las cajas y los sobres se abren con monedas que ganas jugando. Sin compras con dinero real. Todo lo que encuentres es tuyo para siempre.
+pt	Caixas e pacotes são abertos com moedas ganhas jogando. Sem compras com dinheiro real. Tudo o que você encontrar é seu para sempre.
+fr	Les boîtes et paquets s’ouvrent avec les pièces gagnées en jouant. Aucun achat en argent réel. Tout ce que vous trouvez vous appartient pour toujours.
+de	Boxen und Packs öffnest du mit Münzen, die du beim Spielen verdienst. Keine Echtgeldkäufe. Alles, was du findest, gehört dir für immer.
+it	Scatole e bustine si aprono con le monete guadagnate giocando. Nessun acquisto con soldi veri. Tutto ciò che trovi resta tuo per sempre.
+pl	Skrzynki i paczki otwierasz za monety zdobyte w grze. Bez zakupów za prawdziwe pieniądze. Wszystko, co znajdziesz, zostaje twoje na zawsze.
+cs	Boxy a balíčky se otevírají za mince získané hraním. Žádné nákupy za skutečné peníze. Vše, co najdeš, ti zůstane navždy.
+#3rd card
+ru	3-я карта
+uk	3-тя карта
+es	3.ª carta
+pt	3.ª carta
+fr	3e carte
+de	3. Karte
+it	3ª carta
+pl	3. karta
+cs	3. karta
+#Each card is rolled on its own with these chances.
+ru	Каждая карта выпадает отдельно с такими шансами.
+uk	Кожна карта випадає окремо з такими шансами.
+es	Cada carta se sortea por separado con estas probabilidades.
+pt	Cada carta é sorteada separadamente com estas chances.
+fr	Chaque carte est tirée séparément avec ces chances.
+de	Jede Karte wird einzeln mit diesen Chancen gezogen.
+it	Ogni carta viene estratta a parte con queste probabilità.
+pl	Każda karta jest losowana osobno z tymi szansami.
+cs	Každá karta se losuje zvlášť s těmito šancemi.
+#One item, rolled with these chances.
+ru	Один предмет с такими шансами.
+uk	Один предмет із такими шансами.
+es	Un objeto, sorteado con estas probabilidades.
+pt	Um item, sorteado com estas chances.
+fr	Un objet, tiré avec ces chances.
+de	Ein Gegenstand, gezogen mit diesen Chancen.
+it	Un oggetto, estratto con queste probabilità.
+pl	Jeden przedmiot, losowany z tymi szansami.
+cs	Jeden předmět, losovaný s těmito šancemi.
+#Rarity
+ru	Редкость
+uk	Рідкість
+es	Rareza
+pt	Raridade
+fr	Rareté
+de	Seltenheit
+it	Rarità
+pl	Rzadkość
+cs	Vzácnost
+#Chance
+ru	Шанс
+uk	Шанс
+es	Probabilidad
+pt	Chance
+fr	Chance
+de	Chance
+it	Probabilità
+pl	Szansa
+cs	Šance
+#Coins back
+ru	Возврат
+uk	Повернення
+es	Monedas devueltas
+pt	Moedas de volta
+fr	Pièces rendues
+de	Münzen zurück
+it	Monete restituite
+pl	Zwrot monet
+cs	Mince zpět
+#No duplicates: you always get an item you don’t own yet from the rarity you roll. Only when you already own every item of that rarity do you get the coins back shown above instead.
+ru	Без повторов: вы всегда получаете предмет выпавшей редкости, которого у вас ещё нет. Только если у вас уже есть все предметы этой редкости, вместо него возвращаются монеты, указанные выше.
+uk	Без повторів: ви завжди отримуєте предмет випалої рідкості, якого у вас ще немає. Лише якщо у вас уже є всі предмети цієї рідкості, замість нього повертаються монети, вказані вище.
+es	Sin repetidos: siempre recibes un objeto que aún no tienes de la rareza que sale. Solo si ya tienes todos los objetos de esa rareza recibes en su lugar las monedas indicadas arriba.
+pt	Sem repetidos: você sempre recebe um item que ainda não tem da raridade sorteada. Só quando você já tem todos os itens dessa raridade recebe no lugar as moedas mostradas acima.
+fr	Pas de doublons : vous obtenez toujours un objet que vous n’avez pas encore dans la rareté tirée. Ce n’est que si vous possédez déjà tous les objets de cette rareté que vous récupérez à la place les pièces indiquées ci-dessus.
+de	Keine Doppelten: Du bekommst immer einen Gegenstand der gezogenen Seltenheit, den du noch nicht hast. Nur wenn du schon alle Gegenstände dieser Seltenheit besitzt, bekommst du stattdessen die oben genannten Münzen zurück.
+it	Niente doppioni: ricevi sempre un oggetto che non hai ancora della rarità estratta. Solo se possiedi già tutti gli oggetti di quella rarità ricevi invece le monete indicate sopra.
+pl	Bez duplikatów: zawsze dostajesz przedmiot wylosowanej rzadkości, którego jeszcze nie masz. Dopiero gdy masz już wszystkie przedmioty tej rzadkości, zamiast tego dostajesz zwrot monet podany wyżej.
+cs	Žádné duplikáty: vždy dostaneš předmět vylosované vzácnosti, který ještě nemáš. Teprve když už máš všechny předměty té vzácnosti, dostaneš místo toho zpět mince uvedené výše.
+#Signed in, the box is opened on the game server and saved to your account at once, so it can’t be opened twice or rolled again.
+ru	Если вы вошли в аккаунт, шкатулка открывается на сервере игры и сразу сохраняется в аккаунте: её нельзя открыть дважды или перевыбрать результат.
+uk	Якщо ви ввійшли в акаунт, скринька відкривається на сервері гри й одразу зберігається в акаунті: її не можна відкрити двічі чи перекинути результат.
+es	Con la sesión iniciada, la caja se abre en el servidor del juego y se guarda en tu cuenta al instante, así que no se puede abrir dos veces ni volver a sortear.
+pt	Com a sessão iniciada, a caixa é aberta no servidor do jogo e salva na sua conta na hora, então não pode ser aberta duas vezes nem sorteada de novo.
+fr	Connecté, la boîte est ouverte sur le serveur du jeu et enregistrée aussitôt dans votre compte : elle ne peut être ouverte deux fois ni retirée.
+de	Angemeldet wird die Box auf dem Spielserver geöffnet und sofort in deinem Konto gespeichert, sie kann also nicht doppelt geöffnet oder neu gezogen werden.
+it	Con l’accesso effettuato, la scatola si apre sul server del gioco e viene salvata subito nel tuo account: non si può aprire due volte né rifare l’estrazione.
+pl	Po zalogowaniu skrzynka jest otwierana na serwerze gry i od razu zapisywana na koncie, więc nie da się jej otworzyć dwa razy ani wylosować ponownie.
+cs	Po přihlášení se box otevře na herním serveru a hned se uloží do účtu, takže ho nejde otevřít dvakrát ani losovat znovu.
+#Could not open the box. Try again.
+ru	Не удалось открыть шкатулку. Попробуйте снова.
+uk	Не вдалося відкрити скриньку. Спробуйте ще раз.
+es	No se pudo abrir la caja. Inténtalo de nuevo.
+pt	Não foi possível abrir a caixa. Tente de novo.
+fr	Impossible d’ouvrir la boîte. Réessayez.
+de	Die Box konnte nicht geöffnet werden. Versuch es noch einmal.
+it	Impossibile aprire la scatola. Riprova.
+pl	Nie udało się otworzyć skrzynki. Spróbuj ponownie.
+cs	Box se nepodařilo otevřít. Zkus to znovu.
+#Opening…
+ru	Открываем…
+uk	Відкриваємо…
+es	Abriendo…
+pt	Abrindo…
+fr	Ouverture…
+de	Wird geöffnet …
+it	Apertura…
+pl	Otwieranie…
+cs	Otevírání…
+#New!
+ru	Новое!
+uk	Нове!
+es	¡Nuevo!
+pt	Novo!
+fr	Nouveau !
+de	Neu!
+it	Nuovo!
+pl	Nowe!
+cs	Nové!
+#coins
+ru	монет
+uk	монет
+es	monedas
+pt	moedas
+fr	pièces
+de	Münzen
+it	monete
+pl	monet
+cs	mincí
+#You already own every item of this rarity
+ru	У вас уже есть все предметы этой редкости
+uk	У вас уже є всі предмети цієї рідкості
+es	Ya tienes todos los objetos de esta rareza
+pt	Você já tem todos os itens desta raridade
+fr	Vous possédez déjà tous les objets de cette rareté
+de	Du hast schon alle Gegenstände dieser Seltenheit
+it	Possiedi già tutti gli oggetti di questa rarità
+pl	Masz już wszystkie przedmioty tej rzadkości
+cs	Už máš všechny předměty této vzácnosti
+#back
+ru	возврат
+uk	повернення
+es	devueltas
+pt	de volta
+fr	rendues
+de	zurück
+it	restituite
+pl	zwrotu
+cs	zpět
+#Added to your collection
+ru	Добавлено в коллекцию
+uk	Додано до колекції
+es	Añadido a tu colección
+pt	Adicionado à sua coleção
+fr	Ajouté à votre collection
+de	Zu deiner Sammlung hinzugefügt
+it	Aggiunto alla tua collezione
+pl	Dodano do kolekcji
+cs	Přidáno do sbírky
+#Open another
+ru	Открыть ещё
+uk	Відкрити ще
+es	Abrir otra
+pt	Abrir outra
+fr	En ouvrir une autre
+de	Noch eine öffnen
+it	Aprine un’altra
+pl	Otwórz kolejną
+cs	Otevřít další
+#Profile frame
+ru	Рамка профиля
+uk	Рамка профілю
+es	Marco de perfil
+pt	Moldura de perfil
+fr	Cadre de profil
+de	Profilrahmen
+it	Cornice del profilo
+pl	Ramka profilu
+cs	Rámeček profilu
+#Title
+ru	Титул
+uk	Титул
+es	Título
+pt	Título
+fr	Titre
+de	Titel
+it	Titolo
+pl	Tytuł
+cs	Titul
+#Mystery Box
+ru	Таинственная шкатулка
+uk	Таємнича скринька
+es	Caja misteriosa
+pt	Caixa misteriosa
+fr	Boîte mystère
+de	Mysterybox
+it	Scatola misteriosa
+pl	Tajemnicza skrzynka
+cs	Tajemný box
+#One exclusive item: a table, frame, banner, title or avatar accessory.
+ru	Один эксклюзивный предмет: стол, рамка, баннер, титул или аксессуар аватара.
+uk	Один ексклюзивний предмет: стіл, рамка, банер, титул або аксесуар аватара.
+es	Un objeto exclusivo: una mesa, un marco, un estandarte, un título o un accesorio de avatar.
+pt	Um item exclusivo: uma mesa, moldura, banner, título ou acessório de avatar.
+fr	Un objet exclusif : une table, un cadre, une bannière, un titre ou un accessoire d’avatar.
+de	Ein exklusiver Gegenstand: ein Tisch, Rahmen, Banner, Titel oder Avatar-Accessoire.
+it	Un oggetto esclusivo: un tavolo, una cornice, uno stendardo, un titolo o un accessorio per l’avatar.
+pl	Jeden ekskluzywny przedmiot: stół, ramka, baner, tytuł lub dodatek do awatara.
+cs	Jeden exkluzivní předmět: stůl, rámeček, banner, titul nebo doplněk avatara.
+#Royal Box
+ru	Королевская шкатулка
+uk	Королівська скринька
+es	Caja real
+pt	Caixa real
+fr	Boîte royale
+de	Königliche Box
+it	Scatola reale
+pl	Królewska skrzynka
+cs	Královský box
+#One exclusive item, always Rare or better, with much better odds for Legendary and Mythic.
+ru	Один эксклюзивный предмет, всегда не ниже редкого, с гораздо лучшими шансами на легендарный и мифический.
+uk	Один ексклюзивний предмет, завжди не нижче рідкісного, зі значно кращими шансами на легендарний і міфічний.
+es	Un objeto exclusivo, siempre raro o mejor, con probabilidades mucho mejores de legendario y mítico.
+pt	Um item exclusivo, sempre raro ou melhor, com chances muito maiores de lendário e mítico.
+fr	Un objet exclusif, toujours rare ou mieux, avec de bien meilleures chances de légendaire et de mythique.
+de	Ein exklusiver Gegenstand, immer selten oder besser, mit viel besseren Chancen auf legendär und mythisch.
+it	Un oggetto esclusivo, sempre raro o migliore, con probabilità molto più alte di leggendario e mitico.
+pl	Jeden ekskluzywny przedmiot, zawsze rzadki lub lepszy, ze znacznie większą szansą na legendarny i mityczny.
+cs	Jeden exkluzivní předmět, vždy vzácný nebo lepší, s mnohem lepšími šancemi na legendární a mýtický.
+#Card Pack
+ru	Набор карт
+uk	Набір карт
+es	Sobre de cartas
+pt	Pacote de cartas
+fr	Paquet de cartes
+de	Kartenpack
+it	Bustina di carte
+pl	Paczka kart
+cs	Balíček karet
+#Three cards: new card designs and card backs. The third card is always Epic or better.
+ru	Три карты: новые дизайны карт и рубашки. Третья карта — всегда эпическая или лучше.
+uk	Три карти: нові дизайни карт і сорочки. Третя карта завжди епічна або краща.
+es	Tres cartas: nuevos diseños de cartas y reversos. La tercera carta siempre es épica o mejor.
+pt	Três cartas: novos designs de cartas e versos. A terceira carta é sempre épica ou melhor.
+fr	Trois cartes : nouveaux designs de cartes et dos de cartes. La troisième carte est toujours épique ou mieux.
+de	Drei Karten: neue Kartendesigns und Kartenrücken. Die dritte Karte ist immer episch oder besser.
+it	Tre carte: nuovi design di carte e dorsi. La terza carta è sempre epica o migliore.
+pl	Trzy karty: nowe wzory kart i rewersy. Trzecia karta jest zawsze epicka lub lepsza.
+cs	Tři karty: nové vzhledy karet a rubů. Třetí karta je vždy epická nebo lepší.
+#Lucky Clover
+ru	Счастливый клевер
+uk	Щаслива конюшина
+es	Trébol de la suerte
+pt	Trevo da sorte
+fr	Trèfle porte-bonheur
+de	Glücksklee
+it	Quadrifoglio fortunato
+pl	Szczęśliwa koniczyna
+cs	Šťastný čtyřlístek
+#Clockwork
+ru	Часовой механизм
+uk	Годинниковий механізм
+es	Mecanismo de relojería
+pt	Mecanismo de relógio
+fr	Mécanique d’horlogerie
+de	Uhrwerk
+it	Meccanismo a orologeria
+pl	Mechanizm zegarowy
+cs	Hodinový strojek
+#Thunder Rush
+ru	Громовой рывок
+uk	Громовий ривок
+es	Ímpetu de trueno
+pt	Ímpeto do trovão
+fr	Ruée du tonnerre
+de	Donnersturm
+it	Impeto del tuono
+pl	Grzmiący pęd
+cs	Hromový nápor
+#Moonlit Masquerade
+ru	Лунный маскарад
+uk	Місячний маскарад
+es	Mascarada a la luz de la luna
+pt	Baile de máscaras ao luar
+fr	Mascarade au clair de lune
+de	Mondschein-Maskerade
+it	Mascherata al chiaro di luna
+pl	Maskarada w blasku księżyca
+cs	Maškaráda při měsíci
+#Royal Hearts
+ru	Королевские червы
+uk	Королівські чирви
+es	Corazones reales
+pt	Copas reais
+fr	Cœurs royaux
+de	Königliche Herzen
+it	Cuori reali
+pl	Królewskie kiery
+cs	Královská srdce
+#Phoenix Plume
+ru	Перо феникса
+uk	Перо фенікса
+es	Pluma de fénix
+pt	Pluma de fênix
+fr	Plume de phénix
+de	Phönixfeder
+it	Piuma di fenice
+pl	Pióro feniksa
+cs	Pero fénixe
+#Crystal Cavern
+ru	Хрустальная пещера
+uk	Кришталева печера
+es	Caverna de cristal
+pt	Caverna de cristal
+fr	Caverne de cristal
+de	Kristallhöhle
+it	Caverna di cristallo
+pl	Kryształowa jaskinia
+cs	Křišťálová jeskyně
+#Starlit Compass
+ru	Звёздный компас
+uk	Зоряний компас
+es	Brújula estelar
+pt	Bússola estelar
+fr	Boussole étoilée
+de	Sternenkompass
+it	Bussola stellata
+pl	Gwiezdny kompas
+cs	Hvězdný kompas
+#Four-Leaf
+ru	Четырёхлистник
+uk	Чотирилисник
+es	Cuatro hojas
+pt	Quatro folhas
+fr	Quatre-feuilles
+de	Vierblatt
+it	Quattro foglie
+pl	Czterolistna
+cs	Čtyřlístek
+#Clover Lattice
+ru	Клеверная решётка
+uk	Конюшинова решітка
+es	Celosía de trébol
+pt	Treliça de trevo
+fr	Treillis de trèfles
+de	Kleegitter
+it	Grata di trifoglio
+pl	Koniczynowa krata
+cs	Jetelová mřížka
+#Shamrock Glow
+ru	Сияние трилистника
+uk	Сяйво трилисника
+es	Brillo de trébol
+pt	Brilho de trevo
+fr	Lueur de trèfle
+de	Kleeglanz
+it	Bagliore di trifoglio
+pl	Blask koniczyny
+cs	Záře trojlístku
+#Meadow Felt
+ru	Луговой фетр
+uk	Луговий фетр
+es	Fieltro de pradera
+pt	Feltro de prado
+fr	Feutre de prairie
+de	Wiesenfilz
+it	Feltro di prato
+pl	Łąkowe sukno
+cs	Lukovní plsť
+#Lucky Velvet
+ru	Счастливый бархат
+uk	Щасливий оксамит
+es	Terciopelo de la suerte
+pt	Veludo da sorte
+fr	Velours porte-bonheur
+de	Glückssamt
+it	Velluto fortunato
+pl	Szczęśliwy aksamit
+cs	Šťastný samet
+#Clover Ring
+ru	Клеверное кольцо
+uk	Конюшинове кільце
+es	Anillo de trébol
+pt	Anel de trevo
+fr	Anneau de trèfle
+de	Kleering
+it	Anello di trifoglio
+pl	Koniczynowy pierścień
+cs	Jetelový kruh
+#Lucky Charm
+ru	Талисман удачи
+uk	Талісман удачі
+es	Amuleto de la suerte
+pt	Amuleto da sorte
+fr	Porte-bonheur
+de	Glücksbringer
+it	Portafortuna
+pl	Talizman szczęścia
+cs	Talisman štěstí
+#Fortune Crown
+ru	Корона фортуны
+uk	Корона фортуни
+es	Corona de la fortuna
+pt	Coroa da fortuna
+fr	Couronne de fortune
+de	Glückskrone
+it	Corona della fortuna
+pl	Korona fortuny
+cs	Koruna štěstěny
+#Green Hills
+ru	Зелёные холмы
+uk	Зелені пагорби
+es	Colinas verdes
+pt	Colinas verdes
+fr	Collines vertes
+de	Grüne Hügel
+it	Colline verdi
+pl	Zielone wzgórza
+cs	Zelené kopce
+#Rainbow’s End
+ru	Конец радуги
+uk	Кінець веселки
+es	El fin del arcoíris
+pt	O fim do arco-íris
+fr	Au bout de l’arc-en-ciel
+de	Am Ende des Regenbogens
+it	La fine dell’arcobaleno
+pl	Koniec tęczy
+cs	Konec duhy
+#Pot of Gold
+ru	Горшочек золота
+uk	Горщик золота
+es	Olla de oro
+pt	Pote de ouro
+fr	Chaudron d’or
+de	Goldtopf
+it	Pentola d’oro
+pl	Garniec złota
+cs	Hrnec zlata
+#Lucky Draw
+ru	Удачная сдача
+uk	Вдала роздача
+es	Buena mano
+pt	Boa mão
+fr	Bonne pioche
+de	Glückliches Blatt
+it	Mano fortunata
+pl	Szczęśliwe rozdanie
+cs	Šťastný tah
+#Charmed Player
+ru	Везунчик
+uk	Щасливчик
+es	Jugador con suerte
+pt	Jogador sortudo
+fr	Joueur chanceux
+de	Glückspilz
+it	Giocatore fortunato
+pl	Szczęściarz
+cs	Šťastlivec
+#Fortune Finder
+ru	Искатель удачи
+uk	Шукач удачі
+es	Buscafortunas
+pt	Caçador da sorte
+fr	Chercheur de fortune
+de	Glückssucher
+it	Cercatore di fortuna
+pl	Poszukiwacz szczęścia
+cs	Hledač štěstí
+#Luck Incarnate
+ru	Удача во плоти
+uk	Удача в плоті
+es	La suerte en persona
+pt	A sorte em pessoa
+fr	La chance incarnée
+de	Das Glück in Person
+it	La fortuna in persona
+pl	Wcielenie szczęścia
+cs	Štěstí samo
+#Clover Circlet
+ru	Клеверный обруч
+uk	Конюшиновий обруч
+es	Diadema de trébol
+pt	Diadema de trevo
+fr	Diadème de trèfle
+de	Kleereif
+it	Cerchietto di trifoglio
+pl	Koniczynowa opaska
+cs	Jetelová čelenka
+#Shamrock Crown
+ru	Корона трилистника
+uk	Корона трилисника
+es	Corona de trébol
+pt	Coroa de trevo
+fr	Couronne de trèfle
+de	Kleekrone
+it	Corona di trifoglio
+pl	Korona koniczyny
+cs	Koruna trojlístku
+#Brass Works
+ru	Латунная мастерская
+uk	Латунна майстерня
+es	Taller de latón
+pt	Oficina de latão
+fr	Atelier de laiton
+de	Messingwerk
+it	Officina d’ottone
+pl	Mosiężny warsztat
+cs	Mosazná dílna
+#Cogwheel
+ru	Шестерёнка
+uk	Шестерня
+es	Rueda dentada
+pt	Engrenagem
+fr	Rouage
+de	Zahnrad
+it	Ingranaggio
+pl	Koło zębate
+cs	Ozubené kolo
+#Chronometer
+ru	Хронометр
+uk	Хронометр
+es	Cronómetro
+pt	Cronômetro
+fr	Chronomètre
+de	Chronometer
+it	Cronometro
+pl	Chronometr
+cs	Chronometr
+#Copper Plate
+ru	Медная пластина
+uk	Мідна пластина
+es	Placa de cobre
+pt	Placa de cobre
+fr	Plaque de cuivre
+de	Kupferplatte
+it	Lastra di rame
+pl	Miedziana płyta
+cs	Měděná deska
+#Workshop Teal
+ru	Бирюзовая мастерская
+uk	Бірюзова майстерня
+es	Taller turquesa
+pt	Oficina turquesa
+fr	Atelier turquoise
+de	Werkstatt-Türkis
+it	Officina turchese
+pl	Turkusowy warsztat
+cs	Tyrkysová dílna
+#Brass Ring
+ru	Латунное кольцо
+uk	Латунне кільце
+es	Anillo de latón
+pt	Anel de latão
+fr	Anneau de laiton
+de	Messingring
+it	Anello d’ottone
+pl	Mosiężny pierścień
+cs	Mosazný kruh
+#Clock Face
+ru	Циферблат
+uk	Циферблат
+es	Esfera de reloj
+pt	Mostrador
+fr	Cadran
+de	Zifferblatt
+it	Quadrante
+pl	Tarcza zegara
+cs	Ciferník
+#Grand Mechanism
+ru	Великий механизм
+uk	Великий механізм
+es	Gran mecanismo
+pt	Grande mecanismo
+fr	Grand mécanisme
+de	Großes Uhrwerk
+it	Grande meccanismo
+pl	Wielki mechanizm
+cs	Velký mechanismus
+#Workshop
+ru	Мастерская
+uk	Майстерня
+es	Taller
+pt	Oficina
+fr	Atelier
+de	Werkstatt
+it	Officina
+pl	Warsztat
+cs	Dílna
+#Clock Tower
+ru	Часовая башня
+uk	Годинникова вежа
+es	Torre del reloj
+pt	Torre do relógio
+fr	Tour de l’horloge
+de	Uhrturm
+it	Torre dell’orologio
+pl	Wieża zegarowa
+cs	Hodinová věž
+#Perpetual Engine
+ru	Вечный двигатель
+uk	Вічний двигун
+es	Máquina perpetua
+pt	Motor perpétuo
+fr	Moteur perpétuel
+de	Perpetuum mobile
+it	Moto perpetuo
+pl	Perpetuum mobile
+cs	Perpetuum mobile
+#Tinkerer
+ru	Умелец
+uk	Майстер на всі руки
+es	Manitas
+pt	Faz-tudo
+fr	Bricoleur
+de	Tüftler
+it	Smanettone
+pl	Majsterkowicz
+cs	Kutil
+#Gear Turner
+ru	Крутильщик шестерёнок
+uk	Крутій шестерень
+es	Gira engranajes
+pt	Gira-engrenagens
+fr	Tourneur de rouages
+de	Zahnraddreher
+it	Gira ingranaggi
+pl	Kręciciel trybików
+cs	Točič koleček
+#Master Inventor
+ru	Великий изобретатель
+uk	Великий винахідник
+es	Gran inventor
+pt	Grande inventor
+fr	Grand inventeur
+de	Meistererfinder
+it	Grande inventore
+pl	Wielki wynalazca
+cs	Velký vynálezce
+#Keeper of Time
+ru	Хранитель времени
+uk	Хранитель часу
+es	Guardián del tiempo
+pt	Guardião do tempo
+fr	Gardien du temps
+de	Hüter der Zeit
+it	Custode del tempo
+pl	Strażnik czasu
+cs	Strážce času
+#Goggle Band
+ru	Лента с очками
+uk	Стрічка з окулярами
+es	Cinta con gafas
+pt	Faixa com óculos
+fr	Bandeau à lunettes
+de	Brillenband
+it	Fascia con occhialoni
+pl	Opaska z goglami
+cs	Páska s brýlemi
+#Gearwork Crown
+ru	Корона из шестерёнок
+uk	Корона з шестерень
+es	Corona de engranajes
+pt	Coroa de engrenagens
+fr	Couronne de rouages
+de	Zahnradkrone
+it	Corona di ingranaggi
+pl	Korona z trybików
+cs	Koruna z ozubených kol
+#Stormcaller
+ru	Повелитель бурь
+uk	Повелитель бур
+es	Invocador de tormentas
+pt	Invocador de tempestades
+fr	Invocateur d’orages
+de	Sturmrufer
+it	Evocatore di tempeste
+pl	Przywoływacz burz
+cs	Vyvolávač bouří
+#Static Grid
+ru	Статическая сетка
+uk	Статична сітка
+es	Rejilla estática
+pt	Grade estática
+fr	Grille statique
+de	Statisches Gitter
+it	Griglia statica
+pl	Statyczna siatka
+cs	Statická mřížka
+#Lightning Strike
+ru	Удар молнии
+uk	Удар блискавки
+es	Rayo
+pt	Relâmpago
+fr	Coup de foudre
+de	Blitzschlag
+it	Fulmine
+pl	Uderzenie pioruna
+cs	Úder blesku
+#Storm Cloud
+ru	Грозовая туча
+uk	Грозова хмара
+es	Nube de tormenta
+pt	Nuvem de tempestade
+fr	Nuage d’orage
+de	Gewitterwolke
+it	Nube temporalesca
+pl	Burzowa chmura
+cs	Bouřkový mrak
+#Voltage
+ru	Напряжение
+uk	Напруга
+es	Voltaje
+pt	Voltagem
+fr	Tension
+de	Hochspannung
+it	Voltaggio
+pl	Napięcie
+cs	Napětí
+#Spark Ring
+ru	Кольцо искр
+uk	Кільце іскор
+es	Anillo de chispas
+pt	Anel de faíscas
+fr	Anneau d’étincelles
+de	Funkenring
+it	Anello di scintille
+pl	Pierścień iskier
+cs	Kruh jisker
+#Storm Halo
+ru	Грозовой ореол
+uk	Грозовий ореол
+es	Halo de tormenta
+pt	Auréola da tempestade
+fr	Halo d’orage
+de	Sturmhalo
+it	Alone di tempesta
+pl	Burzowa aureola
+cs	Bouřková svatozář
+#Thunder Throne
+ru	Громовой трон
+uk	Громовий трон
+es	Trono del trueno
+pt	Trono do trovão
+fr	Trône du tonnerre
+de	Donnerthron
+it	Trono del tuono
+pl	Tron gromu
+cs	Hromový trůn
+#Gathering Storm
+ru	Надвигающаяся буря
+uk	Буря насувається
+es	Tormenta en ciernes
+pt	Tempestade se formando
+fr	L’orage qui gronde
+de	Aufziehender Sturm
+it	Tempesta in arrivo
+pl	Nadciągająca burza
+cs	Blížící se bouře
+#Lightning Plains
+ru	Равнина молний
+uk	Рівнина блискавок
+es	Llanuras de rayos
+pt	Planícies de raios
+fr	Plaines foudroyées
+de	Blitzebene
+it	Pianure dei fulmini
+pl	Równiny błyskawic
+cs	Pláně blesků
+#Eye of the Storm
+ru	Око бури
+uk	Око бурі
+es	El ojo de la tormenta
+pt	Olho da tempestade
+fr	L’œil du cyclone
+de	Auge des Sturms
+it	L’occhio del ciclone
+pl	Oko cyklonu
+cs	Oko bouře
+#Quick Draw
+ru	Быстрая рука
+uk	Швидка рука
+es	Mano rápida
+pt	Mão rápida
+fr	Main rapide
+de	Schnelle Hand
+it	Mano veloce
+pl	Szybka ręka
+cs	Rychlá ruka
+#Spark Starter
+ru	Искра
+uk	Іскра
+es	Chispa
+pt	Faísca
+fr	Étincelle
+de	Funkenschläger
+it	Scintilla
+pl	Iskra
+cs	Jiskra
+#Storm Chaser
+ru	Охотник за бурями
+uk	Мисливець за бурями
+es	Cazatormentas
+pt	Caçador de tempestades
+fr	Chasseur d’orages
+de	Sturmjäger
+it	Cacciatore di tempeste
+pl	Łowca burz
+cs	Lovec bouří
+#Thunder Sovereign
+ru	Властелин грома
+uk	Володар грому
+es	Soberano del trueno
+pt	Soberano do trovão
+fr	Souverain du tonnerre
+de	Herrscher des Donners
+it	Sovrano del tuono
+pl	Władca gromów
+cs	Vládce hromu
+#Spark Circlet
+ru	Обруч искр
+uk	Обруч іскор
+es	Diadema de chispas
+pt	Diadema de faíscas
+fr	Diadème d’étincelles
+de	Funkenreif
+it	Cerchietto di scintille
+pl	Opaska iskier
+cs	Čelenka jisker
+#Thunder Crown
+ru	Громовая корона
+uk	Громова корона
+es	Corona del trueno
+pt	Coroa do trovão
+fr	Couronne du tonnerre
+de	Donnerkrone
+it	Corona del tuono
+pl	Korona gromu
+cs	Hromová koruna
+#Masquerade
+ru	Маскарад
+uk	Маскарад
+es	Mascarada
+pt	Baile de máscaras
+fr	Mascarade
+de	Maskerade
+it	Mascherata
+pl	Maskarada
+cs	Maškaráda
+#Velvet Mask
+ru	Бархатная маска
+uk	Оксамитова маска
+es	Máscara de terciopelo
+pt	Máscara de veludo
+fr	Masque de velours
+de	Samtmaske
+it	Maschera di velluto
+pl	Aksamitna maska
+cs	Sametová maska
+#Crescent Lace
+ru	Кружево полумесяца
+uk	Мереживо півмісяця
+es	Encaje de media luna
+pt	Renda crescente
+fr	Dentelle de croissant
+de	Sichelspitze
+it	Pizzo a mezzaluna
+pl	Koronka półksiężyca
+cs	Krajka půlměsíce
+#Midnight Ballroom
+ru	Полночный бальный зал
+uk	Опівнічна бальна зала
+es	Salón de baile de medianoche
+pt	Salão de baile da meia-noite
+fr	Salle de bal de minuit
+de	Mitternachtsballsaal
+it	Sala da ballo di mezzanotte
+pl	Północna sala balowa
+cs	Půlnoční taneční sál
+#Crescent Ring
+ru	Кольцо полумесяца
+uk	Кільце півмісяця
+es	Anillo de media luna
+pt	Anel crescente
+fr	Anneau de croissant
+de	Sichelring
+it	Anello a mezzaluna
+pl	Pierścień półksiężyca
+cs	Kruh půlměsíce
+#Moonlit Veil
+ru	Лунная вуаль
+uk	Місячна вуаль
+es	Velo de luna
+pt	Véu de luar
+fr	Voile de lune
+de	Mondschleier
+it	Velo di luna
+pl	Księżycowy welon
+cs	Měsíční závoj
+#Night Court
+ru	Ночной двор
+uk	Нічний двір
+es	Corte nocturna
+pt	Corte noturna
+fr	Cour de la nuit
+de	Nachthof
+it	Corte della notte
+pl	Nocny dwór
+cs	Noční dvůr
+#Night Garden
+ru	Ночной сад
+uk	Нічний сад
+es	Jardín nocturno
+pt	Jardim noturno
+fr	Jardin de nuit
+de	Nachtgarten
+it	Giardino notturno
+pl	Nocny ogród
+cs	Noční zahrada
+#Masked Ball
+ru	Бал-маскарад
+uk	Бал-маскарад
+es	Baile de máscaras
+pt	Baile de máscaras
+fr	Bal masqué
+de	Maskenball
+it	Ballo in maschera
+pl	Bal maskowy
+cs	Maškarní ples
+#Blue Moon
+ru	Голубая луна
+uk	Блакитний місяць
+es	Luna azul
+pt	Lua azul
+fr	Lune bleue
+de	Blauer Mond
+it	Luna blu
+pl	Błękitny księżyc
+cs	Modrý měsíc
+#Night Guest
+ru	Ночной гость
+uk	Нічний гість
+es	Invitado nocturno
+pt	Convidado noturno
+fr	Invité de la nuit
+de	Nachtgast
+it	Ospite notturno
+pl	Nocny gość
+cs	Noční host
+#Masked Stranger
+ru	Незнакомец в маске
+uk	Незнайомець у масці
+es	Desconocido enmascarado
+pt	Estranho mascarado
+fr	Inconnu masqué
+de	Maskierter Fremder
+it	Sconosciuto mascherato
+pl	Zamaskowany nieznajomy
+cs	Maskovaný cizinec
+#Moon Dancer
+ru	Лунный танцор
+uk	Місячний танцівник
+es	Bailarín lunar
+pt	Dançarino da lua
+fr	Danseur de lune
+de	Mondtänzer
+it	Danzatore lunare
+pl	Księżycowy tancerz
+cs	Měsíční tanečník
+#Ruler of the Night
+ru	Властелин ночи
+uk	Володар ночі
+es	Soberano de la noche
+pt	Soberano da noite
+fr	Maître de la nuit
+de	Herrscher der Nacht
+it	Sovrano della notte
+pl	Władca nocy
+cs	Vládce noci
+#Moon Circlet
+ru	Лунный обруч
+uk	Місячний обруч
+es	Diadema lunar
+pt	Diadema lunar
+fr	Diadème de lune
+de	Mondreif
+it	Cerchietto lunare
+pl	Księżycowa opaska
+cs	Měsíční čelenka
+#Masked Tiara
+ru	Тиара маскарада
+uk	Тіара маскараду
+es	Tiara de máscara
+pt	Tiara de máscara
+fr	Diadème masqué
+de	Maskentiara
+it	Tiara in maschera
+pl	Tiara maskarady
+cs	Maškarní diadém
+#Crimson Court
+ru	Багряный двор
+uk	Багряний двір
+es	Corte carmesí
+pt	Corte carmesim
+fr	Cour pourpre
+de	Purpurhof
+it	Corte cremisi
+pl	Karmazynowy dwór
+cs	Karmínový dvůr
+#Heart Lattice
+ru	Решётка сердец
+uk	Решітка сердець
+es	Celosía de corazones
+pt	Treliça de corações
+fr	Treillis de cœurs
+de	Herzgitter
+it	Grata di cuori
+pl	Krata serc
+cs	Mřížka srdcí
+#Ruby Rose
+ru	Рубиновая роза
+uk	Рубінова троянда
+es	Rosa de rubí
+pt	Rosa de rubi
+fr	Rose rubis
+de	Rubinrose
+it	Rosa di rubino
+pl	Rubinowa róża
+cs	Rubínová růže
+#Rose Velvet
+ru	Розовый бархат
+uk	Рожевий оксамит
+es	Terciopelo rosa
+pt	Veludo rosa
+fr	Velours rose
+de	Rosensamt
+it	Velluto rosa
+pl	Różany aksamit
+cs	Růžový samet
+#Crimson Silk
+ru	Багряный шёлк
+uk	Багряний шовк
+es	Seda carmesí
+pt	Seda carmesim
+fr	Soie pourpre
+de	Purpurseide
+it	Seta cremisi
+pl	Karmazynowy jedwab
+cs	Karmínové hedvábí
+#Heart Ring
+ru	Кольцо сердец
+uk	Кільце сердець
+es	Anillo de corazones
+pt	Anel de corações
+fr	Anneau de cœurs
+de	Herzring
+it	Anello di cuori
+pl	Pierścień serc
+cs	Kruh srdcí
+#Rose Wreath
+ru	Венок из роз
+uk	Вінок із троянд
+es	Corona de rosas
+pt	Guirlanda de rosas
+fr	Couronne de roses
+de	Rosenkranz
+it	Ghirlanda di rose
+pl	Wieniec z róż
+cs	Věnec z růží
+#Crimson Throne
+ru	Багряный трон
+uk	Багряний трон
+es	Trono carmesí
+pt	Trono carmesim
+fr	Trône pourpre
+de	Purpurthron
+it	Trono cremisi
+pl	Karmazynowy tron
+cs	Karmínový trůn
+#Rose Garden
+ru	Розовый сад
+uk	Трояндовий сад
+es	Rosaleda
+pt	Roseiral
+fr	Roseraie
+de	Rosengarten
+it	Roseto
+pl	Ogród różany
+cs	Růžová zahrada
+#Hall of Hearts
+ru	Зал сердец
+uk	Зала сердець
+es	Salón de los corazones
+pt	Salão dos corações
+fr	Salle des cœurs
+de	Halle der Herzen
+it	Sala dei cuori
+pl	Sala serc
+cs	Síň srdcí
+#Heart of Fire
+ru	Огненное сердце
+uk	Вогняне серце
+es	Corazón de fuego
+pt	Coração de fogo
+fr	Cœur de feu
+de	Herz aus Feuer
+it	Cuore di fuoco
+pl	Ogniste serce
+cs	Ohnivé srdce
+#Kind Heart
+ru	Доброе сердце
+uk	Добре серце
+es	Buen corazón
+pt	Bom coração
+fr	Bon cœur
+de	Gutes Herz
+it	Buon cuore
+pl	Dobre serce
+cs	Dobré srdce
+#Heart Collector
+ru	Коллекционер сердец
+uk	Колекціонер сердець
+es	Coleccionista de corazones
+pt	Colecionador de corações
+fr	Collectionneur de cœurs
+de	Herzsammler
+it	Collezionista di cuori
+pl	Kolekcjoner serc
+cs	Sběratel srdcí
+#Heartbreaker
+ru	Сердцеед
+uk	Серцеїд
+es	Rompecorazones
+pt	Destruidor de corações
+fr	Bourreau des cœurs
+de	Herzensbrecher
+it	Spezzacuori
+pl	Łamacz serc
+cs	Lamač srdcí
+#Crimson Royal
+ru	Багряная особа
+uk	Багряна особа
+es	Realeza carmesí
+pt	Realeza carmesim
+fr	Altesse pourpre
+de	Purpurne Hoheit
+it	Altezza cremisi
+pl	Karmazynowa wysokość
+cs	Karmínová výsost
+#Heart Circlet
+ru	Обруч сердец
+uk	Обруч сердець
+es	Diadema de corazones
+pt	Diadema de corações
+fr	Diadème de cœurs
+de	Herzreif
+it	Cerchietto di cuori
+pl	Opaska serc
+cs	Čelenka srdcí
+#Ember Plume
+ru	Тлеющее перо
+uk	Тліюче перо
+es	Pluma de brasa
+pt	Pluma em brasa
+fr	Plume de braise
+de	Glutfeder
+it	Piuma di brace
+pl	Żarzące się pióro
+cs	Žhnoucí pero
+#Firebird
+ru	Жар-птица
+uk	Жар-птиця
+es	Pájaro de fuego
+pt	Pássaro de fogo
+fr	Oiseau de feu
+de	Feuervogel
+it	Uccello di fuoco
+pl	Ognisty ptak
+cs	Ohnivák
+#Ash Velvet
+ru	Пепельный бархат
+uk	Попелястий оксамит
+es	Terciopelo ceniza
+pt	Veludo cinza
+fr	Velours cendré
+de	Aschesamt
+it	Velluto cenere
+pl	Popielaty aksamit
+cs	Popelavý samet
+#Phoenix Nest
+ru	Гнездо феникса
+uk	Гніздо фенікса
+es	Nido de fénix
+pt	Ninho de fênix
+fr	Nid de phénix
+de	Phönixnest
+it	Nido di fenice
+pl	Gniazdo feniksa
+cs	Hnízdo fénixe
+#Feather Ring
+ru	Кольцо перьев
+uk	Кільце пір’я
+es	Anillo de plumas
+pt	Anel de penas
+fr	Anneau de plumes
+de	Federring
+it	Anello di piume
+pl	Pierścień piór
+cs	Kruh z peří
+#Flame Wreath
+ru	Пламенный венок
+uk	Полум’яний вінок
+es	Corona de llamas
+pt	Guirlanda de chamas
+fr	Couronne de flammes
+de	Flammenkranz
+it	Ghirlanda di fiamme
+pl	Płomienny wieniec
+cs	Plamenný věnec
+#Rebirth
+ru	Возрождение
+uk	Відродження
+es	Renacer
+pt	Renascimento
+fr	Renaissance
+de	Wiedergeburt
+it	Rinascita
+pl	Odrodzenie
+cs	Znovuzrození
+#Ember Sky
+ru	Тлеющее небо
+uk	Тліюче небо
+es	Cielo de brasas
+pt	Céu em brasa
+fr	Ciel de braise
+de	Glutenhimmel
+it	Cielo di brace
+pl	Żarzące się niebo
+cs	Žhnoucí nebe
+#Firebird Flight
+ru	Полёт жар-птицы
+uk	Політ жар-птиці
+es	Vuelo del pájaro de fuego
+pt	Voo do pássaro de fogo
+fr	Envol de l’oiseau de feu
+de	Flug des Feuervogels
+it	Volo dell’uccello di fuoco
+pl	Lot ognistego ptaka
+cs	Let ohniváka
+#Phoenix Rising
+ru	Восход феникса
+uk	Злет фенікса
+es	El fénix se alza
+pt	A ascensão da fênix
+fr	L’envol du phénix
+de	Aufstieg des Phönix
+it	L’ascesa della fenice
+pl	Wzlot feniksa
+cs	Vzlet fénixe
+#Spark
+ru	Искорка
+uk	Іскорка
+es	Chispa
+pt	Centelha
+fr	Étincelle
+de	Funke
+it	Scintilla
+pl	Iskierka
+cs	Jiskřička
+#Rising Flame
+ru	Восходящее пламя
+uk	Висхідне полум’я
+es	Llama ascendente
+pt	Chama ascendente
+fr	Flamme montante
+de	Aufsteigende Flamme
+it	Fiamma nascente
+pl	Wznoszący się płomień
+cs	Stoupající plamen
+#Unbreakable
+ru	Несгибаемый
+uk	Незламний
+es	Inquebrantable
+pt	Inquebrável
+fr	Inébranlable
+de	Unzerbrechlich
+it	Indistruttibile
+pl	Niezłomny
+cs	Nezlomný
+#Eternal Phoenix
+ru	Вечный феникс
+uk	Вічний фенікс
+es	Fénix eterno
+pt	Fênix eterna
+fr	Phénix éternel
+de	Ewiger Phönix
+it	Fenice eterna
+pl	Wieczny feniks
+cs	Věčný fénix
+#Plume Circlet
+ru	Обруч с перьями
+uk	Обруч із пір’ям
+es	Diadema de plumas
+pt	Diadema de plumas
+fr	Diadème à plumes
+de	Federreif
+it	Cerchietto di piume
+pl	Opaska z piórami
+cs	Čelenka s pery
+#Phoenix Crown
+ru	Корона феникса
+uk	Корона фенікса
+es	Corona de fénix
+pt	Coroa de fênix
+fr	Couronne de phénix
+de	Phönixkrone
+it	Corona di fenice
+pl	Korona feniksa
+cs	Koruna fénixe
+#Geode
+ru	Жеода
+uk	Жеода
+es	Geoda
+pt	Geodo
+fr	Géode
+de	Geode
+it	Geode
+pl	Geoda
+cs	Geoda
+#Prism Shard
+ru	Осколок призмы
+uk	Уламок призми
+es	Fragmento de prisma
+pt	Fragmento de prisma
+fr	Éclat de prisme
+de	Prismensplitter
+it	Scheggia di prisma
+pl	Odłamek pryzmatu
+cs	Úlomek hranolu
+#Amethyst Vein
+ru	Аметистовая жила
+uk	Аметистова жила
+es	Veta de amatista
+pt	Veio de ametista
+fr	Veine d’améthyste
+de	Amethystader
+it	Vena d’ametista
+pl	Żyła ametystu
+cs	Ametystová žíla
+#Cavern Stone
+ru	Пещерный камень
+uk	Печерний камінь
+es	Piedra de caverna
+pt	Pedra de caverna
+fr	Pierre de caverne
+de	Höhlenstein
+it	Pietra di caverna
+pl	Kamień jaskini
+cs	Jeskynní kámen
+#Glowing Pool
+ru	Светящееся озеро
+uk	Сяюче озеро
+es	Estanque luminoso
+pt	Lago brilhante
+fr	Bassin luminescent
+de	Leuchtender Teich
+it	Pozza luminosa
+pl	Świecące jeziorko
+cs	Zářící jezírko
+#Shard Ring
+ru	Кольцо осколков
+uk	Кільце уламків
+es	Anillo de fragmentos
+pt	Anel de fragmentos
+fr	Anneau d’éclats
+de	Splitterring
+it	Anello di schegge
+pl	Pierścień odłamków
+cs	Kruh úlomků
+#Prism Halo
+ru	Призматический ореол
+uk	Призматичний ореол
+es	Halo prismático
+pt	Auréola prismática
+fr	Halo prismatique
+de	Prismenhalo
+it	Alone prismatico
+pl	Pryzmatyczna aureola
+cs	Hranolová svatozář
+#Crystal Heart
+ru	Хрустальное сердце
+uk	Кришталеве серце
+es	Corazón de cristal
+pt	Coração de cristal
+fr	Cœur de cristal
+de	Kristallherz
+it	Cuore di cristallo
+pl	Kryształowe serce
+cs	Křišťálové srdce
+#Cave Mouth
+ru	Вход в пещеру
+uk	Вхід до печери
+es	Boca de la cueva
+pt	Entrada da caverna
+fr	L’entrée de la grotte
+de	Höhleneingang
+it	Ingresso della grotta
+pl	Wejście do jaskini
+cs	Vstup do jeskyně
+#Glowing Grotto
+ru	Сияющий грот
+uk	Сяючий грот
+es	Gruta luminosa
+pt	Gruta brilhante
+fr	Grotte lumineuse
+de	Leuchtende Grotte
+it	Grotta luminosa
+pl	Świecąca grota
+cs	Zářící jeskyně
+#Heart of the Mountain
+ru	Сердце горы
+uk	Серце гори
+es	Corazón de la montaña
+pt	Coração da montanha
+fr	Cœur de la montagne
+de	Herz des Berges
+it	Cuore della montagna
+pl	Serce góry
+cs	Srdce hory
+#Rock Hound
+ru	Собиратель камней
+uk	Збирач каменів
+es	Buscapiedras
+pt	Caçador de pedras
+fr	Chasseur de pierres
+de	Steinsammler
+it	Cercatore di pietre
+pl	Zbieracz kamieni
+cs	Sběratel kamenů
+#Gem Cutter
+ru	Огранщик
+uk	Гранувальник
+es	Tallador de gemas
+pt	Lapidador
+fr	Tailleur de gemmes
+de	Edelsteinschleifer
+it	Tagliatore di gemme
+pl	Szlifierz klejnotów
+cs	Brusič drahokamů
+#Crystal Seer
+ru	Хрустальный провидец
+uk	Кришталевий провидець
+es	Vidente de cristal
+pt	Vidente de cristal
+fr	Voyant de cristal
+de	Kristallseher
+it	Veggente di cristallo
+pl	Kryształowy jasnowidz
+cs	Křišťálový věštec
+#Diamond Mind
+ru	Алмазный разум
+uk	Діамантовий розум
+es	Mente de diamante
+pt	Mente de diamante
+fr	Esprit de diamant
+de	Diamantgeist
+it	Mente di diamante
+pl	Diamentowy umysł
+cs	Diamantová mysl
+#Crystal Circlet
+ru	Хрустальный обруч
+uk	Кришталевий обруч
+es	Diadema de cristal
+pt	Diadema de cristal
+fr	Diadème de cristal
+de	Kristallreif
+it	Cerchietto di cristallo
+pl	Kryształowa opaska
+cs	Křišťálová čelenka
+#Geode Crown
+ru	Корона из жеоды
+uk	Корона з жеоди
+es	Corona de geoda
+pt	Coroa de geodo
+fr	Couronne de géode
+de	Geodenkrone
+it	Corona di geode
+pl	Korona z geody
+cs	Koruna z geody
+#Navigator
+ru	Штурман
+uk	Штурман
+es	Navegante
+pt	Navegador
+fr	Navigateur
+de	Navigator
+it	Navigatore
+pl	Nawigator
+cs	Navigátor
+#Sea Chart
+ru	Морская карта
+uk	Морська карта
+es	Carta náutica
+pt	Carta náutica
+fr	Carte marine
+de	Seekarte
+it	Carta nautica
+pl	Mapa morska
+cs	Námořní mapa
+#Compass Rose
+ru	Роза ветров
+uk	Роза вітрів
+es	Rosa de los vientos
+pt	Rosa dos ventos
+fr	Rose des vents
+de	Windrose
+it	Rosa dei venti
+pl	Róża wiatrów
+cs	Větrná růžice
+#Captain’s Map
+ru	Карта капитана
+uk	Мапа капітана
+es	Mapa del capitán
+pt	Mapa do capitão
+fr	Carte du capitaine
+de	Karte des Kapitäns
+it	Mappa del capitano
+pl	Mapa kapitana
+cs	Kapitánova mapa
+#Night Voyage
+ru	Ночное плавание
+uk	Нічне плавання
+es	Travesía nocturna
+pt	Viagem noturna
+fr	Voyage de nuit
+de	Nachtfahrt
+it	Viaggio notturno
+pl	Nocny rejs
+cs	Noční plavba
+#Compass Ring
+ru	Кольцо компаса
+uk	Кільце компаса
+es	Anillo de brújula
+pt	Anel de bússola
+fr	Anneau de boussole
+de	Kompassring
+it	Anello della bussola
+pl	Pierścień kompasu
+cs	Kruh kompasu
+#Astrolabe
+ru	Астролябия
+uk	Астролябія
+es	Astrolabio
+pt	Astrolábio
+fr	Astrolabe
+de	Astrolabium
+it	Astrolabio
+pl	Astrolabium
+cs	Astroláb
+#North Star
+ru	Полярная звезда
+uk	Полярна зірка
+es	Estrella polar
+pt	Estrela polar
+fr	Étoile polaire
+de	Polarstern
+it	Stella polare
+pl	Gwiazda polarna
+cs	Polárka
+#Open Sea
+ru	Открытое море
+uk	Відкрите море
+es	Mar abierto
+pt	Mar aberto
+fr	Haute mer
+de	Offene See
+it	Mare aperto
+pl	Otwarte morze
+cs	Širé moře
+#Charted Stars
+ru	Звёздная карта
+uk	Зоряна мапа
+es	Estrellas cartografiadas
+pt	Estrelas mapeadas
+fr	Étoiles cartographiées
+de	Kartierte Sterne
+it	Stelle mappate
+pl	Mapa gwiazd
+cs	Zmapované hvězdy
+#Edge of the World
+ru	Край света
+uk	Край світу
+es	El fin del mundo
+pt	O fim do mundo
+fr	Le bout du monde
+de	Ende der Welt
+it	La fine del mondo
+pl	Kraniec świata
+cs	Konec světa
+#Deckhand
+ru	Юнга
+uk	Юнга
+es	Grumete
+pt	Grumete
+fr	Mousse
+de	Schiffsjunge
+it	Mozzo
+pl	Majtek
+cs	Plavčík
+#Explorer
+ru	Исследователь
+uk	Дослідник
+es	Explorador
+pt	Explorador
+fr	Explorateur
+de	Entdecker
+it	Esploratore
+pl	Odkrywca
+cs	Průzkumník
+#Pathfinder
+ru	Первопроходец
+uk	Першопрохідець
+es	Pionero
+pt	Desbravador
+fr	Éclaireur
+de	Pfadfinder
+it	Apripista
+pl	Pionier
+cs	Průkopník
+#Legendary Navigator
+ru	Легендарный штурман
+uk	Легендарний штурман
+es	Navegante legendario
+pt	Navegador lendário
+fr	Navigateur légendaire
+de	Legendärer Navigator
+it	Navigatore leggendario
+pl	Legendarny nawigator
+cs	Legendární navigátor
+#Explorer Band
+ru	Повязка исследователя
+uk	Пов’язка дослідника
+es	Cinta de explorador
+pt	Faixa de explorador
+fr	Bandeau d’explorateur
+de	Entdeckerband
+it	Fascia da esploratore
+pl	Opaska odkrywcy
+cs	Páska průzkumníka
+#Navigator Crown
+ru	Корона штурмана
+uk	Корона штурмана
+es	Corona de navegante
+pt	Coroa de navegador
+fr	Couronne de navigateur
+de	Navigatorkrone
+it	Corona del navigatore
+pl	Korona nawigatora
+cs	Koruna navigátora
+#Mystery boxes
+ru	Таинственные шкатулки
+uk	Таємничі скриньки
+es	Cajas misteriosas
+pt	Caixas misteriosas
+fr	Boîtes mystère
+de	Mysteryboxen
+it	Scatole misteriose
+pl	Tajemnicze skrzynki
+cs	Tajemné boxy
+#Card packs
+ru	Наборы карт
+uk	Набори карт
+es	Sobres de cartas
+pt	Pacotes de cartas
+fr	Paquets de cartes
+de	Kartenpacks
+it	Bustine di carte
+pl	Paczki kart
+cs	Balíčky karet
+#✨ Boxes & packs
+ru	✨ Шкатулки и наборы
+uk	✨ Скриньки й набори
+es	✨ Cajas y sobres
+pt	✨ Caixas e pacotes
+fr	✨ Boîtes et paquets
+de	✨ Boxen & Packs
+it	✨ Scatole e bustine
+pl	✨ Skrzynki i paczki
+cs	✨ Boxy a balíčky
+#This box is not available.
+ru	Эта шкатулка недоступна.
+uk	Ця скринька недоступна.
+es	Esta caja no está disponible.
+pt	Esta caixa não está disponível.
+fr	Cette boîte n’est pas disponible.
+de	Diese Box ist nicht verfügbar.
+it	Questa scatola non è disponibile.
+pl	Ta skrzynka jest niedostępna.
+cs	Tento box není k dispozici.
+#You already own everything from this box.
+ru	У вас уже есть всё из этой шкатулки.
+uk	У вас уже є все з цієї скриньки.
+es	Ya tienes todo lo de esta caja.
+pt	Você já tem tudo desta caixa.
+fr	Vous possédez déjà tout le contenu de cette boîte.
+de	Du hast schon alles aus dieser Box.
+it	Possiedi già tutto di questa scatola.
+pl	Masz już wszystko z tej skrzynki.
+cs	Z tohoto boxu už máš všechno.
+#Your save could not be read.
+ru	Не удалось прочитать сохранение.
+uk	Не вдалося прочитати збереження.
+es	No se pudo leer tu partida guardada.
+pt	Não foi possível ler o seu progresso salvo.
+fr	Impossible de lire votre sauvegarde.
+de	Dein Spielstand konnte nicht gelesen werden.
+it	Impossibile leggere il tuo salvataggio.
+pl	Nie udało się odczytać zapisu.
+cs	Uložený postup se nepodařilo načíst.
+#A box is already opening.
+ru	Шкатулка уже открывается.
+uk	Скринька вже відкривається.
+es	Ya se está abriendo una caja.
+pt	Uma caixa já está sendo aberta.
+fr	Une boîte est déjà en cours d’ouverture.
+de	Es wird schon eine Box geöffnet.
+it	Si sta già aprendo una scatola.
+pl	Skrzynka jest już otwierana.
+cs	Už se otevírá jiný box.
+#Your account changed on another device. Try again in a moment.
+ru	Аккаунт изменился на другом устройстве. Повторите через минуту.
+uk	Акаунт змінився на іншому пристрої. Спробуйте за хвилину.
+es	Tu cuenta cambió en otro dispositivo. Inténtalo de nuevo en un momento.
+pt	Sua conta mudou em outro dispositivo. Tente de novo em instantes.
+fr	Votre compte a changé sur un autre appareil. Réessayez dans un instant.
+de	Dein Konto wurde auf einem anderen Gerät geändert. Versuch es gleich noch einmal.
+it	Il tuo account è cambiato su un altro dispositivo. Riprova tra un momento.
+pl	Konto zmieniło się na innym urządzeniu. Spróbuj za chwilę.
+cs	Účet se změnil na jiném zařízení. Zkus to za chvíli znovu.
+#Connection interrupted. The box was not confirmed. Try again: you will not be charged twice.
+ru	Связь прервалась, открытие не подтверждено. Повторите: дважды монеты не спишутся.
+uk	Зв’язок перервався, відкриття не підтверджено. Спробуйте ще раз: двічі монети не спишуться.
+es	Se cortó la conexión y la caja no se confirmó. Vuelve a intentarlo: no se te cobrará dos veces.
+pt	A conexão caiu e a caixa não foi confirmada. Tente de novo: você não será cobrado duas vezes.
+fr	Connexion interrompue, la boîte n’a pas été confirmée. Réessayez : vous ne serez pas débité deux fois.
+de	Verbindung unterbrochen, die Box wurde nicht bestätigt. Versuch es noch einmal: Es wird nicht doppelt abgebucht.
+it	Connessione interrotta, la scatola non è stata confermata. Riprova: non ti verrà addebitata due volte.
+pl	Połączenie przerwane, otwarcie nie zostało potwierdzone. Spróbuj ponownie: monety nie zostaną pobrane dwa razy.
+cs	Spojení se přerušilo a box nebyl potvrzen. Zkus to znovu: dvakrát ti nic neodečteme.
+#Too many boxes at once. Wait a minute.
+ru	Слишком много шкатулок сразу. Подождите минуту.
+uk	Забагато скриньок одразу. Зачекайте хвилину.
+es	Demasiadas cajas a la vez. Espera un minuto.
+pt	Caixas demais de uma vez. Espere um minuto.
+fr	Trop de boîtes à la fois. Attendez une minute.
+de	Zu viele Boxen auf einmal. Warte eine Minute.
+it	Troppe scatole insieme. Aspetta un minuto.
+pl	Za dużo skrzynek naraz. Poczekaj minutę.
+cs	Příliš mnoho boxů najednou. Počkej minutu.
+#Invalid coin balance. Check your account save.
+ru	Неверный баланс монет. Проверьте сохранение аккаунта.
+uk	Неправильний баланс монет. Перевірте збереження акаунта.
+es	Saldo de monedas no válido. Revisa el guardado de tu cuenta.
+pt	Saldo de moedas inválido. Verifique o salvamento da sua conta.
+fr	Solde de pièces invalide. Vérifiez la sauvegarde de votre compte.
+de	Ungültiger Münzstand. Prüfe den Spielstand deines Kontos.
+it	Saldo monete non valido. Controlla il salvataggio dell’account.
+pl	Nieprawidłowe saldo monet. Sprawdź zapis konta.
+cs	Neplatný zůstatek mincí. Zkontroluj uložení účtu.
+#Ruby Crown
+ru	Рубиновая корона
+uk	Рубінова корона
+es	Corona de rubí
+pt	Coroa de rubi
+fr	Couronne de rubis
+de	Rubinkrone
+it	Corona di rubino
+pl	Rubinowa korona
+cs	Rubínová koruna

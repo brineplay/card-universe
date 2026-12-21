@@ -1,3 +1,123 @@
+CARD UNIVERSE 7.4.2 — MYSTERY BOXES, CARD PACKS AND EVERY VERSION ONLINE
+
+INSTALL: release on top of 7.4.1. One database migration runs automatically when the server starts (018_mystery_boxes.sql: a new table of box openings and an audit entry for each one); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=742) and the language packs carry the new text (language pack version 742).
+
+MYSTERY BOXES AND CARD PACKS:
+- A new "Boxes & packs" tab opens the shop. Every box is paid with coins only, never real money.
+- Mystery Box (400 coins): one exclusive table, avatar frame, profile banner, title or avatar accessory.
+- Royal Box (1,000 coins): one exclusive item, always Rare or better, with much better odds for Legendary and Mythic.
+- Card Pack (600 coins): three cards, new card designs and card backs. The third card is always Epic or better.
+- 136 new exclusive items in 8 collections: Lucky Clover, Clockwork, Thunder Rush, Moonlit Masquerade, Royal Hearts, Phoenix Plume, Crystal Cavern and Starlit Compass. They can't be bought in the shop; you only get them from boxes and packs.
+- Clear odds: every box shows the exact chance of each rarity, your collection progress and the coins you get back.
+- No duplicates: you always get an item you don't own yet from the rarity you roll. Once you own every item of that rarity, you get coins back instead (60 to 500). A box whose collection is complete can't be opened.
+- An opening animation made for phones: the box shakes, bursts open in the color of its best rarity and reveals your items. Tap to skip; calm when your device or the app asks for less motion. Equip a new item right from the result.
+- Box titles and banners show to other players at party seats and in the Arena, like season ones.
+
+FAIR AND SAFE:
+- Signed in, the box is rolled on the game server and saved to your account in one step. A box can't be opened twice, re-rolled or paid twice, even if the connection drops.
+
+EVERY VERSION, PLAYABLE ONLINE:
+- Every version page (carduniverse.app/v/): play 7.0, 7.1, 7.2 or 7.3 exactly as they were released, on phone, tablet or computer.
+- Your real game is safe: an older version keeps its own progress on your device, apart from your account. Coins, items, purchases and your Arena rating are never touched, and the Arena, cloud save and online rooms with the newest version only work in the newest version.
+- A small badge in an older version shows which one it is and leads back to the newest.
+- The What's new page links to the versions you can play.
+
+FIXED:
+- Opening the game offline showed an old version (often 6.8.1). Since 6.9.0 one file was listed twice in the offline copy, so the browser refused every update of it. The offline copy now updates with every release, and one missing file can no longer block an update. Your phone gets the newest version the first time it opens the game online after this update.
+- Offline, the Custom games, Match history, Help, What's new, Championships, Friends and Replay pages open from the offline copy instead of falling back to Home.
+
+CARD UNIVERSE 7.4.1 — ONLINE PARTY FIX
+
+INSTALL: release on top of 7.4.0, or straight from 7.1.5 together with 7.2.0, 7.3.0 and 7.4.0 (their database migrations run automatically when the server starts). No new migration, no new server settings and no paid services. Asset versions are bumped (?v=741).
+
+FIXED:
+- Online party: on a big table, for example Bridge late in a match with four people, one player could silently drop out of the room. Their screen froze and the host was asked to replace them with a bot. Large table updates are now sent in parts and joined again, so every player stays in the game to the end.
+- Online party: when the host's connection to a player fails, the player's device now notices it right away and reconnects to their seat on its own.
+
+CHECKED: full check on staging of every page (phone and desktop), all 26 game modes solo and online, Coach Max, custom games, play hub, rarities, championships, friends and the help center. Four people played Teams, Hearts, Spades, Bridge, Euchre and Pinochle online to the end.
+
+CARD UNIVERSE 7.4.0 — CUSTOM GAMES, PLAY HUB, ACCESSIBILITY AND HELP CENTER
+
+INSTALL: release on top of 7.3.0. One database migration runs automatically when the server starts (022_support.sql, new tables for the help center only); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=740) and the language packs carry the new text (language pack version 740). New pages: custom.html, history.html, support.html, whats-new.html and offline.html (all cached for offline use).
+
+CUSTOM GAME EDITOR:
+- Make your own version of Durak, Crazy Eights, UNO, Hearts, Gin Rummy or Speed: deck size, starting hand, players, turn timer, what each card does (wild, skip, reverse, draw two, play again), stacking, passing, scoring target and more. Every option really changes the game.
+- The editor checks your rules before you play and explains any problem, for example more cards than the deck holds or one card with two effects.
+- Save up to 40 games, rename or copy them, and share them by link, short code or QR code. A friend opens the link and can play, save or edit a copy.
+- Play a custom game with bots or in a party room with friends (bots fill empty seats). Bots understand the custom rules.
+- Custom games are never ranked: they don't count for the Arena, championships, rating, achievements or quests. Each finished game pays 5 coins, up to 10 games a day.
+
+PLAY HUB:
+- Favorites: star any game. Your favorites come first in the library and in a new "Your games" row on Home.
+- Recently played: your last games with their settings, and "Play again" starts the same setup in one tap.
+- Match history: every finished match in every mode (solo, party, friend games, poker, solitaire, Arena), with result, opponents, score, duration and date, filters, stats and links to the Coach Max review or the replay.
+- Your equipped banner and title now show at party seats, on your name in games, for Arena opponents and friends, and on the Friends page.
+
+ACCESSIBILITY, SOUND AND POLISH:
+- Four-color deck for colorblind players (hearts red, diamonds blue, clubs green, spades black), in every game.
+- Text size (Normal, Large, Larger), high contrast and an animation setting that can follow your device's reduced-motion setting.
+- Screen readers announce every card by name, in every language, and every control has a clear keyboard focus ring.
+- Sound settings: effects on or off, volume and a test button, with one consistent set of card sounds across the games.
+- One dropdown style everywhere, matching Back and Home icons, and short, smooth transitions.
+- A slim loading bar when a page is slow, an offline banner, and a friendly offline page that links to the games that work without internet.
+
+HELP CENTER AND UPDATE HISTORY:
+- What's new: every release with its highlights, and a short "New in this version" note once after an update.
+- Send feedback or report a bug from Settings or the Menu, follow your reports and the team's replies, and get a notification when the team answers. You decide whether to attach device details; nothing else is collected.
+- Spam protection and rate limits keep the inbox clean. Administrators answer and close reports in the admin page.
+
+CARD UNIVERSE 7.3.0 — CHAMPIONSHIPS, FRIENDS 2.0 AND RARITIES
+
+INSTALL: release on top of 7.2.0. Two database migrations run automatically when the server starts (019_championships.sql and 020_social.sql); they only add new tables and keep every existing account, coin, purchase and save. No new server settings and no paid services. Asset versions are bumped (?v=730) and the language packs carry the new text (language pack version 730). New pages: championships.html, friends.html and replay.html (all cached for offline use).
+
+MONTHLY CHAMPIONSHIPS:
+- A championship every month for the Arena games. Qualify during the month by playing Arena matches (up to 8 counted matches a day, and the same two players count at most twice a day and 5 times in the whole championship, so nobody can farm points with a friend).
+- Four divisions by Arena rating (Bronze, Silver, Gold and Champion), so you play people at your level.
+- The best players of each division reach a seeded knockout final with check-in, deadlines and byes.
+- Every result is decided by the server, never by a phone. Disputes go to an administrator, who can pause, disqualify or replay.
+- Spectating is fair: watchers never see cards in hand.
+- Trophies, a trophy cabinet on your profile and in the Arena, coin prizes, and exclusive championship titles (never sold).
+
+FRIENDS 2.0 AND SOCIAL:
+- A new Friends page: friends grouped by online, in a game and offline, pinned favorites, search, requests, challenges and blocks in one inbox, messages, recent opponents and a friends-only activity feed. You choose who sees your status.
+- Challenge a friend, see when a match is ready, and accept a rematch from the result screen.
+- Replays of finished Arena matches, rebuilt and checked by the server. Each player sees only their own cards, and a share link shows one seat.
+- Party rooms reconnect by themselves after a lost connection, with a banner while they do.
+- Club week standings on the Friends page.
+
+RARITIES:
+- Every card design, card back, table, frame, accessory, banner and title now has a rarity: Common (gray), Rare (blue), Epic (purple), Legendary (gold) and Mythic (animated red and multicolor).
+- Rarity shows in the shop, the inventory, the avatar editor, the season pass, your profile, in games and on championship titles. Each tier also has its own shape, so it is clear without color.
+- Shop and inventory: filter and sort by rarity, see how many of each you own, and read the rarity guide.
+- A special reveal when you get a new Legendary or Mythic item.
+- New Collector achievements for owning items of each rarity.
+- Everything you already own is kept exactly as it is. Rarity is worked out from the item, never stored in your save.
+
+CARD UNIVERSE 7.2.0 — EIGHT NEW GAMES AND SMARTER BOTS
+
+INSTALL: web-only release on top of 7.1.5. No database migrations, no new server settings, no paid services. Asset versions are bumped (?v=720) and the language packs carry the new text (language pack version 720). New files: games-meta.js, party-games/*.js (the game modules, their tables and the shared bot framework); all of them are in the service-worker cache list.
+
+NEW GAMES (each with full rules, a rules page, a Coach Max course with lessons and practice drills, match review, bots at Casual / Normal / Expert / Adaptive with personalities, solo play, online rooms where bots fill empty seats, stats, achievements, quests and your card, back and table cosmetics, in all 10 languages):
+- Gin Rummy (2 players): draw, discard, knock or gin, layoffs, undercuts, match to 100.
+- Cribbage (2 or 3 players): the crib, the cut, pegging, the show, his heels and nobs, skunks, peg board to 121.
+- Speed (2 players, real time): play one up or one down, K-A-2 wraps, flip the side piles together when both are stuck.
+- Euchre (4 players, partners): bowers, order up, going alone, stick the dealer, game to 10.
+- Canasta (2 to 4 players, partners at 4): wild cards, red and black threes, the frozen pile, first-meld minimums, natural and mixed canastas, match to 5,000.
+- Contract Bridge (4 players, partners): full auction with doubles and redoubles, dummy play, duplicate scoring with Chicago vulnerability over four deals; the bidding box explains every bot call.
+- Egyptian Ratscrew (2 to 4 players, real time): face-card challenges, slap doubles and sandwiches, wrong slaps cost a card. Keyboard on desktop, big tap targets on phones.
+- Pinochle (4 players, partners): auction from 250, trump, passing four cards to your partner, the full meld table, game to 1,500.
+
+SMARTER BOTS FOR THE GAMES YOU ALREADY HAVE:
+- Durak, UNO (all modes), Crazy Eights, 101, Go Fish, Twenty-One, Blackjack, Nines, Cheat, President, Hearts, Spades and Thousand get new bots with four levels: Casual makes human-like slips, Normal plays solid strategy, Expert thinks ahead, and Adaptive starts from your Coach Max level and moves up or down with your results.
+- Each bot has a personality (Cautious, Bold, Tricky or Steady) shown on its seat.
+- Bots only see what a player in their seat would see. The Arena has no bots, so ranked play is unchanged.
+
+OTHER:
+- The library and home now count 26 game modes.
+- Fixed: the offline cache listed one file twice, which could stop the app from installing for offline play in Chrome.
+
+CHECKED (twice): every new game's rules and scoring tests, thousands of bot matches per game with no errors, hidden cards never visible to the other side, full solo matches on phone and desktop, Coach Max lessons and practice for every game, online rooms with people and bots, all 92 practice drills, the existing games, saves from 6.10 to 7.1.5, every page on phone and desktop.
+
 CARD UNIVERSE 7.1.5 — VIBRATION WHEN YOU PLAY A CARD
 
 INSTALL: web-only release on top of 7.1.4. No database migrations, no server settings. Asset versions are bumped (?v=715) and the language packs carry the new Settings text (language pack version 715). New file: haptics.js (also in the service-worker cache list).

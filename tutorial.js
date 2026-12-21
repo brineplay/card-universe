@@ -37,7 +37,8 @@ function card(c,click=null,chosen=false,recommended=false){
 function row(parent,label,cards){let group=el('div','coach-table-group');group.append(el('h3','',label));let r=el('div','coach-card-row');if(cards?.length)for(let c of cards)r.append(card(c));else r.append(el('span','coach-empty','Empty'));group.append(r);parent.append(group);return r}
 function pill(box,text){if(text!==null&&text!==undefined&&text!=='')box.append(el('span','coach-pill',String(text)))}
 function nameOf(p){if(p===0)return 'You';if(p===1)return 'Max';return 'Training bot '+p}
-function board(v,node){
+// 7.2 game modules draw their own practice table and name their own moves (module.coach.board / label).
+function board(v,node){const MC=L.modCoach&&L.modCoach(v.id);if(MC&&MC.board){node.replaceChildren();MC.board(v,node,{row,pill,el,nameOf});return}
  node.replaceChildren();let m=el('div','coach-metrics');
  if(v.stock!==undefined)pill(m,'Cards to draw: '+v.stock);
  if(v.active)pill(m,'Match: '+(v.active.length===1?B.symbol(v.active):colorText(v.active)));
@@ -147,7 +148,7 @@ function renderLesson(){
 // Practice is deliberately separate from the game leaderboard and economy. It uses only the in-memory engine.
 function stopPractice(){token++;practice=null;selected=null;hint=false;practiceFinished=false;guided=false;route=null;guideIndex=0;guideIntro=false;hintStage=0;hintAction=null;pendingUndo=null;gate=null;seenCards=new Set();$('undoBox')&&($('undoBox').hidden=true)}
 function actionCard(v,a){return v.hand.find(c=>c.id===a.id)}
-function labelAction(a,v,hide=false){
+function labelAction(a,v,hide=false){const MC=L.modCoach&&L.modCoach(v.id);if(MC&&MC.label){const t=MC.label(a,v,hide);if(t)return t}
  let c=hide?'a face-down card':cardName(actionCard(v,a));let target=a.target!==null&&a.target!==undefined?' → '+nameOf(a.target):'',color=a.color?' → '+colorText(a.color):'';
  switch(a.type){
   case 'play':return 'Play '+c+color+target;
@@ -285,7 +286,7 @@ function renderPractice(){
  for(let p=1;p<v.n;p++){let e=el('div','coach-seat'+(v.actor===p?' active':''));if(p===1){let im=el('img');im.src='./coach-max.png';im.alt='';e.append(im)}let t=el('span','',nameOf(p)+(v.kind==='uno'&&id==='teams'&&v.partner?.seat===p?' · Partner':''));t.append(el('small','',v.counts[p]+' cards'));e.append(t);$('opponents').append(e)}
  board(v,$('practiceBoard'));$('practiceStatus').textContent=promptFor(v);$('history').textContent=log.join('\n');
  let hand=$('practiceHand'),options=$('practiceOptions');hand.replaceChildren();options.replaceChildren();$('hintBtn').disabled=v.actor!==0||v.phase==='end'||practiceFinished;if(!guided)$('hintBtn').textContent=hintStage===0?'💡 Hint':hintStage===1?'💡 Show me the card':hintStage===2?'💡 Explain why':'💡 Hint again';
- const actions=v.legal,rec=guided?guideAction(v):hint?(hintAction&&actions.find(x=>equalAction(x,hintAction)))||recommend(v):null,matchCard=(a,c)=>a.id===c.id||a.type==='meld'&&(a.b===c.id||a.c===c.id);
+ const actions=v.legal,rec=guided?guideAction(v):hint?(hintAction&&actions.find(x=>equalAction(x,hintAction)))||recommend(v):null,matchCard=(a,c)=>a.id===c.id||a.type==='discard'&&a.pair===c.id||a.type==='meld'&&(a.b===c.id||a.c===c.id);
  $('guideMeta').hidden=!guided;$('guideAuto').hidden=!guided;$('guideAuto').disabled=!rec||v.actor!==0||practiceFinished;
  if(guided){$('guideCount').textContent='Move '+Math.min(guideIndex+1,route.steps.length)+' of '+route.steps.length;$('guideProgress').value=Math.round(guideIndex/route.steps.length*100)}
  if(guided&&rec?.id!=null&&selected===null&&actions.filter(a=>a.id===rec.id).length>1)selected=rec.id;
@@ -297,7 +298,7 @@ function renderPractice(){
  },selected===c.id,!!(rec&&matchCard(rec,c))));if(a.length===1&&v.actor===0&&!practiceFinished&&(!guided||equalAction(a[0],rec)))window.CardHaptics?.mark(hand.lastChild)}
  if(!v.hand.length)hand.append(el('span','coach-empty',id==='war'?'Hidden stack: '+v.counts[0]:'No cards'));
  // Card actions are grouped by the selected card; non-card decisions are always shown.
- let available=actions.filter(a=>a.id===undefined||selected!==null&&v.hand.some(c=>c.id===selected&&matchCard(a,c)));
+ let available=actions.filter(a=>a.id===undefined||!v.hand.some(c=>matchCard(a,c))||selected!==null&&v.hand.some(c=>c.id===selected&&matchCard(a,c)));
  if(id==='akulina'&&v.actor===0){available=actions;for(let a of available)options.append(card(null,()=>practiceAction(a),false,!!rec&&equalAction(a,rec)));return}
  if(v.actor!==0||v.phase==='end'||practiceFinished)return;
  for(let a of available){let b=btn(labelAction(a,v),()=>practiceAction(a));if(rec&&equalAction(rec,a)){b.classList.add('correct','guide-focus');}options.append(b)}

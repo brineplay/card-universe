@@ -45,6 +45,14 @@
     "pot-odds": "Compare what you must add with what you can win. A weak hand that rarely wins is not worth the chips.",
     "value-bet": "When your hand is very strong, add chips. A bigger pot means a bigger win.",
     "draw-choice": "Keep the cards that already work together, like pairs. Swap the single cards that do not help.",
+    deadwood: "Add up the cards that are not in a meld. Throw the one that costs the most, and never break a finished meld.",
+    "knock-timing": "Count your deadwood after the discard. 10 or less: knock now. 0: that is gin, which is even better.",
+    "crib-discard": "Count what the four cards you keep score together: fifteens, pairs and runs. Then think whose crib gets the other two.",
+    pegging: "Add your card to the count. 15 or 31 scores 2, and so does a pair with the last card. Avoid leaving 5 or 21.",
+    "speed-chains": "Before you play, look one card ahead: pick the play that lets another card from your hand follow.",
+    // Canasta and Egyptian Ratscrew (7.2)
+    "pile-control": "A big pile is worth taking if its top card fits a meld. When you discard, avoid cards the next player can add to their melds.",
+    "slap-timing": "Look at the top three cards. Two of a kind on top, or with one card between them: slap! Anything else: keep your hands still.",
   };
   // ---------- building positions ----------
   // spec: { opp: {seat: [cards]}, oppCount: n | {seat:n}, trick: [[seat, card]...], played: [cards],
@@ -555,6 +563,11 @@
   }
 
   // ---------- registry ----------
+  // 7.2 game modules: drills come with the module (module.coach.drills), in the same format.
+  for (const [id] of E.catalog) {
+    const M = E.module && E.module(id);
+    if (M && M.coach && M.coach.drills) for (const d of M.coach.drills({ option: (label, type, card = null, extra = {}) => ({ label, type, card, ...extra }), C })) drills.push(d);
+  }
   const byId = Object.fromEntries(drills.map((d) => [d.id, d]));
   const TAGS = () => root.CUMastery?.TAGS || {};
   const forTag = (tag) => drills.filter((d) => d.tag === tag);

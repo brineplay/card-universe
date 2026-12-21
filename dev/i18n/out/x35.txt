@@ -1,0 +1,20 @@
+#Play this version
+ru	Играть в эту версию
+uk	Грати в цю версію
+es	Jugar esta versión
+pt	Jogar esta versão
+fr	Jouer à cette version
+de	Diese Version spielen
+it	Gioca questa versione
+pl	Zagraj w tę wersję
+cs	Hrát tuto verzi
+#Play earlier versions
+ru	Играть в прошлые версии
+uk	Грати в попередні версії
+es	Jugar versiones anteriores
+pt	Jogar versões anteriores
+fr	Jouer aux versions précédentes
+de	Frühere Versionen spielen
+it	Gioca le versioni precedenti
+pl	Zagraj we wcześniejsze wersje
+cs	Hrát starší verze

@@ -235,3 +235,22 @@ test('club credit runs after the match commits: once per match, and a club error
  assert.ok(failed>0);assert.ok((await s.S.read(path.m(id))).finished);
  assert.equal((await s.S.read(path.h('cm2',id))).outcome,'win');assert.equal((await s.S.read(path.p('cm2'))).active,null);
 });
+test('7.4 banners and titles: stored on change, shown on profiles, friend lists and match seats, bad ids dropped',async()=>{
+ let s=setup();await s.run('ann','init');await s.run('bob','init');let b=await s.S.read(path.p('bob'));
+ await s.run('ann','friendRequest',{code:b.code});await s.run('bob','respondFriend',{uid:'ann',accept:true});
+ // A first look, then the same look again: one stored copy, also copied into the friend's list.
+ await s.run('ann','init',{look:{title:'s2-3',banner:'s1-2'}});
+ assert.deepEqual((await s.S.read(path.p('ann'))).look,{title:'s2-3',banner:'s1-2'});
+ assert.deepEqual((await s.S.read(path.p('bob'))).friends.find(x=>x.uid==='ann').look,{title:'s2-3',banner:'s1-2'});
+ // Malformed ids and extra keys are dropped; an empty look removes it everywhere.
+ await s.run('ann','init',{look:{title:'s2-9',banner:'<svg>',coins:5}});
+ assert.equal((await s.S.read(path.p('ann'))).look,undefined);
+ assert.equal((await s.S.read(path.p('bob'))).friends.find(x=>x.uid==='ann').look,undefined);
+ await s.run('ann','init',{look:{title:'s3-1'}});
+ // Requests without a look leave it as it is.
+ await s.run('ann','init');assert.deepEqual((await s.S.read(path.p('ann'))).look,{title:'s3-1'});
+ const prof=await profile(s.S,'bob',(await s.S.read(path.p('ann'))).tag,Date.UTC(2026,11,16));assert.deepEqual(prof.look,{title:'s3-1'});
+ // Match seats carry each player's look in the private view.
+ let id=await duel(s,'ann','bob','classic','casual');let v=await s.S.read(path.v('bob',id));
+ const seat=v.players.indexOf(v.players.find((_,i)=>i!==v.seat));assert.deepEqual(v.looks[seat],{title:'s3-1'});assert.equal(v.looks[v.seat],null);
+});

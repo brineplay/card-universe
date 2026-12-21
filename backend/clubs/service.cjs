@@ -52,7 +52,10 @@ const ARENA_GROUP = g => (String(g).startsWith('durak') ? 'durak' : g === 'class
 // Games a finished match may count for: the game groups the app records (economy.js record() → group()).
 // Add every new game here when it ships.
 const GAMES = new Set(['durak', 'uno', 'eights', 'fish', 'war', 'ochko', 'blackjack', 'nine', 'akulina', 'thousand', 'solitaire', 'cheat',
-  'president', 'hearts', 'spades', 'rummy', '101', 'poker-holdem', 'poker-draw']);
+  'president', 'hearts', 'spades', 'rummy', '101', 'poker-holdem', 'poker-draw',
+  // 7.2 registry games (games-meta.js ids). Listed explicitly, so a match can only count for a game that exists.
+  // QUEST_GAMES above stays as it is: weekly club quests are picked by hash and must not move mid-week.
+  'gin', 'cribbage', 'speed', 'euchre', 'canasta', 'bridge', 'ratscrew', 'pinochle']);
 const UNO_MODES = new Set(['classic', 'mercy', 'flip', 'wild', 'attack', 'flex', 'go', 'junior', 'party', 'teams', 'chaos']);
 const gameOf = g => {
   if (typeof g !== 'string' || !/^[a-z0-9-]{1,20}$/.test(g)) return null;
@@ -834,7 +837,7 @@ async function report(store, u, d, now) {
 async function adminReports(store, status) {
   const rows = await store.reports(status === 'closed' ? 'closed' : 'open', 100);
   const clubs = {};
-  for (const r of rows) if (!(r.club_id in clubs)) clubs[r.club_id] = await store.read(path.club(r.club_id));
+  for (const r of rows) if (r.club_id && !(r.club_id in clubs)) clubs[r.club_id] = await store.read(path.club(r.club_id));
   return { rows: rows.map(r => {
     const c = clubs[r.club_id];
     return { id: r.id, at: r.at, kind: r.kind, reason: r.reason, note: r.note, excerpt: r.excerpt, status: r.status, action: r.action,

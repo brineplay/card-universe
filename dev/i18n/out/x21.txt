@@ -1,0 +1,2730 @@
+#Championships
+ru	Чемпионаты
+uk	Чемпіонати
+es	Campeonatos
+pt	Campeonatos
+fr	Championnats
+de	Meisterschaften
+it	Campionati
+pl	Mistrzostwa
+cs	Mistrovství
+#Championship
+ru	Чемпионат
+uk	Чемпіонат
+es	Campeonato
+pt	Campeonato
+fr	Championnat
+de	Meisterschaft
+it	Campionato
+pl	Mistrzostwa
+cs	Mistrovství
+#Monthly championship
+ru	Ежемесячный чемпионат
+uk	Щомісячний чемпіонат
+es	Campeonato mensual
+pt	Campeonato mensal
+fr	Championnat mensuel
+de	Monatsmeisterschaft
+it	Campionato mensile
+pl	Comiesięczne mistrzostwa
+cs	Měsíční mistrovství
+#Qualify in your division, play the finals, win a trophy
+ru	Пройдите отбор в своём дивизионе, сыграйте в финале, выиграйте трофей
+uk	Пройдіть відбір у своєму дивізіоні, зіграйте у фіналі, виграйте трофей
+es	Clasifícate en tu división, juega la final y gana un trofeo
+pt	Classifique-se na sua divisão, jogue as finais e ganhe um troféu
+fr	Qualifiez-vous dans votre division, jouez les finales, gagnez un trophée
+de	Qualifiziere dich in deiner Division, spiele die Finals, gewinne eine Trophäe
+it	Qualificati nella tua divisione, gioca le finali, vinci un trofeo
+pl	Zakwalifikuj się w swojej dywizji, zagraj w finałach, zdobądź trofeum
+cs	Kvalifikuj se ve své divizi, zahraj si finále a vyhraj trofej
+#Championships · Card Universe
+ru	Чемпионаты · Card Universe
+uk	Чемпіонати · Card Universe
+es	Campeonatos · Card Universe
+pt	Campeonatos · Card Universe
+fr	Championnats · Card Universe
+de	Meisterschaften · Card Universe
+it	Campionati · Card Universe
+pl	Mistrzostwa · Card Universe
+cs	Mistrovství · Card Universe
+#CARD UNIVERSE · ARENA
+ru	CARD UNIVERSE · АРЕНА
+uk	CARD UNIVERSE · АРЕНА
+es	CARD UNIVERSE · ARENA
+pt	CARD UNIVERSE · ARENA
+fr	CARD UNIVERSE · ARÈNE
+de	CARD UNIVERSE · ARENA
+it	CARD UNIVERSE · ARENA
+pl	CARD UNIVERSE · ARENA
+cs	CARD UNIVERSE · ARÉNA
+#Trophy cabinet
+ru	Витрина трофеев
+uk	Вітрина трофеїв
+es	Vitrina de trofeos
+pt	Galeria de troféus
+fr	Vitrine des trophées
+de	Trophäenschrank
+it	Bacheca dei trofei
+pl	Gablota z trofeami
+cs	Vitrína trofejí
+#MONTHLY CHAMPIONSHIPS
+ru	ЕЖЕМЕСЯЧНЫЕ ЧЕМПИОНАТЫ
+uk	ЩОМІСЯЧНІ ЧЕМПІОНАТИ
+es	CAMPEONATOS MENSUALES
+pt	CAMPEONATOS MENSAIS
+fr	CHAMPIONNATS MENSUELS
+de	MONATLICHE MEISTERSCHAFTEN
+it	CAMPIONATI MENSILI
+pl	COMIESIĘCZNE MISTRZOSTWA
+cs	MĚSÍČNÍ MISTROVSTVÍ
+#Become the champion of the month
+ru	Станьте чемпионом месяца
+uk	Станьте чемпіоном місяця
+es	Conviértete en el campeón del mes
+pt	Torne-se o campeão do mês
+fr	Devenez le champion du mois
+de	Werde Meister des Monats
+it	Diventa il campione del mese
+pl	Zostań mistrzem miesiąca
+cs	Staň se šampionem měsíce
+#Qualify in rated Arena matches, reach the finals of your division and win a trophy that stays on your profile forever.
+ru	Проходите отбор в рейтинговых матчах Арены, выходите в финал своего дивизиона и выигрывайте трофей, который навсегда останется в профиле.
+uk	Проходьте відбір у рейтингових матчах Арени, виходьте у фінал свого дивізіону й вигравайте трофей, який назавжди залишиться в профілі.
+es	Clasifícate en partidas puntuables de la Arena, llega a la final de tu división y gana un trofeo que se queda para siempre en tu perfil.
+pt	Classifique-se em partidas ranqueadas da Arena, chegue às finais da sua divisão e ganhe um troféu que fica para sempre no seu perfil.
+fr	Qualifiez-vous en matchs classés de l’Arène, atteignez les finales de votre division et gagnez un trophée qui reste à jamais sur votre profil.
+de	Qualifiziere dich in gewerteten Arena-Partien, erreiche die Finals deiner Division und gewinne eine Trophäe, die für immer in deinem Profil bleibt.
+it	Qualificati nelle partite classificate dell’Arena, raggiungi le finali della tua divisione e vinci un trofeo che resta per sempre nel tuo profilo.
+pl	Kwalifikuj się w rankingowych meczach Areny, dojdź do finałów swojej dywizji i zdobądź trofeum, które na zawsze zostanie w profilu.
+cs	Kvalifikuj se v hodnocených zápasech Arény, dostaň se do finále své divize a vyhraj trofej, která ti v profilu zůstane navždy.
+#Four divisions by Arena rating, so you play your level
+ru	Четыре дивизиона по рейтингу Арены — вы играете на своём уровне
+uk	Чотири дивізіони за рейтингом Арени — ви граєте на своєму рівні
+es	Cuatro divisiones según el rango de la Arena: juegas a tu nivel
+pt	Quatro divisões pelo ranking da Arena: você joga no seu nível
+fr	Quatre divisions selon le classement de l’Arène : vous jouez à votre niveau
+de	Vier Divisionen nach Arena-Wertung: du spielst auf deinem Niveau
+it	Quattro divisioni in base al punteggio dell’Arena: giochi al tuo livello
+pl	Cztery dywizje według rankingu Areny: grasz na swoim poziomie
+cs	Čtyři divize podle hodnocení v Aréně: hraješ na své úrovni
+#Three weeks of qualifiers, then a finals weekend bracket
+ru	Три недели отбора, затем финальная сетка в выходные
+uk	Три тижні відбору, потім фінальна сітка у вихідні
+es	Tres semanas de clasificatorias y luego un cuadro final en fin de semana
+pt	Três semanas de classificatórias e depois uma chave final no fim de semana
+fr	Trois semaines de qualifications, puis un tableau final le week-end
+de	Drei Wochen Qualifikation, dann ein Finalturnier am Wochenende
+it	Tre settimane di qualificazioni, poi un tabellone finale nel weekend
+pl	Trzy tygodnie eliminacji, potem drabinka finałowa w weekend
+cs	Tři týdny kvalifikace, pak víkendový finálový pavouk
+#Trophies, exclusive titles and coin prizes for the best
+ru	Трофеи, эксклюзивные титулы и монеты для лучших
+uk	Трофеї, ексклюзивні титули й монети для найкращих
+es	Trofeos, títulos exclusivos y premios en monedas para los mejores
+pt	Troféus, títulos exclusivos e prêmios em moedas para os melhores
+fr	Trophées, titres exclusifs et pièces pour les meilleurs
+de	Trophäen, exklusive Titel und Münzpreise für die Besten
+it	Trofei, titoli esclusivi e premi in monete per i migliori
+pl	Trofea, ekskluzywne tytuły i nagrody w monetach dla najlepszych
+cs	Trofeje, exkluzivní tituly a mince pro nejlepší
+#Watch the finals live, with a fair delay and hidden cards
+ru	Смотрите финалы вживую — с честной задержкой и скрытыми картами
+uk	Дивіться фінали наживо — з чесною затримкою та прихованими картами
+es	Mira las finales en directo, con retraso justo y cartas ocultas
+pt	Assista às finais ao vivo, com atraso justo e cartas ocultas
+fr	Regardez les finales en direct, avec un délai équitable et des cartes cachées
+de	Sieh die Finals live, mit fairer Verzögerung und verdeckten Karten
+it	Guarda le finali in diretta, con un ritardo equo e carte nascoste
+pl	Oglądaj finały na żywo, z uczciwym opóźnieniem i ukrytymi kartami
+cs	Sleduj finále živě, se spravedlivým zpožděním a skrytými kartami
+#Sign in to compete
+ru	Войдите, чтобы участвовать
+uk	Увійдіть, щоб брати участь
+es	Inicia sesión para competir
+pt	Entre para competir
+fr	Connectez-vous pour participer
+de	Melde dich an, um mitzuspielen
+it	Accedi per partecipare
+pl	Zaloguj się, aby rywalizować
+cs	Přihlas se a soutěž
+#Sign in with a verified account to enter the monthly championships.
+ru	Войдите в подтверждённый аккаунт, чтобы участвовать в ежемесячных чемпионатах.
+uk	Увійдіть у підтверджений акаунт, щоб брати участь у щомісячних чемпіонатах.
+es	Inicia sesión con una cuenta verificada para participar en los campeonatos mensuales.
+pt	Entre com uma conta verificada para participar dos campeonatos mensais.
+fr	Connectez-vous avec un compte vérifié pour participer aux championnats mensuels.
+de	Melde dich mit einem bestätigten Konto an, um an den Monatsmeisterschaften teilzunehmen.
+it	Accedi con un account verificato per partecipare ai campionati mensili.
+pl	Zaloguj się na zweryfikowane konto, aby wziąć udział w comiesięcznych mistrzostwach.
+cs	Přihlas se ověřeným účtem a zapoj se do měsíčních mistrovství.
+#Verify your email to compete. Open the link we sent you, then come back.
+ru	Подтвердите почту, чтобы участвовать. Откройте ссылку из письма и вернитесь.
+uk	Підтвердьте пошту, щоб брати участь. Відкрийте посилання з листа й поверніться.
+es	Verifica tu correo para competir. Abre el enlace que te enviamos y vuelve.
+pt	Verifique seu e-mail para competir. Abra o link que enviamos e volte.
+fr	Vérifiez votre e-mail pour participer. Ouvrez le lien envoyé, puis revenez.
+de	Bestätige deine E-Mail, um mitzuspielen. Öffne den gesendeten Link und komm zurück.
+it	Verifica la tua email per partecipare. Apri il link che ti abbiamo inviato e torna qui.
+pl	Potwierdź e-mail, aby rywalizować. Otwórz wysłany link i wróć.
+cs	Ověř svůj e-mail a můžeš soutěžit. Otevři odkaz, který jsme ti poslali, a vrať se.
+#Championships need the Card Universe account server.
+ru	Для чемпионатов нужен сервер аккаунтов Card Universe.
+uk	Для чемпіонатів потрібен сервер акаунтів Card Universe.
+es	Los campeonatos necesitan el servidor de cuentas de Card Universe.
+pt	Os campeonatos precisam do servidor de contas do Card Universe.
+fr	Les championnats nécessitent le serveur de comptes Card Universe.
+de	Meisterschaften brauchen den Kontoserver von Card Universe.
+it	I campionati richiedono il server account di Card Universe.
+pl	Mistrzostwa wymagają serwera kont Card Universe.
+cs	Mistrovství potřebují server účtů Card Universe.
+#Championship sections
+ru	Разделы чемпионата
+uk	Розділи чемпіонату
+es	Secciones del campeonato
+pt	Seções do campeonato
+fr	Sections du championnat
+de	Bereiche der Meisterschaft
+it	Sezioni del campionato
+pl	Sekcje mistrzostw
+cs	Sekce mistrovství
+#Standings
+ru	Таблица
+uk	Таблиця
+es	Clasificación
+pt	Classificação
+fr	Classement
+de	Tabelle
+it	Classifica
+pl	Tabela
+cs	Pořadí
+#Bracket
+ru	Сетка
+uk	Сітка
+es	Cuadro
+pt	Chave
+fr	Tableau
+de	Turnierbaum
+it	Tabellone
+pl	Drabinka
+cs	Pavouk
+#Trophies
+ru	Трофеи
+uk	Трофеї
+es	Trofeos
+pt	Troféus
+fr	Trophées
+de	Trophäen
+it	Trofei
+pl	Trofea
+cs	Trofeje
+#Test server
+ru	Тестовый сервер
+uk	Тестовий сервер
+es	Servidor de pruebas
+pt	Servidor de teste
+fr	Serveur de test
+de	Testserver
+it	Server di prova
+pl	Serwer testowy
+cs	Testovací server
+#This test server can move the championship forward right away.
+ru	На тестовом сервере чемпионат можно сразу продвинуть дальше.
+uk	На тестовому сервері чемпіонат можна одразу просунути далі.
+es	Este servidor de pruebas puede avanzar el campeonato al instante.
+pt	Este servidor de teste pode avançar o campeonato na hora.
+fr	Ce serveur de test peut faire avancer le championnat tout de suite.
+de	Dieser Testserver kann die Meisterschaft sofort weiterschalten.
+it	Questo server di prova può far avanzare subito il campionato.
+pl	Ten serwer testowy może od razu przesunąć mistrzostwa dalej.
+cs	Tento testovací server může mistrovství hned posunout dál.
+#Close qualification now
+ru	Закрыть отбор сейчас
+uk	Закрити відбір зараз
+es	Cerrar la clasificación ya
+pt	Encerrar a classificação agora
+fr	Clore les qualifications maintenant
+de	Qualifikation jetzt schließen
+it	Chiudi ora le qualificazioni
+pl	Zamknij eliminacje teraz
+cs	Uzavřít kvalifikaci hned
+#Start finals now
+ru	Начать финалы сейчас
+uk	Почати фінали зараз
+es	Empezar las finales ya
+pt	Começar as finais agora
+fr	Lancer les finales maintenant
+de	Finals jetzt starten
+it	Avvia ora le finali
+pl	Rozpocznij finały teraz
+cs	Spustit finále hned
+#Qualifying
+ru	Отбор
+uk	Відбір
+es	Clasificatoria
+pt	Classificatória
+fr	Qualifications
+de	Qualifikation
+it	Qualificazioni
+pl	Eliminacje
+cs	Kvalifikace
+#Qualification ended
+ru	Отбор завершён
+uk	Відбір завершено
+es	Clasificación terminada
+pt	Classificação encerrada
+fr	Qualifications terminées
+de	Qualifikation beendet
+it	Qualificazioni concluse
+pl	Eliminacje zakończone
+cs	Kvalifikace skončila
+#Finals ahead
+ru	Впереди финалы
+uk	Попереду фінали
+es	Finales por llegar
+pt	Finais à frente
+fr	Finales à venir
+de	Finals stehen bevor
+it	Finali in arrivo
+pl	Finały przed nami
+cs	Finále se blíží
+#Check-in open
+ru	Регистрация открыта
+uk	Реєстрацію відкрито
+es	Registro abierto
+pt	Check-in aberto
+fr	Enregistrement ouvert
+de	Check-in offen
+it	Check-in aperto
+pl	Zgłoszenia otwarte
+cs	Potvrzení účasti otevřeno
+#Finals starting
+ru	Финалы начинаются
+uk	Фінали починаються
+es	Las finales empiezan
+pt	As finais estão começando
+fr	Les finales commencent
+de	Finals beginnen
+it	Le finali stanno iniziando
+pl	Finały się zaczynają
+cs	Finále začíná
+#Finals live
+ru	Финалы идут
+uk	Фінали тривають
+es	Finales en directo
+pt	Finais ao vivo
+fr	Finales en direct
+de	Finals live
+it	Finali in diretta
+pl	Finały na żywo
+cs	Finále živě
+#Final results
+ru	Итоги
+uk	Підсумки
+es	Resultados finales
+pt	Resultados finais
+fr	Résultats finaux
+de	Endergebnis
+it	Risultati finali
+pl	Wyniki końcowe
+cs	Konečné výsledky
+#Cancelled
+ru	Отменён
+uk	Скасовано
+es	Cancelado
+pt	Cancelado
+fr	Annulé
+de	Abgesagt
+it	Annullato
+pl	Odwołane
+cs	Zrušeno
+#Paused
+ru	Пауза
+uk	Пауза
+es	En pausa
+pt	Pausado
+fr	En pause
+de	Pausiert
+it	In pausa
+pl	Wstrzymane
+cs	Pozastaveno
+#Qualification ends in
+ru	До конца отбора
+uk	До кінця відбору
+es	La clasificación termina en
+pt	A classificação termina em
+fr	Fin des qualifications dans
+de	Qualifikation endet in
+it	Le qualificazioni finiscono tra
+pl	Eliminacje kończą się za
+cs	Kvalifikace končí za
+#Check-in opens in
+ru	Регистрация откроется через
+uk	Реєстрація відкриється через
+es	El registro abre en
+pt	O check-in abre em
+fr	L’enregistrement ouvre dans
+de	Check-in öffnet in
+it	Il check-in apre tra
+pl	Zgłoszenia ruszają za
+cs	Potvrzení účasti začne za
+#Finals start in
+ru	Финалы начнутся через
+uk	Фінали почнуться через
+es	Las finales empiezan en
+pt	As finais começam em
+fr	Les finales commencent dans
+de	Finals beginnen in
+it	Le finali iniziano tra
+pl	Finały zaczną się za
+cs	Finále začne za
+#Next championship opens in
+ru	Следующий чемпионат откроется через
+uk	Наступний чемпіонат відкриється через
+es	El próximo campeonato abre en
+pt	O próximo campeonato abre em
+fr	Le prochain championnat ouvre dans
+de	Nächste Meisterschaft startet in
+it	Il prossimo campionato apre tra
+pl	Następne mistrzostwa ruszą za
+cs	Další mistrovství začne za
+#Your division
+ru	Ваш дивизион
+uk	Ваш дивізіон
+es	Tu división
+pt	Sua divisão
+fr	Votre division
+de	Deine Division
+it	La tua divisione
+pl	Twoja dywizja
+cs	Tvoje divize
+#Your division would be
+ru	Ваш дивизион будет
+uk	Ваш дивізіон буде
+es	Tu división sería
+pt	Sua divisão seria
+fr	Votre division serait
+de	Deine Division wäre
+it	La tua divisione sarebbe
+pl	Twoja dywizja to
+cs	Tvoje divize by byla
+#Bronze division
+ru	Бронзовый дивизион
+uk	Бронзовий дивізіон
+es	División de bronce
+pt	Divisão bronze
+fr	Division bronze
+de	Bronze-Division
+it	Divisione bronzo
+pl	Dywizja brązowa
+cs	Bronzová divize
+#Silver division
+ru	Серебряный дивизион
+uk	Срібний дивізіон
+es	División de plata
+pt	Divisão prata
+fr	Division argent
+de	Silber-Division
+it	Divisione argento
+pl	Dywizja srebrna
+cs	Stříbrná divize
+#Gold division
+ru	Золотой дивизион
+uk	Золотий дивізіон
+es	División de oro
+pt	Divisão ouro
+fr	Division or
+de	Gold-Division
+it	Divisione oro
+pl	Dywizja złota
+cs	Zlatá divize
+#Champion division
+ru	Дивизион чемпионов
+uk	Дивізіон чемпіонів
+es	División de campeones
+pt	Divisão dos campeões
+fr	Division des champions
+de	Champion-Division
+it	Divisione campioni
+pl	Dywizja mistrzów
+cs	Divize šampionů
+#Division
+ru	Дивизион
+uk	Дивізіон
+es	División
+pt	Divisão
+fr	Division
+de	Division
+it	Divisione
+pl	Dywizja
+cs	Divize
+#Divisions
+ru	Дивизионы
+uk	Дивізіони
+es	Divisiones
+pt	Divisões
+fr	Divisions
+de	Divisionen
+it	Divisioni
+pl	Dywizje
+cs	Divize
+#Enter the championship
+ru	Участвовать в чемпионате
+uk	Узяти участь у чемпіонаті
+es	Inscribirse en el campeonato
+pt	Entrar no campeonato
+fr	Participer au championnat
+de	An der Meisterschaft teilnehmen
+it	Partecipa al campionato
+pl	Dołącz do mistrzostw
+cs	Přihlásit se do mistrovství
+#Play a qualifier
+ru	Сыграть отборочный матч
+uk	Зіграти відбірковий матч
+es	Jugar una clasificatoria
+pt	Jogar uma classificatória
+fr	Jouer un match de qualification
+de	Qualifikationsspiel spielen
+it	Gioca una qualificazione
+pl	Zagraj mecz eliminacyjny
+cs	Zahrát kvalifikační zápas
+#Play in the Arena
+ru	Играть на Арене
+uk	Грати на Арені
+es	Jugar en la Arena
+pt	Jogar na Arena
+fr	Jouer dans l’Arène
+de	In der Arena spielen
+it	Gioca nell’Arena
+pl	Graj na Arenie
+cs	Hrát v Aréně
+#Searching… open Arena
+ru	Поиск… открыть Арену
+uk	Пошук… відкрити Арену
+es	Buscando… abrir la Arena
+pt	Buscando… abrir a Arena
+fr	Recherche… ouvrir l’Arène
+de	Suche… Arena öffnen
+it	Ricerca… apri l’Arena
+pl	Szukam… otwórz Arenę
+cs	Hledám… otevřít Arénu
+#Cancel search
+ru	Отменить поиск
+uk	Скасувати пошук
+es	Cancelar búsqueda
+pt	Cancelar busca
+fr	Annuler la recherche
+de	Suche abbrechen
+it	Annulla ricerca
+pl	Anuluj szukanie
+cs	Zrušit hledání
+#Check in now
+ru	Подтвердить участие
+uk	Підтвердити участь
+es	Registrarse ahora
+pt	Fazer check-in agora
+fr	S’enregistrer maintenant
+de	Jetzt einchecken
+it	Fai il check-in ora
+pl	Potwierdź udział teraz
+cs	Potvrdit účast teď
+#Open my finals match
+ru	Открыть мой финальный матч
+uk	Відкрити мій фінальний матч
+es	Abrir mi partida final
+pt	Abrir minha partida da final
+fr	Ouvrir mon match de finale
+de	Mein Finalspiel öffnen
+it	Apri la mia partita di finale
+pl	Otwórz mój mecz finałowy
+cs	Otevřít můj finálový zápas
+#Watch the finals
+ru	Смотреть финалы
+uk	Дивитися фінали
+es	Ver las finales
+pt	Assistir às finais
+fr	Regarder les finales
+de	Finals ansehen
+it	Guarda le finali
+pl	Oglądaj finały
+cs	Sledovat finále
+#Champion: {0} coins and the {1} title
+ru	Чемпиону: {0} монет и титул «{1}»
+uk	Чемпіонові: {0} монет і титул «{1}»
+es	Campeón: {0} monedas y el título {1}
+pt	Campeão: {0} moedas e o título {1}
+fr	Champion : {0} pièces et le titre {1}
+de	Meister: {0} Münzen und der Titel „{1}“
+it	Campione: {0} monete e il titolo {1}
+pl	Mistrz: {0} monet i tytuł „{1}”
+cs	Šampion: {0} mincí a titul {1}
+#Qualification progress
+ru	Прогресс отбора
+uk	Прогрес відбору
+es	Progreso de la clasificación
+pt	Progresso na classificação
+fr	Progression des qualifications
+de	Qualifikationsfortschritt
+it	Progresso nelle qualificazioni
+pl	Postęp eliminacji
+cs	Průběh kvalifikace
+#of {0}
+ru	из {0}
+uk	з {0}
+es	de {0}
+pt	de {0}
+fr	sur {0}
+de	von {0}
+it	su {0}
+pl	z {0}
+cs	z {0}
+#W-D-L
+ru	В-Н-П
+uk	П-Н-П
+es	V-E-D
+pt	V-E-D
+fr	V-N-D
+de	S-U-N
+it	V-P-S
+pl	W-R-P
+cs	V-R-P
+#Seed
+ru	Посев
+uk	Посів
+es	Cabeza de serie
+pt	Cabeça de chave
+fr	Tête de série
+de	Setzplatz
+it	Testa di serie
+pl	Rozstawienie
+cs	Nasazení
+#Checked in
+ru	Участие подтверждено
+uk	Участь підтверджено
+es	Registrado
+pt	Check-in feito
+fr	Enregistré
+de	Eingecheckt
+it	Check-in fatto
+pl	Udział potwierdzony
+cs	Účast potvrzena
+#On track for the finals
+ru	Идёте в финал
+uk	Ідете до фіналу
+es	En camino a la final
+pt	No caminho das finais
+fr	En route pour les finales
+de	Auf Finalkurs
+it	In corsa per le finali
+pl	Na drodze do finałów
+cs	Míříš do finále
+#{0} / {1} counted qualifiers
+ru	Засчитано отборочных: {0} из {1}
+uk	Зараховано відбіркових: {0} з {1}
+es	{0} / {1} clasificatorias contadas
+pt	{0} / {1} classificatórias contadas
+fr	{0} / {1} qualifications comptées
+de	{0} / {1} gewertete Qualifikationsspiele
+it	{0} / {1} qualificazioni conteggiate
+pl	{0} / {1} zaliczonych meczów eliminacyjnych
+cs	{0} / {1} započtených kvalifikací
+#Reach the top {0} to qualify
+ru	Войдите в топ-{0}, чтобы пройти отбор
+uk	Увійдіть у топ-{0}, щоб пройти відбір
+es	Entra en el top {0} para clasificarte
+pt	Entre no top {0} para se classificar
+fr	Entrez dans le top {0} pour vous qualifier
+de	Erreiche die Top {0}, um dich zu qualifizieren
+it	Entra nella top {0} per qualificarti
+pl	Wejdź do top {0}, aby się zakwalifikować
+cs	Dostaň se do top {0} a postoupíš
+#You played {0} counted qualifiers today. More tomorrow (UTC).
+ru	Сегодня вы сыграли {0} засчитанных отборочных матчей. Продолжите завтра (UTC).
+uk	Сьогодні ви зіграли {0} зарахованих відбіркових матчів. Продовжте завтра (UTC).
+es	Hoy jugaste {0} clasificatorias contadas. Más mañana (UTC).
+pt	Você jogou {0} classificatórias contadas hoje. Mais amanhã (UTC).
+fr	Vous avez joué {0} qualifications comptées aujourd’hui. La suite demain (UTC).
+de	Du hast heute {0} gewertete Qualifikationsspiele gespielt. Morgen geht es weiter (UTC).
+it	Oggi hai giocato {0} qualificazioni conteggiate. Altre domani (UTC).
+pl	Dziś rozegrałeś {0} zaliczonych meczów eliminacyjnych. Kolejne jutro (UTC).
+cs	Dnes jsi odehrál {0} započtených kvalifikací. Další zítra (UTC).
+#You left too many qualifiers today. The queue opens again tomorrow (UTC).
+ru	Сегодня вы покинули слишком много отборочных матчей. Очередь откроется завтра (UTC).
+uk	Сьогодні ви покинули забагато відбіркових матчів. Черга відкриється завтра (UTC).
+es	Hoy abandonaste demasiadas clasificatorias. La cola vuelve a abrir mañana (UTC).
+pt	Você abandonou classificatórias demais hoje. A fila abre de novo amanhã (UTC).
+fr	Vous avez quitté trop de qualifications aujourd’hui. La file rouvre demain (UTC).
+de	Du hast heute zu viele Qualifikationsspiele verlassen. Die Warteschlange öffnet morgen wieder (UTC).
+it	Oggi hai abbandonato troppe qualificazioni. La coda riapre domani (UTC).
+pl	Dziś opuściłeś zbyt wiele meczów eliminacyjnych. Kolejka otworzy się jutro (UTC).
+cs	Dnes jsi opustil příliš mnoho kvalifikací. Fronta se znovu otevře zítra (UTC).
+#A referee removed you from this championship.
+ru	Судья исключил вас из этого чемпионата.
+uk	Суддя виключив вас із цього чемпіонату.
+es	Un árbitro te retiró de este campeonato.
+pt	Um árbitro removeu você deste campeonato.
+fr	Un arbitre vous a retiré de ce championnat.
+de	Ein Schiedsrichter hat dich aus dieser Meisterschaft entfernt.
+it	Un arbitro ti ha escluso da questo campionato.
+pl	Sędzia usunął cię z tych mistrzostw.
+cs	Rozhodčí tě z tohoto mistrovství vyřadil.
+#You would play in the {0}. Enter for free, then play rated qualifier matches against players of your division.
+ru	Вы будете играть в дивизионе: {0}. Участие бесплатное — затем играйте рейтинговые отборочные матчи с игроками своего дивизиона.
+uk	Ви гратимете в дивізіоні: {0}. Участь безкоштовна — потім грайте рейтингові відбіркові матчі з гравцями свого дивізіону.
+es	Jugarías en la {0}. Inscríbete gratis y juega clasificatorias puntuables contra jugadores de tu división.
+pt	Você jogaria na {0}. Entre de graça e jogue classificatórias ranqueadas contra jogadores da sua divisão.
+fr	Vous joueriez en {0}. Inscrivez-vous gratuitement, puis jouez des qualifications classées contre des joueurs de votre division.
+de	Du würdest in der {0} spielen. Kostenlos teilnehmen, dann gewertete Qualifikationsspiele gegen Spieler deiner Division spielen.
+it	Giocheresti nella {0}. Iscriviti gratis, poi gioca qualificazioni classificate contro giocatori della tua divisione.
+pl	Grałbyś w dywizji: {0}. Dołącz za darmo, a potem graj rankingowe mecze eliminacyjne z graczami swojej dywizji.
+cs	Hrál bys v divizi: {0}. Přihlas se zdarma a hraj hodnocené kvalifikace proti hráčům své divize.
+#You are in the top {0} with {1} points. Keep playing to stay above the line.
+ru	Вы в топ-{0}: очков — {1}. Играйте дальше, чтобы остаться выше черты.
+uk	Ви в топ-{0}: очок — {1}. Грайте далі, щоб залишитися вище риски.
+es	Estás en el top {0} con {1} puntos. Sigue jugando para quedarte por encima de la línea.
+pt	Você está no top {0} com {1} pontos. Continue jogando para ficar acima da linha.
+fr	Vous êtes dans le top {0} avec {1} points. Continuez pour rester au-dessus de la ligne.
+de	Du bist mit {1} Punkten in den Top {0}. Spiel weiter, um über der Linie zu bleiben.
+it	Sei nella top {0} con {1} punti. Continua a giocare per restare sopra la linea.
+pl	Jesteś w top {0} z wynikiem {1} pkt. Graj dalej, aby utrzymać się nad kreską.
+cs	Jsi v top {0} s {1} body. Hraj dál, ať zůstaneš nad čarou.
+#Play {0} more counted qualifier to be ranked for the finals.
+ru	Сыграйте ещё {0|one:# засчитанный отборочный матч|few:# засчитанных отборочных матча|many:# засчитанных отборочных матчей|other:# засчитанного отборочного матча}, чтобы попасть в рейтинг финала.
+uk	Зіграйте ще {0|one:# зарахований відбірковий матч|few:# зараховані відбіркові матчі|many:# зарахованих відбіркових матчів|other:# зарахованого відбіркового матчу}, щоб потрапити до рейтингу фіналу.
+es	Juega {0|one:# clasificatoria contada más|other:# clasificatorias contadas más} para entrar en el ranking de la final.
+pt	Jogue mais {0|one:# classificatória contada|other:# classificatórias contadas} para entrar no ranking das finais.
+fr	Jouez encore {0|one:# qualification comptée|other:# qualifications comptées} pour être classé pour les finales.
+de	Spiele noch {0|one:# gewertetes Qualifikationsspiel|other:# gewertete Qualifikationsspiele}, um für die Finals gewertet zu werden.
+it	Gioca ancora {0|one:# qualificazione conteggiata|other:# qualificazioni conteggiate} per entrare in classifica per le finali.
+pl	Zagraj jeszcze {0|one:# zaliczony mecz eliminacyjny|few:# zaliczone mecze eliminacyjne|many:# zaliczonych meczów eliminacyjnych|other:# zaliczonego meczu eliminacyjnego}, aby trafić do rankingu finałów.
+cs	Zahraj ještě {0|one:# započtenou kvalifikaci|few:# započtené kvalifikace|many:# započtených kvalifikací|other:# započtených kvalifikací}, abys byl zařazen do finále.
+#Play {0} more counted qualifiers to be ranked for the finals.
+ru	Сыграйте ещё {0|one:# засчитанный отборочный матч|few:# засчитанных отборочных матча|many:# засчитанных отборочных матчей|other:# засчитанного отборочного матча}, чтобы попасть в рейтинг финала.
+uk	Зіграйте ще {0|one:# зарахований відбірковий матч|few:# зараховані відбіркові матчі|many:# зарахованих відбіркових матчів|other:# зарахованого відбіркового матчу}, щоб потрапити до рейтингу фіналу.
+es	Juega {0|one:# clasificatoria contada más|other:# clasificatorias contadas más} para entrar en el ranking de la final.
+pt	Jogue mais {0|one:# classificatória contada|other:# classificatórias contadas} para entrar no ranking das finais.
+fr	Jouez encore {0|one:# qualification comptée|other:# qualifications comptées} pour être classé pour les finales.
+de	Spiele noch {0|one:# gewertetes Qualifikationsspiel|other:# gewertete Qualifikationsspiele}, um für die Finals gewertet zu werden.
+it	Gioca ancora {0|one:# qualificazione conteggiata|other:# qualificazioni conteggiate} per entrare in classifica per le finali.
+pl	Zagraj jeszcze {0|one:# zaliczony mecz eliminacyjny|few:# zaliczone mecze eliminacyjne|many:# zaliczonych meczów eliminacyjnych|other:# zaliczonego meczu eliminacyjnego}, aby trafić do rankingu finałów.
+cs	Zahraj ještě {0|one:# započtenou kvalifikaci|few:# započtené kvalifikace|many:# započtených kvalifikací|other:# započtených kvalifikací}, abys byl zařazen do finále.
+#Play {0} more Arena match to enter. Every finished match counts.
+ru	Сыграйте ещё {0|one:# матч|few:# матча|many:# матчей|other:# матча} на Арене, чтобы участвовать. Засчитывается каждый завершённый матч.
+uk	Зіграйте ще {0|one:# матч|few:# матчі|many:# матчів|other:# матчу} на Арені, щоб узяти участь. Зараховується кожен завершений матч.
+es	Juega {0|one:# partida más|other:# partidas más} en la Arena para inscribirte. Cuenta cada partida terminada.
+pt	Jogue mais {0|one:# partida|other:# partidas} na Arena para entrar. Toda partida terminada conta.
+fr	Jouez encore {0|one:# match|other:# matchs} dans l’Arène pour participer. Chaque match terminé compte.
+de	Spiele noch {0|one:# Arena-Partie|other:# Arena-Partien}, um teilzunehmen. Jede beendete Partie zählt.
+it	Gioca ancora {0|one:# partita|other:# partite} nell’Arena per partecipare. Conta ogni partita finita.
+pl	Zagraj jeszcze {0|one:# mecz|few:# mecze|many:# meczów|other:# meczu} na Arenie, aby dołączyć. Liczy się każdy ukończony mecz.
+cs	Zahraj ještě {0|one:# zápas|few:# zápasy|many:# zápasů|other:# zápasů} v Aréně a můžeš se přihlásit. Počítá se každý dohraný zápas.
+#Play {0} more Arena matches to enter. Every finished match counts.
+ru	Сыграйте ещё {0|one:# матч|few:# матча|many:# матчей|other:# матча} на Арене, чтобы участвовать. Засчитывается каждый завершённый матч.
+uk	Зіграйте ще {0|one:# матч|few:# матчі|many:# матчів|other:# матчу} на Арені, щоб узяти участь. Зараховується кожен завершений матч.
+es	Juega {0|one:# partida más|other:# partidas más} en la Arena para inscribirte. Cuenta cada partida terminada.
+pt	Jogue mais {0|one:# partida|other:# partidas} na Arena para entrar. Toda partida terminada conta.
+fr	Jouez encore {0|one:# match|other:# matchs} dans l’Arène pour participer. Chaque match terminé compte.
+de	Spiele noch {0|one:# Arena-Partie|other:# Arena-Partien}, um teilzunehmen. Jede beendete Partie zählt.
+it	Gioca ancora {0|one:# partita|other:# partite} nell’Arena per partecipare. Conta ogni partita finita.
+pl	Zagraj jeszcze {0|one:# mecz|few:# mecze|many:# meczów|other:# meczu} na Arenie, aby dołączyć. Liczy się każdy ukończony mecz.
+cs	Zahraj ještě {0|one:# zápas|few:# zápasy|many:# zápasů|other:# zápasů} v Aréně a můžeš se přihlásit. Počítá se každý dohraný zápas.
+#The top {0} of your division reach the finals. Win qualifiers to climb.
+ru	В финал выходят лучшие {0} игроков дивизиона. Побеждайте в отборе, чтобы подняться.
+uk	До фіналу виходять найкращі {0} гравців дивізіону. Перемагайте у відборі, щоб піднятися.
+es	Los {0} mejores de tu división llegan a la final. Gana clasificatorias para subir.
+pt	Os {0} melhores da sua divisão vão às finais. Vença classificatórias para subir.
+fr	Les {0} meilleurs de votre division vont en finale. Gagnez des qualifications pour grimper.
+de	Die besten {0} deiner Division erreichen die Finals. Gewinne Qualifikationsspiele, um aufzusteigen.
+it	I migliori {0} della tua divisione vanno in finale. Vinci le qualificazioni per salire.
+pl	Do finałów wchodzi najlepszych {0} z twojej dywizji. Wygrywaj eliminacje, aby awansować.
+cs	Do finále postupuje nejlepších {0} z tvé divize. Vyhrávej kvalifikace a stoupej.
+#Qualification has ended. The final standings and brackets are being drawn.
+ru	Отбор завершён. Подводятся итоги и составляются сетки.
+uk	Відбір завершено. Підбиваються підсумки й складаються сітки.
+es	La clasificación terminó. Se están cerrando la clasificación final y los cuadros.
+pt	A classificação terminou. A classificação final e as chaves estão sendo definidas.
+fr	Les qualifications sont terminées. Le classement final et les tableaux sont en cours.
+de	Die Qualifikation ist beendet. Endstand und Turnierbäume werden erstellt.
+it	Le qualificazioni sono finite. Si stanno definendo classifica finale e tabelloni.
+pl	Eliminacje zakończone. Trwa ustalanie tabeli końcowej i drabinek.
+cs	Kvalifikace skončila. Sestavuje se konečné pořadí a pavouci.
+#You are checked in. Stay in Card Universe: your first match opens on its own when the finals start.
+ru	Участие подтверждено. Оставайтесь в Card Universe: первый матч откроется сам, когда начнутся финалы.
+uk	Участь підтверджено. Залишайтеся в Card Universe: перший матч відкриється сам, коли почнуться фінали.
+es	Estás registrado. Quédate en Card Universe: tu primera partida se abrirá sola cuando empiecen las finales.
+pt	Check-in feito. Fique no Card Universe: sua primeira partida abre sozinha quando as finais começarem.
+fr	Vous êtes enregistré. Restez sur Card Universe : votre premier match s’ouvrira tout seul au début des finales.
+de	Du bist eingecheckt. Bleib in Card Universe: Dein erstes Spiel öffnet sich von selbst, wenn die Finals beginnen.
+it	Check-in fatto. Resta su Card Universe: la tua prima partita si aprirà da sola all’inizio delle finali.
+pl	Udział potwierdzony. Zostań w Card Universe: pierwszy mecz otworzy się sam, gdy zaczną się finały.
+cs	Účast potvrzena. Zůstaň v Card Universe: první zápas se otevře sám, až finále začne.
+#You qualified as seed {0}! Check in during the hour before the finals.
+ru	Вы прошли отбор с посевом {0}! Подтвердите участие в течение часа до финалов.
+uk	Ви пройшли відбір із посівом {0}! Підтвердьте участь протягом години до фіналів.
+es	¡Te clasificaste como cabeza de serie {0}! Regístrate en la hora previa a las finales.
+pt	Você se classificou como cabeça de chave {0}! Faça o check-in na hora antes das finais.
+fr	Qualifié en tête de série {0} ! Enregistrez-vous dans l’heure qui précède les finales.
+de	Qualifiziert auf Setzplatz {0}! Checke in der Stunde vor den Finals ein.
+it	Ti sei qualificato come testa di serie {0}! Fai il check-in nell’ora prima delle finali.
+pl	Awansowałeś z rozstawieniem {0}! Potwierdź udział w godzinie przed finałami.
+cs	Postoupil jsi s nasazením {0}! Potvrď účast během hodiny před finále.
+#You qualified as seed {0}! Check in now or you lose your place.
+ru	Вы прошли отбор с посевом {0}! Подтвердите участие сейчас, иначе потеряете место.
+uk	Ви пройшли відбір із посівом {0}! Підтвердьте участь зараз, інакше втратите місце.
+es	¡Te clasificaste como cabeza de serie {0}! Regístrate ahora o pierdes tu plaza.
+pt	Você se classificou como cabeça de chave {0}! Faça o check-in agora ou perde sua vaga.
+fr	Qualifié en tête de série {0} ! Enregistrez-vous maintenant ou vous perdez votre place.
+de	Qualifiziert auf Setzplatz {0}! Checke jetzt ein, sonst verlierst du deinen Platz.
+it	Ti sei qualificato come testa di serie {0}! Fai il check-in ora o perdi il posto.
+pl	Awansowałeś z rozstawieniem {0}! Potwierdź udział teraz, inaczej stracisz miejsce.
+cs	Postoupil jsi s nasazením {0}! Potvrď účast hned, jinak o místo přijdeš.
+#The finals start on {0}. Watch them live here.
+ru	Финалы начнутся {0}. Смотрите их здесь вживую.
+uk	Фінали почнуться {0}. Дивіться їх тут наживо.
+es	Las finales empiezan el {0}. Míralas aquí en directo.
+pt	As finais começam em {0}. Assista aqui ao vivo.
+fr	Les finales commencent le {0}. Regardez-les ici en direct.
+de	Die Finals beginnen am {0}. Sieh sie hier live.
+it	Le finali iniziano il {0}. Guardale qui in diretta.
+pl	Finały zaczynają się {0}. Oglądaj je tu na żywo.
+cs	Finále začíná {0}. Sleduj ho tady živě.
+#Your finals match is on. Open it now: the clock is running.
+ru	Ваш финальный матч начался. Откройте его сейчас — время идёт.
+uk	Ваш фінальний матч почався. Відкрийте його зараз — час іде.
+es	Tu partida de la final ya empezó. Ábrela ahora: el reloj corre.
+pt	Sua partida da final começou. Abra agora: o tempo está correndo.
+fr	Votre match de finale a commencé. Ouvrez-le vite : le temps tourne.
+de	Dein Finalspiel läuft. Öffne es jetzt: Die Uhr tickt.
+it	La tua partita di finale è iniziata. Aprila ora: il tempo scorre.
+pl	Twój mecz finałowy trwa. Otwórz go teraz: czas leci.
+cs	Tvůj finálový zápas běží. Otevři ho hned: čas utíká.
+#Your championship is over. Your result: {0}.
+ru	Ваш чемпионат окончен. Результат: {0}.
+uk	Ваш чемпіонат завершено. Результат: {0}.
+es	Tu campeonato terminó. Tu resultado: {0}.
+pt	Seu campeonato acabou. Seu resultado: {0}.
+fr	Votre championnat est terminé. Votre résultat : {0}.
+de	Deine Meisterschaft ist vorbei. Dein Ergebnis: {0}.
+it	Il tuo campionato è finito. Il tuo risultato: {0}.
+pl	Twoje mistrzostwa się skończyły. Twój wynik: {0}.
+cs	Tvoje mistrovství skončilo. Tvůj výsledek: {0}.
+#The finals are being played. Watch any match with a 20-second delay.
+ru	Идут финалы. Смотрите любой матч с задержкой 20 секунд.
+uk	Тривають фінали. Дивіться будь-який матч із затримкою 20 секунд.
+es	Se están jugando las finales. Mira cualquier partida con 20 segundos de retraso.
+pt	As finais estão em andamento. Assista a qualquer partida com 20 segundos de atraso.
+fr	Les finales sont en cours. Regardez n’importe quel match avec 20 secondes de délai.
+de	Die Finals laufen. Sieh jedes Spiel mit 20 Sekunden Verzögerung.
+it	Le finali sono in corso. Guarda qualsiasi partita con 20 secondi di ritardo.
+pl	Trwają finały. Oglądaj dowolny mecz z 20-sekundowym opóźnieniem.
+cs	Hraje se finále. Sleduj jakýkoli zápas se zpožděním 20 sekund.
+#The finals are being played.
+ru	Идут финалы.
+uk	Тривають фінали.
+es	Se están jugando las finales.
+pt	As finais estão em andamento.
+fr	Les finales sont en cours.
+de	Die Finals laufen.
+it	Le finali sono in corso.
+pl	Trwają finały.
+cs	Hraje se finále.
+#You won the {0}! Your trophy is in the cabinet.
+ru	Вы выиграли: {0}! Трофей уже в витрине.
+uk	Ви виграли: {0}! Трофей уже у вітрині.
+es	¡Ganaste la {0}! Tu trofeo está en la vitrina.
+pt	Você venceu a {0}! Seu troféu está na galeria.
+fr	Vous avez gagné la {0} ! Votre trophée est dans la vitrine.
+de	Du hast die {0} gewonnen! Deine Trophäe steht im Schrank.
+it	Hai vinto la {0}! Il tuo trofeo è in bacheca.
+pl	Wygrałeś: {0}! Twoje trofeum jest w gablocie.
+cs	Vyhrál jsi: {0}! Tvoje trofej je ve vitríně.
+#Your result in the {0}: {1}.
+ru	Ваш результат ({0}): {1}.
+uk	Ваш результат ({0}): {1}.
+es	Tu resultado en la {0}: {1}.
+pt	Seu resultado na {0}: {1}.
+fr	Votre résultat en {0} : {1}.
+de	Dein Ergebnis in der {0}: {1}.
+it	Il tuo risultato nella {0}: {1}.
+pl	Twój wynik ({0}): {1}.
+cs	Tvůj výsledek ({0}): {1}.
+#{0} is the champion of the {1}.
+ru	{0} — чемпион ({1}).
+uk	{0} — чемпіон ({1}).
+es	{0} es el campeón de la {1}.
+pt	{0} é o campeão da {1}.
+fr	{0} est champion de la {1}.
+de	{0} ist Meister der {1}.
+it	{0} è il campione della {1}.
+pl	{0} jest mistrzem ({1}).
+cs	{0} je šampionem ({1}).
+#This championship has finished.
+ru	Этот чемпионат завершён.
+uk	Цей чемпіонат завершено.
+es	Este campeonato terminó.
+pt	Este campeonato terminou.
+fr	Ce championnat est terminé.
+de	Diese Meisterschaft ist beendet.
+it	Questo campionato è finito.
+pl	Te mistrzostwa się zakończyły.
+cs	Toto mistrovství skončilo.
+#This championship was cancelled by the referee. No results count.
+ru	Судья отменил этот чемпионат. Результаты не засчитываются.
+uk	Суддя скасував цей чемпіонат. Результати не зараховуються.
+es	El árbitro canceló este campeonato. Ningún resultado cuenta.
+pt	O árbitro cancelou este campeonato. Nenhum resultado conta.
+fr	L’arbitre a annulé ce championnat. Aucun résultat ne compte.
+de	Der Schiedsrichter hat diese Meisterschaft abgesagt. Keine Ergebnisse zählen.
+it	L’arbitro ha annullato questo campionato. Nessun risultato conta.
+pl	Sędzia odwołał te mistrzostwa. Wyniki się nie liczą.
+cs	Rozhodčí toto mistrovství zrušil. Výsledky se nepočítají.
+#The referee paused this championship. Timers are stopped and nothing is lost. It continues soon.
+ru	Судья приостановил чемпионат. Таймеры остановлены, ничего не потеряется. Скоро продолжим.
+uk	Суддя призупинив чемпіонат. Таймери зупинено, нічого не втратиться. Незабаром продовжимо.
+es	El árbitro pausó este campeonato. Los relojes se detienen y no se pierde nada. Sigue pronto.
+pt	O árbitro pausou este campeonato. Os relógios param e nada se perde. Continua em breve.
+fr	L’arbitre a mis ce championnat en pause. Les chronos sont arrêtés et rien n’est perdu. La suite bientôt.
+de	Der Schiedsrichter hat die Meisterschaft pausiert. Die Uhren stehen, nichts geht verloren. Bald geht es weiter.
+it	L’arbitro ha messo in pausa il campionato. I timer sono fermi e non si perde nulla. Si riprende presto.
+pl	Sędzia wstrzymał mistrzostwa. Zegary stoją i nic nie przepada. Wkrótce wznowimy.
+cs	Rozhodčí mistrovství pozastavil. Časomíry stojí a nic se neztratí. Brzy se pokračuje.
+#You entered the {0}. Good luck!
+ru	Вы участвуете: {0}. Удачи!
+uk	Ви берете участь: {0}. Успіху!
+es	Te inscribiste en la {0}. ¡Suerte!
+pt	Você entrou na {0}. Boa sorte!
+fr	Vous êtes inscrit en {0}. Bonne chance !
+de	Du spielst in der {0} mit. Viel Glück!
+it	Ti sei iscritto alla {0}. Buona fortuna!
+pl	Dołączyłeś: {0}. Powodzenia!
+cs	Přihlásil ses: {0}. Hodně štěstí!
+#Checked in. See you at the finals!
+ru	Участие подтверждено. До встречи в финалах!
+uk	Участь підтверджено. До зустрічі у фіналах!
+es	Registrado. ¡Nos vemos en las finales!
+pt	Check-in feito. Até as finais!
+fr	Enregistré. Rendez-vous en finale !
+de	Eingecheckt. Wir sehen uns bei den Finals!
+it	Check-in fatto. Ci vediamo alle finali!
+pl	Udział potwierdzony. Do zobaczenia w finałach!
+cs	Účast potvrzena. Uvidíme se ve finále!
+#Searching for an opponent of your division…
+ru	Ищем соперника из вашего дивизиона…
+uk	Шукаємо суперника з вашого дивізіону…
+es	Buscando un rival de tu división…
+pt	Procurando um adversário da sua divisão…
+fr	Recherche d’un adversaire de votre division…
+de	Suche einen Gegner aus deiner Division…
+it	Cerco un avversario della tua divisione…
+pl	Szukam przeciwnika z twojej dywizji…
+cs	Hledám soupeře z tvé divize…
+#Qualification is closed.
+ru	Отбор закрыт.
+uk	Відбір закрито.
+es	La clasificación está cerrada.
+pt	A classificação está encerrada.
+fr	Les qualifications sont closes.
+de	Die Qualifikation ist geschlossen.
+it	Le qualificazioni sono chiuse.
+pl	Eliminacje są zamknięte.
+cs	Kvalifikace je uzavřená.
+#Search cancelled.
+ru	Поиск отменён.
+uk	Пошук скасовано.
+es	Búsqueda cancelada.
+pt	Busca cancelada.
+fr	Recherche annulée.
+de	Suche abgebrochen.
+it	Ricerca annullata.
+pl	Szukanie anulowane.
+cs	Hledání zrušeno.
+#Live
+ru	В эфире
+uk	Наживо
+es	En directo
+pt	Ao vivo
+fr	En direct
+de	Live
+it	In diretta
+pl	Na żywo
+cs	Živě
+#Entered
+ru	Участвую
+uk	Беру участь
+es	Inscrito
+pt	Inscrito
+fr	Inscrit
+de	Angemeldet
+it	Iscritto
+pl	Zapisany
+cs	Přihlášen
+#{0} player
+ru	{0|one:# игрок|few:# игрока|many:# игроков|other:# игрока}
+uk	{0|one:# гравець|few:# гравці|many:# гравців|other:# гравця}
+es	{0|one:# jugador|other:# jugadores}
+pt	{0|one:# jogador|other:# jogadores}
+fr	{0|one:# joueur|other:# joueurs}
+de	{0|one:# Spieler|other:# Spieler}
+it	{0|one:# giocatore|other:# giocatori}
+pl	{0|one:# gracz|few:# graczy|many:# graczy|other:# gracza}
+cs	{0|one:# hráč|few:# hráči|many:# hráčů|other:# hráče}
+#{0} qualified
+ru	Прошли отбор: {0}
+uk	Пройшли відбір: {0}
+es	{0} clasificados
+pt	{0} classificados
+fr	{0} qualifiés
+de	{0} qualifiziert
+it	{0} qualificati
+pl	Awans: {0}
+cs	Postoupilo: {0}
+#{0} qualified · {1} checked in
+ru	Прошли отбор: {0} · подтвердили участие: {1}
+uk	Пройшли відбір: {0} · підтвердили участь: {1}
+es	{0} clasificados · {1} registrados
+pt	{0} classificados · {1} com check-in
+fr	{0} qualifiés · {1} enregistrés
+de	{0} qualifiziert · {1} eingecheckt
+it	{0} qualificati · {1} con check-in
+pl	Awans: {0} · potwierdzeni: {1}
+cs	Postoupilo: {0} · potvrdilo účast: {1}
+#{0} counted
+ru	засчитано: {0}
+uk	зараховано: {0}
+es	{0} contadas
+pt	{0} contadas
+fr	{0} comptées
+de	{0} gewertet
+it	{0} conteggiate
+pl	zaliczone: {0}
+cs	započteno: {0}
+#{0} point
+ru	{0|one:# очко|few:# очка|many:# очков|other:# очка}
+uk	{0|one:# очко|few:# очки|many:# очок|other:# очка}
+es	{0|one:# punto|other:# puntos}
+pt	{0|one:# ponto|other:# pontos}
+fr	{0|one:# point|other:# points}
+de	{0|one:# Punkt|other:# Punkte}
+it	{0|one:# punto|other:# punti}
+pl	{0|one:# punkt|few:# punkty|many:# punktów|other:# punktu}
+cs	{0|one:# bod|few:# body|many:# bodů|other:# bodu}
+#{0} points
+ru	{0|one:# очко|few:# очка|many:# очков|other:# очка}
+uk	{0|one:# очко|few:# очки|many:# очок|other:# очка}
+es	{0|one:# punto|other:# puntos}
+pt	{0|one:# ponto|other:# pontos}
+fr	{0|one:# point|other:# points}
+de	{0|one:# Punkt|other:# Punkte}
+it	{0|one:# punto|other:# punti}
+pl	{0|one:# punkt|few:# punkty|many:# punktów|other:# punktu}
+cs	{0|one:# bod|few:# body|many:# bodů|other:# bodu}
+#Qualification points: {0}
+ru	Очки квалификации: {0}
+uk	Очки кваліфікації: {0}
+es	Puntos de clasificación: {0}
+pt	Pontos de qualificação: {0}
+fr	Points de qualification : {0}
+de	Qualifikationspunkte: {0}
+it	Punti di qualificazione: {0}
+pl	Punkty kwalifikacyjne: {0}
+cs	Kvalifikační body: {0}
+#Not counted
+ru	Не засчитано
+uk	Не зараховано
+es	No cuenta
+pt	Não conta
+fr	Non compté
+de	Nicht gewertet
+it	Non conteggiata
+pl	Nie liczy się
+cs	Nezapočítáno
+#daily limit
+ru	дневной лимит
+uk	денний ліміт
+es	límite diario
+pt	limite diário
+fr	limite quotidienne
+de	Tageslimit
+it	limite giornaliero
+pl	limit dzienny
+cs	denní limit
+#same opponent limit
+ru	лимит игр с одним соперником
+uk	ліміт ігор з одним суперником
+es	límite con el mismo rival
+pt	limite com o mesmo adversário
+fr	limite contre le même adversaire
+de	Limit gegen denselben Gegner
+it	limite con lo stesso avversario
+pl	limit gier z tym samym rywalem
+cs	limit proti stejnému soupeři
+#qualification closed
+ru	квалификация закрыта
+uk	кваліфікацію закрито
+es	clasificación cerrada
+pt	qualificação encerrada
+fr	qualification terminée
+de	Qualifikation beendet
+it	qualificazione chiusa
+pl	kwalifikacje zamknięte
+cs	kvalifikace uzavřena
+#the match is replayed
+ru	матч будет переигран
+uk	матч буде переграно
+es	el partido se repite
+pt	a partida será repetida
+fr	le match est rejoué
+de	das Match wird wiederholt
+it	la partita si rigioca
+pl	mecz zostanie powtórzony
+cs	zápas se hraje znovu
+#A referee reviews every report. Reports are open for 24 hours after a match. Only the players of a match can report it.
+ru	Судья рассматривает каждую жалобу. Пожаловаться можно в течение 24 часов после матча. Жаловаться могут только участники матча.
+uk	Суддя розглядає кожну скаргу. Поскаржитися можна протягом 24 годин після матчу. Скаржитися можуть лише учасники матчу.
+es	Un árbitro revisa cada reporte. Puedes reportar durante 24 horas después de un partido. Solo los jugadores del partido pueden reportarlo.
+pt	Um árbitro analisa cada denúncia. As denúncias ficam abertas por 24 horas após a partida. Só os jogadores da partida podem denunciá-la.
+fr	Un arbitre examine chaque signalement. Les signalements sont ouverts 24 heures après un match. Seuls les joueurs du match peuvent le signaler.
+de	Ein Schiedsrichter prüft jede Meldung. Meldungen sind bis 24 Stunden nach einem Match möglich. Nur die Spieler eines Matches können es melden.
+it	Un arbitro esamina ogni segnalazione. Le segnalazioni restano aperte per 24 ore dopo una partita. Solo i giocatori della partita possono segnalarla.
+pl	Sędzia rozpatruje każde zgłoszenie. Zgłoszenia są otwarte przez 24 godziny po meczu. Zgłosić mecz mogą tylko jego gracze.
+cs	Rozhodčí prověří každé hlášení. Hlášení lze podat do 24 hodin po zápase. Zápas mohou nahlásit jen jeho hráči.
+#Abusive behaviour
+ru	Оскорбительное поведение
+uk	Образлива поведінка
+es	Comportamiento ofensivo
+pt	Comportamento abusivo
+fr	Comportement abusif
+de	Beleidigendes Verhalten
+it	Comportamento offensivo
+pl	Obraźliwe zachowanie
+cs	Urážlivé chování
+#Accounts need {0} finished Arena matches to enter.
+ru	Для участия нужно сыграть {0} матчей на Арене.
+uk	Для участі потрібно зіграти {0} матчів на Арені.
+es	Las cuentas necesitan {0} partidas terminadas en la Arena para participar.
+pt	As contas precisam de {0} partidas concluídas na Arena para participar.
+fr	Il faut {0} matchs d’Arène terminés pour participer.
+de	Für die Teilnahme braucht ein Konto {0} beendete Arena-Matches.
+it	Per partecipare servono {0} partite dell’Arena completate.
+pl	Do udziału potrzeba {0} ukończonych meczów na Arenie.
+cs	K účasti je potřeba {0} dohraných zápasů v Aréně.
+#Already paused.
+ru	Уже на паузе.
+uk	Уже на паузі.
+es	Ya está en pausa.
+pt	Já está em pausa.
+fr	Déjà en pause.
+de	Bereits pausiert.
+it	Già in pausa.
+pl	Już wstrzymano.
+cs	Už je pozastaveno.
+#Audit log
+ru	Журнал действий
+uk	Журнал дій
+es	Registro de auditoría
+pt	Registro de auditoria
+fr	Journal d’audit
+de	Protokoll
+it	Registro delle azioni
+pl	Dziennik działań
+cs	Protokol akcí
+#Award to {0}
+ru	Присудить победу: {0}
+uk	Присудити перемогу: {0}
+es	Dar la victoria a {0}
+pt	Dar a vitória a {0}
+fr	Attribuer à {0}
+de	Sieg an {0}
+it	Assegna a {0}
+pl	Przyznaj: {0}
+cs	Přiznat: {0}
+#Best finish
+ru	Лучший результат
+uk	Найкращий результат
+es	Mejor resultado
+pt	Melhor resultado
+fr	Meilleur résultat
+de	Bestes Ergebnis
+it	Miglior risultato
+pl	Najlepszy wynik
+cs	Nejlepší umístění
+#Bronze Champion
+ru	Бронзовый чемпион
+uk	Бронзовий чемпіон
+es	Campeón de bronce
+pt	Campeão de bronze
+fr	Champion de bronze
+de	Bronze-Champion
+it	Campione di bronzo
+pl	Mistrz brązowy
+cs	Bronzový šampion
+#Bronze championship
+ru	Бронзовый чемпионат
+uk	Бронзовий чемпіонат
+es	Campeonato de bronce
+pt	Campeonato de bronze
+fr	Championnat de bronze
+de	Bronze-Meisterschaft
+it	Campionato di bronzo
+pl	Mistrzostwa brązowe
+cs	Bronzové mistrovství
+#Silver Champion
+ru	Серебряный чемпион
+uk	Срібний чемпіон
+es	Campeón de plata
+pt	Campeão de prata
+fr	Champion d’argent
+de	Silber-Champion
+it	Campione d’argento
+pl	Mistrz srebrny
+cs	Stříbrný šampion
+#Silver championship
+ru	Серебряный чемпионат
+uk	Срібний чемпіонат
+es	Campeonato de plata
+pt	Campeonato de prata
+fr	Championnat d’argent
+de	Silber-Meisterschaft
+it	Campionato d’argento
+pl	Mistrzostwa srebrne
+cs	Stříbrné mistrovství
+#Gold Champion
+ru	Золотой чемпион
+uk	Золотий чемпіон
+es	Campeón de oro
+pt	Campeão de ouro
+fr	Champion d’or
+de	Gold-Champion
+it	Campione d’oro
+pl	Mistrz złoty
+cs	Zlatý šampion
+#Gold championship
+ru	Золотой чемпионат
+uk	Золотий чемпіонат
+es	Campeonato de oro
+pt	Campeonato de ouro
+fr	Championnat d’or
+de	Gold-Meisterschaft
+it	Campionato d’oro
+pl	Mistrzostwa złote
+cs	Zlaté mistrovství
+#Grand Champion
+ru	Великий чемпион
+uk	Великий чемпіон
+es	Gran Campeón
+pt	Grande Campeão
+fr	Grand Champion
+de	Großchampion
+it	Gran Campione
+pl	Wielki Mistrz
+cs	Velký šampion
+#Grand championship
+ru	Большой чемпионат
+uk	Великий чемпіонат
+es	Gran campeonato
+pt	Grande campeonato
+fr	Grand championnat
+de	Große Meisterschaft
+it	Gran campionato
+pl	Wielkie mistrzostwa
+cs	Velké mistrovství
+#Contender
+ru	Претендент
+uk	Претендент
+es	Aspirante
+pt	Candidato
+fr	Prétendant
+de	Herausforderer
+it	Sfidante
+pl	Pretendent
+cs	Vyzyvatel
+#Finalist
+ru	Финалист
+uk	Фіналіст
+es	Finalista
+pt	Finalista
+fr	Finaliste
+de	Finalist
+it	Finalista
+pl	Finalista
+cs	Finalista
+#Semifinalist
+ru	Полуфиналист
+uk	Півфіналіст
+es	Semifinalista
+pt	Semifinalista
+fr	Demi-finaliste
+de	Halbfinalist
+it	Semifinalista
+pl	Półfinalista
+cs	Semifinalista
+#Cancel this championship for everyone? No prizes are paid.
+ru	Отменить этот чемпионат для всех? Призы не будут выплачены.
+uk	Скасувати цей чемпіонат для всіх? Призи не буде виплачено.
+es	¿Cancelar este campeonato para todos? No se pagan premios.
+pt	Cancelar este campeonato para todos? Nenhum prêmio é pago.
+fr	Annuler ce championnat pour tout le monde ? Aucun prix n’est versé.
+de	Diese Meisterschaft für alle absagen? Es werden keine Preise ausgezahlt.
+it	Annullare questo campionato per tutti? Nessun premio verrà pagato.
+pl	Anulować te mistrzostwa dla wszystkich? Nagrody nie zostaną wypłacone.
+cs	Zrušit toto mistrovství pro všechny? Žádné ceny se nevyplatí.
+#Championship cancelled
+ru	Чемпионат отменён
+uk	Чемпіонат скасовано
+es	Campeonato cancelado
+pt	Campeonato cancelado
+fr	Championnat annulé
+de	Meisterschaft abgesagt
+it	Campionato annullato
+pl	Mistrzostwa anulowane
+cs	Mistrovství zrušeno
+#Championship not found.
+ru	Чемпионат не найден.
+uk	Чемпіонат не знайдено.
+es	Campeonato no encontrado.
+pt	Campeonato não encontrado.
+fr	Championnat introuvable.
+de	Meisterschaft nicht gefunden.
+it	Campionato non trovato.
+pl	Nie znaleziono mistrzostw.
+cs	Mistrovství nenalezeno.
+#Championship reward
+ru	Награда чемпионата
+uk	Нагорода чемпіонату
+es	Premio del campeonato
+pt	Prêmio do campeonato
+fr	Récompense de championnat
+de	Meisterschaftsbelohnung
+it	Premio del campionato
+pl	Nagroda mistrzostw
+cs	Odměna z mistrovství
+#Championship titles
+ru	Титулы чемпионатов
+uk	Титули чемпіонатів
+es	Títulos de campeonato
+pt	Títulos de campeonato
+fr	Titres de championnat
+de	Meisterschaftstitel
+it	Titoli dei campionati
+pl	Tytuły mistrzostw
+cs	Tituly z mistrovství
+#Cheating or collusion
+ru	Читерство или сговор
+uk	Шахрайство або змова
+es	Trampas o colusión
+pt	Trapaça ou conluio
+fr	Triche ou collusion
+de	Betrug oder Absprachen
+it	Imbrogli o accordi
+pl	Oszustwo lub zmowa
+cs	Podvádění nebo domluva
+#Check-in has closed. The finals have started.
+ru	Регистрация закрыта. Финалы начались.
+uk	Реєстрацію закрито. Фінали почалися.
+es	El registro ha cerrado. Las finales han comenzado.
+pt	O check-in foi encerrado. As finais começaram.
+fr	L’enregistrement est fermé. Les finales ont commencé.
+de	Der Check-in ist geschlossen. Die Finals haben begonnen.
+it	Il check-in è chiuso. Le finali sono iniziate.
+pl	Potwierdzanie udziału zamknięte. Finały się rozpoczęły.
+cs	Potvrzení účasti je uzavřeno. Finále začalo.
+#Check-in is not open.
+ru	Регистрация ещё не открыта.
+uk	Реєстрацію ще не відкрито.
+es	El registro no está abierto.
+pt	O check-in não está aberto.
+fr	L’enregistrement n’est pas ouvert.
+de	Der Check-in ist nicht geöffnet.
+it	Il check-in non è aperto.
+pl	Potwierdzanie udziału nie jest otwarte.
+cs	Potvrzení účasti není otevřené.
+#Check-in opens one hour before the finals.
+ru	Регистрация открывается за час до финалов.
+uk	Реєстрація відкривається за годину до фіналів.
+es	El registro abre una hora antes de las finales.
+pt	O check-in abre uma hora antes das finais.
+fr	L’enregistrement ouvre une heure avant les finales.
+de	Der Check-in öffnet eine Stunde vor den Finals.
+it	Il check-in apre un’ora prima delle finali.
+pl	Potwierdzanie udziału otwiera się godzinę przed finałami.
+cs	Potvrzení účasti se otevírá hodinu před finále.
+#Choose the winner.
+ru	Выберите победителя.
+uk	Виберіть переможця.
+es	Elige al ganador.
+pt	Escolha o vencedor.
+fr	Choisissez le gagnant.
+de	Wähle den Sieger.
+it	Scegli il vincitore.
+pl	Wybierz zwycięzcę.
+cs	Vyberte vítěze.
+#Close qualification first.
+ru	Сначала закройте квалификацию.
+uk	Спочатку закрийте кваліфікацію.
+es	Primero cierra la clasificación.
+pt	Primeiro encerre a qualificação.
+fr	Clôturez d’abord la qualification.
+de	Schließe zuerst die Qualifikation.
+it	Prima chiudi la qualificazione.
+pl	Najpierw zamknij kwalifikacje.
+cs	Nejdřív uzavřete kvalifikaci.
+#Closed reports
+ru	Закрытые жалобы
+uk	Закриті скарги
+es	Reportes cerrados
+pt	Denúncias encerradas
+fr	Signalements clos
+de	Geschlossene Meldungen
+it	Segnalazioni chiuse
+pl	Zamknięte zgłoszenia
+cs	Uzavřená hlášení
+#Connection problem
+ru	Проблема со связью
+uk	Проблема зі зв’язком
+es	Problema de conexión
+pt	Problema de conexão
+fr	Problème de connexion
+de	Verbindungsproblem
+it	Problema di connessione
+pl	Problem z połączeniem
+cs	Problém s připojením
+#Could not load championships.
+ru	Не удалось загрузить чемпионаты.
+uk	Не вдалося завантажити чемпіонати.
+es	No se pudieron cargar los campeonatos.
+pt	Não foi possível carregar os campeonatos.
+fr	Impossible de charger les championnats.
+de	Meisterschaften konnten nicht geladen werden.
+it	Impossibile caricare i campionati.
+pl	Nie udało się wczytać mistrzostw.
+cs	Mistrovství se nepodařilo načíst.
+#Counted qualifiers needed for the finals: {0}.
+ru	Засчитанных квалификационных матчей для финалов: {0}.
+uk	Зарахованих кваліфікаційних матчів для фіналів: {0}.
+es	Clasificatorias válidas necesarias para las finales: {0}.
+pt	Qualificatórias válidas necessárias para as finais: {0}.
+fr	Qualifications comptées nécessaires pour les finales : {0}.
+de	Gewertete Qualifikationsspiele für die Finals: {0}.
+it	Qualificazioni valide necessarie per le finali: {0}.
+pl	Zaliczone mecze kwalifikacyjne potrzebne do finałów: {0}.
+cs	Započítané kvalifikační zápasy potřebné pro finále: {0}.
+#Decided by the referee
+ru	Решение судьи
+uk	Рішення судді
+es	Decidido por el árbitro
+pt	Decidido pelo árbitro
+fr	Décidé par l’arbitre
+de	Vom Schiedsrichter entschieden
+it	Deciso dall’arbitro
+pl	Rozstrzygnięte przez sędziego
+cs	Rozhodl rozhodčí
+#Details (optional)
+ru	Подробности (необязательно)
+uk	Подробиці (необов’язково)
+es	Detalles (opcional)
+pt	Detalhes (opcional)
+fr	Détails (facultatif)
+de	Details (optional)
+it	Dettagli (facoltativo)
+pl	Szczegóły (opcjonalnie)
+cs	Podrobnosti (nepovinné)
+#Disqualified by the referee
+ru	Дисквалифицирован судьёй
+uk	Дискваліфіковано суддею
+es	Descalificado por el árbitro
+pt	Desclassificado pelo árbitro
+fr	Disqualifié par l’arbitre
+de	Vom Schiedsrichter disqualifiziert
+it	Squalificato dall’arbitro
+pl	Zdyskwalifikowany przez sędziego
+cs	Diskvalifikován rozhodčím
+#Disqualify this player from the championship? Their matches are lost.
+ru	Дисквалифицировать этого игрока? Все его матчи будут засчитаны как поражения.
+uk	Дискваліфікувати цього гравця? Усі його матчі буде зараховано як поразки.
+es	¿Descalificar a este jugador del campeonato? Pierde sus partidos.
+pt	Desclassificar este jogador do campeonato? Ele perde as partidas.
+fr	Disqualifier ce joueur du championnat ? Ses matchs sont perdus.
+de	Diesen Spieler von der Meisterschaft disqualifizieren? Seine Matches gelten als verloren.
+it	Squalificare questo giocatore dal campionato? Le sue partite sono perse.
+pl	Zdyskwalifikować tego gracza z mistrzostw? Jego mecze zostaną przegrane.
+cs	Diskvalifikovat tohoto hráče z mistrovství? Jeho zápasy budou prohrané.
+#Draw · the match is replayed
+ru	Ничья · матч будет переигран
+uk	Нічия · матч буде переграно
+es	Empate · el partido se repite
+pt	Empate · a partida será repetida
+fr	Égalité · le match est rejoué
+de	Unentschieden · das Match wird wiederholt
+it	Pareggio · la partita si rigioca
+pl	Remis · mecz zostanie powtórzony
+cs	Remíza · zápas se hraje znovu
+#End this match and award the win?
+ru	Завершить матч и присудить победу?
+uk	Завершити матч і присудити перемогу?
+es	¿Terminar este partido y dar la victoria?
+pt	Encerrar esta partida e dar a vitória?
+fr	Terminer ce match et attribuer la victoire ?
+de	Dieses Match beenden und den Sieg vergeben?
+it	Terminare la partita e assegnare la vittoria?
+pl	Zakończyć mecz i przyznać zwycięstwo?
+cs	Ukončit zápas a přiznat vítězství?
+#End this match as a draw and replay it?
+ru	Завершить матч ничьёй и переиграть?
+uk	Завершити матч нічиєю і переграти?
+es	¿Terminar este partido en empate y repetirlo?
+pt	Encerrar esta partida empatada e repeti-la?
+fr	Terminer ce match sur une égalité et le rejouer ?
+de	Dieses Match als Unentschieden beenden und wiederholen?
+it	Terminare la partita in pareggio e rigiocarla?
+pl	Zakończyć mecz remisem i go powtórzyć?
+cs	Ukončit zápas remízou a hrát znovu?
+#Enter this month’s championship first.
+ru	Сначала запишитесь на чемпионат этого месяца.
+uk	Спочатку запишіться на чемпіонат цього місяця.
+es	Primero inscríbete en el campeonato de este mes.
+pt	Primeiro inscreva-se no campeonato deste mês.
+fr	Inscrivez-vous d’abord au championnat du mois.
+de	Melde dich zuerst für die Meisterschaft dieses Monats an.
+it	Prima iscriviti al campionato di questo mese.
+pl	Najpierw zapisz się na mistrzostwa w tym miesiącu.
+cs	Nejdřív se přihlaste do mistrovství tohoto měsíce.
+#Entries for this month’s championship are closed.
+ru	Запись на чемпионат этого месяца закрыта.
+uk	Запис на чемпіонат цього місяця закрито.
+es	Las inscripciones para el campeonato de este mes están cerradas.
+pt	As inscrições para o campeonato deste mês estão encerradas.
+fr	Les inscriptions au championnat du mois sont closes.
+de	Die Anmeldung für die Meisterschaft dieses Monats ist geschlossen.
+it	Le iscrizioni al campionato di questo mese sono chiuse.
+pl	Zapisy na mistrzostwa w tym miesiącu są zamknięte.
+cs	Přihlášky do mistrovství tohoto měsíce jsou uzavřeny.
+#Every month’s winners of {0}.
+ru	Победители {0} каждого месяца.
+uk	Переможці {0} кожного місяця.
+es	Los ganadores de {0} de cada mes.
+pt	Os vencedores de {0} de cada mês.
+fr	Les vainqueurs de {0} de chaque mois.
+de	Die Sieger in {0} aus jedem Monat.
+it	I vincitori di {0} di ogni mese.
+pl	Zwycięzcy {0} z każdego miesiąca.
+cs	Vítězové {0} z každého měsíce.
+#Exclusive titles arrive with your prize as a gift. Equip them in Inventory › Titles.
+ru	Эксклюзивные титулы приходят вместе с призом в подарке. Наденьте их в Инвентарь › Титулы.
+uk	Ексклюзивні титули надходять разом із призом у подарунку. Одягніть їх у Інвентар › Титули.
+es	Los títulos exclusivos llegan con tu premio como regalo. Equípalos en Inventario › Títulos.
+pt	Os títulos exclusivos chegam com o seu prêmio como presente. Equipe-os em Inventário › Títulos.
+fr	Les titres exclusifs arrivent avec votre prix en cadeau. Équipez-les dans Inventaire › Titres.
+de	Exklusive Titel kommen mit deinem Preis als Geschenk. Lege sie unter Inventar › Titel an.
+it	I titoli esclusivi arrivano in regalo con il premio. Equipaggiali in Inventario › Titoli.
+pl	Ekskluzywne tytuły przychodzą z nagrodą jako prezent. Załóż je w Ekwipunek › Tytuły.
+cs	Exkluzivní tituly přijdou s cenou jako dárek. Nasaďte je v Inventář › Tituly.
+#Fair play
+ru	Честная игра
+uk	Чесна гра
+es	Juego limpio
+pt	Jogo limpo
+fr	Fair-play
+de	Fairplay
+it	Fair play
+pl	Uczciwa gra
+cs	Fair play
+#Fair spectating
+ru	Честный просмотр
+uk	Чесний перегляд
+es	Espectadores justos
+pt	Espectadores justos
+fr	Spectateurs équitables
+de	Faires Zuschauen
+it	Spettatori leali
+pl	Uczciwe oglądanie
+cs	Férové sledování
+#Fewer than two qualified players checked in, so there is no final in this division this month.
+ru	Регистрацию прошли меньше двух игроков, поэтому финала в этом дивизионе в этом месяце нет.
+uk	Реєстрацію пройшли менше двох гравців, тому фіналу в цьому дивізіоні цього місяця немає.
+es	Se registraron menos de dos jugadores clasificados, así que este mes no hay final en esta división.
+pt	Menos de dois jogadores classificados fizeram check-in, então não há final nesta divisão este mês.
+fr	Moins de deux joueurs qualifiés se sont enregistrés : pas de finale dans cette division ce mois-ci.
+de	Weniger als zwei qualifizierte Spieler haben eingecheckt, daher gibt es diesen Monat kein Finale in dieser Division.
+it	Meno di due giocatori qualificati hanno fatto il check-in, quindi questo mese non c’è finale in questa divisione.
+pl	Udział potwierdziło mniej niż dwóch zakwalifikowanych graczy, więc w tym miesiącu nie ma finału w tej dywizji.
+cs	Účast potvrdili méně než dva kvalifikovaní hráči, takže tento měsíc v této divizi finále není.
+#Final qualification standings. Qualified players are marked.
+ru	Итоговая таблица квалификации. Прошедшие в финал отмечены.
+uk	Підсумкова таблиця кваліфікації. Гравців, що пройшли, позначено.
+es	Clasificación final. Los jugadores clasificados están marcados.
+pt	Classificação final. Os jogadores classificados estão marcados.
+fr	Classement final de la qualification. Les joueurs qualifiés sont indiqués.
+de	Endstand der Qualifikation. Qualifizierte Spieler sind markiert.
+it	Classifica finale della qualificazione. I qualificati sono contrassegnati.
+pl	Końcowa tabela kwalifikacji. Zakwalifikowani gracze są oznaczeni.
+cs	Konečné pořadí kvalifikace. Kvalifikovaní hráči jsou označeni.
+#Finals match
+ru	Финальный матч
+uk	Фінальний матч
+es	Partido de las finales
+pt	Partida das finais
+fr	Match des finales
+de	Finalmatch
+it	Partita delle finali
+pl	Mecz finałowy
+cs	Zápas finále
+#Finals started
+ru	Финалы начались
+uk	Фінали почалися
+es	Finales en curso
+pt	Finais começaram
+fr	Finales en cours
+de	Finals gestartet
+it	Finali iniziate
+pl	Finały trwają
+cs	Finále začalo
+#Finals weekend
+ru	Финальные выходные
+uk	Фінальні вихідні
+es	Fin de semana de finales
+pt	Fim de semana das finais
+fr	Week-end des finales
+de	Finalwochenende
+it	Weekend delle finali
+pl	Weekend finałowy
+cs	Finálový víkend
+#From the 1st until the last Saturday of the month, play rated qualifier matches against players of your division. Win 3 points, draw 1, loss 0. Up to {0} qualifiers count each day (UTC).
+ru	С 1-го числа до последней субботы месяца играйте рейтинговые квалификационные матчи с игроками своего дивизиона. Победа — 3 очка, ничья — 1, поражение — 0. В день (UTC) засчитывается до {0} матчей.
+uk	З 1-го числа до останньої суботи місяця грайте рейтингові кваліфікаційні матчі з гравцями свого дивізіону. Перемога — 3 очки, нічия — 1, поразка — 0. За день (UTC) зараховується до {0} матчів.
+es	Desde el día 1 hasta el último sábado del mes, juega clasificatorias puntuadas contra jugadores de tu división. Victoria 3 puntos, empate 1, derrota 0. Cada día (UTC) cuentan hasta {0} clasificatorias.
+pt	Do dia 1 até o último sábado do mês, jogue qualificatórias ranqueadas contra jogadores da sua divisão. Vitória 3 pontos, empate 1, derrota 0. Até {0} qualificatórias contam por dia (UTC).
+fr	Du 1er au dernier samedi du mois, jouez des matchs de qualification classés contre des joueurs de votre division. Victoire 3 points, égalité 1, défaite 0. Jusqu’à {0} qualifications comptent par jour (UTC).
+de	Vom 1. bis zum letzten Samstag des Monats spielst du gewertete Qualifikationsspiele gegen Spieler deiner Division. Sieg 3 Punkte, Unentschieden 1, Niederlage 0. Pro Tag (UTC) zählen bis zu {0} Qualifikationsspiele.
+it	Dal 1° all’ultimo sabato del mese, gioca partite di qualificazione classificate contro giocatori della tua divisione. Vittoria 3 punti, pareggio 1, sconfitta 0. Ogni giorno (UTC) contano fino a {0} qualificazioni.
+pl	Od 1. dnia do ostatniej soboty miesiąca graj rankingowe mecze kwalifikacyjne z graczami swojej dywizji. Wygrana 3 punkty, remis 1, porażka 0. Dziennie (UTC) liczy się do {0} meczów.
+cs	Od 1. dne do poslední soboty v měsíci hrajte hodnocené kvalifikační zápasy proti hráčům své divize. Výhra 3 body, remíza 1, prohra 0. Denně (UTC) se započítá až {0} zápasů.
+#Game error
+ru	Ошибка игры
+uk	Помилка гри
+es	Error del juego
+pt	Erro do jogo
+fr	Erreur de jeu
+de	Spielfehler
+it	Errore di gioco
+pl	Błąd gry
+cs	Chyba hry
+#How championships work
+ru	Как устроены чемпионаты
+uk	Як влаштовані чемпіонати
+es	Cómo funcionan los campeonatos
+pt	Como funcionam os campeonatos
+fr	Fonctionnement des championnats
+de	So funktionieren Meisterschaften
+it	Come funzionano i campionati
+pl	Jak działają mistrzostwa
+cs	Jak fungují mistrovství
+#Leave your private table first.
+ru	Сначала покиньте свой приватный стол.
+uk	Спочатку залиште свій приватний стіл.
+es	Primero sal de tu mesa privada.
+pt	Primeiro saia da sua mesa privada.
+fr	Quittez d’abord votre table privée.
+de	Verlasse zuerst deinen privaten Tisch.
+it	Prima lascia il tuo tavolo privato.
+pl	Najpierw opuść swój prywatny stół.
+cs	Nejdřív opusťte svůj soukromý stůl.
+#Live finals matches
+ru	Финальные матчи в прямом эфире
+uk	Фінальні матчі наживо
+es	Partidos de finales en vivo
+pt	Partidas das finais ao vivo
+fr	Matchs des finales en direct
+de	Finalmatches live
+it	Partite delle finali in diretta
+pl	Mecze finałowe na żywo
+cs	Zápasy finále živě
+#Match awarded
+ru	Победа присуждена
+uk	Перемогу присуджено
+es	Partido adjudicado
+pt	Partida atribuída
+fr	Match attribué
+de	Match zugesprochen
+it	Partita assegnata
+pl	Mecz przyznany
+cs	Zápas přiznán
+#Month
+ru	Месяц
+uk	Місяць
+es	Mes
+pt	Mês
+fr	Mois
+de	Monat
+it	Mese
+pl	Miesiąc
+cs	Měsíc
+#Monthly championships: pause or cancel a championship, remove a cheater, decide or replay a finals match and answer player reports. Every action is logged.
+ru	Ежемесячные чемпионаты: поставить чемпионат на паузу или отменить, убрать читера, решить исход финального матча или назначить переигровку, ответить на жалобы. Каждое действие записывается в журнал.
+uk	Щомісячні чемпіонати: поставити чемпіонат на паузу або скасувати, прибрати шахрая, вирішити фінальний матч або призначити перегравання, відповісти на скарги. Кожна дія записується в журнал.
+es	Campeonatos mensuales: pausa o cancela un campeonato, expulsa a un tramposo, decide o repite un partido de las finales y responde a los reportes. Cada acción queda registrada.
+pt	Campeonatos mensais: pause ou cancele um campeonato, remova um trapaceiro, decida ou repita uma partida das finais e responda às denúncias. Cada ação fica registrada.
+fr	Championnats mensuels : mettre en pause ou annuler un championnat, exclure un tricheur, décider ou rejouer un match des finales et traiter les signalements. Chaque action est journalisée.
+de	Monatliche Meisterschaften: Meisterschaft pausieren oder absagen, Betrüger entfernen, ein Finalmatch entscheiden oder wiederholen und Spielermeldungen bearbeiten. Jede Aktion wird protokolliert.
+it	Campionati mensili: metti in pausa o annulla un campionato, rimuovi un imbroglione, decidi o fai rigiocare una partita delle finali e rispondi alle segnalazioni. Ogni azione viene registrata.
+pl	Comiesięczne mistrzostwa: wstrzymaj lub anuluj mistrzostwa, usuń oszusta, rozstrzygnij lub powtórz mecz finałowy i odpowiadaj na zgłoszenia. Każda akcja jest zapisywana.
+cs	Měsíční mistrovství: pozastavit nebo zrušit mistrovství, vyřadit podvodníka, rozhodnout nebo opakovat zápas finále a vyřizovat hlášení. Každá akce se zaznamená.
+#My championships
+ru	Мои чемпионаты
+uk	Мої чемпіонати
+es	Mis campeonatos
+pt	Meus campeonatos
+fr	Mes championnats
+de	Meine Meisterschaften
+it	I miei campionati
+pl	Moje mistrzostwa
+cs	Moje mistrovství
+#No championship trophies yet.
+ru	Пока нет трофеев чемпионатов.
+uk	Поки немає трофеїв чемпіонатів.
+es	Aún no hay trofeos de campeonato.
+pt	Ainda não há troféus de campeonato.
+fr	Pas encore de trophée de championnat.
+de	Noch keine Meisterschaftstrophäen.
+it	Ancora nessun trofeo di campionato.
+pl	Brak trofeów mistrzostw.
+cs	Zatím žádné trofeje z mistrovství.
+#No championships this month yet.
+ru	В этом месяце чемпионатов пока нет.
+uk	Цього місяця чемпіонатів поки немає.
+es	Todavía no hay campeonatos este mes.
+pt	Ainda não há campeonatos este mês.
+fr	Pas encore de championnat ce mois-ci.
+de	Diesen Monat noch keine Meisterschaften.
+it	Ancora nessun campionato questo mese.
+pl	W tym miesiącu nie ma jeszcze mistrzostw.
+cs	Tento měsíc zatím žádná mistrovství.
+#No final
+ru	Финала нет
+uk	Фіналу немає
+es	Sin final
+pt	Sem final
+fr	Pas de finale
+de	Kein Finale
+it	Nessuna finale
+pl	Brak finału
+cs	Bez finále
+#No finals matches are being played right now. The finals start on {0}.
+ru	Сейчас финальные матчи не идут. Финалы начнутся {0}.
+uk	Зараз фінальні матчі не йдуть. Фінали почнуться {0}.
+es	Ahora no se juega ningún partido de las finales. Las finales empiezan el {0}.
+pt	Nenhuma partida das finais está sendo jogada agora. As finais começam em {0}.
+fr	Aucun match des finales en cours. Les finales commencent le {0}.
+de	Gerade laufen keine Finalmatches. Die Finals beginnen am {0}.
+it	Nessuna partita delle finali in corso. Le finali iniziano il {0}.
+pl	Teraz nie trwają żadne mecze finałowe. Finały zaczynają się {0}.
+cs	Právě se nehrají žádné zápasy finále. Finále začíná {0}.
+#No links, emails or phone numbers.
+ru	Без ссылок, адресов почты и номеров телефонов.
+uk	Без посилань, адрес пошти та номерів телефонів.
+es	Sin enlaces, correos ni teléfonos.
+pt	Sem links, e-mails ou telefones.
+fr	Pas de liens, d’e-mails ni de numéros de téléphone.
+de	Keine Links, E-Mail-Adressen oder Telefonnummern.
+it	Niente link, email o numeri di telefono.
+pl	Bez linków, e-maili i numerów telefonu.
+cs	Žádné odkazy, e-maily ani telefonní čísla.
+#No qualifiers played in this division yet.
+ru	В этом дивизионе ещё не сыграно квалификационных матчей.
+uk	У цьому дивізіоні ще не зіграно кваліфікаційних матчів.
+es	Aún no se han jugado clasificatorias en esta división.
+pt	Ainda não houve qualificatórias nesta divisão.
+fr	Aucune qualification jouée dans cette division pour l’instant.
+de	In dieser Division wurden noch keine Qualifikationsspiele gespielt.
+it	Nessuna qualificazione giocata finora in questa divisione.
+pl	W tej dywizji nie rozegrano jeszcze meczów kwalifikacyjnych.
+cs	V této divizi se zatím nehrály žádné kvalifikační zápasy.
+#Nobody entered this championship yet.
+ru	На этот чемпионат пока никто не записался.
+uk	На цей чемпіонат поки ніхто не записався.
+es	Nadie se ha inscrito todavía en este campeonato.
+pt	Ninguém se inscreveu neste campeonato ainda.
+fr	Personne n’est encore inscrit à ce championnat.
+de	Für diese Meisterschaft hat sich noch niemand angemeldet.
+it	Nessuno si è ancora iscritto a questo campionato.
+pl	Nikt jeszcze nie zapisał się na te mistrzostwa.
+cs	Do tohoto mistrovství se zatím nikdo nepřihlásil.
+#Nobody has entered this month’s championship yet. Be the first!
+ru	На чемпионат этого месяца пока никто не записался. Будьте первым!
+uk	На чемпіонат цього місяця поки ніхто не записався. Будьте першим!
+es	Nadie se ha inscrito aún en el campeonato de este mes. ¡Sé el primero!
+pt	Ninguém se inscreveu ainda no campeonato deste mês. Seja o primeiro!
+fr	Personne n’est encore inscrit au championnat du mois. Soyez le premier !
+de	Für die Meisterschaft dieses Monats hat sich noch niemand angemeldet. Sei der Erste!
+it	Nessuno si è ancora iscritto al campionato di questo mese. Sii il primo!
+pl	Nikt jeszcze nie zapisał się na mistrzostwa w tym miesiącu. Bądź pierwszy!
+cs	Do mistrovství tohoto měsíce se zatím nikdo nepřihlásil. Buďte první!
+#Not counted · daily limit
+ru	Не засчитано · дневной лимит
+uk	Не зараховано · денний ліміт
+es	No cuenta · límite diario
+pt	Não conta · limite diário
+fr	Non compté · limite quotidienne
+de	Nicht gewertet · Tageslimit
+it	Non conteggiata · limite giornaliero
+pl	Nie liczy się · limit dzienny
+cs	Nezapočítáno · denní limit
+#Not counted · qualification closed
+ru	Не засчитано · квалификация закрыта
+uk	Не зараховано · кваліфікацію закрито
+es	No cuenta · clasificación cerrada
+pt	Não conta · qualificação encerrada
+fr	Non compté · qualification terminée
+de	Nicht gewertet · Qualifikation beendet
+it	Non conteggiata · qualificazione chiusa
+pl	Nie liczy się · kwalifikacje zamknięte
+cs	Nezapočítáno · kvalifikace uzavřena
+#Not counted · same opponent limit
+ru	Не засчитано · лимит игр с одним соперником
+uk	Не зараховано · ліміт ігор з одним суперником
+es	No cuenta · límite con el mismo rival
+pt	Não conta · limite com o mesmo adversário
+fr	Non compté · limite contre le même adversaire
+de	Nicht gewertet · Limit gegen denselben Gegner
+it	Non conteggiata · limite con lo stesso avversario
+pl	Nie liczy się · limit gier z tym samym rywalem
+cs	Nezapočítáno · limit proti stejnému soupeři
+#Not paused.
+ru	Не на паузе.
+uk	Не на паузі.
+es	No está en pausa.
+pt	Não está em pausa.
+fr	Pas en pause.
+de	Nicht pausiert.
+it	Non in pausa.
+pl	Nie jest wstrzymane.
+cs	Není pozastaveno.
+#Note for the log (optional)
+ru	Заметка для журнала (необязательно)
+uk	Примітка для журналу (необов’язково)
+es	Nota para el registro (opcional)
+pt	Nota para o registro (opcional)
+fr	Note pour le journal (facultatif)
+de	Notiz für das Protokoll (optional)
+it	Nota per il registro (facoltativa)
+pl	Notatka do dziennika (opcjonalnie)
+cs	Poznámka do protokolu (nepovinné)
+#Only qualified players can check in.
+ru	Подтвердить участие могут только прошедшие квалификацию.
+uk	Підтвердити участь можуть лише гравці, що пройшли кваліфікацію.
+es	Solo los jugadores clasificados pueden registrarse.
+pt	Só jogadores classificados podem fazer check-in.
+fr	Seuls les joueurs qualifiés peuvent s’enregistrer.
+de	Nur qualifizierte Spieler können einchecken.
+it	Solo i giocatori qualificati possono fare il check-in.
+pl	Udział mogą potwierdzić tylko zakwalifikowani gracze.
+cs	Účast mohou potvrdit jen kvalifikovaní hráči.
+#Only running finals matches can be decided.
+ru	Решить можно только идущий финальный матч.
+uk	Вирішити можна лише фінальний матч, що триває.
+es	Solo se pueden decidir partidos de finales en curso.
+pt	Só partidas das finais em andamento podem ser decididas.
+fr	Seuls les matchs des finales en cours peuvent être décidés.
+de	Nur laufende Finalmatches können entschieden werden.
+it	Si possono decidere solo partite delle finali in corso.
+pl	Rozstrzygnąć można tylko trwające mecze finałowe.
+cs	Rozhodnout lze jen probíhající zápasy finále.
+#Open Arena first.
+ru	Сначала откройте Арену.
+uk	Спочатку відкрийте Арену.
+es	Primero abre la Arena.
+pt	Primeiro abra a Arena.
+fr	Ouvrez d’abord l’Arène.
+de	Öffne zuerst die Arena.
+it	Prima apri l’Arena.
+pl	Najpierw otwórz Arenę.
+cs	Nejdřív otevřete Arénu.
+#Open Live
+ru	Открыть «Live»
+uk	Відкрити «Live»
+es	Abrir En vivo
+pt	Abrir Ao vivo
+fr	Ouvrir En direct
+de	Live öffnen
+it	Apri Live
+pl	Otwórz Na żywo
+cs	Otevřít Živě
+#Open inventory
+ru	Открыть инвентарь
+uk	Відкрити інвентар
+es	Abrir inventario
+pt	Abrir inventário
+fr	Ouvrir l’inventaire
+de	Inventar öffnen
+it	Apri inventario
+pl	Otwórz ekwipunek
+cs	Otevřít inventář
+#Past champions
+ru	Прошлые чемпионы
+uk	Минулі чемпіони
+es	Campeones anteriores
+pt	Campeões anteriores
+fr	Anciens champions
+de	Frühere Champions
+it	Campioni passati
+pl	Dawni mistrzowie
+cs	Minulí šampioni
+#Play at least 5 Arena matches before entering a championship.
+ru	Сыграйте хотя бы 5 матчей на Арене, прежде чем записываться на чемпионат.
+uk	Зіграйте щонайменше 5 матчів на Арені, перш ніж записуватися на чемпіонат.
+es	Juega al menos 5 partidas en la Arena antes de inscribirte en un campeonato.
+pt	Jogue pelo menos 5 partidas na Arena antes de entrar em um campeonato.
+fr	Jouez au moins 5 matchs d’Arène avant de vous inscrire à un championnat.
+de	Spiele mindestens 5 Arena-Matches, bevor du dich für eine Meisterschaft anmeldest.
+it	Gioca almeno 5 partite dell’Arena prima di iscriverti a un campionato.
+pl	Rozegraj co najmniej 5 meczów na Arenie, zanim zapiszesz się na mistrzostwa.
+cs	Než se přihlásíte do mistrovství, odehrajte alespoň 5 zápasů v Aréně.
+#Play in a final
+ru	Сыграть в финале
+uk	Зіграти у фіналі
+es	Jugar una final
+pt	Jogar uma final
+fr	Jouer une finale
+de	In einem Finale spielen
+it	Giocare una finale
+pl	Zagraj w finale
+cs	Zahrát si finále
+#Player reports
+ru	Жалобы игроков
+uk	Скарги гравців
+es	Reportes de jugadores
+pt	Denúncias de jogadores
+fr	Signalements des joueurs
+de	Spielermeldungen
+it	Segnalazioni dei giocatori
+pl	Zgłoszenia graczy
+cs	Hlášení hráčů
+#Player tag to disqualify (12 characters, from their profile)
+ru	Тег игрока для дисквалификации (12 символов, из профиля)
+uk	Тег гравця для дискваліфікації (12 символів, з профілю)
+es	Etiqueta del jugador a descalificar (12 caracteres, de su perfil)
+pt	Tag do jogador a desclassificar (12 caracteres, do perfil)
+fr	Identifiant du joueur à disqualifier (12 caractères, depuis son profil)
+de	Spieler-Tag zum Disqualifizieren (12 Zeichen, aus dem Profil)
+it	Tag del giocatore da squalificare (12 caratteri, dal profilo)
+pl	Tag gracza do dyskwalifikacji (12 znaków, z profilu)
+cs	Štítek hráče k diskvalifikaci (12 znaků, z profilu)
+#Prize paid
+ru	Приз выплачен
+uk	Приз виплачено
+es	Premio pagado
+pt	Prêmio pago
+fr	Prix versé
+de	Preis ausgezahlt
+it	Premio pagato
+pl	Nagroda wypłacona
+cs	Cena vyplacena
+#Qualification closed
+ru	Квалификация закрыта
+uk	Кваліфікацію закрито
+es	Clasificación cerrada
+pt	Qualificação encerrada
+fr	Qualification terminée
+de	Qualifikation beendet
+it	Qualificazione chiusa
+pl	Kwalifikacje zamknięte
+cs	Kvalifikace uzavřena
+#Qualification for this championship has closed.
+ru	Квалификация этого чемпионата закрыта.
+uk	Кваліфікацію цього чемпіонату закрито.
+es	La clasificación de este campeonato ha cerrado.
+pt	A qualificação deste campeonato foi encerrada.
+fr	La qualification de ce championnat est terminée.
+de	Die Qualifikation für diese Meisterschaft ist beendet.
+it	La qualificazione per questo campionato è chiusa.
+pl	Kwalifikacje do tych mistrzostw są zamknięte.
+cs	Kvalifikace do tohoto mistrovství je uzavřena.
+#Qualification line · top {0}
+ru	Линия выхода в финал · топ-{0}
+uk	Лінія виходу у фінал · топ-{0}
+es	Línea de clasificación · top {0}
+pt	Linha de classificação · top {0}
+fr	Ligne de qualification · top {0}
+de	Qualifikationslinie · Top {0}
+it	Linea di qualificazione · top {0}
+pl	Linia kwalifikacji · top {0}
+cs	Hranice postupu · top {0}
+#Qualified players check in from {0}. The bracket is seeded from the check-ins when the finals start at {1}.
+ru	Прошедшие квалификацию подтверждают участие с {0}. Сетка составляется из подтвердивших, когда финалы начинаются в {1}.
+uk	Гравці, що пройшли кваліфікацію, підтверджують участь з {0}. Сітку складають із тих, хто підтвердив, коли фінали починаються о {1}.
+es	Los clasificados se registran desde las {0}. El cuadro se siembra con los registrados cuando las finales empiezan a las {1}.
+pt	Os classificados fazem check-in a partir de {0}. A chave é montada com quem fez check-in quando as finais começam às {1}.
+fr	Les qualifiés s’enregistrent à partir de {0}. Le tableau est établi avec les inscrits quand les finales commencent à {1}.
+de	Qualifizierte Spieler checken ab {0} ein. Der Turnierbaum wird aus den Check-ins gesetzt, wenn die Finals um {1} beginnen.
+it	I qualificati fanno il check-in dalle {0}. Il tabellone viene composto con chi ha fatto il check-in quando le finali iniziano alle {1}.
+pl	Zakwalifikowani potwierdzają udział od {0}. Drabinka powstaje z potwierdzonych graczy, gdy finały ruszają o {1}.
+cs	Kvalifikovaní hráči potvrzují účast od {0}. Pavouk se nasadí z potvrzených hráčů, když finále začne v {1}.
+#Qualifier
+ru	Квалификация
+uk	Кваліфікація
+es	Clasificatoria
+pt	Qualificatória
+fr	Qualification
+de	Qualifikation
+it	Qualificazione
+pl	Kwalifikacje
+cs	Kvalifikace
+#Qualifier matches are listed in Arena › Live with the same delay.
+ru	Квалификационные матчи показаны в Арена › Live с той же задержкой.
+uk	Кваліфікаційні матчі показано в Арена › Live з тією ж затримкою.
+es	Las clasificatorias aparecen en Arena › En vivo con el mismo retraso.
+pt	As qualificatórias aparecem em Arena › Ao vivo com o mesmo atraso.
+fr	Les matchs de qualification sont listés dans Arène › En direct avec le même délai.
+de	Qualifikationsspiele stehen unter Arena › Live mit derselben Verzögerung.
+it	Le partite di qualificazione sono in Arena › Live con lo stesso ritardo.
+pl	Mecze kwalifikacyjne są w Arena › Na żywo z tym samym opóźnieniem.
+cs	Kvalifikační zápasy najdete v Aréna › Živě se stejným zpožděním.
+#Quarterfinal
+ru	Четвертьфинал
+uk	Чвертьфінал
+es	Cuartos de final
+pt	Quartas de final
+fr	Quart de finale
+de	Viertelfinale
+it	Quarti di finale
+pl	Ćwierćfinał
+cs	Čtvrtfinále
+#Reach the finals
+ru	Выйти в финалы
+uk	Вийти у фінали
+es	Llegar a las finales
+pt	Chegar às finais
+fr	Atteindre les finales
+de	Die Finals erreichen
+it	Raggiungere le finali
+pl	Awansuj do finałów
+cs	Postoupit do finále
+#Reach the semifinals
+ru	Выйти в полуфинал
+uk	Вийти у півфінал
+es	Llegar a semifinales
+pt	Chegar às semifinais
+fr	Atteindre les demi-finales
+de	Das Halbfinale erreichen
+it	Raggiungere le semifinali
+pl	Awansuj do półfinału
+cs	Postoupit do semifinále
+#Reach the top 3 of a monthly championship to put a trophy here.
+ru	Войдите в тройку лучших ежемесячного чемпионата, чтобы поставить сюда трофей.
+uk	Увійдіть у трійку найкращих щомісячного чемпіонату, щоб поставити сюди трофей.
+es	Llega al top 3 de un campeonato mensual para poner un trofeo aquí.
+pt	Chegue ao top 3 de um campeonato mensal para colocar um troféu aqui.
+fr	Terminez dans le top 3 d’un championnat mensuel pour placer un trophée ici.
+de	Erreiche die Top 3 einer Monatsmeisterschaft, um hier eine Trophäe aufzustellen.
+it	Arriva tra i primi 3 di un campionato mensile per mettere qui un trofeo.
+pl	Zajmij miejsce w top 3 comiesięcznych mistrzostw, aby postawić tu trofeum.
+cs	Umístěte se v top 3 měsíčního mistrovství a postavte sem trofej.
+#Reason (shown in the log)
+ru	Причина (видна в журнале)
+uk	Причина (видно в журналі)
+es	Motivo (se muestra en el registro)
+pt	Motivo (aparece no registro)
+fr	Raison (affichée dans le journal)
+de	Grund (im Protokoll sichtbar)
+it	Motivo (mostrato nel registro)
+pl	Powód (widoczny w dzienniku)
+cs	Důvod (zobrazí se v protokolu)
+#Referee decision
+ru	Решение судьи
+uk	Рішення судді
+es	Decisión arbitral
+pt	Decisão do árbitro
+fr	Décision arbitrale
+de	Schiedsrichterentscheidung
+it	Decisione arbitrale
+pl	Decyzja sędziego
+cs	Rozhodnutí rozhodčího
+#Replay ordered by the referee
+ru	Судья назначил переигровку
+uk	Суддя призначив перегравання
+es	Repetición ordenada por el árbitro
+pt	Repetição ordenada pelo árbitro
+fr	Match à rejouer sur décision de l’arbitre
+de	Wiederholung vom Schiedsrichter angeordnet
+it	Ripetizione decisa dall’arbitro
+pl	Powtórka zarządzona przez sędziego
+cs	Opakování nařízené rozhodčím
+#Report a problem
+ru	Сообщить о проблеме
+uk	Повідомити про проблему
+es	Reportar un problema
+pt	Denunciar um problema
+fr	Signaler un problème
+de	Problem melden
+it	Segnala un problema
+pl	Zgłoś problem
+cs	Nahlásit problém
+#Report a problem with my match
+ru	Сообщить о проблеме в моём матче
+uk	Повідомити про проблему в моєму матчі
+es	Reportar un problema con mi partido
+pt	Denunciar um problema na minha partida
+fr	Signaler un problème dans mon match
+de	Problem mit meinem Match melden
+it	Segnala un problema nella mia partita
+pl	Zgłoś problem z moim meczem
+cs	Nahlásit problém s mým zápasem
+#Report closed
+ru	Жалоба закрыта
+uk	Скаргу закрито
+es	Reporte cerrado
+pt	Denúncia encerrada
+fr	Signalement clos
+de	Meldung geschlossen
+it	Segnalazione chiusa
+pl	Zgłoszenie zamknięte
+cs	Hlášení uzavřeno
+#Reports are open for 24 hours after a match.
+ru	Пожаловаться можно в течение 24 часов после матча.
+uk	Поскаржитися можна протягом 24 годин після матчу.
+es	Se puede reportar durante 24 horas después de un partido.
+pt	As denúncias ficam abertas por 24 horas após a partida.
+fr	Les signalements sont ouverts 24 heures après un match.
+de	Meldungen sind bis 24 Stunden nach einem Match möglich.
+it	Le segnalazioni restano aperte per 24 ore dopo una partita.
+pl	Zgłoszenia są otwarte przez 24 godziny po meczu.
+cs	Hlášení lze podat do 24 hodin po zápase.
+#Round of 16
+ru	1/8 финала
+uk	1/8 фіналу
+es	Octavos de final
+pt	Oitavas de final
+fr	Huitièmes de finale
+de	Achtelfinale
+it	Ottavi di finale
+pl	1/8 finału
+cs	Osmifinále
+#Spectators see each table {0} seconds late and never see anyone’s cards. Players can’t watch their own match, and spectator chat is closed during finals matches.
+ru	Зрители видят каждый стол с задержкой {0} секунд и никогда не видят чужих карт. Игроки не могут смотреть свой матч, а чат зрителей во время финальных матчей закрыт.
+uk	Глядачі бачать кожен стіл із затримкою {0} секунд і ніколи не бачать чужих карт. Гравці не можуть дивитися свій матч, а чат глядачів під час фінальних матчів закрито.
+es	Los espectadores ven cada mesa con {0} segundos de retraso y nunca ven las cartas de nadie. Los jugadores no pueden ver su propio partido y el chat de espectadores se cierra durante las finales.
+pt	Os espectadores veem cada mesa com {0} segundos de atraso e nunca veem as cartas de ninguém. Os jogadores não podem assistir à própria partida, e o chat dos espectadores fica fechado nas finais.
+fr	Les spectateurs voient chaque table avec {0} secondes de retard et ne voient jamais les cartes de personne. Les joueurs ne peuvent pas regarder leur propre match, et le chat des spectateurs est fermé pendant les finales.
+de	Zuschauer sehen jeden Tisch mit {0} Sekunden Verzögerung und nie die Karten anderer. Spieler können ihr eigenes Match nicht ansehen, und der Zuschauerchat ist während der Finalmatches geschlossen.
+it	Gli spettatori vedono ogni tavolo con {0} secondi di ritardo e non vedono mai le carte di nessuno. I giocatori non possono guardare la propria partita e la chat degli spettatori è chiusa durante le finali.
+pl	Widzowie oglądają każdy stół z opóźnieniem {0} sekund i nigdy nie widzą niczyich kart. Gracze nie mogą oglądać własnego meczu, a czat widzów jest zamknięty podczas meczów finałowych.
+cs	Diváci vidí každý stůl se zpožděním {0} sekund a nikdy nevidí ničí karty. Hráči nemohou sledovat vlastní zápas a chat diváků je během zápasů finále zavřený.
+#Swipe sideways to see every round. A player who doesn’t make a first move within 5 minutes loses the match.
+ru	Листайте вбок, чтобы увидеть все раунды. Игрок, не сделавший первый ход за 5 минут, проигрывает матч.
+uk	Гортайте вбік, щоб побачити всі раунди. Гравець, який не зробив перший хід за 5 хвилин, програє матч.
+es	Desliza hacia los lados para ver todas las rondas. Quien no haga su primer movimiento en 5 minutos pierde el partido.
+pt	Deslize para os lados para ver todas as rodadas. Quem não fizer a primeira jogada em 5 minutos perde a partida.
+fr	Faites glisser sur le côté pour voir tous les tours. Un joueur qui ne joue pas son premier coup dans les 5 minutes perd le match.
+de	Wische seitwärts, um alle Runden zu sehen. Wer nicht innerhalb von 5 Minuten den ersten Zug macht, verliert das Match.
+it	Scorri di lato per vedere tutti i turni. Chi non fa la prima mossa entro 5 minuti perde la partita.
+pl	Przesuń w bok, aby zobaczyć wszystkie rundy. Gracz, który nie wykona pierwszego ruchu w ciągu 5 minut, przegrywa mecz.
+cs	Posuňte do strany a uvidíte všechna kola. Hráč, který do 5 minut neudělá první tah, zápas prohrává.
+#Thank you. A referee will look at it.
+ru	Спасибо. Судья рассмотрит это.
+uk	Дякуємо. Суддя це розгляне.
+es	Gracias. Un árbitro lo revisará.
+pt	Obrigado. Um árbitro vai analisar.
+fr	Merci. Un arbitre va l’examiner.
+de	Danke. Ein Schiedsrichter sieht es sich an.
+it	Grazie. Un arbitro la esaminerà.
+pl	Dziękujemy. Sędzia to sprawdzi.
+cs	Děkujeme. Rozhodčí se na to podívá.
+#The championship server could not save this. Try again.
+ru	Сервер чемпионата не смог это сохранить. Попробуйте ещё раз.
+uk	Сервер чемпіонату не зміг це зберегти. Спробуйте ще раз.
+es	El servidor del campeonato no pudo guardarlo. Inténtalo de nuevo.
+pt	O servidor do campeonato não conseguiu salvar. Tente de novo.
+fr	Le serveur du championnat n’a pas pu l’enregistrer. Réessayez.
+de	Der Meisterschaftsserver konnte das nicht speichern. Versuche es erneut.
+it	Il server del campionato non è riuscito a salvare. Riprova.
+pl	Serwer mistrzostw nie mógł tego zapisać. Spróbuj ponownie.
+cs	Server mistrovství to nedokázal uložit. Zkuste to znovu.
+#The finals are over. See the champions and replays of the results in the bracket.
+ru	Финалы завершены. Чемпионов и результаты смотрите в сетке.
+uk	Фінали завершено. Чемпіонів і результати дивіться в сітці.
+es	Las finales han terminado. Consulta los campeones y los resultados en el cuadro.
+pt	As finais terminaram. Veja os campeões e os resultados na chave.
+fr	Les finales sont terminées. Retrouvez les champions et les résultats dans le tableau.
+de	Die Finals sind vorbei. Champions und Ergebnisse findest du im Turnierbaum.
+it	Le finali sono finite. Guarda i campioni e i risultati nel tabellone.
+pl	Finały zakończone. Mistrzów i wyniki zobaczysz w drabince.
+cs	Finále skončilo. Šampiony a výsledky najdete v pavouku.
+#The first champions will be crowned on {0}.
+ru	Первые чемпионы будут коронованы {0}.
+uk	Перших чемпіонів буде короновано {0}.
+es	Los primeros campeones se coronarán el {0}.
+pt	Os primeiros campeões serão coroados em {0}.
+fr	Les premiers champions seront couronnés le {0}.
+de	Die ersten Champions werden am {0} gekrönt.
+it	I primi campioni saranno incoronati il {0}.
+pl	Pierwsi mistrzowie zostaną koronowani {0}.
+cs	První šampioni budou korunováni {0}.
+#The server checks every move and decides every result. Referees can pause a championship, replay or award a match and remove cheaters. Report a problem from the bracket or the match screen.
+ru	Сервер проверяет каждый ход и определяет каждый результат. Судьи могут поставить чемпионат на паузу, назначить переигровку или присудить победу и убрать читеров. Сообщить о проблеме можно из сетки или с экрана матча.
+uk	Сервер перевіряє кожен хід і визначає кожен результат. Судді можуть поставити чемпіонат на паузу, призначити перегравання чи присудити перемогу та прибрати шахраїв. Повідомити про проблему можна із сітки або з екрана матчу.
+es	El servidor comprueba cada movimiento y decide cada resultado. Los árbitros pueden pausar un campeonato, repetir o adjudicar un partido y expulsar a los tramposos. Reporta un problema desde el cuadro o la pantalla del partido.
+pt	O servidor verifica cada jogada e decide cada resultado. Os árbitros podem pausar um campeonato, repetir ou atribuir uma partida e remover trapaceiros. Denuncie um problema pela chave ou pela tela da partida.
+fr	Le serveur vérifie chaque coup et décide de chaque résultat. Les arbitres peuvent mettre un championnat en pause, faire rejouer ou attribuer un match et exclure les tricheurs. Signalez un problème depuis le tableau ou l’écran du match.
+de	Der Server prüft jeden Zug und entscheidet jedes Ergebnis. Schiedsrichter können eine Meisterschaft pausieren, ein Match wiederholen oder zusprechen und Betrüger entfernen. Melde ein Problem im Turnierbaum oder auf dem Match-Bildschirm.
+it	Il server controlla ogni mossa e decide ogni risultato. Gli arbitri possono mettere in pausa un campionato, far rigiocare o assegnare una partita e rimuovere gli imbroglioni. Segnala un problema dal tabellone o dalla schermata della partita.
+pl	Serwer sprawdza każdy ruch i ustala każdy wynik. Sędziowie mogą wstrzymać mistrzostwa, powtórzyć lub przyznać mecz i usunąć oszustów. Zgłoś problem z drabinki lub ekranu meczu.
+cs	Server kontroluje každý tah a rozhoduje o každém výsledku. Rozhodčí mohou mistrovství pozastavit, zápas nechat opakovat nebo přiznat a vyřadit podvodníky. Problém nahlaste z pavouka nebo z obrazovky zápasu.
+#This championship is over.
+ru	Этот чемпионат завершён.
+uk	Цей чемпіонат завершено.
+es	Este campeonato ha terminado.
+pt	Este campeonato terminou.
+fr	Ce championnat est terminé.
+de	Diese Meisterschaft ist vorbei.
+it	Questo campionato è finito.
+pl	Te mistrzostwa się zakończyły.
+cs	Toto mistrovství skončilo.
+#This championship is paused. Try again later.
+ru	Этот чемпионат на паузе. Попробуйте позже.
+uk	Цей чемпіонат на паузі. Спробуйте пізніше.
+es	Este campeonato está en pausa. Inténtalo más tarde.
+pt	Este campeonato está em pausa. Tente mais tarde.
+fr	Ce championnat est en pause. Réessayez plus tard.
+de	Diese Meisterschaft ist pausiert. Versuche es später erneut.
+it	Questo campionato è in pausa. Riprova più tardi.
+pl	Te mistrzostwa są wstrzymane. Spróbuj później.
+cs	Toto mistrovství je pozastaveno. Zkuste to později.
+#This championship was cancelled.
+ru	Этот чемпионат отменён.
+uk	Цей чемпіонат скасовано.
+es	Este campeonato fue cancelado.
+pt	Este campeonato foi cancelado.
+fr	Ce championnat a été annulé.
+de	Diese Meisterschaft wurde abgesagt.
+it	Questo campionato è stato annullato.
+pl	Te mistrzostwa zostały anulowane.
+cs	Toto mistrovství bylo zrušeno.
+#This match is already decided.
+ru	Этот матч уже решён.
+uk	Цей матч уже вирішено.
+es	Este partido ya está decidido.
+pt	Esta partida já está decidida.
+fr	Ce match est déjà décidé.
+de	Dieses Match ist bereits entschieden.
+it	Questa partita è già decisa.
+pl	Ten mecz jest już rozstrzygnięty.
+cs	Tento zápas je už rozhodnut.
+#This player did not enter this championship.
+ru	Этот игрок не участвует в этом чемпионате.
+uk	Цей гравець не бере участі в цьому чемпіонаті.
+es	Este jugador no se inscribió en este campeonato.
+pt	Este jogador não se inscreveu neste campeonato.
+fr	Ce joueur n’est pas inscrit à ce championnat.
+de	Dieser Spieler nimmt an dieser Meisterschaft nicht teil.
+it	Questo giocatore non è iscritto a questo campionato.
+pl	Ten gracz nie bierze udziału w tych mistrzostwach.
+cs	Tento hráč se do mistrovství nepřihlásil.
+#This report is already closed.
+ru	Эта жалоба уже закрыта.
+uk	Цю скаргу вже закрито.
+es	Este reporte ya está cerrado.
+pt	Esta denúncia já foi encerrada.
+fr	Ce signalement est déjà clos.
+de	Diese Meldung ist bereits geschlossen.
+it	Questa segnalazione è già chiusa.
+pl	To zgłoszenie jest już zamknięte.
+cs	Toto hlášení je už uzavřené.
+#To be decided
+ru	Определится позже
+uk	Визначиться пізніше
+es	Por decidir
+pt	A definir
+fr	À déterminer
+de	Noch offen
+it	Da decidere
+pl	Do ustalenia
+cs	Bude určeno
+#Too many abandoned qualifiers today. Come back tomorrow.
+ru	Сегодня слишком много брошенных квалификационных матчей. Возвращайтесь завтра.
+uk	Сьогодні забагато покинутих кваліфікаційних матчів. Повертайтеся завтра.
+es	Hoy has abandonado demasiadas clasificatorias. Vuelve mañana.
+pt	Muitas qualificatórias abandonadas hoje. Volte amanhã.
+fr	Trop de qualifications abandonnées aujourd’hui. Revenez demain.
+de	Heute zu viele abgebrochene Qualifikationsspiele. Komm morgen wieder.
+it	Troppe qualificazioni abbandonate oggi. Torna domani.
+pl	Za dużo porzuconych meczów kwalifikacyjnych dzisiaj. Wróć jutro.
+cs	Dnes příliš mnoho opuštěných kvalifikačních zápasů. Vraťte se zítra.
+#Too many requests. Wait a minute.
+ru	Слишком много запросов. Подождите минуту.
+uk	Забагато запитів. Зачекайте хвилину.
+es	Demasiadas solicitudes. Espera un minuto.
+pt	Muitas solicitações. Aguarde um minuto.
+fr	Trop de requêtes. Patientez une minute.
+de	Zu viele Anfragen. Warte eine Minute.
+it	Troppe richieste. Attendi un minuto.
+pl	Za dużo żądań. Poczekaj minutę.
+cs	Příliš mnoho požadavků. Počkejte minutu.
+#Top 16
+ru	Топ-16
+uk	Топ-16
+es	Top 16
+pt	Top 16
+fr	Top 16
+de	Top 16
+it	Top 16
+pl	Top 16
+cs	Top 16
+#What happened?
+ru	Что случилось?
+uk	Що сталося?
+es	¿Qué pasó?
+pt	O que aconteceu?
+fr	Que s’est-il passé ?
+de	Was ist passiert?
+it	Cosa è successo?
+pl	Co się stało?
+cs	Co se stalo?
+#Why is the championship cancelled? Players see this.
+ru	Почему чемпионат отменён? Игроки увидят это.
+uk	Чому чемпіонат скасовано? Гравці побачать це.
+es	¿Por qué se cancela el campeonato? Los jugadores lo verán.
+pt	Por que o campeonato foi cancelado? Os jogadores verão isto.
+fr	Pourquoi le championnat est-il annulé ? Les joueurs le verront.
+de	Warum wird die Meisterschaft abgesagt? Spieler sehen das.
+it	Perché il campionato è annullato? I giocatori lo vedranno.
+pl	Dlaczego mistrzostwa są anulowane? Gracze to zobaczą.
+cs	Proč je mistrovství zrušeno? Hráči to uvidí.
+#Why is the championship paused? Players see this.
+ru	Почему чемпионат на паузе? Игроки увидят это.
+uk	Чому чемпіонат на паузі? Гравці побачать це.
+es	¿Por qué se pausa el campeonato? Los jugadores lo verán.
+pt	Por que o campeonato está em pausa? Os jogadores verão isto.
+fr	Pourquoi le championnat est-il en pause ? Les joueurs le verront.
+de	Warum ist die Meisterschaft pausiert? Spieler sehen das.
+it	Perché il campionato è in pausa? I giocatori lo vedranno.
+pl	Dlaczego mistrzostwa są wstrzymane? Gracze to zobaczą.
+cs	Proč je mistrovství pozastaveno? Hráči to uvidí.
+#Win 3 · draw 1 · loss 0. At least {0} counted qualifiers to be ranked for the finals.
+ru	Победа 3 · ничья 1 · поражение 0. Для места в финальном рейтинге нужно засчитанных матчей: {0}.
+uk	Перемога 3 · нічия 1 · поразка 0. Для місця у фінальному рейтингу потрібно зарахованих матчів: {0}.
+es	Victoria 3 · empate 1 · derrota 0. Se necesitan al menos {0} clasificatorias válidas para entrar en la clasificación de las finales.
+pt	Vitória 3 · empate 1 · derrota 0. São necessárias pelo menos {0} qualificatórias válidas para entrar no ranking das finais.
+fr	Victoire 3 · égalité 1 · défaite 0. Au moins {0} qualifications comptées pour être classé pour les finales.
+de	Sieg 3 · Unentschieden 1 · Niederlage 0. Mindestens {0} gewertete Qualifikationsspiele für die Finalwertung.
+it	Vittoria 3 · pareggio 1 · sconfitta 0. Servono almeno {0} qualificazioni valide per entrare nella classifica delle finali.
+pl	Wygrana 3 · remis 1 · porażka 0. Do rankingu finałowego potrzeba co najmniej {0} zaliczonych meczów.
+cs	Výhra 3 · remíza 1 · prohra 0. Pro zařazení do finále je potřeba alespoň {0} započítaných zápasů.
+#Win the Bronze division
+ru	Выиграть Бронзовый дивизион
+uk	Виграти Бронзовий дивізіон
+es	Gana la división Bronce
+pt	Vença a divisão Bronze
+fr	Gagner la division Bronze
+de	Die Bronze-Division gewinnen
+it	Vinci la divisione Bronzo
+pl	Wygraj dywizję Brązową
+cs	Vyhrát Bronzovou divizi
+#Win the Silver division
+ru	Выиграть Серебряный дивизион
+uk	Виграти Срібний дивізіон
+es	Gana la división Plata
+pt	Vença a divisão Prata
+fr	Gagner la division Argent
+de	Die Silber-Division gewinnen
+it	Vinci la divisione Argento
+pl	Wygraj dywizję Srebrną
+cs	Vyhrát Stříbrnou divizi
+#Win the Gold division
+ru	Выиграть Золотой дивизион
+uk	Виграти Золотий дивізіон
+es	Gana la división Oro
+pt	Vença a divisão Ouro
+fr	Gagner la division Or
+de	Die Gold-Division gewinnen
+it	Vinci la divisione Oro
+pl	Wygraj dywizję Złotą
+cs	Vyhrát Zlatou divizi
+#Win the Champion division
+ru	Выиграть дивизион Чемпион
+uk	Виграти дивізіон Чемпіон
+es	Gana la división Campeón
+pt	Vença a divisão Campeão
+fr	Gagner la division Champion
+de	Die Champion-Division gewinnen
+it	Vinci la divisione Campione
+pl	Wygraj dywizję Mistrzowską
+cs	Vyhrát divizi Šampion
+#You already reported this match. A referee will look at it.
+ru	Вы уже пожаловались на этот матч. Судья рассмотрит жалобу.
+uk	Ви вже поскаржилися на цей матч. Суддя розгляне скаргу.
+es	Ya reportaste este partido. Un árbitro lo revisará.
+pt	Você já denunciou esta partida. Um árbitro vai analisar.
+fr	Vous avez déjà signalé ce match. Un arbitre va l’examiner.
+de	Du hast dieses Match bereits gemeldet. Ein Schiedsrichter sieht es sich an.
+it	Hai già segnalato questa partita. Un arbitro la esaminerà.
+pl	Już zgłosiłeś ten mecz. Sędzia go sprawdzi.
+cs	Tento zápas jste už nahlásili. Rozhodčí se na něj podívá.
+#You can only report your own championship matches.
+ru	Пожаловаться можно только на свои матчи чемпионата.
+uk	Поскаржитися можна лише на свої матчі чемпіонату.
+es	Solo puedes reportar tus propios partidos de campeonato.
+pt	Você só pode denunciar suas próprias partidas do campeonato.
+fr	Vous ne pouvez signaler que vos propres matchs de championnat.
+de	Du kannst nur deine eigenen Meisterschaftsmatches melden.
+it	Puoi segnalare solo le tue partite di campionato.
+pl	Możesz zgłaszać tylko własne mecze mistrzostw.
+cs	Nahlásit můžete jen své vlastní zápasy mistrovství.
+#You can’t watch a championship match you are playing in.
+ru	Нельзя смотреть матч чемпионата, в котором вы играете.
+uk	Не можна дивитися матч чемпіонату, в якому ви граєте.
+es	No puedes ver un partido de campeonato en el que juegas.
+pt	Você não pode assistir a uma partida do campeonato em que está jogando.
+fr	Vous ne pouvez pas regarder un match de championnat auquel vous participez.
+de	Du kannst kein Meisterschaftsmatch ansehen, in dem du selbst spielst.
+it	Non puoi guardare una partita di campionato in cui stai giocando.
+pl	Nie możesz oglądać meczu mistrzostw, w którym grasz.
+cs	Nemůžete sledovat zápas mistrovství, ve kterém hrajete.
+#You go through
+ru	Вы проходите дальше
+uk	Ви проходите далі
+es	Pasas a la siguiente ronda
+pt	Você avança
+fr	Vous êtes qualifié
+de	Du bist weiter
+it	Passi il turno
+pl	Przechodzisz dalej
+cs	Postupujete
+#You played all 8 counted qualifiers today. Come back tomorrow.
+ru	Сегодня вы сыграли все 8 засчитываемых матчей. Возвращайтесь завтра.
+uk	Сьогодні ви зіграли всі 8 зараховуваних матчів. Повертайтеся завтра.
+es	Hoy jugaste las 8 clasificatorias válidas. Vuelve mañana.
+pt	Você jogou as 8 qualificatórias válidas de hoje. Volte amanhã.
+fr	Vous avez joué vos 8 qualifications comptées du jour. Revenez demain.
+de	Du hast heute alle 8 gewerteten Qualifikationsspiele gespielt. Komm morgen wieder.
+it	Oggi hai giocato tutte le 8 qualificazioni valide. Torna domani.
+pl	Rozegrałeś dziś wszystkie 8 zaliczanych meczów. Wróć jutro.
+cs	Dnes jste odehráli všech 8 započítaných zápasů. Vraťte se zítra.
+#You sent a report a moment ago. Wait a minute.
+ru	Вы только что отправили жалобу. Подождите минуту.
+uk	Ви щойно надіслали скаргу. Зачекайте хвилину.
+es	Acabas de enviar un reporte. Espera un minuto.
+pt	Você acabou de enviar uma denúncia. Aguarde um minuto.
+fr	Vous venez d’envoyer un signalement. Patientez une minute.
+de	Du hast gerade eine Meldung gesendet. Warte eine Minute.
+it	Hai appena inviato una segnalazione. Attendi un minuto.
+pl	Właśnie wysłałeś zgłoszenie. Poczekaj minutę.
+cs	Právě jste odeslali hlášení. Počkejte minutu.
+#You were disqualified from this championship.
+ru	Вы дисквалифицированы с этого чемпионата.
+uk	Вас дискваліфіковано з цього чемпіонату.
+es	Fuiste descalificado de este campeonato.
+pt	Você foi desclassificado deste campeonato.
+fr	Vous avez été disqualifié de ce championnat.
+de	Du wurdest von dieser Meisterschaft disqualifiziert.
+it	Sei stato squalificato da questo campionato.
+pl	Zostałeś zdyskwalifikowany z tych mistrzostw.
+cs	Byli jste z tohoto mistrovství diskvalifikováni.
+#Your championship finals are on. Stay free for your next match.
+ru	Ваши финалы чемпионата идут. Будьте готовы к следующему матчу.
+uk	Ваші фінали чемпіонату тривають. Будьте готові до наступного матчу.
+es	Tus finales del campeonato están en marcha. Quédate libre para tu próximo partido.
+pt	Suas finais do campeonato estão rolando. Fique livre para a próxima partida.
+fr	Vos finales de championnat sont en cours. Restez disponible pour votre prochain match.
+de	Deine Meisterschaftsfinals laufen. Halte dich für dein nächstes Match bereit.
+it	Le tue finali del campionato sono in corso. Resta libero per la prossima partita.
+pl	Twoje finały mistrzostw trwają. Bądź gotów na kolejny mecz.
+cs	Vaše finále mistrovství probíhá. Buďte připraveni na další zápas.
+#Your championship run ends here
+ru	Ваш путь в чемпионате окончен
+uk	Ваш шлях у чемпіонаті завершено
+es	Tu campeonato termina aquí
+pt	Sua jornada no campeonato termina aqui
+fr	Votre parcours s’arrête ici
+de	Deine Meisterschaft endet hier
+it	Il tuo campionato finisce qui
+pl	Twoja przygoda z mistrzostwami kończy się tutaj
+cs	Vaše cesta mistrovstvím tu končí
+#Your division is set when you enter, from your best Arena rating this season or last: Bronze below {0}, Silver from {0}, Gold from {1}, Champion from {2}.
+ru	Дивизион определяется при записи по вашему лучшему рейтингу на Арене в этом или прошлом сезоне: Бронза — ниже {0}, Серебро — от {0}, Золото — от {1}, Чемпион — от {2}.
+uk	Дивізіон визначається під час запису за вашим найкращим рейтингом на Арені в цьому чи минулому сезоні: Бронза — нижче {0}, Срібло — від {0}, Золото — від {1}, Чемпіон — від {2}.
+es	Tu división se fija al inscribirte según tu mejor puntuación de Arena de esta temporada o la anterior: Bronce por debajo de {0}, Plata desde {0}, Oro desde {1}, Campeón desde {2}.
+pt	Sua divisão é definida ao entrar, pela sua melhor pontuação na Arena nesta temporada ou na anterior: Bronze abaixo de {0}, Prata a partir de {0}, Ouro a partir de {1}, Campeão a partir de {2}.
+fr	Votre division est fixée à l’inscription d’après votre meilleur classement d’Arène de cette saison ou de la précédente : Bronze sous {0}, Argent dès {0}, Or dès {1}, Champion dès {2}.
+de	Deine Division wird bei der Anmeldung festgelegt, nach deiner besten Arena-Wertung dieser oder der letzten Saison: Bronze unter {0}, Silber ab {0}, Gold ab {1}, Champion ab {2}.
+it	La tua divisione viene fissata all’iscrizione in base al tuo miglior punteggio Arena di questa stagione o della precedente: Bronzo sotto {0}, Argento da {0}, Oro da {1}, Campione da {2}.
+pl	Dywizja jest ustalana przy zapisie na podstawie najlepszego rankingu Areny z tego lub poprzedniego sezonu: Brąz poniżej {0}, Srebro od {0}, Złoto od {1}, Mistrz od {2}.
+cs	Divize se určí při přihlášení podle vašeho nejlepšího hodnocení v Aréně z této nebo minulé sezóny: Bronz pod {0}, Stříbro od {0}, Zlato od {1}, Šampion od {2}.
+#match still running
+ru	матч ещё идёт
+uk	матч ще триває
+es	partido en curso
+pt	partida em andamento
+fr	match en cours
+de	Match läuft noch
+it	partita in corso
+pl	mecz trwa
+cs	zápas probíhá
+#winner
+ru	победитель
+uk	переможець
+es	ganador
+pt	vencedor
+fr	gagnant
+de	Sieger
+it	vincitore
+pl	zwycięzca
+cs	vítěz
+#Replay
+ru	Переиграть
+uk	Переграти
+es	Repetir
+pt	Repetir
+fr	Rejouer
+de	Wiederholen
+it	Rigioca
+pl	Powtórz
+cs	Opakovat
+#Pause
+ru	Пауза
+uk	Пауза
+es	Pausar
+pt	Pausar
+fr	Pause
+de	Pausieren
+it	Pausa
+pl	Wstrzymaj
+cs	Pozastavit
+#Resume
+ru	Продолжить
+uk	Продовжити
+es	Reanudar
+pt	Retomar
+fr	Reprendre
+de	Fortsetzen
+it	Riprendi
+pl	Wznów
+cs	Pokračovat
+#Cancel championship
+ru	Отменить чемпионат
+uk	Скасувати чемпіонат
+es	Cancelar campeonato
+pt	Cancelar campeonato
+fr	Annuler le championnat
+de	Meisterschaft absagen
+it	Annulla campionato
+pl	Anuluj mistrzostwa
+cs	Zrušit mistrovství
+#Mark resolved
+ru	Отметить решённой
+uk	Позначити вирішеною
+es	Marcar como resuelto
+pt	Marcar como resolvida
+fr	Marquer comme résolu
+de	Als erledigt markieren
+it	Segna come risolta
+pl	Oznacz jako rozwiązane
+cs	Označit jako vyřešené
+#Disqualify a player
+ru	Дисквалифицировать игрока
+uk	Дискваліфікувати гравця
+es	Descalificar a un jugador
+pt	Desclassificar um jogador
+fr	Disqualifier un joueur
+de	Spieler disqualifizieren
+it	Squalifica un giocatore
+pl	Zdyskwalifikuj gracza
+cs	Diskvalifikovat hráče
+#Disqualify reported player
+ru	Дисквалифицировать игрока из жалобы
+uk	Дискваліфікувати гравця зі скарги
+es	Descalificar al jugador reportado
+pt	Desclassificar o jogador denunciado
+fr	Disqualifier le joueur signalé
+de	Gemeldeten Spieler disqualifizieren
+it	Squalifica il giocatore segnalato
+pl	Zdyskwalifikuj zgłoszonego gracza
+cs	Diskvalifikovat nahlášeného hráče
+#Bye
+ru	Свободный проход
+uk	Вільний прохід
+es	Pase directo
+pt	Passe direto
+fr	Exempt
+de	Freilos
+it	Turno libero
+pl	Wolny los
+cs	Volný postup
+#Forfeit
+ru	Техническое поражение
+uk	Технічна поразка
+es	Abandono
+pt	Desistência
+fr	Forfait
+de	Aufgabe
+it	Forfait
+pl	Walkower
+cs	Kontumace
+#No-show
+ru	Неявка
+uk	Неявка
+es	No presentado
+pt	Não compareceu
+fr	Absent
+de	Nicht erschienen
+it	Assente
+pl	Niestawienie się
+cs	Nedostavil se
+#Disqualified
+ru	Дисквалифицирован
+uk	Дискваліфіковано
+es	Descalificado
+pt	Desclassificado
+fr	Disqualifié
+de	Disqualifiziert
+it	Squalificato
+pl	Zdyskwalifikowany
+cs	Diskvalifikován
+#Runner-up
+ru	Второе место
+uk	Друге місце
+es	Subcampeón
+pt	Vice-campeão
+fr	Finaliste
+de	Vizemeister
+it	Secondo posto
+pl	Wicemistrz
+cs	Druhé místo
+#Quarterfinalist
+ru	Четвертьфиналист
+uk	Чвертьфіналіст
+es	Cuartofinalista
+pt	Quadrifinalista
+fr	Quart-de-finaliste
+de	Viertelfinalist
+it	Quartofinalista
+pl	Ćwierćfinalista
+cs	Čtvrtfinalista
+#Winner
+ru	Победитель
+uk	Переможець
+es	Ganador
+pt	Vencedor
+fr	Gagnant
+de	Sieger
+it	Vincitore
+pl	Zwycięzca
+cs	Vítěz
+#Qualified
+ru	В финале
+uk	У фіналі
+es	Clasificado
+pt	Classificado
+fr	Qualifié
+de	Qualifiziert
+it	Qualificato
+pl	Zakwalifikowany
+cs	Kvalifikován
+#Qualification
+ru	Квалификация
+uk	Кваліфікація
+es	Clasificación
+pt	Qualificação
+fr	Qualification
+de	Qualifikation
+it	Qualificazione
+pl	Kwalifikacje
+cs	Kvalifikace
+#Results
+ru	Результаты
+uk	Результати
+es	Resultados
+pt	Resultados
+fr	Résultats
+de	Ergebnisse
+it	Risultati
+pl	Wyniki
+cs	Výsledky
+#Prizes
+ru	Призы
+uk	Призи
+es	Premios
+pt	Prêmios
+fr	Prix
+de	Preise
+it	Premi
+pl	Nagrody
+cs	Ceny
+#Finals
+ru	Финалы
+uk	Фінали
+es	Finales
+pt	Finais
+fr	Finales
+de	Finals
+it	Finali
+pl	Finały
+cs	Finále
+#Titles
+ru	Титулы
+uk	Титули
+es	Títulos
+pt	Títulos
+fr	Titres
+de	Titel
+it	Titoli
+pl	Tytuły
+cs	Tituly
+#Resumed
+ru	Возобновлён
+uk	Відновлено
+es	Reanudado
+pt	Retomado
+fr	Repris
+de	Fortgesetzt
+it	Ripreso
+pl	Wznowiono
+cs	Obnoveno
+#Resolved
+ru	Решено
+uk	Вирішено
+es	Resuelto
+pt	Resolvido
+fr	Résolu
+de	Erledigt
+it	Risolta
+pl	Rozwiązane
+cs	Vyřešeno
+#The bracket is drawn when qualification ends on {0}. The top {1} of each division go through; the best seeds get byes when the bracket is not full.
+ru	Сетка составляется, когда квалификация заканчивается {0}. Из каждого дивизиона проходят лучшие {1}; если сетка неполная, сильнейшие посеянные проходят раунд без игры.
+uk	Сітку складають, коли кваліфікація закінчується {0}. З кожного дивізіону проходять найкращі {1}; якщо сітка неповна, найсильніші посіяні проходять раунд без гри.
+es	El cuadro se sortea cuando la clasificación termina el {0}. Pasan los {1} mejores de cada división; si el cuadro no está completo, los mejores cabezas de serie pasan directamente.
+pt	A chave é montada quando a qualificação termina em {0}. Os {1} melhores de cada divisão avançam; se a chave não estiver cheia, os melhores cabeças de chave passam direto.
+fr	Le tableau est établi à la fin de la qualification le {0}. Les {1} meilleurs de chaque division passent ; si le tableau n’est pas complet, les meilleures têtes de série sont exemptées.
+de	Der Turnierbaum wird gezogen, wenn die Qualifikation am {0} endet. Die besten {1} jeder Division kommen weiter; ist der Baum nicht voll, erhalten die besten Gesetzten ein Freilos.
+it	Il tabellone viene composto quando la qualificazione termina il {0}. Passano i migliori {1} di ogni divisione; se il tabellone non è completo, le teste di serie migliori passano il turno.
+pl	Drabinka powstaje, gdy kwalifikacje kończą się {0}. Z każdej dywizji przechodzi najlepszych {1}; gdy drabinka nie jest pełna, najwyżej rozstawieni dostają wolny los.
+cs	Pavouk se nalosuje, když kvalifikace skončí {0}. Z každé divize postupuje nejlepších {1}; když pavouk není plný, nejlépe nasazení postupují bez boje.
+#The same two players count at most {0} times a day and {1} times a month. Leaving a match or running out of time costs a point; after {2} in a day the queue closes until tomorrow.
+ru	Игры одной и той же пары засчитываются не больше {0} раз в день и {1} раз в месяц. Выход из матча или истёкшее время стоит очка; после {2} таких случаев за день очередь закрывается до завтра.
+uk	Ігри однієї й тієї ж пари зараховуються не більше {0} разів на день і {1} разів на місяць. Вихід із матчу або вичерпаний час коштує очка; після {2} таких випадків за день черга закривається до завтра.
+es	Los mismos dos jugadores cuentan como máximo {0} veces al día y {1} al mes. Abandonar un partido o quedarse sin tiempo cuesta un punto; tras {2} en un día la cola se cierra hasta mañana.
+pt	Os mesmos dois jogadores contam no máximo {0} vezes por dia e {1} por mês. Sair de uma partida ou esgotar o tempo custa um ponto; depois de {2} em um dia a fila fecha até amanhã.
+fr	Les deux mêmes joueurs comptent au plus {0} fois par jour et {1} fois par mois. Quitter un match ou manquer de temps coûte un point ; après {2} dans la journée, la file se ferme jusqu’au lendemain.
+de	Dieselben zwei Spieler zählen höchstens {0}-mal am Tag und {1}-mal im Monat. Ein verlassenes Match oder abgelaufene Zeit kostet einen Punkt; nach {2} an einem Tag ist die Warteschlange bis morgen geschlossen.
+it	Gli stessi due giocatori contano al massimo {0} volte al giorno e {1} volte al mese. Abbandonare una partita o finire il tempo costa un punto; dopo {2} in un giorno la coda si chiude fino a domani.
+pl	Ta sama para graczy liczy się najwyżej {0} razy dziennie i {1} razy w miesiącu. Opuszczenie meczu lub koniec czasu kosztuje punkt; po {2} takich razach w ciągu dnia kolejka zamyka się do jutra.
+cs	Stejná dvojice hráčů se započítá nejvýš {0}× denně a {1}× měsíčně. Opuštění zápasu nebo vypršení času stojí bod; po {2} případech za den se fronta zavře do zítřka.
+#The top {0} of each division qualify. Check in during the hour before the finals (last Saturday, 15:00 UTC). The bracket is seeded by the standings; the best seeds get byes. A player who doesn’t move within {1} minutes loses that match; a draw is replayed.
+ru	В финал выходят лучшие {0} каждого дивизиона. Подтвердите участие в течение часа до финалов (последняя суббота, 15:00 UTC). Сетка составляется по таблице; сильнейшие посеянные проходят раунд без игры. Игрок, не сделавший ход за {1} минут, проигрывает матч; ничья переигрывается.
+uk	У фінал виходять найкращі {0} кожного дивізіону. Підтвердьте участь протягом години до фіналів (остання субота, 15:00 UTC). Сітку складають за таблицею; найсильніші посіяні проходять раунд без гри. Гравець, який не зробив хід за {1} хвилин, програє матч; нічия переграється.
+es	Se clasifican los {0} mejores de cada división. Regístrate durante la hora previa a las finales (último sábado, 15:00 UTC). El cuadro se siembra según la clasificación; los mejores cabezas de serie pasan directamente. Quien no mueva en {1} minutos pierde el partido; un empate se repite.
+pt	Os {0} melhores de cada divisão se classificam. Faça check-in na hora antes das finais (último sábado, 15:00 UTC). A chave segue a classificação; os melhores cabeças de chave passam direto. Quem não jogar em {1} minutos perde a partida; empate é repetido.
+fr	Les {0} meilleurs de chaque division se qualifient. Enregistrez-vous dans l’heure qui précède les finales (dernier samedi, 15:00 UTC). Le tableau suit le classement ; les meilleures têtes de série sont exemptées. Un joueur qui ne joue pas dans les {1} minutes perd le match ; une égalité est rejouée.
+de	Die besten {0} jeder Division qualifizieren sich. Checke in der Stunde vor den Finals ein (letzter Samstag, 15:00 UTC). Der Turnierbaum folgt der Tabelle; die besten Gesetzten erhalten Freilose. Wer nicht innerhalb von {1} Minuten zieht, verliert das Match; ein Unentschieden wird wiederholt.
+it	Si qualificano i migliori {0} di ogni divisione. Fai il check-in nell’ora prima delle finali (ultimo sabato, 15:00 UTC). Il tabellone segue la classifica; le teste di serie migliori passano il turno. Chi non muove entro {1} minuti perde la partita; un pareggio si rigioca.
+pl	Do finałów awansuje najlepszych {0} z każdej dywizji. Potwierdź udział w godzinie przed finałami (ostatnia sobota, 15:00 UTC). Drabinka powstaje według tabeli; najwyżej rozstawieni dostają wolny los. Gracz, który nie wykona ruchu w ciągu {1} minut, przegrywa mecz; remis jest powtarzany.
+cs	Postupuje nejlepších {0} z každé divize. Potvrďte účast během hodiny před finále (poslední sobota, 15:00 UTC). Pavouk se nasazuje podle pořadí; nejlépe nasazení postupují bez boje. Hráč, který do {1} minut netáhne, zápas prohrává; remíza se opakuje.
+#Coins in 🪙. Every finalist also gets exclusive titles; the top 3 get a trophy in their cabinet. Prizes arrive as a gift once and never twice.
+ru	Монеты 🪙. Каждый финалист также получает эксклюзивные титулы; тройка лучших — трофей в свою витрину. Призы приходят подарком один раз и никогда дважды.
+uk	Монети 🪙. Кожен фіналіст також отримує ексклюзивні титули; трійка найкращих — трофей у свою вітрину. Призи надходять подарунком один раз і ніколи двічі.
+es	Monedas 🪙. Cada finalista recibe también títulos exclusivos; los 3 mejores, un trofeo en su vitrina. Los premios llegan como regalo una sola vez.
+pt	Moedas 🪙. Todo finalista também recebe títulos exclusivos; os 3 melhores ganham um troféu na estante. Os prêmios chegam como presente uma única vez.
+fr	Pièces 🪙. Chaque finaliste reçoit aussi des titres exclusifs ; le top 3 reçoit un trophée dans sa vitrine. Les prix arrivent en cadeau une seule fois.
+de	Münzen 🪙. Jeder Finalist erhält außerdem exklusive Titel; die Top 3 bekommen eine Trophäe in ihre Vitrine. Preise kommen einmal als Geschenk, nie doppelt.
+it	Monete 🪙. Ogni finalista riceve anche titoli esclusivi; i primi 3 ricevono un trofeo in bacheca. I premi arrivano in regalo una sola volta.
+pl	Monety 🪙. Każdy finalista dostaje też ekskluzywne tytuły; top 3 otrzymuje trofeum do gabloty. Nagrody przychodzą jako prezent raz i nigdy dwa razy.
+cs	Mince 🪙. Každý finalista dostane i exkluzivní tituly; nejlepší 3 získají trofej do vitríny. Ceny přijdou jako dárek jednou a nikdy dvakrát.

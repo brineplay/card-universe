@@ -1,0 +1,162 @@
+/* Card Universe 6.8: easier navigation. Five-tab bottom bar, a Play switcher on
+   game pages, match setup as a bottom sheet on phones, shorter pages. */
+
+/* ---- Bottom bar: five tabs ------------------------------------------------ */
+.cu-bottom-nav{grid-template-columns:repeat(5,minmax(0,1fr))!important;width:min(100%,560px)!important}
+.cu-nav-item{font-size:11.5px!important;min-height:54px}
+.cu-nav-icon{position:relative}
+.cu-nav-badge{position:absolute;top:-4px;right:-7px;min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:#e5484d;color:#fff;font:800 10.5px/17px system-ui,sans-serif;text-align:center;box-shadow:0 0 0 2px #17261e}
+.cu-nav-badge[hidden]{display:none}
+
+/* ---- Play switcher -------------------------------------------------------- */
+.cu-play-switch{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;padding:2px 1px 4px;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.cu-play-switch::-webkit-scrollbar{display:none}
+.cu-play-switch[hidden]{display:none!important}
+.cu-play-switch a{flex:0 0 auto;scroll-snap-align:start;display:inline-flex!important;align-items:center;gap:6px;min-height:38px!important;padding:7px 12px!important;border-radius:999px!important;border:1px solid #4a614f!important;background:#1f3127!important;color:#dfe8de!important;font:700 13px/1 system-ui,sans-serif!important;text-decoration:none!important;white-space:nowrap;box-shadow:none!important;margin:0!important}
+.cu-play-switch a[aria-current=page]{background:linear-gradient(180deg,#f3d896,#d1a65a)!important;border-color:#e7c77f!important;color:#1b2a20!important}
+.cu-play-switch a[aria-current=page] *{color:#1b2a20!important}
+.cu-ps-icon{font-size:14px;line-height:1}
+.cu-play-switch a:focus-visible{outline:2px solid #f5d895;outline-offset:2px}
+
+/* ---- Quests: Daily / Weekly / Endless tabs -------------------------------- */
+.cu-quest-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px;position:sticky;top:0;z-index:5;padding:6px 0;background:linear-gradient(180deg,#111c16 80%,#111c1600)}
+.cu-quest-tabs button{position:relative;min-height:42px;border-radius:12px;border:1px solid #4a614f;background:#1f3127;color:#dfe8de;font:750 13.5px/1.1 system-ui,sans-serif;cursor:pointer;padding:6px 4px}
+.cu-quest-tabs button.on{background:linear-gradient(180deg,#f3d896,#d1a65a);border-color:#e7c77f;color:#1b2a20}
+.cu-quest-ready{display:inline-grid;place-items:center;min-width:18px;height:18px;margin-left:5px;padding:0 4px;border-radius:9px;background:#e5484d;color:#fff;font-size:11px;vertical-align:1px}
+.club-panel[hidden]{display:none!important}
+/* A quest that is not finished shows Play; a finished one shows Claim. */
+.quest-reward:has(.quest-play-link) .club-gold{display:none}
+
+/* ---- Match setup sheet (phones) ------------------------------------------- */
+.cu-sheet-bar,.cu-sheet-backdrop,.cu-sheet-hint{display:none}
+@media (max-width:759px){
+ html.cu-sheet-mode .cu-sheet-hint{display:block;margin:-2px 0 10px;color:#b8c7bb;font:600 12.5px/1.35 system-ui,sans-serif}
+ html.cu-sheet-mode #setup{position:fixed!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;z-index:1200;margin:0 auto!important;width:min(100%,560px)!important;max-width:none!important;max-height:min(86dvh,640px);overflow:auto;overscroll-behavior:contain;box-sizing:border-box;border-radius:22px 22px 0 0!important;padding:6px 16px calc(16px + env(safe-area-inset-bottom,0px))!important;background-color:#18271f!important;box-shadow:0 -14px 40px #000c!important;transform:translateY(105%);visibility:hidden;transition:transform .26s cubic-bezier(.2,.8,.2,1),visibility 0s linear .26s}
+ html.cu-sheet-mode body.cu-sheet-open #setup{transform:none;visibility:visible;transition:transform .26s cubic-bezier(.2,.8,.2,1)}
+ html.cu-sheet-mode .cu-sheet-bar{display:flex;align-items:center;justify-content:center;position:sticky;top:-6px;z-index:2;margin:0 -16px 4px;padding:8px 12px 4px;background:inherit}
+ html.cu-sheet-mode .cu-sheet-grip{width:44px;height:5px;border-radius:3px;background:#6d7f71}
+ html.cu-sheet-mode .cu-sheet-close{position:absolute;right:10px;top:6px;width:36px;height:36px;min-height:0!important;padding:0!important;border-radius:50%!important;display:grid;place-items:center;font-size:16px;line-height:1}
+ html.cu-sheet-mode .cu-sheet-backdrop{display:block;position:fixed;inset:0;z-index:1150;background:#000a;opacity:0;pointer-events:none;transition:opacity .2s}
+ html.cu-sheet-mode body.cu-sheet-open .cu-sheet-backdrop{opacity:1;pointer-events:auto}
+ html.cu-sheet-mode body.cu-sheet-open{overflow:hidden}
+ html.cu-sheet-mode #setup #start{position:sticky;bottom:0;z-index:2;box-shadow:0 -10px 18px #18271f}
+ html.cu-sheet-mode #setup #coachSetup{margin-top:12px}
+ html.cu-sheet-mode #modal,html.cu-sheet-mode .dialog{z-index:1400!important}
+ html.cu-sheet-mode .uno-app .tile.selected,html.cu-sheet-mode .classic-app .tile.selected{outline:none}
+
+ /* Shorter game pages: small header, compact game list. */
+ html.cu-ux .classic-app>#menu>.cu-back,html.cu-ux .uno-app .cu-back{display:none!important}
+ html.cu-ux .classic-app #menu .hero,html.cu-ux .uno-app #menu .hero{min-height:0!important;padding:14px 16px!important;margin-bottom:12px!important}
+ html.cu-ux .classic-app #menu .hero p,html.cu-ux .uno-app #menu .hero p,html.cu-ux .classic-app #menu .hero small,html.cu-ux .uno-app #menu .hero .brand{display:none!important}
+ html.cu-ux .classic-app #menu .hero h1,html.cu-ux .uno-app #menu .hero h1{font-size:26px!important;margin:0!important;line-height:1.1!important}
+ html.cu-ux .classic-app #menu .hero .art,html.cu-ux .uno-app #menu .hero .hero-art{transform:scale(.5);transform-origin:right center;top:auto!important}
+ html.cu-ux #menu .tiles,html.cu-ux #editions{gap:8px!important}
+ html.cu-ux #menu .tile{min-height:64px!important;display:grid!important;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:10px;row-gap:2px;align-content:center;align-items:center;padding:9px 10px!important;border-radius:13px!important}
+ html.cu-ux #menu .tile:before,html.cu-ux #menu .tile:after{display:none}
+ html.cu-ux #menu .tile .suit,html.cu-ux #menu .tile .icon{grid-row:1/3;min-width:38px!important;height:38px!important;font-size:19px!important;margin:0!important;padding:0 5px!important}
+ html.cu-ux #menu .tile strong,html.cu-ux #menu .tile b{grid-column:2;margin:0!important;font-size:13.5px!important;line-height:1.2!important;align-self:end}
+ html.cu-ux #menu .tile small{grid-column:2;font-size:10.5px!important;line-height:1.25!important;align-self:start}
+ html.cu-ux .classic-app:not(.party-app) #menu .hero,html.cu-ux .uno-app #menu .hero{display:none!important}
+ html.cu-ux .pk-hero{padding:14px 16px!important;min-height:0!important}
+ html.cu-ux .pk-hero p,html.cu-ux .pk-hero .pk-eyebrow{display:none!important}
+ html.cu-ux .pk-hero h2{font-size:22px!important;margin:0!important}
+ html.cu-ux .pk-hero>*:not(:first-child){transform:scale(.55);transform-origin:right center;margin:-30px 0!important}
+ html.cu-ux .coach-hero p{display:none}
+ html.cu-ux .coach-hero{padding:10px 12px!important}
+ html.cu-ux .coach-hero img{width:56px!important;height:56px!important}
+ html.cu-ux .coach-catalog{gap:6px!important}
+ html.cu-ux .coach-catalog button{min-height:0!important;padding:10px 11px!important}
+ html.cu-ux .coach-catalog button small{display:none}
+ /* The quest strip on game pages: coins only (Profile and Quests are in the bottom bar). */
+ html.cu-ux .cu-quest-hud{grid-template-columns:1fr!important;justify-items:end;margin:0 0 10px!important}
+ html.cu-ux .cu-quest-hud a[data-qh=profile],html.cu-ux .cu-quest-hud a[data-qh=quests]{display:none!important}
+ html.cu-ux .cu-quest-hud a[data-qh=coins]{min-height:38px!important;padding:5px 12px!important}
+
+ /* Arena: all sections visible as a 5-column grid, compact season card. */
+ html.cu-ux .arena .ar-tabs{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px!important;overflow:visible!important;position:sticky;top:0;z-index:30;padding:6px 0!important;margin-left:0;margin-right:0;background:linear-gradient(180deg,#101b15 85%,#101b1500)}
+ html.cu-ux .arena .ar-tabs button{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;min-height:50px;padding:6px 2px!important;font-size:10.5px!important;line-height:1.1!important;white-space:nowrap;position:relative}
+ html.cu-ux .arena .ar-tab-ico{font-size:18px;line-height:1}
+ html.cu-ux .arena .ar-tab-label{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+ html.cu-ux .arena .ar-tabs .ar-unread{position:absolute;top:3px;right:6px}
+ html.cu-ux .arena .ar-hero{padding:12px 14px!important;border-radius:18px!important;margin-bottom:10px!important}
+ html.cu-ux .arena .ar-hero h2{font-size:25px!important;margin:2px 0!important}
+ html.cu-ux .arena .ar-hero .ar-shield{width:52px!important;height:66px!important;flex-basis:52px!important}
+ html.cu-ux .arena .ar-hero p{margin:2px 0!important;font-size:12px!important}
+
+ /* Quests page: shorter rows. */
+ html.cu-ux .club-streak{padding:12px 14px!important}
+ html.cu-ux .club-streak h2{font-size:18px!important;margin:0!important}
+ html.cu-ux .club-streak strong{font-size:20px!important}
+ html.cu-ux .quest-row{padding:10px 0!important}
+}
+@media (min-width:760px){.cu-play-switch{flex-wrap:wrap;overflow:visible}}
+
+/* ---- Home: one grid with every way to play -------------------------------- */
+.cu-launch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:0 0 18px}
+.cu-launch-tile{min-width:0;min-height:104px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:2px;padding:11px 11px 10px;box-sizing:border-box;border-radius:16px;border:1px solid #ffffff2a;background:linear-gradient(160deg,var(--accent),#1b2b22 96%);color:#fff7e6!important;text-decoration:none!important;position:relative;overflow:hidden;box-shadow:0 6px 16px #0005}
+.cu-launch-tile:active{transform:scale(.98)}
+.cu-launch-tile:focus-visible{outline:2px solid #f5d895;outline-offset:2px}
+.cu-launch-tile strong{font:800 14.5px/1.15 system-ui,sans-serif;letter-spacing:-.2px}
+.cu-launch-tile small{font:500 11px/1.25 system-ui,sans-serif;color:#e3e8df;opacity:.9}
+.cu-launch-icon{position:absolute;top:10px;left:10px;min-width:36px;height:36px;padding:0 6px;box-sizing:border-box;display:grid;place-items:center;border-radius:10px;background:#0c1c1880;border:1px solid #ffffff2a;font:850 20px/1 system-ui,sans-serif;color:#fff4df}
+.cu-launch-uno{font:italic 900 13px/1 system-ui,sans-serif;color:#ffd34d;letter-spacing:-.5px}
+.cu-launch-gold{border-color:#e2c27a;box-shadow:0 6px 16px #0005,inset 0 0 0 1px #e2c27a55}
+@media (min-width:760px){.cu-launch{grid-template-columns:repeat(6,minmax(0,1fr))}.cu-launch-tile{min-height:120px}}
+@media (max-width:759px){
+ html.cu-ux .cu-home-hero{min-height:0!important;padding:18px 18px!important;margin-bottom:12px!important}
+ html.cu-ux .cu-home-hero h1{font-size:28px!important;line-height:1.05!important;margin:0 0 6px!important}
+ html.cu-ux .cu-home-hero p{margin:0 0 12px!important;font-size:13px!important}
+ html.cu-ux .cu-hero-deck{transform:scale(.72);transform-origin:right center}
+ html.cu-ux .cu-hero-button{min-height:44px!important;padding:10px 14px!important}
+ html.cu-ux .cu-home-club{gap:8px!important}
+ html.cu-ux .cu-home-club a{min-height:70px!important;gap:4px!important}
+ html.cu-ux .cu-home-club a span{font-size:23px!important}
+ html.cu-ux .cu-dashboard .cu-heading-row{margin-top:4px!important;margin-bottom:8px!important}
+}
+@media (max-width:759px){
+ html.cu-ux .cu-daily{margin:0 0 14px!important;padding:12px 14px!important}
+ html.cu-ux .cu-daily.done .cu-daily-days{display:none}
+ html.cu-ux .cu-daily-note{font-size:12px!important;margin:4px 0 0!important;opacity:.8}
+ html.cu-ux .cu-daily-days{margin:10px 0 4px!important}
+}
+/* Boxes that hide overflow must never be scrolled (a scrolled banner hid its own title). */
+.cu-home-hero{overflow:clip}
+
+/* ---- 6.8 UI check fixes --------------------------------------------------- */
+/* Daily reward: the button wraps instead of running out of the card. */
+.cu-daily-head{flex-wrap:wrap}
+.cu-daily-head>div{min-width:0;flex:1 1 140px}
+.cu-daily-claim{white-space:normal!important;text-align:center;max-width:100%}
+/* Home club tiles: whole words only ("Inventory" was split as "Inventor-y"). */
+.cu-home-club a strong{white-space:nowrap;word-break:normal!important;overflow-wrap:normal!important;font-size:12px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:480px){.cu-home-club a{padding-left:3px!important;padding-right:3px!important}.cu-home-club a strong{font-size:10.5px;letter-spacing:-.25px}}
+/* Durak scoreboard: room for the Reset score button. */
+.durak-match .series-top{padding-right:118px!important}
+/* Solitaire: the "Waste" label fits its empty pile. */
+.empty{overflow:hidden;overflow-wrap:anywhere;font-size:clamp(8px,2.3vw,15px)!important;line-height:1.1}
+
+/* club: chip shop link is inline, keep it from overlapping the category tabs */
+body.club a.club-btn{display:inline-block;margin:2px 0 10px}
+
+/* ---- 7.1 Home on phones: a shorter banner so quick access, the season and the games show early ---- */
+@media (max-width:759px){
+html.cu-ux .cu-dashboard .cu-home-header{margin-bottom:12px!important;padding-bottom:10px!important}
+html.cu-ux .cu-home-hero{padding:14px 16px!important;margin-bottom:12px!important}
+html.cu-ux .cu-home-hero h1{font-size:23px!important;margin:0 0 10px!important}
+html.cu-ux .cu-home-hero p{display:none!important}
+html.cu-ux .cu-hero-content{max-width:64%!important}
+html.cu-ux .cu-hero-deck{transform:scale(.56)!important;transform-origin:right center}
+html.cu-ux .cu-hero-button{box-sizing:border-box;min-height:44px!important;height:auto!important;padding:10px 14px!important;line-height:1.2!important}
+/* Games first, then the season: the quick row above already reaches the pass, puzzles and clubs. */
+html.cu-ux main.cu-dashboard{display:flex;flex-direction:column}
+html.cu-ux main.cu-dashboard>*{flex:0 0 auto;min-width:0}
+html.cu-ux main.cu-dashboard>#cuSeasonHub{order:1}
+html.cu-ux main.cu-dashboard>#cuSeasonHub .cu-hub-grid{margin-bottom:16px}
+html.cu-ux main.cu-dashboard>.cu-launch~.cu-heading-row,html.cu-ux main.cu-dashboard>.cu-home-club,html.cu-ux main.cu-dashboard>#cuAdminTile{order:2}
+html.cu-ux .cu-launch{gap:8px!important}
+}
+/* 7.1 Long languages: the puzzle banner chips wrap instead of widening the page (German streak chip). */
+.pz-hero-copy{min-width:0}
+.pz-hero .pz-chip{white-space:normal;max-width:100%}
+/* 7.1 Daily reward on narrow phones: "Day 4" stays on one line in every language. */
+@media (max-width:420px){html.cu-ux .cu-daily-days small{white-space:nowrap;letter-spacing:-.3px}}

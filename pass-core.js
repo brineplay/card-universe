@@ -154,7 +154,22 @@
     banner: [N('Banner I', 'Баннер I'), N('Banner II', 'Баннер II'), N('Banner III', 'Баннер III')],
   };
   const themeCache = new Map();
+  // Collections from mystery boxes and card packs (boxes-core.js) use the same art, keyed 'x<k>' instead of a
+  // season number: defineTheme('x1', {...}) adds one; their item ids are deck:x1, back:x1-1, table:x1-2, frame:x1-3,
+  // banner:x1-1, title:x1-4 and avatar accessories from COLL_ACC (900+).
+  const COLL_ACC = 900, collections = new Map();
+  const isColl = (n) => typeof n === 'string' && collections.has(n);
+  // A numeric seed for the art's random details (a season's number, or a collection's seed).
+  const seedOf = (n) => (isColl(n) ? collections.get(n).seed : n);
+  // 's12' → 12 (a season), 'x3' → 'x3' (a collection), anything else → null.
+  const keyOf = (k) => { const m = /^(?:s(\d{1,4})|(x\d{1,3}))$/.exec(String(k || '')); return m ? (m[1] ? +m[1] : m[2]) : null; };
+  function defineTheme(key, t) {
+    if (!/^x\d{1,3}$/.test(key) || collections.has(key)) return;
+    const x = { ...t, key, n: key, seed: 5000 + 37 * +key.slice(1), ch: [] };
+    collections.set(key, x); registered.add(key);
+  }
   function theme(n) {
+    if (isColl(n)) return collections.get(n);
     n = Math.max(1, Math.floor(Number(n) || 1));
     if (themeCache.has(n)) return themeCache.get(n);
     let t;
@@ -179,7 +194,8 @@
   // level → [slot, index]; every other level pays coins. Milestones every 10 levels pay extra coins.
   const SLOTS = { 1: [['title', 0]], 3: [['banner', 0]], 5: [['frame', 0]], 7: [['back', 0]], 10: [['acc', 0]], 12: [['title', 1]], 14: [['banner', 1]], 17: [['table', 0]], 20: [['frame', 1]], 23: [['back', 1]], 25: [['title', 2]], 28: [['table', 1]], 30: [['acc', 1]], 40: [['frame', 2]], 45: [['banner', 2]], 50: [['deck', 0], ['title', 3]] };
   const RARITY = { title: ['common', 'rare', 'epic', 'mythic'], banner: ['common', 'rare', 'mythic'], frame: ['rare', 'epic', 'legendary'], back: ['rare', 'epic'], table: ['rare', 'epic'], acc: ['epic', 'legendary'], deck: ['legendary'] };
-  const RARITIES = ['common', 'rare', 'epic', 'legendary', 'mythic'];
+  // 7.3: the tiers, their colours and labels live in rarity.js (window.CURarity); RARITY above only picks each slot's tier.
+  const RARITIES = (window.CURarity && window.CURarity.TIERS) || E.RARITIES || ['common', 'rare', 'epic', 'legendary', 'mythic'];
   const MILESTONE = { 10: 250, 20: 350, 30: 450, 40: 600, 50: 1000 };
   const KIND = { title: 'title', banner: 'banner', frame: 'frame', back: 'back', table: 'table', acc: 'part', deck: 'deck' };
   function itemId(n, slot, i) {
@@ -217,7 +233,7 @@
     let m = /^(?:deck|back|table|frame|banner|title):s(\d{1,4})(?:-\d)?$/.exec(id);
     if (m) return +m[1];
     m = /^part:accessory:(\d+)$/.exec(id);
-    return m && +m[1] >= ACC_BASE ? 1 + Math.floor((+m[1] - ACC_BASE) / 2) : 0;
+    return m && +m[1] >= ACC_BASE && +m[1] < COLL_ACC ? 1 + Math.floor((+m[1] - ACC_BASE) / 2) : 0;
   }
   function registerFor(s) {
     const top = Math.max(6, seasonAt(now()) + 1);
@@ -430,6 +446,15 @@
       case 'star': return `<path d="M0-10.5L2.6-3.4L10-3.2L4.1 1.4L6.2 8.6L0 4.4L-6.2 8.6L-4.1 1.4L-10-3.2L-2.6-3.4Z" fill="${col}"/><circle r="1.6" fill="${hi || '#fffbe6'}"/>`;
       case 'diamond': return `<path d="M0-10.5L7.5 0L0 10.5L-7.5 0Z" fill="${col}"/><path d="M-7.5 0H7.5M0-10.5L-2.5 0L0 10.5L2.5 0Z" fill="none" stroke="${hi || lite(col, 0.5)}" stroke-width="0.7"/>`;
       case 'flame': return `<path d="M0-10.5C4.5-5.5 7.5-1 6.3 4C5.3 8.3 2.4 10.5 0 10.5C-2.4 10.5-5.6 8.4-6.4 4C-7.2-0.2-3.6-2.5-2.5-6.5C-1.2-3.2 0.2-2.4 1.2-2.2C2-4.5 1.3-7.6 0-10.5Z" fill="${col}"/><path d="M0 9C-2 9-3.3 7.4-3.1 5.4C-2.9 3.3-1 2-0.5 0C0.9 1.6 3.4 3.4 3 5.8C2.7 7.8 1.5 9 0 9Z" fill="${hi || lite(col, 0.55)}"/>`;
+      // Motifs of the mystery box and card pack collections
+      case 'clover': return `<g fill="${col}" transform="rotate(45)">${rot(4, '<path d="M0-0.8C-1.6-3.2-6.2-4.4-6.2-7.6C-6.2-10.2-3-11.2 0-8.6C3-11.2 6.2-10.2 6.2-7.6C6.2-4.4 1.6-3.2 0-0.8Z"/>')}</g><circle r="1.6" fill="${hi || lite(col, 0.55)}"/>`;
+      case 'gear': return `<g fill="${col}">${rot(8, '<rect x="-1.9" y="-10.6" width="3.8" height="4.6" rx=".7"/>')}<circle r="7.4"/></g><circle r="3" fill="${hi || deep(col, 0.45)}"/><circle r="5.4" fill="none" stroke="${hi || lite(col, 0.4)}" stroke-width=".8" opacity=".7"/>`;
+      case 'bolt': return `<path d="M2.4-10.6L-6.2 1.2H-0.6L-2.8 10.6L6.4-1.8H0.8L2.4-10.6Z" fill="${col}" stroke="${hi || lite(col, 0.5)}" stroke-width=".8" stroke-linejoin="round"/>`;
+      case 'moon': return `<path d="M2-9.8A10 10 0 1 0 2 9.8A10 10 0 0 1 2-9.8Z" fill="${col}"/><circle cx="6" cy="-4.5" r="1.4" fill="${hi || lite(col, 0.6)}"/><circle cx="7.6" cy="2.6" r=".9" fill="${hi || lite(col, 0.6)}"/>`;
+      case 'heart': return `<path d="${SUIT.H}" transform="translate(0 .8) scale(.64)" fill="${col}"/><path d="M-6.2-6.4C-5-8.2-2.6-8.4-1.6-6.8" fill="none" stroke="${hi || lite(col, 0.6)}" stroke-width="1.3" stroke-linecap="round"/>`;
+      case 'feather': return `<path d="M7.2-10.4C0.6-9.4-6.4-3.4-6.2 5.2L-7.6 10.6L-4.8 8.2C3.6 8.2 8.6 0 7.2-10.4Z" fill="${col}"/><path d="M-5.6 8.6C-1.4 2.4 2.8-3.8 6.6-9.6M-2 3.4L2.6 3.6M0 0L4.6-0.6M2.2-3.6L5.8-4.6" fill="none" stroke="${hi || deep(col, 0.35)}" stroke-width=".9" stroke-linecap="round"/>`;
+      case 'crystal': return `<path d="M0-10.6L5.6-4.2L3.8 9.4H-3.8L-5.6-4.2Z" fill="${col}"/><path d="M0-10.6L1.6-4.2L0 9.4M-5.6-4.2L1.6-4.2L5.6-4.2M1.6-4.2L3.8 9.4" fill="none" stroke="${hi || lite(col, 0.55)}" stroke-width=".7" stroke-linejoin="round"/>`;
+      case 'compass': return `<circle r="6.6" fill="none" stroke="${col}" stroke-width="1.1"/><path d="M0-10.6L2.2-2.2L10.6 0L2.2 2.2L0 10.6L-2.2 2.2L-10.6 0L-2.2-2.2Z" fill="${col}"/><path d="M0-10.6L2.2-2.2L0 0Z M10.6 0L2.2 2.2L0 0Z M0 10.6L-2.2 2.2L0 0Z M-10.6 0L-2.2-2.2L0 0Z" fill="${hi || lite(col, 0.5)}"/><circle r="1.3" fill="${hi || lite(col, 0.6)}"/>`;
       default: return `<circle r="8" fill="${col}"/>`;
     }
   }
@@ -457,7 +482,7 @@
   function cardFace(n, rank, su) {
     const t = theme(n), c = t.c, col = su === 'H' || su === 'D' ? c.red : c.ink, m = t.motif;
     let wm = '';
-    const r = rng(n * 97 + rank.charCodeAt(0) * 7 + su.charCodeAt(0));
+    const r = rng(seedOf(n) * 97 + rank.charCodeAt(0) * 7 + su.charCodeAt(0));
     for (let i = 0; i < 7; i++) wm += motif(m, 30 + r() * 132, 40 + r() * 202, 0.9 + r() * 0.8, c.main, null, r() * 60);
     const index = (x, y, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})"><text x="0" y="0" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-size="${rank === '10' ? 25 : 30}" fill="${col}" ${rank === '10' ? 'letter-spacing="-2"' : ''}>${rank}</text><use href="#s${su}" transform="translate(0 20) scale(.48)" fill="${col}"/></g>`;
     let center = '';
@@ -480,7 +505,7 @@
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${cardDefs(t)}<rect width="${W}" height="${H}" rx="14" fill="url(#pg)"/><g opacity=".07">${wm}</g><rect x="6.5" y="6.5" width="179" height="269" rx="10" fill="none" stroke="url(#gd)" stroke-width="3"/><rect x="11.5" y="11.5" width="169" height="259" rx="7" fill="none" stroke="${c.main}" stroke-opacity=".45"/>${motif(m, 168, 26, 0.75, c.acc, null, 15)}${motif(m, 24, 256, 0.75, c.acc, null, 195)}${center}${index(24, 40, 0)}${index(168, 242, 180)}</svg>`;
   }
   function cardBack(n, v, dark) {
-    const t = theme(n), c = t.c, m = t.motif, r = rng(n * 131 + (v === 'deck' ? 9 : +v) * 17);
+    const t = theme(n), c = t.c, m = t.motif, r = rng(seedOf(n) * 131 + (v === 'deck' ? 9 : +v) * 17);
     const lvl = v === 'deck' ? 3 : +v; // 1 rare, 2 epic, 3 legendary
     const bgA = lvl === 1 ? mix(c.bg2, c.main, 0.25) : lvl === 2 ? c.bg2 : deep(c.bg2, 0.15), bgB = lvl === 1 ? c.bg2 : c.bg;
     let pat = '';
@@ -500,8 +525,8 @@
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${defs}<rect width="${W}" height="${H}" rx="14" fill="url(#bg)"/><rect x="14" y="14" width="164" height="254" rx="8" fill="url(#pt)"/>${spark}<rect x="6.5" y="6.5" width="179" height="269" rx="10" fill="none" stroke="url(#gd)" stroke-width="${lvl === 3 ? 4 : 3}"/><rect x="13.5" y="13.5" width="165" height="255" rx="7" fill="none" stroke="${lvl === 1 ? c.soft : c.acc}" stroke-opacity=".6" stroke-width="${lvl === 1 ? 1 : 1.5}"/>${lvl === 3 ? corner(18, 18, 0) + corner(174, 18, 90) + corner(174, 264, 180) + corner(18, 264, 270) : ''}${med}<rect width="${W}" height="${H}" rx="14" fill="url(#sh)"/>${dark ? `<rect width="${W}" height="${H}" rx="14" fill="#05040a" opacity=".42"/>` : ''}</svg>`;
   }
   function parseStyle(style) {
-    const m = /^s(\d{1,4})(?:-([12]))?$/.exec(String(style || ''));
-    return m ? { n: +m[1], back: m[2] || null } : null;
+    const m = /^(s\d{1,4}|x\d{1,3})(?:-([12]))?$/.exec(String(style || ''));
+    return m ? { n: keyOf(m[1]), back: m[2] || null } : null;
   }
   const has = (style) => { const p = parseStyle(style); return !!p && registered.has(p.n); };
   function cardImage(style, key) {
@@ -525,13 +550,13 @@
     let deco = '';
     if (v === 2) for (const [x, y, s, a] of [[64, 64, 1.5, 0], [192, 192, 1.5, 30], [192, 64, 0.8, 15], [64, 192, 0.8, 45]]) deco += motif(m, x, y, s, lite(base, 0.5), null, a);
     else for (const [x, y] of [[0, 0], [256, 0], [0, 256], [256, 256], [128, 128]]) deco += motif(m, x, y, 0.7, lite(base, 0.4), null, 0);
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><filter id="f" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="${v === 1 ? 0.85 : 0.65}" numOctaves="3" seed="${n * 11 + v}" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 ${v === 1 ? 1 : 0.9} 0 0 0 0 1 0 0 0 0 1 0 0 0 ${v === 1 ? 0.34 : 0.28} 0"/></filter><filter id="g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2" seed="${n * 5 + v}" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .32 0"/></filter></defs><rect width="256" height="256" fill="${base}"/><rect width="256" height="256" filter="url(#g)"/><rect width="256" height="256" filter="url(#f)" opacity=".55"/><g opacity="${v === 2 ? 0.1 : 0.06}">${deco}</g></svg>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><filter id="f" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="${v === 1 ? 0.85 : 0.65}" numOctaves="3" seed="${seedOf(n) * 11 + v}" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 ${v === 1 ? 1 : 0.9} 0 0 0 0 1 0 0 0 0 1 0 0 0 ${v === 1 ? 0.34 : 0.28} 0"/></filter><filter id="g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="2" seed="${seedOf(n) * 5 + v}" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .32 0"/></filter></defs><rect width="256" height="256" fill="${base}"/><rect width="256" height="256" filter="url(#g)"/><rect width="256" height="256" filter="url(#f)" opacity=".55"/><g opacity="${v === 2 ? 0.1 : 0.06}">${deco}</g></svg>`;
   }
   function table(id) {
-    const m = /^s(\d{1,4})-([12])$/.exec(String(id || ''));
-    if (!m || !registered.has(+m[1])) return null;
-    const n = +m[1], v = +m[2], c = theme(n).c, base = v === 1 ? mix(deep(c.main, 0.55), c.bg2, 0.45) : mix(c.bg2, c.hot, 0.18);
-    return { key: 's' + n + '-' + v, base, edge: v === 1 ? lite(c.main, 0.25) : c.acc, shade: 0, url: 'url("' + cached('table|' + id, () => tableTile(n, v)) + '")' };
+    const m = /^(s\d{1,4}|x\d{1,3})-([12])$/.exec(String(id || ''));
+    if (!m || !registered.has(keyOf(m[1]))) return null;
+    const n = keyOf(m[1]), v = +m[2], c = theme(n).c, base = v === 1 ? mix(deep(c.main, 0.55), c.bg2, 0.45) : mix(c.bg2, c.hot, 0.18);
+    return { key: (isColl(n) ? n : 's' + n) + '-' + v, base, edge: v === 1 ? lite(c.main, 0.25) : c.acc, shade: 0, url: 'url("' + cached('table|' + id, () => tableTile(n, v)) + '")' };
   }
 
   /* --- profile frames (frame:s<n>-<i>): ring around the round avatar (centre 50,47; radius 34) --- */
@@ -550,15 +575,15 @@
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs>${metal('gd', c.acc)}<linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${lite(c.main, 0.55)}"/><stop offset=".5" stop-color="${c.main}"/><stop offset="1" stop-color="${deep(c.main, 0.35)}"/></linearGradient><filter id="bl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.4"/></filter></defs>${glow}${wings}<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="${v === 3 ? 'url(#gd)' : 'url(#rg)'}" stroke-width="${ringW}"/><circle cx="${cx}" cy="${cy}" r="${R - ringW / 2 - 0.6}" fill="none" stroke="${v === 3 ? c.main : c.acc}" stroke-width=".9"/>${v >= 2 ? `<circle cx="${cx}" cy="${cy}" r="${R + ringW / 2 + 0.8}" fill="none" stroke="${c.acc}" stroke-width=".7" opacity=".8"/>` : ''}${orn}${crest}${shield}</svg>`;
   }
   function frame(id) {
-    const m = /^s(\d{1,4})-([123])$/.exec(String(id || ''));
-    if (!m || !registered.has(+m[1])) return '';
-    return `<span class="cu-frame-art cu-season-frame" style="background:none"><img src="${cached('frame|' + id, () => frameSvg(+m[1], +m[2]))}" alt="" aria-hidden="true" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block"></span>`;
+    const m = /^(s\d{1,4}|x\d{1,3})-([123])$/.exec(String(id || ''));
+    if (!m || !registered.has(keyOf(m[1]))) return '';
+    return `<span class="cu-frame-art cu-season-frame" style="background:none"><img src="${cached('frame|' + id, () => frameSvg(keyOf(m[1]), +m[2]))}" alt="" aria-hidden="true" draggable="false" style="position:absolute;inset:0;width:100%;height:100%;max-width:none;display:block"></span>`;
   }
 
   /* --- banners (banner:s<n>-<i>): wide scenes, inline SVG so the page can animate mythic ones --- */
   let bannerSerial = 0;
   function bannerSvg(n, v, opts = {}) {
-    const t = theme(n), c = t.c, m = t.motif, id = 'cub' + ++bannerSerial + '_', r = rng(n * 1009 + v * 71);
+    const t = theme(n), c = t.c, m = t.motif, id = 'cub' + ++bannerSerial + '_', r = rng(seedOf(n) * 1009 + v * 71);
     const Wd = 720, Hd = 240, anim = v === 3 && opts.animate !== false;
     const u = (k) => `url(#${id}${k})`;
     let sky = '', terrain = '', parts = '', fx = '';
@@ -622,9 +647,9 @@
     return `<svg class="cu-banner-svg${anim ? ' cu-banner-anim' : ''}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${Wd} ${Hd}" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">${defs}<rect width="${Wd}" height="${Hd}" fill="${u('sky')}"/><rect width="${Wd}" height="${Hd}" fill="${u('glow')}"/>${sky}${terrain}${parts}<rect width="${Wd}" height="${Hd}" fill="${u('fade')}"/>${fx}</svg>`;
   }
   function banner(id, opts) {
-    const m = /^s(\d{1,4})-([123])$/.exec(String(id || ''));
-    if (!m || !registered.has(+m[1])) return '';
-    return bannerSvg(+m[1], +m[2], opts);
+    const m = /^(s\d{1,4}|x\d{1,3})-([123])$/.exec(String(id || ''));
+    if (!m || !registered.has(keyOf(m[1]))) return '';
+    return bannerSvg(keyOf(m[1]), +m[2], opts);
   }
   // A season's hero art for the pass page (its rarest banner, animated where allowed).
   const hero = (n, opts) => { register(n); return bannerSvg(n, 3, opts); };
@@ -632,7 +657,7 @@
   /* --- titles (title:s<n>-<i>) --- */
   function title(id) {
     const x = E.byId['title:' + id];
-    return x ? { text: T(x.name, x.ru), rarity: x.rarity || 'common' } : null;
+    return x ? { text: T(x.name, x.ru), rarity: window.CURarity ? window.CURarity.of(x) : x.rarity || 'common' } : null;
   }
   function titleHtml(id, cls = '') {
     const t = title(id);
@@ -643,7 +668,8 @@
   let accSerial = 0;
   function accessory(index) {
     if (!(index >= ACC_BASE)) return '';
-    const n = 1 + Math.floor((index - ACC_BASE) / 2), j = (index - ACC_BASE) % 2;
+    const coll = index >= COLL_ACC && index < 1000;
+    const n = coll ? 'x' + (1 + Math.floor((index - COLL_ACC) / 2)) : 1 + Math.floor((index - ACC_BASE) / 2), j = (index - (coll ? COLL_ACC : ACC_BASE)) % 2;
     if (!registered.has(n)) return '';
     const t = theme(n), c = t.c, m = t.motif, g = 'cua' + index + '_' + ++accSerial;
     const defs = `<defs>${metal(g, c.acc)}<radialGradient id="${g}j"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="${lite(c.main, 0.35)}"/><stop offset="1" stop-color="${deep(c.main, 0.3)}"/></radialGradient></defs>`;
@@ -737,7 +763,7 @@
   else setTimeout(watch, 0);
   try { if (!document.documentElement.dataset.cardMotion && localStorage.getItem('card-motion-mode') === 'reduced') document.documentElement.dataset.cardMotion = 'reduced'; } catch (_) {}
 
-  window.CUPassArt = { has, sprite, table, frame, banner, hero, title, titleHtml, accessory, preview, theme, motif };
+  window.CUPassArt = { has, sprite, table, frame, banner, hero, title, titleHtml, accessory, preview, theme, motif, defineTheme, COLL_ACC };
   window.CUPass = {
     MAX, XP, GRACE, RARITIES, ACC_BASE, need, levelOf, seasonAt, startOf, endOf, theme, rewards, register, registerFor, info, ensure, fold: foldSlice, hook, claim: claimOp,
     claimHandler: claim, challengeText, gameName, nameOf, itemId, seasonOfId, now,

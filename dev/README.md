@@ -32,6 +32,7 @@ The browser tests reroute the PeerJS CDN script to the local copy and point it a
 | `npm run regressions` | Browser checks for fixed bugs (plain-HTTP LAN play, UNO styles, reduced motion, profile save, poker resume) |
 | `npm run saves` | Cloud-save scenarios on a fake Firebase with two devices: guest to new account, offline play on one device while another plays (merge), damaged local save, reward claimed on one device, account switching, closing the tab right after a win, purchases on two devices, large save size |
 | `npm run stats` | Statistics on the 6.1.x Firebase release only. From 6.2.0 statistics run on the account server: see `backend/test/stats.test.js` and the statistics check in `backend/test/e2e/site.e2e.cjs` |
+| `node support-check.cjs` | 7.4 Help & feedback and What's new without a server: the What's new data matches the release notes, pages on phone and desktop, the draft is kept, Menu and Settings links and badges, the Home note once after an update |
 | `node host-vanish.js` | A guest notices when the host disappears without closing |
 | `PEERPID=<pid> node signal-restart.js` | Host keeps accepting guests after the signalling server restarts (kills and restarts `peer-server.cjs`) |
 
@@ -39,4 +40,4 @@ Set `BASE=http://127.0.0.1:8081` to run the same tests against another checkout.
 
 ## Releasing
 
-`python3 dev/bump-version.py 6.1.1 6.1.2` updates every `?v=` cache-busting query, the service-worker cache name and the visible version labels. Add `UPDATE_x_y_z.txt` and a README.txt entry by hand.
+`python3 dev/bump-version.py 6.1.1 6.1.2` updates every `?v=` cache-busting query, the service-worker cache name and the visible version labels. Add `UPDATE_x_y_z.txt` and a README.txt entry by hand, then run `node dev/build-whats-new.cjs` so the What's new page and the Home note show the new release (`--check` tells you if it is out of date).
