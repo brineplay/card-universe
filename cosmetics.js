@@ -206,7 +206,7 @@ document.addEventListener?.('DOMContentLoaded',apply,{once:true});
 document.addEventListener?.('error',e=>{const target=e.target;if(target?.classList?.contains('cu-atlas')){const art=target.closest('.cu-card-art');art?.parentElement?.classList.remove('cu-skinned');art?.remove()}},true);
 window.addEventListener('cu-cloud-status',e=>{if(e.detail?.kind==='saved')apply()});
 })();
-// 7.4.3 offline: ask the service worker (sw.js, 'cu-keep-offline') to keep the card art of the deck and the
+// 7.5.1 offline: ask the service worker (sw.js, 'cu-keep-offline') to keep the card art of the deck and the
 // card back you play with, so your cards look the same without internet. Other art is kept once it has shown.
 (()=>{
 const E=window.CUEconomy,ART=window.CUArt;

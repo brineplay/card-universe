@@ -269,7 +269,7 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
     if (n > 40) throw new HttpError(429, 'resource-exhausted', 'Too many boxes at once. Wait a minute.');
     return asPlayer(ctx, c => openBox(c, ctx.body, { now }));
   });
-  // Offline openings (7.4.3): sealed draws for the device to keep, and confirming an opening made offline.
+  // Offline openings (7.5.1): sealed draws for the device to keep, and confirming an opening made offline.
   on('POST', '/v1/boxes/draws', 'verified', ctx => {
     const n = (boxHits.get(ctx.token.sub) || 0) + 1; boxHits.set(ctx.token.sub, n);
     if (n > 40) throw new HttpError(429, 'resource-exhausted', 'Too many requests. Wait a minute.');

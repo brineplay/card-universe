@@ -97,7 +97,7 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  if(added.length){const cutoff=new Date(Date.now()-35*86400000).toISOString().slice(0,10);m.history=[...mergeArr(r.history),...added].filter(e=>!e||!e.date||e.date>=cutoff).sort((x,y)=>String(x?.date).localeCompare(String(y?.date))).slice(-700)}
  const baseOwned=new Set(mergeArr(b.owned));
  m.owned=[...new Set([...mergeArr(r.owned),...mergeArr(l.owned).filter(id=>!baseOwned.has(id))])];
- // Box openings (7.4.3) this device made since the base: their counts, log entries and the ids of offline
+ // Box openings (7.5.1) this device made since the base: their counts, log entries and the ids of offline
  // openings the server still has to confirm (boxes.pending) are kept on top of the cloud copy.
  const obj0=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
  const bb=obj0(b.boxes),lb=obj0(l.boxes);
@@ -381,7 +381,7 @@ async function connectUser(u){
  const g=generation;emit('loading');await inspect();
  if(same(u,g)){listen(u,g);schedule(0)}
 }
-// 7.4.3: a reward claimed without internet (daily reward, quests, badges, collections, season pass, puzzles) is
+// 7.5.1: a reward claimed without internet (daily reward, quests, badges, collections, season pass, puzzles) is
 // kept on this device and claimed for you as soon as the account is back online and synced. The claim then runs
 // exactly like one made online, on top of the cloud copy and with the server's clock, so going offline can't pay
 // a reward twice or early. Poker chips are never queued: they belong to a table that is open now.
@@ -651,7 +651,7 @@ async function pollGifts(){
 // only sent on top of the revision this device last synced. A request whose answer was lost is sent again
 // with the same id and the server returns the same opening (nothing is paid twice). Guests and accounts that
 // are not verified yet (their save stays on this device) get {local:true} and open on the device.
-// 7.4.3: right after a page opens the saved sign-in is still being restored, and autosave or a cloud check
+// 7.5.1: right after a page opens the saved sign-in is still being restored, and autosave or a cloud check
 // often runs for a moment: opening now waits for them (it used to fail with "still connecting" or "cloud save
 // in progress", which is why a box sometimes did not open). Without a connection a verified account opens with
 // the next sealed draw the server gave this device (see "Offline openings" below).
@@ -716,7 +716,7 @@ async function openBox(box){
  }finally{finish(g);if(needsPull)schedule(0)}
 }
 
-/* Offline openings (7.4.3). While online, a verified account keeps a few sealed draws per box on this device
+/* Offline openings (7.5.1). While online, a verified account keeps a few sealed draws per box on this device
    (BOX_DRAWS): the rarities of its next openings, rolled by the server. Offline, a box opens with the next
    unused draw of that box, so switching the connection off, closing the app or clearing it and signing in
    again never re-rolls anything: the server hands out the same unused draws until they are used, oldest first.
@@ -836,7 +836,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=743');
+  const B=await import('./cu-backend.js?v=751');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;

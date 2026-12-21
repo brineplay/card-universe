@@ -11,6 +11,7 @@
     "pages": "node pages-smoke.js",
     "monkey": "node monkey.js",
     "regressions": "node regression-checks.js",
+    "nearby": "node nearby-check.cjs",
     "phone": "node phone-nav-check.cjs",
     "haptics": "node haptics-check.cjs",
     "saves": "node save-scenarios.js",

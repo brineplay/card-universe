@@ -8,7 +8,7 @@
 // in one step (CUCloud.openBox → POST /v1/boxes/open), so a box cannot be re-rolled, paid twice or opened on
 // top of an out-of-date save. Guests and not yet verified accounts (whose save stays on the device) open
 // locally with the same rules and a cryptographic random source.
-// 7.4.3: without a connection a verified account opens with the next sealed draw the server gave this device
+// 7.5.1: without a connection a verified account opens with the next sealed draw the server gave this device
 // (CUCloud, "Offline openings"); the server checks and records it when the device is back online.
 (() => {
   'use strict';

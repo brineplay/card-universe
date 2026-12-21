@@ -19,7 +19,7 @@
 // never gives a duplicate while that rarity still has new items. Only when every item of the rolled rarity is
 // already owned does the pull pay coins back instead (REFUND). A box whose whole pool is owned cannot be opened.
 //
-// Offline (7.4.3): draw() rolls only the rarities of one future opening. The account server hands a signed-in
+// Offline (7.5.1): draw() rolls only the rarities of one future opening. The account server hands a signed-in
 // device a few of these sealed draws while it is online; an opening made without a connection must use the
 // next one (open(..., {rarities})), so going offline can never re-roll a box. The server checks the opening
 // against its draw when the device is back online.

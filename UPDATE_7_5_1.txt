@@ -1,6 +1,6 @@
-CARD UNIVERSE 7.4.3 — BOXES THAT ALWAYS OPEN, AND MORE WITHOUT INTERNET
+CARD UNIVERSE 7.5.1 — BOXES THAT ALWAYS OPEN, AND MORE WITHOUT INTERNET
 
-INSTALL: release on top of 7.4.2. One database migration runs automatically when the server starts (023_offline_boxes.sql: a new table of sealed box draws and an audit function for offline openings); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=743) and the language packs carry the new text (language pack version 743).
+INSTALL: release on top of 7.5.0. One database migration runs automatically when the server starts (023_offline_boxes.sql: a new table of sealed box draws and an audit function for offline openings); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=751) and the language packs carry the new text (language pack version 751).
 
 FIXED:
 - Mystery boxes and card packs sometimes didn't open when you were signed in. Tapping Open right after the shop loaded, while the game was saving your progress, or on "Open another" showed "still connecting" or "cloud save in progress" instead. The box now waits a moment for your account and opens every time.

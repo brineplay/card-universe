@@ -150,7 +150,7 @@ test('players read only their own openings and cannot write them directly', asyn
   await assert.rejects(as('hal', c => c.query("delete from cu.box_opens")), /permission denied/);
 });
 
-// ---- 7.4.3 offline openings ---------------------------------------------------------------------------
+// ---- 7.5.1 offline openings ---------------------------------------------------------------------------
 const { issueDraws, confirmOffline, DRAWS } = require('../src/boxes');
 const draws = uid => as(uid, c => issueDraws(c));
 const confirm = (uid, o) => as(uid, c => confirmOffline(c, o));

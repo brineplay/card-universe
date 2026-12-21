@@ -51,7 +51,7 @@ async function openBox(c, body, { rand = randomInt, now = Date.now } = {}) {
   return { ...result, cost: r.cost, refund: r.refund, items: next, revision: Number(row.revision) };
 }
 
-// ---- offline openings (7.4.3) -------------------------------------------------------------------------
+// ---- offline openings (7.5.1) -------------------------------------------------------------------------
 // A signed-in device keeps DRAWS sealed draws per box (see db/migrations/023_offline_boxes.sql). Asking again
 // returns the same unused draws (topped up to DRAWS), so clearing the app never gives a fresh roll.
 const DRAWS = 5;

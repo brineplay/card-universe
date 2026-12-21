@@ -4,7 +4,7 @@
    CardLocales.t(text) translates one string; the page translator below also translates
    everything that reaches the screen (text, placeholders, tooltips, alerts and confirms). */
 (function(){if(window.CardLocales)return;
-const KEY='card-universe-app-language',V='743';
+const KEY='card-universe-app-language',V='751';
 const options=[['en','English'],['ru','Русский'],['uk','Українська'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['pl','Polski'],['cs','Čeština']];
 const names={"es":["Carlos","Miguel","Alejandro","Daniel","David"],"uk":["Іван","Дмитро","Олександр","Андрій","Максим"],"cs":["Jan","Michal","Tomáš","Petr","Martin"],"de":["Lukas","Michael","Alexander","Daniel","David"],"fr":["Jean","Michel","Alexandre","Louis","Hugo"],"pt":["João","Miguel","Alexandre","Daniel","Pedro"],"pl":["Jan","Michał","Aleksander","Piotr","Adam"],"it":["Giovanni","Michele","Alessandro","Luca","Marco"]};
 function get(){try{let x=localStorage.getItem(KEY);return options.some(a=>a[0]===x)?x:'en'}catch(e){return'en'}}
@@ -58,7 +58,7 @@ if(lang!=='en'){
  else if(!S){const s=document.createElement('script');s.src=src;s.onload=()=>{load(window.CU_LANG_PACK);ready()};document.head.append(s)}
  else ready();
  wrapDialogs();
- // 7.4.3 offline: keep this language pack for offline play right away (sw.js 'cu-keep-offline'), not only from
+ // 7.5.1 offline: keep this language pack for offline play right away (sw.js 'cu-keep-offline'), not only from
  // the second visit on.
  try{if('serviceWorker'in navigator&&window.isSecureContext)window.addEventListener('load',()=>setTimeout(()=>navigator.serviceWorker.ready.then(r=>r.active&&r.active.postMessage({type:'cu-keep-offline',files:['lang/'+lang+'.js?v='+V]})).catch(()=>{}),3000),{once:true})}catch(_){}
 }

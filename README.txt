@@ -1,6 +1,6 @@
-CARD UNIVERSE 7.4.3 — BOXES THAT ALWAYS OPEN, AND MORE WITHOUT INTERNET
+CARD UNIVERSE 7.5.1 — BOXES THAT ALWAYS OPEN, AND MORE WITHOUT INTERNET
 
-INSTALL: release on top of 7.4.2. One database migration runs automatically when the server starts (023_offline_boxes.sql: a new table of sealed box draws and an audit function for offline openings); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=743) and the language packs carry the new text (language pack version 743).
+INSTALL: release on top of 7.5.0. One database migration runs automatically when the server starts (023_offline_boxes.sql: a new table of sealed box draws and an audit function for offline openings); every existing account, coin, purchase and save is kept. No new server settings and no paid services. Asset versions are bumped (?v=751) and the language packs carry the new text (language pack version 751).
 
 FIXED:
 - Mystery boxes and card packs sometimes didn't open when you were signed in. Tapping Open right after the shop loaded, while the game was saving your progress, or on "Open another" showed "still connecting" or "cloud save in progress" instead. The box now waits a moment for your account and opens every time.
@@ -16,6 +16,22 @@ MORE WITHOUT INTERNET:
 - Icons, profile frames, your language and the card design and card back you play with now stay available offline from the start, not only after you have seen them online.
 
 CHECKED: on a local server with a fresh database, in Chromium on phone and desktop sizes: opening right after the page loads, while saving and with "Open another" (all open); offline openings of every box kind, confirmed after reconnecting with the coins matching on the device and the server; an offline opening lost by reloading the cloud copy is added back by the server and paid once; a skipped or reused sealed draw is refused; rewards claimed offline are claimed after reconnecting; pages, icons, frames, card art and the language pack load offline.
+
+CARD UNIVERSE 7.5.0 — PLAY WITH FRIENDS NEARBY, NO INTERNET NEEDED
+
+INSTALL: release on top of 7.4.2. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=750) and the language packs carry the new text (language pack version 750). New files: nearby.js, nearby.css and qr-scan-lib.js (all cached for offline use).
+
+PLAY NEARBY WITHOUT INTERNET:
+- A new "Nearby · no internet" option in Play with friends. Phones next to each other play together with no internet: join the same Wi-Fi, or turn on a hotspot on one phone and join it with the others.
+- Connect by scanning QR codes: the host shows a code, a friend scans it and shows a code back, and the host scans that. Up to six players, with computer players for the empty seats.
+- Every party game works the same as online: game voting, chat, turn timer, championship rounds and bots.
+- If a phone loses the connection, its seat is kept: the host taps "Add player nearby" and the friend scans the new code to get back into the game.
+- No camera? Copy or send the code and paste it on the other phone.
+- The screen stays on while a nearby game is connected.
+- Bluetooth isn't possible in a web app: iPhone browsers have no Bluetooth, and Android browsers can't connect two phones over it. Nearby play uses Wi-Fi or a hotspot instead; no data is used and nothing goes over the internet.
+- The offline page now links to nearby play.
+
+CHECKED: a host and two guests connected by QR code only, with every outside address blocked and the pages opened from the offline copy; one guest read the host's code with the camera; a match was played and a guest who dropped got the same seat back. The online party, reconnect and page checks still pass.
 
 CARD UNIVERSE 7.4.2 — MYSTERY BOXES, CARD PACKS AND EVERY VERSION ONLINE
 

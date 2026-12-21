@@ -1,4 +1,4 @@
--- Card Universe 7.4.3: mystery boxes and card packs without a connection.
+-- Card Universe 7.5.1: mystery boxes and card packs without a connection.
 --
 -- While a verified player is online, the API hands their devices a few sealed draws per box
 -- (POST /v1/boxes/draws, src/boxes.js): the rarities of a future opening, rolled here with the box's odds.

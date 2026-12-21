@@ -123,7 +123,7 @@ test('equip puts each kind into its slot', () => {
   assert.ok(!B.equip('deck:x7'), 'cannot equip unowned');
 });
 
-test('7.4.3 sealed draws: open() uses the draw\'s rarities, draw() only possible rarities', () => {
+test('7.5.1 sealed draws: open() uses the draw\'s rarities, draw() only possible rarities', () => {
   const { E, Dt } = sandbox();
   for (const b of Dt.BOXES) for (let i = 0; i < 200; i++) assert.ok(Dt.validDraw(b.id, Dt.draw(b.id, (n) => Math.floor(Math.random() * n))), b.id);
   assert.ok(!Dt.validDraw('royal', ['common']), 'a royal box has no commons');
@@ -135,7 +135,7 @@ test('7.4.3 sealed draws: open() uses the draw\'s rarities, draw() only possible
   assert.strictEqual(Dt.open(s, 'royal', (n) => 0, 1, { rarities: ['common'] }).ok, false, 'an impossible draw is refused');
 });
 
-test('7.4.3 cloud merge keeps a box opened offline on this device (coins, item, pending mark, log)', () => {
+test('7.5.1 cloud merge keeps a box opened offline on this device (coins, item, pending mark, log)', () => {
   const w = sandbox(), { E, Dt } = w;
   const base = E.state(); base.coins = 3000; base.history = [{ id: 'h1', date: '2099-01-01' }];
   const local = Dt.open(base, 'mystery', (n) => 0, 5, { rarities: ['rare'], id: 'off-1' }).state;

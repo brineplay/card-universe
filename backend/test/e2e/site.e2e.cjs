@@ -609,7 +609,7 @@ test('Friends: invite link and QR code accepted without typing a code, find a pl
   for (const x of [a, b, c]) await x.ctx.close();
 });
 
-// ---- 7.4.3: boxes always open, offline openings, rewards claimed offline ---------------------------------
+// ---- 7.5.1: boxes always open, offline openings, rewards claimed offline ---------------------------------
 const tries = (page, fn, arg) => page.evaluate(fn, arg);
 test('a box opens right after the page loads, while the game is saving and on "Open another"', async () => {
   const d = await device();

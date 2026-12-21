@@ -417,7 +417,7 @@ const api = {
   pendingGifts: () => call('GET', '/v1/gifts/pending'),
   giftStatus: id => call('GET', '/v1/gifts/' + encodeURIComponent(id)),
   openBox: (box, id, expectedRevision) => call('POST', '/v1/boxes/open', { box, id, expectedRevision }),
-  // 7.4.3 offline openings: sealed draws to keep on the device, and confirming an opening made offline.
+  // 7.5.1 offline openings: sealed draws to keep on the device, and confirming an opening made offline.
   boxDraws: () => call('POST', '/v1/boxes/draws', {}),
   confirmBox: (o) => call('POST', '/v1/boxes/offline', o),
   arena: (op, data) => call('POST', '/v1/arena', { op, data }),

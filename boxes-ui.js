@@ -73,7 +73,7 @@
     const wrap = document.createElement('section');
     wrap.className = 'cbx-tab';
     wrap.innerHTML = `<div class="club-panel cbx-intro"><h2>✨ ${esc(T('Mystery boxes & card packs', 'Таинственные шкатулки и наборы карт'))}</h2><p>${esc(T('Exclusive designs you can’t buy in the shop: 136 items from 8 new collections. Every box shows its odds, and you never get an item you already own while new ones of that rarity are left.', 'Эксклюзивные дизайны, которых нет в магазине: 136 предметов из 8 новых коллекций. У каждой шкатулки указаны шансы, и вы не получите то, что у вас уже есть, пока остались новые предметы той же редкости.'))}</p></div>`;
-    // 7.4.3: without internet a signed-in account opens with the draws kept on this device (offlineLeft).
+    // 7.5.1: without internet a signed-in account opens with the draws kept on this device (offlineLeft).
     const offline = isOffline(), signedIn = offline && B.offlineLeft && B.offlineLeft(B.boxes[0].id) !== null;
     if (offline) {
       const note = document.createElement('p');
