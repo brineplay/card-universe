@@ -369,7 +369,7 @@ function prepareRewardClaim(op,raw){
   creditQuest(s,op.period,q);achievement=achEvent(s,{kind:op.period==='day'?'dailyClaim':'weeklyClaim'});count=1;
  }else if(op?.type==='login'){
   const info=loginInfo(s);if(info.claimed)return {...fail(),message:'Today’s reward is already claimed. Come back tomorrow.'};
-  const streak=info.streak+1;s.coins+=info.reward;fire(s,{kind:'login'});s.login={last:info.today,streak,best:Math.max(info.best,streak),total:info.total+1};count=1;
+  const streak=info.streak+1;s.coins+=info.reward;fire(s,{kind:'login'});s.login={last:info.today,streak,best:Math.max(info.best,streak),total:info.total+1,got:info.reward};count=1;
  }else if(op&&Object.prototype.hasOwnProperty.call(EXT.claims,op.type)){const x=EXT.claims[op.type](s,op,{achEvent,fire,day,week,owns,byId});if(!x)return fail();count=x.count||1;achievement=x.achievement||null}else return fail();
  if(!Number.isSafeInteger(s.coins)||s.coins<before)return fail();
  rewardReceipts(s);

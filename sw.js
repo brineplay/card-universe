@@ -30,6 +30,7 @@ ASSETS.push('./support.html','./support.js?v=760','./support.css?v=760','./whats
 ASSETS.push('./history.html','./play-hub.js?v=760','./play-hub.css?v=760','./match-history.js?v=760'); // 7.4 play hub
 ASSETS.push('./access.js?v=760','./access.css?v=760','./sound.js?v=760','./ux-kit.js?v=760','./offline.html');
 ASSETS.push('./nearby.js?v=760','./nearby.css?v=760','./qr-scan-lib.js?v=760'); // 7.5 nearby play without internet
+ASSETS.push('./offline-all.js?v=760'); // 7.5.2 keep everything on this device
 ASSETS.push('./custom.html','./custom.js?v=760','./custom.css?v=760','./custom-rules.js?v=760','./custom-party.js?v=760');
 // 7.5.1: the icon and frame sprites are part of every page's look, so they are kept offline from the start (they
 // used to be kept only once seen, and pages showed empty icons offline). The other art (card designs) is kept
@@ -49,6 +50,18 @@ self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request
 // A page asks to keep the art of the player's deck and back (cosmetics.js) or its language pack (locales.js). Only
 // files of this version's art list or a language pack, one at a time, and never one that is kept already.
 self.addEventListener('message',e=>{const d=e.data;if(!d||d.type!=='cu-keep-offline'||!Array.isArray(d.files))return;const want=d.files.slice(0,24).map(f=>'./'+String(f)).filter(a=>ART.includes(a)||/^\.\/lang\/[a-z]{2}\.js\?v=\d+$/.test(a));if(!want.length)return;e.waitUntil(caches.open(CACHE).then(async c=>{for(const a of want){try{if(!await c.match(a,{ignoreSearch:true}))await c.add(a)}catch(_){}}}))});
+// 7.5.2: Settings → "Keep everything on this device" asks for every card design and every language pack
+// ('cu-keep-all'; 'cu-keep-all-status' only counts). The page is told how far it got ('cu-keep-all-progress').
+const LANG_PACKS=['cs','de','es','fr','it','pl','pt','ru','uk'].map(l=>'./lang/'+l+'.js?v='+CACHE.replace(/\D/g,''));
+let keepingAll=null;
+self.addEventListener('message',e=>{const d=e.data;if(!d||d.type!=='cu-keep-all'&&d.type!=='cu-keep-all-status')return;const src=e.source,all=[...new Set([...ART,...LANG_PACKS])],tell=(done,busy)=>{try{src&&src.postMessage({type:'cu-keep-all-progress',done,total:all.length,busy})}catch(_){}};
+ e.waitUntil(caches.open(CACHE).then(async c=>{
+  const have=async a=>!!await c.match(a,{ignoreSearch:!a.includes('/lang/')});
+  if(d.type==='cu-keep-all-status'||keepingAll){let n=0;for(const a of all)if(await have(a))n++;tell(n,!!keepingAll);if(keepingAll)await keepingAll;return}
+  keepingAll=(async()=>{let n=0;for(const a of all){try{if(!await have(a))await c.add(a);n++}catch(_){}tell(n,true)}tell(n,false)})();
+  try{await keepingAll}finally{keepingAll=null}
+ }));
+});
 // Notifications (Web Push): show what the API sends; a tap opens the page it names. 7.2 payloads use the
 // Declarative Web Push format ({web_push:8030, notification:{title, body, navigate, tag}}) and keep the older
 // fields (title, body, url, tag). A newer notification with the same tag replaces the older one and alerts again.

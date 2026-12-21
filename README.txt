@@ -1,6 +1,6 @@
 CARD UNIVERSE 7.6.0 — ADMINISTRATOR COLLECTION, ADMIN PERKS AND FAIR ADMIN BADGES IN THE ARENA
 
-INSTALL: release on top of 7.5.1. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).
+INSTALL: release on top of 7.5.2. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).
 
 FAIR PLAY IN THE ARENA:
 - When an administrator sits at a casual, ranked or private Arena table, everyone sees a red "Admin · sees all hands" badge next to their name: on open tables, in private rooms, at the table and in Live. A note at the top of the table says so too.
@@ -22,6 +22,19 @@ FOR ADMINISTRATORS:
 - The Admin panel has a jump bar to every section: Perks, Admin items, Arena, Party & bots, Moderation, Coins, Quests and Statistics.
 
 CHECKED: on a local server with a fresh database, in Chromium on phone and desktop sizes: the admin set and perks on an administrator account; a regular account can't own or wear admin items, even with a forged save; the badge, the note and every hand at casual and ranked tables, no hands in cups and championships, no hands between regular players; watching with the chat notice; chat badge, removing a message, mute and unmute; leaving before the first move without rank change; translations in all 10 languages.
+
+CARD UNIVERSE 7.5.2 — NO LIMITS WITHOUT INTERNET
+
+INSTALL: release on top of 7.5.1. No database migration, no new server settings and no paid services; every existing account, coin, purchase and save is kept. Asset versions are bumped (?v=752) and the language packs carry the new text (language pack version 752).
+
+NO LIMITS WITHOUT INTERNET:
+- Mystery boxes and card packs: open as many as your coins allow without internet. The limit of 5 of each kind is gone. The results sealed by the game server are used first; after that your device opens the box itself with the same chances shown on the box. Everything you open is added to your account when you're back online, and your coins are paid once.
+- Coins from rewards arrive right away without internet. The daily reward, quests, badges, collections, the season pass and puzzles pay their coins at once instead of waiting for the connection. If you claimed the same reward on another device in the meantime, it is paid only once when your devices sync.
+- Help & feedback: a report written without internet is saved on your device and sent as soon as you're back online.
+- Settings → Without internet → Keep everything on this device: saves every card design and every language (about 38 MB), so nothing is missing without internet, not even designs you haven't seen yet.
+- The "You are offline" bar now says what still works: bots, nearby play, boxes, packs and rewards.
+
+CHECKED: on a local server with a fresh database, in Chromium: offline openings past the sealed results (the server accepts openings rolled on the device and refuses impossible ones, such as a card pack whose third card is below Epic); a daily reward claimed offline pays at once, can't be claimed twice and reaches the cloud save after reconnecting; a reward claimed on two devices is paid once when they sync, and a quest claimed offline stays claimed; reports written offline are sent after reconnecting; Keep everything saves every card design and language pack.
 
 CARD UNIVERSE 7.5.1 — BOXES THAT ALWAYS OPEN, AND MORE WITHOUT INTERNET
 

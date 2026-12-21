@@ -1,6 +1,6 @@
 CARD UNIVERSE 7.6.0 — ADMINISTRATOR COLLECTION, ADMIN PERKS AND FAIR ADMIN BADGES IN THE ARENA
 
-INSTALL: release on top of 7.5.1. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).
+INSTALL: release on top of 7.5.2. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).
 
 FAIR PLAY IN THE ARENA:
 - When an administrator sits at a casual, ranked or private Arena table, everyone sees a red "Admin · sees all hands" badge next to their name: on open tables, in private rooms, at the table and in Live. A note at the top of the table says so too.

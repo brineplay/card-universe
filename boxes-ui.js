@@ -73,7 +73,8 @@
     const wrap = document.createElement('section');
     wrap.className = 'cbx-tab';
     wrap.innerHTML = `<div class="club-panel cbx-intro"><h2>✨ ${esc(T('Mystery boxes & card packs', 'Таинственные шкатулки и наборы карт'))}</h2><p>${esc(T('Exclusive designs you can’t buy in the shop: 136 items from 8 new collections. Every box shows its odds, and you never get an item you already own while new ones of that rarity are left.', 'Эксклюзивные дизайны, которых нет в магазине: 136 предметов из 8 новых коллекций. У каждой шкатулки указаны шансы, и вы не получите то, что у вас уже есть, пока остались новые предметы той же редкости.'))}</p></div>`;
-    // 7.5.1: without internet a signed-in account opens with the draws kept on this device (offlineLeft).
+    // 7.5.1: without internet a signed-in account opens with the draws kept on this device; 7.5.2: with no limit
+    // (after the sealed draws the device rolls the box itself), so there is no count to show.
     const offline = isOffline(), signedIn = offline && B.offlineLeft && B.offlineLeft(B.boxes[0].id) !== null;
     if (offline) {
       const note = document.createElement('p');
@@ -98,14 +99,6 @@
       go.type = 'button';
       if (p.complete) { go.textContent = T('Collection complete ✓', 'Коллекция собрана ✓'); go.disabled = true; }
       else { go.innerHTML = `${esc(T('Open', 'Открыть'))} · ${money(b.price)} 🪙`; go.disabled = s.coins < b.price; if (go.disabled) go.title = T('Not enough coins', 'Недостаточно монет'); }
-      const left = signedIn ? B.offlineLeft(b.id) : null;
-      if (left !== null && !p.complete) {
-        const chip = document.createElement('p');
-        chip.className = 'cbx-offline-left';
-        chip.textContent = '📴 ' + (left ? T(`Without internet: ${left} left`, `Без интернета: осталось ${left}`) : T('Connect to the internet to open more', 'Подключитесь к интернету, чтобы открыть ещё'));
-        if (!left) go.disabled = true;
-        card.querySelector('.cbx-card-body').append(chip);
-      }
       go.onclick = () => start(b.id, go);
       const info = document.createElement('button');
       info.className = 'club-btn cbx-info';
@@ -161,7 +154,7 @@
 <table class="cbx-table"><thead><tr><th>${esc(T('Rarity', 'Редкость'))}</th><th>${esc(T('Chance', 'Шанс'))}</th><th>${esc(T('Collected', 'Собрано'))}</th><th>${esc(T('Coins back', 'Возврат'))}</th></tr></thead><tbody>${rows}</tbody></table>
 <p class="cbx-rule">🛡️ ${esc(T('No duplicates: you always get an item you don’t own yet from the rarity you roll. Only when you already own every item of that rarity do you get the coins back shown above instead.', 'Без повторов: вы всегда получаете предмет выпавшей редкости, которого у вас ещё нет. Только если у вас уже есть все предметы этой редкости, вместо него возвращаются монеты, указанные выше.'))}</p>
 <p class="cbx-rule">🔒 ${esc(T('Signed in, the box is opened on the game server and saved to your account at once, so it can’t be opened twice or rolled again.', 'Если вы вошли в аккаунт, шкатулка открывается на сервере игры и сразу сохраняется в аккаунте: её нельзя открыть дважды или перевыбрать результат.'))}</p>
-<p class="cbx-rule">📴 ${esc(T('Without internet, a signed-in account opens boxes with results the game server sealed in advance, so going offline can’t change what you get.', 'Без интернета аккаунт открывает шкатулки с результатами, заранее запечатанными сервером игры, поэтому отключение интернета не меняет то, что выпадет.'))}</p>
+<p class="cbx-rule">📴 ${esc(T('Without internet you can open as many as your coins allow, with the same chances. They are added to your account when you’re back online.', 'Без интернета можно открыть столько, сколько позволяют монеты, с теми же шансами. Они попадут в аккаунт, когда интернет вернётся.'))}</p>
 ${groups}`);
     d.querySelector('.cbx-x').onclick = () => d.close();
   }

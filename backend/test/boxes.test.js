@@ -254,6 +254,34 @@ test('an offline opening must match its sealed draw, and an old revision changes
   assert.equal(n.rows[0].n, 0);
 });
 
+test('7.5.2 no limit: an opening the device rolled itself (draw null) is accepted when it is a possible outcome', async () => {
+  const r0 = await save('tia', 5000);
+  const before = (await draws('tia')).draws;
+  // The device rolled the pack itself (its sealed draws ran out): rarities from the box odds, no draw id.
+  const own = { id: 'own', box: 'cards', rarities: ['rare', 'rare', 'epic'] };
+  const o = offlineOpen(await economy('tia'), own);
+  const r1 = await putEconomy('tia', o.state);
+  const bad = async (patch, why) => assert.rejects(confirm('tia', { ...o.entry, draw: null, expectedRevision: r1, ...patch }), e => e.status === 400, why);
+  await bad({ results: o.entry.results.map((x, i) => (i === 2 ? { rarity: 'common', refund: Boxes.REFUND.common } : x)) }, 'a rarity the pack can never give (third card is Epic or better)');
+  await bad({ results: o.entry.results.map(x => (x.id ? { ...x, id: Boxes.POOLS.box[x.rarity][0] } : x)) }, 'an item from another pool');
+  await bad({ draw: 'not-a-uuid' }, 'a malformed draw id');
+  const r = await confirm('tia', { ...o.entry, draw: null, expectedRevision: r1 });
+  assert.equal(r.applied, false);
+  assert.equal(r.device, true);
+  const e = await economy('tia');
+  assert.equal(e.coins, o.state.coins, 'paid once, by the device');
+  assert.ok(!(e.boxes.pending || []).includes(o.id));
+  const again = await confirm('tia', { ...o.entry, draw: null, expectedRevision: r.revision });
+  assert.equal(again.replayed, true, 'sent twice: recorded once');
+  const after = (await draws('tia')).draws;
+  assert.deepEqual(after, before, 'the sealed draws are not touched');
+  // Lost from the save (reloaded cloud copy): the server applies it, paying the price.
+  const lost = offlineOpen(await economy('tia'), { id: 'own', box: 'mystery', rarities: ['common'] });
+  const c = await confirm('tia', { ...lost.entry, draw: null, expectedRevision: await rev('tia') });
+  assert.equal(c.applied, true);
+  assert.equal((await economy('tia')).coins, e.coins - 400 + c.refund);
+});
+
 test('POST /v1/boxes/draws and /v1/boxes/offline over HTTP', async () => {
   const u = await verifiedUser(api, 'boxes-offline@example.test');
   const put = await api.call('PUT', '/v1/save', { items: [econ(1500)], expectedRevision: null }, u.accessToken);
