@@ -570,7 +570,8 @@ test('Friends: invite link and QR code accepted without typing a code, find a pl
 
   // A turns on "friends only": C (a friend) still can, a stranger could not.
   await a.page.click('#arDmBack');
-  await a.page.selectOption('#arDmWho', 'friends');
+  // 7.4: the Arena's selects use the shared dropdown (ux-kit.js CUSelect); the native select stays the source of truth.
+  await a.page.selectOption('#arDmWho', 'friends', { force: true });
   await a.page.waitForFunction(() => /Only your friends/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 }).catch(async e => { console.log('STATUS', await a.page.textContent('#arStatus'), await a.page.evaluate(() => [document.getElementById('arDmWho').value, document.getElementById('arDmHome').hidden, document.getElementById('arMessages').hidden])); throw e; });
   assert.deepEqual([...a.errors, ...b.errors, ...c.errors], []);
   for (const x of [a, b, c]) await x.ctx.close();
