@@ -1,35 +1,36 @@
-const CACHE='uno-universe-v7.5.1';
-const ASSETS=["./admin.html","./admin.js?v=751","./club.html", "./economy.js?v=751", "./puzzle-core.js?v=751", "./pass-core.js?v=751", "./boxes-data.js?v=751", "./boxes-core.js?v=751", "./boxes-ui.js?v=751", "./boxes.css?v=751", "./club-core.js?v=751", "./cosmetic-assets.js?v=751", "./cosmetics.js?v=751", "./rarity.js?v=751", "./rarity.css?v=751", "./avatar-art.js?v=751", "./club.js?v=751", "./pass.html", "./pass.js?v=751", "./pass.css?v=751", "./club.css?v=751", "./cosmetics.css?v=751", "./cu-classic-casino-0.webp", "./cu-classic-casino-1.webp", "./cu-classic-casino-2.webp", "./cu-classic-casino-3.webp", "./cu-classic-casino-4.webp", "./cu-classic-casino-5.webp", "./cu-dark-marble-0.webp", "./cu-dark-marble-1.webp", "./cu-dark-marble-2.webp", "./cu-dark-marble-3.webp", "./cu-dark-marble-4.webp", "./cu-dark-marble-5.webp", "./cu-frames.webp", "./cu-gold-luxury-0.webp", "./cu-gold-luxury-1.webp", "./cu-gold-luxury-2.webp", "./cu-gold-luxury-3.webp", "./cu-gold-luxury-4.webp", "./cu-gold-luxury-5.webp", "./cu-icons.webp", "./cu-matte-black-0.webp", "./cu-matte-black-1.webp", "./cu-matte-black-2.webp", "./cu-matte-black-3.webp", "./cu-matte-black-4.webp", "./cu-matte-black-5.webp", "./cu-neon-cyber-0.webp", "./cu-neon-cyber-1.webp", "./cu-neon-cyber-2.webp", "./cu-neon-cyber-3.webp", "./cu-neon-cyber-4.webp", "./cu-neon-cyber-5.webp", "./cu-rustic-engraving-0.webp", "./cu-rustic-engraving-1.webp", "./cu-rustic-engraving-2.webp", "./cu-rustic-engraving-3.webp", "./cu-rustic-engraving-4.webp", "./cu-rustic-engraving-5.webp", "./cu-table-black-leather.webp", "./cu-table-blue-felt.webp", "./cu-table-dark-walnut.webp", "./cu-table-emerald-casino.webp", "./cu-table-green-felt.webp", "./cu-table-white-marble.webp"].concat(['./library.html','./cloud-sync.js?v=751','./coach-mastery.js?v=751','./polish.js?v=751','./polish.css?v=751','./account.html','./account-config.js?v=751','./account.js?v=751','./ACCOUNT_SETUP.txt','./locales.js?v=751','./invite-qr.js?v=751','./profile.html','./profile.js?v=751','./solitaire.html','./solitaire.js?v=751','./party.html','./party.css?v=751','./party-engine.js?v=751','./party.js?v=751','./hand-layout.css?v=751','./hand-layout.js?v=751','./','./index.html','./uno.html','./friend.html','./friend.css?v=751','./friend.js?v=751','./friend-engine.js?v=751','./motion.js?v=751','./games.js?v=751','./i18n.js?v=751','./manifest.webmanifest','./icon-192.png','./icon-512.png','./design.css?v=751']);
-ASSETS.push('./quest-hud.js?v=751','./quest-hud.css?v=751');
-ASSETS.push('./cu-backend.js?v=751','./move-home.js?v=751');
+const CACHE='uno-universe-v7.5.2';
+const ASSETS=["./admin.html","./admin.js?v=752","./club.html", "./economy.js?v=752", "./puzzle-core.js?v=752", "./pass-core.js?v=752", "./boxes-data.js?v=752", "./boxes-core.js?v=752", "./boxes-ui.js?v=752", "./boxes.css?v=752", "./club-core.js?v=752", "./cosmetic-assets.js?v=752", "./cosmetics.js?v=752", "./rarity.js?v=752", "./rarity.css?v=752", "./avatar-art.js?v=752", "./club.js?v=752", "./pass.html", "./pass.js?v=752", "./pass.css?v=752", "./club.css?v=752", "./cosmetics.css?v=752", "./cu-classic-casino-0.webp", "./cu-classic-casino-1.webp", "./cu-classic-casino-2.webp", "./cu-classic-casino-3.webp", "./cu-classic-casino-4.webp", "./cu-classic-casino-5.webp", "./cu-dark-marble-0.webp", "./cu-dark-marble-1.webp", "./cu-dark-marble-2.webp", "./cu-dark-marble-3.webp", "./cu-dark-marble-4.webp", "./cu-dark-marble-5.webp", "./cu-frames.webp", "./cu-gold-luxury-0.webp", "./cu-gold-luxury-1.webp", "./cu-gold-luxury-2.webp", "./cu-gold-luxury-3.webp", "./cu-gold-luxury-4.webp", "./cu-gold-luxury-5.webp", "./cu-icons.webp", "./cu-matte-black-0.webp", "./cu-matte-black-1.webp", "./cu-matte-black-2.webp", "./cu-matte-black-3.webp", "./cu-matte-black-4.webp", "./cu-matte-black-5.webp", "./cu-neon-cyber-0.webp", "./cu-neon-cyber-1.webp", "./cu-neon-cyber-2.webp", "./cu-neon-cyber-3.webp", "./cu-neon-cyber-4.webp", "./cu-neon-cyber-5.webp", "./cu-rustic-engraving-0.webp", "./cu-rustic-engraving-1.webp", "./cu-rustic-engraving-2.webp", "./cu-rustic-engraving-3.webp", "./cu-rustic-engraving-4.webp", "./cu-rustic-engraving-5.webp", "./cu-table-black-leather.webp", "./cu-table-blue-felt.webp", "./cu-table-dark-walnut.webp", "./cu-table-emerald-casino.webp", "./cu-table-green-felt.webp", "./cu-table-white-marble.webp"].concat(['./library.html','./cloud-sync.js?v=752','./coach-mastery.js?v=752','./polish.js?v=752','./polish.css?v=752','./account.html','./account-config.js?v=752','./account.js?v=752','./ACCOUNT_SETUP.txt','./locales.js?v=752','./invite-qr.js?v=752','./profile.html','./profile.js?v=752','./solitaire.html','./solitaire.js?v=752','./party.html','./party.css?v=752','./party-engine.js?v=752','./party.js?v=752','./hand-layout.css?v=752','./hand-layout.js?v=752','./','./index.html','./uno.html','./friend.html','./friend.css?v=752','./friend.js?v=752','./friend-engine.js?v=752','./motion.js?v=752','./games.js?v=752','./i18n.js?v=752','./manifest.webmanifest','./icon-192.png','./icon-512.png','./design.css?v=752']);
+ASSETS.push('./quest-hud.js?v=752','./quest-hud.css?v=752');
+ASSETS.push('./cu-backend.js?v=752','./move-home.js?v=752');
 ASSETS.push(...["./cu-texture-black-leather.webp", "./cu-texture-blue-felt.webp", "./cu-texture-burgundy-felt.webp", "./cu-texture-carbon-fiber.webp", "./cu-texture-dark-walnut.webp", "./cu-texture-emerald-casino.webp", "./cu-texture-green-felt.webp", "./cu-texture-honey-oak.webp", "./cu-texture-midnight-denim.webp", "./cu-texture-royal-velvet.webp", "./cu-texture-slate-stone.webp", "./cu-texture-white-marble.webp", "./cu-texture-platinum-arena.webp", "./cu-texture-diamond-arena.webp", "./cu-aurora-prism-0.webp", "./cu-aurora-prism-1.webp", "./cu-aurora-prism-2.webp", "./cu-aurora-prism-3.webp", "./cu-aurora-prism-4.webp", "./cu-aurora-prism-5.webp", "./cu-frosted-silver-0.webp", "./cu-frosted-silver-1.webp", "./cu-frosted-silver-2.webp", "./cu-frosted-silver-3.webp", "./cu-frosted-silver-4.webp", "./cu-frosted-silver-5.webp", "./cu-rose-gold-0.webp", "./cu-rose-gold-1.webp", "./cu-rose-gold-2.webp", "./cu-rose-gold-3.webp", "./cu-rose-gold-4.webp", "./cu-rose-gold-5.webp", "./cu-royal-sapphire-0.webp", "./cu-royal-sapphire-1.webp", "./cu-royal-sapphire-2.webp", "./cu-royal-sapphire-3.webp", "./cu-royal-sapphire-4.webp", "./cu-royal-sapphire-5.webp"]);
-ASSETS.push('./tutorial.html','./coach-entry.js?v=751','./coach-lessons.js?v=751','./coach-beginner.js?v=751','./coach-paths.js?v=751','./tutorial.js?v=751','./coach.css?v=751','./coach-max.png');
-ASSETS.push('./favicon.ico','./settings.html','./nav.css?v=751','./nav.js?v=751','./app-ux.js?v=751','./app-ux.css?v=751','./tour.js?v=751','./tour.css?v=751','./daily-reward.js?v=751','./daily.css?v=751','./achievements-ui.js?v=751','./achievements.css?v=751');
-ASSETS.push('./poker.html','./poker.css?v=751','./poker-engine.js?v=751','./poker-wallet.js?v=751','./poker.js?v=751');
-ASSETS.push('./arena.html','./arena.css?v=751','./arena.js?v=751');
-ASSETS.push('./stats.html','./stats.css?v=751','./stats.js?v=751','./stats-admin.js?v=751');
-ASSETS.push('./reminders.js?v=751','./notify-badge.png');
-ASSETS.push('./haptics.js?v=751');
+ASSETS.push('./tutorial.html','./coach-entry.js?v=752','./coach-lessons.js?v=752','./coach-beginner.js?v=752','./coach-paths.js?v=752','./tutorial.js?v=752','./coach.css?v=752','./coach-max.png');
+ASSETS.push('./favicon.ico','./settings.html','./nav.css?v=752','./nav.js?v=752','./app-ux.js?v=752','./app-ux.css?v=752','./tour.js?v=752','./tour.css?v=752','./daily-reward.js?v=752','./daily.css?v=752','./achievements-ui.js?v=752','./achievements.css?v=752');
+ASSETS.push('./poker.html','./poker.css?v=752','./poker-engine.js?v=752','./poker-wallet.js?v=752','./poker.js?v=752');
+ASSETS.push('./arena.html','./arena.css?v=752','./arena.js?v=752');
+ASSETS.push('./stats.html','./stats.css?v=752','./stats.js?v=752','./stats-admin.js?v=752');
+ASSETS.push('./reminders.js?v=752','./notify-badge.png');
+ASSETS.push('./haptics.js?v=752');
 // 7.2 game modules: registry, bot framework, engines and table UIs
-ASSETS.push('./games-meta.js?v=751','./party-games/bots.js?v=751','./party-games/classic-bots.js?v=751','./party-games/gin.js?v=751','./party-games/gin-ui.js?v=751');
-ASSETS.push('./ui-style.js?v=751','./ui-styles.css?v=751','./inter-latin.woff2','./inter-cyrillic.woff2');
-ASSETS.push('./home-hub.js?v=751','./home-hub.css?v=751');
-ASSETS.push('./puzzles.html','./puzzles.css?v=751','./puzzles.js?v=751','./puzzle-solver.js?v=751','./puzzle-coach.js?v=751','./puzzle-bank.js?v=751');
-ASSETS.push('./clubs.html','./clubs.js?v=751','./clubs.css?v=751','./club-emblem.js?v=751','./admin-clubs.js?v=751');
-ASSETS.push('./review.html','./review.js?v=751','./review.css?v=751','./coach-analyzer.js?v=751');
-ASSETS.push('./ace-tear.js?v=751','./ace-tear.css?v=751');
-ASSETS.push('./coach-hints.js?v=751','./coach-adapt.js?v=751','./coach-drills.js?v=751','./coach-academy.js?v=751','./coach-academy.css?v=751');
-ASSETS.push('./party-games/cribbage.js?v=751','./party-games/cribbage-ui.js?v=751','./party-games/speed.js?v=751','./party-games/speed-ui.js?v=751'); // Cribbage, Speed (7.2)
-ASSETS.push('./party-games/bridge.js?v=751','./party-games/bridge-ui.js?v=751');
-ASSETS.push('./party-games/euchre.js?v=751','./party-games/pinochle.js?v=751','./party-games/euchre-pinochle-ui.js?v=751');
-ASSETS.push('./party-games/canasta.js?v=751','./party-games/canasta-ui.js?v=751','./party-games/ratscrew.js?v=751','./party-games/ratscrew-ui.js?v=751');
-ASSETS.push('./championships.html','./championship.js?v=751','./championship.css?v=751','./champ-art.js?v=751','./admin-champ.js?v=751');
-ASSETS.push('./friends.html','./friends.js?v=751','./friends.css?v=751','./replay.html','./replay.js?v=751','./replay.css?v=751','./social-live.js?v=751','./social-live.css?v=751','./social-arena.js?v=751')
-ASSETS.push('./support.html','./support.js?v=751','./support.css?v=751','./whats-new.html','./whats-new.js?v=751','./whats-new-data.js?v=751','./whats-new-latest.js?v=751','./help-notes.js?v=751','./admin-support.js?v=751'); // 7.4 Help & feedback, What's new
-ASSETS.push('./history.html','./play-hub.js?v=751','./play-hub.css?v=751','./match-history.js?v=751'); // 7.4 play hub
-ASSETS.push('./access.js?v=751','./access.css?v=751','./sound.js?v=751','./ux-kit.js?v=751','./offline.html');
-ASSETS.push('./nearby.js?v=751','./nearby.css?v=751','./qr-scan-lib.js?v=751'); // 7.5 nearby play without internet
-ASSETS.push('./custom.html','./custom.js?v=751','./custom.css?v=751','./custom-rules.js?v=751','./custom-party.js?v=751');
+ASSETS.push('./games-meta.js?v=752','./party-games/bots.js?v=752','./party-games/classic-bots.js?v=752','./party-games/gin.js?v=752','./party-games/gin-ui.js?v=752');
+ASSETS.push('./ui-style.js?v=752','./ui-styles.css?v=752','./inter-latin.woff2','./inter-cyrillic.woff2');
+ASSETS.push('./home-hub.js?v=752','./home-hub.css?v=752');
+ASSETS.push('./puzzles.html','./puzzles.css?v=752','./puzzles.js?v=752','./puzzle-solver.js?v=752','./puzzle-coach.js?v=752','./puzzle-bank.js?v=752');
+ASSETS.push('./clubs.html','./clubs.js?v=752','./clubs.css?v=752','./club-emblem.js?v=752','./admin-clubs.js?v=752');
+ASSETS.push('./review.html','./review.js?v=752','./review.css?v=752','./coach-analyzer.js?v=752');
+ASSETS.push('./ace-tear.js?v=752','./ace-tear.css?v=752');
+ASSETS.push('./coach-hints.js?v=752','./coach-adapt.js?v=752','./coach-drills.js?v=752','./coach-academy.js?v=752','./coach-academy.css?v=752');
+ASSETS.push('./party-games/cribbage.js?v=752','./party-games/cribbage-ui.js?v=752','./party-games/speed.js?v=752','./party-games/speed-ui.js?v=752'); // Cribbage, Speed (7.2)
+ASSETS.push('./party-games/bridge.js?v=752','./party-games/bridge-ui.js?v=752');
+ASSETS.push('./party-games/euchre.js?v=752','./party-games/pinochle.js?v=752','./party-games/euchre-pinochle-ui.js?v=752');
+ASSETS.push('./party-games/canasta.js?v=752','./party-games/canasta-ui.js?v=752','./party-games/ratscrew.js?v=752','./party-games/ratscrew-ui.js?v=752');
+ASSETS.push('./championships.html','./championship.js?v=752','./championship.css?v=752','./champ-art.js?v=752','./admin-champ.js?v=752');
+ASSETS.push('./friends.html','./friends.js?v=752','./friends.css?v=752','./replay.html','./replay.js?v=752','./replay.css?v=752','./social-live.js?v=752','./social-live.css?v=752','./social-arena.js?v=752')
+ASSETS.push('./support.html','./support.js?v=752','./support.css?v=752','./whats-new.html','./whats-new.js?v=752','./whats-new-data.js?v=752','./whats-new-latest.js?v=752','./help-notes.js?v=752','./admin-support.js?v=752'); // 7.4 Help & feedback, What's new
+ASSETS.push('./history.html','./play-hub.js?v=752','./play-hub.css?v=752','./match-history.js?v=752'); // 7.4 play hub
+ASSETS.push('./access.js?v=752','./access.css?v=752','./sound.js?v=752','./ux-kit.js?v=752','./offline.html');
+ASSETS.push('./nearby.js?v=752','./nearby.css?v=752','./qr-scan-lib.js?v=752'); // 7.5 nearby play without internet
+ASSETS.push('./offline-all.js?v=752'); // 7.5.2 keep everything on this device
+ASSETS.push('./custom.html','./custom.js?v=752','./custom.css?v=752','./custom-rules.js?v=752','./custom-party.js?v=752');
 // 7.5.1: the icon and frame sprites are part of every page's look, so they are kept offline from the start (they
 // used to be kept only once seen, and pages showed empty icons offline). The other art (card designs) is kept
 // once it has shown, and the deck and back you play with are kept right away (message 'cu-keep-offline').
@@ -48,6 +49,18 @@ self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request
 // A page asks to keep the art of the player's deck and back (cosmetics.js) or its language pack (locales.js). Only
 // files of this version's art list or a language pack, one at a time, and never one that is kept already.
 self.addEventListener('message',e=>{const d=e.data;if(!d||d.type!=='cu-keep-offline'||!Array.isArray(d.files))return;const want=d.files.slice(0,24).map(f=>'./'+String(f)).filter(a=>ART.includes(a)||/^\.\/lang\/[a-z]{2}\.js\?v=\d+$/.test(a));if(!want.length)return;e.waitUntil(caches.open(CACHE).then(async c=>{for(const a of want){try{if(!await c.match(a,{ignoreSearch:true}))await c.add(a)}catch(_){}}}))});
+// 7.5.2: Settings → "Keep everything on this device" asks for every card design and every language pack
+// ('cu-keep-all'; 'cu-keep-all-status' only counts). The page is told how far it got ('cu-keep-all-progress').
+const LANG_PACKS=['cs','de','es','fr','it','pl','pt','ru','uk'].map(l=>'./lang/'+l+'.js?v='+CACHE.replace(/\D/g,''));
+let keepingAll=null;
+self.addEventListener('message',e=>{const d=e.data;if(!d||d.type!=='cu-keep-all'&&d.type!=='cu-keep-all-status')return;const src=e.source,all=[...new Set([...ART,...LANG_PACKS])],tell=(done,busy)=>{try{src&&src.postMessage({type:'cu-keep-all-progress',done,total:all.length,busy})}catch(_){}};
+ e.waitUntil(caches.open(CACHE).then(async c=>{
+  const have=async a=>!!await c.match(a,{ignoreSearch:!a.includes('/lang/')});
+  if(d.type==='cu-keep-all-status'||keepingAll){let n=0;for(const a of all)if(await have(a))n++;tell(n,!!keepingAll);if(keepingAll)await keepingAll;return}
+  keepingAll=(async()=>{let n=0;for(const a of all){try{if(!await have(a))await c.add(a);n++}catch(_){}tell(n,true)}tell(n,false)})();
+  try{await keepingAll}finally{keepingAll=null}
+ }));
+});
 // Notifications (Web Push): show what the API sends; a tap opens the page it names. 7.2 payloads use the
 // Declarative Web Push format ({web_push:8030, notification:{title, body, navigate, tag}}) and keep the older
 // fields (title, body, url, tag). A newer notification with the same tag replaces the older one and alerts again.

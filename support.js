@@ -42,6 +42,42 @@
     try { const s = await window.CUCloud?.connection; return s && s.api && s.api.send ? s.api : null; } catch (_) { return null; }
   }
   const signedIn = () => !!window.CUCloud?.user;
+
+  // ---- the outbox (7.5.2): reports written without internet ------------------------
+  // Kept in localStorage (OUTBOX) and sent one by one when the device is online and the account (if any) is
+  // restored. help-notes.js sends them from Home too.
+  const OUTBOX = 'cu-support-outbox-v1';
+  const outbox = () => { try { const a = JSON.parse(store.get(OUTBOX) || '[]'); return Array.isArray(a) ? a.filter(x => x && typeof x.text === 'string') : []; } catch (_) { return []; } };
+  function queueReport(r) {
+    const list = outbox();
+    if (list.length >= 20) return false;
+    try { localStorage.setItem(OUTBOX, JSON.stringify([...list, { ...r, at: Date.now() }])); return true; } catch (_) { return false; }
+  }
+  let flushing = false;
+  async function sendOutbox() {
+    if (flushing || !navigator.onLine || !outbox().length) return;
+    flushing = true;
+    try {
+      const a = await api();
+      if (!a || window.CUCloud?.state?.kind === 'loading') return;
+      for (const r of outbox()) {
+        store.set(OUTBOX, JSON.stringify(outbox().filter(x => x.at !== r.at)));
+        try {
+          await a.send('POST', '/v1/support/reports', { kind: r.kind, category: r.category, text: r.text, website: r.website || '', info: r.info, device: signedIn() ? undefined : deviceKey() });
+          const cache = (() => { try { return JSON.parse(store.get(UNREAD) || '{}') || {}; } catch (_) { return {}; } })();
+          store.set(UNREAD, JSON.stringify({ n: cache.n || 0, has: true, at: Date.now() }));
+          mineLoaded = false;
+        } catch (err) {
+          // No connection, the server busy or too many at once: kept for later. Refused for good (invalid): dropped.
+          if (!err || err.code === 'unavailable' || err.status === 429 || err.status >= 500) { store.set(OUTBOX, JSON.stringify([r, ...outbox()])); return; }
+        }
+      }
+      if (typeof loadMine === 'function') loadMine(true).catch(() => {});
+    } finally { flushing = false; }
+  }
+  addEventListener('online', () => setTimeout(sendOutbox, 1500));
+  window.addEventListener('cu-cloud-status', e => { if (e.detail && e.detail.kind !== 'loading') setTimeout(sendOutbox, 500); });
+  setTimeout(sendOutbox, 2500);
   const offlineMessage = () => serverConfigured()
     ? 'Can’t reach the Card Universe server right now. Your report is kept on this device. Try again when you’re online.'
     : 'Sending reports isn’t available on this copy of the game.';
@@ -166,7 +202,15 @@
     const body = text.value.trim();
     if (body.length < MIN) { say('Tell us a little more (at least 10 characters).', 'error'); text.focus(); return; }
     const a = await api();
-    if (!a || !navigator.onLine && serverConfigured()) { say(offlineMessage(), 'error'); return; }
+    // 7.5.2: without internet the report waits in the outbox on this device and is sent once you're back online.
+    if (serverConfigured() && (!a || !navigator.onLine)) {
+      if (!queueReport({ kind: kind(), category: cat.value, text: body, website: $('spWebsite').value, info: $('spInfoOn').checked ? deviceInfo() : undefined })) { say(offlineMessage(), 'error'); return; }
+      store.del(DRAFT);
+      text.value = ''; cat.value = ''; counter();
+      say('✓ No internet right now: your report is saved on this device and sent as soon as you’re back online.', 'ok');
+      return;
+    }
+    if (!a) { say(offlineMessage(), 'error'); return; }
     sending = true; send.disabled = true; say('Sending…');
     try {
       const r = await a.send('POST', '/v1/support/reports', {
@@ -182,6 +226,11 @@
       mineLoaded = false;
       if (r && r.report) openId = r.report.id;
     } catch (err) {
+      if (err && err.code === 'unavailable' && queueReport({ kind: kind(), category: cat.value, text: body, website: $('spWebsite').value, info: $('spInfoOn').checked ? deviceInfo() : undefined })) {
+        store.del(DRAFT); text.value = ''; cat.value = ''; counter();
+        say('✓ No internet right now: your report is saved on this device and sent as soon as you’re back online.', 'ok');
+        return;
+      }
       say(err && err.code === 'unavailable' ? offlineMessage() : (err && err.message) || 'Could not send. Try again.', 'error');
     } finally { sending = false; send.disabled = false; }
   });
