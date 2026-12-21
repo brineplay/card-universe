@@ -441,7 +441,82 @@
     if (a.type === "pass") d.ctx = view.kind === "durak" ? "durak" : view.phase === "bid" ? "bid" : "";
     if (a.type === "draw" && view.pen) d.x = view.pen;
     if (a.type === "play" && view.kind === "durak") d.k = "attack";
+    // 7.2 game modules: remember the game so their own move names are used (Euchre "call" is not a poker call).
+    const ME = view.id ? modEngine() : null;
+    if (ME && ME.module && ME.module(view.id)) {
+      d.g = view.id;
+      const SYM = { C: "♣", D: "♦", H: "♥", S: "♠", N: " NT", NT: " NT" };
+      if (a.level !== undefined && a.strain) d.x = a.level + (SYM[a.strain] || a.strain);
+      else if (view.id === "bridge" && typeof a.bid === "string") d.x = a.bid.replace(/^(\d)(NT|[CDHSN])$/, (_, l, st) => l + SYM[st]);
+      if (a.pair !== undefined) d.c2 = code(cardOf(view, a.pair));
+      if (a.type === "play" && view.id === "speed" && a.target !== undefined) (d.n = undefined), (d.x = a.target + 1);
+      if (a.type === "add" && a.meld !== undefined) d.n = undefined;
+    }
     return d;
+  }
+  // Names for the moves of the 7.2 game modules; null falls back to the shared names below.
+  function modPhrase(d, c) {
+    switch (d.g + ":" + d.k) {
+      case "bridge:bid":
+        return fill0("bid {0}", d.x);
+      case "bridge:double":
+        return "double the contract";
+      case "bridge:redouble":
+        return "redouble";
+      case "bridge:pass":
+      case "euchre:pass":
+      case "pinochle:pass":
+        return "pass";
+      case "pinochle:bid":
+        return fill0("bid {0}", d.x);
+      case "pinochle:trump":
+      case "euchre:call":
+        return fill0("name {0} as trump", suitName(d.x));
+      case "euchre:callAlone":
+        return fill0("name {0} as trump and go alone", suitName(d.x));
+      case "euchre:order":
+        return "order up the turned card as trump";
+      case "euchre:alone":
+        return "order up the turned card and go alone";
+      case "euchre:discard":
+        return fill0("bury the {0}", c);
+      case "pinochle:give":
+        return fill0("pass the {0} to your partner", c);
+      case "cribbage:discard":
+        return d.c2 ? fill0("put the {0} and the {1} in the crib", c, cardName(d.c2)) : fill0("put the {0} in the crib", c);
+      case "cribbage:go":
+        return "say go";
+      case "cribbage:cut":
+        return "cut the deck";
+      case "speed:play":
+        return d.x ? fill0("play the {0} on pile {1}", c, d.x) : fill0("play the {0}", c);
+      case "speed:flip":
+        return "turn new side cards";
+      case "speed:wait":
+        return "wait";
+      case "canasta:draw":
+        return "draw from the stock";
+      case "canasta:pickup":
+        return "take the discard pile";
+      case "canasta:initial":
+        return "make your first meld";
+      case "canasta:meld":
+        return d.x !== undefined ? fill0("meld your {0} cards", rankName(d.x)) : "put down melds";
+      case "canasta:add":
+        return fill0("add the {0} to a meld", c);
+      case "canasta:goout":
+        return "go out";
+      case "canasta:stop":
+        return "end the hand";
+      case "ratscrew:slap":
+        return "slap the pile";
+      case "ratscrew:flip":
+        return "flip your top card";
+      case "ratscrew:collect":
+        return "collect the pile";
+      default:
+        return null;
+    }
   }
   // Compact picture of what the player saw: hand, table groups, facts, opponents' card counts.
   function board(v) {
@@ -1081,6 +1156,7 @@
     if (!c) return "a hidden card";
     if (root.CUCoachBeginner?.card) return root.CUCoachBeginner.card(c);
     if (c.t !== undefined) return (c.c === "wild" ? "Wild" : COLORS[c.c] || c.c) + " " + (c.t === "wild" ? "card" : c.t);
+    if (c.r === "JK" || !SUITN[c.s]) return "Joker";
     return (LET[c.r] || c.r) + " of " + SUITN[c.s] + " (" + c.s + ")";
   }
   const suitName = (s) => (SUITN[s] ? SUITN[s] + " (" + s + ")" : COLORS[s] || s);
@@ -1092,6 +1168,10 @@
     if (!d) return "";
     const nm = (i) => names[i] || "Player " + (i + 1);
     const c = d.c ? cardName(d.c) : "";
+    if (d.g) {
+      const t = modPhrase(d, c);
+      if (t) return t;
+    }
     switch (d.k) {
       case "play":
         if (d.x && d.n !== undefined) return fill0("play the {0} and choose {1} for {2}", c, suitName(d.x), nm(d.n));

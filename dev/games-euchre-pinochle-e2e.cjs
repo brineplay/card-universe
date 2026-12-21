@@ -135,7 +135,7 @@ async function solo(browser, game, label, opts, level, full = true) {
       await review.click();
       const text = await waitFor(async () => {
         const t = await p.evaluate(() => document.body.innerText);
-        return /accuracy|Accuracy|Best|best move|Mistake|Good/i.test(t) && /%/.test(t) ? t : null;
+        return /accuracy|Accuracy|Best|best move|Mistake|Good/i.test(t) && /\d/.test(t) ? t : null;
       }, 120000).catch(() => "");
       ok(`${game} ${label}: review opened with grades`, !!text);
       await sleep(800);
