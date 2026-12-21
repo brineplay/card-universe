@@ -15,7 +15,7 @@
     if (text != null) e.textContent = text;
     return e;
   };
-  const userText = (e) => (e.setAttribute("data-user-text", ""), e);
+  const userText = (e) => (e.setAttribute("data-user-text", ""), e.setAttribute("data-no-translate", ""), e);
   const nameOf = (room, i) => (room.players[i] ? room.players[i].name : "?");
 
   function strip(anchor, room, view) {
@@ -37,18 +37,17 @@
     if (!view) return;
     if (view.totals && r.target) {
       const parts = view.totals.map((t, i) => nameOf(room, i) + ": " + t);
-      const line = el("span", "", "Hand " + (view.handNo || 1) + " · " + (r.base === "hearts" ? "Game ends at " : "First to ") + r.target + ": " + parts.join(" · "));
-      box.append(userText(line));
+      box.append(el("span", "", "Hand " + (view.handNo || 1)), el("span", "", (r.base === "hearts" ? "Game ends at " : "First to ") + r.target + ":"), userText(el("span", "", parts.join(" · "))));
     }
     if (view.lastHand && view.phase !== "end" && view.handNo > 1 && view.lastHand.winner != null)
-      box.append(userText(el("span", "", "Last hand: " + nameOf(room, view.lastHand.winner) + " +" + view.lastHand.points)));
+      box.append(el("span", "", "Last hand:"), userText(el("span", "", nameOf(room, view.lastHand.winner) + " +" + view.lastHand.points)));
     if (r.base === "eights" && view.phase !== "end") {
       if (r.reverse) box.append(el("span", "", view.dir === -1 ? "Direction ↺" : "Direction ↻"));
       if (view.pen) box.append(el("span", "cx-badge", "Draw " + view.pen + " or stack"));
     }
     if (r.base === "hearts" && view.phase === "pass" && view.passTo != null) {
       const done = view.passed ? view.passed[view.seat] || 0 : 0;
-      box.append(userText(el("span", "", "Pass 3 cards to " + nameOf(room, view.passTo) + " (" + done + "/3)")));
+      box.append(el("span", "", "Pass 3 cards to"), userText(el("span", "", nameOf(room, view.passTo) + " (" + done + "/3)")));
     }
   }
 
@@ -62,7 +61,7 @@
     userText(title);
     const box = el("div", "cu-gm-rules");
     box.id = "cxRules";
-    box.append(el("h3", "", "Custom " + b.name));
+    box.append(el("h3", "", "Custom rules: " + b.name));
     box.append(el("p", "", b.blurb));
     const dl = el("dl", "cx-rules");
     for (const x of C.describe(r)) dl.append(el("dt", "", x.label), el("dd", "", x.value));
@@ -119,14 +118,14 @@
     input.autocomplete = "off";
     const go = el("button", "", "Use");
     go.type = "submit";
-    const msg = el("p", "quiet");
+    const msg = el("p", "quiet cx-party-msg");
     form.append(input, go);
     form.onsubmit = (e) => {
       e.preventDefault();
       const r = C.decode(input.value);
       if (!r) return (msg.textContent = "This code doesn't work. Check that it was copied completely.");
       const res = C.check(r);
-      if (!res.ok) return (msg.textContent = res.errors[0].text);
+      if (!res.ok) return (msg.textContent = C.message(res.errors[0]));
       o.pick(C.encode(r));
     };
     const add = el("a", "game-tile cu-custom-tile cu-custom-new");
@@ -134,7 +133,7 @@
     add.target = "_blank";
     add.rel = "noopener";
     add.append(el("div", "game-art", "✎"), el("strong", "game-name", "New custom game"), el("small", "", "Opens the editor in a new tab"));
-    lib.append(add, form, msg);
+    lib.append(form, msg, add);
     if (!o.host) form.hidden = true;
   }
 

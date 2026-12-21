@@ -20,6 +20,9 @@
   const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
   const RANK_OPT = ["", ...RANKS];
   const rankName = (r) => (r === "" ? "None" : r);
+  // The default name of a new game is the player's own text afterwards, so it is translated once, here.
+  const L = (s) => (root.CardLocales && typeof root.CardLocales.tr === "function" ? root.CardLocales.tr(s) : s);
+  const houseName = (b) => L(b.name) + " · " + L("house rules");
 
   /* ---------- the option catalogue ---------- */
   // type: 'num' (select of numbers), 'pick' (select of named values), 'bool' (switch), 'rank' (card rank or none).
@@ -218,12 +221,12 @@
     const b = BASES[base] || BASES.durak;
     base = BASES[base] ? base : "durak";
     const pl = b.defaultPlayers || b.players;
-    return Object.assign({ v: 1, base, name: name || b.name + " · house rules", min: pl[0], max: pl[1], timer: 0 }, b.defaults);
+    return Object.assign({ v: 1, base, name: name || houseName(b), min: pl[0], max: pl[1], timer: 0 }, b.defaults);
   }
   const cleanName = (s, base) =>
     Array.from(String(s == null ? "" : s).replace(/[\u0000-\u001f<>]/g, "").replace(/\s+/g, " ").trim())
       .slice(0, 32)
-      .join("") || (BASES[base] || BASES.durak).name + " · house rules";
+      .join("") || houseName(BASES[base] || BASES.durak);
   // Every field is one of its listed values; anything else falls back to the default.
   function normalize(raw) {
     const base = raw && BASES[raw.base] ? raw.base : "durak";
@@ -293,6 +296,9 @@
     return { rules: r, errors, warnings, ok: !errors.length };
   }
 
+  // The text of one problem from check(), with its numbers and names filled in.
+  const message = (p) => String(p.text).replace(/\{(\d)\}/g, (_, i) => (p.args && p.args[i] != null ? p.args[i] : ""));
+
   /* ---------- engine ---------- */
   const engineId = (r) => BASES[normalize(r).base].engine(normalize(r));
   // The rules object the engine reads (the name stays out of the game state).
@@ -336,6 +342,9 @@
     const m = s.match(/(?:[#?&](?:play|custom)=)([A-Za-z0-9._-]+)/);
     if (m) s = m[1];
     s = s.replace(/\s+/g, "");
+    // the short form is grouped with dashes (D1AB-CDEF); a name after the dot may contain dashes itself
+    const dot = s.indexOf(".");
+    s = dot < 0 ? s.replace(/-/g, "") : s.slice(0, dot).replace(/-/g, "") + s.slice(dot);
     const mm = s.match(/^([A-Za-z])1([0-9a-zA-Z]+)(?:\.([A-Za-z0-9_-]*))?$/);
     if (!mm) return null;
     const base = Object.keys(LETTER).find((k) => LETTER[k] === mm[1].toUpperCase());
@@ -392,7 +401,7 @@
       bits = [];
     for (const x of describe(r)) {
       if (x.key === "players") {
-        if (r.min !== d.min || r.max !== d.max) bits.push(x.label + " " + x.value);
+        if (r.min !== d.min || r.max !== d.max) bits.push(x.label + ": " + x.value);
         continue;
       }
       if (r[x.key] !== d[x.key]) bits.push(x.label + ": " + x.value);
@@ -495,7 +504,7 @@
       const items = list().slice(0, 3);
       box.className = "cu-custom-entry";
       box.innerHTML =
-        '<div class="cu-custom-entry-head"><div><span class="cu-custom-kicker">NEW IN 7.4</span><h2>Custom games</h2>' +
+        '<div class="cu-custom-entry-head"><div><span class="cu-custom-kicker">New in 7.4</span><h2>Custom games</h2>' +
         "<p>Change the rules of Durak, Crazy Eights, UNO, Hearts, Gin Rummy and Speed, then play with bots or friends.</p></div>" +
         '<a class="btn primary" href="custom.html">✎ Create a custom game</a></div>' +
         (items.length
@@ -504,7 +513,7 @@
               .map(
                 (x) =>
                   '<a class="cu-custom-chip" href="custom.html#edit=' + esc(x.id) + '" style="--accent:' + BASES[x.rules.base].accent + '"><span class="cu-custom-art">' +
-                  esc(BASES[x.rules.base].art) + '</span><span><strong data-user-text>' + esc(x.rules.name) + "</strong><small>" + esc(BASES[x.rules.base].name) + " · " + esc(players(x.rules)) + "</small></span></a>"
+                  esc(BASES[x.rules.base].art) + '</span><span><strong data-user-text data-no-translate>' + esc(x.rules.name) + "</strong><small>" + esc(BASES[x.rules.base].name) + " · " + esc(players(x.rules)) + "</small></span></a>"
               )
               .join("") +
             (list().length > 3 ? '<a class="cu-custom-chip more" href="custom.html">All custom games →</a>' : "") +
@@ -527,6 +536,7 @@
     defaults,
     normalize,
     check,
+    message,
     engineId,
     engineRules,
     realtime,

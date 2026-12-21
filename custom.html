@@ -35,7 +35,7 @@
       <span class="cx-base-art" id="cxArt" aria-hidden="true"></span>
       <div class="cx-name-box">
         <label for="cxName" id="cxBaseName" class="cx-base-name"></label>
-        <input id="cxName" maxlength="32" autocomplete="off" data-user-text>
+        <input id="cxName" maxlength="32" autocomplete="off" data-user-text data-no-translate>
       </div>
     </div>
     <div id="cxProblems" class="cx-problems" aria-live="polite"></div>
@@ -60,7 +60,7 @@
     <div class="cu-settings-group cx-group cx-shared-card">
       <div class="cx-editor-head">
         <span class="cx-base-art" id="cxSharedArt" aria-hidden="true"></span>
-        <div><small class="cx-base-name" id="cxSharedBase"></small><h2 class="cx-shared-name" id="cxSharedName" data-user-text></h2></div>
+        <div><small class="cx-base-name" id="cxSharedBase"></small><h2 class="cx-shared-name" id="cxSharedName" data-user-text data-no-translate></h2></div>
       </div>
       <p class="cx-msg bad" id="cxSharedBad" hidden></p>
       <dl class="cx-rules" id="cxSharedRules"></dl>
@@ -79,9 +79,9 @@
 <dialog id="cxShare" class="cx-dialog" aria-labelledby="cxShareTitle">
   <h2 id="cxShareTitle">Share this game</h2>
   <p class="cx-note">Friends open the link and play these rules right away. They can also type the code on the Custom games page.</p>
-  <label for="cxLink">Link</label>
+  <label for="cxLink">Link to share</label>
   <div class="cx-copy-row"><input id="cxLink" readonly><button type="button" id="cxCopyLink">Copy</button></div>
-  <label for="cxShort">Code</label>
+  <label for="cxShort">Code to type</label>
   <div class="cx-copy-row"><input id="cxShort" readonly class="cx-code"><button type="button" id="cxCopyCode">Copy</button></div>
   <canvas id="cxQR" class="cx-qr" width="240" height="240" aria-label="QR code with the link"></canvas>
   <div class="cx-actions"><button type="button" id="cxNativeShare" hidden>Share…</button><button type="button" class="primary" id="cxShareClose">Done</button></div>
@@ -91,7 +91,7 @@
 <dialog id="cxAsk" class="cx-dialog" aria-labelledby="cxAskTitle">
   <h2 id="cxAskTitle"></h2>
   <p id="cxAskText" class="cx-note"></p>
-  <input id="cxAskInput" maxlength="32" autocomplete="off" hidden data-user-text>
+  <input id="cxAskInput" maxlength="32" autocomplete="off" hidden data-user-text data-no-translate>
   <div class="cx-actions"><button type="button" id="cxAskCancel">Cancel</button><button type="button" class="primary" id="cxAskOk"></button></div>
 </dialog>
 

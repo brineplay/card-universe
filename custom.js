@@ -13,7 +13,7 @@
     if (text != null) e.textContent = text;
     return e;
   };
-  const fmt = (text, args) => String(text).replace(/\{(\d)\}/g, (_, i) => (args && args[i] != null ? args[i] : ""));
+  const fmt = (text, args) => C.message({ text, args });
   const haptic = () => window.CardHaptics?.tap?.();
 
   let editing = null; // {id|null, rules}
@@ -73,6 +73,7 @@
     item.style.setProperty("--accent", b.accent);
     const name = el("strong", "", r.name);
     name.setAttribute("data-user-text", "");
+    name.setAttribute("data-no-translate", "");
     const copy = el("div", "cx-item-copy");
     copy.append(name, el("small", "", b.name + " · " + players(r.min, r.max)), el("small", "cx-item-sum", C.summary(r)));
     const acts = el("div", "cx-item-actions");
@@ -105,12 +106,19 @@
   }
 
   /* ---------- small dialogs ---------- */
-  function ask({ title, text, ok, input, danger }) {
+  // Player-written text (game names) must never go through the translators.
+  function userName(e, on) {
+    e.toggleAttribute("data-user-text", on);
+    e.toggleAttribute("data-no-translate", on);
+  }
+  function ask({ title, text, ok, input, danger, userText }) {
     return new Promise((resolve) => {
       const d = $("cxAsk");
       $("cxAskTitle").textContent = title;
       $("cxAskText").textContent = text || "";
       $("cxAskText").hidden = !text;
+      $("cxAskText").toggleAttribute("data-user-text", !!userText);
+      $("cxAskText").toggleAttribute("data-no-translate", !!userText);
       const inp = $("cxAskInput");
       inp.hidden = input == null;
       inp.value = input || "";
@@ -140,7 +148,7 @@
     drawHome();
   }
   async function askDelete(x) {
-    const v = await ask({ title: "Delete this custom game?", text: x.rules.name, ok: "Delete", danger: true });
+    const v = await ask({ title: "Delete this custom game?", text: x.rules.name, userText: true, ok: "Delete", danger: true });
     if (!v) return;
     C.remove(x.id);
     drawHome();
@@ -165,7 +173,7 @@
   /* ---------- editor ---------- */
   function openEditor(id, rules) {
     editing = { id, rules: C.normalize(rules) };
-    savedSnapshot = id ? JSON.stringify(editing.rules) : "";
+    savedSnapshot = JSON.stringify(editing.rules);
     const b = C.BASES[editing.rules.base];
     $("cxArt").textContent = b.art;
     $("cxArt").style.setProperty("--accent", b.accent);
@@ -260,7 +268,7 @@
     lo.setAttribute("aria-label", "Fewest players");
     hi.setAttribute("aria-label", "Most players");
     lo.disabled = hi.disabled = b.players[0] === b.players[1];
-    box.append(lo, el("span", "", "to"), hi);
+    box.append(lo, el("span", "cx-dash", "–"), hi);
     row.append(copy, box);
     return row;
   }
@@ -316,7 +324,9 @@
     const id = C.save(r, editing.id || undefined);
     if (!id) return note($("cxSaved"), "You can keep up to " + C.LIMIT + " custom games. Delete one to save another.", true);
     editing.id = id;
-    editing.rules = r;
+    // keep the same object: the form's controls write into it
+    for (const k of Object.keys(editing.rules)) if (!(k in r)) delete editing.rules[k];
+    Object.assign(editing.rules, r);
     $("cxName").value = r.name;
     savedSnapshot = JSON.stringify(r);
     history.replaceState(null, "", "#edit=" + id);
@@ -334,7 +344,7 @@
     drawForm();
   };
   $("cxDone").onclick = async () => {
-    if (editing && editing.id && JSON.stringify(C.normalize(editing.rules)) !== savedSnapshot) {
+    if (editing && JSON.stringify(C.normalize(editing.rules)) !== savedSnapshot) {
       const v = await ask({ title: "Leave without saving?", text: "Your changes to this custom game will be lost.", ok: "Leave", danger: true });
       if (!v) return;
     }
@@ -356,7 +366,7 @@
     if (!C.check(rules).ok) return;
     const url = C.link(rules);
     $("cxLink").value = url;
-    $("cxShort").value = C.encode(rules, false).toUpperCase();
+    $("cxShort").value = C.shortCode(rules);
     note($("cxShareMsg"), "");
     try {
       window.drawInviteQR && window.drawInviteQR($("cxQR"), url);
@@ -391,6 +401,7 @@
     if (!shared) {
       $("cxSharedArt").textContent = "?";
       $("cxSharedBase").textContent = "";
+      userName($("cxSharedName"), false);
       $("cxSharedName").textContent = "This link doesn't work";
       note(bad, "The share code is incomplete or comes from a newer version of Card Universe. Ask your friend to send it again.", true);
       for (const id of ["cxSharedSolo", "cxSharedParty", "cxSharedSave", "cxSharedEdit"]) $(id).disabled = true;
@@ -401,6 +412,7 @@
     $("cxSharedArt").textContent = b.art;
     $("cxSharedArt").style.setProperty("--accent", b.accent);
     $("cxSharedBase").textContent = b.name + " · Custom game · Unranked";
+    userName($("cxSharedName"), true);
     $("cxSharedName").textContent = shared.name;
     note(bad, res.ok ? "" : res.errors.map((p) => fmt(p.text, p.args)).join(" "), true);
     for (const x of C.describe(shared)) dl.append(el("dt", "", x.label), el("dd", "", x.value));

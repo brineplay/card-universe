@@ -100,7 +100,7 @@ button.danger,.cx-dialog button.danger{background:#7a2a2a!important;border-color
 .cu-custom-entry-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .cu-custom-entry h2{margin:4px 0;font-size:20px}
 .cu-custom-entry p{margin:0;color:#c9d1df;max-width:520px;line-height:1.4}
-.cu-custom-kicker{font-size:11px;letter-spacing:2px;font-weight:800;color:#e9cc89}
+.cu-custom-kicker{font-size:11px;letter-spacing:2px;font-weight:800;color:#e9cc89;text-transform:uppercase}
 .cu-custom-entry-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:12px}
 .cu-custom-chip{display:flex;align-items:center;gap:10px;padding:10px;border-radius:12px;border:1px solid #ffffff24;background:#ffffff0d;color:#f4f4f9!important;text-decoration:none!important;min-width:0}
 .cu-custom-chip strong{display:block;font-size:14px;overflow-wrap:anywhere}
@@ -136,3 +136,7 @@ button.danger,.cx-dialog button.danger{background:#7a2a2a!important;border-color
 }
 @media (max-width:380px){.cx-bases{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.cx-base{transition:none}}
+.party-library>.cx-custom-pick,.party-library>.cx-party-import,.party-library>p.quiet,.party-library>.cx-party-msg{grid-column:1/-1}
+.party-library>.cx-party-import{padding:4px 0}
+.party-library>.cx-party-import button{flex:none;min-height:44px;padding:8px 16px;align-items:center;justify-content:center}
+.party-library>p.quiet{margin:2px 0 4px;color:#cfd8c9;font-size:13px}
