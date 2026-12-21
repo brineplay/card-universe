@@ -12,7 +12,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
   const user = s => `<span data-user-text>${esc(s)}</span>`;
   const REASON = { offensive: 'Offensive name or words', spam: 'Spam or advertising', cheating: 'Cheating', harassment: 'Bullying or harassment', other: 'Something else' };
-  const KIND = { club: '🏰 Club', member: '👤 Member', message: '💬 Message' };
+  const KIND = { club: '🏰 Club', member: '👤 Member', message: '💬 Message', player: '🚩 Player' };
   const ACTION = { dismiss: 'Dismissed', clearDesc: 'Description cleared', rename: 'Renamed', removeMessage: 'Message removed', disband: 'Club closed', kick: 'Member removed' };
   let sdk = null, status = 'open', rows = null, busy = false, epoch = 0;
 
@@ -33,7 +33,7 @@
     list.innerHTML = rows.map(r => {
       const c = r.club, gone = !c || c.status !== 'active';
       const emb = c && window.CUClubEmblem ? `<span class="cr-emb">${window.CUClubEmblem.svg(c.emblem, c.colors, { size: 44 })}</span>` : '<span class="cr-emb"></span>';
-      const head = `<strong>${esc(t(KIND[r.kind] || r.kind))} · ${c ? user(c.name) : esc(t('Closed club'))}</strong>`;
+      const head = `<strong>${esc(t(KIND[r.kind] || r.kind))} · ${c ? user(c.name) : esc(t(r.kind === 'player' ? 'Arena opponent' : 'Closed club'))}</strong>`;
       const meta = [t(REASON[r.reason] || r.reason), when(r.at), c ? t('{0} members').replace('{0}', c.count) : ''].filter(Boolean).map(esc).join(' · ');
       const target = r.target ? `<small>${esc(t('Player'))}: ${user(r.target.name)} <span class="quiet">#${esc(r.target.tag)}</span></small>` : '';
       const desc = r.kind === 'club' && c && c.desc ? `<blockquote>${user(c.desc)}</blockquote>` : '';
