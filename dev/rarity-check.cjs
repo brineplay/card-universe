@@ -114,7 +114,8 @@ test('rarity changes no id, kind, price, exclusivity or ownership (7.1.1 catalog
   const now = sandbox(), old = sandbox({ files: OLD });
   for (let n = 1; n <= 12; n++) { now.CUPass.register(n); old.CUPass.register(n); }
   const pick = (x) => ({ id: x.id, kind: x.kind, price: x.price, exclusive: x.exclusive || null, part: x.part ?? null, index: x.index ?? null, name: x.name });
-  const a = old.CUEconomy.catalog.map(pick), b = now.CUEconomy.catalog.map(pick);
+  // Items added since (7.3 championship titles) are new; every older item must be unchanged and in the same order.
+  const a = old.CUEconomy.catalog.map(pick), had = new Set(a.map((x) => x.id)), b = now.CUEconomy.catalog.map(pick).filter((x) => had.has(x.id));
   assert.deepEqual(plain(b), plain(a));
   const s = { version: 1, coins: 777, owned: ['deck:gold-luxury', 'table:diamond-arena', 'frame:11', 'title:s1-4', 'part:accessory:41', 'ui:neon-cyber', 'part:hair:9'], equip: { deck: 'gold-luxury', back: 'gold-luxury', table: 'diamond-arena', frame: '11', ui: 'neon-cyber', title: 's1-4' } };
   for (const x of now.CUEconomy.catalog) assert.equal(now.CUEconomy.owns(s, x.id), old.CUEconomy.owns(s, x.id), x.id);
