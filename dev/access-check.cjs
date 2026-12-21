@@ -348,8 +348,17 @@ function family(c) {
     const title = await q.title().catch(() => "");
     ok("offline: uncached page opens the offline page", /Offline/.test(title), title);
     await q.goto(BASE + "/library.html").catch(() => {});
-    await sleep(500);
-    ok("offline: cached pages still open", /Card|Universe/.test(await q.title().catch(() => "")) && !/Offline/.test(await q.title().catch(() => "")), await q.title().catch(() => ""));
+    // Wait for the cached page to replace the offline page; a busy machine can take a few seconds.
+    await q.waitForFunction(() => /library\.html/.test(location.pathname) && document.readyState !== "loading" && !/Offline/.test(document.title), null, { timeout: 8000 }).catch(() => {});
+    const libTitle = await q.title().catch(() => "");
+    ok("offline: cached pages still open", /Card|Universe/.test(libTitle) && !/Offline/.test(libTitle), libTitle + " " + q.url());
+    // Back on the offline page, the network returns: it reloads into the page the player asked for.
+    await q.goto(BASE + "/party.html").catch(() => {});
+    await q.waitForFunction(() => /Offline/.test(document.title), null, { timeout: 8000 }).catch(() => {});
+    await q.context().setOffline(false);
+    await q.waitForFunction(() => /party\.html/.test(location.pathname) && !/Offline/.test(document.title), null, { timeout: 10000 }).catch(() => {});
+    const backTitle = await q.title().catch(() => "");
+    ok("offline: offline page reloads when the network is back", !/Offline/.test(backTitle) && /party\.html/.test(q.url()), backTitle);
     await q.context().close();
   }
 

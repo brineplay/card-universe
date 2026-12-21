@@ -55,7 +55,18 @@
   const retry = document.getElementById('offRetry');
   retry.onclick = () => location.reload();
   // Back online: go to the page the player wanted (the address is still in the bar).
-  window.addEventListener('online', () => location.reload());
+  // Not while the player is already opening another page: a reload then would pull them back here.
+  // A short wait also rides out a connection that flickers on and off.
+  let leaving = false, timer = 0;
+  const leave = () => { leaving = true; clearTimeout(timer); };
+  window.addEventListener('beforeunload', leave);
+  window.addEventListener('pagehide', leave);
+  document.addEventListener('click', (e) => { if (e.target.closest && e.target.closest('a[href]')) leave(); });
+  window.addEventListener('pageshow', (e) => { if (e.persisted) leaving = false; });
+  window.addEventListener('online', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => { if (!leaving && navigator.onLine) location.reload(); }, 600);
+  });
 })();
 </script>
 </body>
