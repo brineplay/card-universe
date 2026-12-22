@@ -1,0 +1,1760 @@
+#Paris
+ru	Париж
+uk	Париж
+es	París
+pt	Paris
+fr	Paris
+de	Paris
+it	Parigi
+pl	Paryż
+cs	Paříž
+#The invitation
+ru	Приглашение
+uk	Запрошення
+es	La invitación
+pt	O convite
+fr	L'invitation
+de	Die Einladung
+it	L'invito
+pl	Zaproszenie
+cs	Pozvánka
+#The painter of Montmartre
+ru	Художница с Монмартра
+uk	Художниця з Монмартру
+es	La pintora de Montmartre
+pt	A pintora de Montmartre
+fr	La peintre de Montmartre
+de	Die Malerin vom Montmartre
+it	La pittrice di Montmartre
+pl	Malarka z Montmartre
+cs	Malířka z Montmartru
+#Save your eights. They change the suit when you are stuck.
+ru	Береги восьмёрки. Ими можно сменить масть, когда некуда ходить.
+uk	Бережи вісімки. Ними можна змінити масть, коли немає ходу.
+es	Guarda tus ochos. Cambian el palo cuando no puedes jugar.
+pt	Guarde seus oitos. Eles mudam o naipe quando você está sem jogada.
+fr	Garde tes huit. Ils changent la couleur quand tu es bloqué.
+de	Heb dir deine Achten auf. Mit ihnen wechselst du die Farbe, wenn du nicht weiterkommst.
+it	Tieni da parte gli otto. Cambiano il seme quando sei bloccato.
+pl	Oszczędzaj ósemki. Zmieniają kolor, gdy utkniesz.
+cs	Šetři si osmičky. Změní barvu, když nemáš čím hrát.
+#A letter for me? "Come to the Grand Table in Monte Carlo. Bring twelve stamps. Silas Crowe."
+ru	Мне письмо? «Приезжай к Большому столу в Монте-Карло. Привези двенадцать штампов. Сайлас Кроу».
+uk	Мені лист? «Приїжджай до Великого столу в Монте-Карло. Привези дванадцять штампів. Сайлас Кроу».
+es	¿Una carta para mí? «Ven a la Gran Mesa de Montecarlo. Trae doce sellos. Silas Crowe».
+pt	Uma carta para mim? "Venha à Grande Mesa em Monte Carlo. Traga doze carimbos. Silas Crowe."
+fr	Une lettre pour moi ? « Viens à la Grande Table de Monte-Carlo. Apporte douze tampons. Silas Crowe. »
+de	Ein Brief für mich? „Komm zum Großen Tisch in Monte Carlo. Bring zwölf Stempel mit. Silas Crowe.“
+it	Una lettera per me? «Vieni al Grande Tavolo di Monte Carlo. Porta dodici timbri. Silas Crowe.»
+pl	List do mnie? „Przyjedź do Wielkiego Stołu w Monte Carlo. Przywieź dwanaście pieczątek. Silas Crowe”.
+cs	Dopis pro mě? „Přijeď k Velkému stolu v Monte Carlu. Přivez dvanáct razítek. Silas Crowe.“
+#Silas Crowe, my oldest rival! Twelve stamps means twelve champions, all around the world.
+ru	Сайлас Кроу, мой старый соперник! Двенадцать штампов значит двенадцать чемпионов по всему миру.
+uk	Сайлас Кроу, мій давній суперник! Дванадцять штампів означає дванадцять чемпіонів по всьому світу.
+es	¡Silas Crowe, mi viejo rival! Doce sellos son doce campeones por todo el mundo.
+pt	Silas Crowe, meu rival mais antigo! Doze carimbos são doze campeões pelo mundo todo.
+fr	Silas Crowe, mon plus vieux rival ! Douze tampons, ça veut dire douze champions, partout dans le monde.
+de	Silas Crowe, mein ältester Rivale! Zwölf Stempel heißt zwölf Champions, überall auf der Welt.
+it	Silas Crowe, il mio rivale di sempre! Dodici timbri vuol dire dodici campioni in giro per il mondo.
+pl	Silas Crowe, mój najstarszy rywal! Dwanaście pieczątek to dwunastu mistrzów na całym świecie.
+cs	Silas Crowe, můj nejstarší soupeř! Dvanáct razítek znamená dvanáct šampionů po celém světě.
+#You need a ship, Max? Take mine. I learned that on the Card Voyage. Fair winds!
+ru	Нужен корабль, Макс? Бери мой. Этому меня научило Карточное плавание. Попутного ветра!
+uk	Потрібен корабель, Максе? Бери мій. Цього мене навчило Карткове плавання. Попутного вітру!
+es	¿Necesitas un barco, Max? Toma el mío. Eso lo aprendí en la Travesía de las cartas. ¡Buen viento!
+pt	Precisa de um navio, Max? Pegue o meu. Aprendi isso na Viagem das cartas. Bons ventos!
+fr	Il te faut un bateau, Max ? Prends le mien. C'est le Voyage des cartes qui m'a appris ça. Bon vent !
+de	Du brauchst ein Schiff, Max? Nimm meins. Das hat mich die Kartenreise gelehrt. Gute Fahrt!
+it	Ti serve una nave, Max? Prendi la mia. L'ho imparato nel Viaggio delle carte. Buon vento!
+pl	Potrzebujesz statku, Max? Weź mój. Tego nauczył mnie Karciany rejs. Pomyślnych wiatrów!
+cs	Potřebuješ loď, Maxi? Vezmi si moji. To mě naučila Karetní plavba. Šťastnou plavbu!
+#Bonjour! I am Colette. In Paris we paint with eights. Beat me and my stamp is yours.
+ru	Бонжур! Я Колетт. В Париже мы рисуем восьмёрками. Обыграй меня, и мой штамп твой.
+uk	Бонжур! Я Колетт. У Парижі ми малюємо вісімками. Обіграй мене, і мій штамп твій.
+es	¡Bonjour! Soy Colette. En París pintamos con ochos. Gáname y mi sello es tuyo.
+pt	Bonjour! Eu sou a Colette. Em Paris pintamos com oitos. Me vença e o carimbo é seu.
+fr	Bonjour ! Je suis Colette. À Paris, on peint avec des huit. Bats-moi et mon tampon est à toi.
+de	Bonjour! Ich bin Colette. In Paris malen wir mit Achten. Schlag mich und mein Stempel gehört dir.
+it	Bonjour! Sono Colette. A Parigi dipingiamo con gli otto. Battimi e il mio timbro è tuo.
+pl	Bonjour! Jestem Colette. W Paryżu malujemy ósemkami. Pokonaj mnie, a moja pieczątka jest twoja.
+cs	Bonjour! Jsem Colette. V Paříži malujeme osmičkami. Poraž mě a moje razítko je tvoje.
+#Magnifique! Here is the Paris stamp.
+ru	Магнифик! Вот парижский штамп.
+uk	Маніфік! Ось паризький штамп.
+es	¡Magnifique! Aquí tienes el sello de París.
+pt	Magnifique! Aqui está o carimbo de Paris.
+fr	Magnifique ! Voici le tampon de Paris.
+de	Magnifique! Hier ist der Pariser Stempel.
+it	Magnifique! Ecco il timbro di Parigi.
+pl	Magnifique! Oto pieczątka z Paryża.
+cs	Magnifique! Tady je pařížské razítko.
+#One down, eleven to go. Next stop: Rio!
+ru	Один есть, осталось одиннадцать. Следующая остановка: Рио!
+uk	Один є, лишилося одинадцять. Наступна зупинка: Ріо!
+es	Uno menos, quedan once. Próxima parada: ¡Río!
+pt	Um já foi, faltam onze. Próxima parada: Rio!
+fr	Un de fait, plus que onze. Prochaine étape : Rio !
+de	Einer geschafft, noch elf. Nächster Halt: Rio!
+it	Uno è fatto, ne mancano undici. Prossima tappa: Rio!
+pl	Jedna jest, zostało jedenaście. Następny przystanek: Rio!
+cs	Jedno mám, zbývá jedenáct. Další zastávka: Rio!
+#Rio de Janeiro
+ru	Рио-де-Жанейро
+uk	Ріо-де-Жанейро
+es	Río de Janeiro
+pt	Rio de Janeiro
+fr	Rio de Janeiro
+de	Rio de Janeiro
+it	Rio de Janeiro
+pl	Rio de Janeiro
+cs	Rio de Janeiro
+#Carnival of colors
+ru	Карнавал красок
+uk	Карнавал барв
+es	Carnaval de colores
+pt	Carnaval de cores
+fr	Carnaval des couleurs
+de	Karneval der Farben
+it	Carnevale dei colori
+pl	Karnawał kolorów
+cs	Karneval barev
+#The carnival drummer
+ru	Барабанщик карнавала
+uk	Барабанщик карнавалу
+es	El tamborilero del carnaval
+pt	O baterista do carnaval
+fr	Le batteur du carnaval
+de	Der Karnevalstrommler
+it	Il batterista del carnevale
+pl	Bębniarz karnawału
+cs	Bubeník z karnevalu
+#Play your action cards when the next player is close to winning.
+ru	Играй карты действия, когда следующий игрок близок к победе.
+uk	Грай карти дії, коли наступний гравець близький до перемоги.
+es	Juega tus cartas de acción cuando el siguiente jugador esté cerca de ganar.
+pt	Jogue suas cartas de ação quando o próximo jogador estiver perto de vencer.
+fr	Joue tes cartes action quand le joueur suivant est près de gagner.
+de	Spiel deine Aktionskarten, wenn der nächste Spieler kurz vor dem Sieg steht.
+it	Gioca le carte azione quando il giocatore successivo sta per vincere.
+pl	Zagrywaj karty akcji, gdy następny gracz jest blisko wygranej.
+cs	Akční karty hraj, když je další hráč blízko výhry.
+#Rio! The whole city is dancing.
+ru	Рио! Весь город танцует.
+uk	Ріо! Усе місто танцює.
+es	¡Río! Toda la ciudad está bailando.
+pt	Rio! A cidade inteira está dançando.
+fr	Rio ! Toute la ville danse.
+de	Rio! Die ganze Stadt tanzt.
+it	Rio! Tutta la città balla.
+pl	Rio! Całe miasto tańczy.
+cs	Rio! Celé město tančí.
+#Welcome to the carnival, Coach! My band plays UNO all night long.
+ru	Добро пожаловать на карнавал, тренер! Моя группа играет в UNO всю ночь.
+uk	Ласкаво просимо на карнавал, тренере! Мій гурт грає в UNO всю ніч.
+es	¡Bienvenido al carnaval, entrenador! Mi banda juega UNO toda la noche.
+pt	Bem-vindo ao carnaval, treinador! Minha banda joga UNO a noite toda.
+fr	Bienvenue au carnaval, coach ! Mon groupe joue à UNO toute la nuit.
+de	Willkommen beim Karneval, Coach! Meine Band spielt die ganze Nacht UNO.
+it	Benvenuto al carnevale, coach! La mia band gioca a UNO tutta la notte.
+pl	Witaj na karnawale, trenerze! Mój zespół gra w UNO całą noc.
+cs	Vítej na karnevalu, trenére! Moje kapela hraje UNO celou noc.
+#A note in my pocket: "Too slow, Max. Crowe." He was here before me!
+ru	Записка в кармане: «Слишком медленно, Макс. Кроу». Он был здесь раньше меня!
+uk	Записка в кишені: «Надто повільно, Максе. Кроу». Він був тут раніше за мене!
+es	Una nota en mi bolsillo: «Demasiado lento, Max. Crowe». ¡Estuvo aquí antes que yo!
+pt	Um bilhete no meu bolso: "Lento demais, Max. Crowe." Ele chegou antes de mim!
+fr	Un mot dans ma poche : « Trop lent, Max. Crowe. » Il est passé avant moi !
+de	Ein Zettel in meiner Tasche: „Zu langsam, Max. Crowe.“ Er war vor mir hier!
+it	Un biglietto in tasca: «Troppo lento, Max. Crowe.» È arrivato prima di me!
+pl	Liścik w kieszeni: „Za wolno, Max. Crowe”. Był tu przede mną!
+cs	Lístek v kapse: „Moc pomalu, Maxi. Crowe.“ Byl tu dřív než já!
+#You've got rhythm, Coach! The Rio stamp is yours.
+ru	У тебя есть ритм, тренер! Штамп Рио твой.
+uk	У тебе є ритм, тренере! Штамп Ріо твій.
+es	¡Tienes ritmo, entrenador! El sello de Río es tuyo.
+pt	Você tem ritmo, treinador! O carimbo do Rio é seu.
+fr	Tu as le rythme, coach ! Le tampon de Rio est à toi.
+de	Du hast Rhythmus, Coach! Der Rio-Stempel gehört dir.
+it	Hai ritmo, coach! Il timbro di Rio è tuo.
+pl	Masz rytm, trenerze! Pieczątka z Rio jest twoja.
+cs	Máš rytmus, trenére! Razítko z Ria je tvoje.
+#Crowe is ahead of me. To Cairo!
+ru	Кроу опережает меня. В Каир!
+uk	Кроу попереду мене. До Каїра!
+es	Crowe va por delante. ¡A El Cairo!
+pt	Crowe está na minha frente. Para o Cairo!
+fr	Crowe a de l'avance. Direction Le Caire !
+de	Crowe ist mir voraus. Auf nach Kairo!
+it	Crowe è davanti a me. Al Cairo!
+pl	Crowe jest przede mną. Do Kairu!
+cs	Crowe je přede mnou. Do Káhiry!
+#Cairo
+ru	Каир
+uk	Каїр
+es	El Cairo
+pt	Cairo
+fr	Le Caire
+de	Kairo
+it	Il Cairo
+pl	Kair
+cs	Káhira
+#The riddle of the pyramids
+ru	Загадка пирамид
+uk	Загадка пірамід
+es	El enigma de las pirámides
+pt	O enigma das pirâmides
+fr	L'énigme des pyramides
+de	Das Rätsel der Pyramiden
+it	L'enigma delle piramidi
+pl	Zagadka piramid
+cs	Hádanka pyramid
+#The puzzle keeper
+ru	Хранительница загадок
+uk	Хранителька загадок
+es	La guardiana de los acertijos
+pt	A guardiã dos enigmas
+fr	La gardienne des énigmes
+de	Die Hüterin der Rätsel
+it	La custode degli enigmi
+pl	Strażniczka zagadek
+cs	Strážkyně hádanek
+#Call Cheat when someone plays more cards of a rank than could be left.
+ru	Говори «Не верю», когда кто-то кладёт больше карт одного достоинства, чем могло остаться.
+uk	Кажи «Не вірю», коли хтось кладе більше карт одного значення, ніж могло лишитися.
+es	Di «Mentiroso» cuando alguien juegue más cartas de un valor de las que pueden quedar.
+pt	Diga "Duvido" quando alguém jogar mais cartas de um valor do que poderiam restar.
+fr	Dis « Menteur » quand quelqu'un pose plus de cartes d'une valeur qu'il ne peut en rester.
+de	Ruf „Schummeln“, wenn jemand mehr Karten eines Werts legt, als noch übrig sein können.
+it	Di «Dubito» quando qualcuno gioca più carte di un valore di quante ne possano restare.
+pl	Mów „Oszust”, gdy ktoś zagrywa więcej kart jednej figury, niż mogło zostać.
+cs	Řekni „Lhář“, když někdo vyloží víc karet jedné hodnoty, než jich mohlo zbýt.
+#The pyramids! Professor Amira guards the Cairo stamp.
+ru	Пирамиды! Профессор Амира хранит каирский штамп.
+uk	Піраміди! Професорка Аміра охороняє каїрський штамп.
+es	¡Las pirámides! La profesora Amira guarda el sello de El Cairo.
+pt	As pirâmides! A professora Amira guarda o carimbo do Cairo.
+fr	Les pyramides ! La professeure Amira garde le tampon du Caire.
+de	Die Pyramiden! Professorin Amira hütet den Kairo-Stempel.
+it	Le piramidi! La professoressa Amira custodisce il timbro del Cairo.
+pl	Piramidy! Profesor Amira strzeże pieczątki z Kairu.
+cs	Pyramidy! Profesorka Amira střeží káhirské razítko.
+#Every card tells a story, Coach. But is it true? Let us play Cheat.
+ru	Каждая карта рассказывает историю, тренер. Но правдивую ли? Сыграем в «Верю — не верю».
+uk	Кожна карта розповідає історію, тренере. Але чи правдиву? Зіграймо у «Вірю — не вірю».
+es	Cada carta cuenta una historia, entrenador. ¿Pero es verdad? Juguemos al Mentiroso.
+pt	Cada carta conta uma história, treinador. Mas será verdade? Vamos jogar Duvido.
+fr	Chaque carte raconte une histoire, coach. Mais est-elle vraie ? Jouons au Menteur.
+de	Jede Karte erzählt eine Geschichte, Coach. Aber stimmt sie? Spielen wir Schummeln.
+it	Ogni carta racconta una storia, coach. Ma sarà vera? Giochiamo a Dubito.
+pl	Każda karta opowiada historię, trenerze. Ale czy prawdziwą? Zagrajmy w Oszusta.
+cs	Každá karta vypráví příběh, trenére. Ale je pravdivý? Zahrajme si Lháře.
+#You read faces like old scrolls. The stamp is yours.
+ru	Ты читаешь лица, как древние свитки. Штамп твой.
+uk	Ти читаєш обличчя, як давні сувої. Штамп твій.
+es	Lees las caras como pergaminos antiguos. El sello es tuyo.
+pt	Você lê rostos como pergaminhos antigos. O carimbo é seu.
+fr	Tu lis les visages comme de vieux parchemins. Le tampon est à toi.
+de	Du liest Gesichter wie alte Schriftrollen. Der Stempel gehört dir.
+it	Leggi i volti come antiche pergamene. Il timbro è tuo.
+pl	Czytasz twarze jak stare zwoje. Pieczątka jest twoja.
+cs	Čteš tváře jako staré svitky. Razítko je tvoje.
+#Amira says Crowe lost to her last year. So he can be beaten!
+ru	Амира говорит, что Кроу проиграл ей в прошлом году. Значит, его можно победить!
+uk	Аміра каже, що Кроу програв їй торік. Отже, його можна перемогти!
+es	Amira dice que Crowe perdió contra ella el año pasado. ¡Así que se le puede ganar!
+pt	Amira diz que Crowe perdeu para ela no ano passado. Então dá para vencê-lo!
+fr	Amira dit que Crowe a perdu contre elle l'an dernier. Il peut donc être battu !
+de	Amira sagt, Crowe hat letztes Jahr gegen sie verloren. Er ist also zu schlagen!
+it	Amira dice che Crowe ha perso con lei l'anno scorso. Quindi si può battere!
+pl	Amira mówi, że Crowe przegrał z nią w zeszłym roku. Więc da się go pokonać!
+cs	Amira říká, že s ní Crowe loni prohrál. Takže se dá porazit!
+#Moscow
+ru	Москва
+uk	Москва
+es	Moscú
+pt	Moscou
+fr	Moscou
+de	Moskau
+it	Mosca
+pl	Moskwa
+cs	Moskva
+#Tea with Babushka
+ru	Чай у бабушки
+uk	Чай у бабусі
+es	Té con la abuela
+pt	Chá com a vovó
+fr	Thé chez Babouchka
+de	Tee bei Babuschka
+it	Tè dalla nonna
+pl	Herbata u babci
+cs	Čaj u babičky
+#Max's first teacher
+ru	Первая учительница Макса
+uk	Перша вчителька Макса
+es	La primera maestra de Max
+pt	A primeira professora de Max
+fr	La première prof de Max
+de	Max’ erste Lehrerin
+it	La prima maestra di Max
+pl	Pierwsza nauczycielka Maxa
+cs	Maxova první učitelka
+#Keep your trumps for the end. They save you when the attack gets big.
+ru	Береги козыри на конец. Они спасут, когда атака станет большой.
+uk	Бережи козирі на кінець. Вони врятують, коли атака стане великою.
+es	Guarda los triunfos para el final. Te salvan cuando el ataque crece.
+pt	Guarde os trunfos para o final. Eles salvam quando o ataque fica grande.
+fr	Garde tes atouts pour la fin. Ils te sauvent quand l'attaque grossit.
+de	Heb deine Trümpfe fürs Ende auf. Sie retten dich, wenn der Angriff groß wird.
+it	Tieni le briscole per la fine. Ti salvano quando l'attacco si fa grosso.
+pl	Zostaw atuty na koniec. Ratują cię, gdy atak robi się duży.
+cs	Trumfy si nech na konec. Zachrání tě, když útok zesílí.
+#Snow on Red Square, and hot tea in every café.
+ru	Снег на Красной площади и горячий чай в каждом кафе.
+uk	Сніг на Червоній площі й гарячий чай у кожному кафе.
+es	Nieve en la Plaza Roja y té caliente en cada café.
+pt	Neve na Praça Vermelha e chá quente em cada café.
+fr	De la neige sur la place Rouge et du thé chaud dans chaque café.
+de	Schnee auf dem Roten Platz und heißer Tee in jedem Café.
+it	Neve sulla Piazza Rossa e tè caldo in ogni caffè.
+pl	Śnieg na placu Czerwonym i gorąca herbata w każdej kawiarni.
+cs	Sníh na Rudém náměstí a horký čaj v každé kavárně.
+#Sit, sit! Nobody leaves my kitchen without a game of Durak.
+ru	Садись, садись! Из моей кухни никто не уходит без партии в дурака.
+uk	Сідай, сідай! З моєї кухні ніхто не йде без партії в дурня.
+es	¡Siéntate, siéntate! Nadie sale de mi cocina sin una partida de Durak.
+pt	Senta, senta! Ninguém sai da minha cozinha sem uma partida de Durak.
+fr	Assieds-toi, assieds-toi ! Personne ne quitte ma cuisine sans une partie de Durak.
+de	Setz dich, setz dich! Niemand verlässt meine Küche ohne eine Runde Durak.
+it	Siediti, siediti! Nessuno lascia la mia cucina senza una partita a Durak.
+pl	Siadaj, siadaj! Nikt nie wychodzi z mojej kuchni bez partyjki w Duraka.
+cs	Sedni si, sedni! Nikdo neodejde z mé kuchyně bez partie Duraka.
+#Vera taught me Durak when I was small. This will be hard.
+ru	Вера научила меня дураку, когда я был маленьким. Будет непросто.
+uk	Віра навчила мене дурня, коли я був малим. Буде непросто.
+es	Vera me enseñó Durak cuando era pequeño. Esto será difícil.
+pt	Vera me ensinou Durak quando eu era pequeno. Vai ser difícil.
+fr	Vera m'a appris le Durak quand j'étais petit. Ça va être dur.
+de	Vera hat mir Durak beigebracht, als ich klein war. Das wird schwer.
+it	Vera mi ha insegnato il Durak da piccolo. Sarà dura.
+pl	Vera nauczyła mnie Duraka, gdy byłem mały. Będzie ciężko.
+cs	Vera mě naučila Duraka, když jsem byl malý. Bude to těžké.
+#My little Max is all grown up! Here is your stamp.
+ru	Мой маленький Макс совсем вырос! Вот твой штамп.
+uk	Мій маленький Макс зовсім виріс! Ось твій штамп.
+es	¡Mi pequeño Max ya es mayor! Aquí tienes tu sello.
+pt	Meu pequeno Max cresceu! Aqui está seu carimbo.
+fr	Mon petit Max a bien grandi ! Voici ton tampon.
+de	Mein kleiner Max ist erwachsen geworden! Hier ist dein Stempel.
+it	Il mio piccolo Max è cresciuto! Ecco il tuo timbro.
+pl	Mój mały Max całkiem dorósł! Oto twoja pieczątka.
+cs	Můj malý Max je celý dospělý! Tady je tvoje razítko.
+#Thank you, Vera. Now, to Tokyo!
+ru	Спасибо, Вера. А теперь в Токио!
+uk	Дякую, Віро. А тепер до Токіо!
+es	Gracias, Vera. ¡Ahora, a Tokio!
+pt	Obrigado, Vera. Agora, para Tóquio!
+fr	Merci, Vera. Maintenant, direction Tokyo !
+de	Danke, Vera. Jetzt auf nach Tokio!
+it	Grazie, Vera. Ora, a Tokyo!
+pl	Dziękuję, Vero. A teraz do Tokio!
+cs	Díky, Vero. A teď do Tokia!
+#Tokyo
+ru	Токио
+uk	Токіо
+es	Tokio
+pt	Tóquio
+fr	Tokyo
+de	Tokio
+it	Tokyo
+pl	Tokio
+cs	Tokio
+#Faster than light
+ru	Быстрее света
+uk	Швидше за світло
+es	Más rápido que la luz
+pt	Mais rápido que a luz
+fr	Plus rapide que la lumière
+de	Schneller als das Licht
+it	Più veloce della luce
+pl	Szybciej niż światło
+cs	Rychleji než světlo
+#The fastest hands in Japan
+ru	Самые быстрые руки Японии
+uk	Найшвидші руки Японії
+es	Las manos más rápidas de Japón
+pt	As mãos mais rápidas do Japão
+fr	Les mains les plus rapides du Japon
+de	Die schnellsten Hände Japans
+it	Le mani più veloci del Giappone
+pl	Najszybsze ręce Japonii
+cs	Nejrychlejší ruce Japonska
+#Watch both piles at once. A card one higher or lower always fits.
+ru	Следи за обеими стопками сразу. Карта на одну выше или ниже всегда подходит.
+uk	Стеж за обома стосами одразу. Карта на одну вища чи нижча завжди підходить.
+es	Mira las dos pilas a la vez. Una carta un punto más alta o más baja siempre vale.
+pt	Olhe as duas pilhas ao mesmo tempo. Uma carta um acima ou abaixo sempre serve.
+fr	Surveille les deux piles à la fois. Une carte d'un cran au-dessus ou en dessous passe toujours.
+de	Behalte beide Stapel gleichzeitig im Blick. Eine Karte eins höher oder niedriger passt immer.
+it	Guarda entrambe le pile insieme. Una carta di uno più alta o più bassa va sempre bene.
+pl	Patrz na oba stosy naraz. Karta o jeden wyższa lub niższa zawsze pasuje.
+cs	Sleduj oba balíčky naráz. Karta o jedna vyšší nebo nižší vždy pasuje.
+#Tokyo never sleeps, and neither does Kenji.
+ru	Токио никогда не спит, и Кэндзи тоже.
+uk	Токіо ніколи не спить, і Кендзі теж.
+es	Tokio nunca duerme, y Kenji tampoco.
+pt	Tóquio nunca dorme, e o Kenji também não.
+fr	Tokyo ne dort jamais, et Kenji non plus.
+de	Tokio schläft nie, und Kenji auch nicht.
+it	Tokyo non dorme mai, e nemmeno Kenji.
+pl	Tokio nigdy nie śpi, Kenji też nie.
+cs	Tokio nikdy nespí a Kenji taky ne.
+#I have the fastest hands in Japan. Blink and you lose!
+ru	У меня самые быстрые руки в Японии. Моргнёшь и проиграешь!
+uk	У мене найшвидші руки в Японії. Кліпнеш і програєш!
+es	Tengo las manos más rápidas de Japón. ¡Parpadea y pierdes!
+pt	Tenho as mãos mais rápidas do Japão. Piscou, perdeu!
+fr	J'ai les mains les plus rapides du Japon. Cligne des yeux et tu perds !
+de	Ich habe die schnellsten Hände Japans. Einmal blinzeln und du verlierst!
+it	Ho le mani più veloci del Giappone. Sbatti le palpebre e hai perso!
+pl	Mam najszybsze ręce w Japonii. Mrugniesz i przegrasz!
+cs	Mám nejrychlejší ruce v Japonsku. Mrkneš a prohraješ!
+#Whoa! Your hands are faster than the bullet train.
+ru	Ого! Твои руки быстрее скоростного поезда.
+uk	Ого! Твої руки швидші за швидкісний потяг.
+es	¡Uau! Tus manos son más rápidas que el tren bala.
+pt	Uau! Suas mãos são mais rápidas que o trem-bala.
+fr	Waouh ! Tes mains sont plus rapides que le Shinkansen.
+de	Wow! Deine Hände sind schneller als der Shinkansen.
+it	Wow! Le tue mani sono più veloci del treno proiettile.
+pl	Ojej! Twoje ręce są szybsze niż superekspres.
+cs	Páni! Tvoje ruce jsou rychlejší než šinkansen.
+#Five stamps! Across the ocean to New York.
+ru	Пять штампов! Через океан в Нью-Йорк.
+uk	П'ять штампів! Через океан до Нью-Йорка.
+es	¡Cinco sellos! Cruzamos el océano hasta Nueva York.
+pt	Cinco carimbos! Atravessando o oceano até Nova York.
+fr	Cinq tampons ! On traverse l'océan jusqu'à New York.
+de	Fünf Stempel! Über den Ozean nach New York.
+it	Cinque timbri! Attraverso l'oceano fino a New York.
+pl	Pięć pieczątek! Przez ocean do Nowego Jorku.
+cs	Pět razítek! Přes oceán do New Yorku.
+#New York
+ru	Нью-Йорк
+uk	Нью-Йорк
+es	Nueva York
+pt	Nova York
+fr	New York
+de	New York
+it	New York
+pl	Nowy Jork
+cs	New York
+#Lights of Broadway
+ru	Огни Бродвея
+uk	Вогні Бродвею
+es	Luces de Broadway
+pt	Luzes da Broadway
+fr	Les lumières de Broadway
+de	Lichter am Broadway
+it	Luci di Broadway
+pl	Światła Broadwayu
+cs	Světla Broadwaye
+#The star of Broadway
+ru	Звезда Бродвея
+uk	Зірка Бродвею
+es	La estrella de Broadway
+pt	A estrela da Broadway
+fr	La star de Broadway
+de	Der Star vom Broadway
+it	La stella di Broadway
+pl	Gwiazda Broadwayu
+cs	Hvězda Broadwaye
+#Knock early when your deadwood is low. Waiting gives your rival time.
+ru	Стучи рано, когда очков в руке мало. Ожидание даёт сопернику время.
+uk	Стукай рано, коли очок у руці мало. Очікування дає суперникові час.
+es	Llama pronto cuando tus cartas sueltas sumen poco. Esperar le da tiempo a tu rival.
+pt	Bata cedo quando as cartas soltas valem pouco. Esperar dá tempo ao rival.
+fr	Frappe tôt quand tes cartes isolées valent peu. Attendre laisse du temps à ton rival.
+de	Klopf früh, wenn deine losen Karten wenig zählen. Warten gibt deinem Gegner Zeit.
+it	Bussa presto quando le carte spaiate valgono poco. Aspettare dà tempo al rivale.
+pl	Pukaj wcześnie, gdy luźne karty mało warte. Czekanie daje rywalowi czas.
+cs	Klepej brzy, když volné karty mají málo bodů. Čekáním dáváš soupeři čas.
+#Broadway! Bella sings every night and plays gin every morning.
+ru	Бродвей! Белла поёт каждый вечер и играет в джин каждое утро.
+uk	Бродвей! Белла співає щовечора і грає в джин щоранку.
+es	¡Broadway! Bella canta cada noche y juega gin cada mañana.
+pt	Broadway! Bella canta toda noite e joga gin toda manhã.
+fr	Broadway ! Bella chante tous les soirs et joue au gin tous les matins.
+de	Broadway! Bella singt jeden Abend und spielt jeden Morgen Gin.
+it	Broadway! Bella canta ogni sera e gioca a gin ogni mattina.
+pl	Broadway! Bella śpiewa co wieczór i gra w gina co rano.
+cs	Broadway! Bella každý večer zpívá a každé ráno hraje gin.
+#Darling, the show must go on. Let's see if you can knock before I do.
+ru	Дорогой, шоу должно продолжаться. Посмотрим, успеешь ли ты постучать раньше меня.
+uk	Любий, шоу має тривати. Подивимось, чи встигнеш ти постукати раніше за мене.
+es	Cariño, el espectáculo debe continuar. A ver si llamas antes que yo.
+pt	Querido, o show tem que continuar. Vamos ver se você bate antes de mim.
+fr	Mon chéri, le spectacle continue. Voyons si tu frappes avant moi.
+de	Darling, die Show muss weitergehen. Mal sehen, ob du vor mir klopfst.
+it	Tesoro, lo spettacolo deve continuare. Vediamo se bussi prima di me.
+pl	Kochanie, przedstawienie trwa. Zobaczmy, czy zapukasz przede mną.
+cs	Drahoušku, show musí pokračovat. Uvidíme, jestli zaklepeš dřív než já.
+#A note on the theater door: "Halfway there, Max. I am waiting. Crowe."
+ru	Записка на двери театра: «Полпути позади, Макс. Я жду. Кроу».
+uk	Записка на дверях театру: «Півдороги позаду, Максе. Я чекаю. Кроу».
+es	Una nota en la puerta del teatro: «Vas por la mitad, Max. Te espero. Crowe».
+pt	Um bilhete na porta do teatro: "Na metade do caminho, Max. Estou esperando. Crowe."
+fr	Un mot sur la porte du théâtre : « À mi-chemin, Max. Je t'attends. Crowe. »
+de	Ein Zettel an der Theatertür: „Halbzeit, Max. Ich warte. Crowe.“
+it	Un biglietto sulla porta del teatro: «A metà strada, Max. Ti aspetto. Crowe.»
+pl	Liścik na drzwiach teatru: „Połowa drogi, Max. Czekam. Crowe”.
+cs	Lístek na dveřích divadla: „V půlce cesty, Maxi. Čekám. Crowe.“
+#Bravo! Take a bow, and take the stamp.
+ru	Браво! Поклонись публике и забирай штамп.
+uk	Браво! Вклонися публіці й забирай штамп.
+es	¡Bravo! Haz una reverencia y llévate el sello.
+pt	Bravo! Agradeça os aplausos e leve o carimbo.
+fr	Bravo ! Salue le public et prends le tampon.
+de	Bravo! Verbeug dich und nimm den Stempel.
+it	Bravo! Fai l'inchino e prendi il timbro.
+pl	Brawo! Ukłoń się i weź pieczątkę.
+cs	Bravo! Ukloň se a vezmi si razítko.
+#Six to go. London is calling!
+ru	Осталось шесть. Лондон зовёт!
+uk	Лишилося шість. Лондон кличе!
+es	Quedan seis. ¡Londres llama!
+pt	Faltam seis. Londres está chamando!
+fr	Plus que six. Londres nous appelle !
+de	Noch sechs. London ruft!
+it	Ne mancano sei. Londra chiama!
+pl	Zostało sześć. Londyn wzywa!
+cs	Zbývá šest. Londýn volá!
+#London
+ru	Лондон
+uk	Лондон
+es	Londres
+pt	Londres
+fr	Londres
+de	London
+it	Londra
+pl	Londyn
+cs	Londýn
+#A very proper game
+ru	Очень приличная игра
+uk	Дуже пристойна гра
+es	Una partida muy correcta
+pt	Uma partida muito educada
+fr	Une partie très comme il faut
+de	Ein sehr feines Spiel
+it	Una partita molto distinta
+pl	Bardzo kulturalna gra
+cs	Velmi slušná hra
+#The gentleman of Hearts
+ru	Джентльмен червей
+uk	Джентльмен чирви
+es	El caballero de Corazones
+pt	O cavalheiro de Copas
+fr	Le gentleman du Cœur
+de	Der Gentleman der Herzen
+it	Il gentiluomo di Cuori
+pl	Dżentelmen kierów
+cs	Gentleman srdcí
+#Get rid of your high spades early, so the Queen can't land on you.
+ru	Сбрасывай старшие пики пораньше, чтобы дама не досталась тебе.
+uk	Скидай старші піки раніше, щоб дама не дісталася тобі.
+es	Deshazte pronto de tus picas altas, para que la reina no te caiga a ti.
+pt	Livre-se cedo das espadas altas, para a dama não cair com você.
+fr	Débarrasse-toi tôt de tes gros piques, pour que la dame ne tombe pas sur toi.
+de	Wirf hohe Pik früh ab, damit die Dame nicht bei dir landet.
+it	Liberati presto delle picche alte, così la donna non finisce a te.
+pl	Pozbywaj się wcześnie wysokich pików, żeby dama nie trafiła do ciebie.
+cs	Vysokých piků se zbav brzy, ať ti nespadne dáma.
+#Rainy London. Lord Pembroke invited me for tea, and for Hearts.
+ru	Дождливый Лондон. Лорд Пембрук пригласил меня на чай и на «Червы».
+uk	Дощовий Лондон. Лорд Пембрук запросив мене на чай і на «Чирву».
+es	Londres lluvioso. Lord Pembroke me invitó a tomar té y a jugar Corazones.
+pt	Londres chuvosa. Lorde Pembroke me convidou para um chá e uma partida de Copas.
+fr	Londres sous la pluie. Lord Pembroke m'a invité pour le thé, et pour une partie de Cœur.
+de	Regnerisches London. Lord Pembroke hat mich zum Tee eingeladen, und zu Herz.
+it	Londra piovosa. Lord Pembroke mi ha invitato per il tè e per una partita a Cuori.
+pl	Deszczowy Londyn. Lord Pembroke zaprosił mnie na herbatę i na Kiery.
+cs	Deštivý Londýn. Lord Pembroke mě pozval na čaj a na Srdce.
+#Jolly good. Mind the Queen of Spades, old chap. She bites.
+ru	Превосходно. Берегись пиковой дамы, старина. Она кусается.
+uk	Чудово. Стережися пікової дами, друже. Вона кусається.
+es	Estupendo. Cuidado con la reina de picas, amigo mío. Muerde.
+pt	Esplêndido. Cuidado com a dama de espadas, meu caro. Ela morde.
+fr	Parfait. Attention à la dame de pique, mon vieux. Elle mord.
+de	Ganz famos. Vorsicht vor der Pik-Dame, alter Knabe. Sie beißt.
+it	Ottimo. Attento alla donna di picche, vecchio mio. Morde.
+pl	Wyśmienicie. Uważaj na damę pik, przyjacielu. Ona gryzie.
+cs	Skvělé. Pozor na pikovou dámu, příteli. Kouše.
+#Splendid game! The London stamp is yours.
+ru	Великолепная игра! Лондонский штамп твой.
+uk	Чудова гра! Лондонський штамп твій.
+es	¡Una partida espléndida! El sello de Londres es tuyo.
+pt	Partida esplêndida! O carimbo de Londres é seu.
+fr	Splendide partie ! Le tampon de Londres est à toi.
+de	Prächtiges Spiel! Der London-Stempel gehört dir.
+it	Partita splendida! Il timbro di Londra è tuo.
+pl	Wspaniała gra! Pieczątka z Londynu jest twoja.
+cs	Skvělá hra! Londýnské razítko je tvoje.
+#To Mumbai, city of the stars!
+ru	В Мумбаи, город звёзд!
+uk	До Мумбаї, міста зірок!
+es	¡A Bombay, la ciudad de las estrellas!
+pt	Para Mumbai, a cidade das estrelas!
+fr	Direction Bombay, la ville des stars !
+de	Auf nach Mumbai, in die Stadt der Stars!
+it	A Mumbai, la città delle stelle!
+pl	Do Mumbaju, miasta gwiazd!
+cs	Do Bombaje, města hvězd!
+#Mumbai
+ru	Мумбаи
+uk	Мумбаї
+es	Bombay
+pt	Mumbai
+fr	Bombay
+de	Mumbai
+it	Mumbai
+pl	Mumbaj
+cs	Bombaj
+#Star of the show
+ru	Звезда шоу
+uk	Зірка шоу
+es	La estrella del espectáculo
+pt	A estrela do show
+fr	La vedette du spectacle
+de	Star der Show
+it	La stella dello spettacolo
+pl	Gwiazda wieczoru
+cs	Hvězda show
+#Movie star and rummy champion
+ru	Кинозвезда и чемпионка по рамми
+uk	Кінозірка і чемпіонка з ремі
+es	Estrella de cine y campeona de rummy
+pt	Estrela de cinema e campeã de rummy
+fr	Star de cinéma et championne de rami
+de	Filmstar und Rommé-Meisterin
+it	Star del cinema e campionessa di ramino
+pl	Gwiazda filmowa i mistrzyni remika
+cs	Filmová hvězda a šampionka v žolících
+#Watch what your rival takes from the discard pile. It shows what they collect.
+ru	Смотри, что соперник берёт из сброса. Так видно, что он собирает.
+uk	Дивись, що суперник бере зі скиду. Так видно, що він збирає.
+es	Fíjate en lo que tu rival coge del descarte. Muestra lo que está juntando.
+pt	Repare no que o rival pega do descarte. Isso mostra o que ele junta.
+fr	Regarde ce que ton rival prend dans la défausse. Ça montre ce qu'il collectionne.
+de	Achte darauf, was dein Gegner vom Ablagestapel nimmt. Das zeigt, was er sammelt.
+it	Guarda cosa prende il rivale dagli scarti. Ti dice cosa sta raccogliendo.
+pl	Patrz, co rywal bierze ze stosu odrzuconych. To pokazuje, co zbiera.
+cs	Sleduj, co si soupeř bere z odhazovacího balíčku. Ukazuje to, co sbírá.
+#Mumbai! Priya is a movie star and a rummy champion.
+ru	Мумбаи! Прия кинозвезда и чемпионка по рамми.
+uk	Мумбаї! Прія кінозірка і чемпіонка з ремі.
+es	¡Bombay! Priya es estrella de cine y campeona de rummy.
+pt	Mumbai! Priya é estrela de cinema e campeã de rummy.
+fr	Bombay ! Priya est une star de cinéma et une championne de rami.
+de	Mumbai! Priya ist Filmstar und Rommé-Meisterin.
+it	Mumbai! Priya è una star del cinema e campionessa di ramino.
+pl	Mumbaj! Priya to gwiazda filmowa i mistrzyni remika.
+cs	Bombaj! Priya je filmová hvězda a šampionka v žolících.
+#Lights, camera, cards! In my films the hero always wins. Today the hero is me.
+ru	Свет, камера, карты! В моих фильмах герой всегда побеждает. Сегодня герой я.
+uk	Світло, камера, карти! У моїх фільмах герой завжди перемагає. Сьогодні герой я.
+es	¡Luces, cámara, cartas! En mis películas el héroe siempre gana. Hoy la heroína soy yo.
+pt	Luz, câmera, cartas! Nos meus filmes o herói sempre vence. Hoje a heroína sou eu.
+fr	Lumière, caméra, cartes ! Dans mes films, le héros gagne toujours. Aujourd'hui, l'héroïne, c'est moi.
+de	Licht, Kamera, Karten! In meinen Filmen gewinnt immer die Heldin. Heute bin ich die Heldin.
+it	Luci, camera, carte! Nei miei film l'eroe vince sempre. Oggi l'eroina sono io.
+pl	Światła, kamera, karty! W moich filmach bohater zawsze wygrywa. Dziś bohaterką jestem ja.
+cs	Světla, kamera, karty! V mých filmech hrdina vždycky vyhraje. Dnes jsem hrdinka já.
+#What a twist! You deserve the Mumbai stamp.
+ru	Вот это поворот! Ты заслужил штамп Мумбаи.
+uk	Оце поворот! Ти заслужив штамп Мумбаї.
+es	¡Menudo giro! Te mereces el sello de Bombay.
+pt	Que reviravolta! Você merece o carimbo de Mumbai.
+fr	Quel rebondissement ! Tu mérites le tampon de Bombay.
+de	Was für eine Wendung! Du hast dir den Mumbai-Stempel verdient.
+it	Che colpo di scena! Ti meriti il timbro di Mumbai.
+pl	Co za zwrot akcji! Zasłużyłeś na pieczątkę z Mumbaju.
+cs	To je zvrat! Zasloužíš si razítko z Bombaje.
+#Another note: "Sydney is mine. Crowe." Not if I get there first!
+ru	Ещё записка: «Сидней мой. Кроу». Нет, если я буду там первым!
+uk	Ще записка: «Сідней мій. Кроу». Ні, якщо я буду там першим!
+es	Otra nota: «Sídney es mío. Crowe». ¡No si llego yo primero!
+pt	Outro bilhete: "Sydney é minha. Crowe." Não se eu chegar primeiro!
+fr	Encore un mot : « Sydney est à moi. Crowe. » Pas si j'arrive le premier !
+de	Noch ein Zettel: „Sydney gehört mir. Crowe.“ Nicht, wenn ich zuerst da bin!
+it	Un altro biglietto: «Sydney è mia. Crowe.» Non se arrivo prima io!
+pl	Kolejny liścik: „Sydney jest moje. Crowe”. Nie, jeśli będę tam pierwszy!
+cs	Další lístek: „Sydney je moje. Crowe.“ Ne, když tam budu první!
+#Sydney
+ru	Сидней
+uk	Сідней
+es	Sídney
+pt	Sydney
+fr	Sydney
+de	Sydney
+it	Sydney
+pl	Sydney
+cs	Sydney
+#Riding the wave
+ru	На гребне волны
+uk	На гребені хвилі
+es	Sobre la ola
+pt	Na crista da onda
+fr	Sur la vague
+de	Auf der Welle
+it	Sulla cresta dell'onda
+pl	Na fali
+cs	Na vlně
+#King of the beach
+ru	Король пляжа
+uk	Король пляжу
+es	El rey de la playa
+pt	O rei da praia
+fr	Le roi de la plage
+de	König des Strandes
+it	Il re della spiaggia
+pl	Król plaży
+cs	Král pláže
+#Lead your low cards first. Save twos and aces to take control later.
+ru	Сначала ходи младшими картами. Двойки и тузы береги, чтобы потом перехватить игру.
+uk	Спочатку ходи молодшими картами. Двійки й тузи бережи, щоб потім перехопити гру.
+es	Sal primero con tus cartas bajas. Guarda los doses y los ases para tomar el control después.
+pt	Comece com as cartas baixas. Guarde os dois e os ases para assumir o controle depois.
+fr	Joue tes petites cartes en premier. Garde les deux et les as pour reprendre la main plus tard.
+de	Spiel zuerst deine niedrigen Karten. Heb Zweier und Asse auf, um später die Kontrolle zu holen.
+it	Gioca prima le carte basse. Tieni i due e gli assi per prendere il controllo dopo.
+pl	Najpierw zagrywaj niskie karty. Dwójki i asy zostaw, by później przejąć kontrolę.
+cs	Nejdřív vynášej nízké karty. Dvojky a esa si nech, abys pak převzal kontrolu.
+#Sydney! Sun, surf and Sam.
+ru	Сидней! Солнце, сёрфинг и Сэм.
+uk	Сідней! Сонце, серфінг і Сем.
+es	¡Sídney! Sol, surf y Sam.
+pt	Sydney! Sol, surfe e Sam.
+fr	Sydney ! Soleil, surf et Sam.
+de	Sydney! Sonne, Surfen und Sam.
+it	Sydney! Sole, surf e Sam.
+pl	Sydney! Słońce, surfing i Sam.
+cs	Sydney! Slunce, surf a Sam.
+#G'day, Coach! At my beach the winner is President and the loser fetches ice cream.
+ru	Привет, тренер! На моём пляже победитель становится президентом, а проигравший несёт мороженое.
+uk	Привіт, тренере! На моєму пляжі переможець стає президентом, а той, хто програв, несе морозиво.
+es	¡Buenas, entrenador! En mi playa el ganador es Presidente y el que pierde trae los helados.
+pt	E aí, treinador! Na minha praia o vencedor é Presidente e quem perde busca o sorvete.
+fr	Salut, coach ! Sur ma plage, le gagnant devient Président et le perdant va chercher les glaces.
+de	G’day, Coach! An meinem Strand wird der Sieger Präsident und der Verlierer holt Eis.
+it	Ciao, coach! Sulla mia spiaggia chi vince è Presidente e chi perde va a prendere il gelato.
+pl	Cześć, trenerze! Na mojej plaży zwycięzca zostaje Prezydentem, a przegrany idzie po lody.
+cs	Nazdar, trenére! Na mé pláži je vítěz Prezident a poražený nosí zmrzlinu.
+#Mate, you're the President of the beach! Here's the stamp.
+ru	Друг, ты президент пляжа! Держи штамп.
+uk	Друже, ти президент пляжу! Тримай штамп.
+es	¡Colega, eres el Presidente de la playa! Aquí está el sello.
+pt	Parceiro, você é o Presidente da praia! Aqui está o carimbo.
+fr	Mon pote, tu es le Président de la plage ! Voici le tampon.
+de	Kumpel, du bist der Präsident des Strandes! Hier ist der Stempel.
+it	Amico, sei il Presidente della spiaggia! Ecco il timbro.
+pl	Kolego, jesteś Prezydentem plaży! Oto pieczątka.
+cs	Kámo, jsi Prezident pláže! Tady je razítko.
+#Nine stamps. Next: Mexico City!
+ru	Девять штампов. Дальше: Мехико!
+uk	Дев'ять штампів. Далі: Мехіко!
+es	Nueve sellos. Siguiente: ¡Ciudad de México!
+pt	Nove carimbos. Próxima: Cidade do México!
+fr	Neuf tampons. Prochaine étape : Mexico !
+de	Neun Stempel. Als Nächstes: Mexiko-Stadt!
+it	Nove timbri. Prossima tappa: Città del Messico!
+pl	Dziewięć pieczątek. Dalej: Meksyk!
+cs	Devět razítek. Dál: Ciudad de México!
+#Mexico City
+ru	Мехико
+uk	Мехіко
+es	Ciudad de México
+pt	Cidade do México
+fr	Mexico
+de	Mexiko-Stadt
+it	Città del Messico
+pl	Meksyk
+cs	Ciudad de México
+#The masked champion
+ru	Чемпион в маске
+uk	Чемпіон у масці
+es	El campeón enmascarado
+pt	O campeão mascarado
+fr	Le champion masqué
+de	Der maskierte Champion
+it	Il campione mascherato
+pl	Zamaskowany mistrz
+cs	Maskovaný šampion
+#Count your sure tricks before you bid. Your partner trusts your bid.
+ru	Посчитай верные взятки, прежде чем заказывать. Партнёр доверяет твоему заказу.
+uk	Порахуй певні взятки, перш ніж замовляти. Партнер довіряє твоєму замовленню.
+es	Cuenta tus bazas seguras antes de apostar. Tu compañero confía en tu apuesta.
+pt	Conte suas vazas certas antes de apostar. Seu parceiro confia na sua aposta.
+fr	Compte tes plis sûrs avant d'annoncer. Ton partenaire compte sur ton annonce.
+de	Zähl deine sicheren Stiche, bevor du reizt. Dein Partner verlässt sich auf deine Ansage.
+it	Conta le prese sicure prima di dichiarare. Il tuo compagno si fida della tua dichiarazione.
+pl	Policz pewne lewy, zanim zalicytujesz. Partner ufa twojej licytacji.
+cs	Než budeš dražit, spočítej si jisté štychy. Partner na tvou dražbu spoléhá.
+#Mexico City! El Gran Leo has never lost with a partner.
+ru	Мехико! Эль Гран Лео ни разу не проигрывал в паре.
+uk	Мехіко! Ель Гран Лео жодного разу не програвав у парі.
+es	¡Ciudad de México! El Gran Leo nunca ha perdido con un compañero.
+pt	Cidade do México! El Gran Leo nunca perdeu jogando em dupla.
+fr	Mexico ! El Gran Leo n'a jamais perdu avec un partenaire.
+de	Mexiko-Stadt! El Gran Leo hat mit Partner noch nie verloren.
+it	Città del Messico! El Gran Leo non ha mai perso in coppia.
+pl	Meksyk! El Gran Leo nigdy nie przegrał w parze.
+cs	Ciudad de México! El Gran Leo ve dvojici ještě nikdy neprohrál.
+#Hola, Coach! Bid wisely, play as a team, and never take off the mask!
+ru	¡Hola, тренер! Заказывай с умом, играй командой и никогда не снимай маску!
+uk	¡Hola, тренере! Замовляй з розумом, грай командою і ніколи не знімай маску!
+es	¡Hola, entrenador! Apuesta con cabeza, juega en equipo y nunca te quites la máscara.
+pt	Hola, treinador! Aposte com sabedoria, jogue em equipe e nunca tire a máscara!
+fr	Hola, coach ! Annonce avec sagesse, joue en équipe et ne retire jamais le masque !
+de	Hola, Coach! Reiz klug, spiel als Team und nimm nie die Maske ab!
+it	Hola, coach! Dichiara con giudizio, gioca in squadra e non toglierti mai la maschera!
+pl	Hola, trenerze! Licytuj mądrze, graj zespołowo i nigdy nie zdejmuj maski!
+cs	Hola, trenére! Draž s rozmyslem, hraj jako tým a nikdy si nesundávej masku!
+#¡Increíble! You are a true champion.
+ru	¡Increíble! Ты настоящий чемпион.
+uk	¡Increíble! Ти справжній чемпіон.
+es	¡Increíble! Eres un verdadero campeón.
+pt	Incrível! Você é um verdadeiro campeão.
+fr	¡Increíble! Tu es un vrai champion.
+de	¡Increíble! Du bist ein echter Champion.
+it	¡Increíble! Sei un vero campione.
+pl	¡Increíble! Jesteś prawdziwym mistrzem.
+cs	¡Increíble! Jsi opravdový šampion.
+#Only two stamps left. To the far north!
+ru	Осталось всего два штампа. На далёкий север!
+uk	Лишилося лише два штампи. На далеку північ!
+es	Solo quedan dos sellos. ¡Al lejano norte!
+pt	Só faltam dois carimbos. Rumo ao extremo norte!
+fr	Plus que deux tampons. Cap sur le Grand Nord !
+de	Nur noch zwei Stempel. Ab in den hohen Norden!
+it	Mancano solo due timbri. Verso il grande nord!
+pl	Zostały tylko dwie pieczątki. Na daleką północ!
+cs	Zbývají jen dvě razítka. Na daleký sever!
+#Reykjavik
+ru	Рейкьявик
+uk	Рейк'явік
+es	Reikiavik
+pt	Reykjavík
+fr	Reykjavik
+de	Reykjavík
+it	Reykjavík
+pl	Reykjavík
+cs	Reykjavík
+#Northern lights
+ru	Северное сияние
+uk	Північне сяйво
+es	Auroras boreales
+pt	Aurora boreal
+fr	Aurores boréales
+de	Nordlichter
+it	Aurora boreale
+pl	Zorza polarna
+cs	Polární záře
+#Sixty winters of cribbage
+ru	Шестьдесят зим криббеджа
+uk	Шістдесят зим кріббеджу
+es	Sesenta inviernos de cribbage
+pt	Sessenta invernos de cribbage
+fr	Soixante hivers de cribbage
+de	Sechzig Winter Cribbage
+it	Sessanta inverni di cribbage
+pl	Sześćdziesiąt zim cribbage
+cs	Šedesát zim cribbage
+#Keep fives and cards that add up to fifteen. They score the most.
+ru	Оставляй пятёрки и карты, которые дают в сумме пятнадцать. Они приносят больше всего очков.
+uk	Залишай п'ятірки й карти, що в сумі дають п'ятнадцять. Вони приносять найбільше очок.
+es	Quédate con los cincos y las cartas que suman quince. Son las que más puntúan.
+pt	Fique com os cincos e as cartas que somam quinze. São as que mais pontuam.
+fr	Garde les cinq et les cartes qui font quinze. Ce sont elles qui rapportent le plus.
+de	Behalte Fünfer und Karten, die fünfzehn ergeben. Sie bringen die meisten Punkte.
+it	Tieni i cinque e le carte che fanno quindici. Sono quelle che valgono di più.
+pl	Zatrzymuj piątki i karty, które dają piętnaście. Dają najwięcej punktów.
+cs	Nech si pětky a karty, které dají dohromady patnáct. Dávají nejvíc bodů.
+#Iceland. The northern lights dance over Ingrid's cabin.
+ru	Исландия. Над домиком Ингрид танцует северное сияние.
+uk	Ісландія. Над хатинкою Інгрід танцює північне сяйво.
+es	Islandia. La aurora boreal baila sobre la cabaña de Ingrid.
+pt	Islândia. A aurora boreal dança sobre a cabana de Ingrid.
+fr	L'Islande. Les aurores boréales dansent au-dessus du chalet d'Ingrid.
+de	Island. Über Ingrids Hütte tanzen die Nordlichter.
+it	Islanda. L'aurora boreale danza sopra la baita di Ingrid.
+pl	Islandia. Nad chatką Ingrid tańczy zorza polarna.
+cs	Island. Nad Ingridinou chatou tančí polární záře.
+#I have played cribbage for sixty winters. Fifteen two, fifteen four, and you are out.
+ru	Я играю в криббедж шестьдесят зим. Пятнадцать два, пятнадцать четыре, и ты выбыл.
+uk	Я граю в кріббедж шістдесят зим. П'ятнадцять два, п'ятнадцять чотири, і ти вибув.
+es	Llevo sesenta inviernos jugando al cribbage. Quince dos, quince cuatro, y estás fuera.
+pt	Jogo cribbage há sessenta invernos. Quinze dois, quinze quatro, e você está fora.
+fr	Je joue au cribbage depuis soixante hivers. Quinze deux, quinze quatre, et tu es éliminé.
+de	Ich spiele seit sechzig Wintern Cribbage. Fünfzehn zwei, fünfzehn vier, und du bist raus.
+it	Gioco a cribbage da sessanta inverni. Quindici due, quindici quattro, e sei fuori.
+pl	Gram w cribbage od sześćdziesięciu zim. Piętnaście dwa, piętnaście cztery i odpadasz.
+cs	Hraju cribbage šedesát zim. Patnáct dva, patnáct čtyři a jsi venku.
+#Crowe's last note: "Monte Carlo. Midnight. Bring your stamps."
+ru	Последняя записка Кроу: «Монте-Карло. Полночь. Привези штампы».
+uk	Остання записка Кроу: «Монте-Карло. Північ. Привези штампи».
+es	La última nota de Crowe: «Montecarlo. Medianoche. Trae tus sellos».
+pt	O último bilhete de Crowe: "Monte Carlo. Meia-noite. Traga seus carimbos."
+fr	Le dernier mot de Crowe : « Monte-Carlo. Minuit. Apporte tes tampons. »
+de	Crowes letzter Zettel: „Monte Carlo. Mitternacht. Bring deine Stempel mit.“
+it	L'ultimo biglietto di Crowe: «Monte Carlo. Mezzanotte. Porta i tuoi timbri.»
+pl	Ostatni liścik Crowe’a: „Monte Carlo. Północ. Przywieź pieczątki”.
+cs	Croweův poslední lístek: „Monte Carlo. Půlnoc. Přivez razítka.“
+#You count like a snowstorm, quick and quiet. Take my stamp.
+ru	Ты считаешь как метель: быстро и тихо. Бери мой штамп.
+uk	Ти рахуєш як завірюха: швидко й тихо. Бери мій штамп.
+es	Cuentas como una tormenta de nieve, rápido y en silencio. Toma mi sello.
+pt	Você conta como uma nevasca, rápido e em silêncio. Leve meu carimbo.
+fr	Tu comptes comme une tempête de neige, vite et sans bruit. Prends mon tampon.
+de	Du zählst wie ein Schneesturm, schnell und leise. Nimm meinen Stempel.
+it	Conti come una tormenta di neve, veloce e silenziosa. Prendi il mio timbro.
+pl	Liczysz jak śnieżyca, szybko i cicho. Weź moją pieczątkę.
+cs	Počítáš jako vánice, rychle a tiše. Vezmi si moje razítko.
+#Eleven stamps. Monte Carlo, here I come!
+ru	Одиннадцать штампов. Монте-Карло, я иду!
+uk	Одинадцять штампів. Монте-Карло, я йду!
+es	Once sellos. ¡Montecarlo, allá voy!
+pt	Onze carimbos. Monte Carlo, lá vou eu!
+fr	Onze tampons. Monte-Carlo, me voilà !
+de	Elf Stempel. Monte Carlo, ich komme!
+it	Undici timbri. Monte Carlo, arrivo!
+pl	Jedenaście pieczątek. Monte Carlo, nadchodzę!
+cs	Jedenáct razítek. Monte Carlo, už jdu!
+#Monte Carlo
+ru	Монте-Карло
+uk	Монте-Карло
+es	Montecarlo
+pt	Monte Carlo
+fr	Monte-Carlo
+de	Monte Carlo
+it	Monte Carlo
+pl	Monte Carlo
+cs	Monte Carlo
+#The Grand Table
+ru	Большой стол
+uk	Великий стіл
+es	La Gran Mesa
+pt	A Grande Mesa
+fr	La Grande Table
+de	Der Große Tisch
+it	Il Grande Tavolo
+pl	Wielki Stół
+cs	Velký stůl
+#Max's oldest rival
+ru	Самый давний соперник Макса
+uk	Найдавніший суперник Макса
+es	El rival más antiguo de Max
+pt	O rival mais antigo de Max
+fr	Le plus vieux rival de Max
+de	Max’ ältester Rivale
+it	Il rivale di sempre di Max
+pl	Najstarszy rywal Maxa
+cs	Maxův nejstarší soupeř
+#Stay calm and play your own game. You learned from the best on this trip.
+ru	Сохраняй спокойствие и играй в свою игру. В этом путешествии ты учился у лучших.
+uk	Зберігай спокій і грай свою гру. У цій подорожі ти вчився в найкращих.
+es	Mantén la calma y juega a tu manera. En este viaje aprendiste de los mejores.
+pt	Fique calmo e jogue do seu jeito. Nesta viagem você aprendeu com os melhores.
+fr	Reste calme et joue ton jeu. Pendant ce voyage, tu as appris des meilleurs.
+de	Bleib ruhig und spiel dein Spiel. Auf dieser Reise hast du von den Besten gelernt.
+it	Resta calmo e gioca a modo tuo. In questo viaggio hai imparato dai migliori.
+pl	Zachowaj spokój i graj swoje. W tej podróży uczyłeś się od najlepszych.
+cs	Zůstaň v klidu a hraj svou hru. Na téhle cestě ses učil od nejlepších.
+#Twelve cities, Max. I didn't think you would make it.
+ru	Двенадцать городов, Макс. Не думал, что ты доберёшься.
+uk	Дванадцять міст, Максе. Не думав, що ти доберешся.
+es	Doce ciudades, Max. No creía que lo lograrías.
+pt	Doze cidades, Max. Não achei que você conseguiria.
+fr	Douze villes, Max. Je ne pensais pas que tu y arriverais.
+de	Zwölf Städte, Max. Ich hätte nicht gedacht, dass du es schaffst.
+it	Dodici città, Max. Non pensavo che ce l'avresti fatta.
+pl	Dwanaście miast, Max. Nie sądziłem, że ci się uda.
+cs	Dvanáct měst, Maxi. Nemyslel jsem, že to zvládneš.
+#I made friends in every one of them, Silas. They taught me well.
+ru	В каждом я нашёл друзей, Сайлас. Они меня хорошо научили.
+uk	У кожному я знайшов друзів, Сайласе. Вони мене добре навчили.
+es	En cada una hice amigos, Silas. Me enseñaron bien.
+pt	Fiz amigos em cada uma delas, Silas. Eles me ensinaram bem.
+fr	Je me suis fait des amis dans chacune, Silas. Ils m'ont bien appris.
+de	In jeder habe ich Freunde gefunden, Silas. Sie haben mich gut unterrichtet.
+it	In ognuna ho trovato amici, Silas. Mi hanno insegnato bene.
+pl	W każdym znalazłem przyjaciół, Silas. Dobrze mnie nauczyli.
+cs	V každém jsem našel přátele, Silasi. Dobře mě naučili.
+#Three games decide it: UNO, Durak and Crazy Eights. Win two and the Grand Table is yours.
+ru	Всё решат три игры: UNO, «Дурак» и «Безумные восьмёрки». Выиграй две, и Большой стол твой.
+uk	Усе вирішать три гри: UNO, «Дурень» і «Шалені вісімки». Виграй дві, і Великий стіл твій.
+es	Lo deciden tres juegos: UNO, Durak y Ochos locos. Gana dos y la Gran Mesa es tuya.
+pt	Três jogos decidem: UNO, Durak e Oitos malucos. Vença dois e a Grande Mesa é sua.
+fr	Trois jeux vont trancher : UNO, Durak et Huit américain. Gagnes-en deux et la Grande Table est à toi.
+de	Drei Spiele entscheiden: UNO, Durak und Verrückte Achten. Gewinn zwei und der Große Tisch gehört dir.
+it	Decidono tre giochi: UNO, Durak e Otto matti. Vincine due e il Grande Tavolo è tuo.
+pl	Rozstrzygną trzy gry: UNO, Durak i Szalone ósemki. Wygraj dwie, a Wielki Stół jest twój.
+cs	Rozhodnou tři hry: UNO, Durak a Bláznivé osmičky. Vyhraj dvě a Velký stůl je tvůj.
+#Well played, Max. You really are the best coach in the world.
+ru	Хорошая игра, Макс. Ты и правда лучший тренер в мире.
+uk	Гарна гра, Максе. Ти справді найкращий тренер у світі.
+es	Bien jugado, Max. De verdad eres el mejor entrenador del mundo.
+pt	Bem jogado, Max. Você é mesmo o melhor treinador do mundo.
+fr	Bien joué, Max. Tu es vraiment le meilleur coach du monde.
+de	Gut gespielt, Max. Du bist wirklich der beste Coach der Welt.
+it	Ben giocato, Max. Sei davvero il miglior coach del mondo.
+pl	Dobrze zagrane, Max. Naprawdę jesteś najlepszym trenerem na świecie.
+cs	Dobře zahráno, Maxi. Jsi opravdu nejlepší trenér na světě.
+#Thanks, Silas. Next year you travel with me!
+ru	Спасибо, Сайлас. В следующем году путешествуешь со мной!
+uk	Дякую, Сайласе. Наступного року подорожуєш зі мною!
+es	Gracias, Silas. ¡El año que viene viajas conmigo!
+pt	Obrigado, Silas. No ano que vem você viaja comigo!
+fr	Merci, Silas. L'année prochaine, tu voyages avec moi !
+de	Danke, Silas. Nächstes Jahr reist du mit mir!
+it	Grazie, Silas. L'anno prossimo viaggi con me!
+pl	Dzięki, Silas. W przyszłym roku podróżujesz ze mną!
+cs	Díky, Silasi. Příští rok cestuješ se mnou!
+#Grand Tour Deck
+ru	Колода кругосветки
+uk	Колода навколосвітки
+es	Baraja de la vuelta al mundo
+pt	Baralho da volta ao mundo
+fr	Jeu du tour du monde
+de	Weltreise-Deck
+it	Mazzo del giro del mondo
+pl	Talia podróży dookoła świata
+cs	Balíček cesty kolem světa
+#Old World Map
+ru	Старая карта мира
+uk	Стара мапа світу
+es	Mapa del viejo mundo
+pt	Mapa do velho mundo
+fr	Vieille carte du monde
+de	Alte Weltkarte
+it	Vecchia mappa del mondo
+pl	Stara mapa świata
+cs	Stará mapa světa
+#Golden Passport
+ru	Золотой паспорт
+uk	Золотий паспорт
+es	Pasaporte dorado
+pt	Passaporte dourado
+fr	Passeport doré
+de	Goldener Reisepass
+it	Passaporto dorato
+pl	Złoty paszport
+cs	Zlatý pas
+#Travel Trunk
+ru	Дорожный сундук
+uk	Дорожня скриня
+es	Baúl de viaje
+pt	Baú de viagem
+fr	Malle de voyage
+de	Reisekoffer
+it	Baule da viaggio
+pl	Kufer podróżny
+cs	Cestovní kufr
+#Passport Stamp
+ru	Штамп в паспорте
+uk	Штамп у паспорті
+es	Sello del pasaporte
+pt	Carimbo do passaporte
+fr	Tampon de passeport
+de	Passstempel
+it	Timbro del passaporto
+pl	Pieczątka w paszporcie
+cs	Razítko v pase
+#Postcard Frame
+ru	Рамка-открытка
+uk	Рамка-листівка
+es	Marco de postal
+pt	Moldura de cartão-postal
+fr	Cadre carte postale
+de	Postkartenrahmen
+it	Cornice cartolina
+pl	Ramka pocztówka
+cs	Rámeček pohlednice
+#Golden Globe
+ru	Золотой глобус
+uk	Золотий глобус
+es	Globo dorado
+pt	Globo dourado
+fr	Globe doré
+de	Goldener Globus
+it	Globo dorato
+pl	Złoty globus
+cs	Zlatý glóbus
+#Carnival Night
+ru	Ночь карнавала
+uk	Ніч карнавалу
+es	Noche de carnaval
+pt	Noite de carnaval
+fr	Nuit de carnaval
+de	Karnevalsnacht
+it	Notte di carnevale
+pl	Noc karnawału
+cs	Karnevalová noc
+#City Lights
+ru	Огни большого города
+uk	Вогні великого міста
+es	Luces de la ciudad
+pt	Luzes da cidade
+fr	Lumières de la ville
+de	Lichter der Großstadt
+it	Luci della città
+pl	Światła miasta
+cs	Světla velkoměsta
+#Globetrotter
+ru	Путешественник
+uk	Мандрівник
+es	Trotamundos
+pt	Viajante
+fr	Globe-trotteur
+de	Globetrotter
+it	Giramondo
+pl	Obieżyświat
+cs	Cestovatel
+#World Traveler
+ru	Странник
+uk	Світовий мандрівник
+es	Viajero del mundo
+pt	Viajante do mundo
+fr	Voyageur du monde
+de	Weltenbummler
+it	Viaggiatore del mondo
+pl	Podróżnik
+cs	Světoběžník
+#Jet Setter
+ru	Покоритель столиц
+uk	Підкорювач столиць
+es	Viajero de lujo
+pt	Viajante de luxo
+fr	Jet-setteur
+de	Jetsetter
+it	Jet-setter
+pl	Zdobywca stolic
+cs	Dobyvatel metropolí
+#Legend of the Grand Table
+ru	Легенда Большого стола
+uk	Легенда Великого столу
+es	Leyenda de la Gran Mesa
+pt	Lenda da Grande Mesa
+fr	Légende de la Grande Table
+de	Legende des Großen Tisches
+it	Leggenda del Grande Tavolo
+pl	Legenda Wielkiego Stołu
+cs	Legenda Velkého stolu
+#Traveler's Cap
+ru	Кепка путешественника
+uk	Кепка мандрівника
+es	Gorra de viajero
+pt	Boné de viajante
+fr	Casquette de voyageur
+de	Reisemütze
+it	Berretto da viaggiatore
+pl	Czapka podróżnika
+cs	Cestovatelská čepice
+#Pilot Goggles
+ru	Очки пилота
+uk	Окуляри пілота
+es	Gafas de piloto
+pt	Óculos de piloto
+fr	Lunettes d'aviateur
+de	Fliegerbrille
+it	Occhiali da pilota
+pl	Gogle pilota
+cs	Pilotní brýle
+#World Tour
+ru	Кругосветка
+uk	Навколосвітка
+es	Vuelta al mundo
+pt	Volta ao mundo
+fr	Tour du monde
+de	Weltreise
+it	Giro del mondo
+pl	Podróż dookoła świata
+cs	Cesta kolem světa
+#Story · Coach Max's World Tour
+ru	Сюжет · Кругосветка тренера Макса
+uk	Сюжет · Навколосвітка тренера Макса
+es	Historia · La vuelta al mundo del entrenador Max
+pt	História · A volta ao mundo do Treinador Max
+fr	Histoire · Le tour du monde de Coach Max
+de	Geschichte · Coach Max’ Weltreise
+it	Storia · Il giro del mondo di Coach Max
+pl	Fabuła · Podróż trenera Maxa dookoła świata
+cs	Příběh · Cesta trenéra Maxe kolem světa
+#Coach Max's World Tour
+ru	Кругосветка тренера Макса
+uk	Навколосвітка тренера Макса
+es	La vuelta al mundo del entrenador Max
+pt	A volta ao mundo do Treinador Max
+fr	Le tour du monde de Coach Max
+de	Coach Max’ Weltreise
+it	Il giro del mondo di Coach Max
+pl	Podróż trenera Maxa dookoła świata
+cs	Cesta trenéra Maxe kolem světa
+#Coach Max
+ru	Тренер Макс
+uk	Тренер Макс
+es	Entrenador Max
+pt	Treinador Max
+fr	Coach Max
+de	Coach Max
+it	Coach Max
+pl	Trener Max
+cs	Trenér Max
+#This chapter is not open yet
+ru	Эта глава ещё не открыта
+uk	Цей розділ ще не відкрито
+es	Este capítulo aún no está abierto
+pt	Este capítulo ainda não abriu
+fr	Ce chapitre n'est pas encore ouvert
+de	Dieses Kapitel ist noch nicht offen
+it	Questo capitolo non è ancora aperto
+pl	Ten rozdział nie jest jeszcze otwarty
+cs	Tahle kapitola ještě není otevřená
+#A new chapter opens every Monday.
+ru	Новая глава открывается каждый понедельник.
+uk	Новий розділ відкривається щопонеділка.
+es	Cada lunes se abre un capítulo nuevo.
+pt	Um novo capítulo abre toda segunda-feira.
+fr	Un nouveau chapitre ouvre chaque lundi.
+de	Jeden Montag öffnet ein neues Kapitel.
+it	Ogni lunedì si apre un nuovo capitolo.
+pl	Nowy rozdział otwiera się w każdy poniedziałek.
+cs	Každé pondělí se otevře nová kapitola.
+#Max's lesson comes first
+ru	Сначала урок Макса
+uk	Спершу урок Макса
+es	Primero, la lección de Max
+pt	Primeiro, a lição do Max
+fr	D'abord, la leçon de Max
+de	Zuerst kommt Max’ Lektion
+it	Prima la lezione di Max
+pl	Najpierw lekcja Maxa
+cs	Nejdřív Maxova lekce
+#Good practice!
+ru	Хорошая тренировка!
+uk	Гарне тренування!
+es	¡Buena práctica!
+pt	Bom treino!
+fr	Bon entraînement !
+de	Gutes Training!
+it	Bell’allenamento!
+pl	Dobry trening!
+cs	Dobrý trénink!
+#Now duel {0}.
+ru	Теперь поединок: {0}.
+uk	Тепер двобій: {0}.
+es	Ahora, duelo con {0}.
+pt	Agora, duelo com {0}.
+fr	Maintenant, duel contre {0}.
+de	Jetzt das Duell gegen {0}.
+it	Ora il duello con {0}.
+pl	Teraz pojedynek: {0}.
+cs	Teď souboj: {0}.
+#Duel
+ru	Поединок
+uk	Двобій
+es	Duelo
+pt	Duelo
+fr	Duel
+de	Duell
+it	Duello
+pl	Pojedynek
+cs	Souboj
+#Your progress is kept on this device and will be saved soon.
+ru	Твой прогресс сохранён на этом устройстве и скоро попадёт в аккаунт.
+uk	Твій прогрес збережено на цьому пристрої, і незабаром він потрапить в акаунт.
+es	Tu progreso se guarda en este dispositivo y se guardará pronto.
+pt	Seu progresso fica neste aparelho e será salvo em breve.
+fr	Ta progression est gardée sur cet appareil et sera bientôt enregistrée.
+de	Dein Fortschritt ist auf diesem Gerät gespeichert und wird bald gesichert.
+it	I tuoi progressi restano su questo dispositivo e verranno salvati presto.
+pl	Twoje postępy są na tym urządzeniu i wkrótce zostaną zapisane.
+cs	Tvůj postup je uložen v tomto zařízení a brzy se uloží.
+#Lesson done!
+ru	Урок пройден!
+uk	Урок пройдено!
+es	¡Lección completada!
+pt	Lição concluída!
+fr	Leçon terminée !
+de	Lektion geschafft!
+it	Lezione completata!
+pl	Lekcja zaliczona!
+cs	Lekce hotová!
+#A draw
+ru	Ничья
+uk	Нічия
+es	Empate
+pt	Empate
+fr	Match nul
+de	Unentschieden
+it	Pareggio
+pl	Remis
+cs	Remíza
+#Play this round again.
+ru	Сыграй этот раунд ещё раз.
+uk	Зіграй цей раунд ще раз.
+es	Juega esta ronda otra vez.
+pt	Jogue esta rodada de novo.
+fr	Rejoue cette manche.
+de	Spiel diese Runde noch einmal.
+it	Rigioca questo round.
+pl	Zagraj tę rundę jeszcze raz.
+cs	Zahraj si toto kolo znovu.
+#Wins needed: {0}
+ru	Нужно побед: {0}
+uk	Потрібно перемог: {0}
+es	Victorias necesarias: {0}
+pt	Vitórias necessárias: {0}
+fr	Victoires nécessaires : {0}
+de	Benötigte Siege: {0}
+it	Vittorie necessarie: {0}
+pl	Potrzebne wygrane: {0}
+cs	Potřebné výhry: {0}
+#Next round
+ru	Следующий раунд
+uk	Наступний раунд
+es	Siguiente ronda
+pt	Próxima rodada
+fr	Manche suivante
+de	Nächste Runde
+it	Prossimo round
+pl	Następna runda
+cs	Další kolo
+#{0} wins the duel
+ru	{0} выигрывает поединок
+uk	{0} виграє двобій
+es	{0} gana el duelo
+pt	{0} vence o duelo
+fr	{0} remporte le duel
+de	{0} gewinnt das Duell
+it	{0} vince il duello
+pl	{0} wygrywa pojedynek
+cs	{0} vyhrává souboj
+#A new duel starts from 0 : 0. Max believes in you!
+ru	Новый поединок начнётся с 0 : 0. Макс в тебя верит!
+uk	Новий двобій почнеться з 0 : 0. Макс вірить у тебе!
+es	Un nuevo duelo empieza 0 : 0. ¡Max cree en ti!
+pt	Um novo duelo começa em 0 : 0. O Max acredita em você!
+fr	Un nouveau duel repart de 0 : 0. Max croit en toi !
+de	Ein neues Duell beginnt bei 0 : 0. Max glaubt an dich!
+it	Un nuovo duello riparte da 0 : 0. Max crede in te!
+pl	Nowy pojedynek zaczyna się od 0 : 0. Max w ciebie wierzy!
+cs	Nový souboj začíná od 0 : 0. Max ti věří!
+#Gold stamp
+ru	Золотой штамп
+uk	Золотий штамп
+es	Sello de oro
+pt	Carimbo de ouro
+fr	Tampon d'or
+de	Goldstempel
+it	Timbro d'oro
+pl	Złota pieczątka
+cs	Zlaté razítko
+#Passport stamp
+ru	Штамп в паспорте
+uk	Штамп у паспорті
+es	Sello del pasaporte
+pt	Carimbo no passaporte
+fr	Tampon de passeport
+de	Passstempel
+it	Timbro sul passaporto
+pl	Pieczątka w paszporcie
+cs	Razítko v pase
+#Your stamp is gold now!
+ru	Твой штамп теперь золотой!
+uk	Твій штамп тепер золотий!
+es	¡Tu sello ahora es de oro!
+pt	Seu carimbo agora é de ouro!
+fr	Ton tampon est maintenant en or !
+de	Dein Stempel ist jetzt golden!
+it	Il tuo timbro ora è d'oro!
+pl	Twoja pieczątka jest teraz złota!
+cs	Tvoje razítko je teď zlaté!
+#World Tour complete!
+ru	Кругосветка пройдена!
+uk	Навколосвітку пройдено!
+es	¡Vuelta al mundo completada!
+pt	Volta ao mundo concluída!
+fr	Tour du monde terminé !
+de	Weltreise geschafft!
+it	Giro del mondo completato!
+pl	Podróż dookoła świata ukończona!
+cs	Cesta kolem světa dokončena!
+#Rival beaten!
+ru	Соперник побеждён!
+uk	Суперника переможено!
+es	¡Rival vencido!
+pt	Rival vencido!
+fr	Rival battu !
+de	Rivale besiegt!
+it	Rivale battuto!
+pl	Rywal pokonany!
+cs	Soupeř poražen!
+#Rival beaten again!
+ru	Соперник снова побеждён!
+uk	Суперника знову переможено!
+es	¡Rival vencido otra vez!
+pt	Rival vencido de novo!
+fr	Rival battu encore une fois !
+de	Rivale wieder besiegt!
+it	Rivale battuto di nuovo!
+pl	Rywal znowu pokonany!
+cs	Soupeř znovu poražen!
+#Read the ending
+ru	Читать концовку
+uk	Читати кінцівку
+es	Leer el final
+pt	Ler o final
+fr	Lire la fin
+de	Das Ende lesen
+it	Leggi il finale
+pl	Przeczytaj zakończenie
+cs	Přečíst konec
+#Round won!
+ru	Раунд выигран!
+uk	Раунд виграно!
+es	¡Ronda ganada!
+pt	Rodada vencida!
+fr	Manche gagnée !
+de	Runde gewonnen!
+it	Round vinto!
+pl	Runda wygrana!
+cs	Kolo vyhráno!
+#Round lost
+ru	Раунд проигран
+uk	Раунд програно
+es	Ronda perdida
+pt	Rodada perdida
+fr	Manche perdue
+de	Runde verloren
+it	Round perso
+pl	Runda przegrana
+cs	Kolo prohráno
+#Opens today
+ru	Откроется сегодня
+uk	Відкриється сьогодні
+es	Se abre hoy
+pt	Abre hoje
+fr	Ouvre aujourd'hui
+de	Öffnet heute
+it	Si apre oggi
+pl	Otwiera się dziś
+cs	Otevře se dnes
+#Opens tomorrow
+ru	Откроется завтра
+uk	Відкриється завтра
+es	Se abre mañana
+pt	Abre amanhã
+fr	Ouvre demain
+de	Öffnet morgen
+it	Si apre domani
+pl	Otwiera się jutro
+cs	Otevře se zítra
+#Opens in {0} days
+ru	Откроется через {0|one:# день|few:# дня|many:# дней|other:# дня}
+uk	Відкриється через {0|one:# день|few:# дні|many:# днів|other:# дня}
+es	Se abre en {0} días
+pt	Abre em {0} dias
+fr	Ouvre dans {0} jours
+de	Öffnet in {0} Tagen
+it	Si apre tra {0} giorni
+pl	Otwiera się za {0|one:# dzień|few:# dni|many:# dni|other:# dnia}
+cs	Otevře se za {0|one:# den|few:# dny|many:# dní|other:# dne}
+#Chapter {0}
+ru	Глава {0}
+uk	Розділ {0}
+es	Capítulo {0}
+pt	Capítulo {0}
+fr	Chapitre {0}
+de	Kapitel {0}
+it	Capitolo {0}
+pl	Rozdział {0}
+cs	Kapitola {0}
+#Max's lesson
+ru	Урок Макса
+uk	Урок Макса
+es	La lección de Max
+pt	A lição do Max
+fr	La leçon de Max
+de	Max’ Lektion
+it	La lezione di Max
+pl	Lekcja Maxa
+cs	Maxova lekce
+#World Tour complete! You are the Legend of the Grand Table.
+ru	Кругосветка пройдена! Ты Легенда Большого стола.
+uk	Навколосвітку пройдено! Ти Легенда Великого столу.
+es	¡Vuelta al mundo completada! Eres la Leyenda de la Gran Mesa.
+pt	Volta ao mundo concluída! Você é a Lenda da Grande Mesa.
+fr	Tour du monde terminé ! Tu es la Légende de la Grande Table.
+de	Weltreise geschafft! Du bist die Legende des Großen Tisches.
+it	Giro del mondo completato! Sei la Leggenda del Grande Tavolo.
+pl	Podróż ukończona! Jesteś Legendą Wielkiego Stołu.
+cs	Cesta kolem světa dokončena! Jsi Legenda Velkého stolu.
+#Story
+ru	Сюжет
+uk	Сюжет
+es	Historia
+pt	História
+fr	Histoire
+de	Geschichte
+it	Storia
+pl	Fabuła
+cs	Příběh
+#Travel round the world with Max to the Grand Table. Every Monday a new city opens with a new rival: learn Max's lesson, win the duel and get a passport stamp.
+ru	Объезди мир вместе с Максом на пути к Большому столу. Каждый понедельник открывается новый город с новым соперником: пройди урок Макса, выиграй поединок и получи штамп в паспорт.
+uk	Об'їдь світ разом із Максом на шляху до Великого столу. Щопонеділка відкривається нове місто з новим суперником: пройди урок Макса, виграй двобій і отримай штамп у паспорт.
+es	Da la vuelta al mundo con Max hasta la Gran Mesa. Cada lunes se abre una ciudad nueva con un rival nuevo: aprende la lección de Max, gana el duelo y consigue un sello en el pasaporte.
+pt	Dê a volta ao mundo com o Max até a Grande Mesa. Toda segunda-feira abre uma nova cidade com um novo rival: aprenda a lição do Max, vença o duelo e ganhe um carimbo no passaporte.
+fr	Fais le tour du monde avec Max jusqu'à la Grande Table. Chaque lundi, une nouvelle ville ouvre avec un nouveau rival : suis la leçon de Max, gagne le duel et obtiens un tampon sur ton passeport.
+de	Reise mit Max um die Welt bis zum Großen Tisch. Jeden Montag öffnet eine neue Stadt mit einem neuen Rivalen: Lerne Max’ Lektion, gewinn das Duell und hol dir einen Stempel in den Pass.
+it	Fai il giro del mondo con Max fino al Grande Tavolo. Ogni lunedì si apre una nuova città con un nuovo rivale: segui la lezione di Max, vinci il duello e ottieni un timbro sul passaporto.
+pl	Podróżuj z Maxem dookoła świata do Wielkiego Stołu. W każdy poniedziałek otwiera się nowe miasto z nowym rywalem: przejdź lekcję Maxa, wygraj pojedynek i zdobądź pieczątkę w paszporcie.
+cs	Procestuj s Maxem svět až k Velkému stolu. Každé pondělí se otevře nové město s novým soupeřem: projdi Maxovu lekci, vyhraj souboj a získej razítko do pasu.
+#Story progress
+ru	Прогресс сюжета
+uk	Прогрес сюжету
+es	Progreso de la historia
+pt	Progresso da história
+fr	Progression de l'histoire
+de	Fortschritt der Geschichte
+it	Avanzamento della storia
+pl	Postęp fabuły
+cs	Postup příběhu
+#{0} of {1} stamps
+ru	{0} из {1} штампов
+uk	{0} з {1} штампів
+es	{0} de {1} sellos
+pt	{0} de {1} carimbos
+fr	{0} tampons sur {1}
+de	{0} von {1} Stempeln
+it	{0} di {1} timbri
+pl	{0} z {1} pieczątek
+cs	{0} z {1} razítek
+#Gold stamps: {0}
+ru	Золотых штампов: {0}
+uk	Золотих штампів: {0}
+es	Sellos de oro: {0}
+pt	Carimbos de ouro: {0}
+fr	Tampons d'or : {0}
+de	Goldstempel: {0}
+it	Timbri d'oro: {0}
+pl	Złote pieczątki: {0}
+cs	Zlatá razítka: {0}
+#New chapter every Monday
+ru	Новая глава каждый понедельник
+uk	Новий розділ щопонеділка
+es	Capítulo nuevo cada lunes
+pt	Capítulo novo toda segunda
+fr	Nouveau chapitre chaque lundi
+de	Jeden Montag ein neues Kapitel
+it	Nuovo capitolo ogni lunedì
+pl	Nowy rozdział w każdy poniedziałek
+cs	Nová kapitola každé pondělí
+#Now
+ru	Сейчас
+uk	Зараз
+es	Ahora
+pt	Agora
+fr	Maintenant
+de	Jetzt
+it	Ora
+pl	Teraz
+cs	Teď
+#The route
+ru	Маршрут
+uk	Маршрут
+es	La ruta
+pt	A rota
+fr	L'itinéraire
+de	Die Route
+it	Il percorso
+pl	Trasa
+cs	Trasa
+#Rival
+ru	Соперник
+uk	Суперник
+es	Rival
+pt	Rival
+fr	Rival
+de	Rivale
+it	Rivale
+pl	Rywal
+cs	Soupeř
+#Beat {0} to travel here.
+ru	Обыграй {0}, чтобы попасть сюда.
+uk	Обіграй {0}, щоб потрапити сюди.
+es	Gana a {0} para viajar aquí.
+pt	Vença {0} para viajar até aqui.
+fr	Bats {0} pour venir ici.
+de	Besiege {0}, um hierher zu reisen.
+it	Batti {0} per arrivare qui.
+pl	Pokonaj {0}, by tu dotrzeć.
+cs	Poraz {0} a vydej se sem.
+#A new city, a new rival and a new lesson from Max.
+ru	Новый город, новый соперник и новый урок от Макса.
+uk	Нове місто, новий суперник і новий урок від Макса.
+es	Una ciudad nueva, un rival nuevo y una lección nueva de Max.
+pt	Uma nova cidade, um novo rival e uma nova lição do Max.
+fr	Une nouvelle ville, un nouveau rival et une nouvelle leçon de Max.
+de	Eine neue Stadt, ein neuer Rivale und eine neue Lektion von Max.
+it	Una nuova città, un nuovo rivale e una nuova lezione di Max.
+pl	Nowe miasto, nowy rywal i nowa lekcja od Maxa.
+cs	Nové město, nový soupeř a nová lekce od Maxe.
+#One match
+ru	Одна партия
+uk	Одна партія
+es	Una partida
+pt	Uma partida
+fr	Une partie
+de	Eine Partie
+it	Una partita
+pl	Jedna partia
+cs	Jedna hra
+#Three games, win two
+ru	Три игры, нужно выиграть две
+uk	Три гри, треба виграти дві
+es	Tres juegos, gana dos
+pt	Três jogos, vença dois
+fr	Trois jeux, gagnes-en deux
+de	Drei Spiele, gewinn zwei
+it	Tre giochi, vincine due
+pl	Trzy gry, wygraj dwie
+cs	Tři hry, vyhraj dvě
+#Best of three rounds
+ru	До двух побед из трёх раундов
+uk	До двох перемог із трьох раундів
+es	Al mejor de tres rondas
+pt	Melhor de três rodadas
+fr	En deux manches gagnantes
+de	Zwei Gewinnrunden von drei
+it	Al meglio dei tre round
+pl	Do dwóch wygranych z trzech rund
+cs	Na dvě vítězná kola ze tří
+#Max arrives in {0}.
+ru	Макс прибывает: {0}.
+uk	Макс прибуває: {0}.
+es	Max llega a {0}.
+pt	Max chega a {0}.
+fr	Max arrive à {0}.
+de	Max kommt in {0} an.
+it	Max arriva a {0}.
+pl	Max przyjeżdża: {0}.
+cs	Max přijíždí: {0}.
+#Any result counts.
+ru	Засчитывается любой результат.
+uk	Зараховується будь-який результат.
+es	Vale cualquier resultado.
+pt	Qualquer resultado vale.
+fr	Tous les résultats comptent.
+de	Jedes Ergebnis zählt.
+it	Vale qualsiasi risultato.
+pl	Liczy się każdy wynik.
+cs	Počítá se jakýkoli výsledek.
+#The ending
+ru	Концовка
+uk	Кінцівка
+es	El final
+pt	O final
+fr	La fin
+de	Das Ende
+it	Il finale
+pl	Zakończenie
+cs	Konec
+#Beat the rival to read how the chapter ends.
+ru	Победи соперника, чтобы узнать, чем закончится глава.
+uk	Переможи суперника, щоб дізнатися, чим закінчиться розділ.
+es	Vence al rival para leer cómo termina el capítulo.
+pt	Vença o rival para ler como o capítulo termina.
+fr	Bats le rival pour lire la fin du chapitre.
+de	Besiege den Rivalen, um zu lesen, wie das Kapitel endet.
+it	Batti il rivale per leggere come finisce il capitolo.
+pl	Pokonaj rywala, by przeczytać zakończenie rozdziału.
+cs	Poraz soupeře a přečti si, jak kapitola končí.
+#Win a duel without losing a round for a gold stamp.
+ru	Выиграй поединок, не проиграв ни одного раунда, чтобы получить золотой штамп.
+uk	Виграй двобій, не програвши жодного раунду, щоб отримати золотий штамп.
+es	Gana un duelo sin perder ninguna ronda para conseguir un sello de oro.
+pt	Vença um duelo sem perder nenhuma rodada para ganhar um carimbo de ouro.
+fr	Gagne un duel sans perdre une manche pour obtenir un tampon d'or.
+de	Gewinn ein Duell ohne verlorene Runde für einen Goldstempel.
+it	Vinci un duello senza perdere un round per un timbro d'oro.
+pl	Wygraj pojedynek bez przegranej rundy, by zdobyć złotą pieczątkę.
+cs	Vyhraj souboj bez prohraného kola a získáš zlaté razítko.
+#Rewards
+ru	Награды
+uk	Нагороди
+es	Recompensas
+pt	Recompensas
+fr	Récompenses
+de	Belohnungen
+it	Ricompense
+pl	Nagrody
+cs	Odměny
+#The rewards are in your inventory.
+ru	Награды в твоём инвентаре.
+uk	Нагороди у твоєму інвентарі.
+es	Las recompensas están en tu inventario.
+pt	As recompensas estão no seu inventário.
+fr	Les récompenses sont dans ton inventaire.
+de	Die Belohnungen sind in deinem Inventar.
+it	Le ricompense sono nel tuo inventario.
+pl	Nagrody są w twoim ekwipunku.
+cs	Odměny máš v inventáři.
+#Passport
+ru	Паспорт
+uk	Паспорт
+es	Pasaporte
+pt	Passaporte
+fr	Passeport
+de	Reisepass
+it	Passaporto
+pl	Paszport
+cs	Pas
+#Sail with Captain Ace, who lent Max his ship.
+ru	Отправляйся в плавание с капитаном Эйсом, который одолжил Максу корабль.
+uk	Вирушай у плавання з капітаном Ейсом, який позичив Максу корабель.
+es	Navega con el capitán Ace, que le prestó su barco a Max.
+pt	Navegue com o capitão Ace, que emprestou o navio ao Max.
+fr	Navigue avec le capitaine Ace, qui a prêté son bateau à Max.
+de	Segle mit Kapitän Ace, der Max sein Schiff geliehen hat.
+it	Naviga con il capitano Ace, che ha prestato la nave a Max.
+pl	Wypłyń z kapitanem Ace’em, który pożyczył Maxowi statek.
+cs	Pluj s kapitánem Acem, který Maxovi půjčil loď.
+#The next chapter opens on Monday.
+ru	Следующая глава откроется в понедельник.
+uk	Наступний розділ відкриється в понеділок.
+es	El próximo capítulo se abre el lunes.
+pt	O próximo capítulo abre na segunda-feira.
+fr	Le prochain chapitre ouvre lundi.
+de	Das nächste Kapitel öffnet am Montag.
+it	Il prossimo capitolo si apre lunedì.
+pl	Następny rozdział otworzy się w poniedziałek.
+cs	Další kapitola se otevře v pondělí.
+#Start the lesson
+ru	Начать урок
+uk	Почати урок
+es	Empezar la lección
+pt	Começar a lição
+fr	Commencer la leçon
+de	Lektion starten
+it	Inizia la lezione
+pl	Zacznij lekcję
+cs	Začít lekci
+#Captain Ace lent Max his ship. Follow Max round the world!
+ru	Капитан Эйс одолжил Максу свой корабль. Отправляйся с Максом вокруг света!
+uk	Капітан Ейс позичив Максу свій корабель. Вирушай із Максом навколо світу!
+es	El capitán Ace le prestó su barco a Max. ¡Sigue a Max por todo el mundo!
+pt	O capitão Ace emprestou o navio ao Max. Siga o Max pelo mundo!
+fr	Le capitaine Ace a prêté son bateau à Max. Suis Max autour du monde !
+de	Kapitän Ace hat Max sein Schiff geliehen. Folge Max um die Welt!
+it	Il capitano Ace ha prestato la nave a Max. Segui Max in giro per il mondo!
+pl	Kapitan Ace pożyczył Maxowi statek. Ruszaj z Maxem dookoła świata!
+cs	Kapitán Ace půjčil Maxovi loď. Vydej se s Maxem kolem světa!

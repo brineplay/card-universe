@@ -27,7 +27,7 @@ function mergeCheck() {
   const src = fs.readFileSync(path.join(__dirname, '..', 'cloud-sync.js'), 'utf8');
   const a = src.indexOf('const mergeArr='), b = src.indexOf('return JSON.stringify(m);', src.indexOf('function mergeEconomy('));
   const code = src.slice(a, src.indexOf('}', b) + 1) + ';this.mergeEconomy=mergeEconomy;';
-  const ctx = { window: { CUCareer: { coinsFor: (id) => ({ '1-1': 30, '1-b': 120 })[id] || 0 } }, mergePass: () => null, JSON, Number, Object, Array, Set, Math, Date, String };
+  const ctx = { window: { CUCareer: { coinsFor: (id) => ({ '1-1': 30, '1-b': 120 })[id] || 0 } }, mergePass: () => null, mergeHoliday: () => null, JSON, Number, Object, Array, Set, Math, Date, String };
   vm.createContext(ctx);
   vm.runInContext(code, ctx);
   const save = (coins, won, owned = []) => JSON.stringify({ version: 1, coins, owned, history: [], career: { v: 1, won } });

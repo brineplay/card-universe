@@ -48,3 +48,7 @@ html[data-ui-style] .cu-hub-meta{color:var(--ui-muted)}
 .cu-hub-career .cu-hub-kicker{color:#f0c96a}
 .cu-hub-career .cu-hub-bar i{background:linear-gradient(90deg,#38b6d8,#f0c96a)}
 @media (max-width:759px){.cu-hub-career{grid-column:1/-1}}
+.cu-hub-story{background:radial-gradient(120% 140% at 100% 0%,#57c7bd44,transparent 60%),linear-gradient(150deg,#3d1f55,#170d2b);border-color:#e9a23b66}
+.cu-hub-story .cu-hub-kicker{color:#ffc96b}
+.cu-hub-story .cu-hub-bar i{background:linear-gradient(90deg,#57c7bd,#e9a23b)}
+@media (max-width:759px){.cu-hub-story{grid-column:1/-1}}

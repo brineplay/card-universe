@@ -143,7 +143,7 @@
   function bar(n, need) { const pct = Math.round(Math.min(need, n) * 100 / need); return `<div class="cu-inv-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${need}" aria-valuenow="${n}"><i style="width:${pct}%"></i></div>`; }
 
   window.CUInvites = { device, joined, render, status, report };
-  if (!doc.querySelector('link[href^="invite-rewards.css"]')) { const l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = 'invite-rewards.css?v=7100'; doc.head.append(l); }
+  if (!doc.querySelector('link[href^="invite-rewards.css"]')) { const l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = 'invite-rewards.css?v=7101'; doc.head.append(l); }
   // A game finished while offline is reported once the page opens online again.
   setTimeout(() => { const p = store.get(PENDING, null); if (p && navigator.onLine && Date.now() - p.at < 86400000) report(p.id, p.game); }, 4000);
 })();
