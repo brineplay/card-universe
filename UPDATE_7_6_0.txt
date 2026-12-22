@@ -1,6 +1,6 @@
 CARD UNIVERSE 7.6.0 — BUG FIXES AND IMPROVEMENTS
 
-INSTALL: release on top of 7.5.2. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).
+INSTALL: release on top of 7.5.3. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).
 
 FIXED:
 - With a UI style turned on, the cards you can play in the Arena were drawn dark. They are bright again.

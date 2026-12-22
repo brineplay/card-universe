@@ -28,7 +28,7 @@ let badgeTimer=0;function refreshBadge(){clearTimeout(badgeTimer);badgeTimer=set
 function init(){if($('cuBottomNav'))return;root.classList.add('cu-app-nav');dock=doc.createElement('nav');dock.id='cuBottomNav';dock.className='cu-bottom-nav';dock.dataset.noTranslate='';dock.setAttribute('aria-label','Main navigation');
  const svg=k=>'<svg class="cu-nav-svg-'+k+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+icons[k]+'</svg>';
  tabs.forEach(([key,url,label])=>{let a=doc.createElement(url?'a':'button');if(url)a.href=url;else{a.type='button';a.setAttribute('aria-haspopup','dialog');a.setAttribute('aria-expanded','false');a.setAttribute('aria-controls','cuMenu')}a.className='cu-nav-item';a.dataset.tab=key;a.innerHTML='<span class="cu-nav-icon" aria-hidden="true">'+svg(key)+(url?'':svg('close'))+'<b class="cu-nav-badge" hidden></b></span><span class="cu-nav-label">'+label+'</span>';
-  a.addEventListener('click',e=>{if(!url){e.preventDefault();menu&&!menu.hidden&&menu.classList.contains('open')?closeMenu():openMenu();return}if(page==='party.html'&&visible('room')){if(!confirm(lang()==='ru'?'Выйти из комнаты?':'Leave this party?'))e.preventDefault()}else if(key===currentTab()&&['index.html','library.html','profile.html','club.html'].includes(page)){e.preventDefault();closeMenu(false);window.scrollTo({top:0,behavior:'smooth'})}else closeMenu(false)});dock.append(a)});
+  a.addEventListener('click',e=>{if(!url){e.preventDefault();menu&&!menu.hidden&&menu.classList.contains('open')?closeMenu():openMenu();return}try{sessionStorage.setItem('cu-nav-root','1')}catch(_){}if(page==='party.html'&&visible('room')){if(!confirm(lang()==='ru'?'Выйти из комнаты?':'Leave this party?'))e.preventDefault()}else if(key===currentTab()&&['index.html','library.html','profile.html','club.html'].includes(page)){e.preventDefault();closeMenu(false);window.scrollTo({top:0,behavior:'smooth'})}else closeMenu(false)});dock.append(a)});
  menuBtn=dock.querySelector('[data-tab=menu]');root.append(dock);update();
  const observer=new MutationObserver(update);observer.observe(root,{subtree:true,attributes:true,attributeFilter:['hidden','data-screen']});
  window.addEventListener('app-language',update);window.addEventListener('cu-economy-change',refreshBadge);window.addEventListener('cu-cloud-applied',refreshBadge);setInterval(refreshBadge,60000);refreshBadge();window.addEventListener('cu-cloud-applied',update);window.addEventListener('pageshow',e=>{if(e.persisted)closeMenu(false,true);update()});window.addEventListener('hashchange',update);window.addEventListener('popstate',update);
@@ -44,7 +44,7 @@ const MENU=[
  ['play','Play',[['library.html','♠','Card games'],['uno.html','🌈','UNO'],['poker.html','♦','Poker'],['solitaire.html','♣','Solitaire'],['party.html','👥','Play with friends'],['custom.html','✎','Custom games'],['friend.html','🃏','Durak for two'],['arena.html','⚔️','Arena'],['puzzles.html','🧩','Daily puzzles','puzzles']]],
  ['season','Season',[['pass.html','🎟️','Season pass','pass'],['club.html#quests','🎯','Quests','quests'],['index.html#cuDaily','🎁','Daily reward','daily']]],
  ['community','Community',[['clubs.html','🛡️','Clubs'],['championships.html','👑','Championships'],['friends.html','👫','Friends'],['friends.html#messages','💬','Messages']]],
- ['learn','Learn',[['tutorial.html','🎓','Coach Max'],['review.html','📊','Match reviews'],['library.html#rules','📖','Game rules'],['index.html?tour=1','🧭','App tour'],['support.html','💬','Help & feedback','support'],['whats-new.html','✨','What’s new']]],
+ ['learn','Learn',[['tutorial.html','🎓','Coach Max'],['history.html','📜','Match history'],['review.html','📊','Match reviews'],['library.html#rules','📖','Game rules'],['index.html?tour=1','🧭','App tour'],['support.html','💬','Help & feedback','support'],['whats-new.html','✨','What’s new']]],
  ['me','Profile & settings',[['club.html#shop','🛍️','Shop'],['club.html#avatar','👤','Avatar'],['club.html#inventory','🎒','Inventory'],['club.html#achievements','🏆','Achievements'],['settings.html','⚙️','Settings'],['account.html','☁️','Account'],['','🌐','Language','lang']]]
 ];
 let menu=null,sheet=null,menuBtn=null,lastFocus=null,hideTimer=0,inerted=[];
@@ -99,6 +99,41 @@ function closeMenu(restore=true,now=false){if(!menu||menu.hidden)return;menu.cla
  inerted.forEach(x=>x.inert=false);inerted=[];doc.removeEventListener('keydown',trap,true);
  const done=()=>{menu.hidden=true;const l=menu.querySelector('.cu-menu-langs');if(l)l.hidden=true};clearTimeout(hideTimer);if(now||matchMedia('(prefers-reduced-motion: reduce)').matches||doc.documentElement.dataset.cardMotion==='reduced')done();else hideTimer=setTimeout(done,240);
  if(restore)(lastFocus&&lastFocus!==doc.body&&doc.contains(lastFocus)?lastFocus:menuBtn)?.focus?.({preventScroll:true})}
+// ---- 7.6.1 Back buttons go back where you came from ----
+// Every page header has its own back link with a fixed target (Settings always went to Profile, Help to
+// Settings, the shop to Profile...). Like a phone app, the pages now keep a small stack of where you have
+// been in this tab: a header back link returns to the page you came from (restoring it from the browser's
+// history when it can, so a game or a scrolled list is as you left it) and says where it goes. The bottom
+// bar's tabs and Home start a new stack. Without a previous page (opened from a link or a bookmark) a back
+// link keeps its own target.
+const BACK='.cu-back,.backlink,.club-back,.ar-back,.ch-back,.cl-back,.fr-back,.pk-back';
+const NAMES={'index.html':'Home','library.html':'Card games','uno.html':'UNO','poker.html':'Poker','solitaire.html':'Solitaire','party.html':'Play with friends','custom.html':'Custom games','friend.html':'Durak for two','arena.html':'Arena','puzzles.html':'Daily puzzles','pass.html':'Season pass','club.html':'Quests','club.html#quests':'Quests','club.html#shop':'Shop','club.html#avatar':'Avatar','club.html#inventory':'Inventory','club.html#achievements':'Achievements','clubs.html':'Clubs','championships.html':'Championships','friends.html':'Friends','friends.html#messages':'Messages','tutorial.html':'Coach Max','review.html':'Match reviews','support.html':'Help & feedback','whats-new.html':'What’s new','settings.html':'Settings','account.html':'Account','profile.html':'Your profile','history.html':'Match history','replay.html':'Replays'};
+let navMoved=false;
+function navLoad(){try{const s=JSON.parse(sessionStorage.getItem('cu-nav-stack')||'[]');return Array.isArray(s)?s.filter(x=>x&&typeof x.p==='string'&&typeof x.u==='string'):[]}catch(e){return[]}}
+function navSave(s){try{sessionStorage.setItem('cu-nav-stack',JSON.stringify(s.slice(-15)))}catch(e){}}
+function navTrack(){let s=navLoad(),root=false;const cur={p:location.pathname+location.search,u:location.href};
+ try{root=!!sessionStorage.getItem('cu-nav-root');sessionStorage.removeItem('cu-nav-root')}catch(e){}
+ if(root||page==='index.html')s=[cur];else if(s.length>1&&s[s.length-2].p===cur.p){s.pop();s[s.length-1]=cur}else if(s.length&&s[s.length-1].p===cur.p)s[s.length-1]=cur;else s.push(cur);
+ navSave(s)}
+function navPrev(){const s=navLoad(),cur=location.pathname+location.search;return s.length>1&&s[s.length-1].p===cur&&s[s.length-2].p!==cur?s[s.length-2]:null}
+function navName(prev){try{const u=new URL(prev.u),f=u.pathname.split('/').pop()||'index.html';if(f==='party.html'&&u.searchParams.get('solo')==='1')return 'Back';return NAMES[f+(u.hash||(f==='club.html'?'#quests':''))]||NAMES[f]||'Back'}catch(e){return 'Back'}}
+const backWatch=new WeakSet();
+function navLabels(){const prev=navPrev();if(!prev)return;const name=T(navName(prev));
+ for(const a of doc.querySelectorAll(BACK)){if(a.tagName!=='A'||a.closest('#cuMenu'))continue;
+  const text=a.textContent.replace(/\s+/g,' ').trim(),iconOnly=!/[\p{L}\p{N}]/u.test(text),want=iconOnly?text:'← '+name;
+  if(!iconOnly&&a.textContent!==want){a.removeAttribute('data-cu-label');a.textContent=want}
+  if(a.getAttribute('aria-label')!==name&&(iconOnly||a.hasAttribute('aria-label')))a.setAttribute('aria-label',name);
+  if(!backWatch.has(a)){backWatch.add(a);let busy=false;new MutationObserver(()=>{if(busy)return;busy=true;navLabels();busy=false}).observe(a,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:['aria-label']})}}}
+navTrack();
+window.addEventListener('pageshow',e=>{if(e.persisted){navTrack();navLabels()}});
+window.addEventListener('hashchange',()=>{navMoved=true;const s=navLoad();if(s.length&&s[s.length-1].p===location.pathname+location.search){s[s.length-1].u=location.href;navSave(s)}});
+window.addEventListener('app-language',()=>setTimeout(navLabels,0));
+if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',()=>{navLabels();setTimeout(navLabels,600)});else{navLabels();setTimeout(navLabels,600)}
+doc.addEventListener('click',e=>{const a=e.target.closest?.(BACK);if(!a||a.tagName!=='A'||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+ const prev=navPrev();if(!prev)return;e.preventDefault();closeMenu(false,true);
+ let ref='';try{const r=new URL(doc.referrer);if(r.origin===location.origin)ref=r.pathname+r.search}catch(_){}
+ if(!navMoved&&ref===prev.p&&history.length>1)history.back();else location.href=prev.u});
+window.CUNavBack={prev:navPrev,stack:navLoad};
 window.CUMenu={open:openMenu,close:closeMenu,info:menuInfo};
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
