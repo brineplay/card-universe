@@ -32,6 +32,7 @@ ASSETS.push('./history.html','./play-hub.js?v=782','./play-hub.css?v=782','./mat
 ASSETS.push('./access.js?v=782','./access.css?v=782','./sound.js?v=782','./ux-kit.js?v=782','./offline.html');
 ASSETS.push('./nearby.js?v=782','./nearby.css?v=782','./qr-scan-lib.js?v=782'); // 7.5 nearby play without internet
 ASSETS.push('./offline-all.js?v=782'); // 7.5.2 keep everything on this device
+ASSETS.push('./party-night.js?v=782','./party-night.css?v=782','./magic-show.js?v=782'); // 7.9 party night and magic show
 ASSETS.push('./custom.html','./custom.js?v=782','./custom.css?v=782','./custom-rules.js?v=782','./custom-party.js?v=782');
 // 7.5.1: the icon and frame sprites are part of every page's look, so they are kept offline from the start (they
 // used to be kept only once seen, and pages showed empty icons offline). The other art (card designs) is kept
