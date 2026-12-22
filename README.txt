@@ -1,3 +1,21 @@
+CARD UNIVERSE 7.9.0 — CAREER: THE CARD VOYAGE
+
+INSTALL: release on top of 7.8.2. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. Asset versions are bumped (?v=790) and the language packs carry the new text (language pack version 790). New files: career.html, career.js, career.css and career-core.js (loaded on every page after pass-core.js); all of them are kept on the device for playing without internet.
+
+NEW:
+- Career mode: the Card Voyage. Sail through six ports, from Sunny Harbor to the Captain's Table. Open it from Menu › Play › Career, the Career card on Home, or the top of Card games.
+- Each port has three matches against bots and a boss. Win the three matches to face the boss, and beat the boss to sail on to the next port.
+- The bots get tougher on the way: Casual bots in the first ports, then Normal, then Expert, with more opponents at the table.
+- 18 matches and 6 bosses across 13 games: Crazy Eights, Go Fish, UNO, Durak (throw-in and transfer), Gin Rummy, Hearts, President, Cheat, Rummy, Spades, Cribbage, Speed and Euchre.
+- Every boss has a name and a line: Deckhand Dot, Lagoon Lou, Queen Cora, Keeper Quinn, Storm Witch Wren and, last, Captain Ace.
+- Rewards: coins for the first win of every match (30 to 90) and every boss (120 to 500), about 2,550 coins in all. Each boss also gives items from the new Card Voyage collection that you can only get here: the titles Deckhand, First Mate, Sea Captain and Admiral of Cards, the Ship's Wheel card back, the Coral Reef banner, the Lighthouse Ring and Admiral's Crest frames, the Captain's Cabin table and the Captain's Deck card design.
+- Stars: win a stage at the first try for 3 stars, within three tries for 2. Replay any stage you have beaten to earn more stars.
+- After a career match a card shows the result: the coins and rewards you won, or that you can try again, with a button back to your career.
+- The whole career works without internet, like the games themselves. Wins made offline go with your account when you are back online; a stage won on two devices pays once.
+- All new text is in the app's 10 languages.
+
+CHECKED: dev/career-check.cjs passes (the ladder and its reward rules, the cloud merge, all 24 stages starting with their exact setup on their game page, real matches played to the end on the Card games, UNO and party pages, wins and losses, a boss win with its reward, and the career page, a career match and the Home card opened without internet on a phone). Every page loads on phone and desktop without errors, and the career page reads in German and Russian with no English left.
+
 CARD UNIVERSE 7.8.2 — READY FOR TRIPS WITHOUT INTERNET
 
 INSTALL: release on top of 7.8.1. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=782) and the language packs carry the new text (language pack version 782).
