@@ -1,3 +1,21 @@
+CARD UNIVERSE 7.9.6 — COACH MAX'S WORLD TOUR
+
+INSTALL: release on top of 7.9.5. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. New files: story.html, story-core.js (loaded on every page by career-core.js), story.js and story.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=796) and the language packs carry the new text (language pack version 796).
+
+NEW:
+- Coach Max's World Tour: a story campaign. Max gets a letter from his oldest rival, Silas Crowe: "Come to the Grand Table in Monte Carlo. Bring twelve stamps." Captain Ace from the Card Voyage lends him a ship, and off he goes round the world.
+- Twelve chapters in twelve cities: Paris, Rio de Janeiro, Cairo, Moscow, Tokyo, New York, London, Mumbai, Sydney, Mexico City, Reykjavik and Monte Carlo. A new chapter opens every Monday, from 21 December to 8 March. A chapter you miss stays open, and chapters are played in order.
+- Every chapter has a new rival: Colette the painter, Lucas the carnival drummer, Professor Amira, Babushka Vera, Kenji, Bella of Broadway, Lord Pembroke, Priya, Surfer Sam, El Gran Leo, Ingrid and, last, Silas Crowe himself.
+- A chapter: read the story (Max and the rival talk in speech bubbles), play Max's lesson (a tip and one practice match, any result counts, +25 coins), then duel the rival. Quick games are best of three rounds, long games one match, and the final against Crowe is three different games: UNO, Durak and Crazy Eights. Beat the rival to read how the chapter ends.
+- Every rival beaten stamps your passport. Win a duel without losing a round for a gold stamp; a rematch can still turn a stamp gold.
+- Rewards: 100 to 500 coins per chapter (about 2,500 in all) and the new World Tour collection that you can only get here: the titles Globetrotter, World Traveler, Jet Setter and Legend of the Grand Table, the Old World Map and Golden Passport card backs, the Carnival Night, City Lights and Northern Lights banners, the Passport Stamp, Postcard Frame and Golden Globe frames, the Travel Trunk and The Grand Table tables, and the Grand Tour Deck.
+- Different from the Card Voyage: the career is a ladder of single matches with stars; the World Tour is a story told week by week, with a lesson and a duel in every city. Each links to the other: the Career page shows this week's chapter, and the World Tour page shows your Card Voyage.
+- Find it in Menu › Play › World Tour, on the Home card and on the Career page.
+- Everything works without internet: chapters open by your phone's date, and your progress goes with your account when you are back online.
+- All new text is in the app's 10 languages.
+
+CHECKED: dev/story-check.cjs passes (chapters opening week by week with a fixed clock, claims refused before their chapter or before the lesson, each paying once, gold stamps, all 15 reward items drawn, the cloud merge of two devices, all 26 lesson and duel setups starting on their game page, duels round by round including a lost duel, a draw and the three-game final, a real Crazy Eights lesson played to the end, and the page, a lesson and the Home card opened with the internet blocked). dev/career-check.cjs, dev/pages-smoke.js and dev/phone-nav-check.cjs (390 and 360 px, English, German, Russian and Czech) pass. The World Tour page and its story scenes were read on a phone in Russian, German and Polish with no English left.
+
 CARD UNIVERSE 7.9.5 — SNOW ON EVERY PAGE
 
 INSTALL: release on top of 7.9.4. No database migration, no new server settings and no paid services. New file: snowfall.js (loaded on every page and kept on the device for playing without internet). Asset versions are bumped (?v=795) and the language pack version is 795 (one new text: "Falling snow").
