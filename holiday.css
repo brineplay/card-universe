@@ -1,11 +1,7 @@
 /* Card Universe 7.9 — Winter Festival (holiday.js): Home card, falling snow, toast and the festival page. */
 :root{--hol-red:#c8233a;--hol-red2:#8e1225;--hol-green:#0f3a26;--hol-green2:#1d6b43;--hol-gold:#e8c063;--hol-snow:#fff7ee}
 
-/* Falling snow (Home and the festival page). Never catches taps; reduced motion turns it off in holiday.js. */
-.cu-holiday-snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
-.cu-holiday-snow i{position:absolute;top:-12px;display:block;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff 0,#fff 45%,rgba(255,255,255,.2) 75%,transparent 76%);animation:cuHolFall linear infinite;will-change:transform}
-@keyframes cuHolFall{0%{transform:translate3d(0,-12px,0)}100%{transform:translate3d(var(--drift,0),105vh,0)}}
-@media (prefers-reduced-motion:reduce){.cu-holiday-snow{display:none}}
+/* The falling snow is styled by snowfall.js. */
 
 /* Home card */
 .cu-holiday-home{margin:14px 0}

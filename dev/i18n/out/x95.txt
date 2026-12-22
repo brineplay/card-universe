@@ -458,16 +458,16 @@ de	Aus Partien heute: {0} von {1}
 it	Dalle partite oggi: {0} di {1}
 pl	Z partii dzisiaj: {0} z {1}
 cs	Z partií dnes: {0} z {1}
-#Falling snow on Home
-ru	Падающий снег на главной
-uk	Сніг на головній
-es	Nieve cayendo en Inicio
-pt	Neve caindo no Início
-fr	Neige qui tombe sur l'accueil
-de	Schneefall auf der Startseite
-it	Neve che cade nella Home
-pl	Padający śnieg na stronie głównej
-cs	Padající sníh na úvodní stránce
+#Falling snow
+ru	Падающий снег
+uk	Падаючий сніг
+es	Nieve cayendo
+pt	Neve caindo
+fr	Neige qui tombe
+de	Schneefall
+it	Neve che cade
+pl	Padający śnieg
+cs	Padající sníh
 #Without internet, gifts are saved on this device and reach your account the next time you are online.
 ru	Без интернета подарки сохраняются на этом устройстве и попадут в аккаунт, когда появится интернет.
 uk	Без інтернету подарунки зберігаються на цьому пристрої й потраплять в акаунт, коли з'явиться інтернет.
