@@ -1,0 +1,50 @@
+#Poker chips
+ru	Фишки для покера
+uk	Фішки для покеру
+es	Fichas de póquer
+pt	Fichas de pôquer
+fr	Jetons de poker
+de	Poker-Chips
+it	Fiche da poker
+pl	Żetony do pokera
+cs	Pokerové žetony
+#Get chips in the Chip shop →
+ru	Получить фишки в магазине фишек →
+uk	Отримати фішки в крамниці фішок →
+es	Consigue fichas en la tienda de fichas →
+pt	Obtenha fichas na loja de fichas →
+fr	Obtenir des jetons dans la boutique de jetons →
+de	Chips im Chip-Shop holen →
+it	Prendi fiche nel negozio di fiche →
+pl	Zdobądź żetony w sklepie z żetonami →
+cs	Získat žetony v obchodě se žetony →
+#Get more chips →
+ru	Получить ещё фишек →
+uk	Отримати ще фішок →
+es	Conseguir más fichas →
+pt	Obter mais fichas →
+fr	Obtenir plus de jetons →
+de	Mehr Chips holen →
+it	Prendi altre fiche →
+pl	Zdobądź więcej żetonów →
+cs	Získat další žetony →
+#You need {0} more coins. Earn them with Quests →
+ru	Не хватает монет: {0}. Заработайте их в заданиях →
+uk	Бракує монет: {0}. Заробіть їх у завданнях →
+es	Te faltan {0} monedas. Gánalas con las misiones →
+pt	Faltam {0} moedas. Ganhe-as nas missões →
+fr	Il vous manque {0} pièces. Gagnez-les avec les quêtes →
+de	Dir fehlen {0} Münzen. Verdiene sie mit Aufgaben →
+it	Ti mancano {0} monete. Guadagnale con le missioni →
+pl	Brakuje ci {0} monet. Zdobądź je w zadaniach →
+cs	Chybí vám {0} mincí. Získejte je v úkolech →
+#🎩 Card magic
+ru	🎩 Карточные фокусы
+uk	🎩 Карткові фокуси
+es	🎩 Magia con cartas
+pt	🎩 Mágica com cartas
+fr	🎩 Magie des cartes
+de	🎩 Kartenmagie
+it	🎩 Magia con le carte
+pl	🎩 Magia kart
+cs	🎩 Karetní kouzla

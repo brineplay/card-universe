@@ -107,6 +107,13 @@
       info.onclick = () => sheet(b.id);
       row.append(go, info);
       card.querySelector('.cbx-card-body').append(row);
+      if (!p.complete && s.coins < b.price) {
+        const earn = document.createElement('a');
+        earn.className = 'club-earn';
+        earn.href = 'club.html#quests';
+        earn.textContent = T('You need ' + money(b.price - s.coins) + ' more coins. Earn them with Quests →', 'Не хватает монет: ' + money(b.price - s.coins) + '. Заработайте их в заданиях →');
+        card.querySelector('.cbx-card-body').append(earn);
+      }
       grid.append(card);
     }
     wrap.append(grid);
