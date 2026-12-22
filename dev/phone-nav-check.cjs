@@ -31,7 +31,7 @@ const TILES = {
   'party.html': ['play'], 'custom.html': ['play'], 'friend.html': ['play'], 'arena.html': ['arena'], 'puzzles.html': ['play'],
   'pass.html': ['quests'], 'club.html#quests': ['quests', 'quests'], 'index.html#cuDaily': ['home', 'daily'],
   'clubs.html': ['menu'], 'championships.html': ['arena'], 'friends.html': ['menu', 'friendsTab'], 'friends.html#messages': ['menu', 'friendsTab'],
-  'tutorial.html': ['play'], 'review.html': ['menu'], 'library.html#rules': [null, 'rules'], 'index.html?tour=1': [null, 'tour'],
+  'tutorial.html': ['play'], 'history.html': ['menu'], 'review.html': ['menu'], 'library.html#rules': [null, 'rules'], 'index.html?tour=1': [null, 'tour'],
   'club.html#shop': ['menu', 'club'], 'club.html#avatar': ['menu', 'club'], 'club.html#inventory': ['menu', 'club'],
   'club.html#achievements': ['menu', 'club'], 'settings.html': ['menu'], 'account.html': ['menu'],
   'profile.html': ['menu'], // the profile card at the top of the sheet

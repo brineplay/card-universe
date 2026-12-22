@@ -1,0 +1,70 @@
+#Ranked play with real players
+ru	Рейтинговые игры с живыми соперниками
+uk	Рейтингові ігри з живими суперниками
+es	Partidas clasificatorias con jugadores reales
+pt	Partidas ranqueadas com jogadores reais
+fr	Parties classées contre de vrais joueurs
+de	Ranglistenspiele gegen echte Spieler
+it	Partite classificate con giocatori veri
+pl	Gry rankingowe z prawdziwymi graczami
+cs	Hodnocené hry se skutečnými hráči
+#Ranked matches in Durak, UNO and more
+ru	Рейтинговые партии в Дурака, UNO и не только
+uk	Рейтингові партії в Дурня, UNO та інші ігри
+es	Partidas clasificatorias de Durak, UNO y más
+pt	Partidas ranqueadas de Durak, UNO e mais
+fr	Parties classées de Durak, UNO et plus encore
+de	Ranglistenspiele in Durak, UNO und mehr
+it	Partite classificate a Durak, UNO e altro
+pl	Gry rankingowe w Duraka, UNO i inne
+cs	Hodnocené hry v Duraku, UNO a dalších
+#Climb from Bronze to Champion every season
+ru	Поднимайтесь от бронзы до чемпиона каждый сезон
+uk	Піднімайтеся від бронзи до чемпіона щосезону
+es	Sube de Bronce a Campeón cada temporada
+pt	Suba de Bronze a Campeão a cada temporada
+fr	Grimpe de Bronze à Champion à chaque saison
+de	Steig jede Saison von Bronze bis zum Champion auf
+it	Sali da Bronzo a Campione ogni stagione
+pl	Awansuj z Brązu do Mistrza w każdym sezonie
+cs	Každou sezónu stoupej od bronzu až po šampiona
+#Monthly championships with trophies and coin prizes
+ru	Ежемесячные чемпионаты с трофеями и призами в монетах
+uk	Щомісячні чемпіонати з трофеями та призами в монетах
+es	Campeonatos mensuales con trofeos y premios en monedas
+pt	Campeonatos mensais com troféus e prêmios em moedas
+fr	Championnats mensuels avec trophées et prix en pièces
+de	Monatliche Meisterschaften mit Trophäen und Münzpreisen
+it	Campionati mensili con trofei e premi in monete
+pl	Comiesięczne mistrzostwa z trofeami i nagrodami w monetach
+cs	Měsíční šampionáty s trofejemi a odměnami v mincích
+#Watch live tables and chat in the lobby
+ru	Смотрите живые столы и общайтесь в лобби
+uk	Дивіться живі столи та спілкуйтеся в лобі
+es	Mira mesas en directo y chatea en el vestíbulo
+pt	Assista a mesas ao vivo e converse no saguão
+fr	Regarde des tables en direct et discute dans le salon
+de	Schau Live-Tischen zu und chatte in der Lobby
+it	Guarda i tavoli dal vivo e chatta nella lobby
+pl	Oglądaj stoły na żywo i czatuj w lobby
+cs	Sleduj živé stoly a chatuj v lobby
+#Sign in or create a free account
+ru	Войдите или создайте бесплатный аккаунт
+uk	Увійдіть або створіть безкоштовний акаунт
+es	Inicia sesión o crea una cuenta gratis
+pt	Entre ou crie uma conta grátis
+fr	Connecte-toi ou crée un compte gratuit
+de	Anmelden oder kostenloses Konto erstellen
+it	Accedi o crea un account gratuito
+pl	Zaloguj się lub załóż darmowe konto
+cs	Přihlas se nebo si vytvoř účet zdarma
+#No account needed for these:
+ru	Для этого аккаунт не нужен:
+uk	Для цього акаунт не потрібен:
+es	Para esto no necesitas cuenta:
+pt	Para isto você não precisa de conta:
+fr	Pas besoin de compte pour ceci :
+de	Dafür brauchst du kein Konto:
+it	Per questi non serve un account:
+pl	Do tego nie potrzebujesz konta:
+cs	Na tohle účet nepotřebuješ:

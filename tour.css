@@ -8,7 +8,7 @@
 .cu-tour-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:24px}
 .cu-tour-center .cu-tour-top{justify-content:flex-end}
 .cu-tour-count{font:700 12px/1 system-ui,sans-serif;color:#e8cf91;letter-spacing:.4px}
-.cu-tour-skip{background:none!important;border:0!important;box-shadow:none!important;color:#b9c8bd!important;font:600 13px/1 system-ui,sans-serif!important;padding:6px 2px!important;min-height:0!important;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cu-tour-skip{background:none!important;border:0!important;box-shadow:none!important;color:#b9c8bd!important;font:600 13px/1 system-ui,sans-serif!important;padding:10px 8px!important;min-height:40px!important;margin:-8px -8px -8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .cu-tour-card h2{margin:4px 0 6px;font:800 19px/1.2 system-ui,sans-serif;color:#f6dc9e}
 .cu-tour-card p{margin:0 0 12px;color:#e2e8de}
 .cu-tour-dots{display:flex;gap:5px;justify-content:center;margin:0 0 12px}
