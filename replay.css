@@ -65,3 +65,15 @@
 .rp-share-row{display:flex;gap:8px;flex-wrap:wrap}
 .arena .rp-share-row input{flex:1 1 220px;min-width:0;font-size:13px;font-family:ui-monospace,monospace;background:#14251d}
 @media (prefers-reduced-motion:reduce){.rp-caption.flash,.rp-result{animation:none}}
+/* Replays of games on a device (replay-local.js): the two lists, and the actions under a local replay. */
+.rp-list{display:grid;gap:18px}
+.rp-local,.rp-arena{display:grid;gap:10px}
+.rp-local h2,.rp-arena h2{font-size:19px}
+.rp-local-row{flex-wrap:wrap}
+.rp-local-row button{flex:1 1 auto}
+.rp-friends{display:grid;gap:8px;padding:12px;border-radius:14px;background:#1c2b23;border:1px solid #3c5244}
+.rp-friends[hidden]{display:none}
+.rp-friend-list{display:flex;flex-wrap:wrap;gap:7px}
+.rp-friend{max-width:100%;overflow-wrap:anywhere}
+.rp-sent{color:#9fe3b5;font-weight:800}
+.ar-status.rp-good{color:#9fe3b5}

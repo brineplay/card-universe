@@ -1,0 +1,27 @@
+/* Card Universe — invite rewards (invite-rewards.js): Friends → 🎁 Invite, and the small toast after a counted game. */
+.cu-inv-hero{display:grid;gap:9px;padding:16px;border-radius:18px;background:linear-gradient(135deg,#3b2c18,#1d3328);border:1px solid #bca06b}
+.cu-inv-hero h3{margin:0;font-size:20px}
+.cu-inv-hero p{margin:0;line-height:1.5}
+.cu-inv-actions{display:flex;flex-wrap:wrap;gap:8px}
+.cu-inv-qr{justify-self:start;background:#fff;border-radius:10px;padding:6px;width:140px;height:140px}
+.cu-inv-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cu-inv-stats>div{display:grid;gap:2px;text-align:center;padding:10px 6px;border-radius:14px;background:#1c2b23;border:1px solid #3c5244;min-width:0}
+.cu-inv-stats b{font-size:19px}
+.cu-inv-stats small{font-size:11.5px;color:#b4c6b7;overflow-wrap:anywhere;hyphens:auto}
+.cu-inv-friend{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:14px;background:#1c2b23;border:1px solid #3c5244}
+.cu-inv-friend.done,.cu-inv-friend.capped{border-color:#6fb487}
+.cu-inv-friend.refused{opacity:.75}
+.cu-inv-icon{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:50%;background:#2a3d32;font-weight:800}
+.cu-inv-grow{display:grid;gap:3px;min-width:0;flex:1}
+.cu-inv-grow b{overflow-wrap:anywhere}
+.cu-inv-grow small{color:#b4c6b7;overflow-wrap:anywhere}
+.cu-inv-bar{height:8px;border-radius:8px;background:rgba(255,255,255,.1);overflow:hidden;margin-top:3px}
+.cu-inv-bar i{display:block;height:100%;background:linear-gradient(90deg,#d3ac5d,#f0d593);border-radius:8px}
+.cu-inv-me{display:grid;gap:6px;padding:14px;border-radius:16px;background:#243a2d;border:1px solid #6fb487}
+.cu-inv-me p{margin:0;line-height:1.45}
+.cu-inv-rules{padding:10px 12px;border-radius:14px;background:#17241d;border:1px solid #3c5244}
+.cu-inv-rules summary{cursor:pointer;font-weight:800}
+.cu-inv-rules ul{margin:8px 0 0;padding-left:18px;display:grid;gap:6px;color:#cbd8cc;font-size:13.5px;line-height:1.45}
+.cu-inv-toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:9999;max-width:min(92vw,460px);padding:11px 16px;border-radius:14px;background:#22382c;border:1px solid #d3ac5d;color:#f5f3e9;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.4);text-align:center}
+@media (max-width:420px){.cu-inv-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.fr-tabs.cu-inv-6{grid-template-columns:repeat(3,minmax(0,1fr))}}

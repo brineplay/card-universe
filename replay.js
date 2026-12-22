@@ -5,7 +5,11 @@
 //                         seed and the logged moves; a hash of the final position proves
 //                         the rebuild is exact. Players of the match may show every hand.
 //  replay.html?s=<token>  a replay a player chose to share: the server sends only that
-//                         player's own view after each move (no other hand, no names).
+//                         player's own view after each move (no other hand, no names);
+//                         for a game played on a device, the record itself (rebuilt here).
+//  replay.html?local=<id> a replay saved on this device (replay-local.js): bots, party rooms,
+//                         nearby and one-device games. Works without internet.
+//  replay.html#r=<data>   a replay shared as a link: the whole record is in the link.
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -16,9 +20,11 @@
   const gname = id => window.CUSocialLive?.gameName?.(id) || id;
   const gicon = id => window.CUSocialLive?.gameIcon?.(id) || '🃏';
   const lang = () => window.CardLocales?.get?.() || 'en';
-  const MODES = { casual: 'Quick match', ranked: 'Ranked duel', friend: 'Friend match', room: 'Private table', tournament: 'Cup match', weekend: 'Weekend cup' };
-  const q = new URLSearchParams(location.search), ID = q.get('id'), SHARE = q.get('s');
-  let sdk = null, rep = null, frames = [], at = 0, seat = 0, all = false, playing = false, speed = 1, playTimer = 0, shared = false;
+  const MODES = { casual: 'Quick match', ranked: 'Ranked duel', friend: 'Friend match', room: 'Private table', tournament: 'Cup match', weekend: 'Weekend cup', solo: 'With bots', party: 'Party room', nearby: 'Nearby · no internet', local: 'One device' };
+  const KINDS = { comeback: '🔥 Comeback', best: '⭐ Best hand' };
+  const q = new URLSearchParams(location.search), ID = q.get('id'), SHARE = q.get('s'), LOCAL = q.get('local'), LINK = /^#r=([zj][A-Za-z0-9_-]+)$/.exec(location.hash)?.[1] || null;
+  const R = window.CUReplays;
+  let sdk = null, rep = null, frames = [], at = 0, seat = 0, all = false, playing = false, speed = 1, playTimer = 0, shared = false, local = null, mineSaved = false;
 
   const status = s => { $('rpStatus').textContent = s ? t(s) : ''; };
   function node(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
@@ -33,7 +39,8 @@
   }
   async function rebuild(r) {
     const states = [];
-    let s = rt(E.create(r.game, r.n, r.seed)), ok = true;
+    let s = rt(E.create(r.game, r.n, r.seed, r.rules || undefined)), ok = true;
+    if (r.patch && typeof r.patch === 'object') Object.assign(s, rt(r.patch));
     states.push(rt(s));
     for (const [p, action, rng] of r.moves) {
       s.trainingRng = Number.isInteger(rng) ? rng : 0;
@@ -48,6 +55,9 @@
       states.push(rt(s));
     }
     const h = ok ? await hash(s) : null;
+    // A game played on a device: every move applied is the check (its table may keep extra notes, such as
+    // the bots' moods, that the final position includes), and a matching final position makes it "verified".
+    if (local) return { states, ok, checked: ok && h !== null && h === r.hash };
     return { states, ok: ok && (h === null || h === r.hash), checked: h !== null };
   }
 
@@ -83,6 +93,20 @@
     if (v.top?.length) { const g = node('div', 'ar-group'); g.append(node('small', '', t('Discard pile')), card(v.top.at(-1))); board.append(g); }
     if (v.rows) for (const [s, values] of Object.entries(v.rows)) { const g = node('div', 'ar-group'); g.append(node('small', '', s), node('b', '', values.length ? values.map(n => ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K', 'A'][n] || n).join(' ') : '—')); board.append(g); }
     if (v.melds) v.melds.forEach((m, i) => { const g = node('div', 'ar-group'); g.append(node('small', '', fmt('Set {0}', i + 1)), ...m.cards.map(c => card(c))); board.append(g); });
+    // Other games (trick games, war, blackjack, the 7.2 games): cards on the table and the score.
+    const LABELS = { trick: 'Trick', lastTrick: 'Last trick', reveals: 'Revealed', played: 'Played', center: 'Table', pile: 'Pile', starter: 'Starter', up: 'Turned up' };
+    const asCard = x => (x && (x.s || x.c) ? x : x && x.card && (x.card.s || x.card.c) ? x.card : null);
+    for (const [k, label] of Object.entries(LABELS)) {
+      if (k === 'top' || v[k] === undefined || v[k] === null) continue;
+      const items = (Array.isArray(v[k]) ? v[k] : [v[k]]).flatMap(x => (Array.isArray(x) ? x : [x])).map(asCard).filter(Boolean).slice(-8);
+      if (!items.length) continue;
+      const g = node('div', 'ar-group'); g.append(node('small', '', t(label)), ...items.map(c => card(c))); board.append(g);
+    }
+    for (const k of ['points', 'score', 'totals']) {
+      if (!Array.isArray(v[k]) || !v[k].every(Number.isFinite)) continue;
+      info.append(node('span', '', t('Score') + ': ' + v[k].join(' – ')));
+      break;
+    }
     if (!board.children.length) board.append(node('p', 'ar-muted', t('The table is ready.')));
   }
   // Which card a move used: the player's hand just before it, or the table just after it.
@@ -127,7 +151,7 @@
       const who = node('div', 'rp-who');
       who.append(node('span', 'ar-seat-icon', v.actor === p ? '⏳' : rep.winners.includes(p) && v.phase === 'end' ? '🏆' : '👤'));
       const lbl = node('div', '');
-      lbl.append(userText('strong', '', names[p] || t('Opponent')), node('small', '', fmt('{0} cards', v.counts?.[p] ?? 0)));
+      lbl.append(userText('strong', '', names[p] || t('Opponent')), node('small', '', (v.counts?.[p] ?? 0) === 1 ? t('1 card') : fmt('{0} cards', v.counts?.[p] ?? 0)));
       who.append(lbl);
       row.append(who);
       const cards = node('div', 'rp-opp-cards');
@@ -205,7 +229,7 @@
   function header() {
     $('rpTitle').textContent = t('Replay');
     $('rpGame').textContent = gicon(rep.game) + ' ' + gname(rep.game);
-    $('rpMode').textContent = t(MODES[rep.mode] || 'Arena');
+    $('rpMode').textContent = t(MODES[rep.mode] || 'Arena') + (KINDS[rep.kind] ? ' · ' + t(KINDS[rep.kind]) : '');
     $('rpWhen').textContent = new Date(rep.at).toLocaleString(lang(), { dateStyle: 'medium', timeStyle: 'short' });
     const res = $('rpResult');
     res.replaceChildren();
@@ -214,19 +238,41 @@
     const h = node('h3', '', title); if (won.length === 1) h.setAttribute('data-user-text', '');
     res.append(h, node('p', 'ar-muted', t(rep.reason || '')));
   }
+  // A replay of a game played on a device: rebuilt here from its record.
+  async function openLocal(r, saved) {
+    if (!E?.create || !R) throw Error(t('The game engine could not load.'));
+    if (!E.compatible(r.game, r.n, r.rules || undefined)) throw Error(t('This replay needs a newer version of the game. Update the app and try again.'));
+    local = r; mineSaved = !!saved;
+    rep = { ...r, winners: r.end?.winners || [], reason: r.end?.reason || '', mode: r.mode || 'solo' };
+    const b = await rebuild(rep);
+    frames = b.states; seat = r.seat;
+    verified(b.ok, b.checked);
+    localBox();
+    return Math.min(frames.length - 1, Math.max(0, r.start || 0));
+  }
   async function openReplay() {
     status('Loading replay…');
+    let first = 0;
     try {
-      if (SHARE) {
+      if (LOCAL) {
+        const r = R?.get(LOCAL);
+        if (!r) throw Error(t('This replay is not on this device any more.'));
+        first = await openLocal(r, true);
+        $('rpBack').href = 'replay.html';
+      } else if (LINK) {
+        const r = await R.decode(LINK).catch(() => { throw Error(t('This replay link is not valid.')); });
+        first = await openLocal({ ...r, id: null }, false);
+        $('rpBack').href = 'replay.html';
+      } else if (SHARE) {
         if (!/^[A-Za-z0-9]{12}$/.test(SHARE)) throw Error(t('This replay link is not valid.'));
         const base = window.CARD_UNIVERSE_API?.url;
         if (!base) throw Error(t('Replays need the Card Universe account server.'));
         const res = await fetch(base.replace(/\/$/, '') + '/v1/replay/' + SHARE, { cache: 'no-store' });
         const body = await res.json().catch(() => null);
         if (!res.ok) throw Error(body?.message || t('This replay link is no longer available.'));
-        shared = true; rep = { ...body, moves: [] }; frames = body.frames; seat = body.seat;
         $('rpBack').href = 'index.html';
-        verified(body.ok, true);
+        if (body.local) first = await openLocal({ ...body.rec, id: null }, false);
+        else { shared = true; rep = { ...body, moves: [] }; frames = body.frames; seat = body.seat; verified(body.ok, true); }
       } else {
         sdk = await connect();
         if (!sdk) return;
@@ -240,7 +286,7 @@
       header(); seats();
       $('rpScrub').max = frames.length - 1;
       $('rpViewer').hidden = false; status('');
-      go(0);
+      go(first);
     } catch (e) { status(e?.message || 'This replay is not available.'); listLink(); }
   }
   function verified(ok, checked) {
@@ -248,7 +294,7 @@
     v.hidden = false;
     v.className = 'rp-verified' + (ok ? '' : ' bad');
     v.textContent = ok ? (checked ? '✓ ' + t('Verified replay') : '✓ ' + t('Replay')) : '⚠ ' + t('This replay may not match the match exactly.');
-    v.title = ok ? t('Rebuilt from the dealing seed and every move; the final position matches the server’s.') : '';
+    v.title = ok ? t(local ? 'Rebuilt from the deal and every move.' : 'Rebuilt from the dealing seed and every move; the final position matches the server’s.') : '';
   }
   function listLink() {
     const a = node('a', 'ar-btn rp-all-link', '🎬 ' + t('All my replays'));
@@ -286,15 +332,104 @@
     catch (e) { b.disabled = false; status(e?.message || 'Something went wrong. Try again.'); }
   }
 
+  // ---- a replay of a game on a device: mark the moment, share, send, save, delete ---------------------------
+  function localBox() {
+    const box = $('rpShare');
+    box.hidden = false; box.replaceChildren();
+    const head = node('div', 'rp-share-head');
+    head.append(node('strong', '', '🎬 ' + t(mineSaved ? 'Your replay' : 'Shared replay')),
+      node('small', 'ar-muted', t(mineSaved ? 'Saved on this device. Mark your best moment, then share it: the replay starts there.' : 'Save it to watch it again later, even without internet.')));
+    box.append(head);
+    const row = node('div', 'rp-share-row rp-local-row');
+    const mk = (text, fn, cls = '') => { const b = node('button', cls, text); b.type = 'button'; b.onclick = fn; return b; };
+    const say = (text, good = true) => { status(text); $('rpStatus').classList.toggle('rp-good', good); };
+    if (mineSaved) {
+      row.append(mk('⭐ ' + t('Mark this moment'), () => {
+        const r = R.update(local.id, x => ({ ...x, start: at, kind: x.kind === 'comeback' && at === x.start ? 'comeback' : 'best' }));
+        if (r) { local = r; rep.kind = r.kind; header(); say(fmt('Your replay now starts at move {0}.', at)); }
+      }));
+      row.append(mk('🔗 ' + t('Share link'), async () => {
+        try {
+          const url = await R.link({ ...local, start: local.start || 0 });
+          if (navigator.share) { try { await navigator.share({ title: 'Card Universe', text: t('Watch my game in Card Universe!'), url }); return; } catch (e) { if (e?.name === 'AbortError') return; } }
+          await navigator.clipboard.writeText(url); say(t('Replay link copied. It works even without internet.'));
+        } catch (_) { say(t('Could not make a link. Try again.'), false); }
+      }, 'ar-primary'));
+      row.append(mk('📤 ' + t('Send to a friend'), () => pickFriend()));
+      row.append(mk('🗑 ' + t('Delete'), () => { if (confirm(t('Delete this replay from this device?'))) { R.remove(local.id); location.href = 'replay.html'; } }));
+    } else {
+      row.append(mk('💾 ' + t('Save to my replays'), () => {
+        const r = { ...local, id: Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8), at: Date.now() };
+        if (R.save(r)) { location.replace('replay.html?local=' + encodeURIComponent(r.id)); } else say(t('Not enough space on this device. Delete an old replay first.'), false);
+      }, 'ar-primary'));
+    }
+    box.append(row);
+    const pick = node('div', 'rp-friends'); pick.id = 'rpFriends'; pick.hidden = true; box.append(pick);
+  }
+  async function pickFriend() {
+    const box = $('rpFriends');
+    box.hidden = false; box.replaceChildren(node('p', 'ar-muted', t('Loading friends…')));
+    const s = await (async () => { try { const x = await window.CUCloud?.connection; return x?.auth?.currentUser?.emailVerified ? x : null; } catch (_) { return null; } })();
+    if (!s || !navigator.onLine) { box.replaceChildren(node('p', 'ar-muted', t(navigator.onLine ? 'Sign in with a verified account to send replays to friends.' : 'Sending to a friend needs internet. Share link works without it.'))); return; }
+    try {
+      const d = await s.api.call('GET', '/v1/social/friends');
+      const friends = d.friends || [];
+      box.replaceChildren(node('strong', '', t('Send to a friend')));
+      if (!friends.length) { box.append(node('p', 'ar-muted', t('Add friends first, then send them your replays.'))); return; }
+      const list = node('div', 'rp-friend-list');
+      for (const f of friends.slice(0, 50)) {
+        const b = node('button', 'rp-friend'); b.type = 'button';
+        b.append(userText('span', '', f.name));
+        b.onclick = async () => {
+          b.disabled = true;
+          try { await R.send(local, f.tag); local = R.get(local.id) || local; box.replaceChildren(node('p', 'rp-sent', '✓ ' + fmt('Sent to {0}. They find it in Messages.', f.name))); }
+          catch (e) { b.disabled = false; box.append(node('p', 'ar-muted', e?.message || t('Something went wrong. Try again.'))); }
+        };
+        list.append(b);
+      }
+      box.append(list);
+    } catch (e) { box.replaceChildren(node('p', 'ar-muted', e?.message || t('Could not load your friends. Try again.'))); }
+  }
+  function localList(box) {
+    const items = R?.list() || [];
+    const sec = node('section', 'rp-local');
+    sec.append(node('h2', '', '📱 ' + t('Saved on this device')));
+    sec.append(node('p', 'ar-muted', t('Games with bots, party rooms, nearby games and one-device games. Tap 🎬 Save replay when a game ends. They work without internet.')));
+    if (!items.length) { sec.append(node('p', 'ar-empty', t('No saved replays yet. Finish a game and tap Save replay.'))); box.append(sec); return; }
+    const list = node('div', 'rp-items');
+    for (const x of items) {
+      const won = x.end?.winners?.length === 1 && x.end.winners[0] === x.seat, draw = (x.end?.winners?.length || 0) !== 1;
+      const a = node('a', 'rp-item ' + (draw ? 'draw' : won ? 'win' : 'loss'));
+      a.href = 'replay.html?local=' + encodeURIComponent(x.id);
+      a.append(node('span', 'rp-item-icon', gicon(x.game)));
+      const mid = node('div', 'rp-item-copy');
+      const line = node('small', '');
+      line.append(node('span', '', t(MODES[x.mode] || 'With bots') + ' · ' + t('vs') + ' '));
+      x.names.filter((_, i) => i !== x.seat).forEach((n, i) => { if (i) line.append(node('span', '', ', ')); line.append(userText('span', '', n)); });
+      line.append(node('span', '', ' · ' + new Date(x.at).toLocaleDateString(lang(), { month: 'short', day: 'numeric' })));
+      mid.append(node('strong', '', gname(x.game) + (KINDS[x.kind] ? ' · ' + t(KINDS[x.kind]) : '')), line);
+      a.append(mid, node('span', 'rp-item-out', draw ? '🤝' : won ? '🏆' : '✖'));
+      list.append(a);
+    }
+    sec.append(list);
+    box.append(sec);
+  }
+
   // ---- the list -------------------------------------------------------------------------------------------
   async function openList() {
-    sdk = await connect();
+    const box = $('rpList');
+    box.hidden = false; box.replaceChildren();
+    localList(box);
+    const arenaBox = node('section', 'rp-arena');
+    arenaBox.append(node('h2', '', '⚔️ ' + t('Arena matches')));
+    box.append(arenaBox);
+    if (!navigator.onLine) { status(''); arenaBox.append(node('p', 'ar-muted', t('Arena replays need internet.'))); return; }
+    sdk = await connect(true);
     if (!sdk) return;
     status('Loading replays…');
     try {
       const r = await sdk.api.call('GET', '/v1/social/replays');
-      const box = $('rpList');
-      box.hidden = false; box.replaceChildren();
+      const box = arenaBox;
       box.append(node('p', 'ar-muted', fmt('Your last {0} Arena matches are kept as replays. Party and solo games keep a move review on this device.', r.cap || 20)));
       const local = node('a', 'ar-btn rp-local', '📊 ' + t('Reviews on this device')); local.href = 'review.html';
       box.append(local);
@@ -320,7 +455,7 @@
       status('');
     } catch (e) { status(e?.message || 'Could not load replays.'); }
   }
-  async function connect() {
+  async function connect(quiet = false) {
     if (!window.CARD_UNIVERSE_API?.url || !window.CUCloud) { status('Replays need the Card Universe account server.'); return null; }
     let s = null;
     try { s = await (window.CUCloud.ensureConnection?.() || window.CUCloud.connection); } catch (_) {}
@@ -334,6 +469,6 @@
     }
     return s;
   }
-  function start() { if (ID || SHARE) { if (ID && !/^[0-9a-f-]{36}$/.test(ID)) { status('This replay is not available.'); return; } openReplay(); } else openList(); }
+  function start() { if (ID || SHARE || LOCAL || LINK) { if (ID && !/^[0-9a-f-]{36}$/.test(ID)) { status('This replay is not available.'); return; } openReplay(); } else openList(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

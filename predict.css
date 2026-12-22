@@ -1,0 +1,36 @@
+/* Card Universe — predict and win (arena-predict.js): Live rows, the summary at the top of Live, and the
+   "Who will win?" panel while watching a table. Uses the Arena colors. */
+.cu-pr-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px}
+.arena .cu-pr-row button{min-height:38px;padding:6px 11px;border-radius:11px;font-size:13.5px}
+.arena .cu-pr-btn{background:#3a2f55;border-color:#8c79c8;color:#efe9ff}
+.arena .cu-pr-name{background:#21372c;max-width:100%;overflow-wrap:anywhere}
+.arena .cu-pr-link{background:transparent;border-color:transparent;color:#ead19a;text-decoration:underline}
+.cu-pr-q{font-size:13px;font-weight:800;color:#e7ce95}
+.cu-pr-chip{display:inline-flex;flex-wrap:wrap;gap:2px;align-items:center;padding:4px 10px;border-radius:999px;background:#2f2847;border:1px solid #6d5fa8;color:#e7e0ff;font-size:12.5px;overflow-wrap:anywhere}
+.cu-pr-summary{display:grid;gap:9px;padding:13px;border-radius:16px;background:linear-gradient(135deg,#2b2446,#1f2d3a);border:1px solid #6d5fa8}
+.cu-pr-sum-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cu-pr-sum-head small{color:#cfc6ef;font-weight:700}
+.cu-pr-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.cu-pr-stat{display:grid;gap:1px;padding:8px 6px;text-align:center;border-radius:12px;background:rgba(255,255,255,.06);min-width:0}
+.cu-pr-stat b{font-size:17px}
+.cu-pr-stat small{font-size:11px;color:#cfc6ef;overflow-wrap:anywhere;hyphens:auto}
+.cu-pr-how{font-size:13px}
+.cu-pr-note{color:#ffcf9c;font-size:13px;overflow-wrap:anywhere}
+.cu-pr-panel{display:grid;gap:9px;margin:10px 0;padding:13px;border-radius:16px;background:linear-gradient(135deg,#2b2446,#1f2d3a);border:1px solid #6d5fa8}
+.cu-pr-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.cu-pr-head small{color:#cfc6ef;font-weight:700}
+.cu-pr-bars{display:grid;gap:7px}
+.cu-pr-bar{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(60px,2fr) 42px;align-items:center;gap:9px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid transparent}
+.cu-pr-bar.pickable{cursor:pointer;border-color:#8c79c8;background:#33295a}
+.cu-pr-bar.pickable:hover,.cu-pr-bar.pickable:focus-visible{background:#41347a;outline:none}
+.cu-pr-bar.mine{border-color:#e7ce95}
+.cu-pr-bar.won{background:rgba(110,200,140,.16)}
+.cu-pr-bar-name{font-weight:800;overflow-wrap:anywhere;min-width:0}
+.cu-pr-bar-name em{font-style:normal;font-weight:600;color:#e7ce95;font-size:12px}
+.cu-pr-track{height:9px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}
+.cu-pr-fill{display:block;height:100%;background:linear-gradient(90deg,#8c79c8,#e7ce95);border-radius:9px;transition:width .4s ease}
+.cu-pr-bar>b{text-align:right;font-size:13px}
+.cu-pr-msg{font-size:13.5px;color:#dcd6f2;overflow-wrap:anywhere}
+.cu-pr-msg.good{color:#9fe3b5;font-weight:800}
+@media (max-width:420px){.cu-pr-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.cu-pr-bar{grid-template-columns:minmax(0,1fr) 42px}.cu-pr-track{grid-column:1/-1;order:3}}
+@media (prefers-reduced-motion:reduce){.cu-pr-fill{transition:none}}

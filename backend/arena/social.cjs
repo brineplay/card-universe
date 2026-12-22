@@ -330,6 +330,7 @@ function addFeed(list, item) {
 }
 
 module.exports = {
+  shareToken: () => Array.from(crypto.randomBytes(12), (b) => SHARE_CHARS[b % SHARE_CHARS.length]).join(''),
   CHALLENGE_TTL, REMATCH_WINDOW, REPLAY_CAP, REMATCH_MODES, SHARE_RE, TAG_RE, UUID_RE, path,
   begin, apply, record, reconstruct, frames, stateHash, pack, unpack, replayMeta, replayFull,
   rematchView, rematch, challenge, respond, withdraw, inbox, share,
