@@ -1,6 +1,6 @@
-CARD UNIVERSE 7.9.6 — COACH MAX'S WORLD TOUR
+CARD UNIVERSE 7.10.1 — COACH MAX'S WORLD TOUR
 
-INSTALL: release on top of 7.9.5. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. New files: story.html, story-core.js (loaded on every page by career-core.js), story.js and story.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=796) and the language packs carry the new text (language pack version 796).
+INSTALL: release on top of 7.10.0. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. New files: story.html, story-core.js (loaded on every page by career-core.js), story.js and story.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=7101) and the language packs carry the new text (language pack version 7101).
 
 NEW:
 - Coach Max's World Tour: a story campaign. Max gets a letter from his oldest rival, Silas Crowe: "Come to the Grand Table in Monte Carlo. Bring twelve stamps." Captain Ace from the Card Voyage lends him a ship, and off he goes round the world.

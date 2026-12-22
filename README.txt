@@ -1,6 +1,6 @@
-CARD UNIVERSE 7.9.6 — COACH MAX'S WORLD TOUR
+CARD UNIVERSE 7.10.1 — COACH MAX'S WORLD TOUR
 
-INSTALL: release on top of 7.9.5. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. New files: story.html, story-core.js (loaded on every page by career-core.js), story.js and story.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=796) and the language packs carry the new text (language pack version 796).
+INSTALL: release on top of 7.10.0. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. New files: story.html, story-core.js (loaded on every page by career-core.js), story.js and story.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=7101) and the language packs carry the new text (language pack version 7101).
 
 NEW:
 - Coach Max's World Tour: a story campaign. Max gets a letter from his oldest rival, Silas Crowe: "Come to the Grand Table in Monte Carlo. Bring twelve stamps." Captain Ace from the Card Voyage lends him a ship, and off he goes round the world.
@@ -15,6 +15,22 @@ NEW:
 - All new text is in the app's 10 languages.
 
 CHECKED: dev/story-check.cjs passes (chapters opening week by week with a fixed clock, claims refused before their chapter or before the lesson, each paying once, gold stamps, all 15 reward items drawn, the cloud merge of two devices, all 26 lesson and duel setups starting on their game page, duels round by round including a lost duel, a draw and the three-game final, a real Crazy Eights lesson played to the end, and the page, a lesson and the Home card opened with the internet blocked). dev/career-check.cjs, dev/pages-smoke.js and dev/phone-nav-check.cjs (390 and 360 px, English, German, Russian and Czech) pass. The World Tour page and its story scenes were read on a phone in Russian, German and Polish with no English left.
+
+CARD UNIVERSE 7.10.0 — YOUR OWN LOUNGE AND A PET AT THE TABLE
+
+INSTALL: release on top of 7.9.5. No database migration, no new server settings and no paid services; every existing account, coin, achievement and save is kept. The server gets three small additions to the social API (share a lounge, open a friend's lounge, leave a heart), stored in the existing social profile. New files: lounge.html, lounge-core.js (loaded on every page by economy.js), lounge.js and lounge.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=7100) and the language packs carry the new text (language pack version 7100).
+
+NEW:
+- Pets at the table: adopt a cat, puppy or bunny for free, and later a fox, penguin, panda, owl or dragon from the shop. Your pet sits next to your name by your cards, hops when you play, cheers when you win and cheers you up when you lose.
+- Pets level up as you play: +10 XP for every finished game, +10 more for a win, +5 for a daily puzzle and a daily treat. Levels unlock looks (a bow, a scarf, a party hat, sunglasses, a crown and glows), tricks (hop, spin, big jump, dance and backflip), coins at levels 5 to 30, and the titles "Pet Pal" (level 10) and "Pet Whisperer" (level 30). During the Winter Festival every pet can wear a Santa hat.
+- Your own lounge: a room you decorate with the trophies of your achievements, card backs on the wall, your banner and title, your table and furniture. Eight room themes (Cozy Cabin, Garden Terrace, Casino Night, Winter Lodge, Ocean Liner, Neon Arcade, Royal Hall and Starship) and 17 pieces of furniture to buy with coins, and a free Christmas tree until 7 January.
+- Visit friends' lounges: without internet with a QR code (one phone shows it, the other scans it), in a party room (online or nearby, tap 🏠 next to a player), or online from the Friends page, where you can also leave a heart. Lounges you visited are kept on your phone to open again, also offline.
+- New achievement line "Pets & lounge": Pet trainer, Animal friend, Treat giver, Decorator and Good guest.
+- Find it in the menu under My lounge & pet and on the Home screen.
+- Everything works without internet, and your pets and lounge travel with your account when you are back online.
+- All new text is in the app's 10 languages.
+
+CHECKED: dev/lounge-check.cjs (50 checks: adopting, XP, level rewards and titles paid once, the daily treat, lounge slots, lounge codes, the cloud merge of two devices, the pet in a real Durak game, the lounge page from the offline copy, two phones in a nearby party room without internet, a lounge QR code read by a camera), the social API test with the new lounge routes on PostgreSQL 18, and dev/phone-nav-check.cjs in English and Russian.
 
 CARD UNIVERSE 7.9.5 — SNOW ON EVERY PAGE
 

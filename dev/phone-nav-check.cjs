@@ -23,7 +23,7 @@ const PAGES = [
   ['club.html', 'quests'], ['pass.html', 'quests'], ['clubs.html', 'menu'], ['review.html', 'menu'],
   ['profile.html', 'menu'], ['settings.html', 'menu'], ['account.html', 'menu'], ['friends.html', 'menu'], ['replay.html', 'menu'], ['championships.html', 'arena'],
   ['support.html', 'menu'], ['whats-new.html', 'menu'], ['holiday.html', 'menu'],
-  ['custom.html', 'play'], ['magic.html', 'play'], ['career.html', 'play'], ['story.html', 'play'], ['challenges.html', 'quests'],
+  ['custom.html', 'play'], ['magic.html', 'play'], ['career.html', 'play'], ['story.html', 'play'], ['challenges.html', 'quests'], ['lounge.html', 'menu'],
 ];
 // Every tile: where it must land, which tab is then highlighted, and an extra check on the section.
 const TILES = {
@@ -35,7 +35,7 @@ const TILES = {
   'club.html#shop': ['menu', 'club'], 'poker.html?shop=1': ['play'], 'club.html#avatar': ['menu', 'club'], 'club.html#inventory': ['menu', 'club'],
   'club.html#achievements': ['menu', 'club'], 'settings.html': ['menu'], 'account.html': ['menu'],
   'profile.html': ['menu'], // the profile card at the top of the sheet
-  'support.html': ['menu'], 'whats-new.html': ['menu'], 'holiday.html': ['menu'],
+  'support.html': ['menu'], 'whats-new.html': ['menu'], 'holiday.html': ['menu'], 'lounge.html': ['menu'],
 };
 
 let failures = 0, checks = 0;
