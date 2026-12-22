@@ -211,6 +211,9 @@ function mergeEconomy(bRaw,lRaw,rRaw){
     // 7.9 Daily challenges, the card album and weekly modes (challenges-core.js): finished challenges, paid goals and sets
     // are united, a reward paid on both devices since the base is paid once, cards keep the higher count.
     if(window.CUChallenges&&typeof window.CUChallenges.merge==='function')window.CUChallenges.merge(b,l,r,m);
+    // 7.9 Coach Max's World Tour (story-core.js): lessons and stamps from either device are kept, gold stays gold,
+    // and coins paid on both devices for the same lesson or chapter since the base are paid once.
+    if(window.CUStory&&typeof window.CUStory.merge==='function')window.CUStory.merge(b,l,r,m);
  return JSON.stringify(m);
 }
 // 7.9 Winter Festival (shape in holiday.js): {v:1, got:[door days], snow, track:[steps], day:{id, n}}. A door or a
@@ -445,7 +448,7 @@ async function connectUser(u){
 // the device at once instead, see claimOffline; entries an older version queued are still claimed here). The claim then runs
 // exactly like one made online, on top of the cloud copy and with the server's clock, so going offline can't pay
 // a reward twice or early. Poker chips are never queued: they belong to a table that is open now.
-const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle','career','holiday']);
+const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle','career','holiday','story']);
 const QUEUED_MSG='No internet. This reward is claimed for you as soon as you’re back online.';
 function rewardQueue(){const a=readJSON(REWARD_QUEUE,[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.uid==='string'&&x.op&&QUEUE_TYPES.has(x.op.type)):[]}
 function queueReward(op,uid){

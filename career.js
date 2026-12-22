@@ -69,10 +69,20 @@
       ${cont}
       <p class="cc-offline">📴 ${esc(T('Works without internet. Your progress is saved on this device and goes with your account when you are back online.'))}</p></header>`;
   }
+  // 7.9 Coach Max's World Tour (story-core.js): Max sails with Captain Ace's ship; a link to this week's chapter.
+  function story() {
+    const S = window.CUStory;
+    if (!S) return '';
+    let sum;
+    try { sum = S.summary(E.read()); } catch (_) { return ''; }
+    const ch = S.byN(sum.current || sum.nextRelease || S.TOTAL);
+    const text = sum.done ? T('World Tour complete!') : T('Chapter {0}').replace('{0}', ch.n) + ' · ' + S.cityName(ch) + ' ' + ch.flag + (sum.current ? ' · ' + T('Rival') + ': ' + ch.rival.name : ' · ' + T('New chapter every Monday'));
+    return `<a class="cc-story" href="story.html"><img src="./coach-max.png" alt="" width="46" height="46"><span><small class="cc-kicker">${esc(T('Story'))} · ${esc(T('Coach Max\'s World Tour'))}</small><strong>${esc(T('Captain Ace lent Max his ship. Follow Max round the world!'))}</strong><small>${esc(text)}</small></span><b aria-hidden="true">›</b></a>`;
+  }
   let last = '';
   function render() {
     const s = E.read(), c = C.slice(s), sum = C.summary(s);
-    const html = hero(c, sum) + `<div class="cc-ports">${C.PORTS.map((p) => port(c, p)).join('')}</div><p class="cc-foot">${esc(T('Stars: win at the first try for ★★★, within three tries for ★★. Replay a stage any time to earn more stars.'))}</p>`;
+    const html = hero(c, sum) + story() + `<div class="cc-ports">${C.PORTS.map((p) => port(c, p)).join('')}</div><p class="cc-foot">${esc(T('Stars: win at the first try for ★★★, within three tries for ★★. Replay a stage any time to earn more stars.'))}</p>`;
     if (html === last) return;
     last = html;
     app.innerHTML = html;
@@ -85,7 +95,7 @@
     if (el && (location.hash || C.summary().port > 1)) el.scrollIntoView({ block: 'start' });
   }
   requestAnimationFrame(scroll);
-  for (const ev of ['cu-economy-change', 'cu-cloud-applied', 'cu-career-change', 'app-language', 'pageshow'])
+  for (const ev of ['cu-economy-change', 'cu-cloud-applied', 'cu-career-change', 'cu-story-change', 'app-language', 'pageshow'])
     window.addEventListener(ev, () => setTimeout(render, 0));
   window.addEventListener('storage', (e) => { if (!e.key || e.key === E.KEY || e.key.startsWith('cu-career')) render(); });
   if (C.pending().length) C.retryPending().then(render).catch(() => {});
