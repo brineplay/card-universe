@@ -457,9 +457,12 @@ $('giftForm').onsubmit=async e=>{
 let sandboxReveal=false,sandboxDeckOpen=false,sandboxBusy=false,sandboxWant=['adminTools','adminSandbox'].some(key=>new URLSearchParams(location.search).get(key)==='1');
 // 7.6: also in games against bots only (role 'local' with every other seat a bot), where nobody else is affected.
 const botsOnly=()=>role==='local'&&!!room&&room.players.length>1&&room.players.every((p,i)=>i===0||p.bot);
-const sandboxSignedIn=()=>(role==='host'||botsOnly())&&isGiftAdmin();
+// 7.6.1: games against bots also work for the administrator without internet (CUAdmin.offline: the device where they last signed in).
+const offlineAdmin=()=>!!window.CUAdmin?.offline?.();
+const sandboxSignedIn=()=>role==='host'&&isGiftAdmin()||botsOnly()&&(isGiftAdmin()||offlineAdmin());
 async function sandboxVerify(){
  if(!sandboxSignedIn())return false;
+ if(botsOnly()&&offlineAdmin())return true;
  try{let sdk=await window.CUCloud.connection,u=sdk?.auth.currentUser;
  if(!u||u.uid!==CUCloud.user?.uid)return false;let token=await sdk.A.getIdTokenResult(u,false);
  return sandboxSignedIn()&&sdk.auth.currentUser?.uid===u.uid&&token.claims.email==='brineplaychannel@gmail.com'&&token.claims.email_verified===true}

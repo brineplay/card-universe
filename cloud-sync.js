@@ -526,6 +526,7 @@ async function claimReward(op){
 // Admin personal changes use the same owner-scoped save, but remain
 // uncommitted until the administrator's compare-and-swap write succeeds.
 async function adminOwnChange(op){
+ if(adminOffline())return adminOfflineChange(op);
  if(!ready||!user?.emailVerified||!sdk?.auth.currentUser)return {ok:false,message:'Sign in with the verified administrator account.'};
  if(working||rewardBusy)return {ok:false,message:'Account save in progress. Wait a moment and try again.'};
  const u=user,g=generation;
@@ -571,6 +572,24 @@ async function adminOwnChange(op){
 // Administrators are listed on the server; this only decides whether to show tools.
 const ADMIN_EMAILS=['brineplaychannel@gmail.com'];
 function isAdminClaims(c){return !!c&&c.email_verified===true&&ADMIN_EMAILS.includes(String(c.email||'').toLowerCase())}
+// 7.6.1: the Admin panel without internet. On the device where the administrator last signed in online
+// (admin-items.js keeps that account's id in cu-admin-v1), the administrator's own changes (coins, unlock
+// everything, quests) are made on this device's save while there is no connection, like any progress made
+// offline, and reach the account with the next sync once the connection is back.
+const ADMIN_FLAG='cu-admin-v1';
+function adminOffline(){
+ if(!(navigator.onLine===false||state.kind==='offline'||!ready&&!connecting))return false;
+ const uid=meta()?.uid;let flag=null;try{flag=localStorage.getItem(ADMIN_FLAG)}catch(_){}
+ return !!uid&&!!flag&&(flag===uid||flag==='1')&&(!user||user.uid===uid);
+}
+function adminOfflineChange(op){
+ const E=window.CUEconomy;
+ if(!adminOffline())return {ok:false,message:'Connect to the internet to change the administrator account.'};
+ if(!E?.prepareAdminChange)return {ok:false,message:'Update the app to the latest version.'};
+ let change;try{change=E.prepareAdminChange(op)}catch(e){return {ok:false,message:e.message}}
+ E.write(change.state);
+ return {ok:true,offline:true,appliedLocally:true,added:change.added,label:change.label};
+}
 async function publicPolicy(){try{const k='cu-public-policy-v1';let cached=JSON.parse(localStorage.getItem(k)||'null');if(cached&&Date.now()-cached.checked<900000)return;let data=await sdk.api.getConfig();localStorage.setItem(k,JSON.stringify({checked:Date.now(),data:data||{}}));window.dispatchEvent(new CustomEvent('cu-policy-change'))}catch(_){}}
 async function restore(){
  if(!user?.emailVerified||working||rewardBusy)return false;
@@ -871,7 +890,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=761');
+  const B=await import('./cu-backend.js?v=762');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;
@@ -897,7 +916,7 @@ function ensureConnection(force=false){
  return trackAuthConnection(start());
 }
 setTimeout(()=>{if(!ready&&state.kind==='loading')emit('offline','Account connection is taking longer than expected. Your saved sign-in has not been cleared.')},12000);
-window.CUCloud={openBox,offlineLeft,syncOfflineBoxes,get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},get rewardPhase(){return rewardPhase},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,signOut,isAdminClaims,get state(){return state},get user(){return user},check:()=>tick(false),_merge3:merge3};
+window.CUCloud={adminOffline,openBox,offlineLeft,syncOfflineBoxes,get connection(){return activeConnection},ensureConnection:()=>ensureConnection(true),get authReady(){return ready},get rewardPhase(){return rewardPhase},snapshot,valid,claimReward,adminOwnChange,recovery,giftLink,giftTarget,sendCoinGift,pollGifts,giftError,giftStatus,save:()=>tick(true),restore,refreshUser,signOut,isAdminClaims,get state(){return state},get user(){return user},check:()=>tick(false),_merge3:merge3};
 setInterval(()=>{if(document.visibilityState!=='hidden'){lastCheck=Date.now();if(!ready){ensureConnection();return}if(!listening){needsPull=true;if(!unsub&&user?.emailVerified)listen(user,generation)}tick(false)}},10000);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){lastCheck=Date.now();resume()}else{flushOnLeave();tick(false)}});
 window.addEventListener('pagehide',flushOnLeave);

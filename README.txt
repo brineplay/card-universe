@@ -1,3 +1,17 @@
+CARD UNIVERSE 7.6.2 — BUG FIXES AND IMPROVEMENTS
+
+INSTALL: release on top of 7.6.1. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=762) and the language packs carry the new text (language pack version 762).
+
+FIXED:
+- Smaller fixes and improvements.
+
+FOR ADMINISTRATORS:
+- The Admin panel works without internet on the device where the administrator last signed in: admin perks (unlimited coins, fill up, unlock everything), admin items and the full admin set, the coin grant and quests, and the tools in games against bots. Changes are saved on the device and go to the account with the next sync once back online.
+- Without internet the panel says so at the top, and Statistics, Arena, moderation, publishing and reports show "Needs internet" until the connection is back. The Admin panel link in Settings and on Home also shows offline.
+- Admin messages translate fully in every language (a few started with a check mark and were only half translated).
+
+CHECKED: on a local server with a fresh database, in Chromium on phone size: the Admin panel opened without internet after signing in online, coins granted and the admin set put on offline, the bots' cards shown in a game against bots offline, the online-only sections disabled; back online the panel is complete and the offline coins are on the account; a device with no administrator sign-in gets no panel even with a forged flag. Server, site, page and phone checks still pass.
+
 CARD UNIVERSE 7.6.1 — BUG FIXES AND IMPROVEMENTS
 
 INSTALL: release on top of 7.6.0. No database migration, no new server settings and no paid services; every existing account, coin, purchase and save is kept. Asset versions are bumped (?v=761) and the language pack version is 761 (no new text). The version archive (v/) gains 7.4.2 and 7.5.3 (dev/build-archive.cjs).

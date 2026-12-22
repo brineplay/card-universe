@@ -1,0 +1,120 @@
+#No internet: saved on this device.
+ru	Нет интернета: сохранено на этом устройстве.
+uk	Немає інтернету: збережено на цьому пристрої.
+es	Sin internet: guardado en este dispositivo.
+pt	Sem internet: salvo neste dispositivo.
+fr	Pas d’internet : enregistré sur cet appareil.
+de	Kein Internet: auf diesem Gerät gespeichert.
+it	Niente internet: salvato su questo dispositivo.
+pl	Brak internetu: zapisano na tym urządzeniu.
+cs	Bez internetu: uloženo v tomto zařízení.
+#It goes to your account when you’re back online.
+ru	Оно попадёт в ваш аккаунт, когда вы снова будете онлайн.
+uk	Воно потрапить до вашого акаунта, коли ви знову будете онлайн.
+es	Pasará a tu cuenta cuando vuelvas a estar en línea.
+pt	Vai para sua conta quando você voltar a ficar online.
+fr	Cela rejoint votre compte dès que vous êtes de nouveau en ligne.
+de	Es kommt in dein Konto, sobald du wieder online bist.
+it	Arriva al tuo account quando torni online.
+pl	Trafi na twoje konto, gdy znów będziesz online.
+cs	Do účtu se dostane, až budeš zase online.
+#No internet.
+ru	Нет интернета.
+uk	Немає інтернету.
+es	Sin internet.
+pt	Sem internet.
+fr	Pas d’internet.
+de	Kein Internet.
+it	Niente internet.
+pl	Brak internetu.
+cs	Bez internetu.
+#Perks, admin items, coins, quests and games against bots work, and changes are saved on this device.
+ru	Привилегии, предметы админа, монеты, задания и игры против ботов работают, а изменения сохраняются на этом устройстве.
+uk	Привілеї, предмети адміна, монети, завдання та ігри проти ботів працюють, а зміни зберігаються на цьому пристрої.
+es	Las ventajas, los objetos de admin, las monedas, las misiones y las partidas contra bots funcionan, y los cambios se guardan en este dispositivo.
+pt	Vantagens, itens de admin, moedas, missões e jogos contra bots funcionam, e as mudanças são salvas neste dispositivo.
+fr	Les avantages, les objets admin, les pièces, les quêtes et les parties contre des bots fonctionnent, et les changements sont enregistrés sur cet appareil.
+de	Vorteile, Admin-Gegenstände, Münzen, Aufgaben und Spiele gegen Bots funktionieren, und Änderungen werden auf diesem Gerät gespeichert.
+it	Vantaggi, oggetti admin, monete, missioni e partite contro i bot funzionano, e le modifiche vengono salvate su questo dispositivo.
+pl	Przywileje, przedmioty admina, monety, zadania i gry z botami działają, a zmiany zapisują się na tym urządzeniu.
+cs	Výhody, předměty administrátora, mince, úkoly a hry proti botům fungují a změny se ukládají v tomto zařízení.
+#Statistics, Arena, moderation, publishing and reports come back when you’re online.
+ru	Статистика, Арена, модерация, публикация и жалобы вернутся, когда вы будете онлайн.
+uk	Статистика, Арена, модерація, публікація та скарги повернуться, коли ви будете онлайн.
+es	Las estadísticas, la Arena, la moderación, la publicación y los reportes vuelven cuando estés en línea.
+pt	Estatísticas, Arena, moderação, publicação e denúncias voltam quando você estiver online.
+fr	Les statistiques, l’Arène, la modération, la publication et les signalements reviennent une fois en ligne.
+de	Statistiken, Arena, Moderation, Veröffentlichen und Meldungen sind wieder da, sobald du online bist.
+it	Statistiche, Arena, moderazione, pubblicazione e segnalazioni tornano quando sei online.
+pl	Statystyki, Arena, moderacja, publikowanie i zgłoszenia wrócą, gdy będziesz online.
+cs	Statistiky, Aréna, moderování, zveřejňování a hlášení se vrátí, až budeš online.
+#Needs internet.
+ru	Нужен интернет.
+uk	Потрібен інтернет.
+es	Necesita internet.
+pt	Precisa de internet.
+fr	Nécessite internet.
+de	Braucht Internet.
+it	Serve internet.
+pl	Wymaga internetu.
+cs	Potřebuje internet.
+#Working offline
+ru	Работа без интернета
+uk	Робота без інтернету
+es	Trabajando sin conexión
+pt	Trabalhando offline
+fr	Travail hors ligne
+de	Offline arbeiten
+it	Lavoro offline
+pl	Praca offline
+cs	Práce offline
+#Connect to the internet to change the administrator account.
+ru	Подключитесь к интернету, чтобы изменить аккаунт администратора.
+uk	Підключіться до інтернету, щоб змінити акаунт адміністратора.
+es	Conéctate a internet para cambiar la cuenta de administrador.
+pt	Conecte-se à internet para alterar a conta de administrador.
+fr	Connectez-vous à internet pour modifier le compte administrateur.
+de	Verbinde dich mit dem Internet, um das Administrator-Konto zu ändern.
+it	Connettiti a internet per modificare l’account amministratore.
+pl	Połącz się z internetem, aby zmienić konto administratora.
+cs	Připoj se k internetu, abys mohl změnit účet administrátora.
+#No internet: saved on this device. It goes to your account when you’re back online.
+ru	Нет интернета: сохранено на этом устройстве. Оно попадёт в ваш аккаунт, когда вы снова будете онлайн.
+uk	Немає інтернету: збережено на цьому пристрої. Воно потрапить до вашого акаунта, коли ви знову будете онлайн.
+es	Sin internet: guardado en este dispositivo. Pasará a tu cuenta cuando vuelvas a estar en línea.
+pt	Sem internet: salvo neste dispositivo. Vai para sua conta quando você voltar a ficar online.
+fr	Pas d’internet : enregistré sur cet appareil. Cela rejoint votre compte dès que vous êtes de nouveau en ligne.
+de	Kein Internet: auf diesem Gerät gespeichert. Es kommt in dein Konto, sobald du wieder online bist.
+it	Niente internet: salvato su questo dispositivo. Arriva al tuo account quando torni online.
+pl	Brak internetu: zapisano na tym urządzeniu. Trafi na twoje konto, gdy znów będziesz online.
+cs	Bez internetu: uloženo v tomto zařízení. Do účtu se dostane, až budeš zase online.
+#No internet. Perks, admin items, coins, quests and games against bots work, and changes are saved on this device. Statistics, Arena, moderation, publishing and reports come back when you’re online.
+ru	Нет интернета. Привилегии, предметы админа, монеты, задания и игры против ботов работают, а изменения сохраняются на этом устройстве. Статистика, Арена, модерация, публикация и жалобы вернутся, когда вы будете онлайн.
+uk	Немає інтернету. Привілеї, предмети адміна, монети, завдання та ігри проти ботів працюють, а зміни зберігаються на цьому пристрої. Статистика, Арена, модерація, публікація та скарги повернуться, коли ви будете онлайн.
+es	Sin internet. Las ventajas, los objetos de admin, las monedas, las misiones y las partidas contra bots funcionan, y los cambios se guardan en este dispositivo. Las estadísticas, la Arena, la moderación, la publicación y los reportes vuelven cuando estés en línea.
+pt	Sem internet. Vantagens, itens de admin, moedas, missões e jogos contra bots funcionam, e as mudanças são salvas neste dispositivo. Estatísticas, Arena, moderação, publicação e denúncias voltam quando você estiver online.
+fr	Pas d’internet. Les avantages, les objets admin, les pièces, les quêtes et les parties contre des bots fonctionnent, et les changements sont enregistrés sur cet appareil. Les statistiques, l’Arène, la modération, la publication et les signalements reviennent une fois en ligne.
+de	Kein Internet. Vorteile, Admin-Gegenstände, Münzen, Aufgaben und Spiele gegen Bots funktionieren, und Änderungen werden auf diesem Gerät gespeichert. Statistiken, Arena, Moderation, Veröffentlichen und Meldungen sind wieder da, sobald du online bist.
+it	Niente internet. Vantaggi, oggetti admin, monete, missioni e partite contro i bot funzionano, e le modifiche vengono salvate su questo dispositivo. Statistiche, Arena, moderazione, pubblicazione e segnalazioni tornano quando sei online.
+pl	Brak internetu. Przywileje, przedmioty admina, monety, zadania i gry z botami działają, a zmiany zapisują się na tym urządzeniu. Statystyki, Arena, moderacja, publikowanie i zgłoszenia wrócą, gdy będziesz online.
+cs	Bez internetu. Výhody, předměty administrátora, mince, úkoly a hry proti botům fungují a změny se ukládají v tomto zařízení. Statistiky, Aréna, moderování, zveřejňování a hlášení se vrátí, až budeš online.
+#Your coins are filled up to 10,000,000. No internet: saved on this device. It goes to your account when you’re back online.
+ru	Монеты пополнены до 10 000 000. Нет интернета: сохранено на этом устройстве. Оно попадёт в ваш аккаунт, когда вы снова будете онлайн.
+uk	Монети поповнено до 10 000 000. Немає інтернету: збережено на цьому пристрої. Воно потрапить до вашого акаунта, коли ви знову будете онлайн.
+es	Tus monedas se han rellenado hasta 10.000.000. Sin internet: guardado en este dispositivo. Pasará a tu cuenta cuando vuelvas a estar en línea.
+pt	Suas moedas foram enchidas até 10.000.000. Sem internet: salvo neste dispositivo. Vai para sua conta quando você voltar a ficar online.
+fr	Vos pièces sont remontées à 10 000 000. Pas d’internet : enregistré sur cet appareil. Cela rejoint votre compte dès que vous êtes de nouveau en ligne.
+de	Deine Münzen sind auf 10.000.000 aufgefüllt. Kein Internet: auf diesem Gerät gespeichert. Es kommt in dein Konto, sobald du wieder online bist.
+it	Le tue monete sono state ricaricate a 10.000.000. Niente internet: salvato su questo dispositivo. Arriva al tuo account quando torni online.
+pl	Monety uzupełniono do 10 000 000. Brak internetu: zapisano na tym urządzeniu. Trafi na twoje konto, gdy znów będziesz online.
+cs	Mince jsou doplněné na 10 000 000. Bez internetu: uloženo v tomto zařízení. Do účtu se dostane, až budeš zase online.
+#Unlocked 5 items. Find them in Inventory. No internet: saved on this device. It goes to your account when you’re back online.
+ru	Открыто предметов: 5. Ищите их в Инвентаре. Нет интернета: сохранено на этом устройстве. Оно попадёт в ваш аккаунт, когда вы снова будете онлайн.
+uk	Відкрито предметів: 5. Шукайте їх в Інвентарі. Немає інтернету: збережено на цьому пристрої. Воно потрапить до вашого акаунта, коли ви знову будете онлайн.
+es	Desbloqueados 5 objetos. Encuéntralos en el Inventario. Sin internet: guardado en este dispositivo. Pasará a tu cuenta cuando vuelvas a estar en línea.
+pt	5 itens desbloqueados. Encontre-os no Inventário. Sem internet: salvo neste dispositivo. Vai para sua conta quando você voltar a ficar online.
+fr	5 objets débloqués. Retrouvez-les dans l’Inventaire. Pas d’internet : enregistré sur cet appareil. Cela rejoint votre compte dès que vous êtes de nouveau en ligne.
+de	5 Gegenstände freigeschaltet. Du findest sie im Inventar. Kein Internet: auf diesem Gerät gespeichert. Es kommt in dein Konto, sobald du wieder online bist.
+it	Sbloccati 5 oggetti. Li trovi nell’Inventario. Niente internet: salvato su questo dispositivo. Arriva al tuo account quando torni online.
+pl	Odblokowano przedmiotów: 5. Znajdziesz je w Ekwipunku. Brak internetu: zapisano na tym urządzeniu. Trafi na twoje konto, gdy znów będziesz online.
+cs	Odemčeno předmětů: 5. Najdeš je v Inventáři. Bez internetu: uloženo v tomto zařízení. Do účtu se dostane, až budeš zase online.

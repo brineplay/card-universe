@@ -286,3 +286,82 @@ test('Party against bots: the administrator can see the bots’ cards; a regular
   assert.deepEqual([...admin.errors, ...regular.errors], []);
   for (const d of [admin, regular]) await d.ctx.close();
 });
+
+test('Without internet the Admin panel still works on the administrator’s device; online-only parts say so', async () => {
+  const admin = await device(true);
+  // "No internet": the API can't be reached and the browser says it is offline (the pages themselves still load,
+  // as they do from the app's offline copy).
+  await admin.page.addInitScript(() => Object.defineProperty(Navigator.prototype, 'onLine', { configurable: true, get: () => !sessionStorage.getItem('e2e-offline') }));
+  const apiHost = new URL(api.base).host, toApi = (u) => u.host === apiHost;
+  const offline = async (on) => {
+    if (on) await admin.ctx.route(toApi, (r) => r.abort('internetdisconnected'));
+    else await admin.ctx.unroute(toApi);
+    await admin.page.evaluate((x) => { if (x) sessionStorage.setItem('e2e-offline', '1'); else sessionStorage.removeItem('e2e-offline'); window.dispatchEvent(new Event(x ? 'offline' : 'online')); }, on);
+  };
+  if (api.mailer.sent.some((m) => m.to === ADMIN_EMAIL)) {
+    await adminQuery(database.adminUrl, "delete from cu_auth.rate_limits where key like 'signin:%'");
+    await admin.page.goto(siteUrl + 'account.html');
+    await admin.page.waitForSelector('#login:not([hidden])');
+    await admin.page.fill('#email', ADMIN_EMAIL);
+    await admin.page.fill('#password', 'e2e boss password');
+    await admin.page.click('#loginForm button[type=submit]');
+    await admin.page.waitForSelector('#signed:not([hidden])');
+  } else await register(admin.page, ADMIN_EMAIL, 'e2e boss password');
+  await admin.page.goto(siteUrl + 'admin.html');
+  await admin.page.waitForSelector('#controls:not([hidden])', { timeout: 20000 });
+  await waitCloud(admin.page);
+  await admin.page.waitForFunction(() => localStorage.getItem('cu-admin-v1') === window.CUCloud.user.uid, null, { timeout: 15000 });
+  // Unlimited coins may still be filling the wallet: let it settle on the server first.
+  await until(async () => (await coinsOnServer(admin.page)) >= 10000000 || null, 30000);
+
+  await offline(true);
+  await admin.page.reload();
+  await admin.page.waitForSelector('#controls:not([hidden])', { timeout: 20000 });
+  await admin.page.waitForSelector('#adminOffline:not([hidden])');
+  assert.equal(await admin.page.isVisible('#gate'), false);
+  for (const id of ['adminStats', 'adminModeration', 'adminArena']) assert.equal(await admin.page.$eval('#' + id, (e) => e.classList.contains('admin-needs-net')), true, id + ' says it needs internet');
+  assert.equal(await admin.page.isDisabled('#muteGo'), true);
+  assert.equal(await admin.page.isDisabled('#savePolicy'), true);
+  // Coins and admin items work and are saved on the device.
+  await admin.page.waitForSelector('#grantCoins:not([disabled])', { timeout: 10000 });
+  const local = await admin.page.evaluate(() => CUEconomy.read().coins);
+  await admin.page.fill('#coinAmount', '500');
+  await admin.page.click('#grantCoins');
+  await admin.page.waitForFunction(() => /No internet: saved on this device/.test(document.getElementById('personalStatus').textContent), null, { timeout: 10000 });
+  assert.equal(await admin.page.evaluate(() => CUEconomy.read().coins), local + 500);
+  await admin.page.waitForSelector('#wearAdminSet:not([disabled])');
+  await admin.page.click('#wearAdminSet');
+  assert.equal(await admin.page.evaluate(() => CUAdmin.equipped('title:x50-4')), true);
+  if (shots) await admin.page.screenshot({ path: path.join(shots, 'admin-offline-phone.png'), fullPage: true });
+  // Games against bots: the tools work offline too.
+  await admin.page.goto(siteUrl + 'party.html?game=eights&solo=1');
+  await admin.page.waitForSelector('#directStart:not([hidden])', { timeout: 20000 });
+  await admin.page.click('#directStart');
+  for (let i = 0; i < 40 && await admin.page.evaluate(() => !!document.getElementById('directStart')?.offsetParent); i++) {
+    const skip = await admin.page.$('dialog[open] button:not([hidden])');
+    if (skip) await skip.click().catch(() => {});
+    await new Promise((r) => setTimeout(r, 400));
+  }
+  await admin.page.waitForSelector('#sandboxTools:not([hidden])', { timeout: 20000 });
+  await admin.page.click('#sandboxReveal');
+  await admin.page.waitForFunction(() => document.querySelectorAll('#sandboxHands > *').length >= 1, null, { timeout: 10000 });
+
+  // Back online: the panel is complete again and the coins reach the account.
+  await offline(false);
+  await admin.page.goto(siteUrl + 'admin.html');
+  await admin.page.waitForSelector('#controls:not([hidden])', { timeout: 20000 });
+  await waitCloud(admin.page);
+  assert.equal(await admin.page.isVisible('#adminOffline'), false);
+  assert.equal(await until(async () => (await coinsOnServer(admin.page)) === local + 500 || null, 30000), true, 'offline coins synced to the account');
+  assert.deepEqual(admin.errors, []);
+
+  // Another account on a device without internet gets no admin panel.
+  const other = await device(true);
+  await other.page.goto(siteUrl + 'admin.html');
+  await other.page.waitForSelector('#gate:not([hidden])');
+  await other.page.evaluate(() => { localStorage.setItem('cu-admin-v1', '1'); });
+  await other.page.reload();
+  await other.page.waitForTimeout(3000);
+  assert.equal(await other.page.isVisible('#controls'), false, 'a guest with a forged flag gets no panel');
+  for (const d of [admin, other]) await d.ctx.close();
+});
