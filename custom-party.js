@@ -139,13 +139,16 @@
 
   function soloInfo(node, r) {
     if (!node) return;
-    node.textContent = "Custom game based on " + C.BASES[r.base].name + " · Unranked. " + C.summary(r);
+    // 7.9: this week's game modes (challenges-core.js) are custom rules that count for daily challenges and weekly goals.
+    const mode = window.CUChallenges && window.CUChallenges.modeOfRules(r);
+    node.textContent = mode ? "Weekly mode based on " + C.BASES[r.base].name + " · Counts for daily challenges and weekly goals. " + C.summary(r) : "Custom game based on " + C.BASES[r.base].name + " · Unranked. " + C.summary(r);
   }
   function entryNote(node, r) {
     if (!node || document.getElementById("cxEntryNote")) return;
     const p = el("p", "cx-custom-pick");
     p.id = "cxEntryNote";
-    p.append(el("small", "", "Custom game ready · " + C.BASES[r.base].name + " · " + C.players(r)), userText(el("strong", "", r.name)), el("small", "", "Create a room or play on one device; the game is already chosen."));
+    const mode = window.CUChallenges && window.CUChallenges.modeOfRules(r);
+    p.append(el("small", "", (mode ? "Weekly mode ready · " : "Custom game ready · ") + C.BASES[r.base].name + " · " + C.players(r)), userText(el("strong", "", r.name)), el("small", "", mode ? "Host a nearby game without internet, create a room or play on one device; the mode is already chosen." : "Create a room or play on one device; the game is already chosen."));
     node.after(p);
   }
 

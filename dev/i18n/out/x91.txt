@@ -1,0 +1,1620 @@
+#Red joker
+ru	Красный джокер
+uk	Червоний джокер
+es	Comodín rojo
+pt	Coringa vermelho
+fr	Joker rouge
+de	Roter Joker
+it	Jolly rosso
+pl	Czerwony joker
+cs	Červený žolík
+#Black joker
+ru	Чёрный джокер
+uk	Чорний джокер
+es	Comodín negro
+pt	Coringa preto
+fr	Joker noir
+de	Schwarzer Joker
+it	Jolly nero
+pl	Czarny joker
+cs	Černý žolík
+#Play {0} games of {1}
+ru	Сыграйте {1}: {0|one:# партия|few:# партии|many:# партий|other:# партии}
+uk	Зіграйте {1}: {0|one:# партія|few:# партії|many:# партій|other:# партії}
+es	Juega {0} partidas de {1}
+pt	Jogue {0} partidas de {1}
+fr	Jouez {0} parties de {1}
+de	Spiele {0} Partien {1}
+it	Gioca {0} partite a {1}
+pl	Zagraj {1}: {0|one:# partia|few:# partie|many:# partii|other:# partii}
+cs	Zahrajte si {1}: {0|one:# hra|few:# hry|many:# her|other:# hry}
+#Finish {0} matches in any game
+ru	Завершите {0|one:# партию|few:# партии|many:# партий|other:# партии} в любой игре
+uk	Завершіть {0|one:# партію|few:# партії|many:# партій|other:# партії} у будь-якій грі
+es	Termina {0} partidas de cualquier juego
+pt	Termine {0} partidas de qualquer jogo
+fr	Terminez {0} parties de n’importe quel jeu
+de	Beende {0} Partien in einem beliebigen Spiel
+it	Completa {0} partite a qualsiasi gioco
+pl	Ukończ {0|one:# partię|few:# partie|many:# partii|other:# partii} w dowolnej grze
+cs	Dohrajte {0|one:# hru|few:# hry|many:# her|other:# hry} v jakékoli hře
+#Win a game of Solitaire
+ru	Выиграйте партию в пасьянс
+uk	Виграйте партію в пасьянс
+es	Gana una partida de Solitario
+pt	Vença uma partida de Paciência
+fr	Gagnez une partie de Solitaire
+de	Gewinne eine Partie Solitär
+it	Vinci una partita a Solitario
+pl	Wygraj partię pasjansa
+cs	Vyhrajte hru solitéru
+#Win a game of {0}
+ru	Выиграйте партию: {0}
+uk	Виграйте партію: {0}
+es	Gana una partida de {0}
+pt	Vença uma partida de {0}
+fr	Gagnez une partie de {0}
+de	Gewinne eine Partie {0}
+it	Vinci una partita a {0}
+pl	Wygraj partię: {0}
+cs	Vyhrajte hru: {0}
+#Win {0} games of {1}
+ru	Выиграйте {1}: {0|one:# партия|few:# партии|many:# партий|other:# партии}
+uk	Виграйте {1}: {0|one:# партія|few:# партії|many:# партій|other:# партії}
+es	Gana {0} partidas de {1}
+pt	Vença {0} partidas de {1}
+fr	Gagnez {0} parties de {1}
+de	Gewinne {0} Partien {1}
+it	Vinci {0} partite a {1}
+pl	Wygraj {1}: {0|one:# partia|few:# partie|many:# partii|other:# partii}
+cs	Vyhrajte {1}: {0|one:# hra|few:# hry|many:# her|other:# hry}
+#Win {0} games of any kind
+ru	Выиграйте {0|one:# партию|few:# партии|many:# партий|other:# партии} в любые игры
+uk	Виграйте {0|one:# партію|few:# партії|many:# партій|other:# партії} в будь-які ігри
+es	Gana {0} partidas de cualquier juego
+pt	Vença {0} partidas de qualquer jogo
+fr	Gagnez {0} parties de n’importe quel jeu
+de	Gewinne {0} Partien in beliebigen Spielen
+it	Vinci {0} partite a qualsiasi gioco
+pl	Wygraj {0|one:# partię|few:# partie|many:# partii|other:# partii} w dowolnej grze
+cs	Vyhrajte {0|one:# hru|few:# hry|many:# her|other:# hry} v jakékoli hře
+#Win in {0} different games
+ru	Победите в разных играх: {0}
+uk	Переможіть у різних іграх: {0}
+es	Gana en {0} juegos diferentes
+pt	Vença em {0} jogos diferentes
+fr	Gagnez dans {0} jeux différents
+de	Gewinne in {0} verschiedenen Spielen
+it	Vinci in {0} giochi diversi
+pl	Wygraj w różnych grach: {0}
+cs	Vyhrajte v různých hrách: {0}
+#Win {0} games in a row
+ru	Выиграйте {0|one:# партию|few:# партии|many:# партий|other:# партии} подряд
+uk	Виграйте {0|one:# партію|few:# партії|many:# партій|other:# партії} поспіль
+es	Gana {0} partidas seguidas
+pt	Vença {0} partidas seguidas
+fr	Gagnez {0} parties d’affilée
+de	Gewinne {0} Partien in Folge
+it	Vinci {0} partite di fila
+pl	Wygraj {0|one:# partię|few:# partie|many:# partii|other:# partii} z rzędu
+cs	Vyhrajte {0|one:# hru|few:# hry|many:# her|other:# hry} za sebou
+#Move {0} cards to the Solitaire foundations
+ru	Перенесите {0|one:# карту|few:# карты|many:# карт|other:# карты} в базовые стопки пасьянса
+uk	Перенесіть {0|one:# карту|few:# карти|many:# карт|other:# карти} в базові стоси пасьянсу
+es	Lleva {0} cartas a las bases del Solitario
+pt	Leve {0} cartas às fundações da Paciência
+fr	Placez {0} cartes sur les fondations du Solitaire
+de	Lege {0} Karten auf die Ablagestapel im Solitär
+it	Porta {0} carte sulle fondazioni del Solitario
+pl	Przenieś {0|one:# kartę|few:# karty|many:# kart|other:# karty} na stosy bazowe pasjansa
+cs	Přesuňte {0|one:# kartu|few:# karty|many:# karet|other:# karty} na základní hromádky solitéru
+#Collect {0} sets of four in Go Fish
+ru	Соберите в Рыбалке четвёрки: {0}
+uk	Зберіть у Рибалці четвірки: {0}
+es	Reúne {0} grupos de cuatro en Go Fish
+pt	Junte {0} grupos de quatro no Go Fish
+fr	Réunissez {0} carrés au Go Fish
+de	Sammle {0} Vierersätze bei Go Fish
+it	Raccogli {0} quaterne a Go Fish
+pl	Zbierz czwórki w Go Fish: {0}
+cs	Seberte v Go Fish čtveřice: {0}
+#Play {0} Wild Draw Four cards in UNO
+ru	Сыграйте в UNO «Возьми четыре»: {0}
+uk	Зіграйте в UNO «Візьми чотири»: {0}
+es	Juega {0} cartas Comodín Roba Cuatro en UNO
+pt	Jogue {0} cartas Coringa Compra Quatro no UNO
+fr	Jouez {0} cartes Joker +4 au UNO
+de	Spiele {0} Zieh-Vier-Farbwahlkarten in UNO
+it	Gioca {0} carte Jolly Pesca Quattro a UNO
+pl	Zagraj w UNO karty „Dobierz cztery”: {0}
+cs	Zahrajte v UNO karty „Lízni čtyři“: {0}
+#Win {0} UNO games with a Wild Draw Four
+ru	Выиграйте партии UNO, сыграв «Возьми четыре»: {0}
+uk	Виграйте партії UNO, зігравши «Візьми чотири»: {0}
+es	Gana {0} partidas de UNO jugando un Comodín Roba Cuatro
+pt	Vença {0} partidas de UNO jogando um Coringa Compra Quatro
+fr	Gagnez {0} parties de UNO en jouant un Joker +4
+de	Gewinne {0} UNO-Partien mit einer Zieh-Vier-Karte
+it	Vinci {0} partite a UNO giocando un Jolly Pesca Quattro
+pl	Wygraj partie UNO, zagrywając „Dobierz cztery”: {0}
+cs	Vyhrajte hry UNO se zahranou kartou „Lízni čtyři“: {0}
+#Solve a daily puzzle
+ru	Решите головоломку дня
+uk	Розв’яжіть головоломку дня
+es	Resuelve un puzle diario
+pt	Resolva um quebra-cabeça diário
+fr	Résolvez un puzzle du jour
+de	Löse ein tägliches Rätsel
+it	Risolvi un rompicapo del giorno
+pl	Rozwiąż łamigłówkę dnia
+cs	Vyřešte denní hádanku
+#Perform a card trick for Max
+ru	Покажите Максу карточный фокус
+uk	Покажіть Максу картковий фокус
+es	Haz un truco de cartas para Max
+pt	Faça um truque de cartas para o Max
+fr	Faites un tour de cartes pour Max
+de	Führe Max einen Kartentrick vor
+it	Esegui un trucco con le carte per Max
+pl	Pokaż Maxowi sztuczkę karcianą
+cs	Předveďte Maxovi karetní trik
+#Fool Max: perform a trick with no hints
+ru	Обманите Макса: покажите фокус без подсказок
+uk	Обдуріть Макса: покажіть фокус без підказок
+es	Engaña a Max: haz un truco sin pistas
+pt	Engane o Max: faça um truque sem dicas
+fr	Bluffez Max : un tour sans indice
+de	Leg Max herein: ein Trick ohne Hinweise
+it	Inganna Max: un trucco senza suggerimenti
+pl	Oszukaj Maxa: sztuczka bez podpowiedzi
+cs	Napálte Maxe: trik bez nápovědy
+#Play a game in this week’s modes
+ru	Сыграйте партию в режиме недели
+uk	Зіграйте партію в режимі тижня
+es	Juega una partida en los modos de esta semana
+pt	Jogue uma partida nos modos desta semana
+fr	Jouez une partie dans les modes de la semaine
+de	Spiele eine Partie in den Modi dieser Woche
+it	Gioca una partita nelle modalità della settimana
+pl	Zagraj partię w trybach tego tygodnia
+cs	Zahrajte si hru v režimech tohoto týdne
+#Win a game in this week’s modes
+ru	Выиграйте партию в режиме недели
+uk	Виграйте партію в режимі тижня
+es	Gana una partida en los modos de esta semana
+pt	Vença uma partida nos modos desta semana
+fr	Gagnez une partie dans les modes de la semaine
+de	Gewinne eine Partie in den Modi dieser Woche
+it	Vinci una partita nelle modalità della settimana
+pl	Wygraj partię w trybach tego tygodnia
+cs	Vyhrajte hru v režimech tohoto týdne
+#Play a game with friends
+ru	Сыграйте партию с друзьями
+uk	Зіграйте партію з друзями
+es	Juega una partida con amigos
+pt	Jogue uma partida com amigos
+fr	Jouez une partie avec des amis
+de	Spiele eine Partie mit Freunden
+it	Gioca una partita con gli amici
+pl	Zagraj partię ze znajomymi
+cs	Zahrajte si hru s přáteli
+#Wins and losses both count.
+ru	Засчитываются и победы, и поражения.
+uk	Зараховуються і перемоги, і поразки.
+es	Cuentan las victorias y las derrotas.
+pt	Vitórias e derrotas contam.
+fr	Victoires et défaites comptent.
+de	Siege und Niederlagen zählen.
+it	Contano vittorie e sconfitte.
+pl	Liczą się wygrane i przegrane.
+cs	Počítají se výhry i prohry.
+#Any game counts, with bots or friends.
+ru	Подойдёт любая игра, с ботами или друзьями.
+uk	Підійде будь-яка гра, з ботами чи друзями.
+es	Vale cualquier juego, con bots o amigos.
+pt	Vale qualquer jogo, com bots ou amigos.
+fr	Tous les jeux comptent, avec des bots ou des amis.
+de	Jedes Spiel zählt, mit Bots oder Freunden.
+it	Vale qualsiasi gioco, con bot o amici.
+pl	Liczy się każda gra, z botami lub znajomymi.
+cs	Počítá se jakákoli hra, s boty i s přáteli.
+#Klondike: move every card to the foundations.
+ru	Косынка: переложите все карты в базовые стопки.
+uk	Косинка: перекладіть усі карти в базові стоси.
+es	Klondike: lleva todas las cartas a las bases.
+pt	Klondike: leve todas as cartas às fundações.
+fr	Klondike : placez toutes les cartes sur les fondations.
+de	Klondike: Lege alle Karten auf die Ablagestapel.
+it	Klondike: porta tutte le carte sulle fondazioni.
+pl	Klondike: przenieś wszystkie karty na stosy bazowe.
+cs	Klondike: přesuňte všechny karty na základní hromádky.
+#With bots or with friends.
+ru	С ботами или с друзьями.
+uk	З ботами або з друзями.
+es	Con bots o con amigos.
+pt	Com bots ou com amigos.
+fr	Avec des bots ou des amis.
+de	Mit Bots oder mit Freunden.
+it	Con i bot o con gli amici.
+pl	Z botami lub ze znajomymi.
+cs	S boty nebo s přáteli.
+#Any game, with bots or friends.
+ru	Любая игра, с ботами или друзьями.
+uk	Будь-яка гра, з ботами чи друзями.
+es	Cualquier juego, con bots o amigos.
+pt	Qualquer jogo, com bots ou amigos.
+fr	N’importe quel jeu, avec des bots ou des amis.
+de	Jedes Spiel, mit Bots oder Freunden.
+it	Qualsiasi gioco, con bot o amici.
+pl	Dowolna gra, z botami lub znajomymi.
+cs	Jakákoli hra, s boty nebo s přáteli.
+#Each different game counts once.
+ru	Каждая игра засчитывается один раз.
+uk	Кожна гра зараховується один раз.
+es	Cada juego distinto cuenta una vez.
+pt	Cada jogo diferente conta uma vez.
+fr	Chaque jeu différent compte une fois.
+de	Jedes Spiel zählt einmal.
+it	Ogni gioco diverso conta una volta.
+pl	Każda gra liczy się raz.
+cs	Každá hra se počítá jednou.
+#Win once in each of two different games.
+ru	Победите по разу в двух разных играх.
+uk	Переможіть по разу у двох різних іграх.
+es	Gana una vez en dos juegos distintos.
+pt	Vença uma vez em dois jogos diferentes.
+fr	Gagnez une fois dans deux jeux différents.
+de	Gewinne je einmal in zwei verschiedenen Spielen.
+it	Vinci una volta in due giochi diversi.
+pl	Wygraj raz w dwóch różnych grach.
+cs	Vyhrajte jednou ve dvou různých hrách.
+#Any games. A loss starts the count again.
+ru	Любые игры. Поражение начинает счёт заново.
+uk	Будь-які ігри. Поразка починає відлік заново.
+es	Cualquier juego. Una derrota reinicia la cuenta.
+pt	Qualquer jogo. Uma derrota recomeça a contagem.
+fr	N’importe quels jeux. Une défaite remet le compte à zéro.
+de	Beliebige Spiele. Eine Niederlage startet die Zählung neu.
+it	Qualsiasi gioco. Una sconfitta fa ripartire il conto.
+pl	Dowolne gry. Przegrana zaczyna liczenie od nowa.
+cs	Jakékoli hry. Prohra začne počítání znovu.
+#Skip, Reverse, Draw Two and Wild cards count.
+ru	Засчитываются «Пропуск хода», «Смена направления», «Возьми две» и «Заказ цвета».
+uk	Зараховуються «Пропуск ходу», «Зміна напрямку», «Візьми дві» та «Вибір кольору».
+es	Cuentan Salta, Reversa, Roba Dos y Comodín.
+pt	Contam Pular, Inverter, Compra Dois e Coringa.
+fr	Les cartes Passe, Inversion, +2 et Joker comptent.
+de	Aussetzen, Richtungswechsel, Zieh Zwei und Farbwahl zählen.
+it	Contano Salta, Inverti, Pesca Due e Jolly.
+pl	Liczą się Stop, Zmiana kierunku, Dobierz dwie i Zmiana koloru.
+cs	Počítají se Stop, Změna směru, Lízni dvě a Změna barvy.
+#Each attacking card you beat counts.
+ru	Засчитывается каждая отбитая карта.
+uk	Зараховується кожна відбита карта.
+es	Cuenta cada carta de ataque que cubres.
+pt	Conta cada carta de ataque que você cobre.
+fr	Chaque carte d’attaque battue compte.
+de	Jede geschlagene Angriffskarte zählt.
+it	Conta ogni carta d’attacco che batti.
+pl	Liczy się każda pobita karta ataku.
+cs	Počítá se každá přebitá útočná karta.
+#Every card you put on a foundation counts.
+ru	Засчитывается каждая карта в базовой стопке.
+uk	Зараховується кожна карта в базовому стосі.
+es	Cuenta cada carta que pones en una base.
+pt	Conta cada carta colocada numa fundação.
+fr	Chaque carte posée sur une fondation compte.
+de	Jede Karte auf einem Ablagestapel zählt.
+it	Conta ogni carta messa su una fondazione.
+pl	Liczy się każda karta na stosie bazowym.
+cs	Počítá se každá karta na základní hromádce.
+#Collect four cards of the same rank.
+ru	Соберите четыре карты одного достоинства.
+uk	Зберіть чотири карти одного рангу.
+es	Reúne cuatro cartas del mismo valor.
+pt	Junte quatro cartas do mesmo valor.
+fr	Réunissez quatre cartes de même valeur.
+de	Sammle vier Karten desselben Werts.
+it	Raccogli quattro carte dello stesso valore.
+pl	Zbierz cztery karty tej samej wartości.
+cs	Seberte čtyři karty stejné hodnoty.
+#Play an eight and choose a suit.
+ru	Сыграйте восьмёрку и выберите масть.
+uk	Зіграйте вісімку й виберіть масть.
+es	Juega un ocho y elige un palo.
+pt	Jogue um oito e escolha um naipe.
+fr	Jouez un huit et choisissez une couleur.
+de	Spiele eine Acht und wähle eine Farbe.
+it	Gioca un otto e scegli un seme.
+pl	Zagraj ósemkę i wybierz kolor.
+cs	Zahrajte osmičku a zvolte barvu.
+#Play UNO with bots or friends.
+ru	Играйте в UNO с ботами или друзьями.
+uk	Грайте в UNO з ботами чи друзями.
+es	Juega UNO con bots o amigos.
+pt	Jogue UNO com bots ou amigos.
+fr	Jouez au UNO avec des bots ou des amis.
+de	Spiele UNO mit Bots oder Freunden.
+it	Gioca a UNO con bot o amici.
+pl	Graj w UNO z botami lub znajomymi.
+cs	Hrajte UNO s boty nebo s přáteli.
+#Play a Wild Draw Four, then win that game.
+ru	Сыграйте «Возьми четыре» и выиграйте эту партию.
+uk	Зіграйте «Візьми чотири» і виграйте цю партію.
+es	Juega un Comodín Roba Cuatro y gana esa partida.
+pt	Jogue um Coringa Compra Quatro e vença essa partida.
+fr	Jouez un Joker +4, puis gagnez cette partie.
+de	Spiele eine Zieh-Vier-Karte und gewinne diese Partie.
+it	Gioca un Jolly Pesca Quattro e vinci quella partita.
+pl	Zagraj „Dobierz cztery” i wygraj tę partię.
+cs	Zahrajte „Lízni čtyři“ a tu hru vyhrajte.
+#Any of the four daily puzzles.
+ru	Любая из четырёх головоломок дня.
+uk	Будь-яка з чотирьох головоломок дня.
+es	Cualquiera de los cuatro puzles del día.
+pt	Qualquer um dos quatro quebra-cabeças do dia.
+fr	N’importe lequel des quatre puzzles du jour.
+de	Eines der vier täglichen Rätsel.
+it	Uno qualsiasi dei quattro rompicapi del giorno.
+pl	Dowolna z czterech łamigłówek dnia.
+cs	Kterákoli ze čtyř denních hádanek.
+#Card magic: perform any trick you own. The Key Card is free.
+ru	Карточная магия: покажите любой ваш фокус. «Ключевая карта» бесплатна.
+uk	Карткова магія: покажіть будь-який ваш фокус. «Ключова карта» безкоштовна.
+es	Magia con cartas: haz cualquier truco que tengas. «La carta clave» es gratis.
+pt	Mágica com cartas: faça qualquer truque que você tenha. «A carta-chave» é grátis.
+fr	Magie des cartes : faites un tour que vous possédez. « La carte clé » est gratuite.
+de	Kartenmagie: Führe einen deiner Tricks vor. „Die Schlüsselkarte“ ist kostenlos.
+it	Magia con le carte: esegui un trucco che possiedi. «La carta chiave» è gratis.
+pl	Magia kart: pokaż dowolną swoją sztuczkę. „Karta kluczowa” jest darmowa.
+cs	Karetní magie: předveďte kterýkoli svůj trik. „Klíčová karta“ je zdarma.
+#Perform a trick for Max without hints or help.
+ru	Покажите Максу фокус без подсказок и помощи.
+uk	Покажіть Максу фокус без підказок і допомоги.
+es	Haz un truco para Max sin pistas ni ayuda.
+pt	Faça um truque para o Max sem dicas nem ajuda.
+fr	Faites un tour pour Max sans indice ni aide.
+de	Führe Max einen Trick ohne Hinweise oder Hilfe vor.
+it	Esegui un trucco per Max senza suggerimenti né aiuti.
+pl	Pokaż Maxowi sztuczkę bez podpowiedzi i pomocy.
+cs	Předveďte Maxovi trik bez nápovědy a pomoci.
+#With bots, or with friends nearby without internet.
+ru	С ботами или с друзьями рядом, без интернета.
+uk	З ботами або з друзями поруч, без інтернету.
+es	Con bots o con amigos cerca, sin internet.
+pt	Com bots ou com amigos por perto, sem internet.
+fr	Avec des bots, ou avec des amis à proximité sans internet.
+de	Mit Bots oder mit Freunden in der Nähe ohne Internet.
+it	Con i bot o con amici vicini, senza internet.
+pl	Z botami lub ze znajomymi w pobliżu, bez internetu.
+cs	S boty nebo s přáteli poblíž bez internetu.
+#Nearby without internet, online, or on the same device.
+ru	Рядом без интернета, онлайн или на одном устройстве.
+uk	Поруч без інтернету, онлайн або на одному пристрої.
+es	Cerca sin internet, en línea o en el mismo dispositivo.
+pt	Por perto sem internet, online ou no mesmo aparelho.
+fr	À proximité sans internet, en ligne ou sur le même appareil.
+de	In der Nähe ohne Internet, online oder auf demselben Gerät.
+it	Vicino senza internet, online o sullo stesso dispositivo.
+pl	W pobliżu bez internetu, online lub na jednym urządzeniu.
+cs	Poblíž bez internetu, online nebo na jednom zařízení.
+#Card album
+ru	Альбом карт
+uk	Альбом карт
+es	Álbum de cartas
+pt	Álbum de cartas
+fr	Album de cartes
+de	Kartenalbum
+it	Album delle carte
+pl	Album kart
+cs	Album karet
+#New card!
+ru	Новая карта!
+uk	Нова карта!
+es	¡Carta nueva!
+pt	Carta nova!
+fr	Nouvelle carte !
+de	Neue Karte!
+it	Nuova carta!
+pl	Nowa karta!
+cs	Nová karta!
+#Set complete!
+ru	Набор собран!
+uk	Набір зібрано!
+es	¡Colección completa!
+pt	Coleção completa!
+fr	Série complète !
+de	Satz komplett!
+it	Serie completa!
+pl	Zestaw ukończony!
+cs	Sada je kompletní!
+#New title
+ru	Новый титул
+uk	Новий титул
+es	Nuevo título
+pt	Novo título
+fr	Nouveau titre
+de	Neuer Titel
+it	Nuovo titolo
+pl	Nowy tytuł
+cs	Nový titul
+#Daily challenge
+ru	Испытание дня
+uk	Випробування дня
+es	Desafío diario
+pt	Desafio diário
+fr	Défi du jour
+de	Tagesherausforderung
+it	Sfida del giorno
+pl	Wyzwanie dnia
+cs	Denní výzva
+#Challenge complete!
+ru	Испытание выполнено!
+uk	Випробування виконано!
+es	¡Desafío completado!
+pt	Desafio concluído!
+fr	Défi réussi !
+de	Herausforderung geschafft!
+it	Sfida completata!
+pl	Wyzwanie ukończone!
+cs	Výzva splněna!
+#Weekly modes
+ru	Режимы недели
+uk	Режими тижня
+es	Modos semanales
+pt	Modos semanais
+fr	Modes de la semaine
+de	Wochenmodi
+it	Modalità settimanali
+pl	Tryby tygodnia
+cs	Týdenní režimy
+#Weekly goal reached!
+ru	Цель недели достигнута!
+uk	Мету тижня досягнуто!
+es	¡Meta semanal lograda!
+pt	Meta semanal alcançada!
+fr	Objectif de la semaine atteint !
+de	Wochenziel erreicht!
+it	Obiettivo settimanale raggiunto!
+pl	Cel tygodnia osiągnięty!
+cs	Týdenní cíl splněn!
+#Daily challenges
+ru	Испытания дня
+uk	Випробування дня
+es	Desafíos diarios
+pt	Desafios diários
+fr	Défis du jour
+de	Tagesherausforderungen
+it	Sfide del giorno
+pl	Wyzwania dnia
+cs	Denní výzvy
+#Perfect day!
+ru	Идеальный день!
+uk	Ідеальний день!
+es	¡Día perfecto!
+pt	Dia perfeito!
+fr	Journée parfaite !
+de	Perfekter Tag!
+it	Giornata perfetta!
+pl	Idealny dzień!
+cs	Dokonalý den!
+#All three done · 🔥 {0}-day streak
+ru	Все три выполнены · 🔥 Серия: {0|one:# день|few:# дня|many:# дней|other:# дня}
+uk	Усі три виконано · 🔥 Серія: {0|one:# день|few:# дні|many:# днів|other:# дня}
+es	Los tres hechos · 🔥 Racha de {0|one:# día|other:# días}
+pt	Os três feitos · 🔥 Sequência de {0|one:# dia|other:# dias}
+fr	Les trois réussis · 🔥 Série de {0|one:# jour|other:# jours}
+de	Alle drei geschafft · 🔥 Serie: {0|one:# Tag|other:# Tage}
+it	Tutte e tre fatte · 🔥 Serie di {0|one:# giorno|other:# giorni}
+pl	Wszystkie trzy gotowe · 🔥 Seria: {0|one:# dzień|few:# dni|many:# dni|other:# dnia}
+cs	Všechny tři splněny · 🔥 Série: {0|one:# den|few:# dny|many:# dní|other:# dne}
+#All three done
+ru	Все три выполнены
+uk	Усі три виконано
+es	Los tres hechos
+pt	Os três feitos
+fr	Les trois réussis
+de	Alle drei geschafft
+it	Tutte e tre fatte
+pl	Wszystkie trzy gotowe
+cs	Všechny tři splněny
+#🔥 {0}-day streak
+ru	🔥 Серия: {0|one:# день|few:# дня|many:# дней|other:# дня}
+uk	🔥 Серія: {0|one:# день|few:# дні|many:# днів|other:# дня}
+es	🔥 Racha de {0|one:# día|other:# días}
+pt	🔥 Sequência de {0|one:# dia|other:# dias}
+fr	🔥 Série de {0|one:# jour|other:# jours}
+de	🔥 Serie: {0|one:# Tag|other:# Tage}
+it	🔥 Serie di {0|one:# giorno|other:# giorni}
+pl	🔥 Seria: {0|one:# dzień|few:# dni|many:# dni|other:# dnia}
+cs	🔥 Série: {0|one:# den|few:# dny|many:# dní|other:# dne}
+#{0}-day streak
+ru	Серия: {0|one:# день|few:# дня|many:# дней|other:# дня}
+uk	Серія: {0|one:# день|few:# дні|many:# днів|other:# дня}
+es	Racha de {0|one:# día|other:# días}
+pt	Sequência de {0|one:# dia|other:# dias}
+fr	Série de {0|one:# jour|other:# jours}
+de	Serie: {0|one:# Tag|other:# Tage}
+it	Serie di {0|one:# giorno|other:# giorni}
+pl	Seria: {0|one:# dzień|few:# dni|many:# dni|other:# dnia}
+cs	Série: {0|one:# den|few:# dny|many:# dní|other:# dne}
+#Win {0} games in this week’s modes
+ru	Выиграйте в режимах недели: {0}
+uk	Виграйте в режимах тижня: {0}
+es	Gana {0} partidas en los modos de esta semana
+pt	Vença {0} partidas nos modos desta semana
+fr	Gagnez {0} parties dans les modes de la semaine
+de	Gewinne {0} Partien in den Modi dieser Woche
+it	Vinci {0} partite nelle modalità della settimana
+pl	Wygraj w trybach tego tygodnia: {0}
+cs	Vyhrajte v režimech tohoto týdne: {0}
+#Play {0} games in this week’s modes
+ru	Сыграйте в режимах недели: {0}
+uk	Зіграйте в режимах тижня: {0}
+es	Juega {0} partidas en los modos de esta semana
+pt	Jogue {0} partidas nos modos desta semana
+fr	Jouez {0} parties dans les modes de la semaine
+de	Spiele {0} Partien in den Modi dieser Woche
+it	Gioca {0} partite nelle modalità della settimana
+pl	Zagraj w trybach tego tygodnia: {0}
+cs	Zahrajte si v režimech tohoto týdne: {0}
+#The whole deck
+ru	Вся колода
+uk	Уся колода
+es	La baraja completa
+pt	O baralho completo
+fr	Le jeu complet
+de	Das ganze Deck
+it	Il mazzo completo
+pl	Cała talia
+cs	Celý balíček
+#Stack Attack
+ru	Атака стопкой
+uk	Атака стосом
+es	Ataque acumulado
+pt	Ataque acumulado
+fr	Attaque en pile
+de	Stapelangriff
+it	Attacco a catena
+pl	Atak stosem
+cs	Útok na hromadu
+#Swap Shop
+ru	Обменник
+uk	Обмінник
+es	Intercambio total
+pt	Troca-troca
+fr	Grand échange
+de	Tauschbörse
+it	Scambio totale
+pl	Wymiana rąk
+cs	Výměnný obchod
+#UNO Blitz
+ru	UNO Блиц
+uk	UNO Бліц
+es	UNO Blitz
+pt	UNO Blitz
+fr	UNO Blitz
+de	UNO Blitz
+it	UNO Blitz
+pl	UNO Blitz
+cs	UNO Blesk
+#Mega Hand
+ru	Мега-рука
+uk	Мега-рука
+es	Mano gigante
+pt	Mão gigante
+fr	Main géante
+de	Riesenhand
+it	Mano gigante
+pl	Mega ręka
+cs	Mega ruka
+#Wild Eights
+ru	Дикие восьмёрки
+uk	Дикі вісімки
+es	Ochos salvajes
+pt	Oitos selvagens
+fr	Huit sauvages
+de	Wilde Achten
+it	Otto selvaggi
+pl	Dzikie ósemki
+cs	Divoké osmičky
+#Eights Frenzy
+ru	Восьмёрочный азарт
+uk	Вісімковий азарт
+es	Frenesí de ochos
+pt	Frenesi de oitos
+fr	Frénésie des huit
+de	Achter-Rausch
+it	Frenesia di otto
+pl	Szał ósemek
+cs	Osmičkové šílenství
+#Big Deck Durak
+ru	Дурак с большой колодой
+uk	Дурень з великою колодою
+es	Durak con baraja grande
+pt	Durak de baralho grande
+fr	Durak grand paquet
+de	Durak mit großem Deck
+it	Durak a mazzo grande
+pl	Durak z dużą talią
+cs	Durak s velkým balíčkem
+#Durak Blitz
+ru	Дурак Блиц
+uk	Дурень Бліц
+es	Durak Blitz
+pt	Durak Blitz
+fr	Durak Blitz
+de	Durak Blitz
+it	Durak Blitz
+pl	Durak Blitz
+cs	Durak Blesk
+#Jack Attack Hearts
+ru	Червы: атака валета
+uk	Чирви: атака валета
+es	Corazones: ataque de la jota
+pt	Copas: ataque do valete
+fr	Dame de pique : l’attaque du valet
+de	Hearts: Buben-Angriff
+it	Cuori: attacco del fante
+pl	Kierki: atak waleta
+cs	Srdce: útok spodka
+#Hearts Blitz
+ru	Червы Блиц
+uk	Чирви Бліц
+es	Corazones Blitz
+pt	Copas Blitz
+fr	Dame de pique Blitz
+de	Hearts Blitz
+it	Cuori Blitz
+pl	Kierki Blitz
+cs	Srdce Blesk
+#Speed Frenzy
+ru	Безумный Спид
+uk	Шалений Спід
+es	Speed frenético
+pt	Speed frenético
+fr	Speed frénétique
+de	Speed-Rausch
+it	Speed frenetico
+pl	Szalony Speed
+cs	Šílený Speed
+#Gin Sprint
+ru	Джин-спринт
+uk	Джин-спринт
+es	Gin al sprint
+pt	Gin de corrida
+fr	Gin sprint
+de	Gin-Sprint
+it	Gin sprint
+pl	Gin sprint
+cs	Gin sprint
+#Stack Draw Two and Wild Draw Four cards to pass the pain on.
+ru	Кладите «Возьми две» и «Возьми четыре» поверх, чтобы передать штраф дальше.
+uk	Кладіть «Візьми дві» та «Візьми чотири» зверху, щоб передати штраф далі.
+es	Acumula Roba Dos y Comodín Roba Cuatro para pasar el castigo.
+pt	Acumule Compra Dois e Coringa Compra Quatro para passar o castigo adiante.
+fr	Empilez les +2 et les Joker +4 pour refiler la pénalité.
+de	Staple Zieh Zwei und Zieh Vier, um die Strafe weiterzugeben.
+it	Accumula Pesca Due e Jolly Pesca Quattro per passare la penalità.
+pl	Dokładaj „Dobierz dwie” i „Dobierz cztery”, by przekazać karę dalej.
+cs	Přikládejte „Lízni dvě“ a „Lízni čtyři“ a pošlete trest dál.
+#Wild Draw Four can be played any time.
+ru	«Возьми четыре» можно играть в любой момент.
+uk	«Візьми чотири» можна грати будь-коли.
+es	El Comodín Roba Cuatro se puede jugar en cualquier momento.
+pt	O Coringa Compra Quatro pode ser jogado a qualquer momento.
+fr	Le Joker +4 peut être joué à tout moment.
+de	Zieh Vier darf jederzeit gespielt werden.
+it	Il Jolly Pesca Quattro si può giocare in qualsiasi momento.
+pl	„Dobierz cztery” można zagrać w każdej chwili.
+cs	„Lízni čtyři“ lze zahrát kdykoli.
+#Play a 7 to swap hands with another player.
+ru	Сыграйте 7, чтобы обменяться картами с другим игроком.
+uk	Зіграйте 7, щоб обмінятися картами з іншим гравцем.
+es	Juega un 7 para cambiar tu mano con otro jugador.
+pt	Jogue um 7 para trocar de mão com outro jogador.
+fr	Jouez un 7 pour échanger votre main avec un autre joueur.
+de	Spiele eine 7, um die Hand mit jemandem zu tauschen.
+it	Gioca un 7 per scambiare la mano con un altro giocatore.
+pl	Zagraj 7, by zamienić się kartami z innym graczem.
+cs	Zahrajte 7 a vyměňte si karty s jiným hráčem.
+#A 0 passes every hand around the table.
+ru	0 передаёт все руки по кругу.
+uk	0 передає всі руки по колу.
+es	Un 0 pasa todas las manos alrededor de la mesa.
+pt	Um 0 passa todas as mãos pela mesa.
+fr	Un 0 fait tourner toutes les mains autour de la table.
+de	Eine 0 reicht alle Hände reihum weiter.
+it	Uno 0 fa girare tutte le mani intorno al tavolo.
+pl	0 przekazuje wszystkie ręce dookoła stołu.
+cs	0 posune všechny karty dokola stolu.
+#Double speed: only 5 cards each.
+ru	Двойная скорость: всего по 5 карт.
+uk	Подвійна швидкість: лише по 5 карт.
+es	Doble velocidad: solo 5 cartas cada uno.
+pt	Velocidade dobrada: só 5 cartas cada.
+fr	Double vitesse : seulement 5 cartes chacun.
+de	Doppeltes Tempo: nur 5 Karten pro Person.
+it	Doppia velocità: solo 5 carte a testa.
+pl	Podwójna szybkość: tylko 5 kart na osobę.
+cs	Dvojnásobná rychlost: jen 5 karet pro každého.
+#15 seconds a turn, then the app plays for you.
+ru	15 секунд на ход, потом приложение сходит за вас.
+uk	15 секунд на хід, потім застосунок зіграє за вас.
+es	15 segundos por turno; después la app juega por ti.
+pt	15 segundos por vez; depois o app joga por você.
+fr	15 secondes par tour, puis l’appli joue pour vous.
+de	15 Sekunden pro Zug, dann spielt die App für dich.
+it	15 secondi a turno, poi l’app gioca per te.
+pl	15 sekund na ruch, potem aplikacja zagra za ciebie.
+cs	15 sekund na tah, pak za vás zahraje aplikace.
+#Start with 10 cards.
+ru	На старте 10 карт.
+uk	На старті 10 карт.
+es	Empieza con 10 cartas.
+pt	Comece com 10 cartas.
+fr	Commencez avec 10 cartes.
+de	Starte mit 10 Karten.
+it	Si parte con 10 carte.
+pl	Na start 10 kart.
+cs	Začíná se s 10 kartami.
+#Draw until you can play.
+ru	Берите карты, пока не сможете сходить.
+uk	Беріть карти, доки не зможете зіграти.
+es	Roba hasta que puedas jugar.
+pt	Compre até poder jogar.
+fr	Piochez jusqu’à pouvoir jouer.
+de	Ziehe, bis du spielen kannst.
+it	Pesca finché non puoi giocare.
+pl	Dobieraj, aż będziesz mógł zagrać.
+cs	Lízejte, dokud nemůžete hrát.
+#Two jokers join the deck: wild, and the next player draws 4.
+ru	В колоде два джокера: они меняют масть, а следующий берёт 4.
+uk	У колоді два джокери: вони змінюють масть, а наступний бере 4.
+es	Se añaden dos comodines: cambian el palo y el siguiente roba 4.
+pt	Dois coringas entram no baralho: mudam o naipe e o próximo compra 4.
+fr	Deux jokers rejoignent le paquet : ils changent la couleur et le suivant pioche 4.
+de	Zwei Joker kommen dazu: Sie wählen die Farbe, und der Nächste zieht 4.
+it	Si aggiungono due jolly: cambiano seme e il prossimo pesca 4.
+pl	Do talii dochodzą dwa jokery: zmieniają kolor, a następny gracz dobiera 4.
+cs	Do balíčku přibudou dva žolíci: mění barvu a další hráč líže 4.
+#Twos make the next player draw 2, queens skip, kings reverse.
+ru	Двойка: следующий берёт 2, дама пропускает ход, король меняет направление.
+uk	Двійка: наступний бере 2, дама пропускає хід, король змінює напрямок.
+es	Los doses hacen robar 2, las reinas saltan y los reyes invierten.
+pt	Os dois fazem comprar 2, as damas pulam e os reis invertem.
+fr	Les 2 font piocher 2, les dames font passer, les rois inversent.
+de	Zweien lassen 2 ziehen, Damen setzen aus, Könige wechseln die Richtung.
+it	I due fanno pescare 2, le regine saltano, i re invertono.
+pl	Dwójki każą dobrać 2, damy blokują, króle zmieniają kierunek.
+cs	Dvojky dají líznout 2, dámy stojí, králové mění směr.
+#Stack draw cards to pass them on.
+ru	Кладите штрафные карты поверх, чтобы передать их дальше.
+uk	Кладіть штрафні карти зверху, щоб передати їх далі.
+es	Acumula cartas de robar para pasarlas.
+pt	Acumule cartas de compra para passá-las adiante.
+fr	Empilez les cartes à piocher pour les refiler.
+de	Staple Ziehkarten, um sie weiterzugeben.
+it	Accumula le carte pesca per passarle.
+pl	Dokładaj karty dobierania, by je przekazać.
+cs	Přikládejte lízací karty a pošlete je dál.
+#Double speed: only 4 cards each and 15 seconds a turn.
+ru	Двойная скорость: по 4 карты и 15 секунд на ход.
+uk	Подвійна швидкість: по 4 карти і 15 секунд на хід.
+es	Doble velocidad: solo 4 cartas cada uno y 15 segundos por turno.
+pt	Velocidade dobrada: só 4 cartas cada e 15 segundos por vez.
+fr	Double vitesse : 4 cartes chacun et 15 secondes par tour.
+de	Doppeltes Tempo: nur 4 Karten und 15 Sekunden pro Zug.
+it	Doppia velocità: solo 4 carte a testa e 15 secondi a turno.
+pl	Podwójna szybkość: po 4 karty i 15 sekund na ruch.
+cs	Dvojnásobná rychlost: jen 4 karty a 15 sekund na tah.
+#Play a 7 and go again; jacks skip the next player.
+ru	Сыграйте 7 и ходите ещё раз; валет пропускает следующего.
+uk	Зіграйте 7 і ходіть ще раз; валет пропускає наступного.
+es	Juega un 7 y vuelve a jugar; las jotas saltan al siguiente.
+pt	Jogue um 7 e jogue de novo; os valetes pulam o próximo.
+fr	Jouez un 7 et rejouez ; les valets font passer le suivant.
+de	Spiele eine 7 und zieh nochmal; Buben lassen den Nächsten aussetzen.
+it	Gioca un 7 e rigioca; i fanti saltano il prossimo.
+pl	Zagraj 7 i graj dalej; walety blokują następnego.
+cs	Zahrajte 7 a hrajte znovu; spodci přeskočí dalšího hráče.
+#All 52 cards in play.
+ru	В игре все 52 карты.
+uk	У грі всі 52 карти.
+es	Las 52 cartas en juego.
+pt	Todas as 52 cartas em jogo.
+fr	Les 52 cartes en jeu.
+de	Alle 52 Karten im Spiel.
+it	Tutte le 52 carte in gioco.
+pl	W grze wszystkie 52 karty.
+cs	Ve hře je všech 52 karet.
+#Start with 8 cards and refill to 8.
+ru	На старте 8 карт, добор тоже до 8.
+uk	На старті 8 карт, добір теж до 8.
+es	Empieza con 8 cartas y repón hasta 8.
+pt	Comece com 8 cartas e reponha até 8.
+fr	Commencez avec 8 cartes et complétez jusqu’à 8.
+de	Starte mit 8 Karten und fülle auf 8 auf.
+it	Si parte con 8 carte e si ripesca fino a 8.
+pl	Na start 8 kart, dobierasz do 8.
+cs	Začíná se s 8 kartami a doplňuje se na 8.
+#Double speed: 5 cards each and 15 seconds a turn.
+ru	Двойная скорость: по 5 карт и 15 секунд на ход.
+uk	Подвійна швидкість: по 5 карт і 15 секунд на хід.
+es	Doble velocidad: 5 cartas cada uno y 15 segundos por turno.
+pt	Velocidade dobrada: 5 cartas cada e 15 segundos por vez.
+fr	Double vitesse : 5 cartes chacun et 15 secondes par tour.
+de	Doppeltes Tempo: 5 Karten und 15 Sekunden pro Zug.
+it	Doppia velocità: 5 carte a testa e 15 secondi a turno.
+pl	Podwójna szybkość: po 5 kart i 15 sekund na ruch.
+cs	Dvojnásobná rychlost: 5 karet a 15 sekund na tah.
+#Transfers are on: pass the attack on with the same rank.
+ru	Переводной: переведите атаку картой того же достоинства.
+uk	Перекидний: перекиньте атаку картою того ж рангу.
+es	Con transferencias: pasa el ataque con una carta del mismo valor.
+pt	Com transferência: passe o ataque com uma carta do mesmo valor.
+fr	Transferts activés : renvoyez l’attaque avec la même valeur.
+de	Mit Weiterschieben: Gib den Angriff mit demselben Wert weiter.
+it	Con trasferimento: passa l’attacco con lo stesso valore.
+pl	Z przerzucaniem: przekaż atak kartą tej samej wartości.
+cs	S přehazováním: pošlete útok dál kartou stejné hodnoty.
+#Take the jack of diamonds for −10 points.
+ru	Валет бубен даёт −10 очков.
+uk	Валет бубон дає −10 очок.
+es	La jota de diamantes resta 10 puntos.
+pt	O valete de ouros vale −10 pontos.
+fr	Le valet de carreau vaut −10 points.
+de	Der Karo-Bube bringt −10 Punkte.
+it	Il fante di quadri vale −10 punti.
+pl	Walet karo daje −10 punktów.
+cs	Kárový spodek má −10 bodů.
+#Pass three cards left, right, across, then keep.
+ru	Передавайте три карты влево, вправо, напротив, затем без передачи.
+uk	Передавайте три карти ліворуч, праворуч, навпроти, потім без передачі.
+es	Pasa tres cartas a la izquierda, a la derecha, al frente y luego sin pase.
+pt	Passe três cartas para a esquerda, a direita, a frente e depois sem passe.
+fr	Passez trois cartes à gauche, à droite, en face, puis gardez.
+de	Gib drei Karten nach links, rechts, gegenüber, dann behalten.
+it	Passa tre carte a sinistra, a destra, di fronte, poi tienile.
+pl	Oddawaj trzy karty w lewo, w prawo, naprzeciw, potem bez wymiany.
+cs	Posílejte tři karty doleva, doprava, naproti, pak si je nechte.
+#Double speed: no passing and 15 seconds a turn.
+ru	Двойная скорость: без передачи карт и 15 секунд на ход.
+uk	Подвійна швидкість: без передачі карт і 15 секунд на хід.
+es	Doble velocidad: sin pase y 15 segundos por turno.
+pt	Velocidade dobrada: sem passe e 15 segundos por vez.
+fr	Double vitesse : pas de passe et 15 secondes par tour.
+de	Doppeltes Tempo: kein Weitergeben und 15 Sekunden pro Zug.
+it	Doppia velocità: niente passaggio e 15 secondi a turno.
+pl	Podwójna szybkość: bez wymiany i 15 sekund na ruch.
+cs	Dvojnásobná rychlost: bez posílání a 15 sekund na tah.
+#Shoot the moon to give everyone 26.
+ru	Соберите все штрафы, и все остальные получат по 26.
+uk	Зберіть усі штрафи, і всі інші отримають по 26.
+es	Dispara a la luna para dar 26 a todos.
+pt	Atire na lua para dar 26 a todos.
+fr	Faites le grand chelem pour donner 26 à tous.
+de	Schieß den Mond, und alle anderen bekommen 26.
+it	Spara alla luna per dare 26 a tutti.
+pl	Zgarnij wszystko, a reszta dostanie po 26.
+cs	Vystřelte na Měsíc a všichni ostatní dostanou 26.
+#7 cards in hand and short draw piles.
+ru	7 карт в руке и короткие колоды.
+uk	7 карт у руці й короткі колоди.
+es	7 cartas en la mano y mazos cortos.
+pt	7 cartas na mão e montes curtos.
+fr	7 cartes en main et des pioches courtes.
+de	7 Karten auf der Hand und kurze Nachziehstapel.
+it	7 carte in mano e mazzi corti.
+pl	7 kart w ręce i krótkie stosy.
+cs	7 karet v ruce a krátké lízací balíčky.
+#Same rank also plays: the fastest game of the week.
+ru	Можно класть и карту того же достоинства: самая быстрая игра недели.
+uk	Можна класти й карту того ж рангу: найшвидша гра тижня.
+es	También se juega el mismo valor: el juego más rápido de la semana.
+pt	O mesmo valor também vale: o jogo mais rápido da semana.
+fr	La même valeur se joue aussi : le jeu le plus rapide de la semaine.
+de	Gleicher Wert passt auch: das schnellste Spiel der Woche.
+it	Vale anche lo stesso valore: il gioco più veloce della settimana.
+pl	Ta sama wartość też pasuje: najszybsza gra tygodnia.
+cs	Hraje se i stejná hodnota: nejrychlejší hra týdne.
+#Only 7 cards each.
+ru	Всего по 7 карт.
+uk	Лише по 7 карт.
+es	Solo 7 cartas cada uno.
+pt	Só 7 cartas cada.
+fr	Seulement 7 cartes chacun.
+de	Nur 7 Karten pro Person.
+it	Solo 7 carte a testa.
+pl	Tylko po 7 kart.
+cs	Jen 7 karet pro každého.
+#The first to 50 points wins.
+ru	Побеждает тот, кто первым наберёт 50 очков.
+uk	Перемагає той, хто першим набере 50 очок.
+es	Gana quien llegue primero a 50 puntos.
+pt	Vence quem chegar primeiro a 50 pontos.
+fr	Le premier à 50 points gagne.
+de	Wer zuerst 50 Punkte hat, gewinnt.
+it	Vince chi arriva prima a 50 punti.
+pl	Wygrywa pierwszy, kto zdobędzie 50 punktów.
+cs	Vyhrává ten, kdo první dosáhne 50 bodů.
+#Weekly mode
+ru	Режим недели
+uk	Режим тижня
+es	Modo semanal
+pt	Modo semanal
+fr	Mode de la semaine
+de	Wochenmodus
+it	Modalità settimanale
+pl	Tryb tygodnia
+cs	Týdenní režim
+#Card Collector
+ru	Коллекционер карт
+uk	Колекціонер карт
+es	Coleccionista de cartas
+pt	Colecionador de cartas
+fr	Collectionneur de cartes
+de	Kartensammler
+it	Collezionista di carte
+pl	Kolekcjoner kart
+cs	Sběratel karet
+#Unstoppable
+ru	Неудержимый
+uk	Нестримний
+es	Imparable
+pt	Imparável
+fr	Inarrêtable
+de	Unaufhaltsam
+it	Inarrestabile
+pl	Niepowstrzymany
+cs	Nezastavitelný
+#Mode Master
+ru	Мастер режимов
+uk	Майстер режимів
+es	Maestro de modos
+pt	Mestre dos modos
+fr	Maître des modes
+de	Modus-Meister
+it	Maestro delle modalità
+pl	Mistrz trybów
+cs	Mistr režimů
+#Card album reward · the whole deck
+ru	Награда альбома · вся колода
+uk	Нагорода альбому · уся колода
+es	Premio del álbum · la baraja completa
+pt	Prêmio do álbum · o baralho completo
+fr	Récompense de l’album · le jeu complet
+de	Albumbelohnung · das ganze Deck
+it	Premio dell’album · il mazzo completo
+pl	Nagroda albumu · cała talia
+cs	Odměna alba · celý balíček
+#Daily challenges · 7-day streak
+ru	Испытания дня · серия 7 дней
+uk	Випробування дня · серія 7 днів
+es	Desafíos diarios · racha de 7 días
+pt	Desafios diários · sequência de 7 dias
+fr	Défis du jour · série de 7 jours
+de	Tagesherausforderungen · 7-Tage-Serie
+it	Sfide del giorno · serie di 7 giorni
+pl	Wyzwania dnia · seria 7 dni
+cs	Denní výzvy · série 7 dní
+#Weekly modes · 5 wins in one week
+ru	Режимы недели · 5 побед за неделю
+uk	Режими тижня · 5 перемог за тиждень
+es	Modos semanales · 5 victorias en una semana
+pt	Modos semanais · 5 vitórias numa semana
+fr	Modes de la semaine · 5 victoires en une semaine
+de	Wochenmodi · 5 Siege in einer Woche
+it	Modalità settimanali · 5 vittorie in una settimana
+pl	Tryby tygodnia · 5 wygranych w tygodniu
+cs	Týdenní režimy · 5 výher za týden
+#All three done today!
+ru	Сегодня все три выполнены!
+uk	Сьогодні всі три виконано!
+es	¡Los tres hechos hoy!
+pt	Os três feitos hoje!
+fr	Les trois réussis aujourd’hui !
+de	Heute alle drei geschafft!
+it	Tutte e tre fatte oggi!
+pl	Dziś wszystkie trzy gotowe!
+cs	Dnes všechny tři splněny!
+#{0} of 3 done today
+ru	Сегодня выполнено {0} из 3
+uk	Сьогодні виконано {0} з 3
+es	{0} de 3 hechos hoy
+pt	{0} de 3 feitos hoje
+fr	{0} sur 3 réussis aujourd’hui
+de	Heute {0} von 3 geschafft
+it	{0} su 3 fatte oggi
+pl	Dziś gotowe {0} z 3
+cs	Dnes splněno {0} ze 3
+#Challenges & album
+ru	Испытания и альбом
+uk	Випробування й альбом
+es	Desafíos y álbum
+pt	Desafios e álbum
+fr	Défis et album
+de	Herausforderungen & Album
+it	Sfide e album
+pl	Wyzwania i album
+cs	Výzvy a album
+#Challenge champion
+ru	Чемпион испытаний
+uk	Чемпіон випробувань
+es	Campeón de desafíos
+pt	Campeão de desafios
+fr	Champion des défis
+de	Herausforderungs-Champion
+it	Campione delle sfide
+pl	Mistrz wyzwań
+cs	Šampion výzev
+#Mode explorer
+ru	Исследователь режимов
+uk	Дослідник режимів
+es	Explorador de modos
+pt	Explorador de modos
+fr	Explorateur de modes
+de	Modus-Entdecker
+it	Esploratore di modalità
+pl	Odkrywca trybów
+cs	Průzkumník režimů
+#Challenger 1
+ru	Испытатель 1
+uk	Випробувач 1
+es	Retador 1
+pt	Desafiante 1
+fr	Challenger 1
+de	Herausforderer 1
+it	Sfidante 1
+pl	Śmiałek 1
+cs	Vyzyvatel 1
+#Perfect day 1
+ru	Идеальный день 1
+uk	Ідеальний день 1
+es	Día perfecto 1
+pt	Dia perfeito 1
+fr	Journée parfaite 1
+de	Perfekter Tag 1
+it	Giornata perfetta 1
+pl	Idealny dzień 1
+cs	Dokonalý den 1
+#Streak keeper 1
+ru	Хранитель серии 1
+uk	Охоронець серії 1
+es	Guardián de la racha 1
+pt	Guardião da sequência 1
+fr	Gardien de série 1
+de	Serienhüter 1
+it	Custode della serie 1
+pl	Strażnik serii 1
+cs	Strážce série 1
+#Album filler 1
+ru	Собиратель альбома 1
+uk	Збирач альбому 1
+es	Llenador del álbum 1
+pt	Preenchedor do álbum 1
+fr	Remplisseur d’album 1
+de	Albumfüller 1
+it	Riempitore d’album 1
+pl	Zbieracz albumu 1
+cs	Plnič alba 1
+#Suit master 1
+ru	Мастер мастей 1
+uk	Майстер мастей 1
+es	Maestro de palos 1
+pt	Mestre dos naipes 1
+fr	Maître des couleurs 1
+de	Farbmeister 1
+it	Maestro dei semi 1
+pl	Mistrz kolorów 1
+cs	Mistr barev 1
+#Joker hunter 1
+ru	Охотник за джокерами 1
+uk	Мисливець за джокерами 1
+es	Cazador de comodines 1
+pt	Caçador de coringas 1
+fr	Chasseur de jokers 1
+de	Joker-Jäger 1
+it	Cacciatore di jolly 1
+pl	Łowca jokerów 1
+cs	Lovec žolíků 1
+#Twist taster 1
+ru	Любитель новинок 1
+uk	Шанувальник новинок 1
+es	Probador de giros 1
+pt	Provador de variações 1
+fr	Goûteur de variantes 1
+de	Variantenkoster 1
+it	Assaggiatore di varianti 1
+pl	Smakosz wariantów 1
+cs	Ochutnávač variant 1
+#Twist winner 1
+ru	Победитель режимов 1
+uk	Переможець режимів 1
+es	Ganador de giros 1
+pt	Vencedor de variações 1
+fr	Vainqueur des variantes 1
+de	Variantensieger 1
+it	Vincitore di varianti 1
+pl	Zwycięzca wariantów 1
+cs	Vítěz variant 1
+#Mode collector 1
+ru	Коллекционер режимов 1
+uk	Колекціонер режимів 1
+es	Coleccionista de modos 1
+pt	Colecionador de modos 1
+fr	Collectionneur de modes 1
+de	Modussammler 1
+it	Collezionista di modalità 1
+pl	Kolekcjoner trybów 1
+cs	Sběratel režimů 1
+#Complete {n} daily challenges.
+ru	Выполните ежедневные испытания: {n}.
+uk	Виконайте щоденні випробування: {n}.
+es	Completa {n} desafíos diarios.
+pt	Conclua {n} desafios diários.
+fr	Réussissez {n} défis du jour.
+de	Schaffe {n} Tagesherausforderungen.
+it	Completa {n} sfide del giorno.
+pl	Ukończ wyzwania dnia: {n}.
+cs	Splňte denní výzvy: {n}.
+#Complete all three daily challenges on {n} days.
+ru	Выполните все три испытания дня. Дней: {n}.
+uk	Виконайте всі три випробування дня. Днів: {n}.
+es	Completa los tres desafíos del día en {n} días.
+pt	Conclua os três desafios do dia em {n} dias.
+fr	Réussissez les trois défis du jour sur {n} jours.
+de	Schaffe an {n} Tagen alle drei Tagesherausforderungen.
+it	Completa tutte e tre le sfide del giorno in {n} giorni.
+pl	Ukończ wszystkie trzy wyzwania dnia. Dni: {n}.
+cs	Splňte všechny tři denní výzvy. Dní: {n}.
+#Complete all daily challenges {n} days in a row.
+ru	Выполняйте все испытания дня подряд. Дней: {n}.
+uk	Виконуйте всі випробування дня поспіль. Днів: {n}.
+es	Completa todos los desafíos diarios {n} días seguidos.
+pt	Conclua todos os desafios diários {n} dias seguidos.
+fr	Réussissez tous les défis du jour {n} jours d’affilée.
+de	Schaffe alle Tagesherausforderungen {n} Tage in Folge.
+it	Completa tutte le sfide del giorno per {n} giorni di fila.
+pl	Ukończ wszystkie wyzwania dnia z rzędu. Dni: {n}.
+cs	Splňte všechny denní výzvy po sobě. Dní: {n}.
+#Collect {n} different cards in the card album.
+ru	Соберите разные карты в альбоме: {n}.
+uk	Зберіть різні карти в альбомі: {n}.
+es	Reúne {n} cartas distintas en el álbum.
+pt	Junte {n} cartas diferentes no álbum.
+fr	Réunissez {n} cartes différentes dans l’album.
+de	Sammle {n} verschiedene Karten im Kartenalbum.
+it	Raccogli {n} carte diverse nell’album.
+pl	Zbierz różne karty w albumie: {n}.
+cs	Seberte do alba různé karty: {n}.
+#Complete {n} suits in the card album.
+ru	Соберите масти в альбоме: {n}.
+uk	Зберіть масті в альбомі: {n}.
+es	Completa {n} palos en el álbum.
+pt	Complete {n} naipes no álbum.
+fr	Complétez {n} couleurs dans l’album.
+de	Vervollständige {n} Farben im Kartenalbum.
+it	Completa {n} semi nell’album.
+pl	Uzupełnij kolory w albumie: {n}.
+cs	Doplňte v albu barvy: {n}.
+#Find {n} jokers for the card album.
+ru	Найдите джокеров для альбома: {n}.
+uk	Знайдіть джокерів для альбому: {n}.
+es	Encuentra {n} comodines para el álbum.
+pt	Encontre {n} coringas para o álbum.
+fr	Trouvez {n} jokers pour l’album.
+de	Finde {n} Joker für das Kartenalbum.
+it	Trova {n} jolly per l’album.
+pl	Znajdź jokery do albumu: {n}.
+cs	Najděte do alba žolíky: {n}.
+#Finish {n} games in the weekly game modes.
+ru	Завершите игры в режимах недели: {n}.
+uk	Завершіть ігри в режимах тижня: {n}.
+es	Termina {n} partidas en los modos semanales.
+pt	Termine {n} partidas nos modos semanais.
+fr	Terminez {n} parties dans les modes de la semaine.
+de	Beende {n} Partien in den Wochenmodi.
+it	Completa {n} partite nelle modalità settimanali.
+pl	Ukończ partie w trybach tygodnia: {n}.
+cs	Dohrajte hry v týdenních režimech: {n}.
+#Win {n} games in the weekly game modes.
+ru	Выиграйте игры в режимах недели: {n}.
+uk	Виграйте ігри в режимах тижня: {n}.
+es	Gana {n} partidas en los modos semanales.
+pt	Vença {n} partidas nos modos semanais.
+fr	Gagnez {n} parties dans les modes de la semaine.
+de	Gewinne {n} Partien in den Wochenmodi.
+it	Vinci {n} partite nelle modalità settimanali.
+pl	Wygraj partie w trybach tygodnia: {n}.
+cs	Vyhrajte hry v týdenních režimech: {n}.
+#Play {n} different weekly game modes.
+ru	Сыграйте в разных режимах недели: {n}.
+uk	Зіграйте в різних режимах тижня: {n}.
+es	Juega {n} modos semanales distintos.
+pt	Jogue {n} modos semanais diferentes.
+fr	Jouez {n} modes de la semaine différents.
+de	Spiele {n} verschiedene Wochenmodi.
+it	Gioca {n} modalità settimanali diverse.
+pl	Zagraj w różnych trybach tygodnia: {n}.
+cs	Zahrajte si různé týdenní režimy: {n}.
+#Sections
+ru	Разделы
+uk	Розділи
+es	Secciones
+pt	Seções
+fr	Sections
+de	Bereiche
+it	Sezioni
+pl	Sekcje
+cs	Sekce
+#Challenges, modes and the card album work without internet. Progress is saved on this device and goes with your account when you are online. Days and weeks start at midnight UTC.
+ru	Испытания, режимы и альбом карт работают без интернета. Прогресс сохраняется на устройстве и попадает в аккаунт, когда вы в сети. Дни и недели начинаются в полночь по UTC.
+uk	Випробування, режими й альбом карт працюють без інтернету. Прогрес зберігається на пристрої та потрапляє в акаунт, коли ви в мережі. Дні й тижні починаються опівночі за UTC.
+es	Los desafíos, los modos y el álbum funcionan sin internet. El progreso se guarda en este dispositivo y pasa a tu cuenta cuando estás en línea. Los días y las semanas empiezan a medianoche UTC.
+pt	Desafios, modos e o álbum funcionam sem internet. O progresso fica salvo neste aparelho e vai para sua conta quando você estiver online. Dias e semanas começam à meia-noite UTC.
+fr	Les défis, les modes et l’album fonctionnent sans internet. La progression est enregistrée sur cet appareil et rejoint votre compte quand vous êtes en ligne. Les jours et les semaines commencent à minuit UTC.
+de	Herausforderungen, Modi und das Kartenalbum funktionieren ohne Internet. Der Fortschritt wird auf diesem Gerät gespeichert und mit deinem Konto abgeglichen, sobald du online bist. Tage und Wochen beginnen um Mitternacht UTC.
+it	Sfide, modalità e album funzionano senza internet. I progressi restano su questo dispositivo e passano al tuo account quando sei online. Giorni e settimane iniziano a mezzanotte UTC.
+pl	Wyzwania, tryby i album kart działają bez internetu. Postępy zapisują się na tym urządzeniu i trafiają na konto, gdy jesteś online. Dni i tygodnie zaczynają się o północy UTC.
+cs	Výzvy, režimy a album karet fungují bez internetu. Postup se ukládá v tomto zařízení a po připojení se přenese do účtu. Dny a týdny začínají o půlnoci UTC.
+#Easy
+ru	Легко
+uk	Легко
+es	Fácil
+pt	Fácil
+fr	Facile
+de	Leicht
+it	Facile
+pl	Łatwe
+cs	Snadné
+#Medium
+ru	Средне
+uk	Середньо
+es	Media
+pt	Média
+fr	Moyen
+de	Mittel
+it	Media
+pl	Średnie
+cs	Střední
+#Hard
+ru	Сложно
+uk	Складно
+es	Difícil
+pt	Difícil
+fr	Difficile
+de	Schwer
+it	Difficile
+pl	Trudne
+cs	Těžké
+#Swap
+ru	Заменить
+uk	Замінити
+es	Cambiar
+pt	Trocar
+fr	Changer
+de	Tauschen
+it	Cambia
+pl	Zamień
+cs	Vyměnit
+#Swap this challenge for another one (once a day)
+ru	Заменить испытание другим (раз в день)
+uk	Замінити випробування іншим (раз на день)
+es	Cambia este desafío por otro (una vez al día)
+pt	Troque este desafio por outro (uma vez por dia)
+fr	Changer ce défi pour un autre (une fois par jour)
+de	Diese Herausforderung gegen eine andere tauschen (einmal am Tag)
+it	Cambia questa sfida con un’altra (una volta al giorno)
+pl	Zamień to wyzwanie na inne (raz dziennie)
+cs	Vyměnit tuto výzvu za jinou (jednou denně)
+#All three done! Come back tomorrow to keep your streak.
+ru	Все три выполнены! Возвращайтесь завтра, чтобы не прервать серию.
+uk	Усі три виконано! Повертайтеся завтра, щоб не перервати серію.
+es	¡Los tres hechos! Vuelve mañana para mantener tu racha.
+pt	Os três feitos! Volte amanhã para manter sua sequência.
+fr	Les trois réussis ! Revenez demain pour garder votre série.
+de	Alle drei geschafft! Komm morgen wieder, um deine Serie zu halten.
+it	Tutte e tre fatte! Torna domani per mantenere la serie.
+pl	Wszystkie trzy gotowe! Wróć jutro, by utrzymać serię.
+cs	Všechny tři splněny! Vraťte se zítra, ať vám série vydrží.
+#Finish all three to keep your streak.
+ru	Выполните все три, чтобы не прервать серию.
+uk	Виконайте всі три, щоб не перервати серію.
+es	Completa los tres para mantener tu racha.
+pt	Conclua os três para manter sua sequência.
+fr	Réussissez les trois pour garder votre série.
+de	Schaffe alle drei, um deine Serie zu halten.
+it	Completale tutte e tre per mantenere la serie.
+pl	Ukończ wszystkie trzy, by utrzymać serię.
+cs	Splňte všechny tři, ať vám série vydrží.
+#New challenges in
+ru	Новые испытания через
+uk	Нові випробування через
+es	Nuevos desafíos en
+pt	Novos desafios em
+fr	Nouveaux défis dans
+de	Neue Herausforderungen in
+it	Nuove sfide tra
+pl	Nowe wyzwania za
+cs	Nové výzvy za
+#best
+ru	рекорд
+uk	рекорд
+es	mejor
+pt	recorde
+fr	record
+de	Rekord
+it	record
+pl	rekord
+cs	rekord
+#Streak bonus
+ru	Бонус за серию
+uk	Бонус за серію
+es	Bonus de racha
+pt	Bônus de sequência
+fr	Bonus de série
+de	Serienbonus
+it	Bonus serie
+pl	Bonus za serię
+cs	Bonus za sérii
+#You got {0} coins and a pack of {1} cards today.
+ru	Сегодня вы получили {0} монет и набор из {1} карт.
+uk	Сьогодні ви отримали {0} монет і набір із {1} карт.
+es	Hoy has ganado {0} monedas y un sobre de {1} cartas.
+pt	Hoje você ganhou {0} moedas e um pacote de {1} cartas.
+fr	Vous avez gagné {0} pièces et un paquet de {1} cartes aujourd’hui.
+de	Du hast heute {0} Münzen und ein Päckchen mit {1} Karten bekommen.
+it	Oggi hai ricevuto {0} monete e una bustina di {1} carte.
+pl	Dziś dostajesz {0} monet i paczkę {1} kart.
+cs	Dnes jste získali {0} mincí a balíček {1} karet.
+#Finish all three for {0} coins and a pack of {1} cards.
+ru	Выполните все три и получите {0} монет и набор из {1} карт.
+uk	Виконайте всі три й отримайте {0} монет і набір із {1} карт.
+es	Completa los tres y gana {0} monedas y un sobre de {1} cartas.
+pt	Conclua os três e ganhe {0} moedas e um pacote de {1} cartas.
+fr	Réussissez les trois pour {0} pièces et un paquet de {1} cartes.
+de	Schaffe alle drei für {0} Münzen und ein Päckchen mit {1} Karten.
+it	Completale tutte e tre per {0} monete e una bustina di {1} carte.
+pl	Ukończ wszystkie trzy, a dostaniesz {0} monet i paczkę {1} kart.
+cs	Splňte všechny tři a získáte {0} mincí a balíček {1} karet.
+#The bonus grows every day in a row, up to day 7.
+ru	Бонус растёт каждый день подряд, до 7-го дня.
+uk	Бонус росте щодня поспіль, до 7-го дня.
+es	El bonus crece cada día seguido, hasta el día 7.
+pt	O bônus cresce a cada dia seguido, até o dia 7.
+fr	Le bonus grandit chaque jour d’affilée, jusqu’au 7e jour.
+de	Der Bonus wächst jeden Tag in Folge, bis Tag 7.
+it	Il bonus cresce ogni giorno di fila, fino al 7° giorno.
+pl	Bonus rośnie z każdym dniem z rzędu, aż do 7. dnia.
+cs	Bonus roste každým dnem v řadě až do 7. dne.
+#7-day streak bonus
+ru	Бонус за серию 7 дней
+uk	Бонус за серію 7 днів
+es	Bonus de racha de 7 días
+pt	Bônus de sequência de 7 dias
+fr	Bonus de série sur 7 jours
+de	7-Tage-Serienbonus
+it	Bonus serie di 7 giorni
+pl	Bonus za serię 7 dni
+cs	Bonus za 7denní sérii
+#Missing a day starts the streak again at day 1. 7 days in a row also unlock the title “Unstoppable”.
+ru	Пропуск дня начинает серию заново с 1-го дня. 7 дней подряд открывают ещё и титул «Неудержимый».
+uk	Пропуск дня починає серію заново з 1-го дня. 7 днів поспіль відкривають ще й титул «Нестримний».
+es	Si te saltas un día, la racha vuelve al día 1. 7 días seguidos también desbloquean el título «Imparable».
+pt	Perder um dia recomeça a sequência no dia 1. 7 dias seguidos também desbloqueiam o título «Imparável».
+fr	Manquer un jour fait repartir la série au jour 1. 7 jours d’affilée débloquent aussi le titre « Inarrêtable ».
+de	Wer einen Tag auslässt, beginnt die Serie wieder bei Tag 1. 7 Tage in Folge schalten auch den Titel „Unaufhaltsam“ frei.
+it	Saltare un giorno fa ripartire la serie dal giorno 1. 7 giorni di fila sbloccano anche il titolo «Inarrestabile».
+pl	Opuszczony dzień zaczyna serię od 1. dnia. 7 dni z rzędu odblokowuje też tytuł „Niepowstrzymany”.
+cs	Vynechaný den začne sérii znovu od 1. dne. 7 dní v řadě odemkne i titul „Nezastavitelný“.
+#This week’s modes
+ru	Режимы этой недели
+uk	Режими цього тижня
+es	Modos de esta semana
+pt	Modos desta semana
+fr	Modes de la semaine
+de	Modi dieser Woche
+it	Modalità della settimana
+pl	Tryby tego tygodnia
+cs	Režimy tohoto týdne
+#Changes in
+ru	Смена через
+uk	Зміна через
+es	Cambian en
+pt	Mudam em
+fr	Changent dans
+de	Wechsel in
+it	Cambiano tra
+pl	Zmiana za
+cs	Změna za
+#Familiar games with a twist. Play them with bots, or with friends nearby without internet: in Play with friends choose Nearby, and the mode is already picked.
+ru	Знакомые игры с изюминкой. Играйте с ботами или с друзьями рядом без интернета: в «Играть с друзьями» выберите «Рядом», режим уже будет выбран.
+uk	Знайомі ігри з родзинкою. Грайте з ботами або з друзями поруч без інтернету: у «Грати з друзями» виберіть «Поруч», режим уже буде вибрано.
+es	Juegos conocidos con un giro. Juega con bots o con amigos cerca sin internet: en Jugar con amigos elige Cerca y el modo ya estará elegido.
+pt	Jogos conhecidos com uma novidade. Jogue com bots ou com amigos por perto sem internet: em Jogar com amigos escolha Por perto, e o modo já estará escolhido.
+fr	Des jeux connus avec une variante. Jouez avec des bots, ou avec des amis à proximité sans internet : dans Jouer avec des amis, choisissez À proximité, le mode est déjà choisi.
+de	Bekannte Spiele mit einem Twist. Spiele mit Bots oder mit Freunden in der Nähe ohne Internet: Wähle in „Mit Freunden spielen“ die Option „In der Nähe“, der Modus ist schon ausgewählt.
+it	Giochi familiari con una variante. Gioca con i bot o con amici vicini senza internet: in Gioca con gli amici scegli Vicino e la modalità è già scelta.
+pl	Znane gry z nowym zwrotem. Graj z botami lub ze znajomymi w pobliżu bez internetu: w „Graj ze znajomymi” wybierz „W pobliżu”, a tryb będzie już wybrany.
+cs	Známé hry s novým zvratem. Hrajte s boty nebo s přáteli poblíž bez internetu: v „Hrát s přáteli“ zvolte „Poblíž“ a režim už bude vybraný.
+#You have played this mode
+ru	Вы уже играли в этом режиме
+uk	Ви вже грали в цьому режимі
+es	Ya has jugado este modo
+pt	Você já jogou este modo
+fr	Vous avez déjà joué ce mode
+de	Du hast diesen Modus schon gespielt
+it	Hai già giocato questa modalità
+pl	Ten tryb już był grany
+cs	Tento režim jste už hráli
+#Weekly goals
+ru	Цели недели
+uk	Цілі тижня
+es	Metas semanales
+pt	Metas semanais
+fr	Objectifs de la semaine
+de	Wochenziele
+it	Obiettivi settimanali
+pl	Cele tygodnia
+cs	Týdenní cíle
+#Next week
+ru	На следующей неделе
+uk	Наступного тижня
+es	La próxima semana
+pt	Na próxima semana
+fr	La semaine prochaine
+de	Nächste Woche
+it	La prossima settimana
+pl	W przyszłym tygodniu
+cs	Příští týden
+#You have tried {0} of {1} modes.
+ru	Вы попробовали {0} из {1} режимов.
+uk	Ви спробували {0} з {1} режимів.
+es	Has probado {0} de {1} modos.
+pt	Você experimentou {0} de {1} modos.
+fr	Vous avez essayé {0} modes sur {1}.
+de	Du hast {0} von {1} Modi ausprobiert.
+it	Hai provato {0} modalità su {1}.
+pl	Wypróbowano {0} z {1} trybów.
+cs	Vyzkoušeli jste {0} z {1} režimů.
+#Not found yet
+ru	Ещё не найдена
+uk	Ще не знайдено
+es	Aún no encontrada
+pt	Ainda não encontrada
+fr	Pas encore trouvée
+de	Noch nicht gefunden
+it	Non ancora trovata
+pl	Jeszcze nie znaleziona
+cs	Zatím nenalezena
+#Joker
+ru	Джокер
+uk	Джокер
+es	Comodín
+pt	Coringa
+fr	Joker
+de	Joker
+it	Jolly
+pl	Joker
+cs	Žolík
+#Latest finds
+ru	Последние находки
+uk	Останні знахідки
+es	Últimos hallazgos
+pt	Últimas descobertas
+fr	Dernières trouvailles
+de	Neueste Funde
+it	Ultime scoperte
+pl	Ostatnie znaleziska
+cs	Poslední nálezy
+#New
+ru	Новая
+uk	Нова
+es	Nueva
+pt	Nova
+fr	Nouvelle
+de	Neu
+it	Nuova
+pl	Nowa
+cs	Nová
+#Every finished game finds a card (up to {0} a day), and every challenge, perfect day and weekly goal gives more.
+ru	Каждая завершённая игра приносит карту (до {0} в день), а испытания, идеальные дни и цели недели дают ещё.
+uk	Кожна завершена гра приносить карту (до {0} на день), а випробування, ідеальні дні й цілі тижня дають ще.
+es	Cada partida terminada encuentra una carta (hasta {0} al día), y cada desafío, día perfecto y meta semanal da más.
+pt	Cada partida terminada encontra uma carta (até {0} por dia), e cada desafio, dia perfeito e meta semanal dá mais.
+fr	Chaque partie terminée trouve une carte (jusqu’à {0} par jour), et chaque défi, journée parfaite et objectif de la semaine en donne d’autres.
+de	Jede beendete Partie findet eine Karte (bis zu {0} am Tag), und jede Herausforderung, jeder perfekte Tag und jedes Wochenziel gibt mehr.
+it	Ogni partita finita trova una carta (fino a {0} al giorno), e ogni sfida, giornata perfetta e obiettivo settimanale ne dà altre.
+pl	Każda ukończona partia daje kartę (do {0} dziennie), a każde wyzwanie, idealny dzień i cel tygodnia dają więcej.
+cs	Každá dohraná hra najde kartu (až {0} denně) a každá výzva, dokonalý den a týdenní cíl přidají další.
+#A card you already have is worth 5 coins.
+ru	Карта, которая у вас уже есть, превращается в 5 монет.
+uk	Карта, яка у вас уже є, перетворюється на 5 монет.
+es	Una carta que ya tienes vale 5 monedas.
+pt	Uma carta que você já tem vale 5 moedas.
+fr	Une carte que vous avez déjà vaut 5 pièces.
+de	Eine Karte, die du schon hast, ist 5 Münzen wert.
+it	Una carta che hai già vale 5 monete.
+pl	Karta, którą już masz, jest warta 5 monet.
+cs	Karta, kterou už máte, má hodnotu 5 mincí.
+#Today: {0} of {1} cards from games.
+ru	Сегодня: {0} из {1} карт за игры.
+uk	Сьогодні: {0} з {1} карт за ігри.
+es	Hoy: {0} de {1} cartas por partidas.
+pt	Hoje: {0} de {1} cartas de partidas.
+fr	Aujourd’hui : {0} cartes sur {1} grâce aux parties.
+de	Heute: {0} von {1} Karten aus Partien.
+it	Oggi: {0} carte su {1} dalle partite.
+pl	Dziś: {0} z {1} kart z gier.
+cs	Dnes: {0} z {1} karet ze her.
+#Challenge champion, Card album and Mode explorer badges are in your achievement cabinet.
+ru	Значки «Чемпион испытаний», «Альбом карт» и «Исследователь режимов» — в вашей коллекции достижений.
+uk	Значки «Чемпіон випробувань», «Альбом карт» і «Дослідник режимів» — у вашій колекції досягнень.
+es	Las insignias de Campeón de desafíos, Álbum de cartas y Explorador de modos están en tu vitrina de logros.
+pt	As insígnias de Campeão de desafios, Álbum de cartas e Explorador de modos estão na sua vitrine de conquistas.
+fr	Les badges Champion des défis, Album de cartes et Explorateur de modes sont dans votre vitrine de succès.
+de	Die Abzeichen Herausforderungs-Champion, Kartenalbum und Modus-Entdecker findest du in deiner Erfolgsvitrine.
+it	I distintivi Campione delle sfide, Album delle carte ed Esploratore di modalità sono nella tua bacheca dei traguardi.
+pl	Odznaki Mistrz wyzwań, Album kart i Odkrywca trybów są w twojej gablocie osiągnięć.
+cs	Odznaky Šampion výzev, Album karet a Průzkumník režimů najdete ve vitríně úspěchů.
+#New challenge! You can swap once a day.
+ru	Новое испытание! Заменять можно раз в день.
+uk	Нове випробування! Замінювати можна раз на день.
+es	¡Nuevo desafío! Puedes cambiar uno al día.
+pt	Novo desafio! Você pode trocar uma vez por dia.
+fr	Nouveau défi ! Vous pouvez changer une fois par jour.
+de	Neue Herausforderung! Du kannst einmal am Tag tauschen.
+it	Nuova sfida! Puoi cambiare una volta al giorno.
+pl	Nowe wyzwanie! Zamiana jest możliwa raz dziennie.
+cs	Nová výzva! Vyměnit můžete jednou denně.
+#{0} min
+ru	{0} мин
+uk	{0} хв
+es	{0} min
+pt	{0} min
+fr	{0} min
+de	{0} Min.
+it	{0} min
+pl	{0} min
+cs	{0} min
+#Weekly mode based on {0}
+ru	Режим недели на основе игры {0}
+uk	Режим тижня на основі гри {0}
+es	Modo semanal basado en {0}
+pt	Modo semanal baseado em {0}
+fr	Mode de la semaine basé sur {0}
+de	Wochenmodus auf Basis von {0}
+it	Modalità settimanale basata su {0}
+pl	Tryb tygodnia oparty na grze {0}
+cs	Týdenní režim podle hry {0}
+#Counts for daily challenges and weekly goals.
+ru	Засчитывается в испытания дня и цели недели.
+uk	Зараховується у випробування дня та цілі тижня.
+es	Cuenta para los desafíos diarios y las metas semanales.
+pt	Conta para os desafios diários e as metas semanais.
+fr	Compte pour les défis du jour et les objectifs de la semaine.
+de	Zählt für Tagesherausforderungen und Wochenziele.
+it	Conta per le sfide del giorno e gli obiettivi settimanali.
+pl	Liczy się do wyzwań dnia i celów tygodnia.
+cs	Počítá se do denních výzev a týdenních cílů.
+#Weekly mode ready
+ru	Режим недели готов
+uk	Режим тижня готовий
+es	Modo semanal listo
+pt	Modo semanal pronto
+fr	Mode de la semaine prêt
+de	Wochenmodus bereit
+it	Modalità settimanale pronta
+pl	Tryb tygodnia gotowy
+cs	Týdenní režim je připraven
+#Host a nearby game without internet, create a room or play on one device; the mode is already chosen.
+ru	Создайте игру рядом без интернета, комнату или играйте на одном устройстве: режим уже выбран.
+uk	Створіть гру поруч без інтернету, кімнату або грайте на одному пристрої: режим уже вибрано.
+es	Crea una partida cercana sin internet, una sala o juega en un solo dispositivo; el modo ya está elegido.
+pt	Crie um jogo por perto sem internet, uma sala ou jogue num só aparelho; o modo já está escolhido.
+fr	Lancez une partie à proximité sans internet, créez un salon ou jouez sur un seul appareil ; le mode est déjà choisi.
+de	Starte ein Spiel in der Nähe ohne Internet, erstelle einen Raum oder spiele auf einem Gerät; der Modus ist schon ausgewählt.
+it	Ospita una partita vicina senza internet, crea una stanza o gioca su un solo dispositivo; la modalità è già scelta.
+pl	Załóż grę w pobliżu bez internetu, utwórz pokój albo graj na jednym urządzeniu; tryb jest już wybrany.
+cs	Založte hru poblíž bez internetu, vytvořte místnost nebo hrajte na jednom zařízení; režim je už vybraný.

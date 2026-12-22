@@ -277,6 +277,8 @@
       return h;
     });
     if (e.p) addRecent({ g: e.g, n: e.n, p: e.p, m: e.m });
+    // 7.9: challenges-core.js counts games played with friends (mode party or local) from this event.
+    try { if (root.dispatchEvent && typeof CustomEvent === "function") root.dispatchEvent(new CustomEvent("cu-match-finished", { detail: { id: e.i, game: e.g, mode: e.m, result: e.r } })); } catch (_) {}
     return e;
   }
   // The Coach Max log of this match, if the page recorded one (its id is the review's id once reviewed).

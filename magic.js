@@ -503,6 +503,8 @@
     const clean = S.ok && !S.hints && !S.mistakes.length && !run.usedHelp;
     if (S.ok) mark(T.id, clean);
     run.result = { clean };
+    // 7.9 daily challenges (challenges-core.js): a trick performed for Max, and whether it fooled him without help.
+    if (S.ok) try { window.dispatchEvent(new CustomEvent('cu-play-event', { detail: { kind: 'magicTrick', clean, trick: T.id } })); } catch (_) {}
   }
   function resultBox(T) { const box = resultInner(T), o = box.querySelector('.mg-outcome'), h2 = box.querySelector('h2'); if (o && h2) h2.after(o); return box; }
   function resultInner(T) {
