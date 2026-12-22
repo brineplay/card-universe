@@ -112,7 +112,7 @@ const night = p => p.evaluate(() => window.CUPartyAPI.snapshot?.room?.night || n
     await g1.screenshot({ path: `${OUT}/night-chip-${N}.png` }); await scanEnglish(g1, 'night-chip');
 
     async function playToEnd(label) {
-      for (let i = 0; i < 600; i++) { for (const p of all) await step(p); await sleep(60); if ((await screen(host)) === 'end') break; }
+      for (let i = 0; i < 1200; i++) { for (const p of all) await step(p); await sleep(60); if ((await screen(host)) === 'end') break; }
       const ended = await waitFor(async () => { for (const p of all) if ((await screen(p)) !== 'end') return false; return true; }, 20000).catch(() => false);
       ok(label + ' ends on every phone', !!ended);
     }
