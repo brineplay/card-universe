@@ -25,3 +25,11 @@ dialog.nearby-dialog::backdrop{background:#000b}
 @keyframes nearby-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.nearby-spinner{animation-duration:3s}}
 html[data-motion="reduced"] .nearby-spinner{animation-duration:3s}
+.nearby-tips{display:grid;gap:8px;margin-top:4px;text-align:left}
+.nearby-ready{margin:0;padding:10px 12px;border-radius:12px;background:#ffffff10;font-weight:600;line-height:1.45}
+.nearby-ready.ok{background:#2f9a5526;border:1px solid #2f9a5566}
+.nearby-ready.warn{background:#e5a43a22;border:1px solid #e5a43a66}
+.nearby-ready small{display:block;font-weight:400;margin-top:4px;opacity:.9}
+.nearby-how summary{cursor:pointer;font-weight:600;padding:6px 0}
+.nearby-how ul{margin:6px 0 0;padding-left:20px;line-height:1.5}
+.nearby-how li{margin:4px 0}

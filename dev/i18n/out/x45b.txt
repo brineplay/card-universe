@@ -1,0 +1,110 @@
+#Checking this phone…
+ru	Проверяем телефон…
+uk	Перевіряємо телефон…
+es	Comprobando este móvil…
+pt	Verificando este celular…
+fr	Vérification de ce téléphone…
+de	Dieses Handy wird geprüft…
+it	Controllo di questo telefono…
+pl	Sprawdzanie telefonu…
+cs	Kontroluji telefon…
+#No Wi-Fi around? How to play on a trip
+ru	Нет Wi-Fi? Как играть в поездке
+uk	Немає Wi-Fi? Як грати в поїздці
+es	¿Sin wifi? Cómo jugar de viaje
+pt	Sem Wi-Fi? Como jogar em viagem
+fr	Pas de Wi-Fi ? Jouer en voyage
+de	Kein WLAN? So spielt ihr unterwegs
+it	Niente Wi-Fi? Come giocare in viaggio
+pl	Brak Wi-Fi? Jak grać w podróży
+cs	Žádná Wi-Fi? Jak hrát na cestách
+#Best: an Android phone turns on its hotspot. It works with no SIM, no signal and mobile data off. Everyone else joins that hotspot, and the Android phone can play too.
+ru	Лучше всего: Android-телефон включает точку доступа. Она работает без SIM-карты, без сигнала и с выключенными мобильными данными. Остальные подключаются к ней, и сам Android-телефон тоже может играть.
+uk	Найкраще: Android-телефон вмикає точку доступу. Вона працює без SIM-картки, без сигналу й з вимкненими мобільними даними. Інші підключаються до неї, а сам Android-телефон теж може грати.
+es	Lo mejor: un móvil Android activa su punto de acceso. Funciona sin SIM, sin cobertura y con los datos móviles apagados. Los demás se conectan a él, y el Android también puede jugar.
+pt	Melhor opção: um celular Android ativa o roteador. Funciona sem chip, sem sinal e com os dados móveis desligados. Os outros se conectam a ele, e o Android também pode jogar.
+fr	Le mieux : un téléphone Android active son partage de connexion. Ça marche sans SIM, sans réseau et données mobiles coupées. Les autres s’y connectent, et le téléphone Android peut jouer aussi.
+de	Am besten: Ein Android-Handy schaltet seinen Hotspot ein. Das klappt ohne SIM, ohne Empfang und mit ausgeschalteten mobilen Daten. Alle anderen verbinden sich damit, und das Android-Handy kann mitspielen.
+it	La cosa migliore: un telefono Android attiva l'hotspot. Funziona senza SIM, senza segnale e con i dati mobili spenti. Gli altri si collegano, e anche il telefono Android può giocare.
+pl	Najlepiej: telefon z Androidem włącza hotspot. Działa bez karty SIM, bez zasięgu i z wyłączonymi danymi komórkowymi. Pozostali łączą się z nim, a telefon z Androidem też może grać.
+cs	Nejlépe: telefon s Androidem zapne hotspot. Funguje bez SIM, bez signálu i s vypnutými mobilními daty. Ostatní se k němu připojí a telefon s Androidem může hrát taky.
+#An iPhone can only share a hotspot while it has mobile service, so at sea use an Android phone’s hotspot.
+ru	iPhone может раздавать точку доступа только при наличии сотовой связи, поэтому в море используйте точку доступа Android-телефона.
+uk	iPhone може роздавати точку доступу лише за наявності мобільного зв’язку, тож у морі використовуйте точку доступу Android-телефона.
+es	Un iPhone solo comparte punto de acceso si tiene cobertura móvil, así que en el mar usa el de un móvil Android.
+pt	Um iPhone só compartilha o roteador quando tem sinal da operadora, então no mar use o roteador de um Android.
+fr	Un iPhone ne partage sa connexion qu’avec du réseau mobile : en mer, utilisez celle d’un téléphone Android.
+de	Ein iPhone kann nur mit Mobilfunkempfang einen Hotspot teilen, also nutzt auf See den Hotspot eines Android-Handys.
+it	Un iPhone condivide l'hotspot solo con il segnale mobile, quindi in mare usa l'hotspot di un telefono Android.
+pl	iPhone udostępnia hotspot tylko przy zasięgu sieci komórkowej, więc na morzu użyj hotspotu telefonu z Androidem.
+cs	iPhone sdílí hotspot jen se signálem mobilní sítě, takže na moři použijte hotspot telefonu s Androidem.
+#Ship or hotel Wi-Fi: join it without buying internet and try. Some of these networks stop phones from seeing each other; then use a hotspot.
+ru	Wi-Fi на корабле или в отеле: подключитесь без покупки интернета и попробуйте. Некоторые такие сети не дают телефонам видеть друг друга; тогда используйте точку доступа.
+uk	Wi-Fi на кораблі чи в готелі: підключіться без купівлі інтернету й спробуйте. Деякі такі мережі не дають телефонам бачити один одного; тоді використовуйте точку доступу.
+es	Wifi del barco o del hotel: conéctate sin comprar internet y pruébalo. Algunas de estas redes impiden que los móviles se vean; entonces usa un punto de acceso.
+pt	Wi-Fi do navio ou do hotel: conecte-se sem comprar internet e teste. Algumas dessas redes impedem que os celulares se vejam; nesse caso, use um roteador.
+fr	Wi-Fi du bateau ou de l’hôtel : connectez-vous sans acheter internet et essayez. Certains de ces réseaux empêchent les téléphones de se voir ; utilisez alors un partage de connexion.
+de	Schiffs- oder Hotel-WLAN: Verbinde dich, ohne Internet zu kaufen, und probier es aus. Manche dieser Netze lassen Handys einander nicht sehen; dann nutzt einen Hotspot.
+it	Wi-Fi della nave o dell'hotel: collegati senza comprare internet e prova. Alcune di queste reti impediscono ai telefoni di vedersi; allora usa un hotspot.
+pl	Wi-Fi na statku lub w hotelu: połącz się bez kupowania internetu i spróbuj. Niektóre takie sieci nie pozwalają telefonom się widzieć; wtedy użyj hotspotu.
+cs	Wi-Fi na lodi nebo v hotelu: připojte se bez kupování internetu a zkuste to. Některé takové sítě telefonům nedovolí se vidět; pak použijte hotspot.
+#Try it once before the trip: turn off mobile data, start a nearby game and connect every phone.
+ru	Попробуйте один раз до поездки: выключите мобильные данные, создайте игру рядом и подключите все телефоны.
+uk	Спробуйте один раз до поїздки: вимкніть мобільні дані, створіть гру поруч і підключіть усі телефони.
+es	Pruébalo una vez antes del viaje: apaga los datos móviles, crea una partida cercana y conecta todos los móviles.
+pt	Teste uma vez antes da viagem: desligue os dados móveis, crie uma partida por perto e conecte todos os celulares.
+fr	Essayez une fois avant le voyage : coupez les données mobiles, créez une partie à proximité et connectez tous les téléphones.
+de	Probiert es einmal vor der Reise: Mobile Daten aus, Spiel in der Nähe starten und alle Handys verbinden.
+it	Provalo una volta prima del viaggio: spegni i dati mobili, avvia una partita vicina e collega tutti i telefoni.
+pl	Wypróbujcie raz przed podróżą: wyłączcie dane komórkowe, utwórzcie grę w pobliżu i połączcie wszystkie telefony.
+cs	Vyzkoušejte to jednou před cestou: vypněte mobilní data, založte hru poblíž a připojte všechny telefony.
+#Nearby play uses no mobile data and sends nothing over the internet.
+ru	Игра рядом не тратит мобильный трафик и ничего не отправляет в интернет.
+uk	Гра поруч не витрачає мобільний трафік і нічого не надсилає в інтернет.
+es	El juego cercano no usa datos móviles ni envía nada por internet.
+pt	O jogo por perto não usa dados móveis e não envia nada pela internet.
+fr	Le jeu à proximité n’utilise pas de données mobiles et n’envoie rien sur internet.
+de	Spielen in der Nähe verbraucht keine mobilen Daten und sendet nichts ins Internet.
+it	Il gioco vicino non usa dati mobili e non invia nulla su internet.
+pl	Gra w pobliżu nie zużywa danych komórkowych i nic nie wysyła do internetu.
+cs	Hra poblíž nespotřebuje mobilní data a nic neposílá do internetu.
+#✓ This phone is ready to play without internet.
+ru	✓ Этот телефон готов к игре без интернета.
+uk	✓ Цей телефон готовий до гри без інтернету.
+es	✓ Este móvil está listo para jugar sin internet.
+pt	✓ Este celular está pronto para jogar sem internet.
+fr	✓ Ce téléphone est prêt à jouer sans internet.
+de	✓ Dieses Handy ist bereit, ohne Internet zu spielen.
+it	✓ Questo telefono è pronto a giocare senza internet.
+pl	✓ Ten telefon jest gotowy do gry bez internetu.
+cs	✓ Tento telefon je připraven hrát bez internetu.
+#⚠ Not saved for offline yet. Open Card Universe once with internet on this phone, then come back here.
+ru	⚠ Ещё не сохранено для офлайна. Откройте Card Universe один раз с интернетом на этом телефоне и вернитесь сюда.
+uk	⚠ Ще не збережено для офлайну. Відкрийте Card Universe один раз з інтернетом на цьому телефоні й поверніться сюди.
+es	⚠ Aún no está guardado sin conexión. Abre Card Universe una vez con internet en este móvil y vuelve aquí.
+pt	⚠ Ainda não salvo para uso offline. Abra o Card Universe uma vez com internet neste celular e volte aqui.
+fr	⚠ Pas encore enregistré hors ligne. Ouvrez Card Universe une fois avec internet sur ce téléphone, puis revenez ici.
+de	⚠ Noch nicht offline gespeichert. Öffne Card Universe einmal mit Internet auf diesem Handy und komm dann hierher zurück.
+it	⚠ Non ancora salvato offline. Apri Card Universe una volta con internet su questo telefono, poi torna qui.
+pl	⚠ Jeszcze nie zapisano offline. Otwórz Card Universe raz z internetem na tym telefonie i wróć tutaj.
+cs	⚠ Zatím není uloženo pro offline. Otevřete Card Universe jednou s internetem na tomto telefonu a vraťte se sem.
+#On iPhone, also add Card Universe to your Home Screen (Share → Add to Home Screen) and open it from there, so the offline copy is kept.
+ru	На iPhone также добавьте Card Universe на экран «Домой» (Поделиться → На экран «Домой») и открывайте оттуда, чтобы офлайн-копия сохранялась.
+uk	На iPhone також додайте Card Universe на початковий екран (Поширити → На початковий екран) і відкривайте звідти, щоб офлайн-копія зберігалася.
+es	En iPhone, añade también Card Universe a la pantalla de inicio (Compartir → Añadir a pantalla de inicio) y ábrelo desde ahí, para que se conserve la copia sin conexión.
+pt	No iPhone, adicione também o Card Universe à Tela de Início (Compartilhar → Adicionar à Tela de Início) e abra por lá, para manter a cópia offline.
+fr	Sur iPhone, ajoutez aussi Card Universe à l’écran d’accueil (Partager → Sur l’écran d’accueil) et ouvrez-le depuis là pour garder la copie hors ligne.
+de	Auf dem iPhone füge Card Universe außerdem zum Home-Bildschirm hinzu (Teilen → Zum Home-Bildschirm) und öffne es von dort, damit die Offline-Kopie erhalten bleibt.
+it	Su iPhone, aggiungi anche Card Universe alla schermata Home (Condividi → Aggiungi alla schermata Home) e aprilo da lì, così la copia offline resta salvata.
+pl	Na iPhonie dodaj też Card Universe do ekranu początkowego (Udostępnij → Do ekranu początkowego) i otwieraj stamtąd, aby zachować kopię offline.
+cs	Na iPhonu také přidejte Card Universe na plochu (Sdílet → Přidat na plochu) a otevírejte ho odtud, aby se offline kopie zachovala.
+#The phones could not reach each other. Check that both are on the same Wi-Fi or hotspot, then try again. Ship and hotel Wi-Fi often keeps phones apart: then use a phone’s hotspot.
+ru	Телефоны не видят друг друга. Проверьте, что они в одной сети Wi-Fi или на одной точке доступа, и попробуйте снова. Wi-Fi на кораблях и в отелях часто разделяет телефоны: тогда используйте точку доступа телефона.
+uk	Телефони не бачать один одного. Перевірте, що вони в одній мережі Wi-Fi або на одній точці доступу, і спробуйте знову. Wi-Fi на кораблях і в готелях часто розділяє телефони: тоді використовуйте точку доступу телефона.
+es	Los móviles no se encuentran. Comprueba que estén en la misma wifi o punto de acceso y vuelve a intentarlo. La wifi de barcos y hoteles suele separar los móviles: entonces usa el punto de acceso de un móvil.
+pt	Os celulares não se encontraram. Verifique se estão na mesma Wi-Fi ou roteador e tente de novo. A Wi-Fi de navios e hotéis costuma separar os celulares: nesse caso, use o roteador de um celular.
+fr	Les téléphones ne se trouvent pas. Vérifiez qu’ils sont sur le même Wi-Fi ou partage de connexion, puis réessayez. Le Wi-Fi des bateaux et hôtels isole souvent les téléphones : utilisez alors le partage de connexion d’un téléphone.
+de	Die Handys finden sich nicht. Prüfe, ob beide im selben WLAN oder Hotspot sind, und versuche es erneut. Schiffs- und Hotel-WLAN trennt Handys oft voneinander: Dann nutzt den Hotspot eines Handys.
+it	I telefoni non si trovano. Controlla che siano sulla stessa Wi-Fi o hotspot e riprova. La Wi-Fi di navi e hotel spesso separa i telefoni: allora usa l'hotspot di un telefono.
+pl	Telefony nie mogą się połączyć. Sprawdź, czy są w tej samej sieci Wi-Fi lub na tym samym hotspocie, i spróbuj ponownie. Wi-Fi na statkach i w hotelach często rozdziela telefony: wtedy użyj hotspotu telefonu.
+cs	Telefony se nenašly. Zkontrolujte, že jsou na stejné Wi-Fi nebo hotspotu, a zkuste to znovu. Wi-Fi na lodích a v hotelech telefony často odděluje: pak použijte hotspot telefonu.

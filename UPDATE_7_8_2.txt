@@ -1,0 +1,12 @@
+CARD UNIVERSE 7.8.2 — READY FOR TRIPS WITHOUT INTERNET
+
+INSTALL: release on top of 7.8.1. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=782) and the language packs carry the new text (language pack version 782).
+
+NEARBY PLAY ON TRIPS:
+- Play with friends → Nearby · no internet now shows whether your phone is ready to play without internet, and tells you to open the game once with internet if it isn't.
+- On iPhone it reminds you to add Card Universe to your Home Screen, so the offline copy is kept.
+- New tips for trips with no Wi-Fi, such as a cruise: turn on an Android phone's hotspot (it works with no SIM, no signal and mobile data off) and everyone joins it. Ship and hotel Wi-Fi may keep phones apart; then use a hotspot.
+- When phones can't reach each other, the message now explains that ship and hotel Wi-Fi often keeps phones apart.
+
+CHECKED: three phones connected by QR code with every outside address blocked and the pages opened from the offline copy, a match played, a dropped phone rejoined its seat; the offline check shows on a phone that has the game saved.
+
