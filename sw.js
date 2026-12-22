@@ -32,6 +32,7 @@ ASSETS.push('./history.html','./play-hub.js?v=782','./play-hub.css?v=782','./mat
 ASSETS.push('./access.js?v=782','./access.css?v=782','./sound.js?v=782','./ux-kit.js?v=782','./offline.html');
 ASSETS.push('./nearby.js?v=782','./nearby.css?v=782','./qr-scan-lib.js?v=782'); // 7.5 nearby play without internet
 ASSETS.push('./offline-all.js?v=782'); // 7.5.2 keep everything on this device
+ASSETS.push('./career.html','./career-core.js?v=782','./career.js?v=782','./career.css?v=782'); // 7.9 career: the Card Voyage
 ASSETS.push('./custom.html','./custom.js?v=782','./custom.css?v=782','./custom-rules.js?v=782','./custom-party.js?v=782');
 // 7.5.1: the icon and frame sprites are part of every page's look, so they are kept offline from the start (they
 // used to be kept only once seen, and pages showed empty icons offline). The other art (card designs) is kept
@@ -40,7 +41,7 @@ const UI_ART=['./cu-icons.webp','./cu-frames.webp'];
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')||UI_ART.includes(a)); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).
-const OFFLINE_PAGES=['review','magic','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index','custom','history','support','whats-new','championships','friends','replay'];
+const OFFLINE_PAGES=['career','review','magic','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index','custom','history','support','whats-new','championships','friends','replay'];
 // One failing or repeated file must never block an update: cache.addAll() rejects the whole list then (7.1.5 listed
 // locales.js twice), the new version never installs and an offline player keeps getting the old copy. So the list is
 // de-duplicated, and if adding it in one go fails, each file is added on its own and a missing one is skipped.

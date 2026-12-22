@@ -195,6 +195,15 @@ function mergeEconomy(bRaw,lRaw,rRaw){
      const lo=lz.older&&typeof lz.older==='object'?lz.older:{},ro=rz.older&&typeof rz.older==='object'?rz.older:(rz.older={}),lt=String(lo.to||''),rt=String(ro.to||'');
      if(lt>rt)rz.older={...lo};else if(lt===rt&&lt)for(const k of Object.keys(lo))if(k!=='to'&&k!=='runTo')ro[k]=Math.max(mergeNum(ro[k]),mergeNum(lo[k]));
      rz.best=Math.max(mergeNum(rz.best),mergeNum(lz.best))}
+    // 7.9 Career {v:1, won:{stage:[seconds, stars]}} (career-core.js): a stage won on either device stays won, with the
+    // earlier time and the higher stars. A stage first won on both devices since the last sync paid its coins twice:
+    // this device's copy is taken back (boss items are owned once anyway).
+    {const lc=l.career,bc=b.career&&b.career.v===1&&b.career.won&&typeof b.career.won==='object'?b.career.won:{};
+     if(lc&&typeof lc==='object'&&lc.v===1&&lc.won&&typeof lc.won==='object'&&!Array.isArray(lc.won)){
+      const rc=m.career&&m.career.v===1&&m.career.won&&typeof m.career.won==='object'&&!Array.isArray(m.career.won)?m.career:(m.career={v:1,won:{}}),ok=x=>Array.isArray(x)&&Number.isSafeInteger(x[0]);
+      for(const [id,x] of Object.entries(lc.won)){if(!/^[1-9]-[123b]$/.test(id)||!ok(x))continue;const y=rc.won[id];
+       if(ok(y)){if(!ok(bc[id])){const n=window.CUCareer?.coinsFor?.(id);if(Number.isSafeInteger(n)&&n>0)m.coins=Math.max(0,m.coins-n)}rc.won[id]=[Math.min(x[0],y[0]),Math.max(Number(x[1])||1,Number(y[1])||1)]}
+       else rc.won[id]=[x[0],Number(x[1])||1]}}}
     // 7.0 Season pass: merged season by season in mergePass (below).
     const mp=mergePass(b.pass,l.pass,m.pass);if(mp)m.pass=mp;
  return JSON.stringify(m);
@@ -415,7 +424,7 @@ async function connectUser(u){
 // the device at once instead, see claimOffline; entries an older version queued are still claimed here). The claim then runs
 // exactly like one made online, on top of the cloud copy and with the server's clock, so going offline can't pay
 // a reward twice or early. Poker chips are never queued: they belong to a table that is open now.
-const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle']);
+const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle','career']);
 const QUEUED_MSG='No internet. This reward is claimed for you as soon as you’re back online.';
 function rewardQueue(){const a=readJSON(REWARD_QUEUE,[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.uid==='string'&&x.op&&QUEUE_TYPES.has(x.op.type)):[]}
 function queueReward(op,uid){
