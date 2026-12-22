@@ -10,3 +10,15 @@
 .cu-pass-card{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;gap:12px;min-height:96px;color:#fff;border-color:color-mix(in srgb,var(--pc-acc,#e3c98b) 60%,transparent);background:var(--pc-bg,#0a1830)}.cu-pass-card-art{position:absolute;inset:0;z-index:-2}.cu-pass-card-art svg{width:100%;height:100%}.cu-pass-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#000c,#0007 60%,#0002)}.cu-pass-card-body{flex:1;min-width:0;display:grid;gap:3px}.cu-pass-card-body small{font-size:10.5px;font-weight:850;letter-spacing:1.3px;text-transform:uppercase;color:var(--pc-acc,#e3c98b)}.cu-pass-card-body strong{font-size:20px;line-height:1.1}.cu-pass-card-body span{font-size:13px;color:#e8edf3}.cu-pass-card-body b{color:var(--pc-acc,#e3c98b)}.cu-pass-card .quest-track{display:block;margin:5px 0 0;max-width:340px}.cu-pass-card .quest-track>i{display:block}.cu-pass-card-go{font-size:24px;font-weight:800;color:var(--pc-acc,#e3c98b)}
 .club-earn{display:flex;align-items:center;min-height:40px;margin:4px 0 0;color:#f4d69a;font-weight:750;text-decoration:none}.club-earn[hidden]{display:none}
 .club-more-shops{display:flex;flex-wrap:wrap;gap:8px}.club-more-shops .club-btn{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+
+/* 7.7.2 saved avatars */
+.avatar-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 8px}
+.avatar-slot{border:1px solid #56715e;border-radius:12px;background:#172d23;color:#f5f0df;padding:7px 5px;display:flex;flex-direction:column;align-items:center;gap:3px;min-width:0;font:inherit;cursor:pointer}
+.avatar-slot svg{width:52px;height:52px;border-radius:50%}
+.avatar-slot small{font-size:12px;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.avatar-slot small:empty{display:none}
+.avatar-slot.on{border-color:#f6d990;box-shadow:0 0 0 1px #b69a59,0 0 18px #d5ae5533;background:#3f4830}
+.avatar-slot-add{width:52px;height:52px;border-radius:50%;border:2px dashed #6f8b76;display:grid;place-items:center;font-size:26px;color:#cfe0c8}
+.avatar-slot-name{display:flex;align-items:center;gap:8px;margin:0 0 10px;text-align:left}
+.avatar-slot-name span{font-size:13px;color:#b9c4bb}
+.avatar-slot-name input{flex:1;min-width:0;border:1px solid #587461;background:#13251d;color:#f8edcf;border-radius:10px;padding:9px 11px;font:inherit}
