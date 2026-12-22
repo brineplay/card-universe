@@ -1,0 +1,630 @@
+#Winter Festival
+ru	Зимний фестиваль
+uk	Зимовий фестиваль
+es	Festival de Invierno
+pt	Festival de Inverno
+fr	Festival d'hiver
+de	Winterfest
+it	Festival d'inverno
+pl	Zimowy festiwal
+cs	Zimní festival
+#Winter Festival 2026
+ru	Зимний фестиваль 2026
+uk	Зимовий фестиваль 2026
+es	Festival de Invierno 2026
+pt	Festival de Inverno 2026
+fr	Festival d'hiver 2026
+de	Winterfest 2026
+it	Festival d'inverno 2026
+pl	Zimowy festiwal 2026
+cs	Zimní festival 2026
+#Candy Cane
+ru	Леденец
+uk	Льодяник
+es	Bastón de caramelo
+pt	Bengala de doce
+fr	Sucre d'orge
+de	Zuckerstange
+it	Bastoncino di zucchero
+pl	Laska cukrowa
+cs	Cukrová hůlka
+#Starlit Tree
+ru	Звёздная ёлка
+uk	Зоряна ялинка
+es	Árbol estrellado
+pt	Árvore estrelada
+fr	Sapin étoilé
+de	Sternenbaum
+it	Albero stellato
+pl	Gwiaździsta choinka
+cs	Hvězdný stromek
+#Snowy Pine
+ru	Снежная хвоя
+uk	Засніжена хвоя
+es	Pino nevado
+pt	Pinheiro nevado
+fr	Pin enneigé
+de	Verschneite Kiefer
+it	Pino innevato
+pl	Ośnieżona sosna
+cs	Zasněžená borovice
+#Fireside Tartan
+ru	Тартан у камина
+uk	Тартан біля каміна
+es	Tartán junto al fuego
+pt	Xadrez da lareira
+fr	Tartan au coin du feu
+de	Kaminfeuer-Tartan
+it	Tartan accanto al camino
+pl	Krata przy kominku
+cs	Tartan u krbu
+#Santa hat
+ru	Шапка Санты
+uk	Шапка Санти
+es	Gorro de Papá Noel
+pt	Gorro de Papai Noel
+fr	Bonnet de père Noël
+de	Weihnachtsmütze
+it	Cappello di Babbo Natale
+pl	Czapka Mikołaja
+cs	Santova čepice
+#Reindeer antlers
+ru	Оленьи рога
+uk	Оленячі роги
+es	Cuernos de reno
+pt	Chifres de rena
+fr	Bois de renne
+de	Rentiergeweih
+it	Corna di renna
+pl	Rogi renifera
+cs	Sobí parohy
+#Holly Wreath
+ru	Венок из остролиста
+uk	Вінок з падубу
+es	Corona de acebo
+pt	Guirlanda de azevinho
+fr	Couronne de houx
+de	Stechpalmenkranz
+it	Ghirlanda di agrifoglio
+pl	Wieniec z ostrokrzewu
+cs	Cesmínový věnec
+#Silent Night
+ru	Тихая ночь
+uk	Тиха ніч
+es	Noche de paz
+pt	Noite feliz
+fr	Douce nuit
+de	Stille Nacht
+it	Notte silenziosa
+pl	Cicha noc
+cs	Tichá noc
+#Santa's Helper
+ru	Помощник Санты
+uk	Помічник Санти
+es	Ayudante de Papá Noel
+pt	Ajudante do Papai Noel
+fr	Lutin du père Noël
+de	Weihnachtswichtel
+it	Aiutante di Babbo Natale
+pl	Pomocnik Mikołaja
+cs	Santův pomocník
+#Snow Champion
+ru	Снежный чемпион
+uk	Сніжний чемпіон
+es	Campeón de la nieve
+pt	Campeão da neve
+fr	Champion des neiges
+de	Schneechampion
+it	Campione della neve
+pl	Śnieżny mistrz
+cs	Sněhový šampion
+#Hello 2027
+ru	Привет, 2027
+uk	Привіт, 2027
+es	Hola, 2027
+pt	Olá, 2027
+fr	Bonjour 2027
+de	Hallo 2027
+it	Ciao 2027
+pl	Witaj, 2027
+cs	Ahoj, 2027
+#A Winter Festival reward is ready!
+ru	Награда Зимнего фестиваля готова!
+uk	Нагорода Зимового фестивалю готова!
+es	¡Hay una recompensa del Festival de Invierno lista!
+pt	Uma recompensa do Festival de Inverno está pronta!
+fr	Une récompense du Festival d'hiver est prête !
+de	Eine Winterfest-Belohnung ist bereit!
+it	Una ricompensa del Festival d'inverno è pronta!
+pl	Nagroda Zimowego festiwalu jest gotowa!
+cs	Odměna Zimního festivalu je připravená!
+#Winter Festival snowflakes
+ru	Снежинки Зимнего фестиваля
+uk	Сніжинки Зимового фестивалю
+es	Copos del Festival de Invierno
+pt	Flocos do Festival de Inverno
+fr	Flocons du Festival d'hiver
+de	Winterfest-Schneeflocken
+it	Fiocchi del Festival d'inverno
+pl	Płatki Zimowego festiwalu
+cs	Vločky Zimního festivalu
+#Christmas is tomorrow!
+ru	Рождество уже завтра!
+uk	Різдво вже завтра!
+es	¡Mañana es Navidad!
+pt	Amanhã é Natal!
+fr	C'est Noël demain !
+de	Morgen ist Weihnachten!
+it	Domani è Natale!
+pl	Jutro Boże Narodzenie!
+cs	Zítra jsou Vánoce!
+#{0} days to Christmas
+ru	До Рождества: {0} дн.
+uk	До Різдва: {0} дн.
+es	Faltan {0} días para Navidad
+pt	Faltam {0} dias para o Natal
+fr	Noël dans {0} jours
+de	Noch {0} Tage bis Weihnachten
+it	Mancano {0} giorni a Natale
+pl	Do świąt: {0} dni
+cs	Do Vánoc zbývá {0} dní
+#Merry Christmas!
+ru	С Рождеством!
+uk	З Різдвом!
+es	¡Feliz Navidad!
+pt	Feliz Natal!
+fr	Joyeux Noël !
+de	Frohe Weihnachten!
+it	Buon Natale!
+pl	Wesołych Świąt!
+cs	Veselé Vánoce!
+#New Year is tomorrow!
+ru	Новый год уже завтра!
+uk	Новий рік уже завтра!
+es	¡Mañana es Año Nuevo!
+pt	Amanhã é Ano Novo!
+fr	C'est le Nouvel An demain !
+de	Morgen ist Neujahr!
+it	Domani è Capodanno!
+pl	Jutro Nowy Rok!
+cs	Zítra je Nový rok!
+#{0} days to New Year
+ru	До Нового года: {0} дн.
+uk	До Нового року: {0} дн.
+es	Faltan {0} días para Año Nuevo
+pt	Faltam {0} dias para o Ano Novo
+fr	Nouvel An dans {0} jours
+de	Noch {0} Tage bis Neujahr
+it	Mancano {0} giorni a Capodanno
+pl	Do Nowego Roku: {0} dni
+cs	Do Nového roku zbývá {0} dní
+#Happy New Year!
+ru	С Новым годом!
+uk	З Новим роком!
+es	¡Feliz Año Nuevo!
+pt	Feliz Ano Novo!
+fr	Bonne année !
+de	Frohes neues Jahr!
+it	Buon anno!
+pl	Szczęśliwego Nowego Roku!
+cs	Šťastný nový rok!
+#Open missed gifts until 7 January
+ru	Пропущенные подарки — до 7 января
+uk	Пропущені подарунки — до 7 січня
+es	Abre los regalos que te perdiste hasta el 7 de enero
+pt	Abra os presentes perdidos até 7 de janeiro
+fr	Ouvre les cadeaux manqués jusqu'au 7 janvier
+de	Verpasste Geschenke bis 7. Januar öffnen
+it	Apri i regali persi fino al 7 gennaio
+pl	Pominięte prezenty otworzysz do 7 stycznia
+cs	Zmeškané dárky otevřeš do 7. ledna
+#Today's gift is waiting
+ru	Сегодняшний подарок ждёт
+uk	Сьогоднішній подарунок чекає
+es	Te espera el regalo de hoy
+pt	O presente de hoje está esperando
+fr	Le cadeau du jour t'attend
+de	Das heutige Geschenk wartet
+it	Il regalo di oggi ti aspetta
+pl	Dzisiejszy prezent czeka
+cs	Dnešní dárek čeká
+#A gift is waiting for you
+ru	Вас ждёт подарок
+uk	На вас чекає подарунок
+es	Te espera un regalo
+pt	Um presente está esperando por você
+fr	Un cadeau t'attend
+de	Ein Geschenk wartet auf dich
+it	Un regalo ti aspetta
+pl	Czeka na ciebie prezent
+cs	Čeká na tebe dárek
+#You've opened today's gift
+ru	Сегодняшний подарок открыт
+uk	Сьогоднішній подарунок відкрито
+es	Ya abriste el regalo de hoy
+pt	Você já abriu o presente de hoje
+fr	Tu as ouvert le cadeau du jour
+de	Du hast das heutige Geschenk geöffnet
+it	Hai aperto il regalo di oggi
+pl	Dzisiejszy prezent otwarty
+cs	Dnešní dárek je otevřený
+#Play to collect snowflakes
+ru	Играйте и собирайте снежинки
+uk	Грайте й збирайте сніжинки
+es	Juega para reunir copos de nieve
+pt	Jogue para juntar flocos de neve
+fr	Joue pour récolter des flocons
+de	Spiele und sammle Schneeflocken
+it	Gioca per raccogliere fiocchi di neve
+pl	Graj i zbieraj płatki śniegu
+cs	Hraj a sbírej sněhové vločky
+#Works without internet
+ru	Работает без интернета
+uk	Працює без інтернету
+es	Funciona sin internet
+pt	Funciona sem internet
+fr	Fonctionne sans internet
+de	Funktioniert ohne Internet
+it	Funziona senza internet
+pl	Działa bez internetu
+cs	Funguje bez internetu
+#The Winter Festival has ended
+ru	Зимний фестиваль закончился
+uk	Зимовий фестиваль завершився
+es	El Festival de Invierno ha terminado
+pt	O Festival de Inverno terminou
+fr	Le Festival d'hiver est terminé
+de	Das Winterfest ist vorbei
+it	Il Festival d'inverno è finito
+pl	Zimowy festiwal się zakończył
+cs	Zimní festival skončil
+#The Winter Festival starts on 22 December
+ru	Зимний фестиваль начнётся 22 декабря
+uk	Зимовий фестиваль почнеться 22 грудня
+es	El Festival de Invierno empieza el 22 de diciembre
+pt	O Festival de Inverno começa em 22 de dezembro
+fr	Le Festival d'hiver commence le 22 décembre
+de	Das Winterfest beginnt am 22. Dezember
+it	Il Festival d'inverno inizia il 22 dicembre
+pl	Zimowy festiwal zacznie się 22 grudnia
+cs	Zimní festival začíná 22. prosince
+#Thanks for playing! Every item you collected is yours to keep.
+ru	Спасибо за игру! Все собранные предметы остаются у вас.
+uk	Дякуємо за гру! Усі зібрані предмети залишаються у вас.
+es	¡Gracias por jugar! Todos los objetos que reuniste son tuyos para siempre.
+pt	Obrigado por jogar! Todos os itens que você juntou são seus.
+fr	Merci d'avoir joué ! Tous les objets récoltés sont à toi pour toujours.
+de	Danke fürs Spielen! Alle gesammelten Gegenstände gehören dir.
+it	Grazie per aver giocato! Tutti gli oggetti raccolti restano tuoi.
+pl	Dzięki za grę! Wszystkie zebrane przedmioty zostają z tobą.
+cs	Díky za hraní! Všechny získané předměty ti zůstanou.
+#Opened
+ru	Открыт
+uk	Відкрито
+es	Abierto
+pt	Aberto
+fr	Ouvert
+de	Geöffnet
+it	Aperto
+pl	Otwarte
+cs	Otevřeno
+#Open now
+ru	Открыть
+uk	Відкрити
+es	Abrir ya
+pt	Abrir agora
+fr	Ouvrir
+de	Jetzt öffnen
+it	Apri ora
+pl	Otwórz
+cs	Otevřít
+#Missed · open now
+ru	Пропущен · открыть
+uk	Пропущено · відкрити
+es	Perdido · abrir ya
+pt	Perdido · abrir agora
+fr	Manqué · ouvrir
+de	Verpasst · jetzt öffnen
+it	Perso · apri ora
+pl	Pominięte · otwórz
+cs	Zmeškáno · otevřít
+#Missed
+ru	Пропущен
+uk	Пропущено
+es	Perdido
+pt	Perdido
+fr	Manqué
+de	Verpasst
+it	Perso
+pl	Pominięte
+cs	Zmeškáno
+#open now
+ru	открыть
+uk	відкрити
+es	abrir ya
+pt	abrir agora
+fr	ouvrir
+de	jetzt öffnen
+it	apri ora
+pl	otwórz
+cs	otevřít
+#{0} more
+ru	ещё {0}
+uk	ще {0}
+es	faltan {0}
+pt	faltam {0}
+fr	encore {0}
+de	noch {0}
+it	ne mancano {0}
+pl	jeszcze {0}
+cs	ještě {0}
+#until 7 January
+ru	до 7 января
+uk	до 7 січня
+es	hasta el 7 de enero
+pt	até 7 de janeiro
+fr	jusqu'au 7 janvier
+de	bis 7. Januar
+it	fino al 7 gennaio
+pl	do 7 stycznia
+cs	do 7. ledna
+#Open a gift every day until New Year, play any game to collect snowflakes and dress up for the holidays. Everything works without internet, also in nearby play.
+ru	Открывайте подарок каждый день до Нового года, играйте в любые игры, чтобы собирать снежинки, и наряжайтесь к празднику. Всё работает без интернета, и в игре рядом тоже.
+uk	Відкривайте подарунок щодня до Нового року, грайте в будь-які ігри, щоб збирати сніжинки, і вбирайтеся до свята. Усе працює без інтернету, і в грі поруч теж.
+es	Abre un regalo cada día hasta Año Nuevo, juega a cualquier juego para reunir copos de nieve y vístete para las fiestas. Todo funciona sin internet, también en el juego cercano.
+pt	Abra um presente todo dia até o Ano Novo, jogue qualquer jogo para juntar flocos de neve e se vista para as festas. Tudo funciona sem internet, também no jogo por perto.
+fr	Ouvre un cadeau chaque jour jusqu'au Nouvel An, joue à n'importe quel jeu pour récolter des flocons et habille-toi pour les fêtes. Tout fonctionne sans internet, même en jeu à proximité.
+de	Öffne bis Neujahr jeden Tag ein Geschenk, sammle in jedem Spiel Schneeflocken und mach dich festlich. Alles funktioniert ohne Internet, auch beim Spielen in der Nähe.
+it	Apri un regalo ogni giorno fino a Capodanno, gioca a qualsiasi gioco per raccogliere fiocchi di neve e vestiti a festa. Tutto funziona senza internet, anche nel gioco vicino.
+pl	Otwieraj prezent codziennie aż do Nowego Roku, graj w dowolne gry, by zbierać płatki śniegu, i przebierz się na święta. Wszystko działa bez internetu, także w grze w pobliżu.
+cs	Otevírej každý den dárek až do Nového roku, hraj jakoukoli hru a sbírej vločky a obleč se do svátečního. Vše funguje bez internetu, i při hře poblíž.
+#Wear my holiday look
+ru	Надеть праздничный образ
+uk	Вдягнути святковий образ
+es	Ponerme el look festivo
+pt	Usar meu visual de festas
+fr	Porter ma tenue de fête
+de	Festlichen Look anziehen
+it	Indossa il look delle feste
+pl	Załóż świąteczny wygląd
+cs	Obléct sváteční vzhled
+#Gift calendar
+ru	Календарь подарков
+uk	Календар подарунків
+es	Calendario de regalos
+pt	Calendário de presentes
+fr	Calendrier des cadeaux
+de	Geschenkkalender
+it	Calendario dei regali
+pl	Kalendarz prezentów
+cs	Dárkový kalendář
+#A new door opens every day. Missed doors stay open until 7 January.
+ru	Каждый день открывается новая дверца. Пропущенные можно открыть до 7 января.
+uk	Щодня відкривається нова дверцята. Пропущені можна відкрити до 7 січня.
+es	Cada día se abre una nueva puerta. Las que te pierdas siguen abiertas hasta el 7 de enero.
+pt	Uma nova porta abre todo dia. As perdidas ficam abertas até 7 de janeiro.
+fr	Une nouvelle case s'ouvre chaque jour. Les cases manquées restent ouvertes jusqu'au 7 janvier.
+de	Jeden Tag öffnet sich ein neues Türchen. Verpasste Türchen bleiben bis 7. Januar offen.
+it	Ogni giorno si apre una nuova casella. Quelle perse restano aperte fino al 7 gennaio.
+pl	Codziennie otwiera się nowe okienko. Pominięte zostają otwarte do 7 stycznia.
+cs	Každý den se otevře nové okénko. Zmeškaná zůstanou otevřená do 7. ledna.
+#Snowflake track
+ru	Снежная дорожка
+uk	Сніжна доріжка
+es	Camino de copos
+pt	Trilha de flocos
+fr	Piste des flocons
+de	Schneeflockenpfad
+it	Percorso dei fiocchi
+pl	Śnieżna ścieżka
+cs	Vločková cesta
+#Every finished match gives 5 snowflakes and a win 3 more, in any game: solo, against bots, in Party or nearby without internet. Opening a gift gives 10.
+ru	Каждая сыгранная партия даёт 5 снежинок, а победа ещё 3, в любой игре: одному, с ботами, в Party или рядом без интернета. Открытый подарок даёт 10.
+uk	Кожна зіграна партія дає 5 сніжинок, а перемога ще 3, у будь-якій грі: самому, з ботами, у Party або поруч без інтернету. Відкритий подарунок дає 10.
+es	Cada partida terminada da 5 copos y una victoria 3 más, en cualquier juego: solo, contra bots, en Party o cerca sin internet. Abrir un regalo da 10.
+pt	Cada partida terminada dá 5 flocos e uma vitória mais 3, em qualquer jogo: sozinho, contra bots, na Party ou por perto sem internet. Abrir um presente dá 10.
+fr	Chaque partie terminée donne 5 flocons et une victoire 3 de plus, dans n'importe quel jeu : en solo, contre les bots, en Party ou à proximité sans internet. Ouvrir un cadeau en donne 10.
+de	Jede beendete Partie bringt 5 Schneeflocken und ein Sieg 3 mehr, in jedem Spiel: allein, gegen Bots, in der Party oder in der Nähe ohne Internet. Ein geöffnetes Geschenk bringt 10.
+it	Ogni partita finita dà 5 fiocchi e una vittoria altri 3, in qualsiasi gioco: da solo, contro i bot, in Party o vicino senza internet. Aprire un regalo ne dà 10.
+pl	Każda skończona partia daje 5 płatków, a wygrana jeszcze 3, w każdej grze: solo, z botami, w Party lub w pobliżu bez internetu. Otwarcie prezentu daje 10.
+cs	Každá dohraná partie dá 5 vloček a výhra ještě 3, v jakékoli hře: sám, proti botům, v Party nebo poblíž bez internetu. Otevřený dárek dá 10.
+#Next reward at {0}
+ru	Следующая награда: {0}
+uk	Наступна нагорода: {0}
+es	Siguiente recompensa con {0}
+pt	Próxima recompensa com {0}
+fr	Prochaine récompense à {0}
+de	Nächste Belohnung bei {0}
+it	Prossima ricompensa a {0}
+pl	Następna nagroda przy {0}
+cs	Další odměna při {0}
+#Track complete!
+ru	Дорожка пройдена!
+uk	Доріжку пройдено!
+es	¡Camino completado!
+pt	Trilha completa!
+fr	Piste terminée !
+de	Pfad geschafft!
+it	Percorso completato!
+pl	Ścieżka ukończona!
+cs	Cesta dokončena!
+#From matches today: {0} of {1}
+ru	Из партий сегодня: {0} из {1}
+uk	З партій сьогодні: {0} з {1}
+es	De partidas hoy: {0} de {1}
+pt	De partidas hoje: {0} de {1}
+fr	Des parties aujourd'hui : {0} sur {1}
+de	Aus Partien heute: {0} von {1}
+it	Dalle partite oggi: {0} di {1}
+pl	Z partii dzisiaj: {0} z {1}
+cs	Z partií dnes: {0} z {1}
+#Falling snow on Home
+ru	Падающий снег на главной
+uk	Сніг на головній
+es	Nieve cayendo en Inicio
+pt	Neve caindo no Início
+fr	Neige qui tombe sur l'accueil
+de	Schneefall auf der Startseite
+it	Neve che cade nella Home
+pl	Padający śnieg na stronie głównej
+cs	Padající sníh na úvodní stránce
+#Without internet, gifts are saved on this device and reach your account the next time you are online.
+ru	Без интернета подарки сохраняются на этом устройстве и попадут в аккаунт, когда появится интернет.
+uk	Без інтернету подарунки зберігаються на цьому пристрої й потраплять в акаунт, коли з'явиться інтернет.
+es	Sin internet, los regalos se guardan en este dispositivo y llegan a tu cuenta la próxima vez que te conectes.
+pt	Sem internet, os presentes ficam salvos neste aparelho e chegam à sua conta na próxima vez que você estiver online.
+fr	Sans internet, les cadeaux sont enregistrés sur cet appareil et rejoignent ton compte à ta prochaine connexion.
+de	Ohne Internet werden Geschenke auf diesem Gerät gespeichert und kommen beim nächsten Mal online in dein Konto.
+it	Senza internet, i regali vengono salvati su questo dispositivo e arrivano al tuo account la prossima volta che sei online.
+pl	Bez internetu prezenty zapisują się na tym urządzeniu i trafią na konto, gdy znów będziesz online.
+cs	Bez internetu se dárky uloží v tomto zařízení a do účtu se dostanou, až budeš znovu online.
+#Your holiday look is on. Merry Christmas!
+ru	Праздничный образ надет. С Рождеством!
+uk	Святковий образ вдягнено. З Різдвом!
+es	Ya llevas el look festivo. ¡Feliz Navidad!
+pt	Seu visual de festas está ativo. Feliz Natal!
+fr	Ta tenue de fête est en place. Joyeux Noël !
+de	Dein festlicher Look ist an. Frohe Weihnachten!
+it	Il look delle feste è attivo. Buon Natale!
+pl	Świąteczny wygląd założony. Wesołych Świąt!
+cs	Sváteční vzhled je oblečený. Veselé Vánoce!
+#Open your first gift to get a holiday look.
+ru	Откройте первый подарок, чтобы получить праздничный образ.
+uk	Відкрийте перший подарунок, щоб отримати святковий образ.
+es	Abre tu primer regalo para conseguir un look festivo.
+pt	Abra seu primeiro presente para ganhar um visual de festas.
+fr	Ouvre ton premier cadeau pour obtenir une tenue de fête.
+de	Öffne dein erstes Geschenk, um einen festlichen Look zu bekommen.
+it	Apri il tuo primo regalo per avere un look delle feste.
+pl	Otwórz pierwszy prezent, by dostać świąteczny wygląd.
+cs	Otevři první dárek a získej sváteční vzhled.
+#Gift calendar · {0}
+ru	Календарь · {0}
+uk	Календар · {0}
+es	Calendario de regalos · {0}
+pt	Calendário de presentes · {0}
+fr	Calendrier des cadeaux · {0}
+de	Geschenkkalender · {0}
+it	Calendario dei regali · {0}
+pl	Kalendarz prezentów · {0}
+cs	Dárkový kalendář · {0}
+#Snowflake track · {0} ❄
+ru	Снежная дорожка · {0} ❄
+uk	Сніжна доріжка · {0} ❄
+es	Camino de copos · {0} ❄
+pt	Trilha de flocos · {0} ❄
+fr	Piste des flocons · {0} ❄
+de	Schneeflockenpfad · {0} ❄
+it	Percorso dei fiocchi · {0} ❄
+pl	Śnieżna ścieżka · {0} ❄
+cs	Vločková cesta · {0} ❄
+#Wearing
+ru	Надето
+uk	Вдягнено
+es	Puesto
+pt	Em uso
+fr	Porté
+de	Angezogen
+it	Indossato
+pl	Założone
+cs	Nasazeno
+#Wear
+ru	Надеть
+uk	Вдягнути
+es	Ponerse
+pt	Usar
+fr	Porter
+de	Anziehen
+it	Indossa
+pl	Załóż
+cs	Nasadit
+#Holiday collection
+ru	Праздничная коллекция
+uk	Святкова колекція
+es	Colección festiva
+pt	Coleção de festas
+fr	Collection des fêtes
+de	Festtagskollektion
+it	Collezione delle feste
+pl	Kolekcja świąteczna
+cs	Sváteční kolekce
+#Only from the Winter Festival, never in the shop. You keep them forever.
+ru	Только с Зимнего фестиваля, в магазине их нет. Остаются у вас навсегда.
+uk	Лише із Зимового фестивалю, у магазині їх немає. Залишаються у вас назавжди.
+es	Solo del Festival de Invierno, nunca en la tienda. Son tuyos para siempre.
+pt	Só no Festival de Inverno, nunca na loja. São seus para sempre.
+fr	Uniquement pendant le Festival d'hiver, jamais en boutique. Ils restent à toi pour toujours.
+de	Nur vom Winterfest, nie im Shop. Sie gehören dir für immer.
+it	Solo dal Festival d'inverno, mai nel negozio. Restano tuoi per sempre.
+pl	Tylko z Zimowego festiwalu, nigdy w sklepie. Zostają z tobą na zawsze.
+cs	Jen ze Zimního festivalu, nikdy v obchodě. Zůstanou ti navždy.
+#{0} is on.
+ru	{0}: надето.
+uk	{0}: вдягнено.
+es	Te pusiste: {0}.
+pt	Em uso: {0}.
+fr	{0} : porté.
+de	{0} ist angezogen.
+it	{0}: indossato.
+pl	{0}: założone.
+cs	{0}: nasazeno.
+#Saved on this device. It goes to your account when you are back online.
+ru	Сохранено на устройстве. Попадёт в аккаунт, когда появится интернет.
+uk	Збережено на пристрої. Потрапить в акаунт, коли з'явиться інтернет.
+es	Guardado en este dispositivo. Llegará a tu cuenta cuando vuelvas a tener conexión.
+pt	Salvo neste aparelho. Vai para sua conta quando você voltar a ficar online.
+fr	Enregistré sur cet appareil. Il rejoindra ton compte quand tu seras de nouveau en ligne.
+de	Auf diesem Gerät gespeichert. Es kommt in dein Konto, sobald du wieder online bist.
+it	Salvato su questo dispositivo. Arriverà al tuo account quando tornerai online.
+pl	Zapisano na tym urządzeniu. Trafi na konto, gdy znów będziesz online.
+cs	Uloženo v tomto zařízení. Do účtu se dostane, až budeš zase online.
+#Could not open the gift. Try again.
+ru	Не удалось открыть подарок. Попробуйте ещё раз.
+uk	Не вдалося відкрити подарунок. Спробуйте ще раз.
+es	No se pudo abrir el regalo. Inténtalo de nuevo.
+pt	Não foi possível abrir o presente. Tente de novo.
+fr	Impossible d'ouvrir le cadeau. Réessaie.
+de	Das Geschenk konnte nicht geöffnet werden. Versuch es noch einmal.
+it	Impossibile aprire il regalo. Riprova.
+pl	Nie udało się otworzyć prezentu. Spróbuj ponownie.
+cs	Dárek se nepodařilo otevřít. Zkus to znovu.
+#Your gift for {0}
+ru	Ваш подарок на {0}
+uk	Ваш подарунок на {0}
+es	Tu regalo del {0}
+pt	Seu presente de {0}
+fr	Ton cadeau du {0}
+de	Dein Geschenk für den {0}
+it	Il tuo regalo del {0}
+pl	Twój prezent na {0}
+cs	Tvůj dárek na {0}
+#Snowflake reward
+ru	Награда за снежинки
+uk	Нагорода за сніжинки
+es	Recompensa de copos
+pt	Recompensa de flocos
+fr	Récompense flocons
+de	Schneeflocken-Belohnung
+it	Ricompensa dei fiocchi
+pl	Nagroda za płatki
+cs	Odměna za vločky
+#Loading the Winter Festival…
+ru	Загружаем Зимний фестиваль…
+uk	Завантажуємо Зимовий фестиваль…
+es	Cargando el Festival de Invierno…
+pt	Carregando o Festival de Inverno…
+fr	Chargement du Festival d'hiver…
+de	Winterfest wird geladen…
+it	Caricamento del Festival d'inverno…
+pl	Wczytywanie Zimowego festiwalu…
+cs	Načítání Zimního festivalu…
+#Wear it now
+ru	Надеть сейчас
+uk	Вдягнути зараз
+es	Ponérmelo ya
+pt	Usar agora
+fr	Le porter
+de	Jetzt anziehen
+it	Indossalo ora
+pl	Załóż teraz
+cs	Nasadit hned

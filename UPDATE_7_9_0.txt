@@ -1,0 +1,17 @@
+CARD UNIVERSE 7.9.0 — WINTER FESTIVAL
+
+INSTALL: release on top of 7.8.2. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. Asset versions are bumped (?v=790) and the language packs carry the new text (language pack version 790). New files: holiday.html, holiday.js and holiday.css (kept on the device for playing without internet).
+
+NEW:
+- The Winter Festival, from 22 December to 7 January: open it from the festival card on Home or from Menu → Winter Festival.
+- Gift calendar: a new gift every day until New Year. A Santa hat for your avatar on 22 December, the Candy Cane card back on Christmas Eve, the Snowy Pine table and 500 coins on Christmas Day, a Holly Wreath frame, the Silent Night banner, the "Santa's Helper" title, coins on the other days and 1,000 coins with the "Hello 2027" title on New Year's Day.
+- Missed a day? Every gift you missed can still be opened until 7 January.
+- Snowflakes: every finished match gives 5 snowflakes and a win 3 more, in any game: alone, against bots, in Party and in nearby play without internet (up to 80 a day from matches). Opening a gift gives 10.
+- The snowflake track: reindeer antlers at 20 snowflakes, 300 coins at 50, the Fireside Tartan table at 90, the Starlit Tree card back at 140, and the "Snow Champion" title with 500 coins at 200.
+- The holiday items are limited: they come only from the festival, are never sold in the shop and are yours to keep. "Wear my holiday look" puts them all on with one tap.
+- Friends see your Santa hat or antlers at the table, also in nearby play.
+- Falling snow on Home during the festival (switch it off on the festival page; it never shows if your device asks for reduced motion), and a small "+8 ❄" note after each match.
+- Everything works without internet: the dates come from your phone, gifts are saved on the device and reach your account the next time you are online.
+- All new text is in the app's 10 languages.
+
+CHECKED: dev/holiday-check.cjs (34 checks): the calendar day by day from 22 December to 8 January with a fixed clock, refused claims (future, twice, unknown, after the festival), snowflakes per match and the daily limit, the track, exclusive items, the cloud merge of two devices, Home, the festival page opened and a gift opened with the phone offline, and two phones connected by QR code with no internet where the host sees the guest's Santa hat. dev/nearby-check.cjs and dev/pages-smoke.js still pass, and the festival page was read through in German and Russian on a phone (390 px).
