@@ -1,3 +1,20 @@
+CARD UNIVERSE 7.10.2 — PREDICT AND WIN, INVITE REWARDS AND REPLAYS
+
+INSTALL: release on top of 7.10.1. The server runs database migration 024 by itself when it starts (new tables for predictions and invite rewards, replay links for games played on a device); no new server settings and no paid services, and every existing account, coin, achievement and save is kept. New files: arena-predict.js and predict.css (Arena), invite-rewards.js and invite-rewards.css (loaded on every page), replay-local.js and replay-local.css (party games and the replay page); all of them are kept on the device for playing without internet. Asset versions are bumped (?v=7102) and the language packs carry the new text (language pack version 7102).
+
+NEW:
+- Predict and win: in Arena → Live, tap 🔮 Predict on a table that just started and pick who wins, or watch first and tap a player. A right pick pays 20 coins, plus 10 more for every right pick in a row (up to 50). Picks close after move 12, you can make 10 a day, never on your own match, and a draw keeps your streak. While you watch, bars show what everyone else picked. Your right picks, streak and coins are at the top of Live.
+- Invite rewards: a new Invite tab on the Friends page with your invite link and QR code. When a friend who is new to Card Universe joins with your link and plays 5 games, you get 300 coins and your friend gets 150. Games with bots, friends, nearby and in the Arena all count. You see each invited friend's progress, and you get a notification when a reward is paid.
+- Fair play for invites: only new accounts with a verified email count, never your own second account or the same phone, at most 2 friends from your own home internet, games count at most one every 2 minutes, Arena matches against you count at most twice, friend matches don't count, and there are at most 10 rewards a month.
+- Replays of your own games: when a game with bots, a party room, a nearby game without internet or a one-device game ends, tap 🎬 Save replay. A win after being furthest behind is saved as a 🔥 Comeback. Saved replays open from the Replays page (Saved on this device) and play move by move, also without internet.
+- Share a replay: mark your best moment (the replay then starts there) and share a link. The whole replay is inside the link, so a friend can watch it even without internet, and save it. With an account you can also send it to a friend in Messages. Other players' names are hidden in shared replays.
+- Everyone in a nearby game or party room can save the same replay, each from their own seat.
+- All new text is in the app's 10 languages.
+
+NOTE: replays cover games played on the party table (bots, party rooms, nearby, one device) and the Arena. The classic single-player pages (UNO, the card library, solitaire and poker) don't save replays yet.
+
+CHECKED: backend tests (174, including new ones for predictions, invite rewards with every fair-play rule, and replay links), an end-to-end test in the browser with a real server (a spectator predicts on a live Arena table and is paid; a brand-new player joins with an invite link, plays 5 games and both are paid), dev/replays-check.cjs (bot games on phone and desktop saved, replayed and verified, a share link opened and saved by a friend with no internet, two phones in a nearby game without internet both saving the replay), dev/pages-smoke.js on every page.
+
 CARD UNIVERSE 7.10.1 — COACH MAX'S WORLD TOUR
 
 INSTALL: release on top of 7.10.0. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. New files: story.html, story-core.js (loaded on every page by career-core.js), story.js and story.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=7101) and the language packs carry the new text (language pack version 7101).
