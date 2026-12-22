@@ -54,6 +54,15 @@
   const words = (s) => s.replace(/[^A-Z]/gi, '').toUpperCase();
   const where = (S, c) => S.deck.findIndex((x) => same(x, c));
   const binary = (p, bits) => Array.from({ length: bits }, (_, i) => (p >> (bits - 1 - i)) & 1);
+  // A picture of the table, for the page's slow-motion replay of steps that move many cards one at a time.
+  // Only the page asks for them (S.rec = []); the trick check never does, so the tricks run exactly the same.
+  function view(S, patch) {
+    const v = { deck: clone(S.deck), piles: S.piles.map(clone), row: clone(S.row), hand: clone(S.hand), aside: clone(S.aside), rest: clone(S.rest),
+      marker: S.marker ? cl(S.marker) : null, layout: S.layout, mark: S.mark, max: { ...S.max }, done: false };
+    if (patch) for (const k in patch) { const x = patch[k]; v[k] = !Array.isArray(x) ? x : k === 'piles' ? x.map(clone) : clone(x); }
+    return v;
+  }
+  const F = (S, patch) => { if (S.rec) S.rec.push(view(S, patch)); };
 
   // Fitch Cheney's five-card trick: from 5 cards the assistant hides one and orders the other 4 so the
   // partner names the hidden card. First card: same suit as the hidden one; the order of the other three
@@ -104,25 +113,25 @@
     run(S, p, c, R) { S.max.n = R.int(p.a, p.b); } });
   op('mpocket', { who: 'max', text: () => 'While you look away, Max takes that many cards from the top and pockets them.', run(S) { S.aside.push(...S.deck.splice(0, S.max.n)); } });
   op('mbottomtop', { who: 'max', text: () => 'While you look away, Max moves that many cards, one at a time, from the bottom of the deck to the top.',
-    run(S) { const n = S.max.n; S.deck = S.deck.slice(-n).concat(S.deck.slice(0, -n)); } });
+    run(S) { const n = S.max.n; for (let i = 0; i < n; i++) { S.deck.unshift(S.deck.pop()); F(S, { say: String(i + 1) }); } } });
   op('mtoptobottom', { who: 'max', text: () => 'While you look away, Max moves that many cards, one at a time, from the top of the deck to the bottom.',
-    run(S) { S.deck = cutAt(S.deck, S.max.n); } });
+    run(S) { for (let i = 0; i < S.max.n; i++) { S.deck.push(S.deck.shift()); F(S, { say: String(i + 1) }); } } });
   op('mcountoff', { who: 'max', text: (p) => p.n === 'digits' ? 'Max adds the two digits of his number and deals that many cards from his pile onto a new pile.' : p.from === 'pile' ? 'Max deals that many cards from the pile onto a new pile.' : 'Max deals that many cards, one at a time, onto the table.',
     run(S, p) { const n = p.n === 'digits' ? String(S.max.n).split('').reduce((a, b) => a + +b, 0) : p.n === 'sum' ? S.vals.reduce((a, b) => a + b, 0) : p.n === 'n' || p.n == null ? S.max.n : p.n;
-      if (p.from === 'pile') { const src = S.piles[0], dst = []; for (let i = 0; i < n; i++) dst.unshift(src.shift()); S.piles.push(dst); }
-      else { const dst = []; for (let i = 0; i < n; i++) dst.unshift(S.deck.shift()); S.piles.push(dst); } } });
+      if (p.from === 'pile') { const src = S.piles[0], dst = []; S.piles.push(dst); for (let i = 0; i < n; i++) { dst.unshift(src.shift()); F(S, { say: String(i + 1) }); } }
+      else { const dst = []; S.piles.push(dst); for (let i = 0; i < n; i++) { dst.unshift(S.deck.shift()); F(S, { say: String(i + 1) }); } } } });
   op('mturn', { who: 'max', text: (p) => p.from === 'pile' ? 'Max turns over the top card of the pile in his hand.' : p.from === 'dealt' ? 'Max turns over the last card he dealt.' : 'Max turns over the top card of the deck.',
     run(S, p) { const src = p.from === 'pile' ? S.piles[0] : p.from === 'dealt' ? S.piles[S.piles.length - 1] : S.deck; const card = src[0]; card.up = true; S.out = card; S.max.card = S.max.card || card; S.reveal = card; } });
   op('mriffle', { who: 'max', text: () => 'Max riffle shuffles the two halves together.',
     run(S, p, c, R) { const a = S.piles[0] || [], b = S.deck, out = []; let i = 0, j = 0;
       // A real riffle: cards fall from the bottoms of both halves in random clumps.
-      const A = a.slice().reverse(), B = b.slice().reverse();
+      if (!S.piles.length) F(S); const A = a.slice().reverse(), B = b.slice().reverse();
       while (i < A.length || j < B.length) { const takeA = j >= B.length || (i < A.length && R() < (A.length - i) / (A.length - i + B.length - j)); out.push(takeA ? A[i++] : B[j++]); }
       S.deck = out.reverse().map((x) => ({ ...x, up: false })); S.piles = []; } });
   op('mriffle1', { who: 'max', text: () => 'Max cuts the deck about in half and riffle shuffles it once.',
-    run(S, p, c, R) { const k = R.int(22, 30); S.piles = [S.deck.slice(0, k)]; S.deck = S.deck.slice(k); OPS.mriffle.run(S, p, c, R); } });
+    run(S, p, c, R) { const k = R.int(22, 30); S.piles = [S.deck.slice(0, k)]; S.deck = S.deck.slice(k); F(S); OPS.mriffle.run(S, p, c, R); } });
   op('mcato', { who: 'max', text: () => 'Max mixes the packet his way, as many times as he likes: either he cuts it, or he turns the top two cards over together.',
-    run(S, p, c, R) { const n = p.k || R.int(8, 16); for (let i = 0; i < n; i++) { if (R() < 0.5) S.deck = cutAt(S.deck, R.int(1, S.deck.length - 1)); else S.deck = flipBlock(S.deck.slice(0, 2)).concat(S.deck.slice(2)); } } });
+    run(S, p, c, R) { const n = p.k || R.int(8, 16); for (let i = 0; i < n; i++) { if (R() < 0.5) S.deck = cutAt(S.deck, R.int(1, S.deck.length - 1)); else S.deck = flipBlock(S.deck.slice(0, 2)).concat(S.deck.slice(2)); F(S); } } });
   op('mreverse', { who: 'max', text: () => 'While you look away, Max thinks of one card in the packet and turns just that card over, in its place.',
     run(S, p, c, R) { const i = R.int(0, S.deck.length - 1); S.deck[i].up = !S.deck[i].up; S.max.card = S.deck[i]; } });
   op('mcrosscut', { who: 'max', text: () => 'Max cuts the deck and puts the bottom part crosswise on top. You talk for a moment. Then he lifts the top part and takes the card under it.',
@@ -136,28 +145,28 @@
     run(S) { const [a, b] = dealInto(S.deck, 2, false); S.piles = [a, b]; S.deck = []; } });
   op('mdeal', { who: 'max', text: (p) => `Max deals ${p.n || 'the'} cards into ${p.piles} piles.`, run(S, p) { OPS.deal.run(S, p); } });
   op('mdownunder', { who: 'max', text: (p) => p.first === 'under' ? 'Max deals the packet “under, down”: the top card goes under the packet, the next one onto the table, and so on until one card is left.' : 'Max deals the packet “down, under”: the top card onto the table, the next one under the packet, and so on until one card is left.',
-    run(S, p) { let d = S.deck.slice(), under = p.first === 'under'; const table = []; while (d.length > 1) { const c = d.shift(); if (under) d.push(c); else table.unshift(c); under = !under; } S.piles = [table]; S.deck = d; S.out = d[0]; d[0].up = true; S.reveal = d[0]; } });
+    run(S, p) { let d = S.deck.slice(), under = p.first === 'under'; const table = []; while (d.length > 1) { const c = d.shift(); if (under) d.push(c); else table.unshift(c); under = !under; F(S, { deck: d, piles: [table] }); } S.piles = [table]; S.deck = d; S.out = d[0]; d[0].up = true; S.reveal = d[0]; } });
   op('mpairs', { who: 'max', text: () => 'Max looks at the ten pairs on the table and remembers one pair.',
     run(S, p, c, R) { const i = R.int(0, 9); S.max.card = S.deck[2 * i]; S.max.card2 = S.deck[2 * i + 1]; } });
   op('mpiles13', { who: 'max', text: () => 'Max turns over a card and deals cards onto it, counting up from its value to 13 (J = 11, Q = 12, K = 13). He makes as many piles as he can and turns them face down. Then he keeps any three piles and gives you the rest of the cards.',
-    run(S, p, c, R) { const piles = []; while (S.deck.length) { const v = S.deck[0].r, need = 14 - v; if (S.deck.length < need) break; piles.push(S.deck.splice(0, need).reverse()); }
+    run(S, p, c, R) { const piles = []; while (S.deck.length) { const v = S.deck[0].r, need = 14 - v; if (S.deck.length < need) break; piles.push(S.deck.splice(0, need).reverse()); F(S, { piles: piles.map((pl) => pl.map((x, j) => ({ ...x, up: j === pl.length - 1 }))) }); }
       const keep = R.shuffle(piles.map((_, i) => i)).slice(0, 3).sort((a, b) => a - b); const rest = piles.filter((_, i) => !keep.includes(i)).flat();
       S.max.sum = keep.reduce((a, i) => a + piles[i][piles[i].length - 1].r, 0); S.piles = keep.map((i) => piles[i]); S.deck = S.deck.concat(rest); } });
   op('maccum', { who: 'max', text: (p) => (p.to || 10) === 13 ? `Max turns over the top card and deals cards onto it, counting up from its value to 13 (J = 11, Q = 12, K = 13). He does this ${p.piles || 3} times.` : `Max turns over the top card and deals cards onto it, counting up from its value to 10 (J, Q and K count 10). He does this ${p.piles || 3} times.`,
-    run(S, p) { const piles = [], to = p.to || 10; S.vals = []; for (let k = 0; k < (p.piles || 3); k++) { const base = S.deck.shift(); base.up = true; const v = to === 13 ? base.r : val10(base); const pile = [base]; for (let i = v; i < to; i++) pile.unshift(S.deck.shift()); piles.push(pile); S.vals.push(v); } S.piles = piles; } });
+    run(S, p) { const piles = [], to = p.to || 10; S.vals = []; for (let k = 0; k < (p.piles || 3); k++) { const base = S.deck.shift(); base.up = true; const v = to === 13 ? base.r : val10(base); const pile = [base]; piles.push(pile); F(S, { piles, say: String(v) }); for (let i = v; i < to; i++) { pile.unshift(S.deck.shift()); F(S, { piles, say: String(i + 1) }); } S.vals.push(v); } S.piles = piles; } });
   op('mcountdown', { who: 'max', text: () => 'Max deals four piles, counting down from 10 to 1 as he deals each card face up. When the count matches the card, he stops that pile. If he reaches 1 without a match, he covers the pile with one more card face down.',
-    run(S) { const piles = []; S.vals = []; for (let k = 0; k < 4; k++) { const pile = []; let hit = 0; for (let cnt = 10; cnt >= 1; cnt--) { const c = S.deck.shift(); c.up = true; pile.unshift(c); if (c.r === cnt) { hit = cnt; break; } }
-      if (!hit) { const x = S.deck.shift(); pile.unshift(x); } S.vals.push(hit); piles.push(pile); } S.piles = piles; } });
+    run(S) { const piles = []; S.vals = []; for (let k = 0; k < 4; k++) { const pile = []; let hit = 0; piles.push(pile); for (let cnt = 10; cnt >= 1; cnt--) { const c = S.deck.shift(); c.up = true; pile.unshift(c); F(S, { piles, say: String(cnt) }); if (c.r === cnt) { hit = cnt; break; } }
+      if (!hit) { const x = S.deck.shift(); pile.unshift(x); F(S, { piles }); } S.vals.push(hit); } S.piles = piles; } });
   op('mhindu', { who: 'you', ask: 'option', options: () => ['Show him the bottom card of the packet in your right hand', 'Show him the top card of the cards in your left hand'],
     text: () => 'Hindu shuffle: pull small packets off the top of the deck into your left hand. Max says “stop!” whenever he likes. Show him a card.',
-    run(S, p, c, R) { const k = R.int(8, 40); S.max.stopAt = k; const left = []; let i = 0; while (i < k) { const m = Math.min(k - i, R.int(2, 5)); left.unshift(...S.deck.slice(i, i + m)); i += m; }
+    run(S, p, c, R) { const k = R.int(8, 40); S.max.stopAt = k; const left = []; let i = 0; while (i < k) { const m = Math.min(k - i, R.int(2, 5)); left.unshift(...S.deck.slice(i, i + m)); i += m; F(S, { deck: S.deck.slice(i), piles: [left] }); }
       const right = S.deck.slice(k); S.max.card = c === 0 ? right[right.length - 1] : left[0]; S.reveal = S.max.card; S.deck = left.concat(right); } });
   op('mslip', { who: 'you', ask: 'option', options: () => ['Cut at the place where Max said stop', 'Slip cut: slide the top card onto the lower half as you lift'],
     text: () => 'Riffle down the corner of the deck. Max says “stop!”. Lift the cards above that point and offer him the card at the cut.',
     run(S, p, c, R) { const k = R.int(10, 40); if (c === 1) { const t = S.deck.shift(); const upper = S.deck.slice(0, k - 1), lower = S.deck.slice(k - 1); S.max.card = t; S.deck = upper.concat(lower); }
       else { S.max.card = S.deck[k]; S.deck = S.deck.slice(0, k).concat(S.deck.slice(k + 1)); } S.hand.push(S.max.card); S.reveal = S.max.card; } });
   op('mstopdeal', { who: 'max', text: () => 'Max deals cards one at a time onto the table and stops whenever he likes.',
-    run(S, p, c, R) { const k = R.int(p.a || 8, p.b || 30); const pile = []; for (let i = 0; i < k; i++) pile.unshift(S.deck.shift()); S.piles = [pile]; } });
+    run(S, p, c, R) { const k = R.int(p.a || 8, p.b || 30); const pile = []; S.piles = [pile]; for (let i = 0; i < k; i++) { pile.unshift(S.deck.shift()); if (i % 2 || i === k - 1) F(S); } } });
   op('mmarker', { who: 'max', text: () => 'Max puts your face-up card on the dealt pile and drops the rest of the deck on top.',
     run(S) { const m = S.marker; m.up = true; S.deck = S.deck.concat([m], S.piles[0]); S.piles = []; S.marker = null; } });
   op('mdroponpile', { who: 'max', text: () => 'Max drops the rest of the deck on top of the cards he dealt.',
@@ -192,29 +201,29 @@
     run(S, p, c) { S.gathers = (S.gathers || 0) + 1; const order = c; S.deck = order.flatMap((i) => S.piles[i]).map((x) => ({ ...x, up: false })).concat(S.deck); S.piles = []; S.mark = null; } });
   op('countoff', { ask: 'number', range: (S, p) => [p.a || 1, p.b || (p.from === 'pile' ? S.piles[0].length : S.deck.length)],
     text: (p) => p.from === 'pile' ? 'How many cards do you deal from the pile?' : 'Deal cards one at a time onto the table: how many?',
-    run(S, p, c) { if (p.from === 'pile') { const src = S.piles[0], dst = []; for (let i = 0; i < c; i++) dst.unshift(src.shift()); S.piles.push(dst); } else { const dst = []; for (let i = 0; i < c; i++) dst.unshift(S.deck.shift()); S.piles = [dst]; } } });
+    run(S, p, c) { if (p.from === 'pile') { const src = S.piles[0], dst = []; S.piles.push(dst); for (let i = 0; i < c; i++) { dst.unshift(src.shift()); F(S, { say: String(i + 1) }); } } else { const dst = []; S.piles = [dst]; for (let i = 0; i < c; i++) { dst.unshift(S.deck.shift()); F(S, { say: String(i + 1) }); } } } });
   op('restack', { text: () => 'Put the dealt pile back on top of the deck.', run(S) { S.deck = S.piles[0].concat(S.deck); S.piles = []; } });
   op('turn', { text: (p) => p.from === 'pile' ? 'Turn over the top card of the pile.' : 'Turn over the top card of the deck.',
     run(S, p) { const src = p.from === 'pile' ? S.piles[0] : S.deck; const card = src[0]; card.up = true; S.out = card; S.reveal = card; } });
   op('spell', { ask: (p) => (p.words.length > 1 ? 'option' : null), options: (p) => p.words.map((w) => 'Spell ' + w.split(' ').map((x) => x.split('').join('-')).join(' ')),
     text: (p) => p.words.length > 1 ? 'Spell a word, dealing one card for each letter.' : p.mode === 'under' ? `Spell ${p.words[0].split(' ').map((x) => x.split('').join('-')).join(' ')}: for each letter move the top card to the bottom, and turn over the card on the last letter.` : `Spell ${p.words[0].split(' ').map((x) => x.split('').join('-')).join(' ')}, dealing one card onto the table for each letter. Turn over the card on the last letter.`,
-    run(S, p, c) { const w = words(p.words[c || 0]); if (p.mode === 'under') { for (let i = 0; i < w.length - 1; i++) S.deck.push(S.deck.shift()); const card = S.deck.shift(); card.up = true; S.row.push(card); S.out = card; S.reveal = card; return; }
-      const pile = S.piles[0] && p.keep ? S.piles[0] : []; for (let i = 0; i < w.length; i++) pile.unshift(S.deck.shift()); pile[0].up = true; S.out = pile[0]; S.reveal = pile[0]; S.piles = [pile]; } });
+    run(S, p, c) { const w = words(p.words[c || 0]); if (p.mode === 'under') { for (let i = 0; i < w.length - 1; i++) { S.deck.push(S.deck.shift()); F(S, { say: w[i] }); } const card = S.deck.shift(); card.up = true; S.row.push(card); S.out = card; S.reveal = card; return; }
+      const pile = S.piles[0] && p.keep ? S.piles[0] : []; S.piles = [pile]; for (let i = 0; i < w.length; i++) { pile.unshift(S.deck.shift()); F(S, { say: w[i] }); } pile[0].up = true; S.out = pile[0]; S.reveal = pile[0]; S.piles = [pile]; } });
   op('spellbee', { text: () => 'Spell every value from A-C-E to K-I-N-G. For each letter move the top card to the bottom; turn over the card on the last letter and put it on the table.',
-    run(S) { S.bee = []; for (let r = 1; r <= 13 && S.deck.length; r++) { const w = WORD[r]; for (let i = 0; i < w.length - 1; i++) S.deck.push(S.deck.shift()); const c = S.deck.shift(); c.up = true; S.row.push(c); S.bee.push(c.r === r); } } });
+    run(S) { S.bee = []; for (let r = 1; r <= 13 && S.deck.length; r++) { const w = WORD[r]; for (let i = 0; i < w.length - 1; i++) { S.deck.push(S.deck.shift()); F(S, { say: w[i] }); } const c = S.deck.shift(); c.up = true; S.row.push(c); S.bee.push(c.r === r); F(S, { say: w[w.length - 1] }); } } });
   op('spellaces', { text: (p) => p.r === 13 ? 'Spell each King in turn: K-I-N-G O-F C-L-U-B-S, then H-E-A-R-T-S, S-P-A-D-E-S and D-I-A-M-O-N-D-S, dealing one card per letter and turning over the card on the last letter.' : 'Spell each Ace in turn: A-C-E O-F C-L-U-B-S, then H-E-A-R-T-S, S-P-A-D-E-S and D-I-A-M-O-N-D-S, dealing one card per letter and turning over the card on the last letter.',
-    run(S, p) { const R0 = p.r || 1; S.bee = []; for (const s of ['C', 'H', 'S', 'D']) { const w = WORD[R0] + 'OF' + SWORD[s]; let card = null; for (let i = 0; i < w.length; i++) { card = S.deck.shift(); S.aside.push(card); } card.up = true; S.row.push(card); S.bee.push(card.r === R0 && card.s === s); } } });
+    run(S, p) { const R0 = p.r || 1; S.bee = []; for (const s of ['C', 'H', 'S', 'D']) { const w = WORD[R0] + 'OF' + SWORD[s]; let card = null; for (let i = 0; i < w.length; i++) { card = S.deck.shift(); if (i < w.length - 1) { S.aside.push(card); F(S, { say: w[i] }); } } card.up = true; S.row.push(card); F(S, { say: w[w.length - 1] }); S.bee.push(card.r === R0 && card.s === s); } } });
   op('flipdeck', { ask: 'option', options: (p) => [p.yes || 'Secretly turn the whole deck over now', p.no || 'Leave the deck as it is'], text: (p) => p.t2 || 'While Max is busy looking at his card…',
     run(S, p, c) { if (c === 0) S.deck = flipBlock(S.deck.slice()); } });
   op('fixbottom', { ask: 'option', options: () => ['Turn the bottom card the right way round', 'Leave it'], text: () => 'Square up the deck. Anything to tidy up?', run(S, p, c) { if (c === 0) { const b = S.deck[S.deck.length - 1]; b.up = !b.up; } } });
   op('faro', { ask: 'option', options: () => ['Out-faro (top card stays on top)', 'In-faro (top card goes second)'], text: () => 'Cut exactly 26 cards and do a perfect faro shuffle.',
-    run(S, p, c) { const n = S.deck.length, h = n / 2, A = S.deck.slice(0, h), B = S.deck.slice(h), out = []; for (let i = 0; i < h; i++) { if (c === 0) out.push(A[i], B[i]); else out.push(B[i], A[i]); } S.deck = out; S.faros = (S.faros || 0) + 1; } });
+    run(S, p, c) { const n = S.deck.length, h = n / 2, A = S.deck.slice(0, h), B = S.deck.slice(h), out = []; F(S, { deck: [], piles: [A, B] }); for (let i = 0; i < h; i++) { if (c === 0) out.push(A[i], B[i]); else out.push(B[i], A[i]); } S.deck = out; S.faros = (S.faros || 0) + 1; } });
   op('take', { ask: (p) => (p.n ? null : 'number'), range: () => [2, 52], text: (p) => p.n ? `Take the top ${p.n} cards and put the rest of the deck aside.` : 'Take some cards from the top and put the rest aside: how many?',
     run(S, p, c) { const n = p.n || c; S.rest = S.rest.concat(S.deck.slice(n)); S.deck = S.deck.slice(0, n); } });
   op('everyother', { ask: 'option', options: () => ['Turn over the 2nd, 4th, 6th… cards', 'Turn over every card', 'Turn over nothing'], text: () => 'Deal through the packet and turn some cards over.',
     run(S, p, c) { S.deck.forEach((x, i) => { if (c === 1 || (c === 0 && i % 2 === 1)) x.up = !x.up; }); } });
   op('process4', { ask: 'order', text: () => 'Work through the four piles one at a time, in the order you tap them. For each pile: move 3 cards from its top to its bottom, then deal one card from its top onto each of the other piles.',
-    run(S, p, c) { for (const i of c) { const pl = S.piles[i]; for (let k = 0; k < 3; k++) pl.push(pl.shift()); for (let j = 0; j < 4; j++) if (j !== i) S.piles[j].unshift(pl.shift()); } S.piles.forEach((pl) => { pl[0].up = true; }); } });
+    run(S, p, c) { for (const i of c) { const pl = S.piles[i]; for (let k = 0; k < 3; k++) { pl.push(pl.shift()); F(S, { mark: { pile: i } }); } for (let j = 0; j < 4; j++) if (j !== i) { S.piles[j].unshift(pl.shift()); F(S, { mark: { pile: i } }); } } S.piles.forEach((pl) => { pl[0].up = true; }); } });
   op('predict', { ask: 'card', text: () => 'Write your prediction: choose a card.', run(S, p, c) { S.you.pred = parse(c); } });
   op('name', { ask: 'card', text: (p) => p.t2 || 'Name Max’s card.', run(S, p, c) { S.you.answer = parse(c); } });
   op('names', { ask: 'card', text: () => 'Name the next card before Max turns it over.', run(S, p, c) { const card = S.deck.shift(); card.up = true; S.row.push(card); (S.you.answers = S.you.answers || []).push(c === card.id); } });
@@ -232,7 +241,7 @@
       letters.forEach((ch, k) => { const pos = []; W.forEach((w, r) => w.split('').forEach((x, col) => { if (x === ch) pos.push([r, col]); })); pos.forEach(([r, col], j) => { grid[r][col] = { ...pairs[k][j], up: true }; }); });
       S.rest = S.rest.concat(S.deck.slice(20)); S.deck = []; S.piles = grid; S.layout = 'rows'; } });
   op('clock', { text: () => 'Deal 12 cards face down onto the table, then lay them out like a clock: the top card at 1 o’clock, the next at 2 o’clock, and so on to 12.',
-    run(S) { const pile = []; for (let i = 0; i < 12; i++) pile.unshift(S.deck.shift()); S.piles = pile.map((x) => [x]); S.layout = 'clock'; } });
+    run(S) { const pile = []; S.piles = [pile]; for (let i = 0; i < 12; i++) { pile.unshift(S.deck.shift()); F(S); } S.piles = pile.map((x) => [x]); S.layout = 'clock'; } });
   op('mclock', { who: 'max', text: () => 'Max turns over the card at his hour.', run(S) { const c = S.piles[S.max.n - 1][0]; c.up = true; S.out = c; S.reveal = c; } });
   op('option', { ask: 'option', options: (p) => p.opts, text: (p) => p.t2 || 'Make your call.', run(S, p, c) { S.you.opt = c; } });
   op('equi', { ask: 'option', options: () => ['Max keeps the card he pointed to', 'That card is thrown away'], text: () => 'Tell Max what happens to the card he pointed to.',
@@ -241,7 +250,7 @@
     run(S, p, c) { const i = S.max.pt; if (c === 0) { S.piles = [S.piles[i]]; } else S.piles.splice(i, 1); S.mark = null; } });
   op('dealhands', { text: (p) => `Deal ${p.hands === 'n' ? 'the hands for that many players' : p.hands + ' hands'}${p.each === 'all' ? ', all the way through' : typeof p.each === 'number' ? ' of ' + p.each + ' cards' : ''}, one card at a time. ${p.first ? 'The first hand is Max’s.' : 'The last hand is yours.'}`,
     run(S, p) { const h = p.hands === 'n' ? S.max.n : p.hands, each = p.each === 'all' ? Math.floor((p.total || S.deck.length) / h) : typeof p.each === 'number' ? p.each : Math.floor(p.each.total / h);
-      const hands = Array.from({ length: h }, () => []); for (let k = 0; k < each; k++) for (let j = 0; j < h; j++) hands[j].push(S.deck.shift());
+      const hands = Array.from({ length: h }, () => []); S.layout = 'rows'; for (let k = 0; k < each; k++) for (let j = 0; j < h; j++) { hands[j].push(S.deck.shift()); F(S, { piles: hands.map((x) => x.map((c) => ({ ...c, up: true }))) }); }
       S.piles = hands.map((x) => x.map((c) => ({ ...c, up: true }))); S.layout = 'rows'; } });
   op('place', { ask: 'number', range: (S, p) => [1, p.max || 20], text: (p) => p.t2 || 'Put Max’s card into the packet: at which position from the top?',
     run(S, p, c) { const card = S.hand.pop(); S.deck.splice(c - 1, 0, card); } });
@@ -271,7 +280,8 @@
   op('turnpiles', { text: () => 'Turn all the piles face up.', run(S) { S.piles.forEach((pl) => pl.forEach((x) => { x.up = true; })); S.layout = 'cols'; } });
   op('turntops', { text: () => 'Turn over the top card of every pile.', run(S) { S.piles.forEach((pl) => { if (pl[0]) pl[0].up = true; }); } });
   op('spreadup', { text: (p) => p.t2 || 'Spread the packet on the table.', run(S) { S.layout = 'spread'; } });
-  op('dealpairs', { text: () => 'Deal the top 20 cards face up in ten pairs. Gather the pairs, one on top of another.', run(S) { S.rest = S.rest.concat(S.deck.slice(20)); S.deck = S.deck.slice(0, 20); } });
+  op('dealpairs', { text: () => 'Deal the top 20 cards face up in ten pairs. Gather the pairs, one on top of another.', run(S) { S.rest = S.rest.concat(S.deck.slice(20)); S.deck = S.deck.slice(0, 20);
+    const pairs = []; for (let i = 0; i < 10; i++) { pairs.push(S.deck.slice(2 * i, 2 * i + 2).map((x) => ({ ...x, up: true }))); F(S, { deck: S.deck.slice(2 * i + 2), piles: pairs, layout: 'rows' }); } } });
   op('math1089', { who: 'max', text: () => 'Max deals three cards with different values from 1 to 9 and makes a three-digit number. He reverses it, takes the smaller from the larger, then adds that answer to its own reverse.',
     run(S, p, c, R) { const pool = S.deck.filter((x) => x.r <= 9); const vals = []; const used = []; while (vals.length < 3) { const x = R.pick(pool); if (!vals.includes(x.r) && (vals.length < 2 || Math.abs(x.r - vals[0]) >= 2)) { vals.push(x.r); used.push(x); } }
       const a = vals[0] * 100 + vals[1] * 10 + vals[2], b = vals[2] * 100 + vals[1] * 10 + vals[0]; let d = Math.abs(a - b); const rev = +String(d).padStart(3, '0').split('').reverse().join(''); S.max.n = d + rev; S.row = used.map((x) => ({ ...x, up: true })); } });
@@ -281,11 +291,11 @@
   op('fliprow', { text: () => 'Turn over the card that is left.', run(S) { const c = S.row[0]; c.up = true; S.out = c; S.reveal = c; } });
   op('flipbottom', { text: () => 'Turn the last pile over and show its bottom card.', run(S) { const pl = S.piles[0], c = pl[pl.length - 1]; c.up = true; S.out = c; S.reveal = c; } });
   op('eliminate', { text: (p) => `Spell ${p.word.split('').join('-')}: for each letter move the top card to the bottom, then deal the next card onto the table. Repeat until one card is left.`,
-    run(S, p) { const w = p.word.length; let d = S.deck.slice(); const gone = []; while (d.length > 1) { for (let i = 0; i < w; i++) d.push(d.shift()); gone.unshift(d.shift()); } S.piles = [gone]; S.deck = d; d[0].up = true; S.out = d[0]; S.reveal = d[0]; } });
+    run(S, p) { const w = p.word.length; let d = S.deck.slice(); const gone = []; while (d.length > 1) { for (let i = 0; i < w; i++) { d.push(d.shift()); F(S, { deck: d, piles: [gone], say: p.word[i] }); } gone.unshift(d.shift()); F(S, { deck: d, piles: [gone] }); } S.piles = [gone]; S.deck = d; d[0].up = true; S.out = d[0]; S.reveal = d[0]; } });
   op('mswapsecret', { who: 'max', text: () => 'While you look away, Max swaps the two cards he did NOT think of.',
     run(S) { S.row0 = S.row.map((x) => x.id); const i = S.row.findIndex((x) => same(x, S.max.card)); const o = [0, 1, 2].filter((k) => k !== i); [S.row[o[0]], S.row[o[1]]] = [S.row[o[1]], S.row[o[0]]]; } });
   op('mswaps', { who: 'max', text: (p, S) => S && S.swaps ? 'Max swaps cards and tells you which places: ' + S.swaps.map(([a, b]) => ['left', 'middle', 'right'][a] + ' ↔ ' + ['left', 'middle', 'right'][b]).join(', ') + '.' : 'Max swaps pairs of cards several times, telling you which places he swaps each time.',
-    run(S, p, c, R) { S.swaps = []; const n = R.int(3, 6); for (let k = 0; k < n; k++) { const a = R.int(0, 2); let b = R.int(0, 1); if (b >= a) b++; const x = Math.min(a, b), y = Math.max(a, b); S.swaps.push([x, y]); [S.row[x], S.row[y]] = [S.row[y], S.row[x]]; } } });
+    run(S, p, c, R) { S.swaps = []; const n = R.int(3, 6); for (let k = 0; k < n; k++) { const a = R.int(0, 2); let b = R.int(0, 1); if (b >= a) b++; const x = Math.min(a, b), y = Math.max(a, b); S.swaps.push([x, y]); [S.row[x], S.row[y]] = [S.row[y], S.row[x]]; F(S); } } });
   op('turnrow', { text: () => 'Turn all the cards face up.', run(S) { S.row.forEach((x) => { x.up = true; }); } });
   op('deal13', { text: () => 'Count the deck into four piles of exactly 13 cards, from left to right, without changing the order.', run(S) { S.piles = [0, 1, 2, 3].map((k) => S.deck.slice(13 * k, 13 * k + 13)); S.deck = []; } });
   op('tear', { text: () => 'Max tears each of the four cards in half. Put one set of halves on top of the other, in the same order.',
@@ -319,14 +329,14 @@
   op('bottomdeal', { ask: 'option', options: () => ['Deal yourself the bottom card', 'Deal yourself the top card'], text: () => 'Deal one round of four hands. When you get to your own card…',
     run(S, p, c) { if (!S.piles.length || S.layout !== 'rows') { S.piles = [[], [], [], []]; S.layout = 'rows'; } for (let j = 0; j < 3; j++) S.piles[j].push({ ...S.deck.shift(), up: true }); S.piles[3].push({ ...(c === 0 ? S.deck.pop() : S.deck.shift()), up: true }); } });
   op('halving', { text: () => 'Deal the packet into two piles, left and right, one card at a time. Throw away the left pile and pick up the right one. Repeat until one card is left.',
-    run(S) { let d = S.deck.slice(); while (d.length > 1) { const L = [], Rr = []; d.forEach((c, i) => { (i % 2 ? Rr : L).unshift(c); }); d = Rr; } S.deck = d; d[0].up = true; S.out = d[0]; S.reveal = d[0]; } });
+    run(S) { let d = S.deck.slice(); while (d.length > 1) { const L = [], Rr = []; d.forEach((c, i) => { (i % 2 ? Rr : L).unshift(c); F(S, { deck: d.slice(i + 1), piles: [L, Rr] }); }); d = Rr; F(S, { deck: d, piles: [] }); } S.deck = d; d[0].up = true; S.out = d[0]; S.reveal = d[0]; } });
   op('groups', { text: (p) => `Deal the deck face up in groups of ${p.k}.`, run(S, p) { const g = []; for (let i = 0; i < S.deck.length; i += p.k) g.push(S.deck.slice(i, i + p.k).map((x) => ({ ...x, up: true }))); S.piles = g; S.deck = []; S.layout = 'rows'; } });
   op('mturnone', { who: 'max', text: () => 'Max turns over the next card.', run(S) { const c = S.deck.shift(); c.up = true; S.row.push(c); } });
   op('callcolor', { ask: 'option', options: () => ['Red', 'Black'], text: () => 'Call the colour of the next card before Max turns it over.',
     run(S, p, c) { const card = S.deck.shift(); card.up = true; S.row.push(card); (S.you.answers = S.you.answers || []).push((c === 0) === red(card)); } });
   op('namein', { ask: 'card', text: () => 'Name one of the cards in Max’s hand.', run(S, p, c) { (S.you.answers = S.you.answers || []).push(c); } });
   op('spellcard', { text: (p, S) => 'Max names his card. Spell it, dealing one card onto the table for each letter, and turn over the card on the last letter.',
-    run(S) { const w = spelled(S.max.card); const pile = []; for (let i = 0; i < w.length; i++) pile.unshift(S.deck.shift()); pile[0].up = true; S.out = pile[0]; S.reveal = pile[0]; S.piles = [pile]; } });
+    run(S) { const w = spelled(S.max.card); const pile = []; S.piles = [pile]; for (let i = 0; i < w.length; i++) { pile.unshift(S.deck.shift()); F(S, { say: w[i] }); } pile[0].up = true; S.out = pile[0]; S.reveal = pile[0]; S.piles = [pile]; } });
   op('flipany', { who: 'max', text: () => 'While you look away, Max turns over any two cards at a time, as often as he likes. Then he covers one card with his hand.',
     run(S, p, c, R) { const n = R.int(3, 9); for (let k = 0; k < n; k++) { const a = R.int(0, S.row.length - 1); let b = R.int(0, S.row.length - 2); if (b >= a) b++; S.row[a].up = !S.row[a].up; S.row[b].up = !S.row[b].up; } S.max.cover = R.int(0, S.row.length - 1); S.mark = { row: S.max.cover }; } });
   op('rowfacedown', { text: () => 'Turn the cards face down in a row.', run(S) { S.row.forEach((x) => { x.up = false; }); } });
@@ -367,6 +377,6 @@
   function arranged(T) { return T.arrange ? T.arrange(plain()) : plain(); }
 
   const API = { SUITS, SYM, RN, WORD, SWORD, mk, parse, plain, label, red, same, mate, spelled, val10, plainIndex, siNext, siStack, ekStack, ekNext, EK, SI, rng, clone, cutAt, flipBlock,
-    dealInto, words, binary, fcSolve, fcDecode, OPS, begin, pending, solve, act, simulate, works, arranged, settle, where };
+    dealInto, words, binary, view, fcSolve, fcDecode, OPS, begin, pending, solve, act, simulate, works, arranged, settle, where };
   if (typeof module === 'object' && module.exports) module.exports = API; else root.CUMagicEngine = API;
 })(typeof window !== 'undefined' ? window : globalThis);

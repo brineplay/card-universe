@@ -34,6 +34,7 @@ const VERSIONS = [
   { v: '7.4', full: '7.4.2', ref: 'b9288a8dad3a48db3eff3cf21a06e4dd8ad73f63', title: 'Custom games, mystery boxes and card packs' },
   { v: '7.5', full: '7.5.3', ref: '6dd4142b968fbd4f38ecd4c56ab6128bd8f9fda7', title: 'Play with friends nearby, and no limits without internet' },
   { v: '7.6', full: '7.6.3', ref: '091daf5986d45868eb6510c0defe347365aa2e46', title: 'Bug fixes, improvements and admin tools' },
+  { v: '7.7', full: '7.7.1', ref: '7cc51690e3d3d727f2c3479ceddc381bfd3bc36b', title: 'Card magic with Coach Max' },
 ];
 
 // Only the game itself is archived: no server code, dev tools, docs or release notes.

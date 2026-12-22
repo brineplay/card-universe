@@ -139,12 +139,90 @@
       can ? null : h('small', null, `You need ${p - s.coins} more coins. Win matches and finish quests to earn them.`));
   }
 
+
+  // ------------------------------------------------------------------ with real cards
+  // How to make each of your moves with a real deck in your hands: the grip, which hand, where the cards go.
+  const TURN = 'Lift the card by its long edge and turn it over sideways, like the page of a book, so it lands face up in the same place.';
+  const SAY = 'Say it calmly and clearly, as if any answer would be fine.';
+  const MIND = 'Say it slowly, as if you are reading Max’s mind. A little pause makes it more magical.';
+  const SPELL = 'Say one letter out loud for every card. For each letter deal the top card face down onto one pile on the table. Turn over the card on the last letter.';
+  const UNDER = 'Say one letter out loud for every card. For each letter take the top card and put it on the bottom of the deck. On the last letter turn the top card face up.';
+  function realTip(st) {
+    const o = st.op;
+    switch (o) {
+      case 'glimpse': return st.where === 'top' ? 'As you square the deck, lift the inner corner of the top card a little with your right thumb and peek at the corner index. Let it drop and keep talking.'
+        : st.where === 'pos' ? 'As you square the deck, push the top cards over a little with your left thumb and count down to the card with your eyes. Square up and look at Max.'
+          : st.where === 'pile0bottom' ? 'Pick up the left pile to square it and tilt it toward yourself for a moment: you see its bottom card. Put it straight back down.'
+            : 'Square the deck with the faces toward the floor, then tilt it toward yourself for a moment so you see the bottom card. Don’t stare at it.';
+      case 'deal': case 'mdeal': return st.up ? 'Hold the deck face down in your left hand. Push the top card over with your left thumb, take it with your right hand, turn it face up and put it down. Go from left to right, one card on each pile, and let the cards in each pile overlap so all of them can be seen.'
+        : 'Hold the deck face down in your left hand. Push the top card over with your left thumb, take it with your right hand and put it face down on the first pile. Go from left to right, one card on each pile, then start again on the left.';
+      case 'gather': case 'process4': return o === 'gather' ? 'Put the first pile you choose on top of the next one, pick both up and put them on the next pile, and so on. Keep each pile square so no card slips out of order.'
+        : 'Pick up one pile. Move three cards from its top to its bottom, one at a time. Then deal one card from its top onto each of the other piles. Put it down and do the next pile.';
+      case 'countoff': return 'Deal the cards one at a time onto one pile on the table and count aloud. Dealing one by one turns their order around: the first card ends up at the bottom.';
+      case 'restack': return 'Pick up the dealt pile and put it squarely on top of the deck.';
+      case 'turn': case 'fliprow': case 'flipbottom': case 'turntops': case 'turnpiles': case 'turnrow': return TURN;
+      case 'rowfacedown': return 'Turn each card over sideways, like the page of a book, so it stays in its place in the row.';
+      case 'spell': return st.mode === 'under' ? UNDER : st.words && st.words.length > 1 ? 'Choose the word, then say one letter for every card and deal the top card onto a pile for each letter. Turn over the card on the last letter.' : SPELL;
+      case 'spellcard': return SPELL;
+      case 'spellbee': return 'Say one letter out loud for every card. For each letter take the top card and put it on the bottom of the deck. On the last letter turn the top card face up and put it on the table. Then spell the next value.';
+      case 'spellaces': return 'Deal one card face down onto a discard pile for each letter. On the last letter of each name, turn that card face up and lay it in the row. Then spell the next one.';
+      case 'eliminate': return 'Say one letter for every card and move the top card to the bottom for each letter. Then deal the next card face down onto the table. Keep going round until only one card is left in your hand.';
+      case 'halving': return 'Deal the cards one at a time into two piles, left and right. Push the left pile away. Pick up the right pile and deal it the same way. Repeat until one card is left.';
+      case 'take': return 'Count the cards off the top in twos or threes without changing their order. Put the rest of the deck aside where it can’t get mixed in.';
+      case 'faro': return 'Cut exactly 26 cards. Hold the halves end to end, line up their corners and push them gently into each other so the cards weave one by one. Out-faro: the top card of the top half stays on top. In-faro: it goes second. Practise slowly; one missed card spoils the order.';
+      case 'overhand': return 'Hold the deck on its side in your right hand and pull small packets off the top into your left hand with your left thumb. To keep the top card on top, pull that one card off first, on its own, and shuffle the rest onto it: now it is at the bottom. Shuffle again and let that bottom card fall last, on its own, on top.';
+      case 'runone': return 'Pull Max’s card (the top card) into your left hand on its own, then pull one more single card on top of it. Drop these two cards back on top of the deck: now exactly one card sits on Max’s card.';
+      case 'control': return 'As Max pushes his card in, slip the tip of your left little finger into the deck just above it (a “break”). Then lift all the cards above your finger and put them underneath: his card is now on top.';
+      case 'flipdeck': return 'Do it while Max looks away or the deck is behind your back: turn the whole deck over in one smooth move and keep it square.';
+      case 'fixbottom': return 'Squaring the deck is the perfect cover: while your hands tidy the cards, turn the bottom card the right way round with your fingers.';
+      case 'takeout': return 'Spread the deck face up toward yourself, find the card, slide it out and put it face up on the table.';
+      case 'show': return 'Turn the top card face up on the deck. For a double lift, push the top two cards up a little with your right thumb, square them perfectly and turn them over together as if they were one card.';
+      case 'insert': return 'Turn the card face down on the deck, take the top card and push it slowly into the middle so everyone sees it go in.';
+      case 'secretcut': return 'Look at the faces, find the card that must become the top card and cut there: lift everything above it and put it underneath.';
+      case 'cut': return 'Lift off the top cards, put the rest of the deck on top of them and square up. Count the cards if the number matters.';
+      case 'mirror': return 'Take one card from the top and one from the bottom at the same time and lay them face up side by side as a pair. Repeat until no cards are left.';
+      case 'halves': return 'Cut the packet into two equal halves and put them side by side, or deal half of it one card at a time onto the table (dealing turns that half’s order around).';
+      case 'bottomdeal': return 'Deal the first hands normally. For your own card, pull the bottom card out with your right middle finger while your left thumb seems to push off the top card. The movement must look the same as a normal deal.';
+      case 'place': return 'Count cards off the top into your other hand without changing their order, put Max’s card in at that place and put the counted cards back on top.';
+      case 'top3mid': return 'Square the pieces, take the top three together as if they were one and push them into the middle (or to the bottom).';
+      case 'tear': return 'Lay the four top halves in a pile, then the four bottom halves in a pile in the same order, and put one pile on top of the other.';
+      case 'spreadup': return 'Put the cards on the table and push them sideways with flat fingers so every card shows a little.';
+      case 'dealpairs': return 'Deal two cards face up side by side, then the next two, and so on. Pick them up pair by pair, each pair on top of the last one, keeping the two cards of a pair together.';
+      case 'mutus': return 'Imagine the four words written on the table in four rows of five letters. Put the first pair on the two places with the same letter, then the next pair, and so on.';
+      case 'clock': return 'Deal 12 cards into one pile, then lay them out in a circle like a clock face: start at 1 o’clock and go round clockwise.';
+      case 'square': return 'Deal four cards face up in a row, then the next four under them, until you have four rows of four.';
+      case 'dealhands': return 'Deal like a card game: one card to each hand from left to right, then the next card to each hand, and so on.';
+      case 'groups': return 'Deal the cards face up in small groups side by side, keeping each group in the order you dealt it.';
+      case 'row': case 'nimstart': case 'dealrow': case 'stopdeal': return 'Deal the cards face up one at a time from left to right in a neat row, slowly so everyone can follow.';
+      case 'rowdown': return 'Deal the cards face down one at a time from left to right in a neat row.';
+      case 'glide': return 'Hold the deck face down from above and show the bottom card. As you turn the deck down again, pull that card back a little with your fingertips and slide out the card above it instead.';
+      case 'mslip': return 'Riffle down the outer corner with your left thumb until Max says stop. Lift the top part with your right hand. For a slip cut, hold the top card back with your left fingers so it falls onto the lower part.';
+      case 'mhindu': return 'Hold the deck from above in your right hand. With your left thumb and fingers pull small packets off the top into your left hand until Max says stop. Then show him the card.';
+      case 'hinduglimpse': return 'When Max says stop, lift your right hand to show him the bottom card of its packet and tilt it a little toward yourself too: you see the card at the same moment.';
+      case 'deal13': return 'Count 13 cards into one pile without turning them over, then the next 13 to its right, and so on. Count carefully.';
+      case 'stackpiles': return 'Pick up one pile and put it squarely on top of the other.';
+      case 'nimyou': return 'Take the cards off the end of the row and push them aside.';
+      case 'everyother': return 'Deal the cards one by one from your left hand to your right hand, turning over the ones you need as you go, and keep their order.';
+      case 'predict': return 'Write your prediction on a slip of paper, fold it and put it where everyone can see it, before anything else happens.';
+      case 'name': case 'names': case 'namein': return MIND;
+      case 'callcolor': return 'Call out the colour before the card is turned.';
+      case 'number': case 'option': case 'equi': case 'equipile': case 'yreturn': return o === 'yreturn' ? 'Hold the deck face down in your left hand. Say clearly where the card goes. For the middle, lift off about half the deck with your right hand so Max can put his card in.' : SAY;
+      case 'tap': return 'Spread the cards and touch Max’s card with one finger.';
+      case 'fitch': case 'princess': return 'Hand Max the cards one at a time, in exactly the order you chose.';
+      case 'reveal': case 'hidetop': case 'showlast': return 'Take your time. Build up the moment, then turn it over slowly.';
+      default: return '';
+    }
+  }
+
   function learnPanel(T) {
+    const tipped = new Set();
     const steps = h('ol', { class: 'mg-steps' }, T.steps.map((st) => {
       const o = E.OPS[st.op]; const who = o.who === 'max' ? 'Max' : 'You';
-      return h('li', { class: 'mg-step ' + (o.who === 'max' ? 'max' : 'you') }, h('span', { class: 'mg-who' }, who), h('span', null, stepText(st)), st.why ? h('em', null, st.why) : null);
+      const tip = o.who === 'max' ? '' : realTip(st), showTip = tip && !tipped.has(tip); if (showTip) tipped.add(tip);
+      return h('li', { class: 'mg-step ' + (o.who === 'max' ? 'max' : 'you'), 'data-same': stepText(st) + '|' + (st.why || '') }, h('span', { class: 'mg-who' }, who), h('span', null, stepText(st)), st.why ? h('em', null, st.why) : null,
+        showTip ? h('small', { class: 'mg-real' }, h('b', null, h('span', { 'aria-hidden': 'true' }, '✋ '), 'With real cards', ':'), ' ', h('span', null, tip)) : null);
     }));
-    const uniq = []; for (const li of steps.children) { const k = li.textContent; if (uniq.length && uniq[uniq.length - 1].k === k) { uniq[uniq.length - 1].n++; li.remove(); } else uniq.push({ k, n: 1, li }); }
+    const uniq = []; for (const li of [...steps.children]) { const k = li.dataset.same; if (uniq.length && uniq[uniq.length - 1].k === k) { uniq[uniq.length - 1].n++; li.remove(); } else uniq.push({ k, n: 1, li }); }
     uniq.forEach((u) => { if (u.n > 1) u.li.append(h('small', { class: 'mg-times' }, `× ${u.n}`)); });
     return h('section', { class: 'mg-panel' },
       h('div', { class: 'mg-max' }, h('img', { src: './coach-max.png', width: 56, height: 56, alt: '', class: 'cu-coach-portrait' }), h('p', null, 'Here’s how it works. Read the secret, then watch me do it once.')),
@@ -155,13 +233,28 @@
   }
 
   // ------------------------------------------------------------------ table rendering
+  // Every card on the table carries a key (data-k), the place it is in (data-box: deck, pile3, row, hand…) and
+  // its position there (data-i, 0 = top), so magic-anim.js can move each card from where it was to where it is.
   function table(S, mode) {
     const wrap = h('div', { class: 'mg-table' });
     const show = mode === 'demo';
     const mk = S.mark || {};
+    const seen = new Map();
+    const kc = (c, box, i, opts = {}) => {
+      const base = c.id + (c.half ? '/' + c.half : ''), n = seen.get(base) || 0; seen.set(base, n + 1);
+      const e = card(c, opts); e.dataset.k = n ? base + '#' + n : base; e.dataset.box = box; e.dataset.i = String(i); return e;
+    };
+    // A pile or the deck: every card is there (the top one in front), so a cut or a deal can lift the right ones.
+    const stack = (cards, box, cls, opts = {}) => {
+      if (!cards.length) return h('div', { class: 'mg-stack empty' + (cls ? ' ' + cls : '') }, '—');
+      const st = h('div', { class: 'mg-stack' + (cls ? ' ' + cls : '') });
+      cards.forEach((c, i) => { const e = kc(c, box, i, opts); e.dataset.stack = '1'; e.style.zIndex = String(cards.length - i); if (i) { e.classList.add('under'); e.setAttribute('aria-hidden', 'true'); } st.append(e); });
+      st.append(h('span', { class: 'mg-count' }, String(cards.length)));
+      return st;
+    };
     if (S.hand.length || (show && S.max.card)) {
       wrap.append(h('div', { class: 'mg-zone mg-maxzone' }, h('span', { class: 'mg-label' }, show ? 'Max’s card' : 'Max’s hand'),
-        S.hand.length ? h('div', { class: 'mg-row' }, S.hand.map((c) => card(c, { face: show }))) : show && S.max.card ? card(S.max.card, { face: true, cls: 'ghost' }) : null,
+        S.hand.length ? h('div', { class: 'mg-row' }, S.hand.map((c, i) => kc(c, 'hand', i, { face: show }))) : show && S.max.card ? card(S.max.card, { face: true, cls: 'ghost' }) : null,
         show && S.max.card2 ? card(S.max.card2, { face: true, cls: 'ghost' }) : null));
     }
     if (S.piles.length) {
@@ -170,23 +263,25 @@
       S.piles.forEach((p, i) => {
         const marked = mk.pile === i || (mk.piles || []).includes(i);
         let inner;
-        if (lay === 'cols' || lay === 'rows') inner = h('div', { class: 'mg-fan' }, p.map((c, j) => card(c, { cls: mk.cells && mk.cells.some(([r, col]) => r === i && col === j) ? 'hit' : '' })));
-        else inner = p.length ? h('div', { class: 'mg-stack' }, card(p[0]), h('span', { class: 'mg-count' }, String(p.length))) : h('div', { class: 'mg-stack empty' }, '—');
+        if (lay === 'cols' || lay === 'rows') inner = h('div', { class: 'mg-fan' }, p.map((c, j) => kc(c, 'pile' + i, j, { cls: mk.cells && mk.cells.some(([r, col]) => r === i && col === j) ? 'hit' : '' })));
+        else inner = stack(p, 'pile' + i);
         const pos = lay === 'clock' && S.piles.length === 12 ? { style: `left:${50 + 40 * Math.sin((i + 1) * Math.PI / 6)}%;top:${50 - 40 * Math.cos((i + 1) * Math.PI / 6)}%` } : {};
         piles.append(h('div', Object.assign({ class: 'mg-pile' + (marked ? ' marked' : '') }, pos), inner, lay === 'clock' ? h('small', null, String(i + 1)) : null));
       });
       wrap.append(h('div', { class: 'mg-zone' }, h('span', { class: 'mg-label' }, 'On the table'), piles));
     }
-    if (S.row.length) wrap.append(h('div', { class: 'mg-zone' }, h('span', { class: 'mg-label' }, 'Row'), h('div', { class: 'mg-row wrap' }, S.row.map((c, i) => card(c, { cls: mk.row === i ? 'hit' : '' })))));
+    if (S.row.length) wrap.append(h('div', { class: 'mg-zone' }, h('span', { class: 'mg-label' }, 'Row'), h('div', { class: 'mg-row wrap' }, S.row.map((c, i) => kc(c, 'row', i, { cls: mk.row === i ? 'hit' : '' })))));
     const d = S.deck;
     if (d.length) {
       const spread = S.layout === 'spread' || (S.done && d.some((c) => c.up));
       wrap.append(h('div', { class: 'mg-zone' }, h('span', { class: 'mg-label' }, `Deck · ${d.length} cards`),
-        spread ? h('div', { class: 'mg-spread' }, d.map((c) => card(c))) : h('div', { class: 'mg-stack big' }, card(d[0]), h('span', { class: 'mg-count' }, String(d.length)))));
+        spread ? h('div', { class: 'mg-spread' }, d.map((c, i) => kc(c, 'deck', i))) : stack(d, 'deck', 'big')));
     }
-    if (S.marker && !S.deck.includes(S.marker)) wrap.append(h('div', { class: 'mg-zone' }, h('span', { class: 'mg-label' }, 'Your face-up card'), card(S.marker, { face: true })));
+    if (S.marker && !S.deck.some((x) => x.id === S.marker.id)) wrap.append(h('div', { class: 'mg-zone' }, h('span', { class: 'mg-label' }, 'Your face-up card'), kc(S.marker, 'marker', 0, { face: true })));
     if (S.aside.length || S.rest.length) wrap.append(h('p', { class: 'mg-aside' }, [S.rest.length ? `${S.rest.length} cards set aside` : '', S.aside.length ? (show ? `${S.aside.length} in Max’s pocket` : 'Max has some cards in his pocket') : ''].filter(Boolean).join(' · ')));
     if (show && (S.max.n != null)) wrap.append(h('p', { class: 'mg-aside' }, `Max’s number: ${S.max.n}`));
+    // What the hands say aloud while they deal: the letter being spelled or the count.
+    if (S.say) wrap.append(h('div', { class: 'mg-say', 'data-no-translate': '', 'aria-hidden': 'true' }, S.say));
     return wrap;
   }
 
@@ -223,7 +318,8 @@
     box.append(h('div', { class: 'mg-progress' }, h('span', null, demo ? 'Max performs · you watch' : 'You perform · Max watches'), h('progress', { max: T.steps.length, value: Math.min(S.i, T.steps.length) })));
     const speech = h('p', { 'aria-live': 'polite' }, run.said || '');
     box.append(h('div', { class: 'mg-max' }, h('img', { src: './coach-max.png', width: 56, height: 56, alt: '', class: 'cu-coach-portrait' }), speech));
-    box.append(table(S, mode));
+    box.append(playbar(T, demo));
+    const tb = table(S, mode); wireTable(tb); box.append(tb);
     if (run.flash) { box.append(h('div', { class: 'mg-glimpse', role: 'status' }, h('span', null, run.flash.text), card(run.flash.card, { face: true }))); }
     const ctl = h('div', { class: 'mg-controls' + (pd && !demo && ['card', 'tap', 'cards4', 'order5', 'order'].includes(pd.ask) ? ' tall' : '') });
     if (!pd) { box.append(resultBox(T)); }
@@ -231,8 +327,10 @@
       const st = pd.step, text = stepText(st, S);
       ctl.append(h('p', { class: 'mg-now' }, h('span', { class: 'mg-who ' + (pd.who === 'max' ? 'max' : 'you') }, pd.who === 'max' ? 'Max' : demo ? 'Max (magician)' : 'You'), ' ', text));
       if (demo && st.why) ctl.append(h('p', { class: 'mg-why' }, '💡 ', st.why));
+      const tip = pd.who === 'max' ? '' : realTip(st);
+      if (tip && (demo || run.hint === S.i || !pd.ask)) ctl.append(h('p', { class: 'mg-real' }, h('b', null, h('span', { 'aria-hidden': 'true' }, '✋ '), 'With real cards', ':'), ' ', h('span', null, tip)));
       if (!demo && run.hint === S.i) ctl.append(h('p', { class: 'mg-why' }, '💡 ', st.why || 'Think about where Max’s card is right now.'));
-      if (demo) ctl.append(btn(pd.ask ? 'Next ▶ (Max chooses)' : 'Next ▶', () => step(T, pd.ask ? E.solve(T, S) : undefined), 'primary'));
+      if (demo) ctl.append(btn(pd.ask ? 'Next ▶ (Max chooses)' : 'Next ▶', () => { stopAuto(); step(T, pd.ask ? E.solve(T, S) : undefined); }, 'primary'));
       else if (!pd.ask) ctl.append(btn(pd.who === 'max' ? 'Continue ▶' : actionLabel(st), () => step(T, undefined), 'primary'));
       else ctl.append(chooser(T, S, pd));
       if (!demo && pd.ask && run.hint !== S.i) ctl.append(btn('💡 Hint', () => { run.hint = S.i; S.hints++; render(); }, 'mg-ghost'));
@@ -240,7 +338,7 @@
     }
     const log = h('details', { class: 'mg-log' }, h('summary', null, 'What happened so far'), h('ol', null, S.log.map((x) => h('li', null, logLine(T, x)))));
     box.append(log);
-    box.append(h('div', { class: 'mg-actions' }, btn('↺ Start again', () => { if (demo) startDemo(T); else startPerform(T); render(); }, 'mg-ghost')));
+    box.append(h('div', { class: 'mg-actions' }, btn('↺ Start again', () => { stopAuto(); if (demo) startDemo(T); else startPerform(T); render(); }, 'mg-ghost')));
     return box;
   }
   function actionLabel(st) { const o = st.op; return { glimpse: '👁 Glimpse', deal: 'Deal', restack: 'Put back', turn: 'Turn it over', spell: 'Spell it', spellbee: 'Spell them all', spellaces: 'Spell them', take: 'Take them', row: 'Deal the row', rowdown: 'Deal the row', mutus: 'Lay them out', clock: 'Make the clock', turnpiles: 'Turn them over', turntops: 'Turn them over', pairs: 'Turn the pairs', groups: 'Deal', square: 'Lay the square', dealhands: 'Deal the hands', mirror: 'Deal the pairs', halving: 'Deal it down', eliminate: 'Spell it out', dealpairs: 'Deal the pairs', deal13: 'Count the piles', insert: 'Push it in', spreadup: 'Spread', fliprow: 'Turn it over', flipbottom: 'Show it', turnrow: 'Turn them over', rowfacedown: 'Turn them down', nimstart: 'Deal 21 cards', tear: 'Tear them', hidetop: 'Continue', showlast: 'Reveal!', reveal: 'Reveal!', spellcard: 'Spell it' }[o] || 'Do it'; }
@@ -252,15 +350,71 @@
 
   function step(T, choice) {
     const S = run.S, pd = E.pending(T, S); if (!pd) return;
-    const before = S.i;
-    E.act(T, S, choice);
+    if (AN && AN.busy()) AN.skip();
+    const before = S.i, pic = E.view(S);
+    S.rec = [];
+    try { E.act(T, S, choice); } finally { run.pics = [pic].concat(S.rec || []); delete S.rec; }
     run.flash = null;
     if (pd.step.op === 'glimpse') { run.flash = { text: run.mode === 'demo' ? 'Max glimpses:' : 'Remember this card!', card: S.glimpse }; if (run.mode !== 'demo') setTimeout(() => { if (run && run.flash && run.S === S) { run.flash = null; render(); } }, 3200); }
     run.said = maxLine(T, S, pd, choice);
     if (S.done) finish(T);
     render();
     if (window.CUHaptics?.tap) try { window.CUHaptics.tap(); } catch (_) {}
+    replay();
     return before;
+  }
+
+  // ------------------------------------------------------------------ slow motion (magic-anim.js)
+  const AN = window.CUMagicAnim || null;
+  if (AN) AN.speed = local().speed || 'slow';
+  const runTable = () => app.querySelector('.mg-runner .mg-table');
+  function wireTable(t) { t.addEventListener('click', (e) => { if (AN && AN.busy() && !e.target.closest('button,[role=button]')) AN.skip(); }); }
+  // Play the last step again in slow motion: every picture in between, then the table as it is now.
+  function replay() {
+    if (!AN || !run || !run.pics || !runTable()) { autoNext(); return; }
+    const r = run, pics = r.pics, mode = r.mode;
+    r.playing = true; markPlaying(true); keepTableInView();
+    AN.sequence(pics.length + 1, (i) => {
+      const cur = runTable(); if (!cur || run !== r) return null;
+      const t = table(i < pics.length ? pics[i] : r.S, mode); wireTable(t); cur.replaceWith(t); return t;
+    }, { out: () => app.querySelector('.mg-runner .mg-aside') }).then((mine) => {
+      if (!mine) return;
+      r.playing = false; if (run === r) { markPlaying(false); autoNext(); }
+    });
+  }
+  // On a phone the buttons stay at the bottom of the screen: scroll so Max and the table are in view above them.
+  function keepTableInView() {
+    const t = runTable(), sp = app.querySelector('.mg-runner > .mg-max'); if (!t) return;
+    const tabs = app.querySelector('.mg-tabs'), ctl = app.querySelector('.mg-runner .mg-controls');
+    const top = (tabs ? tabs.getBoundingClientRect().bottom : 0) + 6;
+    const nav = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--cu-nav-height')) || 0;
+    const bottom = innerHeight - nav - (ctl && getComputedStyle(ctl).position === 'sticky' ? ctl.offsetHeight + 8 : 0);
+    const r = t.getBoundingClientRect(), from = sp ? sp.getBoundingClientRect().top : r.top;
+    if (from >= top && r.bottom <= bottom) return;
+    const y = r.bottom - from <= bottom - top ? from - top : r.top - top;
+    window.scrollTo({ top: Math.max(0, scrollY + y), behavior: 'instant' });
+  }
+  function markPlaying(on) { const b = app.querySelector('.mg-runner'); if (b) b.classList.toggle('playing', on); }
+  function stopAuto() { if (run) { run.auto = false; clearTimeout(run.autoT); } }
+  // "Play it all": Max goes on by himself, with time to read what he says before each move.
+  function autoNext() {
+    if (!run || !run.auto || run.mode !== 'demo') return;
+    const r = run, T = r.T, pd = E.pending(T, r.S);
+    if (!pd) { r.auto = false; render(); return; }
+    const text = stepText(pd.step, r.S) + (pd.step.why || ''), slow = !AN || AN.speed === 'slow';
+    clearTimeout(r.autoT);
+    r.autoT = setTimeout(() => { if (run === r && r.auto && view.tab === 'watch') step(T, pd.ask ? E.solve(T, r.S) : undefined); }, Math.min(9000, (slow ? 1800 : 800) + text.length * (slow ? 30 : 14)));
+  }
+  const ic = (icon, text) => [h('span', { 'aria-hidden': 'true' }, icon + ' '), text];
+  function playbar(T, demo) {
+    const bar = h('div', { class: 'mg-playbar' });
+    if (AN && !AN.reduced()) {
+      const sp = (v, label) => btn(label, () => { AN.speed = v; const x = local(); x.speed = v; saveLocal(x); bar.querySelectorAll('.mg-speed button').forEach((b) => { const on = b.dataset.v === AN.speed; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); }); }, AN.speed === v ? 'on' : '', { 'data-v': v, 'aria-pressed': String(AN.speed === v) });
+      bar.append(h('div', { class: 'mg-speed', role: 'group', 'aria-label': 'Speed' }, sp('slow', ic('🐢', 'Slow')), sp('normal', ic('🐇', 'Fast'))));
+      if (run.pics) bar.append(btn(ic('↺', 'Show again'), () => { stopAuto(); replay(); }, 'mg-ghost'));
+    }
+    if (demo && E.pending(T, run.S)) bar.append(run.auto ? btn(ic('⏸', 'Pause'), () => { stopAuto(); if (AN) AN.skip(); render(); }, 'mg-ghost') : btn(ic('▶', 'Play all'), () => { run.auto = true; render(); if (!(AN && AN.busy())) autoNext(); }, 'primary'));
+    return bar;
   }
   function maxLine(T, S, pd, choice) {
     const st = pd.step, demo = run.mode === 'demo';
@@ -423,6 +577,7 @@
   let toastT = 0;
   function toast(t) { const el = $('mgToast'); if (!el) return; el.textContent = t; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { el.hidden = true; }, 2600); }
   function render() {
+    if (AN && AN.busy()) AN.skip();
     const T = view.name === 'trick' ? M.byId[view.id] : null;
     if (view.name === 'trick' && !T) view.name = 'shop';
     // a deck being set up is saved per trick; a perform/demo keeps going across re-renders
