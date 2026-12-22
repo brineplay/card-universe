@@ -1,3 +1,17 @@
+CARD UNIVERSE 7.9.5 — SNOW ON EVERY PAGE
+
+INSTALL: release on top of 7.9.4. No database migration, no new server settings and no paid services. New file: snowfall.js (loaded on every page and kept on the device for playing without internet). Asset versions are bumped (?v=795) and the language pack version is 795 (one new text: "Falling snow").
+
+NEW:
+- Winter Festival snow now falls on every page during the festival (22 December to 7 January): Home, the menus, the profile and shop pages, and lightly over game tables. It never catches a tap, stays under the bottom bar and the menu, and works without internet.
+- When the phone or Settings → Animations asks for reduced motion, the snowflakes stay still on the screen instead of disappearing.
+- The switch on the festival page is now called "Falling snow" and turns the snow off or on everywhere.
+
+FIXED:
+- No snow on Home on some iPhones: the flakes now fall in a way every iPhone Safari supports, and they are bigger and brighter, with real snowflake shapes among the dots.
+
+CHECKED: snow falls on 12 pages including UNO, poker, solitaire, party and the tutorial; every flake lets taps through; still flakes with reduced motion; the switch works across pages; no snow after 7 January; snow on the poker page with the internet blocked; full UNO matches against bots on phone and desktop; dev/holiday-check.cjs and dev/pages-smoke.js pass.
+
 CARD UNIVERSE 7.9.4 — WINTER FESTIVAL FIX
 
 INSTALL: release on top of 7.9.3. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=794) and the language pack version is 794 (no new text).
