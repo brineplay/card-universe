@@ -173,21 +173,24 @@
 
   /* ---------------------------------------------------------------- links and matching */
   const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
-  function link(id) {
-    const st = STAGES.get(id);
-    if (!st) return 'career.html';
+  // 7.9: the link and the match check work on any setup {game, bots, level, mode?, variant?}, so Coach Max's World
+  // Tour (story-core.js) starts its matches the same way. tag is the page's own parameter (career, story).
+  function setupLink(st, tag) {
     let q;
-    if (st.game === 'uno') q = 'uno.html?' + new URLSearchParams({ coachGame: st.mode || 'classic', bots: st.bots, level: cap(st.level), replay: '1', career: id });
+    if (st.game === 'uno') q = 'uno.html?' + new URLSearchParams({ coachGame: st.mode || 'classic', bots: st.bots, level: cap(st.level), replay: '1', ...tag });
     else if (['durak', 'eights', 'fish', 'war', 'ochko', 'blackjack', 'nine', 'akulina'].includes(st.game)) {
       const p = { game: st.game, bots: st.bots, level: st.level };
       if (st.game === 'durak') Object.assign(p, { variant: st.variant || 'throw', pickup: '1' });
-      q = 'library.html?' + new URLSearchParams({ ...p, replay: '1', career: id });
-    } else q = 'party.html?' + new URLSearchParams({ game: st.game, solo: '1', bots: st.bots, level: st.level, replay: '1', career: id });
+      q = 'library.html?' + new URLSearchParams({ ...p, replay: '1', ...tag });
+    } else q = 'party.html?' + new URLSearchParams({ game: st.game, solo: '1', bots: st.bots, level: st.level, replay: '1', ...tag });
     return q;
   }
-  // Does a finished match (a CUPlayHub match entry) have this stage's setup?
-  function matches(id, e) {
+  function link(id) {
     const st = STAGES.get(id);
+    return st ? setupLink(st, { career: id }) : 'career.html';
+  }
+  // Does a finished match (a CUPlayHub match entry) have this setup?
+  function setupFits(st, e) {
     if (!st || !e || e.m !== 'solo' || !['w', 'l', 'd'].includes(e.r) || typeof e.p !== 'string') return false;
     const i = e.p.indexOf('?'), q = new URLSearchParams(i >= 0 ? e.p.slice(i + 1) : '');
     if (String(q.get('level') || '').toLowerCase() !== st.level || Number(q.get('bots')) !== st.bots) return false;
@@ -195,6 +198,7 @@
     if (e.g !== st.game || q.get('game') !== st.game) return false;
     return st.game !== 'durak' || (q.get('variant') || 'throw') === (st.variant || 'throw');
   }
+  const matches = (id, e) => setupFits(STAGES.get(id), e);
 
   /* ---------------------------------------------------------------- names */
   const LEVEL = { casual: 'Casual', normal: 'Normal', expert: 'Expert' };
@@ -337,8 +341,19 @@
 
   window.CUCareer = {
     KEY, PORTS, STAGES, ORDER, items, THEME,
-    read, slice, clean, open, portOpen, isWon, summary, coinsFor, link, matches,
+    read, slice, clean, open, portOpen, isWon, summary, coinsFor, link, matches, setupLink, setupFits,
     gameName, setupText, portName, starsFor, tries, setTries, submit, retryPending, pending, starRow, here: () => here,
     seen: () => readJSON(SEEN) || {}, markSeen: (v) => writeJSON(SEEN, v),
   };
+})();
+// 7.9: Coach Max's World Tour (story-core.js) follows the career on every page, like games-meta.js follows economy.js.
+(() => {
+  try {
+    if (window.CUStory || !window.CUCareer) return;
+    const d = document, c = d.currentScript;
+    if (!c || !c.src || !/career-core\.js/.test(c.src)) return;
+    const src = c.src.replace(/career-core\.js/, 'story-core.js');
+    if (d.readyState === 'loading') d.write('<script src="' + src + '"><\/script>');
+    else { const x = d.createElement('script'); x.src = src; d.head.append(x); }
+  } catch (_) {}
 })();

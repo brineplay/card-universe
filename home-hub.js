@@ -72,6 +72,25 @@
       <span class="cu-hub-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></span>
       <small class="cu-hub-meta">${esc(T('{0} of {1} stages').replace('{0}', sum.won).replace('{1}', sum.total))} · ${esc(meta)}</small></a>`;
   }
+  // 7.9 Coach Max's World Tour (story-core.js): this week's chapter, or when the next one opens.
+  function storyCard() {
+    const S = window.CUStory, E = window.CUEconomy;
+    if (!S || !E) return '';
+    let sum;
+    try { sum = S.summary(E.read()); } catch (_) { return ''; }
+    const cur = sum.current ? S.byN(sum.current) : null, nx = sum.nextRelease ? S.byN(sum.nextRelease) : null;
+    const pct = Math.round((sum.stamps / sum.total) * 100);
+    let title, meta;
+    if (cur) { title = T('Chapter {0}').replace('{0}', cur.n) + ' · ' + S.cityName(cur) + ' ' + cur.flag; meta = sum.step === 'lesson' ? T('Max\'s lesson') : T('Duel') + ': ' + cur.rival.name; }
+    else if (sum.done) { title = T('World Tour complete!'); meta = ''; }
+    else if (nx) { title = T('Chapter {0}').replace('{0}', nx.n) + ' · ' + S.cityName(nx) + ' ' + nx.flag; meta = T('New chapter every Monday'); }
+    else return '';
+    return `<a class="cu-hub-card cu-hub-story" href="story.html">
+      <span class="cu-hub-kicker">🌍 ${esc(T('Coach Max\'s World Tour'))}</span>
+      <strong>${esc(title)}</strong>
+      <span class="cu-hub-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></span>
+      <small class="cu-hub-meta">${esc(T('{0} of {1} stamps').replace('{0}', sum.stamps).replace('{1}', sum.total))}${meta ? ' · ' + esc(meta) : ''}</small></a>`;
+  }
   let last = '';
   // 7.1 Quick-access row under the header (phones): puzzles solved today and season pass rewards to claim.
   function quick() {
@@ -108,13 +127,13 @@
   function render() {
     quick();
     fitQuick();
-    const html = passCard() + careerCard() + puzzleCard() + clubCard();
+    const html = passCard() + careerCard() + storyCard() + puzzleCard() + clubCard();
     if (html === last) return;
     last = html;
     root.innerHTML = `<div class="cu-heading-row"><h2>${esc(T('This season'))}</h2></div><div class="cu-hub-grid">${html}</div>`;
     root.hidden = false;
   }
-  for (const ev of ['cu-economy-change', 'cu-cloud-applied', 'cu-cloud-status', 'app-language', 'pageshow', 'cu-club-sent', 'cu-career-change'])
+  for (const ev of ['cu-economy-change', 'cu-cloud-applied', 'cu-cloud-status', 'app-language', 'pageshow', 'cu-club-sent', 'cu-career-change', 'cu-story-change'])
     window.addEventListener(ev, () => setTimeout(render, 0));
   setInterval(() => { if (document.visibilityState === 'visible') render(); }, 30000);
   render();

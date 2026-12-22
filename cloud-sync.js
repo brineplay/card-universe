@@ -214,6 +214,9 @@ function mergeEconomy(bRaw,lRaw,rRaw){
     // 7.10 Lounge and pets (lounge-core.js): pet XP adds up, a level reward paid on both devices is paid once, the
     // lounge layout changed on this device wins.
     if(window.CULounge&&typeof window.CULounge.merge==='function')window.CULounge.merge(b,l,r,m);
+    // 7.9 Coach Max's World Tour (story-core.js): lessons and stamps from either device are kept, gold stays gold,
+    // and coins paid on both devices for the same lesson or chapter since the base are paid once.
+    if(window.CUStory&&typeof window.CUStory.merge==='function')window.CUStory.merge(b,l,r,m);
  return JSON.stringify(m);
 }
 // 7.9 Winter Festival (shape in holiday.js): {v:1, got:[door days], snow, track:[steps], day:{id, n}}. A door or a
@@ -448,7 +451,7 @@ async function connectUser(u){
 // the device at once instead, see claimOffline; entries an older version queued are still claimed here). The claim then runs
 // exactly like one made online, on top of the cloud copy and with the server's clock, so going offline can't pay
 // a reward twice or early. Poker chips are never queued: they belong to a table that is open now.
-const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle','career','holiday']);
+const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle','career','holiday','story']);
 const QUEUED_MSG='No internet. This reward is claimed for you as soon as you’re back online.';
 function rewardQueue(){const a=readJSON(REWARD_QUEUE,[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.uid==='string'&&x.op&&QUEUE_TYPES.has(x.op.type)):[]}
 function queueReward(op,uid){
@@ -925,7 +928,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=7100');
+  const B=await import('./cu-backend.js?v=7101');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;
