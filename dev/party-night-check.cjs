@@ -61,8 +61,8 @@ async function open(browser, label) {
 const screen = p => p.evaluate(() => document.querySelector('.party-app').dataset.screen || '');
 const code = p => p.$eval('dialog.nearby-dialog canvas.nearby-qr', c => c.dataset.code).catch(() => null);
 async function paste(p, text) { await p.evaluate(() => document.querySelector('dialog.nearby-dialog details.nearby-paste').open = true); await p.fill('dialog.nearby-dialog details.nearby-paste textarea', text); await p.click('dialog.nearby-dialog details.nearby-paste button'); }
-// The nearby dialog has its own English and Russian texts: pass both.
-const clickButton = (p, texts) => p.evaluate(texts => { const b = [...document.querySelectorAll('dialog.nearby-dialog button')].find(x => texts.some(t => x.textContent.trim().startsWith(t))); if (b) b.click(); return !!b; }, texts);
+// The nearby dialog has its own English and Russian texts: pass both (other languages are translated on the page).
+const clickButton = (p, texts) => p.evaluate(texts => { if (window.CardLocales?.t) texts = texts.concat(window.CardLocales.t(texts[0])); const b = [...document.querySelectorAll('dialog.nearby-dialog button')].find(x => texts.some(t => x.textContent.trim().startsWith(t))); if (b) b.click(); return !!b; }, texts);
 const step = p => p.evaluate(() => {
   const vis = e => e && !e.disabled && (e.offsetWidth || e.offsetHeight); const pick = a => a[Math.random() * a.length | 0];
   const ch = [...document.querySelectorAll('#choices button')].filter(vis).filter(b => !/cancel/i.test(b.textContent)); if (ch.length) return pick(ch).click();
