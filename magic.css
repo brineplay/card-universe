@@ -206,3 +206,27 @@ button.mg-card{min-height:0;padding:0;border-radius:7px;border:1px solid #c9c2ad
 .mg-fan .mg-card:not(.back){flex-direction:row;gap:2px}
 .mg-fan .mg-card:not(.back) b,.mg-fan .mg-card:not(.back) i{font-size:14px}
 @media(min-width:900px){.mg-fan .mg-card{--w:48px}.mg-fan .mg-card+.mg-card{margin-top:-44px}.mg-piles{gap:18px}}
+/* 7.8: slow-motion moves (magic-anim.js) and "with real cards" lines */
+.mg-stack .mg-card.under{position:absolute;left:0;top:0}
+.mg-anim-layer{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.mg-ghostcard{box-shadow:none!important;outline:none!important}
+.mg-glove{position:absolute;left:0;top:0;margin:-10px 0 0 -14px;opacity:0;filter:drop-shadow(0 6px 6px #0007);will-change:transform;transition:opacity .25s}
+.mg-glove.on{opacity:1}
+.mg-table .mg-card{will-change:auto}
+.mg-playbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 0}
+.mg-speed{display:inline-flex;border:1px solid #5e8466;border-radius:999px;overflow:hidden}
+.mg-page .mg-speed button{border:0;border-radius:0;min-height:38px;padding:6px 12px;background:#173726;color:#e9f3e5;font-weight:700}
+.mg-page .mg-speed button.on{background:#f0cf83;color:#1b2a1f}
+.mg-real{display:block;margin:8px 0 0;padding:8px 10px;border-left:3px solid #f0cf83;background:#ffffff0d;border-radius:0 10px 10px 0;color:#e8efe4;font-size:14px;line-height:1.45}
+.mg-real b{color:#ffe3a1;margin-right:2px}
+.mg-step .mg-real{font-size:13px}
+.mg-runner.playing .mg-table{cursor:pointer}
+@media(prefers-reduced-motion:reduce){.mg-glove{display:none}}
+.mg-playbar{gap:6px}
+.mg-page .mg-playbar button{min-height:38px;padding:6px 10px;font-size:13.5px}
+.mg-page .mg-speed button{padding:6px 9px}
+.mg-table{position:relative}
+.mg-say{position:absolute;top:8px;right:10px;min-width:44px;height:44px;padding:0 10px;border-radius:999px;display:grid;place-items:center;background:#fdf1be;color:#1b2a1f;font:800 24px/1 system-ui,sans-serif;box-shadow:0 4px 12px #0007;pointer-events:none}
+.mg-result{transition:opacity .4s}
+.mg-runner.playing .mg-result{opacity:0}
+.mg-step .mg-real{grid-column:2/-1}

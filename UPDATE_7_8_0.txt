@@ -1,0 +1,16 @@
+CARD UNIVERSE 7.8.0 — CARD MAGIC IN SLOW MOTION
+
+INSTALL: release on top of 7.7.1. No database migration, no new server settings and no paid services; every existing account, coin, bought trick and save is kept. Asset versions are bumped (?v=780) and the language packs carry the new text (language pack version 780). New file: magic-anim.js (kept on the device for playing without internet). The version archive (v/) gains 7.7.1 (dev/build-archive.cjs).
+
+NEW:
+- Card magic now shows every move in slow motion. When Max performs a trick for you, or you perform it for him, each card moves across the table the way it would in real hands, with a white magician's glove showing which cards to take.
+- You see exactly what happens: cards dealt one at a time onto their piles, piles picked up in order, a cut packet lifted off and slid underneath, cards turning over, the two halves of a faro weaving together and shuffles riffling.
+- Steps that move many cards one by one play every card: spelling a word shows each letter as the card is dealt or moved to the bottom, and counting shows the count.
+- "With real cards": every move you make has a short line on how to do it with a real deck in your hands, such as which hand holds the deck, which thumb pushes the card and where it goes. It is under each step in Learn and under the step in Watch Max.
+- Slow and Fast speed buttons (Slow is the default and is remembered), "Show again" to replay the last move, and "Play all" in Watch Max, which performs the whole trick by itself with time to read each step. Tap the table to skip a move.
+- The result only appears once the last move has finished, so the reveal isn't spoiled.
+- On a phone the page keeps Max and the table in view above the buttons.
+- If your device asks for reduced motion, the cards don't move and the steps work as before.
+- All new text is in the app's 10 languages.
+
+CHECKED: every one of the 100 tricks still works the same (dev/magic-check.cjs: 100 tricks, 0 problems). All 100 tricks watched and performed through the page with the animations on a phone (390 px) and on desktop (1280 px), with no page errors. "Play all" and Pause tested. The Learn, Watch Max and Perform pages read through in Russian and Ukrainian with no English left. Every page loads on phone and desktop without errors, the phone menu check passes and the magic page opens offline.
