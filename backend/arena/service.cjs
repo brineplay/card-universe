@@ -26,10 +26,13 @@ const clone=x=>JSON.parse(JSON.stringify(x));
 const LADDER=[[1800,'Diamond III'],[1700,'Diamond II'],[1600,'Diamond I'],[1530,'Platinum III'],[1465,'Platinum II'],[1400,'Platinum I'],[1350,'Gold III'],[1300,'Gold II'],[1250,'Gold I'],[1200,'Silver III'],[1150,'Silver II'],[1100,'Silver I'],[1070,'Bronze III'],[1035,'Bronze II'],[-Infinity,'Bronze I']];
 const rank=n=>LADDER.find(([min])=>n>=min)[1];
 // The player's own profile name, cleaned; the code-based alias is the fallback.
-const cleanName=n=>typeof n==='string'?n.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g,'').replace(/\s+/g,' ').trim().slice(0,24):'';
+// 7.6: a leading shield (the administrator mark in chat) is removed from players' names.
+const cleanName=n=>typeof n==='string'?n.normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g,'').replace(/\s+/g,' ').trim().replace(/^(?:\u{1F6E1}\uFE0F?\s*)+/u,'').slice(0,24):'';
 const nameOf=(u,p)=>cleanName(p?.name)||aliasFor(u);
 // 7.4: the season-pass title and banner a player shows (ids like 's3-2'; the client sends only what it owns).
-const cleanLook=x=>{if(!x||typeof x!=='object'||Array.isArray(x))return null;const o={};if(typeof x.title==='string'&&/^(?:s\d{1,4}|x\d{1,3})-[1-4]$/.test(x.title))o.title=x.title;if(typeof x.banner==='string'&&/^(?:s\d{1,4}|x\d{1,3})-[123]$/.test(x.banner))o.banner=x.banner;return o.title||o.banner?o:null};
+// 7.6: 'x50' is the administrators' own collection (admin-items.js): only an administrator can show it.
+const ADMIN_SET='x50';
+const cleanLook=(x,admin=false)=>{if(!x||typeof x!=='object'||Array.isArray(x))return null;const o={};if(typeof x.title==='string'&&/^(?:s\d{1,4}|x\d{1,3})-[1-4]$/.test(x.title))o.title=x.title;if(typeof x.banner==='string'&&/^(?:s\d{1,4}|x\d{1,3})-[123]$/.test(x.banner))o.banner=x.banner;if(!admin){if(o.title?.startsWith(ADMIN_SET+'-'))delete o.title;if(o.banner?.startsWith(ADMIN_SET+'-'))delete o.banner}return o.title||o.banner?o:null};
 const fail=(message,code='failed-precondition')=>{let e=new Error(message);e.code=code;throw e};
 function check(x,msg,code){if(!x)fail(msg,code)}
 // Phone notifications (src/push.js): queued with the change that causes them; the in-memory test store has none.
@@ -39,27 +42,33 @@ function score(u,now){return {alias:aliasFor(u),points:1000,played:0,wins:0,loss
 function player(u){return {alias:aliasFor(u),code:codeFor(u),active:null,queue:null,tournament:null,room:null,weekend:null,games:{},lastMatch:null,friends:[],requests:[],invites:[],blocked:[],dm:'everyone',badges:[],equipped:'',lifetime:{played:0,wins:0,losses:0,draws:0,tournaments:0},lastSocial:0}}
 function key(mode,g){return mode+'_'+g}
 function available(p){return !p.active&&!p.tournament&&!p.queue&&!p.room&&!p.weekend}
-function label(u,p){return {code:codeFor(u),alias:nameOf(u,p),tag:tagFor(u),...(p?.look?{look:p.look}:{})}}
+function label(u,p){return {code:codeFor(u),alias:nameOf(u,p),tag:tagFor(u),...(p?.look?{look:p.look}:{}),...(p?.admin?{admin:true}:{})}}
+// 7.6 administrators: every player at a table sees who is an administrator (m.admins), and an administrator's own
+// view of a casual, ranked or private-table match also holds every hand (adminSees). Cups, weekend tournaments and
+// championships never show other hands.
+const adminSees=m=>!m.champ&&!m.tournament&&!m.weekend&&['casual','ranked','friend'].includes(m.mode);
+const allHands=state=>Array.isArray(state.h)?state.h.map(h=>Array.isArray(h)?h:[]):null;
 const blockedBy=(p,u)=>(p?.blocked||[]).some(x=>x.uid===u);
 function bounded(a,n){return a.slice(-n)}
 // Every seat except `seat`: who wins when one player forfeits or runs out of time.
 const others=(m,seat)=>m.players.map((_,i)=>i).filter(i=>i!==seat);
 function rewardBadges(s,ss){return [['first','First steps',s.played>=3],['winner','Season champion',s.wins>=5],['regular','Ten tables',s.played>=10],['rank','Ranked contender',s.ranked>=5],['cup','Cup champion',s.tournaments>=1]].map(([k,name,unlocked])=>({id:ss+':'+k,name,unlocked}))}
-function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let view=E.view(JSON.parse(m.state),seat);return {id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,weekend:m.weekend||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),tags:m.players.map(tagFor),looks:m.players.map((x,i)=>m.looks?.[i]||null),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null,rematch:S.rematchView(m,seat)}}
+function privateView(m,u){let seat=m.players.indexOf(u);check(seat>=0,'Not your match.','permission-denied');let state=JSON.parse(m.state),view=E.view(state,seat),admins=(m.admins||[]).some(Boolean)?m.players.map((_,i)=>!!m.admins[i]):null;return {...(admins?{admins}:{}),...(admins?.[seat]&&adminSees(m)?{hands:JSON.stringify(allHands(state))}:{}),...(admins&&(m.moved||[]).includes(seat)?{moved:true}:{}),id:m.id,game:m.game,mode:m.mode,season:m.season,round:m.round,tournament:m.tournament||null,weekend:m.weekend||null,players:m.players.map((x,i)=>m.names?.[i]||aliasFor(x)),tags:m.players.map(tagFor),looks:m.players.map((x,i)=>m.looks?.[i]||null),seat,deadline:m.deadline,finished:m.finished,view:JSON.stringify(view),updated:m.updated,result:m.result||null,stage:m.stage||null,rematch:S.rematchView(m,seat)}}
 function writeViews(tx,m){if(m.champ)champ().snapshot(m);for(const u of m.players)tx.set(path.v(u,m.id),privateView(m,u));tx.set(path.m(m.id),m)}
 async function ensure(tx,u){let p=await tx.get(path.p(u));if(p)return p;p=player(u);let c=await tx.get(path.c(p.code));check(!c||c.uid===u,'Unable to create player code. Contact support.');tx.set(path.c(p.code),{uid:u});tx.set(path.p(u),p);return p}
 function touch(p,now){check(now-p.lastSocial>=650,'Please wait a moment.','resource-exhausted');p.lastSocial=now}
 function clearExpired(p,now){if(p.queue&&p.queue.until<=now)p.queue=null;p.invites=p.invites.filter(x=>x.expires>now)}
 async function newMatch(tx,players,game,mode,now,tournament=null,stage=null,round=1,weekend=null){
  const seed=crypto.randomInt(0,4294967296),state=E.create(game,players.length,seed);let m={id:id(),players,names:[],game,mode,season:season(now),tournament,stage,round,weekend,state:JSON.stringify(state),deadline:now+TURN,finished:false,updated:now,lastAction:0,lastSeat:-1,result:null};S.begin(m,seed);// 7.3 replays: the seed stays in the server-only match document
- m.looks=[];for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));m.looks.push(p.look||null);p.queue=null;p.active=m.id;if(!weekend)p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
+ m.looks=[];m.admins=[];for(const u of players){let p=await ensure(tx,u);m.names.push(nameOf(u,p));m.looks.push(p.look||null);m.admins.push(!!p.admin);p.queue=null;p.active=m.id;if(!weekend)p.tournament=tournament;tx.set(path.p(u),p)}writeViews(tx,m);return m
 }
 async function finalize(tx,m,state,now){
  m.finished=true;m.deadline=0;m.updated=now;m.state=JSON.stringify(state);
  const winners=Array.isArray(state.winners)?state.winners:[],winner=winners.length===1?winners[0]:null;
  m.result={winner,winners,reason:state.reason||'Round complete'};
  const players=m.players;
- let rated=m.mode==='ranked';
+ let rated=m.mode==='ranked'&&!m.freeLeave;
+ if(m.freeLeave)m.result.free=true;
  if(rated){
   const pair=crypto.createHash('sha256').update(JSON.stringify([...players].sort())).digest('hex');
   const day=new Date(now).toISOString().slice(0,10),key='onlineRankLimits/'+day+'_'+pair;
@@ -247,30 +256,34 @@ function publicView(state){
  let v=E.view(state,0);for(const k of ['hand','legal','power','partner','seat','total'])delete v[k];return v
 }
 const tableNames=m=>m.players.map((x,i)=>m.names?.[i]||aliasFor(x));
-function liveRow(m,u){let state=JSON.parse(m.state);return {id:m.id,game:m.game,mode:m.mode,stage:m.stage||null,players:tableNames(m),counts:state.h.map(h=>h.length),actor:state.actor,mine:m.players.includes(u),updated:m.updated}}
+function liveRow(m,u){let state=JSON.parse(m.state);return {id:m.id,game:m.game,mode:m.mode,stage:m.stage||null,players:tableNames(m),...((m.admins||[]).some(Boolean)?{admins:m.players.map((_,i)=>!!m.admins[i])}:{}),counts:state.h.map(h=>h.length),actor:state.actor,mine:m.players.includes(u),updated:m.updated}}
 async function liveList(store,u,now){
  const queues=await store.queues(),open=[];let reads=0;
  for(const {id:k,data:pool} of queues){
   const [mode,...g]=k.split('_'),game=g.join('_');if(!MODES.includes(mode)||!gameOk(game))continue;
-  let waiting=[],names={};
+  let waiting=[],names={},admins={};
   for(const row of (pool?.wait||[]).slice(0,8)){
    if(row.until<=now||reads>=60)continue;reads++;
-   let q=await store.read(path.p(row.uid));if(q?.queue?.key===k&&q.queue.until>now&&!q.active&&!q.tournament){waiting.push(row.uid);names[row.uid]=nameOf(row.uid,q)}
+   let q=await store.read(path.p(row.uid));if(q?.queue?.key===k&&q.queue.until>now&&!q.active&&!q.tournament){waiting.push(row.uid);names[row.uid]=nameOf(row.uid,q);if(q.admin)admins[row.uid]=true}
   }
   if(!waiting.length)continue;
-  if(mode==='tournament')open.push({key:k,game,mode,need:4,have:waiting.length,players:waiting.map(w=>names[w]),host:null,mine:waiting.includes(u)});
-  else for(const w of waiting)open.push({key:k,game,mode,need:2,have:1,players:[names[w]],host:tagFor(w),mine:w===u});
+  if(mode==='tournament')open.push({key:k,game,mode,need:4,have:waiting.length,players:waiting.map(w=>names[w]),admins:waiting.map(w=>!!admins[w]),host:null,mine:waiting.includes(u)});
+  else for(const w of waiting)open.push({key:k,game,mode,need:2,have:1,players:[names[w]],admins:[!!admins[w]],host:tagFor(w),mine:w===u});
  }
  const live=(await store.liveMatches(40)).filter(m=>!m.finished&&m.mode!=='friend'&&m.deadline>now-LIVE_STALE).slice(0,30).map(m=>m.champ?champ().liveRow(m,u,now):liveRow(m,u));
  return {open:open.slice(0,30),live,at:now}
 }
-async function spectate(store,u,id,now){
+// 7.6: an administrator who is not playing at the table watches it with every hand shown (opts.admin), except
+// championship matches. Players at the table see in their match view that an administrator is watching.
+async function spectate(store,u,id,now,opts={}){
  check(typeof id==='string'&&/^[0-9a-f-]{36}$/.test(id),'Invalid match.','invalid-argument');
  let m=await store.read(path.m(id));
  if(!m||(m.mode==='friend'&&!m.players.includes(u)))return null;
  if(m.champ)return champ().spectate(m,u,now);
  let state=JSON.parse(m.state);
- return {id:m.id,game:m.game,mode:m.mode,season:m.season,stage:m.stage||null,round:m.round,players:tableNames(m),deadline:m.deadline,finished:m.finished,updated:m.updated,result:m.result||null,mine:m.players.includes(u),view:JSON.stringify(publicView(state)),at:now}
+ const mine=m.players.includes(u),seeAll=!!opts.admin&&!mine;
+ if(seeAll&&!m.finished&&opts.watched)await opts.watched(m);
+ return {id:m.id,game:m.game,mode:m.mode,season:m.season,stage:m.stage||null,round:m.round,players:tableNames(m),...((m.admins||[]).some(Boolean)?{admins:m.players.map((_,i)=>!!m.admins[i])}:{}),deadline:m.deadline,finished:m.finished,updated:m.updated,result:m.result||null,mine,view:JSON.stringify(publicView(state)),...(seeAll?{hands:JSON.stringify(allHands(state)),admin:true}:{}),at:now}
 }
 // May this player read and write the chat of `room` ('lobby' or a match id)?
 async function chatAllowed(store,u,room){
@@ -307,7 +320,7 @@ async function findPlayers(store,u,q){
 // When everyone is seated the host starts a private (friend) match: it is
 // never listed in Live, cannot be watched and changes no rank points.
 const ROOM_TTL=60*60000,ROOM_SEATS=[2,3,4];
-function roomSummary(room,u){return {code:room.code,game:room.game,seats:room.seats,host:room.host===u,hostName:room.names[room.host]||'',players:room.players.map(x=>({name:room.names[x]||aliasFor(x),tag:tagFor(x),host:x===room.host,me:x===u})),expires:room.expires}}
+function roomSummary(room,u){return {code:room.code,game:room.game,seats:room.seats,host:room.host===u,hostName:room.names[room.host]||'',players:room.players.map(x=>({name:room.names[x]||aliasFor(x),tag:tagFor(x),host:x===room.host,me:x===u,...(room.admins?.[x]?{admin:true}:{})})),expires:room.expires}}
 async function syncRoom(tx,room){for(const x of room.players){let q=await ensure(tx,x);q.room=room.code;q.roomView=roomSummary(room,x);tx.set(path.p(x),q)}tx.set(path.r(room.code),room)}
 async function roomOf(tx,u,p,now){
  if(!p.room)return null;let room=await tx.get(path.r(p.room));
@@ -320,7 +333,7 @@ async function createRoom(tx,u,p,d,now){
  clearExpired(p,now);check(available(p),p.room?'You already have a private table open.':'Finish your current online match or search first.');weekendSoon(p,now);
  let code=null;for(let i=0;i<8&&!code;i++){let c=linkCode(),x=await tx.get(path.r(c));if(!x||x.status!=='open'||x.expires<=now)code=c}
  check(code,'Could not open a table. Try again.');
- const room={code,host:u,game:d.game,seats,players:[u],names:{[u]:nameOf(u,p)},created:now,expires:now+ROOM_TTL,status:'open',match:null};
+ const room={code,host:u,game:d.game,seats,players:[u],names:{[u]:nameOf(u,p)},...(p.admin?{admins:{[u]:true}}:{}),created:now,expires:now+ROOM_TTL,status:'open',match:null};
  p.room=code;tx.set(path.p(u),p);await syncRoom(tx,room);return {code,room:roomSummary(room,u)}
 }
 async function joinRoom(tx,u,p,raw,now){
@@ -333,7 +346,7 @@ async function joinRoom(tx,u,p,raw,now){
  let host=await ensure(tx,room.host);check(!blockedBy(host,u)&&!blockedBy(p,room.host),'This table is private.');
  clearExpired(p,now);check(available(p),p.room?'Leave your other table first.':'Finish your current online match or search first.');weekendSoon(p,now);
  check(room.players.length<room.seats,'This table is full.');
- room.players.push(u);room.names[u]=nameOf(u,p);room.expires=now+ROOM_TTL;
+ room.players.push(u);room.names[u]=nameOf(u,p);if(p.admin)room.admins={...(room.admins||{}),[u]:true};room.expires=now+ROOM_TTL;
  p.invites=p.invites.filter(x=>x.room!==code);p.room=code;tx.set(path.p(u),p);await syncRoom(tx,room);return {ok:true,code,room:roomSummary(room,u)}
 }
 async function closeRoom(tx,room,status='closed'){
@@ -530,7 +543,19 @@ async function profile(store,u,tag,now){
  return {tag,name:nameOf(to,p),self:to===u,friend:me.friends.some(x=>x.uid===to),blocked:blockedBy(me,to),
   season:ss,rank:rank(s?.points??1000),points:s?.points??1000,ranked:s?.ranked||0,rankedWins:s?.rankedWins||0,
   lifetime:life,winRate:life.played?Math.round(life.wins/life.played*100):null,games,favorite:games[0]?.game||null,
-  badges:(p.badges||[]).slice(-40),equipped:p.equipped||'',look:p.look||null,weekendWins:p.weekendWins||0}
+  badges:(p.badges||[]).slice(-40),equipped:p.equipped||'',look:p.look||null,...(p.admin?{admin:true}:{}),weekendWins:p.weekendWins||0}
+}
+// 7.6 moderation: an administrator mutes a player in Arena chat for 1 hour to 7 days (hours 0 lifts it). The
+// player is told in the chat box why and until when (arena-chat.js), and the administrator sees it in admin.html.
+const MUTE_HOURS=[0,1,24,168];
+async function adminMute(tx,u,p,d,now,opts){
+ check(opts.admin&&p.admin,'Administrator only.','permission-denied');
+ check(typeof d.tag==='string'&&TAG_RE.test(d.tag),'Enter the player’s 12-character player ID.','invalid-argument');
+ check(MUTE_HOURS.includes(d.hours),'Choose how long.','invalid-argument');
+ const at=await tx.get(path.g(d.tag));check(at?.uid,'No player with that ID.','not-found');check(at.uid!==u,'You can’t mute yourself.');
+ const q=await ensure(tx,at.uid);
+ if(d.hours)q.muted={until:now+d.hours*3600000,at:now};else delete q.muted;
+ tx.set(path.p(at.uid),q);return {ok:true,name:nameOf(at.uid,q),until:q.muted?.until||0}
 }
 async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
  check(typeof u==='string'&&u.length>0&&u.length<=128&&!u.includes('/'),'Sign in first.','unauthenticated');
@@ -549,7 +574,11 @@ async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
    for(const x of [...p.friends,...p.requests])if(!x.tag){x.tag=tagFor(x.uid);tx.set(path.g(x.tag),{uid:x.uid})}tx.set(path.p(u),p)}
   if(typeof d.name==='string'){const n=cleanName(d.name);if(n!==(p.name||'')){p.name=n;tx.set(path.p(u),p)}}
   // A changed title or banner is stored once and copied to the friends' lists (at most MAX_FRIENDS documents, only on a change).
-  if(d.look!==undefined){const l=cleanLook(d.look);if(JSON.stringify(l)!==JSON.stringify(p.look||null)){if(l)p.look=l;else delete p.look;tx.set(path.p(u),p);
+  // 7.6: the account server says whether this account is an administrator (cu.admins); the flag on the player
+  // document is what other players see (badge) and what decides the administrator's match view.
+  if(!!opts.admin!==!!p.admin){if(opts.admin)p.admin=true;else{delete p.admin;if(p.look){const l=cleanLook(p.look);if(l)p.look=l;else delete p.look}}tx.set(path.p(u),p)}
+  if(op==='adminMute')return adminMute(tx,u,p,d,now,opts);
+  if(d.look!==undefined){const l=cleanLook(d.look,!!p.admin);if(JSON.stringify(l)!==JSON.stringify(p.look||null)){if(l)p.look=l;else delete p.look;tx.set(path.p(u),p);
    for(const f of p.friends){const o=await tx.get(path.p(f.uid)),x=o?.friends?.find(y=>y.uid===u);if(!x)continue;if(l)x.look=l;else delete x.look;x.alias=nameOf(u,p);tx.set(path.p(f.uid),o)}}}
   // A registered player's tournament starts (or is called off) at its start time,
   // whichever request comes first, so nobody can be pulled out of another match.
@@ -582,10 +611,13 @@ async function dispatch(store,u,op,d={},now=Date.now(),opts={}){
    check(m.lastSeat!==seat||now-m.lastAction>=180,'Slow down.','resource-exhausted');
    check(d.action&&JSON.stringify(d.action).length<=400,'Invalid move.','invalid-argument');
    check(S.apply(E,m,state,seat,d.action),'That move is not allowed.','invalid-argument');
-   m.lastAction=now;m.lastSeat=seat;m.deadline=now+TURN
+   m.lastAction=now;m.lastSeat=seat;m.deadline=now+TURN;if(!(m.moved||[]).includes(seat))m.moved=[...(m.moved||[]),seat]
   }else{
    if(op==='timeout')check(now>m.deadline,'The turn timer is still running.');
    const losing=op==='forfeit'?seat:state.actor;
+   // 7.6: a player who leaves a table with an administrator who sees every hand, before their own first move,
+   // leaves without a rank change.
+   if(op==='forfeit'&&!m.admins?.[seat]&&(m.admins||[]).some(Boolean)&&adminSees(m)&&!(m.moved||[]).includes(seat))m.freeLeave=true;
    state.phase='end';state.actor=-1;state.winners=others(m,losing);state.reason=op==='forfeit'?'Player forfeited':'Turn timed out';state.rev++;
   }
   if(state.phase==='end')await finalize(tx,m,state,now);
@@ -605,6 +637,6 @@ async function creditClubs(store,credits,now){
   catch(e){console.error('club credit failed',id,e&&e.message)}
  }
 }
-module.exports={_social:{social,ensure,newMatch,writeViews,label,available,clearExpired,gameOk,touch,resolveTag,nameOf,tagFor,blockedBy,path},creditClubs,profile,SEASON_REWARDS,weekendStarts,weekendId,previousSeason,dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN,
+module.exports={adminSees,allHands,cleanLook,MUTE_HOURS,_social:{social,ensure,newMatch,writeViews,label,available,clearExpired,gameOk,touch,resolveTag,nameOf,tagFor,blockedBy,path},creditClubs,profile,SEASON_REWARDS,weekendStarts,weekendId,previousSeason,dispatch,messagePeer,findPlayers,blockedBy,privateView,publicView,liveList,spectate,chatAllowed,aliasFor,nameOf,tagFor,rank,rewardBadges,season,GAMES,path,TURN,
  // 7.3 for championship.cjs
  gameOk,newMatch,finalize,writeViews,weekendSoon};

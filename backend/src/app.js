@@ -282,10 +282,22 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
   });
 
   // ---- Arena (replaces the 'arena' callable Cloud Function) ----------------
+  // 7.6: is this request from an administrator (cu.admins, checked by the database)? Kept for a minute per
+  // account and email, so Arena requests don't each ask the database.
+  const adminCache = new Map();
+  const adminOf = async ctx => {
+    const k = ctx.token.sub + '|' + (ctx.token.email || ''), hit = adminCache.get(k);
+    if (hit && hit.until > Date.now()) return hit.admin;
+    let admin = false;
+    try { admin = !!(await asPlayer(ctx, c => c.query('select cu.is_admin() as a'))).rows[0].a; } catch (e) { admin = false; }
+    if (adminCache.size > 5000) adminCache.clear();
+    adminCache.set(k, { admin, until: Date.now() + 60000 });
+    return admin;
+  };
   on('POST', '/v1/arena', 'verified', async ctx => {
     const { op, data = {} } = ctx.body;
     if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 4000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
-    try { return await dispatch(arenaStore, ctx.token.sub, op, data, now(), { testing: !!cfg.arenaTesting }); }
+    try { return await dispatch(arenaStore, ctx.token.sub, op, data, now(), { testing: !!cfg.arenaTesting, admin: await adminOf(ctx) }); }
     catch (e) {
       if (ARENA_ERRORS[e.code]) throw new HttpError(ARENA_ERRORS[e.code], e.code, e.message);
       console.error('Arena operation failed', op, e);
@@ -308,13 +320,26 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
   };
   on('GET', '/v1/arena/live', 'verified', arenaRead(async ctx => ({ exists: true, data: await liveList(arenaStore, ctx.token.sub, now()) })));
   on('GET', '/v1/arena/watch/([0-9a-f-]{36})', 'verified', arenaRead(async ctx => {
-    const data = await spectate(arenaStore, ctx.token.sub, ctx.params[0], now());
+    // 7.6: an administrator watching a table they don't play at sees every hand, and the players there are told
+    // in the table chat (at most once every ten minutes per table).
+    const admin = await adminOf(ctx);
+    const data = await spectate(arenaStore, ctx.token.sub, ctx.params[0], now(), { admin, watched: admin ? watched(ctx) : null });
     return { exists: !!data, data };
   }));
+  const watchNotices = new Map();
+  const watched = ctx => async m => {
+    const k = m.id + '|' + ctx.token.sub, last = watchNotices.get(k) || 0;
+    if (Date.now() - last < 600000) return;
+    watchNotices.set(k, Date.now());
+    if (watchNotices.size > 2000) for (const [x, at] of watchNotices) if (Date.now() - at > 600000) watchNotices.delete(x);
+    await arenaChat.notice(ctx.token.sub, m.id, 'An administrator is watching this table and can see every hand.').catch(e => console.error('Watch notice failed', e));
+  };
   // Arena chat: the lobby ('lobby') and one room per table (the match id).
   const CHAT_ROOM = '(lobby|[0-9a-f-]{36})';
   on('GET', '/v1/arena/chat/' + CHAT_ROOM, 'verified', async ctx => ({ exists: true, data: await arenaChat.list(ctx.token.sub, ctx.params[0]) }));
-  on('POST', '/v1/arena/chat/' + CHAT_ROOM, 'verified', ctx => arenaChat.post(ctx.token.sub, ctx.params[0], ctx.body.text));
+  on('POST', '/v1/arena/chat/' + CHAT_ROOM, 'verified', async ctx => arenaChat.post(ctx.token.sub, ctx.params[0], ctx.body.text, { admin: await adminOf(ctx) }));
+  // 7.6 moderation: an administrator removes a chat message (any room).
+  on('POST', '/v1/arena/chat-remove/(\\d{1,15})', 'verified', ctx => asPlayer(ctx, adminOnly).then(() => arenaChat.remove(Number(ctx.params[0]))));
   // Quick reactions at a table (players only): shown as a bubble by the sender's seat.
   on('POST', '/v1/arena/emote/([0-9a-f-]{36})', 'verified', ctx => arenaChat.emote(ctx.token.sub, ctx.params[0], ctx.body.emote));
   // A player's public profile, by their public tag.

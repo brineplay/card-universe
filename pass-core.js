@@ -455,6 +455,8 @@
       case 'feather': return `<path d="M7.2-10.4C0.6-9.4-6.4-3.4-6.2 5.2L-7.6 10.6L-4.8 8.2C3.6 8.2 8.6 0 7.2-10.4Z" fill="${col}"/><path d="M-5.6 8.6C-1.4 2.4 2.8-3.8 6.6-9.6M-2 3.4L2.6 3.6M0 0L4.6-0.6M2.2-3.6L5.8-4.6" fill="none" stroke="${hi || deep(col, 0.35)}" stroke-width=".9" stroke-linecap="round"/>`;
       case 'crystal': return `<path d="M0-10.6L5.6-4.2L3.8 9.4H-3.8L-5.6-4.2Z" fill="${col}"/><path d="M0-10.6L1.6-4.2L0 9.4M-5.6-4.2L1.6-4.2L5.6-4.2M1.6-4.2L3.8 9.4" fill="none" stroke="${hi || lite(col, 0.55)}" stroke-width=".7" stroke-linejoin="round"/>`;
       case 'compass': return `<circle r="6.6" fill="none" stroke="${col}" stroke-width="1.1"/><path d="M0-10.6L2.2-2.2L10.6 0L2.2 2.2L0 10.6L-2.2 2.2L-10.6 0L-2.2-2.2Z" fill="${col}"/><path d="M0-10.6L2.2-2.2L0 0Z M10.6 0L2.2 2.2L0 0Z M0 10.6L-2.2 2.2L0 0Z M-10.6 0L-2.2-2.2L0 0Z" fill="${hi || lite(col, 0.5)}"/><circle r="1.3" fill="${hi || lite(col, 0.6)}"/>`;
+      // 7.6: the administrators' collection (admin-items.js): a crowned shield.
+      case 'shield': return `<path d="M0-8.6L7.8-5.6V0.6C7.8 5.4 4.2 8.8 0 10.8C-4.2 8.8-7.8 5.4-7.8 0.6V-5.6Z" fill="${col}"/><path d="M0-6.2L5.6-4V0.8C5.6 4.2 3 6.8 0 8.4Z" fill="${hi || lite(col, 0.45)}" opacity=".55"/><path d="M-4.6-9.2L-2.6-11.4L0-9.6L2.6-11.4L4.6-9.2L3.6-7.2H-3.6Z" fill="${hi || lite(col, 0.6)}"/>`;
       default: return `<circle r="8" fill="${col}"/>`;
     }
   }
