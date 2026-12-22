@@ -45,7 +45,7 @@ const MENU=[
  ['season','Season',[['holiday.html','🎄','Winter Festival','holiday'],['pass.html','🎟️','Season pass','pass'],['challenges.html','🔥','Daily challenges'],['club.html#quests','🎯','Quests','quests'],['index.html#cuDaily','🎁','Daily reward','daily']]],
  ['community','Community',[['clubs.html','🛡️','Clubs'],['championships.html','👑','Championships'],['friends.html','👫','Friends'],['friends.html#messages','💬','Messages']]],
  ['learn','Learn',[['tutorial.html','🎓','Coach Max'],['magic.html','🎩','Card magic'],['history.html','📜','Match history'],['review.html','📊','Match reviews'],['library.html#rules','📖','Game rules'],['index.html?tour=1','🧭','App tour'],['support.html','💬','Help & feedback','support'],['whats-new.html','✨','What’s new']]],
- ['me','Profile & settings',[['club.html#shop','🛍️','Shop'],['poker.html?shop=1','◉','Poker chips'],['club.html#avatar','👤','Avatar'],['club.html#inventory','🎒','Inventory'],['club.html#achievements','🏆','Achievements'],['settings.html','⚙️','Settings'],['account.html','☁️','Account'],['','🌐','Language','lang']]]
+ ['me','Profile & settings',[['club.html#shop','🛍️','Shop'],['poker.html?shop=1','◉','Poker chips'],['club.html#avatar','👤','Avatar'],['lounge.html','🏠','My lounge & pet'],['club.html#inventory','🎒','Inventory'],['club.html#achievements','🏆','Achievements'],['settings.html','⚙️','Settings'],['account.html','☁️','Account'],['','🌐','Language','lang']]]
 ];
 let menu=null,sheet=null,menuBtn=null,lastFocus=null,hideTimer=0,inerted=[];
 function menuInfo(light){const r={},E=window.CUEconomy;if(!light)r.quests=readyQuests();
@@ -107,7 +107,7 @@ function closeMenu(restore=true,now=false){if(!menu||menu.hidden)return;menu.cla
 // bar's tabs and Home start a new stack. Without a previous page (opened from a link or a bookmark) a back
 // link keeps its own target.
 const BACK='.cu-back,.backlink,.club-back,.ar-back,.ch-back,.cl-back,.fr-back,.pk-back';
-const NAMES={'index.html':'Home','library.html':'Card games','career.html':'Career','uno.html':'UNO','poker.html':'Poker','solitaire.html':'Solitaire','party.html':'Play with friends','custom.html':'Custom games','friend.html':'Durak for two','arena.html':'Arena','puzzles.html':'Daily puzzles','holiday.html':'Winter Festival','pass.html':'Season pass','challenges.html':'Daily challenges','club.html':'Quests','club.html#quests':'Quests','club.html#shop':'Shop','club.html#avatar':'Avatar','club.html#inventory':'Inventory','club.html#achievements':'Achievements','clubs.html':'Clubs','championships.html':'Championships','friends.html':'Friends','friends.html#messages':'Messages','tutorial.html':'Coach Max','magic.html':'Card magic','review.html':'Match reviews','support.html':'Help & feedback','whats-new.html':'What’s new','settings.html':'Settings','account.html':'Account','profile.html':'Your profile','history.html':'Match history','replay.html':'Replays'};
+const NAMES={'index.html':'Home','library.html':'Card games','career.html':'Career','uno.html':'UNO','poker.html':'Poker','solitaire.html':'Solitaire','party.html':'Play with friends','custom.html':'Custom games','friend.html':'Durak for two','arena.html':'Arena','puzzles.html':'Daily puzzles','holiday.html':'Winter Festival','pass.html':'Season pass','challenges.html':'Daily challenges','lounge.html':'My lounge','club.html':'Quests','club.html#quests':'Quests','club.html#shop':'Shop','club.html#avatar':'Avatar','club.html#inventory':'Inventory','club.html#achievements':'Achievements','clubs.html':'Clubs','championships.html':'Championships','friends.html':'Friends','friends.html#messages':'Messages','tutorial.html':'Coach Max','magic.html':'Card magic','review.html':'Match reviews','support.html':'Help & feedback','whats-new.html':'What’s new','settings.html':'Settings','account.html':'Account','profile.html':'Your profile','history.html':'Match history','replay.html':'Replays'};
 let navMoved=false;
 function navLoad(){try{const s=JSON.parse(sessionStorage.getItem('cu-nav-stack')||'[]');return Array.isArray(s)?s.filter(x=>x&&typeof x.p==='string'&&typeof x.u==='string'):[]}catch(e){return[]}}
 function navSave(s){try{sessionStorage.setItem('cu-nav-stack',JSON.stringify(s.slice(-15)))}catch(e){}}
@@ -137,7 +137,7 @@ window.CUNavBack={prev:navPrev,stack:navLoad};
 window.CUMenu={open:openMenu,close:closeMenu,info:menuInfo};
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
-if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=795';s.async=true;doc.head.append(s)}
+if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=7100';s.async=true;doc.head.append(s)}
 // 7.3: challenge toasts, friends' activity and party invitations on every page (social-live.js).
-if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=795';s.async=true;doc.head.append(s)}
+if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=7100';s.async=true;doc.head.append(s)}
 })();

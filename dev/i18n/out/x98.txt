@@ -1,0 +1,1770 @@
+#+{0} XP for every finished game, +{1} more for a win, +{2} for a daily puzzle.
+ru	+{0} XP за каждую сыгранную партию, ещё +{1} за победу, +{2} за ежедневную головоломку.
+uk	+{0} XP за кожну зіграну партію, ще +{1} за перемогу, +{2} за щоденну головоломку.
+es	+{0} XP por cada partida terminada, +{1} más si ganas, +{2} por el puzle diario.
+pt	+{0} XP por cada partida terminada, mais +{1} por vitória, +{2} pelo desafio diário.
+fr	+{0} XP par partie terminée, +{1} de plus en cas de victoire, +{2} pour le puzzle du jour.
+de	+{0} XP für jede beendete Partie, +{1} extra für einen Sieg, +{2} für das Tagesrätsel.
+it	+{0} XP per ogni partita finita, +{1} in più per una vittoria, +{2} per il puzzle del giorno.
+pl	+{0} XP za każdą rozegraną partię, +{1} więcej za wygraną, +{2} za codzienną łamigłówkę.
+cs	+{0} XP za každou dohranou hru, +{1} navíc za výhru, +{2} za denní hádanku.
+#A Christmas tree for your lounge
+ru	Ёлка для вашей гостиной
+uk	Ялинка для вашої вітальні
+es	Un árbol de Navidad para tu salón
+pt	Uma árvore de Natal para o seu salão
+fr	Un sapin de Noël pour ton salon
+de	Ein Weihnachtsbaum für deine Lounge
+it	Un albero di Natale per il tuo salotto
+pl	Choinka do twojego salonu
+cs	Vánoční stromek do tvého salonku
+#A treat is ready
+ru	Лакомство готово
+uk	Ласощі готові
+es	Hay una golosina lista
+pt	Há um petisco pronto
+fr	Une friandise est prête
+de	Ein Leckerli wartet
+it	C’è un premio pronto
+pl	Smakołyk czeka
+cs	Pamlsek je připravený
+#Add friends on the Friends page to visit their lounges online.
+ru	Добавьте друзей на странице «Друзья», чтобы ходить к ним в гости онлайн.
+uk	Додайте друзів на сторінці «Друзі», щоб ходити до них у гості онлайн.
+es	Añade amigos en la página Amigos para visitar sus salones en línea.
+pt	Adicione amigos na página Amigos para visitar os salões deles online.
+fr	Ajoute des amis sur la page Amis pour visiter leurs salons en ligne.
+de	Füge auf der Freunde-Seite Freunde hinzu, um ihre Lounges online zu besuchen.
+it	Aggiungi amici nella pagina Amici per visitare i loro salotti online.
+pl	Dodaj znajomych na stronie Znajomi, aby odwiedzać ich salony online.
+cs	Přidej si přátele na stránce Přátelé a navštěvuj jejich salonky online.
+#Adopt 2 pets.
+ru	Заведите питомцев: 2.
+uk	Заведіть улюбленців: 2.
+es	Adopta 2 mascotas.
+pt	Adote 2 mascotes.
+fr	Adopte 2 animaux.
+de	Adoptiere 2 Haustiere.
+it	Adotta 2 animaletti.
+pl	Przygarnij zwierzaki: 2.
+cs	Adoptuj mazlíčky: 2.
+#Adopt a pet and decorate your lounge
+ru	Заведите питомца и украсьте гостиную
+uk	Заведіть улюбленця й прикрасьте вітальню
+es	Adopta una mascota y decora tu salón
+pt	Adote um mascote e decore seu salão
+fr	Adopte un animal et décore ton salon
+de	Adoptiere ein Haustier und richte deine Lounge ein
+it	Adotta un animaletto e arreda il tuo salotto
+pl	Przygarnij zwierzaka i urządź salon
+cs	Adoptuj mazlíčka a vyzdob si salonek
+#Adopt for free
+ru	Взять бесплатно
+uk	Взяти безкоштовно
+es	Adoptar gratis
+pt	Adotar grátis
+fr	Adopter gratuitement
+de	Kostenlos adoptieren
+it	Adotta gratis
+pl	Przygarnij za darmo
+cs	Adoptovat zdarma
+#Adopt more pets
+ru	Другие питомцы
+uk	Інші улюбленці
+es	Adopta más mascotas
+pt	Adote mais mascotes
+fr	Adopter d’autres animaux
+de	Weitere Haustiere
+it	Adotta altri animaletti
+pl	Przygarnij więcej zwierzaków
+cs	Další mazlíčci
+#Adopt your first pet
+ru	Заведите первого питомца
+uk	Заведіть першого улюбленця
+es	Adopta tu primera mascota
+pt	Adote seu primeiro mascote
+fr	Adopte ton premier animal
+de	Adoptiere dein erstes Haustier
+it	Adotta il tuo primo animaletto
+pl	Przygarnij pierwszego zwierzaka
+cs	Adoptuj svého prvního mazlíčka
+#Animal friend
+ru	Друг животных
+uk	Друг тварин
+es	Amigo de los animales
+pt	Amigo dos animais
+fr	Ami des animaux
+de	Tierfreund
+it	Amico degli animali
+pl	Przyjaciel zwierząt
+cs	Přítel zvířat
+#Aquarium
+ru	Аквариум
+uk	Акваріум
+es	Acuario
+pt	Aquário
+fr	Aquarium
+de	Aquarium
+it	Acquario
+pl	Akwarium
+cs	Akvárium
+#At the table
+ru	За столом
+uk	За столом
+es	En la mesa
+pt	Na mesa
+fr	À la table
+de	Am Tisch
+it	Al tavolo
+pl	Przy stole
+cs	U stolu
+#Backflip
+ru	Сальто назад
+uk	Сальто назад
+es	Voltereta
+pt	Mortal para trás
+fr	Salto arrière
+de	Rückwärtssalto
+it	Capriola all’indietro
+pl	Salto w tył
+cs	Salto vzad
+#Big jump
+ru	Большой прыжок
+uk	Великий стрибок
+es	Gran salto
+pt	Pulo grande
+fr	Grand saut
+de	Großer Sprung
+it	Grande salto
+pl	Wielki skok
+cs	Velký skok
+#Book stack
+ru	Стопка книг
+uk	Стос книжок
+es	Pila de libros
+pt	Pilha de livros
+fr	Pile de livres
+de	Bücherstapel
+it	Pila di libri
+pl	Stos książek
+cs	Hromádka knih
+#Bow
+ru	Бантик
+uk	Бантик
+es	Lazo
+pt	Laço
+fr	Nœud
+de	Schleife
+it	Fiocco
+pl	Kokardka
+cs	Mašle
+#Bunny
+ru	Кролик
+uk	Кролик
+es	Conejito
+pt	Coelhinho
+fr	Lapin
+de	Häschen
+it	Coniglietto
+pl	Króliczek
+cs	Králíček
+#Buy {0} for {1} coins?
+ru	Купить «{0}» за {1} монет?
+uk	Купити «{0}» за {1} монет?
+es	¿Comprar {0} por {1} monedas?
+pt	Comprar {0} por {1} moedas?
+fr	Acheter {0} pour {1} pièces ?
+de	{0} für {1} Münzen kaufen?
+it	Comprare {0} per {1} monete?
+pl	Kupić {0} za {1} monet?
+cs	Koupit {0} za {1} mincí?
+#Candles
+ru	Свечи
+uk	Свічки
+es	Velas
+pt	Velas
+fr	Bougies
+de	Kerzen
+it	Candele
+pl	Świece
+cs	Svíčky
+#Card Universe · My lounge
+ru	Card Universe · Моя гостиная
+uk	Card Universe · Моя вітальня
+es	Card Universe · Mi salón
+pt	Card Universe · Meu salão
+fr	Card Universe · Mon salon
+de	Card Universe · Meine Lounge
+it	Card Universe · Il mio salotto
+pl	Card Universe · Mój salon
+cs	Card Universe · Můj salonek
+#Card back on the wall
+ru	Рубашка карт на стене
+uk	Сорочка карт на стіні
+es	Reverso de carta en la pared
+pt	Verso de carta na parede
+fr	Dos de carte au mur
+de	Kartenrücken an der Wand
+it	Dorso di carta alla parete
+pl	Rewers karty na ścianie
+cs	Rub karty na zdi
+#Casino Night
+ru	Ночь в казино
+uk	Ніч у казино
+es	Noche de casino
+pt	Noite de cassino
+fr	Soirée casino
+de	Casinonacht
+it	Notte al casinò
+pl	Noc w kasynie
+cs	Noc v kasinu
+#Cat
+ru	Котик
+uk	Котик
+es	Gato
+pt	Gato
+fr	Chat
+de	Katze
+it	Gatto
+pl	Kot
+cs	Kočka
+#Champion!
+ru	Чемпион!
+uk	Чемпіон!
+es	¡Campeón!
+pt	Campeão!
+fr	Champion !
+de	Champion!
+it	Campione!
+pl	Mistrz!
+cs	Šampion!
+#Chin up!
+ru	Не грусти!
+uk	Не сумуй!
+es	¡Ánimo!
+pt	Ânimo!
+fr	Courage !
+de	Kopf hoch!
+it	Su con la vita!
+pl	Głowa do góry!
+cs	Hlavu vzhůru!
+#Christmas tree
+ru	Ёлка
+uk	Ялинка
+es	Árbol de Navidad
+pt	Árvore de Natal
+fr	Sapin de Noël
+de	Weihnachtsbaum
+it	Albero di Natale
+pl	Choinka
+cs	Vánoční stromek
+#Clever!
+ru	Умно!
+uk	Розумно!
+es	¡Qué listo!
+pt	Esperto!
+fr	Malin !
+de	Clever!
+it	Furbo!
+pl	Sprytnie!
+cs	Chytré!
+#Cozy Cabin
+ru	Уютный домик
+uk	Затишний будиночок
+es	Cabaña acogedora
+pt	Cabana aconchegante
+fr	Chalet douillet
+de	Gemütliche Hütte
+it	Baita accogliente
+pl	Przytulna chatka
+cs	Útulná chatka
+#Dance
+ru	Танец
+uk	Танець
+es	Baile
+pt	Dança
+fr	Danse
+de	Tanz
+it	Ballo
+pl	Taniec
+cs	Tanec
+#Decorate
+ru	Украсить
+uk	Прикрасити
+es	Decorar
+pt	Decorar
+fr	Décorer
+de	Einrichten
+it	Arreda
+pl	Urządź
+cs	Vyzdobit
+#Decorator
+ru	Декоратор
+uk	Декоратор
+es	Decorador
+pt	Decorador
+fr	Décorateur
+de	Einrichter
+it	Arredatore
+pl	Dekorator
+cs	Dekoratér
+#Disco ball
+ru	Диско-шар
+uk	Диско-куля
+es	Bola de discoteca
+pt	Globo espelhado
+fr	Boule à facettes
+de	Discokugel
+it	Palla da discoteca
+pl	Kula disco
+cs	Disko koule
+#Do a trick
+ru	Показать трюк
+uk	Показати трюк
+es	Hacer un truco
+pt	Fazer um truque
+fr	Faire un tour
+de	Kunststück zeigen
+it	Fai un trucco
+pl	Zrób sztuczkę
+cs	Předvést trik
+#Dragon
+ru	Дракончик
+uk	Драконик
+es	Dragón
+pt	Dragão
+fr	Dragon
+de	Drache
+it	Draghetto
+pl	Smok
+cs	Dráček
+#Easel
+ru	Мольберт
+uk	Мольберт
+es	Caballete
+pt	Cavalete
+fr	Chevalet
+de	Staffelei
+it	Cavalletto
+pl	Sztaluga
+cs	Stojan
+#Festival
+ru	Фестиваль
+uk	Фестиваль
+es	Festival
+pt	Festival
+fr	Festival
+de	Fest
+it	Festival
+pl	Festiwal
+cs	Festival
+#Fox
+ru	Лисёнок
+uk	Лисеня
+es	Zorro
+pt	Raposa
+fr	Renard
+de	Fuchs
+it	Volpe
+pl	Lisek
+cs	Liška
+#Friends scan it to visit your lounge.
+ru	Друзья сканируют его, чтобы зайти к вам в гости.
+uk	Друзі сканують його, щоб зайти до вас у гості.
+es	Tus amigos lo escanean para visitar tu salón.
+pt	Seus amigos escaneiam para visitar seu salão.
+fr	Tes amis le scannent pour visiter ton salon.
+de	Freunde scannen ihn, um deine Lounge zu besuchen.
+it	Gli amici lo scansionano per visitare il tuo salotto.
+pl	Znajomi skanują go, aby odwiedzić twój salon.
+cs	Přátelé ho naskenují a navštíví tvůj salonek.
+#Furniture
+ru	Мебель
+uk	Меблі
+es	Muebles
+pt	Móveis
+fr	Meubles
+de	Möbel
+it	Arredi
+pl	Meble
+cs	Nábytek
+#Furniture 1
+ru	Мебель 1
+uk	Меблі 1
+es	Mueble 1
+pt	Móvel 1
+fr	Meuble 1
+de	Möbel 1
+it	Arredo 1
+pl	Mebel 1
+cs	Nábytek 1
+#Furniture and room themes for your lounge. Pay with coins you win in games.
+ru	Мебель и стили комнаты для вашей гостиной. Платите монетами, выигранными в играх.
+uk	Меблі та стилі кімнати для вашої вітальні. Платіть монетами, виграними в іграх.
+es	Muebles y temas de sala para tu salón. Paga con las monedas que ganas jugando.
+pt	Móveis e temas de sala para seu salão. Pague com moedas ganhas nos jogos.
+fr	Meubles et thèmes de pièce pour ton salon. Paie avec les pièces gagnées en jouant.
+de	Möbel und Raumthemen für deine Lounge. Bezahle mit Münzen, die du in Spielen gewinnst.
+it	Arredi e temi per il tuo salotto. Paga con le monete vinte nelle partite.
+pl	Meble i motywy pokoju do twojego salonu. Płać monetami wygranymi w grach.
+cs	Nábytek a motivy pokoje pro tvůj salonek. Plať mincemi vyhranými ve hrách.
+#Garden Terrace
+ru	Садовая терраса
+uk	Садова тераса
+es	Terraza del jardín
+pt	Terraço do jardim
+fr	Terrasse du jardin
+de	Gartenterrasse
+it	Terrazza in giardino
+pl	Taras w ogrodzie
+cs	Zahradní terasa
+#Get it
+ru	Забрать
+uk	Забрати
+es	Conseguir
+pt	Pegar
+fr	Obtenir
+de	Holen
+it	Prendi
+pl	Odbierz
+cs	Získat
+#Give a treat (+{0} XP)
+ru	Угостить (+{0} XP)
+uk	Пригостити (+{0} XP)
+es	Dar una golosina (+{0} XP)
+pt	Dar um petisco (+{0} XP)
+fr	Donner une friandise (+{0} XP)
+de	Leckerli geben (+{0} XP)
+it	Dai un premio (+{0} XP)
+pl	Daj smakołyk (+{0} XP)
+cs	Dát pamlsek (+{0} XP)
+#Give your pet a treat on 7 days.
+ru	Угостите питомца. Дней: 7.
+uk	Пригостіть улюбленця. Днів: 7.
+es	Da una golosina a tu mascota durante 7 días.
+pt	Dê um petisco ao seu mascote em 7 dias.
+fr	Donne une friandise à ton animal pendant 7 jours.
+de	Gib deinem Haustier an 7 Tagen ein Leckerli.
+it	Dai un premio al tuo animaletto per 7 giorni.
+pl	Daj zwierzakowi smakołyk. Dni: 7.
+cs	Dej mazlíčkovi pamlsek. Dní: 7.
+#Globe
+ru	Глобус
+uk	Глобус
+es	Globo terráqueo
+pt	Globo
+fr	Globe
+de	Globus
+it	Mappamondo
+pl	Globus
+cs	Glóbus
+#Go, go!
+ru	Вперёд!
+uk	Уперед!
+es	¡Vamos!
+pt	Vai, vai!
+fr	Allez !
+de	Los, los!
+it	Forza!
+pl	Dalej!
+cs	Do toho!
+#Good guest
+ru	Хороший гость
+uk	Добрий гість
+es	Buen invitado
+pt	Bom convidado
+fr	Bon invité
+de	Guter Gast
+it	Buon ospite
+pl	Dobry gość
+cs	Dobrý host
+#Good one!
+ru	Отлично!
+uk	Чудово!
+es	¡Buena!
+pt	Boa!
+fr	Bien joué !
+de	Gut gemacht!
+it	Bella mossa!
+pl	Dobre!
+cs	Pěkně!
+#Good try!
+ru	Хорошая попытка!
+uk	Гарна спроба!
+es	¡Buen intento!
+pt	Boa tentativa!
+fr	Bien essayé !
+de	Guter Versuch!
+it	Bel tentativo!
+pl	Dobra próba!
+cs	Dobrý pokus!
+#Guitar
+ru	Гитара
+uk	Гітара
+es	Guitarra
+pt	Violão
+fr	Guitare
+de	Gitarre
+it	Chitarra
+pl	Gitara
+cs	Kytara
+#Heart sent!
+ru	Сердечко отправлено!
+uk	Сердечко надіслано!
+es	¡Corazón enviado!
+pt	Coração enviado!
+fr	Cœur envoyé !
+de	Herz gesendet!
+it	Cuore inviato!
+pl	Serduszko wysłane!
+cs	Srdíčko odesláno!
+#Hi!
+ru	Привет!
+uk	Привіт!
+es	¡Hola!
+pt	Oi!
+fr	Salut !
+de	Hallo!
+it	Ciao!
+pl	Cześć!
+cs	Ahoj!
+#Hooray!
+ru	Ура!
+uk	Ура!
+es	¡Hurra!
+pt	Viva!
+fr	Hourra !
+de	Hurra!
+it	Evviva!
+pl	Hura!
+cs	Hurá!
+#Hop
+ru	Прыжок
+uk	Стрибок
+es	Saltito
+pt	Pulinho
+fr	Bond
+de	Hüpfer
+it	Saltello
+pl	Podskok
+cs	Hop
+#In a party room, online or nearby, tap 🏠 next to a player to visit their lounge.
+ru	В комнате для вечеринки, онлайн или рядом, нажмите 🏠 возле игрока, чтобы зайти к нему в гостиную.
+uk	У кімнаті для вечірки, онлайн чи поруч, натисніть 🏠 біля гравця, щоб зайти до його вітальні.
+es	En una sala de fiesta, en línea o cercana, toca 🏠 junto a un jugador para visitar su salón.
+pt	Numa sala de festa, online ou por perto, toque em 🏠 ao lado de um jogador para visitar o salão dele.
+fr	Dans un salon de fête, en ligne ou à proximité, touche 🏠 à côté d’un joueur pour visiter son salon.
+de	Tippe in einem Partyraum, online oder in der Nähe, neben einem Spieler auf 🏠, um seine Lounge zu besuchen.
+it	In una stanza party, online o vicina, tocca 🏠 accanto a un giocatore per visitare il suo salotto.
+pl	W pokoju imprezowym, online lub w pobliżu, dotknij 🏠 obok gracza, aby odwiedzić jego salon.
+cs	V místnosti pro párty, online i poblíž, klepni na 🏠 vedle hráče a navštiv jeho salonek.
+#In use
+ru	Используется
+uk	Використовується
+es	En uso
+pt	Em uso
+fr	Utilisé
+de	In Benutzung
+it	In uso
+pl	W użyciu
+cs	Používá se
+#Invite a friend to your lounge
+ru	Пригласите друга в гостиную
+uk	Запросіть друга до вітальні
+es	Invita a un amigo a tu salón
+pt	Convide um amigo ao seu salão
+fr	Invite un ami dans ton salon
+de	Lade einen Freund in deine Lounge ein
+it	Invita un amico nel tuo salotto
+pl	Zaproś znajomego do salonu
+cs	Pozvi přítele do salonku
+#Invite friends to your lounge
+ru	Пригласите друзей в гостиную
+uk	Запросіть друзів до вітальні
+es	Invita a tus amigos a tu salón
+pt	Convide amigos ao seu salão
+fr	Invite tes amis dans ton salon
+de	Lade Freunde in deine Lounge ein
+it	Invita gli amici nel tuo salotto
+pl	Zaproś znajomych do salonu
+cs	Pozvi přátele do salonku
+#Leave a heart
+ru	Оставить сердечко
+uk	Залишити сердечко
+es	Dejar un corazón
+pt	Deixar um coração
+fr	Laisser un cœur
+de	Ein Herz dalassen
+it	Lascia un cuore
+pl	Zostaw serduszko
+cs	Nechat srdíčko
+#Level up!
+ru	Новый уровень!
+uk	Новий рівень!
+es	¡Subes de nivel!
+pt	Subiu de nível!
+fr	Niveau supérieur !
+de	Levelaufstieg!
+it	Livello superiore!
+pl	Nowy poziom!
+cs	Nová úroveň!
+#Level {0}!
+ru	Уровень {0}!
+uk	Рівень {0}!
+es	¡Nivel {0}!
+pt	Nível {0}!
+fr	Niveau {0} !
+de	Level {0}!
+it	Livello {0}!
+pl	Poziom {0}!
+cs	Úroveň {0}!
+#Level {0}: {1}
+ru	Уровень {0}: {1}
+uk	Рівень {0}: {1}
+es	Nivel {0}: {1}
+pt	Nível {0}: {1}
+fr	Niveau {0} : {1}
+de	Level {0}: {1}
+it	Livello {0}: {1}
+pl	Poziom {0}: {1}
+cs	Úroveň {0}: {1}
+#Level {0}: {1} coins
+ru	Уровень {0}: {1} монет
+uk	Рівень {0}: {1} монет
+es	Nivel {0}: {1} monedas
+pt	Nível {0}: {1} moedas
+fr	Niveau {0} : {1} pièces
+de	Level {0}: {1} Münzen
+it	Livello {0}: {1} monete
+pl	Poziom {0}: {1} monet
+cs	Úroveň {0}: {1} mincí
+#Looks
+ru	Образы
+uk	Образи
+es	Atuendos
+pt	Visuais
+fr	Tenues
+de	Looks
+it	Look
+pl	Wygląd
+cs	Vzhled
+#Lounge
+ru	Гостиная
+uk	Вітальня
+es	Salón
+pt	Salão
+fr	Salon
+de	Lounge
+it	Salotto
+pl	Salon
+cs	Salonek
+#Lounge & pets
+ru	Гостиная и питомцы
+uk	Вітальня та улюбленці
+es	Salón y mascotas
+pt	Salão e mascotes
+fr	Salon et animaux
+de	Lounge & Haustiere
+it	Salotto e animaletti
+pl	Salon i zwierzaki
+cs	Salonek a mazlíčci
+#Mantel clock
+ru	Каминные часы
+uk	Камінний годинник
+es	Reloj de chimenea
+pt	Relógio de lareira
+fr	Pendule
+de	Kaminuhr
+it	Orologio da camino
+pl	Zegar kominkowy
+cs	Krbové hodiny
+#More pets in the shop below: a fox, a penguin, a panda, an owl and a dragon.
+ru	Ещё питомцы в магазине ниже: лисёнок, пингвин, панда, сова и дракончик.
+uk	Ще улюбленці в магазині нижче: лисеня, пінгвін, панда, сова й драконик.
+es	Más mascotas en la tienda de abajo: un zorro, un pingüino, un panda, un búho y un dragón.
+pt	Mais mascotes na loja abaixo: uma raposa, um pinguim, um panda, uma coruja e um dragão.
+fr	D’autres animaux dans la boutique plus bas : un renard, un pingouin, un panda, un hibou et un dragon.
+de	Weitere Haustiere im Shop unten: ein Fuchs, ein Pinguin, ein Panda, eine Eule und ein Drache.
+it	Altri animaletti nel negozio qui sotto: una volpe, un pinguino, un panda, un gufo e un draghetto.
+pl	Więcej zwierzaków w sklepie poniżej: lisek, pingwin, panda, sowa i smok.
+cs	Další mazlíčci v obchodě níže: liška, tučňák, panda, sova a dráček.
+#My lounge
+ru	Моя гостиная
+uk	Моя вітальня
+es	Mi salón
+pt	Meu salão
+fr	Mon salon
+de	Meine Lounge
+it	Il mio salotto
+pl	Mój salon
+cs	Můj salonek
+#My lounge & pet
+ru	Гостиная и питомец
+uk	Вітальня та улюбленець
+es	Mi salón y mascota
+pt	Meu salão e mascote
+fr	Mon salon et mon animal
+de	Lounge & Haustier
+it	Salotto e animaletto
+pl	Salon i zwierzak
+cs	Salonek a mazlíček
+#Neon Arcade
+ru	Неоновый зал игр
+uk	Неонова зала ігор
+es	Salón recreativo neón
+pt	Fliperama neon
+fr	Arcade néon
+de	Neon-Spielhalle
+it	Sala giochi al neon
+pl	Neonowy salon gier
+cs	Neonová herna
+#New look: {0}
+ru	Новый образ: {0}
+uk	Новий образ: {0}
+es	Nuevo atuendo: {0}
+pt	Novo visual: {0}
+fr	Nouvelle tenue : {0}
+de	Neuer Look: {0}
+it	Nuovo look: {0}
+pl	Nowy wygląd: {0}
+cs	Nový vzhled: {0}
+#New trick: {0}
+ru	Новый трюк: {0}
+uk	Новий трюк: {0}
+es	Nuevo truco: {0}
+pt	Novo truque: {0}
+fr	Nouveau tour : {0}
+de	Neues Kunststück: {0}
+it	Nuovo trucco: {0}
+pl	Nowa sztuczka: {0}
+cs	Nový trik: {0}
+#Next time!
+ru	В следующий раз!
+uk	Наступного разу!
+es	¡La próxima vez!
+pt	Na próxima!
+fr	La prochaine fois !
+de	Nächstes Mal!
+it	La prossima volta!
+pl	Następnym razem!
+cs	Příště!
+#No internet needed. Your friend taps “Invite a friend” in their lounge.
+ru	Интернет не нужен. Друг нажимает «Пригласить друга» в своей гостиной.
+uk	Інтернет не потрібен. Друг натискає «Запросити друга» у своїй вітальні.
+es	No hace falta internet. Tu amigo toca «Invitar a un amigo» en su salón.
+pt	Não precisa de internet. Seu amigo toca em “Convidar um amigo” no salão dele.
+fr	Pas besoin d’internet. Ton ami touche « Inviter un ami » dans son salon.
+de	Kein Internet nötig. Dein Freund tippt in seiner Lounge auf „Freund einladen“.
+it	Non serve internet. Il tuo amico tocca “Invita un amico” nel suo salotto.
+pl	Internet nie jest potrzebny. Znajomy dotyka „Zaproś znajomego” w swoim salonie.
+cs	Internet není potřeba. Přítel klepne ve svém salonku na „Pozvat přítele“.
+#Not enough coins. Win games to earn more.
+ru	Не хватает монет. Выигрывайте партии, чтобы заработать ещё.
+uk	Не вистачає монет. Вигравайте партії, щоб заробити ще.
+es	No tienes suficientes monedas. Gana partidas para conseguir más.
+pt	Moedas insuficientes. Vença partidas para ganhar mais.
+fr	Pas assez de pièces. Gagne des parties pour en obtenir plus.
+de	Nicht genug Münzen. Gewinne Spiele, um mehr zu verdienen.
+it	Monete insufficienti. Vinci partite per guadagnarne altre.
+pl	Za mało monet. Wygrywaj gry, aby zdobyć więcej.
+cs	Nedostatek mincí. Vyhrávej hry a získej další.
+#Ocean Liner
+ru	Круизный лайнер
+uk	Круїзний лайнер
+es	Crucero
+pt	Navio de cruzeiro
+fr	Paquebot
+de	Kreuzfahrtschiff
+it	Nave da crociera
+pl	Liniowiec
+cs	Zaoceánský parník
+#On your friend’s phone: Menu → My lounge → Visit → Scan a friend’s lounge code. No internet needed.
+ru	На телефоне друга: Меню → Моя гостиная → В гости → Сканировать код гостиной друга. Интернет не нужен.
+uk	На телефоні друга: Меню → Моя вітальня → У гості → Сканувати код вітальні друга. Інтернет не потрібен.
+es	En el teléfono de tu amigo: Menú → Mi salón → Visitar → Escanear el código del salón de un amigo. No hace falta internet.
+pt	No celular do seu amigo: Menu → Meu salão → Visitar → Escanear o código do salão de um amigo. Não precisa de internet.
+fr	Sur le téléphone de ton ami : Menu → Mon salon → Visiter → Scanner le code du salon d’un ami. Pas besoin d’internet.
+de	Auf dem Handy deines Freundes: Menü → Meine Lounge → Besuchen → Lounge-Code eines Freundes scannen. Kein Internet nötig.
+it	Sul telefono del tuo amico: Menu → Il mio salotto → Visita → Scansiona il codice del salotto di un amico. Non serve internet.
+pl	Na telefonie znajomego: Menu → Mój salon → Odwiedź → Zeskanuj kod salonu znajomego. Internet nie jest potrzebny.
+cs	Na telefonu přítele: Menu → Můj salonek → Navštívit → Naskenovat kód salonku přítele. Internet není potřeba.
+#Online friends
+ru	Друзья онлайн
+uk	Друзі онлайн
+es	Amigos en línea
+pt	Amigos online
+fr	Amis en ligne
+de	Online-Freunde
+it	Amici online
+pl	Znajomi online
+cs	Přátelé online
+#Ooh!
+ru	Ого!
+uk	Ого!
+es	¡Oh!
+pt	Uau!
+fr	Oh !
+de	Oh!
+it	Ooh!
+pl	Och!
+cs	Óó!
+#Owl
+ru	Совёнок
+uk	Совеня
+es	Búho
+pt	Coruja
+fr	Hibou
+de	Eule
+it	Gufo
+pl	Sówka
+cs	Sovička
+#Panda
+ru	Панда
+uk	Панда
+es	Panda
+pt	Panda
+fr	Panda
+de	Panda
+it	Panda
+pl	Panda
+cs	Panda
+#Party hat
+ru	Праздничный колпак
+uk	Святковий ковпак
+es	Gorro de fiesta
+pt	Chapéu de festa
+fr	Chapeau de fête
+de	Partyhut
+it	Cappellino da festa
+pl	Czapeczka imprezowa
+cs	Párty čepička
+#Paste a lounge code
+ru	Вставить код гостиной
+uk	Вставити код вітальні
+es	Pegar un código de salón
+pt	Colar um código de salão
+fr	Coller un code de salon
+de	Lounge-Code einfügen
+it	Incolla un codice salotto
+pl	Wklej kod salonu
+cs	Vložit kód salonku
+#Penguin
+ru	Пингвин
+uk	Пінгвін
+es	Pingüino
+pt	Pinguim
+fr	Pingouin
+de	Pinguin
+it	Pinguino
+pl	Pingwin
+cs	Tučňák
+#Pet
+ru	Питомец
+uk	Улюбленець
+es	Mascota
+pt	Mascote
+fr	Animal
+de	Haustier
+it	Animaletto
+pl	Zwierzak
+cs	Mazlíček
+#Pet Pal
+ru	Друг питомцев
+uk	Друг улюбленців
+es	Amigo de mascotas
+pt	Amigo dos mascotes
+fr	Ami des animaux
+de	Tierkumpel
+it	Amico degli animaletti
+pl	Kumpel zwierzaków
+cs	Kamarád mazlíčků
+#Pet Whisperer
+ru	Заклинатель питомцев
+uk	Заклинач улюбленців
+es	Susurrador de mascotas
+pt	Encantador de mascotes
+fr	Murmureur d’animaux
+de	Tierflüsterer
+it	Sussurratore di animaletti
+pl	Zaklinacz zwierzaków
+cs	Zaříkávač mazlíčků
+#Pet trainer
+ru	Дрессировщик
+uk	Дресирувальник
+es	Entrenador de mascotas
+pt	Treinador de mascotes
+fr	Dresseur
+de	Tiertrainer
+it	Addestratore
+pl	Treser
+cs	Cvičitel
+#Pets & lounge
+ru	Питомцы и гостиная
+uk	Улюбленці та вітальня
+es	Mascotas y salón
+pt	Mascotes e salão
+fr	Animaux et salon
+de	Haustiere & Lounge
+it	Animaletti e salotto
+pl	Zwierzaki i salon
+cs	Mazlíčci a salonek
+#Pets · a pet at level 10
+ru	Питомцы · питомец 10-го уровня
+uk	Улюбленці · улюбленець 10-го рівня
+es	Mascotas · una mascota de nivel 10
+pt	Mascotes · um mascote no nível 10
+fr	Animaux · un animal au niveau 10
+de	Haustiere · ein Haustier auf Level 10
+it	Animaletti · un animaletto al livello 10
+pl	Zwierzaki · zwierzak na poziomie 10
+cs	Mazlíčci · mazlíček na úrovni 10
+#Pets · a pet at level 30
+ru	Питомцы · питомец 30-го уровня
+uk	Улюбленці · улюбленець 30-го рівня
+es	Mascotas · una mascota de nivel 30
+pt	Mascotes · um mascote no nível 30
+fr	Animaux · un animal au niveau 30
+de	Haustiere · ein Haustier auf Level 30
+it	Animaletti · un animaletto al livello 30
+pl	Zwierzaki · zwierzak na poziomie 30
+cs	Mazlíčci · mazlíček na úrovni 30
+#Piano
+ru	Пианино
+uk	Піаніно
+es	Piano
+pt	Piano
+fr	Piano
+de	Klavier
+it	Pianoforte
+pl	Pianino
+cs	Piano
+#Point the camera at your friend’s lounge code
+ru	Наведите камеру на код гостиной друга
+uk	Наведіть камеру на код вітальні друга
+es	Apunta la cámara al código del salón de tu amigo
+pt	Aponte a câmera para o código do salão do seu amigo
+fr	Pointe la caméra vers le code du salon de ton ami
+de	Richte die Kamera auf den Lounge-Code deines Freundes
+it	Inquadra il codice del salotto del tuo amico
+pl	Skieruj aparat na kod salonu znajomego
+cs	Namiř kameru na kód salonku přítele
+#Potted plant
+ru	Растение в горшке
+uk	Рослина в горщику
+es	Planta en maceta
+pt	Planta no vaso
+fr	Plante en pot
+de	Topfpflanze
+it	Pianta in vaso
+pl	Roślina w doniczce
+cs	Květina v květináči
+#Puppy
+ru	Щенок
+uk	Цуценя
+es	Cachorrito
+pt	Cachorrinho
+fr	Chiot
+de	Welpe
+it	Cucciolo
+pl	Szczeniak
+cs	Štěňátko
+#Purr…
+ru	Мур…
+uk	Мур…
+es	Rrr…
+pt	Rrr…
+fr	Ronron…
+de	Schnurr…
+it	Fusa…
+pl	Mrr…
+cs	Vrr…
+#Put it in your lounge: Lounge → Decorate.
+ru	Поставьте в гостиную: Гостиная → Украсить.
+uk	Поставте у вітальню: Вітальня → Прикрасити.
+es	Ponlo en tu salón: Salón → Decorar.
+pt	Coloque no seu salão: Salão → Decorar.
+fr	Place-le dans ton salon : Salon → Décorer.
+de	Stell es in deine Lounge: Lounge → Einrichten.
+it	Mettilo nel tuo salotto: Salotto → Arreda.
+pl	Postaw w salonie: Salon → Urządź.
+cs	Dej si to do salonku: Salonek → Vyzdobit.
+#Rainbow glow
+ru	Радужное сияние
+uk	Райдужне сяйво
+es	Brillo arcoíris
+pt	Brilho de arco-íris
+fr	Halo arc-en-ciel
+de	Regenbogenglanz
+it	Bagliore arcobaleno
+pl	Tęczowy blask
+cs	Duhová záře
+#Raise a pet to level 5.
+ru	Вырастите питомца до уровня 5.
+uk	Виростіть улюбленця до рівня 5.
+es	Sube una mascota al nivel 5.
+pt	Leve um mascote ao nível 5.
+fr	Fais monter un animal au niveau 5.
+de	Bring ein Haustier auf Level 5.
+it	Porta un animaletto al livello 5.
+pl	Wychowaj zwierzaka do poziomu 5.
+cs	Vychovej mazlíčka na úroveň 5.
+#Room theme
+ru	Стиль комнаты
+uk	Стиль кімнати
+es	Tema de la sala
+pt	Tema da sala
+fr	Thème de la pièce
+de	Raumthema
+it	Tema della stanza
+pl	Motyw pokoju
+cs	Motiv pokoje
+#Room themes
+ru	Стили комнаты
+uk	Стилі кімнати
+es	Temas de sala
+pt	Temas de sala
+fr	Thèmes de pièce
+de	Raumthemen
+it	Temi della stanza
+pl	Motywy pokoju
+cs	Motivy pokoje
+#Royal Hall
+ru	Королевский зал
+uk	Королівська зала
+es	Salón real
+pt	Salão real
+fr	Salle royale
+de	Königssaal
+it	Sala reale
+pl	Sala królewska
+cs	Královský sál
+#Saved on this device: open them again any time, also without internet.
+ru	Сохранены на этом устройстве: открывайте снова в любое время, даже без интернета.
+uk	Збережено на цьому пристрої: відкривайте знову будь-коли, навіть без інтернету.
+es	Guardados en este dispositivo: ábrelos cuando quieras, también sin internet.
+pt	Salvos neste aparelho: abra de novo quando quiser, também sem internet.
+fr	Enregistrés sur cet appareil : rouvre-les quand tu veux, même sans internet.
+de	Auf diesem Gerät gespeichert: jederzeit wieder öffnen, auch ohne Internet.
+it	Salvati su questo dispositivo: riaprili quando vuoi, anche senza internet.
+pl	Zapisane na tym urządzeniu: otwieraj je w każdej chwili, także bez internetu.
+cs	Uloženo v tomto zařízení: otevři je kdykoli, i bez internetu.
+#Scan a code
+ru	Сканировать код
+uk	Сканувати код
+es	Escanear un código
+pt	Escanear um código
+fr	Scanner un code
+de	Code scannen
+it	Scansiona un codice
+pl	Zeskanuj kod
+cs	Naskenovat kód
+#Scan a friend’s lounge code
+ru	Сканировать код гостиной друга
+uk	Сканувати код вітальні друга
+es	Escanear el código del salón de un amigo
+pt	Escanear o código do salão de um amigo
+fr	Scanner le code du salon d’un ami
+de	Lounge-Code eines Freundes scannen
+it	Scansiona il codice del salotto di un amico
+pl	Zeskanuj kod salonu znajomego
+cs	Naskenovat kód salonku přítele
+#Scarf
+ru	Шарфик
+uk	Шарфик
+es	Bufanda
+pt	Cachecol
+fr	Écharpe
+de	Schal
+it	Sciarpa
+pl	Szalik
+cs	Šála
+#See it as a visitor
+ru	Посмотреть глазами гостя
+uk	Подивитися очима гостя
+es	Verlo como visitante
+pt	Ver como visitante
+fr	Voir en tant que visiteur
+de	Als Besucher ansehen
+it	Guarda come un visitatore
+pl	Zobacz jako gość
+cs	Zobrazit jako host
+#Ship model
+ru	Модель корабля
+uk	Модель корабля
+es	Maqueta de barco
+pt	Maquete de navio
+fr	Maquette de bateau
+de	Schiffsmodell
+it	Modellino di nave
+pl	Model statku
+cs	Model lodi
+#Show 3 things in your lounge.
+ru	Покажите в гостиной предметы: 3.
+uk	Покажіть у вітальні предмети: 3.
+es	Expón 3 cosas en tu salón.
+pt	Exiba 3 itens no seu salão.
+fr	Expose 3 objets dans ton salon.
+de	Stelle 3 Dinge in deiner Lounge aus.
+it	Esponi 3 oggetti nel tuo salotto.
+pl	Pokaż w salonie przedmioty: 3.
+cs	Vystav v salonku předměty: 3.
+#Show my lounge code
+ru	Показать код моей гостиной
+uk	Показати код моєї вітальні
+es	Mostrar el código de mi salón
+pt	Mostrar o código do meu salão
+fr	Afficher le code de mon salon
+de	Meinen Lounge-Code zeigen
+it	Mostra il codice del mio salotto
+pl	Pokaż kod mojego salonu
+cs	Ukázat kód mého salonku
+#Sign in to visit your online friends’ lounges and leave them a heart.
+ru	Войдите, чтобы ходить в гости к друзьям онлайн и оставлять им сердечки.
+uk	Увійдіть, щоб ходити в гості до друзів онлайн і залишати їм сердечка.
+es	Inicia sesión para visitar los salones de tus amigos en línea y dejarles un corazón.
+pt	Entre para visitar os salões dos seus amigos online e deixar um coração.
+fr	Connecte-toi pour visiter les salons de tes amis en ligne et leur laisser un cœur.
+de	Melde dich an, um die Lounges deiner Freunde online zu besuchen und ein Herz dazulassen.
+it	Accedi per visitare i salotti dei tuoi amici online e lasciare un cuore.
+pl	Zaloguj się, aby odwiedzać salony znajomych online i zostawiać im serduszka.
+cs	Přihlas se a navštěvuj salonky přátel online a nechávej jim srdíčka.
+#Slot machine
+ru	Игровой автомат
+uk	Ігровий автомат
+es	Tragaperras
+pt	Caça-níqueis
+fr	Machine à sous
+de	Spielautomat
+it	Slot machine
+pl	Jednoręki bandyta
+cs	Hrací automat
+#Snowman
+ru	Снеговик
+uk	Сніговик
+es	Muñeco de nieve
+pt	Boneco de neve
+fr	Bonhomme de neige
+de	Schneemann
+it	Pupazzo di neve
+pl	Bałwan
+cs	Sněhulák
+#Sofa
+ru	Диван
+uk	Диван
+es	Sofá
+pt	Sofá
+fr	Canapé
+de	Sofa
+it	Divano
+pl	Sofa
+cs	Pohovka
+#Spin
+ru	Кружение
+uk	Оберт
+es	Giro
+pt	Giro
+fr	Tourbillon
+de	Drehung
+it	Giravolta
+pl	Obrót
+cs	Otočka
+#Star glow
+ru	Звёздное сияние
+uk	Зоряне сяйво
+es	Brillo estelar
+pt	Brilho estelar
+fr	Halo étoilé
+de	Sternenglanz
+it	Bagliore stellare
+pl	Gwiezdny blask
+cs	Hvězdná záře
+#Starship
+ru	Звездолёт
+uk	Зореліт
+es	Nave estelar
+pt	Nave estelar
+fr	Vaisseau spatial
+de	Raumschiff
+it	Astronave
+pl	Statek kosmiczny
+cs	Hvězdná loď
+#Stone statue
+ru	Каменная статуя
+uk	Кам’яна статуя
+es	Estatua de piedra
+pt	Estátua de pedra
+fr	Statue de pierre
+de	Steinstatue
+it	Statua di pietra
+pl	Kamienny posąg
+cs	Kamenná socha
+#Tap a + to put something there. Tap it again to change it.
+ru	Нажмите +, чтобы что-то поставить. Нажмите ещё раз, чтобы заменить.
+uk	Натисніть +, щоб щось поставити. Натисніть ще раз, щоб замінити.
+es	Toca un + para poner algo. Tócalo otra vez para cambiarlo.
+pt	Toque em um + para colocar algo. Toque de novo para trocar.
+fr	Touche un + pour y placer quelque chose. Touche-le à nouveau pour le changer.
+de	Tippe auf ein +, um etwas hinzustellen. Tippe erneut, um es zu ändern.
+it	Tocca un + per mettere qualcosa. Toccalo di nuovo per cambiarlo.
+pl	Dotknij +, aby coś postawić. Dotknij ponownie, aby zmienić.
+cs	Klepni na +, a něco tam dej. Klepni znovu a změň to.
+#Teddy bear
+ru	Плюшевый мишка
+uk	Плюшевий ведмедик
+es	Osito de peluche
+pt	Ursinho de pelúcia
+fr	Ours en peluche
+de	Teddybär
+it	Orsacchiotto
+pl	Pluszowy miś
+cs	Plyšový medvídek
+#Thank you!
+ru	Спасибо!
+uk	Дякую!
+es	¡Gracias!
+pt	Obrigado!
+fr	Merci !
+de	Danke!
+it	Grazie!
+pl	Dziękuję!
+cs	Děkuju!
+#That is not a Card Universe lounge code.
+ru	Это не код гостиной Card Universe.
+uk	Це не код вітальні Card Universe.
+es	Eso no es un código de salón de Card Universe.
+pt	Isso não é um código de salão do Card Universe.
+fr	Ce n’est pas un code de salon Card Universe.
+de	Das ist kein Card-Universe-Lounge-Code.
+it	Questo non è un codice salotto di Card Universe.
+pl	To nie jest kod salonu Card Universe.
+cs	To není kód salonku Card Universe.
+#The Christmas tree is yours. Decorate, then tap a + on the floor.
+ru	Ёлка ваша. Нажмите «Украсить», затем + на полу.
+uk	Ялинка ваша. Натисніть «Прикрасити», потім + на підлозі.
+es	El árbol de Navidad es tuyo. Pulsa Decorar y luego un + del suelo.
+pt	A árvore de Natal é sua. Toque em Decorar e depois em um + no chão.
+fr	Le sapin de Noël est à toi. Touche Décorer, puis un + au sol.
+de	Der Weihnachtsbaum gehört dir. Tippe auf Einrichten und dann auf ein + am Boden.
+it	L’albero di Natale è tuo. Tocca Arreda, poi un + sul pavimento.
+pl	Choinka jest twoja. Dotknij Urządź, a potem + na podłodze.
+cs	Vánoční stromek je tvůj. Klepni na Vyzdobit a pak na + na podlaze.
+#The camera is not available. Allow camera access, or paste the code instead.
+ru	Камера недоступна. Разрешите доступ к камере или вставьте код.
+uk	Камера недоступна. Дозвольте доступ до камери або вставте код.
+es	La cámara no está disponible. Permite el acceso a la cámara o pega el código.
+pt	A câmera não está disponível. Permita o acesso à câmera ou cole o código.
+fr	La caméra n’est pas disponible. Autorise l’accès à la caméra ou colle le code.
+de	Die Kamera ist nicht verfügbar. Erlaube den Kamerazugriff oder füge den Code ein.
+it	La fotocamera non è disponibile. Consenti l’accesso o incolla il codice.
+pl	Aparat jest niedostępny. Zezwól na dostęp do aparatu albo wklej kod.
+cs	Kamera není dostupná. Povol přístup ke kameře, nebo vlož kód.
+#The camera is not available. Paste the code instead.
+ru	Камера недоступна. Вставьте код.
+uk	Камера недоступна. Вставте код.
+es	La cámara no está disponible. Pega el código.
+pt	A câmera não está disponível. Cole o código.
+fr	La caméra n’est pas disponible. Colle le code.
+de	Die Kamera ist nicht verfügbar. Füge den Code ein.
+it	La fotocamera non è disponibile. Incolla il codice.
+pl	Aparat jest niedostępny. Wklej kod.
+cs	Kamera není dostupná. Vlož kód.
+#Title plaque
+ru	Табличка с титулом
+uk	Табличка з титулом
+es	Placa del título
+pt	Placa do título
+fr	Plaque du titre
+de	Titelschild
+it	Targa del titolo
+pl	Tabliczka z tytułem
+cs	Tabulka s titulem
+#Top level!
+ru	Высший уровень!
+uk	Найвищий рівень!
+es	¡Nivel máximo!
+pt	Nível máximo!
+fr	Niveau maximum !
+de	Höchstes Level!
+it	Livello massimo!
+pl	Najwyższy poziom!
+cs	Nejvyšší úroveň!
+#Treat given today
+ru	Сегодня уже угостили
+uk	Сьогодні вже пригостили
+es	Golosina dada hoy
+pt	Petisco dado hoje
+fr	Friandise donnée aujourd’hui
+de	Heute schon ein Leckerli bekommen
+it	Premio già dato oggi
+pl	Smakołyk dany dzisiaj
+cs	Dnes už pamlsek dostal
+#Treat giver
+ru	Угощающий
+uk	Частувальник
+es	Repartidor de golosinas
+pt	Doador de petiscos
+fr	Donneur de friandises
+de	Leckerli-Geber
+it	Dispensatore di premi
+pl	Dawca smakołyków
+cs	Dárce pamlsků
+#Trophy
+ru	Трофей
+uk	Трофей
+es	Trofeo
+pt	Troféu
+fr	Trophée
+de	Trophäe
+it	Trofeo
+pl	Trofeum
+cs	Trofej
+#Trophy 1
+ru	Трофей 1
+uk	Трофей 1
+es	Trofeo 1
+pt	Troféu 1
+fr	Trophée 1
+de	Trophäe 1
+it	Trofeo 1
+pl	Trofeum 1
+cs	Trofej 1
+#Trophy shelf
+ru	Полка с трофеями
+uk	Полиця з трофеями
+es	Estante de trofeos
+pt	Estante de troféus
+fr	Étagère à trophées
+de	Trophäenregal
+it	Mensola dei trofei
+pl	Półka z trofeami
+cs	Police s trofejemi
+#Vase
+ru	Ваза
+uk	Ваза
+es	Jarrón
+pt	Vaso
+fr	Vase
+de	Vase
+it	Vaso
+pl	Wazon
+cs	Váza
+#Visit
+ru	В гости
+uk	У гості
+es	Visitar
+pt	Visitar
+fr	Visiter
+de	Besuchen
+it	Visita
+pl	Odwiedź
+cs	Navštívit
+#Visit 3 friends’ lounges.
+ru	Побывайте в гостиных друзей: 3.
+uk	Побувайте у вітальнях друзів: 3.
+es	Visita 3 salones de amigos.
+pt	Visite 3 salões de amigos.
+fr	Visite 3 salons d’amis.
+de	Besuche 3 Lounges von Freunden.
+it	Visita 3 salotti di amici.
+pl	Odwiedź salony znajomych: 3.
+cs	Navštiv salonky přátel: 3.
+#Visit lounge
+ru	Зайти в гостиную
+uk	Зайти до вітальні
+es	Visitar el salón
+pt	Visitar o salão
+fr	Visiter le salon
+de	Lounge besuchen
+it	Visita il salotto
+pl	Odwiedź salon
+cs	Navštívit salonek
+#Visit my lounge in Card Universe: open My lounge → Visit → Paste a lounge code.
+ru	Загляните ко мне в гостиную в Card Universe: откройте Моя гостиная → В гости → Вставить код гостиной.
+uk	Завітайте до моєї вітальні в Card Universe: відкрийте Моя вітальня → У гості → Вставити код вітальні.
+es	Visita mi salón en Card Universe: abre Mi salón → Visitar → Pegar un código de salón.
+pt	Visite meu salão no Card Universe: abra Meu salão → Visitar → Colar um código de salão.
+fr	Visite mon salon dans Card Universe : ouvre Mon salon → Visiter → Coller un code de salon.
+de	Besuch meine Lounge in Card Universe: öffne Meine Lounge → Besuchen → Lounge-Code einfügen.
+it	Visita il mio salotto in Card Universe: apri Il mio salotto → Visita → Incolla un codice salotto.
+pl	Odwiedź mój salon w Card Universe: otwórz Mój salon → Odwiedź → Wklej kod salonu.
+cs	Navštiv můj salonek v Card Universe: otevři Můj salonek → Navštívit → Vložit kód salonku.
+#Visit their lounge
+ru	Зайти к нему в гостиную
+uk	Зайти до його вітальні
+es	Visitar su salón
+pt	Visitar o salão
+fr	Visiter son salon
+de	Lounge besuchen
+it	Visita il suo salotto
+pl	Odwiedź salon gracza
+cs	Navštívit salonek hráče
+#Visit {0}’s lounge
+ru	Зайти в гостиную: {0}
+uk	Зайти до вітальні: {0}
+es	Visitar el salón de {0}
+pt	Visitar o salão de {0}
+fr	Visiter le salon de {0}
+de	Lounge von {0} besuchen
+it	Visita il salotto di {0}
+pl	Odwiedź salon: {0}
+cs	Navštívit salonek: {0}
+#Visited before
+ru	Вы уже бывали
+uk	Ви вже бували
+es	Visitados antes
+pt	Visitados antes
+fr	Déjà visités
+de	Schon besucht
+it	Già visitati
+pl	Odwiedzone wcześniej
+cs	Navštívené dříve
+#Visiting
+ru	В гостях
+uk	У гостях
+es	De visita
+pt	Visitando
+fr	En visite
+de	Zu Besuch
+it	In visita
+pl	W odwiedzinach
+cs	Na návštěvě
+#We won!
+ru	Мы победили!
+uk	Ми перемогли!
+es	¡Ganamos!
+pt	Vencemos!
+fr	On a gagné !
+de	Gewonnen!
+it	Abbiamo vinto!
+pl	Wygraliśmy!
+cs	Vyhráli jsme!
+#Welcome, {0}!
+ru	Добро пожаловать, {0}!
+uk	Ласкаво просимо, {0}!
+es	¡Bienvenido, {0}!
+pt	Bem-vindo, {0}!
+fr	Bienvenue, {0} !
+de	Willkommen, {0}!
+it	Benvenuto, {0}!
+pl	Witaj, {0}!
+cs	Vítej, {0}!
+#Win achievements to earn trophies.
+ru	Получайте достижения, чтобы заработать трофеи.
+uk	Здобувайте досягнення, щоб заробити трофеї.
+es	Consigue logros para ganar trofeos.
+pt	Conquiste conquistas para ganhar troféus.
+fr	Débloque des succès pour gagner des trophées.
+de	Schalte Erfolge frei, um Trophäen zu verdienen.
+it	Sblocca obiettivi per guadagnare trofei.
+pl	Zdobywaj osiągnięcia, aby zdobyć trofea.
+cs	Získávej úspěchy a vyděláš trofeje.
+#Win banners and titles in the season pass, the career, boxes and events.
+ru	Получайте баннеры и титулы в сезонном пропуске, карьере, сундуках и событиях.
+uk	Здобувайте банери й титули в сезонному пропуску, кар’єрі, скринях і подіях.
+es	Gana estandartes y títulos en el pase de temporada, la carrera, las cajas y los eventos.
+pt	Ganhe banners e títulos no passe de temporada, na carreira, nas caixas e nos eventos.
+fr	Gagne des bannières et des titres dans le passe de saison, la carrière, les coffres et les événements.
+de	Gewinne Banner und Titel im Saisonpass, in der Karriere, in Boxen und bei Events.
+it	Vinci stendardi e titoli nel pass stagionale, nella carriera, nei forzieri e negli eventi.
+pl	Zdobywaj banery i tytuły w przepustce sezonowej, karierze, skrzynkach i wydarzeniach.
+cs	Získávej bannery a tituly v sezónní propustce, kariéře, truhlách a událostech.
+#Winter Festival gift · free until 7 January
+ru	Подарок Зимнего фестиваля · бесплатно до 7 января
+uk	Подарунок Зимового фестивалю · безкоштовно до 7 січня
+es	Regalo del Festival de Invierno · gratis hasta el 7 de enero
+pt	Presente do Festival de Inverno · grátis até 7 de janeiro
+fr	Cadeau du Festival d'hiver · gratuit jusqu’au 7 janvier
+de	Geschenk vom Winterfest · kostenlos bis 7. Januar
+it	Regalo del Festival d'inverno · gratis fino al 7 gennaio
+pl	Prezent Zimowego festiwalu · za darmo do 7 stycznia
+cs	Dárek Zimního festivalu · zdarma do 7. ledna
+#Winter Festival · free in your lounge
+ru	Зимний фестиваль · бесплатно в гостиной
+uk	Зимовий фестиваль · безкоштовно у вітальні
+es	Festival de Invierno · gratis en tu salón
+pt	Festival de Inverno · grátis no seu salão
+fr	Festival d'hiver · gratuit dans ton salon
+de	Winterfest · kostenlos in deiner Lounge
+it	Festival d'inverno · gratis nel tuo salotto
+pl	Zimowy festiwal · za darmo w twoim salonie
+cs	Zimní festival · zdarma v tvém salonku
+#Winter Lodge
+ru	Зимняя хижина
+uk	Зимова хатинка
+es	Refugio invernal
+pt	Chalé de inverno
+fr	Refuge d’hiver
+de	Winterhütte
+it	Rifugio invernale
+pl	Zimowa chata
+cs	Zimní chata
+#You already left a heart today
+ru	Сегодня вы уже оставили сердечко
+uk	Сьогодні ви вже залишили сердечко
+es	Ya dejaste un corazón hoy
+pt	Você já deixou um coração hoje
+fr	Tu as déjà laissé un cœur aujourd’hui
+de	Du hast heute schon ein Herz dagelassen
+it	Hai già lasciato un cuore oggi
+pl	Już dziś zostawiłeś serduszko
+cs	Dnes už jsi srdíčko nechal
+#You have no furniture yet. Buy some in the Furniture tab.
+ru	У вас ещё нет мебели. Купите её на вкладке «Мебель».
+uk	У вас ще немає меблів. Купіть їх на вкладці «Меблі».
+es	Aún no tienes muebles. Cómpralos en la pestaña Muebles.
+pt	Você ainda não tem móveis. Compre na aba Móveis.
+fr	Tu n’as pas encore de meubles. Achètes-en dans l’onglet Meubles.
+de	Du hast noch keine Möbel. Kauf welche im Tab Möbel.
+it	Non hai ancora arredi. Comprali nella scheda Arredi.
+pl	Nie masz jeszcze mebli. Kup je w zakładce Meble.
+cs	Zatím nemáš nábytek. Kup si ho na kartě Nábytek.
+#Your first pet is free
+ru	Первый питомец бесплатно
+uk	Перший улюбленець безкоштовно
+es	Tu primera mascota es gratis
+pt	Seu primeiro mascote é grátis
+fr	Ton premier animal est gratuit
+de	Dein erstes Haustier ist kostenlos
+it	Il tuo primo animaletto è gratis
+pl	Pierwszy zwierzak za darmo
+cs	První mazlíček je zdarma
+#Your friend
+ru	Ваш друг
+uk	Ваш друг
+es	Tu amigo
+pt	Seu amigo
+fr	Ton ami
+de	Dein Freund
+it	Il tuo amico
+pl	Twój znajomy
+cs	Tvůj přítel
+#Your friend has not shared a lounge yet. It is shared when they open their lounge while online.
+ru	Друг ещё не поделился гостиной. Она появится, когда он откроет её онлайн.
+uk	Друг ще не поділився вітальнею. Вона з’явиться, коли він відкриє її онлайн.
+es	Tu amigo aún no ha compartido su salón. Se comparte cuando lo abre estando en línea.
+pt	Seu amigo ainda não compartilhou o salão. Ele é compartilhado quando ele o abre online.
+fr	Ton ami n’a pas encore partagé son salon. Il est partagé quand il l’ouvre en ligne.
+de	Dein Freund hat noch keine Lounge geteilt. Sie wird geteilt, wenn er sie online öffnet.
+it	Il tuo amico non ha ancora condiviso il salotto. Viene condiviso quando lo apre online.
+pl	Znajomy nie udostępnił jeszcze salonu. Udostępni go, gdy otworzy salon online.
+cs	Přítel zatím nesdílel salonek. Sdílí se, když ho otevře online.
+#Your lounge and pets work without internet. They are saved on this device and go with your account when you are online. Friends can visit with a QR code, in a party room (online or nearby) or from the Friends page.
+ru	Гостиная и питомцы работают без интернета. Они хранятся на этом устройстве и переходят в ваш аккаунт, когда вы онлайн. Друзья могут зайти по QR-коду, в комнате для вечеринки (онлайн или рядом) или со страницы «Друзья».
+uk	Вітальня та улюбленці працюють без інтернету. Вони зберігаються на цьому пристрої й переходять у ваш акаунт, коли ви онлайн. Друзі можуть зайти за QR-кодом, у кімнаті для вечірки (онлайн чи поруч) або зі сторінки «Друзі».
+es	Tu salón y tus mascotas funcionan sin internet. Se guardan en este dispositivo y van con tu cuenta cuando estás en línea. Tus amigos pueden visitarte con un código QR, en una sala de fiesta (en línea o cercana) o desde la página Amigos.
+pt	Seu salão e seus mascotes funcionam sem internet. Ficam salvos neste aparelho e vão com sua conta quando você está online. Amigos podem visitar com um código QR, numa sala de festa (online ou por perto) ou pela página Amigos.
+fr	Ton salon et tes animaux fonctionnent sans internet. Ils sont enregistrés sur cet appareil et suivent ton compte quand tu es en ligne. Tes amis peuvent te rendre visite avec un code QR, dans un salon de fête (en ligne ou à proximité) ou depuis la page Amis.
+de	Deine Lounge und deine Haustiere funktionieren ohne Internet. Sie werden auf diesem Gerät gespeichert und mit deinem Konto abgeglichen, wenn du online bist. Freunde können dich per QR-Code, in einem Partyraum (online oder in der Nähe) oder über die Freunde-Seite besuchen.
+it	Il tuo salotto e i tuoi animaletti funzionano senza internet. Sono salvati su questo dispositivo e seguono il tuo account quando sei online. Gli amici possono visitarti con un codice QR, in una stanza party (online o vicina) o dalla pagina Amici.
+pl	Salon i zwierzaki działają bez internetu. Są zapisane na tym urządzeniu i trafiają na twoje konto, gdy jesteś online. Znajomi mogą cię odwiedzić przez kod QR, w pokoju imprezowym (online lub w pobliżu) albo ze strony Znajomi.
+cs	Salonek a mazlíčci fungují bez internetu. Ukládají se v tomto zařízení a přejdou k tvému účtu, když jsi online. Přátelé tě navštíví přes QR kód, v místnosti pro párty (online i poblíž) nebo ze stránky Přátelé.
+#Your lounge, as friends see it
+ru	Ваша гостиная глазами друзей
+uk	Ваша вітальня очима друзів
+es	Tu salón, tal como lo ven tus amigos
+pt	Seu salão, como os amigos o veem
+fr	Ton salon, tel que tes amis le voient
+de	Deine Lounge, wie Freunde sie sehen
+it	Il tuo salotto, come lo vedono gli amici
+pl	Twój salon oczami znajomych
+cs	Tvůj salonek očima přátel
+#Your new pet now sits by your cards.
+ru	Новый питомец теперь сидит рядом с вашими картами.
+uk	Новий улюбленець тепер сидить біля ваших карт.
+es	Tu nueva mascota ya está junto a tus cartas.
+pt	Seu novo mascote agora fica ao lado das suas cartas.
+fr	Ton nouvel animal est maintenant près de tes cartes.
+de	Dein neues Haustier sitzt jetzt neben deinen Karten.
+it	Il tuo nuovo animaletto ora siede accanto alle tue carte.
+pl	Nowy zwierzak siedzi teraz przy twoich kartach.
+cs	Nový mazlíček teď sedí u tvých karet.
+#Your pet
+ru	Ваш питомец
+uk	Ваш улюбленець
+es	Tu mascota
+pt	Seu mascote
+fr	Ton animal
+de	Dein Haustier
+it	Il tuo animaletto
+pl	Twój zwierzak
+cs	Tvůj mazlíček
+#Your pet sits by your cards, cheers when you play and grows with every game. The first one is free.
+ru	Питомец сидит рядом с вашими картами, радуется вашим ходам и растёт с каждой партией. Первый — бесплатно.
+uk	Улюбленець сидить біля ваших карт, радіє вашим ходам і росте з кожною партією. Перший — безкоштовно.
+es	Tu mascota se sienta junto a tus cartas, te anima cuando juegas y crece con cada partida. La primera es gratis.
+pt	Seu mascote fica ao lado das suas cartas, comemora suas jogadas e cresce a cada partida. O primeiro é grátis.
+fr	Ton animal s’installe près de tes cartes, t’encourage quand tu joues et grandit à chaque partie. Le premier est gratuit.
+de	Dein Haustier sitzt neben deinen Karten, jubelt bei deinen Zügen und wächst mit jeder Partie. Das erste ist kostenlos.
+it	Il tuo animaletto siede accanto alle tue carte, fa il tifo quando giochi e cresce a ogni partita. Il primo è gratis.
+pl	Zwierzak siedzi przy twoich kartach, kibicuje ci i rośnie z każdą grą. Pierwszy jest za darmo.
+cs	Mazlíček sedí u tvých karet, fandí ti a roste s každou hrou. První je zdarma.
+#Your pet {0}, level {1}. Tap for a trick.
+ru	Ваш питомец {0}, уровень {1}. Нажмите, чтобы увидеть трюк.
+uk	Ваш улюбленець {0}, рівень {1}. Натисніть, щоб побачити трюк.
+es	Tu mascota {0}, nivel {1}. Toca para ver un truco.
+pt	Seu mascote {0}, nível {1}. Toque para ver um truque.
+fr	Ton animal {0}, niveau {1}. Touche pour un tour.
+de	Dein Haustier {0}, Level {1}. Tippe für ein Kunststück.
+it	Il tuo animaletto {0}, livello {1}. Tocca per un trucco.
+pl	Twój zwierzak {0}, poziom {1}. Dotknij, by zobaczyć sztuczkę.
+cs	Tvůj mazlíček {0}, úroveň {1}. Klepni pro trik.
+#Your pets
+ru	Ваши питомцы
+uk	Ваші улюбленці
+es	Tus mascotas
+pt	Seus mascotes
+fr	Tes animaux
+de	Deine Haustiere
+it	I tuoi animaletti
+pl	Twoje zwierzaki
+cs	Tvoji mazlíčci
+#Your pet’s name
+ru	Имя питомца
+uk	Ім’я улюбленця
+es	Nombre de tu mascota
+pt	Nome do seu mascote
+fr	Nom de ton animal
+de	Name deines Haustiers
+it	Nome del tuo animaletto
+pl	Imię zwierzaka
+cs	Jméno mazlíčka
+#Yummy!
+ru	Вкуснятина!
+uk	Смакота!
+es	¡Qué rico!
+pt	Que delícia!
+fr	Miam !
+de	Lecker!
+it	Gnam!
+pl	Pycha!
+cs	Mňam!
+#{0} has not shared a lounge yet.
+ru	{0} ещё не поделился гостиной.
+uk	{0} ще не поділився вітальнею.
+es	{0} aún no ha compartido su salón.
+pt	{0} ainda não compartilhou o salão.
+fr	{0} n’a pas encore partagé son salon.
+de	{0} hat noch keine Lounge geteilt.
+it	{0} non ha ancora condiviso il salotto.
+pl	{0} nie udostępnił jeszcze salonu.
+cs	{0} zatím nesdílel salonek.
+#{0} is now level {1}
+ru	{0} теперь на уровне {1}
+uk	{0} тепер на рівні {1}
+es	{0} ya es de nivel {1}
+pt	{0} agora está no nível {1}
+fr	{0} est maintenant au niveau {1}
+de	{0} ist jetzt Level {1}
+it	{0} ora è al livello {1}
+pl	{0} ma teraz poziom {1}
+cs	{0} je teď na úrovni {1}
+#{0} is yours.
+ru	«{0}» теперь ваш.
+uk	«{0}» тепер ваш.
+es	{0} es tuyo.
+pt	{0} é seu.
+fr	{0} est à toi.
+de	{0} gehört jetzt dir.
+it	{0} è tuo.
+pl	{0} jest twój.
+cs	{0} je tvůj.
+#{0} loved the treat! +{1} XP
+ru	{0} в восторге от угощения! +{1} XP
+uk	{0} у захваті від ласощів! +{1} XP
+es	¡A {0} le encantó la golosina! +{1} XP
+pt	{0} adorou o petisco! +{1} XP
+fr	{0} a adoré la friandise ! +{1} XP
+de	{0} liebt das Leckerli! +{1} XP
+it	{0} ha adorato il premio! +{1} XP
+pl	{0} uwielbia smakołyk! +{1} XP
+cs	{0} si pamlsek moc užil! +{1} XP
+#{0} of {1} badges
+ru	{0} из {1} значков
+uk	{0} з {1} значків
+es	{0} de {1} insignias
+pt	{0} de {1} emblemas
+fr	{0} badges sur {1}
+de	{0} von {1} Abzeichen
+it	{0} di {1} distintivi
+pl	{0} z {1} odznak
+cs	{0} z {1} odznaků
+#{0}, level {1}
+ru	{0}, уровень {1}
+uk	{0}, рівень {1}
+es	{0}, nivel {1}
+pt	{0}, nível {1}
+fr	{0}, niveau {1}
+de	{0}, Level {1}
+it	{0}, livello {1}
+pl	{0}, poziom {1}
+cs	{0}, úroveň {1}
+#’s lounge
+ru	: гостиная
+uk	: вітальня
+es	: salón
+pt	: salão
+fr	: salon
+de	s Lounge
+it	: salotto
+pl	: salon
+cs	: salonek
+#{0} games played
+ru	{0|one:# партия сыграна|few:# партии сыграно|many:# партий сыграно|other:# партии сыграно}
+uk	{0|one:# партію зіграно|few:# партії зіграно|many:# партій зіграно|other:# партії зіграно}
+es	{0|one:# partida jugada|other:# partidas jugadas}
+pt	{0|one:# partida jogada|other:# partidas jogadas}
+fr	{0|one:# partie jouée|other:# parties jouées}
+de	{0|one:# Partie gespielt|other:# Partien gespielt}
+it	{0|one:# partita giocata|other:# partite giocate}
+pl	{0|one:# rozegrana gra|few:# rozegrane gry|many:# rozegranych gier|other:# rozegranej gry}
+cs	{0|one:# odehraná hra|few:# odehrané hry|many:# odehraných her|other:# odehrané hry}
+#{0} hearts from visitors
+ru	{0|one:# сердечко от гостей|few:# сердечка от гостей|many:# сердечек от гостей|other:# сердечка от гостей}
+uk	{0|one:# сердечко від гостей|few:# сердечка від гостей|many:# сердечок від гостей|other:# сердечка від гостей}
+es	{0|one:# corazón de visitantes|other:# corazones de visitantes}
+pt	{0|one:# coração de visitantes|other:# corações de visitantes}
+fr	{0|one:# cœur des visiteurs|other:# cœurs des visiteurs}
+de	{0|one:# Herz von Besuchern|other:# Herzen von Besuchern}
+it	{0|one:# cuore dai visitatori|other:# cuori dai visitatori}
+pl	{0|one:# serduszko od gości|few:# serduszka od gości|many:# serduszek od gości|other:# serduszka od gości}
+cs	{0|one:# srdíčko od návštěv|few:# srdíčka od návštěv|many:# srdíček od návštěv|other:# srdíčka od návštěv}
+#{0} things on show
+ru	{0|one:# предмет на виду|few:# предмета на виду|many:# предметов на виду|other:# предмета на виду}
+uk	{0|one:# предмет на виду|few:# предмети на виду|many:# предметів на виду|other:# предмета на виду}
+es	{0|one:# objeto expuesto|other:# objetos expuestos}
+pt	{0|one:# item em exibição|other:# itens em exibição}
+fr	{0|one:# objet exposé|other:# objets exposés}
+de	{0|one:# Ding ausgestellt|other:# Dinge ausgestellt}
+it	{0|one:# oggetto esposto|other:# oggetti esposti}
+pl	{0|one:# przedmiot na widoku|few:# przedmioty na widoku|many:# przedmiotów na widoku|other:# przedmiotu na widoku}
+cs	{0|one:# vystavená věc|few:# vystavené věci|many:# vystavených věcí|other:# vystavené věci}
+#{0} trophies earned
+ru	{0|one:# трофей получен|few:# трофея получено|many:# трофеев получено|other:# трофея получено}
+uk	{0|one:# трофей здобуто|few:# трофеї здобуто|many:# трофеїв здобуто|other:# трофея здобуто}
+es	{0|one:# trofeo ganado|other:# trofeos ganados}
+pt	{0|one:# troféu conquistado|other:# troféus conquistados}
+fr	{0|one:# trophée gagné|other:# trophées gagnés}
+de	{0|one:# Trophäe verdient|other:# Trophäen verdient}
+it	{0|one:# trofeo ottenuto|other:# trofei ottenuti}
+pl	{0|one:# trofeum zdobyte|few:# trofea zdobyte|many:# trofeów zdobytych|other:# trofeum zdobytego}
+cs	{0|one:# získaná trofej|few:# získané trofeje|many:# získaných trofejí|other:# získané trofeje}
+#Let’s play!
+ru	Давай играть!
+uk	Давай грати!
+es	¡A jugar!
+pt	Vamos jogar!
+fr	On joue !
+de	Lass uns spielen!
+it	Giochiamo!
+pl	Zagrajmy!
+cs	Pojďme hrát!
+#Pet tricks
+ru	Трюки
+uk	Трюки
+es	Trucos
+pt	Truques
+fr	Tours
+de	Kunststücke
+it	Trucchi
+pl	Sztuczki
+cs	Triky
