@@ -45,7 +45,7 @@ const MENU=[
  ['season','Season',[['pass.html','🎟️','Season pass','pass'],['club.html#quests','🎯','Quests','quests'],['index.html#cuDaily','🎁','Daily reward','daily']]],
  ['community','Community',[['clubs.html','🛡️','Clubs'],['championships.html','👑','Championships'],['friends.html','👫','Friends'],['friends.html#messages','💬','Messages']]],
  ['learn','Learn',[['tutorial.html','🎓','Coach Max'],['magic.html','🎩','Card magic'],['history.html','📜','Match history'],['review.html','📊','Match reviews'],['library.html#rules','📖','Game rules'],['index.html?tour=1','🧭','App tour'],['support.html','💬','Help & feedback','support'],['whats-new.html','✨','What’s new']]],
- ['me','Profile & settings',[['club.html#shop','🛍️','Shop'],['club.html#avatar','👤','Avatar'],['club.html#inventory','🎒','Inventory'],['club.html#achievements','🏆','Achievements'],['settings.html','⚙️','Settings'],['account.html','☁️','Account'],['','🌐','Language','lang']]]
+ ['me','Profile & settings',[['club.html#shop','🛍️','Shop'],['poker.html?shop=1','◉','Poker chips'],['club.html#avatar','👤','Avatar'],['club.html#inventory','🎒','Inventory'],['club.html#achievements','🏆','Achievements'],['settings.html','⚙️','Settings'],['account.html','☁️','Account'],['','🌐','Language','lang']]]
 ];
 let menu=null,sheet=null,menuBtn=null,lastFocus=null,hideTimer=0,inerted=[];
 function menuInfo(light){const r={},E=window.CUEconomy;if(!light)r.quests=readyQuests();
@@ -137,7 +137,7 @@ window.CUNavBack={prev:navPrev,stack:navLoad};
 window.CUMenu={open:openMenu,close:closeMenu,info:menuInfo};
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
-if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=770';s.async=true;doc.head.append(s)}
+if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=771';s.async=true;doc.head.append(s)}
 // 7.3: challenge toasts, friends' activity and party invitations on every page (social-live.js).
-if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=770';s.async=true;doc.head.append(s)}
+if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=771';s.async=true;doc.head.append(s)}
 })();

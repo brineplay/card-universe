@@ -3,6 +3,8 @@
 //    goes; the bottom bar's tabs and Home start over; without a previous page a back link keeps its own target.
 //  - First visit opens in the device's language when the game has it, English otherwise; a chosen language stays.
 //  - Solo game setup shows no "Nearby" button; the Durak for two title is translated; game pages say "All games".
+//  - 7.7.1: the poker chip shop can be reached from the Menu, the Shop and a too-short chip wallet; the Shop says
+//    how many coins are missing and links to Quests.
 'use strict';
 const { chromium, newPage, sleep, BASE } = require('./lib');
 let failures = 0;
@@ -94,6 +96,23 @@ async function back(p) {
   ok('card games: leave button says All games', (await g.$eval('#home', e => e.textContent)).includes('All games'));
   await g.goto(BASE + '/uno.html'); await sleep(800);
   ok('UNO: leave button says All games', (await g.$eval('#home', e => e.textContent)).includes('All games'));
+  // 7.7.1: the poker chip shop and the other shops are easy to reach, and a short wallet says where to earn more.
+  await g.goto(BASE + '/poker.html'); await sleep(1000);
+  await g.click('[data-mode="chips"]'); await sleep(300);
+  const pk = await g.$eval('#pkStart', e => ({ text: e.textContent, disabled: e.disabled }));
+  ok('poker: with too few chips the start button leads to the Chip shop', /Chip shop/.test(pk.text) && !pk.disabled, JSON.stringify(pk));
+  await g.click('#pkStart'); await sleep(400);
+  ok('poker: that button opens the Chip shop', await g.isVisible('#pkShop'));
+  await g.goto(BASE + '/club.html#shop'); await sleep(1500);
+  const more = await g.$$eval('.club-more-shops a', x => x.map(a => a.getAttribute('href')));
+  ok('shop: links to the poker chip shop and card magic', more.includes('poker.html?shop=1') && more.includes('magic.html'), more.join(' '));
+  const earn = await g.$$eval('.cbx-card .club-earn', x => x.map(a => a.textContent + ' ' + a.getAttribute('href')));
+  ok('shop: boxes you cannot afford say how many coins are missing and link to Quests', earn.length > 0 && earn.every(t => /You need [\d,]+ more coins/.test(t) && t.endsWith('club.html#quests')), earn.join(' | '));
+  await Promise.all([g.waitForFunction(() => location.hash === '#quests'), g.click('.cbx-card .club-earn')]); await sleep(800);
+  ok('shop: the Quests link opens Quests', await g.evaluate(() => location.hash === '#quests' && /Quests|quest/i.test(document.querySelector('.club-tabs .on, [aria-selected=true], .club-tab.on')?.textContent || document.body.innerText.slice(0, 400))));
+  await g.goto(BASE + '/index.html'); await sleep(800);
+  await menuTo(g, 'poker.html?shop=1');
+  ok('menu: Poker chips opens the Chip shop', file(g) === 'poker.html' && await g.isVisible('#pkShop'));
   ok('pages: no page errors', !g.errors.length, g.errors.join(' | '));
   await g.context().close();
   await browser.close();

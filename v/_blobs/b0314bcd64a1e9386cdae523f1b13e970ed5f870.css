@@ -1,0 +1,48 @@
+/* Card Universe 7.6 — the administrators' look (admin-items.js adds this file to every page).
+   Red and gold: the "Admin" chip on admin items, the glow on their tiles, the admin badge other players see next to
+   an administrator, and admin titles. Calm when the device or the app asks for less motion. */
+.cu-admin-chip{--rar:#e8364f;--rar2:#7c0f22;color:#fff6dc!important;background:linear-gradient(120deg,#8e1026,#d42a45 45%,#b07a1c 100%)!important;border:1px solid #f3c766!important;box-shadow:0 0 0 1px #3d0a17,0 2px 10px #e8364f55}
+.cu-admin-chip i{font-style:normal;font-size:11px;line-height:1}
+.cu-admin-item{position:relative;border-color:#f3c766!important;box-shadow:0 0 0 1px #e8364f inset,0 0 18px #e8364f44,0 0 2px #f3c766!important;background-image:linear-gradient(160deg,#3d0a1733,#10030800)!important}
+.cu-admin-item::before{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;padding:1px;background:linear-gradient(120deg,#f3c766,#e8364f,#ff9a3c,#f3c766);background-size:300% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:cu-admin-flow 5s linear infinite}
+@keyframes cu-admin-flow{to{background-position:300% 0}}
+.cu-admin-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px 2px 6px;border-radius:99px;font:800 11px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.3px;color:#fff6dc;white-space:nowrap;vertical-align:middle;background:linear-gradient(120deg,#8e1026,#d42a45 55%,#a8721a);border:1px solid #f3c766;box-shadow:0 1px 6px #e8364f55}
+.cu-admin-badge i{font-style:normal;line-height:1}
+.cu-admin-badge.small{font-size:10px;padding:1px 6px 1px 4px}
+.cu-title-chip.cu-admin-title{color:#fff6dc!important;background:linear-gradient(120deg,#8e1026,#d42a45 55%,#a8721a)!important;border-color:#f3c766!important;box-shadow:0 0 10px #e8364f55!important}
+/* Arena: the notice over a table with an administrator, other players' hands for the administrator, chat tools. */
+.cu-admin-note{display:flex;align-items:center;gap:8px;margin:6px 0;padding:8px 12px;border-radius:12px;border:1px solid #f3c76688;background:linear-gradient(120deg,#3d0a17e6,#1b080de6);color:#ffe9d0;font-size:13px;line-height:1.35}
+.cu-admin-note b{color:#fff}
+.ar-opp .cu-admin-badge{margin:3px 4px 0 0;max-width:100%}
+.cu-admin-hand{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px;max-width:100%}
+.cu-admin-hand .cu-mini{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:30px;padding:0 3px;border-radius:5px;background:#fffdf7;color:#1b1b1b;font:800 12px/1 system-ui,sans-serif;border:1px solid #f3c766;box-shadow:0 1px 2px #0006}
+.cu-admin-hand .cu-mini.red{color:#c8182f}
+.cu-admin-hand .cu-mini.uno{color:#fff;text-shadow:0 1px 1px #0008}
+.cu-chat-admin{color:#ffcf6b!important}
+.cu-chat-tools{display:inline-flex;gap:4px;margin-left:6px}
+.cu-chat-tools button{font-size:11px;padding:1px 6px;border-radius:8px;border:1px solid #f3c76699;background:#3d0a17;color:#ffe9d0;cursor:pointer;min-height:22px}
+@media (prefers-reduced-motion:reduce){.cu-admin-item::before{animation:none}}
+html[data-card-motion=reduced] .cu-admin-item::before{animation:none}
+.ar-msg-head:has(.cu-chat-tools){flex-wrap:wrap}
+
+/* 7.6.1 Admin panel without internet */
+.admin-offline-note{margin:12px 0;padding:12px 14px;border-radius:14px;border:1px solid rgba(232,184,93,.45);background:rgba(232,184,93,.12);color:inherit;line-height:1.45}
+.admin-offline-note::before{content:"📴 ";}
+.admin-net-note{margin:0 0 8px;font-size:.85em;font-weight:700;color:#e8b85d}
+.admin-net-note::before{content:"📴 ";}
+.admin-needs-net > :not(.admin-net-note){opacity:.55}
+.admin-needs-net a[aria-disabled="true"]{pointer-events:none}
+
+/* 7.6.3 See the bots' cards in solo games (admin-peek.js) */
+.cu-peek{margin:0 0 12px;padding:10px 12px;border-radius:14px;border:1px solid rgba(220,60,80,.45);background:linear-gradient(135deg,rgba(120,16,32,.45),rgba(40,8,14,.55))}
+.cu-peek-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.cu-peek-btn{min-height:40px;padding:8px 14px;border-radius:12px;border:1px solid #e8b85d;background:#2a0a10;color:#ffe3a3;font-weight:800;cursor:pointer}
+.cu-peek-btn[aria-pressed="true"]{background:#e8b85d;color:#2a0a10}
+.cu-peek-note{flex:1 1 200px;opacity:.8;line-height:1.35}
+.cu-peek-hands{display:grid;gap:8px;margin-top:10px}
+.cu-peek-row{display:grid;gap:5px;padding:8px 10px;border-radius:10px;background:rgba(0,0,0,.28)}
+.cu-peek-row strong{font-size:.92em}
+.cu-peek-cards{display:flex;flex-wrap:wrap;gap:5px}
+.cu-peek-card{min-width:30px;padding:4px 7px;border-radius:7px;background:#f6f1e6;color:#17191d;font-weight:800;text-align:center;font-size:.92em;line-height:1.2}
+.cu-peek-card.red{color:#c0262d}
+.cu-peek-card.colored{background:var(--peek);color:#fff;text-shadow:0 1px 1px rgba(0,0,0,.45)}
