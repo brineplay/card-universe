@@ -240,7 +240,11 @@ test('an offline opening must match its sealed draw, and an old revision changes
   const o = offlineOpen(await economy('sam'), d);
   const r1 = await putEconomy('sam', o.state);
   const bad = async (patch, why) => assert.rejects(confirm('sam', { ...o.entry, expectedRevision: r1, ...patch }), e => e.status === 400, why);
-  await bad({ results: o.entry.results.map((x, i) => (i === 2 ? { rarity: 'mythic', id: Boxes.POOLS.cards.mythic[0] } : x)) }, 'other rarities than the draw');
+  // A rarity other than the one drawn at that place (the draw itself can be mythic), with an item not used elsewhere.
+  const other = o.entry.results[2].rarity === 'mythic' ? 'legendary' : 'mythic';
+  const used = new Set(o.entry.results.map(x => x.id));
+  const swap = { rarity: other, id: Boxes.POOLS.cards[other].find(id => !used.has(id)) };
+  await bad({ results: o.entry.results.map((x, i) => (i === 2 ? swap : x)) }, 'other rarities than the draw');
   await bad({ draw: all.find(x => x.box === 'royal').id }, 'the draw of another box');
   await bad({ draw: crypto.randomUUID() }, 'an unknown draw');
   await bad({ results: o.entry.results.map(x => (x.id ? { ...x, id: Boxes.POOLS.box[x.rarity][0] } : x)) }, 'an item from another pool');

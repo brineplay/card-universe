@@ -1,3 +1,17 @@
+CARD UNIVERSE 7.6.1 — BUG FIXES AND IMPROVEMENTS
+
+INSTALL: release on top of 7.6.0. No database migration, no new server settings and no paid services; every existing account, coin, purchase and save is kept. Asset versions are bumped (?v=761) and the language pack version is 761 (no new text). The version archive (v/) gains 7.4.2 and 7.5.3 (dev/build-archive.cjs).
+
+NEW:
+- Versions 7.4 and 7.5 can now be played online too, next to 7.0 to 7.3: What's new → "Play earlier versions" (carduniverse.app/v/). Like the other older versions, they keep their own saved data and never change your real coins, items or Arena rating.
+
+FIXED:
+- The search box in Achievements is easier to tap on a computer (it was only 27 pixels tall).
+- On Profile, the "Unlock banners and titles in the season pass" link is easier to tap on a phone.
+- A server test for opening mystery boxes without internet sometimes failed by chance (when the draw was already Mythic). The game itself was not affected.
+
+CHECKED: a full pass over 7.5.2 (no limits without internet) and 7.6.0 (admin tools) together, on a local server with a fresh database, in Chromium on phone and desktop sizes: every page on carduniverse.app (31 pages, no errors); offline play, the daily reward and the shop without internet, and "Keep everything on this device" (68 card designs and 9 languages load offline); the Admin panel, admin items, Arena and party games as an administrator; 1,158 bot games without errors; every game solo, in party rooms with 3 and 4 players and in realtime; bots, custom games, the Menu and back buttons in 9 languages; the version archive with 7.4 and 7.5; server tests.
+
 CARD UNIVERSE 7.6.0 — BUG FIXES AND IMPROVEMENTS
 
 INSTALL: release on top of 7.5.3. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).

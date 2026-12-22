@@ -1,0 +1,27 @@
+/* 7.5 nearby play (nearby.js): host and join dialogs with QR codes and the camera. */
+.nearby-form{display:grid;gap:10px;margin-top:12px}
+.nearby-form p{margin:0;line-height:1.5}
+dialog.nearby-dialog{width:min(420px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box;padding:18px;border-radius:20px;color:#f7f3e9;background:#192820;border:1px solid #60705c;text-align:center}
+dialog.nearby-dialog::backdrop{background:#000b}
+.nearby-dialog h2{margin:0 0 6px;font-size:1.2rem}
+.nearby-dialog .nearby-text{margin:0 0 12px;line-height:1.5;font-size:.95rem;opacity:.92}
+.nearby-stage{display:flex;justify-content:center;align-items:center;min-height:120px}
+.nearby-qr{width:min(260px,70vw);height:auto;aspect-ratio:1;image-rendering:pixelated;border-radius:12px;background:#fff}
+.nearby-camera{position:relative;width:min(300px,78vw);aspect-ratio:1;border-radius:16px;overflow:hidden;background:#000}
+.nearby-video{width:100%;height:100%;object-fit:cover;display:block}
+.nearby-aim{position:absolute;inset:14%;border:3px solid #ffffffcc;border-radius:14px;box-shadow:0 0 0 999px #0005;pointer-events:none}
+.nearby-status{min-height:1.4em;margin:10px 0 0;font-weight:600;line-height:1.4}
+.nearby-actions{display:grid;gap:8px;margin-top:12px}
+.nearby-actions button{width:100%;min-height:44px}
+.nearby-extra{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.nearby-extra .mini{min-height:36px;padding:6px 12px;font-size:.9rem}
+.nearby-paste{width:100%;text-align:left;margin-top:4px}
+.nearby-paste summary{cursor:pointer;font-size:.9rem;opacity:.85;padding:6px 0}
+.nearby-paste textarea{width:100%;box-sizing:border-box;font:12px/1.4 ui-monospace,monospace;margin:6px 0;border-radius:10px;padding:8px}
+.nearby-paste button{width:100%}
+.nearby-raw{display:block;overflow-wrap:anywhere;font-size:12px;background:#0004;padding:10px;border-radius:10px;text-align:left}
+.nearby-spinner{width:44px;height:44px;border-radius:50%;border:4px solid #ffffff33;border-top-color:#f1c04e;animation:nearby-spin .9s linear infinite}
+.nearby-ok{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:800;background:#2f9a55;color:#fff}
+@keyframes nearby-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.nearby-spinner{animation-duration:3s}}
+html[data-motion="reduced"] .nearby-spinner{animation-duration:3s}
