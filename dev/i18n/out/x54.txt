@@ -1,0 +1,680 @@
+#Lift the card by its long edge and turn it over sideways, like the page of a book, so it lands face up in the same place.
+ru	Возьмите карту за длинный край и переверните её вбок, как страницу книги, чтобы она легла лицом вверх на то же место.
+uk	Візьміть карту за довгий край і переверніть її вбік, як сторінку книжки, щоб вона лягла лицем догори на те саме місце.
+es	Toma la carta por el borde largo y dale la vuelta de lado, como la página de un libro, para que quede boca arriba en el mismo sitio.
+pt	Pegue a carta pela borda comprida e vire-a de lado, como a página de um livro, para que fique virada para cima no mesmo lugar.
+fr	Prenez la carte par son grand côté et retournez-la sur le côté, comme la page d’un livre, pour qu’elle arrive face visible au même endroit.
+de	Fass die Karte an der langen Kante und dreh sie seitlich um wie eine Buchseite, sodass sie offen an derselben Stelle liegt.
+it	Prendi la carta per il lato lungo e girala di lato, come la pagina di un libro, così che resti scoperta nello stesso posto.
+pl	Chwyć kartę za dłuższą krawędź i odwróć ją na bok jak stronę książki, żeby leżała odkryta w tym samym miejscu.
+cs	Chyť kartu za delší hranu a otoč ji do strany jako stránku knihy, aby ležela lícem nahoru na stejném místě.
+#Say it calmly and clearly, as if any answer would be fine.
+ru	Скажите это спокойно и чётко, как будто любой ответ подойдёт.
+uk	Скажіть це спокійно й чітко, ніби будь-яка відповідь підійде.
+es	Dilo con calma y claridad, como si cualquier respuesta valiera.
+pt	Diga com calma e clareza, como se qualquer resposta servisse.
+fr	Dites-le calmement et clairement, comme si n’importe quelle réponse convenait.
+de	Sag es ruhig und deutlich, als wäre jede Antwort in Ordnung.
+it	Dillo con calma e chiarezza, come se qualsiasi risposta andasse bene.
+pl	Powiedz to spokojnie i wyraźnie, jakby każda odpowiedź była dobra.
+cs	Řekni to klidně a zřetelně, jako by byla dobrá jakákoli odpověď.
+#Say it slowly, as if you are reading Max’s mind. A little pause makes it more magical.
+ru	Говорите медленно, как будто читаете мысли Макса. Небольшая пауза делает фокус волшебнее.
+uk	Говоріть повільно, ніби читаєте думки Макса. Невелика пауза робить фокус чарівнішим.
+es	Dilo despacio, como si leyeras la mente de Max. Una pequeña pausa lo hace más mágico.
+pt	Diga devagar, como se estivesse lendo a mente do Max. Uma pequena pausa deixa tudo mais mágico.
+fr	Dites-le lentement, comme si vous lisiez dans les pensées de Max. Une petite pause rend le tour plus magique.
+de	Sag es langsam, als würdest du Max’ Gedanken lesen. Eine kleine Pause macht es magischer.
+it	Dillo lentamente, come se leggessi nella mente di Max. Una piccola pausa lo rende più magico.
+pl	Mów powoli, jakbyś czytał w myślach Maxa. Krótka pauza dodaje magii.
+cs	Mluv pomalu, jako bys četl Maxovy myšlenky. Krátká pauza to udělá ještě kouzelnější.
+#Say one letter out loud for every card. For each letter deal the top card face down onto one pile on the table. Turn over the card on the last letter.
+ru	На каждую карту произносите вслух одну букву. На каждую букву кладите верхнюю карту рубашкой вверх в одну стопку на столе. На последней букве переверните карту.
+uk	На кожну карту вимовляйте вголос одну літеру. На кожну літеру кладіть верхню карту сорочкою догори в одну стопку на столі. На останній літері переверніть карту.
+es	Di una letra en voz alta por cada carta. Por cada letra, deja la carta de arriba boca abajo en un montón sobre la mesa. Gira la carta de la última letra.
+pt	Diga uma letra em voz alta para cada carta. Para cada letra, ponha a carta de cima virada para baixo em um monte na mesa. Vire a carta da última letra.
+fr	Dites une lettre à voix haute pour chaque carte. Pour chaque lettre, posez la carte du dessus face cachée sur un tas sur la table. Retournez la carte de la dernière lettre.
+de	Sag für jede Karte einen Buchstaben laut. Leg bei jedem Buchstaben die oberste Karte verdeckt auf einen Stapel auf dem Tisch. Dreh die Karte beim letzten Buchstaben um.
+it	Di’ una lettera ad alta voce per ogni carta. Per ogni lettera metti la carta in cima coperta su un mazzetto sul tavolo. Gira la carta dell’ultima lettera.
+pl	Na każdą kartę mów na głos jedną literę. Na każdą literę połóż wierzchnią kartę zakrytą na jeden stos na stole. Odwróć kartę na ostatniej literze.
+cs	Ke každé kartě řekni nahlas jedno písmeno. Na každé písmeno polož vrchní kartu rubem nahoru na jednu hromádku na stole. Na posledním písmenu kartu otoč.
+#Say one letter out loud for every card. For each letter take the top card and put it on the bottom of the deck. On the last letter turn the top card face up.
+ru	На каждую карту произносите вслух одну букву. На каждую букву берите верхнюю карту и кладите её под низ колоды. На последней букве переверните верхнюю карту лицом вверх.
+uk	На кожну карту вимовляйте вголос одну літеру. На кожну літеру беріть верхню карту й кладіть її під низ колоди. На останній літері переверніть верхню карту лицем догори.
+es	Di una letra en voz alta por cada carta. Por cada letra, toma la carta de arriba y ponla debajo de la baraja. En la última letra, pon boca arriba la carta de arriba.
+pt	Diga uma letra em voz alta para cada carta. Para cada letra, pegue a carta de cima e ponha-a embaixo do baralho. Na última letra, vire a carta de cima para cima.
+fr	Dites une lettre à voix haute pour chaque carte. Pour chaque lettre, prenez la carte du dessus et mettez-la sous le paquet. À la dernière lettre, retournez la carte du dessus face visible.
+de	Sag für jede Karte einen Buchstaben laut. Nimm bei jedem Buchstaben die oberste Karte und leg sie unter das Spiel. Dreh beim letzten Buchstaben die oberste Karte offen um.
+it	Di’ una lettera ad alta voce per ogni carta. Per ogni lettera prendi la carta in cima e mettila in fondo al mazzo. All’ultima lettera gira scoperta la carta in cima.
+pl	Na każdą kartę mów na głos jedną literę. Na każdą literę weź wierzchnią kartę i połóż ją pod spód talii. Na ostatniej literze odwróć wierzchnią kartę awersem do góry.
+cs	Ke každé kartě řekni nahlas jedno písmeno. Na každé písmeno vezmi vrchní kartu a dej ji pod balíček. Na posledním písmenu otoč vrchní kartu lícem nahoru.
+#As you square the deck, lift the inner corner of the top card a little with your right thumb and peek at the corner index. Let it drop and keep talking.
+ru	Подравнивая колоду, чуть приподнимите правым большим пальцем внутренний угол верхней карты и подсмотрите индекс в углу. Отпустите её и продолжайте говорить.
+uk	Вирівнюючи колоду, трохи підніміть правим великим пальцем внутрішній кут верхньої карти й підгляньте індекс у куті. Відпустіть її й говоріть далі.
+es	Al cuadrar la baraja, levanta un poco la esquina interior de la carta de arriba con el pulgar derecho y mira el índice de la esquina. Suéltala y sigue hablando.
+pt	Ao alinhar o baralho, levante um pouco o canto interno da carta de cima com o polegar direito e espie o índice do canto. Solte-a e continue falando.
+fr	En égalisant le paquet, soulevez un peu le coin intérieur de la carte du dessus avec le pouce droit et jetez un œil à l’indice du coin. Laissez-la retomber et continuez de parler.
+de	Heb beim Ausrichten des Spiels mit dem rechten Daumen die innere Ecke der obersten Karte ein wenig an und wirf einen Blick auf den Eckindex. Lass sie fallen und rede weiter.
+it	Mentre pareggi il mazzo, solleva un poco l’angolo interno della carta in cima con il pollice destro e sbircia l’indice nell’angolo. Lasciala ricadere e continua a parlare.
+pl	Wyrównując talię, unieś lekko prawym kciukiem wewnętrzny róg wierzchniej karty i zerknij na indeks w rogu. Puść ją i mów dalej.
+cs	Když srovnáváš balíček, nadzvedni pravým palcem trochu vnitřní roh vrchní karty a mrkni na index v rohu. Pusť ji a mluv dál.
+#As you square the deck, push the top cards over a little with your left thumb and count down to the card with your eyes. Square up and look at Max.
+ru	Подравнивая колоду, левым большим пальцем немного сдвиньте верхние карты и отсчитайте нужную карту глазами. Подравняйте колоду и посмотрите на Макса.
+uk	Вирівнюючи колоду, лівим великим пальцем трохи зсуньте верхні карти й відлічіть потрібну карту очима. Вирівняйте колоду й подивіться на Макса.
+es	Al cuadrar la baraja, empuja un poco las cartas de arriba con el pulgar izquierdo y cuenta con la vista hasta la carta. Cuadra y mira a Max.
+pt	Ao alinhar o baralho, empurre um pouco as cartas de cima com o polegar esquerdo e conte com os olhos até a carta. Alinhe e olhe para o Max.
+fr	En égalisant le paquet, poussez un peu les cartes du dessus avec le pouce gauche et comptez des yeux jusqu’à la carte. Égalisez et regardez Max.
+de	Schieb beim Ausrichten des Spiels die oberen Karten mit dem linken Daumen etwas auf und zähl mit den Augen bis zur Karte. Richte aus und schau Max an.
+it	Mentre pareggi il mazzo, spingi un poco le carte in cima con il pollice sinistro e conta con gli occhi fino alla carta. Pareggia e guarda Max.
+pl	Wyrównując talię, lewym kciukiem przesuń lekko wierzchnie karty i odlicz wzrokiem do właściwej karty. Wyrównaj i spójrz na Maxa.
+cs	Když srovnáváš balíček, posuň levým palcem trochu vrchní karty a odpočítej očima ke kartě. Srovnej balíček a podívej se na Maxe.
+#Pick up the left pile to square it and tilt it toward yourself for a moment: you see its bottom card. Put it straight back down.
+ru	Возьмите левую стопку, чтобы подравнять её, и на мгновение наклоните к себе: вы видите её нижнюю карту. Сразу положите её обратно.
+uk	Візьміть ліву стопку, щоб вирівняти її, і на мить нахиліть до себе: ви бачите її нижню карту. Одразу покладіть її назад.
+es	Levanta el montón de la izquierda para cuadrarlo e inclínalo hacia ti un momento: ves su carta de abajo. Déjalo enseguida.
+pt	Pegue o monte da esquerda para alinhá-lo e incline-o para você por um instante: você vê a carta de baixo. Ponha-o logo de volta.
+fr	Prenez le tas de gauche pour l’égaliser et inclinez-le un instant vers vous : vous voyez sa carte du dessous. Reposez-le aussitôt.
+de	Nimm den linken Stapel zum Ausrichten auf und kipp ihn kurz zu dir: Du siehst seine unterste Karte. Leg ihn sofort wieder hin.
+it	Prendi il mazzetto di sinistra per pareggiarlo e inclinalo un attimo verso di te: vedi la sua carta in fondo. Rimettilo subito giù.
+pl	Podnieś lewy stos, żeby go wyrównać, i na chwilę przechyl go do siebie: widzisz jego spodnią kartę. Od razu go odłóż.
+cs	Vezmi levou hromádku, abys ji srovnal, a na okamžik ji nakloň k sobě: vidíš její spodní kartu. Hned ji polož zpátky.
+#Square the deck with the faces toward the floor, then tilt it toward yourself for a moment so you see the bottom card. Don’t stare at it.
+ru	Подравняйте колоду лицевой стороной к полу, затем на мгновение наклоните её к себе, чтобы увидеть нижнюю карту. Не задерживайте на ней взгляд.
+uk	Вирівняйте колоду лицем до підлоги, потім на мить нахиліть її до себе, щоб побачити нижню карту. Не затримуйте на ній погляд.
+es	Cuadra la baraja con las caras hacia el suelo y luego inclínala hacia ti un momento para ver la carta de abajo. No te quedes mirándola.
+pt	Alinhe o baralho com as faces para o chão e depois incline-o para você por um instante para ver a carta de baixo. Não fique olhando para ela.
+fr	Égalisez le paquet faces vers le sol, puis inclinez-le un instant vers vous pour voir la carte du dessous. Ne la fixez pas.
+de	Richte das Spiel mit den Bildseiten zum Boden aus und kipp es dann kurz zu dir, sodass du die unterste Karte siehst. Starr sie nicht an.
+it	Pareggia il mazzo con le facce verso il pavimento, poi inclinalo un attimo verso di te per vedere la carta in fondo. Non fissarla.
+pl	Wyrównaj talię awersami do podłogi, a potem na chwilę przechyl ją do siebie, żeby zobaczyć spodnią kartę. Nie wpatruj się w nią.
+cs	Srovnej balíček lícem k podlaze a pak ho na okamžik nakloň k sobě, abys viděl spodní kartu. Nezírej na ni.
+#Hold the deck face down in your left hand. Push the top card over with your left thumb, take it with your right hand, turn it face up and put it down. Go from left to right, one card on each pile, and let the cards in each pile overlap so all of them can be seen.
+ru	Держите колоду рубашкой вверх в левой руке. Левым большим пальцем сдвиньте верхнюю карту, возьмите её правой рукой, переверните лицом вверх и положите. Идите слева направо, по одной карте на каждую стопку, и кладите карты в стопке внахлёст, чтобы были видны все.
+uk	Тримайте колоду сорочкою догори в лівій руці. Лівим великим пальцем зсуньте верхню карту, візьміть її правою рукою, переверніть лицем догори й покладіть. Ідіть зліва направо, по одній карті на кожну стопку, і кладіть карти в стопці внахлест, щоб було видно всі.
+es	Sujeta la baraja boca abajo en la mano izquierda. Empuja la carta de arriba con el pulgar izquierdo, tómala con la mano derecha, gírala boca arriba y déjala. Ve de izquierda a derecha, una carta en cada montón, y deja que las cartas de cada montón se solapen para que se vean todas.
+pt	Segure o baralho virado para baixo na mão esquerda. Empurre a carta de cima com o polegar esquerdo, pegue-a com a mão direita, vire-a para cima e coloque-a na mesa. Vá da esquerda para a direita, uma carta em cada monte, e deixe as cartas de cada monte sobrepostas para que todas apareçam.
+fr	Tenez le paquet face cachée dans la main gauche. Poussez la carte du dessus avec le pouce gauche, prenez-la de la main droite, retournez-la face visible et posez-la. Allez de gauche à droite, une carte sur chaque tas, et faites se chevaucher les cartes de chaque tas pour qu’on les voie toutes.
+de	Halte das Spiel verdeckt in der linken Hand. Schieb die oberste Karte mit dem linken Daumen ab, nimm sie mit der rechten Hand, dreh sie offen um und leg sie hin. Geh von links nach rechts, eine Karte auf jeden Stapel, und lass die Karten jedes Stapels überlappen, damit alle zu sehen sind.
+it	Tieni il mazzo coperto nella mano sinistra. Spingi la carta in cima con il pollice sinistro, prendila con la mano destra, girala scoperta e posala. Vai da sinistra a destra, una carta su ogni mazzetto, e fai sovrapporre le carte di ogni mazzetto così che si vedano tutte.
+pl	Trzymaj talię zakrytą w lewej ręce. Zsuń wierzchnią kartę lewym kciukiem, weź ją prawą ręką, odwróć awersem do góry i połóż. Idź od lewej do prawej, po jednej karcie na każdy stos, i układaj karty w stosie zachodzące na siebie, żeby wszystkie było widać.
+cs	Drž balíček rubem nahoru v levé ruce. Levým palcem posuň vrchní kartu, vezmi ji pravou rukou, otoč ji lícem nahoru a polož. Jdi zleva doprava, jednu kartu na každou hromádku, a nech karty v hromádce překrývat, aby byly vidět všechny.
+#Hold the deck face down in your left hand. Push the top card over with your left thumb, take it with your right hand and put it face down on the first pile. Go from left to right, one card on each pile, then start again on the left.
+ru	Держите колоду рубашкой вверх в левой руке. Левым большим пальцем сдвиньте верхнюю карту, возьмите её правой рукой и положите рубашкой вверх на первую стопку. Идите слева направо, по одной карте на каждую стопку, потом начните снова слева.
+uk	Тримайте колоду сорочкою догори в лівій руці. Лівим великим пальцем зсуньте верхню карту, візьміть її правою рукою й покладіть сорочкою догори на першу стопку. Ідіть зліва направо, по одній карті на кожну стопку, потім почніть знову зліва.
+es	Sujeta la baraja boca abajo en la mano izquierda. Empuja la carta de arriba con el pulgar izquierdo, tómala con la mano derecha y déjala boca abajo en el primer montón. Ve de izquierda a derecha, una carta en cada montón, y vuelve a empezar por la izquierda.
+pt	Segure o baralho virado para baixo na mão esquerda. Empurre a carta de cima com o polegar esquerdo, pegue-a com a mão direita e ponha-a virada para baixo no primeiro monte. Vá da esquerda para a direita, uma carta em cada monte, e recomece pela esquerda.
+fr	Tenez le paquet face cachée dans la main gauche. Poussez la carte du dessus avec le pouce gauche, prenez-la de la main droite et posez-la face cachée sur le premier tas. Allez de gauche à droite, une carte sur chaque tas, puis recommencez à gauche.
+de	Halte das Spiel verdeckt in der linken Hand. Schieb die oberste Karte mit dem linken Daumen ab, nimm sie mit der rechten Hand und leg sie verdeckt auf den ersten Stapel. Geh von links nach rechts, eine Karte auf jeden Stapel, und fang dann links wieder an.
+it	Tieni il mazzo coperto nella mano sinistra. Spingi la carta in cima con il pollice sinistro, prendila con la mano destra e posala coperta sul primo mazzetto. Vai da sinistra a destra, una carta su ogni mazzetto, poi ricomincia da sinistra.
+pl	Trzymaj talię zakrytą w lewej ręce. Zsuń wierzchnią kartę lewym kciukiem, weź ją prawą ręką i połóż zakrytą na pierwszy stos. Idź od lewej do prawej, po jednej karcie na każdy stos, a potem zacznij znowu od lewej.
+cs	Drž balíček rubem nahoru v levé ruce. Levým palcem posuň vrchní kartu, vezmi ji pravou rukou a polož ji rubem nahoru na první hromádku. Jdi zleva doprava, jednu kartu na každou hromádku, a pak začni znovu zleva.
+#Put the first pile you choose on top of the next one, pick both up and put them on the next pile, and so on. Keep each pile square so no card slips out of order.
+ru	Положите первую выбранную стопку на следующую, возьмите обе и положите на следующую стопку, и так далее. Держите каждую стопку ровно, чтобы ни одна карта не сбилась с места.
+uk	Покладіть першу вибрану стопку на наступну, візьміть обидві й покладіть на наступну стопку, і так далі. Тримайте кожну стопку рівно, щоб жодна карта не збилася з місця.
+es	Pon el primer montón que elijas sobre el siguiente, recoge los dos y ponlos sobre el siguiente montón, y así sucesivamente. Mantén cada montón bien cuadrado para que ninguna carta cambie de orden.
+pt	Ponha o primeiro monte que escolher sobre o seguinte, pegue os dois e ponha-os sobre o monte seguinte, e assim por diante. Mantenha cada monte bem alinhado para nenhuma carta sair de ordem.
+fr	Posez le premier tas choisi sur le suivant, prenez les deux et posez-les sur le tas suivant, et ainsi de suite. Gardez chaque tas bien égalisé pour qu’aucune carte ne change de place.
+de	Leg den ersten gewählten Stapel auf den nächsten, nimm beide auf und leg sie auf den nächsten Stapel, und so weiter. Halte jeden Stapel sauber, damit keine Karte aus der Reihenfolge rutscht.
+it	Metti il primo mazzetto che scegli sopra il successivo, prendili entrambi e mettili sul mazzetto successivo, e così via. Tieni ogni mazzetto ben pari così che nessuna carta esca dall’ordine.
+pl	Połóż pierwszy wybrany stos na następny, podnieś oba i połóż na kolejny stos, i tak dalej. Trzymaj każdy stos równo, żeby żadna karta nie wypadła z kolejności.
+cs	Polož první vybranou hromádku na další, vezmi obě a polož je na další hromádku, a tak dál. Drž každou hromádku srovnanou, aby žádná karta nevypadla z pořadí.
+#Pick up one pile. Move three cards from its top to its bottom, one at a time. Then deal one card from its top onto each of the other piles. Put it down and do the next pile.
+ru	Возьмите одну стопку. Переложите три карты с её верха под низ, по одной. Затем положите по одной карте с её верха на каждую из остальных стопок. Положите её и переходите к следующей стопке.
+uk	Візьміть одну стопку. Перекладіть три карти з її верху під низ, по одній. Потім покладіть по одній карті з її верху на кожну з інших стопок. Покладіть її й переходьте до наступної стопки.
+es	Toma un montón. Pasa tres cartas de arriba abajo, una a una. Luego reparte una carta de arriba en cada uno de los otros montones. Déjalo y sigue con el siguiente montón.
+pt	Pegue um monte. Passe três cartas de cima para baixo, uma de cada vez. Depois dê uma carta de cima para cada um dos outros montes. Ponha-o na mesa e passe para o próximo monte.
+fr	Prenez un tas. Passez trois cartes du dessus en dessous, une à une. Puis distribuez une carte du dessus sur chacun des autres tas. Reposez-le et passez au tas suivant.
+de	Nimm einen Stapel auf. Leg drei Karten einzeln von oben nach unten. Dann gib von oben je eine Karte auf jeden der anderen Stapel. Leg ihn ab und mach mit dem nächsten Stapel weiter.
+it	Prendi un mazzetto. Sposta tre carte dalla cima al fondo, una alla volta. Poi distribuisci una carta dalla cima su ciascuno degli altri mazzetti. Posalo e passa al mazzetto successivo.
+pl	Podnieś jeden stos. Przełóż trzy karty z wierzchu pod spód, po jednej. Potem połóż po jednej karcie z wierzchu na każdy z pozostałych stosów. Odłóż go i przejdź do następnego stosu.
+cs	Vezmi jednu hromádku. Přelož tři karty z vrchu dospod, po jedné. Pak dej z jejího vrchu po jedné kartě na každou z ostatních hromádek. Polož ji a pokračuj další hromádkou.
+#Deal the cards one at a time onto one pile on the table and count aloud. Dealing one by one turns their order around: the first card ends up at the bottom.
+ru	Сдавайте карты по одной в одну стопку на столе и считайте вслух. Сдача по одной переворачивает их порядок: первая карта оказывается внизу.
+uk	Роздавайте карти по одній в одну стопку на столі й рахуйте вголос. Роздача по одній перевертає їхній порядок: перша карта опиняється внизу.
+es	Reparte las cartas una a una en un montón sobre la mesa y cuenta en voz alta. Repartir de una en una invierte su orden: la primera carta queda abajo.
+pt	Dê as cartas uma a uma em um monte na mesa e conte em voz alta. Dar uma a uma inverte a ordem: a primeira carta fica embaixo.
+fr	Distribuez les cartes une à une sur un seul tas sur la table et comptez à voix haute. Distribuer une à une inverse leur ordre : la première carte se retrouve en dessous.
+de	Gib die Karten einzeln auf einen Stapel auf dem Tisch und zähl laut mit. Einzeln abgeben dreht ihre Reihenfolge um: Die erste Karte landet unten.
+it	Distribuisci le carte una alla volta su un solo mazzetto sul tavolo e conta ad alta voce. Distribuire una alla volta inverte l’ordine: la prima carta finisce in fondo.
+pl	Rozdawaj karty po jednej na jeden stos na stole i licz na głos. Rozdawanie po jednej odwraca ich kolejność: pierwsza karta ląduje na spodzie.
+cs	Rozdávej karty po jedné na jednu hromádku na stole a počítej nahlas. Rozdávání po jedné obrací jejich pořadí: první karta skončí dole.
+#Pick up the dealt pile and put it squarely on top of the deck.
+ru	Возьмите сданную стопку и ровно положите её на колоду.
+uk	Візьміть роздану стопку й рівно покладіть її на колоду.
+es	Recoge el montón repartido y ponlo bien cuadrado encima de la baraja.
+pt	Pegue o monte que você deu e ponha-o bem alinhado em cima do baralho.
+fr	Prenez le tas distribué et posez-le bien droit sur le paquet.
+de	Nimm den abgezählten Stapel auf und leg ihn sauber oben auf das Spiel.
+it	Prendi il mazzetto distribuito e mettilo ben pari sopra il mazzo.
+pl	Podnieś rozdany stos i połóż go równo na talii.
+cs	Vezmi rozdanou hromádku a polož ji srovnanou na balíček.
+#Turn each card over sideways, like the page of a book, so it stays in its place in the row.
+ru	Переворачивайте каждую карту вбок, как страницу книги, чтобы она осталась на своём месте в ряду.
+uk	Перевертайте кожну карту вбік, як сторінку книжки, щоб вона залишилася на своєму місці в ряду.
+es	Gira cada carta de lado, como la página de un libro, para que se quede en su sitio en la fila.
+pt	Vire cada carta de lado, como a página de um livro, para que ela fique no seu lugar na fileira.
+fr	Retournez chaque carte sur le côté, comme la page d’un livre, pour qu’elle reste à sa place dans la rangée.
+de	Dreh jede Karte seitlich um wie eine Buchseite, damit sie an ihrem Platz in der Reihe bleibt.
+it	Gira ogni carta di lato, come la pagina di un libro, così che resti al suo posto nella fila.
+pl	Odwracaj każdą kartę na bok jak stronę książki, żeby została na swoim miejscu w rzędzie.
+cs	Otáčej každou kartu do strany jako stránku knihy, aby zůstala na svém místě v řadě.
+#Choose the word, then say one letter for every card and deal the top card onto a pile for each letter. Turn over the card on the last letter.
+ru	Выберите слово, затем на каждую карту произносите одну букву и кладите верхнюю карту в стопку. На последней букве переверните карту.
+uk	Виберіть слово, потім на кожну карту вимовляйте одну літеру й кладіть верхню карту в стопку. На останній літері переверніть карту.
+es	Elige la palabra y luego di una letra por cada carta y deja la carta de arriba en un montón por cada letra. Gira la carta de la última letra.
+pt	Escolha a palavra, depois diga uma letra para cada carta e ponha a carta de cima em um monte para cada letra. Vire a carta da última letra.
+fr	Choisissez le mot, puis dites une lettre par carte et posez la carte du dessus sur un tas pour chaque lettre. Retournez la carte de la dernière lettre.
+de	Wähl das Wort, sag dann für jede Karte einen Buchstaben und leg bei jedem Buchstaben die oberste Karte auf einen Stapel. Dreh die Karte beim letzten Buchstaben um.
+it	Scegli la parola, poi di’ una lettera per ogni carta e metti la carta in cima su un mazzetto per ogni lettera. Gira la carta dell’ultima lettera.
+pl	Wybierz słowo, potem na każdą kartę mów jedną literę i na każdą literę kładź wierzchnią kartę na stos. Odwróć kartę na ostatniej literze.
+cs	Vyber slovo, pak ke každé kartě řekni jedno písmeno a na každé písmeno polož vrchní kartu na hromádku. Na posledním písmenu kartu otoč.
+#Say one letter out loud for every card. For each letter take the top card and put it on the bottom of the deck. On the last letter turn the top card face up and put it on the table. Then spell the next value.
+ru	На каждую карту произносите вслух одну букву. На каждую букву берите верхнюю карту и кладите её под низ колоды. На последней букве переверните верхнюю карту лицом вверх и положите на стол. Затем произнесите по буквам следующее значение.
+uk	На кожну карту вимовляйте вголос одну літеру. На кожну літеру беріть верхню карту й кладіть її під низ колоди. На останній літері переверніть верхню карту лицем догори й покладіть на стіл. Потім вимовте по літерах наступне значення.
+es	Di una letra en voz alta por cada carta. Por cada letra, toma la carta de arriba y ponla debajo de la baraja. En la última letra, pon boca arriba la carta de arriba y déjala en la mesa. Luego deletrea el siguiente valor.
+pt	Diga uma letra em voz alta para cada carta. Para cada letra, pegue a carta de cima e ponha-a embaixo do baralho. Na última letra, vire a carta de cima para cima e ponha-a na mesa. Depois soletre o próximo valor.
+fr	Dites une lettre à voix haute pour chaque carte. Pour chaque lettre, prenez la carte du dessus et mettez-la sous le paquet. À la dernière lettre, retournez la carte du dessus face visible et posez-la sur la table. Puis épelez la valeur suivante.
+de	Sag für jede Karte einen Buchstaben laut. Nimm bei jedem Buchstaben die oberste Karte und leg sie unter das Spiel. Dreh beim letzten Buchstaben die oberste Karte offen um und leg sie auf den Tisch. Dann buchstabiere den nächsten Wert.
+it	Di’ una lettera ad alta voce per ogni carta. Per ogni lettera prendi la carta in cima e mettila in fondo al mazzo. All’ultima lettera gira scoperta la carta in cima e mettila sul tavolo. Poi compita il valore successivo.
+pl	Na każdą kartę mów na głos jedną literę. Na każdą literę weź wierzchnią kartę i połóż ją pod spód talii. Na ostatniej literze odwróć wierzchnią kartę awersem do góry i połóż na stole. Potem przeliteruj następną wartość.
+cs	Ke každé kartě řekni nahlas jedno písmeno. Na každé písmeno vezmi vrchní kartu a dej ji pod balíček. Na posledním písmenu otoč vrchní kartu lícem nahoru a polož ji na stůl. Pak hláskuj další hodnotu.
+#Deal one card face down onto a discard pile for each letter. On the last letter of each name, turn that card face up and lay it in the row. Then spell the next one.
+ru	На каждую букву кладите одну карту рубашкой вверх в стопку сброса. На последней букве каждого названия переверните эту карту лицом вверх и положите в ряд. Затем произнесите по буквам следующее.
+uk	На кожну літеру кладіть одну карту сорочкою догори в стопку скидання. На останній літері кожної назви переверніть цю карту лицем догори й покладіть у ряд. Потім вимовте по літерах наступну.
+es	Deja una carta boca abajo en un montón de descarte por cada letra. En la última letra de cada nombre, pon esa carta boca arriba en la fila. Luego deletrea el siguiente.
+pt	Ponha uma carta virada para baixo em um monte de descarte para cada letra. Na última letra de cada nome, vire essa carta para cima e coloque-a na fileira. Depois soletre o próximo.
+fr	Posez une carte face cachée sur un tas de défausse pour chaque lettre. À la dernière lettre de chaque nom, retournez cette carte face visible et posez-la dans la rangée. Puis épelez le suivant.
+de	Leg für jeden Buchstaben eine Karte verdeckt auf einen Ablagestapel. Dreh beim letzten Buchstaben jedes Namens diese Karte offen um und leg sie in die Reihe. Dann buchstabiere den nächsten.
+it	Metti una carta coperta su un mazzetto di scarto per ogni lettera. All’ultima lettera di ogni nome gira quella carta scoperta e mettila nella fila. Poi compita il successivo.
+pl	Na każdą literę połóż jedną kartę zakrytą na stos odrzuconych. Na ostatniej literze każdej nazwy odwróć tę kartę awersem do góry i połóż w rzędzie. Potem przeliteruj następną.
+cs	Na každé písmeno polož jednu kartu rubem nahoru na odkládací hromádku. Na posledním písmenu každého jména tu kartu otoč lícem nahoru a polož ji do řady. Pak hláskuj další.
+#Say one letter for every card and move the top card to the bottom for each letter. Then deal the next card face down onto the table. Keep going round until only one card is left in your hand.
+ru	На каждую карту произносите одну букву и на каждую букву перекладывайте верхнюю карту под низ. Затем положите следующую карту рубашкой вверх на стол. Продолжайте по кругу, пока в руке не останется одна карта.
+uk	На кожну карту вимовляйте одну літеру й на кожну літеру перекладайте верхню карту під низ. Потім покладіть наступну карту сорочкою догори на стіл. Продовжуйте по колу, доки в руці не залишиться одна карта.
+es	Di una letra por cada carta y pasa la carta de arriba abajo por cada letra. Luego deja la siguiente carta boca abajo en la mesa. Sigue dando vueltas hasta que te quede una sola carta en la mano.
+pt	Diga uma letra para cada carta e passe a carta de cima para baixo a cada letra. Depois ponha a carta seguinte virada para baixo na mesa. Continue dando a volta até restar só uma carta na sua mão.
+fr	Dites une lettre par carte et passez la carte du dessus en dessous à chaque lettre. Puis posez la carte suivante face cachée sur la table. Continuez à tourner jusqu’à ce qu’il ne reste qu’une carte dans votre main.
+de	Sag für jede Karte einen Buchstaben und leg bei jedem Buchstaben die oberste Karte nach unten. Dann leg die nächste Karte verdeckt auf den Tisch. Mach reihum weiter, bis nur noch eine Karte in deiner Hand ist.
+it	Di’ una lettera per ogni carta e sposta la carta in cima in fondo per ogni lettera. Poi metti la carta successiva coperta sul tavolo. Continua a girare finché in mano non ti resta una sola carta.
+pl	Na każdą kartę mów jedną literę i na każdą literę przekładaj wierzchnią kartę pod spód. Potem połóż następną kartę zakrytą na stole. Kontynuuj w kółko, aż w ręce zostanie jedna karta.
+cs	Ke každé kartě řekni jedno písmeno a na každé písmeno dej vrchní kartu dospod. Pak polož další kartu rubem nahoru na stůl. Pokračuj dokola, dokud ti v ruce nezůstane jediná karta.
+#Deal the cards one at a time into two piles, left and right. Push the left pile away. Pick up the right pile and deal it the same way. Repeat until one card is left.
+ru	Сдавайте карты по одной в две стопки, левую и правую. Отодвиньте левую стопку. Возьмите правую и сдайте её так же. Повторяйте, пока не останется одна карта.
+uk	Роздавайте карти по одній у дві стопки, ліву й праву. Відсуньте ліву стопку. Візьміть праву й роздайте її так само. Повторюйте, доки не залишиться одна карта.
+es	Reparte las cartas una a una en dos montones, izquierdo y derecho. Aparta el montón izquierdo. Toma el derecho y repártelo igual. Repite hasta que quede una carta.
+pt	Dê as cartas uma a uma em dois montes, esquerdo e direito. Afaste o monte da esquerda. Pegue o da direita e dê do mesmo jeito. Repita até restar uma carta.
+fr	Distribuez les cartes une à une en deux tas, à gauche et à droite. Écartez le tas de gauche. Prenez celui de droite et distribuez-le de la même façon. Recommencez jusqu’à ce qu’il reste une carte.
+de	Gib die Karten einzeln auf zwei Stapel, links und rechts. Schieb den linken Stapel weg. Nimm den rechten auf und gib ihn genauso. Wiederhole das, bis eine Karte übrig ist.
+it	Distribuisci le carte una alla volta in due mazzetti, a sinistra e a destra. Allontana il mazzetto di sinistra. Prendi quello di destra e distribuiscilo allo stesso modo. Ripeti finché resta una carta.
+pl	Rozdawaj karty po jednej na dwa stosy, lewy i prawy. Odsuń lewy stos. Podnieś prawy i rozdaj go tak samo. Powtarzaj, aż zostanie jedna karta.
+cs	Rozdávej karty po jedné do dvou hromádek, levé a pravé. Odsuň levou hromádku. Vezmi pravou a rozdej ji stejně. Opakuj, dokud nezůstane jedna karta.
+#Count the cards off the top in twos or threes without changing their order. Put the rest of the deck aside where it can’t get mixed in.
+ru	Отсчитайте карты сверху по две или по три, не меняя их порядок. Отложите остаток колоды туда, где он не перемешается.
+uk	Відлічіть карти зверху по дві або по три, не змінюючи їхній порядок. Відкладіть решту колоди туди, де вона не перемішається.
+es	Cuenta las cartas de arriba de dos en dos o de tres en tres sin cambiar su orden. Deja el resto de la baraja aparte, donde no se mezcle.
+pt	Conte as cartas de cima de duas em duas ou de três em três sem mudar a ordem. Deixe o resto do baralho de lado, onde não se misture.
+fr	Comptez les cartes du dessus par deux ou par trois sans changer leur ordre. Mettez le reste du paquet de côté, là où il ne se mélangera pas.
+de	Zähl die Karten von oben zu zweit oder zu dritt ab, ohne ihre Reihenfolge zu ändern. Leg den Rest des Spiels beiseite, wo er sich nicht vermischt.
+it	Conta le carte dalla cima a due o tre per volta senza cambiarne l’ordine. Metti da parte il resto del mazzo, dove non si mescoli.
+pl	Odliczaj karty z wierzchu po dwie lub trzy, nie zmieniając ich kolejności. Odłóż resztę talii tam, gdzie się nie wymiesza.
+cs	Odpočítej karty z vrchu po dvou nebo po třech, aniž bys měnil jejich pořadí. Zbytek balíčku odlož tam, kde se nepromíchá.
+#Cut exactly 26 cards. Hold the halves end to end, line up their corners and push them gently into each other so the cards weave one by one. Out-faro: the top card of the top half stays on top. In-faro: it goes second. Practise slowly; one missed card spoils the order.
+ru	Снимите ровно 26 карт. Держите половины торцами друг к другу, совместите углы и мягко вдвиньте их друг в друга, чтобы карты чередовались по одной. Внешний фаро: верхняя карта верхней половины остаётся сверху. Внутренний фаро: она становится второй. Тренируйтесь медленно: одна пропущенная карта портит порядок.
+uk	Зніміть рівно 26 карт. Тримайте половини торцями одна до одної, вирівняйте кути й м’яко всуньте їх одна в одну, щоб карти чергувалися по одній. Зовнішнє фаро: верхня карта верхньої половини лишається зверху. Внутрішнє фаро: вона стає другою. Тренуйтеся повільно: одна пропущена карта псує порядок.
+es	Corta exactamente 26 cartas. Sujeta las mitades extremo con extremo, alinea las esquinas y empújalas suavemente una contra otra para que las cartas se intercalen de una en una. Faro exterior: la carta de arriba de la mitad superior sigue arriba. Faro interior: pasa a ser la segunda. Practica despacio; una carta que falle estropea el orden.
+pt	Corte exatamente 26 cartas. Segure as metades ponta com ponta, alinhe os cantos e empurre-as com cuidado uma na outra para que as cartas se intercalem uma a uma. Faro externo: a carta de cima da metade superior continua em cima. Faro interno: ela passa a ser a segunda. Treine devagar; uma carta fora do lugar estraga a ordem.
+fr	Coupez exactement 26 cartes. Tenez les moitiés bout à bout, alignez les coins et poussez-les doucement l’une dans l’autre pour que les cartes s’intercalent une à une. Faro extérieur : la carte du dessus de la moitié supérieure reste dessus. Faro intérieur : elle devient la deuxième. Entraînez-vous lentement ; une carte ratée gâche l’ordre.
+de	Heb genau 26 Karten ab. Halte die Hälften Kante an Kante, richte die Ecken aus und schieb sie sanft ineinander, sodass sich die Karten einzeln abwechseln. Out-Faro: Die oberste Karte der oberen Hälfte bleibt oben. In-Faro: Sie wird die zweite. Übe langsam; eine verpasste Karte verdirbt die Reihenfolge.
+it	Taglia esattamente 26 carte. Tieni le metà testa contro testa, allinea gli angoli e spingile delicatamente l’una nell’altra così che le carte si intreccino una per una. Faro esterno: la carta in cima della metà superiore resta in cima. Faro interno: diventa la seconda. Esercitati piano; una carta sbagliata rovina l’ordine.
+pl	Przełóż dokładnie 26 kart. Trzymaj połówki krótszymi krawędziami do siebie, wyrównaj rogi i delikatnie wsuń je w siebie, żeby karty przeplatały się po jednej. Faro zewnętrzne: wierzchnia karta górnej połówki zostaje na wierzchu. Faro wewnętrzne: staje się druga. Ćwicz powoli; jedna pominięta karta psuje kolejność.
+cs	Sejmi přesně 26 karet. Drž poloviny konci k sobě, srovnej rohy a jemně je zasuň do sebe, aby se karty prolínaly po jedné. Vnější faro: vrchní karta horní poloviny zůstane nahoře. Vnitřní faro: bude druhá. Trénuj pomalu; jedna vynechaná karta zkazí pořadí.
+#Hold the deck on its side in your right hand and pull small packets off the top into your left hand with your left thumb. To keep the top card on top, pull that one card off first, on its own, and shuffle the rest onto it: now it is at the bottom. Shuffle again and let that bottom card fall last, on its own, on top.
+ru	Держите колоду на ребре в правой руке и левым большим пальцем стягивайте с верха небольшие пачки в левую руку. Чтобы верхняя карта осталась сверху, сначала стяните её одну, а остальные тасуйте на неё: теперь она внизу. Перетасуйте ещё раз и в самом конце уроните эту нижнюю карту одну сверху.
+uk	Тримайте колоду на ребрі в правій руці й лівим великим пальцем стягуйте з верху невеликі пачки в ліву руку. Щоб верхня карта лишилася зверху, спершу стягніть її саму, а решту тасуйте на неї: тепер вона внизу. Перетасуйте ще раз і наприкінці впустіть цю нижню карту саму зверху.
+es	Sujeta la baraja de canto en la mano derecha y saca paquetes pequeños de arriba hacia la mano izquierda con el pulgar izquierdo. Para que la carta de arriba siga arriba, saca primero esa carta sola y mezcla el resto encima: ahora está abajo. Mezcla otra vez y deja caer esa carta de abajo la última, sola, encima.
+pt	Segure o baralho de lado na mão direita e puxe pequenos pacotes de cima para a mão esquerda com o polegar esquerdo. Para manter a carta de cima em cima, puxe primeiro só essa carta e embaralhe o resto sobre ela: agora ela está embaixo. Embaralhe de novo e deixe essa carta de baixo cair por último, sozinha, em cima.
+fr	Tenez le paquet sur la tranche dans la main droite et tirez de petits paquets du dessus dans la main gauche avec le pouce gauche. Pour garder la carte du dessus en haut, tirez d’abord cette carte seule et mélangez le reste dessus : elle est maintenant en dessous. Mélangez encore et laissez tomber cette carte du dessous en dernier, seule, sur le dessus.
+de	Halte das Spiel hochkant in der rechten Hand und zieh mit dem linken Daumen kleine Päckchen von oben in die linke Hand. Damit die oberste Karte oben bleibt, zieh zuerst nur diese eine Karte ab und misch den Rest darauf: Jetzt liegt sie unten. Misch noch einmal und lass diese unterste Karte zuletzt allein oben auffallen.
+it	Tieni il mazzo di taglio nella mano destra e tira piccoli pacchetti dalla cima nella mano sinistra con il pollice sinistro. Per tenere in cima la carta in cima, tira prima solo quella carta e mescola il resto sopra: ora è in fondo. Mescola ancora e lascia cadere per ultima quella carta in fondo, da sola, in cima.
+pl	Trzymaj talię na boku w prawej ręce i lewym kciukiem ściągaj małe paczki z wierzchu do lewej ręki. Żeby wierzchnia karta została na wierzchu, najpierw ściągnij samą tę kartę i potasuj resztę na nią: teraz jest na spodzie. Potasuj jeszcze raz i na końcu upuść tę spodnią kartę samą na wierzch.
+cs	Drž balíček na hraně v pravé ruce a levým palcem stahuj z vrchu malé balíčky do levé ruky. Aby vrchní karta zůstala nahoře, stáhni nejdřív jen ji samotnou a zbytek zamíchej na ni: teď je dole. Zamíchej ještě jednou a nech tu spodní kartu spadnout jako poslední, samotnou, navrch.
+#Pull Max’s card (the top card) into your left hand on its own, then pull one more single card on top of it. Drop these two cards back on top of the deck: now exactly one card sits on Max’s card.
+ru	Стяните карту Макса (верхнюю) одну в левую руку, затем стяните на неё ещё одну карту. Положите эти две карты обратно на колоду: теперь ровно одна карта лежит на карте Макса.
+uk	Стягніть карту Макса (верхню) саму в ліву руку, потім стягніть на неї ще одну карту. Покладіть ці дві карти назад на колоду: тепер рівно одна карта лежить на карті Макса.
+es	Saca la carta de Max (la de arriba) sola a la mano izquierda y luego saca una carta más encima. Vuelve a dejar esas dos cartas encima de la baraja: ahora hay exactamente una carta sobre la de Max.
+pt	Puxe a carta do Max (a de cima) sozinha para a mão esquerda e depois puxe mais uma carta por cima dela. Ponha essas duas cartas de volta em cima do baralho: agora há exatamente uma carta sobre a carta do Max.
+fr	Tirez la carte de Max (celle du dessus) seule dans la main gauche, puis tirez encore une carte par-dessus. Reposez ces deux cartes sur le paquet : il y a maintenant exactement une carte sur celle de Max.
+de	Zieh Max’ Karte (die oberste) allein in die linke Hand, dann zieh noch eine einzelne Karte darauf. Leg diese zwei Karten wieder oben auf das Spiel: Jetzt liegt genau eine Karte auf Max’ Karte.
+it	Tira la carta di Max (quella in cima) da sola nella mano sinistra, poi tira un’altra singola carta sopra. Rimetti queste due carte in cima al mazzo: ora esattamente una carta sta sopra quella di Max.
+pl	Ściągnij kartę Maxa (wierzchnią) samą do lewej ręki, a potem ściągnij na nią jeszcze jedną kartę. Połóż te dwie karty z powrotem na talię: teraz na karcie Maxa leży dokładnie jedna karta.
+cs	Stáhni Maxovu kartu (vrchní) samotnou do levé ruky, pak na ni stáhni ještě jednu kartu. Polož ty dvě karty zpátky na balíček: teď na Maxově kartě leží přesně jedna karta.
+#As Max pushes his card in, slip the tip of your left little finger into the deck just above it (a “break”). Then lift all the cards above your finger and put them underneath: his card is now on top.
+ru	Когда Макс вдвигает свою карту, вставьте кончик левого мизинца в колоду прямо над ней («разрыв»). Затем поднимите все карты над пальцем и положите их вниз: его карта теперь сверху.
+uk	Коли Макс всуває свою карту, вставте кінчик лівого мізинця в колоду просто над нею («розрив»). Потім підніміть усі карти над пальцем і покладіть їх униз: його карта тепер зверху.
+es	Cuando Max meta su carta, mete la punta del meñique izquierdo en la baraja justo encima de ella (una «separación»). Luego levanta todas las cartas que hay sobre el dedo y ponlas debajo: su carta queda arriba.
+pt	Quando o Max empurrar a carta dele, coloque a ponta do dedo mindinho esquerdo no baralho logo acima dela (uma «quebra»). Depois levante todas as cartas acima do dedo e ponha-as embaixo: a carta dele agora está em cima.
+fr	Quand Max glisse sa carte, glissez le bout de l’auriculaire gauche dans le paquet juste au-dessus (une « brisure »). Puis soulevez toutes les cartes au-dessus du doigt et mettez-les dessous : sa carte est maintenant sur le dessus.
+de	Wenn Max seine Karte hineinschiebt, steck die Spitze deines linken kleinen Fingers direkt darüber ins Spiel (ein „Break“). Dann heb alle Karten über dem Finger ab und leg sie darunter: Seine Karte liegt jetzt oben.
+it	Mentre Max infila la sua carta, inserisci la punta del mignolo sinistro nel mazzo proprio sopra di essa (un «break»). Poi solleva tutte le carte sopra il dito e mettile sotto: ora la sua carta è in cima.
+pl	Gdy Max wsuwa swoją kartę, wsuń koniuszek lewego małego palca do talii tuż nad nią („przerwa”). Potem podnieś wszystkie karty nad palcem i połóż je pod spód: jego karta jest teraz na wierzchu.
+cs	Když Max zasouvá svou kartu, vsuň špičku levého malíčku do balíčku těsně nad ni („zlom“). Pak zvedni všechny karty nad prstem a dej je dospod: jeho karta je teď nahoře.
+#Do it while Max looks away or the deck is behind your back: turn the whole deck over in one smooth move and keep it square.
+ru	Делайте это, пока Макс отвернулся или колода за спиной: переверните всю колоду одним плавным движением и держите её ровно.
+uk	Робіть це, поки Макс відвернувся або колода за спиною: переверніть усю колоду одним плавним рухом і тримайте її рівно.
+es	Hazlo mientras Max mira a otro lado o con la baraja a la espalda: da la vuelta a toda la baraja en un solo movimiento suave y mantenla cuadrada.
+pt	Faça isso enquanto o Max olha para o outro lado ou com o baralho atrás das costas: vire o baralho inteiro num só movimento suave e mantenha-o alinhado.
+fr	Faites-le pendant que Max détourne le regard ou que le paquet est derrière votre dos : retournez tout le paquet d’un seul geste fluide et gardez-le égalisé.
+de	Mach es, während Max wegschaut oder das Spiel hinter deinem Rücken ist: Dreh das ganze Spiel in einer fließenden Bewegung um und halte es sauber.
+it	Fallo mentre Max guarda altrove o con il mazzo dietro la schiena: gira tutto il mazzo con un solo movimento fluido e tienilo pari.
+pl	Zrób to, gdy Max patrzy w bok albo talia jest za twoimi plecami: odwróć całą talię jednym płynnym ruchem i trzymaj ją równo.
+cs	Udělej to, když se Max dívá jinam nebo máš balíček za zády: otoč celý balíček jedním plynulým pohybem a drž ho srovnaný.
+#Squaring the deck is the perfect cover: while your hands tidy the cards, turn the bottom card the right way round with your fingers.
+ru	Подравнивание колоды — идеальное прикрытие: пока руки поправляют карты, пальцами переверните нижнюю карту правильной стороной.
+uk	Вирівнювання колоди — ідеальне прикриття: поки руки поправляють карти, пальцями переверніть нижню карту правильним боком.
+es	Cuadrar la baraja es la tapadera perfecta: mientras tus manos ordenan las cartas, pon la carta de abajo del lado correcto con los dedos.
+pt	Alinhar o baralho é o disfarce perfeito: enquanto suas mãos arrumam as cartas, desvire a carta de baixo com os dedos.
+fr	Égaliser le paquet est la couverture idéale : pendant que vos mains rangent les cartes, remettez la carte du dessous dans le bon sens avec les doigts.
+de	Das Ausrichten des Spiels ist die perfekte Tarnung: Während deine Hände die Karten ordnen, dreh die unterste Karte mit den Fingern richtig herum.
+it	Pareggiare il mazzo è la copertura perfetta: mentre le mani sistemano le carte, rigira la carta in fondo dal verso giusto con le dita.
+pl	Wyrównywanie talii to idealna przykrywka: gdy ręce porządkują karty, odwróć palcami spodnią kartę właściwą stroną.
+cs	Srovnávání balíčku je dokonalé krytí: zatímco ruce rovnají karty, otoč prsty spodní kartu správnou stranou.
+#Spread the deck face up toward yourself, find the card, slide it out and put it face up on the table.
+ru	Разверните колоду веером лицом к себе, найдите карту, вытащите её и положите лицом вверх на стол.
+uk	Розгорніть колоду віялом лицем до себе, знайдіть карту, витягніть її й покладіть лицем догори на стіл.
+es	Extiende la baraja boca arriba hacia ti, busca la carta, sácala y déjala boca arriba en la mesa.
+pt	Espalhe o baralho com as faces para você, encontre a carta, tire-a e ponha-a virada para cima na mesa.
+fr	Étalez le paquet faces vers vous, trouvez la carte, sortez-la et posez-la face visible sur la table.
+de	Breite das Spiel offen zu dir hin auf, such die Karte, zieh sie heraus und leg sie offen auf den Tisch.
+it	Apri il mazzo a ventaglio scoperto verso di te, trova la carta, sfilala e mettila scoperta sul tavolo.
+pl	Rozłóż talię awersami do siebie, znajdź kartę, wysuń ją i połóż odkrytą na stole.
+cs	Rozlož balíček lícem k sobě, najdi kartu, vytáhni ji a polož ji lícem nahoru na stůl.
+#Turn the top card face up on the deck. For a double lift, push the top two cards up a little with your right thumb, square them perfectly and turn them over together as if they were one card.
+ru	Переверните верхнюю карту лицом вверх на колоде. Для двойного подъёма правым большим пальцем чуть приподнимите две верхние карты, идеально подравняйте их и переверните вместе, как одну карту.
+uk	Переверніть верхню карту лицем догори на колоді. Для подвійного підйому правим великим пальцем трохи підніміть дві верхні карти, ідеально вирівняйте їх і переверніть разом, як одну карту.
+es	Pon boca arriba la carta de arriba sobre la baraja. Para un doble levantamiento, levanta un poco las dos cartas de arriba con el pulgar derecho, cuádralas perfectamente y gíralas juntas como si fueran una sola.
+pt	Vire a carta de cima para cima sobre o baralho. Para um levantamento duplo, levante um pouco as duas cartas de cima com o polegar direito, alinhe-as perfeitamente e vire-as juntas como se fossem uma só.
+fr	Retournez la carte du dessus face visible sur le paquet. Pour une double levée, soulevez un peu les deux cartes du dessus avec le pouce droit, égalisez-les parfaitement et retournez-les ensemble comme si c’était une seule carte.
+de	Dreh die oberste Karte auf dem Spiel offen um. Für einen Double Lift heb die zwei obersten Karten mit dem rechten Daumen leicht an, richte sie perfekt aus und dreh sie zusammen um, als wären sie eine Karte.
+it	Gira scoperta la carta in cima sul mazzo. Per un doppio sollevamento, alza un poco le due carte in cima con il pollice destro, pareggiale perfettamente e girale insieme come se fossero una sola carta.
+pl	Odwróć wierzchnią kartę na talii awersem do góry. Przy podwójnym podniesieniu unieś lekko prawym kciukiem dwie wierzchnie karty, wyrównaj je idealnie i odwróć razem, jakby były jedną kartą.
+cs	Otoč vrchní kartu na balíčku lícem nahoru. Pro dvojitý zdvih nadzvedni pravým palcem trochu dvě vrchní karty, dokonale je srovnej a otoč je spolu, jako by to byla jedna karta.
+#Turn the card face down on the deck, take the top card and push it slowly into the middle so everyone sees it go in.
+ru	Переверните карту рубашкой вверх на колоде, возьмите верхнюю карту и медленно вдвиньте её в середину, чтобы все видели, как она уходит.
+uk	Переверніть карту сорочкою догори на колоді, візьміть верхню карту й повільно всуньте її в середину, щоб усі бачили, як вона заходить.
+es	Pon la carta boca abajo sobre la baraja, toma la carta de arriba y métela despacio en el centro para que todos la vean entrar.
+pt	Vire a carta para baixo sobre o baralho, pegue a carta de cima e enfie-a devagar no meio para que todos a vejam entrar.
+fr	Retournez la carte face cachée sur le paquet, prenez la carte du dessus et enfoncez-la lentement au milieu pour que tout le monde la voie entrer.
+de	Dreh die Karte auf dem Spiel verdeckt um, nimm die oberste Karte und schieb sie langsam in die Mitte, damit alle sehen, wie sie hineingeht.
+it	Gira la carta coperta sul mazzo, prendi la carta in cima e spingila lentamente nel mezzo così che tutti la vedano entrare.
+pl	Odwróć kartę zakrytą na talii, weź wierzchnią kartę i powoli wsuń ją w środek, żeby wszyscy widzieli, jak wchodzi.
+cs	Otoč kartu na balíčku rubem nahoru, vezmi vrchní kartu a pomalu ji zasuň doprostřed, aby všichni viděli, jak zajíždí.
+#Look at the faces, find the card that must become the top card and cut there: lift everything above it and put it underneath.
+ru	Посмотрите на лица карт, найдите карту, которая должна стать верхней, и снимите там: поднимите всё, что над ней, и положите вниз.
+uk	Подивіться на лиця карт, знайдіть карту, яка має стати верхньою, і зніміть там: підніміть усе, що над нею, і покладіть униз.
+es	Mira las caras, busca la carta que debe quedar arriba y corta ahí: levanta todo lo que hay encima y ponlo debajo.
+pt	Olhe as faces, encontre a carta que deve ficar em cima e corte ali: levante tudo o que está acima dela e ponha embaixo.
+fr	Regardez les faces, trouvez la carte qui doit passer sur le dessus et coupez là : soulevez tout ce qui est au-dessus et mettez-le dessous.
+de	Schau dir die Bildseiten an, such die Karte, die oben liegen muss, und heb dort ab: Heb alles darüber ab und leg es darunter.
+it	Guarda le facce, trova la carta che deve finire in cima e taglia lì: solleva tutto ciò che sta sopra e mettilo sotto.
+pl	Popatrz na awersy, znajdź kartę, która ma być na wierzchu, i przełóż w tym miejscu: podnieś wszystko nad nią i połóż pod spód.
+cs	Podívej se na líce, najdi kartu, která má být nahoře, a sejmi tam: zvedni všechno nad ní a dej to dospod.
+#Lift off the top cards, put the rest of the deck on top of them and square up. Count the cards if the number matters.
+ru	Снимите верхние карты, положите на них остаток колоды и подравняйте. Пересчитайте карты, если важно их число.
+uk	Зніміть верхні карти, покладіть на них решту колоди й вирівняйте. Перелічіть карти, якщо важлива їхня кількість.
+es	Levanta las cartas de arriba, pon el resto de la baraja encima y cuadra. Cuenta las cartas si el número importa.
+pt	Levante as cartas de cima, ponha o resto do baralho sobre elas e alinhe. Conte as cartas se o número importar.
+fr	Soulevez les cartes du dessus, posez le reste du paquet dessus et égalisez. Comptez les cartes si le nombre compte.
+de	Heb die oberen Karten ab, leg den Rest des Spiels darauf und richte aus. Zähl die Karten, wenn die Anzahl wichtig ist.
+it	Solleva le carte in cima, mettici sopra il resto del mazzo e pareggia. Conta le carte se il numero è importante.
+pl	Podnieś wierzchnie karty, połóż na nich resztę talii i wyrównaj. Policz karty, jeśli liczba ma znaczenie.
+cs	Zvedni vrchní karty, polož na ně zbytek balíčku a srovnej. Spočítej karty, pokud na počtu záleží.
+#Take one card from the top and one from the bottom at the same time and lay them face up side by side as a pair. Repeat until no cards are left.
+ru	Возьмите одновременно одну карту сверху и одну снизу и положите их лицом вверх рядом, парой. Повторяйте, пока карты не кончатся.
+uk	Візьміть одночасно одну карту зверху й одну знизу й покладіть їх лицем догори поруч, парою. Повторюйте, доки карти не скінчаться.
+es	Toma a la vez una carta de arriba y otra de abajo y déjalas boca arriba una al lado de la otra, en pareja. Repite hasta que no queden cartas.
+pt	Pegue ao mesmo tempo uma carta de cima e uma de baixo e coloque-as viradas para cima lado a lado, em par. Repita até acabarem as cartas.
+fr	Prenez en même temps une carte du dessus et une du dessous et posez-les faces visibles côte à côte, en paire. Recommencez jusqu’à ce qu’il n’y ait plus de cartes.
+de	Nimm gleichzeitig eine Karte von oben und eine von unten und leg sie offen nebeneinander als Paar hin. Wiederhole das, bis keine Karten mehr übrig sind.
+it	Prendi contemporaneamente una carta dalla cima e una dal fondo e mettile scoperte una accanto all’altra, in coppia. Ripeti finché non restano carte.
+pl	Weź jednocześnie jedną kartę z wierzchu i jedną ze spodu i połóż je odkryte obok siebie jako parę. Powtarzaj, aż skończą się karty.
+cs	Vezmi zároveň jednu kartu z vrchu a jednu zespodu a polož je lícem nahoru vedle sebe jako pár. Opakuj, dokud nedojdou karty.
+#Cut the packet into two equal halves and put them side by side, or deal half of it one card at a time onto the table (dealing turns that half’s order around).
+ru	Снимите пачку на две равные половины и положите их рядом или сдайте половину по одной карте на стол (сдача переворачивает порядок этой половины).
+uk	Зніміть пачку на дві рівні половини й покладіть їх поруч або роздайте половину по одній карті на стіл (роздача перевертає порядок цієї половини).
+es	Corta el paquete en dos mitades iguales y ponlas una al lado de la otra, o reparte la mitad de carta en carta sobre la mesa (repartir invierte el orden de esa mitad).
+pt	Corte o pacote em duas metades iguais e ponha-as lado a lado, ou dê metade dele uma carta de cada vez na mesa (dar inverte a ordem dessa metade).
+fr	Coupez le paquet en deux moitiés égales et posez-les côte à côte, ou distribuez-en la moitié une carte à la fois sur la table (distribuer inverse l’ordre de cette moitié).
+de	Heb das Päckchen in zwei gleiche Hälften ab und leg sie nebeneinander, oder gib die Hälfte Karte für Karte auf den Tisch (Abgeben dreht die Reihenfolge dieser Hälfte um).
+it	Taglia il pacchetto in due metà uguali e mettile una accanto all’altra, oppure distribuiscine metà una carta alla volta sul tavolo (distribuire inverte l’ordine di quella metà).
+pl	Przełóż paczkę na dwie równe połowy i połóż je obok siebie albo rozdaj połowę po jednej karcie na stół (rozdawanie odwraca kolejność tej połowy).
+cs	Sejmi balíček na dvě stejné poloviny a polož je vedle sebe, nebo rozdej polovinu po jedné kartě na stůl (rozdávání obrací pořadí té poloviny).
+#Deal the first hands normally. For your own card, pull the bottom card out with your right middle finger while your left thumb seems to push off the top card. The movement must look the same as a normal deal.
+ru	Первые руки сдавайте как обычно. Для своей карты вытащите нижнюю карту правым средним пальцем, пока левый большой палец будто сдвигает верхнюю. Движение должно выглядеть как обычная сдача.
+uk	Перші руки роздавайте як зазвичай. Для своєї карти витягніть нижню карту правим середнім пальцем, поки лівий великий палець ніби зсуває верхню. Рух має виглядати як звичайна роздача.
+es	Reparte las primeras manos con normalidad. Para tu propia carta, saca la carta de abajo con el dedo corazón derecho mientras el pulgar izquierdo parece empujar la de arriba. El movimiento debe verse igual que un reparto normal.
+pt	Dê as primeiras mãos normalmente. Para a sua própria carta, puxe a carta de baixo com o dedo médio direito enquanto o polegar esquerdo parece empurrar a de cima. O movimento deve parecer igual a uma distribuição normal.
+fr	Distribuez les premières mains normalement. Pour votre propre carte, tirez la carte du dessous avec le majeur droit pendant que le pouce gauche semble pousser celle du dessus. Le geste doit ressembler à une donne normale.
+de	Gib die ersten Hände normal. Zieh bei deiner eigenen Karte die unterste Karte mit dem rechten Mittelfinger heraus, während dein linker Daumen scheinbar die oberste abschiebt. Die Bewegung muss wie ein normales Geben aussehen.
+it	Distribuisci le prime mani normalmente. Per la tua carta, sfila la carta in fondo con il medio destro mentre il pollice sinistro sembra spingere quella in cima. Il movimento deve sembrare una distribuzione normale.
+pl	Pierwsze ręce rozdawaj normalnie. Przy swojej karcie wysuń spodnią kartę prawym środkowym palcem, a lewy kciuk niech udaje, że zsuwa wierzchnią. Ruch musi wyglądać jak zwykłe rozdanie.
+cs	První ruce rozdej normálně. U své karty vytáhni spodní kartu pravým prostředníčkem, zatímco levý palec jako by posouval vrchní. Pohyb musí vypadat jako obyčejné rozdávání.
+#Count cards off the top into your other hand without changing their order, put Max’s card in at that place and put the counted cards back on top.
+ru	Отсчитайте карты сверху в другую руку, не меняя порядок, вставьте карту Макса на это место и положите отсчитанные карты обратно сверху.
+uk	Відлічіть карти зверху в іншу руку, не змінюючи порядок, вставте карту Макса на це місце й покладіть відлічені карти назад зверху.
+es	Cuenta cartas de arriba a la otra mano sin cambiar su orden, mete la carta de Max en ese lugar y vuelve a poner las cartas contadas encima.
+pt	Conte cartas de cima para a outra mão sem mudar a ordem, ponha a carta do Max nesse lugar e coloque as cartas contadas de volta em cima.
+fr	Comptez des cartes du dessus dans l’autre main sans changer leur ordre, insérez la carte de Max à cet endroit et remettez les cartes comptées dessus.
+de	Zähl Karten von oben in die andere Hand, ohne ihre Reihenfolge zu ändern, steck Max’ Karte an dieser Stelle hinein und leg die abgezählten Karten wieder oben drauf.
+it	Conta carte dalla cima nell’altra mano senza cambiarne l’ordine, inserisci la carta di Max in quel punto e rimetti sopra le carte contate.
+pl	Odliczaj karty z wierzchu do drugiej ręki, nie zmieniając ich kolejności, wsuń kartę Maxa w to miejsce i połóż odliczone karty z powrotem na wierzch.
+cs	Odpočítej karty z vrchu do druhé ruky, aniž bys měnil jejich pořadí, vlož Maxovu kartu na to místo a odpočítané karty dej zpátky navrch.
+#Square the pieces, take the top three together as if they were one and push them into the middle (or to the bottom).
+ru	Подравняйте кусочки, возьмите три верхних вместе, как один, и вдвиньте их в середину (или под низ).
+uk	Вирівняйте шматочки, візьміть три верхні разом, як один, і всуньте їх у середину (або під низ).
+es	Cuadra los trozos, toma los tres de arriba juntos como si fueran uno y mételos en el centro (o debajo).
+pt	Alinhe os pedaços, pegue os três de cima juntos como se fossem um e enfie-os no meio (ou embaixo).
+fr	Égalisez les morceaux, prenez les trois du dessus ensemble comme s’il n’y en avait qu’un et enfoncez-les au milieu (ou dessous).
+de	Richte die Stücke aus, nimm die obersten drei zusammen, als wären sie eins, und schieb sie in die Mitte (oder nach unten).
+it	Pareggia i pezzi, prendi i tre in cima insieme come se fossero uno e spingili nel mezzo (o in fondo).
+pl	Wyrównaj kawałki, weź trzy wierzchnie razem, jakby były jednym, i wsuń je w środek (albo pod spód).
+cs	Srovnej kousky, vezmi tři vrchní najednou, jako by to byl jeden, a zasuň je doprostřed (nebo dospod).
+#Lay the four top halves in a pile, then the four bottom halves in a pile in the same order, and put one pile on top of the other.
+ru	Сложите четыре верхние половинки в стопку, затем четыре нижние половинки в стопку в том же порядке и положите одну стопку на другую.
+uk	Складіть чотири верхні половинки в стопку, потім чотири нижні половинки в стопку в тому самому порядку й покладіть одну стопку на іншу.
+es	Pon las cuatro mitades superiores en un montón, luego las cuatro inferiores en otro en el mismo orden, y pon un montón sobre el otro.
+pt	Ponha as quatro metades de cima num monte, depois as quatro metades de baixo noutro monte na mesma ordem, e ponha um monte sobre o outro.
+fr	Posez les quatre moitiés du haut en un tas, puis les quatre moitiés du bas en un tas dans le même ordre, et posez un tas sur l’autre.
+de	Leg die vier oberen Hälften auf einen Stapel, dann die vier unteren Hälften in derselben Reihenfolge auf einen Stapel, und leg einen Stapel auf den anderen.
+it	Metti le quattro metà superiori in un mazzetto, poi le quattro metà inferiori in un mazzetto nello stesso ordine, e metti un mazzetto sopra l’altro.
+pl	Połóż cztery górne połówki na stos, potem cztery dolne połówki na stos w tej samej kolejności i połóż jeden stos na drugim.
+cs	Polož čtyři horní poloviny na hromádku, pak čtyři dolní poloviny na hromádku ve stejném pořadí a polož jednu hromádku na druhou.
+#Put the cards on the table and push them sideways with flat fingers so every card shows a little.
+ru	Положите карты на стол и сдвиньте их вбок плоскими пальцами, чтобы каждая карта немного выглядывала.
+uk	Покладіть карти на стіл і зсуньте їх убік пласкими пальцями, щоб кожна карта трохи виглядала.
+es	Pon las cartas en la mesa y empújalas de lado con los dedos planos para que asome un poco cada carta.
+pt	Ponha as cartas na mesa e empurre-as de lado com os dedos esticados para que cada carta apareça um pouco.
+fr	Posez les cartes sur la table et poussez-les sur le côté avec les doigts à plat pour que chaque carte dépasse un peu.
+de	Leg die Karten auf den Tisch und schieb sie mit flachen Fingern seitlich auseinander, sodass jede Karte ein wenig zu sehen ist.
+it	Metti le carte sul tavolo e spingile di lato con le dita piatte così che ogni carta si veda un poco.
+pl	Połóż karty na stole i przesuń je w bok płaskimi palcami, żeby każda karta trochę wystawała.
+cs	Polož karty na stůl a posuň je do strany plochými prsty, aby z každé karty bylo trochu vidět.
+#Deal two cards face up side by side, then the next two, and so on. Pick them up pair by pair, each pair on top of the last one, keeping the two cards of a pair together.
+ru	Сдайте две карты лицом вверх рядом, потом следующие две и так далее. Собирайте их по парам, каждую пару на предыдущую, не разделяя две карты пары.
+uk	Роздайте дві карти лицем догори поруч, потім наступні дві й так далі. Збирайте їх парами, кожну пару на попередню, не розділяючи дві карти пари.
+es	Reparte dos cartas boca arriba una al lado de la otra, luego las dos siguientes, y así sucesivamente. Recógelas pareja a pareja, cada una sobre la anterior, sin separar las dos cartas de una pareja.
+pt	Dê duas cartas viradas para cima lado a lado, depois as duas seguintes, e assim por diante. Recolha-as par a par, cada par sobre o anterior, sem separar as duas cartas de um par.
+fr	Distribuez deux cartes faces visibles côte à côte, puis les deux suivantes, et ainsi de suite. Ramassez-les paire par paire, chaque paire sur la précédente, sans séparer les deux cartes d’une paire.
+de	Gib zwei Karten offen nebeneinander, dann die nächsten zwei und so weiter. Sammle sie Paar für Paar ein, jedes Paar auf das vorige, und halte die zwei Karten eines Paars zusammen.
+it	Distribuisci due carte scoperte una accanto all’altra, poi le due successive, e così via. Raccoglile coppia per coppia, ogni coppia sopra la precedente, tenendo unite le due carte di una coppia.
+pl	Rozdaj dwie karty odkryte obok siebie, potem następne dwie i tak dalej. Zbieraj je parami, każdą parę na poprzednią, nie rozdzielając dwóch kart pary.
+cs	Rozdej dvě karty lícem nahoru vedle sebe, pak další dvě a tak dál. Sbírej je po párech, každý pár na předchozí, a nerozděluj dvě karty páru.
+#Imagine the four words written on the table in four rows of five letters. Put the first pair on the two places with the same letter, then the next pair, and so on.
+ru	Представьте четыре слова, написанные на столе в четыре ряда по пять букв. Положите первую пару на два места с одинаковой буквой, затем следующую пару и так далее.
+uk	Уявіть чотири слова, написані на столі в чотири ряди по п’ять літер. Покладіть першу пару на два місця з однаковою літерою, потім наступну пару й так далі.
+es	Imagina las cuatro palabras escritas en la mesa en cuatro filas de cinco letras. Pon la primera pareja en los dos lugares con la misma letra, luego la siguiente pareja, y así sucesivamente.
+pt	Imagine as quatro palavras escritas na mesa em quatro fileiras de cinco letras. Ponha o primeiro par nos dois lugares com a mesma letra, depois o próximo par, e assim por diante.
+fr	Imaginez les quatre mots écrits sur la table en quatre rangées de cinq lettres. Posez la première paire sur les deux places ayant la même lettre, puis la paire suivante, et ainsi de suite.
+de	Stell dir die vier Wörter in vier Reihen zu fünf Buchstaben auf dem Tisch vor. Leg das erste Paar auf die zwei Plätze mit demselben Buchstaben, dann das nächste Paar und so weiter.
+it	Immagina le quattro parole scritte sul tavolo in quattro file di cinque lettere. Metti la prima coppia sui due posti con la stessa lettera, poi la coppia successiva, e così via.
+pl	Wyobraź sobie cztery słowa zapisane na stole w czterech rzędach po pięć liter. Połóż pierwszą parę na dwóch miejscach z tą samą literą, potem następną parę i tak dalej.
+cs	Představ si čtyři slova napsaná na stole ve čtyřech řadách po pěti písmenech. Polož první pár na dvě místa se stejným písmenem, pak další pár a tak dál.
+#Deal 12 cards into one pile, then lay them out in a circle like a clock face: start at 1 o’clock and go round clockwise.
+ru	Сдайте 12 карт в одну стопку, затем разложите их по кругу, как циферблат: начните с 1 часа и идите по часовой стрелке.
+uk	Роздайте 12 карт в одну стопку, потім розкладіть їх по колу, як циферблат: почніть з 1 години й ідіть за годинниковою стрілкою.
+es	Reparte 12 cartas en un montón y luego colócalas en círculo como la esfera de un reloj: empieza en la 1 y sigue en el sentido de las agujas.
+pt	Dê 12 cartas num monte e depois disponha-as em círculo como o mostrador de um relógio: comece na 1 hora e siga no sentido horário.
+fr	Distribuez 12 cartes en un tas, puis disposez-les en cercle comme un cadran d’horloge : commencez à 1 heure et tournez dans le sens des aiguilles.
+de	Gib 12 Karten auf einen Stapel und leg sie dann im Kreis aus wie ein Zifferblatt: Fang bei 1 Uhr an und geh im Uhrzeigersinn weiter.
+it	Distribuisci 12 carte in un mazzetto, poi disponile in cerchio come il quadrante di un orologio: inizia dall’1 e prosegui in senso orario.
+pl	Rozdaj 12 kart na jeden stos, a potem ułóż je w koło jak tarczę zegara: zacznij od godziny 1 i idź zgodnie ze wskazówkami zegara.
+cs	Rozdej 12 karet na jednu hromádku a pak je rozlož do kruhu jako ciferník: začni v 1 hodinu a pokračuj ve směru hodinových ručiček.
+#Deal four cards face up in a row, then the next four under them, until you have four rows of four.
+ru	Сдайте четыре карты лицом вверх в ряд, затем следующие четыре под ними, пока не получится четыре ряда по четыре.
+uk	Роздайте чотири карти лицем догори в ряд, потім наступні чотири під ними, доки не вийде чотири ряди по чотири.
+es	Reparte cuatro cartas boca arriba en fila, luego las cuatro siguientes debajo, hasta tener cuatro filas de cuatro.
+pt	Dê quatro cartas viradas para cima em fileira, depois as quatro seguintes embaixo delas, até ter quatro fileiras de quatro.
+fr	Distribuez quatre cartes faces visibles en rangée, puis les quatre suivantes en dessous, jusqu’à avoir quatre rangées de quatre.
+de	Gib vier Karten offen in eine Reihe, dann die nächsten vier darunter, bis du vier Reihen zu vier hast.
+it	Distribuisci quattro carte scoperte in fila, poi le quattro successive sotto, finché hai quattro file da quattro.
+pl	Rozdaj cztery karty odkryte w rzędzie, potem następne cztery pod nimi, aż będziesz mieć cztery rzędy po cztery.
+cs	Rozdej čtyři karty lícem nahoru do řady, pak další čtyři pod ně, dokud nebudeš mít čtyři řady po čtyřech.
+#Deal like a card game: one card to each hand from left to right, then the next card to each hand, and so on.
+ru	Сдавайте как в карточной игре: по одной карте каждой руке слева направо, затем следующую карту каждой руке и так далее.
+uk	Роздавайте як у картковій грі: по одній карті кожній руці зліва направо, потім наступну карту кожній руці й так далі.
+es	Reparte como en un juego de cartas: una carta a cada mano de izquierda a derecha, luego la siguiente carta a cada mano, y así sucesivamente.
+pt	Dê como num jogo de cartas: uma carta para cada mão da esquerda para a direita, depois a carta seguinte para cada mão, e assim por diante.
+fr	Distribuez comme pour un jeu de cartes : une carte à chaque main de gauche à droite, puis la carte suivante à chaque main, et ainsi de suite.
+de	Gib wie bei einem Kartenspiel: eine Karte an jede Hand von links nach rechts, dann die nächste Karte an jede Hand, und so weiter.
+it	Distribuisci come in un gioco di carte: una carta a ogni mano da sinistra a destra, poi la carta successiva a ogni mano, e così via.
+pl	Rozdawaj jak w grze w karty: po jednej karcie na każdą rękę od lewej do prawej, potem następną kartę na każdą rękę i tak dalej.
+cs	Rozdávej jako při karetní hře: jednu kartu každé ruce zleva doprava, pak další kartu každé ruce a tak dál.
+#Deal the cards face up in small groups side by side, keeping each group in the order you dealt it.
+ru	Сдавайте карты лицом вверх небольшими группами рядом друг с другом, сохраняя в каждой группе порядок сдачи.
+uk	Роздавайте карти лицем догори невеликими групами поруч, зберігаючи в кожній групі порядок роздачі.
+es	Reparte las cartas boca arriba en pequeños grupos uno al lado del otro, manteniendo cada grupo en el orden en que lo repartiste.
+pt	Dê as cartas viradas para cima em pequenos grupos lado a lado, mantendo cada grupo na ordem em que foi dado.
+fr	Distribuez les cartes faces visibles en petits groupes côte à côte, en gardant chaque groupe dans l’ordre de la distribution.
+de	Gib die Karten offen in kleinen Gruppen nebeneinander und lass jede Gruppe in der Reihenfolge, in der du sie gegeben hast.
+it	Distribuisci le carte scoperte in piccoli gruppi uno accanto all’altro, tenendo ogni gruppo nell’ordine in cui l’hai distribuito.
+pl	Rozdawaj karty odkryte małymi grupami obok siebie, zachowując w każdej grupie kolejność rozdania.
+cs	Rozdávej karty lícem nahoru v malých skupinách vedle sebe a v každé skupině zachovej pořadí rozdání.
+#Deal the cards face up one at a time from left to right in a neat row, slowly so everyone can follow.
+ru	Сдавайте карты лицом вверх по одной слева направо в аккуратный ряд, медленно, чтобы все успевали следить.
+uk	Роздавайте карти лицем догори по одній зліва направо в акуратний ряд, повільно, щоб усі встигали стежити.
+es	Reparte las cartas boca arriba de una en una de izquierda a derecha en una fila ordenada, despacio para que todos puedan seguirlo.
+pt	Dê as cartas viradas para cima uma a uma da esquerda para a direita numa fileira arrumada, devagar para todos acompanharem.
+fr	Distribuez les cartes faces visibles une à une de gauche à droite en une rangée bien nette, lentement pour que tout le monde suive.
+de	Gib die Karten offen einzeln von links nach rechts in eine ordentliche Reihe, langsam, damit alle folgen können.
+it	Distribuisci le carte scoperte una alla volta da sinistra a destra in una fila ordinata, lentamente così che tutti possano seguire.
+pl	Rozdawaj karty odkryte po jednej od lewej do prawej w równy rząd, powoli, żeby wszyscy nadążali.
+cs	Rozdávej karty lícem nahoru po jedné zleva doprava do úhledné řady, pomalu, aby to všichni stihli sledovat.
+#Deal the cards face down one at a time from left to right in a neat row.
+ru	Сдавайте карты рубашкой вверх по одной слева направо в аккуратный ряд.
+uk	Роздавайте карти сорочкою догори по одній зліва направо в акуратний ряд.
+es	Reparte las cartas boca abajo de una en una de izquierda a derecha en una fila ordenada.
+pt	Dê as cartas viradas para baixo uma a uma da esquerda para a direita numa fileira arrumada.
+fr	Distribuez les cartes faces cachées une à une de gauche à droite en une rangée bien nette.
+de	Gib die Karten verdeckt einzeln von links nach rechts in eine ordentliche Reihe.
+it	Distribuisci le carte coperte una alla volta da sinistra a destra in una fila ordinata.
+pl	Rozdawaj karty zakryte po jednej od lewej do prawej w równy rząd.
+cs	Rozdávej karty rubem nahoru po jedné zleva doprava do úhledné řady.
+#Hold the deck face down from above and show the bottom card. As you turn the deck down again, pull that card back a little with your fingertips and slide out the card above it instead.
+ru	Держите колоду рубашкой вверх сверху и покажите нижнюю карту. Переворачивая колоду обратно, кончиками пальцев чуть оттяните эту карту назад и вытащите вместо неё карту над ней.
+uk	Тримайте колоду сорочкою догори згори й покажіть нижню карту. Перевертаючи колоду назад, кінчиками пальців трохи відтягніть цю карту назад і витягніть замість неї карту над нею.
+es	Sujeta la baraja boca abajo desde arriba y enseña la carta de abajo. Al volver a ponerla boca abajo, retira un poco esa carta con las yemas de los dedos y saca en su lugar la carta que hay encima.
+pt	Segure o baralho virado para baixo por cima e mostre a carta de baixo. Ao virar o baralho de novo, puxe essa carta um pouco para trás com as pontas dos dedos e tire no lugar dela a carta de cima dela.
+fr	Tenez le paquet face cachée par le dessus et montrez la carte du dessous. En retournant le paquet, tirez un peu cette carte en arrière du bout des doigts et sortez à sa place la carte juste au-dessus.
+de	Halte das Spiel verdeckt von oben und zeig die unterste Karte. Während du das Spiel wieder umdrehst, zieh diese Karte mit den Fingerspitzen etwas zurück und zieh stattdessen die Karte darüber heraus.
+it	Tieni il mazzo coperto dall’alto e mostra la carta in fondo. Mentre rigiri il mazzo, tira un poco indietro quella carta con la punta delle dita e sfila al suo posto la carta sopra.
+pl	Trzymaj talię zakrytą od góry i pokaż spodnią kartę. Odwracając talię z powrotem, cofnij tę kartę lekko opuszkami palców i wysuń zamiast niej kartę nad nią.
+cs	Drž balíček rubem nahoru shora a ukaž spodní kartu. Když balíček zase otáčíš, posuň tu kartu konečky prstů trochu dozadu a vytáhni místo ní kartu nad ní.
+#Riffle down the outer corner with your left thumb until Max says stop. Lift the top part with your right hand. For a slip cut, hold the top card back with your left fingers so it falls onto the lower part.
+ru	Пролистайте левым большим пальцем внешний угол колоды, пока Макс не скажет «стоп». Поднимите верхнюю часть правой рукой. Для скользящей съёмки придержите верхнюю карту левыми пальцами, чтобы она упала на нижнюю часть.
+uk	Прогорніть лівим великим пальцем зовнішній кут колоди, доки Макс не скаже «стоп». Підніміть верхню частину правою рукою. Для ковзного зняття притримайте верхню карту лівими пальцями, щоб вона впала на нижню частину.
+es	Haz correr la esquina exterior con el pulgar izquierdo hasta que Max diga «alto». Levanta la parte de arriba con la mano derecha. Para un corte deslizado, retén la carta de arriba con los dedos izquierdos para que caiga sobre la parte de abajo.
+pt	Folheie o canto externo com o polegar esquerdo até o Max dizer «pare». Levante a parte de cima com a mão direita. Para um corte deslizado, segure a carta de cima com os dedos esquerdos para que ela caia sobre a parte de baixo.
+fr	Faites défiler le coin extérieur avec le pouce gauche jusqu’à ce que Max dise « stop ». Soulevez la partie du dessus de la main droite. Pour une coupe glissée, retenez la carte du dessus avec les doigts gauches pour qu’elle tombe sur la partie du dessous.
+de	Lass die äußere Ecke mit dem linken Daumen abschnurren, bis Max „Stopp“ sagt. Heb den oberen Teil mit der rechten Hand ab. Für einen Slip Cut halte die oberste Karte mit den linken Fingern zurück, sodass sie auf den unteren Teil fällt.
+it	Fai scorrere l’angolo esterno con il pollice sinistro finché Max dice «stop». Solleva la parte superiore con la mano destra. Per un taglio scivolato, trattieni la carta in cima con le dita sinistre così che cada sulla parte inferiore.
+pl	Przeleć lewym kciukiem po zewnętrznym rogu, aż Max powie „stop”. Podnieś górną część prawą ręką. Przy przełożeniu z poślizgiem przytrzymaj wierzchnią kartę lewymi palcami, żeby spadła na dolną część.
+cs	Přejeď levým palcem po vnějším rohu, dokud Max neřekne „stop“. Zvedni horní část pravou rukou. Pro klouzavé sejmutí přidrž vrchní kartu levými prsty, aby spadla na dolní část.
+#Hold the deck from above in your right hand. With your left thumb and fingers pull small packets off the top into your left hand until Max says stop. Then show him the card.
+ru	Держите колоду сверху правой рукой. Левым большим и другими пальцами стягивайте небольшие пачки с верха в левую руку, пока Макс не скажет «стоп». Затем покажите ему карту.
+uk	Тримайте колоду згори правою рукою. Лівим великим та іншими пальцями стягуйте невеликі пачки з верху в ліву руку, доки Макс не скаже «стоп». Потім покажіть йому карту.
+es	Sujeta la baraja desde arriba con la mano derecha. Con el pulgar y los dedos izquierdos saca paquetes pequeños de arriba a la mano izquierda hasta que Max diga «alto». Luego enséñale la carta.
+pt	Segure o baralho por cima com a mão direita. Com o polegar e os dedos esquerdos puxe pequenos pacotes de cima para a mão esquerda até o Max dizer «pare». Depois mostre a carta a ele.
+fr	Tenez le paquet par le dessus dans la main droite. Avec le pouce et les doigts gauches, tirez de petits paquets du dessus dans la main gauche jusqu’à ce que Max dise « stop ». Puis montrez-lui la carte.
+de	Halte das Spiel von oben in der rechten Hand. Zieh mit linkem Daumen und Fingern kleine Päckchen von oben in die linke Hand, bis Max „Stopp“ sagt. Dann zeig ihm die Karte.
+it	Tieni il mazzo dall’alto con la mano destra. Con il pollice e le dita sinistre tira piccoli pacchetti dalla cima nella mano sinistra finché Max dice «stop». Poi mostragli la carta.
+pl	Trzymaj talię od góry prawą ręką. Lewym kciukiem i palcami ściągaj małe paczki z wierzchu do lewej ręki, aż Max powie „stop”. Potem pokaż mu kartę.
+cs	Drž balíček shora v pravé ruce. Levým palcem a prsty stahuj malé balíčky z vrchu do levé ruky, dokud Max neřekne „stop“. Pak mu ukaž kartu.
+#When Max says stop, lift your right hand to show him the bottom card of its packet and tilt it a little toward yourself too: you see the card at the same moment.
+ru	Когда Макс скажет «стоп», поднимите правую руку, чтобы показать ему нижнюю карту её пачки, и чуть наклоните её к себе: вы видите карту в тот же момент.
+uk	Коли Макс скаже «стоп», підніміть праву руку, щоб показати йому нижню карту її пачки, і трохи нахиліть її до себе: ви бачите карту в ту саму мить.
+es	Cuando Max diga «alto», levanta la mano derecha para enseñarle la carta de abajo de su paquete e inclínala un poco hacia ti también: ves la carta en el mismo momento.
+pt	Quando o Max disser «pare», levante a mão direita para lhe mostrar a carta de baixo do pacote dela e incline-a um pouco para você também: você vê a carta no mesmo momento.
+fr	Quand Max dit « stop », levez la main droite pour lui montrer la carte du dessous de son paquet et inclinez-la un peu vers vous aussi : vous voyez la carte au même moment.
+de	Wenn Max „Stopp“ sagt, heb die rechte Hand, um ihm die unterste Karte ihres Päckchens zu zeigen, und kipp sie dabei leicht zu dir: Du siehst die Karte im selben Moment.
+it	Quando Max dice «stop», alza la mano destra per mostrargli la carta in fondo al suo pacchetto e inclinala un poco anche verso di te: vedi la carta nello stesso momento.
+pl	Gdy Max powie „stop”, podnieś prawą rękę, żeby pokazać mu spodnią kartę jej paczki, i przechyl ją lekko także do siebie: widzisz kartę w tej samej chwili.
+cs	Když Max řekne „stop“, zvedni pravou ruku, abys mu ukázal spodní kartu jejího balíčku, a nakloň ji trochu i k sobě: kartu vidíš ve stejnou chvíli.
+#Count 13 cards into one pile without turning them over, then the next 13 to its right, and so on. Count carefully.
+ru	Отсчитайте 13 карт в одну стопку, не переворачивая их, затем следующие 13 справа от неё и так далее. Считайте внимательно.
+uk	Відлічіть 13 карт в одну стопку, не перевертаючи їх, потім наступні 13 праворуч від неї й так далі. Рахуйте уважно.
+es	Cuenta 13 cartas en un montón sin girarlas, luego las 13 siguientes a su derecha, y así sucesivamente. Cuenta con cuidado.
+pt	Conte 13 cartas num monte sem virá-las, depois as 13 seguintes à direita dele, e assim por diante. Conte com cuidado.
+fr	Comptez 13 cartes en un tas sans les retourner, puis les 13 suivantes à sa droite, et ainsi de suite. Comptez soigneusement.
+de	Zähl 13 Karten auf einen Stapel, ohne sie umzudrehen, dann die nächsten 13 rechts daneben, und so weiter. Zähl sorgfältig.
+it	Conta 13 carte in un mazzetto senza girarle, poi le 13 successive alla sua destra, e così via. Conta con attenzione.
+pl	Odlicz 13 kart na jeden stos, nie odwracając ich, potem następne 13 na prawo od niego i tak dalej. Licz uważnie.
+cs	Odpočítej 13 karet na jednu hromádku, aniž bys je otáčel, pak dalších 13 napravo od ní a tak dál. Počítej pečlivě.
+#Pick up one pile and put it squarely on top of the other.
+ru	Возьмите одну стопку и ровно положите её на другую.
+uk	Візьміть одну стопку й рівно покладіть її на іншу.
+es	Toma un montón y ponlo bien cuadrado sobre el otro.
+pt	Pegue um monte e ponha-o bem alinhado sobre o outro.
+fr	Prenez un tas et posez-le bien droit sur l’autre.
+de	Nimm einen Stapel und leg ihn sauber auf den anderen.
+it	Prendi un mazzetto e mettilo ben pari sopra l’altro.
+pl	Podnieś jeden stos i połóż go równo na drugim.
+cs	Vezmi jednu hromádku a polož ji srovnanou na druhou.
+#Take the cards off the end of the row and push them aside.
+ru	Снимите карты с конца ряда и отодвиньте их в сторону.
+uk	Зніміть карти з кінця ряду й відсуньте їх убік.
+es	Quita las cartas del extremo de la fila y apártalas.
+pt	Tire as cartas da ponta da fileira e afaste-as.
+fr	Retirez les cartes au bout de la rangée et mettez-les de côté.
+de	Nimm die Karten vom Ende der Reihe und schieb sie beiseite.
+it	Togli le carte dalla fine della fila e mettile da parte.
+pl	Zdejmij karty z końca rzędu i odsuń je na bok.
+cs	Seber karty z konce řady a odsuň je stranou.
+#Deal the cards one by one from your left hand to your right hand, turning over the ones you need as you go, and keep their order.
+ru	Сдавайте карты по одной из левой руки в правую, переворачивая нужные по ходу, и сохраняйте их порядок.
+uk	Роздавайте карти по одній з лівої руки в праву, перевертаючи потрібні по ходу, і зберігайте їхній порядок.
+es	Pasa las cartas una a una de la mano izquierda a la derecha, girando las que necesites sobre la marcha, y mantén su orden.
+pt	Passe as cartas uma a uma da mão esquerda para a direita, virando as que precisar pelo caminho, e mantenha a ordem.
+fr	Faites passer les cartes une à une de la main gauche à la main droite, en retournant au passage celles qu’il faut, et gardez leur ordre.
+de	Gib die Karten einzeln von der linken in die rechte Hand, dreh dabei die nötigen um und behalte ihre Reihenfolge bei.
+it	Passa le carte una alla volta dalla mano sinistra alla destra, girando quelle che servono strada facendo, e mantieni il loro ordine.
+pl	Przekładaj karty po jednej z lewej ręki do prawej, odwracając po drodze te, które trzeba, i zachowaj ich kolejność.
+cs	Překládej karty po jedné z levé ruky do pravé, cestou otáčej ty, které potřebuješ, a zachovej jejich pořadí.
+#Write your prediction on a slip of paper, fold it and put it where everyone can see it, before anything else happens.
+ru	Напишите предсказание на листке, сложите его и положите на виду у всех, прежде чем что-либо произойдёт.
+uk	Напишіть передбачення на аркуші, складіть його й покладіть так, щоб усі бачили, перш ніж щось станеться.
+es	Escribe tu predicción en un papel, dóblalo y déjalo a la vista de todos antes de que pase nada más.
+pt	Escreva sua previsão num papel, dobre-o e deixe-o onde todos possam ver, antes que qualquer coisa aconteça.
+fr	Écrivez votre prédiction sur un papier, pliez-le et posez-le bien en vue avant que quoi que ce soit n’arrive.
+de	Schreib deine Vorhersage auf einen Zettel, falte ihn und leg ihn gut sichtbar hin, bevor irgendetwas passiert.
+it	Scrivi la tua previsione su un foglietto, piegalo e mettilo dove tutti possano vederlo, prima che accada qualsiasi cosa.
+pl	Zapisz przepowiednię na karteczce, złóż ją i połóż tak, żeby wszyscy ją widzieli, zanim cokolwiek się wydarzy.
+cs	Napiš předpověď na lísteček, přelož ho a polož tak, aby ho všichni viděli, ještě než se cokoli stane.
+#Call out the colour before the card is turned.
+ru	Назовите цвет до того, как карту перевернут.
+uk	Назвіть колір до того, як карту перевернуть.
+es	Di el color antes de que se gire la carta.
+pt	Diga a cor antes de a carta ser virada.
+fr	Annoncez la couleur avant que la carte soit retournée.
+de	Sag die Farbe an, bevor die Karte umgedreht wird.
+it	Annuncia il colore prima che la carta venga girata.
+pl	Powiedz kolor, zanim karta zostanie odwrócona.
+cs	Řekni barvu dřív, než se karta otočí.
+#Hold the deck face down in your left hand. Say clearly where the card goes. For the middle, lift off about half the deck with your right hand so Max can put his card in.
+ru	Держите колоду рубашкой вверх в левой руке. Чётко скажите, куда идёт карта. Для середины снимите правой рукой примерно половину колоды, чтобы Макс мог вложить свою карту.
+uk	Тримайте колоду сорочкою догори в лівій руці. Чітко скажіть, куди йде карта. Для середини зніміть правою рукою приблизно половину колоди, щоб Макс міг вкласти свою карту.
+es	Sujeta la baraja boca abajo en la mano izquierda. Di claramente adónde va la carta. Para el centro, levanta con la mano derecha más o menos la mitad de la baraja para que Max pueda meter su carta.
+pt	Segure o baralho virado para baixo na mão esquerda. Diga claramente para onde vai a carta. Para o meio, levante com a mão direita mais ou menos metade do baralho para o Max pôr a carta dele.
+fr	Tenez le paquet face cachée dans la main gauche. Dites clairement où va la carte. Pour le milieu, soulevez environ la moitié du paquet de la main droite pour que Max puisse y glisser sa carte.
+de	Halte das Spiel verdeckt in der linken Hand. Sag deutlich, wohin die Karte kommt. Für die Mitte heb mit der rechten Hand etwa die Hälfte des Spiels ab, damit Max seine Karte hineinlegen kann.
+it	Tieni il mazzo coperto nella mano sinistra. Di’ chiaramente dove va la carta. Per il mezzo, solleva con la mano destra circa metà del mazzo così che Max possa infilare la sua carta.
+pl	Trzymaj talię zakrytą w lewej ręce. Powiedz wyraźnie, gdzie idzie karta. Do środka: podnieś prawą ręką mniej więcej połowę talii, żeby Max mógł włożyć swoją kartę.
+cs	Drž balíček rubem nahoru v levé ruce. Řekni zřetelně, kam karta půjde. Pro prostředek zvedni pravou rukou zhruba polovinu balíčku, aby Max mohl vložit svou kartu.
+#Spread the cards and touch Max’s card with one finger.
+ru	Разложите карты и коснитесь карты Макса одним пальцем.
+uk	Розкладіть карти й торкніться карти Макса одним пальцем.
+es	Extiende las cartas y toca la carta de Max con un dedo.
+pt	Espalhe as cartas e toque a carta do Max com um dedo.
+fr	Étalez les cartes et touchez la carte de Max d’un doigt.
+de	Breite die Karten aus und tipp Max’ Karte mit einem Finger an.
+it	Apri le carte e tocca la carta di Max con un dito.
+pl	Rozłóż karty i dotknij jednym palcem karty Maxa.
+cs	Rozlož karty a dotkni se Maxovy karty jedním prstem.
+#Hand Max the cards one at a time, in exactly the order you chose.
+ru	Отдавайте Максу карты по одной, точно в выбранном порядке.
+uk	Віддавайте Максу карти по одній, точно в обраному порядку.
+es	Dale a Max las cartas de una en una, exactamente en el orden que elegiste.
+pt	Entregue as cartas ao Max uma a uma, exatamente na ordem que você escolheu.
+fr	Donnez les cartes à Max une à une, exactement dans l’ordre choisi.
+de	Gib Max die Karten einzeln, genau in der gewählten Reihenfolge.
+it	Dai a Max le carte una alla volta, esattamente nell’ordine che hai scelto.
+pl	Podawaj Maxowi karty po jednej, dokładnie w wybranej kolejności.
+cs	Podávej Maxovi karty po jedné, přesně ve zvoleném pořadí.
+#Take your time. Build up the moment, then turn it over slowly.
+ru	Не спешите. Нагнетайте момент, а затем медленно переверните карту.
+uk	Не поспішайте. Нагнітайте момент, а потім повільно переверніть карту.
+es	Tómate tu tiempo. Crea expectación y luego gira la carta despacio.
+pt	Não tenha pressa. Crie expectativa e depois vire a carta devagar.
+fr	Prenez votre temps. Faites monter le suspense, puis retournez la carte lentement.
+de	Lass dir Zeit. Bau Spannung auf und dreh die Karte dann langsam um.
+it	Prenditi il tuo tempo. Crea l’attesa, poi gira la carta lentamente.
+pl	Nie spiesz się. Zbuduj napięcie, a potem powoli odwróć kartę.
+cs	Nespěchej. Vystupňuj napětí a pak kartu pomalu otoč.
+#Play all
+ru	Показать всё
+uk	Показати все
+es	Reproducir todo
+pt	Reproduzir tudo
+fr	Tout lire
+de	Alles abspielen
+it	Riproduci tutto
+pl	Odtwórz wszystko
+cs	Přehrát vše
+#With real cards
+ru	С настоящими картами
+uk	Зі справжніми картами
+es	Con cartas reales
+pt	Com cartas de verdade
+fr	Avec de vraies cartes
+de	Mit echten Karten
+it	Con carte vere
+pl	Z prawdziwymi kartami
+cs	Se skutečnými kartami
+#Show again
+ru	Ещё раз
+uk	Ще раз
+es	Otra vez
+pt	De novo
+fr	Encore
+de	Nochmal
+it	Di nuovo
+pl	Jeszcze raz
+cs	Znovu
+#Speed
+ru	Скорость
+uk	Швидкість
+es	Velocidad
+pt	Velocidade
+fr	Vitesse
+de	Geschwindigkeit
+it	Velocità
+pl	Prędkość
+cs	Rychlost
+#Pause
+ru	Пауза
+uk	Пауза
+es	Pausa
+pt	Pausa
+fr	Pause
+de	Pause
+it	Pausa
+pl	Pauza
+cs	Pauza
+#Card magic in slow motion
+ru	Карточные фокусы в замедленном показе
+uk	Карткові фокуси в уповільненому показі
+es	Magia con cartas a cámara lenta
+pt	Mágica com cartas em câmera lenta
+fr	La magie des cartes au ralenti
+de	Kartenmagie in Zeitlupe
+it	Magia con le carte al rallentatore
+pl	Magia kart w zwolnionym tempie
+cs	Karetní kouzla zpomaleně

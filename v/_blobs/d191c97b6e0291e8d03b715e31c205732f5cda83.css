@@ -1,0 +1,190 @@
+/* Coach Max 2.0 (7.1): mastery dashboard, practice plan, drills, adaptive practice extras on tutorial.html.
+   Dark felt + gold like coach.css; equipped UI styles restyle it through the --ui-* tokens at the bottom. */
+body.ca-home .coach-hero,body.ca-focus .coach-hero,body.ca-focus .coach-controls,body.ca-focus .coach-shell>.cu-panel{display:none}
+#drillArea .coach-options button.correct:disabled{opacity:1}
+.ca-academy{display:grid;gap:16px;margin:0 0 6px}
+.ca-academy h2,.ca-plan h2{font-size:clamp(23px,3.6vw,34px);line-height:1.14;letter-spacing:-.8px;margin:0}
+.ca-academy h3,.ca-plan h3{font-size:16px;margin:0;color:#f1d896;letter-spacing:-.2px}
+.ca-eyebrow{margin:0 0 4px;font-size:11px;font-weight:850;letter-spacing:2px;text-transform:uppercase;color:#e5c582}
+.ca-lead{margin:8px 0 0;color:#d3ddd0;font-size:15px;max-width:62ch}
+.ca-muted{color:#adc2b2;font-size:13px}
+p.ca-muted{margin:6px 0 0}
+.cu-coach-app button.ca-small{min-height:38px;padding:7px 12px;font-size:13px;border-radius:10px}
+.cu-coach-app button.ca-ghost{background:transparent;border-color:#4c6a59}
+/* hero */
+.ca-hero{position:relative;overflow:hidden;display:flex;gap:20px;align-items:flex-start;padding:22px;border-radius:24px;border:1px solid #6f6a45;background:radial-gradient(ellipse at 0 0,#2f5a44 0,transparent 60%),linear-gradient(125deg,#1f3d2f,#132219 80%);box-shadow:0 14px 38px #0004,inset 0 1px #ffffff12}
+.ca-hero:after{content:"";position:absolute;right:-40px;top:-50px;width:190px;height:190px;border-radius:50%;border:1px solid #e5c58226;box-shadow:0 0 0 18px #e5c5820a,0 0 0 40px #e5c58208;pointer-events:none}
+.ca-hero-copy{position:relative;z-index:1;flex:1;min-width:0}
+.ca-portrait{width:104px;height:104px;border:2px solid #e5c582;box-shadow:0 0 0 5px #e5c58222,0 8px 18px #0006}
+.ca-hero-empty .ca-portrait{width:120px;height:120px}
+.ca-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 0}
+.ca-stat{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:2px;min-width:0;padding:11px 12px;border-radius:14px;background:#0f1f18b3;border:1px solid #3f5f4c}
+.ca-stat strong{font-size:22px;line-height:1.15;color:#f6dc9c;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ca-stat span{font-size:12px;color:#b7cbbb;line-height:1.3}
+.ca-stat-wide strong{font-size:18px}
+.ca-best-level{margin:4px 0 0;order:-1}
+.ca-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ca-cta>button{flex:1 1 200px}
+.ca-steps{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;counter-reset:s}
+.ca-steps li{position:relative;display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:14px;background:#0f1f18b3;border:1px solid #3f5f4c;min-width:0}
+.ca-steps li:before{counter-increment:s;content:counter(s);position:absolute;right:10px;top:8px;font-size:12px;font-weight:850;color:#e5c58299}
+.ca-step-icon{font-size:22px;line-height:1.2}
+.ca-steps strong{font-size:14px;line-height:1.3;color:#f4ead0}
+.ca-steps small{font-size:12px;color:#adc2b2;line-height:1.35}
+/* level chips */
+.ca-level-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:.2px;white-space:nowrap;border:1px solid #5d7a68;background:#1c3528;color:#d9e6da}
+.ca-level-chip.ca-lv-1{border-color:#6f9b7d;background:#1e3f2d;color:#c9f0d4}
+.ca-level-chip.ca-lv-2{border-color:#6aa0b4;background:#183844;color:#cdeefa}
+.ca-level-chip.ca-lv-3{border-color:#a48ad0;background:#2d2645;color:#e6dcff}
+.ca-level-chip.ca-lv-4{border-color:#d9b065;background:#3e321a;color:#ffe3a8}
+.ca-level-chip.ca-lv-5{border-color:#ffe09a;background:linear-gradient(120deg,#e5c582,#f8e2a8);color:#20180a}
+/* cards */
+.ca-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px}
+.ca-card{background:#172d23;border:1px solid #395c49;border-radius:19px;padding:16px;min-width:0}
+.ca-card>h3{margin-bottom:10px}
+.ca-weak-item{padding:11px 0;border-top:1px solid #ffffff12}
+.ca-weak-item:first-of-type{border-top:0;padding-top:2px}
+.ca-weak-head{display:flex;align-items:center;gap:9px}
+.ca-weak-head h4,.ca-weak-head h3{margin:0;font-size:15px;line-height:1.3;color:#f4efe0}
+.ca-rank{flex:0 0 auto;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#e5c582;color:#1b2419;font-weight:900;font-size:13px}
+.ca-meter{height:6px;border-radius:6px;background:#0e1d16;margin:8px 0 0 35px;overflow:hidden}
+.ca-meter span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#e2a85d,#f0cf87)}
+.ca-tip{margin:8px 0 0 35px;font-size:14px;line-height:1.45;color:#dde6d8}
+.ca-tip b{color:#f2d48c}
+.ca-weak-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 0 35px;flex-wrap:wrap}
+.ca-review-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ca-review{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:13px;background:#10221a;border:1px solid #33503f;min-width:0}
+.ca-review-main{display:flex;flex-direction:column;min-width:0;flex:1}
+.ca-review-main strong{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ca-review-main .ca-muted{font-size:12px}
+.ca-acc{flex:0 0 auto;display:grid;place-items:center;min-width:50px;height:34px;padding:0 6px;border-radius:10px;font-weight:850;font-size:14px;font-variant-numeric:tabular-nums;border:1px solid}
+.ca-acc.good{color:#a8f0c4;border-color:#4fae78;background:#143726}
+.ca-acc.ok{color:#ffe2a0;border-color:#b5924f;background:#33301b}
+.ca-acc.low{color:#ffc2b0;border-color:#b16a55;background:#3a2219}
+.ca-review-link{flex:0 0 auto;font-size:13px;font-weight:800;padding:8px 10px;border-radius:10px;border:1px solid #8d7a4c;min-height:38px;display:inline-flex;align-items:center}
+.ca-review-link:hover{background:#2c3a26}
+/* mastery by game */
+.ca-section-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 14px;flex-wrap:wrap;margin-top:6px}
+.ca-section-head p{margin:0}
+.ca-mastery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.ca-game{position:relative;display:flex;flex-direction:column;gap:8px;padding:15px;border-radius:19px;background:linear-gradient(160deg,#1b3529,#14271e);border:1px solid #3b5d4a;min-width:0}
+.ca-game.ca-lv-4,.ca-game.ca-lv-5{border-color:#9c8350}
+.ca-game-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ca-game-head h4{margin:0;font-size:17px;letter-spacing:-.3px;min-width:0;overflow-wrap:anywhere}
+.ca-pips{display:flex;gap:4px}
+.ca-pips i{flex:1;height:4px;border-radius:3px;background:#2b4537}
+.ca-pips i.on{background:#e5c582}
+.ca-xp-label{margin:2px 0 0;font-size:12px;color:#c3d4c6;font-variant-numeric:tabular-nums}
+.ca-xp{height:9px;border-radius:9px;background:#0d1b14;border:1px solid #2f4a3b;overflow:hidden}
+.ca-xp span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#b89148,#f3d68e);box-shadow:0 0 10px #f3d68e55}
+.ca-need{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.ca-need-title{font-size:12px;font-weight:800;color:#e9d7a8;margin-right:2px}
+.ca-req{font-size:12px;padding:2px 8px;border-radius:20px;border:1px solid #4b6656;color:#cbd9cd;white-space:nowrap}
+.ca-req.ok{border-color:#4fae78;color:#a8f0c4}
+.ca-note{font-size:12px;margin:0}
+.ca-master{margin:0;font-weight:800;color:#f6dc9c}
+.ca-game-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;padding:9px 10px;border-radius:13px;background:#0f1f18aa;border:1px solid #2f4a3b}
+.ca-acc-box{display:flex;flex-direction:column;min-width:0}
+.ca-acc-box .ca-muted{font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.ca-acc-box strong{font-size:20px;font-variant-numeric:tabular-nums;line-height:1.2}
+.ca-trend-up{color:#a8f0c4}.ca-trend-down{color:#ffb9a3}.ca-trend-flat{color:#f4ead0}
+.ca-spark{flex:0 1 132px;min-width:0;max-width:132px;height:40px;overflow:visible}
+.ca-spark-guide{stroke:#ffffff26;stroke-dasharray:3 3;stroke-width:1}
+.ca-spark-fill{fill:#e5c58224}
+.ca-spark-line{fill:none;stroke:#f0cf87;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.ca-spark-dot{fill:#fff3cf;stroke:#b89148;stroke-width:1.5}
+.ca-game-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:auto}
+.ca-game-actions small{flex:1 1 auto;margin-right:auto}
+.ca-ladder{border:1px solid #33503f;border-radius:16px;padding:4px 14px;background:#132219}
+.ca-ladder summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:750;color:#e7d5a4}
+.ca-ladder ol{list-style:none;padding:0;margin:4px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px}
+.ca-ladder li{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ca-ladder>p{margin:8px 0 10px}
+/* practice plan */
+.ca-plan{display:grid;gap:14px}
+.ca-plan-head{padding:20px;border-radius:22px;border:1px solid #6f6a45;background:radial-gradient(ellipse at 100% 0,#2f5a44 0,transparent 55%),linear-gradient(125deg,#1f3d2f,#132219 80%)}
+.ca-plan-head h2{margin-top:12px}
+.cu-coach-app button.ca-back{min-height:38px;padding:7px 12px;font-size:13px;background:transparent}
+.cu-coach-app button.ca-start{margin-top:14px;width:100%;min-height:50px;font-size:16px}
+.ca-plan-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.ca-plan-card{display:flex;flex-direction:column;gap:10px}
+.ca-plan-card .ca-tip{margin:0}
+.ca-plan-card>button{margin-top:auto}
+.ca-chips{display:flex;flex-wrap:wrap;gap:5px}
+.ca-chip{font-size:12px;padding:3px 9px;border-radius:20px;background:#10221a;border:1px solid #3e5d4b;color:#d5e1d6}
+.ca-chip.done{border-color:#4fae78;color:#a8f0c4}
+.ca-skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.cu-coach-app button.ca-skill{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:11px 12px 14px;background:#172d23;border-color:#395c49;border-radius:14px}
+.ca-skill strong{font-size:14px;line-height:1.3}
+.ca-skill small{font-size:12px;color:#adc2b2;font-weight:600}
+.ca-skill i{position:absolute;left:0;bottom:0;height:4px;background:#e5c582;border-radius:0 4px 0 0}
+/* drills */
+#drillPanel .ca-eyebrow{margin-bottom:2px}
+.ca-extra-note{margin-top:-4px}
+.ca-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:6px 0 4px}
+.cu-coach-app button.ca-skip{border-color:#8d7a4c;background:#2c3a26}
+#drillArea .coach-options button.guide-focus,#lessonArea .coach-options button.guide-focus{outline:3px solid #7ce5a6;outline-offset:2px}
+/* practice match extras */
+.ca-practice-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.ca-practice-head h2{margin:0}
+.ca-bot-level{font-size:12px;font-weight:800;padding:4px 10px;border-radius:20px;border:1px solid #8d7a4c;background:#2a301f;color:#f3dc9f;white-space:nowrap}
+.ca-undo{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 10px;align-items:center;margin:8px 0;padding:11px;border-radius:15px;background:#3a2c1a;border:1px solid #c79a55;box-shadow:0 6px 18px #0005}
+.ca-undo img{width:40px;height:40px;border-radius:50%;border:1px solid #edca82;object-fit:cover}
+.ca-undo p{margin:0;font-size:14px;line-height:1.45;color:#fbefd5}
+.ca-undo-actions{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.ca-undo-actions>button{flex:1 1 150px}
+/* Solitaire and Poker drills: Klondike columns as overlapping stacks that fit 7 across on a phone */
+.ca-sol-cols{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;align-items:start;margin:7px 0;max-width:380px}
+.ca-sol-col{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.ca-sol-col .coach-card{width:100%;height:auto;aspect-ratio:50/72;flex:0 0 auto}
+.ca-sol-col .coach-card.back+.coach-card{margin-top:-118%}
+.ca-sol-col .coach-card:not(.back)+.coach-card{margin-top:-95%}
+.ca-sol-col .coach-card-center{font-size:clamp(14px,4.4vw,22px)}
+.ca-own-board .ca-slot{min-width:50px;height:72px;font-size:20px}
+.ca-sol-col .ca-slot{min-width:0;width:100%;height:auto;aspect-ratio:50/72}
+#drillArea .coach-options button{overflow-wrap:break-word}
+#drillArea .ca-own-board+.coach-options{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.ca-own-info{margin:6px 0;font-weight:800;color:#f2d081}
+a.ca-link-btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 12px;font-size:13px;border-radius:10px;border:1px solid #6f7d6a;text-decoration:none}
+/* phone */
+@media (max-width:640px){
+  .ca-hero{flex-direction:column;align-items:stretch;padding:16px;gap:12px}
+  .ca-hero .ca-portrait{width:72px;height:72px;position:absolute;right:14px;top:14px;z-index:2}
+  .ca-hero-copy h2{padding-right:84px;min-height:56px}
+  .ca-hero-copy .ca-lead{margin-top:10px}
+  .ca-stats{grid-template-columns:1fr 1fr}
+  .ca-stat-wide{grid-column:1/-1;order:-1}
+  .ca-steps{grid-template-columns:1fr}
+  .ca-steps li{display:grid;grid-template-columns:auto 1fr;column-gap:10px}
+  .ca-steps li small{grid-column:2}
+  .ca-steps .ca-step-icon{grid-row:span 2}
+  .ca-grid{grid-template-columns:1fr}
+  .ca-tip,.ca-weak-foot,.ca-meter{margin-left:0}
+  .ca-summary{grid-template-columns:1fr 1fr 1fr}
+  .ca-summary .ca-stat strong{font-size:19px}
+}
+/* equipped UI styles (6.6) */
+html[data-ui-style] body .ca-hero,html[data-ui-style] body .ca-plan-head{background:linear-gradient(135deg,var(--ui-surface-2),var(--ui-surface))!important;border-color:var(--ui-line-2)!important;box-shadow:none!important}
+html[data-ui-style] body .ca-hero:after{border-color:var(--ui-accent-line)!important;box-shadow:0 0 0 18px var(--ui-accent-soft),0 0 0 40px var(--ui-accent-soft)!important}
+html[data-ui-style] body .ca-card,html[data-ui-style] body .ca-game,html[data-ui-style] body .ca-ladder,html[data-ui-style] body .cu-coach-app button.ca-skill{background:var(--ui-surface)!important;border-color:var(--ui-line-2)!important;border-radius:var(--ui-r-lg)!important}
+html[data-ui-style] body .ca-stat,html[data-ui-style] body .ca-steps li,html[data-ui-style] body .ca-review,html[data-ui-style] body .ca-game-foot,html[data-ui-style] body .ca-chip{background:var(--ui-surface-2)!important;border-color:var(--ui-line-2)!important}
+html[data-ui-style] body .ca-academy h3,html[data-ui-style] body .ca-plan h3,html[data-ui-style] body .ca-eyebrow,html[data-ui-style] body .ca-tip b,html[data-ui-style] body .ca-stat strong,html[data-ui-style] body .ca-need-title,html[data-ui-style] body .ca-ladder summary,html[data-ui-style] body .ca-master{color:var(--ui-accent-hi)!important}
+html[data-ui-style] body .ca-lead,html[data-ui-style] body .ca-tip,html[data-ui-style] body .ca-undo p{color:var(--ui-text-2)!important}
+html[data-ui-style] body .ca-muted,html[data-ui-style] body .ca-stat span,html[data-ui-style] body .ca-steps small,html[data-ui-style] body .ca-skill small,html[data-ui-style] body .ca-xp-label{color:var(--ui-muted)!important}
+html[data-ui-style] body .ca-portrait,html[data-ui-style] body .ca-undo img{border-color:var(--ui-accent-line)!important;box-shadow:0 0 0 4px var(--ui-accent-soft)!important}
+html[data-ui-style] body .ca-rank,html[data-ui-style] body .ca-pips i.on,html[data-ui-style] body .ca-skill i{background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important}
+html[data-ui-style] body .ca-pips i,html[data-ui-style] body .ca-meter,html[data-ui-style] body .ca-xp{background:var(--ui-bg-raise)!important;border-color:var(--ui-line)!important}
+html[data-ui-style] body .ca-xp span,html[data-ui-style] body .ca-meter span{background:var(--ui-accent)!important;box-shadow:none!important}
+html[data-ui-style] body .ca-spark-line{stroke:var(--ui-accent-hi)!important}
+html[data-ui-style] body .ca-spark-fill{fill:var(--ui-accent-soft)!important}
+html[data-ui-style] body .ca-spark-dot{fill:var(--ui-text)!important;stroke:var(--ui-accent)!important}
+html[data-ui-style] body .ca-level-chip,html[data-ui-style] body .ca-bot-level,html[data-ui-style] body .ca-req,html[data-ui-style] body .ca-review-link{background:var(--ui-surface-3)!important;border-color:var(--ui-line-3)!important;color:var(--ui-text)!important}
+html[data-ui-style] body .ca-level-chip.ca-lv-4,html[data-ui-style] body .ca-level-chip.ca-lv-5{background:var(--ui-accent-soft)!important;border-color:var(--ui-accent-line)!important;color:var(--ui-accent-hi)!important}
+html[data-ui-style] body .ca-req.ok,html[data-ui-style] body .ca-chip.done{color:var(--ui-ok)!important;border-color:var(--ui-ok)!important}
+html[data-ui-style] body .ca-undo{background:var(--ui-surface-3)!important;border-color:var(--ui-accent-line)!important}
+/* 7.7: the way into Card magic with Max. */
+.ca-magic{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:12px 0;padding:14px 16px;border-radius:18px;text-decoration:none!important;color:#f7f2df!important;background:linear-gradient(120deg,#3a2c52,#1f3a2c);border:1px solid #c9a957;box-shadow:0 8px 24px #0005}
+.ca-magic-copy{display:grid;gap:3px}.ca-magic strong{font-size:17px;color:#ffe3a1}.ca-magic small{color:#e2e2d4;line-height:1.35}
+.ca-magic-go{flex:none;font-weight:800;background:#f0cf83;color:#1b2a1f;border-radius:12px;padding:9px 13px}
+.ca-magic:hover .ca-magic-go,.ca-magic:focus-visible .ca-magic-go{background:#f7da95}
+.ca-magic:focus-visible{outline:3px solid #fdf1be;outline-offset:3px}
