@@ -20,8 +20,9 @@ function setup() {
   const run = (u, op, d = {}) => dispatch(S, u, op, d, (now += 1000), { admin: u === ADMIN });
   return { S, run, now: () => now };
 }
-async function duel(s, a, b, mode = 'ranked', game = 'classic') {
+async function duel(s, a, b, mode = 'ranked', game = 'classic', sees = true) {
   await s.run(a, 'init'); await s.run(b, 'init');
+  if (sees && a === ADMIN) await s.run(ADMIN, 'adminSees', { on: true });
   await s.run(a, 'queue', { game, mode }); await s.run(b, 'queue', { game, mode });
   const p = await s.S.read(path.p(a)); assert.ok(p.active); return p.active;
 }
@@ -35,6 +36,7 @@ test('admin badge: everyone at the table sees it; only the admin view holds ever
     assert.equal(mine.admins[seat], true); assert.equal(theirs.admins[seat], true);
     assert.equal(theirs.admins[1 - seat], false);
     assert.equal(theirs.hands, undefined, 'a player never gets other hands');
+    assert.equal(theirs.sees[seat], true, 'the other players are told the administrator sees every hand');
     assert.deepEqual(JSON.parse(mine.hands), JSON.parse(JSON.stringify(state.h)));
     // The hands follow the match after a move.
     const actor = m.players[state.actor], v = JSON.parse((await s.S.read(path.v(actor, id))).view);
@@ -42,6 +44,30 @@ test('admin badge: everyone at the table sees it; only the admin view holds ever
     const after = JSON.parse((await s.S.read(path.m(id))).state);
     assert.deepEqual(JSON.parse((await s.S.read(path.v(ADMIN, id))).hands), JSON.parse(JSON.stringify(after.h)));
   }
+});
+
+test('7.6.3: seeing every hand is off unless the admin turns it on before the match, and then it holds for that match', async () => {
+  const s = setup(), id = await duel(s, ADMIN, 'bob', 'ranked', 'classic', false);
+  const m = await s.S.read(path.m(id)), seat = m.players.indexOf(ADMIN);
+  let mine = await s.S.read(path.v(ADMIN, id)), theirs = await s.S.read(path.v('bob', id));
+  assert.equal(mine.hands, undefined, 'switch off: the admin sees no other hand');
+  assert.equal(theirs.admins[seat], true, 'the plain Admin badge still shows');
+  assert.deepEqual(theirs.sees, [false, false], 'and nobody is told about seeing cards');
+  // Turning the switch on during a match changes nothing for that match.
+  assert.deepEqual(await s.run(ADMIN, 'adminSees', { on: true }), { ok: true, adminSees: true });
+  const state = JSON.parse(m.state), actor = m.players[state.actor], v = JSON.parse((await s.S.read(path.v(actor, id))).view);
+  await s.run(actor, 'move', { id, rev: state.rev, action: v.legal[0] });
+  mine = await s.S.read(path.v(ADMIN, id)); theirs = await s.S.read(path.v('bob', id));
+  assert.equal(mine.hands, undefined); assert.deepEqual(theirs.sees, [false, false]);
+  // Only an administrator can use the switch, and it is off again when admin rights go.
+  await s.run('bob', 'init');
+  await assert.rejects(s.run('bob', 'adminSees', { on: true }), /Administrator only/);
+  await dispatch(s.S, ADMIN, 'init', {}, s.now() + 5000, { admin: false });
+  assert.equal((await s.S.read(path.p(ADMIN))).adminSees, undefined);
+  // A forfeit with an admin who doesn't see the hands counts as usual.
+  const s2 = setup(), id2 = await duel(s2, ADMIN, 'bob', 'ranked', 'classic', false);
+  await s2.run('bob', 'forfeit', { id: id2 });
+  assert.notEqual((await s2.S.read(path.m(id2))).freeLeave, true);
 });
 
 test('no admin badge and no hands between two players', async () => {
@@ -89,6 +115,11 @@ test('open tables and private tables show the admin badge', async () => {
 test('watching: an admin who is not playing sees every hand and the table is told; players and others do not', async () => {
   const s = setup(), id = await duel(s, 'amy', 'bob', 'casual');
   let told = 0;
+  // 7.6.3: with the switch off the admin watches like everyone else and nobody is told.
+  await s.run(ADMIN, 'init');
+  const off = await spectate(s.S, ADMIN, id, s.now(), { admin: true, watched: async () => { told++; } });
+  assert.equal(off.hands, undefined); assert.equal(told, 0);
+  await s.run(ADMIN, 'adminSees', { on: true });
   const w = await spectate(s.S, ADMIN, id, s.now(), { admin: true, watched: async () => { told++; } });
   assert.equal(told, 1); assert.equal(w.admin, true);
   assert.deepEqual(JSON.parse(w.hands), JSON.parse(JSON.stringify(JSON.parse((await s.S.read(path.m(id))).state).h)));

@@ -61,3 +61,6 @@ html body .arena button.ar-name.ar-name{all:unset;cursor:pointer;font-weight:800
 #arLocked.ar-guest .ar-gate-main{background:linear-gradient(#f2d790,#d9b45e);color:#1d2219;border-color:#f2d790;display:block}
 #arLocked.ar-guest .ar-gate-note{margin:4px 0 -6px;font-size:12px}
 #arLocked.ar-guest .ar-gate-alt{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ar-admin-sees{display:flex;gap:10px;align-items:flex-start;margin:10px 0 4px;padding:10px 12px;border-radius:12px;border:1px solid #f3c76688;background:linear-gradient(120deg,#3d0a17cc,#1b080dcc);color:#ffe9d0;cursor:pointer}
+.ar-admin-sees input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:#f3c766}
+.ar-admin-sees span{display:grid;gap:2px}.ar-admin-sees small{font-size:12px;line-height:1.35;opacity:.85}
