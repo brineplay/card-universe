@@ -1,3 +1,18 @@
+CARD UNIVERSE 7.6.3 — BUG FIXES AND IMPROVEMENTS
+
+INSTALL: release on top of 7.6.2. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=763) and the language packs carry the new text (language pack version 763). The Arena service gets one new administrator-only operation (adminSees); matches that started before the update keep how they started.
+
+FIXED:
+- Smaller fixes and improvements.
+
+FOR ADMINISTRATORS:
+- See the bots' cards in the games Play opens from Home: UNO and every game on the Card games page (Durak, Crazy Eights, Go Fish and the rest). A "See bots' cards" button sits above the table and stays up to date as the game goes on. These games still count as usual: a win gives the usual coins, quests and stats. The same now goes for seeing the bots' cards in Party games against bots.
+- Arena: "See every hand" is now a switch in Arena › Play, off unless the administrator turns it on. It is fixed for a whole match when the match starts. With it on, the administrator sees every hand in quick matches, ranked duels and private tables, and the other players are told for that whole match ("Admin · sees all hands"). With it off, they see only the plain Admin badge and nothing about cards. Watching a table with every hand also needs the switch. Cups, weekend tournaments and championships never show other hands.
+- Party with other people (as host): "See other hands" tells nobody during the game. When the game ends, or a player leaves or loses the connection, every other player sees "Gotcha! I peeked at your cards this game" with the host's table name. That round counts for nobody: no win, coins, quests or stats for anyone.
+- Party pranks (as host, during a game): flip a player's cards, make the cards dance, silly card backs, tomatoes, a horn or a fake "You lost" that turns into "Just kidding". Send one to a player or everyone, at most one every 2 seconds. Pranks never change the game, last a few seconds, never cover the buttons and use no strong flashing.
+
+CHECKED: on a local server with a fresh database, in Chromium on phone size: the administrator saw the bots' cards in UNO, Durak and Crazy Eights and in a Party game against bots without the game being marked; a regular player gets no tool. Arena: the switch is off by default, a match started with it off shows only the plain badge and sends no hands, a match started with it on shows the notice and the hands, and turning it on during a match changes nothing for that match. Party between two devices: every prank played on the guest, peeking stayed hidden during the game and "Gotcha!" with the host's name showed at the end and when the guest left early, and the round gave nobody a win. Server, site, page and phone checks still pass.
+
 CARD UNIVERSE 7.6.2 — BUG FIXES AND IMPROVEMENTS
 
 INSTALL: release on top of 7.6.1. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=762) and the language packs carry the new text (language pack version 762).

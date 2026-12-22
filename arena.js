@@ -51,11 +51,13 @@ function renderHome(){if(!account)return;let n=score?.points??1000,r=rank(n),i=L
  show('arResume',active||!!account.lastMatch);txt('arResumeTitle',active?'Your online match':'Last match result');txt('arResumeText',active?'Resume with the same account on any device.':'Review your completed table.');$('arResumeBtn').disabled=!match||busy;
  show('arQueueState',queue);if(queue){txt('arQueueTitle','Finding players · '+gameName(account.queue.game));txt('arQueueText',modeName(account.queue.mode)+' · keep Arena open')}
  const inRoom=!!account.roomView,waitWeekend=!!account.weekend&&!active;show('arCupWait',waitCup||waitWeekend);if(waitWeekend){$('arCupWait').querySelector('b').textContent='Weekend tournament';txt('arCupText','Waiting for your next opponent. Your match opens here by itself.');txt('arAdvance','View bracket')}else if(waitCup){$('arCupWait').querySelector('b').textContent='Waiting for the final';txt('arAdvance','Check bracket')}
- show('arPlaySetup',!queue&&!active&&!waitCup&&!waitWeekend&&!inRoom);renderRoom();renderTableInvites();
+ show('arPlaySetup',!queue&&!active&&!waitCup&&!waitWeekend&&!inRoom);show('arAdminSees',!!account.admin);$('arAdminSeesBox').checked=!!account.adminSees;renderRoom();renderTableInvites();
  const stats=$('arStats');stats.replaceChildren();for(let [name,v] of [['Played',account.lifetime.played],['Wins',account.lifetime.wins],['Losses',account.lifetime.losses],['Draws',account.lifetime.draws],['Ranked wins',score?.rankedWins||0],['Cup wins',account.lifetime.tournaments]]){let a=node('div');a.append(node('b','',fmt(v)),node('small','',name));stats.append(a)}
  if(tab==='live'&&screen==='hub')renderLive()
 }
 $('arFind').onclick=async()=>{if(!account)return;let z=await request('queue',{game,mode});if(z?.waiting)notice('Searching · '+z.count+' / '+z.need+' players');if(z?.matched)notice('Match found! Opening your table…');queuePulse=now()};
+// 7.6.3: the administrator's switch for seeing every hand in their next matches (stored on the server).
+$('arAdminSeesBox').onchange=async e=>{const on=e.target.checked;let z=await request('adminSees',{on});if(!z){e.target.checked=!on;return}if(account)account.adminSees=z.adminSees;notice(z.adminSees?'See every hand is on for your next matches. The other players are told.':'See every hand is off. Other players see only your Admin badge.')};
 $('arCancel').onclick=()=>request('cancel');$('arResumeBtn').onclick=()=>openMatch();
 $('arAdvance').onclick=async()=>{if(account?.weekend){setTab('weekend');return}let b=await request('tournament',{},true);if(b){txt('arCupText',b.stage+' · '+b.winners.length+' finalists qualified');let x=await request('advanceCup',{},true);if(x)notice('Bracket advanced.');else if(!account?.active)notice('The other semifinal is still in progress. Check again later.')}};
 $('arGlobal').onclick=()=>{boardFriends=false;loadBoard()};$('arFriendBoard').onclick=()=>{boardFriends=true;loadBoard()};$('arRefreshBoard').onclick=loadBoard;
@@ -65,6 +67,8 @@ function row(title,detail,right=null,tag=null){let x=node('div','ar-row'),a=node
 const SEES_MODES=['casual','ranked','friend'];
 function adminBadge(sees){const s=node('span','cu-admin-badge small');s.append(node('i','','🛡️'),document.createTextNode(sees?'Admin · sees all hands':'Admin'));s.firstChild.setAttribute('aria-hidden','true');s.title=sees?'This player is an administrator and can see every hand in this match. The match counts normally.':'This player is an administrator.';return s}
 const isAdminHere=()=>!!window.CUAdmin?.active();
+// 7.6.3: who sees every hand is per player and fixed for the match (x.sees, the administrator's switch).
+const seesOf=(x,i)=>Array.isArray(x?.sees)?!!x.sees[i]:SEES_MODES.includes(x?.mode),seesAny=x=>Array.isArray(x?.sees)?x.sees.some(Boolean):SEES_MODES.includes(x?.mode)&&!!x?.admins?.some(Boolean);
 function miniHand(cards){const h=node('div','cu-admin-hand');h.setAttribute('aria-label','Cards in this hand');for(const c of (cards||[]).slice(0,30)){const red=['♥','♦'].includes(c?.s),e=node('span','cu-mini'+(c?.c?' uno':red?' red':''),c?.c?(faces[c.t]||c.t):(c?.r||'')+(c?.s||''));if(c?.c)e.style.background=colors[c.c]||'#39463c';e.title=c?.c?c.c+' '+c.t:(c?.r||'')+(c?.s||'');h.append(e)}return h}
 function adminNote(text){let el=$('arAdminNote');if(!text){el?.remove();return}if(!el){el=node('div','cu-admin-note');el.id='arAdminNote';el.setAttribute('role','status');$('arTable').before(el)}if(el.dataset.text!==text){el.dataset.text=text;el.replaceChildren(node('span','','🛡️'),node('span','',text))}}
 function parseHands(x){if(!x)return null;try{const h=typeof x==='string'?JSON.parse(x):x;return Array.isArray(h)?h:null}catch(e){return null}}
@@ -138,10 +142,10 @@ function drawBoard(v,seat,opp){
 // 7.4 play hub: recently played and match history (play-hub.js) for the player's own Arena matches.
 function hubArena(m){const H=window.CUPlayHub;if(!H||!m||screen!=='match'||!Number.isInteger(m.seat))return;const info={key:'arena:'+m.id,game:m.game,label:gameName(m.game),href:'arena.html',mode:m.mode==='ranked'?'ranked':m.mode==='tournament'?'cup':'arena'};if(!m.finished)H.begin('arena',info);else{const w=m.result?.winners||[];H.finish('arena',{...info,id:info.key,result:w.includes(m.seat)?'w':w.length?'l':'d',opponents:m.players.filter((_,i)=>i!==m.seat).map(n=>[n,0])})}}
 function drawMatch(){if(!match)return;const m=match,v=m.view,opp=(m.seat+1)%m.players.length;try{hubArena(m)}catch(e){}
- txt('arMatchGame',gameName(m.game));txt('arMatchMode',modeName(m.mode)+(m.stage?' · '+stageName(m.stage):''));const sees=SEES_MODES.includes(m.mode),hands=m.admins?.[m.seat]?parseHands(m.hands):null;drawOpponents(m.players,v.counts,m.seat,v.actor,m.tags,m.looks,m.admins,hands,sees);txt('arHandCount',v.hand.length+' cards');C?.identity($('arMe'),m.players[m.seat]+' (you)',true);
- {const me=$('arMe');me.querySelector(':scope>.cu-admin-badge')?.remove();if(m.admins?.[m.seat])me.append(adminBadge(sees));
-  const other=(m.admins||[]).map((a,i)=>a&&i!==m.seat?m.players[i]:null).filter(Boolean);
-  adminNote(m.admins?.[m.seat]?(hands?'Admin view: you can see every hand. The other players see your Admin badge, and the match counts normally.':'You are playing as an administrator. Other hands stay hidden in cups, weekend tournaments and championships.'):other.length?other.join(', ')+(other.length>1?' are administrators':' is an administrator')+(sees?' and can see every hand in this match. The match counts normally; you can leave before your first move with Forfeit.':'. Other hands stay hidden in this match.'):'')}
+ txt('arMatchGame',gameName(m.game));txt('arMatchMode',modeName(m.mode)+(m.stage?' · '+stageName(m.stage):''));const sees=m.players.map((_,i)=>seesOf(m,i)),hands=m.admins?.[m.seat]?parseHands(m.hands):null;drawOpponents(m.players,v.counts,m.seat,v.actor,m.tags,m.looks,m.admins,hands,sees);txt('arHandCount',v.hand.length+' cards');C?.identity($('arMe'),m.players[m.seat]+' (you)',true);
+ {const me=$('arMe');me.querySelector(':scope>.cu-admin-badge')?.remove();if(m.admins?.[m.seat])me.append(adminBadge(sees[m.seat]));
+  const other=(m.admins||[]).map((a,i)=>a&&i!==m.seat&&sees[i]?m.players[i]:null).filter(Boolean);
+  adminNote(m.admins?.[m.seat]?(hands?'Admin view: you can see every hand. The other players see your Admin badge, and the match counts normally.':(SEES_MODES.includes(m.mode)&&!m.tournament&&!m.weekend?'See every hand is off for this match. Turn it on in Play before your next match.':'You are playing as an administrator. Other hands stay hidden in cups, weekend tournaments and championships.')):other.length?other.join(', ')+(other.length>1?' are administrators':' is an administrator')+' and can see every hand in this match. The match counts normally; you can leave before your first move with Forfeit.':'')}
  drawBoard(v,m.seat,opp);
  txt('arTurn',m.finished?'Round complete':m.cached?'Offline · waiting for connection':v.actor===m.seat?'Your turn · '+(v.phase==='defend'?'defend against the attack':'choose a legal move'):m.players.length>2&&m.players[v.actor]?'Waiting for '+m.players[v.actor]:'Waiting for opponent');
  const hand=$('arHand');hand.replaceChildren();for(const c of sortedHand(v)){let legal=v.legal.some(a=>a.id===c.id);let element=card(c,legal&&!m.finished?()=>{selected=selected===c.id?null:c.id;drawMatch()}:null,legal);hand.append(element)}
@@ -149,7 +153,7 @@ function drawMatch(){if(!match)return;const m=match,v=m.view,opp=(m.seat+1)%m.pl
  window.CUSocialArena?.draw(m);renderActions();timer()
 }
 function timer(){const m=screen==='spectate'?spec:screen==='match'?match:null;if(!m)return;let secs=Math.max(0,Math.ceil((m.deadline-now())/1000));txt('arTimer',m.finished?'':Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0'));let out=screen==='match'&&!m.finished&&!m.cached&&secs===0;show('arTimeout',out);if(out)txt('arTimeout',m.view?.actor===m.seat?'Your time ran out · end the match':'Opponent ran out of time · claim the win')}
-$('arTimeout').onclick=()=>request('timeout',{id:match.id});$('arForfeit').onclick=()=>{const m=match,free=m&&SEES_MODES.includes(m.mode)&&(m.admins||[]).some((a,i)=>a&&i!==m.seat)&&!m.admins?.[m.seat]&&!m.moved;if(confirm(free&&m.mode==='ranked'?'Leave this match? An administrator is at this table, so leaving before your first move doesn’t change your rank.':'Leave this match? It will count as a loss.'))request('forfeit',{id:match.id})};$('arLobby').onclick=()=>setTab(screen==='spectate'?'live':'play');$('arResultBack').onclick=()=>setTab(screen==='spectate'?'live':'play');
+$('arTimeout').onclick=()=>request('timeout',{id:match.id});$('arForfeit').onclick=()=>{const m=match,free=m&&(m.admins||[]).some((a,i)=>a&&i!==m.seat&&seesOf(m,i))&&!m.admins?.[m.seat]&&!m.moved;if(confirm(free&&m.mode==='ranked'?'Leave this match? An administrator is at this table, so leaving before your first move doesn’t change your rank.':'Leave this match? It will count as a loss.'))request('forfeit',{id:match.id})};$('arLobby').onclick=()=>setTab(screen==='spectate'?'live':'play');$('arResultBack').onclick=()=>setTab(screen==='spectate'?'live':'play');
 
 // ---- Current matches: open tables to join, tables in progress to watch ------
 const gameIcon=id=>games.find(g=>g[0]===id)?.[1]||'🃏';
@@ -164,13 +168,13 @@ function renderLive(){if(!liveData||!account)return;const open=$('arOpenList'),l
   if(t.mine)right=node('b','','Your table');
   else{right=btn(t.mode==='tournament'?'Join cup':'Join',async()=>{let z=await request('queue',{game:t.game,mode:t.mode,...(t.host?{host:t.host}:{})});if(z?.matched)notice('Match found! Opening your table…');else if(z?.waiting)notice('Joined · '+z.count+' / '+z.need+' players')},'ar-primary');
    if(busyNow||queued&&queued.key!==t.key){right.dataset.unavailable='1';right.disabled=true;right.title=busyNow?'Finish your current match first.':'Cancel your other search first.'}}
-  const r=row(title,detail,right);if(t.admins?.some(Boolean))r.firstChild.append(adminBadge(SEES_MODES.includes(t.mode)));open.append(r)
+  const r=row(title,detail,right);if(t.admins?.some(Boolean))r.firstChild.append(adminBadge(seesAny(t)));open.append(r)
  }
  if(!open.children.length){empty(open,'Nobody is waiting right now. Start a search in Play and your table shows up here for others to join.')}
  for(const m of liveData.live){
   const turn=m.actor>=0&&m.players[m.actor]?' · '+m.players[m.actor]+' to play':'';
   const title=gameIcon(m.game)+' '+gameName(m.game)+' · '+modeName(m.mode)+(m.stage?' · '+stageName(m.stage):'');
-  const r=row(title,m.players.join(' vs ')+' · '+m.counts.join(' – ')+' cards'+turn,btn(m.mine?'Open':isAdminHere()&&m.mode!=='champ'?'Watch · all hands':'Watch',()=>m.mine&&match?.id===m.id?openMatch():watchTable(m.id),m.mine?'ar-primary':''));if(m.admins?.some(Boolean))r.firstChild.append(adminBadge(SEES_MODES.includes(m.mode)));live.append(r)
+  const r=row(title,m.players.join(' vs ')+' · '+m.counts.join(' – ')+' cards'+turn,btn(m.mine?'Open':isAdminHere()&&account?.adminSees&&m.mode!=='champ'?'Watch · all hands':'Watch',()=>m.mine&&match?.id===m.id?openMatch():watchTable(m.id),m.mine?'ar-primary':''));if(m.admins?.some(Boolean))r.firstChild.append(adminBadge(seesAny(m)));live.append(r)
  }
  if(!live.children.length)empty(live,'No public tables are playing right now.')
 }
@@ -183,7 +187,7 @@ function watchTable(id){if(!sdk||!account)return;if(match&&match.id===id&&!match
 function stopSpectate(){specSub?.();specSub=null;specId=null;spec=null}
 function drawSpectate(){if(!spec||screen!=='spectate')return;const m=spec,v=m.view;
  txt('arMatchGame',gameName(m.game));txt('arMatchMode','Watching · '+modeName(m.mode)+(m.stage?' · '+stageName(m.stage):''));
- const hands=m.admin?parseHands(m.hands):null;drawOpponents(m.players,v.counts,0,v.actor,null,null,m.admins,hands,SEES_MODES.includes(m.mode));C?.identity($('arMe'),m.players[0],false);{const me=$('arMe');me.querySelector(':scope>.cu-admin-badge')?.remove();if(m.admins?.[0])me.append(adminBadge(SEES_MODES.includes(m.mode)))}adminNote(hands?'Admin view: every hand is shown. The players at this table are told in its chat that an administrator is watching.':m.admins?.some(Boolean)?'An administrator is playing at this table.':'');txt('arHandCount',v.counts[0]+' cards');$('arEmotes').replaceChildren();
+ const hands=m.admin?parseHands(m.hands):null;drawOpponents(m.players,v.counts,0,v.actor,null,null,m.admins,hands,m.players.map((_,i)=>seesOf(m,i)));C?.identity($('arMe'),m.players[0],false);{const me=$('arMe');me.querySelector(':scope>.cu-admin-badge')?.remove();if(m.admins?.[0])me.append(adminBadge(seesOf(m,0)))}adminNote(hands?'Admin view: every hand is shown. The players at this table are told in its chat that an administrator is watching.':m.admins?.some(Boolean)?'An administrator is playing at this table.':'');txt('arHandCount',v.counts[0]+' cards');$('arEmotes').replaceChildren();
  drawBoard(v,0,1);
  txt('arTurn',m.finished?'Round complete':v.actor>=0&&m.players[v.actor]?m.players[v.actor]+(v.phase==='defend'?' is defending':' to play'):'Waiting for the next move');
  const hand=$('arHand');hand.replaceChildren();if(hands?.[0])for(const c of hands[0])hand.append(card(c));else for(let i=0;i<Math.min(v.counts[0],24);i++)hand.append(card(null));
@@ -311,7 +315,7 @@ const champNote=(m,win)=>{const c=m.result?.champ;if(!c)return '';if(m.stage==='
 function champReport(m){let a=$('arChampReport');if(!a){a=node('a','ar-soft','🚩 Report a problem');a.id='arChampReport';$('arResultBack').before(a)}a.href='championships.html#report='+m.id;a.hidden=!(m.mode==='champ'&&m.finished&&!m.cached)}
 // Every other player at the table, in turn order after you.
 function drawOpponents(players,counts,seat,actor,tags,looks,admins=null,hands=null,sees=false){const box=$('arOppList');box.replaceChildren();const n=players.length;
- for(let k=1;k<n;k++){const i=(seat+k)%n,line=node('div','ar-opp'+(actor===i?' turn':''));line.append(tags?.[i]?nameLink(players[i],tags[i]):node('b','',players[i]),node('small','',(counts?.[i]??0)+' cards'+(actor===i&&n>2?' · to play':'')));C?.badge?.(line,looks?.[i]);if(admins?.[i])line.append(adminBadge(sees));if(hands?.[i])line.append(miniHand(hands[i]));box.append(line)}
+ for(let k=1;k<n;k++){const i=(seat+k)%n,line=node('div','ar-opp'+(actor===i?' turn':''));line.append(tags?.[i]?nameLink(players[i],tags[i]):node('b','',players[i]),node('small','',(counts?.[i]??0)+' cards'+(actor===i&&n>2?' · to play':'')));C?.badge?.(line,looks?.[i]);if(admins?.[i])line.append(adminBadge(Array.isArray(sees)?!!sees[i]:sees));if(hands?.[i])line.append(miniHand(hands[i]));box.append(line)}
  box.classList.toggle('many',n>2)}
 const EMOTES={gg:'GG',nice:'👍',lol:'😂',wow:'😮',oops:'😅',think:'🤔',angry:'😠',love:'❤️',hi:'👋',thanks:'🙏'},EMOTE_BAR=['gg','nice','lol','wow','oops','think','angry','thanks'];
 let emoteWait=0;
@@ -369,7 +373,7 @@ function renderTableInvites(){const box=$('arTableInvites');box.replaceChildren(
 function renderRoom(){const rv=account?.roomView;show('arRoom',!!rv);if(!rv)return;
  txt('arRoomGame',gameIcon(rv.game)+' '+gameName(rv.game));txt('arRoomCode',rv.code);
  txt('arRoomInfo',(rv.host?'You are the host. Start when everyone is seated.':'Waiting for '+rv.hostName+' to start the game.')+' The table closes after an hour without activity.');
- const seats=$('arRoomSeats');seats.replaceChildren();for(let i=0;i<rv.seats;i++){const p=rv.players[i],s=node('div','ar-room-seat'+(p?'':' open'));if(p){s.append(node('span','ar-seat-icon',p.host?'♛':'♠'),p.me?node('b','',p.name+' (you)'):nameLink(p.name,p.tag));if(p.admin)s.append(adminBadge(true));if(p.host)s.append(node('small','','Host'))}else s.append(node('span','ar-seat-icon','+'),node('b','','Open seat'));seats.append(s)}
+ const seats=$('arRoomSeats');seats.replaceChildren();for(let i=0;i<rv.seats;i++){const p=rv.players[i],s=node('div','ar-room-seat'+(p?'':' open'));if(p){s.append(node('span','ar-seat-icon',p.host?'♛':'♠'),p.me?node('b','',p.name+' (you)'):nameLink(p.name,p.tag));if(p.admin)s.append(adminBadge(false));if(p.host)s.append(node('small','','Host'))}else s.append(node('span','ar-seat-icon','+'),node('b','','Open seat'));seats.append(s)}
  show('arRoomHostSettings',rv.host);$('arRoomGameSel').value=rv.game;$('arRoomSeatsSel').value=String(rv.seats);
  for(const o of $('arRoomSeatsSel').options)o.disabled=Number(o.value)<rv.players.length;
  show('arRoomStart',rv.host);$('arRoomStart').dataset.unavailable=rv.players.length>=2?'0':'1';$('arRoomStart').disabled=busy||rv.players.length<2;txt('arRoomStart',rv.players.length>=2?'Start game · '+rv.players.length+' players':'Waiting for players…');

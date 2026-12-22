@@ -145,6 +145,21 @@ test('Arena: both players see the admin badge; only the admin sees every hand; c
     await d.page.goto(siteUrl + 'arena.html');
     await d.page.waitForSelector('#arHub:not([hidden])', { timeout: 20000 });
   }
+  // 7.6.3: "See every hand" is a switch, off by default, only for the administrator.
+  assert.equal(await player.page.isVisible('#arAdminSees'), false);
+  await boss.page.waitForSelector('#arAdminSees:not([hidden])', { timeout: 10000 });
+  assert.equal(await boss.page.isChecked('#arAdminSeesBox'), false);
+  // Switch off: the open table shows the plain Admin badge, with nothing about cards.
+  await boss.page.click('#arFind');
+  await boss.page.waitForFunction(() => /Searching/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 });
+  await player.page.click('[data-tab=live]');
+  await player.page.waitForSelector('#arOpenList .cu-admin-badge', { timeout: 15000 });
+  assert.doesNotMatch(await player.page.textContent('#arOpenList'), /sees all hands/);
+  await boss.page.click('#arCancel');
+  await boss.page.waitForSelector('#arAdminSees:not([hidden])', { timeout: 10000 });
+  await boss.page.check('#arAdminSeesBox');
+  await boss.page.waitForFunction(() => /See every hand is on/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 });
+  await player.page.click('[data-tab=play]');
   // The admin's search shows as an open table with the badge.
   await boss.page.click('#arFind');
   await boss.page.waitForFunction(() => /Searching/.test(document.getElementById('arStatus').textContent), null, { timeout: 10000 });
@@ -277,6 +292,7 @@ test('Party against bots: the administrator can see the bots’ cards; a regular
   await admin.page.click('#sandboxReveal');
   await admin.page.waitForFunction(() => document.querySelectorAll('#sandboxHands > *').length >= 1, null, { timeout: 10000 });
   assert.match(await admin.page.textContent('#sandboxReveal'), /Hide bots’ cards/);
+  assert.equal(await admin.page.isVisible('#sandboxBanner'), false, 'seeing the bots’ cards keeps the game counting as usual');
   if (shots) await admin.page.screenshot({ path: path.join(shots, 'party-bots-admin.png') });
   const regular = await device(true);
   await regular.page.goto(siteUrl + 'party.html?game=eights&solo=1');
@@ -364,4 +380,42 @@ test('Without internet the Admin panel still works on the administrator’s devi
   await other.page.waitForTimeout(3000);
   assert.equal(await other.page.isVisible('#controls'), false, 'a guest with a forged flag gets no panel');
   for (const d of [admin, other]) await d.ctx.close();
+});
+
+test('UNO and the Card games page: the administrator can see the bots’ cards; other players can’t', async () => {
+  const admin = await device(true);
+  if (api.mailer.sent.some((m) => m.to === ADMIN_EMAIL)) {
+    await adminQuery(database.adminUrl, "delete from cu_auth.rate_limits where key like 'signin:%'");
+    await admin.page.goto(siteUrl + 'account.html');
+    await admin.page.waitForSelector('#login:not([hidden])');
+    await admin.page.fill('#email', ADMIN_EMAIL);
+    await admin.page.fill('#password', 'e2e boss password');
+    await admin.page.click('#loginForm button[type=submit]');
+    await admin.page.waitForSelector('#signed:not([hidden])');
+  } else await register(admin.page, ADMIN_EMAIL, 'e2e boss password');
+  const regular = await device(true);
+  const play = async (page, url) => {
+    await page.goto(siteUrl + url);
+    await page.waitForFunction(() => window.CUCloud?.authReady === true, null, { timeout: 20000 });
+    await page.evaluate(() => { if (!/game=/.test(location.search)) document.querySelector('[data-mode]')?.click(); document.getElementById('start').click(); });
+    for (let i = 0; i < 30 && !(await page.isVisible('#game')); i++) {
+      const skip = await page.$('dialog[open] button:not([hidden])');
+      if (skip) await skip.click().catch(() => {});
+      await new Promise((r) => setTimeout(r, 400));
+    }
+    await page.waitForSelector('#game:not([hidden])', { timeout: 10000 });
+  };
+  for (const url of ['uno.html', 'library.html?game=durak']) {
+    await play(admin.page, url);
+    await admin.page.waitForSelector('.cu-peek:not([hidden])', { timeout: 15000 });
+    await admin.page.click('.cu-peek-btn');
+    await admin.page.waitForFunction(() => document.querySelectorAll('.cu-peek-row .cu-peek-card').length >= 2, null, { timeout: 10000 });
+    assert.equal(await admin.page.evaluate(() => CUAdminPeek.on), true, url);
+    if (shots) await admin.page.screenshot({ path: path.join(shots, 'peek-' + url.replace(/\W.*/, '') + '-admin.png') });
+    await play(regular.page, url);
+    await new Promise((r) => setTimeout(r, 1500));
+    assert.equal(await regular.page.isVisible('.cu-peek'), false, url + ': no tool for a regular player');
+  }
+  assert.deepEqual([...admin.errors, ...regular.errors], []);
+  for (const d of [admin, regular]) await d.ctx.close();
 });

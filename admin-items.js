@@ -86,7 +86,7 @@
   // The stylesheet is added here so every page that loads this file gets it.
   if (document.head && !document.querySelector('link[data-cu-admin]')) {
     const l = document.createElement('link');
-    l.rel = 'stylesheet'; l.href = './admin-items.css?v=762'; l.dataset.cuAdmin = '1';
+    l.rel = 'stylesheet'; l.href = './admin-items.css?v=763'; l.dataset.cuAdmin = '1';
     document.head.append(l);
   }
 
@@ -174,6 +174,6 @@
     setUnlimited: (on) => { try { localStorage.setItem(UNLIMITED, on ? 'on' : 'off'); } catch (_) {} if (on) topUp(true); },
     LOW, TARGET: E.ADMIN_COINS || 10000000,
     // HTML for the admin badge other players see next to an administrator (Arena seats, lists, chat).
-    badge: (opts = {}) => `<span class="cu-admin-badge${opts.small ? ' small' : ''}" title="${T('Administrator: can see every hand in casual and ranked Arena matches', 'Администратор: видит все карты в обычных и рейтинговых матчах Арены')}"><i aria-hidden="true">🛡️</i>${T('Admin', 'Админ')}${opts.sees ? ' · ' + T('sees all hands', 'видит все карты') : ''}</span>`,
+    badge: (opts = {}) => `<span class="cu-admin-badge${opts.small ? ' small' : ''}" title="${opts.sees ? T('Administrator: can see every hand in casual and ranked Arena matches', 'Администратор: видит все карты в обычных и рейтинговых матчах Арены') : T('Administrator', 'Администратор')}"><i aria-hidden="true">🛡️</i>${T('Admin', 'Админ')}${opts.sees ? ' · ' + T('sees all hands', 'видит все карты') : ''}</span>`,
   };
 })();

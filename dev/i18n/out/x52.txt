@@ -1,0 +1,373 @@
+#Game against bots: seeing the bots’ cards keeps the game counting as usual. Taking a card from the deck means this game gives no rewards or stats.
+ru	Игра против ботов: если смотреть карты ботов, игра засчитывается как обычно. Если взять карту из колоды, эта игра не даёт наград и статистики.
+uk	Гра проти ботів: якщо дивитися карти ботів, гра зараховується як зазвичай. Якщо взяти карту з колоди, ця гра не дає нагород і статистики.
+es	Partida contra bots: ver las cartas de los bots no cambia nada y la partida cuenta como siempre. Si tomas una carta del mazo, esta partida no da recompensas ni estadísticas.
+pt	Jogo contra bots: ver as cartas dos bots não muda nada e o jogo conta como sempre. Se pegar uma carta do baralho, este jogo não dá recompensas nem estatísticas.
+fr	Partie contre des bots : voir les cartes des bots ne change rien, la partie compte comme d’habitude. Si vous prenez une carte de la pioche, cette partie ne donne ni récompenses ni statistiques.
+de	Spiel gegen Bots: Wenn du die Karten der Bots ansiehst, zählt das Spiel wie gewohnt. Wenn du eine Karte aus dem Stapel nimmst, gibt dieses Spiel keine Belohnungen oder Statistiken.
+it	Partita contro i bot: vedere le carte dei bot non cambia nulla e la partita conta come sempre. Se prendi una carta dal mazzo, questa partita non dà ricompense né statistiche.
+pl	Gra z botami: podglądanie kart botów nic nie zmienia i gra liczy się jak zwykle. Jeśli weźmiesz kartę z talii, ta gra nie da nagród ani statystyk.
+cs	Hra proti botům: když se díváš na karty botů, hra se počítá jako obvykle. Když si vezmeš kartu z balíčku, tato hra nedá odměny ani statistiky.
+
+#UNO, the Card games page and Party games with bots: see the bots’ cards, and the game still counts as usual. In Party you can also take any card from the deck; that game then gives no rewards or stats.
+ru	UNO, страница «Карточные игры» и игры с ботами в Party: видно карты ботов, а игра засчитывается как обычно. В Party можно также взять любую карту из колоды; тогда эта игра не даёт наград и статистики.
+uk	UNO, сторінка «Карткові ігри» та ігри з ботами в Party: видно карти ботів, а гра зараховується як зазвичай. У Party можна також взяти будь-яку карту з колоди; тоді ця гра не дає нагород і статистики.
+es	UNO, la página de Juegos de cartas y las partidas con bots en Party: ves las cartas de los bots y la partida cuenta como siempre. En Party también puedes tomar cualquier carta del mazo; entonces esa partida no da recompensas ni estadísticas.
+pt	UNO, a página de Jogos de cartas e os jogos com bots no Party: vê as cartas dos bots e o jogo conta como sempre. No Party também pode pegar qualquer carta do baralho; então esse jogo não dá recompensas nem estatísticas.
+fr	UNO, la page Jeux de cartes et les parties avec des bots dans Party : vous voyez les cartes des bots et la partie compte comme d’habitude. Dans Party, vous pouvez aussi prendre n’importe quelle carte de la pioche ; cette partie ne donne alors ni récompenses ni statistiques.
+de	UNO, die Seite Kartenspiele und Party-Spiele mit Bots: Du siehst die Karten der Bots und das Spiel zählt wie gewohnt. In Party kannst du auch jede Karte aus dem Stapel nehmen; dann gibt dieses Spiel keine Belohnungen oder Statistiken.
+it	UNO, la pagina Giochi di carte e le partite con bot in Party: vedi le carte dei bot e la partita conta come sempre. In Party puoi anche prendere qualsiasi carta dal mazzo; allora quella partita non dà ricompense né statistiche.
+pl	UNO, strona Gry karciane i gry z botami w Party: widzisz karty botów, a gra liczy się jak zwykle. W Party możesz też wziąć dowolną kartę z talii; wtedy ta gra nie da nagród ani statystyk.
+cs	UNO, stránka Karetní hry a hry s boty v Party: vidíš karty botů a hra se počítá jako obvykle. V Party si také můžeš vzít libovolnou kartu z balíčku; pak tato hra nedá odměny ani statistiky.
+
+#Admin only. Turn on before a quick match, ranked duel or private table: you see every hand and the other players are told for the whole match. Off: they see only your Admin badge.
+ru	Только для админа. Включите перед быстрым матчем, рейтинговой дуэлью или частным столом: вы видите все карты, а другие игроки знают об этом весь матч. Выключено: они видят только ваш значок админа.
+uk	Лише для адміна. Увімкніть перед швидким матчем, рейтинговою дуеллю чи приватним столом: ви бачите всі карти, а інші гравці знають про це весь матч. Вимкнено: вони бачать лише ваш значок адміна.
+es	Solo para administradores. Actívalo antes de una partida rápida, un duelo clasificatorio o una mesa privada: ves todas las manos y los demás jugadores lo saben durante toda la partida. Desactivado: solo ven tu insignia de administrador.
+pt	Só para administradores. Ative antes de uma partida rápida, um duelo ranqueado ou uma mesa privada: vê todas as mãos e os outros jogadores sabem disso durante toda a partida. Desativado: veem apenas o seu emblema de administrador.
+fr	Réservé aux administrateurs. Activez-le avant une partie rapide, un duel classé ou une table privée : vous voyez toutes les mains et les autres joueurs en sont informés pendant toute la partie. Désactivé : ils ne voient que votre badge d’administrateur.
+de	Nur für Admins. Vor einem Schnellspiel, Ranglistenduell oder privaten Tisch einschalten: Du siehst alle Hände und die anderen Spieler wissen es das ganze Match lang. Aus: Sie sehen nur dein Admin-Abzeichen.
+it	Solo per amministratori. Attivalo prima di una partita rapida, un duello classificato o un tavolo privato: vedi tutte le mani e gli altri giocatori lo sanno per tutta la partita. Disattivato: vedono solo il tuo badge da amministratore.
+pl	Tylko dla admina. Włącz przed szybkim meczem, pojedynkiem rankingowym lub prywatnym stołem: widzisz wszystkie ręce, a pozostali gracze wiedzą o tym przez cały mecz. Wyłączone: widzą tylko twoją odznakę admina.
+cs	Jen pro admina. Zapni před rychlým zápasem, hodnoceným duelem nebo soukromým stolem: vidíš všechny karty a ostatní hráči to vědí po celý zápas. Vypnuto: vidí jen tvůj odznak admina.
+
+#See every hand is off for this match. Turn it on in Play before your next match.
+ru	«Видеть все карты» выключено в этом матче. Включите это во вкладке «Играть» перед следующим матчем.
+uk	«Бачити всі карти» вимкнено в цьому матчі. Увімкніть це у вкладці «Грати» перед наступним матчем.
+es	«Ver todas las manos» está desactivado en esta partida. Actívalo en Jugar antes de tu próxima partida.
+pt	«Ver todas as mãos» está desativado nesta partida. Ative em Jogar antes da sua próxima partida.
+fr	« Voir toutes les mains » est désactivé pour cette partie. Activez-le dans Jouer avant votre prochaine partie.
+de	„Alle Hände sehen“ ist in diesem Match aus. Schalte es vor deinem nächsten Match unter Spielen ein.
+it	«Vedi tutte le mani» è disattivato in questa partita. Attivalo in Gioca prima della prossima partita.
+pl	„Widzę wszystkie ręce” jest wyłączone w tym meczu. Włącz to w zakładce Graj przed następnym meczem.
+cs	„Vidět všechny karty“ je v tomto zápase vypnuto. Zapni to v Hrát před dalším zápasem.
+
+#See every hand is on for your next matches. The other players are told.
+ru	«Видеть все карты» включено для следующих матчей. Другие игроки будут об этом знать.
+uk	«Бачити всі карти» увімкнено для наступних матчів. Інші гравці знатимуть про це.
+es	«Ver todas las manos» está activado para tus próximas partidas. Los demás jugadores lo sabrán.
+pt	«Ver todas as mãos» está ativado para as suas próximas partidas. Os outros jogadores serão avisados.
+fr	« Voir toutes les mains » est activé pour vos prochaines parties. Les autres joueurs en sont informés.
+de	„Alle Hände sehen“ ist für deine nächsten Matches an. Die anderen Spieler erfahren es.
+it	«Vedi tutte le mani» è attivo per le prossime partite. Gli altri giocatori ne sono informati.
+pl	„Widzę wszystkie ręce” jest włączone na kolejne mecze. Pozostali gracze o tym wiedzą.
+cs	„Vidět všechny karty“ je zapnuto pro další zápasy. Ostatní hráči o tom budou vědět.
+
+#See every hand is off. Other players see only your Admin badge.
+ru	«Видеть все карты» выключено. Другие игроки видят только ваш значок админа.
+uk	«Бачити всі карти» вимкнено. Інші гравці бачать лише ваш значок адміна.
+es	«Ver todas las manos» está desactivado. Los demás jugadores solo ven tu insignia de administrador.
+pt	«Ver todas as mãos» está desativado. Os outros jogadores veem apenas o seu emblema de administrador.
+fr	« Voir toutes les mains » est désactivé. Les autres joueurs ne voient que votre badge d’administrateur.
+de	„Alle Hände sehen“ ist aus. Andere Spieler sehen nur dein Admin-Abzeichen.
+it	«Vedi tutte le mani» è disattivato. Gli altri giocatori vedono solo il tuo badge da amministratore.
+pl	„Widzę wszystkie ręce” jest wyłączone. Pozostali gracze widzą tylko twoją odznakę admina.
+cs	„Vidět všechny karty“ je vypnuto. Ostatní hráči vidí jen tvůj odznak admina.
+
+#See every hand (a switch)
+ru	Видеть все карты (переключатель)
+uk	Бачити всі карти (перемикач)
+es	Ver todas las manos (un interruptor)
+pt	Ver todas as mãos (um interruptor)
+fr	Voir toutes les mains (un interrupteur)
+de	Alle Hände sehen (ein Schalter)
+it	Vedi tutte le mani (un interruttore)
+pl	Widzę wszystkie ręce (przełącznik)
+cs	Vidět všechny karty (přepínač)
+
+#Off unless you turn it on. In Arena › Play, turn on “See every hand” before a quick match, ranked duel or private table. You then see your opponents’ cards for that whole match, they are told at the table, and the match counts normally. An opponent who leaves before their first move loses no rank. With it off, other players see only your Admin badge.
+ru	Выключено, пока вы его не включите. В Арене › Играть включите «Видеть все карты» перед быстрым матчем, рейтинговой дуэлью или частным столом. Тогда вы видите карты соперников весь матч, им сообщают об этом за столом, а матч засчитывается как обычно. Соперник, который уходит до своего первого хода, не теряет ранг. Когда выключено, другие игроки видят только ваш значок админа.
+uk	Вимкнено, доки ви його не ввімкнете. В Арені › Грати увімкніть «Бачити всі карти» перед швидким матчем, рейтинговою дуеллю чи приватним столом. Тоді ви бачите карти суперників увесь матч, їм повідомляють про це за столом, а матч зараховується як зазвичай. Суперник, який іде до свого першого ходу, не втрачає ранг. Коли вимкнено, інші гравці бачать лише ваш значок адміна.
+es	Desactivado hasta que lo actives. En Arena › Jugar, activa «Ver todas las manos» antes de una partida rápida, un duelo clasificatorio o una mesa privada. Verás las cartas de tus rivales durante toda la partida, se les avisa en la mesa y la partida cuenta con normalidad. Un rival que se va antes de su primer movimiento no pierde rango. Desactivado, los demás jugadores solo ven tu insignia de administrador.
+pt	Desativado até que o ative. Em Arena › Jogar, ative «Ver todas as mãos» antes de uma partida rápida, um duelo ranqueado ou uma mesa privada. Verá as cartas dos adversários durante toda a partida, eles são avisados na mesa e a partida conta normalmente. Um adversário que sai antes da sua primeira jogada não perde ranking. Desativado, os outros jogadores veem apenas o seu emblema de administrador.
+fr	Désactivé tant que vous ne l’activez pas. Dans Arène › Jouer, activez « Voir toutes les mains » avant une partie rapide, un duel classé ou une table privée. Vous voyez alors les cartes de vos adversaires pendant toute la partie, ils en sont informés à la table et la partie compte normalement. Un adversaire qui part avant son premier coup ne perd pas de rang. Désactivé, les autres joueurs ne voient que votre badge d’administrateur.
+de	Aus, bis du es einschaltest. Schalte in Arena › Spielen „Alle Hände sehen“ vor einem Schnellspiel, Ranglistenduell oder privaten Tisch ein. Dann siehst du das ganze Match lang die Karten deiner Gegner, sie erfahren es am Tisch und das Match zählt normal. Ein Gegner, der vor seinem ersten Zug geht, verliert keinen Rang. Ist es aus, sehen andere Spieler nur dein Admin-Abzeichen.
+it	Disattivato finché non lo attivi. In Arena › Gioca, attiva «Vedi tutte le mani» prima di una partita rapida, un duello classificato o un tavolo privato. Vedrai le carte degli avversari per tutta la partita, loro ne sono informati al tavolo e la partita conta normalmente. Un avversario che esce prima della sua prima mossa non perde grado. Se è disattivato, gli altri giocatori vedono solo il tuo badge da amministratore.
+pl	Wyłączone, dopóki tego nie włączysz. W Arenie › Graj włącz „Widzę wszystkie ręce” przed szybkim meczem, pojedynkiem rankingowym lub prywatnym stołem. Wtedy widzisz karty przeciwników przez cały mecz, oni dowiadują się o tym przy stole, a mecz liczy się normalnie. Przeciwnik, który wyjdzie przed swoim pierwszym ruchem, nie traci rangi. Gdy jest wyłączone, pozostali gracze widzą tylko twoją odznakę admina.
+cs	Vypnuto, dokud to nezapneš. V Aréně › Hrát zapni „Vidět všechny karty“ před rychlým zápasem, hodnoceným duelem nebo soukromým stolem. Pak vidíš karty soupeřů po celý zápas, u stolu se to dozvědí a zápas se počítá normálně. Soupeř, který odejde před svým prvním tahem, nepřijde o hodnocení. Když je to vypnuté, ostatní hráči vidí jen tvůj odznak admina.
+
+#With the switch on, tap “Watch · all hands” in Arena › Live. The players there get a note in the table chat that an administrator is watching.
+ru	Когда переключатель включён, нажмите «Смотреть · все карты» в Арене › Сейчас. Игроки за столом получат в чате стола сообщение, что смотрит администратор.
+uk	Коли перемикач увімкнено, натисніть «Дивитися · всі карти» в Арені › Зараз. Гравці за столом отримають у чаті столу повідомлення, що дивиться адміністратор.
+es	Con el interruptor activado, toca «Ver · todas las manos» en Arena › En vivo. Los jugadores de esa mesa reciben un aviso en su chat de que un administrador está mirando.
+pt	Com o interruptor ativado, toque em «Assistir · todas as mãos» em Arena › Ao vivo. Os jogadores dessa mesa recebem um aviso no chat da mesa de que um administrador está assistindo.
+fr	Avec l’interrupteur activé, touchez « Regarder · toutes les mains » dans Arène › En direct. Les joueurs de cette table reçoivent un message dans le chat de la table indiquant qu’un administrateur regarde.
+de	Mit eingeschaltetem Schalter tippe in Arena › Live auf „Zuschauen · alle Hände“. Die Spieler am Tisch bekommen im Tischchat einen Hinweis, dass ein Administrator zuschaut.
+it	Con l’interruttore attivo, tocca «Guarda · tutte le mani» in Arena › Dal vivo. I giocatori di quel tavolo ricevono un avviso nella chat del tavolo che un amministratore sta guardando.
+pl	Gdy przełącznik jest włączony, stuknij „Oglądaj · wszystkie ręce” w Arenie › Na żywo. Gracze przy tym stole dostaną w czacie stołu informację, że patrzy administrator.
+cs	Se zapnutým přepínačem klepni v Aréně › Živě na „Sledovat · všechny karty“. Hráči u stolu dostanou v chatu stolu zprávu, že se dívá administrátor.
+
+#Switch on
+ru	Переключатель включён
+uk	Перемикач увімкнено
+es	Interruptor activado
+pt	Interruptor ativado
+fr	Interrupteur activé
+de	Schalter an
+it	Interruttore attivo
+pl	Przełącznik włączony
+cs	Přepínač zapnut
+
+#Administrator
+ru	Администратор
+uk	Адміністратор
+es	Administrador
+pt	Administrador
+fr	Administrateur
+de	Administrator
+it	Amministratore
+pl	Administrator
+cs	Administrátor
+
+#Invalid setting.
+ru	Неверная настройка.
+uk	Неправильне налаштування.
+es	Ajuste no válido.
+pt	Definição inválida.
+fr	Réglage non valide.
+de	Ungültige Einstellung.
+it	Impostazione non valida.
+pl	Nieprawidłowe ustawienie.
+cs	Neplatné nastavení.
+
+#Gotcha!
+ru	Попался!
+uk	Попався!
+es	¡Te pillé!
+pt	Te peguei!
+fr	Je t’ai eu !
+de	Erwischt!
+it	Ci sei cascato!
+pl	Mam cię!
+cs	Mám tě!
+
+#Gotcha! I peeked at your cards this game. It doesn’t count for anyone.
+ru	Попался! Я подглядывал в твои карты в этой игре. Она не засчитывается никому.
+uk	Попався! Я підглядав у твої карти в цій грі. Вона не зараховується нікому.
+es	¡Te pillé! Miré tus cartas en esta partida. No cuenta para nadie.
+pt	Te peguei! Espiei as suas cartas neste jogo. Não conta para ninguém.
+fr	Je t’ai eu ! J’ai regardé tes cartes pendant cette partie. Elle ne compte pour personne.
+de	Erwischt! Ich habe in diesem Spiel in deine Karten geschaut. Es zählt für niemanden.
+it	Ci sei cascato! Ho sbirciato le tue carte in questa partita. Non conta per nessuno.
+pl	Mam cię! Podglądałem twoje karty w tej grze. Nie liczy się dla nikogo.
+cs	Mám tě! V této hře jsem nakukoval do tvých karet. Nepočítá se nikomu.
+
+#Everyone now sees: Gotcha! You peeked at their cards this game.
+ru	Теперь все видят: Попался! Вы подглядывали в их карты в этой игре.
+uk	Тепер усі бачать: Попався! Ви підглядали в їхні карти в цій грі.
+es	Ahora todos ven: ¡Te pillé! Miraste sus cartas en esta partida.
+pt	Agora todos veem: Te peguei! Espiou as cartas deles neste jogo.
+fr	Tout le monde voit maintenant : Je t’ai eu ! Vous avez regardé leurs cartes pendant cette partie.
+de	Jetzt sehen alle: Erwischt! Du hast in diesem Spiel in ihre Karten geschaut.
+it	Ora tutti vedono: Ci sei cascato! Hai sbirciato le loro carte in questa partita.
+pl	Teraz wszyscy widzą: Mam cię! Podglądałeś ich karty w tej grze.
+cs	Teď všichni vidí: Mám tě! V této hře jsi nakukoval do jejich karet.
+
+#Only you see this for now. When the game ends, everyone sees that you peeked.
+ru	Пока это видите только вы. Когда игра закончится, все увидят, что вы подглядывали.
+uk	Поки це бачите лише ви. Коли гра закінчиться, усі побачать, що ви підглядали.
+es	Por ahora solo lo ves tú. Cuando termine la partida, todos verán que miraste.
+pt	Por agora só você vê isto. Quando o jogo acabar, todos verão que espiou.
+fr	Pour l’instant, vous seul le voyez. À la fin de la partie, tout le monde verra que vous avez regardé.
+de	Im Moment siehst nur du das. Wenn das Spiel endet, sehen alle, dass du geschaut hast.
+it	Per ora lo vedi solo tu. Quando la partita finisce, tutti vedranno che hai sbirciato.
+pl	Na razie widzisz to tylko ty. Gdy gra się skończy, wszyscy zobaczą, że podglądałeś.
+cs	Zatím to vidíš jen ty. Až hra skončí, všichni uvidí, že jsi nakukoval.
+
+#See other hands: nobody is told until the game ends, then everyone sees that you peeked. Taking a card from the deck tells everyone right away. Either one means this round counts for nobody.
+ru	Смотреть чужие карты: никто не узнает до конца игры, а потом все увидят, что вы подглядывали. Если взять карту из колоды, все узнают сразу. В обоих случаях этот раунд никому не засчитывается.
+uk	Дивитися чужі карти: ніхто не дізнається до кінця гри, а потім усі побачать, що ви підглядали. Якщо взяти карту з колоди, усі дізнаються одразу. В обох випадках цей раунд нікому не зараховується.
+es	Ver otras manos: nadie lo sabe hasta que termina la partida; entonces todos ven que miraste. Tomar una carta del mazo se avisa a todos al momento. En ambos casos, esta ronda no cuenta para nadie.
+pt	Ver outras mãos: ninguém sabe até o jogo acabar; depois todos veem que espiou. Pegar uma carta do baralho avisa todos na hora. Em ambos os casos, esta rodada não conta para ninguém.
+fr	Voir les autres mains : personne n’est prévenu avant la fin de la partie, puis tout le monde voit que vous avez regardé. Prendre une carte de la pioche prévient tout le monde aussitôt. Dans les deux cas, cette manche ne compte pour personne.
+de	Andere Hände sehen: Niemand erfährt es vor Spielende, dann sehen alle, dass du geschaut hast. Eine Karte aus dem Stapel zu nehmen, erfahren alle sofort. In beiden Fällen zählt diese Runde für niemanden.
+it	Vedi le altre mani: nessuno lo sa fino alla fine della partita, poi tutti vedono che hai sbirciato. Prendere una carta dal mazzo lo dice subito a tutti. In entrambi i casi questo round non conta per nessuno.
+pl	Zobacz inne ręce: nikt się nie dowie do końca gry, potem wszyscy zobaczą, że podglądałeś. Wzięcie karty z talii od razu widzą wszyscy. W obu przypadkach ta runda nie liczy się dla nikogo.
+cs	Vidět ostatní karty: nikdo se to nedozví do konce hry, pak všichni uvidí, že jsi nakukoval. Vzetí karty z balíčku uvidí všichni hned. V obou případech se toto kolo nikomu nepočítá.
+
+#Pranks
+ru	Розыгрыши
+uk	Розіграші
+es	Bromas
+pt	Pegadinhas
+fr	Farces
+de	Streiche
+it	Scherzi
+pl	Psikusy
+cs	Žertíky
+
+#Just for fun: nothing changes who wins, and everyone can still play their turn.
+ru	Просто для веселья: победитель не меняется, и все могут сделать свой ход.
+uk	Просто для розваги: переможець не змінюється, і всі можуть зробити свій хід.
+es	Solo por diversión: no cambia quién gana y todos pueden seguir jugando su turno.
+pt	Só por diversão: não muda quem ganha e todos podem continuar a jogar a sua vez.
+fr	Juste pour rire : rien ne change le gagnant, et chacun peut toujours jouer son tour.
+de	Nur zum Spaß: Am Sieger ändert sich nichts, und alle können weiter ihren Zug machen.
+it	Solo per divertimento: non cambia chi vince e tutti possono comunque giocare il proprio turno.
+pl	Tylko dla zabawy: nic nie zmienia zwycięzcy i każdy może dalej wykonać swój ruch.
+cs	Jen pro zábavu: na vítězi se nic nemění a každý může dál hrát svůj tah.
+
+#Who
+ru	Кому
+uk	Кому
+es	Para quién
+pt	Para quem
+fr	Pour qui
+de	Wem
+it	A chi
+pl	Komu
+cs	Komu
+
+#Everyone
+ru	Всем
+uk	Усім
+es	Todos
+pt	Todos
+fr	Tout le monde
+de	Allen
+it	Tutti
+pl	Wszyscy
+cs	Všem
+
+#Flip their cards
+ru	Перевернуть их карты
+uk	Перевернути їхні карти
+es	Voltear sus cartas
+pt	Virar as cartas deles
+fr	Retourner leurs cartes
+de	Karten umdrehen
+it	Capovolgi le loro carte
+pl	Odwróć ich karty
+cs	Otočit jejich karty
+
+#Make the cards dance
+ru	Заставить карты танцевать
+uk	Змусити карти танцювати
+es	Hacer bailar las cartas
+pt	Fazer as cartas dançar
+fr	Faire danser les cartes
+de	Karten tanzen lassen
+it	Fai ballare le carte
+pl	Niech karty tańczą
+cs	Roztančit karty
+
+#Silly card backs
+ru	Смешные рубашки карт
+uk	Смішні сорочки карт
+es	Dorsos de cartas divertidos
+pt	Versos de cartas engraçados
+fr	Dos de cartes rigolos
+de	Lustige Kartenrücken
+it	Dorsi delle carte buffi
+pl	Śmieszne rewersy kart
+cs	Legrační rubové strany
+
+#Throw tomatoes
+ru	Бросить помидоры
+uk	Кинути помідори
+es	Lanzar tomates
+pt	Atirar tomates
+fr	Lancer des tomates
+de	Tomaten werfen
+it	Lancia pomodori
+pl	Rzuć pomidorami
+cs	Hodit rajčata
+
+#Horn
+ru	Гудок
+uk	Гудок
+es	Bocina
+pt	Buzina
+fr	Klaxon
+de	Hupe
+it	Clacson
+pl	Klakson
+cs	Houkačka
+
+#Fake “You lost”
+ru	Фальшивое «Вы проиграли»
+uk	Фальшиве «Ви програли»
+es	Falso «Perdiste»
+pt	Falso «Perdeu»
+fr	Faux « Perdu »
+de	Falsches „Verloren“
+it	Finto «Hai perso»
+pl	Fałszywe „Przegrałeś”
+cs	Falešné „Prohrál jsi“
+
+#You lost!
+ru	Вы проиграли!
+uk	Ви програли!
+es	¡Perdiste!
+pt	Perdeu!
+fr	Perdu !
+de	Verloren!
+it	Hai perso!
+pl	Przegrałeś!
+cs	Prohrál jsi!
+
+#Game over.
+ru	Игра окончена.
+uk	Гру закінчено.
+es	Fin de la partida.
+pt	Fim de jogo.
+fr	Partie terminée.
+de	Spiel vorbei.
+it	Partita finita.
+pl	Koniec gry.
+cs	Konec hry.
+
+#Just kidding!
+ru	Шутка!
+uk	Жартую!
+es	¡Es broma!
+pt	Brincadeira!
+fr	Je plaisante !
+de	Nur Spaß!
+it	Scherzavo!
+pl	Żartowałem!
+cs	Dělám si legraci!
+
+#The game goes on.
+ru	Игра продолжается.
+uk	Гра триває.
+es	La partida sigue.
+pt	O jogo continua.
+fr	La partie continue.
+de	Das Spiel geht weiter.
+it	La partita continua.
+pl	Gra trwa dalej.
+cs	Hra pokračuje.
+
+#Wait a moment before the next prank.
+ru	Подождите немного перед следующим розыгрышем.
+uk	Зачекайте трохи перед наступним розіграшем.
+es	Espera un momento antes de la próxima broma.
+pt	Espere um momento antes da próxima pegadinha.
+fr	Attendez un instant avant la prochaine farce.
+de	Warte kurz vor dem nächsten Streich.
+it	Aspetta un attimo prima del prossimo scherzo.
+pl	Poczekaj chwilę przed następnym psikusem.
+cs	Chvíli počkej před dalším žertíkem.
+
+#Prank sent.
+ru	Розыгрыш отправлен.
+uk	Розіграш надіслано.
+es	Broma enviada.
+pt	Pegadinha enviada.
+fr	Farce envoyée.
+de	Streich gesendet.
+it	Scherzo inviato.
+pl	Psikus wysłany.
+cs	Žertík odeslán.
+
+#Nobody to prank right now.
+ru	Сейчас некого разыграть.
+uk	Зараз нема кого розіграти.
+es	No hay a quién gastar una broma ahora.
+pt	Não há ninguém para pregar uma peça agora.
+fr	Personne à piéger pour l’instant.
+de	Gerade ist niemand für einen Streich da.
+it	Nessuno da scherzare adesso.
+pl	Nie ma teraz kogo nabrać.
+cs	Teď není koho nachytat.
