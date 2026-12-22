@@ -206,10 +206,28 @@ function mergeEconomy(bRaw,lRaw,rRaw){
        else rc.won[id]=[x[0],Number(x[1])||1]}}}
     // 7.0 Season pass: merged season by season in mergePass (below).
     const mp=mergePass(b.pass,l.pass,m.pass);if(mp)m.pass=mp;
+    // 7.9 Winter Festival (holiday.js): opened doors and claimed track steps are united, snowflakes add up.
+    const mh=mergeHoliday(b.holiday,l.holiday,m.holiday);if(mh)m.holiday=mh;
     // 7.9 Daily challenges, the card album and weekly modes (challenges-core.js): finished challenges, paid goals and sets
     // are united, a reward paid on both devices since the base is paid once, cards keep the higher count.
     if(window.CUChallenges&&typeof window.CUChallenges.merge==='function')window.CUChallenges.merge(b,l,r,m);
  return JSON.stringify(m);
+}
+// 7.9 Winter Festival (shape in holiday.js): {v:1, got:[door days], snow, track:[steps], day:{id, n}}. A door or a
+// track step opened on either device stays opened (its coins and item were already merged with the wallet and
+// owned); snowflakes earned on this device since the base are added to the cloud value, and so is today's count.
+function mergeHoliday(bh,lh,rh){
+ const ok=h=>!!h&&typeof h==='object'&&!Array.isArray(h)&&h.v===1;
+ if(!ok(lh))return null;
+ if(!ok(rh))return lh;
+ const B=ok(bh)?bh:{},out={...rh,v:1};
+ out.got=[...new Set([...mergeArr(rh.got),...mergeArr(lh.got)])].filter(d=>typeof d==='string').sort();
+ out.track=[...new Set([...mergeArr(rh.track),...mergeArr(lh.track)])].filter(n=>Number.isSafeInteger(n)).sort((a,b)=>a-b);
+ out.snow=mergeAdd(rh.snow,lh.snow,B.snow);
+ const day=h=>h&&h.day&&typeof h.day==='object'&&typeof h.day.id==='string'?h.day:null,ld=day(lh),rd=day(rh),bd=day(B);
+ if(ld&&(!rd||ld.id>rd.id))out.day={id:ld.id,n:mergeNum(ld.n)};
+ else if(ld&&rd&&ld.id===rd.id)out.day={id:rd.id,n:mergeAdd(rd.n,ld.n,bd&&bd.id===ld.id?bd.n:0)};
+ return out;
 }
 // 7.0 Season pass (shape in pass-core.js): {v:1, season, xp, done:[challenge ids], prog:{id: n | [dates|games]},
 // claimed:[levels], day:{id, m, g}, log:[…], past:{<season>: {xp, done, claimed}}}. Every season, current or
@@ -427,7 +445,7 @@ async function connectUser(u){
 // the device at once instead, see claimOffline; entries an older version queued are still claimed here). The claim then runs
 // exactly like one made online, on top of the cloud copy and with the server's clock, so going offline can't pay
 // a reward twice or early. Poker chips are never queued: they belong to a table that is open now.
-const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle','career']);
+const REWARD_QUEUE='cu-reward-queue-v1',QUEUE_TYPES=new Set(['login','quest','badge','collection','pass','puzzle','career','holiday']);
 const QUEUED_MSG='No internet. This reward is claimed for you as soon as you’re back online.';
 function rewardQueue(){const a=readJSON(REWARD_QUEUE,[]);return Array.isArray(a)?a.filter(x=>x&&typeof x.uid==='string'&&x.op&&QUEUE_TYPES.has(x.op.type)):[]}
 function queueReward(op,uid){
@@ -904,7 +922,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=790');
+  const B=await import('./cu-backend.js?v=791');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;
