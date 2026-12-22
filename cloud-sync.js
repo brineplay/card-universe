@@ -197,6 +197,9 @@ function mergeEconomy(bRaw,lRaw,rRaw){
      rz.best=Math.max(mergeNum(rz.best),mergeNum(lz.best))}
     // 7.0 Season pass: merged season by season in mergePass (below).
     const mp=mergePass(b.pass,l.pass,m.pass);if(mp)m.pass=mp;
+    // 7.9 Daily challenges, the card album and weekly modes (challenges-core.js): finished challenges, paid goals and sets
+    // are united, a reward paid on both devices since the base is paid once, cards keep the higher count.
+    if(window.CUChallenges&&typeof window.CUChallenges.merge==='function')window.CUChallenges.merge(b,l,r,m);
  return JSON.stringify(m);
 }
 // 7.0 Season pass (shape in pass-core.js): {v:1, season, xp, done:[challenge ids], prog:{id: n | [dates|games]},
@@ -892,7 +895,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=782');
+  const B=await import('./cu-backend.js?v=790');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;
