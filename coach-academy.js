@@ -110,7 +110,7 @@
     cta.append(btn("🎯 Practice plan from Max", () => openPlan(), "primary"), btn("📚 Pick a lesson", scrollToLessons));
     intro.append(stats, cta);
     hero.append(portrait(104), intro);
-    home.append(hero);
+    home.append(hero, magicBanner());
     // weak spots + recent reviews
     const grid = el("div", "ca-grid");
     const wk = el("article", "ca-card ca-weak");
@@ -227,6 +227,15 @@
     d.append(ol, para("p", "ca-muted", "Every analysed match gives experience. Accuracy is the average of your last 10 analysed matches."));
     return d;
   }
+  // 7.7: Max also teaches card magic (magic.html).
+  function magicBanner() {
+    const a = el("a", "ca-magic");
+    a.href = "./magic.html";
+    const copy = el("span", "ca-magic-copy");
+    copy.append(el("strong", "", "🎩 Card magic with Max"), el("small", "", "100 real card tricks. Learn them, set up the deck yourself and fool Max."));
+    a.append(copy, el("span", "ca-magic-go", "Open →"));
+    return a;
+  }
   function renderEmpty(drillsDone) {
     const hero = el("div", "ca-hero ca-hero-empty");
     const copy = el("div", "ca-hero-copy");
@@ -244,7 +253,7 @@
     copy.append(steps, cta);
     if (drillsDone) copy.append(el("p", "ca-muted", "Drills done: " + drillsDone));
     hero.append(portrait(120), copy);
-    home.append(hero);
+    home.append(hero, magicBanner());
   }
 
   // ---------------- practice plan ----------------
