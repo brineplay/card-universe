@@ -1,3 +1,18 @@
+CARD UNIVERSE 7.8.1 — SAVED AVATARS AND NEW HAIRSTYLES
+
+INSTALL: release on top of 7.8.0. No database migration, no new server settings and no paid services; every existing account, coin, avatar part, accessory, frame, purchase and save is kept. Asset versions are bumped (?v=781) and the language packs carry the new text (language pack version 781).
+
+NEW:
+- Saved avatars: keep up to 3 different avatars and switch between them in the avatar creator. Each one can have its own name (up to 18 letters). Tap "+" to start a new one from the look you have now; the avatar you pick is the one everyone sees.
+- 8 new hairstyles: textured fringe, French crop, quiff, man bun, pixie cut, long waves, locs and side-swept fringe.
+- 3 new hair colours: ash brown, strawberry blonde and ice blue.
+- 2 new beards: circle beard and chin strap.
+- New parts are bought with coins in the avatar creator like the others.
+- Saved avatars travel with your account to your other devices. If an older version of the app opens your save, your new hairstyle comes back the next time you use this version.
+- All new text is in the app's 10 languages.
+
+CHECKED: dev/avatar-slots-check.cjs (6 tests: new parts draw, slots create/name/switch, only owned parts can be used, older-app restore, hostile save data cleaned, cloud merge), pass-check, compat-check, rarity-check, boxes-check and offline-update-check pass. Every page loads without errors, and creating, naming, switching and applying saved avatars was tried on a phone (390 px) with no page errors.
+
 CARD UNIVERSE 7.8.0 — CARD MAGIC IN SLOW MOTION
 
 INSTALL: release on top of 7.7.1. No database migration, no new server settings and no paid services; every existing account, coin, bought trick and save is kept. Asset versions are bumped (?v=780) and the language packs carry the new text (language pack version 780). New file: magic-anim.js (kept on the device for playing without internet). The version archive (v/) gains 7.7.1 (dev/build-archive.cjs).
