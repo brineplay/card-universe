@@ -456,6 +456,8 @@
       case 'crystal': return `<path d="M0-10.6L5.6-4.2L3.8 9.4H-3.8L-5.6-4.2Z" fill="${col}"/><path d="M0-10.6L1.6-4.2L0 9.4M-5.6-4.2L1.6-4.2L5.6-4.2M1.6-4.2L3.8 9.4" fill="none" stroke="${hi || lite(col, 0.55)}" stroke-width=".7" stroke-linejoin="round"/>`;
       case 'compass': return `<circle r="6.6" fill="none" stroke="${col}" stroke-width="1.1"/><path d="M0-10.6L2.2-2.2L10.6 0L2.2 2.2L0 10.6L-2.2 2.2L-10.6 0L-2.2-2.2Z" fill="${col}"/><path d="M0-10.6L2.2-2.2L0 0Z M10.6 0L2.2 2.2L0 0Z M0 10.6L-2.2 2.2L0 0Z M-10.6 0L-2.2-2.2L0 0Z" fill="${hi || lite(col, 0.5)}"/><circle r="1.3" fill="${hi || lite(col, 0.6)}"/>`;
       // 7.6: the administrators' collection (admin-items.js): a crowned shield.
+      // 7.9: the Christmas event (holiday.js): a small decorated fir tree with a star.
+      case 'tree': return `<path d="M0-10.6L4.2-4.4H2.2L6.4 1.4H3.8L8.4 7.4H-8.4L-3.8 1.4H-6.4L-2.2-4.4H-4.2Z" fill="${col}"/><rect x="-1.4" y="7.4" width="2.8" height="3.2" fill="${hi || deep(col, 0.45)}"/><circle cx="-2.6" cy="3.6" r="1" fill="${hi || '#fff3c4'}"/><circle cx="2.4" cy="-1.2" r=".9" fill="${hi || '#fff3c4'}"/><circle cx="3.2" cy="5.2" r=".9" fill="${hi || '#fff3c4'}"/>`;
       case 'shield': return `<path d="M0-8.6L7.8-5.6V0.6C7.8 5.4 4.2 8.8 0 10.8C-4.2 8.8-7.8 5.4-7.8 0.6V-5.6Z" fill="${col}"/><path d="M0-6.2L5.6-4V0.8C5.6 4.2 3 6.8 0 8.4Z" fill="${hi || lite(col, 0.45)}" opacity=".55"/><path d="M-4.6-9.2L-2.6-11.4L0-9.6L2.6-11.4L4.6-9.2L3.6-7.2H-3.6Z" fill="${hi || lite(col, 0.6)}"/>`;
       default: return `<circle r="8" fill="${col}"/>`;
     }
@@ -507,6 +509,9 @@
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${cardDefs(t)}<rect width="${W}" height="${H}" rx="14" fill="url(#pg)"/><g opacity=".07">${wm}</g><rect x="6.5" y="6.5" width="179" height="269" rx="10" fill="none" stroke="url(#gd)" stroke-width="3"/><rect x="11.5" y="11.5" width="169" height="259" rx="7" fill="none" stroke="${c.main}" stroke-opacity=".45"/>${motif(m, 168, 26, 0.75, c.acc, null, 15)}${motif(m, 24, 256, 0.75, c.acc, null, 195)}${center}${index(24, 40, 0)}${index(168, 242, 180)}</svg>`;
   }
   function cardBack(n, v, dark) {
+    // A collection can draw its own backs (holiday.js): draw.back(v, dark) returns a whole 192×282 SVG or ''.
+    const own = theme(n).draw;
+    if (own && own.back) { const svg = own.back(v, dark); if (svg) return svg; }
     const t = theme(n), c = t.c, m = t.motif, r = rng(seedOf(n) * 131 + (v === 'deck' ? 9 : +v) * 17);
     const lvl = v === 'deck' ? 3 : +v; // 1 rare, 2 epic, 3 legendary
     const bgA = lvl === 1 ? mix(c.bg2, c.main, 0.25) : lvl === 2 ? c.bg2 : deep(c.bg2, 0.15), bgB = lvl === 1 ? c.bg2 : c.bg;
@@ -547,6 +552,8 @@
 
   /* --- tables (table:s<n>-<i>): seamless 256 px felt tiles --- */
   function tableTile(n, v) {
+    const own = theme(n).draw;
+    if (own && own.table) { const svg = own.table(v); if (svg) return svg; }
     const t = theme(n), c = t.c, m = t.motif;
     const base = v === 1 ? mix(deep(c.main, 0.55), c.bg2, 0.45) : mix(c.bg2, c.hot, 0.18);
     let deco = '';
@@ -557,7 +564,8 @@
   function table(id) {
     const m = /^(s\d{1,4}|x\d{1,3})-([12])$/.exec(String(id || ''));
     if (!m || !registered.has(keyOf(m[1]))) return null;
-    const n = keyOf(m[1]), v = +m[2], c = theme(n).c, base = v === 1 ? mix(deep(c.main, 0.55), c.bg2, 0.45) : mix(c.bg2, c.hot, 0.18);
+    const n = keyOf(m[1]), v = +m[2], c = theme(n).c, own = theme(n).draw && theme(n).draw.tableLook ? theme(n).draw.tableLook(v) : null, base = own ? own.base : v === 1 ? mix(deep(c.main, 0.55), c.bg2, 0.45) : mix(c.bg2, c.hot, 0.18);
+    if (own) return { key: (isColl(n) ? n : 's' + n) + '-' + v, base, edge: own.edge, shade: 0, url: 'url("' + cached('table|' + id, () => tableTile(n, v)) + '")' };
     return { key: (isColl(n) ? n : 's' + n) + '-' + v, base, edge: v === 1 ? lite(c.main, 0.25) : c.acc, shade: 0, url: 'url("' + cached('table|' + id, () => tableTile(n, v)) + '")' };
   }
 
@@ -674,6 +682,7 @@
     const n = coll ? 'x' + (1 + Math.floor((index - COLL_ACC) / 2)) : 1 + Math.floor((index - ACC_BASE) / 2), j = (index - (coll ? COLL_ACC : ACC_BASE)) % 2;
     if (!registered.has(n)) return '';
     const t = theme(n), c = t.c, m = t.motif, g = 'cua' + index + '_' + ++accSerial;
+    if (t.draw && t.draw.acc) { const svg = t.draw.acc(j, g); if (svg) return svg; }
     const defs = `<defs>${metal(g, c.acc)}<radialGradient id="${g}j"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="${lite(c.main, 0.35)}"/><stop offset="1" stop-color="${deep(c.main, 0.3)}"/></radialGradient></defs>`;
     if (j === 0) {
       // Circlet: a thin band along the hairline with a jewel in the middle and two small motifs.
