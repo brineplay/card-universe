@@ -1,0 +1,750 @@
+#Career
+ru	Карьера
+uk	Кар'єра
+es	Carrera
+pt	Carreira
+fr	Carrière
+de	Karriere
+it	Carriera
+pl	Kariera
+cs	Kariéra
+#The Card Voyage
+ru	Карточное плавание
+uk	Карткове плавання
+es	La travesía de las cartas
+pt	A viagem das cartas
+fr	Le voyage des cartes
+de	Die Kartenreise
+it	Il viaggio delle carte
+pl	Karciany rejs
+cs	Karetní plavba
+#Card Voyage
+ru	Карточное плавание
+uk	Карткове плавання
+es	Travesía de las cartas
+pt	Viagem das cartas
+fr	Voyage des cartes
+de	Kartenreise
+it	Viaggio delle carte
+pl	Karciany rejs
+cs	Karetní plavba
+#Sail from port to port. Beat three matches to face each boss, and win the boss to reach the next port. The bots get tougher on the way.
+ru	Плывите от порта к порту. Выиграйте три партии, чтобы сразиться с боссом, и победите босса, чтобы открыть следующий порт. По пути боты становятся сильнее.
+uk	Пливіть від порту до порту. Виграйте три партії, щоб зустрітися з босом, і переможіть боса, щоб відкрити наступний порт. Дорогою боти стають сильнішими.
+es	Navega de puerto en puerto. Gana tres partidas para enfrentarte a cada jefe y vence al jefe para llegar al siguiente puerto. Los bots se vuelven más duros por el camino.
+pt	Navegue de porto em porto. Vença três partidas para enfrentar cada chefe e derrote o chefe para chegar ao próximo porto. Os bots ficam mais difíceis pelo caminho.
+fr	Naviguez de port en port. Gagnez trois parties pour affronter chaque boss, puis battez le boss pour atteindre le port suivant. Les bots deviennent plus coriaces en route.
+de	Segle von Hafen zu Hafen. Gewinne drei Partien, um gegen den Boss anzutreten, und besiege den Boss, um den nächsten Hafen zu erreichen. Unterwegs werden die Bots stärker.
+it	Naviga di porto in porto. Vinci tre partite per sfidare ogni boss e batti il boss per raggiungere il porto successivo. Lungo la rotta i bot diventano più forti.
+pl	Płyń od portu do portu. Wygraj trzy partie, by zmierzyć się z bossem, i pokonaj bossa, by dotrzeć do kolejnego portu. Po drodze boty są coraz trudniejsze.
+cs	Pluj z přístavu do přístavu. Vyhraj tři partie, abys mohl vyzvat bosse, a poraz bosse, aby ses dostal do dalšího přístavu. Cestou jsou boti čím dál těžší.
+#Career progress
+ru	Прогресс карьеры
+uk	Прогрес кар'єри
+es	Progreso de la carrera
+pt	Progresso da carreira
+fr	Progression de la carrière
+de	Karrierefortschritt
+it	Progressi della carriera
+pl	Postęp kariery
+cs	Postup kariéry
+#{0} of {1} stages
+ru	{0} из {1} этапов
+uk	{0} з {1} етапів
+es	{0} de {1} etapas
+pt	{0} de {1} etapas
+fr	{0} étapes sur {1}
+de	{0} von {1} Etappen
+it	{0} tappe su {1}
+pl	{0} z {1} etapów
+cs	{0} z {1} etap
+#{0} of 6 bosses
+ru	{0} из 6 боссов
+uk	{0} з 6 босів
+es	{0} de 6 jefes
+pt	{0} de 6 chefes
+fr	{0} boss sur 6
+de	{0} von 6 Bossen
+it	{0} boss su 6
+pl	{0} z 6 bossów
+cs	{0} ze 6 bossů
+#{0} of 3 stars
+ru	{0} из 3 звёзд
+uk	{0} з 3 зірок
+es	{0} de 3 estrellas
+pt	{0} de 3 estrelas
+fr	{0} étoiles sur 3
+de	{0} von 3 Sternen
+it	{0} stelle su 3
+pl	{0} z 3 gwiazdek
+cs	{0} ze 3 hvězd
+#Next match
+ru	Следующая партия
+uk	Наступна партія
+es	Siguiente partida
+pt	Próxima partida
+fr	Partie suivante
+de	Nächste Partie
+it	Prossima partita
+pl	Następna partia
+cs	Další partie
+#Next: the boss
+ru	Дальше: босс
+uk	Далі: бос
+es	Siguiente: el jefe
+pt	Próximo: o chefe
+fr	Ensuite : le boss
+de	Als Nächstes: der Boss
+it	Prossimo: il boss
+pl	Dalej: boss
+cs	Další: boss
+#Career complete! You are the Admiral of Cards.
+ru	Карьера пройдена! Вы — адмирал карт.
+uk	Кар'єру пройдено! Ви — адмірал карт.
+es	¡Carrera completada! Eres el Almirante de las Cartas.
+pt	Carreira concluída! Você é o Almirante das Cartas.
+fr	Carrière terminée ! Vous êtes l’Amiral des cartes.
+de	Karriere geschafft! Du bist der Admiral der Karten.
+it	Carriera completata! Sei l’Ammiraglio delle carte.
+pl	Kariera ukończona! Jesteś Admirałem Kart.
+cs	Kariéra dokončena! Jsi admirál karet.
+#Career complete!
+ru	Карьера пройдена!
+uk	Кар'єру пройдено!
+es	¡Carrera completada!
+pt	Carreira concluída!
+fr	Carrière terminée !
+de	Karriere geschafft!
+it	Carriera completata!
+pl	Kariera ukończona!
+cs	Kariéra dokončena!
+#Works without internet. Your progress is saved on this device and goes with your account when you are back online.
+ru	Работает без интернета. Прогресс сохраняется на этом устройстве и попадёт в ваш аккаунт, когда вы снова будете онлайн.
+uk	Працює без інтернету. Прогрес зберігається на цьому пристрої й потрапить до вашого акаунта, коли ви знову будете онлайн.
+es	Funciona sin internet. Tu progreso se guarda en este dispositivo y pasa a tu cuenta cuando vuelvas a estar en línea.
+pt	Funciona sem internet. Seu progresso fica salvo neste aparelho e vai para sua conta quando você voltar a ficar online.
+fr	Fonctionne sans internet. Votre progression est enregistrée sur cet appareil et rejoint votre compte dès que vous êtes de nouveau en ligne.
+de	Funktioniert ohne Internet. Dein Fortschritt wird auf diesem Gerät gespeichert und kommt in dein Konto, sobald du wieder online bist.
+it	Funziona senza internet. I tuoi progressi restano su questo dispositivo e passano al tuo account quando torni online.
+pl	Działa bez internetu. Postęp zapisuje się na tym urządzeniu i trafi na Twoje konto, gdy znów będziesz online.
+cs	Funguje bez internetu. Postup se ukládá v tomto zařízení a přejde do tvého účtu, až budeš znovu online.
+#Stars: win at the first try for ★★★, within three tries for ★★. Replay a stage any time to earn more stars.
+ru	Звёзды: победа с первой попытки даёт ★★★, за три попытки — ★★. Переигрывайте этапы в любое время, чтобы получить больше звёзд.
+uk	Зірки: перемога з першої спроби дає ★★★, за три спроби — ★★. Перегравайте етапи будь-коли, щоб отримати більше зірок.
+es	Estrellas: gana al primer intento para ★★★ y en tres intentos para ★★. Repite una etapa cuando quieras para ganar más estrellas.
+pt	Estrelas: vença na primeira tentativa para ★★★ e em até três tentativas para ★★. Jogue uma etapa de novo quando quiser para ganhar mais estrelas.
+fr	Étoiles : gagnez du premier coup pour ★★★, en trois essais pour ★★. Rejouez une étape quand vous voulez pour gagner plus d’étoiles.
+de	Sterne: Sieg im ersten Versuch ergibt ★★★, in drei Versuchen ★★. Spiele eine Etappe jederzeit erneut, um mehr Sterne zu holen.
+it	Stelle: vinci al primo tentativo per ★★★, entro tre tentativi per ★★. Rigioca una tappa quando vuoi per ottenere più stelle.
+pl	Gwiazdki: wygrana za pierwszym razem daje ★★★, w trzech próbach ★★. Zagraj etap ponownie w dowolnej chwili, by zdobyć więcej gwiazdek.
+cs	Hvězdy: výhra na první pokus dává ★★★, do tří pokusů ★★. Etapu si můžeš kdykoli zahrát znovu a získat víc hvězd.
+#Port {0}
+ru	Порт {0}
+uk	Порт {0}
+es	Puerto {0}
+pt	Porto {0}
+fr	Port {0}
+de	Hafen {0}
+it	Porto {0}
+pl	Port {0}
+cs	Přístav {0}
+#Beat {0} to sail here.
+ru	Победите {0}, чтобы приплыть сюда.
+uk	Переможіть {0}, щоб припливти сюди.
+es	Vence a {0} para navegar hasta aquí.
+pt	Derrote {0} para navegar até aqui.
+fr	Battez {0} pour naviguer jusqu’ici.
+de	Besiege {0}, um hierher zu segeln.
+it	Batti {0} per navigare fin qui.
+pl	Pokonaj {0}, by tu dopłynąć.
+cs	Poraz {0} a připluj sem.
+#Boss
+ru	Босс
+uk	Бос
+es	Jefe
+pt	Chefe
+fr	Boss
+de	Boss
+it	Boss
+pl	Boss
+cs	Boss
+#Boss rewards
+ru	Награды за босса
+uk	Нагороди за боса
+es	Recompensas del jefe
+pt	Recompensas do chefe
+fr	Récompenses du boss
+de	Boss-Belohnungen
+it	Ricompense del boss
+pl	Nagrody za bossa
+cs	Odměny za bosse
+#Challenge the boss
+ru	Бросить вызов боссу
+uk	Кинути виклик босу
+es	Desafiar al jefe
+pt	Desafiar o chefe
+fr	Défier le boss
+de	Boss herausfordern
+it	Sfida il boss
+pl	Rzuć wyzwanie bossowi
+cs	Vyzvat bosse
+#Win 1 more match to face the boss.
+ru	Выиграйте ещё 1 партию, чтобы сразиться с боссом.
+uk	Виграйте ще 1 партію, щоб зустрітися з босом.
+es	Gana 1 partida más para enfrentarte al jefe.
+pt	Vença mais 1 partida para enfrentar o chefe.
+fr	Gagnez encore 1 partie pour affronter le boss.
+de	Gewinne noch 1 Partie, um gegen den Boss anzutreten.
+it	Vinci ancora 1 partita per sfidare il boss.
+pl	Wygraj jeszcze 1 partię, by zmierzyć się z bossem.
+cs	Vyhraj ještě 1 partii a utkej se s bossem.
+#Win {0} more matches to face the boss.
+ru	Выиграйте ещё {0} партии, чтобы сразиться с боссом.
+uk	Виграйте ще {0} партії, щоб зустрітися з босом.
+es	Gana {0} partidas más para enfrentarte al jefe.
+pt	Vença mais {0} partidas para enfrentar o chefe.
+fr	Gagnez encore {0} parties pour affronter le boss.
+de	Gewinne noch {0} Partien, um gegen den Boss anzutreten.
+it	Vinci ancora {0} partite per sfidare il boss.
+pl	Wygraj jeszcze {0} partie, by zmierzyć się z bossem.
+cs	Vyhraj ještě {0} partie a utkej se s bossem.
+#Defeated. The rewards are in your inventory.
+ru	Побеждён. Награды — в вашей коллекции.
+uk	Переможено. Нагороди — у вашій колекції.
+es	Derrotado. Las recompensas están en tu inventario.
+pt	Derrotado. As recompensas estão no seu inventário.
+fr	Vaincu. Les récompenses sont dans votre inventaire.
+de	Besiegt. Die Belohnungen sind in deinem Inventar.
+it	Sconfitto. Le ricompense sono nel tuo inventario.
+pl	Pokonany. Nagrody są w Twojej kolekcji.
+cs	Poražen. Odměny máš ve sbírce.
+#Tries: {0}
+ru	Попыток: {0}
+uk	Спроб: {0}
+es	Intentos: {0}
+pt	Tentativas: {0}
+fr	Essais : {0}
+de	Versuche: {0}
+it	Tentativi: {0}
+pl	Próby: {0}
+cs	Pokusy: {0}
+#Banner
+ru	Баннер
+uk	Банер
+es	Estandarte
+pt	Banner
+fr	Bannière
+de	Banner
+it	Banner
+pl	Baner
+cs	Banner
+#Something went wrong. Reload the page.
+ru	Что-то пошло не так. Перезагрузите страницу.
+uk	Щось пішло не так. Перезавантажте сторінку.
+es	Algo salió mal. Recarga la página.
+pt	Algo deu errado. Recarregue a página.
+fr	Un problème est survenu. Rechargez la page.
+de	Etwas ist schiefgelaufen. Lade die Seite neu.
+it	Qualcosa è andato storto. Ricarica la pagina.
+pl	Coś poszło nie tak. Odśwież stronę.
+cs	Něco se pokazilo. Načti stránku znovu.
+#vs 1 bot
+ru	против 1 бота
+uk	проти 1 бота
+es	contra 1 bot
+pt	contra 1 bot
+fr	contre 1 bot
+de	gegen 1 Bot
+it	contro 1 bot
+pl	przeciw 1 botowi
+cs	proti 1 botovi
+#vs {0} bots
+ru	против {0} ботов
+uk	проти {0} ботів
+es	contra {0} bots
+pt	contra {0} bots
+fr	contre {0} bots
+de	gegen {0} Bots
+it	contro {0} bot
+pl	przeciw {0} botom
+cs	proti {0} botům
+#Normal
+ru	Средне
+uk	Середньо
+es	Normal
+pt	Normal
+fr	Normal
+de	Normal
+it	Normale
+pl	Normalny
+cs	Normální
+#Expert
+ru	Эксперт
+uk	Експерт
+es	Experto
+pt	Especialista
+fr	Expert
+de	Experte
+it	Esperto
+pl	Ekspert
+cs	Expert
+#Throw-in Durak
+ru	Подкидной дурак
+uk	Підкидний дурень
+es	Durak de añadir
+pt	Durak de lançar
+fr	Durak à ajout
+de	Durak mit Zuwerfen
+it	Durak ad aggiunta
+pl	Durak z dorzucaniem
+cs	Durak s přihazováním
+#Transfer Durak
+ru	Переводной дурак
+uk	Перевідний дурень
+es	Durak de transferir
+pt	Durak de transferir
+fr	Durak à transfert
+de	Durak mit Weiterschieben
+it	Durak a passaggio
+pl	Durak z przerzucaniem
+cs	Durak s přesouváním
+#Stage won!
+ru	Этап пройден!
+uk	Етап пройдено!
+es	¡Etapa ganada!
+pt	Etapa vencida!
+fr	Étape gagnée !
+de	Etappe gewonnen!
+it	Tappa vinta!
+pl	Etap wygrany!
+cs	Etapa vyhrána!
+#Boss defeated!
+ru	Босс побеждён!
+uk	Боса переможено!
+es	¡Jefe derrotado!
+pt	Chefe derrotado!
+fr	Boss vaincu !
+de	Boss besiegt!
+it	Boss sconfitto!
+pl	Boss pokonany!
+cs	Boss poražen!
+#Not this time
+ru	В этот раз не вышло
+uk	Цього разу не вийшло
+es	Esta vez no
+pt	Não foi desta vez
+fr	Pas cette fois
+de	Diesmal nicht
+it	Non questa volta
+pl	Nie tym razem
+cs	Tentokrát ne
+#The boss wins this time
+ru	В этот раз победил босс
+uk	Цього разу переміг бос
+es	Esta vez gana el jefe
+pt	Desta vez o chefe venceu
+fr	Le boss gagne cette fois
+de	Diesmal gewinnt der Boss
+it	Questa volta vince il boss
+pl	Tym razem wygrywa boss
+cs	Tentokrát vyhrál boss
+#Play again to beat this stage. Fewer tries earn more stars.
+ru	Сыграйте снова, чтобы пройти этап. Чем меньше попыток, тем больше звёзд.
+uk	Зіграйте ще, щоб пройти етап. Що менше спроб, то більше зірок.
+es	Juega otra vez para superar esta etapa. Menos intentos dan más estrellas.
+pt	Jogue de novo para vencer esta etapa. Menos tentativas dão mais estrelas.
+fr	Rejouez pour gagner cette étape. Moins d’essais, plus d’étoiles.
+de	Spiel noch einmal, um diese Etappe zu schaffen. Weniger Versuche bringen mehr Sterne.
+it	Gioca ancora per superare questa tappa. Meno tentativi, più stelle.
+pl	Zagraj ponownie, by przejść ten etap. Mniej prób to więcej gwiazdek.
+cs	Zahraj si znovu a etapu vyhraj. Méně pokusů znamená víc hvězd.
+#New reward
+ru	Новая награда
+uk	Нова нагорода
+es	Nueva recompensa
+pt	Nova recompensa
+fr	Nouvelle récompense
+de	Neue Belohnung
+it	Nuova ricompensa
+pl	Nowa nagroda
+cs	Nová odměna
+#Next port open
+ru	Открыт следующий порт
+uk	Відкрито наступний порт
+es	Siguiente puerto abierto
+pt	Próximo porto aberto
+fr	Port suivant ouvert
+de	Nächster Hafen offen
+it	Prossimo porto aperto
+pl	Następny port otwarty
+cs	Další přístav otevřen
+#The boss is waiting for you
+ru	Босс ждёт вас
+uk	Бос чекає на вас
+es	El jefe te espera
+pt	O chefe está esperando por você
+fr	Le boss vous attend
+de	Der Boss wartet auf dich
+it	Il boss ti aspetta
+pl	Boss na Ciebie czeka
+cs	Boss na tebe čeká
+#Your win is kept on this device and will be saved soon.
+ru	Победа сохранена на этом устройстве и скоро попадёт в аккаунт.
+uk	Перемогу збережено на цьому пристрої, незабаром вона потрапить до акаунта.
+es	Tu victoria se guarda en este dispositivo y se guardará pronto.
+pt	Sua vitória fica neste aparelho e será salva em breve.
+fr	Votre victoire est gardée sur cet appareil et sera bientôt enregistrée.
+de	Dein Sieg ist auf diesem Gerät gespeichert und wird bald übertragen.
+it	La tua vittoria resta su questo dispositivo e verrà salvata a breve.
+pl	Wygrana jest zapisana na tym urządzeniu i wkrótce trafi na konto.
+cs	Výhra je uložená v tomto zařízení a brzy se uloží i do účtu.
+#Six ports, six bosses. Bots get tougher on the way.
+ru	Шесть портов, шесть боссов. По пути боты становятся сильнее.
+uk	Шість портів, шість босів. Дорогою боти стають сильнішими.
+es	Seis puertos, seis jefes. Los bots se vuelven más duros por el camino.
+pt	Seis portos, seis chefes. Os bots ficam mais difíceis pelo caminho.
+fr	Six ports, six boss. Les bots deviennent plus coriaces en route.
+de	Sechs Häfen, sechs Bosse. Unterwegs werden die Bots stärker.
+it	Sei porti, sei boss. Lungo la rotta i bot diventano più forti.
+pl	Sześć portów, sześciu bossów. Po drodze boty są coraz trudniejsze.
+cs	Šest přístavů, šest bossů. Cestou jsou boti čím dál těžší.
+#Sunny Harbor
+ru	Солнечная гавань
+uk	Сонячна гавань
+es	Puerto Soleado
+pt	Porto Ensolarado
+fr	Port Ensoleillé
+de	Sonnenhafen
+it	Porto del Sole
+pl	Słoneczna Przystań
+cs	Slunný přístav
+#Turtle Lagoon
+ru	Черепашья лагуна
+uk	Черепахова лагуна
+es	Laguna de las Tortugas
+pt	Lagoa das Tartarugas
+fr	Lagon des Tortues
+de	Schildkrötenlagune
+it	Laguna delle Tartarughe
+pl	Żółwia Laguna
+cs	Želví laguna
+#Coral Coast
+ru	Коралловый берег
+uk	Кораловий берег
+es	Costa de Coral
+pt	Costa dos Corais
+fr	Côte de Corail
+de	Korallenküste
+it	Costa dei Coralli
+pl	Koralowe Wybrzeże
+cs	Korálové pobřeží
+#Lighthouse Cape
+ru	Мыс Маяка
+uk	Мис Маяка
+es	Cabo del Faro
+pt	Cabo do Farol
+fr	Cap du Phare
+de	Leuchtturmkap
+it	Capo del Faro
+pl	Przylądek Latarni
+cs	Mys majáku
+#Storm Sea
+ru	Штормовое море
+uk	Штормове море
+es	Mar de Tormentas
+pt	Mar das Tempestades
+fr	Mer des Tempêtes
+de	Sturmmeer
+it	Mare in Tempesta
+pl	Burzliwe Morze
+cs	Bouřlivé moře
+#Captain's Table
+ru	Капитанский стол
+uk	Капітанський стіл
+es	La Mesa del Capitán
+pt	A Mesa do Capitão
+fr	La Table du Capitaine
+de	Kapitänstisch
+it	Il Tavolo del Capitano
+pl	Stół Kapitana
+cs	Kapitánův stůl
+#Friendly bots who are still learning. A gentle start.
+ru	Дружелюбные боты, которые ещё учатся. Мягкое начало.
+uk	Привітні боти, які ще вчаться. Легкий початок.
+es	Bots amables que aún están aprendiendo. Un comienzo suave.
+pt	Bots amigáveis que ainda estão aprendendo. Um começo tranquilo.
+fr	Des bots sympas qui apprennent encore. Un début en douceur.
+de	Freundliche Bots, die noch lernen. Ein sanfter Start.
+it	Bot amichevoli che stanno ancora imparando. Un inizio tranquillo.
+pl	Przyjazne boty, które dopiero się uczą. Łagodny start.
+cs	Přátelští boti, kteří se ještě učí. Pozvolný začátek.
+#Calm water, but the bots start to think.
+ru	Спокойная вода, но боты начинают думать.
+uk	Спокійна вода, але боти починають думати.
+es	Aguas tranquilas, pero los bots empiezan a pensar.
+pt	Águas calmas, mas os bots começam a pensar.
+fr	Eau calme, mais les bots commencent à réfléchir.
+de	Ruhiges Wasser, aber die Bots fangen an zu denken.
+it	Acque calme, ma i bot iniziano a ragionare.
+pl	Spokojna woda, ale boty zaczynają myśleć.
+cs	Klidná voda, ale boti začínají přemýšlet.
+#Normal bots. They remember what was played.
+ru	Боты среднего уровня. Помнят, что уже вышло.
+uk	Боти середнього рівня. Пам'ятають, що вже зіграно.
+es	Bots de nivel normal. Recuerdan lo que se ha jugado.
+pt	Bots de nível normal. Lembram o que já saiu.
+fr	Bots de niveau normal. Ils se souviennent de ce qui a été joué.
+de	Normale Bots. Sie merken sich, was gespielt wurde.
+it	Bot di livello normale. Ricordano cosa è stato giocato.
+pl	Boty na poziomie normalnym. Pamiętają, co już zagrano.
+cs	Boti na normální úrovni. Pamatují si, co už padlo.
+#Partners, pegging and pure speed.
+ru	Напарники, подсчёт очков и чистая скорость.
+uk	Напарники, підрахунок очок і чиста швидкість.
+es	Parejas, conteo de puntos y pura velocidad.
+pt	Parceiros, contagem de pontos e pura velocidade.
+fr	Partenaires, comptage de points et vitesse pure.
+de	Partner, Punktezählen und pures Tempo.
+it	Compagni, conteggio dei punti e pura velocità.
+pl	Partnerzy, liczenie punktów i czysta szybkość.
+cs	Partneři, počítání bodů a čistá rychlost.
+#Expert bots. Every mistake is punished.
+ru	Боты-эксперты. Каждая ошибка наказывается.
+uk	Боти-експерти. Кожна помилка карається.
+es	Bots expertos. Cada error se paga.
+pt	Bots especialistas. Cada erro é punido.
+fr	Bots experts. Chaque erreur se paie.
+de	Experten-Bots. Jeder Fehler wird bestraft.
+it	Bot esperti. Ogni errore si paga.
+pl	Boty eksperci. Każdy błąd zostanie ukarany.
+cs	Expertní boti. Každá chyba se trestá.
+#The best players on the seven seas. Beat them all.
+ru	Лучшие игроки семи морей. Обыграйте их всех.
+uk	Найкращі гравці семи морів. Обіграйте їх усіх.
+es	Los mejores jugadores de los siete mares. Véncelos a todos.
+pt	Os melhores jogadores dos sete mares. Vença todos eles.
+fr	Les meilleurs joueurs des sept mers. Battez-les tous.
+de	Die besten Spieler der sieben Meere. Schlag sie alle.
+it	I migliori giocatori dei sette mari. Battili tutti.
+pl	Najlepsi gracze siedmiu mórz. Pokonaj ich wszystkich.
+cs	Nejlepší hráči sedmi moří. Poraz je všechny.
+#Two of my crew and me. Last card wins the harbor!
+ru	Двое из моей команды и я. Последняя карта забирает гавань!
+uk	Двоє з моєї команди і я. Остання карта забирає гавань!
+es	Dos de mi tripulación y yo. ¡La última carta se lleva el puerto!
+pt	Dois da minha tripulação e eu. A última carta leva o porto!
+fr	Deux de mon équipage et moi. La dernière carte remporte le port !
+de	Zwei aus meiner Crew und ich. Die letzte Karte gewinnt den Hafen!
+it	Due della mia ciurma e io. L’ultima carta vince il porto!
+pl	Dwoje z mojej załogi i ja. Ostatnia karta wygrywa przystań!
+cs	Dva z mé posádky a já. Poslední karta vyhrává přístav!
+#Slow and steady. Try not to end up the Durak.
+ru	Медленно, но верно. Постарайтесь не остаться дураком.
+uk	Повільно, але впевнено. Спробуйте не залишитися дурнем.
+es	Despacio y con calma. Intenta no acabar siendo el Durak.
+pt	Devagar e sempre. Tente não terminar como o Durak.
+fr	Lentement mais sûrement. Essayez de ne pas finir Durak.
+de	Langsam und stetig. Versuch, nicht der Durak zu werden.
+it	Piano e con costanza. Cerca di non finire Durak.
+pl	Powoli, ale pewnie. Postaraj się nie zostać durniem.
+cs	Pomalu, ale jistě. Snaž se neskončit jako durak.
+#Three sharks at my table. Dodge the Queen of Spades if you can.
+ru	За моим столом три акулы. Увернитесь от пиковой дамы, если сможете.
+uk	За моїм столом три акули. Ухиліться від пікової дами, якщо зможете.
+es	Tres tiburones en mi mesa. Esquiva la reina de picas si puedes.
+pt	Três tubarões na minha mesa. Fuja da dama de espadas se puder.
+fr	Trois requins à ma table. Évitez la dame de pique si vous pouvez.
+de	Drei Haie an meinem Tisch. Weich der Pik-Dame aus, wenn du kannst.
+it	Tre squali al mio tavolo. Schiva la donna di picche, se ci riesci.
+pl	Trzy rekiny przy moim stole. Unikaj damy pik, jeśli zdołasz.
+cs	Tři žraloci u mého stolu. Vyhni se pikové dámě, jestli to dokážeš.
+#I count every card that passes my light. Knock if you dare.
+ru	Я считаю каждую карту, что проходит мимо моего маяка. Стучите, если осмелитесь.
+uk	Я рахую кожну карту, що проходить повз мій маяк. Стукайте, якщо наважитеся.
+es	Cuento cada carta que pasa bajo mi luz. Cierra si te atreves.
+pt	Conto cada carta que passa pela minha luz. Bata se tiver coragem.
+fr	Je compte chaque carte qui passe sous ma lumière. Frappez si vous l’osez.
+de	Ich zähle jede Karte, die an meinem Licht vorbeikommt. Klopf, wenn du dich traust.
+it	Conto ogni carta che passa sotto la mia luce. Bussa, se hai il coraggio.
+pl	Liczę każdą kartę, która mija moje światło. Pukaj, jeśli się odważysz.
+cs	Počítám každou kartu, která mine mé světlo. Zaklepej, jestli si troufneš.
+#Thunder calls trumps. You and your partner against my storm.
+ru	Гром объявляет козыри. Вы с напарником против моей бури.
+uk	Грім оголошує козирі. Ви з напарником проти моєї бурі.
+es	El trueno elige el triunfo. Tú y tu pareja contra mi tormenta.
+pt	O trovão escolhe o trunfo. Você e seu parceiro contra a minha tempestade.
+fr	Le tonnerre choisit l’atout. Vous et votre partenaire contre ma tempête.
+de	Der Donner sagt Trumpf an. Du und dein Partner gegen meinen Sturm.
+it	Il tuono sceglie la briscola. Tu e il tuo compagno contro la mia tempesta.
+pl	Grzmot wybiera atut. Ty i Twój partner przeciw mojej burzy.
+cs	Hrom volí trumfy. Ty a tvůj partner proti mé bouři.
+#Transfer Durak, one on one. Nobody has left my table a winner.
+ru	Переводной дурак, один на один. Никто ещё не ушёл из-за моего стола победителем.
+uk	Перевідний дурень, один на один. Ніхто ще не пішов з-за мого столу переможцем.
+es	Durak de transferir, uno contra uno. Nadie ha dejado mi mesa como ganador.
+pt	Durak de transferir, um contra um. Ninguém saiu da minha mesa vencedor.
+fr	Durak à transfert, en tête-à-tête. Personne n’a quitté ma table en vainqueur.
+de	Durak mit Weiterschieben, einer gegen einen. Noch keiner hat meinen Tisch als Sieger verlassen.
+it	Durak a passaggio, uno contro uno. Nessuno ha mai lasciato il mio tavolo da vincitore.
+pl	Durak z przerzucaniem, jeden na jednego. Nikt jeszcze nie odszedł od mojego stołu jako zwycięzca.
+cs	Durak s přesouváním, jeden na jednoho. Nikdo ještě neodešel od mého stolu jako vítěz.
+#Captain's Deck
+ru	Капитанская колода
+uk	Капітанська колода
+es	Baraja del Capitán
+pt	Baralho do Capitão
+fr	Jeu du Capitaine
+de	Kapitänsdeck
+it	Mazzo del Capitano
+pl	Talia Kapitana
+cs	Kapitánův balíček
+#Ship's Wheel
+ru	Штурвал
+uk	Штурвал
+es	Timón
+pt	Timão
+fr	Barre du navire
+de	Steuerrad
+it	Timone
+pl	Ster
+cs	Kormidlo
+#Open Sea
+ru	Открытое море
+uk	Відкрите море
+es	Mar abierto
+pt	Mar aberto
+fr	Pleine mer
+de	Offene See
+it	Mare aperto
+pl	Otwarte morze
+cs	Otevřené moře
+#Deck Planks
+ru	Палуба
+uk	Палуба
+es	Tablas de cubierta
+pt	Tábuas do convés
+fr	Planches du pont
+de	Deckplanken
+it	Assi del ponte
+pl	Deski pokładu
+cs	Prkna paluby
+#Captain's Cabin
+ru	Каюта капитана
+uk	Каюта капітана
+es	Camarote del Capitán
+pt	Cabine do Capitão
+fr	Cabine du Capitaine
+de	Kapitänskajüte
+it	Cabina del Capitano
+pl	Kajuta Kapitana
+cs	Kapitánova kajuta
+#Porthole
+ru	Иллюминатор
+uk	Ілюмінатор
+es	Ojo de buey
+pt	Escotilha
+fr	Hublot
+de	Bullauge
+it	Oblò
+pl	Bulaj
+cs	Okénko
+#Lighthouse Ring
+ru	Кольцо маяка
+uk	Кільце маяка
+es	Anillo del faro
+pt	Anel do farol
+fr	Anneau du phare
+de	Leuchtturmring
+it	Anello del faro
+pl	Pierścień latarni
+cs	Prstenec majáku
+#Admiral's Crest
+ru	Герб адмирала
+uk	Герб адмірала
+es	Escudo del Almirante
+pt	Brasão do Almirante
+fr	Blason de l’Amiral
+de	Admiralswappen
+it	Stemma dell’Ammiraglio
+pl	Herb Admirała
+cs	Admirálův erb
+#Harbor Dawn
+ru	Рассвет в гавани
+uk	Світанок у гавані
+es	Amanecer en el puerto
+pt	Amanhecer no porto
+fr	Aube sur le port
+de	Morgen im Hafen
+it	Alba sul porto
+pl	Świt w porcie
+cs	Úsvit v přístavu
+#Coral Reef
+ru	Коралловый риф
+uk	Кораловий риф
+es	Arrecife de coral
+pt	Recife de coral
+fr	Récif de corail
+de	Korallenriff
+it	Barriera corallina
+pl	Rafa koralowa
+cs	Korálový útes
+#Storm at Sea
+ru	Шторм в море
+uk	Шторм у морі
+es	Tormenta en el mar
+pt	Tempestade no mar
+fr	Tempête en mer
+de	Sturm auf See
+it	Tempesta in mare
+pl	Sztorm na morzu
+cs	Bouře na moři
+#Deckhand
+ru	Юнга
+uk	Юнга
+es	Grumete
+pt	Marujo
+fr	Mousse
+de	Schiffsjunge
+it	Mozzo
+pl	Majtek
+cs	Plavčík
+#First Mate
+ru	Старпом
+uk	Старпом
+es	Primer oficial
+pt	Imediato
+fr	Second
+de	Erster Maat
+it	Primo ufficiale
+pl	Pierwszy oficer
+cs	První důstojník
+#Sea Captain
+ru	Морской капитан
+uk	Морський капітан
+es	Capitán de mar
+pt	Capitão do mar
+fr	Capitaine au long cours
+de	Seekapitän
+it	Capitano di mare
+pl	Kapitan morski
+cs	Námořní kapitán
+#Admiral of Cards
+ru	Адмирал карт
+uk	Адмірал карт
+es	Almirante de las Cartas
+pt	Almirante das Cartas
+fr	Amiral des cartes
+de	Admiral der Karten
+it	Ammiraglio delle carte
+pl	Admirał Kart
+cs	Admirál karet
+#Career · Card Voyage boss reward
+ru	Карьера · награда за босса
+uk	Кар'єра · нагорода за боса
+es	Carrera · recompensa de jefe
+pt	Carreira · recompensa de chefe
+fr	Carrière · récompense de boss
+de	Karriere · Boss-Belohnung
+it	Carriera · ricompensa del boss
+pl	Kariera · nagroda za bossa
+cs	Kariéra · odměna za bosse
