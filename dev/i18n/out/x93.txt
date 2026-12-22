@@ -1,0 +1,2120 @@
+#1 point
+ru	1 очко
+uk	1 очко
+de	1 Punkt
+es	1 punto
+fr	1 point
+it	1 punto
+pl	1 punkt
+pt	1 ponto
+cs	1 bod
+#Moved up
+ru	Поднялся выше
+uk	Піднявся вище
+de	Aufgestiegen
+es	Ha subido
+fr	Remonte
+it	Salito
+pl	Awans
+pt	Subiu
+cs	Posun nahoru
+#Moved down
+ru	Опустился ниже
+uk	Опустився нижче
+de	Abgestiegen
+es	Ha bajado
+fr	Recule
+it	Sceso
+pl	Spadek
+pt	Desceu
+cs	Posun dolů
+#{0} games won in a row
+ru	{0} побед подряд
+uk	{0} перемог поспіль
+de	{0} Spiele in Folge gewonnen
+es	{0} partidas ganadas seguidas
+fr	{0} parties gagnées d’affilée
+it	{0} partite vinte di fila
+pl	{0} wygrane gry z rzędu
+pt	{0} jogos ganhos seguidos
+cs	{0} vyhrané hry v řadě
+#Climbed {0} places
+ru	Поднялся на {0} места
+uk	Піднявся на {0} місця
+de	{0} Plätze aufgestiegen
+es	Subió {0} puestos
+fr	{0} places gagnées
+it	Salito di {0} posizioni
+pl	Awans o {0} miejsca
+pt	Subiu {0} posições
+cs	Posun o {0} místa
+#{0} wins
+ru	Побед: {0}
+uk	Перемог: {0}
+de	{0} Siege
+es	{0} victorias
+fr	{0} victoires
+it	{0} vittorie
+pl	Wygrane: {0}
+pt	{0} vitórias
+cs	Výhry: {0}
+#Fooled friends {0} times with magic tricks
+ru	Обманул друзей фокусами {0} раз
+uk	Обдурив друзів фокусами {0} разів
+de	Freunde {0}-mal mit Zaubertricks getäuscht
+es	Engañó a sus amigos {0} veces con trucos de magia
+fr	A bluffé ses amis {0} fois avec des tours de magie
+it	Ha ingannato gli amici {0} volte con i giochi di prestigio
+pl	Nabrał znajomych {0} razy sztuczkami
+pt	Enganou os amigos {0} vezes com truques de mágica
+cs	Napálil přátele {0}× kouzly
+#PARTY NIGHT
+ru	ВЕЧЕРИНКА
+uk	ВЕЧІРКА
+de	PARTYABEND
+es	NOCHE DE FIESTA
+fr	SOIRÉE JEUX
+it	SERATA DI GIOCHI
+pl	WIECZÓR GIER
+pt	NOITE DE JOGOS
+cs	HERNÍ VEČER
+#Shared victory!
+ru	Общая победа!
+uk	Спільна перемога!
+de	Geteilter Sieg!
+es	¡Victoria compartida!
+fr	Victoire partagée !
+it	Vittoria condivisa!
+pl	Wspólne zwycięstwo!
+pt	Vitória partilhada!
+cs	Sdílené vítězství!
+#Party night champion
+ru	Чемпион вечеринки
+uk	Чемпіон вечірки
+de	Champion des Partyabends
+es	Campeón de la noche de fiesta
+fr	Champion de la soirée
+it	Campione della serata
+pl	Mistrz wieczoru gier
+pt	Campeão da noite de jogos
+cs	Šampion herního večera
+#Final scoreboard
+ru	Итоговая таблица
+uk	Підсумкова таблиця
+de	Endstand
+es	Clasificación final
+fr	Classement final
+it	Classifica finale
+pl	Tabela końcowa
+pt	Classificação final
+cs	Konečné pořadí
+#Games played (ended early)
+ru	Сыгранные игры (вечер закончен раньше)
+uk	Зіграні ігри (вечір завершено раніше)
+de	Gespielte Spiele (früher beendet)
+es	Partidas jugadas (terminó antes)
+fr	Parties jouées (terminée plus tôt)
+it	Partite giocate (finita prima)
+pl	Rozegrane gry (zakończono wcześniej)
+pt	Jogos jogados (terminou mais cedo)
+cs	Odehrané hry (ukončeno dříve)
+#Games played
+ru	Сыгранные игры
+uk	Зіграні ігри
+de	Gespielte Spiele
+es	Partidas jugadas
+fr	Parties jouées
+it	Partite giocate
+pl	Rozegrane gry
+pt	Jogos jogados
+cs	Odehrané hry
+#A win is 3 points, playing a game is 1.
+ru	Победа — 3 очка, участие в игре — 1.
+uk	Перемога — 3 очки, участь у грі — 1.
+de	Ein Sieg bringt 3 Punkte, ein gespieltes Spiel 1.
+es	Una victoria vale 3 puntos; jugar una partida, 1.
+fr	Une victoire vaut 3 points, jouer une partie 1.
+it	Una vittoria vale 3 punti, giocare una partita 1.
+pl	Wygrana to 3 punkty, udział w grze to 1.
+pt	Uma vitória vale 3 pontos; jogar um jogo, 1.
+cs	Výhra jsou 3 body, odehraná hra 1.
+#Party nights on this phone: {0} · Champion: {1}
+ru	Вечеринок на этом телефоне: {0} · Побед: {1}
+uk	Вечірок на цьому телефоні: {0} · Перемог: {1}
+de	Partyabende auf diesem Handy: {0} · Champion: {1}
+es	Noches de fiesta en este teléfono: {0} · Campeón: {1}
+fr	Soirées sur ce téléphone : {0} · Champion : {1}
+it	Serate su questo telefono: {0} · Campione: {1}
+pl	Wieczory gier na tym telefonie: {0} · Mistrz: {1}
+pt	Noites de jogos neste telemóvel: {0} · Campeão: {1}
+cs	Herní večery v tomto telefonu: {0} · Šampion: {1}
+#Plan another party night
+ru	Устроить ещё одну вечеринку
+uk	Влаштувати ще одну вечірку
+de	Noch einen Partyabend planen
+es	Planear otra noche de fiesta
+fr	Organiser une autre soirée
+it	Organizza un’altra serata
+pl	Zaplanuj kolejny wieczór gier
+pt	Planear outra noite de jogos
+cs	Naplánovat další herní večer
+#The host takes everyone back to the lobby.
+ru	Хозяин вернёт всех в лобби.
+uk	Господар поверне всіх у лобі.
+de	Der Gastgeber bringt alle zurück in die Lobby.
+es	El anfitrión lleva a todos de vuelta a la sala.
+fr	L’hôte ramène tout le monde dans le salon.
+it	L’host riporta tutti nella sala d’attesa.
+pl	Gospodarz zabierze wszystkich z powrotem do lobby.
+pt	O anfitrião leva todos de volta à sala.
+cs	Hostitel vrátí všechny do lobby.
+#Party night
+ru	Вечеринка
+uk	Вечірка
+de	Partyabend
+es	Noche de fiesta
+fr	Soirée jeux
+it	Serata di giochi
+pl	Wieczór gier
+pt	Noite de jogos
+cs	Herní večer
+#Play several games back to back. Everyone collects points: 3 for a win, 1 for playing. A scoreboard shows after every game, and trophies at the end.
+ru	Сыграйте несколько игр подряд. Все набирают очки: 3 за победу, 1 за участие. После каждой игры — таблица очков, в конце — кубки.
+uk	Зіграйте кілька ігор поспіль. Усі набирають очки: 3 за перемогу, 1 за участь. Після кожної гри — таблиця очок, наприкінці — кубки.
+de	Spielt mehrere Spiele hintereinander. Alle sammeln Punkte: 3 für einen Sieg, 1 fürs Mitspielen. Nach jedem Spiel gibt es den Punktestand, am Ende Pokale.
+es	Jugad varias partidas seguidas. Todos suman puntos: 3 por ganar, 1 por jugar. Tras cada partida se ve la clasificación y al final hay trofeos.
+fr	Enchaînez plusieurs jeux. Chacun marque des points : 3 pour une victoire, 1 pour avoir joué. Le classement s’affiche après chaque partie, et les trophées à la fin.
+it	Giocate più partite di fila. Tutti raccolgono punti: 3 per una vittoria, 1 per aver giocato. Dopo ogni partita c’è la classifica, alla fine i trofei.
+pl	Zagrajcie kilka gier pod rząd. Każdy zbiera punkty: 3 za wygraną, 1 za udział. Po każdej grze pojawia się tabela, a na koniec trofea.
+pt	Joguem vários jogos seguidos. Todos somam pontos: 3 por vitória, 1 por jogar. Depois de cada jogo aparece a classificação e, no fim, os troféus.
+cs	Zahrajte si několik her po sobě. Všichni sbírají body: 3 za výhru, 1 za účast. Po každé hře se ukáže pořadí, na konci trofeje.
+#The host can start a party night for everyone in the room.
+ru	Хозяин может начать вечеринку для всех в комнате.
+uk	Господар може почати вечірку для всіх у кімнаті.
+de	Der Gastgeber kann einen Partyabend für alle im Raum starten.
+es	El anfitrión puede empezar una noche de fiesta para todos en la sala.
+fr	L’hôte peut lancer une soirée jeux pour tout le salon.
+it	L’host può avviare una serata di giochi per tutti nella stanza.
+pl	Gospodarz może rozpocząć wieczór gier dla wszystkich w pokoju.
+pt	O anfitrião pode começar uma noite de jogos para todos na sala.
+cs	Hostitel může spustit herní večer pro všechny v místnosti.
+#Number of games
+ru	Количество игр
+uk	Кількість ігор
+de	Anzahl der Spiele
+es	Número de partidas
+fr	Nombre de jeux
+it	Numero di partite
+pl	Liczba gier
+pt	Número de jogos
+cs	Počet her
+#{0} games
+ru	Игр: {0}
+uk	Ігор: {0}
+de	{0} Spiele
+es	{0} partidas
+fr	{0} jeux
+it	{0} partite
+pl	Gry: {0}
+pt	{0} jogos
+cs	Her: {0}
+#Game mix
+ru	Подбор игр
+uk	Добірка ігор
+de	Spielmischung
+es	Mezcla de juegos
+fr	Sélection de jeux
+it	Selezione di giochi
+pl	Zestaw gier
+pt	Seleção de jogos
+cs	Výběr her
+#Swap this game
+ru	Заменить игру
+uk	Замінити гру
+de	Dieses Spiel tauschen
+es	Cambiar este juego
+fr	Changer ce jeu
+it	Cambia questo gioco
+pl	Zamień tę grę
+pt	Trocar este jogo
+cs	Vyměnit tuto hru
+#Start party night
+ru	Начать вечеринку
+uk	Почати вечірку
+de	Partyabend starten
+es	Empezar la noche de fiesta
+fr	Lancer la soirée
+it	Inizia la serata
+pl	Zacznij wieczór gier
+pt	Começar a noite de jogos
+cs	Spustit herní večer
+#Shuffle the games
+ru	Перемешать игры
+uk	Перемішати ігри
+de	Spiele mischen
+es	Mezclar los juegos
+fr	Mélanger les jeux
+it	Mescola i giochi
+pl	Wylosuj gry
+pt	Baralhar os jogos
+cs	Zamíchat hry
+#Add a friend or a computer player first.
+ru	Сначала добавьте друга или компьютерного игрока.
+uk	Спочатку додайте друга або комп’ютерного гравця.
+de	Füge zuerst einen Freund oder einen Computerspieler hinzu.
+es	Primero añade a un amigo o un jugador del ordenador.
+fr	Ajoutez d’abord un ami ou un joueur ordinateur.
+it	Prima aggiungi un amico o un giocatore computer.
+pl	Najpierw dodaj znajomego lub gracza komputerowego.
+pt	Primeiro adicione um amigo ou um jogador do computador.
+cs	Nejdřív přidejte přítele nebo počítačového hráče.
+#Party night · Game {0} of {1}
+ru	Вечеринка · Игра {0} из {1}
+uk	Вечірка · Гра {0} з {1}
+de	Partyabend · Spiel {0} von {1}
+es	Noche de fiesta · Partida {0} de {1}
+fr	Soirée jeux · Jeu {0} sur {1}
+it	Serata di giochi · Partita {0} di {1}
+pl	Wieczór gier · Gra {0} z {1}
+pt	Noite de jogos · Jogo {0} de {1}
+cs	Herní večer · Hra {0} z {1}
+#Leader:
+ru	Лидер:
+uk	Лідер:
+de	Führung:
+es	Líder:
+fr	En tête :
+it	In testa:
+pl	Prowadzi:
+pt	Na liderança:
+cs	Vede:
+#The party night is over!
+ru	Вечеринка окончена!
+uk	Вечірку завершено!
+de	Der Partyabend ist vorbei!
+es	¡La noche de fiesta ha terminado!
+fr	La soirée est terminée !
+it	La serata è finita!
+pl	Wieczór gier dobiegł końca!
+pt	A noite de jogos acabou!
+cs	Herní večer skončil!
+#PARTY NIGHT · AFTER GAME {0} OF {1}
+ru	ВЕЧЕРИНКА · ПОСЛЕ ИГРЫ {0} ИЗ {1}
+uk	ВЕЧІРКА · ПІСЛЯ ГРИ {0} З {1}
+de	PARTYABEND · NACH SPIEL {0} VON {1}
+es	NOCHE DE FIESTA · TRAS LA PARTIDA {0} DE {1}
+fr	SOIRÉE JEUX · APRÈS LE JEU {0} SUR {1}
+it	SERATA DI GIOCHI · DOPO LA PARTITA {0} DI {1}
+pl	WIECZÓR GIER · PO GRZE {0} Z {1}
+pt	NOITE DE JOGOS · DEPOIS DO JOGO {0} DE {1}
+cs	HERNÍ VEČER · PO HŘE {0} Z {1}
+#Up next:
+ru	Следующая:
+uk	Наступна:
+de	Als Nächstes:
+es	A continuación:
+fr	Ensuite :
+it	Prossima:
+pl	Następna:
+pt	A seguir:
+cs	Další:
+#Next game
+ru	Следующая игра
+uk	Наступна гра
+de	Nächstes Spiel
+es	Siguiente partida
+fr	Jeu suivant
+it	Prossima partita
+pl	Następna gra
+pt	Próximo jogo
+cs	Další hra
+#End party night
+ru	Закончить вечеринку
+uk	Завершити вечірку
+de	Partyabend beenden
+es	Terminar la noche de fiesta
+fr	Terminer la soirée
+it	Termina la serata
+pl	Zakończ wieczór gier
+pt	Terminar a noite de jogos
+cs	Ukončit herní večer
+#Waiting for the host to start the next game.
+ru	Ждём, пока хозяин начнёт следующую игру.
+uk	Чекаємо, поки господар почне наступну гру.
+de	Warte darauf, dass der Gastgeber das nächste Spiel startet.
+es	Esperando a que el anfitrión empiece la siguiente partida.
+fr	En attente que l’hôte lance le jeu suivant.
+it	In attesa che l’host avvii la prossima partita.
+pl	Czekamy, aż gospodarz rozpocznie następną grę.
+pt	À espera que o anfitrião comece o próximo jogo.
+cs	Čekáme, až hostitel spustí další hru.
+#All games tonight
+ru	Все игры вечера
+uk	Усі ігри вечора
+de	Alle Spiele heute Abend
+es	Todas las partidas de esta noche
+fr	Tous les jeux de la soirée
+it	Tutte le partite della serata
+pl	Wszystkie gry tego wieczoru
+pt	Todos os jogos desta noite
+cs	Všechny hry večera
+#Party night: the host starts the next game.
+ru	Вечеринка: следующую игру начинает хозяин.
+uk	Вечірка: наступну гру починає господар.
+de	Partyabend: Der Gastgeber startet das nächste Spiel.
+es	Noche de fiesta: el anfitrión empieza la siguiente partida.
+fr	Soirée jeux : l’hôte lance le jeu suivant.
+it	Serata di giochi: l’host avvia la prossima partita.
+pl	Wieczór gier: następną grę rozpoczyna gospodarz.
+pt	Noite de jogos: o anfitrião começa o próximo jogo.
+cs	Herní večer: další hru spouští hostitel.
+#Finish the magic show first.
+ru	Сначала закончите фокус-шоу.
+uk	Спочатку завершіть шоу фокусів.
+de	Beende zuerst die Zaubershow.
+es	Termina primero el espectáculo de magia.
+fr	Terminez d’abord le spectacle de magie.
+it	Prima finisci lo spettacolo di magia.
+pl	Najpierw zakończ pokaz magii.
+pt	Termine primeiro o espetáculo de magia.
+cs	Nejdřív dokončete kouzelnickou show.
+#Deck · {0} cards
+ru	Колода · {0} карт
+uk	Колода · {0} карт
+de	Stapel · {0} Karten
+es	Baraja · {0} cartas
+fr	Paquet · {0} cartes
+it	Mazzo · {0} carte
+pl	Talia · {0} kart
+pt	Baralho · {0} cartas
+cs	Balíček · {0} karet
+#The magician’s face-up card
+ru	Открытая карта фокусника
+uk	Відкрита карта фокусника
+de	Die offene Karte des Zauberers
+es	La carta boca arriba del mago
+fr	La carte face visible du magicien
+it	La carta scoperta del mago
+pl	Odkryta karta iluzjonisty
+pt	A carta virada para cima do mágico
+cs	Odkrytá karta kouzelníka
+#{0} cards set aside
+ru	Отложено карт: {0}
+uk	Відкладено карт: {0}
+de	{0} Karten beiseitegelegt
+es	{0} cartas apartadas
+fr	{0} cartes mises de côté
+it	{0} carte messe da parte
+pl	Odłożone karty: {0}
+pt	{0} cartas postas de lado
+cs	Odloženo karet: {0}
+#{0} cards in {1}’s pocket
+ru	{1}: в кармане карт — {0}
+uk	{1}: у кишені карт — {0}
+de	{0} Karten in der Tasche von {1}
+es	{0} cartas en el bolsillo de {1}
+fr	{0} cartes dans la poche de {1}
+it	{0} carte in tasca a {1}
+pl	{1}: w kieszeni kart — {0}
+pt	{0} cartas no bolso de {1}
+cs	{1}: v kapse karet — {0}
+#{0} has some cards in a pocket
+ru	{0}: в кармане есть карты
+uk	{0}: у кишені є карти
+de	{0} hat ein paar Karten in der Tasche
+es	{0} tiene algunas cartas en el bolsillo
+fr	{0} a quelques cartes en poche
+it	{0} ha qualche carta in tasca
+pl	{0}: w kieszeni są karty
+pt	{0} tem algumas cartas no bolso
+cs	{0}: v kapse jsou karty
+#{0}’s number: {1}
+ru	Число ({0}): {1}
+uk	Число ({0}): {1}
+de	Zahl von {0}: {1}
+es	Número de {0}: {1}
+fr	Nombre de {0} : {1}
+it	Numero di {0}: {1}
+pl	Liczba ({0}): {1}
+pt	Número de {0}: {1}
+cs	Číslo ({0}): {1}
+#From {0} to {1}
+ru	От {0} до {1}
+uk	Від {0} до {1}
+de	Von {0} bis {1}
+es	Del {0} al {1}
+fr	De {0} à {1}
+it	Da {0} a {1}
+pl	Od {0} do {1}
+pt	De {0} a {1}
+cs	Od {0} do {1}
+#Tap a pile.
+ru	Нажмите на стопку.
+uk	Натисніть на стос.
+de	Tippe auf einen Stapel.
+es	Toca un montón.
+fr	Touchez un tas.
+it	Tocca un mazzetto.
+pl	Dotknij stosu.
+pt	Toque num monte.
+cs	Klepněte na hromádku.
+#Choose one:
+ru	Выберите:
+uk	Виберіть:
+de	Wähle eins:
+es	Elige uno:
+fr	Choisissez :
+it	Scegline uno:
+pl	Wybierz:
+pt	Escolha um:
+cs	Vyberte:
+#Tap where to cut.
+ru	Нажмите, где снять колоду.
+uk	Натисніть, де зняти колоду.
+de	Tippe, wo abgehoben wird.
+es	Toca dónde cortar.
+fr	Touchez l’endroit où couper.
+it	Tocca dove alzare.
+pl	Dotknij, gdzie przełożyć.
+pt	Toque onde cortar.
+cs	Klepněte, kde sejmout.
+#Tap where to stop.
+ru	Нажмите, где остановиться.
+uk	Натисніть, де зупинитися.
+de	Tippe, wo du aufhörst.
+es	Toca dónde parar.
+fr	Touchez l’endroit où s’arrêter.
+it	Tocca dove fermarti.
+pl	Dotknij, gdzie przestać.
+pt	Toque onde parar.
+cs	Klepněte, kde přestat.
+#Tap where to push your card in.
+ru	Нажмите, куда вставить свою карту.
+uk	Натисніть, куди вставити свою карту.
+de	Tippe, wo du deine Karte hineinschiebst.
+es	Toca dónde meter tu carta.
+fr	Touchez l’endroit où glisser votre carte.
+it	Tocca dove infilare la tua carta.
+pl	Dotknij, gdzie wsunąć swoją kartę.
+pt	Toque onde enfiar a sua carta.
+cs	Klepněte, kam zasunout svou kartu.
+#Tap a card to take it.
+ru	Нажмите на карту, чтобы взять её.
+uk	Натисніть на карту, щоб узяти її.
+de	Tippe auf eine Karte, um sie zu nehmen.
+es	Toca una carta para cogerla.
+fr	Touchez une carte pour la prendre.
+it	Tocca una carta per prenderla.
+pl	Dotknij karty, aby ją wziąć.
+pt	Toque numa carta para a tirar.
+cs	Klepnutím kartu vezmete.
+#Card {0}
+ru	Карта {0}
+uk	Карта {0}
+de	Karte {0}
+es	Carta {0}
+fr	Carte {0}
+it	Carta {0}
+pl	Karta {0}
+pt	Carta {0}
+cs	Karta {0}
+#Tap the card you choose. Only you and the audience see it.
+ru	Нажмите на выбранную карту. Её видите только вы и зрители.
+uk	Натисніть на вибрану карту. Її бачите лише ви та глядачі.
+de	Tippe auf die Karte, die du wählst. Nur du und das Publikum sehen sie.
+es	Toca la carta que elijas. Solo tú y el público la veis.
+fr	Touchez la carte choisie. Seuls vous et le public la voyez.
+it	Tocca la carta che scegli. La vedete solo tu e il pubblico.
+pl	Dotknij wybranej karty. Widzisz ją tylko ty i publiczność.
+pt	Toque na carta que escolher. Só você e o público a veem.
+cs	Klepněte na kartu, kterou vyberete. Vidíte ji jen vy a publikum.
+#Point to it
+ru	Указать
+uk	Вказати
+de	Darauf zeigen
+es	Señalarlo
+fr	La montrer
+it	Indicalo
+pl	Wskaż
+pt	Apontar
+cs	Ukázat
+#You look through the deck:
+ru	Вы просматриваете колоду:
+uk	Ви переглядаєте колоду:
+de	Du siehst den Stapel durch:
+es	Miras la baraja:
+fr	Vous parcourez le paquet :
+it	Guardi il mazzo:
+pl	Przeglądasz talię:
+pt	Você olha o baralho:
+cs	Prohlížíte balíček:
+#Picked {0} of {1}.
+ru	Выбрано {0} из {1}.
+uk	Вибрано {0} з {1}.
+de	{0} von {1} gewählt.
+es	Elegidos {0} de {1}.
+fr	{0} sur {1} choisis.
+it	Scelti {0} di {1}.
+pl	Wybrano {0} z {1}.
+pt	Escolhidos {0} de {1}.
+cs	Vybráno {0} z {1}.
+#Tap {0} cards.
+ru	Нажмите на {0} карты.
+uk	Натисніть на {0} карти.
+de	Tippe auf {0} Karten.
+es	Toca {0} cartas.
+fr	Touchez {0} cartes.
+it	Tocca {0} carte.
+pl	Dotknij {0} kart.
+pt	Toque em {0} cartas.
+cs	Klepněte na {0} karty.
+#You look through the deck. Tap the card to cut to the top.
+ru	Вы просматриваете колоду. Нажмите на карту, которую нужно срезать наверх.
+uk	Ви переглядаєте колоду. Натисніть на карту, яку треба зрізати нагору.
+de	Du siehst den Stapel durch. Tippe auf die Karte, die nach oben abgehoben werden soll.
+es	Miras la baraja. Toca la carta que debe quedar arriba al cortar.
+fr	Vous parcourez le paquet. Touchez la carte à couper sur le dessus.
+it	Guardi il mazzo. Tocca la carta da portare in cima alzando.
+pl	Przeglądasz talię. Dotknij karty, którą trzeba przełożyć na wierzch.
+pt	Você olha o baralho. Toque na carta a cortar para o topo.
+cs	Prohlížíte balíček. Klepněte na kartu, kterou sejmete navrch.
+#Cards are dealt one at a time. Say stop on the right one.
+ru	Карты сдаются по одной. Скажите «стоп» на нужной.
+uk	Карти роздають по одній. Скажіть «стоп» на потрібній.
+de	Die Karten werden einzeln ausgeteilt. Sag Stopp bei der richtigen.
+es	Las cartas se reparten de una en una. Di «para» en la correcta.
+fr	Les cartes sont distribuées une à une. Dites stop sur la bonne.
+it	Le carte vengono date una alla volta. Di’ stop su quella giusta.
+pl	Karty są rozdawane po jednej. Powiedz „stop” przy właściwej.
+pt	As cartas são dadas uma a uma. Diga pare na certa.
+cs	Karty se rozdávají po jedné. Řekněte stop u té správné.
+#✋ Stop! That’s it
+ru	✋ Стоп! Вот она
+uk	✋ Стоп! Ось вона
+de	✋ Stopp! Das ist sie
+es	✋ ¡Para! Es esa
+fr	✋ Stop ! C’est elle
+it	✋ Stop! È questa
+pl	✋ Stop! To ta
+pt	✋ Pare! É essa
+cs	✋ Stop! To je ona
+#works the cards…
+ru	колдует над картами…
+uk	чаклує над картами…
+de	arbeitet mit den Karten…
+es	maneja las cartas…
+fr	manipule les cartes…
+it	lavora con le carte…
+pl	czaruje kartami…
+pt	mexe nas cartas…
+cs	kouzlí s kartami…
+#{0} reveals:
+ru	{0} показывает:
+uk	{0} показує:
+de	{0} enthüllt:
+es	{0} revela:
+fr	{0} révèle :
+it	{0} svela:
+pl	{0} odsłania:
+pt	{0} revela:
+cs	{0} odhaluje:
+#{0}’s card was
+ru	Карта ({0}):
+uk	Карта ({0}):
+de	Die Karte von {0} war
+es	La carta de {0} era
+fr	La carte de {0} était
+it	La carta di {0} era
+pl	Karta ({0}):
+pt	A carta de {0} era
+cs	Karta ({0}):
+#The trick didn’t come out right this time. {0} can practise it with Coach Max in Card magic.
+ru	В этот раз фокус не получился. {0} может потренироваться с тренером Максом в разделе «Карточные фокусы».
+uk	Цього разу фокус не вдався. {0} може потренуватися з тренером Максом у розділі «Карткові фокуси».
+de	Diesmal hat der Trick nicht geklappt. {0} kann ihn mit Coach Max in Kartenmagie üben.
+es	Esta vez el truco no salió. {0} puede practicarlo con el entrenador Max en Magia con cartas.
+fr	Le tour n’a pas marché cette fois. {0} peut s’entraîner avec le coach Max dans Magie des cartes.
+it	Stavolta il gioco non è riuscito. {0} può esercitarsi con il coach Max in Magia con le carte.
+pl	Tym razem sztuczka się nie udała. {0} może ją przećwiczyć z trenerem Maksem w Magii kart.
+pt	Desta vez o truque não saiu bem. {0} pode praticá-lo com o treinador Max em Magia com cartas.
+cs	Tentokrát se trik nepovedl. {0} si ho může procvičit s trenérem Maxem v Karetních kouzlech.
+#Did the magician fool you?
+ru	Фокусник вас обманул?
+uk	Фокусник вас обдурив?
+de	Hat dich der Zauberer getäuscht?
+es	¿Te ha engañado el mago?
+fr	Le magicien vous a-t-il bluffé ?
+it	Il mago ti ha ingannato?
+pl	Czy iluzjonista cię nabrał?
+pt	O mágico enganou-o?
+cs	Napálil vás kouzelník?
+#I know how!
+ru	Я знаю, как!
+uk	Я знаю як!
+de	Ich weiß, wie!
+es	¡Sé cómo se hace!
+fr	Je sais comment !
+it	So come si fa!
+pl	Wiem, jak to działa!
+pt	Eu sei como!
+cs	Vím, jak na to!
+#Then which secret was it? (Coach Max’s lessons, where Max plays the spectator.)
+ru	Тогда какой это был секрет? (Из уроков тренера Макса, где Макс играет зрителя.)
+uk	Тоді який це був секрет? (З уроків тренера Макса, де Макс грає глядача.)
+de	Welches Geheimnis war es dann? (Aus den Lektionen von Coach Max, in denen Max der Zuschauer ist.)
+es	Entonces, ¿qué secreto era? (De las lecciones del entrenador Max, donde Max hace de espectador.)
+fr	Alors, quel était le secret ? (Leçons du coach Max, où Max joue le spectateur.)
+it	Allora qual era il segreto? (Dalle lezioni del coach Max, dove Max fa lo spettatore.)
+pl	To jaki to był sekret? (Z lekcji trenera Maksa, w których Max gra widza.)
+pt	Então qual era o segredo? (Das lições do treinador Max, onde o Max faz de espectador.)
+cs	Jaké to tedy bylo tajemství? (Z lekcí trenéra Maxe, kde Max hraje diváka.)
+#Fooled!
+ru	Обманут!
+uk	Обдурений!
+de	Getäuscht!
+es	¡Engañado!
+fr	Bluffé !
+it	Ingannato!
+pl	Nabrany!
+pt	Enganado!
+cs	Napálen!
+#Thinks they know…
+ru	Думает, что знает…
+uk	Думає, що знає…
+de	Glaubt, es zu wissen…
+es	Cree que lo sabe…
+fr	Pense savoir…
+it	Crede di sapere…
+pl	Myśli, że wie…
+pt	Acha que sabe…
+cs	Myslí si, že ví…
+#Spotted the secret!
+ru	Разгадал секрет!
+uk	Розгадав секрет!
+de	Geheimnis durchschaut!
+es	¡Descubrió el secreto!
+fr	Secret percé !
+it	Ha scoperto il segreto!
+pl	Odkrył sekret!
+pt	Descobriu o segredo!
+cs	Prokoukl tajemství!
+#Fooled after all!
+ru	Всё-таки обманут!
+uk	Все-таки обдурений!
+de	Doch getäuscht!
+es	¡Engañado al final!
+fr	Bluffé quand même !
+it	Ingannato lo stesso!
+pl	Jednak nabrany!
+pt	Enganado afinal!
+cs	Nakonec napálen!
+#Points for the party night
+ru	Очки для вечеринки
+uk	Очки для вечірки
+de	Punkte für den Partyabend
+es	Puntos para la noche de fiesta
+fr	Points pour la soirée
+it	Punti per la serata
+pl	Punkty do wieczoru gier
+pt	Pontos para a noite de jogos
+cs	Body do herního večera
+#Practise it again any time in Card magic.
+ru	Тренируйте его в любое время в разделе «Карточные фокусы».
+uk	Тренуйте його будь-коли в розділі «Карткові фокуси».
+de	Übe ihn jederzeit in Kartenmagie.
+es	Practícalo cuando quieras en Magia con cartas.
+fr	Entraînez-vous quand vous voulez dans Magie des cartes.
+it	Esercitati quando vuoi in Magia con le carte.
+pl	Ćwicz ją kiedy chcesz w Magii kart.
+pt	Pratique quando quiser em Magia com cartas.
+cs	Procvičujte ho kdykoli v Karetních kouzlech.
+#Close the show
+ru	Закончить шоу
+uk	Завершити шоу
+de	Show beenden
+es	Cerrar el espectáculo
+fr	Fermer le spectacle
+it	Chiudi lo spettacolo
+pl	Zakończ pokaz
+pt	Fechar o espetáculo
+cs	Ukončit show
+#The magician closes the show.
+ru	Фокусник завершает шоу.
+uk	Фокусник завершує шоу.
+de	Der Zauberer beendet die Show.
+es	El mago cierra el espectáculo.
+fr	Le magicien ferme le spectacle.
+it	Il mago chiude lo spettacolo.
+pl	Iluzjonista kończy pokaz.
+pt	O mágico fecha o espetáculo.
+cs	Kouzelník show ukončí.
+#Finish without waiting
+ru	Закончить, не дожидаясь
+uk	Завершити, не чекаючи
+de	Ohne Warten beenden
+es	Terminar sin esperar
+fr	Terminer sans attendre
+it	Termina senza aspettare
+pl	Zakończ bez czekania
+pt	Terminar sem esperar
+cs	Ukončit bez čekání
+#You are the magician. Only you see your secret moves.
+ru	Вы — фокусник. Свои тайные движения видите только вы.
+uk	Ви — фокусник. Свої таємні рухи бачите лише ви.
+de	Du bist der Zauberer. Nur du siehst deine geheimen Griffe.
+es	Eres el mago. Solo tú ves tus movimientos secretos.
+fr	Vous êtes le magicien. Vous seul voyez vos gestes secrets.
+it	Sei il mago. Solo tu vedi le tue mosse segrete.
+pl	Jesteś iluzjonistą. Tylko ty widzisz swoje sekretne ruchy.
+pt	Você é o mágico. Só você vê os seus movimentos secretos.
+cs	Jste kouzelník. Své tajné pohyby vidíte jen vy.
+#You are the volunteer. The magician can’t see what you choose.
+ru	Вы — доброволец. Фокусник не видит, что вы выбираете.
+uk	Ви — доброволець. Фокусник не бачить, що ви обираєте.
+de	Du bist der Freiwillige. Der Zauberer sieht nicht, was du wählst.
+es	Eres el voluntario. El mago no ve lo que eliges.
+fr	Vous êtes le volontaire. Le magicien ne voit pas ce que vous choisissez.
+it	Sei il volontario. Il mago non vede cosa scegli.
+pl	Jesteś ochotnikiem. Iluzjonista nie widzi, co wybierasz.
+pt	Você é o voluntário. O mágico não vê o que escolhe.
+cs	Jste dobrovolník. Kouzelník nevidí, co vybíráte.
+#You are in the audience. You see the volunteer’s choices, but not the magician’s secrets.
+ru	Вы — зритель. Вы видите выбор добровольца, но не секреты фокусника.
+uk	Ви — глядач. Ви бачите вибір добровольця, але не секрети фокусника.
+de	Du bist im Publikum. Du siehst die Wahl des Freiwilligen, aber nicht die Geheimnisse des Zauberers.
+es	Estás en el público. Ves lo que elige el voluntario, pero no los secretos del mago.
+fr	Vous êtes dans le public. Vous voyez les choix du volontaire, mais pas les secrets du magicien.
+it	Sei nel pubblico. Vedi le scelte del volontario, ma non i segreti del mago.
+pl	Jesteś w publiczności. Widzisz wybory ochotnika, ale nie sekrety iluzjonisty.
+pt	Você está no público. Vê as escolhas do voluntário, mas não os segredos do mágico.
+cs	Jste v publiku. Vidíte volby dobrovolníka, ale ne tajemství kouzelníka.
+#MAGIC SHOW
+ru	ФОКУС-ШОУ
+uk	ШОУ ФОКУСІВ
+de	ZAUBERSHOW
+es	ESPECTÁCULO DE MAGIA
+fr	SPECTACLE DE MAGIE
+it	SPETTACOLO DI MAGIA
+pl	POKAZ MAGII
+pt	ESPETÁCULO DE MAGIA
+cs	KOUZELNICKÁ SHOW
+#The computer volunteer is choosing…
+ru	Компьютерный доброволец выбирает…
+uk	Комп’ютерний доброволець обирає…
+de	Der Computer-Freiwillige wählt…
+es	El voluntario del ordenador está eligiendo…
+fr	Le volontaire ordinateur choisit…
+it	Il volontario computer sta scegliendo…
+pl	Komputerowy ochotnik wybiera…
+pt	O voluntário do computador está a escolher…
+cs	Počítačový dobrovolník vybírá…
+#Choose for {0}
+ru	Выбрать за: {0}
+uk	Вибрати за: {0}
+de	Für {0} wählen
+es	Elegir por {0}
+fr	Choisir pour {0}
+it	Scegli per {0}
+pl	Wybierz za: {0}
+pt	Escolher por {0}
+cs	Vybrat za: {0}
+#Coach Max’s tip:
+ru	Совет тренера Макса:
+uk	Порада тренера Макса:
+de	Tipp von Coach Max:
+es	Consejo del entrenador Max:
+fr	Conseil du coach Max :
+it	Consiglio del coach Max:
+pl	Wskazówka trenera Maksa:
+pt	Dica do treinador Max:
+cs	Tip trenéra Maxe:
+#Stop the show
+ru	Остановить шоу
+uk	Зупинити шоу
+de	Show abbrechen
+es	Detener el espectáculo
+fr	Arrêter le spectacle
+it	Ferma lo spettacolo
+pl	Przerwij pokaz
+pt	Parar o espetáculo
+cs	Zastavit show
+#Magic show
+ru	Фокус-шоу
+uk	Шоу фокусів
+de	Zaubershow
+es	Espectáculo de magia
+fr	Spectacle de magie
+it	Spettacolo di magia
+pl	Pokaz magii
+pt	Espetáculo de magia
+cs	Kouzelnická show
+#Perform a trick you learned in Card magic. Your volunteer picks the cards on their own phone, and everyone else watches. Fool your friends to score points.
+ru	Покажите фокус, который вы выучили в разделе «Карточные фокусы». Доброволец выбирает карты на своём телефоне, остальные смотрят. Обманите друзей, чтобы получить очки.
+uk	Покажіть фокус, який ви вивчили в розділі «Карткові фокуси». Доброволець обирає карти на своєму телефоні, решта дивиться. Обдуріть друзів, щоб отримати очки.
+de	Führe einen Trick vor, den du in Kartenmagie gelernt hast. Dein Freiwilliger wählt die Karten auf dem eigenen Handy, alle anderen schauen zu. Täusche deine Freunde, um Punkte zu holen.
+es	Haz un truco que aprendiste en Magia con cartas. Tu voluntario elige las cartas en su propio teléfono y los demás miran. Engaña a tus amigos para ganar puntos.
+fr	Présentez un tour appris dans Magie des cartes. Votre volontaire choisit les cartes sur son propre téléphone, et les autres regardent. Bluffez vos amis pour marquer des points.
+it	Esegui un gioco imparato in Magia con le carte. Il tuo volontario sceglie le carte sul proprio telefono e gli altri guardano. Inganna gli amici per fare punti.
+pl	Pokaż sztuczkę z Magii kart. Ochotnik wybiera karty na swoim telefonie, a reszta patrzy. Nabierz znajomych, żeby zdobyć punkty.
+pt	Apresente um truque que aprendeu em Magia com cartas. O seu voluntário escolhe as cartas no próprio telemóvel e os outros assistem. Engane os amigos para ganhar pontos.
+cs	Předveďte trik, který jste se naučili v Karetních kouzlech. Dobrovolník vybírá karty na svém telefonu a ostatní se dívají. Napálte přátele a získejte body.
+#Your trick
+ru	Ваш фокус
+uk	Ваш фокус
+de	Dein Trick
+es	Tu truco
+fr	Votre tour
+it	Il tuo gioco
+pl	Twoja sztuczka
+pt	O seu truque
+cs	Váš trik
+#You don’t have any tricks yet.
+ru	У вас пока нет фокусов.
+uk	У вас поки немає фокусів.
+de	Du hast noch keine Tricks.
+es	Todavía no tienes trucos.
+fr	Vous n’avez pas encore de tours.
+it	Non hai ancora giochi.
+pl	Nie masz jeszcze sztuczek.
+pt	Ainda não tem truques.
+cs	Zatím nemáte žádné triky.
+#In Card magic:
+ru	В «Карточных фокусах»:
+uk	У «Карткових фокусах»:
+de	In Kartenmagie:
+es	En Magia con cartas:
+fr	Dans Magie des cartes :
+it	In Magia con le carte:
+pl	W Magii kart:
+pt	Em Magia com cartas:
+cs	V Karetních kouzlech:
+#Your set-up deck is ready.
+ru	Ваша подготовленная колода готова.
+uk	Ваша підготовлена колода готова.
+de	Dein vorbereiteter Stapel ist bereit.
+es	Tu baraja preparada está lista.
+fr	Votre paquet préparé est prêt.
+it	Il tuo mazzo preparato è pronto.
+pl	Twoja przygotowana talia jest gotowa.
+pt	O seu baralho preparado está pronto.
+cs	Váš připravený balíček je hotový.
+#No set-up deck saved for this trick, so Coach Max sets one up for you backstage.
+ru	Для этого фокуса нет сохранённой колоды, поэтому тренер Макс подготовит её за кулисами.
+uk	Для цього фокуса немає збереженої колоди, тож тренер Макс підготує її за лаштунками.
+de	Für diesen Trick ist kein vorbereiteter Stapel gespeichert, also bereitet Coach Max ihn hinter der Bühne vor.
+es	No hay baraja preparada guardada para este truco, así que el entrenador Max la prepara entre bastidores.
+fr	Aucun paquet préparé n’est enregistré pour ce tour : le coach Max le prépare en coulisses.
+it	Nessun mazzo preparato salvato per questo gioco, quindi il coach Max lo prepara dietro le quinte.
+pl	Brak zapisanej przygotowanej talii do tej sztuczki, więc trener Max przygotuje ją za kulisami.
+pt	Não há baralho preparado guardado para este truque, por isso o treinador Max prepara um nos bastidores.
+cs	Pro tento trik není uložený připravený balíček, takže ho trenér Max připraví v zákulisí.
+#Your volunteer
+ru	Ваш доброволец
+uk	Ваш доброволець
+de	Dein Freiwilliger
+es	Tu voluntario
+fr	Votre volontaire
+it	Il tuo volontario
+pl	Twój ochotnik
+pt	O seu voluntário
+cs	Váš dobrovolník
+#Invite a friend first.
+ru	Сначала пригласите друга.
+uk	Спочатку запросіть друга.
+de	Lade zuerst einen Freund ein.
+es	Primero invita a un amigo.
+fr	Invitez d’abord un ami.
+it	Prima invita un amico.
+pl	Najpierw zaproś znajomego.
+pt	Primeiro convide um amigo.
+cs	Nejdřív pozvěte přítele.
+#Learn more tricks in Card magic →
+ru	Больше фокусов — в «Карточных фокусах» →
+uk	Більше фокусів — у «Карткових фокусах» →
+de	Mehr Tricks in Kartenmagie lernen →
+es	Aprende más trucos en Magia con cartas →
+fr	Apprenez d’autres tours dans Magie des cartes →
+it	Impara altri giochi in Magia con le carte →
+pl	Naucz się więcej sztuczek w Magii kart →
+pt	Aprenda mais truques em Magia com cartas →
+cs	Naučte se další triky v Karetních kouzlech →
+#Start the show
+ru	Начать шоу
+uk	Почати шоу
+de	Show starten
+es	Empezar el espectáculo
+fr	Commencer le spectacle
+it	Inizia lo spettacolo
+pl	Zacznij pokaz
+pt	Começar o espetáculo
+cs	Začít show
+#Perform a trick you learned for everyone here. A friend picks the card on their own phone.
+ru	Покажите выученный фокус всем в комнате. Друг выбирает карту на своём телефоне.
+uk	Покажіть вивчений фокус усім у кімнаті. Друг обирає карту на своєму телефоні.
+de	Führe allen hier einen gelernten Trick vor. Ein Freund wählt die Karte auf dem eigenen Handy.
+es	Haz un truco aprendido para todos aquí. Un amigo elige la carta en su propio teléfono.
+fr	Présentez un tour appris à tout le monde ici. Un ami choisit la carte sur son propre téléphone.
+it	Esegui per tutti un gioco che hai imparato. Un amico sceglie la carta sul proprio telefono.
+pl	Pokaż wszystkim wyuczoną sztuczkę. Znajomy wybiera kartę na swoim telefonie.
+pt	Apresente a todos um truque que aprendeu. Um amigo escolhe a carta no próprio telemóvel.
+cs	Předveďte všem naučený trik. Přítel vybere kartu na svém telefonu.
+#Perform a trick
+ru	Показать фокус
+uk	Показати фокус
+de	Trick vorführen
+es	Hacer un truco
+fr	Présenter un tour
+it	Esegui un gioco
+pl	Pokaż sztuczkę
+pt	Apresentar um truque
+cs	Předvést trik
+#Secretly think of a number from 1 to 12.
+ru	Тайно задумайте число от 1 до 12.
+uk	Таємно задумайте число від 1 до 12.
+de	Denk dir heimlich eine Zahl von 1 bis 12.
+es	Piensa en secreto un número del 1 al 12.
+fr	Pensez en secret à un nombre de 1 à 12.
+it	Pensa in segreto a un numero da 1 a 12.
+pl	Pomyśl w tajemnicy liczbę od 1 do 12.
+pt	Pense em segredo num número de 1 a 12.
+cs	Tajně si myslete číslo od 1 do 12.
+#Choose a number from 1 to 10.
+ru	Выберите число от 1 до 10.
+uk	Виберіть число від 1 до 10.
+de	Wähle eine Zahl von 1 bis 10.
+es	Elige un número del 1 al 10.
+fr	Choisissez un nombre de 1 à 10.
+it	Scegli un numero da 1 a 10.
+pl	Wybierz liczbę od 1 do 10.
+pt	Escolha um número de 1 a 10.
+cs	Vyberte číslo od 1 do 10.
+#Deal your secret cards into 3 piles, then 4 piles, then 5 piles, and tell the magician how many are left over each time.
+ru	Разложите свои тайные карты на 3 стопки, потом на 4 и на 5 и каждый раз говорите фокуснику, сколько осталось.
+uk	Розкладіть свої таємні карти на 3 стоси, потім на 4 і на 5 і щоразу кажіть фокуснику, скільки залишилося.
+de	Teile deine geheimen Karten auf 3 Stapel auf, dann auf 4 und auf 5, und sag dem Zauberer jedes Mal, wie viele übrig bleiben.
+es	Reparte tus cartas secretas en 3 montones, luego en 4 y luego en 5, y dile al mago cuántas sobran cada vez.
+fr	Distribuez vos cartes secrètes en 3 tas, puis 4, puis 5, et dites chaque fois au magicien combien il en reste.
+it	Distribuisci le tue carte segrete in 3 mazzetti, poi 4, poi 5, e di’ al mago ogni volta quante ne avanzano.
+pl	Rozłóż swoje tajne karty na 3 stosy, potem na 4 i na 5, i za każdym razem powiedz iluzjoniście, ile zostało.
+pt	Distribua as suas cartas secretas em 3 montes, depois 4 e depois 5, e diga ao mágico quantas sobram de cada vez.
+cs	Rozdejte své tajné karty do 3 hromádek, pak do 4 a do 5 a pokaždé řekněte kouzelníkovi, kolik zbylo.
+#Name a card and a number.
+ru	Назовите карту и число.
+uk	Назвіть карту й число.
+de	Nenne eine Karte und eine Zahl.
+es	Di una carta y un número.
+fr	Nommez une carte et un nombre.
+it	Di’ una carta e un numero.
+pl	Wymień kartę i liczbę.
+pt	Diga uma carta e um número.
+cs	Řekněte kartu a číslo.
+#{0} chose {1}.
+ru	{0}: выбрано {1}.
+uk	{0}: вибрано {1}.
+de	{0} hat {1} gewählt.
+es	{0} eligió {1}.
+fr	{0} a choisi {1}.
+it	{0} ha scelto {1}.
+pl	{0}: wybrano {1}.
+pt	{0} escolheu {1}.
+cs	{0}: vybráno {1}.
+#Left over: {1} with 3 piles, {2} with 4 piles, {3} with 5 piles.
+ru	Остаток: {1} при 3 стопках, {2} при 4 стопках, {3} при 5 стопках.
+uk	Залишок: {1} при 3 стосах, {2} при 4 стосах, {3} при 5 стосах.
+de	Übrig: {1} bei 3 Stapeln, {2} bei 4 Stapeln, {3} bei 5 Stapeln.
+es	Sobran: {1} con 3 montones, {2} con 4 montones, {3} con 5 montones.
+fr	Reste : {1} avec 3 tas, {2} avec 4 tas, {3} avec 5 tas.
+it	Avanzano: {1} con 3 mazzetti, {2} con 4 mazzetti, {3} con 5 mazzetti.
+pl	Zostaje: {1} przy 3 stosach, {2} przy 4 stosach, {3} przy 5 stosach.
+pt	Sobram: {1} com 3 montes, {2} com 4 montes, {3} com 5 montes.
+cs	Zbývá: {1} při 3 hromádkách, {2} při 4 hromádkách, {3} při 5 hromádkách.
+#{0} names the {1} and the number {2}.
+ru	{0} называет карту {1} и число {2}.
+uk	{0} називає карту {1} і число {2}.
+de	{0} nennt die {1} und die Zahl {2}.
+es	{0} dice la carta {1} y el número {2}.
+fr	{0} nomme la carte {1} et le nombre {2}.
+it	{0} dice la carta {1} e il numero {2}.
+pl	{0} wymienia kartę {1} i liczbę {2}.
+pt	{0} diz a carta {1} e o número {2}.
+cs	{0} říká kartu {1} a číslo {2}.
+#{0} swapped: {1}.
+ru	{0} меняет местами: {1}.
+uk	{0} міняє місцями: {1}.
+de	{0} hat getauscht: {1}.
+es	{0} intercambió: {1}.
+fr	{0} a échangé : {1}.
+it	{0} ha scambiato: {1}.
+pl	{0} zamienia: {1}.
+pt	{0} trocou: {1}.
+cs	{0} prohazuje: {1}.
+#{0} took {1}.
+ru	{0} берёт: {1}.
+uk	{0} бере: {1}.
+de	{0} hat {1} genommen.
+es	{0} cogió {1}.
+fr	{0} en a pris {1}.
+it	{0} ne ha prese {1}.
+pl	{0} bierze: {1}.
+pt	{0} tirou {1}.
+cs	{0} bere: {1}.
+#Think about where your volunteer’s card is right now.
+ru	Подумайте, где сейчас карта добровольца.
+uk	Подумайте, де зараз карта добровольця.
+de	Überlege, wo die Karte deines Freiwilligen gerade ist.
+es	Piensa dónde está ahora la carta de tu voluntario.
+fr	Réfléchissez à l’endroit où se trouve la carte de votre volontaire.
+it	Pensa a dove si trova ora la carta del tuo volontario.
+pl	Pomyśl, gdzie jest teraz karta ochotnika.
+pt	Pense onde está agora a carta do seu voluntário.
+cs	Přemýšlejte, kde je teď karta dobrovolníka.
+#Quick & fun
+ru	Быстрые и весёлые
+uk	Швидкі й веселі
+de	Schnell & lustig
+es	Rápidos y divertidos
+fr	Rapides et amusants
+it	Veloci e divertenti
+pl	Szybkie i zabawne
+pt	Rápidos e divertidos
+cs	Rychlé a zábavné
+#Big classics
+ru	Большая классика
+uk	Велика класика
+de	Große Klassiker
+es	Grandes clásicos
+fr	Grands classiques
+it	Grandi classici
+pl	Wielkie klasyki
+pt	Grandes clássicos
+cs	Velká klasika
+#Surprise me
+ru	Удиви меня
+uk	Здивуй мене
+de	Überrasch mich
+es	Sorpréndeme
+fr	Surprenez-moi
+it	Sorprendimi
+pl	Zaskocz mnie
+pt	Surpreenda-me
+cs	Překvap mě
+#Hot streak
+ru	Серия побед
+uk	Серія перемог
+de	Siegesserie
+es	Racha ganadora
+fr	Série gagnante
+it	Serie vincente
+pl	Zwycięska passa
+pt	Sequência de vitórias
+cs	Vítězná série
+#Comeback
+ru	Камбэк
+uk	Камбек
+de	Aufholjagd
+es	Remontada
+fr	Remontée
+it	Rimonta
+pl	Powrót z dołu
+pt	Reviravolta
+cs	Obrat
+#Most wins
+ru	Больше всех побед
+uk	Найбільше перемог
+de	Die meisten Siege
+es	Más victorias
+fr	Le plus de victoires
+it	Più vittorie
+pl	Najwięcej wygranych
+pt	Mais vitórias
+cs	Nejvíc výher
+#Showstopper
+ru	Звезда шоу
+uk	Зірка шоу
+de	Showstar
+es	Estrella del espectáculo
+fr	Star du spectacle
+it	Stella dello show
+pl	Gwiazda pokazu
+pt	Estrela do espetáculo
+cs	Hvězda show
+#Sharp eye
+ru	Зоркий глаз
+uk	Пильне око
+de	Scharfes Auge
+es	Ojo de lince
+fr	Œil de lynx
+it	Occhio di lince
+pl	Sokole oko
+pt	Olho de lince
+cs	Ostříží zrak
+#Good sport
+ru	Душа компании
+uk	Душа компанії
+de	Fairer Sportsfreund
+es	Buen perdedor
+fr	Beau joueur
+it	Buon sportivo
+pl	Duch drużyny
+pt	Bom desportista
+cs	Dobrý sportovec
+#Played every game with a smile
+ru	Сыграл все игры с улыбкой
+uk	Зіграв усі ігри з усмішкою
+de	Jedes Spiel mit einem Lächeln gespielt
+es	Jugó todas las partidas con una sonrisa
+fr	A joué chaque partie avec le sourire
+it	Ha giocato ogni partita col sorriso
+pl	Grał każdą grę z uśmiechem
+pt	Jogou todos os jogos com um sorriso
+cs	Odehrál každou hru s úsměvem
+#Fooled a friend with a magic trick
+ru	Обманул друга фокусом
+uk	Обдурив друга фокусом
+de	Einen Freund mit einem Zaubertrick getäuscht
+es	Engañó a un amigo con un truco de magia
+fr	A bluffé un ami avec un tour de magie
+it	Ha ingannato un amico con un gioco di prestigio
+pl	Nabrał znajomego sztuczką
+pt	Enganou um amigo com um truque de mágica
+cs	Napálil přítele kouzlem
+#Spotted the secret of a magic trick
+ru	Разгадал секрет фокуса
+uk	Розгадав секрет фокуса
+de	Das Geheimnis eines Zaubertricks durchschaut
+es	Descubrió el secreto de un truco de magia
+fr	A percé le secret d’un tour de magie
+it	Ha scoperto il segreto di un gioco di prestigio
+pl	Odkrył sekret sztuczki
+pt	Descobriu o segredo de um truque de mágica
+cs	Prokoukl tajemství kouzla
+#middle
+ru	середина
+uk	середина
+de	Mitte
+es	centro
+fr	milieu
+it	centro
+pl	środek
+pt	meio
+cs	uprostřed
+#right
+ru	справа
+uk	праворуч
+de	rechts
+es	derecha
+fr	droite
+it	destra
+pl	prawo
+pt	direita
+cs	vpravo
+#Shuffle the deck.
+ru	Перетасуйте колоду.
+uk	Перетасуйте колоду.
+de	Mische den Stapel.
+es	Baraja las cartas.
+fr	Mélangez le paquet.
+it	Mescola il mazzo.
+pl	Potasuj talię.
+pt	Baralhe as cartas.
+cs	Zamíchejte balíček.
+#Take a card from the deck, look at it and remember it.
+ru	Возьмите карту из колоды, посмотрите на неё и запомните.
+uk	Візьміть карту з колоди, подивіться на неї й запам’ятайте.
+de	Nimm eine Karte aus dem Stapel, sieh sie an und merk sie dir.
+es	Coge una carta de la baraja, mírala y recuérdala.
+fr	Prenez une carte du paquet, regardez-la et retenez-la.
+it	Prendi una carta dal mazzo, guardala e ricordala.
+pl	Weź kartę z talii, obejrzyj ją i zapamiętaj.
+pt	Tire uma carta do baralho, olhe para ela e memorize-a.
+cs	Vezměte z balíčku kartu, podívejte se na ni a zapamatujte si ji.
+#Cut the deck (a complete cut).
+ru	Снимите колоду (полностью).
+uk	Зніміть колоду (повністю).
+de	Heb den Stapel ab (ein vollständiges Abheben).
+es	Corta la baraja (un corte completo).
+fr	Coupez le paquet (une coupe complète).
+it	Alza il mazzo (un’alzata completa).
+pl	Przełóż talię (pełne przełożenie).
+pt	Corte o baralho (um corte completo).
+cs	Sejměte balíček (celé sejmutí).
+#The magician spreads the top half for you. Take a card and remember it.
+ru	Фокусник раскладывает перед вами верхнюю половину. Возьмите карту и запомните её.
+uk	Фокусник розкладає перед вами верхню половину. Візьміть карту й запам’ятайте її.
+de	Der Zauberer fächert dir die obere Hälfte auf. Nimm eine Karte und merk sie dir.
+es	El mago te abre en abanico la mitad de arriba. Coge una carta y recuérdala.
+fr	Le magicien étale pour vous la moitié du dessus. Prenez une carte et retenez-la.
+it	Il mago ti apre a ventaglio la metà superiore. Prendi una carta e ricordala.
+pl	Iluzjonista rozkłada przed tobą górną połowę. Weź kartę i zapamiętaj ją.
+pt	O mágico abre em leque a metade de cima para si. Tire uma carta e memorize-a.
+cs	Kouzelník vám rozloží horní polovinu. Vezměte kartu a zapamatujte si ji.
+#Take the top card and look at it.
+ru	Возьмите верхнюю карту и посмотрите на неё.
+uk	Візьміть верхню карту й подивіться на неї.
+de	Nimm die oberste Karte und sieh sie an.
+es	Coge la carta de arriba y mírala.
+fr	Prenez la carte du dessus et regardez-la.
+it	Prendi la carta in cima e guardala.
+pl	Weź wierzchnią kartę i obejrzyj ją.
+pt	Tire a carta de cima e olhe para ela.
+cs	Vezměte vrchní kartu a podívejte se na ni.
+#Cut off a packet from the top and hide it in your hand.
+ru	Снимите сверху пачку карт и спрячьте её в руке.
+uk	Зніміть зверху пачку карт і сховайте її в руці.
+de	Heb oben ein Päckchen ab und versteck es in deiner Hand.
+es	Corta un paquete de arriba y escóndelo en la mano.
+fr	Coupez un paquet sur le dessus et cachez-le dans votre main.
+it	Alza un pacchetto dalla cima e nascondilo in mano.
+pl	Zdejmij z góry plik kart i schowaj go w dłoni.
+pt	Corte um maço de cima e esconda-o na mão.
+cs	Sejměte shora balíček karet a schovejte ho v ruce.
+#Secretly take a card and hide it in your pocket.
+ru	Тайно возьмите карту и спрячьте её в карман.
+uk	Таємно візьміть карту й сховайте її в кишеню.
+de	Nimm heimlich eine Karte und steck sie in die Tasche.
+es	Coge una carta en secreto y escóndela en el bolsillo.
+fr	Prenez une carte en secret et cachez-la dans votre poche.
+it	Prendi una carta di nascosto e mettila in tasca.
+pl	Potajemnie weź kartę i schowaj ją do kieszeni.
+pt	Tire uma carta em segredo e esconda-a no bolso.
+cs	Tajně vezměte kartu a schovejte ji do kapsy.
+#Think of one of the cards and tell no one.
+ru	Задумайте одну из карт и никому не говорите.
+uk	Задумайте одну з карт і нікому не кажіть.
+de	Denk an eine der Karten und sag es niemandem.
+es	Piensa en una de las cartas y no se lo digas a nadie.
+fr	Pensez à l’une des cartes sans le dire à personne.
+it	Pensa a una delle carte e non dirlo a nessuno.
+pl	Pomyśl o jednej z kart i nikomu nie mów.
+pt	Pense numa das cartas e não diga a ninguém.
+cs	Myslete si jednu z karet a nikomu to neříkejte.
+#Point to the pile that holds your card.
+ru	Укажите на стопку, в которой ваша карта.
+uk	Вкажіть на стос, у якому ваша карта.
+de	Zeig auf den Stapel mit deiner Karte.
+es	Señala el montón donde está tu carta.
+fr	Montrez le tas qui contient votre carte.
+it	Indica il mazzetto con la tua carta.
+pl	Wskaż stos, w którym jest twoja karta.
+pt	Aponte o monte onde está a sua carta.
+cs	Ukažte na hromádku, ve které je vaše karta.
+#Cut the deck and put the bottom part crosswise on top. The magician talks for a moment. Then lift the top part and take the card under it.
+ru	Снимите колоду и положите нижнюю часть крест-накрест сверху. Фокусник немного говорит. Потом поднимите верхнюю часть и возьмите карту под ней.
+uk	Зніміть колоду й покладіть нижню частину навхрест зверху. Фокусник трохи говорить. Потім підніміть верхню частину й візьміть карту під нею.
+de	Heb den Stapel ab und leg den unteren Teil quer obendrauf. Der Zauberer redet kurz. Dann heb den oberen Teil an und nimm die Karte darunter.
+es	Corta la baraja y pon la parte de abajo cruzada encima. El mago habla un momento. Luego levanta la parte de arriba y coge la carta que hay debajo.
+fr	Coupez le paquet et posez la partie du bas en croix sur le dessus. Le magicien parle un instant. Puis soulevez la partie du dessus et prenez la carte en dessous.
+it	Alza il mazzo e metti la parte di sotto di traverso sopra. Il mago parla un momento. Poi solleva la parte di sopra e prendi la carta sotto.
+pl	Przełóż talię i połóż dolną część na krzyż na górze. Iluzjonista chwilę mówi. Potem unieś górną część i weź kartę pod nią.
+pt	Corte o baralho e ponha a parte de baixo em cruz por cima. O mágico fala um pouco. Depois levante a parte de cima e tire a carta que está por baixo.
+cs	Sejměte balíček a spodní část položte křížem navrch. Kouzelník chvíli mluví. Pak zvedněte horní část a vezměte kartu pod ní.
+#Turn over the card in your hand.
+ru	Переверните карту в руке.
+uk	Переверніть карту в руці.
+de	Dreh die Karte in deiner Hand um.
+es	Da la vuelta a la carta que tienes en la mano.
+fr	Retournez la carte que vous tenez.
+it	Gira la carta che hai in mano.
+pl	Odwróć kartę, którą trzymasz.
+pt	Vire a carta que tem na mão.
+cs	Otočte kartu v ruce.
+#Cut off some cards, turn them face up and put them back on the deck.
+ru	Снимите несколько карт, переверните их лицом вверх и положите обратно на колоду.
+uk	Зніміть кілька карт, переверніть їх лицем догори й покладіть назад на колоду.
+de	Heb ein paar Karten ab, dreh sie offen um und leg sie zurück auf den Stapel.
+es	Corta algunas cartas, ponlas boca arriba y vuelve a dejarlas sobre la baraja.
+fr	Coupez quelques cartes, retournez-les face visible et reposez-les sur le paquet.
+it	Alza qualche carta, girala a faccia in su e rimettila sul mazzo.
+pl	Zdejmij kilka kart, odwróć je awersem do góry i odłóż na talię.
+pt	Corte algumas cartas, vire-as para cima e volte a pô-las sobre o baralho.
+cs	Sejměte pár karet, otočte je lícem nahoru a vraťte je na balíček.
+#Cut deeper this time, turn that whole packet over and put it back.
+ru	Теперь снимите глубже, переверните всю эту пачку и положите обратно.
+uk	Тепер зніміть глибше, переверніть усю цю пачку й покладіть назад.
+de	Heb diesmal tiefer ab, dreh das ganze Päckchen um und leg es zurück.
+es	Esta vez corta más abajo, da la vuelta a todo ese paquete y vuelve a dejarlo.
+fr	Coupez plus profond cette fois, retournez tout ce paquet et reposez-le.
+it	Stavolta alza più in basso, gira tutto quel pacchetto e rimettilo.
+pl	Tym razem przełóż głębiej, odwróć cały ten plik i odłóż go.
+pt	Desta vez corte mais fundo, vire esse maço todo e volte a pô-lo.
+cs	Tentokrát sejměte hlouběji, celý balíček otočte a vraťte.
+#Deal that many cards, one at a time, onto the table.
+ru	Сдайте столько карт по одной на стол.
+uk	Здайте стільки карт по одній на стіл.
+de	Teile so viele Karten einzeln auf den Tisch aus.
+es	Reparte esas cartas sobre la mesa, de una en una.
+fr	Distribuez autant de cartes, une à une, sur la table.
+it	Distribuisci tante carte, una alla volta, sul tavolo.
+pl	Wyłóż na stół tyle kart, po jednej.
+pt	Dê essas cartas, uma a uma, para a mesa.
+cs	Rozdejte tolik karet po jedné na stůl.
+#Turn over the last card you dealt.
+ru	Переверните последнюю сданную карту.
+uk	Переверніть останню здану карту.
+de	Dreh die zuletzt ausgeteilte Karte um.
+es	Da la vuelta a la última carta que repartiste.
+fr	Retournez la dernière carte distribuée.
+it	Gira l’ultima carta che hai distribuito.
+pl	Odwróć ostatnią wyłożoną kartę.
+pt	Vire a última carta que deu.
+cs	Otočte poslední rozdanou kartu.
+#Add the two digits of your number and deal that many cards from your pile onto a new pile.
+ru	Сложите две цифры своего числа и сдайте столько карт из своей стопки в новую стопку.
+uk	Додайте дві цифри свого числа й здайте стільки карт зі свого стосу в новий стос.
+de	Addiere die beiden Ziffern deiner Zahl und teile so viele Karten von deinem Stapel auf einen neuen Stapel aus.
+es	Suma las dos cifras de tu número y reparte esas cartas de tu montón en un montón nuevo.
+fr	Additionnez les deux chiffres de votre nombre et distribuez autant de cartes de votre tas sur un nouveau tas.
+it	Somma le due cifre del tuo numero e distribuisci tante carte dal tuo mazzetto su uno nuovo.
+pl	Dodaj dwie cyfry swojej liczby i wyłóż tyle kart ze swojego stosu na nowy stos.
+pt	Some os dois algarismos do seu número e dê essas cartas do seu monte para um monte novo.
+cs	Sečtěte dvě číslice svého čísla a rozdejte tolik karet ze své hromádky na novou.
+#Turn over the top card of the pile in your hand.
+ru	Переверните верхнюю карту стопки в руке.
+uk	Переверніть верхню карту стосу в руці.
+de	Dreh die oberste Karte des Stapels in deiner Hand um.
+es	Da la vuelta a la carta de arriba del montón que tienes en la mano.
+fr	Retournez la carte du dessus du tas que vous tenez.
+it	Gira la carta in cima al mazzetto che hai in mano.
+pl	Odwróć wierzchnią kartę stosu, który trzymasz.
+pt	Vire a carta de cima do monte que tem na mão.
+cs	Otočte vrchní kartu hromádky v ruce.
+#Deal cards one at a time onto the table and stop whenever you like.
+ru	Сдавайте карты по одной на стол и остановитесь, когда захотите.
+uk	Здавайте карти по одній на стіл і зупиніться, коли захочете.
+de	Teile Karten einzeln auf den Tisch aus und hör auf, wann du willst.
+es	Reparte cartas de una en una sobre la mesa y para cuando quieras.
+fr	Distribuez les cartes une à une sur la table et arrêtez-vous quand vous voulez.
+it	Distribuisci le carte una alla volta sul tavolo e fermati quando vuoi.
+pl	Wykładaj karty po jednej na stół i przestań, kiedy chcesz.
+pt	Dê cartas uma a uma para a mesa e pare quando quiser.
+cs	Rozdávejte karty po jedné na stůl a přestaňte, kdy chcete.
+#Drop the rest of the deck on top of the cards you dealt.
+ru	Положите остаток колоды на сданные карты.
+uk	Покладіть решту колоди на здані карти.
+de	Leg den Rest des Stapels auf die ausgeteilten Karten.
+es	Deja caer el resto de la baraja sobre las cartas que repartiste.
+fr	Posez le reste du paquet sur les cartes distribuées.
+it	Lascia cadere il resto del mazzo sulle carte distribuite.
+pl	Połóż resztę talii na wyłożonych kartach.
+pt	Ponha o resto do baralho em cima das cartas que deu.
+cs	Položte zbytek balíčku na rozdané karty.
+#Put the magician’s face-up card on the dealt pile and drop the rest of the deck on top.
+ru	Положите открытую карту фокусника на сданную стопку, а сверху — остаток колоды.
+uk	Покладіть відкриту карту фокусника на здану стопку, а зверху — решту колоди.
+de	Leg die offene Karte des Zauberers auf den ausgeteilten Stapel und den Rest des Stapels obendrauf.
+es	Pon la carta boca arriba del mago sobre el montón repartido y el resto de la baraja encima.
+fr	Posez la carte face visible du magicien sur le tas distribué, puis le reste du paquet par-dessus.
+it	Metti la carta scoperta del mago sul mazzetto distribuito e il resto del mazzo sopra.
+pl	Połóż odkrytą kartę iluzjonisty na wyłożony stos, a na nią resztę talii.
+pt	Ponha a carta virada para cima do mágico no monte dado e o resto do baralho por cima.
+cs	Položte odkrytou kartu kouzelníka na rozdanou hromádku a navrch zbytek balíčku.
+#Deal the deck into two piles of 26: one for you, one for the magician.
+ru	Разложите колоду на две стопки по 26: одну себе, другую фокуснику.
+uk	Розкладіть колоду на два стоси по 26: один собі, другий фокуснику.
+de	Teile den Stapel in zwei Stapel zu je 26 aus: einen für dich, einen für den Zauberer.
+es	Reparte la baraja en dos montones de 26: uno para ti y otro para el mago.
+fr	Distribuez le paquet en deux tas de 26 : un pour vous, un pour le magicien.
+it	Distribuisci il mazzo in due mazzetti da 26: uno per te, uno per il mago.
+pl	Rozłóż talię na dwa stosy po 26: jeden dla siebie, drugi dla iluzjonisty.
+pt	Distribua o baralho em dois montes de 26: um para si, outro para o mágico.
+cs	Rozdejte balíček na dvě hromádky po 26: jednu sobě, druhou kouzelníkovi.
+#Point to one of the cards on the table.
+ru	Укажите на одну из карт на столе.
+uk	Вкажіть на одну з карт на столі.
+de	Zeig auf eine der Karten auf dem Tisch.
+es	Señala una de las cartas de la mesa.
+fr	Montrez l’une des cartes sur la table.
+it	Indica una delle carte sul tavolo.
+pl	Wskaż jedną z kart na stole.
+pt	Aponte uma das cartas na mesa.
+cs	Ukažte na jednu z karet na stole.
+#Take the top card and hold it face down under your hand.
+ru	Возьмите верхнюю карту и держите её рубашкой вверх под ладонью.
+uk	Візьміть верхню карту й тримайте її сорочкою догори під долонею.
+de	Nimm die oberste Karte und halte sie verdeckt unter deiner Hand.
+es	Coge la carta de arriba y tenla boca abajo bajo tu mano.
+fr	Prenez la carte du dessus et gardez-la face cachée sous votre main.
+it	Prendi la carta in cima e tienila coperta sotto la mano.
+pl	Weź wierzchnią kartę i trzymaj ją rewersem do góry pod dłonią.
+pt	Tire a carta de cima e mantenha-a virada para baixo debaixo da mão.
+cs	Vezměte vrchní kartu a držte ji rubem nahoru pod dlaní.
+#Deal three cards with different values from 1 to 9 and make a three-digit number. Reverse it, take the smaller from the larger, then add that answer to its own reverse.
+ru	Сдайте три карты разного достоинства от 1 до 9 и составьте трёхзначное число. Переверните его, вычтите меньшее из большего, затем прибавьте к ответу его перевёрнутое число.
+uk	Здайте три карти різної вартості від 1 до 9 і складіть тризначне число. Переверніть його, відніміть менше від більшого, потім додайте до відповіді її перевернуте число.
+de	Teile drei Karten mit verschiedenen Werten von 1 bis 9 aus und bilde eine dreistellige Zahl. Dreh sie um, zieh die kleinere von der größeren ab und addiere das Ergebnis zu seiner Umkehrung.
+es	Reparte tres cartas de valores distintos del 1 al 9 y forma un número de tres cifras. Dale la vuelta, resta el menor del mayor y suma el resultado a su inverso.
+fr	Distribuez trois cartes de valeurs différentes de 1 à 9 et formez un nombre à trois chiffres. Inversez-le, soustrayez le plus petit du plus grand, puis ajoutez ce résultat à son inverse.
+it	Distribuisci tre carte di valori diversi da 1 a 9 e forma un numero di tre cifre. Invertilo, sottrai il minore dal maggiore, poi somma il risultato al suo inverso.
+pl	Wyłóż trzy karty o różnych wartościach od 1 do 9 i ułóż liczbę trzycyfrową. Odwróć ją, odejmij mniejszą od większej, a potem dodaj wynik do jego odwrotności.
+pt	Dê três cartas de valores diferentes de 1 a 9 e forme um número de três algarismos. Inverta-o, subtraia o menor do maior e some o resultado ao seu inverso.
+cs	Rozdejte tři karty s různými hodnotami od 1 do 9 a složte trojmístné číslo. Otočte ho, odečtěte menší od většího a výsledek sečtěte s jeho obrácením.
+#While the magician looks away, move that many cards, one at a time, from the top of the deck to the bottom.
+ru	Пока фокусник отвернулся, переложите столько карт по одной с верха колоды вниз.
+uk	Поки фокусник відвернувся, перекладіть стільки карт по одній з верху колоди вниз.
+de	Während der Zauberer wegschaut, leg so viele Karten einzeln von oben nach unten.
+es	Mientras el mago no mira, pasa esas cartas, de una en una, de arriba abajo de la baraja.
+fr	Pendant que le magicien détourne les yeux, passez autant de cartes, une à une, du dessus au dessous du paquet.
+it	Mentre il mago guarda altrove, sposta tante carte, una alla volta, dalla cima al fondo del mazzo.
+pl	Gdy iluzjonista patrzy w bok, przełóż tyle kart po jednej z góry talii na spód.
+pt	Enquanto o mágico olha para o lado, passe essas cartas, uma a uma, de cima para baixo do baralho.
+cs	Zatímco se kouzelník dívá jinam, přesuňte tolik karet po jedné z vršku balíčku dospod.
+#While the magician looks away, turn over any two cards at a time, as often as you like. Then cover one card with your hand.
+ru	Пока фокусник отвернулся, переворачивайте любые две карты за раз сколько угодно раз. Потом накройте одну карту рукой.
+uk	Поки фокусник відвернувся, перевертайте будь-які дві карти за раз скільки завгодно разів. Потім накрийте одну карту рукою.
+de	Während der Zauberer wegschaut, dreh beliebig oft je zwei Karten um. Dann deck eine Karte mit der Hand ab.
+es	Mientras el mago no mira, da la vuelta a dos cartas cualesquiera a la vez, tantas veces como quieras. Luego tapa una carta con la mano.
+fr	Pendant que le magicien détourne les yeux, retournez deux cartes à la fois, autant de fois que vous voulez. Puis couvrez une carte de votre main.
+it	Mentre il mago guarda altrove, gira due carte qualsiasi alla volta, quante volte vuoi. Poi copri una carta con la mano.
+pl	Gdy iluzjonista patrzy w bok, odwracaj dowolne dwie karty naraz, ile razy chcesz. Potem zakryj jedną kartę dłonią.
+pt	Enquanto o mágico olha para o lado, vire duas cartas quaisquer de cada vez, as vezes que quiser. Depois tape uma carta com a mão.
+cs	Zatímco se kouzelník dívá jinam, otáčejte libovolné dvě karty najednou, kolikrát chcete. Pak jednu kartu zakryjte rukou.
+#Cut the deck into two piles side by side: the top part on the left.
+ru	Снимите колоду на две стопки рядом: верхняя часть слева.
+uk	Зніміть колоду на два стоси поруч: верхня частина ліворуч.
+de	Heb den Stapel in zwei Stapel nebeneinander ab: den oberen Teil links.
+es	Corta la baraja en dos montones uno al lado del otro: la parte de arriba a la izquierda.
+fr	Coupez le paquet en deux tas côte à côte : la partie du dessus à gauche.
+it	Alza il mazzo in due mazzetti affiancati: la parte di sopra a sinistra.
+pl	Przełóż talię na dwa stosy obok siebie: górna część po lewej.
+pt	Corte o baralho em dois montes lado a lado: a parte de cima à esquerda.
+cs	Sejměte balíček na dvě hromádky vedle sebe: horní část vlevo.
+#Take a card from the middle of the left pile, look at it, and put it on top of the right pile.
+ru	Возьмите карту из середины левой стопки, посмотрите на неё и положите на правую стопку.
+uk	Візьміть карту з середини лівого стосу, подивіться на неї й покладіть на правий стос.
+de	Nimm eine Karte aus der Mitte des linken Stapels, sieh sie an und leg sie oben auf den rechten Stapel.
+es	Coge una carta del centro del montón izquierdo, mírala y ponla encima del montón derecho.
+fr	Prenez une carte au milieu du tas de gauche, regardez-la et posez-la sur le tas de droite.
+it	Prendi una carta dal centro del mazzetto di sinistra, guardala e mettila in cima a quello di destra.
+pl	Weź kartę ze środka lewego stosu, obejrzyj ją i połóż na prawym stosie.
+pt	Tire uma carta do meio do monte da esquerda, olhe para ela e ponha-a em cima do monte da direita.
+cs	Vezměte kartu ze středu levé hromádky, podívejte se na ni a položte ji navrch pravé hromádky.
+#Snap your fingers and turn over the card on the table.
+ru	Щёлкните пальцами и переверните карту на столе.
+uk	Клацніть пальцями й переверніть карту на столі.
+de	Schnipp mit den Fingern und dreh die Karte auf dem Tisch um.
+es	Chasquea los dedos y da la vuelta a la carta de la mesa.
+fr	Claquez des doigts et retournez la carte sur la table.
+it	Schiocca le dita e gira la carta sul tavolo.
+pl	Pstryknij palcami i odwróć kartę na stole.
+pt	Estale os dedos e vire a carta na mesa.
+cs	Luskněte prsty a otočte kartu na stole.
+#Shuffle the top 11 cards.
+ru	Перетасуйте 11 верхних карт.
+uk	Перетасуйте 11 верхніх карт.
+de	Mische die obersten 11 Karten.
+es	Baraja las 11 cartas de arriba.
+fr	Mélangez les 11 cartes du dessus.
+it	Mescola le prime 11 carte.
+pl	Potasuj 11 wierzchnich kart.
+pt	Baralhe as 11 cartas de cima.
+cs	Zamíchejte 11 vrchních karet.
+#Take a second card and remember it too.
+ru	Возьмите вторую карту и тоже запомните её.
+uk	Візьміть другу карту й теж запам’ятайте її.
+de	Nimm eine zweite Karte und merk sie dir auch.
+es	Coge una segunda carta y recuérdala también.
+fr	Prenez une deuxième carte et retenez-la aussi.
+it	Prendi una seconda carta e ricorda anche quella.
+pl	Weź drugą kartę i też ją zapamiętaj.
+pt	Tire uma segunda carta e memorize-a também.
+cs	Vezměte druhou kartu a zapamatujte si i ji.
+#Turn over the top card and deal cards onto it, counting up from its value to 10 (J, Q and K count 10). Do this 3 times.
+ru	Переверните верхнюю карту и сдавайте на неё карты, считая от её достоинства до 10 (В, Д и К считаются за 10). Сделайте так 3 раза.
+uk	Переверніть верхню карту й здавайте на неї карти, рахуючи від її вартості до 10 (В, Д і К рахуються за 10). Зробіть так 3 рази.
+de	Dreh die oberste Karte um und teile Karten darauf aus, von ihrem Wert bis 10 zählend (B, D und K zählen 10). Mach das 3-mal.
+es	Da la vuelta a la carta de arriba y reparte cartas encima, contando desde su valor hasta 10 (J, Q y K valen 10). Hazlo 3 veces.
+fr	Retournez la carte du dessus et distribuez des cartes dessus en comptant de sa valeur jusqu’à 10 (V, D et R valent 10). Faites-le 3 fois.
+it	Gira la carta in cima e distribuiscici sopra carte contando dal suo valore fino a 10 (J, Q e K valgono 10). Fallo 3 volte.
+pl	Odwróć wierzchnią kartę i wykładaj na nią karty, licząc od jej wartości do 10 (W, D i K liczą się za 10). Zrób to 3 razy.
+pt	Vire a carta de cima e dê cartas sobre ela, contando do seu valor até 10 (J, Q e K valem 10). Faça isto 3 vezes.
+cs	Otočte vrchní kartu a rozdávejte na ni karty, počítejte od její hodnoty do 10 (J, Q a K mají 10). Udělejte to 3krát.
+#Add up the three face-up values and deal that many cards.
+ru	Сложите значения трёх открытых карт и сдайте столько карт.
+uk	Додайте значення трьох відкритих карт і здайте стільки карт.
+de	Addiere die drei offenen Werte und teile so viele Karten aus.
+es	Suma los tres valores boca arriba y reparte esas cartas.
+fr	Additionnez les trois valeurs visibles et distribuez autant de cartes.
+it	Somma i tre valori scoperti e distribuisci tante carte.
+pl	Dodaj trzy odkryte wartości i wyłóż tyle kart.
+pt	Some os três valores virados para cima e dê essas cartas.
+cs	Sečtěte tři odkryté hodnoty a rozdejte tolik karet.
+#Turn over the top card and deal cards onto it, counting up from its value to 13 (J = 11, Q = 12, K = 13). Do this 2 times.
+ru	Переверните верхнюю карту и сдавайте на неё карты, считая от её достоинства до 13 (В = 11, Д = 12, К = 13). Сделайте так 2 раза.
+uk	Переверніть верхню карту й здавайте на неї карти, рахуючи від її вартості до 13 (В = 11, Д = 12, К = 13). Зробіть так 2 рази.
+de	Dreh die oberste Karte um und teile Karten darauf aus, von ihrem Wert bis 13 zählend (B = 11, D = 12, K = 13). Mach das 2-mal.
+es	Da la vuelta a la carta de arriba y reparte cartas encima, contando desde su valor hasta 13 (J = 11, Q = 12, K = 13). Hazlo 2 veces.
+fr	Retournez la carte du dessus et distribuez des cartes dessus en comptant de sa valeur jusqu’à 13 (V = 11, D = 12, R = 13). Faites-le 2 fois.
+it	Gira la carta in cima e distribuiscici sopra carte contando dal suo valore fino a 13 (J = 11, Q = 12, K = 13). Fallo 2 volte.
+pl	Odwróć wierzchnią kartę i wykładaj na nią karty, licząc od jej wartości do 13 (W = 11, D = 12, K = 13). Zrób to 2 razy.
+pt	Vire a carta de cima e dê cartas sobre ela, contando do seu valor até 13 (J = 11, Q = 12, K = 13). Faça isto 2 vezes.
+cs	Otočte vrchní kartu a rozdávejte na ni karty, počítejte od její hodnoty do 13 (J = 11, Q = 12, K = 13). Udělejte to 2krát.
+#Add up the two face-up values and deal that many cards.
+ru	Сложите значения двух открытых карт и сдайте столько карт.
+uk	Додайте значення двох відкритих карт і здайте стільки карт.
+de	Addiere die beiden offenen Werte und teile so viele Karten aus.
+es	Suma los dos valores boca arriba y reparte esas cartas.
+fr	Additionnez les deux valeurs visibles et distribuez autant de cartes.
+it	Somma i due valori scoperti e distribuisci tante carte.
+pl	Dodaj dwie odkryte wartości i wyłóż tyle kart.
+pt	Some os dois valores virados para cima e dê essas cartas.
+cs	Sečtěte dvě odkryté hodnoty a rozdejte tolik karet.
+#While the magician looks away, take that many cards from the top and put them in your pocket.
+ru	Пока фокусник отвернулся, возьмите столько карт сверху и положите их в карман.
+uk	Поки фокусник відвернувся, візьміть стільки карт зверху й покладіть їх у кишеню.
+de	Während der Zauberer wegschaut, nimm so viele Karten von oben und steck sie in die Tasche.
+es	Mientras el mago no mira, coge esas cartas de arriba y guárdalas en el bolsillo.
+fr	Pendant que le magicien détourne les yeux, prenez autant de cartes sur le dessus et mettez-les dans votre poche.
+it	Mentre il mago guarda altrove, prendi tante carte dalla cima e mettile in tasca.
+pl	Gdy iluzjonista patrzy w bok, weź tyle kart z góry i włóż je do kieszeni.
+pt	Enquanto o mágico olha para o lado, tire essas cartas de cima e ponha-as no bolso.
+cs	Zatímco se kouzelník dívá jinam, vezměte tolik karet shora a dejte je do kapsy.
+#Turn over the card at your hour.
+ru	Переверните карту на своём часе.
+uk	Переверніть карту на своїй годині.
+de	Dreh die Karte bei deiner Stunde um.
+es	Da la vuelta a la carta de tu hora.
+fr	Retournez la carte de votre heure.
+it	Gira la carta della tua ora.
+pl	Odwróć kartę na swojej godzinie.
+pt	Vire a carta da sua hora.
+cs	Otočte kartu na své hodině.
+#While the magician looks away, move that many cards, one at a time, from the bottom of the deck to the top.
+ru	Пока фокусник отвернулся, переложите столько карт по одной с низа колоды наверх.
+uk	Поки фокусник відвернувся, перекладіть стільки карт по одній з низу колоди нагору.
+de	Während der Zauberer wegschaut, leg so viele Karten einzeln von unten nach oben.
+es	Mientras el mago no mira, pasa esas cartas, de una en una, de abajo arriba de la baraja.
+fr	Pendant que le magicien détourne les yeux, passez autant de cartes, une à une, du dessous au dessus du paquet.
+it	Mentre il mago guarda altrove, sposta tante carte, una alla volta, dal fondo alla cima del mazzo.
+pl	Gdy iluzjonista patrzy w bok, przełóż tyle kart po jednej ze spodu talii na wierzch.
+pt	Enquanto o mágico olha para o lado, passe essas cartas, uma a uma, de baixo para cima do baralho.
+cs	Zatímco se kouzelník dívá jinam, přesuňte tolik karet po jedné ze spodu balíčku navrch.
+#Cut the deck into four piles, from left to right: the top part of the deck ends up on the right.
+ru	Снимите колоду на четыре стопки слева направо: верхняя часть колоды окажется справа.
+uk	Зніміть колоду на чотири стоси зліва направо: верхня частина колоди опиниться праворуч.
+de	Heb den Stapel in vier Stapel ab, von links nach rechts: der obere Teil landet rechts.
+es	Corta la baraja en cuatro montones, de izquierda a derecha: la parte de arriba acaba a la derecha.
+fr	Coupez le paquet en quatre tas, de gauche à droite : la partie du dessus finit à droite.
+it	Alza il mazzo in quattro mazzetti, da sinistra a destra: la parte di sopra finisce a destra.
+pl	Przełóż talię na cztery stosy od lewej do prawej: górna część talii trafia na prawo.
+pt	Corte o baralho em quatro montes, da esquerda para a direita: a parte de cima fica à direita.
+cs	Sejměte balíček na čtyři hromádky zleva doprava: horní část skončí vpravo.
+#Deal the packet “down, under”: the top card onto the table, the next one under the packet, and so on until one card is left.
+ru	Сдавайте пачку «на стол, вниз»: верхнюю карту на стол, следующую под пачку, и так далее, пока не останется одна карта.
+uk	Здавайте пачку «на стіл, униз»: верхню карту на стіл, наступну під пачку, і так далі, поки не залишиться одна карта.
+de	Teile das Päckchen „ab, unter“ aus: die oberste Karte auf den Tisch, die nächste unter das Päckchen und so weiter, bis eine Karte übrig ist.
+es	Reparte el paquete «abajo, debajo»: la carta de arriba a la mesa, la siguiente debajo del paquete, y así hasta que quede una carta.
+fr	Distribuez le paquet « dessous, sous » : la carte du dessus sur la table, la suivante sous le paquet, et ainsi de suite jusqu’à ce qu’il reste une carte.
+it	Distribuisci il pacchetto “giù, sotto”: la carta in cima sul tavolo, la successiva sotto il pacchetto, e così via finché resta una carta.
+pl	Rozkładaj plik „na stół, pod spód”: wierzchnią kartę na stół, następną pod plik, i tak dalej, aż zostanie jedna karta.
+pt	Dê o maço “para baixo, por baixo”: a carta de cima para a mesa, a seguinte para baixo do maço, e assim por diante até sobrar uma carta.
+cs	Rozdávejte balíček „na stůl, dospod“: vrchní kartu na stůl, další pod balíček, a tak dál, až zbude jedna karta.
+#Deal the packet “under, down”: the top card goes under the packet, the next one onto the table, and so on until one card is left.
+ru	Сдавайте пачку «вниз, на стол»: верхнюю карту под пачку, следующую на стол, и так далее, пока не останется одна карта.
+uk	Здавайте пачку «униз, на стіл»: верхню карту під пачку, наступну на стіл, і так далі, поки не залишиться одна карта.
+de	Teile das Päckchen „unter, ab“ aus: die oberste Karte kommt unter das Päckchen, die nächste auf den Tisch und so weiter, bis eine Karte übrig ist.
+es	Reparte el paquete «debajo, abajo»: la carta de arriba va debajo del paquete, la siguiente a la mesa, y así hasta que quede una carta.
+fr	Distribuez le paquet « sous, dessous » : la carte du dessus va sous le paquet, la suivante sur la table, et ainsi de suite jusqu’à ce qu’il reste une carte.
+it	Distribuisci il pacchetto “sotto, giù”: la carta in cima va sotto il pacchetto, la successiva sul tavolo, e così via finché resta una carta.
+pl	Rozkładaj plik „pod spód, na stół”: wierzchnia karta idzie pod plik, następna na stół, i tak dalej, aż zostanie jedna karta.
+pt	Dê o maço “por baixo, para baixo”: a carta de cima vai para baixo do maço, a seguinte para a mesa, e assim por diante até sobrar uma carta.
+cs	Rozdávejte balíček „dospod, na stůl“: vrchní karta jde pod balíček, další na stůl, a tak dál, až zbude jedna karta.
+#The magician shows you five court cards. Think of one of them.
+ru	Фокусник показывает вам пять фигурных карт. Задумайте одну из них.
+uk	Фокусник показує вам п’ять фігурних карт. Задумайте одну з них.
+de	Der Zauberer zeigt dir fünf Bildkarten. Denk an eine davon.
+es	El mago te enseña cinco figuras. Piensa en una de ellas.
+fr	Le magicien vous montre cinq figures. Pensez à l’une d’elles.
+it	Il mago ti mostra cinque figure. Pensa a una di esse.
+pl	Iluzjonista pokazuje ci pięć figur. Pomyśl o jednej z nich.
+pt	O mágico mostra-lhe cinco figuras. Pense numa delas.
+cs	Kouzelník vám ukáže pět figur. Myslete si jednu z nich.
+#Push your card back into the middle of the deck.
+ru	Вставьте свою карту обратно в середину колоды.
+uk	Вставте свою карту назад у середину колоди.
+de	Schieb deine Karte zurück in die Mitte des Stapels.
+es	Mete tu carta de nuevo en el centro de la baraja.
+fr	Glissez votre carte au milieu du paquet.
+it	Rimetti la tua carta in mezzo al mazzo.
+pl	Wsuń swoją kartę z powrotem w środek talii.
+pt	Enfie a sua carta de volta no meio do baralho.
+cs	Zasuňte svou kartu zpět doprostřed balíčku.
+#Put your card back on top of the deck.
+ru	Положите свою карту обратно на верх колоды.
+uk	Покладіть свою карту назад на верх колоди.
+de	Leg deine Karte zurück oben auf den Stapel.
+es	Vuelve a poner tu carta encima de la baraja.
+fr	Reposez votre carte sur le dessus du paquet.
+it	Rimetti la tua carta in cima al mazzo.
+pl	Połóż swoją kartę z powrotem na wierzch talii.
+pt	Volte a pôr a sua carta em cima do baralho.
+cs	Vraťte svou kartu navrch balíčku.
+#Put your card on the bottom of the deck.
+ru	Положите свою карту под низ колоды.
+uk	Покладіть свою карту під низ колоди.
+de	Leg deine Karte unter den Stapel.
+es	Pon tu carta debajo de la baraja.
+fr	Placez votre carte sous le paquet.
+it	Metti la tua carta in fondo al mazzo.
+pl	Połóż swoją kartę na spód talii.
+pt	Ponha a sua carta debaixo do baralho.
+cs	Dejte svou kartu dospod balíčku.
+#Cut off a few cards from the top and put them underneath.
+ru	Снимите сверху несколько карт и положите их вниз.
+uk	Зніміть зверху кілька карт і покладіть їх униз.
+de	Heb oben ein paar Karten ab und leg sie unter den Stapel.
+es	Corta unas cuantas cartas de arriba y ponlas debajo.
+fr	Coupez quelques cartes sur le dessus et placez-les dessous.
+it	Alza qualche carta dalla cima e mettila sotto.
+pl	Zdejmij kilka kart z góry i połóż je pod spód.
+pt	Corte algumas cartas de cima e ponha-as por baixo.
+cs	Sejměte shora pár karet a dejte je dospod.
+#Point to one of the piles.
+ru	Укажите на одну из стопок.
+uk	Вкажіть на один зі стосів.
+de	Zeig auf einen der Stapel.
+es	Señala uno de los montones.
+fr	Montrez l’un des tas.
+it	Indica uno dei mazzetti.
+pl	Wskaż jeden ze stosów.
+pt	Aponte um dos montes.
+cs	Ukažte na jednu z hromádek.
+#The magician spreads the top part for you. Take a card and remember it.
+ru	Фокусник раскладывает перед вами верхнюю часть. Возьмите карту и запомните её.
+uk	Фокусник розкладає перед вами верхню частину. Візьміть карту й запам’ятайте її.
+de	Der Zauberer fächert dir den oberen Teil auf. Nimm eine Karte und merk sie dir.
+es	El mago te abre en abanico la parte de arriba. Coge una carta y recuérdala.
+fr	Le magicien étale pour vous la partie du dessus. Prenez une carte et retenez-la.
+it	Il mago ti apre a ventaglio la parte superiore. Prendi una carta e ricordala.
+pl	Iluzjonista rozkłada przed tobą górną część. Weź kartę i zapamiętaj ją.
+pt	O mágico abre em leque a parte de cima para si. Tire uma carta e memorize-a.
+cs	Kouzelník vám rozloží horní část. Vezměte kartu a zapamatujte si ji.
+#Deal cards one at a time, counting up to your number, and turn over the card at your number.
+ru	Сдавайте карты по одной, считая до своего числа, и переверните карту на своём числе.
+uk	Здавайте карти по одній, рахуючи до свого числа, і переверніть карту на своєму числі.
+de	Teile Karten einzeln aus, zähl bis zu deiner Zahl und dreh die Karte bei deiner Zahl um.
+es	Reparte cartas de una en una contando hasta tu número y da la vuelta a la carta de tu número.
+fr	Distribuez les cartes une à une en comptant jusqu’à votre nombre, et retournez la carte de votre nombre.
+it	Distribuisci le carte una alla volta contando fino al tuo numero e gira la carta del tuo numero.
+pl	Wykładaj karty po jednej, licząc do swojej liczby, i odwróć kartę na swojej liczbie.
+pt	Dê cartas uma a uma contando até ao seu número e vire a carta do seu número.
+cs	Rozdávejte karty po jedné, počítejte do svého čísla a otočte kartu na svém čísle.
+#While the magician looks away, swap the two cards you did NOT think of.
+ru	Пока фокусник отвернулся, поменяйте местами две карты, которые вы НЕ задумали.
+uk	Поки фокусник відвернувся, поміняйте місцями дві карти, які ви НЕ задумали.
+de	Während der Zauberer wegschaut, tausch die beiden Karten, an die du NICHT gedacht hast.
+es	Mientras el mago no mira, intercambia las dos cartas en las que NO pensaste.
+fr	Pendant que le magicien détourne les yeux, échangez les deux cartes auxquelles vous n’avez PAS pensé.
+it	Mentre il mago guarda altrove, scambia le due carte a cui NON hai pensato.
+pl	Gdy iluzjonista patrzy w bok, zamień miejscami dwie karty, o których NIE myślałeś.
+pt	Enquanto o mágico olha para o lado, troque as duas cartas em que NÃO pensou.
+cs	Zatímco se kouzelník dívá jinam, prohoďte dvě karty, na které jste NEMYSLELI.
+#Swap pairs of cards several times, telling the magician which places you swap each time.
+ru	Несколько раз поменяйте местами пары карт, каждый раз говоря фокуснику, какие места вы меняете.
+uk	Кілька разів поміняйте місцями пари карт, щоразу кажучи фокуснику, які місця ви міняєте.
+de	Tausch mehrmals Kartenpaare und sag dem Zauberer jedes Mal, welche Plätze du tauschst.
+es	Intercambia pares de cartas varias veces, diciéndole al mago cada vez qué posiciones cambias.
+fr	Échangez plusieurs fois des paires de cartes en disant chaque fois au magicien quelles places vous échangez.
+it	Scambia coppie di carte più volte, dicendo al mago ogni volta quali posizioni scambi.
+pl	Kilka razy zamień miejscami pary kart, za każdym razem mówiąc iluzjoniście, które miejsca zamieniasz.
+pt	Troque pares de cartas várias vezes, dizendo ao mágico de cada vez que posições troca.
+cs	Několikrát prohoďte dvojice karet a pokaždé řekněte kouzelníkovi, která místa prohazujete.
+#Spell M-A-X, moving one piece from the top to the bottom for each letter.
+ru	Произнесите по буквам M-A-X: за каждую букву перекладывайте одну половинку сверху вниз.
+uk	Вимовте по літерах M-A-X, за кожну літеру перекладаючи одну половинку зверху вниз.
+de	Buchstabiere M-A-X und leg für jeden Buchstaben ein Stück von oben nach unten.
+es	Deletrea M-A-X, pasando una pieza de arriba abajo por cada letra.
+fr	Épelez M-A-X en passant un morceau du dessus au dessous pour chaque lettre.
+it	Fai lo spelling di M-A-X, spostando un pezzo dalla cima al fondo per ogni lettera.
+pl	Przeliteruj M-A-X, przekładając jeden kawałek z góry na spód na każdą literę.
+pt	Soletre M-A-X, passando uma peça de cima para baixo por cada letra.
+cs	Hláskujte M-A-X a za každé písmeno přesuňte jeden kousek shora dospod.
+#Spell M-A-G-I-C, moving one piece from the top to the bottom for each letter.
+ru	Произнесите по буквам M-A-G-I-C: за каждую букву перекладывайте одну половинку сверху вниз.
+uk	Вимовте по літерах M-A-G-I-C, за кожну літеру перекладаючи одну половинку зверху вниз.
+de	Buchstabiere M-A-G-I-C und leg für jeden Buchstaben ein Stück von oben nach unten.
+es	Deletrea M-A-G-I-C, pasando una pieza de arriba abajo por cada letra.
+fr	Épelez M-A-G-I-C en passant un morceau du dessus au dessous pour chaque lettre.
+it	Fai lo spelling di M-A-G-I-C, spostando un pezzo dalla cima al fondo per ogni lettera.
+pl	Przeliteruj M-A-G-I-C, przekładając jeden kawałek z góry na spód na każdą literę.
+pt	Soletre M-A-G-I-C, passando uma peça de cima para baixo por cada letra.
+cs	Hláskujte M-A-G-I-C a za každé písmeno přesuňte jeden kousek shora dospod.
+#Secretly take that many cards.
+ru	Тайно возьмите столько карт.
+uk	Таємно візьміть стільки карт.
+de	Nimm heimlich so viele Karten.
+es	Coge esas cartas en secreto.
+fr	Prenez autant de cartes en secret.
+it	Prendi di nascosto tante carte.
+pl	Potajemnie weź tyle kart.
+pt	Tire essas cartas em segredo.
+cs	Tajně vezměte tolik karet.
+#Count down to your number and secretly look at the card there. Leave the deck as it was.
+ru	Отсчитайте до своего числа и тайно посмотрите на карту там. Оставьте колоду как была.
+uk	Відрахуйте до свого числа й таємно подивіться на карту там. Залиште колоду як була.
+de	Zähl bis zu deiner Zahl und sieh dir heimlich die Karte dort an. Lass den Stapel, wie er war.
+es	Cuenta hasta tu número y mira en secreto la carta que hay ahí. Deja la baraja como estaba.
+fr	Comptez jusqu’à votre nombre et regardez en secret la carte à cet endroit. Laissez le paquet tel quel.
+it	Conta fino al tuo numero e guarda di nascosto la carta lì. Lascia il mazzo com’era.
+pl	Odlicz do swojej liczby i potajemnie zobacz kartę w tym miejscu. Zostaw talię tak, jak była.
+pt	Conte até ao seu número e olhe em segredo para a carta nesse lugar. Deixe o baralho como estava.
+cs	Odpočítejte do svého čísla a tajně se podívejte na kartu na tom místě. Balíček nechte, jak byl.
+#Deal cards onto the table, counting from your number up to 10, and turn over the card on “10”.
+ru	Сдавайте карты на стол, считая от своего числа до 10, и переверните карту на «10».
+uk	Здавайте карти на стіл, рахуючи від свого числа до 10, і переверніть карту на «10».
+de	Teile Karten auf den Tisch aus, zähl von deiner Zahl bis 10 und dreh die Karte bei „10“ um.
+es	Reparte cartas en la mesa contando desde tu número hasta 10 y da la vuelta a la carta del «10».
+fr	Distribuez des cartes sur la table en comptant de votre nombre jusqu’à 10, et retournez la carte sur « 10 ».
+it	Distribuisci carte sul tavolo contando dal tuo numero fino a 10 e gira la carta sul “10”.
+pl	Wykładaj karty na stół, licząc od swojej liczby do 10, i odwróć kartę na „10”.
+pt	Dê cartas para a mesa contando do seu número até 10 e vire a carta do “10”.
+cs	Rozdávejte karty na stůl, počítejte od svého čísla do 10 a otočte kartu na „10“.
+#Take 1, 2 or 3 cards.
+ru	Возьмите 1, 2 или 3 карты.
+uk	Візьміть 1, 2 або 3 карти.
+de	Nimm 1, 2 oder 3 Karten.
+es	Coge 1, 2 o 3 cartas.
+fr	Prenez 1, 2 ou 3 cartes.
+it	Prendi 1, 2 o 3 carte.
+pl	Weź 1, 2 lub 3 karty.
+pt	Tire 1, 2 ou 3 cartas.
+cs	Vezměte 1, 2 nebo 3 karty.
+#Deal four piles, counting down from 10 to 1 as you deal each card face up. When the count matches the card, stop that pile. If you reach 1 without a match, cover the pile with one more card face down.
+ru	Сдайте четыре стопки, считая от 10 до 1 и открывая каждую карту. Когда счёт совпадёт с картой, остановите стопку. Если дойдёте до 1 без совпадения, накройте стопку ещё одной картой рубашкой вверх.
+uk	Здайте чотири стоси, рахуючи від 10 до 1 й відкриваючи кожну карту. Коли рахунок збіжиться з картою, зупиніть стос. Якщо дійдете до 1 без збігу, накрийте стос ще однією картою сорочкою догори.
+de	Teile vier Stapel aus und zähl dabei offen von 10 bis 1 herunter. Wenn die Zahl zur Karte passt, hör mit dem Stapel auf. Kommst du ohne Treffer bei 1 an, deck den Stapel mit einer weiteren verdeckten Karte ab.
+es	Reparte cuatro montones contando hacia atrás de 10 a 1 mientras pones cada carta boca arriba. Cuando la cuenta coincida con la carta, para ese montón. Si llegas a 1 sin coincidencia, tapa el montón con otra carta boca abajo.
+fr	Distribuez quatre tas en comptant à rebours de 10 à 1, chaque carte face visible. Quand le compte correspond à la carte, arrêtez ce tas. Si vous arrivez à 1 sans correspondance, couvrez le tas d’une carte de plus face cachée.
+it	Distribuisci quattro mazzetti contando alla rovescia da 10 a 1 mentre scopri ogni carta. Quando il conteggio coincide con la carta, ferma quel mazzetto. Se arrivi a 1 senza coincidenze, copri il mazzetto con un’altra carta coperta.
+pl	Wyłóż cztery stosy, odliczając od 10 do 1 i odkrywając każdą kartę. Gdy liczba zgodzi się z kartą, zakończ ten stos. Jeśli dojdziesz do 1 bez trafienia, przykryj stos jeszcze jedną zakrytą kartą.
+pt	Dê quatro montes contando de 10 a 1 enquanto vira cada carta para cima. Quando a contagem coincidir com a carta, pare esse monte. Se chegar a 1 sem coincidência, tape o monte com mais uma carta virada para baixo.
+cs	Rozdejte čtyři hromádky a počítejte pozpátku od 10 do 1, každou kartu lícem nahoru. Když se počet shoduje s kartou, hromádku ukončete. Když dojdete k 1 bez shody, zakryjte hromádku ještě jednou kartou rubem nahoru.
+#Add up the stopping values and deal that many cards.
+ru	Сложите значения остановок и сдайте столько карт.
+uk	Додайте значення зупинок і здайте стільки карт.
+de	Addiere die Stoppwerte und teile so viele Karten aus.
+es	Suma los valores donde paraste y reparte esas cartas.
+fr	Additionnez les valeurs d’arrêt et distribuez autant de cartes.
+it	Somma i valori di arresto e distribuisci tante carte.
+pl	Dodaj wartości zatrzymania i wyłóż tyle kart.
+pt	Some os valores de paragem e dê essas cartas.
+cs	Sečtěte hodnoty zastavení a rozdejte tolik karet.
+#Turn over a card and deal cards onto it, counting up from its value to 13 (J = 11, Q = 12, K = 13). Make as many piles as you can and turn them face down. Then keep any three piles and give the magician the rest of the cards.
+ru	Переверните карту и сдавайте на неё карты, считая от её достоинства до 13 (В = 11, Д = 12, К = 13). Сделайте столько стопок, сколько получится, и переверните их рубашкой вверх. Потом оставьте любые три стопки, а остальные карты отдайте фокуснику.
+uk	Переверніть карту й здавайте на неї карти, рахуючи від її вартості до 13 (В = 11, Д = 12, К = 13). Зробіть стільки стосів, скільки вийде, і переверніть їх сорочкою догори. Потім залиште будь-які три стоси, а решту карт віддайте фокуснику.
+de	Dreh eine Karte um und teile Karten darauf aus, von ihrem Wert bis 13 zählend (B = 11, D = 12, K = 13). Mach so viele Stapel, wie du kannst, und dreh sie verdeckt um. Dann behalte drei beliebige Stapel und gib dem Zauberer den Rest der Karten.
+es	Da la vuelta a una carta y reparte cartas encima, contando desde su valor hasta 13 (J = 11, Q = 12, K = 13). Haz tantos montones como puedas y ponlos boca abajo. Luego quédate con tres montones cualesquiera y dale al mago el resto de las cartas.
+fr	Retournez une carte et distribuez des cartes dessus en comptant de sa valeur jusqu’à 13 (V = 11, D = 12, R = 13). Faites autant de tas que possible et retournez-les face cachée. Puis gardez trois tas au choix et donnez le reste des cartes au magicien.
+it	Gira una carta e distribuiscici sopra carte contando dal suo valore fino a 13 (J = 11, Q = 12, K = 13). Fai quanti più mazzetti puoi e girali coperti. Poi tieni tre mazzetti qualsiasi e dai al mago il resto delle carte.
+pl	Odwróć kartę i wykładaj na nią karty, licząc od jej wartości do 13 (W = 11, D = 12, K = 13). Zrób tyle stosów, ile się da, i odwróć je rewersem do góry. Potem zatrzymaj dowolne trzy stosy, a resztę kart oddaj iluzjoniście.
+pt	Vire uma carta e dê cartas sobre ela, contando do seu valor até 13 (J = 11, Q = 12, K = 13). Faça tantos montes quantos puder e vire-os para baixo. Depois fique com três montes à escolha e dê ao mágico o resto das cartas.
+cs	Otočte kartu a rozdávejte na ni karty, počítejte od její hodnoty do 13 (J = 11, Q = 12, K = 13). Udělejte co nejvíc hromádek a otočte je rubem nahoru. Pak si nechte libovolné tři hromádky a zbytek karet dejte kouzelníkovi.
+#Deal about half the deck into a pile.
+ru	Сдайте примерно половину колоды в стопку.
+uk	Здайте приблизно половину колоди в стос.
+de	Teile etwa den halben Stapel auf einen Haufen aus.
+es	Reparte más o menos media baraja en un montón.
+fr	Distribuez environ la moitié du paquet en un tas.
+it	Distribuisci circa metà mazzo in un mazzetto.
+pl	Wyłóż mniej więcej pół talii na stos.
+pt	Dê cerca de metade do baralho para um monte.
+cs	Rozdejte asi polovinu balíčku na hromádku.
+#Riffle shuffle the two halves together.
+ru	Перетасуйте две половины вместе «врезкой».
+uk	Перетасуйте дві половини разом «урізанням».
+de	Misch die beiden Hälften im Riffle-Shuffle zusammen.
+es	Mezcla las dos mitades a la americana.
+fr	Mélangez les deux moitiés en queue d’aronde.
+it	Mescola insieme le due metà all’americana.
+pl	Potasuj obie połówki na kaskadę.
+pt	Baralhe as duas metades à americana.
+cs	Zamíchejte obě poloviny dohromady vějířovým mícháním.
+#Turn over the next card.
+ru	Переверните следующую карту.
+uk	Переверніть наступну карту.
+de	Dreh die nächste Karte um.
+es	Da la vuelta a la siguiente carta.
+fr	Retournez la carte suivante.
+it	Gira la carta successiva.
+pl	Odwróć następną kartę.
+pt	Vire a próxima carta.
+cs	Otočte další kartu.
+#Cut the deck about in half and riffle shuffle it once.
+ru	Снимите колоду примерно пополам и один раз перетасуйте «врезкой».
+uk	Зніміть колоду приблизно навпіл і один раз перетасуйте «урізанням».
+de	Heb den Stapel etwa in der Mitte ab und misch ihn einmal im Riffle-Shuffle.
+es	Corta la baraja más o menos por la mitad y mézclala a la americana una vez.
+fr	Coupez le paquet à peu près en deux et mélangez-le une fois en queue d’aronde.
+it	Alza il mazzo circa a metà e mescolalo una volta all’americana.
+pl	Przełóż talię mniej więcej na pół i raz potasuj na kaskadę.
+pt	Corte o baralho mais ou menos ao meio e baralhe-o uma vez à americana.
+cs	Sejměte balíček zhruba napůl a jednou ho zamíchejte vějířovým mícháním.
+#Pick a card, and remove the other cards in its row and column. Do this four times, until you hold four cards.
+ru	Выберите карту и уберите остальные карты в её ряду и столбце. Сделайте так четыре раза, пока у вас не будет четыре карты.
+uk	Виберіть карту й приберіть інші карти в її ряду та стовпці. Зробіть так чотири рази, поки у вас не буде чотири карти.
+de	Wähl eine Karte und entferne die anderen Karten in ihrer Reihe und Spalte. Mach das viermal, bis du vier Karten hältst.
+es	Elige una carta y quita las demás de su fila y su columna. Hazlo cuatro veces, hasta tener cuatro cartas.
+fr	Choisissez une carte et retirez les autres cartes de sa ligne et de sa colonne. Faites-le quatre fois, jusqu’à tenir quatre cartes.
+it	Scegli una carta e togli le altre carte della sua riga e colonna. Fallo quattro volte, finché hai quattro carte.
+pl	Wybierz kartę i usuń pozostałe karty z jej rzędu i kolumny. Zrób to cztery razy, aż będziesz mieć cztery karty.
+pt	Escolha uma carta e retire as outras da sua linha e coluna. Faça isto quatro vezes, até ter quatro cartas.
+cs	Vyberte kartu a odstraňte ostatní karty v jejím řádku a sloupci. Udělejte to čtyřikrát, až budete držet čtyři karty.
+#Look at the ten pairs on the table and remember one pair.
+ru	Посмотрите на десять пар на столе и запомните одну пару.
+uk	Подивіться на десять пар на столі й запам’ятайте одну пару.
+de	Sieh dir die zehn Paare auf dem Tisch an und merk dir ein Paar.
+es	Mira las diez parejas de la mesa y recuerda una.
+fr	Regardez les dix paires sur la table et retenez-en une.
+it	Guarda le dieci coppie sul tavolo e ricordane una.
+pl	Popatrz na dziesięć par na stole i zapamiętaj jedną parę.
+pt	Olhe para os dez pares na mesa e memorize um par.
+cs	Prohlédněte si deset dvojic na stole a zapamatujte si jednu dvojici.
+#Point to the rows that hold your two cards.
+ru	Укажите ряды, в которых ваши две карты.
+uk	Вкажіть ряди, у яких ваші дві карти.
+de	Zeig auf die Reihen mit deinen beiden Karten.
+es	Señala las filas donde están tus dos cartas.
+fr	Montrez les rangées qui contiennent vos deux cartes.
+it	Indica le righe con le tue due carte.
+pl	Wskaż rzędy, w których są twoje dwie karty.
+pt	Aponte as filas onde estão as suas duas cartas.
+cs	Ukažte na řady, ve kterých jsou vaše dvě karty.
+#Mix the packet your way, as many times as you like: either cut it, or turn the top two cards over together.
+ru	Перемешивайте пачку по-своему сколько угодно раз: либо снимайте её, либо переворачивайте две верхние карты вместе.
+uk	Перемішуйте пачку по-своєму скільки завгодно разів: або знімайте її, або перевертайте дві верхні карти разом.
+de	Misch das Päckchen auf deine Art, so oft du willst: entweder abheben oder die obersten zwei Karten zusammen umdrehen.
+es	Mezcla el paquete a tu manera, tantas veces como quieras: o lo cortas, o das la vuelta a las dos cartas de arriba juntas.
+fr	Mélangez le paquet à votre façon, autant de fois que vous voulez : coupez-le, ou retournez ensemble les deux cartes du dessus.
+it	Mescola il pacchetto a modo tuo, quante volte vuoi: alzalo oppure gira insieme le due carte in cima.
+pl	Mieszaj plik po swojemu, ile razy chcesz: albo go przełóż, albo odwróć razem dwie wierzchnie karty.
+pt	Misture o maço à sua maneira, as vezes que quiser: corte-o ou vire juntas as duas cartas de cima.
+cs	Míchejte balíček po svém, kolikrát chcete: buď ho sejměte, nebo otočte dvě vrchní karty najednou.
+#While the magician looks away, think of one card in the packet and turn just that card over, in its place.
+ru	Пока фокусник отвернулся, задумайте одну карту в пачке и переверните только её, на том же месте.
+uk	Поки фокусник відвернувся, задумайте одну карту в пачці й переверніть лише її, на тому ж місці.
+de	Während der Zauberer wegschaut, denk an eine Karte im Päckchen und dreh nur diese an ihrem Platz um.
+es	Mientras el mago no mira, piensa en una carta del paquete y dale la vuelta solo a esa, en su sitio.
+fr	Pendant que le magicien détourne les yeux, pensez à une carte du paquet et retournez seulement celle-là, à sa place.
+it	Mentre il mago guarda altrove, pensa a una carta del pacchetto e gira solo quella, al suo posto.
+pl	Gdy iluzjonista patrzy w bok, pomyśl o jednej karcie w pliku i odwróć tylko ją, w tym samym miejscu.
+pt	Enquanto o mágico olha para o lado, pense numa carta do maço e vire só essa, no seu lugar.
+cs	Zatímco se kouzelník dívá jinam, myslete si jednu kartu v balíčku a otočte jen ji, na jejím místě.
+#Cut a few cards from the top to the bottom.
+ru	Переложите несколько карт сверху вниз.
+uk	Перекладіть кілька карт зверху вниз.
+de	Heb ein paar Karten von oben nach unten ab.
+es	Pasa unas cuantas cartas de arriba abajo.
+fr	Coupez quelques cartes du dessus vers le dessous.
+it	Alza qualche carta dalla cima al fondo.
+pl	Przełóż kilka kart z góry na spód.
+pt	Corte algumas cartas de cima para baixo.
+cs	Přesuňte pár karet shora dospod.
+#Shuffle, deal five cards, and hand them to the magician.
+ru	Перетасуйте, сдайте пять карт и отдайте их фокуснику.
+uk	Перетасуйте, здайте п’ять карт і віддайте їх фокуснику.
+de	Misch, teile fünf Karten aus und gib sie dem Zauberer.
+es	Baraja, reparte cinco cartas y dáselas al mago.
+fr	Mélangez, distribuez cinq cartes et donnez-les au magicien.
+it	Mescola, distribuisci cinque carte e dalle al mago.
+pl	Potasuj, wyłóż pięć kart i podaj je iluzjoniście.
+pt	Baralhe, dê cinco cartas e entregue-as ao mágico.
+cs	Zamíchejte, rozdejte pět karet a dejte je kouzelníkovi.
+#Tell {0} where to put the card back.
+ru	Скажите, куда {0} должен вернуть карту.
+uk	Скажіть, куди {0} має повернути карту.
+de	Sag {0}, wohin die Karte zurückkommt.
+es	Dile a {0} dónde devolver la carta.
+fr	Dites à {0} où remettre la carte.
+it	Di’ a {0} dove rimettere la carta.
+pl	Powiedz, gdzie {0} ma odłożyć kartę.
+pt	Diga a {0} onde devolver a carta.
+cs	Řekněte, kam má {0} kartu vrátit.
+#{0} deals cards face up one at a time. Say “stop” on the chosen card.
+ru	{0} сдаёт карты по одной лицом вверх. Скажите «стоп» на выбранной карте.
+uk	{0} здає карти по одній лицем догори. Скажіть «стоп» на вибраній карті.
+de	{0} teilt die Karten einzeln offen aus. Sag „Stopp“ bei der gewählten Karte.
+es	{0} reparte las cartas boca arriba de una en una. Di «para» en la carta elegida.
+fr	{0} distribue les cartes face visible une à une. Dites « stop » sur la carte choisie.
+it	{0} distribuisce le carte scoperte una alla volta. Di’ “stop” sulla carta scelta.
+pl	{0} wykłada karty odkryte po jednej. Powiedz „stop” przy wybranej karcie.
+pt	{0} dá as cartas viradas para cima uma a uma. Diga “pare” na carta escolhida.
+cs	{0} rozdává karty lícem nahoru po jedné. Řekněte „stop“ u vybrané karty.
+#Tell {0} how many cards were cut off.
+ru	Скажите ({0}), сколько карт было снято.
+uk	Скажіть ({0}), скільки карт було знято.
+de	Sag {0}, wie viele Karten abgehoben wurden.
+es	Dile a {0} cuántas cartas se cortaron.
+fr	Dites à {0} combien de cartes ont été coupées.
+it	Di’ a {0} quante carte sono state alzate.
+pl	Powiedz ({0}), ile kart zostało zdjętych.
+pt	Diga a {0} quantas cartas foram cortadas.
+cs	Řekněte ({0}), kolik karet bylo sejmuto.
+#{0} turns over the card at the stopping point (the bottom card of the dropped cards).
+ru	{0} переворачивает карту в месте остановки (нижнюю карту сброшенной пачки).
+uk	{0} перевертає карту в місці зупинки (нижню карту скинутої пачки).
+de	{0} dreht die Karte an der Stoppstelle um (die unterste der abgelegten Karten).
+es	{0} da la vuelta a la carta donde se paró (la de abajo de las cartas soltadas).
+fr	{0} retourne la carte au point d’arrêt (la carte du dessous des cartes lâchées).
+it	{0} gira la carta al punto di arresto (quella in fondo alle carte lasciate cadere).
+pl	{0} odwraca kartę w miejscu zatrzymania (spodnią kartę z upuszczonych).
+pt	{0} vira a carta no ponto de paragem (a carta de baixo das cartas largadas).
+cs	{0} otočí kartu v místě zastavení (spodní kartu z puštěných karet).
+#Tell {0} what happens to the chosen card.
+ru	Скажите ({0}), что будет с выбранной картой.
+uk	Скажіть ({0}), що буде з вибраною картою.
+de	Sag {0}, was mit der gewählten Karte passiert.
+es	Dile a {0} qué pasa con la carta elegida.
+fr	Dites à {0} ce qu’il advient de la carte choisie.
+it	Di’ a {0} cosa succede alla carta scelta.
+pl	Powiedz ({0}), co stanie się z wybraną kartą.
+pt	Diga a {0} o que acontece à carta escolhida.
+cs	Řekněte ({0}), co se stane s vybranou kartou.
+#Tell {0} what was cut.
+ru	Скажите ({0}), что было снято.
+uk	Скажіть ({0}), що було знято.
+de	Sag {0}, was abgehoben wurde.
+es	Dile a {0} qué se cortó.
+fr	Dites à {0} ce qui a été coupé.
+it	Di’ a {0} cosa è stato alzato.
+pl	Powiedz ({0}), co zostało przełożone.
+pt	Diga a {0} o que foi cortado.
+cs	Řekněte ({0}), co bylo sejmuto.
+#Hindu shuffle: pull small packets off the top of the deck into your left hand. {0} says “stop!” at any moment. Show {0} a card.
+ru	Индийская тасовка: стягивайте маленькие пачки с верха колоды в левую руку. {0} в любой момент говорит «стоп!». Покажите карту ({0}).
+uk	Індійське тасування: стягуйте маленькі пачки з верху колоди в ліву руку. {0} будь-коли каже «стоп!». Покажіть карту ({0}).
+de	Hindu-Mischen: Zieh kleine Päckchen oben vom Stapel in deine linke Hand. {0} sagt jederzeit „Stopp!“. Zeig {0} eine Karte.
+es	Mezcla hindú: tira paquetitos de arriba de la baraja a tu mano izquierda. {0} dice «¡para!» cuando quiera. Enséñale a {0} una carta.
+fr	Mélange hindou : tirez de petits paquets du dessus du paquet dans votre main gauche. {0} dit « stop ! » à tout moment. Montrez une carte à {0}.
+it	Miscuglio indù: tira piccoli pacchetti dalla cima del mazzo nella mano sinistra. {0} dice “stop!” quando vuole. Mostra una carta a {0}.
+pl	Tasowanie hinduskie: ściągaj małe pliki z góry talii do lewej ręki. {0} w dowolnej chwili mówi „stop!”. Pokaż kartę ({0}).
+pt	Baralhar à hindu: puxe pequenos maços de cima do baralho para a mão esquerda. {0} diz “pare!” quando quiser. Mostre uma carta a {0}.
+cs	Indické míchání: stahujte malé balíčky z vršku balíčku do levé ruky. {0} kdykoli řekne „stop!“. Ukažte kartu ({0}).
+#Riffle down the corner of the deck. {0} says “stop!”. Lift the cards above that point and offer {0} the card at the cut.
+ru	Пролистайте угол колоды. {0} говорит «стоп!». Поднимите карты над этим местом и предложите ({0}) карту в месте среза.
+uk	Прогорніть кут колоди. {0} каже «стоп!». Підніміть карти над цим місцем і запропонуйте ({0}) карту в місці зрізу.
+de	Blättere die Ecke des Stapels herunter. {0} sagt „Stopp!“. Heb die Karten darüber ab und biete {0} die Karte an der Abhebestelle an.
+es	Pasa el pulgar por la esquina de la baraja. {0} dice «¡para!». Levanta las cartas por encima de ese punto y ofrécele a {0} la carta del corte.
+fr	Faites défiler le coin du paquet. {0} dit « stop ! ». Soulevez les cartes au-dessus de ce point et proposez à {0} la carte à la coupe.
+it	Sfoglia l’angolo del mazzo. {0} dice “stop!”. Solleva le carte sopra quel punto e offri a {0} la carta del taglio.
+pl	Przekartkuj róg talii. {0} mówi „stop!”. Unieś karty nad tym miejscem i podaj ({0}) kartę w miejscu przełożenia.
+pt	Folheie o canto do baralho. {0} diz “pare!”. Levante as cartas acima desse ponto e ofereça a {0} a carta do corte.
+cs	Prolistujte roh balíčku. {0} řekne „stop!“. Zvedněte karty nad tímto místem a nabídněte ({0}) kartu v místě sejmutí.
+#Tell {0} how many cards were moved.
+ru	Скажите ({0}), сколько карт было переложено.
+uk	Скажіть ({0}), скільки карт було перекладено.
+de	Sag {0}, wie viele Karten bewegt wurden.
+es	Dile a {0} cuántas cartas se movieron.
+fr	Dites à {0} combien de cartes ont été déplacées.
+it	Di’ a {0} quante carte sono state spostate.
+pl	Powiedz ({0}), ile kart zostało przełożonych.
+pt	Diga a {0} quantas cartas foram mudadas.
+cs	Řekněte ({0}), kolik karet bylo přesunuto.
+#Tell {0} the number.
+ru	Назовите число ({0}).
+uk	Назвіть число ({0}).
+de	Sag {0} die Zahl.
+es	Dile a {0} el número.
+fr	Dites le nombre à {0}.
+it	Di’ il numero a {0}.
+pl	Podaj liczbę ({0}).
+pt	Diga o número a {0}.
+cs	Řekněte číslo ({0}).
+#Take the five cards back, turn away and pocket one. Hand back the rest. Which four do you show?
+ru	Заберите пять карт, отвернитесь и спрячьте одну в карман. Остальные верните. Какие четыре вы покажете?
+uk	Заберіть п’ять карт, відверніться й сховайте одну в кишеню. Решту поверніть. Які чотири ви покажете?
+de	Nimm die fünf Karten zurück, dreh dich weg und steck eine ein. Gib den Rest zurück. Welche vier zeigst du?
+es	Recoge las cinco cartas, date la vuelta y guárdate una. Devuelve el resto. ¿Qué cuatro enseñas?
+fr	Reprenez les cinq cartes, détournez-vous et empochez-en une. Rendez le reste. Lesquelles des quatre montrez-vous ?
+it	Riprendi le cinque carte, girati e metti una in tasca. Restituisci le altre. Quali quattro mostri?
+pl	Weź pięć kart z powrotem, odwróć się i schowaj jedną do kieszeni. Resztę oddaj. Które cztery pokazujesz?
+pt	Recolha as cinco cartas, vire-se e guarde uma no bolso. Devolva o resto. Que quatro mostra?
+cs	Vezměte pět karet zpátky, otočte se a jednu schovejte do kapsy. Zbytek vraťte. Které čtyři ukážete?
+#While {0} is busy looking at the card…
+ru	Пока {0} рассматривает карту…
+uk	Поки {0} розглядає карту…
+de	Während {0} mit der Karte beschäftigt ist…
+es	Mientras {0} está mirando la carta…
+fr	Pendant que {0} regarde la carte…
+it	Mentre {0} è occupato a guardare la carta…
+pl	Gdy {0} ogląda kartę…
+pt	Enquanto {0} está a olhar para a carta…
+cs	Zatímco si {0} prohlíží kartu…
+#Tell {0} what happens to the chosen pile.
+ru	Скажите ({0}), что будет с выбранной стопкой.
+uk	Скажіть ({0}), що буде з вибраним стосом.
+de	Sag {0}, was mit dem gewählten Stapel passiert.
+es	Dile a {0} qué pasa con el montón elegido.
+fr	Dites à {0} ce qu’il advient du tas choisi.
+it	Di’ a {0} cosa succede al mazzetto scelto.
+pl	Powiedz ({0}), co stanie się z wybranym stosem.
+pt	Diga a {0} o que acontece ao monte escolhido.
+cs	Řekněte ({0}), co se stane s vybranou hromádkou.
+#Hindu shuffle the deck. {0} says “stop!” and you show the bottom card of the packet in your right hand.
+ru	Перетасуйте колоду по-индийски. {0} говорит «стоп!», и вы показываете нижнюю карту пачки в правой руке.
+uk	Перетасуйте колоду по-індійськи. {0} каже «стоп!», і ви показуєте нижню карту пачки в правій руці.
+de	Misch den Stapel im Hindu-Mischen. {0} sagt „Stopp!“ und du zeigst die unterste Karte des Päckchens in deiner rechten Hand.
+es	Haz la mezcla hindú. {0} dice «¡para!» y enseñas la carta de abajo del paquete de tu mano derecha.
+fr	Faites un mélange hindou. {0} dit « stop ! » et vous montrez la carte du dessous du paquet dans votre main droite.
+it	Mescola il mazzo all’indiana. {0} dice “stop!” e tu mostri la carta in fondo al pacchetto nella mano destra.
+pl	Potasuj talię po hindusku. {0} mówi „stop!”, a ty pokazujesz spodnią kartę pliku w prawej ręce.
+pt	Baralhe à hindu. {0} diz “pare!” e você mostra a carta de baixo do maço na mão direita.
+cs	Zamíchejte balíček indicky. {0} řekne „stop!“ a vy ukážete spodní kartu balíčku v pravé ruce.
+#Count your cards and tell {0} the total of the three bottom cards.
+ru	Посчитайте свои карты и назовите ({0}) сумму трёх нижних карт.
+uk	Порахуйте свої карти й назвіть ({0}) суму трьох нижніх карт.
+de	Zähl deine Karten und sag {0} die Summe der drei untersten Karten.
+es	Cuenta tus cartas y dile a {0} el total de las tres cartas de abajo.
+fr	Comptez vos cartes et dites à {0} le total des trois cartes du dessous.
+it	Conta le tue carte e di’ a {0} il totale delle tre carte in fondo.
+pl	Policz swoje karty i podaj ({0}) sumę trzech spodnich kart.
+pt	Conte as suas cartas e diga a {0} o total das três cartas de baixo.
+cs	Spočítejte své karty a řekněte ({0}) součet tří spodních karet.
+#{0} pushes the card into the middle. Your little finger is ready…
+ru	{0} вставляет карту в середину. Ваш мизинец наготове…
+uk	{0} вставляє карту в середину. Ваш мізинець напоготові…
+de	{0} schiebt die Karte in die Mitte. Dein kleiner Finger ist bereit…
+es	{0} mete la carta en el centro. Tu meñique está preparado…
+fr	{0} glisse la carte au milieu. Votre auriculaire est prêt…
+it	{0} infila la carta nel mezzo. Il tuo mignolo è pronto…
+pl	{0} wsuwa kartę w środek. Twój mały palec jest w gotowości…
+pt	{0} enfia a carta no meio. O seu dedo mindinho está pronto…
+cs	{0} zasune kartu doprostřed. Váš malíček je připraven…
+#Show {0} the card on top.
+ru	Покажите ({0}) карту сверху.
+uk	Покажіть ({0}) карту зверху.
+de	Zeig {0} die Karte oben.
+es	Enséñale a {0} la carta de arriba.
+fr	Montrez à {0} la carte du dessus.
+it	Mostra a {0} la carta in cima.
+pl	Pokaż ({0}) kartę z wierzchu.
+pt	Mostre a {0} a carta de cima.
+cs	Ukažte ({0}) kartu navrchu.
+#{0} names the card. Spell it, dealing one card onto the table for each letter, and turn over the card on the last letter.
+ru	{0} называет карту. Произнесите её по буквам, сдавая на стол по карте на каждую букву, и переверните карту на последней букве.
+uk	{0} називає карту. Вимовте її по літерах, здаючи на стіл по карті на кожну літеру, і переверніть карту на останній літері.
+de	{0} nennt die Karte. Buchstabiere sie, leg für jeden Buchstaben eine Karte auf den Tisch und dreh die Karte beim letzten Buchstaben um.
+es	{0} dice la carta. Deletréala, repartiendo una carta en la mesa por cada letra, y da la vuelta a la carta de la última letra.
+fr	{0} nomme la carte. Épelez-la en posant une carte sur la table par lettre, et retournez la carte de la dernière lettre.
+it	{0} dice la carta. Falle lo spelling, mettendo una carta sul tavolo per ogni lettera, e gira la carta dell’ultima lettera.
+pl	{0} wymienia kartę. Przeliteruj ją, wykładając na stół jedną kartę na każdą literę, i odwróć kartę na ostatniej literze.
+pt	{0} diz a carta. Soletre-a, pondo uma carta na mesa por cada letra, e vire a carta da última letra.
+cs	{0} řekne kartu. Hláskujte ji, za každé písmeno položte jednu kartu na stůl a otočte kartu na posledním písmenu.
+#{0}’s hand
+ru	Рука ({0})
+uk	Рука ({0})
+de	Hand von {0}
+es	Mano de {0}
+fr	Main de {0}
+it	Mano di {0}
+pl	Ręka ({0})
+pt	Mão de {0}
+cs	Ruka ({0})
+#{0}’s card
+ru	Карта ({0})
+uk	Карта ({0})
+de	Karte von {0}
+es	Carta de {0}
+fr	Carte de {0}
+it	Carta di {0}
+pl	Karta ({0})
+pt	Carta de {0}
+cs	Karta ({0})

@@ -21,7 +21,7 @@ const user=()=>window.CUCloud?.user||null;
 const member=()=>user()?.emailVerified===true;
 // Signed out for sure (not just "the account is still loading").
 const signedOut=()=>window.CUCloud?.authReady===true&&!user();
-let backend=null;const sdk=()=>backend||(backend=import('./cu-backend.js?v=791'));
+let backend=null;const sdk=()=>backend||(backend=import('./cu-backend.js?v=792'));
 let keyPromise=null;
 function key(){return keyPromise||(keyPromise=(async()=>{const m=await sdk();if(!m.api.base)return null;const r=await fetch(m.api.base+'/v1/push/key',{cache:'no-store'}).then(r=>r.json()).catch(()=>null);return r&&r.enabled?r.publicKey:null})().catch(()=>null))}
 function bytes(b64){const s=atob((b64+'='.repeat((4-b64.length%4)%4)).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(s,c=>c.charCodeAt(0))}

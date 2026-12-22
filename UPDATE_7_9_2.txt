@@ -1,0 +1,16 @@
+CARD UNIVERSE 7.9.2 — PARTY NIGHT AND MAGIC SHOW
+
+INSTALL: release on top of 7.9.1. No database migration, no new server settings and no paid services; every existing account, coin, item and save is kept. Asset versions are bumped (?v=792) and the language packs carry the new text (language pack version 792). New files: party-night.js, party-night.css and magic-show.js (loaded on the party page); all of them are kept on the device for playing without internet.
+
+NEW:
+- Party night: play several games back to back with the same friends. In the party lobby, the host picks 3 to 6 games (Quick & fun, Big classics or Surprise me), swaps or shuffles any of them, and taps Start party night.
+- Everyone collects points: 3 for a win, 1 for playing. After every game a scoreboard shows the places, who moved up and what's next, and the host starts the next game or ends the night early.
+- At the end, a trophy screen with confetti: the party night champion, a podium, awards (Hot streak, Comeback, Most wins, Showstopper, Sharp eye, Good sport), the final scoreboard and every game played. Each phone keeps count of its party nights and titles.
+- Magic show: perform a trick you learned in Card magic for your friends in a party room. Open it in the lobby or between games, pick your trick and your volunteer, and start the show.
+- The volunteer picks and shuffles the cards on their own phone. The audience sees the volunteer's choices but never the magician's secrets, and the magician never sees the volunteer's card. Stuck? Coach Max can give the magician a tip.
+- After the reveal everyone says if they were fooled or knows how it works. Guess the right secret from three for a point; the magician gets a point for every friend fooled. During a party night these points go on the scoreboard.
+- Party night and the magic show work on phones connected with Nearby · no internet (3 to 6 phones), as well as in online party rooms.
+- All new text is in the app's 10 languages.
+
+CHECKED: dev/party-night-check.cjs passes with 3 and with 6 phones connected only by the nearby link, pages loaded without internet and every outside address blocked (planning and starting a night, three games played to the end, the scoreboard and points on every phone, a magic show between games with the host and with a guest as the magician, who sees what, reactions and points, the trophy screen and back to the lobby), and again in Russian with no English left on the new screens. dev/magic-show-check.cjs performs every one of the 100 Card magic tricks 25 times as a show with random volunteer choices: all 2,500 shows work, the magician never sees the volunteer's secret and the points add up.
+

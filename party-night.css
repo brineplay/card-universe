@@ -1,0 +1,105 @@
+/* Card Universe 7.9 · Party night (party-night.js) and Magic show (magic-show.js) on the party page. */
+.cu-night-panel{background:linear-gradient(135deg,#2d2348,#1f2c35 60%);border-color:#6a5a96}
+.cu-night-panel h2{margin:4px 0 6px}
+.cu-night-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:10px 0}
+.cu-night-controls label{margin:0;display:grid;gap:6px;min-width:120px}
+.cu-night-controls select{min-width:120px}
+.cu-night-mix{display:flex;flex-wrap:wrap;gap:6px}
+.cu-night-mix button{border-radius:999px;padding:8px 14px;border:1px solid #6a5a96;background:#231c38;color:#eee}
+.cu-night-mix button.on{background:#f0c75e;color:#271d06;border-color:#f0c75e}
+.cu-night-plan{list-style:none;counter-reset:n;margin:8px 0;padding:0;display:grid;gap:6px}
+.cu-night-plan li{counter-increment:n;display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;background:#ffffff10;border:1px solid #ffffff1c}
+.cu-night-plan li::before{content:counter(n);font-weight:800;color:#f0c75e;min-width:16px;text-align:center}
+.cu-night-gname{flex:1;font-weight:650}
+.cu-night-swap{min-width:44px;border-radius:10px;border:1px solid #6a5a96;background:#231c38;color:#fff}
+.cu-night-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.cu-night-actions .primary{flex:1;min-width:200px}
+.cu-night-actions .mini-control{border-radius:10px;border:1px solid #566b57;background:#15231b;color:#eee;padding:0 12px}
+.cu-night-chip{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center;margin-top:6px;padding:4px 10px;border-radius:999px;background:#3a2d5e;color:#ffe9a8;font-size:12px;font-weight:700}
+.cu-night-chip small{font-weight:600;color:#e8e0ff}
+.cu-night-result{margin:12px 0;padding:14px;border-radius:16px;background:linear-gradient(135deg,#2d2348,#20302a);border:1px solid #6a5a96}
+.cu-night-board{list-style:none;margin:10px 0;padding:0;display:grid;gap:6px}
+.cu-night-row{display:grid;grid-template-columns:28px 36px minmax(0,1fr) minmax(30px,22%) 30px 30px;align-items:center;gap:8px;padding:6px 8px;border-radius:12px;background:#ffffff0d}
+.cu-night-row.lead{background:linear-gradient(90deg,#f0c75e33,#ffffff0d);border:1px solid #f0c75e88}
+.cu-night-row.me .cu-night-name{color:#ffe9a8}
+.cu-night-row .lobby-avatar{width:36px;height:36px;font-size:14px}
+.cu-night-place{font-size:20px;text-align:center;font-weight:800}
+.cu-night-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.cu-night-name small{margin-left:6px;font-size:11px;font-weight:800}
+.cu-night-name small.up{color:#7fe39a}
+.cu-night-name small.down{color:#ff9d8f}
+.cu-night-bar{height:8px;border-radius:999px;background:#ffffff1a;overflow:hidden}
+.cu-night-bar i{display:block;height:100%;background:linear-gradient(90deg,#f0c75e,#ff8f6b);border-radius:999px;transition:width .8s ease}
+.cu-night-pts{text-align:right;font-size:17px}
+.cu-night-gain{text-align:right;color:#7fe39a;font-weight:800;animation:cu-night-pop .7s ease both}
+@keyframes cu-night-pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.cu-night-next{font-size:15px;margin:10px 0}
+.cu-night-games{list-style:none;margin:8px 0;padding:0;display:grid;gap:4px}
+.cu-night-games li{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:6px 8px;border-radius:10px;background:#ffffff0a;font-size:13px}
+.cu-night-games li.played .cu-night-gicon{color:#7fe39a}
+.cu-night-games li.now,.cu-night-games li.next{outline:2px solid #f0c75e}
+.cu-night-games small{color:#c9c2e8}
+.cu-night-more summary{cursor:pointer;color:#d7d0f5;font-size:13px;margin-top:6px}
+.cu-night-trophy{position:relative;overflow:hidden;margin:12px 0;padding:20px 16px;border-radius:20px;background:radial-gradient(ellipse at 50% 0%,#5a4596,#231c38 70%);border:1px solid #f0c75e88;text-align:center}
+.cu-night-trophy h2{font-size:26px;margin:6px 0}
+.cu-night-trophy h3{margin:18px 0 6px;text-align:left}
+.cu-night-trophy .party-grid{margin-top:14px}
+.cu-night-champ{font-size:22px;font-weight:800;color:#ffe9a8;margin:4px 0 14px}
+.cu-night-podium{display:flex;justify-content:center;align-items:flex-end;gap:8px;margin:10px 0}
+.cu-night-step{display:grid;justify-items:center;gap:4px;width:31%;max-width:150px;min-width:0}
+.cu-night-step b{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cu-night-step small{color:#e8e0ff}
+.cu-night-step .lobby-avatar{width:52px;height:52px}
+.cu-night-step.p1 .lobby-avatar{width:68px;height:68px;box-shadow:0 0 0 3px #f0c75e,0 0 24px #f0c75e88}
+.cu-night-block{width:100%;border-radius:12px 12px 4px 4px;display:grid;place-items:center;font-size:28px;background:linear-gradient(#f0c75e,#b98a2a);color:#271d06}
+.cu-night-step.p1 .cu-night-block{height:96px}
+.cu-night-step.p2 .cu-night-block{height:70px;background:linear-gradient(#e4e8ee,#9aa3ae)}
+.cu-night-step.p3 .cu-night-block{height:52px;background:linear-gradient(#e9a46a,#a8642c)}
+.cu-night-awards{list-style:none;margin:14px 0;padding:0;display:grid;gap:8px;text-align:left}
+.cu-night-awards li{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:12px;background:#ffffff12}
+.cu-night-awards small{display:block;color:#d7d0f5}
+.cu-night-aicon{font-size:26px}
+.cu-night-trophy .cu-night-board{text-align:left}
+.cu-night-confetti{position:absolute;inset:0;pointer-events:none}
+.cu-night-confetti i{position:absolute;top:-12px;left:calc(var(--k) * 5.6%);width:8px;height:14px;border-radius:2px;background:hsl(calc(var(--k) * 47) 90% 62%);animation:cu-night-fall 3.6s ease-in calc(var(--k) * -.21s) infinite;opacity:.9}
+@keyframes cu-night-fall{to{transform:translateY(560px) rotate(540deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.cu-night-confetti{display:none}.cu-night-gain{animation:none}}
+.cu-night-over #resultActions{display:none}
+
+/* Magic show */
+.cu-show-entry{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:linear-gradient(135deg,#3b1f2f,#1f2c25);border-color:#8a4f6a}
+.cu-show-entry-copy{display:grid;gap:4px;flex:1;min-width:200px}
+.cu-show-open{border-radius:12px;border:1px solid #f0c75e;background:#f0c75e;color:#271d06;padding:0 16px}
+.cu-show{margin:12px 0}
+.cu-show-head{padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#3b1f2f,#22302a);border:1px solid #8a4f6a}
+.cu-show-head h2{margin:4px 0}
+.cu-show-head progress{width:100%;height:8px;accent-color:#f0c75e}
+.cu-show-cast{font-weight:700;margin:4px 0}
+.cu-show-fx{font-style:italic;color:#e6dcc0;margin:10px 4px}
+.cu-show-controls{position:static}
+.cu-show-numbers{display:flex;flex-wrap:wrap;gap:6px}
+.cu-show-num{min-width:48px;border-radius:10px;border:1px solid #6f8c6f;background:#173323;color:#fff;font-size:17px}
+.cu-show-fan{display:flex;flex-wrap:wrap;padding:6px 0 6px 18px;gap:6px 0}
+.cu-show-fan .mg-card{--w:40px;margin-left:-18px}
+.cu-show-fan .mg-card:hover,.cu-show-fan .mg-card:focus-visible{transform:translateY(-8px);z-index:2}
+.cu-show-result{margin:12px 0;padding:16px;border-radius:16px;background:#1e2f25;border:1px solid #6f8c6f}
+.cu-show-result.ok{border-color:#f0c75e;background:linear-gradient(135deg,#3b2f12,#1e2f25)}
+.cu-show-result h2{margin:0 0 8px}
+.cu-show-result .mg-card{--w:46px;vertical-align:middle}
+.cu-show-ask{font-weight:700;font-size:16px}
+.cu-show-quiz{display:grid;gap:8px}
+.cu-show-quiz button{text-align:left;padding:10px 12px;border-radius:12px;border:1px solid #6f8c6f;background:#173323;color:#f4efdf;line-height:1.4}
+.cu-show-reacts,.cu-show-points{list-style:none;padding:0;margin:10px 0;display:grid;gap:4px}
+.cu-show-dialog{max-width:560px;width:calc(100vw - 24px);border-radius:18px;border:1px solid #8a4f6a;background:#1d2721;color:#f4efdf;padding:16px}
+.cu-show-dialog::backdrop{background:#000a}
+.cu-show-dialog .row{display:flex;justify-content:space-between;align-items:center}
+.cu-show-dialog .row button{min-width:44px;min-height:44px;border-radius:10px;background:#15231b;color:#fff;border:1px solid #566b57}
+.cu-show-tricks{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;max-height:40vh;overflow:auto;padding:2px}
+.cu-show-trick{display:grid;gap:2px;text-align:left;padding:8px 10px;border-radius:12px;border:1px solid #566b57;background:#15231b;color:#f4efdf}
+.cu-show-trick.on{border-color:#f0c75e;background:#3b2f12}
+.cu-show-trick small{color:#c8d3c6}
+.cu-show-vols{display:flex;flex-wrap:wrap;gap:6px}
+.cu-show-vols button{border-radius:999px;padding:0 14px;border:1px solid #566b57;background:#15231b;color:#f4efdf}
+.cu-show-vols button.on{background:#f0c75e;color:#271d06;border-color:#f0c75e}
+.cu-show-learn{display:block;margin:12px 0}
+.cu-show-dialog .primary.wide{width:100%;margin-top:8px}
