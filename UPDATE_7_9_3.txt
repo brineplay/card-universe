@@ -1,0 +1,16 @@
+CARD UNIVERSE 7.9.3 — DAILY CHALLENGES, CARD ALBUM AND WEEKLY MODES
+
+INSTALL: release on top of 7.9.2. No database migration, no new server settings and no paid services; every existing account, coin, achievement and save is kept. New files: challenges.html, challenges-core.js (loaded on every page by economy.js), challenges.js and challenges.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=793) and the language packs carry the new text (language pack version 793).
+
+NEW:
+- Daily challenges: three new challenges every day (easy, medium and hard) for 60, 90 and 130 coins, across 11 games, puzzles, magic tricks and games with friends. One free swap a day.
+- Streak bonus: finish all three challenges for a bonus that grows every day in a row, up to day 7 (50 to 300 coins), plus a pack of album cards. 7 days in a row unlock the title "Unstoppable".
+- Card album: collect all 54 cards (52 plus two jokers). Every finished game finds a card (up to 20 a day), and challenges, perfect days and weekly goals give more. Each full suit pays coins, and the whole deck unlocks the title "Card Collector". A card you already have is worth 5 coins.
+- Weekly modes: two twisted versions of familiar games every week (12 modes, such as UNO Blitz, Stack Attack and Big Deck Durak), with three weekly goals and the title "Mode Master". Play them with bots or with friends: online, nearby without internet, or on one device.
+- Three new achievement lines: Challenge Champion, Card Album and Mode Explorer.
+- Find it all in the menu under Daily challenges, on the Home screen and on the Quests page.
+- Everything works without internet, and progress travels with your account when you are back online.
+- All new text is in the app's 10 languages.
+
+CHECKED: every one of the 39 challenges completes and pays once, streaks, swaps, the album and weekly goals pay correctly, two devices merge without paying twice, UNO Blitz played to the end, the pages fit phone and desktop screens, and the challenges page and weekly modes open from the offline copy with the internet blocked.
+
