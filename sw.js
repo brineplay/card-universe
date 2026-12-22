@@ -32,6 +32,7 @@ ASSETS.push('./history.html','./play-hub.js?v=790','./play-hub.css?v=790','./mat
 ASSETS.push('./access.js?v=790','./access.css?v=790','./sound.js?v=790','./ux-kit.js?v=790','./offline.html');
 ASSETS.push('./nearby.js?v=790','./nearby.css?v=790','./qr-scan-lib.js?v=790'); // 7.5 nearby play without internet
 ASSETS.push('./offline-all.js?v=790'); // 7.5.2 keep everything on this device
+ASSETS.push('./career.html','./career-core.js?v=790','./career.js?v=790','./career.css?v=790'); // 7.9 career: the Card Voyage
 ASSETS.push('./challenges.html','./challenges-core.js?v=790','./challenges.js?v=790','./challenges.css?v=790'); // 7.9 daily challenges, card album, weekly modes
 ASSETS.push('./custom.html','./custom.js?v=790','./custom.css?v=790','./custom-rules.js?v=790','./custom-party.js?v=790');
 // 7.5.1: the icon and frame sprites are part of every page's look, so they are kept offline from the start (they
@@ -41,7 +42,7 @@ const UI_ART=['./cu-icons.webp','./cu-frames.webp'];
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')||UI_ART.includes(a)); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).
-const OFFLINE_PAGES=['review','magic','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index','custom','history','support','whats-new','championships','friends','replay','challenges'];
+const OFFLINE_PAGES=['career','review','magic','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index','custom','history','support','whats-new','championships','friends','replay','challenges'];
 // One failing or repeated file must never block an update: cache.addAll() rejects the whole list then (7.1.5 listed
 // locales.js twice), the new version never installs and an offline player keeps getting the old copy. So the list is
 // de-duplicated, and if adding it in one go fails, each file is added on its own and a missing one is skipped.

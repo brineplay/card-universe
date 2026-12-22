@@ -57,6 +57,21 @@
       <span class="cu-hub-club-row"><span class="cu-hub-emblem" aria-hidden="true">${art}</span><strong ${sum ? 'data-user-text' : ''}>${esc(title)}</strong></span>
       <small class="cu-hub-meta">${esc(text)}</small></a>`;
   }
+  // 7.9 Career: the next match of the Card Voyage (career-core.js), on this device's save only.
+  function careerCard() {
+    const C = window.CUCareer, E = window.CUEconomy;
+    if (!C || !E) return '';
+    let sum, nx;
+    try { sum = C.summary(E.read()); nx = sum.next ? C.STAGES.get(sum.next) : null; } catch (_) { return ''; }
+    const pct = Math.round((sum.won / sum.total) * 100), p = C.PORTS.find((x) => x.n === sum.port) || C.PORTS[0];
+    const title = sum.done ? T('Career complete!') : nx && nx.boss ? T('Boss') + ': ' + nx.name : T('Port {0}').replace('{0}', p.n) + ' · ' + C.portName(p);
+    const meta = sum.done ? '★ ' + sum.stars + '/' + sum.maxStars : nx ? C.gameName(nx) + ' · ' + C.setupText(nx) : '';
+    return `<a class="cu-hub-card cu-hub-career" href="career.html">
+      <span class="cu-hub-kicker">🧭 ${esc(T('Career'))} · ${esc(T('The Card Voyage'))}</span>
+      <strong>${esc(title)}</strong>
+      <span class="cu-hub-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></span>
+      <small class="cu-hub-meta">${esc(T('{0} of {1} stages').replace('{0}', sum.won).replace('{1}', sum.total))} · ${esc(meta)}</small></a>`;
+  }
   let last = '';
   // 7.1 Quick-access row under the header (phones): puzzles solved today and season pass rewards to claim.
   function quick() {
@@ -93,13 +108,13 @@
   function render() {
     quick();
     fitQuick();
-    const html = passCard() + puzzleCard() + clubCard();
+    const html = passCard() + careerCard() + puzzleCard() + clubCard();
     if (html === last) return;
     last = html;
     root.innerHTML = `<div class="cu-heading-row"><h2>${esc(T('This season'))}</h2></div><div class="cu-hub-grid">${html}</div>`;
     root.hidden = false;
   }
-  for (const ev of ['cu-economy-change', 'cu-cloud-applied', 'cu-cloud-status', 'app-language', 'pageshow', 'cu-club-sent'])
+  for (const ev of ['cu-economy-change', 'cu-cloud-applied', 'cu-cloud-status', 'app-language', 'pageshow', 'cu-club-sent', 'cu-career-change'])
     window.addEventListener(ev, () => setTimeout(render, 0));
   setInterval(() => { if (document.visibilityState === 'visible') render(); }, 30000);
   render();
