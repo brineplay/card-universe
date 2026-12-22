@@ -12,7 +12,9 @@
   const el = (tag, text, cls) => { const e = document.createElement(tag); if (text !== undefined) e.textContent = text; if (cls) e.className = cls; return e; };
   let busy = false;
   const status = (id, text) => { const s = $(id); if (s) s.textContent = text || ''; };
-  const ready = () => !!window.CUCloud && ['saved', 'pending'].includes(window.CUCloud.state?.kind) && A.live() === true;
+  const ready = () => !!window.CUCloud && ((['saved', 'pending'].includes(window.CUCloud.state?.kind) && A.live() === true) || A.offline());
+  // 7.6.1: without internet the perks change this device's save, which reaches the account once back online.
+  const SAVED_HERE = T('No internet: saved on this device. It goes to your account when you’re back online.');
   const missing = () => { const s = E.read(); return E.catalog.filter((x) => !x.admin && x.kind !== 'trophy' && !E.owns(s, x.id)).length; };
 
   function drawPerks() {
@@ -31,7 +33,7 @@
     busy = true; drawPerks(); status('perkStatus', T('Saving to your administrator account…'));
     try {
       const r = await window.CUCloud.adminOwnChange(op);
-      status('perkStatus', r.ok ? (r.message || done(r)) : (r.message || T('Could not confirm the save. Check Account before retrying.')));
+      status('perkStatus', r.ok ? (r.message || done(r)) + (r.offline ? ' ' + SAVED_HERE : '') : (r.message || T('Could not confirm the save. Check Account before retrying.')));
     } catch (e) { status('perkStatus', e.message || T('Could not confirm the save. Check Account before retrying.')); }
     finally { busy = false; drawPerks(); drawItems(); }
   }
@@ -40,11 +42,11 @@
     status('perkStatus', e.target.checked ? T('Unlimited coins are on.') : T('Unlimited coins are off. Your coins stay as they are.'));
     drawPerks();
   };
-  $('perkFill').onclick = () => run({ type: 'topup' }, () => '✓ ' + T('Your coins are filled up to 10,000,000.'));
+  $('perkFill').onclick = () => run({ type: 'topup' }, () => T('Your coins are filled up to 10,000,000.'));
   $('perkUnlock').onclick = () => {
     const n = missing();
     if (!n || !confirm(T('Add every item in the game to your collection?') + ' (' + n.toLocaleString() + ')')) return;
-    run({ type: 'unlockAll' }, (r) => '✓ ' + r.label + '. ' + T('Find them in Inventory.'));
+    run({ type: 'unlockAll' }, (r) => r.label + '. ' + T('Find them in Inventory.'));
   };
 
   // Admin items with a preview and an Equip button each.
@@ -72,7 +74,7 @@
     }
     $('wearAdminSet').disabled = !on;
   }
-  $('wearAdminSet').onclick = () => { A.equipSet(); drawItems(); status('perkStatus', '✓ ' + T('You are wearing the full admin set.')); };
+  $('wearAdminSet').onclick = () => { A.equipSet(); drawItems(); status('perkStatus', T('You are wearing the full admin set.')); };
 
   // Moderation: mute or unmute a player in Arena chat by their player ID.
   async function mute(hours) {
@@ -85,7 +87,7 @@
       if (!sdk || !sdk.api || !sdk.api.arena) throw Error(T('Connection unavailable. Try again when online.'));
       const r = await sdk.api.arena('adminMute', { tag, hours });
       const d = r || {};
-      status('muteStatus', hours ? '✓ ' + d.name + ' ' + T('is muted in Arena chat until') + ' ' + new Date(d.until).toLocaleString() + '.' : '✓ ' + d.name + ' ' + T('can chat again.'));
+      status('muteStatus', hours ? d.name + ' ' + T('is muted in Arena chat until') + ' ' + new Date(d.until).toLocaleString() + '.' : d.name + ' ' + T('can chat again.'));
     } catch (e) { status('muteStatus', (e && e.message) || T('Could not save. Try again.')); }
     finally { $('muteGo').disabled = $('unmuteGo').disabled = false; }
   }

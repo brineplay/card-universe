@@ -60,6 +60,8 @@
     const u = C.user;
     return !!(u && u.emailVerified && ADMIN_EMAILS.includes(String(u.email || '').toLowerCase()));
   }
+  // No internet, on the device where this administrator last signed in: the Admin panel keeps working offline.
+  const offline = () => !!(window.CUCloud && window.CUCloud.adminOffline && window.CUCloud.adminOffline());
   function active() {
     const x = live();
     if (x === null) { try { return !!localStorage.getItem(FLAG); } catch (_) { return false; } }
@@ -84,7 +86,7 @@
   // The stylesheet is added here so every page that loads this file gets it.
   if (document.head && !document.querySelector('link[data-cu-admin]')) {
     const l = document.createElement('link');
-    l.rel = 'stylesheet'; l.href = './admin-items.css?v=761'; l.dataset.cuAdmin = '1';
+    l.rel = 'stylesheet'; l.href = './admin-items.css?v=762'; l.dataset.cuAdmin = '1';
     document.head.append(l);
   }
 
@@ -129,11 +131,12 @@
   const unlimited = () => { try { return localStorage.getItem(UNLIMITED) !== 'off'; } catch (_) { return true; } };
   async function topUp(force = false) {
     const C = window.CUCloud;
-    if (topping || !active() || live() !== true || !C || !C.adminOwnChange) return null;
+    const off = offline();
+    if (topping || !active() || (live() !== true && !off) || !C || !C.adminOwnChange) return null;
     if (!force && (!unlimited() || Date.now() < nextTry)) return null;
     const s = E.read();
     if (!force && s.coins >= LOW) return null;
-    if (!['saved', 'pending'].includes(C.state && C.state.kind)) { if (!force) later(3000); return null; }
+    if (!off && !['saved', 'pending'].includes(C.state && C.state.kind)) { if (!force) later(3000); return null; }
     topping = true;
     let r = null;
     try { r = await C.adminOwnChange({ type: 'topup' }); } catch (e) { r = { ok: false, message: e.message }; } finally { topping = false; }
@@ -145,8 +148,9 @@
   let last = null;
   function check() {
     const x = live();
-    if (x === null) return;
-    try { if (x) localStorage.setItem(FLAG, '1'); else localStorage.removeItem(FLAG); } catch (_) {}
+    if (x === null) { if (offline()) topUp(); return; }
+    // The account's id, so the Admin panel can also work on this device without internet (cloud-sync.js adminOffline).
+    try { if (x) localStorage.setItem(FLAG, (window.CUCloud.user && window.CUCloud.user.uid) || '1'); else localStorage.removeItem(FLAG); } catch (_) {}
     if (x !== last) {
       last = x;
       document.documentElement.classList.toggle('cu-is-admin', x);
@@ -157,14 +161,16 @@
     if (x) topUp();
   }
   window.addEventListener('cu-cloud-status', check);
-  window.addEventListener('cu-economy-change', () => { if (last) topUp(); });
+  window.addEventListener('cu-economy-change', () => { if (last || offline()) topUp(); });
   setInterval(check, 15000);
+  window.addEventListener('online', check);
+  window.addEventListener('offline', () => { if (active()) topUp(); });
   setTimeout(check, 1500);
   if (active()) document.documentElement.classList.add('cu-is-admin');
 
   window.CUAdmin = {
     KEY, EMAILS: ADMIN_EMAILS, items, ids, theme: THEME, ACC,
-    active, live, isAdminItem, equip, equipped, equipSet, topUp, unlimited,
+    active, live, offline, isAdminItem, equip, equipped, equipSet, topUp, unlimited,
     setUnlimited: (on) => { try { localStorage.setItem(UNLIMITED, on ? 'on' : 'off'); } catch (_) {} if (on) topUp(true); },
     LOW, TARGET: E.ADMIN_COINS || 10000000,
     // HTML for the admin badge other players see next to an administrator (Arena seats, lists, chat).

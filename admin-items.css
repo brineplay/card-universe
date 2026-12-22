@@ -24,3 +24,11 @@
 @media (prefers-reduced-motion:reduce){.cu-admin-item::before{animation:none}}
 html[data-card-motion=reduced] .cu-admin-item::before{animation:none}
 .ar-msg-head:has(.cu-chat-tools){flex-wrap:wrap}
+
+/* 7.6.1 Admin panel without internet */
+.admin-offline-note{margin:12px 0;padding:12px 14px;border-radius:14px;border:1px solid rgba(232,184,93,.45);background:rgba(232,184,93,.12);color:inherit;line-height:1.45}
+.admin-offline-note::before{content:"📴 ";}
+.admin-net-note{margin:0 0 8px;font-size:.85em;font-weight:700;color:#e8b85d}
+.admin-net-note::before{content:"📴 ";}
+.admin-needs-net > :not(.admin-net-note){opacity:.55}
+.admin-needs-net a[aria-disabled="true"]{pointer-events:none}
