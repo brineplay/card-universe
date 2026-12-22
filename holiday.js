@@ -12,7 +12,7 @@
 //   - Snowflakes ❄: every finished match during the event (solo, bots, Party, nearby play without internet) gives
 //     5 ❄, a win 3 more, and opening a door 10 ❄ (at most 80 ❄ from matches a day). Snowflakes unlock the
 //     snowflake track: reindeer antlers, coins, a second table, a second card back and a title.
-//   - Falling snow on Home (off in Settings for reduced motion, and switchable on the festival page), a festival
+//   - Falling snow on every page (snowfall.js; still flakes for reduced motion, switchable on the festival page), a festival
 //     card on Home, a Menu link with a badge when a gift is waiting, and a small "+8 ❄" note after a match.
 //
 // Save slice (inside cu-economy-v1, merged by cloud-sync.js mergeHoliday):
@@ -302,29 +302,15 @@
   /* ------------------------------------------------------------------ shared look (toast, snow, Home card) */
   if (document.head && !document.querySelector('link[data-cu-holiday]')) {
     const l = document.createElement('link');
-    l.rel = 'stylesheet'; l.href = './holiday.css?v=794'; l.dataset.cuHoliday = '1';
+    l.rel = 'stylesheet'; l.href = './holiday.css?v=795'; l.dataset.cuHoliday = '1';
     document.head.append(l);
   }
   const page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   const reduced = () => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('cu-reduce-motion'); } catch (_) { return false; } };
   const snowOn = () => { try { return localStorage.getItem(SNOW_PREF) !== 'off'; } catch (_) { return true; } };
   function setSnow(on) { try { localStorage.setItem(SNOW_PREF, on ? 'on' : 'off'); } catch (_) {} snowfall(); }
-  function snowfall() {
-    const old = document.getElementById('cuHolidaySnow');
-    const want = active() && snowOn() && !reduced() && (page === 'index.html' || page === '' || page === 'holiday.html');
-    if (!want) { if (old) old.remove(); return; }
-    if (old || !document.body) return;
-    const box = document.createElement('div');
-    box.id = 'cuHolidaySnow'; box.className = 'cu-holiday-snow'; box.setAttribute('aria-hidden', 'true');
-    const r = rng(77);
-    let html = '';
-    for (let i = 0; i < 28; i++) {
-      const size = 3 + r() * 5, left = r() * 100, dur = 9 + r() * 12, delay = -r() * dur, drift = (r() * 2 - 1) * 40;
-      html += `<i style="left:${f1(left)}%;width:${f1(size)}px;height:${f1(size)}px;animation-duration:${f1(dur)}s;animation-delay:${f1(delay)}s;--drift:${f1(drift)}px;opacity:${f1(0.3 + r() * 0.45)}"></i>`;
-    }
-    box.innerHTML = html;
-    document.body.append(box);
-  }
+  // The falling snow lives in snowfall.js (every page, also without the economy).
+  function snowfall() { if (window.CUSnow) window.CUSnow.refresh(); }
   let toastTimer = 0;
   function toast(html, href) {
     if (!document.body) return;
@@ -416,7 +402,7 @@
       + `<section class="club-panel hol-panel"><div class="hol-head"><h2>🎁 ${esc(T('Gift calendar', 'Календарь подарков'))}</h2><small>${esc(T('A new door opens every day. Missed doors stay open until 7 January.', 'Каждый день открывается новая дверца. Пропущенные можно открыть до 7 января.'))}</small></div><ol class="hol-doors">${doors}</ol></section>`
       + `<section class="club-panel hol-panel"><div class="hol-head"><h2>❄ ${esc(T('Snowflake track', 'Снежная дорожка'))}</h2><small>${esc(T('Every finished match gives 5 snowflakes and a win 3 more, in any game: solo, against bots, in Party or nearby without internet. Opening a gift gives 10.', 'Каждая сыгранная партия даёт 5 снежинок, а победа ещё 3, в любой игре: одному, с ботами, в Party или рядом без интернета. Открытый подарок даёт 10.'))}</small></div><div class="hol-snow-count"><b>❄ ${fmt(x.snow)}</b><span>${next ? esc(T('Next reward at {0}', 'Следующая награда: {0}').replace('{0}', next.at)) : esc(T('Track complete!', 'Дорожка пройдена!'))}</span><small>${esc(T('From matches today: {0} of {1}', 'Из партий сегодня: {0} из {1}').replace('{0}', x.snowToday).replace('{1}', x.cap))}</small></div><div class="hol-track-bar" aria-hidden="true"><i style="width:${f1(pct)}%"></i></div><ol class="hol-steps">${steps}</ol></section>`
       + collectionHtml(s)
-      + `<section class="club-panel hol-panel hol-settings"><label class="hol-switch"><input type="checkbox" id="holSnow"${snowOn() ? ' checked' : ''}><span>${esc(T('Falling snow on Home', 'Падающий снег на главной'))}</span></label><p class="quiet">${esc(T('Without internet, gifts are saved on this device and reach your account the next time you are online.', 'Без интернета подарки сохраняются на этом устройстве и попадут в аккаунт, когда появится интернет.'))}</p></section>`;
+      + `<section class="club-panel hol-panel hol-settings"><label class="hol-switch"><input type="checkbox" id="holSnow"${snowOn() ? ' checked' : ''}><span>${esc(T('Falling snow', 'Падающий снег'))}</span></label><p class="quiet">${esc(T('Without internet, gifts are saved on this device and reach your account the next time you are online.', 'Без интернета подарки сохраняются на этом устройстве и попадут в аккаунт, когда появится интернет.'))}</p></section>`;
     root.querySelectorAll('.hol-door[data-door]').forEach((b) => b.addEventListener('click', () => { if (b.getAttribute('aria-disabled') !== 'true') openDoor(b.dataset.door); }));
     root.querySelectorAll('.hol-claim[data-step]').forEach((b) => b.addEventListener('click', () => claimStep(+b.dataset.step)));
     const all = root.querySelector('.hol-wear-all');
