@@ -4,7 +4,7 @@
    CardLocales.t(text) translates one string; the page translator below also translates
    everything that reaches the screen (text, placeholders, tooltips, alerts and confirms). */
 (function(){if(window.CardLocales)return;
-const KEY='card-universe-app-language',V='763';
+const KEY='card-universe-app-language',V='770';
 const options=[['en','English'],['ru','Русский'],['uk','Українська'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['pl','Polski'],['cs','Čeština']];
 const names={"es":["Carlos","Miguel","Alejandro","Daniel","David"],"uk":["Іван","Дмитро","Олександр","Андрій","Максим"],"cs":["Jan","Michal","Tomáš","Petr","Martin"],"de":["Lukas","Michael","Alexander","Daniel","David"],"fr":["Jean","Michel","Alexandre","Louis","Hugo"],"pt":["João","Miguel","Alexandre","Daniel","Pedro"],"pl":["Jan","Michał","Aleksander","Piotr","Adam"],"it":["Giovanni","Michele","Alessandro","Luca","Marco"]};
 // 7.6.1: a first visit opens in the phone's or computer's language when the game has it (English otherwise),
@@ -33,6 +33,7 @@ function tr(text,depth=0){if(!S||typeof text!=='string'||!LETTERS.test(text))ret
  const c=cache.get(text);if(c!==undefined)return c;
  const lead=text.match(/^\s*/)[0],trail=text.match(/\s*$/)[0],t=text.trim();let out;
  if(depth<4&&/ · | — | – | \+ |\n/.test(t)&&!S.has(t)){const parts=t.split(/( · | — | – | \+ |\n)/);const done=parts.map((p,i)=>{if(i%2||!LETTERS.test(p))return p;const q=p.trim(),x=core(q,depth+1);return x===undefined?undefined:p.replace(q,()=>x)});if(done.every(p=>p!==undefined))out=done.join('')}
+ if(out===undefined&&depth<3&&!S.has(t)){const parts=t.split(/(?<=[.!?…])\s+(?=[A-Z0-9¡¿"“‘(♠♥♦♣★])/);if(parts.length>1){const done=parts.map(p=>LETTERS.test(p)?tr(p,depth+1):p);if(done.every((p,i)=>!LETTERS.test(parts[i])||p!==parts[i]))out=done.join(' ')}}
  if(out===undefined)out=core(t,depth);
  if(out===undefined){const m=/^([^A-Za-z0-9¡¿"'“‘(]*)(.*?)([\s:：·…→←!?.,;)]*)$/s.exec(t);if(m&&(m[1]||m[3])&&LETTERS.test(m[2])){const x=core(m[2],depth);if(x!==undefined)out=m[1]+x+m[3]}}
  if(out===undefined&&/ · | — | – | \+ |\n/.test(t)){const parts=t.split(/( · | — | – | \+ |\n)/);if(parts.length>1){const done=parts.map((p,i)=>i%2?p:tr(p,depth+1));if(done.some((p,i)=>p!==parts[i]))out=done.join('')}}

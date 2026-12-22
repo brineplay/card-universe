@@ -1,0 +1,17 @@
+CARD UNIVERSE 7.7.0 — CARD MAGIC WITH COACH MAX
+
+INSTALL: release on top of 7.6.3. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=770) and the language packs carry the new text (language pack version 770). The new page is magic.html with magic.js, magic-engine.js, magic-tricks.js and magic.css; all of them are kept on the device for playing without internet.
+
+NEW:
+- Card magic with Coach Max: 100 real card tricks you can do with an ordinary deck of 52 cards. Open it from Learn › Card magic in the menu, or from the "Card magic with Max" card on Coach Max's page.
+- Every trick has a rarity and is bought on its own with coins: Common 120, Rare 300, Epic 600, Legendary 1,000 and Mythic 1,600 coins. "The Key Card" is free, so everyone can try one straight away. Buying asks you to confirm first.
+- Each trick has four steps. Learn: Max explains the secret and every move, and why it works. Watch Max: Max performs it for you on the table, one step at a time. Set up: start from a plain deck in new-deck order and arrange it yourself; the list of what the deck needs ticks off as you go, and "Ask Max to check" tells you if it is ready. Perform: do the trick for Max, who plays your spectator and checks every move.
+- Fool Max without hints for a ★ on the trick. If something goes wrong, Max shows the card he picked, which part of the setup was off and which move was not the one the method needs, so you can fix it and try again.
+- The tricks run from easy key-card and counting tricks to classics such as the 21-card trick, the Clock, Si Stebbins and Eight Kings stacks, Gilbreath shuffles, perfect faro shuffles, Fitch Cheney's five-card trick and Mutus Nomen.
+- Filter the shop by rarity or show only your tricks. The tricks you bought and your ★ go with your account; the decks you set up are saved on the device.
+- Everything is translated into all 10 languages of the app.
+
+FIXED:
+- Long paragraphs with several sentences are now translated in full on every page, instead of some sentences staying in English.
+
+CHECKED: in Chromium on phone (390 px) and desktop (1280 px) sizes: every one of the 100 tricks was watched and then performed for Max through the page itself, from the arranged deck, and all 100 ended with "You fooled me!"; an automatic check also runs each trick hundreds of times with random choices from Max and confirms it fails with an unprepared deck. Buying with coins, the setup checks, saving and reopening, offline use and the phone menu were checked, and the whole Card magic page was read through in Russian with every trick to make sure no English was left. No sideways scrolling on phone or desktop, no page errors. Site, page and phone checks still pass.
