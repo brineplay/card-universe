@@ -245,7 +245,7 @@
     if (window.jsQR) return Promise.resolve(window.jsQR);
     if (!jsqrPromise) jsqrPromise = new Promise((resolve, reject) => {
       const s = document.createElement('script');
-      s.src = './qr-scan-lib.js?v=781';
+      s.src = './qr-scan-lib.js?v=782';
       s.onload = () => (window.jsQR ? resolve(window.jsQR) : reject(Error('jsqr')));
       s.onerror = () => { jsqrPromise = null; reject(Error('jsqr')); };
       document.head.append(s);
@@ -351,7 +351,7 @@
     if (m === 'kind') return T('That code is for the other phone. The host scans the guest’s code, the guest scans the host’s.', 'Это код для другого телефона. Хозяин сканирует код гостя, гость — код хозяина.');
     if (m === 'other') return T('That reply belongs to another invite. Ask your friend to scan the code shown now.', 'Этот ответ к другому приглашению. Попросите друга отсканировать текущий код.');
     if (m === 'room') return T('That code is from another game. Scan the code of the host you were playing with.', 'Это код другой игры. Отсканируйте код хозяина вашей игры.');
-    if (m === 'timeout' || m === 'closed') return T('The phones could not reach each other. Check that both are on the same Wi-Fi or hotspot, then try again.', 'Телефоны не видят друг друга. Проверьте, что они в одной сети Wi-Fi или на одной точке доступа, и попробуйте снова.');
+    if (m === 'timeout' || m === 'closed') return T('The phones could not reach each other. Check that both are on the same Wi-Fi or hotspot, then try again. Ship and hotel Wi-Fi often keeps phones apart: then use a phone’s hotspot.', 'Телефоны не видят друг друга. Проверьте, что они в одной сети Wi-Fi или на одной точке доступа, и попробуйте снова. Wi-Fi на кораблях и в отелях часто разделяет телефоны: тогда используйте точку доступа телефона.');
     if (m === 'nocamera' || (e && /NotAllowed|NotFound|NotReadable|Security|Overconstrained/.test(e.name || ''))) return T('The camera is not available. Allow camera access, or copy the code and paste it on the other phone.', 'Камера недоступна. Разрешите доступ к камере или скопируйте код и вставьте его на другом телефоне.');
     return T('Something went wrong. Try again.', 'Что-то пошло не так. Попробуйте снова.');
   }
@@ -505,5 +505,47 @@
     });
   }
 
-  window.CUNearby = { supported, Peer, hostInvite, guestJoin, closeDialog: () => current && current.close(), _test: { encode, decode, parseSdp, buildSdp, makeInvite, makeReply, links } };
+  /* ---------- offline readiness and setup tips (7.8.2, for trips with no internet such as a cruise) ---------- */
+  // True when this phone has the files nearby play needs saved for offline use.
+  async function offlineReady() {
+    try {
+      if (!('caches' in window) || !navigator.serviceWorker || !navigator.serviceWorker.controller) return false;
+      const keys = (await caches.keys()).filter(k => k.startsWith('uno-universe-'));
+      for (const k of keys) {
+        const c = await caches.open(k), paths = new Set((await c.keys()).map(r => new URL(r.url).pathname.replace(/^.*\//, '/')));
+        if (['/party.html', '/party.js', '/party-engine.js', '/nearby.js', '/qr-scan-lib.js', '/invite-qr.js'].every(f => paths.has(f))) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const standalone = () => (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  function tips(form) {
+    if (!form) return;
+    let box = form.querySelector('.nearby-tips');
+    if (!box) { box = el('div', 'nearby-tips'); form.append(box); }
+    const ready = el('p', 'nearby-ready', T('Checking this phone…', 'Проверяем телефон…'));
+    ready.setAttribute('role', 'status');
+    const how = el('details', 'nearby-how');
+    how.append(el('summary', '', T('No Wi-Fi around? How to play on a trip', 'Нет Wi-Fi? Как играть в поездке')));
+    const list = el('ul', '');
+    [
+      T('Best: an Android phone turns on its hotspot. It works with no SIM, no signal and mobile data off. Everyone else joins that hotspot, and the Android phone can play too.', 'Лучше всего: Android-телефон включает точку доступа. Она работает без SIM-карты, без сигнала и с выключенными мобильными данными. Остальные подключаются к ней, и сам Android-телефон тоже может играть.'),
+      T('An iPhone can only share a hotspot while it has mobile service, so at sea use an Android phone’s hotspot.', 'iPhone может раздавать точку доступа только при наличии сотовой связи, поэтому в море используйте точку доступа Android-телефона.'),
+      T('Ship or hotel Wi-Fi: join it without buying internet and try. Some of these networks stop phones from seeing each other; then use a hotspot.', 'Wi-Fi на корабле или в отеле: подключитесь без покупки интернета и попробуйте. Некоторые такие сети не дают телефонам видеть друг друга; тогда используйте точку доступа.'),
+      T('Try it once before the trip: turn off mobile data, start a nearby game and connect every phone.', 'Попробуйте один раз до поездки: выключите мобильные данные, создайте игру рядом и подключите все телефоны.'),
+      T('Nearby play uses no mobile data and sends nothing over the internet.', 'Игра рядом не тратит мобильный трафик и ничего не отправляет в интернет.'),
+    ].forEach(t => list.append(el('li', '', t)));
+    how.append(list);
+    box.replaceChildren(ready, how);
+    offlineReady().then(ok => {
+      ready.className = 'nearby-ready ' + (ok ? 'ok' : 'warn');
+      ready.textContent = ok
+        ? T('✓ This phone is ready to play without internet.', '✓ Этот телефон готов к игре без интернета.')
+        : T('⚠ Not saved for offline yet. Open Card Universe once with internet on this phone, then come back here.', '⚠ Ещё не сохранено для офлайна. Откройте Card Universe один раз с интернетом на этом телефоне и вернитесь сюда.');
+      if (isIOS() && !standalone()) ready.append(el('small', '', ' ' + T('On iPhone, also add Card Universe to your Home Screen (Share → Add to Home Screen) and open it from there, so the offline copy is kept.', 'На iPhone также добавьте Card Universe на экран «Домой» (Поделиться → На экран «Домой») и открывайте оттуда, чтобы офлайн-копия сохранялась.')));
+    });
+  }
+
+  window.CUNearby = { supported, offlineReady, tips, Peer, hostInvite, guestJoin, closeDialog: () => current && current.close(), _test: { encode, decode, parseSdp, buildSdp, makeInvite, makeReply, links } };
 })();
