@@ -115,6 +115,8 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  if(JSON.stringify(l.avatar)!==JSON.stringify(b.avatar))m.avatar=l.avatar;
  // 7.0 avatarKeep (economy.js keepAccessory) follows the avatar it belongs to.
  if(JSON.stringify(l.avatarKeep)!==JSON.stringify(b.avatarKeep)){if(l.avatarKeep===undefined)delete m.avatarKeep;else m.avatarKeep=l.avatarKeep}
+ // 7.7.2 saved avatar slots follow this device when it changed them (the active one mirrors the avatar).
+ if(JSON.stringify(l.avatarSlots)!==JSON.stringify(b.avatarSlots)){if(l.avatarSlots===undefined)delete m.avatarSlots;else m.avatarSlots=l.avatarSlots}
  // Achievement progress: counters add up, best streaks keep the higher one.
  const la=l.achievements,ba=b.achievements,ra=m.achievements;
  if(la?.counts&&ra?.counts&&typeof ra.counts==='object'){

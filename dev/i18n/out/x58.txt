@@ -1,0 +1,200 @@
+#Textured fringe
+ru	Текстурная чёлка
+uk	Текстурний чубчик
+es	Flequillo texturizado
+pt	Franja texturizada
+fr	Frange texturée
+de	Strukturierter Pony
+it	Frangia sfilata
+pl	Teksturowana grzywka
+cs	Texturovaná ofina
+#French crop
+ru	Французский кроп
+uk	Французький кроп
+es	Corte French crop
+pt	Corte French crop
+fr	Coupe courte à la française
+de	French Crop
+it	Taglio French crop
+pl	Francuski crop
+cs	Francouzský crop
+#Quiff
+ru	Кок
+uk	Кок
+es	Tupé
+pt	Topete
+fr	Banane
+de	Tolle
+it	Ciuffo
+pl	Quiff
+cs	Kohoutek
+#Man bun
+ru	Мужской пучок
+uk	Чоловічий пучок
+es	Moño masculino
+pt	Coque masculino
+fr	Chignon homme
+de	Männerdutt
+it	Chignon maschile
+pl	Męski kok
+cs	Pánský drdol
+#Pixie cut
+ru	Пикси
+uk	Піксі
+es	Corte pixie
+pt	Corte pixie
+fr	Coupe pixie
+de	Pixie-Schnitt
+it	Taglio pixie
+pl	Fryzura pixie
+cs	Pixie střih
+#Long waves
+ru	Длинные волны
+uk	Довгі хвилі
+es	Ondas largas
+pt	Ondas longas
+fr	Longues ondulations
+de	Lange Wellen
+it	Onde lunghe
+pl	Długie fale
+cs	Dlouhé vlny
+#Locs
+ru	Локи
+uk	Локи
+es	Locs
+pt	Locs
+fr	Locs
+de	Locs
+it	Locs
+pl	Locsy
+cs	Locs
+#Side-swept fringe
+ru	Чёлка набок
+uk	Чубчик набік
+es	Flequillo de lado
+pt	Franja de lado
+fr	Frange sur le côté
+de	Seitlicher Pony
+it	Frangia laterale
+pl	Grzywka na bok
+cs	Ofina na stranu
+#Ash brown
+ru	Пепельно-русый
+uk	Попелясто-русий
+es	Castaño ceniza
+pt	Castanho acinzentado
+fr	Châtain cendré
+de	Aschbraun
+it	Castano cenere
+pl	Popielaty brąz
+cs	Popelavě hnědá
+#Strawberry blonde
+ru	Клубничный блонд
+uk	Полуничний блонд
+es	Rubio fresa
+pt	Loiro morango
+fr	Blond vénitien
+de	Erdbeerblond
+it	Biondo fragola
+pl	Truskawkowy blond
+cs	Jahodová blond
+#Ice blue
+ru	Ледяной голубой
+uk	Крижаний блакитний
+es	Azul hielo
+pt	Azul gelo
+fr	Bleu glacier
+de	Eisblau
+it	Blu ghiaccio
+pl	Lodowy błękit
+cs	Ledově modrá
+#Circle beard
+ru	Круглая борода
+uk	Кругла борода
+es	Barba circular
+pt	Barba circular
+fr	Barbe ronde
+de	Kinnbart mit Schnurrbart
+it	Barba a cerchio
+pl	Broda okrągła
+cs	Kruhová brada
+#Chin strap
+ru	Шкиперская бородка
+uk	Шкіперська борідка
+es	Barba de collar
+pt	Barba de colar
+fr	Collier de barbe
+de	Kinnbart-Linie
+it	Barba a collare
+pl	Broda pasek
+cs	Lemování brady
+#Saved avatars
+ru	Сохранённые аватары
+uk	Збережені аватари
+es	Avatares guardados
+pt	Avatares salvos
+fr	Avatars enregistrés
+de	Gespeicherte Avatare
+it	Avatar salvati
+pl	Zapisane awatary
+cs	Uložené avatary
+#Avatar 1
+ru	Аватар 1
+uk	Аватар 1
+es	Avatar 1
+pt	Avatar 1
+fr	Avatar 1
+de	Avatar 1
+it	Avatar 1
+pl	Awatar 1
+cs	Avatar 1
+#New avatar
+ru	Новый аватар
+uk	Новий аватар
+es	Nuevo avatar
+pt	Novo avatar
+fr	Nouvel avatar
+de	Neuer Avatar
+it	Nuovo avatar
+pl	Nowy awatar
+cs	Nový avatar
+#Name
+ru	Имя
+uk	Ім’я
+es	Nombre
+pt	Nome
+fr	Nom
+de	Name
+it	Nome
+pl	Nazwa
+cs	Název
+#New avatar created. Change anything, then apply.
+ru	Новый аватар создан. Измените что угодно и примените.
+uk	Новий аватар створено. Змініть що завгодно й застосуйте.
+es	Nuevo avatar creado. Cambia lo que quieras y aplícalo.
+pt	Novo avatar criado. Mude o que quiser e aplique.
+fr	Nouvel avatar créé. Modifiez ce que vous voulez, puis appliquez.
+de	Neuer Avatar erstellt. Ändere, was du möchtest, und übernimm ihn.
+it	Nuovo avatar creato. Cambia ciò che vuoi, poi applica.
+pl	Utworzono nowy awatar. Zmień, co chcesz, i zastosuj.
+cs	Nový avatar vytvořen. Změň, co chceš, a použij ho.
+#Avatar 1 in use
+ru	Аватар 1 выбран
+uk	Аватар 1 вибрано
+es	Avatar 1 en uso
+pt	Avatar 1 em uso
+fr	Avatar 1 utilisé
+de	Avatar 1 aktiv
+it	Avatar 1 in uso
+pl	Awatar 1 w użyciu
+cs	Avatar 1 se používá
+#Name saved
+ru	Имя сохранено
+uk	Ім’я збережено
+es	Nombre guardado
+pt	Nome salvo
+fr	Nom enregistré
+de	Name gespeichert
+it	Nome salvato
+pl	Nazwa zapisana
+cs	Název uložen
