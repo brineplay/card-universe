@@ -1,3 +1,12 @@
+CARD UNIVERSE 7.9.4 — WINTER FESTIVAL FIX
+
+INSTALL: release on top of 7.9.3. No database migration, no new server settings and no paid services. Asset versions are bumped (?v=794) and the language pack version is 794 (no new text).
+
+FIXED:
+- Winter Festival page on phones: in German (and other languages with long words) the holiday collection could be wider than the screen, so the page scrolled sideways and a locked gift could get in the way of a tap. Long names now wrap inside their tiles.
+
+CHECKED: dev/phone-nav-check.cjs at 390 px in German passes (it failed on the festival page before), no sideways scrolling on the festival page in all 10 languages at 360 px, dev/holiday-check.cjs passes.
+
 CARD UNIVERSE 7.9.3 — DAILY CHALLENGES, CARD ALBUM AND WEEKLY MODES
 
 INSTALL: release on top of 7.9.2. No database migration, no new server settings and no paid services; every existing account, coin, achievement and save is kept. New files: challenges.html, challenges-core.js (loaded on every page by economy.js), challenges.js and challenges.css; all of them are kept on the device for playing without internet. Asset versions are bumped (?v=793) and the language packs carry the new text (language pack version 793).

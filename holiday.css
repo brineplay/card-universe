@@ -102,5 +102,6 @@
 .hol-celebrate #holCelebrateArt{display:grid;place-items:center;margin:8px 0}
 .hol-celebrate #holCelebrateArt .item-art{width:150px;height:150px}
 .hol-celebrate #holCelebrateArt .cu-pass-cards{width:auto;height:auto}
-@media (max-width:520px){.hol-hero{flex-direction:column-reverse;text-align:center}.hol-hero-art{width:96px}.hol-hero-art .cu-portrait{width:96px;height:96px}.hol-hero-text h2{font-size:23px}.hol-doors{grid-template-columns:repeat(3,1fr);gap:8px}.hol-door{min-height:122px}.hol-steps{grid-template-columns:repeat(2,1fr)}.hol-items{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.hol-hero{flex-direction:column-reverse;text-align:center}.hol-hero-art{width:96px}.hol-hero-art .cu-portrait{width:96px;height:96px}.hol-hero-text h2{font-size:23px}.hol-doors{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.hol-door{min-height:122px}.hol-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.hol-items{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .hol-title-prev{display:flex;align-items:center;justify-content:center;min-height:76px;width:100%;padding:0 4px;box-sizing:border-box}.hol-title-prev .cu-title-chip{max-width:100%}.hol-title-prev .cu-title-chip>span{white-space:normal;text-align:center}
+.hol-door,.hol-step,.hol-item{min-width:0;overflow-wrap:anywhere;hyphens:auto}.hol-item .cu-rarity-badge{max-width:100%}

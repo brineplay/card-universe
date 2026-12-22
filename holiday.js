@@ -302,7 +302,7 @@
   /* ------------------------------------------------------------------ shared look (toast, snow, Home card) */
   if (document.head && !document.querySelector('link[data-cu-holiday]')) {
     const l = document.createElement('link');
-    l.rel = 'stylesheet'; l.href = './holiday.css?v=793'; l.dataset.cuHoliday = '1';
+    l.rel = 'stylesheet'; l.href = './holiday.css?v=794'; l.dataset.cuHoliday = '1';
     document.head.append(l);
   }
   const page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
