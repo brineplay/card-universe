@@ -194,3 +194,4 @@
 .fr-toast.bad{background:#41262a;border-color:#a45a5f;color:#ffe2df}
 @media (prefers-reduced-motion:reduce){.fr-card,.fr-panel,.fr-club,.fr-feed li{animation:none}}
 html[data-card-motion=reduced] .fr-card,html[data-card-motion=reduced] .fr-panel,html[data-card-motion=reduced] .fr-club{animation:none}
+a.fr-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:inherit} /* 7.10 lounge link */

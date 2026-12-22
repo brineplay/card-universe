@@ -8,9 +8,11 @@
 //   GET  /v1/social/replays        this player's replays (newest 20)
 //   GET  /v1/social/replays/<id>   one replay, whole (participants only)
 //   GET  /v1/social/club           "your club this week"
+//   GET  /v1/social/lounge         7.10: my lounge code and the hearts visitors left
+//   GET  /v1/social/lounge/<tag>   7.10: a friend's lounge code (mutual friends only)
 //   POST /v1/social {op, data}     settings, pin, request, cancel, answer, remove,
 //                                  block, unblock, challenge, respond, withdraw,
-//                                  rematch, share, report, feed
+//                                  rematch, share, report, feed, lounge, loungeHeart
 //   GET  /v1/replay/<token>        a shared replay, from the sharer's seat only (no sign-in)
 //
 // Account ids never leave the server: players are addressed by public tag.
@@ -275,6 +277,28 @@ function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now, 
     return invites.status(ctx.token.sub, A.tagFor);
   }));
 
+  // ---- 7.10 lounges: each player's latest lounge code (made on the device, lounge-core.js) and visitors' hearts ----
+  // A mutual friend by tag, or an error: lounges are shown to friends only.
+  async function friendByTag(u, tag) {
+    if (!tagOk(tag)) throw new HttpError(400, 'invalid-argument', 'Player not found.');
+    const me = await arenaStore.read(A.path.p(u));
+    const x = me?.friends.find((f) => (f.tag || A.tagFor(f.uid)) === tag);
+    const other = x ? await arenaStore.read(A.path.p(x.uid)) : null;
+    if (!x || !S.mutual(u, me, x.uid, other, H.blockedBy)) throw new HttpError(403, 'permission-denied', 'You can visit the lounges of your friends.');
+    return { me, uid: x.uid, other };
+  }
+  const LOUNGE_RE = /^CUL1\.[A-Za-z0-9_-]{8,1800}$/;
+  on('GET', '/v1/social/lounge', 'verified', call(async (ctx) => {
+    const prof = await store.profile(ctx.token.sub), h = prof.lounge && Array.isArray(prof.lounge.hearts) ? prof.lounge.hearts : [];
+    return { code: prof.lounge?.code || null, total: Number(prof.lounge?.n) || 0, hearts: h.slice(0, 20).map((x) => ({ name: x.name, at: x.at })) };
+  }));
+  on('GET', '/v1/social/lounge/([0-9a-f]{12})', 'verified', call(async (ctx) => {
+    const { uid, other } = await friendByTag(ctx.token.sub, ctx.params[0]);
+    const prof = await store.profile(uid);
+    if (!prof.lounge?.code) throw new HttpError(404, 'not-found', 'Your friend has not shared a lounge yet.');
+    return { name: A.nameOf(uid, other), code: prof.lounge.code, at: prof.lounge.at || null, hearts: Number(prof.lounge.n) || 0 };
+  }));
+
   // ---- actions --------------------------------------------------------------------------------
   const OPS = {
     predict: (u, d) => arenaStore.transaction(async (tx) => {
@@ -409,6 +433,28 @@ function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now, 
         reason: d.reason, note: note.slice(0, 200),
       });
       return { ok: true, duplicate: id === null };
+    },
+    // 7.10: keep my latest lounge code for friends to visit.
+    async lounge(u, d) {
+      if (typeof d.code !== 'string' || !LOUNGE_RE.test(d.code)) throw new HttpError(400, 'invalid-argument', 'Invalid lounge.');
+      limit('lounge:' + u, 60, 3600000);
+      await store.updateProfile(u, (p) => ({ ...p, lounge: { ...(p.lounge && typeof p.lounge === 'object' ? p.lounge : {}), code: d.code, at: now() } }));
+      return { ok: true };
+    },
+    // 7.10: a heart for a friend's lounge, one a day from each visitor.
+    async loungeHeart(u, d) {
+      limit('heart:' + u, 40, 3600000);
+      const { me, uid } = await friendByTag(u, d.tag);
+      const day = new Date(now()).toISOString().slice(0, 10), tag = A.tagFor(u);
+      let already = false;
+      await store.updateProfile(uid, (p) => {
+        const l = p.lounge && typeof p.lounge === 'object' ? p.lounge : {};
+        if (!l.code) throw new HttpError(400, 'failed-precondition', 'Your friend has not shared a lounge yet.');
+        const hearts = Array.isArray(l.hearts) ? l.hearts : [];
+        if (hearts.some((x) => x.tag === tag && x.day === day)) { already = true; return null; }
+        return { ...p, lounge: { ...l, n: (Number(l.n) || 0) + 1, hearts: [{ tag, name: A.nameOf(u, me).slice(0, 40), day, at: now() }, ...hearts].slice(0, 30) } };
+      });
+      return { ok: true, already };
     },
     async feed(u, d) {
       limit('feed:' + u, 30, 3600000);

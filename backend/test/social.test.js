@@ -306,3 +306,36 @@ test('7.4 banners and titles: a friend’s equipped title and banner reach the f
   assert.equal((await calm(() => arena(cy, 'init', { name: 'Cy', look: { title: '<script>', banner: 's3-9' } }))).status, 200);
   assert.equal((await friendOf(ann, cy.tag)).look, undefined, 'invalid ids clear the look');
 });
+
+test('7.10 lounges: a friend reads the lounge code, strangers cannot; one heart a day from each friend', async () => {
+  const code = 'CUL1.' + Buffer.from(JSON.stringify({ v: 1, n: 'Ann', t: 'cruise' })).toString('base64url');
+  assert.ok(await friendOf(ann, cy.tag), 'Ann and Cy are friends');
+  // Nothing shared yet.
+  assert.equal((await get(cy, '/v1/social/lounge/' + ann.tag)).status, 404);
+  assert.equal((await social(ann, 'lounge', { code: 'not a code' })).status, 400);
+  assert.equal((await social(ann, 'lounge', { code: 'CUL1.' + 'x'.repeat(1900) })).status, 400);
+  assert.equal((await social(ann, 'lounge', { code })).status, 200);
+  const r = await get(cy, '/v1/social/lounge/' + ann.tag);
+  assert.equal(r.status, 200);
+  assert.equal(r.body.code, code);
+  assert.equal(r.body.name, 'Ann');
+  // A player who is not a friend (Ben, if the tests above left him off Ann's list; otherwise Ben and Cy).
+  const [host, stranger] = (await friendOf(ann, ben.tag)) ? [cy, ben] : [ann, ben];
+  if (!(await friendOf(host, stranger.tag))) {
+    assert.equal((await social(host, 'lounge', { code })).status, 200);
+    assert.equal((await get(stranger, '/v1/social/lounge/' + host.tag)).status, 403);
+    assert.equal((await social(stranger, 'loungeHeart', { tag: host.tag })).status, 403);
+  }
+  assert.equal((await get(cy, '/v1/social/lounge/zzzz')).status, 404, 'a malformed tag matches no route');
+  // Hearts: once a day from each friend.
+  const h1 = await social(cy, 'loungeHeart', { tag: ann.tag });
+  assert.equal(h1.status, 200);
+  assert.equal(h1.body.already, false);
+  assert.equal((await social(cy, 'loungeHeart', { tag: ann.tag })).body.already, true);
+  const mine = (await get(ann, '/v1/social/lounge')).body;
+  assert.equal(mine.total, 1);
+  assert.equal(mine.code, code);
+  assert.equal(mine.hearts[0].name, 'Cy');
+  assert.equal(mine.hearts[0].tag, undefined, 'visitors are shown by name only');
+  assert.equal((await get(cy, '/v1/social/lounge/' + ann.tag)).body.hearts, 1);
+});

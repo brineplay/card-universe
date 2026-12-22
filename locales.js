@@ -4,7 +4,7 @@
    CardLocales.t(text) translates one string; the page translator below also translates
    everything that reaches the screen (text, placeholders, tooltips, alerts and confirms). */
 (function(){if(window.CardLocales)return;
-const KEY='card-universe-app-language',V='795';
+const KEY='card-universe-app-language',V='7100';
 const options=[['en','English'],['ru','Русский'],['uk','Українська'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['pl','Polski'],['cs','Čeština']];
 const names={"es":["Carlos","Miguel","Alejandro","Daniel","David"],"uk":["Іван","Дмитро","Олександр","Андрій","Максим"],"cs":["Jan","Michal","Tomáš","Petr","Martin"],"de":["Lukas","Michael","Alexander","Daniel","David"],"fr":["Jean","Michel","Alexandre","Louis","Hugo"],"pt":["João","Miguel","Alexandre","Daniel","Pedro"],"pl":["Jan","Michał","Aleksander","Piotr","Adam"],"it":["Giovanni","Michele","Alessandro","Luca","Marco"]};
 // 7.6.1: a first visit opens in the phone's or computer's language when the game has it (English otherwise),

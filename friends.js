@@ -231,7 +231,7 @@
     const rarity = banner && window.CURarity ? ` data-banner-rarity="${esc(window.CURarity.of('banner:' + look.banner))}"` : '';
     return `<article class="fr-card ${f.status}${banner ? ' cu-has-banner' : ''}" data-tag="${esc(f.tag)}"${rarity}>${banner ? `<span class="cu-badge-banner" aria-hidden="true">${banner}</span>` : ''}${face(f)}
       <div class="fr-card-copy"><strong>${user(f.name)}${f.pinned ? ' <span class="fr-pin" title="' + esc(t('Pinned')) + '">📌</span>' : ''}</strong>${title ? `<span class="cu-badge-title">${title}</span>` : ''}<small class="fr-line">${line}</small>${chips.length ? `<div class="fr-chips">${chips.join('')}</div>` : ''}</div>
-      <div class="fr-card-actions"><button type="button" class="fr-btn fr-gold" data-act="challenge">⚔️ <span>${esc(t('Challenge'))}</span></button><button type="button" class="fr-btn fr-icon" data-act="more" aria-label="${esc(fmt('More for {0}', f.name))}">⋯</button></div></article>`;
+      <div class="fr-card-actions"><button type="button" class="fr-btn fr-gold" data-act="challenge">⚔️ <span>${esc(t('Challenge'))}</span></button><a class="fr-btn fr-icon" href="lounge.html?visit=${encodeURIComponent(f.tag)}" aria-label="${esc(fmt('Visit {0}’s lounge', f.name))}" title="${esc(t('Visit lounge'))}">🏠</a><button type="button" class="fr-btn fr-icon" data-act="more" aria-label="${esc(fmt('More for {0}', f.name))}">⋯</button></div></article>`;
   }
   function renderFriends() {
     const box = $('frList'), q = $('frSearch').value.trim().toLowerCase();
