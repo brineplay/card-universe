@@ -150,7 +150,7 @@ function drawMatch(){if(!match)return;const m=match,v=m.view,opp=(m.seat+1)%m.pl
  txt('arTurn',m.finished?'Round complete':m.cached?'Offline · waiting for connection':v.actor===m.seat?'Your turn · '+(v.phase==='defend'?'defend against the attack':'choose a legal move'):m.players.length>2&&m.players[v.actor]?'Waiting for '+m.players[v.actor]:'Waiting for opponent');
  const hand=$('arHand');hand.replaceChildren();for(const c of sortedHand(v)){let legal=v.legal.some(a=>a.id===c.id);let element=card(c,legal&&!m.finished?()=>{selected=selected===c.id?null:c.id;drawMatch()}:null,legal);hand.append(element)}
  show('arResult',m.finished);show('arForfeit',!m.finished);drawEmotes();if(m.finished){let win=m.result?.winner,draw=win===null;txt('arResultTitle',draw?(m.result?.winners?.length&&!m.result.winners.includes(m.seat)?'Round finished':'🤝 Draw'):win===m.seat?'🏆 You won!':m.players.length>2&&m.players[win]?'🏆 '+m.players[win]+' won':'Round finished');txt('arResultText',(m.result?.reason||'')+(m.mode==='ranked'?' · '+(m.result?.free?'Left a table with an administrator · no rank change':m.result?.rated===false?'Daily opponent limit · no rank change':(m.result?.points?.[m.seat]??0)>0?'+'+m.result.points[m.seat]+' rank points':(m.result?.points?.[m.seat]??0)+' rank points'):'')+(m.mode==='tournament'?' · Cup bracket updated':'')+(m.mode==='weekend'?(win===m.seat?' · You go through to the next round':' · Tournament bracket updated'):'')+(m.mode==='champ'?champNote(m,win):''));}if(m.finished)champReport(m);
- window.CUSocialArena?.draw(m);renderActions();timer()
+ window.CUSocialArena?.draw(m);window.CUArenaPredict?.spectate(null);renderActions();timer()
 }
 function timer(){const m=screen==='spectate'?spec:screen==='match'?match:null;if(!m)return;let secs=Math.max(0,Math.ceil((m.deadline-now())/1000));txt('arTimer',m.finished?'':Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0'));let out=screen==='match'&&!m.finished&&!m.cached&&secs===0;show('arTimeout',out);if(out)txt('arTimeout',m.view?.actor===m.seat?'Your time ran out · end the match':'Opponent ran out of time · claim the win')}
 $('arTimeout').onclick=()=>request('timeout',{id:match.id});$('arForfeit').onclick=()=>{const m=match,free=m&&(m.admins||[]).some((a,i)=>a&&i!==m.seat&&seesOf(m,i))&&!m.admins?.[m.seat]&&!m.moved;if(confirm(free&&m.mode==='ranked'?'Leave this match? An administrator is at this table, so leaving before your first move doesn’t change your rank.':'Leave this match? It will count as a loss.'))request('forfeit',{id:match.id})};$('arLobby').onclick=()=>setTab(screen==='spectate'?'live':'play');$('arResultBack').onclick=()=>setTab(screen==='spectate'?'live':'play');
@@ -174,9 +174,9 @@ function renderLive(){if(!liveData||!account)return;const open=$('arOpenList'),l
  for(const m of liveData.live){
   const turn=m.actor>=0&&m.players[m.actor]?' · '+m.players[m.actor]+' to play':'';
   const title=gameIcon(m.game)+' '+gameName(m.game)+' · '+modeName(m.mode)+(m.stage?' · '+stageName(m.stage):'');
-  const r=row(title,m.players.join(' vs ')+' · '+m.counts.join(' – ')+' cards'+turn,btn(m.mine?'Open':isAdminHere()&&account?.adminSees&&m.mode!=='champ'?'Watch · all hands':'Watch',()=>m.mine&&match?.id===m.id?openMatch():watchTable(m.id),m.mine?'ar-primary':''));if(m.admins?.some(Boolean))r.firstChild.append(adminBadge(seesAny(m)));live.append(r)
+  const r=row(title,m.players.join(' vs ')+' · '+m.counts.join(' – ')+' cards'+turn,btn(m.mine?'Open':isAdminHere()&&account?.adminSees&&m.mode!=='champ'?'Watch · all hands':'Watch',()=>m.mine&&match?.id===m.id?openMatch():watchTable(m.id),m.mine?'ar-primary':''));if(m.admins?.some(Boolean))r.firstChild.append(adminBadge(seesAny(m)));window.CUArenaPredict?.row(r,m,()=>watchTable(m.id));live.append(r)
  }
- if(!live.children.length)empty(live,'No public tables are playing right now.')
+ if(!live.children.length)empty(live,'No public tables are playing right now.');window.CUArenaPredict?.summary($('arLive'))
 }
 function watchTable(id){if(!sdk||!account)return;if(match&&match.id===id&&!match.finished){openMatch();return}
  stopSpectate();stopLive();lobbyChat?.room(null);specId=id;spec=null;screen='spectate';show('arHub',false);show('arMatch',true);
@@ -192,7 +192,7 @@ function drawSpectate(){if(!spec||screen!=='spectate')return;const m=spec,v=m.vi
  txt('arTurn',m.finished?'Round complete':v.actor>=0&&m.players[v.actor]?m.players[v.actor]+(v.phase==='defend'?' is defending':' to play'):'Waiting for the next move');
  const hand=$('arHand');hand.replaceChildren();if(hands?.[0])for(const c of hands[0])hand.append(card(c));else for(let i=0;i<Math.min(v.counts[0],24);i++)hand.append(card(null));
  $('arActions').replaceChildren(node('span','ar-muted',hands?'Admin view: you see every hand at this table.':'You are watching. Cards in players’ hands stay hidden.'));show('arForfeit',false);show('arTimeout',false);
- const cr=$('arChampReport');if(cr)cr.hidden=true; window.CUSocialArena?.draw(null);show('arResult',m.finished);if(m.finished){let win=m.result?.winner;txt('arResultTitle',win===null||win===undefined?'🤝 Draw':'🏆 '+m.players[win]+' won');txt('arResultText',m.result?.reason||'')}
+ const cr=$('arChampReport');if(cr)cr.hidden=true; window.CUSocialArena?.draw(null);window.CUArenaPredict?.spectate(m);show('arResult',m.finished);if(m.finished){let win=m.result?.winner;txt('arResultTitle',win===null||win===undefined?'🤝 Draw':'🏆 '+m.players[win]+' won');txt('arResultText',m.result?.reason||'')}
  timer()
 }
 
@@ -246,11 +246,11 @@ async function askLink(code,fromLink=false){
  if(info.friend){dropLink();notice('You and '+info.name+' are already friends.');return true}
  linkAsk={code,...info};txt('arLinkPromptTitle',info.name+' invited you to be friends');txt('arLinkPromptText','Accept to add each other. Then you can message each other and play friend matches.');show('arLinkPrompt',true);
  if(tab!=='friends'||screen!=='hub')setTab('friends');$('arLinkPrompt').scrollIntoView({block:'nearest'});return true}
-$('arLinkAccept').onclick=async()=>{if(!linkAsk)return;const a=linkAsk;let r=await request('acceptFriendLink',{code:a.code});if(!r)return;dropLink();linkAsk=null;show('arLinkPrompt',false);notice(r.missing?'This invite has expired. Ask your friend for a new one.':'You and '+a.name+' are now friends.')};
+$('arLinkAccept').onclick=async()=>{if(!linkAsk)return;const a=linkAsk;let r=await request('acceptFriendLink',{code:a.code,device:window.CUInvites?.device?.()});if(!r)return;dropLink();linkAsk=null;show('arLinkPrompt',false);notice(r.missing?'This invite has expired. Ask your friend for a new one.':'You and '+a.name+' are now friends.');if(r.added)window.CUInvites?.joined?.(a.name)};
 $('arLinkDismiss').onclick=()=>{dropLink();linkAsk=null;show('arLinkPrompt',false)};
 // The player's own invite link, QR code and short code.
 let inviteLoading=false;
-async function loadInvite(renew=false){if(!account||inviteLoading)return;inviteLoading=true;try{let r=renew?await request('friendLink',{renew:true}):await quietCall('friendLink');if(r?.code){inviteLink=r;drawInvite();if(renew)notice('New invite link made. The old link, QR code and code no longer work.')}}finally{inviteLoading=false}}
+async function loadInvite(renew=false){if(!account||inviteLoading)return;inviteLoading=true;try{let r=renew?await request('friendLink',{renew:true,device:window.CUInvites?.device?.()}):await quietCall('friendLink',{device:window.CUInvites?.device?.()});if(r?.code){inviteLink=r;drawInvite();if(renew)notice('New invite link made. The old link, QR code and code no longer work.')}}finally{inviteLoading=false}}
 function drawInvite(){const l=inviteLink&&inviteLink.expires>now()?inviteLink:null;txt('arLinkCode',l?l.code:'······');
  for(const id of ['arShareLink','arCopyLink','arNewLink']){$(id).dataset.unavailable=l?'0':'1';$(id).disabled=busy||!l}
  txt('arLinkExpiry',l?'Works until '+new Date(l.expires).toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})+'. Anyone who has it can add you, so share it only with people you know.':'Making your invite link…');
@@ -281,7 +281,7 @@ const when=t=>{const d=new Date(t),n=new Date(now());return d.toDateString()===n
 const stamp=t=>{const d=new Date(t),n=new Date(now());return d.toDateString()===n.toDateString()?d.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}):d.toLocaleString(undefined,{month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'})};
 function renderMessages(){if(!account)return;$('arDmWho').value=account.dm==='friends'?'friends':'everyone';if(dmTag)return;show('arDmHome',true);show('arDmThread',false);const list=$('arDmList');list.replaceChildren();
  if(!dmList){empty(list,'Loading conversations…');return}
- for(const c of dmList.rows){const x=row(c.name,(c.last.mine?'You: ':'')+c.last.text,c.unread?node('span','ar-unread',c.unread>9?'9+':String(c.unread)):node('small','ar-convo-time',when(c.last.at)));
+ for(const c of dmList.rows){const x=row(c.name,(c.last.mine?'You: ':'')+(c.last.replay?'🎬 Replay':c.last.text),c.unread?node('span','ar-unread',c.unread>9?'9+':String(c.unread)):node('small','ar-convo-time',when(c.last.at)));
   x.classList.add('ar-convo');if(c.unread)x.classList.add('unread');x.tabIndex=0;x.setAttribute('role','button');x.setAttribute('aria-label','Open conversation with '+c.name+(c.unread?', '+c.unread+' unread':''));
   x.onclick=()=>openDm(c.tag,c.name);x.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDm(c.tag,c.name)}};list.append(x)}
  if(!dmList.rows.length)empty(list,'No messages yet. Search a player above, or tap Message next to a friend.')}
@@ -301,7 +301,7 @@ function drawDm(){const p=dmPeer;if(!p)return;$('arDmName').replaceChildren(name
  show('arDmNote',!p.canSend);txt('arDmNote',p.reason||'');dmForm.hidden=!p.canSend;
  const stick=!dmLog.dataset.loaded||dmLog.scrollHeight-dmLog.scrollTop-dmLog.clientHeight<40;dmLog.replaceChildren();
  for(const r of dmRows){const line=node('div','ar-msg'+(r.mine?' mine':'')),head=node('div','ar-msg-head'),inv=TABLE_MSG.exec(r.text);head.append(node('b','',r.mine?'You':p.name),node('time','',stamp(r.at)));
-  if(inv){const card=node('div','ar-table-invite');card.append(node('b','','🔒 '+(r.mine?'You invited '+p.name+' to your table':p.name+' invited you to a private table')),node('small','',r.text.slice(inv[0].length).trim()+' · code '+inv[1]));if(!r.mine)card.append(btn('Join table',()=>joinTable(inv[1]),'ar-primary'));line.append(head,card)}else{const msg=node('p','',r.text);msg.dataset.userText='';line.append(head,msg)}dmLog.append(line)}
+  if(inv){const card=node('div','ar-table-invite');card.append(node('b','','🔒 '+(r.mine?'You invited '+p.name+' to your table':p.name+' invited you to a private table')),node('small','',r.text.slice(inv[0].length).trim()+' · code '+inv[1]));if(!r.mine)card.append(btn('Join table',()=>joinTable(inv[1]),'ar-primary'));line.append(head,card)}else if(r.replay){const card=node('div','ar-table-invite ar-replay-msg');card.append(node('b','','🎬 '+(r.mine?'You sent a replay':p.name+' sent you a replay')),node('small','',({comeback:'Comeback',best:'Best hand',game:'Replay'})[r.replay.kind]+' · '+(window.CUSocialLive?.gameName?.(r.replay.game)||r.replay.game)));const a=node('a','ar-btn ar-primary','Watch replay');a.href='replay.html?s='+encodeURIComponent(r.replay.share);card.append(a);line.append(head,card)}else{const msg=node('p','',r.text);msg.dataset.userText='';line.append(head,msg)}dmLog.append(line)}
  if(!dmRows.length)dmLog.append(node('p','ar-empty',p.canSend?'No messages yet. Say hello!':'No messages.'));if(stick)dmLog.scrollTop=dmLog.scrollHeight;dmLog.dataset.loaded='1'}
 let dmSending=false;
 dmForm.onsubmit=async e=>{e.preventDefault();const text=dmInput.value.trim(),tag=dmTag;if(!text||!tag||dmSending)return;dmSending=true;dmSend.disabled=true;

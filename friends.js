@@ -20,7 +20,7 @@
   const gname = id => L().gameName(id), gicon = id => L().gameIcon(id);
   const M = window.CUClubEmblem;
   const REASONS = [['offensive', 'Offensive name or words'], ['spam', 'Spam or advertising'], ['cheating', 'Cheating'], ['harassment', 'Bullying or harassment'], ['other', 'Something else']];
-  const TABS = { friends: 'frPanelFriends', inbox: 'frPanelInbox', messages: 'frPanelMessages', recent: 'frPanelRecent', activity: 'frPanelActivity' };
+  const TABS = { friends: 'frPanelFriends', inbox: 'frPanelInbox', messages: 'frPanelMessages', recent: 'frPanelRecent', activity: 'frPanelActivity', invite: 'frPanelInvite' };
   let sdk = null, uid = null, data = null, recent = null, club = null, dms = null, tab = 'friends', dmTag = null, dmPeer = null;
   let authOff = null, eventsOff = null, timer = 0, lastLoad = 0, loading = false, dmTimer = 0, inviteLink = null;
 
@@ -142,6 +142,7 @@
     if (name === 'messages') { if (!dmTag) renderDmHome(); }
     if (name === 'inbox') renderInbox();
     if (name === 'activity') renderActivity();
+    if (name === 'invite') window.CUInvites?.render($('frPanelInvite'));
   }
   $('frTabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if (b) { if (b.dataset.tab === 'messages') closeThread(); setTab(b.dataset.tab); } });
   window.addEventListener('hashchange', () => setTab(location.hash.slice(1) || 'friends', false));
@@ -341,7 +342,7 @@
       share.disabled = true;
       (async () => {
         try {
-          const r = inviteLink && inviteLink.expires > now() ? inviteLink : await arena('friendLink');
+          const r = inviteLink && inviteLink.expires > now() ? inviteLink : await arena('friendLink', { device: window.CUInvites?.device?.() });
           const l = r?.data?.code ? r.data : r;
           if (!l?.code) throw Error('');
           inviteLink = l; share.disabled = false;

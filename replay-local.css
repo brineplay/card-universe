@@ -1,0 +1,10 @@
+/* Card Universe — "🎬 Save replay" on the party table's result screen (replay-local.js). */
+.cu-rp-save{display:grid;gap:9px;margin:12px 0;padding:13px 14px;border-radius:16px;background:linear-gradient(135deg,#2b2446,#1f2d3a);border:1px solid #6d5fa8;color:#f2efff;text-align:left}
+.cu-rp-save[hidden]{display:none}
+.cu-rp-save-head{display:grid;gap:3px}
+.cu-rp-save-head strong{font-size:16px}
+.cu-rp-save-head small{color:#d4cdf0;line-height:1.4;font-size:13px}
+.cu-rp-save-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.cu-rp-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border-radius:13px;border:1px solid #8c79c8;background:#3a2f55;color:#fff;font:inherit;font-weight:800;text-decoration:none;cursor:pointer}
+.cu-rp-btn.gold{background:linear-gradient(#f3dba3,#ddb76c);color:#192019;border-color:#f3dc9f;box-shadow:0 3px 0 #a0834d}
+.cu-rp-ok{font-weight:800;color:#9fe3b5}

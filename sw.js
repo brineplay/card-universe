@@ -34,6 +34,7 @@ ASSETS.push('./nearby.js?v=794','./nearby.css?v=794','./qr-scan-lib.js?v=794'); 
 ASSETS.push('./offline-all.js?v=794'); // 7.5.2 keep everything on this device
 ASSETS.push('./career.html','./career-core.js?v=794','./career.js?v=794','./career.css?v=794'); // 7.9 career: the Card Voyage
 ASSETS.push('./challenges.html','./challenges-core.js?v=794','./challenges.js?v=794','./challenges.css?v=794'); // 7.9 daily challenges, card album, weekly modes
+ASSETS.push('./arena-predict.js?v=794','./predict.css?v=794','./invite-rewards.js?v=794','./invite-rewards.css?v=794','./replay-local.js?v=794','./replay-local.css?v=794'); // predict and win, invite rewards, replays of games on a device
 ASSETS.push('./holiday.html','./holiday.js?v=794','./holiday.css?v=794'); // 7.9 Winter Festival (Christmas event)
 ASSETS.push('./party-night.js?v=794','./party-night.css?v=794','./magic-show.js?v=794'); // 7.9 party night and magic show
 ASSETS.push('./custom.html','./custom.js?v=794','./custom.css?v=794','./custom-rules.js?v=794','./custom-party.js?v=794');

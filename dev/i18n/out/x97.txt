@@ -1,0 +1,1100 @@
+#Add friends first, then send them your replays.
+ru	Сначала добавьте друзей, потом отправляйте им повторы.
+uk	Спершу додайте друзів, потім надсилайте їм повтори.
+es	Primero añade amigos y luego envíales tus repeticiones.
+pt	Primeiro adiciona amigos e depois envia-lhes as tuas repetições.
+fr	Ajoutez d’abord des amis, puis envoyez-leur vos rediffusions.
+de	Füge zuerst Freunde hinzu und schick ihnen dann deine Wiederholungen.
+it	Prima aggiungi amici, poi mandagli i tuoi replay.
+pl	Najpierw dodaj znajomych, potem wysyłaj im powtórki.
+cs	Nejdřív si přidej přátele, pak jim posílej záznamy.
+#Arena matches
+ru	Матчи Арены
+uk	Матчі Арени
+es	Partidas de la Arena
+pt	Partidas da Arena
+fr	Matchs de l’Arène
+de	Arena-Matches
+it	Partite dell’Arena
+pl	Mecze na Arenie
+cs	Zápasy v Aréně
+#Arena replays need internet.
+ru	Для повторов Арены нужен интернет.
+uk	Для повторів Арени потрібен інтернет.
+es	Las repeticiones de la Arena necesitan internet.
+pt	As repetições da Arena precisam de internet.
+fr	Les rediffusions de l’Arène nécessitent internet.
+de	Arena-Wiederholungen brauchen Internet.
+it	I replay dell’Arena richiedono internet.
+pl	Powtórki z Areny wymagają internetu.
+cs	Záznamy z Arény potřebují internet.
+#Checking the result…
+ru	Проверяем результат…
+uk	Перевіряємо результат…
+es	Comprobando el resultado…
+pt	A verificar o resultado…
+fr	Vérification du résultat…
+de	Ergebnis wird geprüft…
+it	Controllo del risultato…
+pl	Sprawdzamy wynik…
+cs	Kontrolujeme výsledek…
+#Comeback win!
+ru	Победа с камбэком!
+uk	Перемога з камбеком!
+es	¡Victoria remontando!
+pt	Vitória com reviravolta!
+fr	Victoire après remontée !
+de	Sieg nach Aufholjagd!
+it	Vittoria in rimonta!
+pl	Zwycięstwo z dołu!
+cs	Vítězství po obratu!
+#Could not load your friends. Try again.
+ru	Не удалось загрузить друзей. Попробуйте ещё раз.
+uk	Не вдалося завантажити друзів. Спробуйте ще раз.
+es	No se pudieron cargar tus amigos. Inténtalo de nuevo.
+pt	Não foi possível carregar os teus amigos. Tenta novamente.
+fr	Impossible de charger vos amis. Réessayez.
+de	Deine Freunde konnten nicht geladen werden. Versuch es noch einmal.
+it	Impossibile caricare i tuoi amici. Riprova.
+pl	Nie udało się wczytać znajomych. Spróbuj ponownie.
+cs	Nepodařilo se načíst přátele. Zkus to znovu.
+#Delete this replay from this device?
+ru	Удалить этот повтор с устройства?
+uk	Видалити цей повтор із пристрою?
+es	¿Borrar esta repetición de este dispositivo?
+pt	Apagar esta repetição deste dispositivo?
+fr	Supprimer cette rediffusion de cet appareil ?
+de	Diese Wiederholung von diesem Gerät löschen?
+it	Eliminare questo replay da questo dispositivo?
+pl	Usunąć tę powtórkę z tego urządzenia?
+cs	Smazat tento záznam z tohoto zařízení?
+#Fair play rules
+ru	Правила честной игры
+uk	Правила чесної гри
+es	Reglas de juego limpio
+pt	Regras de jogo limpo
+fr	Règles du fair-play
+de	Fairplay-Regeln
+it	Regole del fair play
+pl	Zasady uczciwej gry
+cs	Pravidla fair play
+#Friends at home on your own internet connection count, up to 2.
+ru	Друзья дома с тем же интернетом засчитываются, но не больше 2.
+uk	Друзі вдома з тим самим інтернетом зараховуються, але не більше 2.
+es	Los amigos en casa con tu misma conexión cuentan, hasta 2.
+pt	Amigos em casa com a tua ligação à internet contam, até 2.
+fr	Les amis chez vous sur votre connexion comptent, jusqu’à 2.
+de	Freunde bei dir zu Hause mit deinem Internetanschluss zählen, bis zu 2.
+it	Gli amici a casa con la tua stessa connessione contano, fino a 2.
+pl	Znajomi w domu na tym samym internecie liczą się, maksymalnie 2.
+cs	Přátelé doma na tvém připojení se počítají, nejvýš 2.
+#Friends joined
+ru	Друзей пришло
+uk	Друзів прийшло
+es	Amigos unidos
+pt	Amigos que entraram
+fr	Amis inscrits
+de	Beigetretene Freunde
+it	Amici iscritti
+pl	Dołączyło znajomych
+cs	Přidaní přátelé
+#Friends now, but only new players count
+ru	Теперь друзья, но засчитываются только новые игроки
+uk	Тепер друзі, але зараховуються лише нові гравці
+es	Ya sois amigos, pero solo cuentan jugadores nuevos
+pt	Agora são amigos, mas só contam jogadores novos
+fr	Amis maintenant, mais seuls les nouveaux joueurs comptent
+de	Jetzt befreundet, aber nur neue Spieler zählen
+it	Ora siete amici, ma contano solo i nuovi giocatori
+pl	Jesteście znajomymi, ale liczą się tylko nowi gracze
+cs	Teď přátelé, ale počítají se jen noví hráči
+#Friends you invited
+ru	Приглашённые друзья
+uk	Запрошені друзі
+es	Amigos que invitaste
+pt	Amigos que convidaste
+fr	Amis invités
+de	Deine eingeladenen Freunde
+it	Amici che hai invitato
+pl	Zaproszeni znajomi
+cs	Pozvaní přátelé
+#Games with bots and friends count one every 2 minutes. Arena matches count, but friend matches don’t, and at most 2 against you.
+ru	Игры с ботами и друзьями засчитываются не чаще одной в 2 минуты. Матчи Арены засчитываются, матчи с друзьями — нет, и не больше 2 против вас.
+uk	Ігри з ботами й друзями зараховуються не частіше однієї на 2 хвилини. Матчі Арени зараховуються, матчі з друзями — ні, і не більше 2 проти вас.
+es	Las partidas con bots y amigos cuentan una cada 2 minutos. Las partidas de la Arena cuentan, las de amigos no, y como máximo 2 contra ti.
+pt	Jogos com bots e amigos contam um a cada 2 minutos. Partidas da Arena contam, partidas entre amigos não, e no máximo 2 contra ti.
+fr	Les parties avec des bots et des amis comptent une toutes les 2 minutes. Les matchs de l’Arène comptent, pas les matchs entre amis, et au plus 2 contre vous.
+de	Spiele mit Bots und Freunden zählen eins alle 2 Minuten. Arena-Matches zählen, Freundesmatches nicht, und höchstens 2 gegen dich.
+it	Le partite con bot e amici contano una ogni 2 minuti. Le partite dell’Arena contano, quelle tra amici no, e al massimo 2 contro di te.
+pl	Gry z botami i znajomymi liczą się raz na 2 minuty. Mecze na Arenie się liczą, mecze ze znajomymi nie, a najwyżej 2 przeciwko tobie.
+cs	Hry s boty a přáteli se počítají jednou za 2 minuty. Zápasy v Aréně se počítají, zápasy s přáteli ne, a nejvýš 2 proti tobě.
+#Games with bots, party rooms, nearby games and one-device games. Tap 🎬 Save replay when a game ends. They work without internet.
+ru	Игры с ботами, в комнатах, рядом и на одном устройстве. Нажмите 🎬 Сохранить повтор в конце игры. Работает без интернета.
+uk	Ігри з ботами, у кімнатах, поруч і на одному пристрої. Натисніть 🎬 Зберегти повтор наприкінці гри. Працює без інтернету.
+es	Partidas con bots, salas, juego cercano y en un dispositivo. Toca 🎬 Guardar repetición al terminar. Funcionan sin internet.
+pt	Jogos com bots, salas, jogo por perto e num só dispositivo. Toca em 🎬 Guardar repetição no fim. Funcionam sem internet.
+fr	Parties avec des bots, en salon, à proximité et sur un seul appareil. Touchez 🎬 Enregistrer la rediffusion à la fin. Sans internet aussi.
+de	Spiele mit Bots, in Party-Räumen, in der Nähe und auf einem Gerät. Tippe am Ende auf 🎬 Wiederholung speichern. Funktioniert ohne Internet.
+it	Partite con bot, stanze party, vicino e su un solo dispositivo. Tocca 🎬 Salva replay alla fine. Funzionano senza internet.
+pl	Gry z botami, w pokojach, w pobliżu i na jednym urządzeniu. Na końcu gry stuknij 🎬 Zapisz powtórkę. Działa bez internetu.
+cs	Hry s boty, v místnostech, poblíž a na jednom zařízení. Na konci hry klepni na 🎬 Uložit záznam. Funguje bez internetu.
+#Get {0} coins for every friend who joins with your link and plays {1} games. Your friend gets {2} coins too.
+ru	Получите {0} монет за каждого друга, который придёт по вашей ссылке и сыграет {1} игр. Друг тоже получит {2} монет.
+uk	Отримайте {0} монет за кожного друга, який прийде за вашим посиланням і зіграє {1} ігор. Друг теж отримає {2} монет.
+es	Gana {0} monedas por cada amigo que se una con tu enlace y juegue {1} partidas. Tu amigo también recibe {2} monedas.
+pt	Ganha {0} moedas por cada amigo que entrar com o teu link e jogar {1} jogos. O teu amigo também recebe {2} moedas.
+fr	Gagnez {0} pièces pour chaque ami qui rejoint avec votre lien et joue {1} parties. Votre ami reçoit aussi {2} pièces.
+de	Erhalte {0} Münzen für jeden Freund, der über deinen Link beitritt und {1} Spiele spielt. Dein Freund bekommt auch {2} Münzen.
+it	Ricevi {0} monete per ogni amico che si unisce con il tuo link e gioca {1} partite. Anche il tuo amico riceve {2} monete.
+pl	Zdobądź {0} monet za każdego znajomego, który dołączy z twojego linku i zagra {1} gier. Znajomy też dostanie {2} monet.
+cs	Získej {0} mincí za každého přítele, který se připojí přes tvůj odkaz a odehraje {1} her. Přítel dostane také {2} mincí.
+#Good luck! A right pick earns {0} coins.
+ru	Удачи! Верный прогноз принесёт {0} монет.
+uk	Удачі! Правильний прогноз принесе {0} монет.
+es	¡Suerte! Un acierto da {0} monedas.
+pt	Boa sorte! Um palpite certo dá {0} moedas.
+fr	Bonne chance ! Un bon pronostic rapporte {0} pièces.
+de	Viel Glück! Ein richtiger Tipp bringt {0} Münzen.
+it	Buona fortuna! Un pronostico giusto vale {0} monete.
+pl	Powodzenia! Trafny typ daje {0} monet.
+cs	Hodně štěstí! Správný tip přinese {0} mincí.
+#Guess who wins. A right pick earns coins.
+ru	Угадайте победителя. Верный прогноз приносит монеты.
+uk	Вгадайте переможця. Правильний прогноз приносить монети.
+es	Adivina quién gana. Un acierto da monedas.
+pt	Adivinha quem ganha. Um palpite certo dá moedas.
+fr	Devinez qui gagne. Un bon pronostic rapporte des pièces.
+de	Tippe, wer gewinnt. Ein richtiger Tipp bringt Münzen.
+it	Indovina chi vince. Un pronostico giusto fa guadagnare monete.
+pl	Zgadnij, kto wygra. Trafny typ daje monety.
+cs	Hádej, kdo vyhraje. Správný tip přináší mince.
+#INVITE REWARDS
+ru	НАГРАДЫ ЗА ПРИГЛАШЕНИЯ
+uk	НАГОРОДИ ЗА ЗАПРОШЕННЯ
+es	PREMIOS POR INVITAR
+pt	PRÉMIOS POR CONVITE
+fr	RÉCOMPENSES D’INVITATION
+de	EINLADUNGSBELOHNUNGEN
+it	PREMI INVITO
+pl	NAGRODY ZA ZAPROSZENIA
+cs	ODMĚNY ZA POZVÁNKY
+#Invite bonus: {0} of {1} games played
+ru	Бонус за приглашение: сыграно {0} из {1} игр
+uk	Бонус за запрошення: зіграно {0} з {1} ігор
+es	Bono de invitación: {0} de {1} partidas jugadas
+pt	Bónus de convite: {0} de {1} jogos jogados
+fr	Bonus d’invitation : {0} sur {1} parties jouées
+de	Einladungsbonus: {0} von {1} Spielen gespielt
+it	Bonus invito: {0} di {1} partite giocate
+pl	Bonus za zaproszenie: rozegrano {0} z {1} gier
+cs	Bonus za pozvánku: odehráno {0} z {1} her
+#Invite friends, win coins
+ru	Приглашайте друзей, получайте монеты
+uk	Запрошуйте друзів, отримуйте монети
+es	Invita amigos, gana monedas
+pt	Convida amigos, ganha moedas
+fr	Invitez des amis, gagnez des pièces
+de	Lade Freunde ein, gewinne Münzen
+it	Invita amici, vinci monete
+pl	Zapraszaj znajomych, zdobywaj monety
+cs	Pozvi přátele, získej mince
+#Invite rewards need internet. Your link and rewards are waiting when you’re back online.
+ru	Для наград за приглашения нужен интернет. Ссылка и награды будут ждать, когда вы вернётесь в сеть.
+uk	Для нагород за запрошення потрібен інтернет. Посилання й нагороди чекатимуть, коли ви повернетеся в мережу.
+es	Los premios por invitar necesitan internet. Tu enlace y tus premios te esperan cuando vuelvas a estar en línea.
+pt	Os prémios por convite precisam de internet. O teu link e os prémios esperam por ti quando voltares a estar online.
+fr	Les récompenses d’invitation nécessitent internet. Votre lien et vos récompenses vous attendent à votre retour en ligne.
+de	Einladungsbelohnungen brauchen Internet. Dein Link und deine Belohnungen warten, bis du wieder online bist.
+it	I premi invito richiedono internet. Il tuo link e i premi ti aspettano quando torni online.
+pl	Nagrody za zaproszenia wymagają internetu. Link i nagrody poczekają, aż wrócisz do sieci.
+cs	Odměny za pozvánky potřebují internet. Odkaz i odměny na tebe počkají, až budeš zase online.
+#Mark this moment
+ru	Отметить этот момент
+uk	Позначити цей момент
+es	Marcar este momento
+pt	Marcar este momento
+fr	Marquer ce moment
+de	Diesen Moment markieren
+it	Segna questo momento
+pl	Zaznacz ten moment
+cs	Označit tento okamžik
+#No saved replays yet. Finish a game and tap Save replay.
+ru	Сохранённых повторов пока нет. Доиграйте партию и нажмите «Сохранить повтор».
+uk	Збережених повторів поки немає. Дограйте партію й натисніть «Зберегти повтор».
+es	Aún no hay repeticiones guardadas. Termina una partida y toca Guardar repetición.
+pt	Ainda não há repetições guardadas. Termina um jogo e toca em Guardar repetição.
+fr	Aucune rediffusion enregistrée. Terminez une partie et touchez Enregistrer la rediffusion.
+de	Noch keine gespeicherten Wiederholungen. Beende ein Spiel und tippe auf Wiederholung speichern.
+it	Nessun replay salvato. Finisci una partita e tocca Salva replay.
+pl	Brak zapisanych powtórek. Skończ grę i stuknij Zapisz powtórkę.
+cs	Zatím žádné uložené záznamy. Dohraj hru a klepni na Uložit záznam.
+#No winner to predict this time (a draw). Your streak is safe.
+ru	В этот раз победителя нет (ничья). Ваша серия сохранена.
+uk	Цього разу переможця немає (нічия). Вашу серію збережено.
+es	Esta vez no hay ganador (empate). Tu racha sigue a salvo.
+pt	Desta vez não há vencedor (empate). A tua sequência está a salvo.
+fr	Pas de gagnant cette fois (égalité). Votre série est préservée.
+de	Diesmal gibt es keinen Sieger (Unentschieden). Deine Serie bleibt.
+it	Nessun vincitore questa volta (pareggio). La tua serie è salva.
+pl	Tym razem bez zwycięzcy (remis). Twoja seria jest bezpieczna.
+cs	Tentokrát bez vítěze (remíza). Tvoje série zůstává.
+#Nobody has joined with your link yet. Share it with a friend who doesn’t play Card Universe yet.
+ru	По вашей ссылке пока никто не пришёл. Поделитесь ею с другом, который ещё не играет в Card Universe.
+uk	За вашим посиланням поки ніхто не прийшов. Поділіться ним із другом, який ще не грає в Card Universe.
+es	Nadie se ha unido con tu enlace todavía. Compártelo con un amigo que aún no juegue a Card Universe.
+pt	Ainda ninguém entrou com o teu link. Partilha-o com um amigo que ainda não jogue Card Universe.
+fr	Personne n’a encore rejoint avec votre lien. Partagez-le avec un ami qui ne joue pas encore à Card Universe.
+de	Noch niemand ist über deinen Link beigetreten. Teile ihn mit einem Freund, der Card Universe noch nicht spielt.
+it	Nessuno si è ancora unito con il tuo link. Condividilo con un amico che non gioca ancora a Card Universe.
+pl	Nikt jeszcze nie dołączył z twojego linku. Wyślij go znajomemu, który jeszcze nie gra w Card Universe.
+cs	Přes tvůj odkaz se zatím nikdo nepřipojil. Pošli ho příteli, který Card Universe ještě nehraje.
+#Not enough space on this device. Delete an old replay first.
+ru	На устройстве мало места. Сначала удалите старый повтор.
+uk	На пристрої замало місця. Спершу видаліть старий повтор.
+es	No hay espacio suficiente en este dispositivo. Borra primero una repetición antigua.
+pt	Não há espaço suficiente neste dispositivo. Apaga primeiro uma repetição antiga.
+fr	Pas assez d’espace sur cet appareil. Supprimez d’abord une ancienne rediffusion.
+de	Nicht genug Platz auf diesem Gerät. Lösche zuerst eine alte Wiederholung.
+it	Spazio insufficiente su questo dispositivo. Elimina prima un vecchio replay.
+pl	Za mało miejsca na urządzeniu. Najpierw usuń starą powtórkę.
+cs	Na zařízení není dost místa. Nejdřív smaž starý záznam.
+#Not this time. Your streak starts again with the next right pick.
+ru	Не в этот раз. Серия начнётся снова со следующего верного прогноза.
+uk	Не цього разу. Серія почнеться знову з наступного правильного прогнозу.
+es	Esta vez no. Tu racha vuelve a empezar con el próximo acierto.
+pt	Desta vez não. A tua sequência recomeça com o próximo palpite certo.
+fr	Pas cette fois. Votre série repart au prochain bon pronostic.
+de	Diesmal nicht. Deine Serie beginnt mit dem nächsten richtigen Tipp neu.
+it	Non questa volta. La tua serie riparte con il prossimo pronostico giusto.
+pl	Nie tym razem. Seria zacznie się od nowa przy następnym trafnym typie.
+cs	Tentokrát ne. Série začne znovu dalším správným tipem.
+#Only new players count: their account must be made at most {0} days before they open your link.
+ru	Засчитываются только новые игроки: аккаунт должен быть создан не раньше чем за {0} дн. до открытия вашей ссылки.
+uk	Зараховуються лише нові гравці: акаунт має бути створено не раніше ніж за {0} дн. до відкриття вашого посилання.
+es	Solo cuentan jugadores nuevos: su cuenta debe crearse como mucho {0} días antes de abrir tu enlace.
+pt	Só contam jogadores novos: a conta tem de ser criada no máximo {0} dias antes de abrirem o teu link.
+fr	Seuls les nouveaux joueurs comptent : leur compte doit avoir été créé au plus {0} jours avant d’ouvrir votre lien.
+de	Nur neue Spieler zählen: Ihr Konto darf höchstens {0} Tage vor dem Öffnen deines Links erstellt worden sein.
+it	Contano solo i nuovi giocatori: l’account deve essere creato al massimo {0} giorni prima di aprire il tuo link.
+pl	Liczą się tylko nowi gracze: konto musi powstać najwyżej {0} dni przed otwarciem twojego linku.
+cs	Počítají se jen noví hráči: účet musí vzniknout nejvýš {0} dní před otevřením tvého odkazu.
+#Pick {0} to win
+ru	Выбрать {0} победителем
+uk	Обрати {0} переможцем
+es	Elegir a {0} como ganador
+pt	Escolher {0} como vencedor
+fr	Choisir {0} comme gagnant
+de	{0} als Sieger tippen
+it	Scegli {0} come vincitore
+pl	Typuj {0} na zwycięzcę
+cs	Tipnout {0} jako vítěze
+#Play cards with me in Card Universe! Join with my link and we both get coins.
+ru	Сыграем в карты в Card Universe! Заходи по моей ссылке, и мы оба получим монеты.
+uk	Зіграймо в карти в Card Universe! Заходь за моїм посиланням, і ми обоє отримаємо монети.
+es	¡Juega a las cartas conmigo en Card Universe! Únete con mi enlace y los dos ganamos monedas.
+pt	Joga às cartas comigo no Card Universe! Entra com o meu link e ganhamos os dois moedas.
+fr	Jouez aux cartes avec moi sur Card Universe ! Rejoignez-moi avec mon lien et on gagne tous les deux des pièces.
+de	Spiel mit mir Karten in Card Universe! Tritt über meinen Link bei, dann bekommen wir beide Münzen.
+it	Gioca a carte con me su Card Universe! Unisciti con il mio link e riceviamo monete entrambi.
+pl	Zagraj ze mną w karty w Card Universe! Dołącz z mojego linku, a oboje dostaniemy monety.
+cs	Zahraj si se mnou karty v Card Universe! Připoj se přes můj odkaz a oba dostaneme mince.
+#Play {0} games and you get {1} coins. Games with bots, friends, nearby and in the Arena all count.
+ru	Сыграйте {0} игр и получите {1} монет. Засчитываются игры с ботами, друзьями, рядом и на Арене.
+uk	Зіграйте {0} ігор і отримайте {1} монет. Зараховуються ігри з ботами, друзями, поруч і на Арені.
+es	Juega {0} partidas y recibe {1} monedas. Cuentan las partidas con bots, con amigos, cercanas y en la Arena.
+pt	Joga {0} jogos e recebes {1} moedas. Contam jogos com bots, amigos, por perto e na Arena.
+fr	Jouez {0} parties et recevez {1} pièces. Les parties avec des bots, des amis, à proximité et dans l’Arène comptent.
+de	Spiele {0} Spiele und du bekommst {1} Münzen. Spiele mit Bots, Freunden, in der Nähe und in der Arena zählen.
+it	Gioca {0} partite e ricevi {1} monete. Contano le partite con bot, con amici, vicino e nell’Arena.
+pl	Zagraj {0} gier, a dostaniesz {1} monet. Liczą się gry z botami, znajomymi, w pobliżu i na Arenie.
+cs	Odehraj {0} her a dostaneš {1} mincí. Počítají se hry s boty, s přáteli, poblíž i v Aréně.
+#Player {0}
+ru	Игрок {0}
+uk	Гравець {0}
+es	Jugador {0}
+pt	Jogador {0}
+fr	Joueur {0}
+de	Spieler {0}
+it	Giocatore {0}
+pl	Gracz {0}
+cs	Hráč {0}
+#Predict
+ru	Прогноз
+uk	Прогноз
+es	Predecir
+pt	Prever
+fr	Pronostiquer
+de	Tippen
+it	Pronostica
+pl	Typuj
+cs	Tipovat
+#Predict and win
+ru	Угадай и выиграй
+uk	Вгадай і виграй
+es	Predice y gana
+pt	Prevê e ganha
+fr	Pronostiquez et gagnez
+de	Tippen und gewinnen
+it	Pronostica e vinci
+pl	Typuj i wygrywaj
+cs	Tipuj a vyhraj
+#Predictions for this table are closed. Find a table that just started in Live.
+ru	Прогнозы на этот стол закрыты. Найдите только что начавшийся стол в разделе «В эфире».
+uk	Прогнози на цей стіл закрито. Знайдіть щойно розпочатий стіл у розділі «Наживо».
+es	Los pronósticos para esta mesa están cerrados. Busca una mesa recién empezada en En directo.
+pt	Os palpites para esta mesa estão fechados. Procura uma mesa acabada de começar em Ao vivo.
+fr	Les pronostics pour cette table sont fermés. Trouvez une table qui vient de commencer dans En direct.
+de	Tipps für diesen Tisch sind geschlossen. Such dir unter Live einen Tisch, der gerade begonnen hat.
+it	I pronostici per questo tavolo sono chiusi. Trova un tavolo appena iniziato in In diretta.
+pl	Typy na ten stół są zamknięte. Znajdź stół, który właśnie się zaczął, w sekcji Na żywo.
+cs	Tipy na tento stůl jsou uzavřené. Najdi stůl, který právě začal, v sekci Živě.
+#Predictions need internet. Check your connection and try again.
+ru	Для прогнозов нужен интернет. Проверьте подключение и попробуйте ещё раз.
+uk	Для прогнозів потрібен інтернет. Перевірте з’єднання й спробуйте ще раз.
+es	Los pronósticos necesitan internet. Revisa tu conexión e inténtalo de nuevo.
+pt	Os palpites precisam de internet. Verifica a ligação e tenta novamente.
+fr	Les pronostics nécessitent internet. Vérifiez votre connexion et réessayez.
+de	Tipps brauchen Internet. Prüfe deine Verbindung und versuch es noch einmal.
+it	I pronostici richiedono internet. Controlla la connessione e riprova.
+pl	Typowanie wymaga internetu. Sprawdź połączenie i spróbuj ponownie.
+cs	Tipování potřebuje internet. Zkontroluj připojení a zkus to znovu.
+#Replay link copied. It works even without internet.
+ru	Ссылка на повтор скопирована. Она работает даже без интернета.
+uk	Посилання на повтор скопійовано. Воно працює навіть без інтернету.
+es	Enlace de la repetición copiado. Funciona incluso sin internet.
+pt	Link da repetição copiado. Funciona mesmo sem internet.
+fr	Lien de la rediffusion copié. Il fonctionne même sans internet.
+de	Link zur Wiederholung kopiert. Er funktioniert sogar ohne Internet.
+it	Link del replay copiato. Funziona anche senza internet.
+pl	Link do powtórki skopiowany. Działa nawet bez internetu.
+cs	Odkaz na záznam zkopírován. Funguje i bez internetu.
+#Rewards
+ru	Награды
+uk	Нагороди
+es	Premios
+pt	Prémios
+fr	Récompenses
+de	Belohnungen
+it	Premi
+pl	Nagrody
+cs	Odměny
+#Save replay
+ru	Сохранить повтор
+uk	Зберегти повтор
+es	Guardar repetición
+pt	Guardar repetição
+fr	Enregistrer la rediffusion
+de	Wiederholung speichern
+it	Salva replay
+pl	Zapisz powtórkę
+cs	Uložit záznam
+#Save this game to watch it again or share it with friends.
+ru	Сохраните эту партию, чтобы пересмотреть её или поделиться с друзьями.
+uk	Збережіть цю партію, щоб переглянути її або поділитися з друзями.
+es	Guarda esta partida para verla otra vez o compartirla con amigos.
+pt	Guarda este jogo para o veres de novo ou partilhares com amigos.
+fr	Enregistrez cette partie pour la revoir ou la partager avec vos amis.
+de	Speichere dieses Spiel, um es noch einmal anzusehen oder mit Freunden zu teilen.
+it	Salva questa partita per rivederla o condividerla con gli amici.
+pl	Zapisz tę grę, aby obejrzeć ją ponownie lub udostępnić znajomym.
+cs	Ulož si tuto hru, abys ji mohl znovu zhlédnout nebo sdílet s přáteli.
+#Save this game to watch it again, find the turning point, or share it.
+ru	Сохраните партию, чтобы пересмотреть её, найти переломный момент или поделиться.
+uk	Збережіть партію, щоб переглянути її, знайти переломний момент або поділитися.
+es	Guarda esta partida para verla otra vez, encontrar el momento clave o compartirla.
+pt	Guarda este jogo para o veres de novo, encontrares o momento decisivo ou partilhares.
+fr	Enregistrez cette partie pour la revoir, trouver le tournant ou la partager.
+de	Speichere dieses Spiel, um es noch einmal anzusehen, den Wendepunkt zu finden oder es zu teilen.
+it	Salva questa partita per rivederla, trovare la svolta o condividerla.
+pl	Zapisz tę grę, aby obejrzeć ją ponownie, znaleźć punkt zwrotny albo ją udostępnić.
+cs	Ulož si tuto hru, abys ji znovu zhlédl, našel zlomový okamžik nebo ji sdílel.
+#Save to my replays
+ru	Сохранить в мои повторы
+uk	Зберегти в мої повтори
+es	Guardar en mis repeticiones
+pt	Guardar nas minhas repetições
+fr	Enregistrer dans mes rediffusions
+de	In meinen Wiederholungen speichern
+it	Salva nei miei replay
+pl	Zapisz w moich powtórkach
+cs	Uložit do mých záznamů
+#Send to a friend
+ru	Отправить другу
+uk	Надіслати другу
+es	Enviar a un amigo
+pt	Enviar a um amigo
+fr	Envoyer à un ami
+de	An einen Freund senden
+it	Invia a un amico
+pl	Wyślij znajomemu
+cs	Poslat příteli
+#Sent to {0}. They find it in Messages.
+ru	Отправлено: {0}. Повтор будет в сообщениях.
+uk	Надіслано: {0}. Повтор буде в повідомленнях.
+es	Enviado a {0}. Lo encontrará en Mensajes.
+pt	Enviado a {0}. Vai encontrá-lo em Mensagens.
+fr	Envoyé à {0}. La rediffusion est dans ses Messages.
+de	An {0} gesendet. Die Wiederholung ist in den Nachrichten.
+it	Inviato a {0}. Lo trova nei Messaggi.
+pl	Wysłano do: {0}. Znajdzie to w Wiadomościach.
+cs	Odesláno: {0}. Najde to ve Zprávách.
+#Sign in with a verified account to invite friends.
+ru	Войдите в подтверждённый аккаунт, чтобы приглашать друзей.
+uk	Увійдіть у підтверджений акаунт, щоб запрошувати друзів.
+es	Inicia sesión con una cuenta verificada para invitar a amigos.
+pt	Inicia sessão com uma conta verificada para convidar amigos.
+fr	Connectez-vous avec un compte vérifié pour inviter des amis.
+de	Melde dich mit einem bestätigten Konto an, um Freunde einzuladen.
+it	Accedi con un account verificato per invitare amici.
+pl	Zaloguj się na zweryfikowane konto, aby zapraszać znajomych.
+cs	Přihlas se ověřeným účtem, abys mohl zvát přátele.
+#Sign in with a verified account to send replays to friends.
+ru	Войдите в подтверждённый аккаунт, чтобы отправлять повторы друзьям.
+uk	Увійдіть у підтверджений акаунт, щоб надсилати повтори друзям.
+es	Inicia sesión con una cuenta verificada para enviar repeticiones a amigos.
+pt	Inicia sessão com uma conta verificada para enviar repetições a amigos.
+fr	Connectez-vous avec un compte vérifié pour envoyer des rediffusions à vos amis.
+de	Melde dich mit einem bestätigten Konto an, um Freunden Wiederholungen zu schicken.
+it	Accedi con un account verificato per inviare replay agli amici.
+pl	Zaloguj się na zweryfikowane konto, aby wysyłać powtórki znajomym.
+cs	Přihlas se ověřeným účtem, abys mohl posílat záznamy přátelům.
+#Tap Predict on a table that just started and pick the winner. Picks close after move {0}. A right pick earns {1} coins, and more for every right pick in a row.
+ru	Нажмите «Прогноз» на только что начавшемся столе и выберите победителя. Прогнозы закрываются после хода {0}. Верный прогноз приносит {1} монет и больше за каждый верный прогноз подряд.
+uk	Натисніть «Прогноз» на щойно розпочатому столі й оберіть переможця. Прогнози закриваються після ходу {0}. Правильний прогноз приносить {1} монет і більше за кожен правильний прогноз поспіль.
+es	Toca Predecir en una mesa recién empezada y elige al ganador. Los pronósticos se cierran tras la jugada {0}. Un acierto da {1} monedas, y más por cada acierto seguido.
+pt	Toca em Prever numa mesa acabada de começar e escolhe o vencedor. Os palpites fecham após a jogada {0}. Um palpite certo dá {1} moedas, e mais por cada acerto seguido.
+fr	Touchez Pronostiquer sur une table qui vient de commencer et choisissez le gagnant. Les pronostics ferment après le coup {0}. Un bon pronostic rapporte {1} pièces, et plus à chaque bon pronostic d’affilée.
+de	Tippe bei einem Tisch, der gerade begonnen hat, auf Tippen und wähle den Sieger. Tipps schließen nach Zug {0}. Ein richtiger Tipp bringt {1} Münzen, und mehr für jeden richtigen Tipp in Folge.
+it	Tocca Pronostica su un tavolo appena iniziato e scegli il vincitore. I pronostici si chiudono dopo la mossa {0}. Un pronostico giusto vale {1} monete, e di più per ogni pronostico giusto di fila.
+pl	Stuknij Typuj przy stole, który właśnie się zaczął, i wybierz zwycięzcę. Typy zamykają się po ruchu {0}. Trafny typ daje {1} monet, a więcej za każdy kolejny trafny z rzędu.
+cs	Klepni na Tipovat u stolu, který právě začal, a vyber vítěze. Tipy se uzavírají po tahu {0}. Správný tip přinese {1} mincí a víc za každý další správný tip v řadě.
+#Tap a player to pick the winner. A right pick earns {0} coins. Picks close after move {1}.
+ru	Нажмите на игрока, чтобы выбрать победителя. Верный прогноз приносит {0} монет. Прогнозы закрываются после хода {1}.
+uk	Натисніть на гравця, щоб обрати переможця. Правильний прогноз приносить {0} монет. Прогнози закриваються після ходу {1}.
+es	Toca a un jugador para elegir al ganador. Un acierto da {0} monedas. Los pronósticos se cierran tras la jugada {1}.
+pt	Toca num jogador para escolher o vencedor. Um palpite certo dá {0} moedas. Os palpites fecham após a jogada {1}.
+fr	Touchez un joueur pour choisir le gagnant. Un bon pronostic rapporte {0} pièces. Les pronostics ferment après le coup {1}.
+de	Tippe auf einen Spieler, um den Sieger zu wählen. Ein richtiger Tipp bringt {0} Münzen. Tipps schließen nach Zug {1}.
+it	Tocca un giocatore per scegliere il vincitore. Un pronostico giusto vale {0} monete. I pronostici si chiudono dopo la mossa {1}.
+pl	Stuknij gracza, aby wybrać zwycięzcę. Trafny typ daje {0} monet. Typy zamykają się po ruchu {1}.
+cs	Klepni na hráče a vyber vítěze. Správný tip přinese {0} mincí. Tipy se uzavírají po tahu {1}.
+#This match is over.
+ru	Этот матч окончен.
+uk	Цей матч завершено.
+es	Esta partida ha terminado.
+pt	Esta partida terminou.
+fr	Ce match est terminé.
+de	Dieses Match ist vorbei.
+it	Questa partita è finita.
+pl	Ten mecz się zakończył.
+cs	Tento zápas skončil.
+#This month
+ru	В этом месяце
+uk	Цього місяця
+es	Este mes
+pt	Este mês
+fr	Ce mois-ci
+de	Diesen Monat
+it	Questo mese
+pl	W tym miesiącu
+cs	Tento měsíc
+#This replay is not on this device any more.
+ru	Этого повтора больше нет на устройстве.
+uk	Цього повтору більше немає на пристрої.
+es	Esta repetición ya no está en este dispositivo.
+pt	Esta repetição já não está neste dispositivo.
+fr	Cette rediffusion n’est plus sur cet appareil.
+de	Diese Wiederholung ist nicht mehr auf diesem Gerät.
+it	Questo replay non è più su questo dispositivo.
+pl	Tej powtórki nie ma już na tym urządzeniu.
+cs	Tento záznam už v tomto zařízení není.
+#This replay needs a newer version of the game. Update the app and try again.
+ru	Для этого повтора нужна более новая версия игры. Обновите приложение и попробуйте ещё раз.
+uk	Для цього повтору потрібна новіша версія гри. Оновіть застосунок і спробуйте ще раз.
+es	Esta repetición necesita una versión más nueva del juego. Actualiza la app e inténtalo de nuevo.
+pt	Esta repetição precisa de uma versão mais recente do jogo. Atualiza a app e tenta novamente.
+fr	Cette rediffusion nécessite une version plus récente du jeu. Mettez l’appli à jour et réessayez.
+de	Diese Wiederholung braucht eine neuere Version des Spiels. Aktualisiere die App und versuch es noch einmal.
+it	Questo replay richiede una versione più recente del gioco. Aggiorna l’app e riprova.
+pl	Ta powtórka wymaga nowszej wersji gry. Zaktualizuj aplikację i spróbuj ponownie.
+cs	Tento záznam potřebuje novější verzi hry. Aktualizuj aplikaci a zkus to znovu.
+#Today {0} of {1}
+ru	Сегодня {0} из {1}
+uk	Сьогодні {0} з {1}
+es	Hoy {0} de {1}
+pt	Hoje {0} de {1}
+fr	Aujourd’hui {0} sur {1}
+de	Heute {0} von {1}
+it	Oggi {0} di {1}
+pl	Dziś {0} z {1}
+cs	Dnes {0} z {1}
+#Up to {0} rewards a month. Each friend counts for one invite only: the first link they accept.
+ru	Не больше {0} наград в месяц. Каждый друг засчитывается только для одного приглашения — первой принятой ссылки.
+uk	Не більше {0} нагород на місяць. Кожен друг зараховується лише для одного запрошення — першого прийнятого посилання.
+es	Hasta {0} premios al mes. Cada amigo cuenta para una sola invitación: el primer enlace que acepte.
+pt	Até {0} prémios por mês. Cada amigo conta só para um convite: o primeiro link que aceitar.
+fr	Jusqu’à {0} récompenses par mois. Chaque ami ne compte que pour une invitation : le premier lien qu’il accepte.
+de	Bis zu {0} Belohnungen im Monat. Jeder Freund zählt nur für eine Einladung: den ersten Link, den er annimmt.
+it	Fino a {0} premi al mese. Ogni amico conta per un solo invito: il primo link che accetta.
+pl	Do {0} nagród miesięcznie. Każdy znajomy liczy się tylko do jednego zaproszenia: pierwszego przyjętego linku.
+cs	Až {0} odměn za měsíc. Každý přítel se počítá jen k jedné pozvánce: k prvnímu přijatému odkazu.
+#Watch and share
+ru	Смотреть и делиться
+uk	Дивитися й ділитися
+es	Ver y compartir
+pt	Ver e partilhar
+fr	Voir et partager
+de	Ansehen und teilen
+it	Guarda e condividi
+pl	Oglądaj i udostępniaj
+cs	Přehrát a sdílet
+#Watch first
+ru	Сначала посмотреть
+uk	Спершу подивитися
+es	Ver primero
+pt	Ver primeiro
+fr	Regarder d’abord
+de	Erst zuschauen
+it	Guarda prima
+pl	Najpierw obejrzyj
+cs	Nejdřív se dívat
+#Watch my game in Card Universe!
+ru	Посмотри мою партию в Card Universe!
+uk	Подивись мою партію в Card Universe!
+es	¡Mira mi partida en Card Universe!
+pt	Vê o meu jogo no Card Universe!
+fr	Regardez ma partie sur Card Universe !
+de	Schau dir mein Spiel in Card Universe an!
+it	Guarda la mia partita su Card Universe!
+pl	Obejrzyj moją grę w Card Universe!
+cs	Podívej se na mou hru v Card Universe!
+#Welcome bonus paid: {0} coins
+ru	Приветственный бонус выплачен: {0} монет
+uk	Вітальний бонус виплачено: {0} монет
+es	Bono de bienvenida pagado: {0} monedas
+pt	Bónus de boas-vindas pago: {0} moedas
+fr	Bonus de bienvenue versé : {0} pièces
+de	Willkommensbonus ausgezahlt: {0} Münzen
+it	Bonus di benvenuto pagato: {0} monete
+pl	Bonus powitalny wypłacony: {0} monet
+cs	Uvítací bonus vyplacen: {0} mincí
+#Welcome bonus: {0} coins are on their way!
+ru	Приветственный бонус: {0} монет уже в пути!
+uk	Вітальний бонус: {0} монет уже в дорозі!
+es	Bono de bienvenida: ¡{0} monedas en camino!
+pt	Bónus de boas-vindas: {0} moedas a caminho!
+fr	Bonus de bienvenue : {0} pièces arrivent !
+de	Willkommensbonus: {0} Münzen sind unterwegs!
+it	Bonus di benvenuto: {0} monete in arrivo!
+pl	Bonus powitalny: {0} monet już w drodze!
+cs	Uvítací bonus: {0} mincí je na cestě!
+#Who wins?
+ru	Кто победит?
+uk	Хто переможе?
+es	¿Quién gana?
+pt	Quem ganha?
+fr	Qui gagne ?
+de	Wer gewinnt?
+it	Chi vince?
+pl	Kto wygra?
+cs	Kdo vyhraje?
+#You joined with {0}’s invite. Play {1} games and you get {2} coins ({0} gets coins too).
+ru	Вы пришли по приглашению: {0}. Сыграйте {1} игр и получите {2} монет ({0} тоже получит монеты).
+uk	Ви прийшли за запрошенням: {0}. Зіграйте {1} ігор і отримайте {2} монет ({0} теж отримає монети).
+es	Te uniste con la invitación de {0}. Juega {1} partidas y recibe {2} monedas ({0} también recibe monedas).
+pt	Entraste com o convite de {0}. Joga {1} jogos e recebes {2} moedas ({0} também recebe moedas).
+fr	Vous avez rejoint grâce à l’invitation de {0}. Jouez {1} parties et recevez {2} pièces ({0} en reçoit aussi).
+de	Du bist über die Einladung von {0} beigetreten. Spiele {1} Spiele und du bekommst {2} Münzen ({0} bekommt auch Münzen).
+it	Ti sei unito con l’invito di {0}. Gioca {1} partite e ricevi {2} monete (anche {0} riceve monete).
+pl	Dołączyłeś z zaproszenia: {0}. Zagraj {1} gier, a dostaniesz {2} monet ({0} też dostanie monety).
+cs	Připojil ses přes pozvánku: {0}. Odehraj {1} her a dostaneš {2} mincí ({0} dostane mince také).
+#You made {0} predictions today. Come back tomorrow.
+ru	Сегодня вы сделали {0} прогнозов. Возвращайтесь завтра.
+uk	Сьогодні ви зробили {0} прогнозів. Повертайтеся завтра.
+es	Hoy has hecho {0} pronósticos. Vuelve mañana.
+pt	Fizeste {0} palpites hoje. Volta amanhã.
+fr	Vous avez fait {0} pronostics aujourd’hui. Revenez demain.
+de	Du hast heute {0} Tipps abgegeben. Komm morgen wieder.
+it	Oggi hai fatto {0} pronostici. Torna domani.
+pl	Dziś oddałeś {0} typów. Wróć jutro.
+cs	Dnes jsi zadal {0} tipů. Vrať se zítra.
+#You were furthest behind and still won. Save it and show your friends.
+ru	Вы сильнее всех отставали и всё равно победили. Сохраните и покажите друзьям.
+uk	Ви найбільше відставали й усе одно перемогли. Збережіть і покажіть друзям.
+es	Ibas el último y aun así ganaste. Guárdala y enséñasela a tus amigos.
+pt	Estavas mais atrás de todos e mesmo assim ganhaste. Guarda e mostra aos teus amigos.
+fr	Vous étiez le plus en retard et vous avez gagné. Enregistrez-la et montrez-la à vos amis.
+de	Du lagst am weitesten zurück und hast trotzdem gewonnen. Speichere es und zeig es deinen Freunden.
+it	Eri il più indietro e hai vinto lo stesso. Salvalo e mostralo ai tuoi amici.
+pl	Byłeś najdalej w tyle, a i tak wygrałeś. Zapisz i pokaż znajomym.
+cs	Byl jsi nejvíc pozadu, a stejně jsi vyhrál. Ulož si to a ukaž přátelům.
+#You were right! +{0} coins are on their way.
+ru	Вы угадали! +{0} монет уже в пути.
+uk	Ви вгадали! +{0} монет уже в дорозі.
+es	¡Acertaste! +{0} monedas en camino.
+pt	Acertaste! +{0} moedas a caminho.
+fr	Bien vu ! +{0} pièces arrivent.
+de	Richtig getippt! +{0} Münzen sind unterwegs.
+it	Hai indovinato! +{0} monete in arrivo.
+pl	Trafiłeś! +{0} monet już w drodze.
+cs	Trefa! +{0} mincí je na cestě.
+#Your friend needs a verified email. A second account of your own, or the same phone, doesn’t count.
+ru	Другу нужен подтверждённый email. Ваш второй аккаунт или тот же телефон не засчитываются.
+uk	Другу потрібен підтверджений email. Ваш другий акаунт або той самий телефон не зараховуються.
+es	Tu amigo necesita un correo verificado. Una segunda cuenta tuya o el mismo teléfono no cuentan.
+pt	O teu amigo precisa de um email verificado. Uma segunda conta tua, ou o mesmo telemóvel, não conta.
+fr	Votre ami doit avoir un e-mail vérifié. Un second compte à vous, ou le même téléphone, ne compte pas.
+de	Dein Freund braucht eine bestätigte E-Mail. Ein zweites eigenes Konto oder dasselbe Handy zählt nicht.
+it	Il tuo amico deve avere un’email verificata. Un tuo secondo account, o lo stesso telefono, non conta.
+pl	Znajomy musi mieć zweryfikowany e-mail. Twoje drugie konto ani ten sam telefon się nie liczą.
+cs	Přítel potřebuje ověřený e-mail. Tvůj druhý účet ani stejný telefon se nepočítají.
+#Your pick
+ru	Ваш прогноз
+uk	Ваш прогноз
+es	Tu elección
+pt	A tua escolha
+fr	Votre choix
+de	Dein Tipp
+it	La tua scelta
+pl	Twój typ
+cs	Tvůj tip
+#your pick
+ru	ваш прогноз
+uk	ваш прогноз
+es	tu elección
+pt	a tua escolha
+fr	votre choix
+de	dein Tipp
+it	la tua scelta
+pl	twój typ
+cs	tvůj tip
+#Your replay now starts at move {0}.
+ru	Теперь ваш повтор начинается с хода {0}.
+uk	Тепер ваш повтор починається з ходу {0}.
+es	Tu repetición ahora empieza en la jugada {0}.
+pt	A tua repetição agora começa na jogada {0}.
+fr	Votre rediffusion commence maintenant au coup {0}.
+de	Deine Wiederholung beginnt jetzt bei Zug {0}.
+it	Il tuo replay ora inizia dalla mossa {0}.
+pl	Twoja powtórka zaczyna się teraz od ruchu {0}.
+cs	Tvůj záznam teď začíná tahem {0}.
+#{0} invited you!
+ru	{0} пригласил(а) вас!
+uk	{0} запросив(ла) вас!
+es	¡{0} te ha invitado!
+pt	{0} convidou-te!
+fr	{0} vous a invité !
+de	{0} hat dich eingeladen!
+it	{0} ti ha invitato!
+pl	{0} zaprasza cię!
+cs	{0} tě pozval(a)!
+#{0} of {1} games
+ru	{0} из {1} игр
+uk	{0} з {1} ігор
+es	{0} de {1} partidas
+pt	{0} de {1} jogos
+fr	{0} sur {1} parties
+de	{0} von {1} Spielen
+it	{0} di {1} partite
+pl	{0} z {1} gier
+cs	{0} z {1} her
+#{0} predictions
+ru	Прогнозов: {0}
+uk	Прогнозів: {0}
+es	{0} pronósticos
+pt	{0} palpites
+fr	{0} pronostics
+de	{0} Tipps
+it	{0} pronostici
+pl	Typów: {0}
+cs	Tipů: {0}
+#1 prediction
+ru	1 прогноз
+uk	1 прогноз
+es	1 pronóstico
+pt	1 palpite
+fr	1 pronostic
+de	1 Tipp
+it	1 pronostico
+pl	1 typ
+cs	1 tip
+#With bots
+ru	С ботами
+uk	З ботами
+es	Con bots
+pt	Com bots
+fr	Avec des bots
+de	Mit Bots
+it	Con i bot
+pl	Z botami
+cs	S boty
+#One device
+ru	Одно устройство
+uk	Один пристрій
+es	Un dispositivo
+pt	Um dispositivo
+fr	Un seul appareil
+de	Ein Gerät
+it	Un dispositivo
+pl	Jedno urządzenie
+cs	Jedno zařízení
+#Revealed
+ru	Открыто
+uk	Відкрито
+es	Revelado
+pt	Revelado
+fr	Révélé
+de	Aufgedeckt
+it	Rivelato
+pl	Odkryte
+cs	Odkryto
+#Turned up
+ru	Открытая карта
+uk	Відкрита карта
+es	Carta vista
+pt	Carta virada
+fr	Carte retournée
+de	Aufgedeckte Karte
+it	Carta scoperta
+pl	Odkryta karta
+cs	Otočená karta
+#Rebuilt from the deal and every move.
+ru	Восстановлено по раздаче и каждому ходу.
+uk	Відновлено за роздачею та кожним ходом.
+es	Reconstruida a partir del reparto y cada jugada.
+pt	Reconstruída a partir da distribuição e de cada jogada.
+fr	Reconstituée à partir de la donne et de chaque coup.
+de	Aus dem Geben und jedem Zug wiederhergestellt.
+it	Ricostruito dalla distribuzione e da ogni mossa.
+pl	Odtworzone z rozdania i każdego ruchu.
+cs	Sestaveno z rozdání a každého tahu.
+#Your replay
+ru	Ваш повтор
+uk	Ваш повтор
+es	Tu repetición
+pt	A tua repetição
+fr	Votre rediffusion
+de	Deine Wiederholung
+it	Il tuo replay
+pl	Twoja powtórka
+cs	Tvůj záznam
+#Shared replay
+ru	Присланный повтор
+uk	Надісланий повтор
+es	Repetición compartida
+pt	Repetição partilhada
+fr	Rediffusion partagée
+de	Geteilte Wiederholung
+it	Replay condiviso
+pl	Udostępniona powtórka
+cs	Sdílený záznam
+#Saved on this device. Mark your best moment, then share it: the replay starts there.
+ru	Сохранено на устройстве. Отметьте лучший момент и поделитесь: повтор начнётся с него.
+uk	Збережено на пристрої. Позначте найкращий момент і поділіться: повтор почнеться з нього.
+es	Guardada en este dispositivo. Marca tu mejor momento y compártela: la repetición empieza ahí.
+pt	Guardada neste dispositivo. Marca o teu melhor momento e partilha: a repetição começa aí.
+fr	Enregistrée sur cet appareil. Marquez votre meilleur moment, puis partagez : la rediffusion commence là.
+de	Auf diesem Gerät gespeichert. Markiere deinen besten Moment und teile sie: Die Wiederholung beginnt dort.
+it	Salvato su questo dispositivo. Segna il tuo momento migliore e condividilo: il replay parte da lì.
+pl	Zapisano na urządzeniu. Zaznacz najlepszy moment i udostępnij: powtórka zacznie się od niego.
+cs	Uloženo v zařízení. Označ svůj nejlepší okamžik a sdílej: záznam začne právě tam.
+#Save it to watch it again later, even without internet.
+ru	Сохраните, чтобы пересмотреть позже, даже без интернета.
+uk	Збережіть, щоб переглянути пізніше, навіть без інтернету.
+es	Guárdala para verla más tarde, incluso sin internet.
+pt	Guarda-a para a veres mais tarde, mesmo sem internet.
+fr	Enregistrez-la pour la revoir plus tard, même sans internet.
+de	Speichere sie, um sie später noch einmal anzusehen, auch ohne Internet.
+it	Salvalo per rivederlo più tardi, anche senza internet.
+pl	Zapisz, aby obejrzeć później, nawet bez internetu.
+cs	Ulož si ho a přehraj později, i bez internetu.
+#Sending to a friend needs internet. Share link works without it.
+ru	Для отправки другу нужен интернет. «Поделиться ссылкой» работает и без него.
+uk	Для надсилання другу потрібен інтернет. «Поділитися посиланням» працює і без нього.
+es	Enviar a un amigo necesita internet. Compartir enlace funciona sin él.
+pt	Enviar a um amigo precisa de internet. Partilhar link funciona sem ela.
+fr	L’envoi à un ami nécessite internet. Partager le lien fonctionne sans.
+de	Das Senden an einen Freund braucht Internet. Link teilen geht auch ohne.
+it	L’invio a un amico richiede internet. Condividi link funziona anche senza.
+pl	Wysyłanie znajomemu wymaga internetu. Udostępnianie linku działa bez niego.
+cs	Posílání příteli potřebuje internet. Sdílení odkazu funguje i bez něj.
+#You sent a replay
+ru	Вы отправили повтор
+uk	Ви надіслали повтор
+es	Enviaste una repetición
+pt	Enviaste uma repetição
+fr	Vous avez envoyé une rediffusion
+de	Du hast eine Wiederholung gesendet
+it	Hai inviato un replay
+pl	Wysłałeś powtórkę
+cs	Poslal jsi záznam
+#Reward paid
+ru	Награда выплачена
+uk	Нагороду виплачено
+es	Premio pagado
+pt	Prémio pago
+fr	Récompense versée
+de	Belohnung ausgezahlt
+it	Premio pagato
+pl	Nagroda wypłacona
+cs	Odměna vyplacena
+#Joined · monthly limit reached
+ru	Присоединился · месячный лимит исчерпан
+uk	Приєднався · місячний ліміт вичерпано
+es	Se unió · límite mensual alcanzado
+pt	Entrou · limite mensal atingido
+fr	Inscrit · limite mensuelle atteinte
+de	Beigetreten · Monatslimit erreicht
+it	Iscritto · limite mensile raggiunto
+pl	Dołączył · limit miesięczny osiągnięty
+cs	Připojen · měsíční limit vyčerpán
+#Already had an account
+ru	Уже был аккаунт
+uk	Уже мав акаунт
+es	Ya tenía cuenta
+pt	Já tinha conta
+fr	Avait déjà un compte
+de	Hatte schon ein Konto
+it	Aveva già un account
+pl	Miał już konto
+cs	Už měl účet
+#Doesn’t count
+ru	Не засчитывается
+uk	Не зараховується
+es	No cuenta
+pt	Não conta
+fr	Ne compte pas
+de	Zählt nicht
+it	Non conta
+pl	Nie liczy się
+cs	Nepočítá se
+#Same person or the same device as you
+ru	Тот же человек или то же устройство, что и у вас
+uk	Та сама людина або той самий пристрій, що й у вас
+es	La misma persona o el mismo dispositivo que tú
+pt	A mesma pessoa ou o mesmo dispositivo que tu
+fr	La même personne ou le même appareil que vous
+de	Dieselbe Person oder dasselbe Gerät wie du
+it	La stessa persona o lo stesso dispositivo tuo
+pl	Ta sama osoba lub to samo urządzenie co ty
+cs	Stejná osoba nebo stejné zařízení jako ty
+#Too many friends from your own network
+ru	Слишком много друзей из вашей сети
+uk	Забагато друзів із вашої мережі
+es	Demasiados amigos desde tu misma red
+pt	Demasiados amigos da tua rede
+fr	Trop d’amis depuis votre propre réseau
+de	Zu viele Freunde aus deinem eigenen Netz
+it	Troppi amici dalla tua stessa rete
+pl	Za dużo znajomych z twojej sieci
+cs	Příliš mnoho přátel z tvé sítě
+#This account is closed
+ru	Этот аккаунт закрыт
+uk	Цей акаунт закрито
+es	Esta cuenta está cerrada
+pt	Esta conta está fechada
+fr	Ce compte est fermé
+de	Dieses Konto ist geschlossen
+it	Questo account è chiuso
+pl	To konto jest zamknięte
+cs	Tento účet je zrušen
+#Prediction
+ru	Прогноз
+uk	Прогноз
+es	Pronóstico
+pt	Palpite
+fr	Pronostic
+de	Tipp
+it	Pronostico
+pl	Typ
+cs	Tip
+#Invite reward
+ru	Награда за приглашение
+uk	Нагорода за запрошення
+es	Premio por invitar
+pt	Prémio por convite
+fr	Récompense d’invitation
+de	Einladungsbelohnung
+it	Premio invito
+pl	Nagroda za zaproszenie
+cs	Odměna za pozvánku
+#Welcome bonus
+ru	Приветственный бонус
+uk	Вітальний бонус
+es	Bono de bienvenida
+pt	Bónus de boas-vindas
+fr	Bonus de bienvenue
+de	Willkommensbonus
+it	Bonus di benvenuto
+pl	Bonus powitalny
+cs	Uvítací bonus
+#Choose a player.
+ru	Выберите игрока.
+uk	Оберіть гравця.
+es	Elige un jugador.
+pt	Escolhe um jogador.
+fr	Choisissez un joueur.
+de	Wähle einen Spieler.
+it	Scegli un giocatore.
+pl	Wybierz gracza.
+cs	Vyber hráče.
+#This match is no longer available.
+ru	Этот матч больше недоступен.
+uk	Цей матч більше недоступний.
+es	Esta partida ya no está disponible.
+pt	Esta partida já não está disponível.
+fr	Ce match n’est plus disponible.
+de	Dieses Match ist nicht mehr verfügbar.
+it	Questa partita non è più disponibile.
+pl	Ten mecz nie jest już dostępny.
+cs	Tento zápas už není dostupný.
+#This match is already over.
+ru	Этот матч уже окончен.
+uk	Цей матч уже завершено.
+es	Esta partida ya ha terminado.
+pt	Esta partida já terminou.
+fr	Ce match est déjà terminé.
+de	Dieses Match ist schon vorbei.
+it	Questa partita è già finita.
+pl	Ten mecz już się zakończył.
+cs	Tento zápas už skončil.
+#Invalid replay.
+ru	Неверный повтор.
+uk	Неправильний повтор.
+es	Repetición no válida.
+pt	Repetição inválida.
+fr	Rediffusion non valide.
+de	Ungültige Wiederholung.
+it	Replay non valido.
+pl	Nieprawidłowa powtórka.
+cs	Neplatný záznam.
+#Right picks
+ru	Верные прогнозы
+uk	Правильні прогнози
+es	Aciertos
+pt	Palpites certos
+fr	Bons pronostics
+de	Richtige Tipps
+it	Pronostici giusti
+pl	Trafne typy
+cs	Správné tipy
+#Coins won
+ru	Выиграно монет
+uk	Виграно монет
+es	Monedas ganadas
+pt	Moedas ganhas
+fr	Pièces gagnées
+de	Gewonnene Münzen
+it	Monete vinte
+pl	Wygrane monety
+cs	Vyhrané mince
+#Administrators can see every hand, so they can’t predict.
+ru	Администраторы видят все карты, поэтому не могут делать прогнозы.
+uk	Адміністратори бачать усі карти, тому не можуть робити прогнози.
+es	Los administradores ven todas las manos, así que no pueden pronosticar.
+pt	Os administradores veem todas as mãos, por isso não podem dar palpites.
+fr	Les administrateurs voient toutes les mains, ils ne peuvent donc pas pronostiquer.
+de	Administratoren sehen alle Hände und können deshalb nicht tippen.
+it	Gli amministratori vedono tutte le mani, quindi non possono pronosticare.
+pl	Administratorzy widzą wszystkie karty, więc nie mogą typować.
+cs	Správci vidí všechny karty, proto nemohou tipovat.
+#You can’t predict your own match.
+ru	Нельзя делать прогноз на свой матч.
+uk	Не можна робити прогноз на свій матч.
+es	No puedes pronosticar tu propia partida.
+pt	Não podes dar palpites na tua própria partida.
+fr	Vous ne pouvez pas pronostiquer votre propre match.
+de	Du kannst nicht auf dein eigenes Match tippen.
+it	Non puoi pronosticare la tua partita.
+pl	Nie możesz typować własnego meczu.
+cs	Na vlastní zápas tipovat nemůžeš.
+#This match can’t be predicted.
+ru	На этот матч нельзя делать прогнозы.
+uk	На цей матч не можна робити прогнози.
+es	Esta partida no admite pronósticos.
+pt	Esta partida não aceita palpites.
+fr	Ce match ne peut pas être pronostiqué.
+de	Auf dieses Match kann nicht getippt werden.
+it	Questa partita non si può pronosticare.
+pl	Tego meczu nie można typować.
+cs	Na tento zápas nelze tipovat.
+#Predictions for this match are closed. Pick one that just started.
+ru	Прогнозы на этот матч закрыты. Выберите только что начавшийся.
+uk	Прогнози на цей матч закрито. Оберіть щойно розпочатий.
+es	Los pronósticos de esta partida están cerrados. Elige una recién empezada.
+pt	Os palpites desta partida estão fechados. Escolhe uma acabada de começar.
+fr	Les pronostics pour ce match sont fermés. Choisissez-en un qui vient de commencer.
+de	Tipps für dieses Match sind geschlossen. Wähle eines, das gerade begonnen hat.
+it	I pronostici per questa partita sono chiusi. Scegline una appena iniziata.
+pl	Typy na ten mecz są zamknięte. Wybierz taki, który właśnie się zaczął.
+cs	Tipy na tento zápas jsou uzavřené. Vyber zápas, který právě začal.
+#You already picked a winner for this match.
+ru	Вы уже выбрали победителя в этом матче.
+uk	Ви вже обрали переможця в цьому матчі.
+es	Ya elegiste un ganador para esta partida.
+pt	Já escolheste um vencedor para esta partida.
+fr	Vous avez déjà choisi un gagnant pour ce match.
+de	Du hast für dieses Match schon einen Sieger getippt.
+it	Hai già scelto un vincitore per questa partita.
+pl	Już wytypowałeś zwycięzcę tego meczu.
+cs	Na tento zápas už jsi vítěze tipnul.
+#This match has all the predictions it can take.
+ru	На этот матч уже сделано максимальное число прогнозов.
+uk	На цей матч уже зроблено максимальну кількість прогнозів.
+es	Esta partida ya tiene todos los pronósticos posibles.
+pt	Esta partida já tem todos os palpites possíveis.
+fr	Ce match a atteint le nombre maximal de pronostics.
+de	Für dieses Match sind alle möglichen Tipps abgegeben.
+it	Questa partita ha già tutti i pronostici possibili.
+pl	Ten mecz ma już maksymalną liczbę typów.
+cs	Tento zápas už má nejvíc možných tipů.
+#Share the replay first.
+ru	Сначала поделитесь повтором.
+uk	Спершу поділіться повтором.
+es	Primero comparte la repetición.
+pt	Primeiro partilha a repetição.
+fr	Partagez d’abord la rediffusion.
+de	Teile zuerst die Wiederholung.
+it	Prima condividi il replay.
+pl	Najpierw udostępnij powtórkę.
+cs	Nejdřív záznam sdílej.
+#This replay is too long to share.
+ru	Этот повтор слишком длинный, чтобы им поделиться.
+uk	Цей повтор задовгий, щоб ним поділитися.
+es	Esta repetición es demasiado larga para compartirla.
+pt	Esta repetição é demasiado longa para partilhar.
+fr	Cette rediffusion est trop longue pour être partagée.
+de	Diese Wiederholung ist zu lang zum Teilen.
+it	Questo replay è troppo lungo da condividere.
+pl	Ta powtórka jest za długa, by ją udostępnić.
+cs	Tento záznam je na sdílení příliš dlouhý.
+#You shared many replays today. Try again tomorrow.
+ru	Сегодня вы поделились многими повторами. Попробуйте завтра.
+uk	Сьогодні ви поділилися багатьма повторами. Спробуйте завтра.
+es	Hoy has compartido muchas repeticiones. Inténtalo mañana.
+pt	Partilhaste muitas repetições hoje. Tenta amanhã.
+fr	Vous avez partagé beaucoup de rediffusions aujourd’hui. Réessayez demain.
+de	Du hast heute viele Wiederholungen geteilt. Versuch es morgen wieder.
+it	Oggi hai condiviso molti replay. Riprova domani.
+pl	Dziś udostępniłeś wiele powtórek. Spróbuj jutro.
+cs	Dnes jsi sdílel hodně záznamů. Zkus to zítra.
+#This replay can’t be shared.
+ru	Этим повтором нельзя поделиться.
+uk	Цим повтором не можна поділитися.
+es	Esta repetición no se puede compartir.
+pt	Esta repetição não pode ser partilhada.
+fr	Cette rediffusion ne peut pas être partagée.
+de	Diese Wiederholung kann nicht geteilt werden.
+it	Questo replay non si può condividere.
+pl	Tej powtórki nie można udostępnić.
+cs	Tento záznam nelze sdílet.
+#Who will win?
+ru	Кто победит?
+uk	Хто переможе?
+es	¿Quién ganará?
+pt	Quem vai ganhar?
+fr	Qui va gagner ?
+de	Wer wird gewinnen?
+it	Chi vincerà?
+pl	Kto wygra?
+cs	Kdo vyhraje?
