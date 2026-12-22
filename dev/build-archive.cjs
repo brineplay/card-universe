@@ -31,6 +31,8 @@ const VERSIONS = [
   { v: '7.1', full: '7.1.5', ref: '103997e50ee33926bd2baf6f99afaac7bf717ef4', title: 'Coach Max 2.0 and easier phone navigation' },
   { v: '7.2', full: '7.2.0', ref: 'c5d81a8ab2d4e1efdb61dbeabff20cf2727ed602', title: 'Eight new games and smarter bots' },
   { v: '7.3', full: '7.3.0', ref: 'f43075513e0a760584b3cbb95bdbe6afe5315793', title: 'Championships, friends 2.0 and rarities' },
+  { v: '7.4', full: '7.4.2', ref: 'b9288a8dad3a48db3eff3cf21a06e4dd8ad73f63', title: 'Custom games, mystery boxes and card packs' },
+  { v: '7.5', full: '7.5.3', ref: '6dd4142b968fbd4f38ecd4c56ab6128bd8f9fda7', title: 'Play with friends nearby, and no limits without internet' },
 ];
 
 // Only the game itself is archived: no server code, dev tools, docs or release notes.

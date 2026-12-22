@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script src="./account-config.js?v=753"></script><script src="./move-home.js?v=753"></script>
+<meta charset="utf-8">
+<script src="./locales.js?v=753"></script><script src="./ui-style.js?v=753"></script><script src="./access.js?v=753"></script><script defer src="./sound.js?v=753"></script><script defer src="./ux-kit.js?v=753"></script><script src="./haptics.js?v=753"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="icon-192.png">
+<meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#111c17"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<title>Card Universe · Help &amp; feedback</title>
+<link rel="stylesheet" href="design.css?v=753"><link rel="stylesheet" href="polish.css?v=753"><link rel="stylesheet" href="nav.css?v=753"><link rel="stylesheet" href="app-ux.css?v=753"><link rel="stylesheet" href="./ui-styles.css?v=753"><link rel="stylesheet" href="support.css?v=753">
+<link rel="stylesheet" href="./access.css?v=753"></head>
+<body class="cu-home cu-support-page">
+<main class="cu-shell cu-settings-shell">
+  <header class="cu-profile-header"><a href="settings.html" class="cu-back">← Settings</a><h1>Help &amp; feedback</h1></header>
+
+  <nav class="sp-tabs" role="tablist" aria-label="Help &amp; feedback">
+    <button type="button" role="tab" id="spTabNew" aria-controls="spNew" aria-selected="true">✍️ <span>Send a report</span></button>
+    <button type="button" role="tab" id="spTabMine" aria-controls="spMine" aria-selected="false">📬 <span>My reports</span> <b class="sp-count" id="spUnread" hidden></b></button>
+  </nav>
+
+  <section id="spNew" role="tabpanel" aria-labelledby="spTabNew">
+    <div class="cu-settings-group sp-quick">
+      <h2>Quick help</h2>
+      <div class="sp-quick-links">
+        <a href="library.html#rules">📖 <span>Game rules</span></a>
+        <a href="tutorial.html">🎓 <span>Learn with Max</span></a>
+        <a href="account.html">☁️ <span>Account &amp; cloud save</span></a>
+        <a href="whats-new.html">✨ <span>What’s new</span></a>
+      </div>
+    </div>
+
+    <form id="spForm" class="cu-settings-group sp-form" novalidate>
+      <h2>Tell us what’s up</h2>
+      <fieldset class="sp-kinds">
+        <legend class="sp-label">What would you like to send?</legend>
+        <label class="sp-kind"><input type="radio" name="kind" value="bug" checked><span class="sp-kind-ico" aria-hidden="true">🐞</span><span><strong>Something’s wrong</strong><small>Bug report</small></span></label>
+        <label class="sp-kind"><input type="radio" name="kind" value="feedback"><span class="sp-kind-ico" aria-hidden="true">💡</span><span><strong>Feedback or idea</strong><small>Tell us what you think</small></span></label>
+      </fieldset>
+
+      <label class="sp-label" for="spCategory">What is it about?</label>
+      <select id="spCategory" name="category" required>
+        <option value="" disabled selected>Choose a topic</option>
+        <option value="games">Games &amp; bots</option>
+        <option value="online">Online play, Arena &amp; friends</option>
+        <option value="account">Account &amp; cloud save</option>
+        <option value="shop">Coins, shop &amp; rewards</option>
+        <option value="coach">Coach Max &amp; lessons</option>
+        <option value="app">Screen, sound &amp; settings</option>
+        <option value="other">Something else</option>
+      </select>
+
+      <label class="sp-label" for="spText" id="spTextLabel">What happened?</label>
+      <textarea id="spText" name="text" rows="6" maxlength="2000" required aria-describedby="spTextHelp spCounter" placeholder="What did you do, what did you expect, and what happened instead?"></textarea>
+      <div class="sp-row-between"><small id="spTextHelp" class="sp-help">Please leave out emails, phone numbers and other personal details. We answer here, in the app.</small><small id="spCounter" class="sp-help" aria-live="polite" data-no-translate>0 / 2000</small></div>
+
+      <!-- Left empty by people; bots that fill in every field give themselves away. -->
+      <div class="sp-hp" aria-hidden="true"><label>Website <input type="text" name="website" id="spWebsite" tabindex="-1" autocomplete="off"></label></div>
+
+      <label class="sp-check"><input type="checkbox" id="spInfoOn" checked> <span><strong>Include device info</strong><small>Helps us find the problem faster</small></span></label>
+      <dl id="spInfo" class="sp-info" aria-label="Device info that will be sent"></dl>
+
+      <p class="sp-help sp-privacy">We keep only what you write and the device info above, never your email, name or location.</p>
+      <div class="sp-actions"><button type="submit" id="spSend" class="sp-primary">Send</button></div>
+      <p id="spStatus" class="sp-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section id="spMine" role="tabpanel" aria-labelledby="spTabMine" hidden>
+    <p id="spWho" class="sp-help sp-who"></p>
+    <div id="spList" class="sp-list" aria-live="polite"></div>
+  </section>
+
+  <p class="cu-settings-version">Card Universe · 7.5.3</p>
+</main>
+<script src="economy.js?v=753"></script><script src="puzzle-core.js?v=753"></script><script src="pass-core.js?v=753"></script><script src="boxes-data.js?v=753"></script><script src="boxes-core.js?v=753"></script><script src="club-core.js?v=753"></script><script src="motion.js?v=753"></script><script src="i18n.js?v=753"></script><script src="./coach-mastery.js?v=753"></script><script src="cloud-sync.js?v=753"></script><script src="polish.js?v=753"></script><script src="nav.js?v=753"></script><script src="app-ux.js?v=753"></script>
+<script src="support.js?v=753"></script>
+</body>
+</html>

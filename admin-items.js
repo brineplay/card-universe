@@ -84,7 +84,7 @@
   // The stylesheet is added here so every page that loads this file gets it.
   if (document.head && !document.querySelector('link[data-cu-admin]')) {
     const l = document.createElement('link');
-    l.rel = 'stylesheet'; l.href = './admin-items.css?v=760'; l.dataset.cuAdmin = '1';
+    l.rel = 'stylesheet'; l.href = './admin-items.css?v=761'; l.dataset.cuAdmin = '1';
     document.head.append(l);
   }
 
