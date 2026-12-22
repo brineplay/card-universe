@@ -508,16 +508,6 @@ de	Pokale, Wochenendturniere und Meisterschaften zeigen nie andere Hände.
 it	Coppe, tornei del weekend e campionati non mostrano mai le altre mani.
 pl	Puchary, turnieje weekendowe i mistrzostwa nigdy nie pokazują cudzych rąk.
 cs	Poháry, víkendové turnaje a šampionáty nikdy neukazují cizí karty.
-#Chat
-ru	Чат
-uk	Чат
-es	Chat
-pt	Chat
-fr	Chat
-de	Chat
-it	Chat
-pl	Czat
-cs	Chat
 #Your messages carry the Admin badge, and you can remove messages or mute players right from the chat.
 ru	Ваши сообщения отмечены значком «Админ», и вы можете удалять сообщения или заглушать игроков прямо в чате.
 uk	Ваші повідомлення позначені значком «Адмін», і ви можете видаляти повідомлення або глушити гравців просто в чаті.
@@ -1228,3 +1218,163 @@ de	Party & Bot-Spiele
 it	Party e partite con i bot
 pl	Impreza i gry z botami
 cs	Party a hry s boty
+#Watch live tables
+ru	Смотреть столы в эфире
+uk	Дивитися столи в ефірі
+es	Ver mesas en vivo
+pt	Assistir mesas ao vivo
+fr	Regarder les tables en direct
+de	Live-Tische ansehen
+it	Guarda i tavoli live
+pl	Oglądaj stoły na żywo
+cs	Sledovat živé stoly
+#Lobby chat
+ru	Чат лобби
+uk	Чат лобі
+es	Chat del vestíbulo
+pt	Chat do saguão
+fr	Chat du salon
+de	Lobby-Chat
+it	Chat della lobby
+pl	Czat lobby
+cs	Chat lobby
+#24 hours
+ru	24 часа
+uk	24 години
+es	24 horas
+pt	24 horas
+fr	24 heures
+de	24 Stunden
+it	24 ore
+pl	24 godziny
+cs	24 hodin
+#In casual matches, ranked duels and private tables you play, you see your opponents’ cards. They always see your Admin badge in the lobby, on open tables and at the table, and the match counts normally. An opponent who leaves before their first move loses no rank.
+ru	В обычных матчах, рейтинговых дуэлях и за приватными столами, где вы играете, вы видите карты соперников. Они всегда видят ваш значок «Админ» в лобби, у открытых столов и за столом, а матч засчитывается как обычно. Соперник, который уйдёт до своего первого хода, не теряет рейтинг.
+uk	У звичайних матчах, рейтингових дуелях і за приватними столами, де ви граєте, ви бачите карти суперників. Вони завжди бачать ваш значок «Адмін» у лобі, біля відкритих столів і за столом, а матч зараховується як звичайно. Суперник, який піде до свого першого ходу, не втрачає рейтинг.
+es	En las partidas normales, duelos clasificatorios y mesas privadas que juegas, ves las cartas de tus rivales. Ellos siempre ven tu insignia de Admin en el vestíbulo, en las mesas abiertas y en la mesa, y la partida cuenta con normalidad. Un rival que se va antes de su primer movimiento no pierde rango.
+pt	Nas partidas normais, duelos ranqueados e mesas privadas que você joga, você vê as cartas dos adversários. Eles sempre veem seu selo de Admin no saguão, nas mesas abertas e na mesa, e a partida conta normalmente. Um adversário que sai antes da primeira jogada não perde ranking.
+fr	Dans les parties normales, les duels classés et les tables privées où vous jouez, vous voyez les cartes de vos adversaires. Ils voient toujours votre badge Admin dans le salon, sur les tables ouvertes et à la table, et la partie compte normalement. Un adversaire qui part avant son premier coup ne perd pas de rang.
+de	In normalen Matches, Ranglisten-Duellen und privaten Tischen, an denen du spielst, siehst du die Karten deiner Gegner. Sie sehen dein Admin-Abzeichen immer in der Lobby, bei offenen Tischen und am Tisch, und das Match zählt ganz normal. Ein Gegner, der vor seinem ersten Zug geht, verliert keinen Rang.
+it	Nelle partite normali, nei duelli classificati e nei tavoli privati in cui giochi, vedi le carte degli avversari. Vedono sempre il tuo badge Admin nella lobby, nei tavoli aperti e al tavolo, e la partita conta normalmente. Un avversario che esce prima della sua prima mossa non perde classifica.
+pl	W zwykłych meczach, pojedynkach rankingowych i przy prywatnych stołach, przy których grasz, widzisz karty przeciwników. Zawsze widzą twoją plakietkę Admin w lobby, przy otwartych stołach i przy stole, a mecz liczy się normalnie. Przeciwnik, który wyjdzie przed swoim pierwszym ruchem, nie traci rangi.
+cs	V běžných zápasech, hodnocených duelech a u soukromých stolů, kde hraješ, vidíš karty soupeřů. Vždy vidí tvůj odznak Admin v lobby, u otevřených stolů i u stolu a zápas se počítá normálně. Soupeř, který odejde před svým prvním tahem, nepřijde o hodnocení.
+#In Arena › Live, tap “Watch · all hands”. The players there get a note in the table chat that an administrator is watching.
+ru	В Арене › Сейчас нажмите «Смотреть · все карты». Игроки за этим столом получат в чате стола сообщение, что смотрит администратор.
+uk	В Арені › Наживо натисніть «Дивитися · усі карти». Гравці за цим столом отримають у чаті столу повідомлення, що дивиться адміністратор.
+es	En Arena › En vivo, toca «Mirar · todas las manos». Los jugadores de esa mesa reciben un aviso en el chat de la mesa de que un administrador está mirando.
+pt	Em Arena › Ao vivo, toque em “Assistir · todas as mãos”. Os jogadores ali recebem um aviso no chat da mesa de que um administrador está assistindo.
+fr	Dans Arène › En direct, touchez « Regarder · toutes les mains ». Les joueurs de la table reçoivent un message dans le chat indiquant qu’un administrateur regarde.
+de	Tippe in Arena › Live auf „Zuschauen · alle Hände“. Die Spieler dort bekommen im Tisch-Chat einen Hinweis, dass ein Administrator zuschaut.
+it	In Arena › Live, tocca «Guarda · tutte le mani». I giocatori ricevono una nota nella chat del tavolo che un amministratore sta guardando.
+pl	W Arena › Na żywo dotknij „Oglądaj · wszystkie ręce”. Gracze przy stole dostają w czacie stołu informację, że ogląda administrator.
+cs	V Aréna › Živě klepni na „Sledovat · všechny karty“. Hráči u stolu dostanou v chatu stolu zprávu, že se dívá administrátor.
+#In Party, play with bots: see the bots’ cards and take any card from the deck. That game then gives no rewards or stats.
+ru	На вечеринке играйте с ботами: смотрите карты ботов и берите любую карту из колоды. Эта игра тогда не даёт наград и статистики.
+uk	На вечірці грайте з ботами: дивіться карти ботів і беріть будь-яку карту з колоди. Ця гра тоді не дає нагород і статистики.
+es	En Fiesta, juega con bots: ve las cartas de los bots y toma cualquier carta del mazo. Esa partida entonces no da recompensas ni estadísticas.
+pt	Na Festa, jogue com bots: veja as cartas dos bots e pegue qualquer carta do baralho. Esse jogo então não dá recompensas nem estatísticas.
+fr	Dans Partie, jouez avec des bots : voyez leurs cartes et prenez n’importe quelle carte du paquet. Cette partie ne donne alors ni récompenses ni statistiques.
+de	Spiele in der Party mit Bots: Sieh die Karten der Bots und nimm jede Karte aus dem Stapel. Dieses Spiel gibt dann keine Belohnungen oder Statistiken.
+it	Nel Party gioca con i bot: vedi le carte dei bot e prendi qualsiasi carta dal mazzo. Quella partita non dà poi ricompense né statistiche.
+pl	Na imprezie graj z botami: zobacz karty botów i weź dowolną kartę z talii. Ta gra nie daje wtedy nagród ani statystyk.
+cs	V Party hraj s boty: uvidíš karty botů a vezmeš si libovolnou kartu z balíčku. Ta hra pak nedává odměny ani statistiky.
+#The same tools. Everyone at the table is told, and the round gives no rewards or stats.
+ru	Те же инструменты. Все за столом об этом узнают, а раунд не даёт наград и статистики.
+uk	Ті самі інструменти. Усі за столом про це дізнаються, а раунд не дає нагород і статистики.
+es	Las mismas herramientas. Todos en la mesa lo sabrán y la ronda no da recompensas ni estadísticas.
+pt	As mesmas ferramentas. Todos na mesa são avisados, e a rodada não dá recompensas nem estatísticas.
+fr	Les mêmes outils. Tout le monde à la table est prévenu, et la manche ne donne ni récompenses ni statistiques.
+de	Dieselben Werkzeuge. Alle am Tisch erfahren es, und die Runde gibt keine Belohnungen oder Statistiken.
+it	Gli stessi strumenti. Tutti al tavolo vengono avvisati e il round non dà ricompense né statistiche.
+pl	Te same narzędzia. Wszyscy przy stole zostaną o tym poinformowani, a runda nie daje nagród ani statystyk.
+cs	Stejné nástroje. Všichni u stolu se to dozví a kolo nedává odměny ani statistiky.
+#Mute a player in Arena chat. They can still play and read chat, and they see that an administrator muted them and until when. Copy a player’s ID from their Arena profile, or use the Mute button next to their message in chat.
+ru	Заглушите игрока в чате Арены. Он по-прежнему может играть и читать чат и видит, что его заглушил администратор и до какого времени. Скопируйте ID игрока из его профиля в Арене или нажмите кнопку заглушения рядом с его сообщением в чате.
+uk	Заглушіть гравця в чаті Арени. Він і далі може грати й читати чат та бачить, що його заглушив адміністратор і до якого часу. Скопіюйте ID гравця з його профілю в Арені або натисніть кнопку глушіння поруч з його повідомленням у чаті.
+es	Silencia a un jugador en el chat de la Arena. Puede seguir jugando y leyendo el chat, y ve que un administrador lo silenció y hasta cuándo. Copia el ID del jugador desde su perfil de la Arena, o usa el botón Silenciar junto a su mensaje en el chat.
+pt	Silencie um jogador no chat da Arena. Ele ainda pode jogar e ler o chat, e vê que um administrador o silenciou e até quando. Copie o ID do jogador no perfil dele na Arena, ou use o botão Silenciar ao lado da mensagem no chat.
+fr	Rendez un joueur muet dans le chat de l’Arène. Il peut toujours jouer et lire le chat, et voit qu’un administrateur l’a rendu muet et jusqu’à quand. Copiez l’ID du joueur depuis son profil d’Arène, ou utilisez le bouton Muet à côté de son message dans le chat.
+de	Schalte einen Spieler im Arena-Chat stumm. Er kann weiter spielen und den Chat lesen und sieht, dass ein Administrator ihn stummgeschaltet hat und bis wann. Kopiere die Spieler-ID aus dem Arena-Profil oder nutze die Stumm-Schaltfläche neben der Nachricht im Chat.
+it	Silenzia un giocatore nella chat dell’Arena. Può ancora giocare e leggere la chat, e vede che un amministratore l’ha silenziato e fino a quando. Copia l’ID del giocatore dal suo profilo Arena, o usa il pulsante Silenzia accanto al suo messaggio in chat.
+pl	Wycisz gracza w czacie Areny. Nadal może grać i czytać czat, a także widzi, że wyciszył go administrator i do kiedy. Skopiuj ID gracza z jego profilu w Arenie albo użyj przycisku Wycisz obok jego wiadomości w czacie.
+cs	Ztiš hráče v chatu Arény. Dál může hrát a číst chat a vidí, že ho ztišil administrátor a do kdy. Zkopíruj ID hráče z jeho profilu v Aréně, nebo použij tlačítko Ztišit vedle jeho zprávy v chatu.
+#Unlimited coins are off. Your coins stay as they are.
+ru	Безлимитные монеты выключены. Монеты остаются как есть.
+uk	Безлімітні монети вимкнено. Монети лишаються як є.
+es	Monedas ilimitadas desactivadas. Tus monedas se quedan como están.
+pt	Moedas ilimitadas desligadas. Suas moedas ficam como estão.
+fr	Pièces illimitées désactivées. Vos pièces restent telles quelles.
+de	Unbegrenzte Münzen sind aus. Deine Münzen bleiben, wie sie sind.
+it	Monete illimitate disattivate. Le tue monete restano come sono.
+pl	Nielimitowane monety wyłączone. Monety zostają bez zmian.
+cs	Neomezené mince jsou vypnuté. Mince zůstanou, jak jsou.
+#Admin view: every hand is shown. The players at this table are told in its chat that an administrator is watching.
+ru	Вид админа: показаны все карты. Игроки за этим столом получают в его чате сообщение, что смотрит администратор.
+uk	Вигляд адміна: показано всі карти. Гравці за цим столом отримують у його чаті повідомлення, що дивиться адміністратор.
+es	Vista de admin: se muestran todas las manos. Los jugadores de esta mesa reciben en su chat un aviso de que un administrador está mirando.
+pt	Visão de admin: todas as mãos aparecem. Os jogadores desta mesa são avisados no chat de que um administrador está assistindo.
+fr	Vue admin : toutes les mains sont affichées. Les joueurs de cette table sont prévenus dans son chat qu’un administrateur regarde.
+de	Admin-Ansicht: Alle Hände werden gezeigt. Die Spieler an diesem Tisch erfahren im Chat, dass ein Administrator zuschaut.
+it	Vista admin: tutte le mani sono visibili. I giocatori di questo tavolo vengono avvisati in chat che un amministratore sta guardando.
+pl	Widok admina: widać wszystkie ręce. Gracze przy tym stole dowiadują się z czatu, że ogląda administrator.
+cs	Pohled administrátora: jsou vidět všechny karty. Hráči u tohoto stolu se v chatu dozví, že se dívá administrátor.
+#You are playing as an administrator. Other hands stay hidden in cups, weekend tournaments and championships.
+ru	Вы играете как администратор. В кубках, турнирах выходного дня и чемпионатах чужие карты скрыты.
+uk	Ви граєте як адміністратор. У кубках, турнірах вихідного дня та чемпіонатах чужі карти приховані.
+es	Juegas como administrador. En copas, torneos de fin de semana y campeonatos las otras manos siguen ocultas.
+pt	Você está jogando como administrador. Em copas, torneios de fim de semana e campeonatos as outras mãos ficam ocultas.
+fr	Vous jouez en tant qu’administrateur. Dans les coupes, tournois du week-end et championnats, les autres mains restent cachées.
+de	Du spielst als Administrator. In Pokalen, Wochenendturnieren und Meisterschaften bleiben andere Hände verdeckt.
+it	Stai giocando come amministratore. In coppe, tornei del weekend e campionati le altre mani restano nascoste.
+pl	Grasz jako administrator. W pucharach, turniejach weekendowych i mistrzostwach cudze ręce pozostają ukryte.
+cs	Hraješ jako administrátor. V pohárech, víkendových turnajích a šampionátech zůstávají cizí karty skryté.
+#Admin view: you can see every hand. The other players see your Admin badge, and the match counts normally.
+ru	Вид админа: вы видите все карты. Другие игроки видят ваш значок «Админ», а матч засчитывается как обычно.
+uk	Вигляд адміна: ви бачите всі карти. Інші гравці бачать ваш значок «Адмін», а матч зараховується як звичайно.
+es	Vista de admin: ves todas las manos. Los demás jugadores ven tu insignia de Admin y la partida cuenta con normalidad.
+pt	Visão de admin: você vê todas as mãos. Os outros jogadores veem seu selo de Admin, e a partida conta normalmente.
+fr	Vue admin : vous voyez toutes les mains. Les autres joueurs voient votre badge Admin, et la partie compte normalement.
+de	Admin-Ansicht: Du siehst alle Hände. Die anderen Spieler sehen dein Admin-Abzeichen, und das Match zählt ganz normal.
+it	Vista admin: vedi tutte le mani. Gli altri giocatori vedono il tuo badge Admin e la partita conta normalmente.
+pl	Widok admina: widzisz wszystkie ręce. Pozostali gracze widzą twoją plakietkę Admin, a mecz liczy się normalnie.
+cs	Pohled administrátora: vidíš všechny karty. Ostatní hráči vidí tvůj odznak Admin a zápas se počítá normálně.
+#Game against bots: see the bots’ cards or take a card from the deck. After you use a tool, this game gives no rewards or stats.
+ru	Игра против ботов: смотрите карты ботов или берите карту из колоды. После использования инструмента эта игра не даёт наград и статистики.
+uk	Гра проти ботів: дивіться карти ботів або беріть карту з колоди. Після використання інструмента ця гра не дає нагород і статистики.
+es	Partida contra bots: ve las cartas de los bots o toma una carta del mazo. Después de usar una herramienta, esta partida no da recompensas ni estadísticas.
+pt	Jogo contra bots: veja as cartas dos bots ou pegue uma carta do baralho. Depois de usar uma ferramenta, este jogo não dá recompensas nem estatísticas.
+fr	Partie contre des bots : voyez leurs cartes ou prenez une carte du paquet. Après avoir utilisé un outil, cette partie ne donne ni récompenses ni statistiques.
+de	Spiel gegen Bots: Sieh die Karten der Bots oder nimm eine Karte aus dem Stapel. Nachdem du ein Werkzeug benutzt hast, gibt dieses Spiel keine Belohnungen oder Statistiken.
+it	Partita contro i bot: vedi le carte dei bot o prendi una carta dal mazzo. Dopo aver usato uno strumento, questa partita non dà ricompense né statistiche.
+pl	Gra z botami: zobacz karty botów albo weź kartę z talii. Po użyciu narzędzia ta gra nie daje nagród ani statystyk.
+cs	Hra proti botům: uvidíš karty botů nebo si vezmeš kartu z balíčku. Po použití nástroje tato hra nedává odměny ani statistiky.
+#The Admin Command collection: only administrator accounts can have it, and it shows a red-and-gold Admin chip. Other players see your admin title and banner in parties and the Arena. You also find these items in Inventory.
+ru	Коллекция «Командование администратора»: она есть только у аккаунтов администраторов и отмечена красно-золотым значком «Админ». Другие игроки видят ваш титул и баннер админа на вечеринках и в Арене. Эти предметы есть и в Инвентаре.
+uk	Колекція «Командування адміністратора»: вона є лише в акаунтів адміністраторів і позначена червоно-золотим значком «Адмін». Інші гравці бачать ваш титул і банер адміна на вечірках і в Арені. Ці предмети є й в Інвентарі.
+es	La colección Mando de administrador: solo la pueden tener las cuentas de administrador y lleva una etiqueta Admin roja y dorada. Los demás jugadores ven tu título y banner de admin en las fiestas y en la Arena. También encontrarás estos objetos en el Inventario.
+pt	A coleção Comando do administrador: só contas de administrador podem tê-la, e ela mostra um selo Admin vermelho e dourado. Outros jogadores veem seu título e banner de admin nas festas e na Arena. Você também encontra esses itens no Inventário.
+fr	La collection Commandement admin : seuls les comptes administrateurs peuvent l’avoir, et elle porte une pastille Admin rouge et or. Les autres joueurs voient votre titre et votre bannière admin dans les parties et l’Arène. Vous trouvez aussi ces objets dans l’Inventaire.
+de	Die Sammlung Admin-Kommando: Nur Administrator-Konten können sie haben, und sie trägt ein rot-goldenes Admin-Abzeichen. Andere Spieler sehen deinen Admin-Titel und dein Banner in Partys und in der Arena. Du findest diese Gegenstände auch im Inventar.
+it	La collezione Comando admin: solo gli account amministratore possono averla e mostra un’etichetta Admin rossa e oro. Gli altri giocatori vedono il tuo titolo e banner admin nei party e nell’Arena. Trovi questi oggetti anche nell’Inventario.
+pl	Kolekcja Dowództwo admina: mogą ją mieć tylko konta administratorów i ma czerwono-złotą plakietkę Admin. Inni gracze widzą twój tytuł i baner admina na imprezach i w Arenie. Te przedmioty znajdziesz też w Ekwipunku.
+cs	Sbírka Velení administrátora: mohou ji mít jen účty administrátorů a nese červenozlatý štítek Admin. Ostatní hráči vidí tvůj titul a banner administrátora v party a v Aréně. Tyto předměty najdeš i v Inventáři.
+#Mute {0} in Arena chat for 24 hours? They will see that an administrator muted them.
+ru	Заглушить {0} в чате Арены на 24 часа? Игрок увидит, что его заглушил администратор.
+uk	Заглушити {0} в чаті Арени на 24 години? Гравець побачить, що його заглушив адміністратор.
+es	¿Silenciar a {0} en el chat de la Arena durante 24 horas? Verá que lo silenció un administrador.
+pt	Silenciar {0} no chat da Arena por 24 horas? Ele verá que um administrador o silenciou.
+fr	Rendre {0} muet dans le chat de l’Arène pendant 24 heures ? Il verra qu’un administrateur l’a rendu muet.
+de	{0} im Arena-Chat für 24 Stunden stummschalten? Er sieht, dass ein Administrator ihn stummgeschaltet hat.
+it	Silenziare {0} nella chat dell’Arena per 24 ore? Vedrà che l’ha silenziato un amministratore.
+pl	Wyciszyć {0} w czacie Areny na 24 godziny? Zobaczy, że wyciszył go administrator.
+cs	Ztišit {0} v chatu Arény na 24 hodin? Uvidí, že ho ztišil administrátor.
+#{0} is muted in Arena chat for 24 hours. Unmute in the Admin panel.
+ru	{0} заглушён в чате Арены на 24 часа. Снять заглушение можно в панели админа.
+uk	{0} заглушено в чаті Арени на 24 години. Зняти глушіння можна в панелі адміна.
+es	{0} está silenciado en el chat de la Arena durante 24 horas. Quita el silencio en el panel de admin.
+pt	{0} está silenciado no chat da Arena por 24 horas. Tire o silêncio no painel de admin.
+fr	{0} est muet dans le chat de l’Arène pendant 24 heures. Rétablissez la voix dans le panneau admin.
+de	{0} ist im Arena-Chat für 24 Stunden stummgeschaltet. Aufheben im Admin-Bereich.
+it	{0} è silenziato nella chat dell’Arena per 24 ore. Riattiva dal pannello admin.
+pl	{0} jest wyciszony w czacie Areny na 24 godziny. Wyłącz wyciszenie w panelu admina.
+cs	{0} je v chatu Arény ztišen na 24 hodin. Ztišení zrušíš v panelu administrátora.

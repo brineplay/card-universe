@@ -242,3 +242,47 @@ test('Arena: both players see the admin badge; only the admin sees every hand; c
   assert.deepEqual([...boss.errors, ...player.errors, ...third.errors], []);
   for (const d of [boss, player, third]) await d.ctx.close();
 });
+
+test('Party against bots: the administrator can see the bots’ cards; a regular player has no admin tools', async () => {
+  async function signIn(page, email, password) {
+    await adminQuery(database.adminUrl, "delete from cu_auth.rate_limits where key like 'signin:%'");
+    await page.goto(siteUrl + 'account.html');
+    await page.waitForSelector('#login:not([hidden])');
+    await page.fill('#email', email);
+    await page.fill('#password', password);
+    await page.click('#loginForm button[type=submit]');
+    await page.waitForSelector('#signed:not([hidden])');
+  }
+  // Opens the solo page's game against bots; skips the coach's first-game offer if it shows up.
+  async function startSolo(page) {
+    await page.waitForSelector('#directStart:not([hidden])', { timeout: 20000 });
+    await page.click('#directStart');
+    const end = Date.now() + 20000;
+    while (Date.now() < end) {
+      if (await page.evaluate(() => !document.getElementById('directStart')?.offsetParent)) return;
+      const skip = await page.$('dialog[open] button:not([hidden])');
+      if (skip) await skip.click().catch(() => {});
+      await new Promise((r) => setTimeout(r, 400));
+    }
+    throw new Error('the game against bots did not start');
+  }
+  const admin = await device(true);
+  if (api.mailer.sent.some((m) => m.to === ADMIN_EMAIL)) await signIn(admin.page, ADMIN_EMAIL, 'e2e boss password');
+  else await register(admin.page, ADMIN_EMAIL, 'e2e boss password');
+  await admin.page.goto(siteUrl + 'party.html?game=eights&solo=1');
+  await startSolo(admin.page);
+  await admin.page.waitForSelector('#sandboxTools:not([hidden])', { timeout: 20000 });
+  assert.match(await admin.page.textContent('#sandboxAccessNote'), /Game against bots/);
+  assert.match(await admin.page.textContent('#sandboxReveal'), /See bots’ cards/);
+  await admin.page.click('#sandboxReveal');
+  await admin.page.waitForFunction(() => document.querySelectorAll('#sandboxHands > *').length >= 1, null, { timeout: 10000 });
+  assert.match(await admin.page.textContent('#sandboxReveal'), /Hide bots’ cards/);
+  if (shots) await admin.page.screenshot({ path: path.join(shots, 'party-bots-admin.png') });
+  const regular = await device(true);
+  await regular.page.goto(siteUrl + 'party.html?game=eights&solo=1');
+  await startSolo(regular.page);
+  await new Promise((r) => setTimeout(r, 1500));
+  assert.equal(await regular.page.isVisible('#sandboxTools'), false);
+  assert.deepEqual([...admin.errors, ...regular.errors], []);
+  for (const d of [admin, regular]) await d.ctx.close();
+});

@@ -48,7 +48,7 @@
   };
 
   // Admin items with a preview and an Equip button each.
-  const KIND = { deck: 'Card design', back: 'Card back', table: 'Table', frame: 'Profile frame', banner: 'Banner', title: 'Title', part: 'Crown', ui: 'UI style' };
+  const KIND = { deck: 'Card design', back: 'Card back', table: 'Table', frame: 'Profile frame', banner: 'Profile banner', title: 'Title', part: 'Crown', ui: 'UI style' };
   function art(x) {
     if (x.kind === 'ui') return '<div class="item-art ui-preview" data-preview="admin-command" aria-hidden="true"><i class="uip-bar"></i><i class="uip-hero"><b></b><s></s></i><i class="uip-row"><u></u><u></u></i><i class="uip-btn"></i></div>';
     try { return R && R.art ? R.art(x, { animate: false }) : ''; } catch (_) { return ''; }

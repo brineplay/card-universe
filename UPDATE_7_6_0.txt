@@ -1,24 +1,25 @@
-CARD UNIVERSE 7.6.0 — ADMINISTRATOR COLLECTION, ADMIN PERKS AND FAIR ADMIN BADGES IN THE ARENA
+CARD UNIVERSE 7.6.0 — BUG FIXES AND IMPROVEMENTS
 
 INSTALL: release on top of 7.5.2. No database migration, no new server settings and no paid services. Administrator accounts are the ones already in the admins table. Asset versions are bumped (?v=760) and the language packs carry the new text (language pack version 760). New files: admin-items.js, admin-items.css and admin-perks.js (all cached for offline use).
 
-FAIR PLAY IN THE ARENA:
+FIXED:
+- With a UI style turned on, the cards you can play in the Arena were drawn dark. They are bright again.
+- Smaller fixes and improvements across the game.
+
+FOR ADMINISTRATORS:
+- The Admin Command collection, only for administrator accounts: a card design, 2 card backs, 2 tables, 3 profile frames, 3 banners, 4 titles, 2 avatar items and the Admin Command UI style, all Mythic with a red-and-gold Admin chip. Other accounts can't buy, own or wear them.
+- Admin perks in the Admin panel: unlimited coins (filled back to 10,000,000 whenever they drop under 1,000,000), fill up now, unlock every item in the game, and wear the full admin set with one tap.
+- Arena: see every hand at casual, ranked and private tables you play (with the Arena badge below), and watch any live table with every hand shown ("Watch · all hands").
+- Moderation: remove any Arena chat message, mute a player in Arena chat for 1 hour, 24 hours or 7 days (from the chat, their profile or the Admin panel), and unmute them.
+- Party games against bots: see the bots' cards and take any card from the deck. That game then gives no rewards or stats.
+- The Admin panel has a jump bar to every section: Perks, Admin items, Arena, Party & bots, Moderation, Coins, Quests and Statistics.
+
+FOR ADMINISTRATORS · ARENA BADGE (what other players see in the game itself):
 - When an administrator sits at a casual, ranked or private Arena table, everyone sees a red "Admin · sees all hands" badge next to their name: on open tables, in private rooms, at the table and in Live. A note at the top of the table says so too.
 - Administrators can see every hand in those matches. The match counts normally.
 - If you don't want to play at that table, tap Forfeit before your first move: you leave without losing rank.
 - Cups, weekend tournaments and championships never show anyone's hand, administrators included.
 - When an administrator watches a table in Live, the players there get a message in the table chat.
 - Administrator messages in Arena chat carry an Admin badge. If an administrator mutes you in Arena chat, you see it and until when; you can still play and read the chat.
-
-ALSO FIXED:
-- With a UI style turned on, the cards you can play in the Arena were drawn dark. They are bright again.
-
-FOR ADMINISTRATORS:
-- The Admin Command collection, only for administrator accounts: a card design, 2 card backs, 2 tables, 3 profile frames, 3 banners, 4 titles, 2 avatar items and the Admin Command UI style, all Mythic with a red-and-gold Admin chip. Other accounts can't buy, own or wear them.
-- Admin perks in the Admin panel: unlimited coins (filled back to 10,000,000 whenever they drop under 1,000,000), fill up now, unlock every item in the game, and wear the full admin set with one tap.
-- Arena: see every hand at casual, ranked and private tables you play (with the badge above), and watch any live table with every hand shown ("Watch · all hands").
-- Moderation: remove any Arena chat message, mute a player in Arena chat for 1 hour, 24 hours or 7 days (from the chat, their profile or the Admin panel), and unmute them.
-- Party games against bots: see the bots' cards and take any card from the deck. That game then gives no rewards or stats.
-- The Admin panel has a jump bar to every section: Perks, Admin items, Arena, Party & bots, Moderation, Coins, Quests and Statistics.
 
 CHECKED: on a local server with a fresh database, in Chromium on phone and desktop sizes: the admin set and perks on an administrator account; a regular account can't own or wear admin items, even with a forged save; the badge, the note and every hand at casual and ranked tables, no hands in cups and championships, no hands between regular players; watching with the chat notice; chat badge, removing a message, mute and unmute; leaving before the first move without rank change; translations in all 10 languages.
