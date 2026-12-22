@@ -41,6 +41,11 @@ const ROUTES = [
   // 7.3 social: finished-match replays and their share links (arena/social.cjs, db/migrations/020_social.sql)
   [/^onlineReplays\/([^/]+)\/([^/]+)$/, 'arena_replays', ['uid', 'match_id'], false],
   [/^replayShares\/([^/]+)$/, 'replay_shares', ['id'], false],
+  // Predict and win, invite rewards (arena/predict.cjs, src/invites.js, db/migrations/024_predict_invite.sql)
+  [/^arenaPredict\/([^/]+)$/, 'arena_predictions', ['id'], true],
+  [/^predictPlayers\/([^/]+)$/, 'predict_players', ['uid'], true],
+  [/^inviteOwners\/([^/]+)$/, 'invite_owners', ['uid'], true],
+  [/^inviteRefs\/([^/]+)$/, 'invite_refs', ['uid'], true],
 ];
 
 function route(path) {

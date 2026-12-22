@@ -14,6 +14,7 @@ const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'per
 
 function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore = null, arenaChat, directMessages, events, push = null, presence = null, support = null, now = () => Date.now() }) {
   const routes = [];
+  const invites = require('./invites').createInvites({ db, arenaStore, cfg, now });
   const on = (method, pattern, access, handler, limit = SMALL) => routes.push({ method, re: new RegExp('^' + pattern + '$'), access, handler, limit });
 
   // ---- helpers -----------------------------------------------------------
@@ -297,7 +298,13 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
   on('POST', '/v1/arena', 'verified', async ctx => {
     const { op, data = {} } = ctx.body;
     if (typeof op !== 'string' || op.length > 32 || JSON.stringify(data).length > 4000) throw new HttpError(400, 'invalid-argument', 'Invalid request.');
-    try { return await dispatch(arenaStore, ctx.token.sub, op, data, now(), { testing: !!cfg.arenaTesting, admin: await adminOf(ctx) }); }
+    try {
+      const out = await dispatch(arenaStore, ctx.token.sub, op, data, now(), { testing: !!cfg.arenaTesting, admin: await adminOf(ctx) });
+      // Invite rewards: where the inviter opened their link, and a new player who joined with it.
+      if (op === 'friendLink') await invites.owner(ctx.token.sub, ctx.ip, data.device).catch(e => console.error('Invite owner note failed', e.message));
+      if (op === 'acceptFriendLink' && out && out.added) await invites.joined(ctx.token.sub, out.tag, ctx.ip, data.device).catch(e => console.error('Invite join failed', e.message));
+      return out;
+    }
     catch (e) {
       if (ARENA_ERRORS[e.code]) throw new HttpError(ARENA_ERRORS[e.code], e.code, e.message);
       console.error('Arena operation failed', op, e);
@@ -452,7 +459,7 @@ function createApp({ cfg, db, auth, passkeys, arenaStore, clubStore, champStore 
     return champs.admin(champStore, ctx.token.email || ctx.token.sub, op, data, now(), champOpts());
   })));
   // ---- 7.3 social: friends, presence, challenges, rematch, replays (src/social-api.js) ----
-  require('./social-api').mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now });
+  require('./social-api').mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now, invites, directMessages });
 
   // ---- support center (7.4) ------------------------------------------------------
   // Feedback and bug reports (src/support.js). Guests can use it too: their

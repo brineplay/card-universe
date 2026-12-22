@@ -33,7 +33,7 @@ const TEXTS = {
     quests: ['New quests are ready', 'Three new daily quests are waiting. Finish them for coins and season XP.'], questsWeek: ['New quests are ready', 'New daily and weekly quests are waiting. Finish them for coins and season XP.'],
     seasonStart: ['A new season has started', 'A new free season pass is here, with new rewards to unlock.'], seasonEnd: ['The season ends in 3 days', 'Claim your season pass rewards before the season ends.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', '{n} new messages'],
-    friendRequest: ['New friend request', '{name} wants to be your friend.'], friendAccepted: ['New friend', '{name} is now your friend.'],
+    friendRequest: ['New friend request', '{name} wants to be your friend.'], friendAccepted: ['New friend', '{name} is now your friend.'], inviteReward: ['Invite reward: 300 coins', '{name} joined with your invite and played 5 games. Your coins are waiting.'],
     invite: ['{name} challenges you', '{name} invites you to play {game}. The invitation lasts 10 minutes.'], room: ['{name} invites you to their table', 'Join {name}’s private {game} table.'],
     clubQuest: ['Club quest complete', '{name} finished a {club} quest. Claim your {coins} coins.'], clubQuestOther: ['Club quest complete', '{name} finished a {club} quest. Help with the next one to earn coins.'],
     clubInvite: ['Club invitation', '{name} invites you to join {club}.'], clubRequest: ['Request to join {club}', '{name} wants to join your club.'], clubAccepted: ['Welcome to {club}', 'Your request to join was accepted.'],
@@ -42,7 +42,7 @@ const TEXTS = {
     quests: ['Новые задания готовы', 'Вас ждут три новых ежедневных задания. Выполняйте их ради монет и опыта сезона.'], questsWeek: ['Новые задания готовы', 'Вас ждут новые ежедневные и еженедельные задания. Выполняйте их ради монет и опыта сезона.'],
     seasonStart: ['Начался новый сезон', 'Новый бесплатный сезонный пропуск уже здесь, с новыми наградами.'], seasonEnd: ['Сезон закончится через 3 дня', 'Заберите награды сезонного пропуска, пока сезон не закончился.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', 'Новых сообщений: {n}'],
-    friendRequest: ['Новая заявка в друзья', '{name} хочет добавить вас в друзья.'], friendAccepted: ['Новый друг', '{name} теперь ваш друг.'],
+    friendRequest: ['Новая заявка в друзья', '{name} хочет добавить вас в друзья.'], friendAccepted: ['Новый друг', '{name} теперь ваш друг.'], inviteReward: ['Награда за приглашение: 300 монет', '{name} пришёл(-ла) по вашему приглашению и сыграл(а) 5 игр. Монеты уже ждут вас.'],
     invite: ['{name} вызывает вас', '{name} приглашает вас сыграть: {game}. Приглашение действует 10 минут.'], room: ['{name} зовёт вас за свой стол', 'Присоединяйтесь к закрытому столу {name}: {game}.'],
     clubQuest: ['Задание клуба выполнено', '{name} выполнил(а) задание клуба «{club}». Заберите {coins} монет.'], clubQuestOther: ['Задание клуба выполнено', '{name} выполнил(а) задание клуба «{club}». Помогите со следующим, чтобы получить монеты.'],
     clubInvite: ['Приглашение в клуб', '{name} приглашает вас в клуб «{club}».'], clubRequest: ['Заявка в клуб «{club}»', '{name} хочет вступить в ваш клуб.'], clubAccepted: ['Добро пожаловать в «{club}»', 'Вашу заявку на вступление приняли.'],
@@ -51,7 +51,7 @@ const TEXTS = {
     quests: ['Нові завдання готові', 'На вас чекають три нові щоденні завдання. Виконуйте їх заради монет і досвіду сезону.'], questsWeek: ['Нові завдання готові', 'На вас чекають нові щоденні й щотижневі завдання. Виконуйте їх заради монет і досвіду сезону.'],
     seasonStart: ['Почався новий сезон', 'Новий безкоштовний сезонний пропуск уже тут, з новими нагородами.'], seasonEnd: ['Сезон закінчиться за 3 дні', 'Заберіть нагороди сезонного пропуску, поки сезон не закінчився.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', 'Нових повідомлень: {n}'],
-    friendRequest: ['Новий запит у друзі', '{name} хоче додати вас у друзі.'], friendAccepted: ['Новий друг', '{name} тепер ваш друг.'],
+    friendRequest: ['Новий запит у друзі', '{name} хоче додати вас у друзі.'], friendAccepted: ['Новий друг', '{name} тепер ваш друг.'], inviteReward: ['Нагорода за запрошення: 300 монет', '{name} прийшов(-ла) за вашим запрошенням і зіграв(-ла) 5 ігор. Монети вже чекають на вас.'],
     invite: ['{name} викликає вас', '{name} запрошує вас зіграти: {game}. Запрошення діє 10 хвилин.'], room: ['{name} кличе вас за свій стіл', 'Приєднуйтеся до закритого столу {name}: {game}.'],
     clubQuest: ['Завдання клубу виконано', '{name} виконав(-ла) завдання клубу «{club}». Заберіть {coins} монет.'], clubQuestOther: ['Завдання клубу виконано', '{name} виконав(-ла) завдання клубу «{club}». Допоможіть із наступним, щоб отримати монети.'],
     clubInvite: ['Запрошення до клубу', '{name} запрошує вас до клубу «{club}».'], clubRequest: ['Заявка до клубу «{club}»', '{name} хоче вступити до вашого клубу.'], clubAccepted: ['Ласкаво просимо до «{club}»', 'Вашу заявку на вступ прийняли.'],
@@ -60,7 +60,7 @@ const TEXTS = {
     quests: ['Nuevas misiones listas', 'Te esperan tres nuevas misiones diarias. Complétalas para ganar monedas y XP de temporada.'], questsWeek: ['Nuevas misiones listas', 'Te esperan nuevas misiones diarias y semanales. Complétalas para ganar monedas y XP de temporada.'],
     seasonStart: ['Ha empezado una nueva temporada', 'Ya está aquí un nuevo pase de temporada gratis, con nuevas recompensas.'], seasonEnd: ['La temporada termina en 3 días', 'Reclama las recompensas del pase antes de que termine la temporada.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', '{n} mensajes nuevos'],
-    friendRequest: ['Nueva solicitud de amistad', '{name} quiere ser tu amigo.'], friendAccepted: ['Nuevo amigo', '{name} ahora es tu amigo.'],
+    friendRequest: ['Nueva solicitud de amistad', '{name} quiere ser tu amigo.'], friendAccepted: ['Nuevo amigo', '{name} ahora es tu amigo.'], inviteReward: ['Premio por invitar: 300 monedas', '{name} se unió con tu invitación y jugó 5 partidas. Tus monedas te esperan.'],
     invite: ['{name} te desafía', '{name} te invita a jugar a {game}. La invitación dura 10 minutos.'], room: ['{name} te invita a su mesa', 'Únete a la mesa privada de {name}: {game}.'],
     clubQuest: ['Misión del club completada', '{name} completó una misión de {club}. Reclama tus {coins} monedas.'], clubQuestOther: ['Misión del club completada', '{name} completó una misión de {club}. Ayuda con la próxima para ganar monedas.'],
     clubInvite: ['Invitación a un club', '{name} te invita a unirte a {club}.'], clubRequest: ['Solicitud para unirse a {club}', '{name} quiere unirse a tu club.'], clubAccepted: ['Bienvenido a {club}', 'Se aceptó tu solicitud para unirte.'],
@@ -69,7 +69,7 @@ const TEXTS = {
     quests: ['Novas missões prontas', 'Três novas missões diárias esperam por você. Conclua-as para ganhar moedas e XP da temporada.'], questsWeek: ['Novas missões prontas', 'Novas missões diárias e semanais esperam por você. Conclua-as para ganhar moedas e XP da temporada.'],
     seasonStart: ['Começou uma nova temporada', 'Chegou um novo passe de temporada grátis, com novas recompensas.'], seasonEnd: ['A temporada termina em 3 dias', 'Receba as recompensas do passe antes de a temporada terminar.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', '{n} mensagens novas'],
-    friendRequest: ['Novo pedido de amizade', '{name} quer ser seu amigo.'], friendAccepted: ['Novo amigo', '{name} agora é seu amigo.'],
+    friendRequest: ['Novo pedido de amizade', '{name} quer ser seu amigo.'], friendAccepted: ['Novo amigo', '{name} agora é seu amigo.'], inviteReward: ['Prémio de convite: 300 moedas', '{name} entrou com o seu convite e jogou 5 jogos. As suas moedas estão à espera.'],
     invite: ['{name} desafia você', '{name} convida você para jogar {game}. O convite vale por 10 minutos.'], room: ['{name} convida você para a mesa', 'Entre na mesa privada de {name}: {game}.'],
     clubQuest: ['Missão do clube concluída', '{name} concluiu uma missão de {club}. Receba as suas {coins} moedas.'], clubQuestOther: ['Missão do clube concluída', '{name} concluiu uma missão de {club}. Ajude na próxima para ganhar moedas.'],
     clubInvite: ['Convite para um clube', '{name} convida você para entrar em {club}.'], clubRequest: ['Pedido para entrar em {club}', '{name} quer entrar no seu clube.'], clubAccepted: ['Bem-vindo a {club}', 'O seu pedido para entrar foi aceito.'],
@@ -78,7 +78,7 @@ const TEXTS = {
     quests: ['De nouvelles quêtes sont prêtes', 'Trois nouvelles quêtes du jour vous attendent. Terminez-les pour gagner des pièces et de l’XP de saison.'], questsWeek: ['De nouvelles quêtes sont prêtes', 'De nouvelles quêtes du jour et de la semaine vous attendent. Terminez-les pour gagner des pièces et de l’XP de saison.'],
     seasonStart: ['Une nouvelle saison commence', 'Un nouveau passe de saison gratuit est arrivé, avec de nouvelles récompenses.'], seasonEnd: ['La saison se termine dans 3 jours', 'Récupérez les récompenses du passe avant la fin de la saison.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', '{n} nouveaux messages'],
-    friendRequest: ['Nouvelle demande d’ami', '{name} veut devenir votre ami.'], friendAccepted: ['Nouvel ami', '{name} est maintenant votre ami.'],
+    friendRequest: ['Nouvelle demande d’ami', '{name} veut devenir votre ami.'], friendAccepted: ['Nouvel ami', '{name} est maintenant votre ami.'], inviteReward: ['Récompense d’invitation : 300 pièces', '{name} a rejoint le jeu avec votre invitation et a joué 5 parties. Vos pièces vous attendent.'],
     invite: ['{name} vous défie', '{name} vous invite à jouer à {game}. L’invitation dure 10 minutes.'], room: ['{name} vous invite à sa table', 'Rejoignez la table privée de {name} : {game}.'],
     clubQuest: ['Quête de club terminée', '{name} a terminé une quête de {club}. Récupérez vos {coins} pièces.'], clubQuestOther: ['Quête de club terminée', '{name} a terminé une quête de {club}. Aidez pour la prochaine afin de gagner des pièces.'],
     clubInvite: ['Invitation dans un club', '{name} vous invite à rejoindre {club}.'], clubRequest: ['Demande pour rejoindre {club}', '{name} veut rejoindre votre club.'], clubAccepted: ['Bienvenue dans {club}', 'Votre demande d’adhésion a été acceptée.'],
@@ -87,7 +87,7 @@ const TEXTS = {
     quests: ['Neue Aufgaben sind da', 'Drei neue Tagesaufgaben warten auf dich. Erledige sie für Münzen und Saison-EP.'], questsWeek: ['Neue Aufgaben sind da', 'Neue Tages- und Wochenaufgaben warten auf dich. Erledige sie für Münzen und Saison-EP.'],
     seasonStart: ['Eine neue Saison hat begonnen', 'Ein neuer kostenloser Saisonpass ist da, mit neuen Belohnungen.'], seasonEnd: ['Die Saison endet in 3 Tagen', 'Hol dir deine Saisonpass-Belohnungen, bevor die Saison endet.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', '{n} neue Nachrichten'],
-    friendRequest: ['Neue Freundschaftsanfrage', '{name} möchte mit dir befreundet sein.'], friendAccepted: ['Neuer Freund', '{name} ist jetzt dein Freund.'],
+    friendRequest: ['Neue Freundschaftsanfrage', '{name} möchte mit dir befreundet sein.'], friendAccepted: ['Neuer Freund', '{name} ist jetzt dein Freund.'], inviteReward: ['Einladungsbelohnung: 300 Münzen', '{name} ist über deine Einladung beigetreten und hat 5 Spiele gespielt. Deine Münzen warten.'],
     invite: ['{name} fordert dich heraus', '{name} lädt dich zu {game} ein. Die Einladung gilt 10 Minuten.'], room: ['{name} lädt dich an den Tisch ein', 'Setz dich an den privaten Tisch von {name}: {game}.'],
     clubQuest: ['Club-Aufgabe geschafft', '{name} hat eine Aufgabe von {club} erledigt. Hol dir deine {coins} Münzen.'], clubQuestOther: ['Club-Aufgabe geschafft', '{name} hat eine Aufgabe von {club} erledigt. Hilf bei der nächsten mit, um Münzen zu verdienen.'],
     clubInvite: ['Club-Einladung', '{name} lädt dich in den Club {club} ein.'], clubRequest: ['Beitrittsanfrage für {club}', '{name} möchte deinem Club beitreten.'], clubAccepted: ['Willkommen bei {club}', 'Deine Beitrittsanfrage wurde angenommen.'],
@@ -96,7 +96,7 @@ const TEXTS = {
     quests: ['Nuove missioni pronte', 'Ti aspettano tre nuove missioni giornaliere. Completale per monete e XP stagionali.'], questsWeek: ['Nuove missioni pronte', 'Ti aspettano nuove missioni giornaliere e settimanali. Completale per monete e XP stagionali.'],
     seasonStart: ['È iniziata una nuova stagione', 'È arrivato un nuovo pass stagionale gratuito, con nuove ricompense.'], seasonEnd: ['La stagione finisce tra 3 giorni', 'Riscatta le ricompense del pass prima che la stagione finisca.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', '{n} nuovi messaggi'],
-    friendRequest: ['Nuova richiesta di amicizia', '{name} vuole essere tuo amico.'], friendAccepted: ['Nuovo amico', '{name} ora è tuo amico.'],
+    friendRequest: ['Nuova richiesta di amicizia', '{name} vuole essere tuo amico.'], friendAccepted: ['Nuovo amico', '{name} ora è tuo amico.'], inviteReward: ['Premio invito: 300 monete', '{name} è arrivato con il tuo invito e ha giocato 5 partite. Le tue monete ti aspettano.'],
     invite: ['{name} ti sfida', '{name} ti invita a giocare a {game}. L’invito dura 10 minuti.'], room: ['{name} ti invita al suo tavolo', 'Unisciti al tavolo privato di {name}: {game}.'],
     clubQuest: ['Missione del club completata', '{name} ha completato una missione di {club}. Riscatta le tue {coins} monete.'], clubQuestOther: ['Missione del club completata', '{name} ha completato una missione di {club}. Aiuta nella prossima per guadagnare monete.'],
     clubInvite: ['Invito in un club', '{name} ti invita a entrare in {club}.'], clubRequest: ['Richiesta di entrare in {club}', '{name} vuole entrare nel tuo club.'], clubAccepted: ['Benvenuto in {club}', 'La tua richiesta di entrare è stata accettata.'],
@@ -105,7 +105,7 @@ const TEXTS = {
     quests: ['Nowe zadania są gotowe', 'Czekają trzy nowe zadania dzienne. Wykonaj je, aby zdobyć monety i XP sezonu.'], questsWeek: ['Nowe zadania są gotowe', 'Czekają nowe zadania dzienne i tygodniowe. Wykonaj je, aby zdobyć monety i XP sezonu.'],
     seasonStart: ['Zaczął się nowy sezon', 'Jest już nowa darmowa przepustka sezonowa z nowymi nagrodami.'], seasonEnd: ['Sezon kończy się za 3 dni', 'Odbierz nagrody z przepustki, zanim sezon się skończy.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', 'Nowe wiadomości: {n}'],
-    friendRequest: ['Nowe zaproszenie do znajomych', '{name} chce zostać twoim znajomym.'], friendAccepted: ['Nowy znajomy', '{name} jest teraz twoim znajomym.'],
+    friendRequest: ['Nowe zaproszenie do znajomych', '{name} chce zostać twoim znajomym.'], friendAccepted: ['Nowy znajomy', '{name} jest teraz twoim znajomym.'], inviteReward: ['Nagroda za zaproszenie: 300 monet', '{name} dołączył(a) z twojego zaproszenia i rozegrał(a) 5 gier. Twoje monety czekają.'],
     invite: ['{name} rzuca ci wyzwanie', '{name} zaprasza cię do gry: {game}. Zaproszenie jest ważne 10 minut.'], room: ['{name} zaprasza cię do stołu', 'Dołącz do prywatnego stołu gracza {name}: {game}.'],
     clubQuest: ['Zadanie klubu wykonane', '{name} wykonał(a) zadanie klubu {club}. Odbierz {coins} monet.'], clubQuestOther: ['Zadanie klubu wykonane', '{name} wykonał(a) zadanie klubu {club}. Pomóż przy następnym, aby zdobyć monety.'],
     clubInvite: ['Zaproszenie do klubu', '{name} zaprasza cię do klubu {club}.'], clubRequest: ['Prośba o dołączenie do {club}', '{name} chce dołączyć do twojego klubu.'], clubAccepted: ['Witaj w {club}', 'Twoja prośba o dołączenie została przyjęta.'],
@@ -114,7 +114,7 @@ const TEXTS = {
     quests: ['Nové úkoly jsou připravené', 'Čekají tě tři nové denní úkoly. Splň je a získej mince a sezónní XP.'], questsWeek: ['Nové úkoly jsou připravené', 'Čekají tě nové denní a týdenní úkoly. Splň je a získej mince a sezónní XP.'],
     seasonStart: ['Začala nová sezóna', 'Je tu nová bezplatná sezónní permanentka s novými odměnami.'], seasonEnd: ['Sezóna končí za 3 dny', 'Vyzvedni si odměny z permanentky, než sezóna skončí.'],
     dm: ['{name}', '{text}'], dmMany: ['{name}', 'Nové zprávy: {n}'],
-    friendRequest: ['Nová žádost o přátelství', '{name} se s tebou chce přátelit.'], friendAccepted: ['Nový přítel', '{name} je teď tvůj přítel.'],
+    friendRequest: ['Nová žádost o přátelství', '{name} se s tebou chce přátelit.'], friendAccepted: ['Nový přítel', '{name} je teď tvůj přítel.'], inviteReward: ['Odměna za pozvánku: 300 mincí', '{name} se připojil(a) přes tvou pozvánku a odehrál(a) 5 her. Mince na tebe čekají.'],
     invite: ['{name} tě vyzývá', '{name} tě zve ke hře {game}. Pozvánka platí 10 minut.'], room: ['{name} tě zve ke stolu', 'Přidej se k soukromému stolu hráče {name}: {game}.'],
     clubQuest: ['Klubový úkol splněn', '{name} splnil(a) úkol klubu {club}. Vyzvedni si {coins} mincí.'], clubQuestOther: ['Klubový úkol splněn', '{name} splnil(a) úkol klubu {club}. Pomoz s dalším a získej mince.'],
     clubInvite: ['Pozvánka do klubu', '{name} tě zve do klubu {club}.'], clubRequest: ['Žádost o vstup do {club}', '{name} chce vstoupit do tvého klubu.'], clubAccepted: ['Vítej v klubu {club}', 'Tvoje žádost o vstup byla přijata.'],
@@ -149,14 +149,14 @@ const PAGES = {
   test: () => 'settings.html', daily: () => 'index.html', weekend: () => 'arena.html#weekend', quests: () => 'index.html', questsWeek: () => 'index.html',
   seasonStart: () => 'pass.html', seasonEnd: () => 'pass.html',
   dm: v => 'arena.html?dm=' + v.tag + '#messages', dmMany: v => 'arena.html?dm=' + v.tag + '#messages',
-  friendRequest: () => 'arena.html#friends', friendAccepted: () => 'arena.html#friends', invite: () => 'arena.html#friends', room: () => 'arena.html#friends',
+  friendRequest: () => 'arena.html#friends', friendAccepted: () => 'arena.html#friends', inviteReward: () => 'friends.html#invite', invite: () => 'arena.html#friends', room: () => 'arena.html#friends',
   clubQuest: () => 'clubs.html#quests', clubQuestOther: () => 'clubs.html#quests', clubInvite: () => 'clubs.html#find', clubRequest: () => 'clubs.html#members', clubAccepted: () => 'clubs.html#club',
   support: v => 'support.html#report-' + v.id,
 };
 // Notifications with the same tag replace each other on the device.
 const TAGS = {
   test: () => 'cu-test', daily: () => 'cu-daily', weekend: () => 'cu-weekend', quests: () => 'cu-quests', questsWeek: () => 'cu-quests', seasonStart: () => 'cu-season', seasonEnd: () => 'cu-season',
-  dm: v => 'cu-dm-' + v.tag, dmMany: v => 'cu-dm-' + v.tag, friendRequest: v => 'cu-friend-' + v.tag, friendAccepted: v => 'cu-friend-' + v.tag,
+  dm: v => 'cu-dm-' + v.tag, dmMany: v => 'cu-dm-' + v.tag, friendRequest: v => 'cu-friend-' + v.tag, friendAccepted: v => 'cu-friend-' + v.tag, inviteReward: v => 'cu-invite-reward-' + v.tag,
   invite: v => 'cu-invite-' + v.tag, room: v => 'cu-invite-' + v.tag, clubQuest: v => 'cu-clubq-' + v.key, clubQuestOther: v => 'cu-clubq-' + v.key,
   clubInvite: v => 'cu-club-' + v.clubId, clubRequest: v => 'cu-clubreq-' + v.clubId, clubAccepted: v => 'cu-club-' + v.clubId,
   support: v => 'cu-support-' + v.id,
@@ -250,7 +250,7 @@ function createPush({ cfg, db, arenaStore = null, clubStore = null, sender = nul
           where to_uid = $1 and from_uid = $2 and read_at is null and at > now() - interval '1 day'`, [n.uid, d.from]))).rows[0];
       if (!r || !r.n) return null;
       const other = await read(path.p(d.from));
-      const vars = { name: plain(nameOf(d.from, other), 24), tag: tagFor(d.from), text: plain(r.last, 160), n: r.n };
+      const vars = { name: plain(nameOf(d.from, other), 24), tag: tagFor(d.from), text: plain(String(r.last || '').startsWith('\u0001replay:') ? '🎬 Replay' : r.last, 160), n: r.n };
       return { kind: r.n > 1 ? 'dmMany' : 'dm', vars, opts: { urgency: 'high', ttl: 86400 } };
     }
     if (n.topic === 'friends') {
@@ -260,6 +260,7 @@ function createPush({ cfg, db, arenaStore = null, clubStore = null, sender = nul
         if (!me || !(me.requests || []).some(x => x.uid === d.from)) return null;
         return { kind: 'friendRequest', vars, opts: { ttl: 7 * 86400 } };
       }
+      if (d.t === 'inviteReward') return { kind: 'inviteReward', vars, opts: { ttl: 7 * 86400 } };
       return d.t === 'friendAccepted' ? { kind: 'friendAccepted', vars, opts: { ttl: 7 * 86400 } } : null;
     }
     if (n.topic === 'challenges') {

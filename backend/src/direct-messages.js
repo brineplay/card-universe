@@ -12,6 +12,11 @@ const { clean } = require('./arena-chat');
 const { messagePeer, nameOf, tagFor, blockedBy, path } = require('../arena/service.cjs');
 
 const PAGE = 60, KEEP_DAYS = 30, CONVERSATIONS = 50, NEW_PEOPLE_PER_DAY = 30;
+// A replay sent to a friend: a control character typed text can never contain (clean() removes it),
+// then the share token, the game and a short label ("comeback", "best", "game").
+const REPLAY_MARK = '\u0001replay:', REPLAY_RE = /^\u0001replay:([A-Za-z0-9]{12}):([a-z0-9-]{2,32}):([a-z]{1,12})$/;
+const replayOf = body => { const m = REPLAY_RE.exec(body || ''); return m ? { share: m[1], game: m[2], kind: m[3] } : null; };
+const previewOf = body => (replayOf(body) ? '🎬 Replay' : body);
 const ARENA_ERRORS = { 'invalid-argument': 400, 'failed-precondition': 400, 'permission-denied': 403, 'resource-exhausted': 429 };
 
 // Arena service errors (plain Errors with a code) become HTTP errors.
@@ -21,7 +26,7 @@ const arenaCall = async fn => {
 };
 
 function createDirectMessages(db, arenaStore) {
-  const out = (r, uid) => ({ id: Number(r.id), text: r.body, at: new Date(r.at).getTime(), mine: r.from_uid === uid });
+  const out = (r, uid) => { const rp = replayOf(r.body); return { id: Number(r.id), text: rp ? '' : r.body, ...(rp ? { replay: rp } : {}), at: new Date(r.at).getTime(), mine: r.from_uid === uid }; };
   const peerOut = p => ({ tag: p.tag, name: p.name, friend: p.friend, blocked: p.blocked, requested: p.requested, asked: p.asked, canSend: p.canSend, reason: p.reason });
 
   return {
@@ -67,10 +72,13 @@ function createDirectMessages(db, arenaStore) {
       return { peer: peerOut(peer), rows: rows.reverse().map(r => out(r, uid)) };
     },
 
-    async send(uid, tag, text) {
+    // opts.replay = {share, game, kind}: a replay card instead of text (social-api op replaySend).
+    async send(uid, tag, text, opts = {}) {
       const peer = await arenaCall(() => messagePeer(arenaStore, uid, tag));
       if (!peer.canSend) throw new HttpError(403, 'permission-denied', peer.reason || 'You can’t message this player.');
-      const msg = clean(text);
+      const rp = opts.replay, body = rp ? REPLAY_MARK + rp.share + ':' + rp.game + ':' + rp.kind : null;
+      if (body && !REPLAY_RE.test(body)) throw new HttpError(400, 'invalid-argument', 'Invalid replay.');
+      const msg = body ? { text: body } : clean(text);
       if (msg.error) throw new HttpError(400, 'invalid-argument', msg.error);
       return db.arena(async c => {
         // At most one message a second and eight every 20 seconds, and

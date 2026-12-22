@@ -1,5 +1,5 @@
 'use strict';
-const crypto=require('node:crypto'), E=require('./party-engine.js'), S=require('./social.cjs');
+const crypto=require('node:crypto'), E=require('./party-engine.js'), S=require('./social.cjs'), P=require('./predict.cjs');
 // 7.3 monthly championships (championship.cjs): qualifier queue, results, spectator snapshots, busy finalists.
 const champ=()=>require('./championship.cjs');
 const GAMES=['durak-throw','durak-transfer','durak-combined','classic','eights','fish','nine','101','rummy'];
@@ -105,6 +105,7 @@ async function finalize(tx,m,state,now){
   if(m.mode!=='friend')(tx.clubCredits||(tx.clubCredits=[])).push([u,m.game,outcome==='win',m.id]);
  }
  S.record(tx,m,state,now,tagFor);// 7.3: each player's replay, written once the match is over
+ await P.settle(tx,m,now);// predict and win: right picks are paid once the match is over
  writeViews(tx,m);
  if(m.champ){await champ().result(tx,m,winner===null?null:players[winner],now);return}
  if(m.weekend){await weekendResult(tx,m,winner===null?null:players[winner],now);return}
@@ -262,7 +263,7 @@ function publicView(state){
  let v=E.view(state,0);for(const k of ['hand','legal','power','partner','seat','total'])delete v[k];return v
 }
 const tableNames=m=>m.players.map((x,i)=>m.names?.[i]||aliasFor(x));
-function liveRow(m,u){let state=JSON.parse(m.state);return {id:m.id,game:m.game,mode:m.mode,stage:m.stage||null,players:tableNames(m),...((m.admins||[]).some(Boolean)?{admins:m.players.map((_,i)=>!!m.admins[i]),sees:seesList(m)}:{}),counts:state.h.map(h=>h.length),actor:state.actor,mine:m.players.includes(u),updated:m.updated}}
+function liveRow(m,u){let state=JSON.parse(m.state);return {id:m.id,game:m.game,mode:m.mode,stage:m.stage||null,players:tableNames(m),...((m.admins||[]).some(Boolean)?{admins:m.players.map((_,i)=>!!m.admins[i]),sees:seesList(m)}:{}),counts:state.h.map(h=>h.length),actor:state.actor,mine:m.players.includes(u),updated:m.updated,...(P.open(m)?{predict:true}:{})}}
 async function liveList(store,u,now){
  const queues=await store.queues(),open=[];let reads=0;
  for(const {id:k,data:pool} of queues){
@@ -290,7 +291,9 @@ async function spectate(store,u,id,now,opts={}){
  // 7.6.3: only with the administrator's switch on (p.adminSees); with it off they watch like everyone else.
  const mine=m.players.includes(u),seeAll=!!opts.admin&&!mine&&!!(await store.read(path.p(u)))?.adminSees;
  if(seeAll&&!m.finished&&opts.watched)await opts.watched(m);
- return {id:m.id,game:m.game,mode:m.mode,season:m.season,stage:m.stage||null,round:m.round,players:tableNames(m),...((m.admins||[]).some(Boolean)?{admins:m.players.map((_,i)=>!!m.admins[i]),sees:seesList(m)}:{}),deadline:m.deadline,finished:m.finished,updated:m.updated,result:m.result||null,mine,view:JSON.stringify(publicView(state)),...(seeAll?{hands:JSON.stringify(allHands(state)),admin:true}:{}),at:now}
+ // Predict and win: whether picks are still open and how many picked each player (never who).
+ const pd=P.MODES.includes(m.mode)&&!m.champ?await store.read(P.path.match(m.id)):null,predict=P.MODES.includes(m.mode)&&!m.champ?{open:P.open(m)&&!mine,crowd:P.crowd(pd,m.players.length),closesAfter:P.PREDICT_MOVES}:null;
+ return {...(predict?{predict}:{}),id:m.id,game:m.game,mode:m.mode,season:m.season,stage:m.stage||null,round:m.round,players:tableNames(m),...((m.admins||[]).some(Boolean)?{admins:m.players.map((_,i)=>!!m.admins[i]),sees:seesList(m)}:{}),deadline:m.deadline,finished:m.finished,updated:m.updated,result:m.result||null,mine,view:JSON.stringify(publicView(state)),...(seeAll?{hands:JSON.stringify(allHands(state)),admin:true}:{}),at:now}
 }
 // May this player read and write the chat of `room` ('lobby' or a match id)?
 async function chatAllowed(store,u,room){

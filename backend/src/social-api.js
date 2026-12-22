@@ -15,6 +15,8 @@
 //
 // Account ids never leave the server: players are addressed by public tag.
 const S = require('../arena/social.cjs');
+const P = require('../arena/predict.cjs');
+const zlib = require('node:zlib');
 const A = require('../arena/service.cjs');
 const E = require('../arena/party-engine.js');
 const clubs = require('../clubs/service.cjs');
@@ -40,7 +42,38 @@ const PUSH = {
   cs: [['{0} tě vyzývá', 'Otevři Card Universe a přijmi výzvu. Platí 5 minut.'], ['{0} tě zve do místnosti', 'Otevři Card Universe a připoj se. Pozvánka platí 5 minut.']],
 };
 
-function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now }) {
+// Replays of games played on a device (bots, party rooms, nearby, one device), shared as a short link or sent
+// to a friend: the app's own record, checked for shape and size here and rebuilt move by move by the viewer.
+const LOCAL_MODES = ['solo', 'party', 'nearby', 'local'], LOCAL_KINDS = ['comeback', 'best', 'game'];
+function cleanLocalReplay(r) {
+  const bad = (m) => { throw new HttpError(400, 'invalid-argument', m || 'This replay can’t be shared.'); };
+  if (!r || typeof r !== 'object' || Array.isArray(r) || r.v !== 1) bad();
+  if (JSON.stringify(r).length > 60000) bad('This replay is too long to share.');
+  const n = r.n;
+  if (typeof r.game !== 'string' || !/^[a-z0-9-]{2,32}$/.test(r.game) || !Number.isInteger(n) || n < 2 || n > 8) bad();
+  if (!Number.isInteger(r.seed) || r.seed < 0 || r.seed > 4294967295) bad();
+  if (!Array.isArray(r.moves) || !r.moves.length || r.moves.length > 1500) bad();
+  for (const m of r.moves) {
+    if (!Array.isArray(m) || m.length < 2 || m.length > 3 || !Number.isInteger(m[0]) || m[0] < 0 || m[0] >= n || !m[1] || typeof m[1] !== 'object' || Array.isArray(m[1])) bad();
+    if (m.length === 3 && (!Number.isInteger(m[2]) || m[2] < 0 || m[2] > 4294967295)) bad();
+  }
+  if (r.rules !== undefined && (r.rules === null || typeof r.rules !== 'object' || Array.isArray(r.rules) || JSON.stringify(r.rules).length > 4000)) bad();
+  const names = Array.isArray(r.names) && r.names.length === n ? r.names.map((x, i) => String(x ?? '').normalize('NFC').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u2069\ufeff]/g, '').replace(/\s+/g, ' ').trim().slice(0, 24) || 'Player ' + (i + 1)) : bad();
+  const bots = Array.isArray(r.bots) && r.bots.length === n ? r.bots.map((x) => x === true) : Array(n).fill(false);
+  const end = r.end && typeof r.end === 'object' ? r.end : {};
+  const winners = Array.isArray(end.winners) ? end.winners.filter((x) => Number.isInteger(x) && x >= 0 && x < n).slice(0, n) : [];
+  if (!Number.isInteger(r.seat) || r.seat < 0 || r.seat >= n) bad();
+  return {
+    v: 1, game: r.game, n, seed: r.seed, ...(r.rules ? { rules: r.rules } : {}), moves: r.moves, names, bots, seat: r.seat,
+    end: { winners, reason: String(end.reason || '').slice(0, 80) },
+    mode: LOCAL_MODES.includes(r.mode) ? r.mode : 'solo', kind: LOCAL_KINDS.includes(r.kind) ? r.kind : 'game',
+    start: Number.isInteger(r.start) && r.start >= 0 && r.start <= r.moves.length ? r.start : 0,
+    at: Number.isSafeInteger(r.at) && r.at > 0 ? r.at : Date.now(), dur: Number.isInteger(r.dur) && r.dur >= 0 && r.dur < 86400 ? r.dur : 0,
+    hash: typeof r.hash === 'string' && /^[0-9a-f]{24}$/.test(r.hash) ? r.hash : null,
+  };
+}
+
+function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now, invites, directMessages }) {
   const store = createSocialStore(db);
   const hits = new Map();
   setInterval(() => {
@@ -189,6 +222,14 @@ function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now }
     shareHits.set(ctx.ip, n);
     if (n > 120) throw new HttpError(429, 'resource-exhausted', 'Too many requests. Try again in a few minutes.');
     const share = await arenaStore.read(S.path.share(ctx.params[0]));
+    // A replay of a game played on a device: the record as shared (the viewer rebuilds it).
+    if (share && share.kind === 'local') {
+      if (share.revoked) throw new HttpError(404, 'not-found', 'This replay link is no longer available.');
+      let rec = null;
+      try { rec = JSON.parse(zlib.inflateRawSync(Buffer.from(share.z, 'base64'), { maxOutputLength: 1 << 20 }).toString('utf8')); } catch (_) {}
+      if (!rec) throw new HttpError(404, 'not-found', 'This replay link is no longer available.');
+      return { shared: true, local: true, rec };
+    }
     const doc = share && !share.revoked ? await arenaStore.read(S.path.replay(share.uid, share.id)) : null;
     if (!doc || doc.share !== ctx.params[0]) throw new HttpError(404, 'not-found', 'This replay link is no longer available.');
     const full = S.replayFull(doc),
@@ -225,8 +266,44 @@ function mountSocial({ on, db, arenaStore, clubStore, presence, push, cfg, now }
     };
   }));
 
+  // ---- predict and win ------------------------------------------------------------------------
+  on('GET', '/v1/social/predict', 'verified', call(async (ctx) => P.mine(await arenaStore.read(P.path.player(ctx.token.sub)), now())));
+
+  // ---- invite rewards -------------------------------------------------------------------------
+  on('GET', '/v1/social/invite', 'verified', call(async (ctx) => {
+    limit('inv:' + ctx.token.sub, 30, 60000);
+    return invites.status(ctx.token.sub, A.tagFor);
+  }));
+
   // ---- actions --------------------------------------------------------------------------------
   const OPS = {
+    predict: (u, d) => arenaStore.transaction(async (tx) => {
+      const me = await tx.get(A.path.p(u));
+      return P.predict(tx, u, d, now(), { admin: !!me?.admin });
+    }),
+    invitePlayed: (u, d) => { limit('invp:' + u, 30, 3600000); return invites.played(u, d); },
+    async replayUpload(u, d) {
+      limit('rpu:' + u, 30, 86400000, 'You shared many replays today. Try again tomorrow.');
+      const rec = cleanLocalReplay(d.rec);
+      const z = zlib.deflateRawSync(Buffer.from(JSON.stringify(rec))).toString('base64');
+      if (z.length > 50000) throw new HttpError(400, 'invalid-argument', 'This replay is too long to share.');
+      let id = null;
+      await arenaStore.transaction(async (tx) => {
+        for (let i = 0; i < 6 && !id; i++) { const c = S.shareToken(); if (!(await tx.get(S.path.share(c)))) id = c; }
+        if (!id) throw new HttpError(500, 'internal', 'Could not make a link. Try again.');
+        tx.set(S.path.share(id), { kind: 'local', uid: u, game: rec.game, at: now(), z });
+      });
+      return { share: id };
+    },
+    async replaySend(u, d) {
+      if (!tagOk(d.tag) || typeof d.share !== 'string' || !S.SHARE_RE.test(d.share)) throw new HttpError(400, 'invalid-argument', 'Invalid replay.');
+      const share = await arenaStore.read(S.path.share(d.share));
+      if (!share || share.uid !== u || share.revoked) throw new HttpError(400, 'failed-precondition', 'Share the replay first.');
+      const kind = LOCAL_KINDS.includes(d.kind) ? d.kind : 'game';
+      const game = share.kind === 'local' ? share.game : (await arenaStore.read(S.path.replay(u, share.id)))?.game || 'durak-throw';
+      await directMessages.send(u, d.tag, '', { replay: { share: d.share, game, kind } });
+      return { ok: true };
+    },
     async settings(u, d) {
       S.cleanSettings(d);
       const next = await store.updateProfile(u, (p) => ({ ...p, settings: { ...S.settingsOf(p.settings), ...pick(d, ['offline', 'activity', 'push']) } }));
