@@ -34,6 +34,7 @@ ASSETS.push('./nearby.js?v=794','./nearby.css?v=794','./qr-scan-lib.js?v=794'); 
 ASSETS.push('./offline-all.js?v=794'); // 7.5.2 keep everything on this device
 ASSETS.push('./career.html','./career-core.js?v=794','./career.js?v=794','./career.css?v=794'); // 7.9 career: the Card Voyage
 ASSETS.push('./challenges.html','./challenges-core.js?v=794','./challenges.js?v=794','./challenges.css?v=794'); // 7.9 daily challenges, card album, weekly modes
+ASSETS.push('./lounge.html','./lounge-core.js?v=794','./lounge.js?v=794','./lounge.css?v=794'); // 7.10 lounge and pets
 ASSETS.push('./holiday.html','./holiday.js?v=794','./holiday.css?v=794'); // 7.9 Winter Festival (Christmas event)
 ASSETS.push('./party-night.js?v=794','./party-night.css?v=794','./magic-show.js?v=794'); // 7.9 party night and magic show
 ASSETS.push('./custom.html','./custom.js?v=794','./custom.css?v=794','./custom-rules.js?v=794','./custom-party.js?v=794');
@@ -44,7 +45,7 @@ const UI_ART=['./cu-icons.webp','./cu-frames.webp'];
 const CORE=ASSETS.filter(a=>!a.endsWith('.webp')||a.includes('cu-texture-')||UI_ART.includes(a)); const ART=ASSETS.filter(a=>a.endsWith('.webp'));
 
 // Pages that open from the cache when offline (any other address falls back to Home).
-const OFFLINE_PAGES=['holiday','career','review','magic','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index','custom','history','support','whats-new','championships','friends','replay','challenges'];
+const OFFLINE_PAGES=['holiday','career','review','magic','arena','poker','settings','tutorial','admin','stats','club','clubs','puzzles','pass','library','account','profile','solitaire','party','friend','uno','index','custom','history','support','whats-new','championships','friends','replay','challenges','lounge'];
 // One failing or repeated file must never block an update: cache.addAll() rejects the whole list then (7.1.5 listed
 // locales.js twice), the new version never installs and an offline player keeps getting the old copy. So the list is
 // de-duplicated, and if adding it in one go fails, each file is added on its own and a missing one is skipped.

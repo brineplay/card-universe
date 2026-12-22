@@ -271,7 +271,7 @@
     };
   }
   // Starts the camera in `video`; resolves with the first Card Universe code seen. stop() turns the camera off.
-  function scanner(video, accept) {
+  function scanner(video, accept, magic = MAGIC) {
     let stream = null, stopped = false, timer = null;
     const api = {
       stop() { stopped = true; clearTimeout(timer); if (stream) stream.getTracks().forEach(t => t.stop()); stream = null; video.srcObject = null; },
@@ -287,7 +287,7 @@
             if (stopped) return reject(Error('stopped'));
             let text = '';
             try { if (video.readyState >= 2) text = await detect(video); } catch (e) {}
-            if (text && text.includes(MAGIC) && accept(text)) return resolve(text);
+            if (text && text.includes(magic) && accept(text)) return resolve(text);
             timer = setTimeout(tick, 160);
           };
           tick();
@@ -547,5 +547,6 @@
     });
   }
 
-  window.CUNearby = { supported, offlineReady, tips, Peer, hostInvite, guestJoin, closeDialog: () => current && current.close(), _test: { encode, decode, parseSdp, buildSdp, makeInvite, makeReply, links } };
+  // 7.10: the camera scanner for other codes (lounge.js: a friend's lounge code). scan(video, accept, magic) -> {stop, result}.
+  window.CUNearby = { supported, offlineReady, tips, Peer, hostInvite, guestJoin, scan: scanner, closeDialog: () => current && current.close(), _test: { encode, decode, parseSdp, buildSdp, makeInvite, makeReply, links } };
 })();

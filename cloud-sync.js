@@ -211,6 +211,9 @@ function mergeEconomy(bRaw,lRaw,rRaw){
     // 7.9 Daily challenges, the card album and weekly modes (challenges-core.js): finished challenges, paid goals and sets
     // are united, a reward paid on both devices since the base is paid once, cards keep the higher count.
     if(window.CUChallenges&&typeof window.CUChallenges.merge==='function')window.CUChallenges.merge(b,l,r,m);
+    // 7.10 Lounge and pets (lounge-core.js): pet XP adds up, a level reward paid on both devices is paid once, the
+    // lounge layout changed on this device wins.
+    if(window.CULounge&&typeof window.CULounge.merge==='function')window.CULounge.merge(b,l,r,m);
  return JSON.stringify(m);
 }
 // 7.9 Winter Festival (shape in holiday.js): {v:1, got:[door days], snow, track:[steps], day:{id, n}}. A door or a
