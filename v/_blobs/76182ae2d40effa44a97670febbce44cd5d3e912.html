@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><script src="./account-config.js?v=763"></script><script src="./move-home.js?v=763"></script><meta charset="utf-8"><script src="./locales.js?v=763"></script><script src="./ui-style.js?v=763"></script><script src="./access.js?v=763"></script><script defer src="./sound.js?v=763"></script><script defer src="./ux-kit.js?v=763"></script><script src="./haptics.js?v=763"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" href="icon-192.png"><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#111c17"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>Card Universe · Custom games</title><link rel="stylesheet" href="design.css?v=763"><link rel="stylesheet" href="polish.css?v=763"><link rel="stylesheet" href="nav.css?v=763"><link rel="stylesheet" href="app-ux.css?v=763"><link rel="stylesheet" href="./ui-styles.css?v=763"><link rel="stylesheet" href="./custom.css?v=763"><link rel="stylesheet" href="./access.css?v=763"></head>
+<body class="cu-home cu-custom-page">
+<main class="cu-shell cu-custom-shell">
+  <header class="cu-profile-header cu-custom-header">
+    <a href="library.html" class="cu-back" id="cxBack">← Games</a>
+    <h1 id="cxTitle">Custom games</h1>
+  </header>
+
+  <!-- My custom games -->
+  <section id="cxHome">
+    <p class="cx-lead">Pick a game, change its rules and play it with bots or friends. Custom games are just for fun: they are never ranked.</p>
+    <section class="cu-settings-group cx-group">
+      <h2>Create a custom game</h2>
+      <div class="cx-bases" id="cxBases"></div>
+    </section>
+    <section class="cu-settings-group cx-group">
+      <h2>Open a shared game</h2>
+      <form class="cx-import" id="cxImport">
+        <label for="cxCode" class="cx-sr">Share code or link</label>
+        <input id="cxCode" autocomplete="off" spellcheck="false" placeholder="Paste a share code or link">
+        <button type="submit" class="primary">Open</button>
+      </form>
+      <p class="cx-msg" id="cxImportMsg" role="alert" hidden></p>
+    </section>
+    <section class="cu-settings-group cx-group">
+      <h2>My custom games <span id="cxCount" class="cx-count"></span></h2>
+      <div id="cxList" class="cx-list"></div>
+      <p class="cx-note">Saved games sync with your account on all your devices.</p>
+    </section>
+  </section>
+
+  <!-- Editor -->
+  <section id="cxEditor" hidden>
+    <div class="cx-editor-head">
+      <span class="cx-base-art" id="cxArt" aria-hidden="true"></span>
+      <div class="cx-name-box">
+        <label for="cxName" id="cxBaseName" class="cx-base-name"></label>
+        <input id="cxName" maxlength="32" autocomplete="off" data-user-text data-no-translate>
+      </div>
+    </div>
+    <div id="cxProblems" class="cx-problems" aria-live="polite"></div>
+    <div id="cxForm"></div>
+    <div class="cx-actions cx-sticky" id="cxEditActions">
+      <button type="button" id="cxSave" class="primary">Save</button>
+      <button type="button" id="cxSolo">Play with bots</button>
+    </div>
+    <div class="cx-actions">
+      <button type="button" id="cxParty">Play with friends</button>
+      <button type="button" id="cxShareBtn">Share</button>
+    </div>
+    <div class="cx-actions cx-secondary">
+      <button type="button" id="cxReset">Standard rules</button>
+      <button type="button" id="cxDone">← My custom games</button>
+    </div>
+    <p class="cx-msg" id="cxSaved" role="status" hidden></p>
+  </section>
+
+  <!-- A shared game opened from a link -->
+  <section id="cxShared" hidden>
+    <div class="cu-settings-group cx-group cx-shared-card">
+      <div class="cx-editor-head">
+        <span class="cx-base-art" id="cxSharedArt" aria-hidden="true"></span>
+        <div><small class="cx-base-name" id="cxSharedBase"></small><h2 class="cx-shared-name" id="cxSharedName" data-user-text data-no-translate></h2></div>
+      </div>
+      <p class="cx-msg bad" id="cxSharedBad" hidden></p>
+      <dl class="cx-rules" id="cxSharedRules"></dl>
+      <div class="cx-actions">
+        <button type="button" class="primary" id="cxSharedSolo">Play with bots</button>
+        <button type="button" id="cxSharedParty">Play with friends</button>
+        <button type="button" id="cxSharedSave">Save to my games</button>
+        <button type="button" id="cxSharedEdit">Edit a copy</button>
+      </div>
+      <p class="cx-msg" id="cxSharedMsg" role="status" hidden></p>
+    </div>
+    <div class="cx-actions cx-secondary"><button type="button" id="cxSharedBack">← My custom games</button></div>
+  </section>
+</main>
+
+<dialog id="cxShare" class="cx-dialog" aria-labelledby="cxShareTitle">
+  <h2 id="cxShareTitle">Share this game</h2>
+  <p class="cx-note">Friends open the link and play these rules right away. They can also type the code on the Custom games page.</p>
+  <label for="cxLink">Link to share</label>
+  <div class="cx-copy-row"><input id="cxLink" readonly><button type="button" id="cxCopyLink">Copy</button></div>
+  <label for="cxShort">Code to type</label>
+  <div class="cx-copy-row"><input id="cxShort" readonly class="cx-code"><button type="button" id="cxCopyCode">Copy</button></div>
+  <canvas id="cxQR" class="cx-qr" width="240" height="240" aria-label="QR code with the link"></canvas>
+  <div class="cx-actions"><button type="button" id="cxNativeShare" hidden>Share…</button><button type="button" class="primary" id="cxShareClose">Done</button></div>
+  <p class="cx-msg" id="cxShareMsg" role="status" hidden></p>
+</dialog>
+
+<dialog id="cxAsk" class="cx-dialog" aria-labelledby="cxAskTitle">
+  <h2 id="cxAskTitle"></h2>
+  <p id="cxAskText" class="cx-note"></p>
+  <input id="cxAskInput" maxlength="32" autocomplete="off" hidden data-user-text data-no-translate>
+  <div class="cx-actions"><button type="button" id="cxAskCancel">Cancel</button><button type="button" class="primary" id="cxAskOk"></button></div>
+</dialog>
+
+<script src="economy.js?v=763"></script><script src="puzzle-core.js?v=763"></script><script src="pass-core.js?v=763"></script><script src="boxes-data.js?v=763"></script><script src="boxes-core.js?v=763"></script><script src="admin-items.js?v=763"></script><script src="club-core.js?v=763"></script><script src="motion.js?v=763"></script><script src="i18n.js?v=763"></script><script src="./coach-mastery.js?v=763"></script><script src="./custom-rules.js?v=763"></script><script src="cloud-sync.js?v=763"></script><script src="./invite-qr.js?v=763"></script><script src="./custom.js?v=763"></script><script src="polish.js?v=763"></script><script src="nav.js?v=763"></script><script src="app-ux.js?v=763"></script>
+</body></html>

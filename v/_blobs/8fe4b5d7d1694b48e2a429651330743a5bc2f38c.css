@@ -1,0 +1,374 @@
+/* Card Universe 6.6 — UI styles from the shop.
+   Players buy a style with coins (Quests > Shop > UI styles) and switch it on in
+   Inventory. ui-style.js puts the equipped style on <html data-ui-style="...">.
+   Every rule here is scoped to that attribute, so with no style equipped the
+   original design is untouched. Each style is a set of colour and type tokens over
+   one shared layout layer: calm surfaces, hairline borders, consistent radii and one
+   accent for the main action. Playing-card faces, card backs, table textures and
+   in-game flight geometry are never restyled. */
+
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("./inter-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-style:normal;font-weight:100 900;font-display:swap;src:url("./inter-cyrillic.woff2") format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+
+/* Gold Luxury: black and gold like the Gold Luxury deck, on Black Leather.
+   Its tokens are also the base every other style starts from. */
+html[data-ui-style]{
+  --ui-bg:#0b0d10;--ui-bg-raise:#0f1216;--ui-surface:#14171c;--ui-surface-2:#1a1e24;--ui-surface-3:#22272e;
+  --ui-line:#252a32;--ui-line-2:#323944;--ui-line-3:#454d5a;
+  --ui-text:#eceef1;--ui-text-2:#b8bec8;--ui-muted:#8a919c;
+  --ui-accent:#d8b56d;--ui-accent-hi:#e6c682;--ui-accent-ink:#16120a;--ui-accent-soft:#d8b56d1f;--ui-accent-line:#d8b56d66;
+  --ui-ok:#4cc38a;--ui-warn:#e5a54b;--ui-danger:#e5484d;
+  --ui-bar:#0f1216eb;--ui-scrim:#050608b3;--ui-status:#0b0d10d9;--ui-dock-a:#14171cf2;--ui-dock-b:#0b0d10f7;
+  --ui-tint-a:#16241d;--ui-tint-b:#2a1719;--ui-glow:#d8b56d1a;--ui-texture:url(./cu-texture-black-leather.webp);
+  --ui-r-lg:16px;--ui-r:12px;--ui-r-sm:10px;
+  --ui-font:"Inter",ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --ui-head-font:var(--ui-font);
+  /* older variables, so pages that read them follow the style */
+  --canvas:var(--ui-bg);--surface:var(--ui-surface);--line:var(--ui-line);--ink:var(--ui-text);--muted:var(--ui-muted);--gold:var(--ui-accent);
+  --cu-gold:var(--ui-accent);--cu-surface:var(--ui-surface);--cu-border:var(--ui-line);--cu-muted:var(--ui-muted);
+  --pk-bg:var(--ui-bg);--pk-edge:var(--ui-line);--pk-gold:var(--ui-accent-hi);--pk-panel:var(--ui-surface);--pk-sub:var(--ui-muted);--pk-white:var(--ui-text);
+  color-scheme:dark;
+}
+
+/* Matte Black: pure black and white like the Matte Black deck, crimson highlights, on Dark Walnut */
+html[data-ui-style=matte-black]{
+  --ui-bg:#050505;--ui-bg-raise:#0a0a0a;--ui-surface:#101010;--ui-surface-2:#161616;--ui-surface-3:#1f1f1f;--ui-line:#232323;--ui-line-2:#2f2f2f;--ui-line-3:#444;--ui-text:#f4f4f4;--ui-text-2:#bdbdbd;--ui-muted:#8c8c8c;--ui-accent:#f4f4f4;--ui-accent-hi:#ffffff;--ui-accent-ink:#0a0a0a;--ui-accent-soft:#ffffff14;--ui-accent-line:#ffffff55;--ui-bar:#0a0a0aeb;--ui-scrim:#000000b3;--ui-status:#050505d9;--ui-dock-a:#101010f2;--ui-dock-b:#050505f7;--ui-tint-a:#151515;--ui-tint-b:#1f0d0f;--ui-glow:#e5484d1a;--ui-texture:url(./cu-texture-dark-walnut.webp);--ui-r-lg:12px;--ui-r:9px;--ui-r-sm:8px;
+}
+html[data-ui-style=matte-black] body .cu-nav-item[aria-current=page]::after{background:#e5484d!important}
+html[data-ui-style=matte-black] body .tile.selected{border-color:#e5484d!important;box-shadow:0 0 0 1px #e5484d inset!important}
+/* Classic Casino: casino-floor green with cream and card red, like the Classic Casino deck on Emerald Casino */
+html[data-ui-style=classic-casino]{
+  --ui-bg:#06130f;--ui-bg-raise:#081913;--ui-surface:#0c2019;--ui-surface-2:#10281f;--ui-surface-3:#163327;--ui-line:#183428;--ui-line-2:#224536;--ui-line-3:#2f5d48;--ui-text:#f7f0dd;--ui-text-2:#d6cdb4;--ui-muted:#9fae9b;--ui-accent:#c8263a;--ui-accent-hi:#dc3a4e;--ui-accent-ink:#fff6e2;--ui-accent-soft:#f1e3bd1c;--ui-accent-line:#f1e3bd66;--ui-bar:#081913eb;--ui-scrim:#020705b3;--ui-status:#06130fd9;--ui-dock-a:#0c2019f2;--ui-dock-b:#06130ff7;--ui-tint-a:#103426;--ui-tint-b:#34141a;--ui-glow:#f1e3bd14;--ui-texture:url(./cu-texture-emerald-casino.webp);--ui-head-font:Georgia,"Times New Roman",serif;
+}
+html[data-ui-style=classic-casino] body .cu-nav-item[aria-current=page] .cu-nav-icon{color:#f1e3bd!important}
+html[data-ui-style=classic-casino] body .cu-nav-item[aria-current=page]::after{background:#f1e3bd!important}
+/* Neon Cyber: black with cyan and magenta glow, like the Neon Cyber deck on Carbon Fiber */
+html[data-ui-style=neon-cyber]{
+  --ui-bg:#05060b;--ui-bg-raise:#080a12;--ui-surface:#0c0f1a;--ui-surface-2:#111524;--ui-surface-3:#181d30;--ui-line:#1b2238;--ui-line-2:#283152;--ui-line-3:#3a4673;--ui-text:#eef3ff;--ui-text-2:#bcc6e6;--ui-muted:#8791b8;--ui-accent:#ff3fb4;--ui-accent-hi:#ff6cc8;--ui-accent-ink:#ffffff;--ui-accent-soft:#22e1ff1c;--ui-accent-line:#22e1ff80;--ui-bar:#080a12eb;--ui-scrim:#02030699;--ui-status:#05060bd9;--ui-dock-a:#0c0f1af2;--ui-dock-b:#05060bf7;--ui-tint-a:#0a2230;--ui-tint-b:#2a0c2a;--ui-glow:#22e1ff1f;--ui-texture:url(./cu-texture-carbon-fiber.webp);
+}
+html[data-ui-style=neon-cyber] body .primary,html[data-ui-style=neon-cyber] body .cu-hero-button,html[data-ui-style=neon-cyber] body #start,html[data-ui-style=neon-cyber] body .club-gold{box-shadow:0 0 18px #ff3fb466!important}
+html[data-ui-style=neon-cyber] body .cu-home-hero,html[data-ui-style=neon-cyber] body .hero,html[data-ui-style=neon-cyber] body .party-hero,html[data-ui-style=neon-cyber] body .ar-hero,html[data-ui-style=neon-cyber] body .tile.selected{border-color:#22e1ff66!important;box-shadow:0 0 0 1px #22e1ff22,0 0 28px #22e1ff1a!important}
+html[data-ui-style=neon-cyber] body .cu-nav-item[aria-current=page] .cu-nav-icon{color:#22e1ff!important;filter:drop-shadow(0 0 6px #22e1ff88)}
+html[data-ui-style=neon-cyber] body .cu-nav-item[aria-current=page]::after{background:#22e1ff!important;box-shadow:0 0 8px #22e1ff}
+/* Dark Marble: charcoal stone and copper, like the Dark Marble deck on Slate Stone */
+html[data-ui-style=dark-marble]{
+  --ui-bg:#0c0e10;--ui-bg-raise:#101316;--ui-surface:#15191d;--ui-surface-2:#1b2025;--ui-surface-3:#232a30;--ui-line:#262d34;--ui-line-2:#333c45;--ui-line-3:#47525d;--ui-text:#eef0f1;--ui-text-2:#c0c6cb;--ui-muted:#8d969e;--ui-accent:#e3916f;--ui-accent-hi:#eea888;--ui-accent-ink:#2a1209;--ui-accent-soft:#e3916f1f;--ui-accent-line:#e3916f66;--ui-bar:#101316eb;--ui-scrim:#040506b3;--ui-status:#0c0e10d9;--ui-dock-a:#15191df2;--ui-dock-b:#0c0e10f7;--ui-tint-a:#17201d;--ui-tint-b:#2a1915;--ui-glow:#e3916f18;--ui-texture:url(./cu-texture-slate-stone.webp);
+}
+
+/* Rustic Engraving: warm oak and parchment with engraved serif titles, like the Rustic Engraving deck on Honey Oak */
+html[data-ui-style=rustic-engraving]{
+  --ui-bg:#140e09;--ui-bg-raise:#19120c;--ui-surface:#201710;--ui-surface-2:#281d14;--ui-surface-3:#33261a;--ui-line:#35281b;--ui-line-2:#4a3825;--ui-line-3:#644c32;--ui-text:#f7ead5;--ui-text-2:#dcc8a8;--ui-muted:#a89276;--ui-accent:#e9c78c;--ui-accent-hi:#f3d7a5;--ui-accent-ink:#2a1a08;--ui-accent-soft:#e9c78c1f;--ui-accent-line:#e9c78c66;--ui-bar:#19120ceb;--ui-scrim:#070503b3;--ui-status:#140e09d9;--ui-dock-a:#201710f2;--ui-dock-b:#140e09f7;--ui-tint-a:#1f2416;--ui-tint-b:#33180f;--ui-glow:#e9c78c18;--ui-texture:url(./cu-texture-honey-oak.webp);--ui-head-font:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--ui-r-lg:12px;--ui-r:9px;--ui-r-sm:7px;
+}
+html[data-ui-style=rustic-engraving] body h1,html[data-ui-style=rustic-engraving] body h2{letter-spacing:0!important;font-weight:600!important}
+/* Frosted Silver: cool steel and ice blue, like the Frosted Silver deck on White Marble */
+html[data-ui-style=frosted-silver]{
+  --ui-bg:#0b1015;--ui-bg-raise:#0f151b;--ui-surface:#141b22;--ui-surface-2:#1a232c;--ui-surface-3:#222d38;--ui-line:#25303b;--ui-line-2:#33414f;--ui-line-3:#485a6b;--ui-text:#f1f6fa;--ui-text-2:#c4d1dc;--ui-muted:#8e9eac;--ui-accent:#cfe6f8;--ui-accent-hi:#e6f3fd;--ui-accent-ink:#0c1a26;--ui-accent-soft:#cfe6f81c;--ui-accent-line:#cfe6f866;--ui-bar:#0f151beb;--ui-scrim:#030507b3;--ui-status:#0b1015d9;--ui-dock-a:#141b22f2;--ui-dock-b:#0b1015f7;--ui-tint-a:#14212a;--ui-tint-b:#2a1a22;--ui-glow:#cfe6f81a;--ui-texture:url(./cu-texture-white-marble.webp);--ui-r-lg:20px;--ui-r:14px;--ui-r-sm:12px;
+}
+
+/* Royal Sapphire: deep navy, sapphire and silver, like the Royal Sapphire deck on Blue Felt */
+html[data-ui-style=royal-sapphire]{
+  --ui-bg:#070c1a;--ui-bg-raise:#0a1022;--ui-surface:#0e1630;--ui-surface-2:#131d3b;--ui-surface-3:#1a2649;--ui-line:#1c2850;--ui-line-2:#283768;--ui-line-3:#3a4c88;--ui-text:#eef2ff;--ui-text-2:#bdc7e8;--ui-muted:#8592bd;--ui-accent:#5b8cff;--ui-accent-hi:#7ea4ff;--ui-accent-ink:#ffffff;--ui-accent-soft:#c9d4f222;--ui-accent-line:#c9d4f270;--ui-bar:#0a1022eb;--ui-scrim:#02040bb3;--ui-status:#070c1ad9;--ui-dock-a:#0e1630f2;--ui-dock-b:#070c1af7;--ui-tint-a:#0e2234;--ui-tint-b:#261633;--ui-glow:#5b8cff1f;--ui-texture:url(./cu-texture-blue-felt.webp);--ui-head-font:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+}
+html[data-ui-style=royal-sapphire] body h1,html[data-ui-style=royal-sapphire] body h2{letter-spacing:-.005em!important;font-weight:600!important}
+html[data-ui-style=royal-sapphire] body .cu-nav-item[aria-current=page] .cu-nav-icon{color:#c9d4f2!important}
+/* Rose Gold: blush and rose gold on deep burgundy, like the Rose Gold deck on Burgundy Felt */
+html[data-ui-style=rose-gold]{
+  --ui-bg:#13090c;--ui-bg-raise:#190c11;--ui-surface:#201117;--ui-surface-2:#29161e;--ui-surface-3:#341d27;--ui-line:#351d27;--ui-line-2:#4a2a37;--ui-line-3:#643a4b;--ui-text:#fbeef0;--ui-text-2:#e2c5cc;--ui-muted:#b0939b;--ui-accent:#eeac95;--ui-accent-hi:#f6c4b1;--ui-accent-ink:#3a1309;--ui-accent-soft:#eeac9522;--ui-accent-line:#eeac9566;--ui-bar:#190c11eb;--ui-scrim:#080305b3;--ui-status:#13090cd9;--ui-dock-a:#201117f2;--ui-dock-b:#13090cf7;--ui-tint-a:#1d211c;--ui-tint-b:#3c1622;--ui-glow:#eeac951c;--ui-texture:url(./cu-texture-burgundy-felt.webp);--ui-r-lg:20px;--ui-r:14px;--ui-r-sm:12px;
+}
+
+/* Aurora Prism: midnight teal with a northern-lights gradient, like the Aurora Prism deck on Midnight Denim */
+html[data-ui-style=aurora-prism]{
+  --ui-bg:#061018;--ui-bg-raise:#08151f;--ui-surface:#0c1b27;--ui-surface-2:#102331;--ui-surface-3:#162d3e;--ui-line:#172d3d;--ui-line-2:#213e53;--ui-line-3:#30566f;--ui-text:#ebf6fb;--ui-text-2:#b6d0dd;--ui-muted:#7f9db0;--ui-accent:#53e0c8;--ui-accent-hi:#7beed9;--ui-accent-ink:#04211c;--ui-accent-soft:#53e0c822;--ui-accent-line:#53e0c870;--ui-bar:#08151feb;--ui-scrim:#02060ab3;--ui-status:#061018d9;--ui-dock-a:#0c1b27f2;--ui-dock-b:#061018f7;--ui-tint-a:#0c2a2a;--ui-tint-b:#2a1636;--ui-glow:#b56cff1f;--ui-texture:url(./cu-texture-midnight-denim.webp);--ui-r-lg:20px;--ui-r:14px;--ui-r-sm:12px;
+}
+html[data-ui-style=aurora-prism] body .primary,html[data-ui-style=aurora-prism] body .cu-hero-button,html[data-ui-style=aurora-prism] body #start,html[data-ui-style=aurora-prism] body .club-gold,html[data-ui-style=aurora-prism] body .cu-nav-item[data-tab=arena] .cu-nav-icon{background:linear-gradient(120deg,#53e0c8,#7aa8ff 55%,#d57bff)!important;border-color:transparent!important}
+html[data-ui-style=aurora-prism] body .cu-nav-item[aria-current=page]::after{background:linear-gradient(90deg,#53e0c8,#d57bff)!important}
+/* 7.6 Admin Command: the administrators' own style (admin-items.js), crimson and gold on black leather */
+html[data-ui-style=admin-command]{
+  --ui-bg:#100308;--ui-bg-raise:#16050b;--ui-surface:#1d0910;--ui-surface-2:#260c15;--ui-surface-3:#33111c;--ui-line:#3a1420;--ui-line-2:#4e1b2b;--ui-line-3:#6a2639;--ui-text:#fff4ec;--ui-text-2:#e7c9c4;--ui-muted:#b48b8b;--ui-accent:#f3c766;--ui-accent-hi:#ffd987;--ui-accent-ink:#2a0a10;--ui-accent-soft:#f3c7661f;--ui-accent-line:#f3c76670;--ui-bar:#16050beb;--ui-scrim:#050103b3;--ui-status:#100308d9;--ui-dock-a:#1d0910f2;--ui-dock-b:#100308f7;--ui-tint-a:#2a0c14;--ui-tint-b:#3d0a17;--ui-glow:#e8364f26;--ui-texture:url(./cu-texture-black-leather.webp);--ui-r-lg:18px;--ui-r:13px;--ui-r-sm:10px;
+}
+html[data-ui-style=admin-command] body .primary,html[data-ui-style=admin-command] body .cu-hero-button,html[data-ui-style=admin-command] body #start,html[data-ui-style=admin-command] body .club-gold{background:linear-gradient(120deg,#b3172f,#e8364f 50%,#c98f25)!important;border-color:#f3c766!important;color:#fff8ea!important;box-shadow:0 0 16px #e8364f55!important}
+html[data-ui-style=admin-command] body .cu-nav-item[aria-current=page]::after{background:linear-gradient(90deg,#e8364f,#f3c766)!important}
+html[data-ui-style=admin-command] body .cu-nav-item[aria-current=page] .cu-nav-icon{color:#f3c766!important;filter:drop-shadow(0 0 6px #e8364f88)}
+
+/* ---------- Base ---------- */
+html[data-ui-style]{background:var(--ui-bg)}
+html[data-ui-style] body,html[data-ui-style] body.club,html[data-ui-style] body.cu-home{background:var(--ui-bg)!important;color:var(--ui-text);font-family:var(--ui-font)!important;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-feature-settings:"cv11","ss01";letter-spacing:-.006em}
+html[data-ui-style] body button,html[data-ui-style] body input,html[data-ui-style] body select,html[data-ui-style] body textarea{font-family:var(--ui-font)!important}
+html[data-ui-style] body h1,html[data-ui-style] body h2,html[data-ui-style] body h3{font-family:var(--ui-head-font)!important;letter-spacing:-.022em;text-wrap:balance}
+html[data-ui-style] body h1{font-weight:700}
+html[data-ui-style] body h2,html[data-ui-style] body h3{font-weight:650}
+html[data-ui-style] body .muted,html[data-ui-style] body small,html[data-ui-style] .quiet,html[data-ui-style] .ar-muted{color:var(--ui-muted)}
+html[data-ui-style] ::selection{background:var(--ui-accent-line);color:#fff}
+html[data-ui-style] body *{scrollbar-color:var(--ui-line-2) transparent}
+html[data-ui-style] body :focus-visible{outline:2px solid var(--ui-accent)!important;outline-offset:2px!important}
+
+/* ---------- Buttons ---------- */
+html[data-ui-style] body button:not(.card):not(.cu-nav-item):not([class*="swatch"]):not(.part-option),html[data-ui-style] body a.btn,html[data-ui-style] body .club-btn,html[data-ui-style] body .club-back,html[data-ui-style] body .wallet,html[data-ui-style] body .ar-btn,html[data-ui-style] body .arena button,html[data-ui-style] body .arena .ar-btn{
+  background:var(--ui-surface-2);color:var(--ui-text);border:1px solid var(--ui-line-2);border-radius:var(--ui-r-sm);
+  box-shadow:none;font-weight:600;text-shadow:none;transition:background-color .15s,border-color .15s,color .15s}
+html[data-ui-style] body button:not(.card):not(.cu-nav-item):not(.part-option):hover:not(:disabled),html[data-ui-style] body a.btn:hover,html[data-ui-style] body .club-btn:hover,html[data-ui-style] body .club-back:hover,html[data-ui-style] body .ar-btn:hover{background:var(--ui-surface-3);border-color:var(--ui-line-3);filter:none}
+html[data-ui-style] body button:not(.card):active:not(:disabled){filter:none;transform:none}
+
+/* Primary actions: solid gold, flat. */
+html[data-ui-style] body .primary,html[data-ui-style] body .actions .primary,html[data-ui-style] body button.primary,html[data-ui-style] body .cu-hero-button,html[data-ui-style] body .club-gold,html[data-ui-style] body .arena .ar-primary,html[data-ui-style] body #start,html[data-ui-style] body #create,html[data-ui-style] body .party-primary,html[data-ui-style] body .cu-primary,html[data-ui-style] body .gold,html[data-ui-style] body .ar-primary{
+  background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important;border:1px solid var(--ui-accent)!important;
+  box-shadow:none!important;text-shadow:none!important;font-weight:650!important}
+html[data-ui-style] body .primary:hover:not(:disabled),html[data-ui-style] body .cu-hero-button:hover,html[data-ui-style] body .club-gold:hover:not(:disabled),html[data-ui-style] body .arena .ar-primary:hover:not(:disabled),html[data-ui-style] body #start:hover:not(:disabled),html[data-ui-style] body #create:hover:not(:disabled){background:var(--ui-accent-hi)!important;border-color:var(--ui-accent-hi)!important}
+html[data-ui-style] body .cu-hero-button:active{transform:none;box-shadow:none}
+
+/* Selected / pressed toggles */
+html[data-ui-style] body .bot-options button[aria-pressed="true"],html[data-ui-style] body .segments button.selected,html[data-ui-style] body .dialog button[aria-pressed=true],html[data-ui-style] body dialog button[aria-pressed=true],html[data-ui-style] body .arena button.on,html[data-ui-style] body .arena button[aria-pressed=true],html[data-ui-style] body .club-tabs button.on,html[data-ui-style] body .part-option.on{
+  background:var(--ui-surface-3)!important;border-color:var(--ui-line-3)!important;color:var(--ui-text)!important;box-shadow:0 1px 2px #0006!important}
+
+/* Segmented groups */
+html[data-ui-style] body .bot-options,html[data-ui-style] body .segments{background:var(--ui-bg-raise);border:1px solid var(--ui-line);border-radius:var(--ui-r)}
+html[data-ui-style] body .bot-options button,html[data-ui-style] body .segments button{background:transparent!important;border-color:transparent!important;color:var(--ui-muted)!important}
+
+/* Links that look like buttons */
+html[data-ui-style] body .cu-link,html[data-ui-style] body a[href]:not([class]):not([data-qh]){background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;color:var(--ui-text)!important;border-radius:var(--ui-r-sm);font-family:var(--ui-font)!important;font-weight:600!important}
+html[data-ui-style] body .cu-link:hover,html[data-ui-style] body a[href]:not([class]):not([data-qh]):hover{background:var(--ui-surface-3)!important}
+html[data-ui-style] body .cu-back,html[data-ui-style] body .backlink{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;color:var(--ui-text)!important;border-radius:var(--ui-r-sm)!important;font-weight:600;padding:8px 12px!important}
+html[data-ui-style] body .arena a,html[data-ui-style] body.club a:not([class]){color:var(--ui-accent-hi)}
+
+/* ---------- Fields ---------- */
+html[data-ui-style] body input:not([type=checkbox]):not([type=radio]):not([type=range]),html[data-ui-style] body textarea,html[data-ui-style] body select{
+  background:var(--ui-bg-raise)!important;color:var(--ui-text)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r-sm)!important;box-shadow:none!important}
+html[data-ui-style] body input::placeholder,html[data-ui-style] body textarea::placeholder{color:var(--ui-muted)}
+html[data-ui-style] body input:focus,html[data-ui-style] body textarea:focus{border-color:var(--ui-accent-line)!important;outline:none}
+html[data-ui-style] body .cu-select{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r-sm)!important;color:var(--ui-text)!important}
+html[data-ui-style] body .cu-select .cu-chevron{color:var(--ui-muted)}
+html[data-ui-style] body .cu-picker{background:var(--ui-scrim);backdrop-filter:blur(6px)}
+html[data-ui-style] body .cu-picker-panel{background:var(--ui-surface)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r-lg)!important;box-shadow:0 24px 64px #000a}
+html[data-ui-style] body .cu-picker-option{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line)!important;border-radius:var(--ui-r-sm)!important}
+html[data-ui-style] body .cu-picker-option[aria-selected=true]{background:var(--ui-accent-soft)!important;border-color:var(--ui-accent-line)!important}
+html[data-ui-style] body .cu-picker-option span:last-child{color:var(--ui-accent-hi)}
+
+/* ---------- Panels and cards ---------- */
+html[data-ui-style] body .panel,html[data-ui-style] body .setup,html[data-ui-style] body .club-panel,html[data-ui-style] body .club-item,html[data-ui-style] body .cu-settings-group,html[data-ui-style] body .ar-panel,html[data-ui-style] body .ar-unavailable,html[data-ui-style] body .party-panel,html[data-ui-style] body .cu-coach-feature,html[data-ui-style] body .series-score,html[data-ui-style] body .cu-quest-context,html[data-ui-style] body .ar-banner,html[data-ui-style] body .ar-status,html[data-ui-style] body .cu-home-club a,html[data-ui-style] body .cu-utilities a,html[data-ui-style] body .cu-utilities button,html[data-ui-style] body .cu-mode,html[data-ui-style] body .friend-panel,html[data-ui-style] body .cu-profile-hero{
+  background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important;border-radius:var(--ui-r-lg)!important;box-shadow:none!important;color:var(--ui-text)}
+html[data-ui-style] body .club-panel h2,html[data-ui-style] body .panel h2,html[data-ui-style] body .setup h2{letter-spacing:-.02em}
+html[data-ui-style] body .item-art{background:var(--ui-bg-raise);border:1px solid var(--ui-line)}
+html[data-ui-style] body .setup-kicker,html[data-ui-style] body .cu-eyebrow,html[data-ui-style] body .cu-section-label,html[data-ui-style] body .ar-overline,html[data-ui-style] body .admin-head,html[data-ui-style] body .club-header small,html[data-ui-style] body .ar-header small,html[data-ui-style] body .hero>small,html[data-ui-style] body .hero>.brand,html[data-ui-style] body .cu-settings-group h2{color:var(--ui-muted)!important;letter-spacing:.08em!important;font-weight:600!important;text-transform:uppercase}
+html[data-ui-style] body .cu-announcement{background:var(--ui-accent-soft)!important;border:1px solid var(--ui-accent-line)!important;color:var(--ui-text)!important;border-radius:var(--ui-r)!important}
+
+/* Progress bars */
+html[data-ui-style] body .quest-track,html[data-ui-style] body .ar-track{background:var(--ui-surface-3)!important;height:6px}
+html[data-ui-style] body .quest-track i,html[data-ui-style] body .ar-track i{background:var(--ui-accent)!important}
+
+/* ---------- Dialogs ---------- */
+html[data-ui-style] body .dialog{background:var(--ui-scrim)!important;backdrop-filter:blur(6px)}
+html[data-ui-style] body .dialog>div,html[data-ui-style] body dialog{background:var(--ui-surface)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r-lg)!important;box-shadow:0 24px 64px #000b!important;color:var(--ui-text)!important}
+html[data-ui-style] body dialog::backdrop{background:var(--ui-scrim)}
+html[data-ui-style] body .dialog p,html[data-ui-style] body dialog p{color:var(--ui-text-2)}
+html[data-ui-style] body dialog td:last-child{color:var(--ui-accent-hi)}
+
+/* ---------- Bottom navigation ---------- */
+html[data-ui-style] body .cu-bottom-nav{background:var(--ui-bar)!important;backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);
+  border:1px solid var(--ui-line)!important;border-bottom:none!important;box-shadow:0 -10px 30px #00000059!important;border-radius:18px 18px 0 0!important}
+html[data-ui-style] body .cu-nav-item{color:var(--ui-muted)!important;font-family:var(--ui-font)!important;font-weight:550!important;letter-spacing:0}
+html[data-ui-style] body .cu-nav-item[aria-current=page]{color:var(--ui-text)!important;background:var(--ui-surface-2)!important;box-shadow:none!important}
+html[data-ui-style] body .cu-nav-item[aria-current=page]::after{background:var(--ui-accent)!important;width:18px;height:2px}
+html[data-ui-style] body .cu-nav-item[aria-current=page] .cu-nav-icon{color:var(--ui-accent-hi)}
+html[data-ui-style] body .cu-nav-item:active{background:var(--ui-surface-3)!important}
+html[data-ui-style] body .cu-nav-item[data-tab=uno]:not([aria-current=page]) .cu-nav-icon{color:inherit}
+
+/* ---------- Home ---------- */
+html[data-ui-style] body .cu-home-header,html[data-ui-style] body header,html[data-ui-style] body .club-header,html[data-ui-style] body .ar-header{border-bottom-color:var(--ui-line)!important}
+html[data-ui-style] body .cu-brand{color:var(--ui-text);font-weight:750;letter-spacing:-.01em}
+html[data-ui-style] body .cu-brand em{color:var(--ui-text-2);letter-spacing:.14em;font-weight:600}
+html[data-ui-style] body .cu-brand small,html[data-ui-style] body .cu-home-version{color:var(--ui-muted)!important;letter-spacing:.08em}
+html[data-ui-style] body .cu-logo{background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important;border:none!important;transform:none!important;border-radius:11px!important;width:40px!important;height:40px!important;font-size:24px!important}
+html[data-ui-style] body .cu-wallet-pill{background:var(--ui-surface)!important;border:1px solid var(--ui-line-2)!important;color:var(--ui-text)!important;border-radius:999px!important;font-weight:650!important;min-height:40px!important}
+html[data-ui-style] body .cu-profile-pill{background:var(--ui-surface)!important;border:1px solid var(--ui-line-2)!important}
+
+html[data-ui-style] body .cu-home-hero{background:linear-gradient(180deg,color-mix(in srgb,var(--ui-surface-2) 80%,transparent),color-mix(in srgb,var(--ui-surface) 93%,transparent)),var(--ui-texture) center/300px!important;border:1px solid var(--ui-line)!important;border-radius:20px!important;box-shadow:none!important}
+html[data-ui-style] body .cu-home-hero::before{background:radial-gradient(60% 90% at 85% 40%,var(--ui-glow),transparent 70%)!important;opacity:1!important;mix-blend-mode:normal!important}
+html[data-ui-style] body .cu-hero-content h1{font-weight:750!important;letter-spacing:-.035em!important}
+html[data-ui-style] body .cu-hero-content p{color:var(--ui-text-2)!important}
+html[data-ui-style] body .cu-hero-button{border-radius:var(--ui-r-sm)!important}
+
+html[data-ui-style] body .cu-game-category{border:1px solid var(--ui-line)!important;box-shadow:none!important;border-radius:var(--ui-r-lg)!important;background:var(--ui-surface)!important}
+html[data-ui-style] body .cu-game-category:hover,html[data-ui-style] body .cu-coach-feature:hover,html[data-ui-style] body .cu-home-club a:hover{border-color:var(--ui-line-2)!important;background:var(--ui-surface-2)!important}
+html[data-ui-style] body .cu-classic-category{background:linear-gradient(160deg,var(--ui-tint-a),var(--ui-surface) 70%)!important}
+html[data-ui-style] body .cu-uno-category{background:linear-gradient(160deg,var(--ui-tint-b),var(--ui-surface) 70%)!important}
+html[data-ui-style] body .cu-category-art::after{display:none}
+html[data-ui-style] body .cu-game-category strong{text-shadow:none!important;font-weight:650!important;letter-spacing:-.02em}
+html[data-ui-style] body .cu-game-category small,html[data-ui-style] body .cu-coach-feature small{color:var(--ui-muted)!important}
+html[data-ui-style] body .cu-category-arrow,html[data-ui-style] body .cu-coach-feature>span:last-child,html[data-ui-style] body .cu-arrow{color:var(--ui-muted)!important}
+html[data-ui-style] body .cu-coach-feature img{border-color:var(--ui-line-2)!important}
+html[data-ui-style] body .cu-heading-row h2{color:var(--ui-text)!important;font-weight:650!important}
+html[data-ui-style] body .cu-heading-row>span{color:var(--ui-muted)!important}
+html[data-ui-style] body .cu-home-club strong{font-weight:600;color:var(--ui-text-2)}
+
+/* ---------- Game menus (cards, UNO) ---------- */
+html[data-ui-style] body header .logo{color:var(--ui-text)!important}
+html[data-ui-style] body header .logo em{color:var(--ui-accent)!important}
+html[data-ui-style] body .hero{background:linear-gradient(180deg,color-mix(in srgb,var(--ui-surface-2) 80%,transparent),color-mix(in srgb,var(--ui-surface) 93%,transparent)),var(--ui-texture) center/300px!important;border:1px solid var(--ui-line)!important;border-radius:20px!important;box-shadow:none!important}
+html[data-ui-style] body .hero:before{background:radial-gradient(55% 90% at 85% 40%,var(--ui-glow),transparent 70%)!important}
+html[data-ui-style] body .uno-app .hero{background:linear-gradient(180deg,var(--ui-tint-b),var(--ui-surface))!important}
+html[data-ui-style] body .hero h1{font-weight:750!important;letter-spacing:-.035em!important}
+html[data-ui-style] body .hero p{color:var(--ui-text-2)!important}
+html[data-ui-style] body .library-head h2,html[data-ui-style] body .section-title b{font-weight:650!important;letter-spacing:-.02em}
+html[data-ui-style] body .library-head span,html[data-ui-style] body .section-title .muted{color:var(--ui-muted)!important}
+
+html[data-ui-style] body .tile{background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important;box-shadow:none!important;border-radius:14px!important;color:var(--ui-text)!important}
+html[data-ui-style] body .tile:before,html[data-ui-style] body .tile:after{display:none!important}
+html[data-ui-style] body .tile::marker{content:""}
+html[data-ui-style] body .tile:hover:not(:disabled){background:var(--ui-surface-2)!important;border-color:var(--ui-line-2)!important}
+html[data-ui-style] body .tile.selected,html[data-ui-style] body .tile[style*="2px solid"]{outline-color:var(--ui-accent)!important;border-color:var(--ui-accent-line)!important;box-shadow:0 0 0 1px var(--ui-accent-line) inset!important;background:var(--ui-surface-2)!important}
+html[data-ui-style] body .tile .suit,html[data-ui-style] body .tile .icon{background:var(--ui-surface-3)!important;border:1px solid var(--ui-line-2)!important;box-shadow:none!important;text-shadow:none!important;color:var(--ui-text)!important;border-radius:10px!important}
+html[data-ui-style] body .tile[data-game] .suit{font-family:var(--ui-font)!important;font-weight:700!important}
+html[data-ui-style] body .tile[data-game="nine"] .suit{color:#ef6b7b!important}
+html[data-ui-style] body .tile small{color:var(--ui-muted)!important}
+html[data-ui-style] body .tile strong,html[data-ui-style] body .tile b{font-weight:650!important}
+
+/* Game top bar chips (profile, coins, quests) */
+html[data-ui-style] body .cu-quest-hud a{background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important;color:var(--ui-text)!important;border-radius:var(--ui-r)!important;box-shadow:none!important}
+html[data-ui-style] body .cu-quest-hud a small{color:var(--ui-muted)!important}
+html[data-ui-style] body .cu-qh-count{background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important}
+html[data-ui-style] body .cu-quest-toast{background:var(--ui-surface)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r-lg)!important;box-shadow:0 18px 50px #000a!important}
+
+/* ---------- In-game chrome (the table itself keeps its look) ---------- */
+html[data-ui-style] body .status{background:var(--ui-status)!important;border:1px solid #ffffff14!important;border-radius:var(--ui-r-sm)!important;font-weight:600!important}
+html[data-ui-style] body .classic-app .hand,html[data-ui-style] body .uno-app .hand{background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important}
+html[data-ui-style] body .series-player{background:var(--ui-bg-raise)!important;border:1px solid var(--ui-line)!important}
+html[data-ui-style] body .series-player.human{border-color:var(--ui-accent-line)!important}
+html[data-ui-style] body .series-player strong{color:var(--ui-accent-hi)!important}
+
+/* ---------- Quests / club ---------- */
+html[data-ui-style] body.club main.club-shell,html[data-ui-style] body .club-shell{color:var(--ui-text)}
+html[data-ui-style] body .club-tabs button{background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important;color:var(--ui-text-2)!important}
+html[data-ui-style] body .quest-row{border-top-color:var(--ui-line)!important}
+html[data-ui-style] body .quest-reward{color:var(--ui-accent-hi)!important}
+html[data-ui-style] body .club-streak strong{color:var(--ui-accent-hi)!important}
+html[data-ui-style] body .part-option{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line)!important}
+html[data-ui-style] body .club-item small{color:var(--ui-muted)}
+
+/* ---------- Arena ---------- */
+html[data-ui-style] body .ar-back,html[data-ui-style] body .ar-account{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r)!important}
+html[data-ui-style] body .ar-account{border-radius:50%!important}
+html[data-ui-style] body .ar-hero{background:linear-gradient(180deg,color-mix(in srgb,var(--ui-surface-2) 80%,transparent),color-mix(in srgb,var(--ui-surface) 93%,transparent)),var(--ui-texture) center/300px!important;border:1px solid var(--ui-line)!important;border-radius:20px!important;box-shadow:none!important}
+html[data-ui-style] body .ar-hero h2{font-family:var(--ui-font)!important;font-weight:750!important;color:var(--ui-text)!important;letter-spacing:-.03em}
+html[data-ui-style] body .ar-modes small,html[data-ui-style] body .ar-list small,html[data-ui-style] body .ar-seat small{color:var(--ui-muted)!important}
+
+/* ---------- Settings / account / profile ---------- */
+html[data-ui-style] body .cu-setting-row{color:var(--ui-text)!important}
+html[data-ui-style] body .cu-setting-row+.cu-setting-row{border-top-color:var(--ui-line)!important}
+html[data-ui-style] body .cu-setting-row .cu-setting-icon{background:var(--ui-surface-3)!important;border-radius:10px}
+html[data-ui-style] body .cu-setting-copy small{color:var(--ui-muted)!important}
+html[data-ui-style] body .cu-setting-end{color:var(--ui-muted)!important}
+html[data-ui-style] body .stats div{background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important;border-radius:var(--ui-r-lg)!important}
+html[data-ui-style] body .stats b{color:var(--ui-text)!important;font-weight:700}
+
+@media(prefers-reduced-motion:reduce){html[data-ui-style] body *{transition:none!important}}
+
+/* ---------- Pass 2: remaining green surfaces and greenish text ---------- */
+html[data-ui-style]{--pk-bg:var(--ui-bg);--pk-edge:var(--ui-line);--pk-gold:var(--ui-accent-hi);--pk-panel:var(--ui-surface);--pk-sub:var(--ui-muted);--pk-white:var(--ui-text)}
+html[data-ui-style] body{color:var(--ui-text)!important}
+html[data-ui-style] body p,html[data-ui-style] body label,html[data-ui-style] body .help,html[data-ui-style] body .sub,html[data-ui-style] body .small,html[data-ui-style] body p.small,html[data-ui-style] body .club-note,html[data-ui-style] body .cu-settings-version,html[data-ui-style] body .version,html[data-ui-style] body .notice,html[data-ui-style] body #offlineStatus,html[data-ui-style] body .notice.ready,html[data-ui-style] body #offlineStatus.ready,html[data-ui-style] body .cu-chain-next,html[data-ui-style] body .cu-chain-summary,html[data-ui-style] body .pk-balances,html[data-ui-style] body #pkCloud,html[data-ui-style] body #arLockText,html[data-ui-style] body .quiet,html[data-ui-style] body .check{color:var(--ui-text-2)}
+html[data-ui-style] body small,html[data-ui-style] body .muted,html[data-ui-style] body .version,html[data-ui-style] body .cu-settings-version,html[data-ui-style] body .notice,html[data-ui-style] body #offlineStatus{color:var(--ui-muted)!important}
+html[data-ui-style] body .notice.ready,html[data-ui-style] body #offlineStatus.ready{color:var(--ui-ok)!important}
+html[data-ui-style] body .cu-coach-link{background:var(--ui-surface-2)!important;color:var(--ui-text)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r-sm)!important;font-weight:650!important;box-shadow:none!important}
+html[data-ui-style] body #pkCoins{color:var(--ui-accent-hi)!important}
+
+/* Page heroes: one quiet style everywhere */
+html[data-ui-style] body .party-hero,html[data-ui-style] body .pk-hero,html[data-ui-style] body .friend-hero,html[data-ui-style] body .coach-hero,html[data-ui-style] body .ach-hero,html[data-ui-style] body .cu-welcome{
+  background:linear-gradient(180deg,color-mix(in srgb,var(--ui-surface-2) 80%,transparent),color-mix(in srgb,var(--ui-surface) 93%,transparent)),var(--ui-texture) center/300px!important;border:1px solid var(--ui-line)!important;border-radius:20px!important;box-shadow:none!important}
+html[data-ui-style] body .party-hero h1,html[data-ui-style] body .friend-hero h1,html[data-ui-style] body .pk-hero h1,html[data-ui-style] body .coach-hero h1{font-weight:750!important;letter-spacing:-.035em!important}
+html[data-ui-style] body .pk-setup,html[data-ui-style] body .pk-panel{background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important}
+html[data-ui-style] body .cu-coach-offer-bubble{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important}
+html[data-ui-style] body .cu-coach-portrait{background:var(--ui-surface-2)!important;border-color:var(--ui-line-2)!important}
+html[data-ui-style] body .cu-chain-art{background:var(--ui-surface-3)!important;border:1px solid var(--ui-line-2)!important}
+html[data-ui-style] body .account-status{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line)!important;color:var(--ui-text-2)}
+html[data-ui-style] body .cu-profile-gear{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;color:var(--ui-text-2)!important;border-radius:var(--ui-r)!important}
+html[data-ui-style] body .ach-profile-link{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line)!important}
+html[data-ui-style] body .ach-btn{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;color:var(--ui-text)!important;box-shadow:none!important;font-family:var(--ui-font)!important;font-weight:600!important}
+html[data-ui-style] body .ach-gold{background:var(--ui-accent)!important;border-color:var(--ui-accent)!important;color:var(--ui-accent-ink)!important}
+html[data-ui-style] body .ach-track{background:var(--ui-surface-3)!important;box-shadow:none!important}
+
+/* Arena tab in the bottom bar: a flat gold button, no bevel or halo */
+html[data-ui-style] body .cu-nav-item[data-tab=arena] .cu-nav-icon{background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important;box-shadow:0 0 0 4px var(--ui-bg),0 6px 16px #0008!important;width:50px!important;height:50px!important}
+html[data-ui-style] body .cu-nav-item[data-tab=arena][aria-current=page] .cu-nav-icon{box-shadow:0 0 0 4px var(--ui-bg),0 0 0 5px var(--ui-accent-line),0 6px 16px #0008!important}
+html[data-ui-style] body .cu-nav-item[data-tab=arena]{color:var(--ui-text-2)!important;background:none!important}
+html[data-ui-style] body .cu-nav-item[data-tab=arena][aria-current=page]{color:var(--ui-text)!important}
+html[data-ui-style] body .cu-nav-icon{border-color:transparent!important}
+html[data-ui-style] body .setup label,html[data-ui-style] body .panel label,html[data-ui-style] body main label,html[data-ui-style] body #intro,html[data-ui-style] body #rulesText,html[data-ui-style] body #help{color:var(--ui-text-2)!important}
+html[data-ui-style] body .cu-chain-next{background:var(--ui-surface-2)!important}
+html[data-ui-style] body .pk-link{border-color:var(--ui-line-2)!important;background:var(--ui-surface-2)}
+html[data-ui-style] body .on:not(.cu-nav-item){border-color:var(--ui-line-3)!important;color:var(--ui-text)!important;background:var(--ui-surface-3)!important;box-shadow:0 0 0 1px var(--ui-accent-line) inset!important}
+html[data-ui-style] body .party-hero small,html[data-ui-style] body .friend-hero small,html[data-ui-style] body .pk-hero small{color:var(--ui-muted)!important;letter-spacing:.08em!important}
+html[data-ui-style] body .btn.primary.wide[href*="arena"]{background:var(--ui-surface-2)!important;color:var(--ui-text)!important;border-color:var(--ui-line-2)!important}
+html[data-ui-style] body .cu-coach-offer .cu-coach-link,html[data-ui-style] body .coach-solo-bar .cu-coach-link{background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important;border-color:var(--ui-accent)!important}
+html[data-ui-style].uno-page body{background:var(--ui-bg)!important}
+html[data-ui-style] body .cu-hand-dock{background:linear-gradient(180deg,var(--ui-dock-a),var(--ui-dock-b))!important;border-color:var(--ui-line)!important;box-shadow:0 -8px 24px #0007!important;backdrop-filter:blur(10px)}
+html[data-ui-style] body .hand-layout-bar .hand-layout-options{background:var(--ui-bg-raise)!important;border-color:var(--ui-line)!important}
+html[data-ui-style] body .hand-layout-bar button{color:var(--ui-muted)!important}
+html[data-ui-style] body .hand-layout-bar button[aria-pressed=true]{background:var(--ui-surface-3)!important;border-color:var(--ui-line-3)!important;color:var(--ui-text)!important}
+html[data-ui-style] body .scorestrip,html[data-ui-style] body .match-status,html[data-ui-style] body .privacy-card{background:var(--ui-surface)!important;border:1px solid var(--ui-line)!important}
+html[data-ui-style] body #handover{background:var(--ui-bg)!important}
+
+/* Bug fix for every look: on wide screens the UNO banner used to drop below the editions. */
+@media(min-width:900px){
+  .uno-page #menu>.cu-quest-hud{grid-column:1/-1;grid-row:1}
+  .uno-page #menu>.hero{grid-row:2}
+  .uno-page #menu>.section-title{grid-row:3}
+  .uno-page #menu>#editions{grid-row:4}
+  .uno-page #menu>#setup{grid-row:3/span 2}
+}
+
+/* Shop previews of each UI style (shown in whatever look is active, so not scoped). */
+.ui-preview{--p-bg:#0b0d10;--p-s:#14171c;--p-s2:#1a1e24;--p-l:#252a32;--p-t:#eceef1;--p-m:#8a919c;--p-a:#d8b56d;--p-tex:url(./cu-texture-black-leather.webp);display:grid!important;grid-template-rows:8px minmax(0,1fr) 18px 10px;grid-template-columns:minmax(0,1fr);gap:5px;align-items:stretch!important;justify-items:stretch!important;justify-content:stretch!important;align-content:stretch!important;padding:9px!important;box-sizing:border-box;background:var(--p-bg)!important;border:1px solid var(--p-l)!important}
+.ui-preview[data-preview=matte-black]{--p-bg:#050505;--p-s:#101010;--p-s2:#161616;--p-l:#2f2f2f;--p-t:#f4f4f4;--p-m:#8c8c8c;--p-a:#f4f4f4;--p-tex:url(./cu-texture-dark-walnut.webp)}
+.ui-preview[data-preview=classic-casino]{--p-bg:#06130f;--p-s:#0c2019;--p-s2:#10281f;--p-l:#224536;--p-t:#f7f0dd;--p-m:#9fae9b;--p-a:#c8263a;--p-tex:url(./cu-texture-emerald-casino.webp)}
+.ui-preview[data-preview=neon-cyber]{--p-bg:#05060b;--p-s:#0c0f1a;--p-s2:#111524;--p-l:#22e1ff66;--p-t:#eef3ff;--p-m:#8791b8;--p-a:#ff3fb4;--p-tex:url(./cu-texture-carbon-fiber.webp)}
+.ui-preview[data-preview=dark-marble]{--p-bg:#0c0e10;--p-s:#15191d;--p-s2:#1b2025;--p-l:#333c45;--p-t:#eef0f1;--p-m:#8d969e;--p-a:#e3916f;--p-tex:url(./cu-texture-slate-stone.webp)}
+.ui-preview[data-preview=rustic-engraving]{--p-bg:#140e09;--p-s:#201710;--p-s2:#281d14;--p-l:#4a3825;--p-t:#f7ead5;--p-m:#a89276;--p-a:#e9c78c;--p-tex:url(./cu-texture-honey-oak.webp)}
+.ui-preview[data-preview=frosted-silver]{--p-bg:#0b1015;--p-s:#141b22;--p-s2:#1a232c;--p-l:#33414f;--p-t:#f1f6fa;--p-m:#8e9eac;--p-a:#cfe6f8;--p-tex:url(./cu-texture-white-marble.webp)}
+.ui-preview[data-preview=royal-sapphire]{--p-bg:#070c1a;--p-s:#0e1630;--p-s2:#131d3b;--p-l:#283768;--p-t:#eef2ff;--p-m:#8592bd;--p-a:#5b8cff;--p-tex:url(./cu-texture-blue-felt.webp)}
+.ui-preview[data-preview=rose-gold]{--p-bg:#13090c;--p-s:#201117;--p-s2:#29161e;--p-l:#4a2a37;--p-t:#fbeef0;--p-m:#b0939b;--p-a:#eeac95;--p-tex:url(./cu-texture-burgundy-felt.webp)}
+.ui-preview[data-preview=aurora-prism]{--p-bg:#061018;--p-s:#0c1b27;--p-s2:#102331;--p-l:#213e53;--p-t:#ebf6fb;--p-m:#7f9db0;--p-a:linear-gradient(120deg,#53e0c8,#7aa8ff 55%,#d57bff);--p-tex:url(./cu-texture-midnight-denim.webp)}
+.ui-preview[data-preview=admin-command]{--p-bg:#100308;--p-s:#1d0910;--p-s2:#260c15;--p-l:#4e1b2b;--p-t:#fff4ec;--p-m:#b48b8b;--p-a:linear-gradient(120deg,#b3172f,#e8364f 50%,#c98f25);--p-tex:url(./cu-texture-black-leather.webp)}
+.ui-preview i{display:block;font-style:normal;border-radius:5px}
+.ui-preview .uip-bar{background:linear-gradient(90deg,var(--p-t) 0 28%,transparent 28% 70%,var(--p-s2) 70%);height:6px;align-self:center;opacity:.85}
+.ui-preview .uip-hero{background:linear-gradient(color-mix(in srgb,var(--p-s) 82%,transparent),color-mix(in srgb,var(--p-s) 92%,transparent)),var(--p-tex) center/140px;border:1px solid var(--p-l);padding:8px;display:flex!important;flex-direction:column;gap:5px;justify-content:center}
+.ui-preview .uip-hero b{display:block;height:8px;width:62%;border-radius:3px;background:var(--p-t)}
+.ui-preview .uip-hero s{display:block;height:5px;width:44%;border-radius:3px;background:var(--p-m);text-decoration:none}
+.ui-preview .uip-row{display:grid!important;grid-template-columns:1fr 1fr;gap:6px}
+.ui-preview .uip-row u{display:block;background:var(--p-s2);border:1px solid var(--p-l);border-radius:5px}
+.ui-preview .uip-btn{background:var(--p-a);width:55%}
+
+/* Shop bundles: the table texture behind the deck, with the UI style in the corner. */
+.bundle-art{position:relative;background-size:cover;background-position:center;justify-content:flex-start!important;padding-left:10px}
+.bundle-art .cu-preview-card{width:44px!important}
+.bundle-art .bundle-ui{position:absolute!important;right:8px;bottom:8px;width:76px;height:58px;border-radius:7px;padding:5px!important;gap:3px!important;grid-template-rows:4px minmax(0,1fr) 9px 6px!important;box-shadow:0 4px 10px #0008}
+.bundle-art .bundle-ui .uip-hero{padding:4px;gap:3px}
+.bundle-art .bundle-ui .uip-hero b{height:4px}.bundle-art .bundle-ui .uip-hero s{height:3px}
+.bundle-art .bundle-ui .uip-bar{height:3px}
+.bundle-item .bundle-price s{opacity:.6;margin-right:2px}
+.bundle-item .bundle-price b{color:inherit}
+dialog .bundle-art{height:150px}
+
+/* 7.1 Menu sheet and Home quick access follow the equipped style. */
+html[data-ui-style] body .cu-menu-sheet{background:var(--ui-surface);border-color:var(--ui-line-2);color:var(--ui-text);font-family:var(--ui-font)}
+html[data-ui-style] body .cu-menu-backdrop{background:var(--ui-scrim)}
+html[data-ui-style] body .cu-menu-bar h2{color:var(--ui-text);font-family:var(--ui-head-font)}
+html[data-ui-style] body .cu-menu-grip{background:var(--ui-line-3)}
+html[data-ui-style] body .cu-menu-group h3{color:var(--ui-accent);font-family:var(--ui-font)}
+html[data-ui-style] body .cu-menu .cu-menu-tile,html[data-ui-style] body .cu-quick-item{background:var(--ui-surface-2)!important;border:1px solid var(--ui-line-2)!important;border-radius:var(--ui-r)!important;color:var(--ui-text)!important;box-shadow:none!important}
+html[data-ui-style] body .cu-menu .cu-menu-tile[aria-current=page]{border-color:var(--ui-accent)!important;box-shadow:inset 0 0 0 1px var(--ui-accent)!important}
+html[data-ui-style] body .cu-menu-ico{background:var(--ui-accent-soft);border-color:var(--ui-line-2);color:var(--ui-accent-hi);border-radius:var(--ui-r-sm)}
+html[data-ui-style] body .cu-menu-label,html[data-ui-style] body .cu-menu-who strong,html[data-ui-style] body .cu-quick-item strong{font-family:var(--ui-font)}
+html[data-ui-style] body .cu-menu-profile,html[data-ui-style] body .cu-menu-coins{background:var(--ui-surface-2);border-color:var(--ui-line-2);color:var(--ui-text)!important;border-radius:var(--ui-r-lg)}
+html[data-ui-style] body .cu-menu-coins{color:var(--ui-accent-hi)!important;border-color:var(--ui-accent-line)}
+html[data-ui-style] body .cu-menu-who small{color:var(--ui-muted)}
+html[data-ui-style] body .cu-menu .cu-menu-langs button[aria-pressed=true]{background:var(--ui-accent)!important;color:var(--ui-accent-ink)!important;border-color:var(--ui-accent)!important}
+html[data-ui-style] body .cu-nav-item[aria-expanded=true]{background:var(--ui-accent-soft);box-shadow:none}
+/* 7.1.1: the chosen chip in the Play switcher (Card games, UNO, Poker...) keeps readable
+   text: the original design's dark label colour was left on the style's dark chip. */
+html[data-ui-style] body .cu-play-switch.cu-play-switch a[href][aria-current=page]{background:var(--ui-accent)!important;border-color:var(--ui-accent)!important;color:var(--ui-accent-ink)!important}
+html[data-ui-style] body .cu-play-switch.cu-play-switch a[href][aria-current=page] *{color:var(--ui-accent-ink)!important}
+
+/* 7.6: playable cards in the Arena keep their own face colours under every UI style (the general button
+   colours above made playable UNO cards dark). */
+html[data-ui-style] body .arena button.ar-card{background:#f3ead6!important;color:#181e18!important;border-color:#c6bd9f!important}
+html[data-ui-style] body .arena button.ar-card.uno{background:var(--ar-color,#8d4338)!important;color:#fff!important;border-color:#e6e4d5!important}
