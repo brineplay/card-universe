@@ -1,0 +1,330 @@
+#Look at these cards. Which sentence is right?
+ru	Посмотри на эти карты. Какое предложение верное?
+uk	Подивися на ці карти. Яке речення правильне?
+es	Mira estas cartas. ¿Qué frase es correcta?
+pt	Olhe estas cartas. Qual frase está certa?
+fr	Regarde ces cartes. Quelle phrase est juste ?
+de	Schau dir diese Karten an. Welcher Satz stimmt?
+it	Guarda queste carte. Quale frase è giusta?
+pl	Spójrz na te karty. Które zdanie jest dobre?
+cs	Podívej se na tyhle karty. Která věta je správně?
+#Yes! You remembered.
+ru	Да! Ты запомнил.
+uk	Так! Ти запам’ятав.
+es	¡Sí! Te acordaste.
+pt	Sim! Você lembrou.
+fr	Oui ! Tu t’en souviens.
+de	Ja! Du hast es dir gemerkt.
+it	Sì! Te lo sei ricordato.
+pl	Tak! Zapamiętałeś.
+cs	Ano! Pamatuješ si to.
+#Look at the cards again. Max showed them with this sentence:
+ru	Посмотри на карты ещё раз. Макс показал их с таким предложением:
+uk	Подивися на карти ще раз. Макс показав їх із таким реченням:
+es	Mira otra vez las cartas. Max las mostró con esta frase:
+pt	Olhe as cartas de novo. Max mostrou elas com esta frase:
+fr	Regarde encore les cartes. Max les a montrées avec cette phrase :
+de	Schau dir die Karten noch einmal an. Max hat sie mit diesem Satz gezeigt:
+it	Guarda di nuovo le carte. Max le ha mostrate con questa frase:
+pl	Spójrz jeszcze raz na karty. Max pokazał je z tym zdaniem:
+cs	Podívej se na karty znovu. Max je ukázal s touhle větou:
+#New word
+ru	Новое слово
+uk	Нове слово
+es	Palabra nueva
+pt	Palavra nova
+fr	Nouveau mot
+de	Neues Wort
+it	Parola nuova
+pl	Nowe słowo
+cs	Nové slovo
+#New words
+ru	Новые слова
+uk	Нові слова
+es	Palabras nuevas
+pt	Palavras novas
+fr	Nouveaux mots
+de	Neue Wörter
+it	Parole nuove
+pl	Nowe słowa
+cs	Nová slova
+#Look at the numbers. The higher card wins. The same number means a battle.
+ru	Посмотри на числа. Старшая карта побеждает. Одинаковое число значит битва.
+uk	Подивися на числа. Старша карта перемагає. Однакове число означає битву.
+es	Mira los números. La carta más alta gana. El mismo número significa batalla.
+pt	Olhe os números. A carta mais alta ganha. O mesmo número significa batalha.
+fr	Regarde les nombres. La carte la plus haute gagne. Le même nombre, c’est la bataille.
+de	Schau auf die Zahlen. Die höhere Karte gewinnt. Die gleiche Zahl bedeutet eine Schlacht.
+it	Guarda i numeri. Vince la carta più alta. Lo stesso numero vuol dire battaglia.
+pl	Spójrz na liczby. Wyższa karta wygrywa. Ta sama liczba oznacza bitwę.
+cs	Podívej se na čísla. Vyšší karta vyhrává. Stejné číslo znamená bitvu.
+#Yes! Same number: that starts a battle.
+ru	Да! Одинаковое число: начинается битва.
+uk	Так! Однакове число: починається битва.
+es	¡Sí! Mismo número: empieza una batalla.
+pt	Sim! Mesmo número: começa uma batalha.
+fr	Oui ! Même nombre : c’est la bataille.
+de	Ja! Gleiche Zahl: Jetzt gibt es eine Schlacht.
+it	Sì! Stesso numero: inizia una battaglia.
+pl	Tak! Ta sama liczba: zaczyna się bitwa.
+cs	Ano! Stejné číslo: začíná bitva.
+#You may also add a card to a group that is already on the table, even to Max's group.
+ru	Ещё можно добавить карту к группе, которая уже лежит на столе, даже к группе Макса.
+uk	Ще можна додати карту до групи, яка вже лежить на столі, навіть до групи Макса.
+es	También puedes añadir una carta a un grupo que ya está en la mesa, incluso a un grupo de Max.
+pt	Você também pode juntar uma carta a um grupo que já está na mesa, até a um grupo do Max.
+fr	Tu peux aussi ajouter une carte à un groupe déjà posé sur la table, même à un groupe de Max.
+de	Du darfst auch eine Karte an eine Gruppe anlegen, die schon auf dem Tisch liegt, sogar an eine Gruppe von Max.
+it	Puoi anche aggiungere una carta a un gruppo che è già sul tavolo, anche a un gruppo di Max.
+pl	Możesz też dołożyć kartę do grupy, która już leży na stole, nawet do grupy Maxa.
+cs	Kartu můžeš přiložit i ke skupině, která už leží na stole, dokonce i k Maxově skupině.
+#A meld is a group of cards you put down on the table.
+ru	Комбинация — это группа карт, которую ты выкладываешь на стол.
+uk	Комбінація — це група карт, яку ти викладаєш на стіл.
+es	Una combinación es un grupo de cartas que bajas a la mesa.
+pt	Uma combinação é um grupo de cartas que você baixa na mesa.
+fr	Une combinaison est un groupe de cartes que tu poses sur la table.
+de	Eine Meldung ist eine Gruppe von Karten, die du auf den Tisch legst.
+it	Una combinazione è un gruppo di carte che metti sul tavolo.
+pl	Układ to grupa kart, którą wykładasz na stół.
+cs	Sestava je skupina karet, kterou vyložíš na stůl.
+#The dealer is the player who gives out the cards.
+ru	Сдающий — это игрок, который раздаёт карты.
+uk	Той, хто роздає, — це гравець, який роздає карти.
+es	El repartidor es el jugador que reparte las cartas.
+pt	O carteador é o jogador que distribui as cartas.
+fr	Le donneur est le joueur qui distribue les cartes.
+de	Der Geber ist der Spieler, der die Karten austeilt.
+it	Il mazziere è il giocatore che distribuisce le carte.
+pl	Rozdający to gracz, który rozdaje karty.
+cs	Rozdávající je hráč, který rozdává karty.
+#To bid means to say how many points or sets of cards you think you can win.
+ru	Сделать ставку значит сказать, сколько очков или взяток ты думаешь выиграть.
+uk	Замовити значить сказати, скільки очок або взяток ти думаєш виграти.
+es	Pujar significa decir cuántos puntos o bazas crees que puedes ganar.
+pt	Dar um lance significa dizer quantos pontos ou vazas você acha que pode ganhar.
+fr	Faire une enchère, c’est dire combien de points ou de plis tu penses gagner.
+de	Ansagen heißt: sagen, wie viele Punkte oder Stiche du glaubst zu gewinnen.
+it	Dichiarare vuol dire dire quanti punti o prese pensi di vincere.
+pl	Licytować to powiedzieć, ile punktów albo lew myślisz, że wygrasz.
+cs	Hlásit znamená říct, kolik bodů nebo štychů si myslíš, že vyhraješ.
+#A trick is one set of cards: everyone plays one card, and the strongest card wins them all.
+ru	Взятка — это один круг: каждый кладёт одну карту, и самая сильная карта забирает все.
+uk	Взятка — це одне коло: кожен кладе одну карту, і найсильніша карта забирає всі.
+es	Una baza es una ronda de cartas: cada uno juega una carta y la más fuerte se las lleva todas.
+pt	Uma vaza é uma rodada de cartas: cada um joga uma carta e a mais forte leva todas.
+fr	Un pli, c’est un tour de cartes : chacun joue une carte, et la plus forte les gagne toutes.
+de	Ein Stich ist eine Runde Karten: Jeder spielt eine Karte, und die stärkste gewinnt alle.
+it	Una presa è un giro di carte: ognuno gioca una carta e la più forte le vince tutte.
+pl	Lewa to jedna kolejka kart: każdy kładzie jedną kartę, a najsilniejsza zabiera wszystkie.
+cs	Štych je jedno kolo karet: každý zahraje jednu kartu a nejsilnější vezme všechny.
+#Trump is the strongest symbol. A trump card beats any card of another symbol.
+ru	Козырь — это самая сильная масть. Козырная карта бьёт любую карту другой масти.
+uk	Козир — це найсильніша масть. Козирна карта б’є будь-яку карту іншої масті.
+es	El triunfo es el palo más fuerte. Una carta de triunfo gana a cualquier carta de otro palo.
+pt	O trunfo é o naipe mais forte. Uma carta de trunfo ganha de qualquer carta de outro naipe.
+fr	L’atout est le symbole le plus fort. Une carte d’atout bat n’importe quelle carte d’un autre symbole.
+de	Trumpf ist das stärkste Zeichen. Eine Trumpfkarte schlägt jede Karte mit einem anderen Zeichen.
+it	La briscola è il seme più forte. Una carta di briscola batte qualsiasi carta di un altro seme.
+pl	Atut to najsilniejszy kolor. Karta atutowa bije każdą kartę innego koloru.
+cs	Trumf je nejsilnější barva. Trumfová karta přebije každou kartu jiné barvy.
+#To lead means to play the first card of a set. The others must follow your symbol if they can.
+ru	Ходить первым значит положить первую карту круга. Остальные должны класть ту же масть, если она у них есть.
+uk	Ходити першим значить покласти першу карту кола. Інші мають класти ту саму масть, якщо вона в них є.
+es	Salir significa jugar la primera carta de la ronda. Los demás deben jugar tu palo si pueden.
+pt	Sair significa jogar a primeira carta da rodada. Os outros precisam seguir o seu naipe, se puderem.
+fr	Entamer, c’est jouer la première carte du tour. Les autres doivent jouer ton symbole s’ils le peuvent.
+de	Ausspielen heißt: die erste Karte einer Runde legen. Die anderen müssen dein Zeichen bedienen, wenn sie können.
+it	Aprire vuol dire giocare la prima carta del giro. Gli altri devono rispondere al tuo seme, se possono.
+pl	Wyjść to zagrać pierwszą kartę kolejki. Inni muszą dołożyć twój kolor, jeśli mogą.
+cs	Vynést znamená zahrát první kartu kola. Ostatní musí přiznat tvou barvu, pokud můžou.
+#A marriage is the King and the Queen of the same symbol.
+ru	Марьяж — это король и дама одной масти.
+uk	Мар’яж — це король і дама однієї масті.
+es	Un matrimonio es el Rey y la Reina del mismo palo.
+pt	Um casamento é o Rei e a Dama do mesmo naipe.
+fr	Un mariage, c’est le Roi et la Dame du même symbole.
+de	Eine Hochzeit sind König und Dame mit demselben Zeichen.
+it	Un matrimonio è il Re e la Donna dello stesso seme.
+pl	Meldunek to Król i Dama tego samego koloru.
+cs	Mariáš je král a dáma stejné barvy.
+#Your partner sits across from you. You play together as a team.
+ru	Твой напарник сидит напротив тебя. Вы играете вместе, одной командой.
+uk	Твій напарник сидить навпроти тебе. Ви граєте разом, однією командою.
+es	Tu compañero se sienta frente a ti. Jugáis juntos como un equipo.
+pt	Seu parceiro senta na sua frente. Vocês jogam juntos como um time.
+fr	Ton partenaire est assis en face de toi. Vous jouez ensemble, en équipe.
+de	Dein Partner sitzt dir gegenüber. Ihr spielt zusammen als Team.
+it	Il tuo compagno siede di fronte a te. Giocate insieme come una squadra.
+pl	Twój partner siedzi naprzeciwko ciebie. Gracie razem jako drużyna.
+cs	Tvůj spoluhráč sedí naproti tobě. Hrajete spolu jako tým.
+#The stock is the face-down pile you take new cards from.
+ru	Колода — это стопка рубашкой вверх, из которой берут новые карты.
+uk	Колода — це стос сорочкою догори, з якого беруть нові карти.
+es	El mazo es el montón boca abajo del que tomas cartas nuevas.
+pt	O monte é a pilha virada para baixo de onde você pega cartas novas.
+fr	La pioche est le tas face cachée où tu prends de nouvelles cartes.
+de	Der Stapel ist der verdeckte Haufen, von dem du neue Karten nimmst.
+it	Il mazzo è il mucchio coperto da cui prendi carte nuove.
+pl	Talia to stos kart koszulkami do góry, z którego bierzesz nowe karty.
+cs	Balíček je hromádka lícem dolů, ze které si bereš nové karty.
+#The discard pile is the face-up pile where players throw cards away.
+ru	Сброс — это открытая стопка, куда игроки выбрасывают карты.
+uk	Скид — це відкритий стос, куди гравці викидають карти.
+es	El descarte es el montón boca arriba donde los jugadores tiran cartas.
+pt	O descarte é a pilha virada para cima onde os jogadores jogam cartas fora.
+fr	La défausse est le tas face visible où les joueurs jettent leurs cartes.
+de	Der Ablagestapel ist der offene Haufen, auf den die Spieler Karten abwerfen.
+it	Gli scarti sono il mucchio scoperto dove i giocatori buttano le carte.
+pl	Stos odrzuconych to odkryty stos, na który gracze wyrzucają karty.
+cs	Odhazovací balíček je hromádka lícem nahoru, kam hráči odhazují karty.
+#The pot is all the chips in the middle. The winner takes the pot.
+ru	Банк — это все фишки в центре. Победитель забирает банк.
+uk	Банк — це всі фішки в центрі. Переможець забирає банк.
+es	El bote son todas las fichas del centro. El ganador se lleva el bote.
+pt	O pote são todas as fichas no meio. O vencedor leva o pote.
+fr	Le pot, ce sont tous les jetons au milieu. Le gagnant prend le pot.
+de	Der Pot sind alle Chips in der Mitte. Der Gewinner bekommt den Pot.
+it	Il piatto sono tutte le fiches al centro. Chi vince prende il piatto.
+pl	Pula to wszystkie żetony na środku. Zwycięzca zabiera pulę.
+cs	Bank jsou všechny žetony uprostřed. Vítěz si bank vezme.
+#To bet means to put chips in the middle.
+ru	Ставка — это когда кладёшь фишки в центр.
+uk	Ставка — це коли кладеш фішки в центр.
+es	Apostar significa poner fichas en el centro.
+pt	Apostar significa colocar fichas no meio.
+fr	Miser, c’est mettre des jetons au milieu.
+de	Setzen heißt: Chips in die Mitte legen.
+it	Puntare vuol dire mettere fiches al centro.
+pl	Postawić to położyć żetony na środku.
+cs	Vsadit znamená dát žetony doprostřed.
+#Fold means you give up this hand.
+ru	«Сбросить» значит: ты сдаёшься в этой раздаче.
+uk	«Скинути» значить: ти здаєшся в цій роздачі.
+es	Retirarse significa que abandonas esta mano.
+pt	Desistir significa que você abandona esta mão.
+fr	Se coucher, c’est abandonner cette main.
+de	Aussteigen heißt: Du gibst diese Runde auf.
+it	Lasciare vuol dire che rinunci a questa mano.
+pl	Pas znaczy, że rezygnujesz z tego rozdania.
+cs	Složit znamená, že tohle kolo vzdáváš.
+#Call means you put in as many chips as the others.
+ru	«Уравнять» значит: кладёшь столько же фишек, сколько другие.
+uk	«Зрівняти» значить: кладеш стільки ж фішок, скільки інші.
+es	Igualar significa poner tantas fichas como los demás.
+pt	Pagar significa colocar tantas fichas quanto os outros.
+fr	Suivre, c’est mettre autant de jetons que les autres.
+de	Mitgehen heißt: so viele Chips setzen wie die anderen.
+it	Vedere vuol dire mettere tante fiches quante gli altri.
+pl	Sprawdzić to dołożyć tyle żetonów, ile inni.
+cs	Dorovnat znamená dát tolik žetonů jako ostatní.
+#Raise means you put in more chips than the others.
+ru	«Повысить» значит: кладёшь больше фишек, чем другие.
+uk	«Підвищити» значить: кладеш більше фішок, ніж інші.
+es	Subir significa poner más fichas que los demás.
+pt	Aumentar significa colocar mais fichas que os outros.
+fr	Relancer, c’est mettre plus de jetons que les autres.
+de	Erhöhen heißt: mehr Chips setzen als die anderen.
+it	Rilanciare vuol dire mettere più fiches degli altri.
+pl	Podbić to dołożyć więcej żetonów niż inni.
+cs	Navýšit znamená dát víc žetonů než ostatní.
+#Check means you put in no chips and let the next player go.
+ru	«Чек» значит: ты не кладёшь фишки, и ходит следующий игрок.
+uk	«Чек» значить: ти не кладеш фішки, і ходить наступний гравець.
+es	Pasar significa que no pones fichas y le toca al siguiente jugador.
+pt	Mesa significa que você não coloca fichas e passa a vez ao próximo jogador.
+fr	Parole, c’est ne mettre aucun jeton et laisser jouer le suivant.
+de	Schieben heißt: Du setzt keine Chips, und der nächste Spieler ist dran.
+it	Check vuol dire che non metti fiches e tocca al giocatore dopo.
+pl	Czekaj znaczy, że nie dokładasz żetonów, a gra następny gracz.
+cs	Čekat znamená, že nedáš žádné žetony a hraje další hráč.
+#From weak to strong: high card, pair, two pair, three of a kind, straight, flush, full house, four of a kind, straight flush.
+ru	От слабой к сильной: старшая карта, пара, две пары, тройка, стрит, флеш, фулл-хаус, каре, стрит-флеш.
+uk	Від слабкої до сильної: старша карта, пара, дві пари, трійка, стріт, флеш, фул-хаус, каре, стріт-флеш.
+es	De débil a fuerte: carta alta, pareja, doble pareja, trío, escalera, color, full, póquer, escalera de color.
+pt	Do fraco ao forte: carta alta, par, dois pares, trinca, sequência, flush, full house, quadra, straight flush.
+fr	Du plus faible au plus fort : carte haute, paire, double paire, brelan, quinte, couleur, full, carré, quinte flush.
+de	Von schwach nach stark: höchste Karte, Paar, zwei Paare, Drilling, Straße, Flush, Full House, Vierling, Straight Flush.
+it	Dalla più debole alla più forte: carta alta, coppia, doppia coppia, tris, scala, colore, full, poker, scala colore.
+pl	Od najsłabszego do najsilniejszego: wysoka karta, para, dwie pary, trójka, strit, kolor, full, kareta, poker.
+cs	Od nejslabší po nejsilnější: vysoká karta, pár, dva páry, trojice, postupka, barva, full house, čtveřice, čistá postupka.
+#To attack means to put down a card that the other player has to beat.
+ru	Ходить (атаковать) значит положить карту, которую другой игрок должен побить.
+uk	Ходити (атакувати) значить покласти карту, яку інший гравець має побити.
+es	Atacar significa poner una carta que el otro jugador tiene que ganar.
+pt	Atacar significa colocar uma carta que o outro jogador precisa bater.
+fr	Attaquer, c’est poser une carte que l’autre joueur doit battre.
+de	Angreifen heißt: eine Karte hinlegen, die der andere Spieler schlagen muss.
+it	Attaccare vuol dire mettere una carta che l’altro giocatore deve battere.
+pl	Atakować to położyć kartę, którą drugi gracz musi pobić.
+cs	Útočit znamená položit kartu, kterou musí druhý hráč přebít.
+#To defend means to beat the cards someone put down against you.
+ru	Отбиваться значит бить карты, которыми под тебя походили.
+uk	Відбиватися значить бити карти, якими під тебе походили.
+es	Defender significa ganar las cartas que alguien puso contra ti.
+pt	Defender significa bater as cartas que alguém jogou contra você.
+fr	Défendre, c’est battre les cartes qu’on a posées contre toi.
+de	Verteidigen heißt: die Karten schlagen, die jemand gegen dich gelegt hat.
+it	Difendere vuol dire battere le carte che qualcuno ha messo contro di te.
+pl	Bronić się to bić karty, które ktoś położył przeciwko tobie.
+cs	Bránit se znamená přebít karty, které proti tobě někdo položil.
+#To cover a card means to beat it: put a stronger card on top of it.
+ru	Покрыть карту значит побить её: положить сверху карту сильнее.
+uk	Покрити карту значить побити її: покласти зверху сильнішу карту.
+es	Cubrir una carta significa ganarle: poner encima una carta más fuerte.
+pt	Cobrir uma carta significa bater nela: colocar uma carta mais forte por cima.
+fr	Couvrir une carte, c’est la battre : poser dessus une carte plus forte.
+de	Eine Karte decken heißt: sie schlagen, also eine stärkere Karte darauflegen.
+it	Coprire una carta vuol dire batterla: metterci sopra una carta più forte.
+pl	Pokryć kartę to ją pobić: położyć na nią silniejszą kartę.
+cs	Krýt kartu znamená přebít ji: položit na ni silnější kartu.
+#Hit means: take one more card.
+ru	«Взять» значит: возьми ещё одну карту.
+uk	«Ще» значить: візьми ще одну карту.
+es	Pedir significa: toma una carta más.
+pt	Pedir significa: pegue mais uma carta.
+fr	Tirer, c’est prendre une carte de plus.
+de	„Karte“ heißt: Nimm noch eine Karte.
+it	Carta vuol dire: prendi un’altra carta.
+pl	Dobierz znaczy: weź jeszcze jedną kartę.
+cs	Ber znamená: vezmi si ještě jednu kartu.
+#Stand means: stop and keep the cards you have.
+ru	«Стоп» значит: остановись и оставь карты, которые у тебя есть.
+uk	«Досить» значить: зупинись і залиш карти, які в тебе є.
+es	Plantarse significa: para y quédate con las cartas que tienes.
+pt	Parar significa: pare e fique com as cartas que você tem.
+fr	Rester, c’est s’arrêter et garder les cartes que tu as.
+de	„Stehen“ heißt: Hör auf und behalte die Karten, die du hast.
+it	Stai vuol dire: fermati e tieni le carte che hai.
+pl	Stop znaczy: zatrzymaj się i zostaw karty, które masz.
+cs	Stůj znamená: přestaň a nech si karty, které máš.
+#A Wild card can go on any card. Then you choose the next color.
+ru	Дикую карту можно положить на любую карту. Потом ты выбираешь следующий цвет.
+uk	Дику карту можна покласти на будь-яку карту. Потім ти вибираєш наступний колір.
+es	Un comodín puede ir sobre cualquier carta. Después eliges el siguiente color.
+pt	Um coringa pode ir em cima de qualquer carta. Depois você escolhe a próxima cor.
+fr	Un Joker peut aller sur n’importe quelle carte. Ensuite, tu choisis la couleur suivante.
+de	Ein Joker passt auf jede Karte. Dann wählst du die nächste Farbe.
+it	Un jolly può andare su qualsiasi carta. Poi scegli il colore successivo.
+pl	Dzika karta pasuje na każdą kartę. Potem wybierasz następny kolor.
+cs	Žolík jde na jakoukoli kartu. Pak si vybereš další barvu.
+#Pass means you do not want to do it this time, and the next player goes.
+ru	«Пас» значит: сейчас ты этого не хочешь, и ходит следующий игрок.
+uk	«Пас» значить: зараз ти цього не хочеш, і ходить наступний гравець.
+es	Pasar significa que esta vez no quieres hacerlo y le toca al siguiente jugador.
+pt	Passar significa que desta vez você não quer fazer isso, e a vez vai para o próximo jogador.
+fr	Passer, c’est dire que tu ne veux pas cette fois, et c’est au joueur suivant.
+de	Passen heißt: Diesmal willst du nicht, und der nächste Spieler ist dran.
+it	Passare vuol dire che questa volta non vuoi farlo, e tocca al giocatore dopo.
+pl	Pas znaczy, że tym razem nie chcesz, i gra następny gracz.
+cs	Pas znamená, že tentokrát nechceš, a hraje další hráč.
+#Chips are the little play coins you use instead of money.
+ru	Фишки — это маленькие игровые монетки вместо денег.
+uk	Фішки — це маленькі ігрові монетки замість грошей.
+es	Las fichas son monedas de juego pequeñas que usas en vez de dinero.
+pt	Fichas são moedinhas de brincadeira que você usa no lugar de dinheiro.
+fr	Les jetons sont de petites pièces de jeu qu’on utilise à la place de l’argent.
+de	Chips sind kleine Spielmünzen, die du statt Geld benutzt.
+it	Le fiches sono monetine da gioco che usi al posto dei soldi.
+pl	Żetony to małe monety do gry, których używasz zamiast pieniędzy.
+cs	Žetony jsou malé herní mince, které používáš místo peněz.

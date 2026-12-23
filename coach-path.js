@@ -37,11 +37,11 @@
     { key: "beginner", name: "Beginner", title: "First steps", icon: "🌱", hearts: 3,
       about: "What the cards are and how to win.",
       lessons: [
-        { name: "How to win", t: ["read0", "basic", "basic", "basic", "ex"] },
-        { name: "The cards", t: ["read1", "basic", "basic", "legal", "basic"] },
-        { name: "On your turn", t: ["read2", "ex", "legal", "ex", "legal"] },
+        { name: "How to win", t: ["read0", "basic", "basic", "basic", "basic"] },
+        { name: "The cards", t: ["read1", "page", "basic", "page", "basic"] },
+        { name: "On your turn", t: ["read2", "legal", "page", "legal", "basic"] },
       ],
-      test: ["basic", "legal", "ex", "basic", "legal", "basic"] },
+      test: ["basic", "legal", "page", "basic", "legal", "basic"] },
     { key: "easy", name: "Easy", title: "Play your cards", icon: "🙂", hearts: 3,
       about: "Find the cards you are allowed to play.",
       lessons: [
@@ -86,7 +86,10 @@
     legal: ["count", "ex", "basic"],
     ex: ["drill", "legal", "basic"],
     basic: ["legal", "ex"],
+    page: ["legal", "basic"],
   };
+  // The Beginner unit only asks about what its pages just showed: no strategy questions yet.
+  const BEGINNER_TYPES = ["basic", "page", "legal"];
   const XP = { lesson: 10, test: 20, perfect: 5 };
 
   // ---------------- small helpers ----------------
@@ -299,6 +302,26 @@
     return { kind: "drill", type: "drill", game: d.game, d, state, prompt: d.ask, good: d.good < 0 ? 0 : d.good };
   }
 
+  // A question about the card examples of a page the player has already read (pages 1 and 2):
+  // show the cards of one example, and ask which of the page's sentences fits them.
+  function pageExamples(id, step) {
+    const out = [];
+    for (let n = 1; n <= Math.min(2, step); n++) {
+      const pg = readPage(id, n);
+      if (pg) for (const e of pg.examples) if (e.label && e.cards.length && !out.some((o) => o.label === e.label)) out.push(e);
+    }
+    return out.length >= 2 ? out : [];
+  }
+  function qPage(id, step, n, r) {
+    const ex = pageExamples(id, step);
+    if (!ex.length) return null;
+    const e = ex[n % ex.length];
+    const others = ex.filter((o) => o !== e);
+    const opts = [e, ...others.sort(() => r() - 0.5).slice(0, 2)].sort(() => r() - 0.5);
+    return { kind: "choice", type: "page", game: id, prompt: "Look at these cards. Which sentence is right?", cards: e.cards.map((c, i) => ({ r: c.r, s: c.s, id: "p" + i })),
+      options: opts.map((o) => o.label), good: opts.indexOf(e), right: ["Yes! You remembered.", e.label], wrong: ["Look at the cards again. Max showed them with this sentence:", e.label] };
+  }
+
   // ---------------- small exact quizzes ----------------
   function deckOf(id, seed) {
     const { L } = deps();
@@ -405,7 +428,7 @@
       const d = rankIndex(mine) - rankIndex(his);
       return { kind: "choice", type: "basic", game: id, prompt: "Who wins this battle?", groups: [{ label: "You", cards: [mine] }, { label: "Max", cards: [his] }],
         options: ["You", "Max", "Nobody. It is a tie!"], good: d > 0 ? 0 : d < 0 ? 1 : 2,
-        right: [d ? "Yes! The higher card wins both cards." : "Yes! Same number: that starts a war."], wrong: ["Look at the numbers. The higher card wins. The same number means a war."] };
+        right: [d ? "Yes! The higher card wins both cards." : "Yes! Same number: that starts a battle."], wrong: ["Look at the numbers. The higher card wins. The same number means a battle."] };
     }
     if (kind === "points") return qPoints(id, seed, r);
     if (kind.startsWith("sol-")) return qSolitaire(kind, r);
@@ -514,6 +537,100 @@
     return null;
   }
 
+  // ---------------- game words (7.11.1) ----------------
+  // A lesson may only use a game word after a lesson page has taught it, so the path builds up step by step.
+  // `re` finds the word in a question, `g` lists the games where it is a game word (null: every game), and
+  // `gloss` explains it in one plain sentence when no page of that game does. A word a page teaches counts as
+  // taught from the step that shows that page (PAGE_STEP); a word only a gloss explains is shown with its
+  // gloss ("New word") every time it comes up.
+  const TRICK = ["hearts", "spades", "bridge", "euchre", "pinochle", "thousand", "nine", "president", "akulina"];
+  const DURAK = ["durak-throw", "durak-transfer", "durak-combined"];
+  const POKER = ["poker-holdem", "poker-draw"];
+  const TERMS = [
+    { k: "deadwood", re: /\bdeadwood\b/i, g: ["gin"] },
+    { k: "knock", re: /\bknock(s|ed|ing)?\b/i, g: ["gin"] },
+    { k: "gin", re: /\b(go gin|had gin|for gin|big gin|gin (is|means|always))\b/i, g: ["gin"] },
+    { k: "layoff", re: /\b(lay(ing)? off|add (it|them|this card|your card|his cards|their cards) to (Max['’]s|his|your|their) group)/i, g: ["gin", "rummy"],
+      gloss: "You may also add a card to a group that is already on the table, even to Max's group." },
+    { k: "meld", re: /\bmelds?\b/i, g: ["gin", "rummy", "canasta", "pinochle", "thousand"], gloss: "A meld is a group of cards you put down on the table." },
+    { k: "canasta", re: /\bcanastas?\b/i, g: ["canasta"] },
+    { k: "frozen", re: /\bfrozen\b/i, g: ["canasta"] },
+    { k: "joker", re: /\bjokers?\b/i, g: ["canasta"] },
+    { k: "crib", re: /\bcrib\b/i, g: ["cribbage"] },
+    { k: "fifteen", re: /\b(fifteen|make 15|makes 15)\b/i, g: ["cribbage"] },
+    { k: "dealer", re: /\bdealer\b/i, g: ["cribbage", "euchre", "pinochle", "bridge"], gloss: "The dealer is the player who gives out the cards." },
+    { k: "dummy", re: /\bdummy\b/i, g: ["bridge"] },
+    { k: "declarer", re: /\bdeclarer\b/i, g: ["bridge"] },
+    { k: "bid", re: /\bbid(s|ding)?\b/i, g: ["bridge", "spades", "euchre", "pinochle", "thousand"], gloss: "To bid means to say how many points or sets of cards you think you can win." },
+    { k: "trick", re: /\btricks?\b/i, g: TRICK, gloss: "A trick is one set of cards: everyone plays one card, and the strongest card wins them all." },
+    { k: "trump", re: /\btrumps?\b/i, g: null, gloss: "Trump is the strongest symbol. A trump card beats any card of another symbol." },
+    { k: "lead", re: /\b(lead|leads|to lead)\b/i, g: TRICK, gloss: "To lead means to play the first card of a set. The others must follow your symbol if they can." },
+    { k: "marriage", re: /\bmarriages?\b/i, g: ["pinochle", "thousand"], gloss: "A marriage is the King and the Queen of the same symbol." },
+    { k: "partner", re: /\bpartner/i, g: ["spades", "bridge", "euchre", "pinochle", "teams"], gloss: "Your partner sits across from you. You play together as a team." },
+    { k: "stock", re: /\bstock\b/i, g: ["gin", "rummy", "canasta", "solitaire"], gloss: "The stock is the face-down pile you take new cards from." },
+    { k: "discard", re: /\bdiscard pile\b/i, g: ["gin", "rummy", "canasta"], gloss: "The discard pile is the face-up pile where players throw cards away." },
+    { k: "pot", re: /\bpot\b/i, g: POKER, gloss: "The pot is all the chips in the middle. The winner takes the pot." },
+    { k: "bet", re: /\bbet(s|ting)?\b/i, g: POKER, gloss: "To bet means to put chips in the middle." },
+    { k: "fold", re: /\bfold(s|ing)?\b/i, g: POKER, gloss: "Fold means you give up this hand." },
+    { k: "call", re: /\bcall(s|ing)?\b/i, g: POKER, gloss: "Call means you put in as many chips as the others." },
+    { k: "raise", re: /\braise(s|d)?\b/i, g: POKER, gloss: "Raise means you put in more chips than the others." },
+    { k: "check", re: /\bcheck(s)?\b/i, g: POKER, gloss: "Check means you put in no chips and let the next player go." },
+    { k: "pokerhands", re: /\b(straight|flush|full house|three of a kind|four of a kind|two pair)\b/i, g: POKER,
+      gloss: "From weak to strong: high card, pair, two pair, three of a kind, straight, flush, full house, four of a kind, straight flush." },
+    { k: "attack", re: /\battack(s|ed|ing)?\b/i, g: DURAK, gloss: "To attack means to put down a card that the other player has to beat." },
+    { k: "defend", re: /\bdefend(s|ing)?\b/i, g: DURAK, gloss: "To defend means to beat the cards someone put down against you." },
+    { k: "cover", re: /\bcover(s|ed|ing)?\b/i, g: DURAK, gloss: "To cover a card means to beat it: put a stronger card on top of it." },
+    { k: "hit", re: /\bhit\b/i, g: ["ochko", "blackjack"], gloss: "Hit means: take one more card." },
+    { k: "stand", re: /\bstand\b/i, g: ["ochko", "blackjack"], gloss: "Stand means: stop and keep the cards you have." },
+    { k: "slap", re: /\bslap/i, g: ["ratscrew"] },
+    { k: "run", re: /\bruns?\b/i, g: ["cribbage"] },
+    { k: "chips", re: /\bchips?\b/i, g: POKER, gloss: "Chips are the little play coins you use instead of money." },
+    { k: "battle", re: /\bbattle\b/i, g: ["war"] },
+    { k: "wild", re: /\bwild\b/i, g: [...UNO_IDS, "eights", "canasta"], gloss: "A Wild card can go on any card. Then you choose the next color." },
+    { k: "pass", re: /\bpass(es|ing)?\b/i, g: ["nine", "bridge", "euchre", "pinochle", "thousand"], gloss: "Pass means you do not want to do it this time, and the next player goes." },
+  ];
+  const PAGE_STEP = [0, 1, 2, 8]; // the step that shows page n
+  const wordCache = new Map();
+  function wordsFor(id) {
+    if (wordCache.has(id)) return wordCache.get(id);
+    const pages = [0, 1, 2, 3].map((n) => { const r = readPage(id, n); return r ? r.lines.join(" ") : ""; });
+    const out = [];
+    for (const t of TERMS) {
+      if (t.g && !t.g.includes(id)) continue;
+      const p = pages.findIndex((x) => t.re.test(x));
+      out.push({ k: t.k, re: t.re, step: p < 0 ? null : PAGE_STEP[p], gloss: t.gloss || null });
+    }
+    wordCache.set(id, out);
+    return out;
+  }
+  // Every piece of text of a question (prompt, answers, Max's explanations), not the cards or the table.
+  function textOf(q) {
+    const out = [];
+    const walk = (x, k) => {
+      if (k === "words" || k === "game" || k === "kind" || k === "type" || k === "slot" || k === "id" || k === "state" || k === "cards" || k === "groups" || k === "actions" || k === "best" || k === "fits" || typeof x === "function") return;
+      if (typeof x === "string") { if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(x)) out.push(x); } // ids like "trump-waste" are not text
+      else if (Array.isArray(x)) x.forEach((y) => walk(y));
+      else if (x && typeof x === "object") for (const [kk, v] of Object.entries(x)) walk(v, kk);
+    };
+    walk(q);
+    return out.join("\n");
+  }
+  // ok: every game word in the question is taught by this step (by a page, or by a gloss from Easy on).
+  // words: the glosses to show with it, for words no page has taught yet.
+  function vet(id, q, step) {
+    const text = textOf(q);
+    let ok = true;
+    const words = [];
+    for (const w of wordsFor(id)) {
+      if (!w.re.test(text)) continue;
+      if (w.step !== null && w.step <= step) continue;
+      if (w.step === null && w.gloss && step >= PER_UNIT) { words.push(w.gloss); continue; }
+      ok = false;
+      if (w.gloss) words.push(w.gloss);
+    }
+    return { ok, words: [...new Set(words)] };
+  }
+
   // ---------------- building a lesson ----------------
   function stepInfo(step) {
     const u = Math.floor(step / PER_UNIT), k = step % PER_UNIT;
@@ -528,6 +645,7 @@
     const { L, D } = deps();
     const ok = new Set(["basic"]);
     if (plainGame(id) && (L.exercises[id] || []).length) ok.add("ex");
+    if (pageExamples(id, 2).length) ok.add("page");
     if (D && (D.forGame(id) || []).length) ok.add("drill");
     const ps = positions(id, hash(id) % 100000);
     const r = rng(7);
@@ -558,7 +676,7 @@
     const used = new Set();
     const ps = positions(id, seed % 1000000);
     let pi = Math.floor(r() * Math.max(1, ps.length));
-    let exN = step * 2 + attempt, drN = step + attempt * 3, bN = Math.floor(r() * 7);
+    let exN = step * 2 + attempt, drN = step + attempt * 3, bN = Math.floor(r() * 7), pN = Math.floor(r() * 7);
     const kinds = basicKinds(id);
     const fromPositions = (fn) => {
       for (let k = 0; k < ps.length; k++) {
@@ -566,17 +684,22 @@
         const key = pos.t + ":" + pos.s.rev + ":" + (pos.s.h && pos.s.h[0] ? pos.s.h[0].length : 0) + ":" + fn.name;
         if (used.has(key)) continue;
         const q = fn(pos);
-        if (q) { used.add(key); pi = (pi + k + 3) % ps.length; return q; }
+        if (q && fits(q)) { used.add(key); pi = (pi + k + 3) % ps.length; return q; }
       }
       return null;
     };
     const seenX = new Set();
     const once = (q) => { if (!q) return null; const k = q.x ? "x:" + q.x.title : q.d ? "d:" + q.d.id : null; if (k && seenX.has(k)) return null; if (k) seenX.add(k); return q; };
+    // strict: only questions whose game words are already taught (see vet); the second pass takes any.
+    let strict = true;
+    const fits = (q) => !strict || vet(id, q, step).ok;
+    const seen = (q) => { const k = q.x ? "x:" + q.x.title : q.d ? "d:" + q.d.id : null; return !!k && seenX.has(k); };
     const make = (type) => {
       if (type.startsWith("read")) return readPage(id, Number(type.slice(4)));
-      if (type === "basic") { for (let k = 0; k < kinds.length * 2; k++) { const q = qBasic(id, kinds[bN++ % kinds.length], seed + bN, r); const key = q && "b:" + q.prompt + JSON.stringify((q.cards || []).concat(...(q.groups || []).map((g) => g.cards)).map((c) => c.id)); if (q && !used.has(key)) { used.add(key); return q; } } return null; }
-      if (type === "ex") { const n = (L.exercises[id] || []).length; for (let k = 0; k < n; k++) { const q = once(qExercise(id, exN++)); if (q) return q; } return null; }
-      if (type === "drill") { const n = D ? (D.forGame(id) || []).length : 0; for (let k = 0; k < n; k++) { const q = once(qDrill(id, drN++)); if (q) return q; } return null; }
+      if (type === "basic") { for (let k = 0; k < kinds.length * 2; k++) { const q = qBasic(id, kinds[bN++ % kinds.length], seed + bN, r); const key = q && "b:" + q.prompt + JSON.stringify((q.cards || []).concat(...(q.groups || []).map((g) => g.cards)).map((c) => c.id)); if (q && !used.has(key) && fits(q)) { used.add(key); return q; } } return null; }
+      if (type === "ex") { const n = (L.exercises[id] || []).length; for (let k = 0; k < n; k++) { const q = qExercise(id, exN + k); if (q && !seen(q) && fits(q)) { exN += k + 1; return once(q); } } return null; }
+      if (type === "drill") { const n = D ? (D.forGame(id) || []).length : 0; for (let k = 0; k < n; k++) { const q = qDrill(id, drN + k); if (q && !seen(q) && fits(q)) { drN += k + 1; return once(q); } } return null; }
+      if (type === "page") { for (let k = 0; k < 4; k++) { const q = qPage(id, step, pN++, r); const key = q && "p:" + q.options[q.good]; if (q && !used.has(key) && fits(q)) { used.add(key); return q; } } return null; }
       if (type === "legal") return fromPositions(function legal(p) { return qLegal(id, p, r); });
       if (type === "notlegal") return fromPositions(function notlegal(p) { return qNotLegal(id, p); });
       if (type === "count") return fromPositions(function count(p) { return qCount(id, p, r); });
@@ -586,10 +709,18 @@
     };
     for (const slot of info.slots) {
       const first = resolveType(id, slot);
-      const chain = [first, ...(first.startsWith("read") ? [] : (FALLBACK[first] || []).filter((f) => typesFor(id).has(f))), "basic"];
+      let chain = [first, ...(first.startsWith("read") ? [] : (FALLBACK[first] || []).filter((f) => typesFor(id).has(f))), "basic"];
+      // Moves come on the "On your turn" page (step 2), so the first two lessons ask only about the cards.
+      if (info.unit === 0) chain = chain.filter((t) => t.startsWith("read") || (BEGINNER_TYPES.includes(t) && (t !== "legal" || step >= 2)));
       let q = null;
+      strict = true;
       for (const type of chain) { q = make(type); if (q) break; }
-      if (q) { q.slot = slot; out.push(q); }
+      if (!q) { strict = false; for (const type of info.unit === 0 ? ["basic"] : chain) { q = make(type); if (q) break; } }
+      if (q) {
+        q.slot = slot;
+        if (q.kind !== "read") { const w = vet(id, q, step).words; if (w.length) q.words = w; }
+        out.push(q);
+      }
     }
     return { id, step, test: info.test, unit: info.unit, name: info.name, hearts: info.test ? info.def.hearts : 0, questions: out };
   }
@@ -751,7 +882,7 @@
   }
 
   root.CUPath = { feedback, UNITS, STEPS, PER_UNIT, GOALS, XP, HAND_NAMES, games, gameName, stepInfo, typesFor, build, check, positions, readPage,
-    HEARTS_ID, HEARTS_PRICE, infiniteHearts, coins, buyHearts,
+    HEARTS_ID, HEARTS_PRICE, infiniteHearts, coins, buyHearts, TERMS, wordsFor, vet, textOf,
     read, write, normalize, merge, finish, setGoal, setLast, starsOf, unlocked, totalXp, todayXp, streak, starsFor, dayId, nameOf, sameAction };
   if (typeof module !== "undefined") module.exports = root.CUPath;
 })(typeof window === "undefined" ? globalThis : window);
