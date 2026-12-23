@@ -47,8 +47,8 @@
     "draw-choice": "Keep the cards that already work together, like pairs. Swap the single cards that do not help.",
     deadwood: "Add up the cards that are not in a group. Throw away the one worth the most points. Never break up a group you already finished.",
     "knock-timing": "Pretend you throw one card away, then add up your loose cards. 10 or less: knock now! 0: that is gin, which is even better.",
-    "crib-discard": "Count what the four cards you keep score together: fifteens, pairs and runs. Then think whose crib gets the other two.",
-    pegging: "Add your card to the count. 15 or 31 scores 2, and so does a pair with the last card. Avoid leaving 5 or 21.",
+    "crib-discard": "Count what your four kept cards are worth together: 15s, pairs and runs. Then think: whose crib gets the other two?",
+    pegging: "Add your card to the count. 15 or 31 gets 2 points, and so does a pair with the last card. Try not to leave the count at 5 or 21.",
     "speed-chains": "Before you play, look one card ahead: pick the play that lets another card from your hand follow.",
     // Canasta and Egyptian Ratscrew (7.2)
     "pile-control": "Take a big pile when its top card fits your cards. Do not throw away cards that fit the other player's melds.",

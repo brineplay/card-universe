@@ -707,32 +707,32 @@
           keep = (v.hand || []).filter((c) => !ids.includes(c.id));
         const mine = v.dealer === v.seat;
         return (
-          "Put " + names(ids, v) + " in the crib. The four cards you keep (" + keep.map(label).join(" ") + ") score well together" +
-          (mine ? ", and the crib is yours this hand." : ", and these cards give the dealer's crib little.")
+          "Put " + names(ids, v) + " in the crib. The four cards you keep (" + keep.map(label).join(" ") + ") get points together." +
+          (mine ? " The crib is yours this round, so those two cards still count for you." : " And these two cards will not help Max's crib.")
         );
       }
       case "cut":
-        return "Cut the deck. The starter card counts in every hand and in the crib.";
+        return "Cut the deck. This turns up the starter card, and everyone may count it with their cards.";
       case "go":
-        return "Say Go: every card in your hand would take the count past 31.";
+        return "Say Go. Every card in your hand would make the count go over 31.";
       case "play": {
         const c = cardIn(v, a.id),
           count = (v.count || 0) + pips(c),
           now = pegPoints((v.seq || []).concat([c]), count);
-        if (now) return "Play the " + label(c) + ": the count becomes " + count + " and it scores " + now + " right away.";
-        if (!(v.seq || []).length) return "Lead the " + label(c) + ". A card under 5 means the next player cannot make 15 with one card.";
-        return "Play the " + label(c) + ". The count becomes " + count + ", which gives the next player no easy 15 or 31.";
+        if (now) return "Play the " + label(c) + ". The count becomes " + count + ", and you get " + now + (now === 1 ? " point" : " points") + " right away.";
+        if (!(v.seq || []).length) return "Start with the " + label(c) + ". After a card under 5, Max cannot make 15 with just one card.";
+        return "Play the " + label(c) + ". The count becomes " + count + ". That does not give Max an easy 15 or 31.";
       }
       case "next":
-        return "Start the next hand.";
+        return "Start the next round.";
     }
     return "";
   }
   function nudge(v, a) {
-    if (v.phase === "discard") return "Look for cards that make 15, pairs and runs together, and keep those four.";
-    if (v.phase === "peg") return "Count up: which of your cards makes 15, 31, a pair or a run with the cards on the table?";
-    if (v.phase === "cut") return "Cut the deck to turn up the starter.";
-    return "Count your hand with the starter: fifteens, pairs and runs.";
+    if (v.phase === "discard") return "Keep the four cards that make 15s, pairs and runs together.";
+    if (v.phase === "peg") return "Add up: which of your cards makes 15, 31, a pair or a run with the cards on the table?";
+    if (v.phase === "cut") return "Cut the deck to turn up the starter card.";
+    return "Count your hand with the starter card: 15s, pairs and runs.";
   }
   function judge(v, a) {
     const rec = recommendView(v);
@@ -749,8 +749,8 @@
           sum += keep.length === 4 ? quick(keep, cardOfId(id)) : 0;
           n++;
         }
-      if (b && b.ev - sum / n >= 1) return "Keeping " + b.keep.map(label).join(" ") + " scores more on average than the cards you kept.";
-      if (b && v.dealer !== v.seat && b.crib < 5) return "That gave the dealer's crib good cards. Avoid giving away fives, pairs and cards that make 15.";
+      if (b && b.ev - sum / n >= 1) return "Keeping " + b.keep.map(label).join(" ") + " usually gets more points than the cards you kept.";
+      if (b && v.dealer !== v.seat && b.crib < 5) return "That gave Max's crib good cards. Do not give away 5s, pairs or cards that make 15.";
       return null;
     }
     if (v.phase === "peg" && a.type === "play" && rec.type === "play") {
@@ -758,9 +758,9 @@
         best = cardIn(v, rec.id);
       const pa = pegPoints((v.seq || []).concat([mine]), v.count + pips(mine)),
         pb = pegPoints((v.seq || []).concat([best]), v.count + pips(best));
-      if (pb > pa) return "The " + label(best) + " scored " + pb + " here.";
+      if (pb > pa) return "The " + label(best) + " would have got " + pb + (pb === 1 ? " point" : " points") + " here.";
       const cnt = v.count + pips(mine);
-      if (cnt === 5 || cnt === 21) return "Leaving the count at " + cnt + " lets a 10, jack, queen or king make " + (cnt === 5 ? 15 : 31) + ".";
+      if (cnt === 5 || cnt === 21) return "With the count at " + cnt + ", Max can make " + (cnt === 5 ? 15 : 31) + " with a 10, J, Q or K.";
       return null;
     }
     return null;
@@ -829,13 +829,21 @@
       return s;
     };
   }
+  // 7.10.3: Coach Max's words in plain language (every game word is explained the first time it appears).
   const TOPICS = [
-    "Race to 121 points. You score during the play, when you count your hand, and from the crib when you deal.",
-    "Each player gets six cards and puts two face down in the crib, an extra hand that belongs to the dealer. Then a starter card is turned up; it counts in every hand.",
-    "In the play you take turns laying cards and adding up the count, which may not pass 31. Making 15 or 31, a pair or a run scores at once. If you cannot play, say Go.",
-    "In the show you count your four cards with the starter: 2 for every combination that adds to 15, 2 for each pair, 1 per card in a run, a flush, and 1 for the jack of the starter's suit.",
+    "Be the first to reach 121 points. You get points while you play your cards, and again when you count your hand.",
+    "You and Max get 6 cards each.\nYou each put 2 cards face down in a small extra pile called the crib. The crib belongs to the dealer, the player who gave out the cards.\nThen one card from the deck is turned face up. It is called the starter card. Everyone may count it with their own cards.\nCard values: an Ace is 1, number cards are their number, and J, Q and K are 10.",
+    "Now you take turns putting down one card each, and you add them up. This sum is called the count. It can never go over 31.\nYou get points right away when the count is 15 or 31 (2 points), when your card has the same number as the last card, a pair (2 points), or when you finish a run like 3 4 5 (1 point for each card).\nIf every card in your hand would make the count go over 31, you say Go.\nAt the end, you count your 4 cards together with the starter card. Every group of cards that adds up to 15 gets 2 points. Every pair gets 2 points. Every run of 3 or more cards in a row gets 1 point for each card. The dealer also counts the crib.",
+    "Keep cards that add up to 15, like 5 and 10, or 7 and 8.\nKeep pairs and cards in a row, like 6 7 8.\nWhen Max deals, do not put 5s or pairs in his crib.\nWhen you start, put down a card under 5. Then Max cannot make 15 with just one card.",
   ];
-  const GOAL_TEXT = "Peg 121 points first: keep cards that score together, peg in the play, and count your hand and crib.";
+  const GOAL_TEXT = "Be the first to reach 121 points. You get points by making 15, pairs and runs with your cards.";
+  const EXAMPLES = {
+    2: [
+      { label: "15: 2 points", cards: ["7♥", "8♣"] },
+      { label: "A pair: 2 points", cards: ["6♠", "6♥"] },
+      { label: "A run: 3 points", cards: ["3♦", "4♣", "5♥"] },
+    ],
+  };
   const D = (a, b) => ({ type: "discard", a, b });
   function lessons(K) {
     const { q, option } = K;
@@ -848,48 +856,48 @@
     return [
       q(
         "Keep the cards that score together",
-        "You are the dealer. Your six cards: 5♥ 5♣ J♠ 10♦ K♣ 2♠. Which two go to your crib?",
-        "5♥ 5♣ J♠ 10♦ make four fifteens and a pair: 10 points before the starter. K♣ and 2♠ add nothing, and the crib is yours anyway.",
+        "You are the dealer, so the crib is yours. Your six cards: 5♥ 5♣ J♠ 10♦ K♣ 2♠. Which two do you put in the crib?",
+        "Put K♣ and 2♠ in the crib. 5♥ 5♣ J♠ 10♦ make 15 four times (each 5 with each 10-card), and the two 5s are a pair. That is already 10 points! K♣ and 2♠ do not help, and the crib is yours anyway.",
         position({ seed: 41, phase: "discard", dealer: 0, hand: ["5♥", "5♣", "J♠", "10♦", "K♣", "2♠"] }),
         [disc("K♣", "2♠"), disc("5♥", "5♣"), disc("J♠", "10♦")],
         0,
       ),
       q(
-        "Do not feed the dealer's crib",
-        "Your opponent deals. You hold 7♠ 8♥ 9♦ K♣ 5♦ 2♣. Which two go to their crib?",
-        "Keep 7♠ 8♥ 9♦ 5♦: a run of three and a fifteen, and the 5 stays out of the dealer's crib. K♣ and 2♣ are poor crib cards for your opponent.",
+        "Do not help Max's crib",
+        "Max deals, so the crib is his. You have 7♠ 8♥ 9♦ K♣ 5♦ 2♣. Which two do you give to his crib?",
+        "Give him K♣ and 2♣. You keep 7♠ 8♥ 9♦ 5♦: a run (7 8 9) and a 15 (7 and 8). And your 5 does not go to Max. K♣ and 2♣ are bad cards for his crib.",
         position({ seed: 42, phase: "discard", dealer: 1, hand: ["7♠", "8♥", "9♦", "K♣", "5♦", "2♣"] }),
         [disc("5♦", "K♣"), disc("K♣", "2♣"), disc("7♠", "8♥")],
         1,
       ),
       q(
         "Make fifteen",
-        "Your opponent leads 8♣. You hold 7♥, 4♠, K♦ and A♣. Which card do you play?",
-        "8 + 7 = 15, so the 7♥ scores 2 points right away.",
+        "Max plays 8♣. You have 7♥, 4♠, K♦ and A♣. Which card do you play?",
+        "The 7♥! 8 and 7 make 15, so you get 2 points right away.",
         position({ seed: 43, phase: "peg", dealer: 0, hand: ["7♥", "4♠", "K♦", "A♣"], starter: "3♦", seq: [[1, "8♣"]] }),
         [option("Play the K♦", "play", C("K♦")), option("Play the 7♥", "play", C("7♥")), option("Play the 4♠", "play", C("4♠"))],
         1,
       ),
       q(
-        "Pair it",
-        "Your opponent leads 6♠. You hold 6♥, Q♦, 2♣ and A♦. Which card scores now?",
-        "Playing 6♥ on 6♠ makes a pair for 2 points. None of your other cards scores on a 6.",
+        "Make a pair",
+        "Max plays 6♠. You have 6♥, Q♦, 2♣ and A♦. Which card gets points now?",
+        "The 6♥! Two 6s one after the other are a pair: 2 points. Your other cards get nothing.",
         position({ seed: 44, phase: "peg", dealer: 0, hand: ["6♥", "Q♦", "2♣", "A♦"], starter: "K♠", seq: [[1, "6♠"]] }),
         [option("Play the Q♦", "play", C("Q♦")), option("Play the 6♥", "play", C("6♥")), option("Play the A♦", "play", C("A♦"))],
         1,
       ),
       q(
-        "Lead low",
-        "You lead the play. You hold 3♣, 5♥, 10♠ and K♦. Which card is the safest lead?",
-        "With 3♣ the count is 3: no single card can make 15. Leading 5♥ invites a 10-card for 15, and leading a 10 lets a 5 make 15.",
+        "Start with a small card",
+        "You go first. You have 3♣, 5♥, 10♠ and K♦. Which card is the safest to start with?",
+        "The 3♣! Then the count is 3, and no single card can make 15. If you start with the 5♥, Max can play a 10 to make 15. If you start with the 10♠, a 5 makes 15.",
         position({ seed: 45, phase: "peg", dealer: 1, hand: ["3♣", "5♥", "10♠", "K♦"], starter: "8♥" }),
-        [option("Lead the 5♥", "play", C("5♥")), option("Lead the 10♠", "play", C("10♠")), option("Lead the 3♣", "play", C("3♣"))],
+        [option("Start with the 5♥", "play", C("5♥")), option("Start with the 10♠", "play", C("10♠")), option("Start with the 3♣", "play", C("3♣"))],
         2,
       ),
       q(
-        "Thirty-one",
-        "The count is 24. You hold 7♦, 2♣ and 4♥. Which card do you play?",
-        "24 + 7 = 31 for 2 points, and the count starts again. 24 + 2 = 26 scores nothing.",
+        "Make 31",
+        "The count is 24. You have 7♦, 2♣ and 4♥. Which card do you play?",
+        "The 7♦! 24 and 7 make 31. You get 2 points, and the count starts again from 0. The 2♣ makes 26, and that gets nothing.",
         position({ seed: 46, phase: "peg", dealer: 0, hand: ["7♦", "2♣", "4♥"], starter: "9♣", seq: [[1, "K♥"], [0, "Q♠"], [1, "4♦"]] }),
         [option("Play the 2♣", "play", C("2♣")), option("Play the 7♦", "play", C("7♦"))],
         1,
@@ -910,8 +918,8 @@
         id: "dr-pg-crib1",
         tag: "pegging",
         game: "cribbage",
-        ask: "You need 2 points to win. Your opponent leads 8♣. You hold 7♥, 4♠, K♦ and A♣. Which card do you play?",
-        explain: "7♥ makes 15 for 2 points and wins the game on the spot.",
+        ask: "You need just 2 more points to win. Max plays 8♣. You have 7♥, 4♠, K♦ and A♣. Which card do you play?",
+        explain: "The 7♥! 8 and 7 make 15. That is 2 points, and you win the game right away.",
         build: position({ seed: 51, phase: "peg", dealer: 0, score: [119, 110], hand: ["7♥", "4♠", "K♦", "A♣"], starter: "3♦", seq: [[1, "8♣"]] }),
         options: [option("Play the K♦", "play", C("K♦")), option("Play the 7♥", "play", C("7♥")), option("Play the 4♠", "play", C("4♠"))],
         good: 1,
@@ -921,8 +929,8 @@
         id: "dr-pg-crib2",
         tag: "pegging",
         game: "cribbage",
-        ask: "You need 2 points to win. The count is 24. You hold 7♦, 2♣ and 4♥. Which card do you play?",
-        explain: "24 + 7 = 31 scores 2 and wins. The 2♣ makes 26 and scores nothing.",
+        ask: "You need just 2 more points to win. The count is 24. You have 7♦, 2♣ and 4♥. Which card do you play?",
+        explain: "The 7♦! 24 and 7 make 31. That is 2 points, and you win. The 2♣ makes 26, and that gets nothing.",
         build: position({ seed: 52, phase: "peg", dealer: 0, score: [119, 116], hand: ["7♦", "2♣", "4♥"], starter: "9♣", seq: [[1, "K♥"], [0, "Q♠"], [1, "4♦"]] }),
         options: [option("Play the 2♣", "play", C("2♣")), option("Play the 7♦", "play", C("7♦"))],
         good: 1,
@@ -933,8 +941,8 @@
         tag: "crib-discard",
         game: "cribbage",
         measure: "points",
-        ask: "You deal. Your six cards: 5♥ 5♣ J♠ 10♦ K♣ 2♠. Which two go to your crib?",
-        explain: "Keep 5♥ 5♣ J♠ 10♦: four fifteens and a pair before the starter. K♣ and 2♠ add nothing.",
+        ask: "You are the dealer. Your six cards: 5♥ 5♣ J♠ 10♦ K♣ 2♠. Which two go in your crib?",
+        explain: "Keep 5♥ 5♣ J♠ 10♦: four 15s and a pair. K♣ and 2♠ do not help.",
         build: position({ seed: 53, phase: "discard", dealer: 0, hand: ["5♥", "5♣", "J♠", "10♦", "K♣", "2♠"] }),
         options: [disc("K♣", "2♠"), disc("5♥", "5♣"), disc("J♠", "10♦")],
         good: 0,
@@ -945,8 +953,8 @@
         tag: "crib-discard",
         game: "cribbage",
         measure: "points",
-        ask: "You deal. You hold 4♠ 5♦ 6♣ 6♥ K♠ 9♦. Which two go to your crib?",
-        explain: "4 5 6 6 is a double run with two fifteens: 12 points kept. K♠ and 9♦ go to your own crib.",
+        ask: "You are the dealer. You have 4♠ 5♦ 6♣ 6♥ K♠ 9♦. Which two go in your crib?",
+        explain: "Keep 4 5 6 6. That is two runs (4 5 6 twice), a pair and two 15s: 12 points. K♠ and 9♦ go in your own crib.",
         build: position({ seed: 54, phase: "discard", dealer: 0, hand: ["4♠", "5♦", "6♣", "6♥", "K♠", "9♦"] }),
         options: [disc("6♣", "6♥"), disc("K♠", "9♦"), disc("4♠", "K♠")],
         good: 1,
@@ -983,11 +991,11 @@
     const m = K.el("div", "coach-metrics");
     K.pill(m, "Your points: " + v.score[v.seat]);
     K.pill(m, "Max's points: " + v.score[1 - v.seat]);
-    K.pill(m, v.dealer === v.seat ? "Your crib" : "Max's crib");
+    K.pill(m, v.dealer === v.seat ? "The crib is yours" : "The crib is Max's");
     if (v.phase === "peg") K.pill(m, "Count: " + v.count);
     node.append(m);
-    if (v.starter) K.row(node, "Starter", [v.starter]);
-    if (v.seq && v.seq.length) K.row(node, "Cards in this count", v.seq);
+    if (v.starter) K.row(node, "Starter card", [v.starter]);
+    if (v.seq && v.seq.length) K.row(node, "Cards added up so far", v.seq);
   }
   function actionLabel(a, v, hide) {
     switch (a.type) {
@@ -1001,7 +1009,7 @@
       case "go":
         return "Say Go";
       case "next":
-        return "Next hand";
+        return "Next round";
     }
     return "";
   }
@@ -1011,6 +1019,8 @@
     label: actionLabel,
     topics: TOPICS,
     goal: GOAL_TEXT,
+    plain: true,
+    examples: EXAMPLES,
     prepare(s) {
       s.handOnly = true;
     },
