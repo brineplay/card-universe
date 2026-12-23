@@ -140,6 +140,6 @@
   }
 
   window.CUArenaPredict = { row, summary, spectate, load };
-  if (!doc.querySelector('link[href^="predict.css"]')) { const l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = 'predict.css?v=7110'; doc.head.append(l); }
+  if (!doc.querySelector('link[href^="predict.css"]')) { const l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = 'predict.css?v=7111'; doc.head.append(l); }
   window.addEventListener('cu-auth-connection', () => load(true));
 })();
