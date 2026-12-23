@@ -1,0 +1,15 @@
+/* Card Universe 7.12.2 — a play screen fills the phone and the page never scrolls (phone-fit.js picks the screen).
+   Prefixed with html:not(#cu-fit) so these win over the page's own and the UI styles' rules. */
+@media (max-width:700px) and (orientation:portrait){
+html.cu-fit-on:not(#cu-fit),html.cu-fit-on:not(#cu-fit) body{overflow:hidden!important;overscroll-behavior:none}
+html.cu-fit-on:not(#cu-fit) body{height:100vh;height:100dvh;min-height:0!important}
+html.cu-fit-on:not(#cu-fit) .cu-fit-off{display:none!important}
+html.cu-fit-on:not(#cu-fit) .cu-bottom-nav{display:none!important}
+html.cu-fit-on:not(#cu-fit) .cu-fit-root{position:fixed!important;inset:0!important;z-index:30;margin:0!important;width:auto!important;max-width:none!important;height:auto!important;min-height:0!important;max-height:none!important;box-sizing:border-box!important;overflow:hidden!important;padding:max(8px,env(safe-area-inset-top,0px)) 10px max(8px,env(safe-area-inset-bottom,0px))!important;zoom:var(--cu-fit-zoom,1);transform:none!important}
+html.cu-fit-on:not(#cu-fit) .cu-fit-root.cu-fit-scroll{overflow-y:auto!important;overscroll-behavior:contain}
+html.cu-fit-on:not(#cu-fit) .cu-fit-root.cu-fit-hasback{padding-top:calc(max(8px,env(safe-area-inset-top,0px)) + 40px)!important}
+}
+.cu-fit-back{display:none}
+@media (max-width:700px) and (orientation:portrait){
+html.cu-fit-on:not(#cu-fit) .cu-fit-back.on{display:grid;place-items:center;position:fixed;z-index:31;top:max(6px,env(safe-area-inset-top,0px));left:8px;width:36px;height:36px;min-height:36px;padding:0;border-radius:50%;border:1px solid #ffffff33;background:#0c1c18e6;color:#fff4df;font-size:19px;line-height:1;box-shadow:0 2px 8px #0006;cursor:pointer}
+}
