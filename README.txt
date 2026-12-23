@@ -1,3 +1,21 @@
+CARD UNIVERSE 7.12.0 — EVERYTHING FITS ON YOUR PHONE
+
+INSTALL: release on top of 7.11.1. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. New file: phone-compact.css (Home, the Card games page, UNO and the party table), kept on the device for playing without internet. Asset versions are bumped (?v=7120).
+
+NEW:
+- Less scrolling on phones: on a phone held upright, a game, its table and your hand fit on one screen. The top bar, the game's title and the scoreboard are slim rows, each seat is a short row with the picture beside the name, and the empty parts of the table are smaller.
+- Four players sit in two short rows of two, five or six in two rows of three, so names no longer squeeze into narrow columns.
+- Long lists of choices, like the bids in Spades or "Ask James · 6" in Go Fish, are a tight grid instead of a tall column.
+- Home is about a quarter shorter on phones: every section is still there, in the same order, in smaller cards. Daily challenges and your pet lounge sit side by side, and This season shows two cards to a row.
+- The card layout switch above your hand (Row, Rows, Fan) is a slim row without the help line.
+- Administrators: the admin tools are a small 🛠️ button next to the game's title (👁 on the Card games page and in UNO) instead of a big panel. The bots' cards show on the table as small real cards in your own card design, sorted like a sorted hand (suits apart, low to high, trump last; UNO cards by colour). Choosing a card from the deck shows the cards left in the deck the same way: tap one, then Add to my hand. The open view follows the game by itself.
+
+FIXED:
+- Gin Rummy: the cards in your melds and deadwood were squeezed together and their big middle marks ran into each other. Now the groups use all the room there is, and a card that is mostly covered shows only its clear corner.
+- Canasta: the same for your hand, which also needed fewer rows.
+
+CHECKED: every party game (37 modes), every game on the Card games page and UNO started on 390×844 and 375×667 phones; dev/party-admin-e2e.cjs (admin tools behind the new button, peeking, pranks, Gotcha!), dev/pages-smoke.js, dev/phone-nav-check.cjs.
+
 CARD UNIVERSE 7.11.1 — LESSONS THAT BUILD UP STEP BY STEP
 
 INSTALL: release on top of 7.11.0. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7111) and the language packs carry the new text (language pack version 7111).
