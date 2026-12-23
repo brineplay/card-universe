@@ -245,7 +245,7 @@
     if (window.jsQR) return Promise.resolve(window.jsQR);
     if (!jsqrPromise) jsqrPromise = new Promise((resolve, reject) => {
       const s = document.createElement('script');
-      s.src = './qr-scan-lib.js?v=7102';
+      s.src = './qr-scan-lib.js?v=7103';
       s.onload = () => (window.jsQR ? resolve(window.jsQR) : reject(Error('jsqr')));
       s.onerror = () => { jsqrPromise = null; reject(Error('jsqr')); };
       document.head.append(s);

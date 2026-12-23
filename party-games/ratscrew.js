@@ -322,79 +322,86 @@
   }
   function why(v, a) {
     const r = slapReason(v.pile || []);
-    if (a && a.type === "slap" && r === "double") return "The top two cards have the same rank: a double. Slap first and the whole pile is yours.";
-    if (a && a.type === "slap" && r === "sandwich") return "The top card matches the card two below it: a sandwich. Slap first and the pile is yours.";
-    if (a && a.type === "collect") return "Your challenge was not answered in time, so the pile is yours. Collect it before anyone slaps it.";
-    if (a && a.type === "flip" && v.challenge && v.actor === v.me) return "You must answer the challenge: flip up to " + v.challenge.left + " more cards and hope for a face card or an ace.";
-    if (a && a.type === "flip") return "There is nothing to slap. Flip your top card and watch the pile.";
-    return "Watch the top three cards: a double or a sandwich can be slapped by anyone.";
+    if (a && a.type === "slap" && r === "double") return "The top two cards have the same number. That is a double! Slap first, and the whole pile is yours.";
+    if (a && a.type === "slap" && r === "sandwich") return "The top card has the same number as the card two below it. That is a sandwich! Slap first, and the pile is yours.";
+    if (a && a.type === "collect") return "Your special card worked, so the pile is yours. Take it before anyone slaps it.";
+    if (a && a.type === "flip" && v.challenge && v.actor === v.me) return "You must answer the special card. Turn over up to " + v.challenge.left + " more cards and hope for a J, Q, K or A.";
+    if (a && a.type === "flip") return "There is nothing to slap. Turn over your top card and watch the pile.";
+    return "Watch the top three cards. Anyone can slap a double or a sandwich.";
   }
   function nudge(v) {
     if (slapReason(v.pile || [])) return "Look at the top cards of the pile. Is there a pair, right on top or with one card between?";
-    if (v.phase === "collect" && v.collector === v.me) return "Your challenge worked. What do you do with the pile?";
-    return "No pair on the pile. What does a wrong slap cost you?";
+    if (v.phase === "collect" && v.collector === v.me) return "Your special card worked. What do you do with the pile?";
+    return "No pair on the pile. What happens if you slap now?";
   }
   function judge(v, a) {
     const best = recommendView(v);
     if (!best || !a) return { good: true };
     if (a.type === best.type) return { good: true, text: why(v, a) };
-    if (a.type === "slap" && !slapReason(v.pile || [])) return { good: false, text: "There is no double or sandwich, so a slap is wrong and your top card goes under the pile." };
+    if (a.type === "slap" && !slapReason(v.pile || [])) return { good: false, text: "There is no double or sandwich, so slapping is wrong. Your top card goes under the pile." };
     return { good: false, text: why(v, best) };
   }
   const TOPICS = [
-    "Win all 52 cards. Everyone flips the top card of their face-down stack onto the centre pile in turn.",
-    "A jack, queen, king or ace starts a challenge. The next player gets 1, 2, 3 or 4 chances to answer with a face card or ace of their own. If they fail, the challenger takes the pile.",
-    "A double is two cards of the same rank on top. A sandwich is a pair with one card between. Anyone may slap either one, and the first slap wins the pile.",
-    "A slap with no double or sandwich costs a card, which goes under the pile. With no cards left you are still in while you can slap a correct pile.",
+    "Win all 52 cards.\nYou each have a face-down stack. Take turns: turn over your top card and put it on the middle pile.",
+    "J, Q, K and A are special cards.\nWhen someone plays one, the next player must play a J, Q, K or A too. They get 4 tries after an Ace, 3 after a King, 2 after a Queen and 1 after a Jack.\nIf they do not find one, the player who played the special card takes the whole pile.",
+    "Two cards with the same number on top make a double, like 7 and 7.\nA sandwich is two cards with the same number and one card between them, like 5, 10, 5.\nWhen you see a double or a sandwich, slap the pile fast! The first player to slap wins the whole pile.",
+    "Only slap when you really see a double or a sandwich. A wrong slap costs you a card.\nIf you run out of cards, you are still in the game. Slap a right pile and you get cards again.",
   ];
-  const GOAL = "Win every card. Flip in turn, answer face cards, and slap doubles and sandwiches before anyone else.";
+  const GOAL = "Win all the cards. Take turns putting your top card on the pile, and slap the pile when you see a pair.";
+  const EXAMPLES = {
+    2: [
+      { label: "A double: slap!", cards: ["7♣", "7♥"] },
+      { label: "A sandwich: slap!", cards: ["5♠", "10♦", "5♥"] },
+      { label: "No pair: do not slap", cards: ["3♠", "6♣", "8♦"] },
+    ],
+  };
   function lessons(K) {
     const { q, option } = K;
     return [
       q(
         "A double!",
-        "Your opponent just flipped 7♥ onto 7♣. Do you flip your next card or slap the pile?",
-        "Two sevens on top make a double. The first player to slap wins the whole pile, even when it is not their turn to flip.",
+        "The other player just put 7♥ on 7♣. Do you turn over your next card, or slap the pile?",
+        "Two 7s on top make a double. The first player to slap wins the whole pile, even when it is not their turn.",
         position({ seed: 11, pile: ["4♦", "9♠", "7♣", "7♥"], mine: 14, opp: 20 }),
-        [option("Flip your card", "flip"), option("Slap the pile", "slap")],
+        [option("Turn over your card", "flip"), option("Slap the pile", "slap")],
         1,
       ),
       q(
         "A sandwich",
-        "The pile shows 5♠, then 10♦, then 5♥ on top. Flip or slap?",
-        "A pair with one card between them is a sandwich. It wins the pile just like a double.",
+        "The pile shows 5♠, then 10♦, then 5♥ on top. Turn over a card, or slap?",
+        "Two 5s with one card between them make a sandwich. It wins the pile, just like a double.",
         position({ seed: 12, pile: ["8♣", "5♠", "10♦", "5♥"], mine: 15, opp: 18 }),
-        [option("Slap the pile", "slap"), option("Flip your card", "flip")],
+        [option("Slap the pile", "slap"), option("Turn over your card", "flip")],
         0,
       ),
       q(
         "Nothing to slap",
-        "The top cards are 6♣ and 8♦, with 3♠ below. It is your turn. Flip or slap?",
-        "There is no pair on top, so a slap is wrong and costs you a card. Flip your top card.",
+        "The top cards are 6♣ and 8♦, with 3♠ below. It is your turn. Turn over a card, or slap?",
+        "There is no pair on top, so slapping is wrong and costs you a card. Turn over your top card.",
         position({ seed: 13, pile: ["3♠", "6♣", "8♦"], mine: 16, opp: 16 }),
-        [option("Slap the pile", "slap"), option("Flip your card", "flip")],
+        [option("Slap the pile", "slap"), option("Turn over your card", "flip")],
         1,
       ),
       q(
-        "Answer the king",
-        "Your opponent flipped a king. You have three chances to turn up a face card or an ace. What now?",
-        "A king gives you three flips. If one of them is a jack, queen, king or ace, the challenge passes back. If not, your opponent takes the pile.",
+        "Answer the King",
+        "The other player played a King. You get 3 tries to turn over a J, Q, K or A. What now?",
+        "A King gives you 3 tries. If you turn over a J, Q, K or A, now the other player must answer you. If not, the other player takes the pile.",
         position({ seed: 14, pile: ["2♣", "9♦", "K♠"], mine: 12, opp: 18, challenge: { by: 1, face: "K", left: 3 } }),
-        [option("Flip your card", "flip"), option("Slap the pile", "slap")],
+        [option("Turn over your card", "flip"), option("Slap the pile", "slap")],
         0,
       ),
       q(
-        "Your challenge worked",
-        "You flipped a queen and your opponent turned up 4♦ and 9♣. The pile is yours. What do you do?",
-        "Collect the pile now. Until you do, anyone who spots a double or a sandwich can still slap it away from you.",
+        "Your special card worked",
+        "You played a Queen, and the other player turned over 4♦ and 9♣. The pile is yours. What do you do?",
+        "Take the pile now. Until you do, anyone who sees a double or a sandwich can still slap it away from you.",
         position({ seed: 15, pile: ["6♥", "Q♦", "4♦", "9♣"], mine: 12, opp: 14, collect: true, challenge: { by: 0, face: "Q", left: 0 } }),
-        [option("Collect the pile", "collect"), option("Slap the pile", "slap")],
+        [option("Take the whole pile", "collect"), option("Slap the pile", "slap")],
         0,
       ),
       q(
         "Slap back in",
         "You have no cards left, but the pile shows J♥ on J♠. Can you still win it?",
-        "Yes. With no cards you are still in while you can slap a correct pile. A double wins you the whole pile and puts you back in the game.",
+        "Yes! With no cards you are still in the game, as long as you can slap a right pile. A double wins you the whole pile and puts you back in the game.",
         position({ seed: 16, pile: ["2♦", "J♠", "J♥"], mine: 0, opp: 30, actor: 1 }),
         [option("Slap the pile", "slap"), option("Wait", "wait")],
         0,
@@ -408,10 +415,10 @@
         id: "dr-st-rat1",
         tag: "slap-timing",
         game: "ratscrew",
-        ask: "You are down to 6 cards and it is your turn. The pile has 20 cards and shows 9♠ on 9♦. Flip or slap?",
-        explain: "A double wins all 20 cards. Flipping first would bury it and the chance is gone.",
+        ask: "You have only 6 cards left, and it is your turn. The pile has 20 cards and shows 9♠ on 9♦. Turn over a card, or slap?",
+        explain: "A double wins all 20 cards. If you turn over a card first, the double is covered and the chance is gone.",
         build: position({ seed: 21, pile: ["4♣", "J♦", "6♠", "2♥", "9♦", "9♠"], mine: 6, opp: 26 }),
-        options: [option("Flip your card", "flip"), option("Slap the pile", "slap")],
+        options: [option("Turn over your card", "flip"), option("Slap the pile", "slap")],
         good: 1,
         check: "rollout",
       },
@@ -419,10 +426,10 @@
         id: "dr-st-rat2",
         tag: "slap-timing",
         game: "ratscrew",
-        ask: "The pile shows 3♥, then K♣, then 3♦ on top. Your turn to flip. Flip or slap?",
-        explain: "A pair with one card between is a sandwich. Slap it and the pile is yours.",
+        ask: "The pile shows 3♥, then K♣, then 3♦ on top. It is your turn. Turn over a card, or slap?",
+        explain: "Two 3s with one card between them make a sandwich. Slap it, and the pile is yours.",
         build: position({ seed: 22, pile: ["7♣", "3♥", "K♣", "3♦"], mine: 8, opp: 24 }),
-        options: [option("Slap the pile", "slap"), option("Flip your card", "flip")],
+        options: [option("Slap the pile", "slap"), option("Turn over your card", "flip")],
         good: 0,
         check: "rollout",
       },
@@ -451,13 +458,13 @@
     const m = K.el("div", "coach-metrics");
     K.pill(m, "Your cards: " + v.counts[v.seat]);
     K.pill(m, "Pile: " + v.pileCount);
-    if (v.challenge) K.pill(m, "Chances left: " + v.challenge.left);
+    if (v.challenge) K.pill(m, "Tries left: " + v.challenge.left);
     node.append(m);
     K.row(node, "Top of the pile", (v.pile || []).slice(-3));
   }
   function actionLabel(a) {
     if (!a) return "";
-    return { flip: "Flip your card", slap: "Slap the pile", collect: "Collect the pile", wait: "Wait" }[a.type] || a.type;
+    return { flip: "Turn over your card", slap: "Slap the pile", collect: "Take the whole pile", wait: "Wait" }[a.type] || a.type;
   }
   const coach = {
     seats: 2,
@@ -465,6 +472,8 @@
     label: actionLabel,
     topics: TOPICS,
     goal: GOAL,
+    plain: true,
+    examples: EXAMPLES,
     prepare(s) {
       s.handOnly = true;
     },

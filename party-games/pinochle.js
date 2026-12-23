@@ -649,40 +649,40 @@
     switch (a.type) {
       case "bid": {
         const plan = bestPlan(v.hand || []);
-        return "Bid " + a.bid + ". With " + plan.suit + " as trump your meld is worth " + plan.meld + ", and your trumps and aces should take many of the 250 trick points with your partner's help.";
+        return "Bid " + a.bid + ". With " + plan.suit + " as trump, your meld is worth " + plan.meld + ". Your trumps and Aces should also win many of the 250 trick points with your partner's help.";
       }
       case "pass":
-        return "Pass. Your meld and trumps are not strong enough to make a higher bid safely.";
+        return "Pass. Your meld and trumps are not strong enough for a higher bid.";
       case "trump": {
         const m = meld(v.hand || [], a.color).total;
-        return "Name " + a.color + " as trump. It gives you " + m + " meld and your longest, strongest trump suit.";
+        return "Make " + a.color + " trump. It gives you " + m + " meld points and your longest, strongest trump suit.";
       }
       case "give":
         return v.seat === v.bidder
-          ? "Pass back the " + label(c) + ". It is not part of your meld and it is not a trump or an ace."
-          : "Pass the " + label(c) + " to the bidder. Trumps and aces help the bidder most.";
+          ? "Pass back the " + label(c) + ". It is not part of your meld, and it is not a trump or an Ace."
+          : "Pass the " + label(c) + " to the bidder. Trumps and Aces help the bidder most.";
       case "play": {
         if (!v.trick.length) {
-          if (c.r === "A") return "Lead the " + label(c) + ". An ace that nobody can beat wins the trick and its points.";
-          return "Lead the " + label(c) + ". It is a card you can spare, so your high cards stay for later.";
+          if (c.r === "A") return "Play the " + label(c) + " first. An Ace that nobody can beat wins the trick and its points.";
+          return "Play the " + label(c) + " first. You can spare it, so your high cards stay for later.";
         }
         const bi = bestIndex(v.trick, v.trump),
           w = v.trick[bi].p;
-        if (team(w) === team(v.seat)) return points(c) ? "Your partner is winning, so add a counter: the " + label(c) + " is worth 10 points." : "Your partner is winning; play the " + label(c) + " and keep your stronger cards.";
-        if (beats(c, v.trick[bi].card, v.trump)) return "Win the trick with the " + label(c) + ", the cheapest card that takes it.";
-        return "You cannot win this trick, so play the " + label(c) + " and give away as few points as possible.";
+        if (team(w) === team(v.seat)) return points(c) ? "Your partner is winning, so give a point card: the " + label(c) + " is worth 10 points." : "Your partner is winning. Play the " + label(c) + " and keep your stronger cards.";
+        if (beats(c, v.trick[bi].card, v.trump)) return "Win the trick with the " + label(c) + ", the smallest card that takes it.";
+        return "You cannot win this trick, so play the " + label(c) + " and give away as few points as you can.";
       }
       case "next":
-        return "Start the next hand.";
+        return "Start the next round.";
     }
     return "";
   }
   function nudge(v, a) {
-    if (!a) return "Add up your meld, then think about how many tricks your trumps and aces can win.";
+    if (!a) return "Add up your meld. Then think: how many tricks can your trumps and Aces win?";
     if (a.type === "bid" || a.type === "pass") return "Count your meld for your best trump suit and add about 100 for the tricks. Is that more than the bid?";
     if (a.type === "trump") return "Which suit gives you the most meld and the most trump cards?";
-    if (a.type === "give") return v.seat === v.bidder ? "Keep your trumps, aces and meld. Which side card is least useful?" : "What helps the bidder most: trumps and aces.";
-    return "Who is winning the trick? If it is your partner, add a counter; if not, give away as few points as you can.";
+    if (a.type === "give") return v.seat === v.bidder ? "Keep your trumps, Aces and meld. Which other card is least useful?" : "What helps the bidder most? Trumps and Aces.";
+    return "Who is winning the trick? If it is your partner, give a point card. If not, give away as few points as you can.";
   }
   function judge(v, a) {
     const rec = recommendView(v);
@@ -693,12 +693,12 @@
       if (ca && cb && ca.s === cb.s && ca.r === cb.r) return null;
       const bi = bestIndex(v.trick, v.trump),
         w = v.trick[bi].p;
-      if (team(w) === team(v.seat) && points(cb) > points(ca)) return "Your partner was winning: a counter would have added 10 points.";
-      if (team(w) !== team(v.seat) && points(ca) > points(cb) && !beats(ca, v.trick[bi].card, v.trump)) return "That gave the opponents a counter in a trick you could not win.";
-      if (beats(ca, v.trick[bi].card, v.trump) && beats(cb, v.trick[bi].card, v.trump)) return "A cheaper card would have won the trick too.";
+      if (team(w) === team(v.seat) && points(cb) > points(ca)) return "Your partner was winning. A point card would have added 10 points.";
+      if (team(w) !== team(v.seat) && points(ca) > points(cb) && !beats(ca, v.trick[bi].card, v.trump)) return "That gave the other team a point card in a trick you could not win.";
+      if (beats(ca, v.trick[bi].card, v.trump) && beats(cb, v.trick[bi].card, v.trump)) return "A smaller card would have won the trick too.";
     }
     if (a.type === "trump" && rec.type === "trump") return "Another suit gave you more meld or more trumps.";
-    if (a.type === "bid" && rec.type === "pass") return "That bid is above what your hand can expect to make.";
+    if (a.type === "bid" && rec.type === "pass") return "That bid is higher than your hand can get.";
     return null;
   }
   // Positions for lessons and drills: spec {seed, phase, hand, trump, bidder, bid, dealer, trick:[[p,code]], others}
@@ -771,52 +771,59 @@
     };
   }
   const TOPICS = [
-    "Reach 1,500 points with your partner, who sits across the table. Each hand you score your meld and the points in the tricks you win.",
-    "48 cards: two of each ace, ten, king, queen, jack and nine. The ten ranks above the king. Aces, tens and kings are counters worth 10 points each, and the last trick is worth 10.",
-    "Players bid for the right to name trump; the minimum is 250. The bidder's partner passes four cards to the bidder, who passes four back. Then everyone shows meld, and the bidder leads.",
-    "Follow suit and beat the best card if you can; if you have none of the suit, trump. When your partner is winning, add counters. When you cannot win, play a card with no points.",
+    "You and your partner (across the table) are a team.\nYou get points two ways: by showing special groups of cards, called meld, and by winning tricks with point cards.\nThe first team to get 1,500 points wins.",
+    "There are 48 cards: two of each A, 10, K, Q, J and 9 in every suit.\nThe order, from best to worst: A, 10, K, Q, J, 9. Yes, the 10 beats the King!\nA trick: everyone puts down one card, and the best card wins all four.\nAces, 10s and Kings are point cards. Each one is worth 10 points. The last trick is worth 10 points too.\nMeld is a special group of cards you show for points. A King and Queen of the same suit (a marriage) is worth 20. A, 10, K, Q and J of trump (a run) is worth 150. One Ace of each suit is worth 100.",
+    "First you bid: you say how many points your team will get. The lowest bid is 250.\nThe player who bids the most chooses the trump suit. A trump beats every card of the other suits.\nThe bidder's partner passes 4 cards to the bidder, and the bidder passes 4 cards back.\nThen everyone shows their meld, and the bidder plays the first card.\nIf you have a card of the suit that was played first, you must play it, and beat the best card if you can. If you do not, play a trump.",
+    "Choose the suit where you have the most cards and the most meld as trump.\nIf your partner is winning the trick, give them a point card (A, 10 or K).\nIf you cannot win the trick, play a card with no points (Q, J or 9).",
   ];
-  const GOAL = "Make your bid with meld and trick points, and reach 1,500 points first.";
+  const GOAL = "You and your partner are a team. Get the points you bid with meld and tricks, and be the first to reach 1,500 points.";
+  const EXAMPLES = {
+    1: [
+      { label: "A marriage: 20 points", cards: ["K♣", "Q♣"] },
+      { label: "A run in trump: 150 points", cards: ["A♥", "10♥", "K♥", "Q♥", "J♥"] },
+      { label: "Point cards: 10 points each", cards: ["A♠", "10♦", "K♥"] },
+    ],
+  };
   function lessons(K) {
     const { q, option } = K;
     const TAGS = ["bid-accuracy", "bid-accuracy", "cheap-win", "high-card-loss", "cheap-win"];
     return [
       q(
         "Choose trump",
-        "You won the bid. Your hearts are A, 10, K, Q, J and 9, and you hold one king and one queen of clubs. Which suit do you name as trump?",
-        "Hearts give you a run (150), the dix (10) and six trumps. Clubs would only make a royal marriage.",
+        "You won the bidding. Your hearts are A, 10, K, Q, J and 9. You also have one King and one Queen of clubs. Which suit do you make trump?",
+        "With hearts as trump, you get a run (150 points), the 9 of trump (10 points) and six trumps. Clubs would only give a marriage in trump (40 points).",
         position({ seed: 61, phase: "trump", bidder: 0, bid: 250, hand: ["A♥", "10♥", "K♥", "Q♥", "J♥", "9♥", "K♣", "Q♣", "A♠", "10♦", "J♠", "9♦"] }),
         [option("Hearts", "trump", null, { color: "♥" }), option("Clubs", "trump", null, { color: "♣" }), option("Spades", "trump", null, { color: "♠" })],
         0,
       ),
       q(
         "Bid on a strong hand",
-        "Nobody has bid yet. You hold a run in spades and aces around. Do you open the bidding at 250?",
-        "Your meld alone is 250 or more (run 150, aces around 100, and more), so 250 is a safe bid.",
+        "Nobody has bid yet. You have a run in spades and one Ace of every suit. Do you start the bidding at 250?",
+        "Your meld alone is 250 or more (run 150, one Ace of each suit 100, and more). So 250 is a safe bid.",
         position({ seed: 62, phase: "bid", hand: ["A♠", "10♠", "K♠", "Q♠", "J♠", "9♠", "A♥", "A♦", "A♣", "K♦", "10♣", "Q♥"], dealer: 3 }),
         [option("Bid 250", "bid", null, { bid: 250 }), option("Pass", "pass")],
         0,
       ),
       q(
-        "Add counters to your partner's trick",
-        "Diamonds are trump. Your partner played A♠ and it cannot be beaten. You are last and must follow spades: 10♠ or 9♠?",
-        "The trick is your side's. The 10♠ is a counter worth 10 points; the 9♠ is worth nothing.",
+        "Give your partner points",
+        "Diamonds are trump. Your partner played A♠, and nobody can beat it. You play last and must play a spade: 10♠ or 9♠?",
+        "The trick is your team's. The 10♠ is a point card worth 10 points. The 9♠ is worth nothing.",
         position({ seed: 63, phase: "play", trump: "♦", bidder: 2, bid: 250, hand: ["10♠", "9♠", "K♣", "Q♥"], trick: [[1, "9♠"], [2, "A♠"], [3, "J♠"]], dealer: 3 }),
         [option("Play 10♠", "play", CODE("10♠")), option("Play 9♠", "play", CODE("9♠"))],
         0,
       ),
       q(
         "Do not give away points",
-        "Clubs are trump. An opponent's A♥ is winning and you cannot beat it. You hold K♥ and 9♥. Which card?",
-        "The opponents take this trick. The K♥ would give them 10 more points, so play the 9♥.",
+        "Clubs are trump. The other team's A♥ is winning, and you cannot beat it. You have K♥ and 9♥. Which card?",
+        "The other team wins this trick. The K♥ would give them 10 more points, so play the 9♥.",
         position({ seed: 64, phase: "play", trump: "♣", bidder: 0, bid: 250, hand: ["K♥", "9♥", "A♠", "Q♦"], trick: [[1, "A♥"]], dealer: 2 }),
         [option("Play K♥", "play", CODE("K♥")), option("Play 9♥", "play", CODE("9♥"))],
         1,
       ),
       q(
-        "Trump when you are out of a suit",
-        "Spades are trump and you have no diamonds. You are last; the trick holds 10♦, 9♦ and K♦. You hold 9♠, A♠ and K♣. Which trump?",
-        "You play last, so any trump wins the trick. The 9♠ is enough; keep the A♠, the best trump, for later.",
+        "Trump when you have none of the suit",
+        "Spades are trump, and you have no diamonds. You play last. The trick has 10♦, 9♦ and K♦. You have 9♠, A♠ and K♣. Which trump?",
+        "You play last, so any trump wins the trick. The 9♠ is enough. Keep the A♠, the best trump, for later.",
         position({ seed: 65, phase: "play", trump: "♠", bidder: 0, bid: 250, hand: ["9♠", "A♠", "K♣", "Q♣"], trick: [[1, "10♦"], [2, "9♦"], [3, "K♦"]], dealer: 0 }),
         [option("Play A♠", "play", CODE("A♠")), option("Play 9♠", "play", CODE("9♠"))],
         1,
@@ -831,8 +838,8 @@
         tag: "bid-accuracy",
         game: "pinochle",
         measure: "points",
-        ask: "You won the bid. Your spades are A, A, 10, K, Q, J, 9 and you hold Q♣ and K♣. Which suit is trump?",
-        explain: "Spades give a run, the dix and seven trumps. Clubs give only a royal marriage and two trumps.",
+        ask: "You won the bidding. Your spades are A, A, 10, K, Q, J and 9, and you have Q♣ and K♣. Which suit is trump?",
+        explain: "Spades give a run, the 9 of trump and seven trumps. Clubs give only a marriage and two trumps.",
         build: position({ seed: 71, phase: "trump", bidder: 0, bid: 260, hand: ["A♠", "A♠", "10♠", "K♠", "Q♠", "J♠", "9♠", "K♣", "Q♣", "A♥", "10♥", "J♦"] }),
         options: [option("Clubs", "trump", null, { color: "♣" }), option("Spades", "trump", null, { color: "♠" })],
         good: 1,
@@ -843,8 +850,8 @@
         tag: "bid-accuracy",
         game: "pinochle",
         measure: "points",
-        ask: "You won the bid. You hold A, 10, K, Q, J of diamonds and four nines in other suits. Hearts would give you only a marriage. Which suit is trump?",
-        explain: "Diamonds give a run and five trumps; hearts would leave you with almost no trumps.",
+        ask: "You won the bidding. You have A, 10, K, Q and J of diamonds and four 9s in other suits. Hearts would give you only a marriage. Which suit is trump?",
+        explain: "Diamonds give a run and five trumps. Hearts would leave you with almost no trumps.",
         build: position({ seed: 72, phase: "trump", bidder: 0, bid: 250, hand: ["A♦", "10♦", "K♦", "Q♦", "J♦", "9♠", "9♣", "9♥", "K♥", "Q♥", "J♣", "A♣"] }),
         options: [option("Hearts", "trump", null, { color: "♥" }), option("Diamonds", "trump", null, { color: "♦" })],
         good: 1,
@@ -855,8 +862,8 @@
         tag: "cheap-win",
         game: "pinochle",
         measure: "points",
-        ask: "Hearts are trump. You are last and have no clubs; the trick holds three clubs. You hold 9♥ and A♥. Which trump?",
-        explain: "Both win. The 9♥ is enough and keeps the A♥ for a trick that needs it.",
+        ask: "Hearts are trump. You play last and have no clubs. The trick has three clubs. You have 9♥ and A♥. Which trump?",
+        explain: "Both win. The 9♥ is enough, and you keep the A♥ for a trick that needs it.",
         build: position({ seed: 73, phase: "play", trump: "♥", bidder: 0, bid: 250, hand: ["9♥", "A♥", "Q♠", "J♦"], trick: [[1, "10♣"], [2, "Q♣"], [3, "J♣"]], dealer: 0 }),
         options: [option("Play A♥", "play", CODE("A♥")), option("Play 9♥", "play", CODE("9♥"))],
         good: 1,
@@ -867,8 +874,8 @@
         tag: "cheap-win",
         game: "pinochle",
         measure: "points",
-        ask: "Spades are trump and you have no hearts. You are last; the trick holds A♥, 9♥ and 10♥. You hold A♠ and J♠. Which trump?",
-        explain: "Any trump wins the trick and its counters. The J♠ does it cheaply and keeps the A♠, your best trump, for later.",
+        ask: "Spades are trump, and you have no hearts. You play last. The trick has A♥, 9♥ and 10♥. You have A♠ and J♠. Which trump?",
+        explain: "Any trump wins the trick and its points. The J♠ is enough, and you keep the A♠, your best trump, for later.",
         build: position({ seed: 74, phase: "play", trump: "♠", bidder: 0, bid: 250, hand: ["A♠", "J♠", "K♦", "Q♣"], trick: [[1, "A♥"], [2, "9♥"], [3, "10♥"]], dealer: 0 }),
         options: [option("Play A♠", "play", CODE("A♠")), option("Play J♠", "play", CODE("J♠"))],
         good: 1,
@@ -879,8 +886,8 @@
         tag: "high-card-loss",
         game: "pinochle",
         measure: "points",
-        ask: "Diamonds are trump. An opponent trumped the spade lead and you have no diamonds left. You hold 10♠, 9♠ and K♥. Which spade?",
-        explain: "The trick is lost. The 9♠ costs nothing; the 10♠ would hand over 10 points.",
+        ask: "Diamonds are trump. The other team played a trump on the spade, and you have no diamonds left. You have 10♠, 9♠ and K♥. Which spade?",
+        explain: "This trick is lost. The 9♠ costs nothing. The 10♠ would give away 10 points.",
         build: position({ seed: 75, phase: "play", trump: "♦", bidder: 0, bid: 250, hand: ["10♠", "9♠", "K♥", "Q♣"], trick: [[2, "J♠"], [3, "9♦"]], dealer: 1 }),
         options: [option("Play 10♠", "play", CODE("10♠")), option("Play 9♠", "play", CODE("9♠"))],
         good: 1,
@@ -891,8 +898,8 @@
         tag: "high-card-loss",
         game: "pinochle",
         measure: "points",
-        ask: "Clubs are trump. An opponent leads A♦ and you cannot beat it. You hold K♦ and J♦. Which card?",
-        explain: "The ace wins. Keep your king, a counter, and play the jack, which is worth nothing.",
+        ask: "Clubs are trump. The other team plays A♦, and you cannot beat it. You have K♦ and J♦. Which card?",
+        explain: "The Ace wins. Keep your King, a point card, and play the Jack, which is worth nothing.",
         build: position({ seed: 76, phase: "play", trump: "♣", bidder: 0, bid: 250, hand: ["K♦", "J♦", "Q♠", "10♥"], trick: [[3, "A♦"]], dealer: 2 }),
         options: [option("Play K♦", "play", CODE("K♦")), option("Play J♦", "play", CODE("J♦"))],
         good: 1,
@@ -939,8 +946,8 @@
     const m = K.el("div", "coach-metrics");
     if (v.trump) K.pill(m, "Trump: " + v.trump);
     if (v.bid) K.pill(m, "Bid: " + v.bid + " (" + K.nameOf(v.bidder) + ")");
-    if (v.myMeld !== null && v.myMeld !== undefined) K.pill(m, "Your meld: " + v.myMeld);
-    if (v.phase === "play") K.pill(m, "Your side's trick points: " + (v.counters ? v.counters[team(v.seat)] : 0));
+    if (v.myMeld !== null && v.myMeld !== undefined) K.pill(m, "Your meld points: " + v.myMeld);
+    if (v.phase === "play") K.pill(m, "Your team's trick points: " + (v.counters ? v.counters[team(v.seat)] : 0));
     node.append(m);
     if (v.trick && v.trick.length) K.row(node, "Cards in this trick", v.trick.map((x) => x.card));
   }
@@ -952,13 +959,13 @@
       case "bid":
         return "Bid " + a.bid;
       case "trump":
-        return "Name " + a.color + " trump";
+        return "Make " + a.color + " trump";
       case "give":
-        return "Pass " + (hide ? "a card" : label(c));
+        return "Give " + (hide ? "a card" : label(c));
       case "play":
         return "Play " + label(c);
       case "next":
-        return "Next hand";
+        return "Next round";
     }
     return "";
   }
@@ -968,6 +975,8 @@
     label: actionLabel,
     topics: TOPICS,
     goal: GOAL,
+    plain: true,
+    examples: EXAMPLES,
     prepare(s) {
       s.handOnly = true;
     },

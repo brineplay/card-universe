@@ -22,6 +22,9 @@ const SENT=/(?<=[.!?…])\s+(?=[A-Z0-9¡¿"“‘(♠♥♦♣])/,parts=s=>s?Str
 function fillText(box,text){if(!Array.isArray(text)){box.textContent=text;return}box.replaceChildren();text.flat().filter(Boolean).forEach((t,i)=>{if(i)box.append(' ');box.append(t)})}
 function speak(text,tone='',p=false){fillText($(p?'practiceSpeech':'speech'),text);$(p?'practiceBubble':'bubble').dataset.tone=tone}
 function cardName(c){return B.card(c)}
+// Game modules marked coach.plain already write their lessons in plain words (7.10.3); the old word swapper
+// (B.simple) would turn the words they teach, like "meld" or "discard pile", into other words.
+const plain=g=>!!(L.modCoach&&L.modCoach(g)?.plain),S=(t,g=id)=>plain(g)?String(t):B.simple(t);
 function card(c,click=null,chosen=false,recommended=false){
  let e=el(click?'button':'span','coach-card'+(!c?' back':c.s&&'♥♦'.includes(c.s)?' red':''));
  if(click){e.type='button';e.onclick=click;e.setAttribute('aria-pressed',String(chosen));if(recommended){e.classList.add('hint');e.setAttribute('aria-describedby','practiceSpeech')}}
@@ -76,16 +79,18 @@ function normalLink(){
  return './party.html?solo=1&game='+encodeURIComponent(id)
 }
 function catalog(){stopPractice();setStage('catalog');document.body.classList.remove('playing');$('catalog').hidden=false;$('lessonArea').hidden=true;$('practiceArea').hidden=true;$('catalogGrid').replaceChildren();let p=coach.progress();
- for(let k of ids){if(k==='durak-combined')continue;let b=btn(L.entries[k].name,()=>choose(k));b.append(el('small','',p.guidedWins.includes(k)?'✓ Guided win · play Max':'Play a guided match'));$('catalogGrid').append(b)}
+ for(let k of ids){if(k==='durak-combined')continue;let b=btn(L.entries[k].name,()=>choose(k));b.append(el('small','',p.guidedWins.includes(k)?'✓ Guided win · play Max':P[k]?'Play a guided match':p.completed.includes(k)?'✓ Lesson done · play Max':'Learn step by step'));$('catalogGrid').append(b)}
 }
-function choose(k){if(!ids.includes(k))return;stopPractice();id=k;step=0;answered=false;exerciseState=null;question=null;bonus=null;pendingExtra=null;$('gameSelect').value=id;coach.mark(id);historyReplace();startPractice(!coach.progress().guidedWins.includes(k))}
+// 7.10.3: a game without a guided winning match (the 7.2 game modules) opens on the step-by-step lesson the first
+// time, so a beginner learns the words before Max deals a real hand. After the lesson, Max's match comes first.
+function choose(k){if(!ids.includes(k))return;stopPractice();id=k;step=0;answered=false;exerciseState=null;question=null;bonus=null;pendingExtra=null;$('gameSelect').value=id;coach.mark(id);historyReplace();const pr=coach.progress();if(!P[k]&&!pr.completed.includes(k)&&!pr.practiced.includes(k)){renderLesson();return}startPractice(!pr.guidedWins.includes(k))}
 function historyReplace(){try{window.history.replaceState(null,'','tutorial.html?game='+encodeURIComponent(id))}catch{}}
 function lessonTotal(){return topicNames.length+L.exercises[id].length}
 function advance(){step++;answered=false;exerciseState=null;question=null;bonus=null;pendingExtra=null;renderLesson()}
 // After a wrong answer: first why it fails plus the rule in simpler words, then (second miss) the answer step by step.
 function reexplain(x,xg,isLegal){
  let pre=x.solitaire?'Not quite.':isLegal?'That move is allowed, but it does not solve this challenge.':'That move is not allowed here.';
- if(x.solitaire)return [pre,tries<2?'Read the question again slowly and look at each card.':['Here is the answer:',B.simple(x.explain)]];
+ if(x.solitaire)return [pre,tries<2?'Read the question again slowly and look at each card.':['Here is the answer:',S(x.explain,xg)]];
  let v=E.view(exerciseState,0),g=L.legalOption(exerciseState,x.options[x.good<0?0:x.good]);
  if(tries<2)return [pre,'Let me say it more simply.',parts(x.tag&&DR?.STEPS[x.tag]||H.nudge(xg,v,g))];
  return [pre,'Here is the answer, step by step.',parts(B.why(xg,v,g,nameOf))];
@@ -94,21 +99,24 @@ function renderLesson(){
  stopPractice();setStage('lesson');document.body.classList.remove('playing');$('catalog').hidden=true;$('lessonArea').hidden=false;$('practiceArea').hidden=true;$('backLink').href=normalLink();$('stepLabel').textContent=L.entries[id].name+' · '+Math.min(step+1,lessonTotal())+' / '+lessonTotal();let percent=Math.min(100,Math.round(step/lessonTotal()*100));$('progress').value=percent;$('pct').textContent=percent+'%';
  let body=$('lessonBody'),actions=$('lessonActions');body.replaceChildren();actions.replaceChildren();let topic=step<topicNames.length;
  if(step>=lessonTotal()){
-  coach.mark(id,'completed');$('progress').value=100;$('pct').textContent='100%';$('stepTitle').textContent='Lesson complete!';body.append(el('div','coach-topic','You’ve covered the rules and passed every training situation. Try a full practice session to apply what you learned.'));speak('Nice work! Now let’s play. I’ll coach your decisions. Remember: practice rounds don’t change your real stats.','good');actions.append(btn('Practice with Max',startPractice,'primary'),btn('Review lesson',()=>{step=0;renderLesson()}));let a=el('a','cu-coach-link','Play normal game');a.href=normalLink();actions.append(a);return
+  coach.mark(id,'completed');$('progress').value=100;$('pct').textContent='100%';$('stepTitle').textContent='Lesson complete!';body.append(el('div','coach-topic',''));fillText(body.lastChild,['You learned the rules and answered every question.','Now play a real game with Max. If you get stuck, tap Hint and he will help you.']);speak(['Nice work!','Now let’s play. I will help you.','Practice games do not change your real stats.'],'good');actions.append(btn('Practice with Max',startPractice,'primary'),btn('Review lesson',()=>{step=0;renderLesson()}));let a=el('a','cu-coach-link','Play normal game');a.href=normalLink();actions.append(a);return
  }
  if(topic){
   $('stepTitle').textContent=topicNames[step];
-  let intro=el('div','coach-topic');intro.append(el('p','',step===0?B.goals[id]:B.simple(L.entries[id].topics[step])));body.append(intro);
-  if(step===0)speak('Hi! I’m Max. Let’s learn '+L.entries[id].name+' step by step. Here’s what you’re trying to achieve.');
+  let intro=el('div','coach-topic');for(const line of String(step===0?B.goals[id]:L.entries[id].topics[step]).split('\n'))if(line.trim())intro.append(el('p','',line.trim()));body.append(intro);
+  // Lesson pages are hand-written in plain words (7.10.3), so they skip B.simple. Pages can show real cards
+  // (coach.examples or deckExamples [step] = [{label, cards:['7♣',…]}]): a picture of a group says more than a rule.
+  const ex=(L.modCoach&&L.modCoach(id)?.examples||L.deckExamples?.[id])?.[step];if(ex){let b=el('div','coach-lesson-board coach-examples');for(const g of ex)row(b,g.label,g.cards.map(x=>({r:x.slice(0,-1),s:x.slice(-1)})));body.append(b)}
+  if(step===0)speak(['Hi! I’m Max. Let’s learn '+L.entries[id].name+' together, one small step at a time.','First: how do you win?']);
   else if(step===1)speak('The draw pile is where you pick up cards. A hand means all the cards you hold. Hearts ♥, diamonds ♦, clubs ♣ and spades ♠ are the four symbols on regular cards. A, J, Q and K mean Ace, Jack, Queen and King.');
-  else if(step===2)speak('Here are the actions you can take. Try one in an example to see what happens.');
-  else speak('Think ahead, not just about the next card. Let’s put these rules into practice.');
+  else if(step===2)speak('This is what you do on your turn.');
+  else speak(['Here are my best tips.','Next, you answer a few easy questions!']);
   if(step>0)actions.append(btn('Back',()=>{step--;renderLesson()}));
   actions.append(btn(step===topicNames.length-1?'Try the first exercise':'Next',advance,'primary'));
   if(step<topicNames.length-1&&(adapt()?.g[id]?.q||0)>=2)actions.append(btn('Skip to the exercises',()=>{step=topicNames.length;answered=false;question=null;renderLesson()}));
  }else{
   let x=bonus||L.exercises[id][step-topicNames.length],xg=bonus?bonus.game:id;if(question!==x){question=x;exerciseState=x.solitaire?null:x.build();answered=false;tries=0;askedAt=Date.now()}
-  $('stepTitle').textContent=bonus?'One more like this':B.simple(x.title);speak(bonus?['Here is a similar example.',parts(x.ask)]:B.simple(x.ask));
+  $('stepTitle').textContent=bonus?'One more like this':S(x.title,xg);speak(bonus?['Here is a similar example.',parts(x.ask)]:S(x.ask,xg));
   if(bonus)body.append(el('p','coach-quiet ca-extra-note',DR.title(bonus)+' · '+(L.entries[bonus.game]?.name||'')));
   let b=el('div','coach-lesson-board');body.append(b);
   let choices=el('div','coach-options'),options=x.options;
@@ -127,7 +135,7 @@ function renderLesson(){
   };
   render();
   const goodIndex=x.good<0?0:x.good;
-  options.forEach((o,i)=>{let choice=btn(B.simple(typeof o==='string'?o:o.label),()=>{
+  options.forEach((o,i)=>{let choice=btn(S(typeof o==='string'?o:o.label,xg),()=>{
    if(answered)return;let isCorrect=L.checkLesson(xg,x,i,exerciseState);
    if(!isCorrect){choice.classList.add('retry');tries++;let st=adapt();st&&AD.answer(st,id,{correct:false});saveAdapt(st);let isLegal=!x.solitaire&&L.legalOption(exerciseState,o);speak(reexplain(x,xg,isLegal),'retry');if(tries>=2){choices.children[goodIndex]?.classList.add('guide-focus')}return}
    if(!x.solitaire){let a=L.legalOption(exerciseState,o);if(!E.apply(exerciseState,0,a)){speak('Try another move.','retry');return}}
@@ -135,15 +143,15 @@ function renderLesson(){
    let st=adapt(),res=st?AD.answer(st,bonus?'drill':id,{correct:true,ms:Date.now()-askedAt,tries,tag:x.tag}):{};saveAdapt(st);
    if(bonus&&window.CUMastery)CUMastery.lessonDone(bonus.id);
    if(res.extra&&!bonus&&!x.solitaire)pendingExtra=DR?.similar({game:id},usedExtra)||null;
-   speak(['Exactly!',bonus?parts(x.explain):B.simple(x.explain),pendingExtra?'Let’s try one more like this before moving on.':''],'good');render();next.disabled=false;solution.disabled=true;
+   speak(['Exactly!',bonus?parts(x.explain):S(x.explain,xg),pendingExtra?'Let’s try one more like this before moving on.':''],'good');render();next.disabled=false;solution.disabled=true;
    if(pendingExtra)next.textContent='One more example';
-   if(res.skip&&!bonus&&step<lessonTotal()-1)actions.insertBefore(btn('⏩ Skip ahead to the guided match',()=>startPractice(true),'ca-skip'),next);
+   if(res.skip&&!bonus&&step<lessonTotal()-1)actions.insertBefore(btn(P[id]?'⏩ Skip ahead to the guided match':'⏩ Skip ahead and play Max',()=>startPractice(true),'ca-skip'),next);
   });choices.append(choice)});body.append(choices);
-  let solution=btn('Show me',()=>{if(answered)return;tries=Math.max(tries,1);speak('Look at '+B.simple(typeof options[goodIndex]==='string'?options[goodIndex]:options[goodIndex].label)+'. '+B.simple(x.explain));choices.children[goodIndex].focus();choices.children[goodIndex].classList.add('guide-focus')});
+  let solution=btn('Show me',()=>{if(answered)return;tries=Math.max(tries,1);speak('Look at '+S(typeof options[goodIndex]==='string'?options[goodIndex]:options[goodIndex].label,xg)+'. '+S(x.explain,xg));choices.children[goodIndex].focus();choices.children[goodIndex].classList.add('guide-focus')});
   let next=btn(bonus?'Continue the lesson':step===lessonTotal()-1?'Finish lesson':'Next exercise',()=>{if(pendingExtra){bonus=pendingExtra;usedExtra.push(bonus.id);pendingExtra=null;question=null;answered=false;renderLesson();return}advance()},'primary');next.disabled=!answered;
   actions.append(btn('Back',()=>{if(bonus){bonus=null}else step--;answered=false;question=null;exerciseState=null;pendingExtra=null;renderLesson()}),solution,next);
  }
- actions.append(btn('Play guided match',()=>startPractice(true)));
+ actions.append(btn(P[id]?'Play guided match':'Play with Max',()=>startPractice(true)));
 }
 // Practice is deliberately separate from the game leaderboard and economy. It uses only the in-memory engine.
 function stopPractice(){token++;practice=null;selected=null;hint=false;practiceFinished=false;guided=false;route=null;guideIndex=0;guideIntro=false;hintStage=0;hintAction=null;pendingUndo=null;gate=null;seenCards=new Set();$('undoBox')&&($('undoBox').hidden=true)}
@@ -190,7 +198,7 @@ function showGuide(v,prefix=''){
  let a=guideAction(v);if(!a){endPractice('The calculated guide could not continue. Restart this lesson.');return}
  let intro=guideIntro?'':B.goals[id]+' ';
  guideIntro=true;
- speak(intro+prefix+B.why(id,v,a,nameOf),'',true);
+ speak([intro.trim(),prefix.trim(),B.why(id,v,a,nameOf)],'',true);
 }
 function practiceAction(a,p=0){
  if(!practice||practice.phase==='end'||practice.actor!==p||practiceFinished)return;
@@ -316,7 +324,7 @@ function startPractice(first=true){
  botLvl=AD&&!guided?AD.botLevel(adapt(),id,masteryFor(id)?.level?.index||0):1;$('botLevel').hidden=guided;$('botLevel').textContent='Max plays: '+(AD?AD.LEVELS[botLvl]:'Normal');$('botLevel').dataset.level=botLvl;
  practice=guided?E.trainingCreate(id,L.count(id),route.seed):L.make(id,seed+Date.now()%100000000+ids.indexOf(id)*1987);
  log=[];selected=null;hint=false;renderPractice();
- if(guided&&practice.actor===0)showGuide(E.view(practice,0));else speak(B.goals[id]+(guided?' Watch Max start, then follow my highlighted steps.':' You choose every move. Tap Hint any time you need me.'),'',true);
+ if(guided&&practice.actor===0)showGuide(E.view(practice,0));else speak([B.goals[id],guided?'Watch Max start, then follow my highlighted steps.':'You choose every move. Tap Hint any time you need me.'],'',true);
  scheduleBots();
 }
 $('gameSelect').replaceChildren(...ids.map(k=>{let o=el('option','',L.entries[k].name);o.value=k;return o}));

@@ -1,0 +1,2660 @@
+#Be the first to put down all your cards. Watch out for the card launcher!
+ru	Первым избавься от всех своих карт. Берегись карточной пушки!
+uk	Першим позбудься всіх своїх карт. Стережися карткової гармати!
+es	Sé el primero en quedarte sin cartas. ¡Cuidado con el lanzador de cartas!
+pt	Seja o primeiro a ficar sem cartas. Cuidado com o lançador de cartas!
+fr	Sois le premier à poser toutes tes cartes. Attention au lanceur de cartes !
+de	Leg als Erster alle deine Karten ab. Pass auf den Kartenwerfer auf!
+it	Sii il primo a mettere giù tutte le carte. Attento al lanciacarte!
+pl	Jako pierwszy pozbądź się wszystkich kart. Uważaj na wyrzutnię kart!
+cs	Zbav se všech karet jako první. Pozor na vystřelovač karet!
+#Nobody knows how many cards the launcher will give.
+ru	Никто не знает, сколько карт выстрелит пушка.
+uk	Ніхто не знає, скільки карт вистрілить гармата.
+es	Nadie sabe cuántas cartas soltará el lanzador.
+pt	Ninguém sabe quantas cartas o lançador vai soltar.
+fr	Personne ne sait combien de cartes le lanceur va donner.
+de	Niemand weiß, wie viele Karten der Werfer auswirft.
+it	Nessuno sa quante carte tirerà fuori il lanciacarte.
+pl	Nikt nie wie, ile kart wyrzuci wyrzutnia.
+cs	Nikdo neví, kolik karet vystřelovač vyhodí.
+#Hit Twice: the next player presses the launcher two times.
+ru	«Двойной удар»: следующий игрок жмёт на пушку два раза.
+uk	«Подвійний удар»: наступний гравець тисне на гармату двічі.
+es	Golpe doble: el siguiente jugador pulsa el lanzador dos veces.
+pt	Golpe duplo: o próximo jogador aperta o lançador duas vezes.
+fr	Double coup : le joueur suivant appuie deux fois sur le lanceur.
+de	Doppelschlag: Der nächste Spieler drückt zweimal auf den Werfer.
+it	Doppio colpo: il giocatore successivo preme il lanciacarte due volte.
+pl	Podwójne uderzenie: następny gracz naciska wyrzutnię dwa razy.
+cs	Dvojitý zásah: další hráč zmáčkne vystřelovač dvakrát.
+#Make pairs and get rid of your cards. Do not be the one left with the Queen of spades (Q♠).
+ru	Собирай пары и избавляйся от карт. Не останься с дамой пик (Q♠).
+uk	Збирай пари й позбувайся карт. Не залишся з дамою пік (Q♠).
+es	Haz parejas y quédate sin cartas. No seas quien se quede con la Reina de picas (Q♠).
+pt	Forme pares e fique sem cartas. Não seja quem fica com a Dama de espadas (Q♠).
+fr	Fais des paires et débarrasse-toi de tes cartes. Ne reste pas avec la Dame de pique (Q♠).
+de	Bilde Paare und werde deine Karten los. Bleib nicht auf der Pik-Dame (Q♠) sitzen.
+it	Fai coppie e liberati delle carte. Non restare con la Donna di picche (Q♠).
+pl	Zbieraj pary i pozbywaj się kart. Nie zostań z Damą pik (Q♠).
+cs	Skládej páry a zbav se karet. Nezůstaň s pikovou dámou (Q♠).
+#Keep Discard All until you have lots of cards of one color.
+ru	Прибереги «Сброс всех», пока у тебя не наберётся много карт одного цвета.
+uk	Прибережи «Скинути всі», поки в тебе не набереться багато карт одного кольору.
+es	Guarda Descartar todo hasta tener muchas cartas de un color.
+pt	Guarde o Descartar tudo até ter muitas cartas de uma cor.
+fr	Garde Tout défausser jusqu’à avoir beaucoup de cartes d’une couleur.
+de	Heb Alle ablegen auf, bis du viele Karten einer Farbe hast.
+it	Tieni Scarta tutto finché non hai tante carte di un colore.
+pl	Zachowaj Odrzuć wszystko, aż będziesz mieć dużo kart w jednym kolorze.
+cs	Odhodit vše si nech, dokud nemáš hodně karet jedné barvy.
+#A pair: same number, same color
+ru	Пара: одно число, один цвет
+uk	Пара: одне число, один колір
+es	Una pareja: mismo número, mismo color
+pt	Um par: mesmo número, mesma cor
+fr	Une paire : même chiffre, même couleur
+de	Ein Paar: gleiche Zahl, gleiche Farbe
+it	Una coppia: stesso numero, stesso colore
+pl	Para: ta sama liczba, ten sam kolor
+cs	Pár: stejné číslo, stejná barva
+#Pairs go away by themselves.
+ru	Пары уходят сами.
+uk	Пари йдуть самі.
+es	Las parejas se quitan solas.
+pt	Os pares saem sozinhos.
+fr	Les paires partent toutes seules.
+de	Paare verschwinden von allein.
+it	Le coppie se ne vanno da sole.
+pl	Pary znikają same.
+cs	Páry zmizí samy.
+#You cannot see the hidden cards, so every pick is a guess.
+ru	Закрытых карт не видно, так что каждый выбор — наугад.
+uk	Закритих карт не видно, тож кожен вибір — навмання.
+es	No ves las cartas escondidas, así que cada elección es al azar.
+pt	Você não vê as cartas escondidas, então cada escolha é um chute.
+fr	Tu ne vois pas les cartes cachées, donc chaque choix est au hasard.
+de	Du siehst die verdeckten Karten nicht, also ist jede Wahl geraten.
+it	Non vedi le carte coperte, quindi ogni scelta è a caso.
+pl	Nie widzisz zakrytych kart, więc każdy wybór to zgadywanie.
+cs	Skryté karty nevidíš, takže každý výběr je hádání.
+#If it makes a pair, both cards go away. If not, you keep it.
+ru	Если получилась пара, обе карты уходят. Если нет, карта остаётся у тебя.
+uk	Якщо вийшла пара, обидві карти йдуть. Якщо ні, карта залишається в тебе.
+es	Si hace pareja, las dos cartas se van. Si no, te la quedas.
+pt	Se formar par, as duas cartas saem. Se não, você fica com ela.
+fr	Si ça fait une paire, les deux cartes partent. Sinon, tu la gardes.
+de	Ergibt sie ein Paar, verschwinden beide Karten. Sonst behältst du sie.
+it	Se fa coppia, se ne vanno tutte e due. Se no, la tieni.
+pl	Jeśli powstanie para, obie karty znikają. Jeśli nie, zatrzymujesz ją.
+cs	Když vznikne pár, obě karty zmizí. Když ne, kartu si necháš.
+#Two cards with the same number and the same color make a pair, like 8♥ and 8♦.
+ru	Две карты с одним числом и одного цвета — это пара, например 8♥ и 8♦.
+uk	Дві карти з однаковим числом і одного кольору — це пара, наприклад 8♥ і 8♦.
+es	Dos cartas con el mismo número y el mismo color son una pareja, como el 8♥ y el 8♦.
+pt	Duas cartas com o mesmo número e a mesma cor formam um par, como o 8♥ e o 8♦.
+fr	Deux cartes avec le même chiffre et la même couleur (rouge ou noire) font une paire, comme le 8♥ et le 8♦.
+de	Zwei Karten mit derselben Zahl und derselben Farbe (rot oder schwarz) sind ein Paar, wie 8♥ und 8♦.
+it	Due carte con lo stesso numero e lo stesso colore fanno una coppia, come l’8♥ e l’8♦.
+pl	Dwie karty z tą samą liczbą i w tym samym kolorze (czerwone albo czarne) to para, na przykład 8♥ i 8♦.
+cs	Dvě karty se stejným číslem a stejnou barvou (červené nebo černé) jsou pár, třeba 8♥ a 8♦.
+#On your turn, pick one hidden card from the next player.
+ru	В свой ход вытяни одну закрытую карту у следующего игрока.
+uk	У свій хід витягни одну закриту карту в наступного гравця.
+es	En tu turno, coge una carta escondida del siguiente jugador.
+pt	Na sua vez, pegue uma carta escondida do próximo jogador.
+fr	À ton tour, tire une carte cachée chez le joueur suivant.
+de	Wenn du dran bist, zieh eine verdeckte Karte vom nächsten Spieler.
+it	Al tuo turno, pesca una carta coperta dal giocatore successivo.
+pl	W swojej kolejce wyciągnij jedną zakrytą kartę od następnego gracza.
+cs	Když jsi na tahu, vytáhni jednu skrytou kartu dalšímu hráči.
+#Where a card sits does not tell you what it is.
+ru	По месту карты не понять, что это за карта.
+uk	За місцем карти не зрозуміти, що це за карта.
+es	El sitio de una carta no te dice qué carta es.
+pt	O lugar da carta não diz qual carta ela é.
+fr	La place d’une carte ne dit pas ce qu’elle est.
+de	Wo eine Karte liegt, verrät nicht, welche sie ist.
+it	Il posto di una carta non ti dice quale sia.
+pl	Miejsce karty nie mówi, jaka to karta.
+cs	Podle místa karty nepoznáš, co je to za kartu.
+#The Queen of clubs (Q♣) is taken out, so the Q♠ has no partner.
+ru	Дама треф (Q♣) убрана, поэтому у Q♠ нет пары.
+uk	Дама трефа (Q♣) прибрана, тому Q♠ не має пари.
+es	La Reina de tréboles (Q♣) se quita, así que la Q♠ no tiene pareja.
+pt	A Dama de paus (Q♣) é tirada, então a Q♠ não tem par.
+fr	La Dame de trèfle (Q♣) est retirée, donc la Q♠ n’a pas de partenaire.
+de	Die Kreuz-Dame (Q♣) wird herausgenommen, also hat die Q♠ keinen Partner.
+it	La Donna di fiori (Q♣) viene tolta, quindi la Q♠ non ha compagna.
+pl	Dama trefl (Q♣) jest wyjęta, więc Q♠ nie ma pary.
+cs	Křížová dáma (Q♣) se vyndá, takže Q♠ nemá pár.
+#When you must take cards, you press the launcher. It can shoot out no cards, or lots of cards!
+ru	Когда нужно брать карты, ты нажимаешь на пушку. Она может не выстрелить ни одной карты, а может выстрелить много!
+uk	Коли треба брати карти, ти натискаєш на гармату. Вона може не вистрілити жодної карти, а може вистрілити багато!
+es	Cuando tienes que robar, pulsas el lanzador. ¡Puede no soltar ninguna carta o soltar muchas!
+pt	Quando você tem que comprar, aperta o lançador. Ele pode não soltar nenhuma carta ou soltar muitas!
+fr	Quand tu dois piocher, tu appuies sur le lanceur. Il peut ne lancer aucune carte, ou plein de cartes !
+de	Wenn du Karten ziehen musst, drückst du auf den Werfer. Er kann keine Karte auswerfen oder ganz viele!
+it	Quando devi pescare, premi il lanciacarte. Può non tirare fuori nessuna carta, oppure tantissime!
+pl	Gdy musisz brać karty, naciskasz wyrzutnię. Może nie wyrzucić żadnej karty albo całe mnóstwo!
+cs	Když musíš brát karty, zmáčkneš vystřelovač. Nemusí vystřelit žádnou kartu, nebo jich vystřelí spoustu!
+#In this app the launcher is pretend, but it works the same way.
+ru	В этом приложении пушка ненастоящая, но работает так же.
+uk	У цьому застосунку гармата несправжня, але працює так само.
+es	En esta app el lanzador es de mentira, pero funciona igual.
+pt	Neste app o lançador é de mentirinha, mas funciona do mesmo jeito.
+fr	Dans cette appli, le lanceur est imaginaire, mais il marche pareil.
+de	In dieser App ist der Werfer nur gespielt, aber er funktioniert genauso.
+it	In questa app il lanciacarte è finto, ma funziona allo stesso modo.
+pl	W tej aplikacji wyrzutnia jest na niby, ale działa tak samo.
+cs	V této aplikaci je vystřelovač jen jako, ale funguje stejně.
+#Wild Attack: you choose the color, and the next player presses the launcher.
+ru	«Дикая атака»: ты выбираешь цвет, а следующий игрок жмёт на пушку.
+uk	«Дика атака»: ти обираєш колір, а наступний гравець тисне на гармату.
+es	Ataque Comodín: eliges el color y el siguiente jugador pulsa el lanzador.
+pt	Ataque Coringa: você escolhe a cor e o próximo jogador aperta o lançador.
+fr	Attaque Joker : tu choisis la couleur, et le joueur suivant appuie sur le lanceur.
+de	Joker-Angriff: Du wählst die Farbe, und der nächste Spieler drückt auf den Werfer.
+it	Attacco Jolly: scegli il colore e il giocatore successivo preme il lanciacarte.
+pl	Dziki atak: wybierasz kolor, a następny gracz naciska wyrzutnię.
+cs	Žolíkový útok: vybereš barvu a další hráč zmáčkne vystřelovač.
+#With 20, stop! Another card is too risky.
+ru	С 20 остановись! Ещё одна карта — слишком большой риск.
+uk	З 20 зупинись! Ще одна карта — завеликий ризик.
+es	Con 20, ¡plántate! Otra carta es demasiado arriesgada.
+pt	Com 20, pare! Outra carta é arriscado demais.
+fr	Avec 20, arrête-toi ! Une carte de plus, c’est trop risqué.
+de	Bei 20 hörst du auf! Noch eine Karte ist zu riskant.
+it	Con 20, fermati! Un’altra carta è troppo rischiosa.
+pl	Przy 20 przestań! Kolejna karta to za duże ryzyko.
+cs	S 20 skonči! Další karta je moc riskantní.
+#If everyone goes over, nobody wins.
+ru	Если перебрали все, не побеждает никто.
+uk	Якщо перебрали всі, не перемагає ніхто.
+es	Si todos se pasan, no gana nadie.
+pt	Se todos passarem, ninguém ganha.
+fr	Si tout le monde dépasse, personne ne gagne.
+de	Wenn alle drüber sind, gewinnt niemand.
+it	Se tutti superano, non vince nessuno.
+pl	Jeśli wszyscy przekroczą, nikt nie wygrywa.
+cs	Když přetáhnou všichni, nevyhraje nikdo.
+#K and 7 make 17
+ru	Король и 7 — это 17
+uk	Король і 7 — це 17
+es	K y 7 suman 17
+pt	K e 7 dão 17
+fr	K et 7 font 17
+de	K und 7 ergeben 17
+it	K e 7 fanno 17
+pl	K i 7 to 17
+cs	K a 7 dají 17
+#A and K make 21
+ru	Туз и король — это 21
+uk	Туз і король — це 21
+es	A y K suman 21
+pt	A e K dão 21
+fr	A et K font 21
+de	A und K ergeben 21
+it	A e K fanno 21
+pl	A i K to 21
+cs	A a K dají 21
+#J, Q and K count 10 each.
+ru	Валет, дама и король — по 10.
+uk	Валет, дама й король — по 10.
+es	La J, la Q y la K valen 10 cada una.
+pt	J, Q e K valem 10 cada.
+fr	Le J, la Q et le K valent 10 chacun.
+de	J, Q und K zählen je 10.
+it	J, Q e K valgono 10 ciascuno.
+pl	Walet, Dama i Król są warte po 10.
+cs	Kluk, dáma a král mají každý 10.
+#There is no betting in this game.
+ru	В этой игре нет ставок.
+uk	У цій грі немає ставок.
+es	En este juego no se apuesta.
+pt	Neste jogo não tem apostas.
+fr	Il n’y a pas de mises dans ce jeu.
+de	In diesem Spiel wird nicht gewettet.
+it	In questo gioco non si scommette.
+pl	W tej grze nie ma zakładów.
+cs	V této hře se nesází.
+#Number cards count their number.
+ru	Карты с числами стоят столько, сколько на них написано.
+uk	Карти з числами коштують стільки, скільки на них написано.
+es	Las cartas con número valen su número.
+pt	As cartas de número valem o seu número.
+fr	Les cartes à chiffre valent leur chiffre.
+de	Zahlenkarten zählen ihre Zahl.
+it	Le carte numero valgono il loro numero.
+pl	Karty z liczbami są warte tyle, ile mają na sobie.
+cs	Karty s čísly mají hodnotu svého čísla.
+#If two players tie, 21 with your first two cards wins.
+ru	При ничьей побеждает 21 с первых двух карт.
+uk	При нічиїй перемагає 21 з перших двох карт.
+es	Si dos jugadores empatan, gana el 21 con las dos primeras cartas.
+pt	Se dois jogadores empatarem, ganha o 21 com as duas primeiras cartas.
+fr	En cas d’égalité, 21 avec tes deux premières cartes gagne.
+de	Bei Gleichstand gewinnt 21 mit den ersten zwei Karten.
+it	Se due giocatori pareggiano, vince il 21 con le prime due carte.
+pl	Przy remisie wygrywa 21 z pierwszych dwóch kart.
+cs	Při remíze vyhrává 21 z prvních dvou karet.
+#There are also Wild Swap, Target +2 and Skip Two cards.
+ru	Ещё есть карты «Дикий обмен», «Цель +2» и «Пропуск двух».
+uk	Ще є карти «Дикий обмін», «Ціль +2» і «Пропуск двох».
+es	También hay cartas Comodín Intercambio, Objetivo +2 y Salto doble.
+pt	Também há cartas Coringa Troca, Alvo +2 e Pular dois.
+fr	Il y a aussi des cartes Joker Échange, Cible +2 et Double passe.
+de	Außerdem gibt es Joker-Tausch, Ziel +2 und Zwei aussetzen.
+it	Ci sono anche le carte Jolly Scambio, Bersaglio +2 e Salta due.
+pl	Są też karty Dzika Zamiana, Cel +2 i Podwójny stop.
+cs	Jsou tu i karty Žolík výměna, Cíl +2 a Dvojitý stop.
+#Be the first to put down all your cards, or be the last player left. Anything can happen!
+ru	Первым избавься от всех карт или останься последним. Может случиться что угодно!
+uk	Першим позбудься всіх карт або залишся останнім. Може статися що завгодно!
+es	Sé el primero en quedarte sin cartas, o el último que quede. ¡Puede pasar de todo!
+pt	Seja o primeiro a ficar sem cartas, ou o último que restar. Tudo pode acontecer!
+fr	Sois le premier à poser toutes tes cartes, ou le dernier encore en jeu. Tout peut arriver !
+de	Leg als Erster alle Karten ab oder bleib als Letzter übrig. Alles kann passieren!
+it	Sii il primo a finire le carte, o l’ultimo rimasto. Può succedere di tutto!
+pl	Jako pierwszy pozbądź się kart albo zostań ostatni. Wszystko może się zdarzyć!
+cs	Zbav se karet jako první, nebo zůstaň poslední. Může se stát cokoli!
+#Get rid of your cards. Put one card down face down and say what it is. You can tell the truth, or fib!
+ru	Избавься от своих карт. Клади карту рубашкой вверх и говори, что это. Можно сказать правду, а можно соврать!
+uk	Позбудься своїх карт. Клади карту сорочкою догори й кажи, що це. Можна сказати правду, а можна збрехати!
+es	Quédate sin cartas. Pon una carta boca abajo y di qué es. ¡Puedes decir la verdad o mentir!
+pt	Fique sem cartas. Ponha uma carta virada para baixo e diga o que ela é. Você pode falar a verdade ou mentir!
+fr	Débarrasse-toi de tes cartes. Pose une carte face cachée et dis ce que c’est. Tu peux dire la vérité, ou mentir !
+de	Werde deine Karten los. Leg eine Karte verdeckt hin und sag, was sie ist. Du darfst die Wahrheit sagen oder flunkern!
+it	Liberati delle carte. Metti giù una carta coperta e di’ cos’è. Puoi dire la verità, o mentire!
+pl	Pozbądź się kart. Połóż kartę zakrytą i powiedz, co to jest. Możesz mówić prawdę albo kłamać!
+cs	Zbav se karet. Polož kartu lícem dolů a řekni, co to je. Můžeš říct pravdu, nebo zalhat!
+#Your card can really be that number, or something else.
+ru	Твоя карта может и правда быть этим числом, а может быть другой.
+uk	Твоя карта може справді бути цим числом, а може бути іншою.
+es	Tu carta puede ser de verdad ese número, o ser otra.
+pt	Sua carta pode ser mesmo esse número, ou outra coisa.
+fr	Ta carte peut vraiment être ce chiffre, ou autre chose.
+de	Deine Karte kann wirklich diese Zahl sein, oder etwas anderes.
+it	La tua carta può essere davvero quel numero, o un’altra.
+pl	Twoja karta może naprawdę mieć tę liczbę albo coś innego.
+cs	Tvoje karta může opravdu být to číslo, nebo něco jiného.
+#The next player decides: believe you, or check the card.
+ru	Следующий игрок решает: поверить тебе или проверить карту.
+uk	Наступний гравець вирішує: повірити тобі чи перевірити карту.
+es	El siguiente jugador decide: creerte o comprobar la carta.
+pt	O próximo jogador decide: acreditar em você ou conferir a carta.
+fr	Le joueur suivant décide : te croire, ou vérifier la carte.
+de	Der nächste Spieler entscheidet: dir glauben oder die Karte prüfen.
+it	Il giocatore successivo decide: crederti o controllare la carta.
+pl	Następny gracz decyduje: uwierzyć ci czy sprawdzić kartę.
+cs	Další hráč se rozhodne: věřit ti, nebo kartu zkontrolovat.
+#You put one card face down on the pile.
+ru	Ты кладёшь одну карту рубашкой вверх в стопку.
+uk	Ти кладеш одну карту сорочкою догори в стос.
+es	Pones una carta boca abajo en el montón.
+pt	Você põe uma carta virada para baixo no monte.
+fr	Tu poses une carte face cachée sur la pile.
+de	Du legst eine Karte verdeckt auf den Stapel.
+it	Metti una carta coperta sul mazzo.
+pl	Kładziesz jedną kartę zakrytą na stos.
+cs	Položíš jednu kartu lícem dolů na hromádku.
+#If you fibbed, you take the whole pile. If you told the truth, the checker takes it.
+ru	Если ты соврал, забираешь всю стопку. Если сказал правду, её забирает проверявший.
+uk	Якщо ти збрехав, забираєш увесь стос. Якщо сказав правду, його забирає той, хто перевіряв.
+es	Si mentiste, te llevas todo el montón. Si dijiste la verdad, se lo lleva quien comprobó.
+pt	Se você mentiu, leva o monte todo. Se falou a verdade, quem conferiu leva.
+fr	Si tu as menti, tu prends toute la pile. Si tu as dit la vérité, c’est celui qui a vérifié qui la prend.
+de	Hast du geflunkert, nimmst du den ganzen Stapel. Hast du die Wahrheit gesagt, nimmt ihn der Prüfer.
+it	Se hai mentito, prendi tutto il mazzo. Se hai detto la verità, lo prende chi ha controllato.
+pl	Jeśli skłamałeś, bierzesz cały stos. Jeśli powiedziałeś prawdę, bierze go sprawdzający.
+cs	Když jsi lhal, bereš celou hromádku. Když jsi řekl pravdu, bere ji ten, kdo kontroloval.
+#Remember which cards you have seen.
+ru	Запоминай, какие карты ты уже видел.
+uk	Запам’ятовуй, які карти ти вже бачив.
+es	Recuerda qué cartas has visto.
+pt	Lembre quais cartas você já viu.
+fr	Retiens les cartes que tu as vues.
+de	Merk dir, welche Karten du gesehen hast.
+it	Ricorda quali carte hai visto.
+pl	Zapamiętuj, jakie karty już widziałeś.
+cs	Pamatuj si, které karty jsi viděl.
+#The game tells you which number to say. It goes 2, 3, 4 and so on, up to Ace.
+ru	Игра подсказывает, какое число назвать: 2, 3, 4 и так далее до туза.
+uk	Гра підказує, яке число назвати: 2, 3, 4 і так далі до туза.
+es	El juego te dice qué número decir. Va 2, 3, 4 y así hasta el As.
+pt	O jogo diz qual número falar. Vai 2, 3, 4 e assim por diante, até o Ás.
+fr	Le jeu te dit quel chiffre annoncer. Ça va 2, 3, 4 et ainsi de suite, jusqu’à l’As.
+de	Das Spiel sagt dir, welche Zahl du ansagst. Es geht 2, 3, 4 und so weiter bis zum Ass.
+it	Il gioco ti dice quale numero dire. Va 2, 3, 4 e così via, fino all’Asso.
+pl	Gra mówi ci, jaką liczbę powiedzieć: 2, 3, 4 i tak dalej, aż do Asa.
+cs	Hra ti řekne, jaké číslo máš říct. Jde to 2, 3, 4 a tak dál až po eso.
+#If you tell the truth, nobody can catch you.
+ru	Если говоришь правду, тебя никто не поймает.
+uk	Якщо кажеш правду, тебе ніхто не впіймає.
+es	Si dices la verdad, nadie te puede pillar.
+pt	Se você falar a verdade, ninguém te pega.
+fr	Si tu dis la vérité, personne ne peut te prendre.
+de	Wenn du die Wahrheit sagst, kann dich niemand erwischen.
+it	Se dici la verità, nessuno ti può beccare.
+pl	Jeśli mówisz prawdę, nikt cię nie złapie.
+cs	Když říkáš pravdu, nikdo tě nechytí.
+#The first player with no cards left wins.
+ru	Побеждает тот, у кого первым не осталось карт.
+uk	Перемагає той, у кого першим не залишилося карт.
+es	Gana el primer jugador que se quede sin cartas.
+pt	Ganha o primeiro jogador que ficar sem cartas.
+fr	Le premier joueur qui n’a plus de cartes gagne.
+de	Wer zuerst keine Karten mehr hat, gewinnt.
+it	Vince il primo giocatore che resta senza carte.
+pl	Wygrywa pierwszy gracz, któremu skończą się karty.
+cs	Vyhraje první hráč, kterému dojdou karty.
+#Do not swap hands at a bad moment, or you may end up with lots of cards.
+ru	Не меняйся картами в неудачный момент, а то останешься с кучей карт.
+uk	Не міняйся картами в невдалий момент, бо залишишся з купою карт.
+es	No cambies de mano en un mal momento, o te quedarás con muchas cartas.
+pt	Não troque de mão na hora errada, ou você pode ficar com muitas cartas.
+fr	N’échange pas ta main au mauvais moment, sinon tu risques d’avoir plein de cartes.
+de	Tausch nicht im falschen Moment die Hände, sonst hast du plötzlich viele Karten.
+it	Non scambiare la mano nel momento sbagliato, o ti ritrovi con tante carte.
+pl	Nie zamieniaj się kartami w złym momencie, bo zostaniesz z mnóstwem kart.
+cs	Neměň karty ve špatnou chvíli, nebo skončíš se spoustou karet.
+#The game uses 36 cards: from 6 up to Ace.
+ru	В игре 36 карт: от шестёрки до туза.
+uk	У грі 36 карт: від шістки до туза.
+es	Se juega con 36 cartas: del 6 al As.
+pt	O jogo usa 36 cartas: do 6 ao Ás.
+fr	On joue avec 36 cartes : du 6 à l’As.
+de	Gespielt wird mit 36 Karten: von der 6 bis zum Ass.
+it	Si gioca con 36 carte: dal 6 all’Asso.
+pl	Gra się 36 kartami: od szóstki do Asa.
+cs	Hraje se s 36 kartami: od šestky po eso.
+#Everyone gets 6 cards.
+ru	Каждый получает 6 карт.
+uk	Кожен отримує 6 карт.
+es	Cada jugador recibe 6 cartas.
+pt	Cada jogador recebe 6 cartas.
+fr	Chacun reçoit 6 cartes.
+de	Jeder bekommt 6 Karten.
+it	Ognuno riceve 6 carte.
+pl	Każdy dostaje 6 kart.
+cs	Každý dostane 6 karet.
+#The attacker can add more cards with a number that is already on the table.
+ru	Атакующий может подкинуть ещё карты того же достоинства, что уже лежат на столе.
+uk	Той, хто атакує, може підкинути ще карти того ж значення, що вже лежать на столі.
+es	El atacante puede añadir más cartas con un número que ya está en la mesa.
+pt	Quem ataca pode pôr mais cartas com um número que já está na mesa.
+fr	L’attaquant peut ajouter d’autres cartes avec un chiffre déjà sur la table.
+de	Der Angreifer darf weitere Karten mit einer Zahl dazulegen, die schon auf dem Tisch liegt.
+it	Chi attacca può aggiungere altre carte con un numero che è già sul tavolo.
+pl	Atakujący może dorzucić karty z liczbą, która już leży na stole.
+cs	Útočník může přihodit další karty s číslem, které už na stole je.
+#One player attacks: they put down a card.
+ru	Один игрок ходит: кладёт карту.
+uk	Один гравець ходить: кладе карту.
+es	Un jugador ataca: pone una carta.
+pt	Um jogador ataca: põe uma carta.
+fr	Un joueur attaque : il pose une carte.
+de	Ein Spieler greift an: Er legt eine Karte hin.
+it	Un giocatore attacca: mette giù una carta.
+pl	Jeden gracz atakuje: kładzie kartę.
+cs	Jeden hráč útočí: položí kartu.
+#To beat a card, put a higher card of the same symbol on it, like 9♥ on 6♥.
+ru	Чтобы побить карту, положи на неё старшую карту той же масти, например 9♥ на 6♥.
+uk	Щоб побити карту, поклади на неї старшу карту тієї ж масті, наприклад 9♥ на 6♥.
+es	Para ganar a una carta, pon encima una carta más alta del mismo palo, como el 9♥ sobre el 6♥.
+pt	Para bater uma carta, ponha por cima uma carta mais alta do mesmo naipe, como o 9♥ sobre o 6♥.
+fr	Pour battre une carte, pose dessus une carte plus forte de la même couleur, comme le 9♥ sur le 6♥.
+de	Um eine Karte zu schlagen, leg eine höhere Karte derselben Farbe darauf, wie die 9♥ auf die 6♥.
+it	Per battere una carta, mettici sopra una carta più alta dello stesso seme, come il 9♥ sul 6♥.
+pl	Żeby pobić kartę, połóż na nią wyższą kartę w tym samym kolorze, na przykład 9♥ na 6♥.
+cs	Kartu přebiješ vyšší kartou stejné barvy, třeba 9♥ na 6♥.
+#Before you beat a card, check if passing the attack on is better.
+ru	Прежде чем бить, подумай: может, лучше перевести?
+uk	Перш ніж бити, подумай: може, краще перевести?
+es	Antes de ganar a una carta, mira si es mejor pasar el ataque.
+pt	Antes de bater uma carta, veja se é melhor passar o ataque.
+fr	Avant de battre une carte, regarde s’il vaut mieux renvoyer l’attaque.
+de	Bevor du eine Karte schlägst, prüfe, ob Weitergeben besser ist.
+it	Prima di battere una carta, guarda se è meglio passare l’attacco.
+pl	Zanim pobijesz kartę, sprawdź, czy lepiej nie przerzucić ataku.
+cs	Než kartu přebiješ, zkus, jestli není lepší poslat útok dál.
+#The other player defends: they beat it with a stronger card.
+ru	Другой отбивается: бьёт её картой посильнее.
+uk	Інший відбивається: б’є її сильнішою картою.
+es	El otro defiende: la gana con una carta más fuerte.
+pt	O outro defende: bate a carta com uma mais forte.
+fr	L’autre défend : il la bat avec une carte plus forte.
+de	Der andere verteidigt: Er schlägt sie mit einer stärkeren Karte.
+it	L’altro difende: la batte con una carta più forte.
+pl	Drugi się broni: bije ją mocniejszą kartą.
+cs	Druhý se brání: přebije ji silnější kartou.
+#Same symbol, higher card: 9♥ beats 6♥
+ru	Та же масть, старше: 9♥ бьёт 6♥
+uk	Та сама масть, старша: 9♥ б’є 6♥
+es	Mismo palo, más alta: el 9♥ gana al 6♥
+pt	Mesmo naipe, mais alta: o 9♥ ganha do 6♥
+fr	Même couleur, plus forte : le 9♥ bat le 6♥
+de	Gleiche Farbe, höher: 9♥ schlägt 6♥
+it	Stesso seme, più alta: il 9♥ batte il 6♥
+pl	Ten sam kolor, wyższa: 9♥ bije 6♥
+cs	Stejná barva, vyšší: 9♥ přebije 6♥
+#If ♠ is the stronger symbol: 7♠ beats A♥
+ru	Если козырь ♠: 7♠ бьёт A♥
+uk	Якщо козир ♠: 7♠ б’є A♥
+es	Si ♠ es el triunfo: el 7♠ gana al A♥
+pt	Se ♠ for o trunfo: o 7♠ ganha do A♥
+fr	Si ♠ est l’atout : le 7♠ bat l’A♥
+de	Wenn ♠ Trumpf ist: 7♠ schlägt A♥
+it	Se ♠ è la briscola: il 7♠ batte l’A♥
+pl	Jeśli atutem jest ♠: 7♠ bije A♥
+cs	Když je trumf ♠: 7♠ přebije A♥
+#Get rid of all your cards. The last player still holding cards loses.
+ru	Избавься от всех своих карт. Кто последним останется с картами, тот проиграл.
+uk	Позбудься всіх своїх карт. Хто останнім залишиться з картами, той програв.
+es	Quédate sin cartas. El último jugador que aún tenga cartas pierde.
+pt	Fique sem cartas. O último jogador que ainda tiver cartas perde.
+fr	Débarrasse-toi de toutes tes cartes. Le dernier joueur qui a encore des cartes perd.
+de	Werde alle deine Karten los. Wer am Ende noch Karten hat, verliert.
+it	Liberati di tutte le carte. L’ultimo giocatore che ha ancora carte perde.
+pl	Pozbądź się wszystkich kart. Ostatni gracz, który ma jeszcze karty, przegrywa.
+cs	Zbav se všech karet. Poslední hráč, který ještě má karty, prohrává.
+#You can also pass an attack on to the next player.
+ru	А ещё атаку можно перевести на следующего игрока.
+uk	А ще атаку можна перевести на наступного гравця.
+es	También puedes pasar un ataque al siguiente jugador.
+pt	Você também pode passar um ataque para o próximo jogador.
+fr	Tu peux aussi renvoyer une attaque au joueur suivant.
+de	Du kannst einen Angriff auch an den nächsten Spieler weitergeben.
+it	Puoi anche passare un attacco al giocatore successivo.
+pl	Możesz też przerzucić atak na następnego gracza.
+cs	Útok můžeš taky poslat dalšímu hráči.
+#You can add cards to an attack, and you can pass an attack on.
+ru	Можно подкидывать карты и переводить атаку.
+uk	Можна підкидати карти й переводити атаку.
+es	Puedes añadir cartas a un ataque y también pasarlo.
+pt	Você pode pôr mais cartas num ataque e também passá-lo.
+fr	Tu peux ajouter des cartes à une attaque, et aussi la renvoyer.
+de	Du kannst Karten zu einem Angriff dazulegen und einen Angriff weitergeben.
+it	Puoi aggiungere carte a un attacco e anche passarlo.
+pl	Możesz dorzucać karty do ataku i przerzucać atak.
+cs	Můžeš přihazovat karty k útoku a útok poslat dál.
+#If every card is beaten, those cards leave the game. Tap Pass when you have nothing to add.
+ru	Если все карты побиты, они уходят из игры. Нажми «Пас», когда подкинуть нечего.
+uk	Якщо всі карти побиті, вони йдуть із гри. Натисни «Пас», коли нема чого підкинути.
+es	Si todas las cartas están ganadas, salen del juego. Toca Pasar cuando no tengas nada que añadir.
+pt	Se todas as cartas forem batidas, elas saem do jogo. Toque em Passar quando não tiver nada para pôr.
+fr	Si toutes les cartes sont battues, elles quittent le jeu. Touche Passer quand tu n’as rien à ajouter.
+de	Sind alle Karten geschlagen, kommen sie aus dem Spiel. Tippe auf Passen, wenn du nichts mehr dazulegen kannst.
+it	Se tutte le carte sono battute, escono dal gioco. Tocca Passo quando non hai niente da aggiungere.
+pl	Jeśli wszystkie karty są pobite, wychodzą z gry. Dotknij Pas, gdy nie masz nic do dorzucenia.
+cs	Když jsou všechny karty přebité, jdou ze hry. Klepni na Pas, když nemáš co přihodit.
+#Keep your high cards of the stronger symbol for hard moments.
+ru	Береги старшие козыри на трудный случай.
+uk	Бережи старші козирі на важкий випадок.
+es	Guarda tus triunfos altos para los momentos difíciles.
+pt	Guarde seus trunfos altos para os momentos difíceis.
+fr	Garde tes gros atouts pour les moments difficiles.
+de	Heb deine hohen Trümpfe für schwierige Momente auf.
+it	Tieni le briscole alte per i momenti difficili.
+pl	Zachowaj wysokie atuty na trudne chwile.
+cs	Vysoké trumfy si nech na těžké chvíle.
+#You can never attack with more cards than the defender holds.
+ru	Нельзя подкинуть больше карт, чем у отбивающегося в руке.
+uk	Не можна підкинути більше карт, ніж у того, хто відбивається.
+es	Nunca puedes atacar con más cartas de las que tiene el defensor.
+pt	Você nunca pode atacar com mais cartas do que o defensor tem.
+fr	Tu ne peux jamais attaquer avec plus de cartes que le défenseur n’en a.
+de	Du darfst nie mit mehr Karten angreifen, als der Verteidiger hat.
+it	Non puoi mai attaccare con più carte di quante ne abbia chi difende.
+pl	Nie możesz zaatakować większą liczbą kart, niż ma obrońca.
+cs	Nikdy nemůžeš útočit více kartami, než má obránce.
+#If you beat every card, you attack next. If you took the cards, you miss your turn to attack.
+ru	Если ты отбился, следующим ходишь ты. Если взял карты, свой ход пропускаешь.
+uk	Якщо ти відбився, наступним ходиш ти. Якщо взяв карти, свій хід пропускаєш.
+es	Si ganaste a todas las cartas, atacas tú después. Si te llevaste las cartas, pierdes tu turno de atacar.
+pt	Se você bateu todas as cartas, ataca em seguida. Se levou as cartas, perde a sua vez de atacar.
+fr	Si tu as battu toutes les cartes, tu attaques ensuite. Si tu as pris les cartes, tu passes ton tour d’attaque.
+de	Hast du alle Karten geschlagen, greifst du als Nächster an. Hast du aufgenommen, setzt du beim Angreifen aus.
+it	Se hai battuto tutte le carte, attacchi tu dopo. Se hai preso le carte, salti il tuo turno di attacco.
+pl	Jeśli pobiłeś wszystkie karty, atakujesz następny. Jeśli wziąłeś karty, tracisz swoją kolej ataku.
+cs	Když přebiješ všechny karty, útočíš příště ty. Když jsi karty vzal, útok vynecháš.
+#Keep cards with the same number. They let you pass an attack on.
+ru	Держи карты одного достоинства: ими можно перевести атаку.
+uk	Тримай карти одного значення: ними можна перевести атаку.
+es	Guarda cartas con el mismo número: te sirven para pasar un ataque.
+pt	Guarde cartas com o mesmo número: elas servem para passar um ataque.
+fr	Garde des cartes avec le même chiffre : elles servent à renvoyer une attaque.
+de	Behalte Karten mit derselben Zahl: Mit ihnen gibst du einen Angriff weiter.
+it	Tieni carte con lo stesso numero: servono a passare un attacco.
+pl	Trzymaj karty z tą samą liczbą: nimi przerzucisz atak.
+cs	Drž si karty se stejným číslem: s nimi můžeš poslat útok dál.
+#After each fight, take cards from the draw pile until you have 6 again.
+ru	После каждого отбоя добирай карты из колоды, пока снова не будет 6.
+uk	Після кожного відбою добирай карти з колоди, поки знову не буде 6.
+es	Después de cada pelea, roba cartas del mazo hasta volver a tener 6.
+pt	Depois de cada disputa, compre cartas do monte até ter 6 de novo.
+fr	Après chaque combat, pioche jusqu’à avoir de nouveau 6 cartes.
+de	Nach jedem Kampf ziehst du vom Stapel nach, bis du wieder 6 Karten hast.
+it	Dopo ogni scontro, pesca dal mazzo finché non hai di nuovo 6 carte.
+pl	Po każdej walce dobierz karty z talii, aż znowu będziesz mieć 6.
+cs	Po každém souboji si dober karty z balíčku, dokud nemáš zase 6.
+#Get rid of your small cards early.
+ru	Избавляйся от мелких карт пораньше.
+uk	Позбувайся дрібних карт якомога раніше.
+es	Deshazte pronto de tus cartas pequeñas.
+pt	Livre-se cedo das suas cartas baixas.
+fr	Débarrasse-toi tôt de tes petites cartes.
+de	Werde deine kleinen Karten früh los.
+it	Liberati presto delle carte basse.
+pl	Pozbywaj się małych kart wcześnie.
+cs	Malých karet se zbav brzy.
+#One symbol is stronger than all the others. The table shows which one.
+ru	Одна масть сильнее всех остальных — это козырь. Стол показывает, какая.
+uk	Одна масть сильніша за всі інші — це козир. Стіл показує, яка.
+es	Un palo es más fuerte que todos los demás: es el triunfo. La mesa muestra cuál es.
+pt	Um naipe é mais forte que todos os outros: é o trunfo. A mesa mostra qual é.
+fr	Une couleur est plus forte que toutes les autres : c’est l’atout. La table montre laquelle.
+de	Eine Farbe ist stärker als alle anderen: der Trumpf. Der Tisch zeigt, welche.
+it	Un seme è più forte di tutti gli altri: è la briscola. Il tavolo mostra quale.
+pl	Jeden kolor jest silniejszy od wszystkich innych: to atut. Stół pokazuje, który.
+cs	Jedna barva je silnější než všechny ostatní: to je trumf. Stůl ukazuje která.
+#If the defender cannot beat a card, they take all the cards on the table.
+ru	Если отбиться нечем, отбивающийся забирает все карты со стола.
+uk	Якщо нічим відбитися, той, хто відбивається, забирає всі карти зі столу.
+es	Si el defensor no puede ganar a una carta, se lleva todas las cartas de la mesa.
+pt	Se o defensor não conseguir bater uma carta, ele leva todas as cartas da mesa.
+fr	Si le défenseur ne peut pas battre une carte, il prend toutes les cartes de la table.
+de	Kann der Verteidiger eine Karte nicht schlagen, nimmt er alle Karten vom Tisch.
+it	Se chi difende non riesce a battere una carta, prende tutte le carte sul tavolo.
+pl	Jeśli obrońca nie może pobić karty, zabiera wszystkie karty ze stołu.
+cs	Když obránce kartu nepřebije, vezme si všechny karty ze stolu.
+#When the defender takes, you may still add matching cards for them to take.
+ru	Когда отбивающийся берёт, можно ещё подкинуть ему подходящие карты.
+uk	Коли той, хто відбивається, бере, можна ще підкинути йому відповідні карти.
+es	Cuando el defensor se las lleva, aún puedes añadir cartas que coincidan para que se las lleve.
+pt	Quando o defensor leva as cartas, você ainda pode pôr cartas iguais para ele levar.
+fr	Quand le défenseur prend, tu peux encore ajouter des cartes assorties qu’il prendra aussi.
+de	Wenn der Verteidiger aufnimmt, darfst du noch passende Karten dazulegen, die er mitnimmt.
+it	Quando chi difende prende, puoi ancora aggiungere carte uguali da fargli prendere.
+pl	Gdy obrońca bierze, możesz jeszcze dorzucić mu pasujące karty.
+cs	Když obránce bere, můžeš mu ještě přihodit pasující karty.
+#One player attacks with a card. You defend by beating it.
+ru	Один игрок ходит картой. Ты отбиваешься, побив её.
+uk	Один гравець ходить картою. Ти відбиваєшся, побивши її.
+es	Un jugador ataca con una carta. Tú defiendes ganándola.
+pt	Um jogador ataca com uma carta. Você defende batendo nela.
+fr	Un joueur attaque avec une carte. Tu défends en la battant.
+de	Ein Spieler greift mit einer Karte an. Du verteidigst, indem du sie schlägst.
+it	Un giocatore attacca con una carta. Tu difendi battendola.
+pl	Jeden gracz atakuje kartą. Ty bronisz się, bijąc ją.
+cs	Jeden hráč zaútočí kartou. Ty se bráníš tím, že ji přebiješ.
+#Before you beat any card, you can pass the attack on: put down a card with the same number.
+ru	Пока ты ничего не побил, можно перевести атаку: положи карту того же достоинства.
+uk	Поки ти нічого не побив, можна перевести атаку: поклади карту того ж значення.
+es	Antes de ganar a ninguna carta, puedes pasar el ataque: pon una carta con el mismo número.
+pt	Antes de bater qualquer carta, você pode passar o ataque: ponha uma carta com o mesmo número.
+fr	Avant de battre une carte, tu peux renvoyer l’attaque : pose une carte avec le même chiffre.
+de	Bevor du eine Karte schlägst, kannst du den Angriff weitergeben: Leg eine Karte mit derselben Zahl hin.
+it	Prima di battere una carta, puoi passare l’attacco: metti giù una carta con lo stesso numero.
+pl	Zanim cokolwiek pobijesz, możesz przerzucić atak: połóż kartę z tą samą liczbą.
+cs	Než cokoli přebiješ, můžeš útok poslat dál: polož kartu se stejným číslem.
+#Now the next player must defend against all those cards.
+ru	Теперь отбиваться от всех этих карт должен следующий игрок.
+uk	Тепер відбиватися від усіх цих карт мусить наступний гравець.
+es	Ahora el siguiente jugador tiene que defenderse de todas esas cartas.
+pt	Agora o próximo jogador tem que se defender de todas essas cartas.
+fr	Maintenant, le joueur suivant doit se défendre contre toutes ces cartes.
+de	Jetzt muss der nächste Spieler alle diese Karten abwehren.
+it	Ora il giocatore successivo deve difendersi da tutte quelle carte.
+pl	Teraz następny gracz musi się bronić przed wszystkimi tymi kartami.
+cs	Teď se musí všem těm kartám bránit další hráč.
+#You can only pass it on if that player has enough cards to beat them all.
+ru	Перевести можно, только если у того игрока хватит карт, чтобы побить их все.
+uk	Перевести можна, лише якщо в того гравця вистачить карт, щоб побити їх усі.
+es	Solo puedes pasarlo si ese jugador tiene cartas suficientes para ganarlas todas.
+pt	Você só pode passar se esse jogador tiver cartas suficientes para bater todas.
+fr	Tu ne peux le renvoyer que si ce joueur a assez de cartes pour toutes les battre.
+de	Du darfst nur weitergeben, wenn dieser Spieler genug Karten hat, um alle zu schlagen.
+it	Puoi passarlo solo se quel giocatore ha abbastanza carte per batterle tutte.
+pl	Możesz przerzucić tylko wtedy, gdy ten gracz ma dość kart, żeby pobić wszystkie.
+cs	Poslat dál můžeš jen tehdy, když má ten hráč dost karet, aby je všechny přebil.
+#A card of the stronger symbol beats any card of another symbol.
+ru	Козырь бьёт любую карту другой масти.
+uk	Козир б’є будь-яку карту іншої масті.
+es	Un triunfo gana a cualquier carta de otro palo.
+pt	Um trunfo bate qualquer carta de outro naipe.
+fr	Un atout bat n’importe quelle carte d’une autre couleur.
+de	Ein Trumpf schlägt jede Karte einer anderen Farbe.
+it	Una briscola batte qualsiasi carta di un altro seme.
+pl	Atut bije każdą kartę w innym kolorze.
+cs	Trumf přebije každou kartu jiné barvy.
+#To beat a card of the stronger symbol, you need a higher one of that symbol.
+ru	Чтобы побить козырь, нужен козырь постарше.
+uk	Щоб побити козир, потрібен старший козир.
+es	Para ganar a un triunfo necesitas un triunfo más alto.
+pt	Para bater um trunfo, você precisa de um trunfo mais alto.
+fr	Pour battre un atout, il te faut un atout plus fort.
+de	Um einen Trumpf zu schlagen, brauchst du einen höheren Trumpf.
+it	Per battere una briscola ti serve una briscola più alta.
+pl	Żeby pobić atut, potrzebujesz wyższego atutu.
+cs	Na trumf potřebuješ vyšší trumf.
+#If you cannot beat a card, take all the cards on the table.
+ru	Если не можешь побить карту, забери все карты со стола.
+uk	Якщо не можеш побити карту, забери всі карти зі столу.
+es	Si no puedes ganar a una carta, llévate todas las cartas de la mesa.
+pt	Se não conseguir bater uma carta, leve todas as cartas da mesa.
+fr	Si tu ne peux pas battre une carte, prends toutes les cartes de la table.
+de	Wenn du eine Karte nicht schlagen kannst, nimm alle Karten vom Tisch.
+it	Se non riesci a battere una carta, prendi tutte le carte sul tavolo.
+pl	Jeśli nie możesz pobić karty, weź wszystkie karty ze stołu.
+cs	Když kartu nepřebiješ, vezmi si všechny karty ze stolu.
+#An 8 can go on any card. Then you choose the next symbol.
+ru	Восьмёрку можно положить на любую карту. Потом ты выбираешь следующую масть.
+uk	Вісімку можна покласти на будь-яку карту. Потім ти обираєш наступну масть.
+es	Un 8 puede ir sobre cualquier carta. Luego eliges el siguiente palo.
+pt	Um 8 pode ir sobre qualquer carta. Depois você escolhe o próximo naipe.
+fr	Un 8 peut aller sur n’importe quelle carte. Ensuite, tu choisis la couleur suivante.
+de	Eine 8 passt auf jede Karte. Dann wählst du die nächste Farbe.
+it	Un 8 può andare su qualsiasi carta. Poi scegli il prossimo seme.
+pl	Ósemka pasuje na każdą kartę. Potem wybierasz następny kolor.
+cs	Osmička jde na jakoukoli kartu. Pak vybereš další barvu.
+#For example, on 5♥ you can play any 5 or any ♥.
+ru	Например, на 5♥ можно положить любую 5 или любую ♥.
+uk	Наприклад, на 5♥ можна покласти будь-яку 5 або будь-яку ♥.
+es	Por ejemplo, sobre el 5♥ puedes jugar cualquier 5 o cualquier ♥.
+pt	Por exemplo, sobre o 5♥ você pode jogar qualquer 5 ou qualquer ♥.
+fr	Par exemple, sur le 5♥, tu peux jouer n’importe quel 5 ou n’importe quel ♥.
+de	Auf die 5♥ kannst du zum Beispiel jede 5 oder jedes ♥ legen.
+it	Per esempio, sul 5♥ puoi giocare qualsiasi 5 o qualsiasi ♥.
+pl	Na przykład na 5♥ możesz dać dowolną 5 albo dowolne ♥.
+cs	Třeba na 5♥ můžeš dát jakoukoli 5 nebo jakékoli ♥.
+#On 5♥: a 5 or a ♥
+ru	На 5♥: пятёрку или ♥
+uk	На 5♥: п’ятірку або ♥
+es	Sobre el 5♥: un 5 o un ♥
+pt	Sobre o 5♥: um 5 ou um ♥
+fr	Sur le 5♥ : un 5 ou un ♥
+de	Auf die 5♥: eine 5 oder ein ♥
+it	Sul 5♥: un 5 o un ♥
+pl	Na 5♥: piątka albo ♥
+cs	Na 5♥: pětka nebo ♥
+#Be the first to put down all your cards. Match the number or the symbol. An 8 lets you choose a new symbol.
+ru	Первым избавься от всех своих карт. Подбирай число или масть. Восьмёрка позволяет выбрать новую масть.
+uk	Першим позбудься всіх своїх карт. Добирай число або масть. Вісімка дозволяє обрати нову масть.
+es	Sé el primero en quedarte sin cartas. Busca el mismo número o palo. Un 8 te deja elegir un palo nuevo.
+pt	Seja o primeiro a ficar sem cartas. Combine o número ou o naipe. Um 8 deixa você escolher um naipe novo.
+fr	Sois le premier à poser toutes tes cartes. Trouve le même chiffre ou la même couleur. Un 8 te laisse choisir une nouvelle couleur.
+de	Leg als Erster alle deine Karten ab. Finde dieselbe Zahl oder Farbe. Mit einer 8 wählst du eine neue Farbe.
+it	Sii il primo a mettere giù tutte le carte. Abbina il numero o il seme. Un 8 ti fa scegliere un nuovo seme.
+pl	Jako pierwszy pozbądź się wszystkich kart. Dopasuj liczbę albo kolor. Ósemka pozwala wybrać nowy kolor.
+cs	Zbav se všech karet jako první. Hledej stejné číslo nebo barvu. Osmička ti dovolí vybrat novou barvu.
+#Keep an 8 for when nothing else fits.
+ru	Береги восьмёрку на случай, когда больше ничего не подходит.
+uk	Бережи вісімку на випадок, коли більше нічого не підходить.
+es	Guarda un 8 para cuando nada más encaje.
+pt	Guarde um 8 para quando nada mais servir.
+fr	Garde un 8 pour quand rien d’autre ne va.
+de	Heb dir eine 8 auf, wenn sonst nichts passt.
+it	Tieni un 8 per quando non va bene nient’altro.
+pl	Zachowaj ósemkę na chwilę, gdy nic innego nie pasuje.
+cs	Osmičku si nech na chvíli, kdy nic jiného nepasuje.
+#Put down a card with the same number or the same symbol (♠ ♥ ♦ ♣) as the top card.
+ru	Клади карту с тем же числом или той же масти (♠ ♥ ♦ ♣), что и верхняя карта.
+uk	Клади карту з тим самим числом або тієї ж масті (♠ ♥ ♦ ♣), що й верхня карта.
+es	Pon una carta con el mismo número o el mismo palo (♠ ♥ ♦ ♣) que la carta de arriba.
+pt	Ponha uma carta com o mesmo número ou o mesmo naipe (♠ ♥ ♦ ♣) da carta de cima.
+fr	Pose une carte avec le même chiffre ou la même couleur (♠ ♥ ♦ ♣) que la carte du dessus.
+de	Leg eine Karte mit derselben Zahl oder derselben Farbe (♠ ♥ ♦ ♣) wie die oberste Karte.
+it	Metti una carta con lo stesso numero o lo stesso seme (♠ ♥ ♦ ♣) della carta in cima.
+pl	Połóż kartę z tą samą liczbą albo w tym samym kolorze (♠ ♥ ♦ ♣) co wierzchnia karta.
+cs	Polož kartu se stejným číslem nebo stejnou barvou (♠ ♥ ♦ ♣) jako vrchní karta.
+#Choose a symbol that you have lots of.
+ru	Выбирай масть, которой у тебя много.
+uk	Обирай масть, якої в тебе багато.
+es	Elige un palo del que tengas muchas cartas.
+pt	Escolha um naipe do qual você tenha muitas cartas.
+fr	Choisis une couleur dont tu as beaucoup de cartes.
+de	Wähl eine Farbe, von der du viele Karten hast.
+it	Scegli un seme di cui hai tante carte.
+pl	Wybierz kolor, którego masz dużo.
+cs	Vyber barvu, které máš hodně.
+#Light side: Draw One makes the next player take 1 card.
+ru	Светлая сторона: «Возьми одну» — следующий игрок берёт 1 карту.
+uk	Світлий бік: «Візьми одну» — наступний гравець бере 1 карту.
+es	Lado claro: Roba Una hace que el siguiente jugador robe 1 carta.
+pt	Lado claro: Compra Uma faz o próximo jogador comprar 1 carta.
+fr	Côté clair : le +1 fait piocher 1 carte au joueur suivant.
+de	Helle Seite: Zieh Eins lässt den nächsten Spieler 1 Karte ziehen.
+it	Lato chiaro: Pesca Una fa pescare 1 carta al giocatore successivo.
+pl	Jasna strona: Weź Jedną każe następnemu graczowi wziąć 1 kartę.
+cs	Světlá strana: Ber jednu – další hráč si vezme 1 kartu.
+#Dark side: Draw Five makes the next player take 5 cards.
+ru	Тёмная сторона: «Возьми пять» — следующий игрок берёт 5 карт.
+uk	Темний бік: «Візьми п’ять» — наступний гравець бере 5 карт.
+es	Lado oscuro: Roba Cinco hace que el siguiente jugador robe 5 cartas.
+pt	Lado escuro: Compra Cinco faz o próximo jogador comprar 5 cartas.
+fr	Côté sombre : le +5 fait piocher 5 cartes au joueur suivant.
+de	Dunkle Seite: Zieh Fünf lässt den nächsten Spieler 5 Karten ziehen.
+it	Lato scuro: Pesca Cinque fa pescare 5 carte al giocatore successivo.
+pl	Ciemna strona: Weź Pięć każe następnemu graczowi wziąć 5 kart.
+cs	Tmavá strana: Ber pět – další hráč si vezme 5 karet.
+#Flip: every card turns over, in all hands and piles.
+ru	«Переворот»: все карты переворачиваются, у всех в руках и во всех стопках.
+uk	«Переворот»: усі карти перевертаються, у всіх у руках і в усіх стосах.
+es	Voltear: todas las cartas se dan la vuelta, en todas las manos y montones.
+pt	Virar: todas as cartas viram, em todas as mãos e montes.
+fr	Retourner : toutes les cartes se retournent, dans toutes les mains et toutes les piles.
+de	Aufdecken: Alle Karten werden umgedreht, in allen Händen und auf allen Stapeln.
+it	Gira: tutte le carte si girano, in tutte le mani e in tutti i mazzi.
+pl	Odkryj: wszystkie karty się odwracają, we wszystkich rękach i stosach.
+cs	Otočit: všechny karty se otočí, ve všech rukou i balíčcích.
+#Be the first to put down all your cards. Every card has a light side and a dark side.
+ru	Первым избавься от всех своих карт. У каждой карты есть светлая и тёмная сторона.
+uk	Першим позбудься всіх своїх карт. Кожна карта має світлий і темний бік.
+es	Sé el primero en quedarte sin cartas. Cada carta tiene un lado claro y un lado oscuro.
+pt	Seja o primeiro a ficar sem cartas. Cada carta tem um lado claro e um lado escuro.
+fr	Sois le premier à poser toutes tes cartes. Chaque carte a un côté clair et un côté sombre.
+de	Leg als Erster alle deine Karten ab. Jede Karte hat eine helle und eine dunkle Seite.
+it	Sii il primo a mettere giù tutte le carte. Ogni carta ha un lato chiaro e un lato scuro.
+pl	Jako pierwszy pozbądź się wszystkich kart. Każda karta ma jasną i ciemną stronę.
+cs	Zbav se všech karet jako první. Každá karta má světlou a tmavou stranu.
+#Four cards with the same number make a group, like four Queens.
+ru	Четыре карты с одним числом — это четвёрка, например четыре дамы.
+uk	Чотири карти з однаковим числом — це четвірка, наприклад чотири дами.
+es	Cuatro cartas con el mismo número hacen un grupo, como cuatro Reinas.
+pt	Quatro cartas com o mesmo número formam um grupo, como quatro Damas.
+fr	Quatre cartes avec le même chiffre font un groupe, comme quatre Dames.
+de	Vier Karten mit derselben Zahl sind eine Gruppe, wie vier Damen.
+it	Quattro carte con lo stesso numero fanno un gruppo, come quattro Donne.
+pl	Cztery karty z tą samą liczbą to czwórka, na przykład cztery Damy.
+cs	Čtyři karty se stejným číslem jsou čtveřice, třeba čtyři dámy.
+#With two players, each gets 7 cards. With more players, each gets 5.
+ru	Вдвоём каждый получает 7 карт. Если игроков больше, то по 5.
+uk	Удвох кожен отримує 7 карт. Якщо гравців більше, то по 5.
+es	Con dos jugadores, cada uno recibe 7 cartas. Con más, 5 cada uno.
+pt	Com dois jogadores, cada um recebe 7 cartas. Com mais, 5 cada um.
+fr	À deux, chacun reçoit 7 cartes. À plus, chacun en reçoit 5.
+de	Zu zweit bekommt jeder 7 Karten. Bei mehr Spielern bekommt jeder 5.
+it	In due, ognuno riceve 7 carte. Con più giocatori, 5 a testa.
+pl	We dwoje każdy dostaje 7 kart. Przy większej liczbie graczy po 5.
+cs	Ve dvou dostane každý 7 karet. Když je hráčů víc, tak 5.
+#Collect the most groups of four cards with the same number.
+ru	Собери больше всех четвёрок: четыре карты с одним и тем же числом.
+uk	Збери найбільше четвірок: чотири карти з однаковим числом.
+es	Reúne más grupos de cuatro cartas con el mismo número que nadie.
+pt	Junte mais grupos de quatro cartas com o mesmo número.
+fr	Réunis le plus de groupes de quatre cartes avec le même chiffre.
+de	Sammle die meisten Vierergruppen: vier Karten mit derselben Zahl.
+it	Raccogli più gruppi di quattro carte con lo stesso numero.
+pl	Zbierz najwięcej czwórek: czterech kart z tą samą liczbą.
+cs	Nasbírej nejvíc čtveřic: čtyř karet se stejným číslem.
+#On your turn, ask a player for a number you already have, like: do you have any 7s?
+ru	В свой ход попроси у игрока карты с числом, которое у тебя уже есть: например, «есть семёрки?»
+uk	У свій хід попроси в гравця карти з числом, яке в тебе вже є: наприклад, «є сімки?»
+es	En tu turno, pide a un jugador un número que ya tengas, por ejemplo: ¿tienes algún 7?
+pt	Na sua vez, peça a um jogador um número que você já tem, por exemplo: você tem algum 7?
+fr	À ton tour, demande à un joueur un chiffre que tu as déjà, par exemple : as-tu des 7 ?
+de	Wenn du dran bist, frag einen Spieler nach einer Zahl, die du schon hast, zum Beispiel: Hast du eine 7?
+it	Al tuo turno, chiedi a un giocatore un numero che hai già, per esempio: hai dei 7?
+pl	W swojej kolejce poproś gracza o liczbę, którą już masz, na przykład: masz siódemki?
+cs	Když jsi na tahu, požádej hráče o číslo, které už máš, třeba: máš sedmičky?
+#A finished group of four goes on the table.
+ru	Готовая четвёрка выкладывается на стол.
+uk	Готова четвірка викладається на стіл.
+es	Un grupo de cuatro completo va a la mesa.
+pt	Um grupo de quatro completo vai para a mesa.
+fr	Un groupe de quatre terminé va sur la table.
+de	Eine fertige Vierergruppe kommt auf den Tisch.
+it	Un gruppo di quattro completo va sul tavolo.
+pl	Gotowa czwórka idzie na stół.
+cs	Hotová čtveřice jde na stůl.
+#A group of four
+ru	Четвёрка
+uk	Четвірка
+es	Un grupo de cuatro
+pt	Um grupo de quatro
+fr	Un groupe de quatre
+de	Eine Vierergruppe
+it	Un gruppo di quattro
+pl	Czwórka
+cs	Čtveřice
+#If not, take a card from the draw pile. If it is the number you asked for, ask again. If not, the next player goes.
+ru	Если нет, возьми карту из колоды. Если это то число, что ты просил, спрашивай снова. Если нет, ходит следующий.
+uk	Якщо ні, візьми карту з колоди. Якщо це те число, що ти просив, питай знову. Якщо ні, ходить наступний.
+es	Si no, roba una carta del mazo. Si es el número que pediste, vuelve a pedir. Si no, juega el siguiente.
+pt	Se não, compre uma carta do monte. Se for o número que você pediu, peça de novo. Se não, é a vez do próximo.
+fr	Sinon, pioche une carte. Si c’est le chiffre demandé, redemande. Sinon, c’est au joueur suivant.
+de	Wenn nicht, zieh eine Karte vom Stapel. Ist es die Zahl, nach der du gefragt hast, frag noch mal. Sonst ist der Nächste dran.
+it	Se no, pesca una carta dal mazzo. Se è il numero che hai chiesto, chiedi di nuovo. Se no, tocca al prossimo.
+pl	Jeśli nie, dobierz kartę z talii. Jeśli to liczba, o którą prosiłeś, pytaj znowu. Jeśli nie, gra następny.
+cs	Když ne, lízni si kartu z balíčku. Když je to číslo, o které jsi žádal, ptej se znovu. Když ne, hraje další.
+#If they have it, they give you all of them, and you ask again.
+ru	Если они у него есть, он отдаёт тебе все, и ты спрашиваешь снова.
+uk	Якщо вони в нього є, він віддає тобі всі, і ти питаєш знову.
+es	Si los tiene, te los da todos, y vuelves a pedir.
+pt	Se ele tiver, te dá todas, e você pede de novo.
+fr	S’il en a, il te les donne toutes, et tu redemandes.
+de	Wenn er welche hat, gibt er dir alle, und du fragst noch mal.
+it	Se li ha, te li dà tutti e chiedi di nuovo.
+pl	Jeśli je ma, oddaje ci wszystkie, a ty pytasz znowu.
+cs	Když je má, dá ti je všechny a ty se ptáš znovu.
+#Remember what the others ask for.
+ru	Запоминай, что просят другие.
+uk	Запам’ятовуй, що просять інші.
+es	Recuerda lo que piden los demás.
+pt	Lembre o que os outros pedem.
+fr	Retiens ce que les autres demandent.
+de	Merk dir, wonach die anderen fragen.
+it	Ricorda cosa chiedono gli altri.
+pl	Zapamiętuj, o co proszą inni.
+cs	Pamatuj si, o co žádají ostatní.
+#Ask for numbers you already have two or three of.
+ru	Проси те числа, которых у тебя уже две или три карты.
+uk	Проси ті числа, яких у тебе вже дві чи три карти.
+es	Pide números de los que ya tengas dos o tres.
+pt	Peça números dos quais você já tem dois ou três.
+fr	Demande des chiffres dont tu as déjà deux ou trois cartes.
+de	Frag nach Zahlen, von denen du schon zwei oder drei hast.
+it	Chiedi numeri di cui hai già due o tre carte.
+pl	Proś o liczby, których masz już dwie albo trzy.
+cs	Žádej čísla, která už máš dvakrát nebo třikrát.
+#Match the color, number or picture on the side you are playing now.
+ru	Подбирай цвет, число или картинку на той стороне, которой играете сейчас.
+uk	Добирай колір, число або картинку на тому боці, яким граєте зараз.
+es	Busca el mismo color, número o dibujo en el lado con el que se juega ahora.
+pt	Combine a cor, o número ou o desenho do lado que está em jogo agora.
+fr	Trouve la même couleur, le même chiffre ou le même dessin sur le côté joué en ce moment.
+de	Finde dieselbe Farbe, Zahl oder dasselbe Bild auf der Seite, mit der gerade gespielt wird.
+it	Abbina colore, numero o disegno sul lato con cui si gioca adesso.
+pl	Dopasuj kolor, liczbę albo obrazek na stronie, którą teraz gracie.
+cs	Hledej stejnou barvu, číslo nebo obrázek na straně, kterou se právě hraje.
+#Dark side: Skip Everyone means everyone else misses a turn.
+ru	Тёмная сторона: «Пропуск всех» — все остальные пропускают ход.
+uk	Темний бік: «Пропуск усіх» — усі інші пропускають хід.
+es	Lado oscuro: Salto a todos hace que todos los demás pierdan su turno.
+pt	Lado escuro: Pular todos faz todos os outros perderem a vez.
+fr	Côté sombre : avec Passe pour tous, tous les autres passent leur tour.
+de	Dunkle Seite: Bei Alle aussetzen setzen alle anderen aus.
+it	Lato scuro: con Salta tutti, tutti gli altri saltano il turno.
+pl	Ciemna strona: Stop dla wszystkich – wszyscy inni tracą kolejkę.
+cs	Tmavá strana: Stop pro všechny – všichni ostatní vynechají.
+#Before you play Flip, think about the other side of your cards. It is different!
+ru	Прежде чем играть «Переворот», подумай о другой стороне своих карт. Там всё иначе!
+uk	Перш ніж грати «Переворот», подумай про інший бік своїх карт. Там усе інакше!
+es	Antes de jugar Voltear, piensa en el otro lado de tus cartas. ¡Es distinto!
+pt	Antes de jogar Virar, pense no outro lado das suas cartas. É diferente!
+fr	Avant de jouer Retourner, pense à l’autre côté de tes cartes. Il est différent !
+de	Bevor du Aufdecken spielst, denk an die andere Seite deiner Karten. Sie ist anders!
+it	Prima di giocare Gira, pensa all’altro lato delle tue carte. È diverso!
+pl	Zanim zagrasz Odkryj, pomyśl o drugiej stronie swoich kart. Jest inna!
+cs	Než zahraješ Otočit, mysli na druhou stranu svých karet. Je jiná!
+#Be the first to put down all your cards. This is a short game with 5 cards each.
+ru	Первым избавься от всех своих карт. Это короткая игра, у каждого по 5 карт.
+uk	Першим позбудься всіх своїх карт. Це коротка гра, у кожного по 5 карт.
+es	Sé el primero en quedarte sin cartas. Es una partida corta con 5 cartas cada uno.
+pt	Seja o primeiro a ficar sem cartas. É um jogo curto com 5 cartas cada.
+fr	Sois le premier à poser toutes tes cartes. C’est une partie courte, avec 5 cartes chacun.
+de	Leg als Erster alle deine Karten ab. Das ist ein kurzes Spiel mit 5 Karten für jeden.
+it	Sii il primo a mettere giù tutte le carte. È una partita breve con 5 carte a testa.
+pl	Jako pierwszy pozbądź się wszystkich kart. To krótka gra, każdy ma 5 kart.
+cs	Zbav se všech karet jako první. Je to krátká hra, každý má 5 karet.
+#This deck is smaller and has fewer numbers.
+ru	Эта колода меньше, и чисел в ней меньше.
+uk	Ця колода менша, і чисел у ній менше.
+es	Este mazo es más pequeño y tiene menos números.
+pt	Este baralho é menor e tem menos números.
+fr	Ce paquet est plus petit et a moins de chiffres.
+de	Dieses Kartenspiel ist kleiner und hat weniger Zahlen.
+it	Questo mazzo è più piccolo e ha meno numeri.
+pl	Ta talia jest mniejsza i ma mniej liczb.
+cs	Tenhle balíček je menší a má méně čísel.
+#A 6: the next player takes 1 card.
+ru	Шестёрка: следующий игрок берёт 1 карту.
+uk	Шістка: наступний гравець бере 1 карту.
+es	Un 6: el siguiente jugador roba 1 carta.
+pt	Um 6: o próximo jogador compra 1 carta.
+fr	Un 6 : le joueur suivant pioche 1 carte.
+de	Eine 6: Der nächste Spieler zieht 1 Karte.
+it	Un 6: il giocatore successivo pesca 1 carta.
+pl	Szóstka: następny gracz bierze 1 kartę.
+cs	Šestka: další hráč si vezme 1 kartu.
+#A 7: the next player takes 2 cards.
+ru	Семёрка: следующий игрок берёт 2 карты.
+uk	Сімка: наступний гравець бере 2 карти.
+es	Un 7: el siguiente jugador roba 2 cartas.
+pt	Um 7: o próximo jogador compra 2 cartas.
+fr	Un 7 : le joueur suivant pioche 2 cartes.
+de	Eine 7: Der nächste Spieler zieht 2 Karten.
+it	Un 7: il giocatore successivo pesca 2 carte.
+pl	Siódemka: następny gracz bierze 2 karty.
+cs	Sedmička: další hráč si vezme 2 karty.
+#Be the first to put down all your cards. Some cards make the next player take more cards.
+ru	Первым избавься от всех своих карт. Некоторые карты заставляют следующего игрока брать ещё.
+uk	Першим позбудься всіх своїх карт. Деякі карти змушують наступного гравця брати ще.
+es	Sé el primero en quedarte sin cartas. Algunas cartas hacen robar al siguiente jugador.
+pt	Seja o primeiro a ficar sem cartas. Algumas cartas fazem o próximo jogador comprar mais.
+fr	Sois le premier à poser toutes tes cartes. Certaines cartes font piocher le joueur suivant.
+de	Leg als Erster alle deine Karten ab. Manche Karten lassen den nächsten Spieler mehr Karten ziehen.
+it	Sii il primo a mettere giù tutte le carte. Alcune carte fanno pescare il giocatore successivo.
+pl	Jako pierwszy pozbądź się wszystkich kart. Niektóre karty każą następnemu graczowi brać więcej.
+cs	Zbav se všech karet jako první. Některé karty přinutí dalšího hráče brát další karty.
+#An Ace: the next player misses a turn.
+ru	Туз: следующий игрок пропускает ход.
+uk	Туз: наступний гравець пропускає хід.
+es	Un As: el siguiente jugador pierde su turno.
+pt	Um Ás: o próximo jogador perde a vez.
+fr	Un As : le joueur suivant passe son tour.
+de	Ein Ass: Der nächste Spieler setzt aus.
+it	Un Asso: il giocatore successivo salta il turno.
+pl	As: następny gracz traci kolejkę.
+cs	Eso: další hráč vynechá tah.
+#If you cannot play, take a card from the draw pile.
+ru	Если ходить нечем, возьми карту из колоды.
+uk	Якщо нема чим ходити, візьми карту з колоди.
+es	Si no puedes jugar, roba una carta del mazo.
+pt	Se não puder jogar, compre uma carta do monte.
+fr	Si tu ne peux pas jouer, pioche une carte.
+de	Wenn du nicht spielen kannst, zieh eine Karte vom Stapel.
+it	Se non puoi giocare, pesca una carta dal mazzo.
+pl	Jeśli nie możesz zagrać, dobierz kartę z talii.
+cs	Když nemůžeš hrát, lízni si kartu z balíčku.
+#Each ♥ card costs 1 point. The Queen of spades (Q♠) costs 13 points.
+ru	Каждая карта ♥ стоит 1 очко. Дама пик (Q♠) стоит 13 очков.
+uk	Кожна карта ♥ коштує 1 очко. Дама пік (Q♠) коштує 13 очок.
+es	Cada carta de ♥ cuesta 1 punto. La Reina de picas (Q♠) cuesta 13 puntos.
+pt	Cada carta de ♥ custa 1 ponto. A Dama de espadas (Q♠) custa 13 pontos.
+fr	Chaque carte ♥ coûte 1 point. La Dame de pique (Q♠) coûte 13 points.
+de	Jede ♥-Karte kostet 1 Punkt. Die Pik-Dame (Q♠) kostet 13 Punkte.
+it	Ogni carta di ♥ costa 1 punto. La Donna di picche (Q♠) costa 13 punti.
+pl	Każda karta ♥ kosztuje 1 punkt. Dama pik (Q♠) kosztuje 13 punktów.
+cs	Každá karta ♥ stojí 1 bod. Piková dáma (Q♠) stojí 13 bodů.
+#The player with the 2♣ starts.
+ru	Начинает тот, у кого 2♣.
+uk	Починає той, у кого 2♣.
+es	Empieza el jugador que tiene el 2♣.
+pt	Começa o jogador que tem o 2♣.
+fr	Le joueur qui a le 2♣ commence.
+de	Wer die 2♣ hat, fängt an.
+it	Comincia il giocatore che ha il 2♣.
+pl	Zaczyna gracz, który ma 2♣.
+cs	Začíná hráč, který má 2♣.
+#Try to get the fewest points. Each ♥ costs 1 point, and the Q♠ costs 13.
+ru	Постарайся набрать меньше всех очков. Каждая ♥ стоит 1 очко, а Q♠ — 13.
+uk	Постарайся набрати найменше очок. Кожна ♥ коштує 1 очко, а Q♠ — 13.
+es	Intenta tener los menos puntos posibles. Cada ♥ cuesta 1 punto, y la Q♠ cuesta 13.
+pt	Tente fazer o menor número de pontos. Cada ♥ custa 1 ponto, e a Q♠ custa 13.
+fr	Essaie d’avoir le moins de points. Chaque ♥ coûte 1 point, et la Q♠ en coûte 13.
+de	Versuch, die wenigsten Punkte zu bekommen. Jedes ♥ kostet 1 Punkt, die Q♠ kostet 13.
+it	Cerca di fare meno punti possibile. Ogni ♥ costa 1 punto, e la Q♠ costa 13.
+pl	Postaraj się mieć jak najmniej punktów. Każde ♥ kosztuje 1 punkt, a Q♠ 13.
+cs	Snaž se mít co nejméně bodů. Každé ♥ stojí 1 bod a Q♠ stojí 13.
+#You cannot start with a ♥ until someone has played one, unless you only have ♥ cards.
+ru	Начинать с ♥ нельзя, пока кто-нибудь не сыграл ♥, если только у тебя не одни ♥.
+uk	Починати з ♥ не можна, поки хтось не зіграв ♥, хіба що в тебе самі ♥.
+es	No puedes empezar con un ♥ hasta que alguien haya jugado uno, a menos que solo tengas ♥.
+pt	Você não pode começar com ♥ até alguém jogar um, a não ser que só tenha ♥.
+fr	Tu ne peux pas commencer par un ♥ tant que personne n’en a joué, sauf si tu n’as que des ♥.
+de	Du darfst nicht mit ♥ anfangen, bis jemand eins gespielt hat, außer du hast nur ♥.
+it	Non puoi cominciare con un ♥ finché qualcuno non ne ha giocato uno, a meno che tu non abbia solo ♥.
+pl	Nie możesz zacząć od ♥, dopóki ktoś nie zagra ♥, chyba że masz same ♥.
+cs	Nemůžeš začít ♥, dokud nějaké ♥ nikdo nezahrál, ledaže máš jen ♥.
+#These cards cost points
+ru	Эти карты стоят очки
+uk	Ці карти коштують очки
+es	Estas cartas cuestan puntos
+pt	Estas cartas custam pontos
+fr	Ces cartes coûtent des points
+de	Diese Karten kosten Punkte
+it	Queste carte costano punti
+pl	Te karty kosztują punkty
+cs	Tyhle karty stojí body
+#In the very first round, do not play a ♥ or the Q♠ if you have another card.
+ru	В самом первом круге не клади ♥ или Q♠, если есть другая карта.
+uk	У найпершому колі не клади ♥ чи Q♠, якщо є інша карта.
+es	En la primerísima ronda, no juegues un ♥ ni la Q♠ si tienes otra carta.
+pt	Na primeiríssima rodada, não jogue ♥ nem a Q♠ se tiver outra carta.
+fr	Au tout premier tour, ne joue pas de ♥ ni la Q♠ si tu as une autre carte.
+de	In der allerersten Runde spielst du kein ♥ und nicht die Q♠, wenn du eine andere Karte hast.
+it	Nel primissimo giro, non giocare un ♥ o la Q♠ se hai un’altra carta.
+pl	W pierwszej rundzie nie dawaj ♥ ani Q♠, jeśli masz inną kartę.
+cs	V úplně prvním kole nehraj ♥ ani Q♠, pokud máš jinou kartu.
+#Play low cards, so you do not win cards you do not want.
+ru	Играй младшими картами, чтобы не забирать ненужные карты.
+uk	Грай молодшими картами, щоб не забирати непотрібні карти.
+es	Juega cartas bajas para no ganar cartas que no quieres.
+pt	Jogue cartas baixas para não ganhar cartas que você não quer.
+fr	Joue des petites cartes pour ne pas gagner des cartes dont tu ne veux pas.
+de	Spiel niedrige Karten, damit du keine Karten gewinnst, die du nicht willst.
+it	Gioca carte basse, così non vinci carte che non vuoi.
+pl	Graj niskimi kartami, żeby nie zgarniać kart, których nie chcesz.
+cs	Hraj nízké karty, ať nevyhraješ karty, které nechceš.
+#If one player wins all the ♥ and the Q♠, everyone else gets 26 points instead!
+ru	Если один игрок заберёт все ♥ и Q♠, то 26 очков получат все остальные!
+uk	Якщо один гравець забере всі ♥ і Q♠, то 26 очок отримають усі інші!
+es	Si un jugador gana todos los ♥ y la Q♠, ¡los demás se llevan 26 puntos!
+pt	Se um jogador ganhar todos os ♥ e a Q♠, todos os outros recebem 26 pontos!
+fr	Si un joueur gagne tous les ♥ et la Q♠, ce sont tous les autres qui prennent 26 points !
+de	Wenn ein Spieler alle ♥ und die Q♠ gewinnt, bekommen stattdessen alle anderen 26 Punkte!
+it	Se un giocatore vince tutti i ♥ e la Q♠, tutti gli altri prendono 26 punti!
+pl	Jeśli jeden gracz zbierze wszystkie ♥ i Q♠, to wszyscy inni dostają 26 punktów!
+cs	Když jeden hráč vyhraje všechna ♥ i Q♠, dostanou 26 bodů všichni ostatní!
+#In this quick game, nobody passes cards at the start.
+ru	В этой быстрой игре в начале никто не передаёт карты.
+uk	У цій швидкій грі на початку ніхто не передає карти.
+es	En esta partida rápida, nadie pasa cartas al empezar.
+pt	Neste jogo rápido, ninguém passa cartas no começo.
+fr	Dans cette partie rapide, personne ne passe de cartes au début.
+de	In diesem schnellen Spiel gibt am Anfang niemand Karten weiter.
+it	In questa partita veloce nessuno passa carte all’inizio.
+pl	W tej szybkiej grze na początku nikt nie oddaje kart.
+cs	V této rychlé hře si na začátku nikdo karty nepředává.
+#Put down a card with the same number or the same symbol as the top card.
+ru	Клади карту с тем же числом или той же масти, что и верхняя карта.
+uk	Клади карту з тим самим числом або тієї ж масті, що й верхня карта.
+es	Pon una carta con el mismo número o el mismo palo que la carta de arriba.
+pt	Ponha uma carta com o mesmo número ou o mesmo naipe da carta de cima.
+fr	Pose une carte avec le même chiffre ou la même couleur que la carte du dessus.
+de	Leg eine Karte mit derselben Zahl oder Farbe wie die oberste Karte.
+it	Metti una carta con lo stesso numero o lo stesso seme della carta in cima.
+pl	Połóż kartę z tą samą liczbą albo w tym samym kolorze co wierzchnia karta.
+cs	Polož kartu se stejným číslem nebo barvou jako vrchní karta.
+#A Queen can go on any card. Then you choose the next symbol.
+ru	Даму можно положить на любую карту. Потом ты выбираешь следующую масть.
+uk	Даму можна покласти на будь-яку карту. Потім ти обираєш наступну масть.
+es	Una Reina puede ir sobre cualquier carta. Luego eliges el siguiente palo.
+pt	Uma Dama pode ir sobre qualquer carta. Depois você escolhe o próximo naipe.
+fr	Une Dame peut aller sur n’importe quelle carte. Ensuite, tu choisis la couleur suivante.
+de	Eine Dame passt auf jede Karte. Dann wählst du die nächste Farbe.
+it	Una Donna può andare su qualsiasi carta. Poi scegli il prossimo seme.
+pl	Dama pasuje na każdą kartę. Potem wybierasz następny kolor.
+cs	Dáma jde na jakoukoli kartu. Pak vybereš další barvu.
+#Use a Queen to switch to a symbol you have.
+ru	Используй даму, чтобы сменить масть на ту, что есть у тебя.
+uk	Використовуй даму, щоб змінити масть на ту, що є в тебе.
+es	Usa una Reina para cambiar a un palo que tengas.
+pt	Use uma Dama para mudar para um naipe que você tem.
+fr	Utilise une Dame pour passer à une couleur que tu as.
+de	Nutz eine Dame, um zu einer Farbe zu wechseln, die du hast.
+it	Usa una Donna per passare a un seme che hai.
+pl	Użyj Damy, żeby zmienić kolor na taki, który masz.
+cs	Dámou přepni na barvu, kterou máš.
+#Save special cards to control the next turn.
+ru	Береги особые карты, чтобы управлять следующим ходом.
+uk	Бережи особливі карти, щоб керувати наступним ходом.
+es	Guarda las cartas especiales para controlar el siguiente turno.
+pt	Guarde as cartas especiais para controlar a próxima vez.
+fr	Garde les cartes spéciales pour contrôler le tour suivant.
+de	Heb Sonderkarten auf, um den nächsten Zug zu steuern.
+it	Tieni le carte speciali per controllare il turno successivo.
+pl	Zachowaj specjalne karty, żeby kierować następną kolejką.
+cs	Zvláštní karty si nech, abys řídil další tah.
+#Draw One: the next player takes 1 card.
+ru	«Возьми одну»: следующий игрок берёт 1 карту.
+uk	«Візьми одну»: наступний гравець бере 1 карту.
+es	Roba Una: el siguiente jugador roba 1 carta.
+pt	Compra Uma: o próximo jogador compra 1 carta.
+fr	+1 : le joueur suivant pioche 1 carte.
+de	Zieh Eins: Der nächste Spieler zieht 1 Karte.
+it	Pesca Una: il giocatore successivo pesca 1 carta.
+pl	Weź Jedną: następny gracz bierze 1 kartę.
+cs	Ber jednu: další hráč si vezme 1 kartu.
+#Be the first to put down all your cards. This is the easy version.
+ru	Первым избавься от всех своих карт. Это лёгкая версия.
+uk	Першим позбудься всіх своїх карт. Це легка версія.
+es	Sé el primero en quedarte sin cartas. Esta es la versión fácil.
+pt	Seja o primeiro a ficar sem cartas. Esta é a versão fácil.
+fr	Sois le premier à poser toutes tes cartes. C’est la version facile.
+de	Leg als Erster alle deine Karten ab. Das ist die leichte Version.
+it	Sii il primo a mettere giù tutte le carte. Questa è la versione facile.
+pl	Jako pierwszy pozbądź się wszystkich kart. To łatwa wersja.
+cs	Zbav se všech karet jako první. Tohle je snadná verze.
+#Put down a card with the same color or number as the top card.
+ru	Клади карту того же цвета или с тем же числом, что и верхняя карта.
+uk	Клади карту того ж кольору або з тим самим числом, що й верхня карта.
+es	Pon una carta del mismo color o número que la carta de arriba.
+pt	Ponha uma carta com a mesma cor ou número da carta de cima.
+fr	Pose une carte de la même couleur ou du même chiffre que la carte du dessus.
+de	Leg eine Karte mit derselben Farbe oder Zahl wie die oberste Karte.
+it	Metti una carta con lo stesso colore o numero della carta in cima.
+pl	Połóż kartę w tym samym kolorze albo z tą samą liczbą co wierzchnia karta.
+cs	Polož kartu stejné barvy nebo se stejným číslem jako vrchní karta.
+#There is no Wild Draw Four in this version.
+ru	В этой версии нет «Дикой +4».
+uk	У цій версії немає «Дикої +4».
+es	En esta versión no hay Comodín Roba Cuatro.
+pt	Nesta versão não existe Coringa Compra Quatro.
+fr	Il n’y a pas de Joker +4 dans cette version.
+de	In dieser Version gibt es keinen Joker Zieh Vier.
+it	In questa versione non c’è il Jolly Pesca Quattro.
+pl	W tej wersji nie ma Dzikiej Weź Cztery.
+cs	V této verzi není Žolík Ber čtyři.
+#Start with a card that simply matches. Then try a special card.
+ru	Начни с карты, которая просто подходит. Потом попробуй особую карту.
+uk	Почни з карти, яка просто підходить. Потім спробуй особливу карту.
+es	Empieza con una carta que simplemente encaje. Luego prueba una especial.
+pt	Comece com uma carta que simplesmente combine. Depois tente uma especial.
+fr	Commence par une carte qui va, tout simplement. Puis essaie une carte spéciale.
+de	Fang mit einer Karte an, die einfach passt. Dann probier eine Sonderkarte.
+it	Comincia con una carta che va bene e basta. Poi prova una carta speciale.
+pl	Zacznij od karty, która po prostu pasuje. Potem spróbuj specjalnej.
+cs	Začni kartou, která prostě pasuje. Pak zkus zvláštní kartu.
+#A 0 makes everyone pass their hand to the next player.
+ru	Ноль заставляет всех передать свои карты следующему игроку.
+uk	Нуль змушує всіх передати свої карти наступному гравцю.
+es	Un 0 hace que todos pasen su mano al siguiente jugador.
+pt	Um 0 faz todos passarem a mão para o próximo jogador.
+fr	Un 0 fait passer la main de chacun au joueur suivant.
+de	Bei einer 0 gibt jeder seine Hand an den nächsten Spieler weiter.
+it	Uno 0 fa passare a tutti la mano al giocatore successivo.
+pl	Zero sprawia, że każdy podaje swoje karty następnemu graczowi.
+cs	Nula znamená, že každý podá své karty dalšímu hráči.
+#A player with 25 cards is out of the game.
+ru	Игрок, у которого 25 карт, выбывает из игры.
+uk	Гравець, у якого 25 карт, вибуває з гри.
+es	Un jugador con 25 cartas queda fuera del juego.
+pt	Um jogador com 25 cartas está fora do jogo.
+fr	Un joueur qui a 25 cartes est éliminé.
+de	Wer 25 Karten hat, scheidet aus.
+it	Un giocatore con 25 carte è fuori dal gioco.
+pl	Gracz z 25 kartami odpada z gry.
+cs	Hráč s 25 kartami vypadává ze hry.
+#A 7 lets you swap hands with another player.
+ru	Семёрка позволяет поменяться картами с другим игроком.
+uk	Сімка дозволяє помінятися картами з іншим гравцем.
+es	Un 7 te deja cambiar tu mano con otro jugador.
+pt	Um 7 deixa você trocar de mão com outro jogador.
+fr	Un 7 te permet d’échanger ta main avec un autre joueur.
+de	Mit einer 7 tauschst du deine Hand mit einem anderen Spieler.
+it	Un 7 ti fa scambiare la mano con un altro giocatore.
+pl	Siódemka pozwala zamienić się kartami z innym graczem.
+cs	Sedmička ti dovolí vyměnit si karty s jiným hráčem.
+#Discard All: put down all your cards of that color at once.
+ru	«Сброс всех»: положи сразу все свои карты этого цвета.
+uk	«Скинути всі»: поклади одразу всі свої карти цього кольору.
+es	Descartar todo: pon a la vez todas tus cartas de ese color.
+pt	Descartar tudo: jogue de uma vez todas as suas cartas dessa cor.
+fr	Tout défausser : pose d’un coup toutes tes cartes de cette couleur.
+de	Alle ablegen: Leg alle deine Karten dieser Farbe auf einmal ab.
+it	Scarta tutto: metti giù insieme tutte le tue carte di quel colore.
+pl	Odrzuć wszystko: połóż naraz wszystkie swoje karty w tym kolorze.
+cs	Odhodit vše: polož najednou všechny své karty té barvy.
+#If you cannot play, keep taking cards until you get one that fits.
+ru	Если ходить нечем, бери карты, пока не попадётся подходящая.
+uk	Якщо нема чим ходити, бери карти, поки не трапиться відповідна.
+es	Si no puedes jugar, sigue robando cartas hasta que salga una que encaje.
+pt	Se não puder jogar, continue comprando até sair uma que sirva.
+fr	Si tu ne peux pas jouer, pioche jusqu’à trouver une carte qui va.
+de	Wenn du nicht spielen kannst, zieh so lange Karten, bis eine passt.
+it	Se non puoi giocare, continua a pescare finché non esce una carta che va bene.
+pl	Jeśli nie możesz zagrać, dobieraj karty, aż trafisz na pasującą.
+cs	Když nemůžeš hrát, ber karty, dokud nepřijde taková, která pasuje.
+#Be the first to put down all your cards, or be the last player left in the game.
+ru	Первым избавься от всех карт или останься последним игроком в игре.
+uk	Першим позбудься всіх карт або залишся останнім гравцем у грі.
+es	Sé el primero en quedarte sin cartas, o el último jugador que quede en el juego.
+pt	Seja o primeiro a ficar sem cartas, ou o último jogador que restar no jogo.
+fr	Sois le premier à poser toutes tes cartes, ou le dernier joueur encore en jeu.
+de	Leg als Erster alle Karten ab oder bleib als letzter Spieler im Spiel.
+it	Sii il primo a finire le carte, o l’ultimo giocatore rimasto in gioco.
+pl	Jako pierwszy pozbądź się kart albo zostań ostatnim graczem w grze.
+cs	Zbav se karet jako první, nebo zůstaň ve hře jako poslední.
+#Keep your big draw cards, so you can send the cards on when someone attacks you.
+ru	Береги сильные карты «возьми», чтобы передать карты дальше, когда атакуют тебя.
+uk	Бережи сильні карти «візьми», щоб передати карти далі, коли атакують тебе.
+es	Guarda tus cartas grandes de robar para pasar las cartas cuando te ataquen.
+pt	Guarde suas cartas grandes de compra para passar as cartas adiante quando te atacarem.
+fr	Garde tes grosses cartes à piocher pour renvoyer les cartes quand on t’attaque.
+de	Heb deine großen Ziehkarten auf, damit du die Karten weitergeben kannst, wenn man dich angreift.
+it	Tieni le carte Pesca grandi per passare le carte avanti quando ti attaccano.
+pl	Zachowaj duże karty „weź”, żeby przekazać karty dalej, gdy ktoś cię zaatakuje.
+cs	Velké karty „ber” si nech, abys mohl karty poslat dál, když tě někdo napadne.
+#Wild Reverse +4: the turns go the other way, and the next player takes 4 cards.
+ru	«Дикий реверс +4»: ходы идут в другую сторону, а следующий игрок берёт 4 карты.
+uk	«Дикий реверс +4»: ходи йдуть в інший бік, а наступний гравець бере 4 карти.
+es	Comodín Reversa +4: los turnos van al revés y el siguiente jugador roba 4 cartas.
+pt	Coringa Inverter +4: a vez muda de lado e o próximo jogador compra 4 cartas.
+fr	Joker Inversion +4 : le jeu change de sens et le joueur suivant pioche 4 cartes.
+de	Joker-Richtungswechsel +4: Die Reihenfolge dreht sich um, und der nächste Spieler zieht 4 Karten.
+it	Jolly Cambio giro +4: i turni cambiano senso e il giocatore successivo pesca 4 carte.
+pl	Dzika zmiana kierunku +4: kolejka zmienia kierunek, a następny gracz bierze 4 karty.
+cs	Žolík Otočka +4: tahy jdou opačně a další hráč si vezme 4 karty.
+#Color Roulette: the next player turns over cards until your color shows up, and keeps them all.
+ru	«Цветовая рулетка»: следующий игрок переворачивает карты, пока не выпадет твой цвет, и забирает их все.
+uk	«Кольорова рулетка»: наступний гравець перевертає карти, поки не випаде твій колір, і забирає їх усі.
+es	Ruleta de colores: el siguiente jugador da la vuelta a cartas hasta que salga tu color, y se las queda todas.
+pt	Roleta de cores: o próximo jogador vira cartas até sair a sua cor, e fica com todas.
+fr	Roulette des couleurs : le joueur suivant retourne des cartes jusqu’à ta couleur, et les garde toutes.
+de	Farbroulette: Der nächste Spieler deckt Karten auf, bis deine Farbe kommt, und behält alle.
+it	Roulette dei colori: il giocatore successivo gira carte finché esce il tuo colore, e le tiene tutte.
+pl	Ruletka kolorów: następny gracz odkrywa karty, aż wypadnie twój kolor, i zatrzymuje je wszystkie.
+cs	Barevná ruleta: další hráč otáčí karty, dokud nepadne tvoje barva, a všechny si nechá.
+#Skip Everyone: everyone else misses a turn, so you go again.
+ru	«Пропуск всех»: все остальные пропускают ход, и ты ходишь снова.
+uk	«Пропуск усіх»: усі інші пропускають хід, і ти ходиш знову.
+es	Salto a todos: todos los demás pierden su turno, así que juegas otra vez.
+pt	Pular todos: todos os outros perdem a vez, então você joga de novo.
+fr	Passe pour tous : tous les autres passent leur tour, donc tu rejoues.
+de	Alle aussetzen: Alle anderen setzen aus, also bist du gleich wieder dran.
+it	Salta tutti: tutti gli altri saltano il turno, quindi giochi di nuovo.
+pl	Stop dla wszystkich: wszyscy inni tracą kolejkę, więc grasz znowu.
+cs	Stop pro všechny: všichni ostatní vynechají, takže hraješ znovu.
+#If someone gives you a draw card, you can put a draw card of the same size or bigger on it.
+ru	Если тебе дали карту «возьми», можешь положить сверху такую же или посильнее.
+uk	Якщо тобі дали карту «візьми», можеш покласти зверху таку саму або сильнішу.
+es	Si alguien te da una carta de robar, puedes poner encima otra igual o más grande.
+pt	Se alguém te der uma carta de compra, você pode pôr por cima outra igual ou maior.
+fr	Si quelqu’un te donne une carte à piocher, tu peux poser dessus une carte égale ou plus forte.
+de	Wenn dir jemand eine Ziehkarte gibt, kannst du eine gleich große oder größere darauflegen.
+it	Se qualcuno ti dà una carta Pesca, puoi metterci sopra una uguale o più grande.
+pl	Jeśli ktoś da ci kartę „weź”, możesz położyć na nią taką samą albo większą.
+cs	Když ti někdo dá kartu „ber”, můžeš na ni dát stejnou nebo větší.
+#Then the next player has to take all those cards. If you cannot, you take them all yourself.
+ru	Тогда все эти карты берёт следующий игрок. Если не можешь, забираешь их сам.
+uk	Тоді всі ці карти бере наступний гравець. Якщо не можеш, забираєш їх сам.
+es	Entonces el siguiente jugador tiene que robar todas esas cartas. Si no puedes, te las llevas tú.
+pt	Aí o próximo jogador tem que comprar todas essas cartas. Se você não puder, compra todas você mesmo.
+fr	Alors le joueur suivant doit piocher toutes ces cartes. Si tu ne peux pas, tu les prends toutes.
+de	Dann muss der nächste Spieler alle diese Karten ziehen. Kannst du nicht, ziehst du sie alle selbst.
+it	Allora il giocatore successivo deve pescare tutte quelle carte. Se non puoi, le peschi tutte tu.
+pl	Wtedy następny gracz musi wziąć wszystkie te karty. Jeśli nie możesz, bierzesz je sam.
+cs	Pak si všechny ty karty musí vzít další hráč. Když nemůžeš, vezmeš si je sám.
+#Watch how many cards each player has.
+ru	Следи, сколько карт у каждого игрока.
+uk	Стеж, скільки карт у кожного гравця.
+es	Fíjate en cuántas cartas tiene cada jugador.
+pt	Fique de olho em quantas cartas cada jogador tem.
+fr	Regarde combien de cartes a chaque joueur.
+de	Achte darauf, wie viele Karten jeder Spieler hat.
+it	Guarda quante carte ha ogni giocatore.
+pl	Patrz, ile kart ma każdy gracz.
+cs	Sleduj, kolik karet má každý hráč.
+#The 9♦ starts the game.
+ru	Игру начинает 9♦.
+uk	Гру починає 9♦.
+es	El 9♦ empieza la partida.
+pt	O 9♦ começa o jogo.
+fr	Le 9♦ commence la partie.
+de	Die 9♦ beginnt das Spiel.
+it	Il 9♦ inizia la partita.
+pl	Grę zaczyna 9♦.
+cs	Hru začíná 9♦.
+#Put down all your cards by building four lines of cards. Every line starts with a 9.
+ru	Избавься от всех карт, выкладывая четыре ряда. Каждый ряд начинается с девятки.
+uk	Позбудься всіх карт, викладаючи чотири ряди. Кожен ряд починається з дев’ятки.
+es	Quédate sin cartas formando cuatro filas. Cada fila empieza con un 9.
+pt	Fique sem cartas montando quatro fileiras. Cada fileira começa com um 9.
+fr	Pose toutes tes cartes en construisant quatre lignes. Chaque ligne commence par un 9.
+de	Leg alle deine Karten ab, indem du vier Reihen baust. Jede Reihe beginnt mit einer 9.
+it	Metti giù tutte le carte costruendo quattro file. Ogni fila comincia con un 9.
+pl	Pozbądź się wszystkich kart, układając cztery rzędy. Każdy rząd zaczyna się od dziewiątki.
+cs	Zbav se všech karet tím, že postavíš čtyři řady. Každá řada začíná devítkou.
+#Add a card next to a line: one higher or one lower, with the same symbol.
+ru	Клади карту рядом с рядом: на одну выше или ниже, той же масти.
+uk	Клади карту поруч із рядом: на одну вищу або нижчу, тієї ж масті.
+es	Añade una carta junto a una fila: una más alta o una más baja, del mismo palo.
+pt	Ponha uma carta ao lado de uma fileira: uma acima ou uma abaixo, do mesmo naipe.
+fr	Ajoute une carte au bout d’une ligne : un cran plus haut ou plus bas, de la même couleur.
+de	Leg eine Karte an eine Reihe an: eins höher oder eins niedriger, in derselben Farbe.
+it	Aggiungi una carta accanto a una fila: una più alta o una più bassa, dello stesso seme.
+pl	Dołóż kartę obok rzędu: o jeden wyższą albo niższą, w tym samym kolorze.
+cs	Přilož kartu k řadě: o jedno vyšší nebo nižší, stejné barvy.
+#All the cards are shared out.
+ru	Раздаются все карты.
+uk	Роздаються всі карти.
+es	Se reparten todas las cartas.
+pt	Todas as cartas são distribuídas.
+fr	Toutes les cartes sont distribuées.
+de	Alle Karten werden verteilt.
+it	Si distribuiscono tutte le carte.
+pl	Rozdaje się wszystkie karty.
+cs	Rozdají se všechny karty.
+#For example, next to 9♥ you can put 8♥ or 10♥.
+ru	Например, рядом с 9♥ можно положить 8♥ или 10♥.
+uk	Наприклад, поруч із 9♥ можна покласти 8♥ або 10♥.
+es	Por ejemplo, junto al 9♥ puedes poner el 8♥ o el 10♥.
+pt	Por exemplo, ao lado do 9♥ você pode pôr o 8♥ ou o 10♥.
+fr	Par exemple, à côté du 9♥, tu peux mettre le 8♥ ou le 10♥.
+de	Neben die 9♥ kannst du zum Beispiel die 8♥ oder die 10♥ legen.
+it	Per esempio, accanto al 9♥ puoi mettere l’8♥ o il 10♥.
+pl	Na przykład obok 9♥ możesz położyć 8♥ albo 10♥.
+cs	Třeba k 9♥ můžeš dát 8♥ nebo 10♥.
+#A line grows from the 9
+ru	Ряд растёт от девятки
+uk	Ряд росте від дев’ятки
+es	La fila crece desde el 9
+pt	A fileira cresce a partir do 9
+fr	La ligne part du 9
+de	Die Reihe wächst von der 9 aus
+it	La fila cresce dal 9
+pl	Rząd rośnie od dziewiątki
+cs	Řada roste od devítky
+#Play cards that let your other cards follow.
+ru	Играй карты, после которых можно выложить и другие твои карты.
+uk	Грай карти, після яких можна викласти й інші твої карти.
+es	Juega cartas que dejen pasar después a tus otras cartas.
+pt	Jogue cartas que deixem suas outras cartas virem depois.
+fr	Joue des cartes qui permettent à tes autres cartes de suivre.
+de	Spiel Karten, nach denen deine anderen Karten passen.
+it	Gioca carte che lasciano seguire le tue altre carte.
+pl	Graj karty, po których pasują twoje inne karty.
+cs	Hraj karty, po kterých můžou jít tvoje další karty.
+#The last player who still has cards loses.
+ru	Последний, у кого остались карты, проигрывает.
+uk	Останній, у кого залишилися карти, програє.
+es	El último jugador que aún tenga cartas pierde.
+pt	O último jogador que ainda tiver cartas perde.
+fr	Le dernier joueur qui a encore des cartes perd.
+de	Wer als Letzter noch Karten hat, verliert.
+it	L’ultimo giocatore che ha ancora carte perde.
+pl	Ostatni gracz, który ma jeszcze karty, przegrywa.
+cs	Poslední hráč, který ještě má karty, prohrává.
+#Each symbol has its own line, and every line starts with its 9.
+ru	У каждой масти свой ряд, и каждый ряд начинается со своей девятки.
+uk	Кожна масть має свій ряд, і кожен ряд починається зі своєї дев’ятки.
+es	Cada palo tiene su propia fila, y cada fila empieza con su 9.
+pt	Cada naipe tem a sua fileira, e cada fileira começa com o seu 9.
+fr	Chaque couleur a sa propre ligne, et chaque ligne commence par son 9.
+de	Jede Farbe hat ihre eigene Reihe, und jede Reihe beginnt mit ihrer 9.
+it	Ogni seme ha la sua fila, e ogni fila comincia con il suo 9.
+pl	Każdy kolor ma swój rząd, a każdy rząd zaczyna się od swojej dziewiątki.
+cs	Každá barva má svou řadu a každá řada začíná svou devítkou.
+#Playing a 9 opens a new line and gives everyone more choices.
+ru	Девятка открывает новый ряд, и у всех становится больше вариантов.
+uk	Дев’ятка відкриває новий ряд, і в усіх стає більше варіантів.
+es	Jugar un 9 abre una fila nueva y da a todos más opciones.
+pt	Jogar um 9 abre uma fileira nova e dá mais opções a todos.
+fr	Jouer un 9 ouvre une nouvelle ligne et donne plus de choix à tout le monde.
+de	Eine 9 eröffnet eine neue Reihe und gibt allen mehr Möglichkeiten.
+it	Giocare un 9 apre una nuova fila e dà a tutti più scelte.
+pl	Zagranie dziewiątki otwiera nowy rząd i daje wszystkim więcej możliwości.
+cs	Devítka otevře novou řadu a všichni mají víc možností.
+#If you cannot play, you pass.
+ru	Если ходить нечем, пропускаешь ход.
+uk	Якщо нема чим ходити, пропускаєш хід.
+es	Si no puedes jugar, pasas.
+pt	Se não puder jogar, você passa.
+fr	Si tu ne peux pas jouer, tu passes.
+de	Wenn du nicht spielen kannst, passt du.
+it	Se non puoi giocare, passi.
+pl	Jeśli nie możesz zagrać, pasujesz.
+cs	Když nemůžeš hrát, dáš pas.
+#Get as close to 21 as you can without going over. We play for points, not money.
+ru	Набери как можно ближе к 21, но не больше. Играем на очки, не на деньги.
+uk	Набери якомога ближче до 21, але не більше. Граємо на очки, не на гроші.
+es	Acércate todo lo que puedas a 21 sin pasarte. Jugamos por puntos, no por dinero.
+pt	Chegue o mais perto de 21 que puder sem passar. Jogamos por pontos, não por dinheiro.
+fr	Approche-toi le plus possible de 21 sans dépasser. On joue pour des points, pas pour de l’argent.
+de	Komm so nah wie möglich an 21, ohne darüber zu gehen. Wir spielen um Punkte, nicht um Geld.
+it	Avvicinati il più possibile a 21 senza superarlo. Giochiamo per punti, non per soldi.
+pl	Zbliż się jak najbardziej do 21, ale nie przekrocz. Gramy o punkty, nie o pieniądze.
+cs	Dostaň se co nejblíž k 21, ale nepřetáhni. Hrajeme o body, ne o peníze.
+#Two Aces at the start count as 21.
+ru	Два туза сразу — это 21.
+uk	Два тузи одразу — це 21.
+es	Dos Ases al empezar valen 21.
+pt	Dois Ases no começo valem 21.
+fr	Deux As au départ valent 21.
+de	Zwei Asse am Anfang zählen als 21.
+it	Due Assi all’inizio valgono 21.
+pl	Dwa Asy na start to 21.
+cs	Dvě esa na začátku platí jako 21.
+#The game uses 36 cards.
+ru	В игре 36 карт.
+uk	У грі 36 карт.
+es	Se juega con 36 cartas.
+pt	O jogo usa 36 cartas.
+fr	On joue avec 36 cartes.
+de	Gespielt wird mit 36 Karten.
+it	Si gioca con 36 carte.
+pl	Gra się 36 kartami.
+cs	Hraje se s 36 kartami.
+#Cards 6 to 10 count their number.
+ru	Карты от 6 до 10 стоят столько, сколько на них написано.
+uk	Карти від 6 до 10 коштують стільки, скільки на них написано.
+es	Las cartas del 6 al 10 valen su número.
+pt	As cartas de 6 a 10 valem o seu número.
+fr	Les cartes de 6 à 10 valent leur chiffre.
+de	Die Karten 6 bis 10 zählen ihre Zahl.
+it	Le carte dal 6 al 10 valgono il loro numero.
+pl	Karty od 6 do 10 są warte tyle, ile mają na sobie.
+cs	Karty od 6 do 10 mají hodnotu svého čísla.
+#An Ace counts 11, or 1 if 11 would be too much.
+ru	Туз — 11 или 1, если 11 будет слишком много.
+uk	Туз — 11 або 1, якщо 11 буде забагато.
+es	El As vale 11, o 1 si 11 fuera demasiado.
+pt	O Ás vale 11, ou 1 se 11 for demais.
+fr	L’As vaut 11, ou 1 si 11 fait trop.
+de	Das Ass zählt 11 oder 1, wenn 11 zu viel wäre.
+it	L’Asso vale 11, o 1 se 11 è troppo.
+pl	As to 11 albo 1, jeśli 11 to za dużo.
+cs	Eso má 11, nebo 1, když by 11 bylo moc.
+#An Ace can count as 1, so you do not go over.
+ru	Туз может стоить 1, чтобы не было перебора.
+uk	Туз може коштувати 1, щоб не було перебору.
+es	El As puede valer 1 para que no te pases.
+pt	O Ás pode valer 1 para você não passar.
+fr	L’As peut valoir 1, pour que tu ne dépasses pas.
+de	Ein Ass kann als 1 zählen, damit du nicht drüber kommst.
+it	L’Asso può valere 1, così non superi.
+pl	As może być wart 1, żebyś nie przekroczył.
+cs	Eso může mít 1, abys nepřetáhl.
+#The player closest to 21 wins.
+ru	Побеждает тот, кто ближе всех к 21.
+uk	Перемагає той, хто найближче до 21.
+es	Gana el jugador que más se acerque a 21.
+pt	Ganha o jogador mais perto de 21.
+fr	Le joueur le plus proche de 21 gagne.
+de	Wer am nächsten an 21 ist, gewinnt.
+it	Vince il giocatore più vicino a 21.
+pl	Wygrywa gracz najbliżej 21.
+cs	Vyhraje hráč, který je nejblíž 21.
+#K and 7 make 11
+ru	Король и 7 — это 11
+uk	Король і 7 — це 11
+es	K y 7 suman 11
+pt	K e 7 dão 11
+fr	K et 7 font 11
+de	K und 7 ergeben 11
+it	K e 7 fanno 11
+pl	K i 7 to 11
+cs	K a 7 dají 11
+#Two Aces make 21
+ru	Два туза — это 21
+uk	Два тузи — це 21
+es	Dos Ases suman 21
+pt	Dois Ases dão 21
+fr	Deux As font 21
+de	Zwei Asse ergeben 21
+it	Due Assi fanno 21
+pl	Dwa Asy to 21
+cs	Dvě esa dají 21
+#Tap Draw one more card to take another card.
+ru	Нажми «Взять ещё одну карту», чтобы взять ещё карту.
+uk	Натисни «Взяти ще одну карту», щоб узяти ще карту.
+es	Toca Robar una carta más para coger otra carta.
+pt	Toque em Comprar mais uma carta para pegar outra.
+fr	Touche Piocher une carte de plus pour prendre une autre carte.
+de	Tippe auf Noch eine Karte ziehen, um eine weitere Karte zu nehmen.
+it	Tocca Pesca un’altra carta per prendere un’altra carta.
+pl	Dotknij Dobierz jeszcze jedną kartę, żeby wziąć kolejną.
+cs	Klepni na Líznout ještě jednu kartu a vezmeš si další.
+#J counts 2, Q counts 3 and K counts 4.
+ru	Валет — 2, дама — 3, король — 4.
+uk	Валет — 2, дама — 3, король — 4.
+es	La J vale 2, la Q vale 3 y la K vale 4.
+pt	O J vale 2, a Q vale 3 e o K vale 4.
+fr	Le J vaut 2, la Q vaut 3 et le K vaut 4.
+de	Der J zählt 2, die Q zählt 3 und der K zählt 4.
+it	Il J vale 2, la Q vale 3 e il K vale 4.
+pl	Walet to 2, Dama 3, a Król 4.
+cs	Kluk má 2, dáma 3 a král 4.
+#Count carefully: here a King adds only 4.
+ru	Считай внимательно: здесь король даёт всего 4.
+uk	Рахуй уважно: тут король дає лише 4.
+es	Cuenta con cuidado: aquí un Rey suma solo 4.
+pt	Conte com cuidado: aqui um Rei soma só 4.
+fr	Compte bien : ici, un Roi ne vaut que 4.
+de	Zähl genau: Hier bringt ein König nur 4.
+it	Conta con attenzione: qui un Re vale solo 4.
+pl	Licz uważnie: tu Król daje tylko 4.
+cs	Počítej pozorně: tady král přidá jen 4.
+#If you go over 21, you lose the round.
+ru	Если перебрал больше 21, ты проиграл раунд.
+uk	Якщо перебрав понад 21, ти програв раунд.
+es	Si te pasas de 21, pierdes la ronda.
+pt	Se passar de 21, você perde a rodada.
+fr	Si tu dépasses 21, tu perds la manche.
+de	Wenn du über 21 kommst, verlierst du die Runde.
+it	Se superi 21, perdi il round.
+pl	Jeśli przekroczysz 21, przegrywasz rundę.
+cs	Když přetáhneš přes 21, kolo prohraješ.
+#Tap Keep my cards to stop.
+ru	Нажми «Оставить карты», чтобы остановиться.
+uk	Натисни «Залишити карти», щоб зупинитися.
+es	Toca Quedarme con mis cartas para plantarte.
+pt	Toque em Ficar com minhas cartas para parar.
+fr	Touche Garder mes cartes pour t’arrêter.
+de	Tippe auf Meine Karten behalten, um aufzuhören.
+it	Tocca Tieni le mie carte per fermarti.
+pl	Dotknij Zostaw moje karty, żeby skończyć.
+cs	Klepni na Ponechat karty a skončíš.
+#It is most fun with lots of players.
+ru	Веселее всего, когда игроков много.
+uk	Найвеселіше, коли гравців багато.
+es	Es más divertido con muchos jugadores.
+pt	É mais divertido com muitos jogadores.
+fr	C’est plus drôle avec beaucoup de joueurs.
+de	Am meisten Spaß macht es mit vielen Spielern.
+it	È più divertente con tanti giocatori.
+pl	Najwięcej zabawy jest z dużą liczbą graczy.
+cs	Nejvíc zábavy je s hodně hráči.
+#Be the first to put down all your cards. Party cards bring everyone into the game.
+ru	Первым избавься от всех своих карт. Карты для вечеринки втягивают в игру всех.
+uk	Першим позбудься всіх своїх карт. Карти для вечірки втягують у гру всіх.
+es	Sé el primero en quedarte sin cartas. Las cartas de fiesta meten a todos en el juego.
+pt	Seja o primeiro a ficar sem cartas. As cartas de festa colocam todo mundo no jogo.
+fr	Sois le premier à poser toutes tes cartes. Les cartes de fête font participer tout le monde.
+de	Leg als Erster alle deine Karten ab. Partykarten holen alle ins Spiel.
+it	Sii il primo a mettere giù tutte le carte. Le carte festa coinvolgono tutti.
+pl	Jako pierwszy pozbądź się wszystkich kart. Karty imprezowe wciągają do gry wszystkich.
+cs	Zbav se všech karet jako první. Párty karty zapojí do hry všechny.
+#Drawn Together: links two players. The next time one of them takes cards, the other takes the same number. Then the link ends.
+ru	«Связанные игроки»: связывает двоих. Когда один из них в следующий раз берёт карты, другой берёт столько же. Потом связь пропадает.
+uk	«Разом»: пов’язує двох гравців. Коли один із них наступного разу бере карти, інший бере стільки ж. Потім зв’язок зникає.
+es	Juntos: une a dos jugadores. La próxima vez que uno robe cartas, el otro roba las mismas. Luego la unión termina.
+pt	Juntos: liga dois jogadores. Na próxima vez que um deles comprar cartas, o outro compra o mesmo número. Depois a ligação acaba.
+fr	Ensemble : relie deux joueurs. La prochaine fois que l’un pioche, l’autre pioche autant. Puis le lien s’arrête.
+de	Gemeinsam: verbindet zwei Spieler. Wenn einer von ihnen das nächste Mal Karten zieht, zieht der andere genauso viele. Dann endet die Verbindung.
+it	Insieme: collega due giocatori. La prossima volta che uno pesca, l’altro pesca lo stesso numero di carte. Poi il legame finisce.
+pl	Razem: łączy dwóch graczy. Gdy jeden z nich następnym razem bierze karty, drugi bierze tyle samo. Potem połączenie znika.
+cs	Spolu: spojí dva hráče. Když si jeden z nich příště bere karty, druhý si vezme stejně. Pak spojení skončí.
+#Pile Up: players add cards of the same color to a pile. Whoever has to take it gets all those cards.
+ru	«Стопка»: игроки кладут в стопку карты одного цвета. Кому придётся её взять, тот получает все эти карты.
+uk	«Накопичення»: гравці кладуть у стос карти одного кольору. Кому доведеться його взяти, той отримує всі ці карти.
+es	Acumular: los jugadores añaden cartas del mismo color a un montón. Quien tenga que llevárselo se queda con todas.
+pt	Acumular: os jogadores põem cartas da mesma cor num monte. Quem tiver que pegar fica com todas.
+fr	Empiler : les joueurs ajoutent des cartes de la même couleur sur une pile. Celui qui doit la prendre récupère toutes ces cartes.
+de	Stapeln: Die Spieler legen Karten derselben Farbe auf einen Stapel. Wer ihn nehmen muss, bekommt alle diese Karten.
+it	Accumula: i giocatori aggiungono carte dello stesso colore a un mazzo. Chi deve prenderlo si prende tutte quelle carte.
+pl	Dokładanie: gracze dokładają karty w tym samym kolorze na stos. Kto musi go wziąć, dostaje wszystkie te karty.
+cs	Vrstvení: hráči přidávají karty stejné barvy na hromádku. Kdo ji musí vzít, dostane všechny ty karty.
+#Point Taken: everyone points at another player. You take 1 card for each player pointing at you.
+ru	«Голосование»: каждый показывает на другого игрока. За каждого, кто показал на тебя, ты берёшь 1 карту.
+uk	«Голосування»: кожен показує на іншого гравця. За кожного, хто показав на тебе, ти береш 1 карту.
+es	Señalado: todos señalan a otro jugador. Robas 1 carta por cada jugador que te señale.
+pt	Apontado: todo mundo aponta para outro jogador. Você compra 1 carta para cada jogador que apontar para você.
+fr	Pointé : chacun montre un autre joueur du doigt. Tu pioches 1 carte pour chaque joueur qui te montre.
+de	Fingerzeig: Jeder zeigt auf einen anderen Spieler. Du ziehst 1 Karte für jeden, der auf dich zeigt.
+it	Puntato: ognuno indica un altro giocatore. Peschi 1 carta per ogni giocatore che indica te.
+pl	Wskazany: każdy wskazuje innego gracza. Bierzesz 1 kartę za każdego, kto wskazał ciebie.
+cs	Ukázáno: každý ukáže na jiného hráče. Za každého, kdo ukáže na tebe, si vezmeš 1 kartu.
+#3 to 6 players can play.
+ru	Играть могут от 3 до 6 человек.
+uk	Грати можуть від 3 до 6 людей.
+es	Pueden jugar de 3 a 6 jugadores.
+pt	De 3 a 6 jogadores podem jogar.
+fr	On peut jouer de 3 à 6.
+de	Es können 3 bis 6 Spieler mitspielen.
+it	Possono giocare da 3 a 6 giocatori.
+pl	Może grać od 3 do 6 graczy.
+cs	Hrát může 3 až 6 hráčů.
+#Be the first to put down all your cards. Each card must be higher than the last one. In this game, 2 is the highest card.
+ru	Первым избавься от всех своих карт. Каждая карта должна быть старше предыдущей. В этой игре двойка — самая старшая.
+uk	Першим позбудься всіх своїх карт. Кожна карта має бути старшою за попередню. У цій грі двійка — найстарша.
+es	Sé el primero en quedarte sin cartas. Cada carta tiene que ser más alta que la anterior. En este juego, el 2 es la carta más alta.
+pt	Seja o primeiro a ficar sem cartas. Cada carta tem que ser mais alta que a anterior. Neste jogo, o 2 é a carta mais alta.
+fr	Sois le premier à poser toutes tes cartes. Chaque carte doit être plus forte que la précédente. Dans ce jeu, le 2 est la plus forte.
+de	Leg als Erster alle deine Karten ab. Jede Karte muss höher sein als die davor. In diesem Spiel ist die 2 die höchste Karte.
+it	Sii il primo a mettere giù tutte le carte. Ogni carta deve essere più alta della precedente. In questo gioco il 2 è la carta più alta.
+pl	Jako pierwszy pozbądź się wszystkich kart. Każda karta musi być wyższa od poprzedniej. W tej grze 2 jest najwyższa.
+cs	Zbav se všech karet jako první. Každá karta musí být vyšší než ta předchozí. V této hře je 2 nejvyšší karta.
+#The 2 is the highest card
+ru	Двойка — самая старшая карта
+uk	Двійка — найстарша карта
+es	El 2 es la carta más alta
+pt	O 2 é a carta mais alta
+fr	Le 2 est la carte la plus forte
+de	Die 2 ist die höchste Karte
+it	Il 2 è la carta più alta
+pl	Dwójka to najwyższa karta
+cs	Dvojka je nejvyšší karta
+#Keep a 2, so you can win back the lead.
+ru	Береги двойку, чтобы вернуть себе ход.
+uk	Бережи двійку, щоб повернути собі хід.
+es	Guarda un 2 para recuperar el control.
+pt	Guarde um 2 para recuperar o controle.
+fr	Garde un 2 pour reprendre la main.
+de	Heb eine 2 auf, damit du wieder die Führung bekommst.
+it	Tieni un 2 per riprendere il comando.
+pl	Zachowaj dwójkę, żeby odzyskać prowadzenie.
+cs	Dvojku si nech, abys získal zpět vedení.
+#The 3 is the lowest card. Then come 4, 5 and so on, up to Ace.
+ru	Тройка — самая младшая. Потом идут 4, 5 и так далее до туза.
+uk	Трійка — наймолодша. Потім ідуть 4, 5 і так далі до туза.
+es	El 3 es la carta más baja. Luego vienen el 4, el 5 y así hasta el As.
+pt	O 3 é a carta mais baixa. Depois vêm 4, 5 e assim por diante, até o Ás.
+fr	Le 3 est la plus petite carte. Puis viennent 4, 5 et ainsi de suite, jusqu’à l’As.
+de	Die 3 ist die niedrigste Karte. Dann kommen 4, 5 und so weiter bis zum Ass.
+it	Il 3 è la carta più bassa. Poi vengono 4, 5 e così via, fino all’Asso.
+pl	Trójka jest najniższa. Potem idą 4, 5 i tak dalej, aż do Asa.
+cs	Trojka je nejnižší. Pak jdou 4, 5 a tak dál až po eso.
+#Play your low cards early, before the cards get too high.
+ru	Сбрасывай младшие карты пораньше, пока карты не стали слишком высокими.
+uk	Скидай молодші карти раніше, поки карти не стали зависокими.
+es	Juega pronto tus cartas bajas, antes de que suban demasiado.
+pt	Jogue cedo suas cartas baixas, antes que as cartas fiquem altas demais.
+fr	Joue tôt tes petites cartes, avant que ça monte trop haut.
+de	Spiel deine niedrigen Karten früh, bevor die Karten zu hoch werden.
+it	Gioca presto le carte basse, prima che salgano troppo.
+pl	Wcześnie zagrywaj niskie karty, zanim karty pójdą za wysoko.
+cs	Nízké karty hraj brzy, než to vyleze moc vysoko.
+#When everyone else passes, the last player who played starts again with any card.
+ru	Когда все остальные спасовали, последний сходивший начинает заново с любой карты.
+uk	Коли всі інші спасували, останній, хто ходив, починає знову з будь-якої карти.
+es	Cuando todos los demás pasan, el último que jugó empieza otra vez con cualquier carta.
+pt	Quando todos os outros passam, o último que jogou começa de novo com qualquer carta.
+fr	Quand tous les autres passent, le dernier qui a joué recommence avec n’importe quelle carte.
+de	Wenn alle anderen passen, fängt der Letzte, der gespielt hat, mit einer beliebigen Karte neu an.
+it	Quando tutti gli altri passano, l’ultimo che ha giocato ricomincia con una carta qualsiasi.
+pl	Gdy wszyscy inni spasują, ostatni, który zagrał, zaczyna od nowa dowolną kartą.
+cs	Když všichni ostatní dají pas, poslední, kdo hrál, začne znovu jakoukoli kartou.
+#Put down one card that is higher than the last card, or pass.
+ru	Положи одну карту старше последней или скажи «пас».
+uk	Поклади одну карту, старшу за останню, або скажи «пас».
+es	Pon una carta más alta que la última, o pasa.
+pt	Ponha uma carta mais alta que a última, ou passe.
+fr	Pose une carte plus forte que la dernière, ou passe.
+de	Leg eine Karte, die höher ist als die letzte, oder passe.
+it	Metti una carta più alta dell’ultima, o passa.
+pl	Połóż jedną kartę wyższą od ostatniej albo pasuj.
+cs	Polož jednu kartu vyšší než poslední, nebo dej pas.
+#The 2 is the highest of all.
+ru	Двойка старше всех.
+uk	Двійка старша за всіх.
+es	El 2 es la más alta de todas.
+pt	O 2 é a mais alta de todas.
+fr	Le 2 est la plus forte de toutes.
+de	Die 2 ist die höchste von allen.
+it	Il 2 è la più alta di tutte.
+pl	Dwójka jest najwyższa ze wszystkich.
+cs	Dvojka je nejvyšší ze všech.
+#Think before you choose who gets cards.
+ru	Подумай, прежде чем выбрать, кому достанутся карты.
+uk	Подумай, перш ніж обрати, кому дістануться карти.
+es	Piensa antes de elegir a quién le tocan cartas.
+pt	Pense antes de escolher quem vai receber cartas.
+fr	Réfléchis avant de choisir qui reçoit des cartes.
+de	Überleg gut, wen du Karten ziehen lässt.
+it	Pensa prima di scegliere chi prende le carte.
+pl	Pomyśl, zanim wybierzesz, kto dostanie karty.
+cs	Rozmysli si, komu dáš karty.
+#Keep several cards of one color for Pile Up.
+ru	Держи несколько карт одного цвета для «Стопки».
+uk	Тримай кілька карт одного кольору для «Накопичення».
+es	Guarda varias cartas de un color para Acumular.
+pt	Guarde várias cartas de uma cor para o Acumular.
+fr	Garde plusieurs cartes d’une couleur pour Empiler.
+de	Behalte mehrere Karten einer Farbe für Stapeln.
+it	Tieni diverse carte di un colore per Accumula.
+pl	Trzymaj kilka kart w jednym kolorze na Dokładanie.
+cs	Drž si několik karet jedné barvy na Vrstvení.
+#Three cards with the same number make a group, like 7♣ 7♦ 7♥.
+ru	Три карты с одним числом — это группа, например 7♣ 7♦ 7♥.
+uk	Три карти з однаковим числом — це група, наприклад 7♣ 7♦ 7♥.
+es	Tres cartas con el mismo número hacen un grupo, como 7♣ 7♦ 7♥.
+pt	Três cartas com o mesmo número formam um grupo, como 7♣ 7♦ 7♥.
+fr	Trois cartes avec le même chiffre font un groupe, comme 7♣ 7♦ 7♥.
+de	Drei Karten mit derselben Zahl sind eine Gruppe, wie 7♣ 7♦ 7♥.
+it	Tre carte con lo stesso numero fanno un gruppo, come 7♣ 7♦ 7♥.
+pl	Trzy karty z tą samą liczbą to grupa, na przykład 7♣ 7♦ 7♥.
+cs	Tři karty se stejným číslem jsou skupina, třeba 7♣ 7♦ 7♥.
+#Get rid of your cards by making groups: three cards with the same number, or three in a row with the same symbol.
+ru	Избавься от карт, собирая группы: три карты с одним числом или три подряд одной масти.
+uk	Позбудься карт, збираючи групи: три карти з однаковим числом або три поспіль однієї масті.
+es	Quédate sin cartas haciendo grupos: tres cartas con el mismo número, o tres seguidas del mismo palo.
+pt	Fique sem cartas formando grupos: três cartas com o mesmo número, ou três em sequência do mesmo naipe.
+fr	Débarrasse-toi de tes cartes en faisant des groupes : trois cartes avec le même chiffre, ou trois qui se suivent dans la même couleur.
+de	Werde deine Karten los, indem du Gruppen bildest: drei Karten mit derselben Zahl oder drei in einer Reihe in derselben Farbe.
+it	Liberati delle carte facendo gruppi: tre carte con lo stesso numero, o tre in fila dello stesso seme.
+pl	Pozbądź się kart, układając grupy: trzy karty z tą samą liczbą albo trzy po kolei w tym samym kolorze.
+cs	Zbav se karet skládáním skupin: tři karty se stejným číslem, nebo tři za sebou ve stejné barvě.
+#End your turn by putting one card on the face-up pile.
+ru	Закончи ход, положив одну карту в открытую стопку.
+uk	Закінчи хід, поклавши одну карту у відкритий стос.
+es	Termina tu turno poniendo una carta en el montón boca arriba.
+pt	Termine a sua vez pondo uma carta no monte virado para cima.
+fr	Termine ton tour en posant une carte sur la pile visible.
+de	Beende deinen Zug, indem du eine Karte auf den offenen Stapel legst.
+it	Finisci il turno mettendo una carta sulla pila scoperta.
+pl	Zakończ kolejkę, kładąc jedną kartę na odkryty stos.
+cs	Tah ukonči tím, že dáš jednu kartu na odkrytou hromádku.
+#Three the same
+ru	Три одинаковых
+uk	Три однакові
+es	Tres iguales
+pt	Três iguais
+fr	Trois pareilles
+de	Drei gleiche
+it	Tre uguali
+pl	Trzy takie same
+cs	Tři stejné
+#Three in a row, same symbol
+ru	Три подряд, одна масть
+uk	Три поспіль, одна масть
+es	Tres seguidas, mismo palo
+pt	Três em sequência, mesmo naipe
+fr	Trois qui se suivent, même couleur
+de	Drei in einer Reihe, gleiche Farbe
+it	Tre in fila, stesso seme
+pl	Trzy po kolei, ten sam kolor
+cs	Tři za sebou, stejná barva
+#Put any groups you have on the table. You can also add a card to a group already on the table.
+ru	Выложи на стол свои группы. Ещё можно добавить карту к группе, которая уже лежит на столе.
+uk	Виклади на стіл свої групи. Ще можна додати карту до групи, яка вже лежить на столі.
+es	Pon en la mesa los grupos que tengas. También puedes añadir una carta a un grupo que ya está en la mesa.
+pt	Ponha na mesa os grupos que você tiver. Você também pode juntar uma carta a um grupo que já está na mesa.
+fr	Pose sur la table les groupes que tu as. Tu peux aussi ajouter une carte à un groupe déjà sur la table.
+de	Leg deine Gruppen auf den Tisch. Du kannst auch eine Karte an eine Gruppe anlegen, die schon dort liegt.
+it	Metti sul tavolo i gruppi che hai. Puoi anche aggiungere una carta a un gruppo già sul tavolo.
+pl	Wyłóż na stół swoje grupy. Możesz też dołożyć kartę do grupy, która już leży na stole.
+cs	Vylož na stůl skupiny, které máš. Můžeš taky přiložit kartu ke skupině, která už na stole leží.
+#Three or more cards in a row with the same symbol also make a group, like 4♠ 5♠ 6♠.
+ru	Три и больше карт подряд одной масти — тоже группа, например 4♠ 5♠ 6♠.
+uk	Три й більше карт поспіль однієї масті — теж група, наприклад 4♠ 5♠ 6♠.
+es	Tres o más cartas seguidas del mismo palo también hacen un grupo, como 4♠ 5♠ 6♠.
+pt	Três ou mais cartas em sequência do mesmo naipe também formam um grupo, como 4♠ 5♠ 6♠.
+fr	Trois cartes ou plus qui se suivent dans la même couleur font aussi un groupe, comme 4♠ 5♠ 6♠.
+de	Drei oder mehr Karten in einer Reihe in derselben Farbe sind auch eine Gruppe, wie 4♠ 5♠ 6♠.
+it	Anche tre o più carte in fila dello stesso seme fanno un gruppo, come 4♠ 5♠ 6♠.
+pl	Trzy albo więcej kart po kolei w tym samym kolorze to też grupa, na przykład 4♠ 5♠ 6♠.
+cs	Tři a více karet za sebou ve stejné barvě jsou taky skupina, třeba 4♠ 5♠ 6♠.
+#Start your turn by taking a card: from the draw pile, or the top card of the face-up pile.
+ru	Начни ход с того, что возьмёшь карту: из колоды или верхнюю из открытой стопки.
+uk	Почни хід із того, що візьмеш карту: з колоди або верхню з відкритого стосу.
+es	Empieza tu turno cogiendo una carta: del mazo o la de arriba del montón boca arriba.
+pt	Comece a sua vez pegando uma carta: do monte ou a de cima do monte virado para cima.
+fr	Commence ton tour en prenant une carte : dans la pioche, ou celle du dessus de la pile visible.
+de	Beginn deinen Zug mit einer Karte: vom Nachziehstapel oder die oberste vom offenen Stapel.
+it	Comincia il turno prendendo una carta: dal mazzo o quella in cima alla pila scoperta.
+pl	Zacznij kolejkę od wzięcia karty: z talii albo wierzchniej z odkrytego stosu.
+cs	Tah začni tím, že si vezmeš kartu: z balíčku, nebo vrchní z odkryté hromádky.
+#Take the face-up card when it finishes a group.
+ru	Бери открытую карту, если она дополняет группу.
+uk	Бери відкриту карту, якщо вона доповнює групу.
+es	Coge la carta boca arriba cuando completa un grupo.
+pt	Pegue a carta virada para cima quando ela completar um grupo.
+fr	Prends la carte visible quand elle complète un groupe.
+de	Nimm die offene Karte, wenn sie eine Gruppe fertig macht.
+it	Prendi la carta scoperta quando completa un gruppo.
+pl	Bierz odkrytą kartę, gdy uzupełnia grupę.
+cs	Vezmi si odkrytou kartu, když ti doplní skupinu.
+#Keep cards that are close together, like the 5 and 6 of the same symbol.
+ru	Держи карты, которые стоят рядом, например 5 и 6 одной масти.
+uk	Тримай карти, що стоять поруч, наприклад 5 і 6 однієї масті.
+es	Guarda cartas que van juntas, como el 5 y el 6 del mismo palo.
+pt	Guarde cartas próximas, como o 5 e o 6 do mesmo naipe.
+fr	Garde des cartes proches, comme le 5 et le 6 de la même couleur.
+de	Behalte Karten, die nah beieinander sind, wie die 5 und die 6 in derselben Farbe.
+it	Tieni carte vicine, come il 5 e il 6 dello stesso seme.
+pl	Trzymaj karty, które są blisko siebie, na przykład 5 i 6 w tym samym kolorze.
+cs	Drž si karty, které jsou blízko sebe, třeba 5 a 6 stejné barvy.
+#Do not give away cards that help the other players.
+ru	Не отдавай карты, которые помогут другим игрокам.
+uk	Не віддавай карти, які допоможуть іншим гравцям.
+es	No sueltes cartas que ayuden a los demás jugadores.
+pt	Não entregue cartas que ajudem os outros jogadores.
+fr	Ne donne pas de cartes qui aident les autres joueurs.
+de	Gib keine Karten ab, die den anderen Spielern helfen.
+it	Non regalare carte che aiutano gli altri giocatori.
+pl	Nie oddawaj kart, które pomogą innym graczom.
+cs	Nedávej pryč karty, které pomůžou ostatním hráčům.
+#There are 7 columns of cards. Only the bottom card of each column is face up.
+ru	На столе 7 столбиков карт. Открыта только нижняя карта каждого столбика.
+uk	На столі 7 стовпчиків карт. Відкрита лише нижня карта кожного стовпчика.
+es	Hay 7 columnas de cartas. Solo la última carta de cada columna está boca arriba.
+pt	Há 7 colunas de cartas. Só a última carta de cada coluna está virada para cima.
+fr	Il y a 7 colonnes de cartes. Seule la dernière carte de chaque colonne est visible.
+de	Es gibt 7 Kartenspalten. Nur die unterste Karte jeder Spalte liegt offen.
+it	Ci sono 7 colonne di carte. Solo l’ultima carta di ogni colonna è scoperta.
+pl	Jest 7 kolumn kart. Odkryta jest tylko dolna karta każdej kolumny.
+cs	Je tu 7 sloupců karet. Odkrytá je jen spodní karta každého sloupce.
+#Move every card to the four home piles, one for each symbol. Start with the Aces, then 2, 3 and so on, up to King.
+ru	Перенеси все карты в четыре домашние стопки, по одной на каждую масть. Начни с тузов, потом 2, 3 и так далее до короля.
+uk	Перенеси всі карти в чотири домашні стоси, по одному на кожну масть. Почни з тузів, потім 2, 3 і так далі до короля.
+es	Lleva todas las cartas a los cuatro montones de casa, uno por palo. Empieza por los Ases, luego el 2, el 3 y así hasta el Rey.
+pt	Leve todas as cartas para os quatro montes de casa, um para cada naipe. Comece pelos Ases, depois 2, 3 e assim por diante, até o Rei.
+fr	Range toutes les cartes dans les quatre piles maison, une par couleur. Commence par les As, puis 2, 3 et ainsi de suite, jusqu’au Roi.
+de	Bring alle Karten auf die vier Zielstapel, einen für jede Farbe. Fang mit den Assen an, dann 2, 3 und so weiter bis zum König.
+it	Porta tutte le carte nelle quattro pile di casa, una per seme. Comincia dagli Assi, poi 2, 3 e così via, fino al Re.
+pl	Przenieś wszystkie karty na cztery stosy domowe, po jednym na każdy kolor. Zacznij od Asów, potem 2, 3 i tak dalej, aż do Króla.
+cs	Přesuň všechny karty na čtyři domácí hromádky, jednu pro každou barvu. Začni esy, pak 2, 3 a tak dál až po krále.
+#Columns: put a card on one that is one higher and the other color, like a red 8 on a black 9.
+ru	Столбики: клади карту на карту на одну старше и другого цвета, например красную 8 на чёрную 9.
+uk	Стовпчики: клади карту на карту на одну старшу й іншого кольору, наприклад червону 8 на чорну 9.
+es	Columnas: pon una carta sobre otra un número más alta y del otro color, como un 8 rojo sobre un 9 negro.
+pt	Colunas: ponha uma carta sobre outra um número acima e da outra cor, como um 8 vermelho sobre um 9 preto.
+fr	Colonnes : pose une carte sur une carte d’un cran plus haut et de l’autre couleur, comme un 8 rouge sur un 9 noir.
+de	Spalten: Leg eine Karte auf eine, die eins höher und in der anderen Farbe ist, wie eine rote 8 auf eine schwarze 9.
+it	Colonne: metti una carta su una più alta di uno e dell’altro colore, come un 8 rosso su un 9 nero.
+pl	Kolumny: kładź kartę na kartę o jeden wyższą w innym kolorze, na przykład czerwoną 8 na czarną 9.
+cs	Sloupce: dej kartu na kartu o jedno vyšší a opačné barvy, třeba červenou 8 na černou 9.
+#Home pile: A, then 2, then 3
+ru	Домашняя стопка: A, потом 2, потом 3
+uk	Домашній стос: A, потім 2, потім 3
+es	Montón de casa: A, luego 2, luego 3
+pt	Monte de casa: A, depois 2, depois 3
+fr	Pile maison : A, puis 2, puis 3
+de	Zielstapel: A, dann 2, dann 3
+it	Pila di casa: A, poi 2, poi 3
+pl	Stos domowy: A, potem 2, potem 3
+cs	Domácí hromádka: A, pak 2, pak 3
+#Column: one lower each time, red and black
+ru	Столбик: каждый раз на одну меньше, красная и чёрная
+uk	Стовпчик: щоразу на одну менше, червона й чорна
+es	Columna: una menos cada vez, roja y negra
+pt	Coluna: uma a menos de cada vez, vermelha e preta
+fr	Colonne : un cran plus bas à chaque fois, rouge et noir
+de	Spalte: jedes Mal eins niedriger, rot und schwarz
+it	Colonna: una in meno ogni volta, rossa e nera
+pl	Kolumna: za każdym razem o jeden niżej, czerwona i czarna
+cs	Sloupec: pokaždé o jedno níž, červená a černá
+#Home piles: start with an Ace, then 2, 3 and so on, up to King, all with the same symbol.
+ru	Домашние стопки: начинай с туза, потом 2, 3 и так далее до короля, всё одной масти.
+uk	Домашні стоси: починай із туза, потім 2, 3 і так далі до короля, усе однієї масті.
+es	Montones de casa: empieza con un As, luego 2, 3 y así hasta el Rey, todas del mismo palo.
+pt	Montes de casa: comece com um Ás, depois 2, 3 e assim por diante, até o Rei, tudo do mesmo naipe.
+fr	Piles maison : commence par un As, puis 2, 3 et ainsi de suite jusqu’au Roi, toutes de la même couleur.
+de	Zielstapel: Fang mit einem Ass an, dann 2, 3 und so weiter bis zum König, alle in derselben Farbe.
+it	Pile di casa: comincia con un Asso, poi 2, 3 e così via fino al Re, tutte dello stesso seme.
+pl	Stosy domowe: zacznij od Asa, potem 2, 3 i tak dalej aż do Króla, wszystko w jednym kolorze.
+cs	Domácí hromádky: začni esem, pak 2, 3 a tak dál až po krále, všechno stejné barvy.
+#You can move a whole line of face-up cards together. Only a King can go in an empty column.
+ru	Можно переносить целую цепочку открытых карт. В пустой столбик можно положить только короля.
+uk	Можна переносити цілий ланцюжок відкритих карт. У порожній стовпчик можна покласти лише короля.
+es	Puedes mover juntas una fila entera de cartas boca arriba. Solo un Rey puede ir a una columna vacía.
+pt	Você pode mover juntas uma fileira inteira de cartas viradas para cima. Só um Rei pode ir para uma coluna vazia.
+fr	Tu peux déplacer toute une suite de cartes visibles d’un coup. Seul un Roi peut aller dans une colonne vide.
+de	Du kannst eine ganze Reihe offener Karten zusammen verschieben. Nur ein König darf in eine leere Spalte.
+it	Puoi spostare insieme un’intera fila di carte scoperte. Solo un Re può andare in una colonna vuota.
+pl	Możesz przenieść razem cały ciąg odkrytych kart. Do pustej kolumny może iść tylko Król.
+cs	Můžeš přesunout celou řadu odkrytých karet najednou. Do prázdného sloupce smí jen král.
+#The other cards wait in the draw pile. Tap it to turn over one card at a time. When it is empty, it starts again.
+ru	Остальные карты ждут в колоде. Нажимай на неё, чтобы открывать по одной карте. Когда она кончится, начнётся заново.
+uk	Решта карт чекає в колоді. Натискай на неї, щоб відкривати по одній карті. Коли вона скінчиться, почнеться знову.
+es	Las demás cartas esperan en el mazo. Tócalo para dar la vuelta a una carta cada vez. Cuando se acaba, vuelve a empezar.
+pt	As outras cartas esperam no monte. Toque nele para virar uma carta por vez. Quando acabar, começa de novo.
+fr	Les autres cartes attendent dans la pioche. Touche-la pour retourner une carte à la fois. Quand elle est vide, elle recommence.
+de	Die anderen Karten warten im Nachziehstapel. Tipp darauf, um immer eine Karte umzudrehen. Wenn er leer ist, geht es von vorn los.
+it	Le altre carte aspettano nel mazzo. Toccalo per girare una carta alla volta. Quando è vuoto, ricomincia.
+pl	Pozostałe karty czekają w talii. Dotykaj jej, żeby odkrywać po jednej karcie. Gdy się skończy, zaczyna się od nowa.
+cs	Ostatní karty čekají v balíčku. Klepni na něj a otočíš vždy jednu kartu. Když dojde, začne znovu.
+#Turn over hidden cards whenever you can.
+ru	Открывай спрятанные карты, когда только можешь.
+uk	Відкривай сховані карти, щойно можеш.
+es	Destapa las cartas escondidas siempre que puedas.
+pt	Vire as cartas escondidas sempre que puder.
+fr	Retourne les cartes cachées dès que tu peux.
+de	Deck verdeckte Karten auf, wann immer du kannst.
+it	Scopri le carte nascoste ogni volta che puoi.
+pl	Odkrywaj ukryte karty, kiedy tylko możesz.
+cs	Skryté karty otáčej, kdykoli to jde.
+#Move Aces home right away. Keep low cards in the columns while you still need them.
+ru	Сразу отправляй тузов домой. Младшие карты держи в столбиках, пока они нужны.
+uk	Одразу відправляй тузів додому. Молодші карти тримай у стовпчиках, поки вони потрібні.
+es	Lleva los Ases a casa enseguida. Deja las cartas bajas en las columnas mientras las necesites.
+pt	Leve os Ases para casa na hora. Deixe as cartas baixas nas colunas enquanto ainda precisar delas.
+fr	Range les As tout de suite. Garde les petites cartes dans les colonnes tant que tu en as besoin.
+de	Bring Asse sofort nach Hause. Lass niedrige Karten in den Spalten, solange du sie noch brauchst.
+it	Porta subito gli Assi a casa. Tieni le carte basse nelle colonne finché ti servono.
+pl	Od razu przenoś Asy do domu. Niskie karty trzymaj w kolumnach, dopóki są potrzebne.
+cs	Esa hned přesuň domů. Nízké karty nech ve sloupcích, dokud je potřebuješ.
+#Work with your teammate. Say how many times your team will win the four cards, then win at least that many.
+ru	Играй вместе с напарником. Скажи, сколько раз ваша команда заберёт четыре карты, и забери хотя бы столько.
+uk	Грай разом із напарником. Скажи, скільки разів ваша команда забере чотири карти, і забери хоча б стільки.
+es	Juega con tu compañero. Di cuántas veces ganará tu equipo las cuatro cartas, y gana al menos esas.
+pt	Jogue junto com seu parceiro. Diga quantas vezes seu time vai ganhar as quatro cartas, e ganhe pelo menos isso.
+fr	Joue avec ton coéquipier. Dis combien de fois ton équipe gagnera les quatre cartes, puis gagne-en au moins autant.
+de	Spiel mit deinem Partner. Sag, wie oft dein Team die vier Karten gewinnt, und gewinn mindestens so oft.
+it	Gioca con il tuo compagno. Di’ quante volte la tua squadra vincerà le quattro carte, poi vincine almeno altrettante.
+pl	Graj razem z partnerem. Powiedz, ile razy twoja drużyna zgarnie cztery karty, i zgarnij co najmniej tyle.
+cs	Hraj se spoluhráčem. Řekni, kolikrát váš tým vyhraje čtyři karty, a vyhraj aspoň tolikrát.
+#A ♠ beats every other symbol. If you have no card of the first symbol, you may play a ♠.
+ru	♠ бьёт любую другую масть. Если нужной масти нет, можно сыграть ♠.
+uk	♠ б’є будь-яку іншу масть. Якщо потрібної масті немає, можна зіграти ♠.
+es	Una ♠ gana a cualquier otro palo. Si no tienes el palo de la primera carta, puedes jugar una ♠.
+pt	Uma ♠ ganha de qualquer outro naipe. Se você não tiver o naipe da primeira carta, pode jogar uma ♠.
+fr	Un ♠ bat toutes les autres couleurs. Si tu n’as pas la couleur de la première carte, tu peux jouer un ♠.
+de	Ein ♠ schlägt jede andere Farbe. Wenn du die Farbe der ersten Karte nicht hast, darfst du ♠ spielen.
+it	Una ♠ batte ogni altro seme. Se non hai il seme della prima carta, puoi giocare una ♠.
+pl	♠ bije każdy inny kolor. Jeśli nie masz koloru pierwszej karty, możesz dać ♠.
+cs	♠ přebije každou jinou barvu. Když nemáš barvu první karty, můžeš dát ♠.
+#You cannot start with a ♠ until someone has played one, unless you only have ♠ cards.
+ru	Начинать с ♠ нельзя, пока кто-нибудь не сыграл ♠, если только у тебя не одни ♠.
+uk	Починати з ♠ не можна, поки хтось не зіграв ♠, хіба що в тебе самі ♠.
+es	No puedes empezar con una ♠ hasta que alguien haya jugado una, a menos que solo tengas ♠.
+pt	Você não pode começar com ♠ até alguém jogar uma, a não ser que só tenha ♠.
+fr	Tu ne peux pas commencer par un ♠ tant que personne n’en a joué, sauf si tu n’as que des ♠.
+de	Du darfst nicht mit ♠ anfangen, bis jemand eins gespielt hat, außer du hast nur ♠.
+it	Non puoi cominciare con una ♠ finché qualcuno non ne ha giocata una, a meno che tu non abbia solo ♠.
+pl	Nie możesz zacząć od ♠, dopóki ktoś nie zagra ♠, chyba że masz same ♠.
+cs	Nemůžeš začít ♠, dokud nějaké ♠ nikdo nezahrál, ledaže máš jen ♠.
+#A ♠ beats the other symbols
+ru	♠ бьёт другие масти
+uk	♠ б’є інші масті
+es	Una ♠ gana a los otros palos
+pt	Uma ♠ ganha dos outros naipes
+fr	Un ♠ bat les autres couleurs
+de	Ein ♠ schlägt die anderen Farben
+it	Una ♠ batte gli altri semi
+pl	♠ bije inne kolory
+cs	♠ přebije ostatní barvy
+#Aces and high ♠ cards usually win.
+ru	Тузы и старшие ♠ обычно побеждают.
+uk	Тузи й старші ♠ зазвичай перемагають.
+es	Los Ases y las ♠ altas suelen ganar.
+pt	Os Ases e as ♠ altas costumam ganhar.
+fr	Les As et les gros ♠ gagnent souvent.
+de	Asse und hohe ♠ gewinnen meistens.
+it	Gli Assi e le ♠ alte di solito vincono.
+pl	Asy i wysokie ♠ zwykle wygrywają.
+cs	Esa a vysoké ♠ obvykle vyhrávají.
+#If your team wins what it said, you get 10 points for each one, and 1 point for each extra.
+ru	Если команда забрала столько, сколько сказала, вы получаете по 10 очков за каждую и по 1 очку за каждую лишнюю.
+uk	Якщо команда забрала стільки, скільки сказала, ви отримуєте по 10 очок за кожну й по 1 очку за кожну зайву.
+es	Si tu equipo gana lo que dijo, os lleváis 10 puntos por cada una y 1 punto por cada una de más.
+pt	Se o seu time ganhar o que disse, vocês recebem 10 pontos por cada uma e 1 ponto por cada extra.
+fr	Si ton équipe gagne ce qu’elle a annoncé, vous avez 10 points pour chacune, et 1 point pour chaque en plus.
+de	Gewinnt dein Team so oft wie angesagt, bekommt ihr 10 Punkte für jedes Mal und 1 Punkt für jedes Extra.
+it	Se la tua squadra vince quanto ha detto, prendete 10 punti per ognuna e 1 punto per ogni extra.
+pl	Jeśli drużyna zgarnie tyle, ile powiedziała, dostajecie po 10 punktów za każdą i po 1 punkcie za każdą dodatkową.
+cs	Když tým vyhraje tolik, kolik řekl, dostanete 10 bodů za každé a 1 bod za každé navíc.
+#If you win fewer, you lose 10 points for each one you said.
+ru	Если меньше — теряете по 10 очков за каждую названную.
+uk	Якщо менше — втрачаєте по 10 очок за кожну названу.
+es	Si ganáis menos, perdéis 10 puntos por cada una que dijisteis.
+pt	Se ganharem menos, vocês perdem 10 pontos por cada uma que disseram.
+fr	Si vous en gagnez moins, vous perdez 10 points pour chacune annoncée.
+de	Gewinnt ihr weniger, verliert ihr 10 Punkte für jedes angesagte Mal.
+it	Se ne vincete meno, perdete 10 punti per ognuna che avete detto.
+pl	Jeśli mniej, tracicie po 10 punktów za każdą zapowiedzianą.
+cs	Když vyhrajete méně, ztratíte 10 bodů za každé, které jste řekli.
+#Before you play, each player says how many times they think they will win the four cards, from 0 to 13.
+ru	Перед игрой каждый говорит, сколько раз, по его мнению, он заберёт четыре карты: от 0 до 13.
+uk	Перед грою кожен каже, скільки разів, на його думку, він забере чотири карти: від 0 до 13.
+es	Antes de jugar, cada uno dice cuántas veces cree que ganará las cuatro cartas, de 0 a 13.
+pt	Antes de jogar, cada um diz quantas vezes acha que vai ganhar as quatro cartas, de 0 a 13.
+fr	Avant de jouer, chacun dit combien de fois il pense gagner les quatre cartes, de 0 à 13.
+de	Vor dem Spiel sagt jeder, wie oft er glaubt, die vier Karten zu gewinnen, von 0 bis 13.
+it	Prima di giocare, ognuno dice quante volte pensa di vincere le quattro carte, da 0 a 13.
+pl	Przed grą każdy mówi, ile razy jego zdaniem zgarnie cztery karty: od 0 do 13.
+cs	Před hrou každý řekne, kolikrát asi vyhraje čtyři karty, od 0 do 13.
+#Your teammate sits across from you.
+ru	Твой напарник сидит напротив.
+uk	Твій напарник сидить навпроти.
+es	Tu compañero se sienta enfrente.
+pt	Seu parceiro senta na sua frente.
+fr	Ton coéquipier est assis en face de toi.
+de	Dein Partner sitzt dir gegenüber.
+it	Il tuo compagno siede di fronte a te.
+pl	Twój partner siedzi naprzeciwko.
+cs	Tvůj spoluhráč sedí naproti tobě.
+#This quick game has no special rules for saying 0.
+ru	В этой быстрой игре нет особых правил, если сказать 0.
+uk	У цій швидкій грі немає особливих правил, якщо сказати 0.
+es	Esta partida rápida no tiene reglas especiales para decir 0.
+pt	Este jogo rápido não tem regras especiais para quem diz 0.
+fr	Cette partie rapide n’a pas de règle spéciale si on annonce 0.
+de	Dieses schnelle Spiel hat keine Sonderregeln, wenn man 0 sagt.
+it	Questa partita veloce non ha regole speciali per chi dice 0.
+pl	Ta szybka gra nie ma specjalnych zasad dla zapowiedzi 0.
+cs	Tahle rychlá hra nemá zvláštní pravidla, když řekneš 0.
+#Four players each get 13 cards.
+ru	Четверо игроков получают по 13 карт.
+uk	Четверо гравців отримують по 13 карт.
+es	Cuatro jugadores reciben 13 cartas cada uno.
+pt	Quatro jogadores recebem 13 cartas cada.
+fr	Quatre joueurs reçoivent 13 cartes chacun.
+de	Vier Spieler bekommen je 13 Karten.
+it	Quattro giocatori ricevono 13 carte ciascuno.
+pl	Czterech graczy dostaje po 13 kart.
+cs	Čtyři hráči dostanou po 13 kartách.
+#Four players play in two teams. Your teammate sits across from you.
+ru	Играют четверо, двумя командами. Твой напарник сидит напротив.
+uk	Грають четверо, двома командами. Твій напарник сидить навпроти.
+es	Juegan cuatro, en dos equipos. Tu compañero se sienta enfrente.
+pt	Quatro jogam, em dois times. Seu parceiro senta na sua frente.
+fr	On joue à quatre, en deux équipes. Ton coéquipier est assis en face de toi.
+de	Vier spielen in zwei Teams. Dein Partner sitzt dir gegenüber.
+it	Si gioca in quattro, in due squadre. Il tuo compagno siede di fronte a te.
+pl	Gra czterech graczy w dwóch drużynach. Twój partner siedzi naprzeciwko.
+cs	Hrají čtyři ve dvou týmech. Tvůj spoluhráč sedí naproti tobě.
+#Team Exchange: swap one card with your teammate.
+ru	«Командный обмен»: поменяйся одной картой с напарником.
+uk	«Командний обмін»: помінняйся однією картою з напарником.
+es	Intercambio de equipo: cambia una carta con tu compañero.
+pt	Troca de equipe: troque uma carta com seu parceiro.
+fr	Échange d’équipe : échange une carte avec ton coéquipier.
+de	Teamtausch: Tausch eine Karte mit deinem Partner.
+it	Scambio di squadra: scambia una carta con il tuo compagno.
+pl	Wymiana drużynowa: zamień się jedną kartą z partnerem.
+cs	Týmová výměna: vyměň si jednu kartu se spoluhráčem.
+#Work with your teammate. Your team wins when both of you have put down all your cards.
+ru	Играй вместе с напарником. Твоя команда побеждает, когда вы оба избавитесь от всех карт.
+uk	Грай разом із напарником. Твоя команда перемагає, коли ви обидва позбудетеся всіх карт.
+es	Juega con tu compañero. Tu equipo gana cuando los dos os quedáis sin cartas.
+pt	Jogue junto com seu parceiro. Seu time ganha quando os dois ficarem sem cartas.
+fr	Joue avec ton coéquipier. Ton équipe gagne quand vous avez posé toutes vos cartes tous les deux.
+de	Spiel mit deinem Teampartner. Dein Team gewinnt, wenn ihr beide alle Karten abgelegt habt.
+it	Gioca con il tuo compagno. La tua squadra vince quando tutti e due avete finito le carte.
+pl	Graj razem z partnerem. Twoja drużyna wygrywa, gdy oboje pozbędziecie się wszystkich kart.
+cs	Hraj se spoluhráčem. Tvůj tým vyhraje, až se oba zbavíte všech karet.
+#Three players play with 24 cards: 9, 10, J, Q, K and A.
+ru	Трое играют 24 картами: 9, 10, J, Q, K и A.
+uk	Троє грають 24 картами: 9, 10, J, Q, K і A.
+es	Juegan tres con 24 cartas: 9, 10, J, Q, K y A.
+pt	Três jogam com 24 cartas: 9, 10, J, Q, K e A.
+fr	On joue à trois avec 24 cartes : 9, 10, J, Q, K et A.
+de	Drei spielen mit 24 Karten: 9, 10, J, Q, K und A.
+it	Si gioca in tre con 24 carte: 9, 10, J, Q, K e A.
+pl	Grają trzy osoby 24 kartami: 9, 10, J, Q, K i A.
+cs	Hrají tři s 24 kartami: 9, 10, J, Q, K a A.
+#Everyone gets 7 cards, and 3 cards go in the middle.
+ru	Каждый получает 7 карт, а 3 карты кладутся в середину.
+uk	Кожен отримує 7 карт, а 3 карти кладуться посередині.
+es	Cada uno recibe 7 cartas, y 3 cartas van al centro.
+pt	Cada um recebe 7 cartas, e 3 cartas vão para o meio.
+fr	Chacun reçoit 7 cartes, et 3 cartes vont au milieu.
+de	Jeder bekommt 7 Karten, und 3 Karten kommen in die Mitte.
+it	Ognuno riceve 7 carte, e 3 carte vanno in mezzo.
+pl	Każdy dostaje 7 kart, a 3 karty idą na środek.
+cs	Každý dostane 7 karet a 3 karty jdou doprostřed.
+#Get the most points. Say how many points you can win, then win them with high cards and King and Queen pairs.
+ru	Набери больше всех очков. Скажи, сколько очков сможешь взять, и возьми их старшими картами и парами король-дама.
+uk	Набери найбільше очок. Скажи, скільки очок зможеш узяти, і візьми їх старшими картами та парами король-дама.
+es	Consigue más puntos que nadie. Di cuántos puntos puedes ganar y gánalos con cartas altas y parejas de Rey y Reina.
+pt	Faça mais pontos que todos. Diga quantos pontos você consegue ganhar e ganhe-os com cartas altas e pares de Rei e Dama.
+fr	Marque le plus de points. Dis combien de points tu peux gagner, puis gagne-les avec des grosses cartes et des paires Roi-Dame.
+de	Hol die meisten Punkte. Sag, wie viele Punkte du schaffst, und hol sie mit hohen Karten und König-Dame-Paaren.
+it	Fai più punti di tutti. Di’ quanti punti puoi vincere, poi vincili con carte alte e coppie di Re e Donna.
+pl	Zdobądź najwięcej punktów. Powiedz, ile punktów zdobędziesz, i zdobądź je wysokimi kartami i parami Król-Dama.
+cs	Získej nejvíc bodů. Řekni, kolik bodů získáš, a získej je vysokými kartami a páry král–dáma.
+#When your teammate runs out of cards, you share half of your cards with them, if you can.
+ru	Когда у напарника заканчиваются карты, ты отдаёшь ему половину своих, если можешь.
+uk	Коли в напарника закінчуються карти, ти віддаєш йому половину своїх, якщо можеш.
+es	Cuando tu compañero se queda sin cartas, le das la mitad de las tuyas, si puedes.
+pt	Quando seu parceiro fica sem cartas, você dá metade das suas para ele, se puder.
+fr	Quand ton coéquipier n’a plus de cartes, tu lui donnes la moitié des tiennes, si tu peux.
+de	Wenn dein Partner keine Karten mehr hat, gibst du ihm die Hälfte deiner Karten, wenn es geht.
+it	Quando il tuo compagno finisce le carte, gli dai metà delle tue, se puoi.
+pl	Gdy partnerowi skończą się karty, oddajesz mu połowę swoich, jeśli możesz.
+cs	Když spoluhráči dojdou karty, dáš mu polovinu svých, pokud to jde.
+#Bonus: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+ru	Бонус: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+uk	Бонус: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+es	Puntos extra: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+pt	Pontos extras: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+fr	Bonus : ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+de	Bonus: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+it	Bonus: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+pl	Premia: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+cs	Bonus: ♥ 100, ♦ 80, ♣ 60, ♠ 40.
+#King and Queen of one symbol
+ru	Король и дама одной масти
+uk	Король і дама однієї масті
+es	Rey y Reina del mismo palo
+pt	Rei e Dama do mesmo naipe
+fr	Roi et Dame de la même couleur
+de	König und Dame einer Farbe
+it	Re e Donna dello stesso seme
+pl	Król i Dama w jednym kolorze
+cs	Král a dáma jedné barvy
+#Everyone puts down one card. Play the same symbol as the first card if you can.
+ru	Каждый кладёт по одной карте. Клади масть первой карты, если можешь.
+uk	Кожен кладе по одній карті. Клади масть першої карти, якщо можеш.
+es	Cada uno pone una carta. Juega el mismo palo que la primera carta si puedes.
+pt	Cada um põe uma carta. Jogue o mesmo naipe da primeira carta, se puder.
+fr	Chacun pose une carte. Joue la même couleur que la première carte si tu peux.
+de	Jeder legt eine Karte. Spiel dieselbe Farbe wie die erste Karte, wenn du kannst.
+it	Ognuno mette giù una carta. Gioca lo stesso seme della prima carta se puoi.
+pl	Każdy kładzie jedną kartę. Dawaj kolor pierwszej karty, jeśli możesz.
+cs	Každý položí jednu kartu. Dej stejnou barvu jako první karta, když můžeš.
+#The highest number wins the 3 middle cards, then gives one card to each other player.
+ru	Кто назвал больше всех, берёт 3 карты из середины и отдаёт по одной карте каждому другому игроку.
+uk	Хто назвав найбільше, бере 3 карти з середини й віддає по одній карті кожному іншому гравцю.
+es	Quien dice el número más alto se lleva las 3 cartas del centro y luego da una carta a cada uno de los demás.
+pt	Quem disser o número mais alto leva as 3 cartas do meio e depois dá uma carta para cada outro jogador.
+fr	Celui qui annonce le plus gagne les 3 cartes du milieu, puis donne une carte à chacun des autres.
+de	Wer die höchste Zahl sagt, bekommt die 3 Karten aus der Mitte und gibt dann jedem anderen eine Karte.
+it	Chi dice il numero più alto prende le 3 carte di mezzo e poi dà una carta a ciascuno degli altri.
+pl	Kto powie najwięcej, bierze 3 karty ze środka i daje po jednej karcie każdemu innemu graczowi.
+cs	Kdo řekne nejvíc, vezme si 3 karty ze středu a pak dá po jedné kartě každému dalšímu hráči.
+#After the first round, start with a King and Queen of the same symbol. That symbol becomes stronger, and you get bonus points.
+ru	После первого круга можно начать ход королём при даме той же масти. Эта масть становится козырной, и ты получаешь бонус.
+uk	Після першого кола можна почати хід королем при дамі тієї ж масті. Ця масть стає козирною, і ти отримуєш бонус.
+es	Después de la primera ronda, empieza con un Rey y una Reina del mismo palo. Ese palo se vuelve más fuerte y ganas puntos extra.
+pt	Depois da primeira rodada, comece com um Rei e uma Dama do mesmo naipe. Esse naipe vira o mais forte e você ganha pontos extras.
+fr	Après le premier tour, commence avec un Roi et une Dame de la même couleur. Cette couleur devient plus forte et tu gagnes des points bonus.
+de	Nach der ersten Runde kannst du mit König und Dame derselben Farbe anfangen. Diese Farbe wird stärker, und du bekommst Bonuspunkte.
+it	Dopo il primo giro, comincia con un Re e una Donna dello stesso seme. Quel seme diventa più forte e prendi punti bonus.
+pl	Po pierwszej rundzie zacznij od Króla i Damy w tym samym kolorze. Ten kolor staje się silniejszy, a ty dostajesz premię.
+cs	Po prvním kole začni králem a dámou stejné barvy. Ta barva zesílí a dostaneš bonusové body.
+#The player who said the highest number must win that many points, or they lose that many.
+ru	Кто назвал больше всех, должен взять столько очков, иначе столько же потеряет.
+uk	Хто назвав найбільше, мусить узяти стільки очок, інакше стільки ж утратить.
+es	Quien dijo el número más alto tiene que ganar esos puntos, o los pierde.
+pt	Quem disse o número mais alto tem que ganhar esses pontos, ou perde essa quantidade.
+fr	Celui qui a annoncé le plus doit gagner autant de points, sinon il les perd.
+de	Wer die höchste Zahl gesagt hat, muss so viele Punkte holen, sonst verliert er so viele.
+it	Chi ha detto il numero più alto deve vincere quei punti, o li perde.
+pl	Kto powiedział najwięcej, musi zdobyć tyle punktów, inaczej tyle traci.
+cs	Kdo řekl nejvíc, musí získat tolik bodů, jinak tolik ztratí.
+#From strongest to weakest: A, 10, K, Q, J, 9.
+ru	От самой сильной к самой слабой: A, 10, K, Q, J, 9.
+uk	Від найсильнішої до найслабшої: A, 10, K, Q, J, 9.
+es	De la más fuerte a la más débil: A, 10, K, Q, J, 9.
+pt	Da mais forte para a mais fraca: A, 10, K, Q, J, 9.
+fr	De la plus forte à la plus faible : A, 10, K, Q, J, 9.
+de	Von der stärksten zur schwächsten: A, 10, K, Q, J, 9.
+it	Dalla più forte alla più debole: A, 10, K, Q, J, 9.
+pl	Od najsilniejszej do najsłabszej: A, 10, K, Q, J, 9.
+cs	Od nejsilnější po nejslabší: A, 10, K, Q, J, 9.
+#Card points: A is 11, 10 is 10, K is 4, Q is 3, J is 2 and 9 is 0.
+ru	Очки карт: A — 11, 10 — 10, K — 4, Q — 3, J — 2, 9 — 0.
+uk	Очки карт: A — 11, 10 — 10, K — 4, Q — 3, J — 2, 9 — 0.
+es	Puntos de las cartas: A vale 11, 10 vale 10, K vale 4, Q vale 3, J vale 2 y 9 vale 0.
+pt	Pontos das cartas: A vale 11, 10 vale 10, K vale 4, Q vale 3, J vale 2 e 9 vale 0.
+fr	Points des cartes : A vaut 11, 10 vaut 10, K vaut 4, Q vaut 3, J vaut 2 et 9 vaut 0.
+de	Kartenpunkte: A ist 11, 10 ist 10, K ist 4, Q ist 3, J ist 2 und 9 ist 0.
+it	Punti delle carte: A vale 11, 10 vale 10, K vale 4, Q vale 3, J vale 2 e 9 vale 0.
+pl	Punkty kart: A to 11, 10 to 10, K to 4, Q to 3, J to 2, a 9 to 0.
+cs	Body karet: A je 11, 10 je 10, K je 4, Q je 3, J je 2 a 9 je 0.
+#This is one quick deal, not the full long game.
+ru	Это одна быстрая раздача, а не вся длинная игра.
+uk	Це одна швидка роздача, а не вся довга гра.
+es	Es un solo reparto rápido, no la partida larga completa.
+pt	É uma só rodada rápida, não o jogo longo completo.
+fr	C’est une seule donne rapide, pas la longue partie complète.
+de	Das ist ein schnelles Spiel mit einer Runde, nicht das ganze lange Spiel.
+it	È una sola mano veloce, non la partita lunga completa.
+pl	To jedno szybkie rozdanie, a nie cała długa gra.
+cs	Je to jedno rychlé rozdání, ne celá dlouhá hra.
+#First, players say how many points they will win, starting at 100 and going up by 5.
+ru	Сначала игроки говорят, сколько очков возьмут: начиная со 100 и прибавляя по 5.
+uk	Спочатку гравці кажуть, скільки очок візьмуть: починаючи зі 100 і додаючи по 5.
+es	Primero, los jugadores dicen cuántos puntos ganarán, empezando en 100 y subiendo de 5 en 5.
+pt	Primeiro, os jogadores dizem quantos pontos vão ganhar, começando em 100 e subindo de 5 em 5.
+fr	D’abord, les joueurs disent combien de points ils vont gagner, en partant de 100 et en montant de 5 en 5.
+de	Zuerst sagen die Spieler, wie viele Punkte sie holen, ab 100 und in Fünferschritten aufwärts.
+it	Prima i giocatori dicono quanti punti vinceranno, partendo da 100 e salendo di 5 in 5.
+pl	Najpierw gracze mówią, ile punktów zdobędą, zaczynając od 100 i idąc w górę co 5.
+cs	Nejdřív hráči řeknou, kolik bodů získají, od 100 a vždy o 5 víc.
+#If you cannot, play a card of the stronger symbol, if you have one.
+ru	Если не можешь, положи козырь, если он у тебя есть.
+uk	Якщо не можеш, поклади козир, якщо він у тебе є.
+es	Si no puedes, juega un triunfo si tienes.
+pt	Se não puder, jogue um trunfo, se tiver.
+fr	Si tu ne peux pas, joue un atout si tu en as un.
+de	Wenn du nicht kannst, spiel einen Trumpf, falls du einen hast.
+it	Se non puoi, gioca una briscola se ce l’hai.
+pl	Jeśli nie możesz, daj atut, jeśli go masz.
+cs	Když nemůžeš, dej trumf, jestli nějaký máš.
+#Everyone puts down one card. You must play the same symbol as the first card, if you have it.
+ru	Каждый кладёт по одной карте. Если у тебя есть масть первой карты, ты должен положить её.
+uk	Кожен кладе по одній карті. Якщо в тебе є масть першої карти, ти мусиш покласти її.
+es	Cada uno pone una carta. Tienes que jugar el mismo palo que la primera carta, si lo tienes.
+pt	Cada um põe uma carta. Você tem que jogar o mesmo naipe da primeira carta, se tiver.
+fr	Chacun pose une carte. Tu dois jouer la même couleur que la première carte, si tu en as.
+de	Jeder legt eine Karte. Du musst dieselbe Farbe wie die erste Karte spielen, wenn du sie hast.
+it	Ognuno mette giù una carta. Devi giocare lo stesso seme della prima carta, se ce l’hai.
+pl	Każdy kładzie jedną kartę. Musisz dać ten sam kolor co pierwsza karta, jeśli go masz.
+cs	Každý položí jednu kartu. Musíš dát stejnou barvu jako první karta, pokud ji máš.
+#Partner Discard: your teammate puts down one card of the color on the table.
+ru	«Сброс союзника»: напарник кладёт одну карту того цвета, что на столе.
+uk	«Скид партнеру»: напарник кладе одну карту того кольору, що на столі.
+es	Descarte al compañero: tu compañero pone una carta del color que hay en la mesa.
+pt	Descarte ao parceiro: seu parceiro joga uma carta da cor que está na mesa.
+fr	Défausse au partenaire : ton coéquipier pose une carte de la couleur sur la table.
+de	Partner-Ablage: Dein Partner legt eine Karte in der Farbe auf dem Tisch ab.
+it	Scarto al compagno: il tuo compagno mette giù una carta del colore sul tavolo.
+pl	Odrzut do partnera: partner kładzie jedną kartę w kolorze ze stołu.
+cs	Odhoz partnerovi: spoluhráč odhodí jednu kartu barvy, která je na stole.
+#Pick colors that help your team, not just you.
+ru	Выбирай цвета, которые помогают всей команде, а не только тебе.
+uk	Обирай кольори, які допомагають усій команді, а не лише тобі.
+es	Elige colores que ayuden a tu equipo, no solo a ti.
+pt	Escolha cores que ajudem seu time, não só você.
+fr	Choisis des couleurs qui aident ton équipe, pas seulement toi.
+de	Wähl Farben, die deinem Team helfen, nicht nur dir.
+it	Scegli colori che aiutano la squadra, non solo te.
+pl	Wybieraj kolory, które pomagają drużynie, a nie tylko tobie.
+cs	Vybírej barvy, které pomůžou týmu, ne jen tobě.
+#Watch how many cards your teammate has.
+ru	Следи, сколько карт у напарника.
+uk	Стеж, скільки карт у напарника.
+es	Fíjate en cuántas cartas tiene tu compañero.
+pt	Fique de olho em quantas cartas seu parceiro tem.
+fr	Regarde combien de cartes a ton coéquipier.
+de	Achte darauf, wie viele Karten dein Partner hat.
+it	Guarda quante carte ha il tuo compagno.
+pl	Patrz, ile kart ma partner.
+cs	Sleduj, kolik karet má spoluhráč.
+#The highest card of that symbol wins all four cards. The winner starts next.
+ru	Старшая карта этой масти забирает все четыре карты. Победитель ходит следующим.
+uk	Найстарша карта цієї масті забирає всі чотири карти. Переможець ходить наступним.
+es	La carta más alta de ese palo gana las cuatro cartas. Quien gana empieza la siguiente.
+pt	A carta mais alta desse naipe ganha as quatro cartas. Quem ganhar começa a próxima.
+fr	La carte la plus forte de cette couleur gagne les quatre cartes. Le gagnant commence ensuite.
+de	Die höchste Karte dieser Farbe gewinnt alle vier Karten. Der Gewinner fängt als Nächster an.
+it	La carta più alta di quel seme vince tutte e quattro le carte. Chi vince comincia dopo.
+pl	Najwyższa karta w tym kolorze wygrywa wszystkie cztery karty. Zwycięzca zaczyna następną.
+cs	Nejvyšší karta té barvy vyhraje všechny čtyři karty. Vítěz pak začíná.
+#You get 5 cards.
+ru	Ты получаешь 5 карт.
+uk	Ти отримуєш 5 карт.
+es	Recibes 5 cartas.
+pt	Você recebe 5 cartas.
+fr	Tu reçois 5 cartes.
+de	Du bekommst 5 Karten.
+it	Ricevi 5 carte.
+pl	Dostajesz 5 kart.
+cs	Dostaneš 5 karet.
+#You get 7 cards.
+ru	Ты получаешь 7 карт.
+uk	Ти отримуєш 7 карт.
+es	Recibes 7 cartas.
+pt	Você recebe 7 cartas.
+fr	Tu reçois 7 cartes.
+de	Du bekommst 7 Karten.
+it	Ricevi 7 carte.
+pl	Dostajesz 7 kart.
+cs	Dostaneš 7 karet.
+#When you choose a color, pick the one you have the most of.
+ru	Когда выбираешь цвет, бери тот, которого у тебя больше всего.
+uk	Коли обираєш колір, бери той, якого в тебе найбільше.
+es	Cuando elijas un color, escoge el que más tengas.
+pt	Quando escolher uma cor, escolha a que você mais tem.
+fr	Quand tu choisis une couleur, prends celle que tu as le plus.
+de	Wenn du eine Farbe wählst, nimm die, von der du am meisten hast.
+it	Quando scegli un colore, prendi quello che hai di più.
+pl	Gdy wybierasz kolor, weź ten, którego masz najwięcej.
+cs	Když vybíráš barvu, vezmi tu, které máš nejvíc.
+#Draw Two: the next player takes 2 cards and misses a turn.
+ru	«Возьми две»: следующий игрок берёт 2 карты и пропускает ход.
+uk	«Візьми дві»: наступний гравець бере 2 карти й пропускає хід.
+es	Roba Dos: el siguiente jugador roba 2 cartas y pierde su turno.
+pt	Compra Dois: o próximo jogador compra 2 cartas e perde a vez.
+fr	+2 : le joueur suivant pioche 2 cartes et passe son tour.
+de	Zieh Zwei: Der nächste Spieler zieht 2 Karten und setzt aus.
+it	Pesca Due: il giocatore successivo pesca 2 carte e salta il turno.
+pl	Weź Dwie: następny gracz bierze 2 karty i traci kolejkę.
+cs	Ber dvě: další hráč si vezme 2 karty a vynechá tah.
+#If you cannot play, take one card from the draw pile. If it fits, you may put it down.
+ru	Если ходить нечем, возьми одну карту из колоды. Если она подходит, её можно положить.
+uk	Якщо нема чим ходити, візьми одну карту з колоди. Якщо вона підходить, її можна покласти.
+es	Si no puedes jugar, roba una carta del mazo. Si encaja, puedes ponerla.
+pt	Se não puder jogar, compre uma carta do monte. Se ela servir, você pode jogá-la.
+fr	Si tu ne peux pas jouer, pioche une carte. Si elle va, tu peux la poser.
+de	Wenn du nicht spielen kannst, zieh eine Karte vom Stapel. Wenn sie passt, darfst du sie legen.
+it	Se non puoi giocare, pesca una carta dal mazzo. Se va bene, puoi metterla giù.
+pl	Jeśli nie możesz zagrać, dobierz jedną kartę z talii. Jeśli pasuje, możesz ją położyć.
+cs	Když nemůžeš hrát, lízni si jednu kartu z balíčku. Když pasuje, můžeš ji položit.
+#For example, on a red 5 you can play any red card or any 5.
+ru	Например, на красную 5 можно положить любую красную карту или любую 5.
+uk	Наприклад, на червону 5 можна покласти будь-яку червону карту або будь-яку 5.
+es	Por ejemplo, sobre un 5 rojo puedes jugar cualquier carta roja o cualquier 5.
+pt	Por exemplo, sobre um 5 vermelho você pode jogar qualquer carta vermelha ou qualquer 5.
+fr	Par exemple, sur un 5 rouge, tu peux jouer n’importe quelle carte rouge ou n’importe quel 5.
+de	Auf eine rote 5 kannst du zum Beispiel jede rote Karte oder jede 5 legen.
+it	Per esempio, su un 5 rosso puoi giocare qualsiasi carta rossa o qualsiasi 5.
+pl	Na przykład na czerwoną 5 możesz dać dowolną czerwoną kartę albo dowolną 5.
+cs	Třeba na červenou 5 můžeš dát jakoukoli červenou kartu nebo jakoukoli 5.
+#Be the first to put down all your cards.
+ru	Первым избавься от всех своих карт.
+uk	Першим позбудься всіх своїх карт.
+es	Sé el primero en quedarte sin cartas.
+pt	Seja o primeiro a ficar sem cartas.
+fr	Sois le premier à poser toutes tes cartes.
+de	Leg als Erster alle deine Karten ab.
+it	Sii il primo a mettere giù tutte le carte.
+pl	Jako pierwszy pozbądź się wszystkich kart.
+cs	Zbav se všech karet jako první.
+#Match the color, number or picture of the top card. Special cards change what happens next.
+ru	Подбирай цвет, число или картинку верхней карты. Особые карты меняют ход игры.
+uk	Добирай колір, число або картинку верхньої карти. Особливі карти змінюють хід гри.
+es	Busca el mismo color, número o dibujo que la carta de arriba. Las cartas especiales cambian lo que pasa después.
+pt	Combine a cor, o número ou o desenho da carta de cima. As cartas especiais mudam o que acontece depois.
+fr	Trouve la même couleur, le même chiffre ou le même dessin que la carte du dessus. Les cartes spéciales changent la suite.
+de	Finde dieselbe Farbe, Zahl oder dasselbe Bild wie auf der obersten Karte. Sonderkarten ändern, was als Nächstes passiert.
+it	Abbina il colore, il numero o il disegno della carta in cima. Le carte speciali cambiano quello che succede dopo.
+pl	Dopasuj kolor, liczbę albo obrazek wierzchniej karty. Specjalne karty zmieniają to, co dzieje się dalej.
+cs	Hledej stejnou barvu, číslo nebo obrázek jako na vrchní kartě. Zvláštní karty mění, co se stane dál.
+#Keep a Wild card for when nothing else fits.
+ru	Береги «Дикую карту» на случай, когда больше ничего не подходит.
+uk	Бережи «Дику карту» на випадок, коли більше нічого не підходить.
+es	Guarda un Comodín para cuando nada más encaje.
+pt	Guarde um Coringa para quando nada mais servir.
+fr	Garde un Joker pour quand rien d’autre ne va.
+de	Heb dir einen Joker für den Moment auf, wenn sonst nichts passt.
+it	Tieni un Jolly per quando non va bene nient’altro.
+pl	Zachowaj Dziką kartę na chwilę, gdy nic innego nie pasuje.
+cs	Žolíka si nech na chvíli, kdy nic jiného nepasuje.
+#Put down a card with the same color, number or picture as the top card.
+ru	Клади карту того же цвета, с тем же числом или той же картинкой, что и верхняя карта.
+uk	Клади карту того ж кольору, з тим самим числом або тією ж картинкою, що й верхня карта.
+es	Pon una carta del mismo color, número o dibujo que la carta de arriba.
+pt	Ponha uma carta com a mesma cor, número ou desenho da carta de cima.
+fr	Pose une carte de la même couleur, du même chiffre ou du même dessin que la carte du dessus.
+de	Leg eine Karte mit derselben Farbe, Zahl oder demselben Bild wie die oberste Karte.
+it	Metti una carta con lo stesso colore, numero o disegno della carta in cima.
+pl	Połóż kartę w tym samym kolorze, z tą samą liczbą albo obrazkiem co wierzchnia karta.
+cs	Polož kartu stejné barvy, se stejným číslem nebo obrázkem jako vrchní karta.
+#You cannot answer a draw card with another draw card.
+ru	На карту «возьми» нельзя ответить другой такой картой.
+uk	На карту «візьми» не можна відповісти іншою такою картою.
+es	No puedes responder a una carta de robar con otra carta de robar.
+pt	Você não pode responder a uma carta de compra com outra carta de compra.
+fr	Tu ne peux pas répondre à une carte +2 ou +4 avec une autre.
+de	Auf eine Ziehkarte darfst du nicht mit einer anderen Ziehkarte antworten.
+it	Non puoi rispondere a una carta Pesca con un’altra carta Pesca.
+pl	Na kartę „weź” nie możesz odpowiedzieć inną taką kartą.
+cs	Na kartu „ber” nemůžeš odpovědět další takovou kartou.
+#Reverse: the turns go the other way. With two players, it works like Skip.
+ru	«Реверс»: ходы идут в другую сторону. Вдвоём он работает как «Пропуск».
+uk	«Реверс»: ходи йдуть в інший бік. Удвох він працює як «Пропуск».
+es	Reversa: los turnos van al revés. Con dos jugadores, funciona como un Salto.
+pt	Inverter: a vez passa para o outro lado. Com dois jogadores, funciona como Pular.
+fr	Inversion : le jeu tourne dans l’autre sens. À deux, elle marche comme une Passe.
+de	Richtungswechsel: Die Reihenfolge dreht sich um. Zu zweit wirkt er wie Aussetzen.
+it	Cambio giro: i turni vanno nell’altro senso. In due funziona come Salta.
+pl	Zmiana kierunku: kolejka idzie w drugą stronę. We dwoje działa jak Stop.
+cs	Otočka: tahy jdou opačným směrem. Ve dvou funguje jako Stop.
+#Save Skip and Draw Two for when the next player has few cards.
+ru	Прибереги «Пропуск» и «Возьми две» на момент, когда у следующего игрока мало карт.
+uk	Прибережи «Пропуск» і «Візьми дві» на мить, коли в наступного гравця мало карт.
+es	Guarda el Salto y el Roba Dos para cuando el siguiente jugador tenga pocas cartas.
+pt	Guarde o Pular e o Compra Dois para quando o próximo jogador tiver poucas cartas.
+fr	Garde la Passe et le +2 pour quand le joueur suivant a peu de cartes.
+de	Heb Aussetzen und Zieh Zwei auf, bis der nächste Spieler nur noch wenige Karten hat.
+it	Tieni Salta e Pesca Due per quando il giocatore successivo ha poche carte.
+pl	Zachowaj Stop i Weź Dwie na chwilę, gdy następny gracz ma mało kart.
+cs	Stop a Ber dvě si nech na chvíli, kdy má další hráč málo karet.
+#Skip: the next player misses a turn.
+ru	«Пропуск»: следующий игрок пропускает ход.
+uk	«Пропуск»: наступний гравець пропускає хід.
+es	Salto: el siguiente jugador pierde su turno.
+pt	Pular: o próximo jogador perde a vez.
+fr	Passe : le joueur suivant passe son tour.
+de	Aussetzen: Der nächste Spieler muss aussetzen.
+it	Salta: il giocatore successivo salta il turno.
+pl	Stop: następny gracz traci kolejkę.
+cs	Stop: další hráč vynechá tah.
+#When you have one card left, say UNO! In practice, the game says it for you.
+ru	Когда у тебя осталась одна карта, скажи «УНО!». В тренировке игра говорит это за тебя.
+uk	Коли в тебе лишилася одна карта, скажи «УНО!». У тренуванні гра каже це за тебе.
+es	Cuando te quede una carta, ¡di UNO! En la práctica, el juego lo dice por ti.
+pt	Quando você tiver uma carta só, diga UNO! No treino, o jogo diz por você.
+fr	Quand il te reste une carte, dis UNO ! À l’entraînement, le jeu le dit pour toi.
+de	Wenn du nur noch eine Karte hast, sag UNO! Im Training sagt das Spiel es für dich.
+it	Quando ti resta una carta, di’ UNO! Nell’allenamento lo dice il gioco per te.
+pl	Gdy zostanie ci jedna karta, powiedz UNO! W treningu gra mówi to za ciebie.
+cs	Když ti zbývá jedna karta, řekni UNO! Při tréninku to hra řekne za tebe.
+#Wild Draw Four: you choose the color, and the next player takes 4 cards.
+ru	«Дикая +4»: ты выбираешь цвет, а следующий игрок берёт 4 карты.
+uk	«Дика +4»: ти обираєш колір, а наступний гравець бере 4 карти.
+es	Comodín Roba Cuatro: eliges el color y el siguiente jugador roba 4 cartas.
+pt	Coringa Compra Quatro: você escolhe a cor e o próximo jogador compra 4 cartas.
+fr	Joker +4 : tu choisis la couleur, et le joueur suivant pioche 4 cartes.
+de	Joker Zieh Vier: Du wählst die Farbe, und der nächste Spieler zieht 4 Karten.
+it	Jolly Pesca Quattro: scegli il colore e il giocatore successivo pesca 4 carte.
+pl	Dzika Weź Cztery: wybierasz kolor, a następny gracz bierze 4 karty.
+cs	Žolík Ber čtyři: vybereš barvu a další hráč si vezme 4 karty.
+#You may play it only when you have no card of the color on the table.
+ru	Её можно сыграть, только если у тебя нет карт цвета, который сейчас на столе.
+uk	Її можна зіграти, лише якщо в тебе немає карт кольору, що зараз на столі.
+es	Solo puedes jugarla si no tienes ninguna carta del color que hay en la mesa.
+pt	Você só pode jogá-la se não tiver nenhuma carta da cor que está na mesa.
+fr	Tu ne peux la jouer que si tu n’as aucune carte de la couleur sur la table.
+de	Du darfst sie nur spielen, wenn du keine Karte in der Farbe auf dem Tisch hast.
+it	Puoi giocarla solo se non hai carte del colore sul tavolo.
+pl	Możesz ją zagrać tylko wtedy, gdy nie masz karty w kolorze ze stołu.
+cs	Můžeš ji zahrát jen tehdy, když nemáš žádnou kartu barvy, která je na stole.
+#Wild: you choose the next color.
+ru	«Дикая карта»: ты выбираешь следующий цвет.
+uk	«Дика карта»: ти обираєш наступний колір.
+es	Comodín: tú eliges el siguiente color.
+pt	Coringa: você escolhe a próxima cor.
+fr	Joker : tu choisis la couleur suivante.
+de	Joker: Du wählst die nächste Farbe.
+it	Jolly: scegli tu il prossimo colore.
+pl	Dzika karta: wybierasz następny kolor.
+cs	Žolík: vybereš další barvu.
+#Win all the cards. Everyone turns over one card at a time, and the higher card wins.
+ru	Выиграй все карты. Все открывают по одной карте, и старшая карта побеждает.
+uk	Виграй усі карти. Усі відкривають по одній карті, і старша карта перемагає.
+es	Gana todas las cartas. Todos dan la vuelta a una carta a la vez, y gana la más alta.
+pt	Ganhe todas as cartas. Todos viram uma carta por vez, e a mais alta ganha.
+fr	Gagne toutes les cartes. Chacun retourne une carte à la fois, et la plus forte gagne.
+de	Gewinne alle Karten. Jeder dreht eine Karte um, und die höhere gewinnt.
+it	Vinci tutte le carte. Ognuno gira una carta alla volta, e vince la più alta.
+pl	Wygraj wszystkie karty. Każdy odkrywa po jednej karcie, a wyższa wygrywa.
+cs	Vyhraj všechny karty. Každý otočí jednu kartu a vyšší vyhrává.
+#Those players put down more hidden cards, then turn over one more. The higher new card wins everything.
+ru	Эти игроки кладут ещё карты рубашкой вверх и открывают ещё одну. Старшая новая карта забирает всё.
+uk	Ці гравці кладуть ще карти сорочкою догори й відкривають ще одну. Старша нова карта забирає все.
+es	Esos jugadores ponen más cartas boca abajo y dan la vuelta a una más. La nueva carta más alta se lo lleva todo.
+pt	Esses jogadores põem mais cartas viradas para baixo e viram mais uma. A nova carta mais alta leva tudo.
+fr	Ces joueurs posent d’autres cartes face cachée, puis en retournent une de plus. La nouvelle carte la plus forte gagne tout.
+de	Diese Spieler legen weitere verdeckte Karten hin und drehen dann noch eine um. Die höhere neue Karte gewinnt alles.
+it	Quei giocatori mettono giù altre carte coperte e poi ne girano un’altra. La nuova carta più alta vince tutto.
+pl	Ci gracze kładą więcej zakrytych kart, a potem odkrywają jeszcze jedną. Wyższa nowa karta wygrywa wszystko.
+cs	Ti hráči položí další karty lícem dolů a pak otočí ještě jednu. Vyšší nová karta vyhraje všechno.
+#All the cards are shared out between the players.
+ru	Все карты раздаются игрокам.
+uk	Усі карти роздаються гравцям.
+es	Todas las cartas se reparten entre los jugadores.
+pt	Todas as cartas são divididas entre os jogadores.
+fr	Toutes les cartes sont partagées entre les joueurs.
+de	Alle Karten werden unter den Spielern verteilt.
+it	Tutte le carte vengono divise tra i giocatori.
+pl	Wszystkie karty są rozdawane graczom.
+cs	Všechny karty se rozdají hráčům.
+#The J beats the 5
+ru	Валет бьёт пятёрку
+uk	Валет б’є п’ятірку
+es	La J gana al 5
+pt	O J ganha do 5
+fr	Le J bat le 5
+de	Der J schlägt die 5
+it	Il J batte il 5
+pl	Walet bije piątkę
+cs	Kluk přebije pětku
+#Everyone turns over their top card at the same time.
+ru	Все одновременно открывают свою верхнюю карту.
+uk	Усі одночасно відкривають свою верхню карту.
+es	Todos dan la vuelta a su carta de arriba a la vez.
+pt	Todos viram a carta de cima ao mesmo tempo.
+fr	Tout le monde retourne sa carte du dessus en même temps.
+de	Alle drehen gleichzeitig ihre oberste Karte um.
+it	Tutti girano la carta in cima nello stesso momento.
+pl	Wszyscy naraz odkrywają wierzchnią kartę.
+cs	Všichni naráz otočí svou vrchní kartu.
+#The highest card wins all the cards. The Ace is the highest.
+ru	Самая старшая карта забирает все карты. Туз старше всех.
+uk	Найстарша карта забирає всі карти. Туз старший за всіх.
+es	La carta más alta gana todas las cartas. El As es la más alta.
+pt	A carta mais alta ganha todas as cartas. O Ás é a mais alta.
+fr	La carte la plus forte gagne toutes les cartes. L’As est la plus forte.
+de	Die höchste Karte gewinnt alle Karten. Das Ass ist die höchste.
+it	La carta più alta vince tutte le carte. L’Asso è la più alta.
+pl	Najwyższa karta wygrywa wszystkie karty. As jest najwyższy.
+cs	Nejvyšší karta vyhraje všechny karty. Eso je nejvyšší.
+#A very long game can end in a draw.
+ru	Очень долгая игра может закончиться ничьей.
+uk	Дуже довга гра може закінчитися нічиєю.
+es	Una partida muy larga puede acabar en empate.
+pt	Um jogo muito longo pode terminar empatado.
+fr	Une partie très longue peut finir sur une égalité.
+de	Ein sehr langes Spiel kann unentschieden enden.
+it	Una partita molto lunga può finire in pareggio.
+pl	Bardzo długa gra może skończyć się remisem.
+cs	Hodně dlouhá hra může skončit remízou.
+#In War you do not choose a card. Just turn over your top card.
+ru	В «Войне» карту не выбирают. Просто открой верхнюю.
+uk	У «Війні» карту не обирають. Просто відкрий верхню.
+es	En la Guerra no eliges carta. Solo da la vuelta a la de arriba.
+pt	Na Guerra você não escolhe a carta. É só virar a de cima.
+fr	À la Bataille, tu ne choisis pas ta carte. Retourne juste celle du dessus.
+de	Bei Krieg wählst du keine Karte aus. Dreh einfach deine oberste Karte um.
+it	In Guerra non scegli la carta. Gira solo quella in cima.
+pl	W Wojnie nie wybierasz karty. Po prostu odkryj wierzchnią.
+cs	Ve Válce si kartu nevybíráš. Prostě otoč tu vrchní.
+#You can play any card. Colors do not need to match.
+ru	Можно класть любую карту. Цвет совпадать не должен.
+uk	Можна класти будь-яку карту. Колір не мусить збігатися.
+es	Puedes jugar cualquier carta. Los colores no tienen que coincidir.
+pt	Você pode jogar qualquer carta. As cores não precisam combinar.
+fr	Tu peux jouer n’importe quelle carte. Les couleurs n’ont pas besoin d’aller ensemble.
+de	Du darfst jede Karte spielen. Die Farben müssen nicht passen.
+it	Puoi giocare qualsiasi carta. I colori non devono combaciare.
+pl	Możesz zagrać każdą kartę. Kolory nie muszą pasować.
+cs	Můžeš zahrát jakoukoli kartu. Barvy nemusí sedět.
+#If two cards are the same, it is a battle!
+ru	Если две карты одинаковые, начинается битва!
+uk	Якщо дві карти однакові, починається битва!
+es	Si dos cartas son iguales, ¡hay batalla!
+pt	Se duas cartas forem iguais, é batalha!
+fr	Si deux cartes sont pareilles, c’est la bataille !
+de	Wenn zwei Karten gleich sind, gibt es eine Schlacht!
+it	Se due carte sono uguali, è battaglia!
+pl	Jeśli dwie karty są takie same, jest bitwa!
+cs	Když jsou dvě karty stejné, je bitva!
+#Draw cards make the next player take cards.
+ru	Карты «возьми» заставляют следующего игрока брать карты.
+uk	Карти «візьми» змушують наступного гравця брати карти.
+es	Las cartas de robar hacen que el siguiente jugador robe cartas.
+pt	As cartas de compra fazem o próximo jogador comprar cartas.
+fr	Les cartes à piocher font piocher le joueur suivant.
+de	Ziehkarten lassen den nächsten Spieler Karten ziehen.
+it	Le carte Pesca fanno pescare carte al giocatore successivo.
+pl	Karty „weź” każą następnemu graczowi brać karty.
+cs	Karty „ber” přinutí dalšího hráče brát karty.
+#Every card is wild! Be the first to put down all your cards.
+ru	Все карты дикие! Первым избавься от всех своих карт.
+uk	Усі карти дикі! Першим позбудься всіх своїх карт.
+es	¡Todas las cartas son comodines! Sé el primero en quedarte sin cartas.
+pt	Todas as cartas são coringas! Seja o primeiro a ficar sem cartas.
+fr	Toutes les cartes sont des jokers ! Sois le premier à poser toutes tes cartes.
+de	Jede Karte ist ein Joker! Leg als Erster alle deine Karten ab.
+it	Tutte le carte sono jolly! Sii il primo a mettere giù tutte le carte.
+pl	Każda karta jest dzika! Jako pierwszy pozbądź się wszystkich kart.
+cs	Každá karta je žolík! Zbav se všech karet jako první.
+#Skip Two: the next two players miss a turn.
+ru	«Пропуск двух»: двое следующих игроков пропускают ход.
+uk	«Пропуск двох»: двоє наступних гравців пропускають хід.
+es	Salto doble: los dos jugadores siguientes pierden su turno.
+pt	Pular dois: os dois próximos jogadores perdem a vez.
+fr	Double passe : les deux joueurs suivants passent leur tour.
+de	Zwei aussetzen: Die nächsten zwei Spieler setzen aus.
+it	Salta due: i due giocatori successivi saltano il turno.
+pl	Podwójny stop: dwóch następnych graczy traci kolejkę.
+cs	Dvojitý stop: další dva hráči vynechají.
+#Swap Hands: you swap all your cards with another player.
+ru	«Обмен рук»: ты меняешься всеми картами с другим игроком.
+uk	«Обмін руками»: ти міняєшся всіма картами з іншим гравцем.
+es	Cambiar manos: cambias todas tus cartas con otro jugador.
+pt	Trocar mãos: você troca todas as suas cartas com outro jogador.
+fr	Échanger les mains : tu échanges toutes tes cartes avec un autre joueur.
+de	Hände tauschen: Du tauschst alle deine Karten mit einem anderen Spieler.
+it	Scambia le mani: scambi tutte le tue carte con un altro giocatore.
+pl	Zamień ręce: wymieniasz wszystkie swoje karty z innym graczem.
+cs	Vyměnit ruce: vyměníš všechny své karty s jiným hráčem.
+#Target +2: you choose a player who takes 2 cards.
+ru	«Цель +2»: ты выбираешь игрока, который берёт 2 карты.
+uk	«Ціль +2»: ти обираєш гравця, який бере 2 карти.
+es	Objetivo +2: eliges a un jugador que roba 2 cartas.
+pt	Alvo +2: você escolhe um jogador que compra 2 cartas.
+fr	Cible +2 : tu choisis un joueur qui pioche 2 cartes.
+de	Ziel +2: Du wählst einen Spieler, der 2 Karten zieht.
+it	Bersaglio +2: scegli un giocatore che pesca 2 carte.
+pl	Cel +2: wybierasz gracza, który bierze 2 karty.
+cs	Cíl +2: vybereš hráče, který si vezme 2 karty.
+#Play your strong cards when they help the most.
+ru	Играй сильные карты тогда, когда они помогут больше всего.
+uk	Грай сильні карти тоді, коли вони найбільше допоможуть.
+es	Juega tus cartas fuertes cuando más te ayuden.
+pt	Jogue suas cartas fortes quando elas mais ajudarem.
+fr	Joue tes cartes fortes quand elles aident le plus.
+de	Spiel deine starken Karten, wenn sie am meisten helfen.
+it	Gioca le carte forti quando aiutano di più.
+pl	Graj mocne karty wtedy, gdy najbardziej pomagają.
+cs	Silné karty hraj, když nejvíc pomůžou.
+#Swapping hands can give you more cards. Watch how many cards the others have.
+ru	После обмена карт может стать больше. Следи, сколько карт у других.
+uk	Після обміну карт може стати більше. Стеж, скільки карт в інших.
+es	Cambiar de mano puede darte más cartas. Fíjate en cuántas tienen los demás.
+pt	Trocar de mão pode te dar mais cartas. Veja quantas cartas os outros têm.
+fr	Échanger peut te donner plus de cartes. Regarde combien en ont les autres.
+de	Beim Tauschen kannst du mehr Karten bekommen. Achte darauf, wie viele die anderen haben.
+it	Scambiare può darti più carte. Guarda quante ne hanno gli altri.
+pl	Po zamianie możesz mieć więcej kart. Patrz, ile kart mają inni.
+cs	Po výměně můžeš mít víc karet. Sleduj, kolik jich mají ostatní.
+#Some number cards have a second color.
+ru	У некоторых карт с числами есть второй цвет.
+uk	Деякі карти з числами мають другий колір.
+es	Algunas cartas con número tienen un segundo color.
+pt	Algumas cartas de número têm uma segunda cor.
+fr	Certaines cartes à chiffre ont une deuxième couleur.
+de	Manche Zahlenkarten haben eine zweite Farbe.
+it	Alcune carte numero hanno un secondo colore.
+pl	Niektóre karty z liczbą mają drugi kolor.
+cs	Některé karty s čísly mají druhou barvu.
+#Be the first to put down all your cards. Some cards have two colors.
+ru	Первым избавься от всех своих карт. У некоторых карт два цвета.
+uk	Першим позбудься всіх своїх карт. Деякі карти мають два кольори.
+es	Sé el primero en quedarte sin cartas. Algunas cartas tienen dos colores.
+pt	Seja o primeiro a ficar sem cartas. Algumas cartas têm duas cores.
+fr	Sois le premier à poser toutes tes cartes. Certaines cartes ont deux couleurs.
+de	Leg als Erster alle deine Karten ab. Manche Karten haben zwei Farben.
+it	Sii il primo a mettere giù tutte le carte. Alcune carte hanno due colori.
+pl	Jako pierwszy pozbądź się wszystkich kart. Niektóre karty mają dwa kolory.
+cs	Zbav se všech karet jako první. Některé karty mají dvě barvy.
+#Playing a card as its normal color does not use your power.
+ru	Если сыграть карту по обычному цвету, сила не тратится.
+uk	Якщо зіграти карту за звичайним кольором, сила не витрачається.
+es	Jugar una carta con su color normal no gasta tu poder.
+pt	Jogar uma carta pela cor normal não gasta o seu poder.
+fr	Jouer une carte avec sa couleur normale n’utilise pas ton pouvoir.
+de	Spielst du eine Karte in ihrer normalen Farbe, verbrauchst du keine Kraft.
+it	Giocare una carta col suo colore normale non usa il potere.
+pl	Zagranie karty jej zwykłym kolorem nie zużywa mocy.
+cs	Když kartu zahraješ její normální barvou, síla se nespotřebuje.
+#Using the second color turns your power off.
+ru	Если сыграть по второму цвету, сила выключается.
+uk	Якщо зіграти за другим кольором, сила вимикається.
+es	Usar el segundo color apaga tu poder.
+pt	Usar a segunda cor desliga o seu poder.
+fr	Utiliser la deuxième couleur désactive ton pouvoir.
+de	Wenn du die zweite Farbe nutzt, geht deine Kraft aus.
+it	Usare il secondo colore spegne il tuo potere.
+pl	Użycie drugiego koloru wyłącza twoją moc.
+cs	Když použiješ druhou barvu, síla se vypne.
+#Power cards turn your power, or everyone's power, on and off.
+ru	Карты «Сила» включают и выключают твою силу или силу всех игроков.
+uk	Карти «Сила» вмикають і вимикають твою силу або силу всіх гравців.
+es	Las cartas de Poder encienden y apagan tu poder o el de todos.
+pt	As cartas de Poder ligam e desligam o seu poder ou o de todos.
+fr	Les cartes Pouvoir activent et désactivent ton pouvoir, ou celui de tout le monde.
+de	Kraftkarten schalten deine Kraft oder die Kraft aller an und aus.
+it	Le carte Potere accendono e spengono il tuo potere, o quello di tutti.
+pl	Karty Mocy włączają i wyłączają twoją moc albo moc wszystkich.
+cs	Karty Síly zapínají a vypínají tvou sílu, nebo sílu všech.
+#When your power is on, you can play such a card as its second color.
+ru	Когда твоя сила включена, такую карту можно сыграть по второму цвету.
+uk	Коли твоя сила ввімкнена, таку карту можна зіграти за другим кольором.
+es	Cuando tu poder está activado, puedes jugar esa carta con su segundo color.
+pt	Quando o seu poder está ligado, você pode jogar essa carta pela segunda cor.
+fr	Quand ton pouvoir est activé, tu peux jouer cette carte avec sa deuxième couleur.
+de	Wenn deine Kraft an ist, kannst du so eine Karte in ihrer zweiten Farbe spielen.
+it	Quando il tuo potere è acceso, puoi giocare quella carta col suo secondo colore.
+pl	Gdy twoja moc jest włączona, możesz zagrać taką kartę jej drugim kolorem.
+cs	Když máš sílu zapnutou, můžeš takovou kartu zahrát její druhou barvou.
+#Save your power for a card you cannot play any other way.
+ru	Береги силу для карты, которую иначе не сыграть.
+uk	Бережи силу для карти, яку інакше не зіграти.
+es	Guarda tu poder para una carta que no puedas jugar de otra forma.
+pt	Guarde o seu poder para uma carta que você não consiga jogar de outro jeito.
+fr	Garde ton pouvoir pour une carte que tu ne peux pas jouer autrement.
+de	Heb deine Kraft für eine Karte auf, die du sonst nicht spielen kannst.
+it	Tieni il potere per una carta che non puoi giocare in altro modo.
+pl	Zachowaj moc na kartę, której nie zagrasz inaczej.
+cs	Sílu si nech na kartu, kterou jinak zahrát nejde.
+#Skip, Reverse, Draw Two and Wild work as usual.
+ru	«Пропуск», «Реверс», «Возьми две» и «Дикая карта» работают как обычно.
+uk	«Пропуск», «Реверс», «Візьми дві» і «Дика карта» працюють як завжди.
+es	Salto, Reversa, Roba Dos y Comodín funcionan como siempre.
+pt	Pular, Inverter, Compra Dois e Coringa funcionam como sempre.
+fr	La Passe, l’Inversion, le +2 et le Joker marchent comme d’habitude.
+de	Aussetzen, Richtungswechsel, Zieh Zwei und Joker funktionieren wie immer.
+it	Salta, Cambio giro, Pesca Due e Jolly funzionano come sempre.
+pl	Stop, Zmiana kierunku, Weź Dwie i Dzika karta działają jak zwykle.
+cs	Stop, Otočka, Ber dvě a Žolík fungují jako obvykle.

@@ -1,0 +1,1870 @@
+#Hi! I’m Max. Let’s learn {0} together, one small step at a time.
+ru	Привет! Я Макс. Давай вместе учить {0}, шаг за шагом.
+uk	Привіт! Я Макс. Давай разом вчити {0}, крок за кроком.
+es	¡Hola! Soy Max. Vamos a aprender {0} juntos, paso a paso.
+pt	Oi! Eu sou o Max. Vamos aprender {0} juntos, um passinho de cada vez.
+fr	Salut ! Je suis Max. On va apprendre {0} ensemble, petit à petit.
+de	Hallo! Ich bin Max. Lass uns {0} zusammen lernen, Schritt für Schritt.
+it	Ciao! Sono Max. Impariamo {0} insieme, un passo alla volta.
+pl	Cześć! Jestem Max. Nauczmy się razem gry {0}, krok po kroku.
+cs	Ahoj! Já jsem Max. Naučíme se spolu {0}, krůček po krůčku.
+#Let’s learn {0} together, one small step at a time.
+ru	Давай вместе учить {0}, шаг за шагом.
+uk	Давай разом вчити {0}, крок за кроком.
+es	Vamos a aprender {0} juntos, paso a paso.
+pt	Vamos aprender {0} juntos, um passinho de cada vez.
+fr	On va apprendre {0} ensemble, petit à petit.
+de	Lass uns {0} zusammen lernen, Schritt für Schritt.
+it	Impariamo {0} insieme, un passo alla volta.
+pl	Nauczmy się razem gry {0}, krok po kroku.
+cs	Naučíme se spolu {0}, krůček po krůčku.
+#I’m Max.
+ru	Я Макс.
+uk	Я Макс.
+es	Soy Max.
+pt	Eu sou o Max.
+fr	Je suis Max.
+de	Ich bin Max.
+it	Sono Max.
+pl	Jestem Max.
+cs	Já jsem Max.
+#First: how do you win?
+ru	Сначала: как победить?
+uk	Спершу: як перемогти?
+es	Primero: ¿cómo se gana?
+pt	Primeiro: como se ganha?
+fr	D’abord : comment on gagne ?
+de	Zuerst: Wie gewinnst du?
+it	Prima cosa: come si vince?
+pl	Najpierw: jak się wygrywa?
+cs	Nejdřív: jak se vyhrává?
+#You learned the rules and answered every question.
+ru	Ты выучил правила и ответил на все вопросы.
+uk	Ти вивчив правила й відповів на всі запитання.
+es	Has aprendido las reglas y has respondido a todas las preguntas.
+pt	Você aprendeu as regras e respondeu todas as perguntas.
+fr	Tu as appris les règles et répondu à toutes les questions.
+de	Du kennst jetzt die Regeln und hast alle Fragen beantwortet.
+it	Hai imparato le regole e risposto a tutte le domande.
+pl	Znasz już zasady i odpowiedziałeś na wszystkie pytania.
+cs	Naučil ses pravidla a odpověděl na všechny otázky.
+#Now play a real game with Max.
+ru	Теперь сыграй настоящую партию с Максом.
+uk	Тепер зіграй справжню партію з Максом.
+es	Ahora juega una partida de verdad con Max.
+pt	Agora jogue uma partida de verdade com o Max.
+fr	Maintenant, joue une vraie partie avec Max.
+de	Jetzt spiel ein echtes Spiel gegen Max.
+it	Ora gioca una vera partita con Max.
+pl	Teraz zagraj prawdziwą partię z Maxem.
+cs	Teď si zahraj opravdovou hru s Maxem.
+#If you get stuck, tap Hint and he will help you.
+ru	Если не знаешь, что делать, нажми «Подсказка», и он поможет.
+uk	Якщо не знаєш, що робити, натисни «Підказка», і він допоможе.
+es	Si no sabes qué hacer, toca Pista y te ayudará.
+pt	Se ficar em dúvida, toque em Dica e ele te ajuda.
+fr	Si tu bloques, touche Indice et il t’aidera.
+de	Wenn du nicht weiterweißt, tippe auf Tipp, dann hilft er dir.
+it	Se non sai cosa fare, tocca Suggerimento e ti aiuterà.
+pl	Jeśli utkniesz, dotknij Podpowiedź, a on ci pomoże.
+cs	Když nevíš, co dál, klepni na Nápovědu a on ti pomůže.
+#Nice work!
+ru	Отлично!
+uk	Чудово!
+es	¡Buen trabajo!
+pt	Muito bem!
+fr	Bravo !
+de	Gut gemacht!
+it	Ottimo lavoro!
+pl	Świetnie!
+cs	Dobrá práce!
+#Now let’s play. I will help you.
+ru	Теперь давай играть. Я помогу.
+uk	Тепер граймо. Я допоможу.
+es	Ahora, a jugar. Yo te ayudo.
+pt	Agora vamos jogar. Eu te ajudo.
+fr	Maintenant, on joue. Je vais t’aider.
+de	Jetzt spielen wir. Ich helfe dir.
+it	Ora giochiamo. Ti aiuto io.
+pl	Teraz zagrajmy. Pomogę ci.
+cs	Teď si zahrajeme. Pomůžu ti.
+#Now let’s play.
+ru	Теперь давай играть.
+uk	Тепер граймо.
+es	Ahora, a jugar.
+pt	Agora vamos jogar.
+fr	Maintenant, on joue.
+de	Jetzt spielen wir.
+it	Ora giochiamo.
+pl	Teraz zagrajmy.
+cs	Teď si zahrajeme.
+#I will help you.
+ru	Я помогу.
+uk	Я допоможу.
+es	Yo te ayudo.
+pt	Eu te ajudo.
+fr	Je vais t’aider.
+de	Ich helfe dir.
+it	Ti aiuto io.
+pl	Pomogę ci.
+cs	Pomůžu ti.
+#Practice games do not change your real stats.
+ru	Тренировочные игры не меняют твою настоящую статистику.
+uk	Тренувальні ігри не змінюють твою справжню статистику.
+es	Las partidas de práctica no cambian tus estadísticas de verdad.
+pt	Partidas de treino não mudam suas estatísticas de verdade.
+fr	Les parties d’entraînement ne changent pas tes vraies statistiques.
+de	Übungsspiele ändern deine echte Statistik nicht.
+it	Le partite di allenamento non cambiano le tue vere statistiche.
+pl	Gry treningowe nie zmieniają twoich prawdziwych statystyk.
+cs	Tréninkové hry nemění tvé skutečné statistiky.
+#This is what you do on your turn.
+ru	Вот что ты делаешь в свой ход.
+uk	Ось що ти робиш у свій хід.
+es	Esto es lo que haces en tu turno.
+pt	Isto é o que você faz na sua vez.
+fr	Voici ce que tu fais quand c’est ton tour.
+de	Das machst du, wenn du dran bist.
+it	Ecco cosa fai nel tuo turno.
+pl	To robisz w swojej turze.
+cs	Tohle děláš, když jsi na tahu.
+#Here are my best tips.
+ru	Вот мои лучшие советы.
+uk	Ось мої найкращі поради.
+es	Aquí tienes mis mejores consejos.
+pt	Aqui estão minhas melhores dicas.
+fr	Voici mes meilleurs conseils.
+de	Hier sind meine besten Tipps.
+it	Ecco i miei consigli migliori.
+pl	Oto moje najlepsze rady.
+cs	Tady jsou mé nejlepší rady.
+#Next, you answer a few easy questions!
+ru	Дальше ответь на несколько лёгких вопросов!
+uk	Далі дай відповідь на кілька легких запитань!
+es	¡Ahora responde unas preguntas fáciles!
+pt	Agora responda algumas perguntas fáceis!
+fr	Ensuite, réponds à quelques questions faciles !
+de	Als Nächstes beantwortest du ein paar leichte Fragen!
+it	Adesso rispondi a qualche domanda facile!
+pl	Teraz odpowiesz na kilka łatwych pytań!
+cs	Teď odpovíš na pár lehkých otázek!
+#Play with Max
+ru	Играть с Максом
+uk	Грати з Максом
+es	Jugar con Max
+pt	Jogar com o Max
+fr	Jouer avec Max
+de	Mit Max spielen
+it	Gioca con Max
+pl	Graj z Maxem
+cs	Hrát s Maxem
+#Learn step by step
+ru	Учиться шаг за шагом
+uk	Вчитися крок за кроком
+es	Aprende paso a paso
+pt	Aprenda passo a passo
+fr	Apprendre pas à pas
+de	Schritt für Schritt lernen
+it	Impara passo passo
+pl	Ucz się krok po kroku
+cs	Uč se krok za krokem
+#✓ Lesson done · play Max
+ru	✓ Урок пройден · играй с Максом
+uk	✓ Урок пройдено · грай з Максом
+es	✓ Lección hecha · juega con Max
+pt	✓ Lição feita · jogue com o Max
+fr	✓ Leçon terminée · joue avec Max
+de	✓ Lektion fertig · spiel gegen Max
+it	✓ Lezione fatta · gioca con Max
+pl	✓ Lekcja zaliczona · graj z Maxem
+cs	✓ Lekce hotová · hraj s Maxem
+#Make groups with your cards.
+ru	Собирай из своих карт группы.
+uk	Збирай зі своїх карт групи.
+es	Haz grupos con tus cartas.
+pt	Faça grupos com suas cartas.
+fr	Fais des groupes avec tes cartes.
+de	Bilde Gruppen aus deinen Karten.
+it	Fai dei gruppi con le tue carte.
+pl	Układaj swoje karty w grupy.
+cs	Skládej své karty do skupin.
+#Cards that are not in a group are called deadwood, and they cost you points.
+ru	Карты, которые не вошли в группу, называются остатком, и за них ты теряешь очки.
+uk	Карти, що не ввійшли до групи, називаються залишком, і за них ти втрачаєш очки.
+es	Las cartas que no están en un grupo son puntos sueltos, y te cuestan puntos.
+pt	As cartas que não estão em um grupo são pontos mortos, e elas te custam pontos.
+fr	Les cartes qui ne sont dans aucun groupe s’appellent des points morts, et elles te coûtent des points.
+de	Karten, die in keiner Gruppe sind, heißen Restpunkte, und sie kosten dich Punkte.
+it	Le carte che non sono in un gruppo si chiamano punti morti, e ti costano punti.
+pl	Karty, które nie są w żadnej grupie, to martwe punkty i kosztują cię punkty.
+cs	Karty, které nejsou v žádné skupině, se jmenují mrtvé body a stojí tě body.
+#Get your deadwood small, then end the round.
+ru	Сделай остаток маленьким, а потом закончи раунд.
+uk	Зроби залишок маленьким, а тоді закінчи раунд.
+es	Haz que tus puntos sueltos sean pocos y luego termina la ronda.
+pt	Deixe seus pontos mortos pequenos e depois termine a rodada.
+fr	Rends tes points morts tout petits, puis termine la manche.
+de	Mach deine Restpunkte klein und beende dann die Runde.
+it	Rendi piccoli i tuoi punti morti, poi chiudi il turno.
+pl	Zmniejsz swoje martwe punkty, a potem zakończ rundę.
+cs	Zmenši své mrtvé body a pak ukonči kolo.
+#The first player to get 100 points wins.
+ru	Кто первым наберёт 100 очков, тот и победил.
+uk	Хто перший набере 100 очок, той і переміг.
+es	Gana el primero que llegue a 100 puntos.
+pt	Ganha quem chegar primeiro a 100 pontos.
+fr	Le premier à 100 points gagne.
+de	Wer zuerst 100 Punkte hat, gewinnt.
+it	Vince chi arriva per primo a 100 punti.
+pl	Wygrywa ten, kto pierwszy zdobędzie 100 punktów.
+cs	Vyhrává, kdo jako první získá 100 bodů.
+#Cards that are not in a group are called deadwood.
+ru	Карты, которые не вошли в группу, называются остатком.
+uk	Карти, що не ввійшли до групи, називаються залишком.
+es	Las cartas que no están en un grupo son puntos sueltos.
+pt	As cartas que não estão em um grupo são pontos mortos.
+fr	Les cartes qui ne sont dans aucun groupe s’appellent des points morts.
+de	Karten, die in keiner Gruppe sind, heißen Restpunkte.
+it	Le carte che non sono in un gruppo si chiamano punti morti.
+pl	Karty, które nie są w żadnej grupie, to martwe punkty.
+cs	Karty, které nejsou v žádné skupině, se jmenují mrtvé body.
+#Deadwood is bad: it costs you points.
+ru	Остаток — это плохо: за него ты теряешь очки.
+uk	Залишок — це погано: за нього ти втрачаєш очки.
+es	Los puntos sueltos son malos: te cuestan puntos.
+pt	Pontos mortos são ruins: eles te custam pontos.
+fr	Les points morts, c’est mauvais : ils te coûtent des points.
+de	Restpunkte sind schlecht: Sie kosten dich Punkte.
+it	I punti morti sono un guaio: ti costano punti.
+pl	Martwe punkty są złe: kosztują cię punkty.
+cs	Mrtvé body jsou špatné: stojí tě body.
+#You and Max get 10 cards each.
+ru	Ты и Макс получаете по 10 карт.
+uk	Ти й Макс отримуєте по 10 карт.
+es	Tú y Max recibís 10 cartas cada uno.
+pt	Você e o Max recebem 10 cartas cada um.
+fr	Max et toi recevez 10 cartes chacun.
+de	Du und Max bekommt je 10 Karten.
+it	Tu e Max ricevete 10 carte ciascuno.
+pl	Ty i Max dostajecie po 10 kart.
+cs	Ty i Max dostanete každý 10 karet.
+#You want to put your cards into groups.
+ru	Тебе нужно собрать свои карты в группы.
+uk	Тобі треба зібрати свої карти в групи.
+es	Quieres juntar tus cartas en grupos.
+pt	Você quer juntar suas cartas em grupos.
+fr	Tu veux ranger tes cartes en groupes.
+de	Du willst deine Karten in Gruppen sortieren.
+it	Vuoi mettere le tue carte in gruppi.
+pl	Chcesz ułożyć swoje karty w grupy.
+cs	Chceš své karty poskládat do skupin.
+#A group can be 3 or 4 cards with the same number, like 7♣ 7♦ 7♥.
+ru	Группа — это 3 или 4 карты с одинаковым числом, например 7♣ 7♦ 7♥.
+uk	Група — це 3 або 4 карти з однаковим числом, наприклад 7♣ 7♦ 7♥.
+es	Un grupo pueden ser 3 o 4 cartas con el mismo número, como 7♣ 7♦ 7♥.
+pt	Um grupo pode ser 3 ou 4 cartas com o mesmo número, como 7♣ 7♦ 7♥.
+fr	Un groupe, ce peut être 3 ou 4 cartes avec le même nombre, comme 7♣ 7♦ 7♥.
+de	Eine Gruppe können 3 oder 4 Karten mit derselben Zahl sein, wie 7♣ 7♦ 7♥.
+it	Un gruppo può essere di 3 o 4 carte con lo stesso numero, come 7♣ 7♦ 7♥.
+pl	Grupa to może być 3 lub 4 karty z tą samą liczbą, na przykład 7♣ 7♦ 7♥.
+cs	Skupina můžou být 3 nebo 4 karty se stejným číslem, třeba 7♣ 7♦ 7♥.
+#A group can also be 3 or more cards in a row with the same shape, like 4♠ 5♠ 6♠.
+ru	Ещё группа — это 3 или больше карт подряд с одинаковым значком, например 4♠ 5♠ 6♠.
+uk	Ще група — це 3 або більше карт підряд з однаковим значком, наприклад 4♠ 5♠ 6♠.
+es	Un grupo también pueden ser 3 o más cartas seguidas con el mismo dibujo, como 4♠ 5♠ 6♠.
+pt	Um grupo também pode ser 3 ou mais cartas em sequência com o mesmo desenho, como 4♠ 5♠ 6♠.
+fr	Un groupe, ce peut aussi être 3 cartes ou plus qui se suivent avec le même dessin, comme 4♠ 5♠ 6♠.
+de	Eine Gruppe können auch 3 oder mehr Karten in einer Reihe mit demselben Zeichen sein, wie 4♠ 5♠ 6♠.
+it	Un gruppo può essere anche di 3 o più carte in fila con lo stesso simbolo, come 4♠ 5♠ 6♠.
+pl	Grupa to może też być 3 lub więcej kart po kolei z tym samym znakiem, na przykład 4♠ 5♠ 6♠.
+cs	Skupina můžou být taky 3 nebo víc karet po sobě se stejnou značkou, třeba 4♠ 5♠ 6♠.
+#The Ace comes before the 2, so A♥ 2♥ 3♥ is a row, but Q♥ K♥ A♥ is not.
+ru	Туз идёт перед двойкой, поэтому A♥ 2♥ 3♥ — это ряд, а Q♥ K♥ A♥ — нет.
+uk	Туз іде перед двійкою, тому A♥ 2♥ 3♥ — це ряд, а Q♥ K♥ A♥ — ні.
+es	El As va antes del 2, así que A♥ 2♥ 3♥ es una escalera, pero Q♥ K♥ A♥ no.
+pt	O Ás vem antes do 2, então A♥ 2♥ 3♥ é uma sequência, mas Q♥ K♥ A♥ não é.
+fr	L’As vient avant le 2 : A♥ 2♥ 3♥ est une suite, mais Q♥ K♥ A♥ n’en est pas une.
+de	Das Ass kommt vor der 2, also ist A♥ 2♥ 3♥ eine Reihe, aber Q♥ K♥ A♥ nicht.
+it	L’Asso viene prima del 2, quindi A♥ 2♥ 3♥ è una scala, ma Q♥ K♥ A♥ no.
+pl	As jest przed dwójką, więc A♥ 2♥ 3♥ to rząd, a Q♥ K♥ A♥ już nie.
+cs	Eso je před dvojkou, takže A♥ 2♥ 3♥ je řada, ale Q♥ K♥ A♥ ne.
+#A group is called a meld.
+ru	Такая группа называется комбинацией.
+uk	Така група називається комбінацією.
+es	A un grupo se le llama combinación.
+pt	Um grupo se chama combinação.
+fr	Un groupe s’appelle une combinaison.
+de	Eine Gruppe heißt Kombination.
+it	Un gruppo si chiama combinazione.
+pl	Taka grupa to układ.
+cs	Skupině se říká kombinace.
+#Cards that are not in a meld are called deadwood.
+ru	Карты, которые не вошли в комбинацию, называются остатком.
+uk	Карти, що не ввійшли до комбінації, називаються залишком.
+es	Las cartas que no están en una combinación son puntos sueltos.
+pt	As cartas que não estão em uma combinação são pontos mortos.
+fr	Les cartes qui ne sont dans aucune combinaison s’appellent des points morts.
+de	Karten, die in keiner Kombination sind, heißen Restpunkte.
+it	Le carte che non sono in una combinazione si chiamano punti morti.
+pl	Karty spoza układów to martwe punkty.
+cs	Karty, které nejsou v žádné kombinaci, se jmenují mrtvé body.
+#Deadwood costs points: an Ace is 1, a 7 is 7, and J, Q and K are 10 each.
+ru	Остаток стоит очков: туз — 1, семёрка — 7, а J, Q и K — по 10.
+uk	Залишок коштує очок: туз — 1, сімка — 7, а J, Q і K — по 10.
+es	Los puntos sueltos cuestan puntos: un As vale 1, un 7 vale 7, y J, Q y K valen 10 cada una.
+pt	Pontos mortos custam pontos: um Ás vale 1, um 7 vale 7, e J, Q e K valem 10 cada.
+fr	Les points morts coûtent des points : un As vaut 1, un 7 vaut 7, et J, Q et K valent 10 chacun.
+de	Restpunkte kosten Punkte: Ein Ass zählt 1, eine 7 zählt 7, und J, Q und K zählen je 10.
+it	I punti morti costano punti: un Asso vale 1, un 7 vale 7, e J, Q e K valgono 10 ciascuno.
+pl	Martwe punkty kosztują: As to 1, siódemka to 7, a J, Q i K to po 10.
+cs	Mrtvé body stojí body: eso je 1, sedmička je 7 a J, Q a K jsou po 10.
+#The game puts your cards into groups for you.
+ru	Игра сама раскладывает твои карты по группам.
+uk	Гра сама розкладає твої карти по групах.
+es	El juego ordena tus cartas en grupos por ti.
+pt	O jogo coloca suas cartas em grupos para você.
+fr	Le jeu range tes cartes en groupes pour toi.
+de	Das Spiel sortiert deine Karten für dich in Gruppen.
+it	Il gioco mette le tue carte in gruppi al posto tuo.
+pl	Gra sama układa twoje karty w grupy.
+cs	Hra ti karty do skupin seřadí sama.
+#Your turn has two parts.
+ru	Твой ход состоит из двух частей.
+uk	Твій хід складається з двох частин.
+es	Tu turno tiene dos partes.
+pt	Sua vez tem duas partes.
+fr	Ton tour se fait en deux étapes.
+de	Dein Zug hat zwei Teile.
+it	Il tuo turno ha due parti.
+pl	Twoja tura ma dwie części.
+cs	Tvůj tah má dvě části.
+#Take one card: a hidden card from the face-down pile (the stock), or the top card of the face-up pile (the discard pile).
+ru	Возьми одну карту: закрытую из колоды рубашкой вверх или верхнюю карту из открытой стопки (сброса).
+uk	Візьми одну карту: закриту з колоди сорочкою догори або верхню карту з відкритої стопки (скиду).
+es	Coge una carta: una oculta del montón boca abajo (el mazo) o la de arriba del montón boca arriba (la pila de descarte).
+pt	Pegue uma carta: uma escondida da pilha virada para baixo (o monte) ou a de cima da pilha virada para cima (a pilha de descarte).
+fr	Prends une carte : une carte cachée du tas face cachée (la pioche), ou la carte du dessus du tas face visible (la défausse).
+de	Nimm eine Karte: eine verdeckte vom umgedrehten Stapel (dem Stapel) oder die oberste vom offenen Stapel (dem Ablagestapel).
+it	Prendi una carta: una coperta dal mazzo a faccia in giù, oppure quella in cima alla pila scoperta (la pila degli scarti).
+pl	Weź jedną kartę: zakrytą z talii albo wierzchnią kartę z odkrytego stosu (stosu odrzuconych).
+cs	Vezmi si jednu kartu: skrytou z balíčku lícem dolů, nebo horní kartu z odkryté hromádky (odhazovacího balíčku).
+#Throw one card away onto the discard pile.
+ru	Положи одну карту в сброс.
+uk	Поклади одну карту в скид.
+es	Tira una carta a la pila de descarte.
+pt	Jogue uma carta fora na pilha de descarte.
+fr	Jette une carte sur la défausse.
+de	Leg eine Karte auf den Ablagestapel.
+it	Butta via una carta sulla pila degli scarti.
+pl	Odrzuć jedną kartę na stos odrzuconych.
+cs	Odhoď jednu kartu na odhazovací balíček.
+#When your deadwood is 10 points or less, you may knock.
+ru	Когда у тебя остаток 10 очков или меньше, можно стучать.
+uk	Коли в тебе залишок 10 очок або менше, можна стукати.
+es	Cuando tus puntos sueltos son 10 o menos, puedes cerrar.
+pt	Quando seus pontos mortos forem 10 ou menos, você pode bater.
+fr	Quand tes points morts font 10 ou moins, tu peux frapper.
+de	Wenn deine Restpunkte 10 oder weniger sind, darfst du klopfen.
+it	Quando i tuoi punti morti sono 10 o meno, puoi bussare.
+pl	Gdy masz 10 martwych punktów albo mniej, możesz zapukać.
+cs	Když máš 10 mrtvých bodů nebo míň, můžeš zaklepat.
+#Knocking means: stop, this round is over!
+ru	Стук означает: стоп, раунд закончен!
+uk	Стук означає: стоп, раунд закінчено!
+es	Cerrar significa: ¡alto, esta ronda se acabó!
+pt	Bater quer dizer: pare, esta rodada acabou!
+fr	Frapper veut dire : stop, la manche est finie !
+de	Klopfen heißt: Stopp, diese Runde ist vorbei!
+it	Bussare vuol dire: stop, questo turno è finito!
+pl	Pukanie znaczy: stop, ta runda się kończy!
+cs	Zaklepat znamená: stop, tohle kolo končí!
+#If you have no deadwood at all, you go gin.
+ru	Если остатка нет совсем, ты делаешь джин.
+uk	Якщо залишку немає зовсім, ти робиш джин.
+es	Si no tienes ningún punto suelto, haces gin.
+pt	Se você não tiver nenhum ponto morto, você faz gin.
+fr	Si tu n’as aucun point mort, tu fais gin.
+de	Wenn du gar keine Restpunkte hast, machst du Gin.
+it	Se non hai nessun punto morto, fai gin.
+pl	Jeśli nie masz żadnych martwych punktów, robisz gin.
+cs	Když nemáš žádné mrtvé body, uděláš gin.
+#Gin is the best way to end a round.
+ru	Джин — самый лучший способ закончить раунд.
+uk	Джин — найкращий спосіб закінчити раунд.
+es	El gin es la mejor manera de terminar una ronda.
+pt	Gin é o melhor jeito de terminar uma rodada.
+fr	Le gin est la meilleure façon de finir une manche.
+de	Gin ist der beste Weg, eine Runde zu beenden.
+it	Il gin è il modo migliore di chiudere un turno.
+pl	Gin to najlepszy sposób, żeby zakończyć rundę.
+cs	Gin je nejlepší způsob, jak ukončit kolo.
+#When someone knocks, the other player may add loose cards to the knocker's groups.
+ru	Когда кто-то постучал, другой игрок может добавить свои лишние карты в его группы.
+uk	Коли хтось постукав, інший гравець може додати свої зайві карти до його груп.
+es	Cuando alguien cierra, el otro jugador puede añadir sus cartas sueltas a los grupos de quien cerró.
+pt	Quando alguém bate, o outro jogador pode colocar suas cartas soltas nos grupos de quem bateu.
+fr	Quand quelqu’un frappe, l’autre joueur peut ajouter ses cartes seules aux groupes de celui qui a frappé.
+de	Wenn jemand klopft, darf der andere Spieler einzelne Karten an die Gruppen des Klopfenden anlegen.
+it	Quando qualcuno bussa, l’altro giocatore può aggiungere le sue carte sciolte ai gruppi di chi ha bussato.
+pl	Gdy ktoś zapuka, drugi gracz może dołożyć swoje luźne karty do jego grup.
+cs	Když někdo zaklepe, druhý hráč může přiložit své volné karty k jeho skupinám.
+#This is called laying off.
+ru	Это называется «подложить».
+uk	Це називається «підкласти».
+es	A esto se le llama colocar.
+pt	Isso se chama encaixar.
+fr	Ça s’appelle poser.
+de	Das nennt man Anlegen.
+it	Questo si chiama attaccare.
+pl	To się nazywa dokładanie.
+cs	Tomu se říká přikládání.
+#Then you both count your deadwood.
+ru	Потом вы оба считаете свой остаток.
+uk	Потім ви обидва рахуєте свій залишок.
+es	Luego los dos contáis vuestros puntos sueltos.
+pt	Depois vocês dois contam seus pontos mortos.
+fr	Ensuite, vous comptez tous les deux vos points morts.
+de	Dann zählt ihr beide eure Restpunkte.
+it	Poi contate entrambi i vostri punti morti.
+pl	Potem obaj liczycie swoje martwe punkty.
+cs	Pak si oba spočítáte mrtvé body.
+#The smaller number wins the round.
+ru	У кого число меньше, тот выиграл раунд.
+uk	У кого число менше, той виграв раунд.
+es	Gana la ronda el número más pequeño.
+pt	O menor número ganha a rodada.
+fr	Le plus petit nombre gagne la manche.
+de	Die kleinere Zahl gewinnt die Runde.
+it	Vince il turno il numero più piccolo.
+pl	Rundę wygrywa mniejsza liczba.
+cs	Kolo vyhrává menší číslo.
+#If it is a tie, the player who did not knock wins.
+ru	Если поровну, побеждает тот, кто не стучал.
+uk	Якщо порівну, перемагає той, хто не стукав.
+es	Si hay empate, gana el jugador que no cerró.
+pt	Se empatar, ganha o jogador que não bateu.
+fr	En cas d’égalité, c’est le joueur qui n’a pas frappé qui gagne.
+de	Bei Gleichstand gewinnt der Spieler, der nicht geklopft hat.
+it	Se è pari, vince il giocatore che non ha bussato.
+pl	Przy remisie wygrywa gracz, który nie pukał.
+cs	Při shodě vyhrává hráč, který neklepal.
+#Throw away big cards that are not in a group, like K, Q and J.
+ru	Сбрасывай большие карты, которые не в группе: K, Q и J.
+uk	Скидай великі карти, що не в групі: K, Q і J.
+es	Tira las cartas altas que no están en un grupo, como K, Q y J.
+pt	Jogue fora cartas altas que não estão em um grupo, como K, Q e J.
+fr	Jette les grosses cartes qui ne sont pas dans un groupe, comme K, Q et J.
+de	Wirf große Karten ab, die in keiner Gruppe sind, wie K, Q und J.
+it	Butta via le carte alte che non sono in un gruppo, come K, Q e J.
+pl	Odrzucaj duże karty spoza grup, takie jak K, Q i J.
+cs	Odhazuj velké karty, které nejsou ve skupině, třeba K, Q a J.
+#Keep cards that could soon make a group.
+ru	Оставляй карты, из которых скоро может получиться группа.
+uk	Залишай карти, з яких скоро може вийти група.
+es	Guarda las cartas que pronto pueden formar un grupo.
+pt	Guarde as cartas que logo podem formar um grupo.
+fr	Garde les cartes qui pourront bientôt faire un groupe.
+de	Behalte Karten, die bald eine Gruppe ergeben können.
+it	Tieni le carte che presto possono fare un gruppo.
+pl	Zatrzymuj karty, z których wkrótce może powstać grupa.
+cs	Nech si karty, ze kterých brzy může být skupina.
+#Watch which cards Max picks up, and do not throw away cards he wants.
+ru	Смотри, какие карты берёт Макс, и не сбрасывай ему нужные.
+uk	Дивись, які карти бере Макс, і не скидай йому потрібних.
+es	Fíjate en qué cartas coge Max y no tires las que él quiere.
+pt	Veja quais cartas o Max pega e não jogue fora as que ele quer.
+fr	Regarde quelles cartes Max ramasse, et ne jette pas celles qu’il veut.
+de	Pass auf, welche Karten Max nimmt, und wirf keine ab, die er haben will.
+it	Guarda quali carte prende Max e non buttare via quelle che vuole.
+pl	Patrz, jakie karty bierze Max, i nie odrzucaj tych, których chce.
+cs	Sleduj, které karty si Max bere, a neodhazuj ty, které chce.
+#Knock as soon as your deadwood is 10 or less, unless you need just one more card for gin.
+ru	Стучи, как только остаток станет 10 или меньше, если только до джина не осталась всего одна карта.
+uk	Стукай, щойно залишок стане 10 або менше, якщо тільки до джина не лишилася одна карта.
+es	Cierra en cuanto tus puntos sueltos sean 10 o menos, salvo que te falte solo una carta para hacer gin.
+pt	Bata assim que seus pontos mortos forem 10 ou menos, a não ser que falte só uma carta para o gin.
+fr	Frappe dès que tes points morts font 10 ou moins, sauf s’il ne te manque qu’une carte pour faire gin.
+de	Klopf, sobald deine Restpunkte 10 oder weniger sind, außer dir fehlt nur noch eine Karte zum Gin.
+it	Bussa appena i tuoi punti morti sono 10 o meno, a meno che ti manchi solo una carta per il gin.
+pl	Pukaj, gdy tylko masz 10 martwych punktów lub mniej, chyba że do ginu brakuje ci jednej karty.
+cs	Zaklepej, jakmile máš 10 mrtvých bodů nebo míň, pokud ti ovšem do ginu nechybí jen jedna karta.
+#Same number: a group
+ru	Одинаковое число: группа
+uk	Однакове число: група
+es	Mismo número: un grupo
+pt	Mesmo número: um grupo
+fr	Même nombre : un groupe
+de	Gleiche Zahl: eine Gruppe
+it	Stesso numero: un gruppo
+pl	Ta sama liczba: grupa
+cs	Stejné číslo: skupina
+#In a row, same shape: a group
+ru	Подряд, один значок: группа
+uk	Підряд, один значок: група
+es	Seguidas, mismo dibujo: un grupo
+pt	Em sequência, mesmo desenho: um grupo
+fr	Qui se suivent, même dessin : un groupe
+de	In einer Reihe, gleiches Zeichen: eine Gruppe
+it	In fila, stesso simbolo: un gruppo
+pl	Po kolei, ten sam znak: grupa
+cs	Po sobě, stejná značka: skupina
+#Not a group: deadwood
+ru	Не группа: остаток
+uk	Не група: залишок
+es	No es un grupo: puntos sueltos
+pt	Não é um grupo: pontos mortos
+fr	Pas un groupe : points morts
+de	Keine Gruppe: Restpunkte
+it	Non è un gruppo: punti morti
+pl	To nie grupa: martwe punkty
+cs	Není to skupina: mrtvé body
+#The first card: take it or not?
+ru	Первая карта: брать или нет?
+uk	Перша карта: брати чи ні?
+es	La primera carta: ¿la coges o no?
+pt	A primeira carta: pegar ou não?
+fr	La première carte : on la prend ou pas ?
+de	Die erste Karte: nehmen oder nicht?
+it	La prima carta: la prendi o no?
+pl	Pierwsza karta: brać czy nie?
+cs	První karta: vzít, nebo ne?
+#The round starts with one card face up: the 7♥.
+ru	Раунд начинается с одной открытой карты: 7♥.
+uk	Раунд починається з однієї відкритої карти: 7♥.
+es	La ronda empieza con una carta boca arriba: el 7♥.
+pt	A rodada começa com uma carta virada para cima: o 7♥.
+fr	La manche commence avec une carte face visible : le 7♥.
+de	Die Runde beginnt mit einer offenen Karte: der 7♥.
+it	Il turno inizia con una carta scoperta: il 7♥.
+pl	Runda zaczyna się od jednej odkrytej karty: 7♥.
+cs	Kolo začíná jednou otočenou kartou: 7♥.
+#You already have 7♣ and 7♦.
+ru	У тебя уже есть 7♣ и 7♦.
+uk	У тебе вже є 7♣ і 7♦.
+es	Ya tienes el 7♣ y el 7♦.
+pt	Você já tem o 7♣ e o 7♦.
+fr	Tu as déjà le 7♣ et le 7♦.
+de	Du hast schon 7♣ und 7♦.
+it	Hai già il 7♣ e il 7♦.
+pl	Masz już 7♣ i 7♦.
+cs	Už máš 7♣ a 7♦.
+#Do you take the 7♥?
+ru	Берёшь 7♥?
+uk	Береш 7♥?
+es	¿Coges el 7♥?
+pt	Você pega o 7♥?
+fr	Tu prends le 7♥ ?
+de	Nimmst du die 7♥?
+it	Prendi il 7♥?
+pl	Bierzesz 7♥?
+cs	Vezmeš si 7♥?
+#Take it!
+ru	Бери!
+uk	Бери!
+es	¡Cógela!
+pt	Pegue!
+fr	Prends-la !
+de	Nimm sie!
+it	Prendila!
+pl	Bierz!
+cs	Vezmi si ji!
+#7♣ 7♦ 7♥ are three cards with the same number.
+ru	7♣ 7♦ 7♥ — это три карты с одинаковым числом.
+uk	7♣ 7♦ 7♥ — це три карти з однаковим числом.
+es	7♣ 7♦ 7♥ son tres cartas con el mismo número.
+pt	7♣ 7♦ 7♥ são três cartas com o mesmo número.
+fr	7♣ 7♦ 7♥, ce sont trois cartes avec le même nombre.
+de	7♣ 7♦ 7♥ sind drei Karten mit derselben Zahl.
+it	7♣ 7♦ 7♥ sono tre carte con lo stesso numero.
+pl	7♣ 7♦ 7♥ to trzy karty z tą samą liczbą.
+cs	7♣ 7♦ 7♥ jsou tři karty se stejným číslem.
+#That is a group, called a meld.
+ru	Это группа, она называется комбинацией.
+uk	Це група, вона називається комбінацією.
+es	Eso es un grupo, llamado combinación.
+pt	Isso é um grupo, chamado combinação.
+fr	C’est un groupe, qu’on appelle une combinaison.
+de	Das ist eine Gruppe, die man Kombination nennt.
+it	Questo è un gruppo, che si chiama combinazione.
+pl	To grupa, czyli układ.
+cs	To je skupina, které se říká kombinace.
+#Three loose cards just became one group.
+ru	Три лишние карты сразу стали одной группой.
+uk	Три зайві карти одразу стали однією групою.
+es	Tres cartas sueltas acaban de convertirse en un grupo.
+pt	Três cartas soltas acabaram de virar um grupo.
+fr	Trois cartes seules viennent de devenir un groupe.
+de	Aus drei einzelnen Karten ist gerade eine Gruppe geworden.
+it	Tre carte sciolte sono appena diventate un gruppo.
+pl	Trzy luźne karty właśnie stały się jedną grupą.
+cs	Ze tří volných karet je teď jedna skupina.
+#Pass, do not take it
+ru	Пас, не брать
+uk	Пас, не брати
+es	Pasar, no cogerla
+pt	Passar, não pegar
+fr	Passer, ne pas la prendre
+de	Passen, nicht nehmen
+it	Passa, non prenderla
+pl	Pas, nie biorę
+cs	Pas, nebrat
+#Take the card you need
+ru	Возьми нужную карту
+uk	Візьми потрібну карту
+es	Coge la carta que necesitas
+pt	Pegue a carta de que você precisa
+fr	Prends la carte dont tu as besoin
+de	Nimm die Karte, die du brauchst
+it	Prendi la carta che ti serve
+pl	Weź kartę, której potrzebujesz
+cs	Vezmi si kartu, kterou potřebuješ
+#You have 5♠ and 6♠.
+ru	У тебя есть 5♠ и 6♠.
+uk	У тебе є 5♠ і 6♠.
+es	Tienes el 5♠ y el 6♠.
+pt	Você tem o 5♠ e o 6♠.
+fr	Tu as le 5♠ et le 6♠.
+de	Du hast 5♠ und 6♠.
+it	Hai il 5♠ e il 6♠.
+pl	Masz 5♠ i 6♠.
+cs	Máš 5♠ a 6♠.
+#The face-up card on the discard pile is 4♠.
+ru	Открытая карта в сбросе — 4♠.
+uk	Відкрита карта в скиді — 4♠.
+es	La carta boca arriba de la pila de descarte es el 4♠.
+pt	A carta virada na pilha de descarte é o 4♠.
+fr	La carte visible sur la défausse est le 4♠.
+de	Die offene Karte auf dem Ablagestapel ist die 4♠.
+it	La carta scoperta sulla pila degli scarti è il 4♠.
+pl	Odkryta karta na stosie odrzuconych to 4♠.
+cs	Otočená karta na odhazovacím balíčku je 4♠.
+#Do you take the 4♠, or a hidden card from the stock?
+ru	Берёшь 4♠ или закрытую карту из колоды?
+uk	Береш 4♠ чи закриту карту з колоди?
+es	¿Coges el 4♠ o una carta oculta del mazo?
+pt	Você pega o 4♠ ou uma carta escondida do monte?
+fr	Tu prends le 4♠, ou une carte cachée de la pioche ?
+de	Nimmst du die 4♠ oder eine verdeckte Karte vom Stapel?
+it	Prendi il 4♠ o una carta coperta dal mazzo?
+pl	Bierzesz 4♠ czy zakrytą kartę z talii?
+cs	Vezmeš si 4♠, nebo skrytou kartu z balíčku?
+#Take the {0}!
+ru	Бери {0}!
+uk	Бери {0}!
+es	¡Coge el {0}!
+pt	Pegue o {0}!
+fr	Prends le {0} !
+de	Nimm die {0}!
+it	Prendi il {0}!
+pl	Bierz {0}!
+cs	Vezmi si {0}!
+#4♠ 5♠ 6♠ are in a row and all spades.
+ru	4♠ 5♠ 6♠ идут подряд, и все они пики.
+uk	4♠ 5♠ 6♠ ідуть підряд, і всі вони піки.
+es	4♠ 5♠ 6♠ van seguidas y todas son de picas.
+pt	4♠ 5♠ 6♠ estão em sequência e são todas de espadas.
+fr	4♠ 5♠ 6♠ se suivent et sont toutes des piques.
+de	4♠ 5♠ 6♠ sind eine Reihe und alle Pik.
+it	4♠ 5♠ 6♠ sono in fila e tutte di picche.
+pl	4♠ 5♠ 6♠ idą po kolei i wszystkie są pikami.
+cs	4♠ 5♠ 6♠ jdou po sobě a všechny jsou piky.
+#That makes a group.
+ru	Получилась группа.
+uk	Вийшла група.
+es	Eso forma un grupo.
+pt	Isso forma um grupo.
+fr	Ça fait un groupe.
+de	Das ergibt eine Gruppe.
+it	Questo fa un gruppo.
+pl	Tak powstaje grupa.
+cs	Tím vznikne skupina.
+#When the face-up card finishes a group, take it.
+ru	Если открытая карта дополняет группу, бери её.
+uk	Якщо відкрита карта доповнює групу, бери її.
+es	Cuando la carta boca arriba completa un grupo, cógela.
+pt	Quando a carta virada completa um grupo, pegue-a.
+fr	Quand la carte visible termine un groupe, prends-la.
+de	Wenn die offene Karte eine Gruppe fertig macht, nimm sie.
+it	Quando la carta scoperta completa un gruppo, prendila.
+pl	Gdy odkryta karta kończy grupę, weź ją.
+cs	Když otočená karta dokončí skupinu, vezmi si ji.
+#Take a hidden card from the stock
+ru	Взять закрытую карту из колоды
+uk	Взяти закриту карту з колоди
+es	Coger una carta oculta del mazo
+pt	Pegar uma carta escondida do monte
+fr	Prendre une carte cachée dans la pioche
+de	Verdeckte Karte vom Stapel nehmen
+it	Prendi una carta coperta dal mazzo
+pl	Weź zakrytą kartę z talii
+cs	Vzít skrytou kartu z balíčku
+#Throw away your biggest loose card
+ru	Сбрось свою самую большую лишнюю карту
+uk	Скинь свою найбільшу зайву карту
+es	Tira tu carta suelta más alta
+pt	Jogue fora sua carta solta mais alta
+fr	Jette ta plus grosse carte seule
+de	Wirf deine größte einzelne Karte ab
+it	Butta via la tua carta sciolta più alta
+pl	Odrzuć swoją największą luźną kartę
+cs	Odhoď svou největší volnou kartu
+#You have two groups and five loose cards: K♣, 9♦, 3♥, 2♠ and A♣.
+ru	У тебя две группы и пять лишних карт: K♣, 9♦, 3♥, 2♠ и A♣.
+uk	У тебе дві групи й п’ять зайвих карт: K♣, 9♦, 3♥, 2♠ і A♣.
+es	Tienes dos grupos y cinco cartas sueltas: K♣, 9♦, 3♥, 2♠ y A♣.
+pt	Você tem dois grupos e cinco cartas soltas: K♣, 9♦, 3♥, 2♠ e A♣.
+fr	Tu as deux groupes et cinq cartes seules : K♣, 9♦, 3♥, 2♠ et A♣.
+de	Du hast zwei Gruppen und fünf einzelne Karten: K♣, 9♦, 3♥, 2♠ und A♣.
+it	Hai due gruppi e cinque carte sciolte: K♣, 9♦, 3♥, 2♠ e A♣.
+pl	Masz dwie grupy i pięć luźnych kart: K♣, 9♦, 3♥, 2♠ i A♣.
+cs	Máš dvě skupiny a pět volných karet: K♣, 9♦, 3♥, 2♠ a A♣.
+#You must throw one card away.
+ru	Тебе нужно сбросить одну карту.
+uk	Тобі треба скинути одну карту.
+es	Tienes que tirar una carta.
+pt	Você precisa jogar uma carta fora.
+fr	Tu dois jeter une carte.
+de	Du musst eine Karte abwerfen.
+it	Devi buttare via una carta.
+pl	Musisz odrzucić jedną kartę.
+cs	Musíš jednu kartu odhodit.
+#Which one?
+ru	Какую?
+uk	Яку?
+es	¿Cuál?
+pt	Qual?
+fr	Laquelle ?
+de	Welche?
+it	Quale?
+pl	Którą?
+cs	Kterou?
+#The {0}!
+ru	{0}!
+uk	{0}!
+es	¡El {0}!
+pt	O {0}!
+fr	Le {0} !
+de	Die {0}!
+it	Il {0}!
+pl	{0}!
+cs	{0}!
+#It is not in a group, and a King is worth 10 points.
+ru	Он не в группе, а король стоит 10 очков.
+uk	Він не в групі, а король коштує 10 очок.
+es	No está en un grupo y un Rey vale 10 puntos.
+pt	Ela não está em um grupo, e um Rei vale 10 pontos.
+fr	Elle n’est dans aucun groupe, et un Roi vaut 10 points.
+de	Sie ist in keiner Gruppe, und ein König zählt 10 Punkte.
+it	Non è in un gruppo, e un Re vale 10 punti.
+pl	Nie jest w grupie, a król jest wart 10 punktów.
+cs	Není ve skupině a král má 10 bodů.
+#That is the most of all your loose cards.
+ru	Это больше всех твоих лишних карт.
+uk	Це більше за всі твої зайві карти.
+es	Es la que más vale de tus cartas sueltas.
+pt	É a que mais vale entre suas cartas soltas.
+fr	C’est la plus grosse de tes cartes seules.
+de	Das ist am meisten von allen deinen einzelnen Karten.
+it	È la più alta tra le tue carte sciolte.
+pl	To najwięcej ze wszystkich twoich luźnych kart.
+cs	To je nejvíc ze všech tvých volných karet.
+#Throwing it away makes your deadwood go down the most.
+ru	Если сбросить её, остаток уменьшится сильнее всего.
+uk	Якщо скинути її, залишок зменшиться найбільше.
+es	Si la tiras, tus puntos sueltos bajan lo máximo.
+pt	Jogando ela fora, seus pontos mortos caem o máximo.
+fr	En la jetant, tes points morts baissent le plus.
+de	Wenn du sie abwirfst, sinken deine Restpunkte am meisten.
+it	Se la butti via, i tuoi punti morti scendono di più.
+pl	Gdy ją odrzucisz, martwe punkty spadną najbardziej.
+cs	Když ji odhodíš, mrtvé body klesnou nejvíc.
+#Knock when you have 10 or less
+ru	Стучи, когда у тебя 10 или меньше
+uk	Стукай, коли в тебе 10 або менше
+es	Cierra cuando tengas 10 o menos
+pt	Bata quando tiver 10 ou menos
+fr	Frappe quand tu as 10 ou moins
+de	Klopf bei 10 oder weniger
+it	Bussa quando hai 10 o meno
+pl	Pukaj, gdy masz 10 lub mniej
+cs	Zaklepej, když máš 10 nebo míň
+#If you throw away the K♦, your loose cards are 3♣, 2♥ and A♠.
+ru	Если сбросить K♦, лишними останутся 3♣, 2♥ и A♠.
+uk	Якщо скинути K♦, зайвими лишаться 3♣, 2♥ і A♠.
+es	Si tiras el K♦, tus cartas sueltas son 3♣, 2♥ y A♠.
+pt	Se você jogar fora o K♦, suas cartas soltas são 3♣, 2♥ e A♠.
+fr	Si tu jettes le K♦, tes cartes seules sont 3♣, 2♥ et A♠.
+de	Wenn du die K♦ abwirfst, bleiben 3♣, 2♥ und A♠ als einzelne Karten.
+it	Se butti via il K♦, le tue carte sciolte sono 3♣, 2♥ e A♠.
+pl	Jeśli odrzucisz K♦, luźne karty to 3♣, 2♥ i A♠.
+cs	Když odhodíš K♦, volné karty budou 3♣, 2♥ a A♠.
+#3 and 2 and 1 make 6 points.
+ru	3, 2 и 1 — это 6 очков.
+uk	3, 2 і 1 — це 6 очок.
+es	3 más 2 más 1 son 6 puntos.
+pt	3 mais 2 mais 1 dá 6 pontos.
+fr	3 et 2 et 1, ça fait 6 points.
+de	3 und 2 und 1 sind 6 Punkte.
+it	3 più 2 più 1 fa 6 punti.
+pl	3 i 2 i 1 to razem 6 punktów.
+cs	3 a 2 a 1 je 6 bodů.
+#What is the best move?
+ru	Какой ход лучше всего?
+uk	Який хід найкращий?
+es	¿Cuál es la mejor jugada?
+pt	Qual é a melhor jogada?
+fr	Quel est le meilleur coup ?
+de	Was ist der beste Zug?
+it	Qual è la mossa migliore?
+pl	Jaki ruch jest najlepszy?
+cs	Jaký tah je nejlepší?
+#Knock!
+ru	Стучи!
+uk	Стукай!
+es	¡Cierra!
+pt	Bata!
+fr	Frappe !
+de	Klopf!
+it	Bussa!
+pl	Pukaj!
+cs	Zaklepej!
+#Your deadwood is 6.
+ru	Твой остаток — 6.
+uk	Твій залишок — 6.
+es	Tienes 6 puntos sueltos.
+pt	Seus pontos mortos são 6.
+fr	Tes points morts font 6.
+de	Deine Restpunkte sind 6.
+it	I tuoi punti morti sono 6.
+pl	Masz 6 martwych punktów.
+cs	Máš 6 mrtvých bodů.
+#That is 10 or less, so you are allowed to knock.
+ru	Это 10 или меньше, значит, стучать можно.
+uk	Це 10 або менше, отже, стукати можна.
+es	Eso es 10 o menos, así que puedes cerrar.
+pt	Isso é 10 ou menos, então você pode bater.
+fr	C’est 10 ou moins, donc tu as le droit de frapper.
+de	Das sind 10 oder weniger, also darfst du klopfen.
+it	È 10 o meno, quindi puoi bussare.
+pl	To 10 lub mniej, więc możesz zapukać.
+cs	To je 10 nebo míň, takže smíš zaklepat.
+#Knocking stops the round now, while Max still has lots of points in his hand.
+ru	Стук сразу заканчивает раунд, пока у Макса в руке ещё много очков.
+uk	Стук одразу закінчує раунд, поки в Макса в руці ще багато очок.
+es	Cerrar termina la ronda ahora, mientras Max todavía tiene muchos puntos en la mano.
+pt	Bater termina a rodada agora, enquanto o Max ainda tem muitos pontos na mão.
+fr	Frapper arrête la manche tout de suite, pendant que Max a encore plein de points en main.
+de	Klopfen beendet die Runde sofort, solange Max noch viele Punkte auf der Hand hat.
+it	Bussare chiude il turno subito, mentre Max ha ancora tanti punti in mano.
+pl	Pukanie od razu kończy rundę, kiedy Max ma jeszcze dużo punktów w ręce.
+cs	Zaklepání hned ukončí kolo, dokud má Max v ruce ještě spoustu bodů.
+#Gin: no loose cards at all
+ru	Джин: ни одной лишней карты
+uk	Джин: жодної зайвої карти
+es	Gin: ninguna carta suelta
+pt	Gin: nenhuma carta solta
+fr	Gin : aucune carte seule
+de	Gin: gar keine einzelne Karte
+it	Gin: nessuna carta sciolta
+pl	Gin: ani jednej luźnej karty
+cs	Gin: žádná volná karta
+#If you throw away the 8♣, all your other cards are in groups.
+ru	Если сбросить 8♣, все остальные карты будут в группах.
+uk	Якщо скинути 8♣, усі інші карти будуть у групах.
+es	Si tiras el 8♣, todas tus demás cartas están en grupos.
+pt	Se você jogar fora o 8♣, todas as outras cartas estão em grupos.
+fr	Si tu jettes le 8♣, toutes tes autres cartes sont dans des groupes.
+de	Wenn du die 8♣ abwirfst, sind alle anderen Karten in Gruppen.
+it	Se butti via l’8♣, tutte le altre carte sono in gruppi.
+pl	Jeśli odrzucisz 8♣, wszystkie pozostałe karty są w grupach.
+cs	Když odhodíš 8♣, všechny ostatní karty jsou ve skupinách.
+#What do you do?
+ru	Что ты сделаешь?
+uk	Що ти зробиш?
+es	¿Qué haces?
+pt	O que você faz?
+fr	Que fais-tu ?
+de	Was machst du?
+it	Cosa fai?
+pl	Co robisz?
+cs	Co uděláš?
+#Go gin!
+ru	Делай джин!
+uk	Роби джин!
+es	¡Haz gin!
+pt	Faça gin!
+fr	Fais gin !
+de	Mach Gin!
+it	Fai gin!
+pl	Rób gin!
+cs	Udělej gin!
+#Gin means you have no deadwood at all.
+ru	Джин — это когда остатка нет совсем.
+uk	Джин — це коли залишку немає зовсім.
+es	Gin significa que no tienes ningún punto suelto.
+pt	Gin quer dizer que você não tem nenhum ponto morto.
+fr	Gin veut dire que tu n’as aucun point mort.
+de	Gin heißt: Du hast gar keine Restpunkte.
+it	Gin vuol dire che non hai nessun punto morto.
+pl	Gin oznacza, że nie masz żadnych martwych punktów.
+cs	Gin znamená, že nemáš žádné mrtvé body.
+#You get 25 bonus points, and Max's deadwood points too.
+ru	Ты получаешь 25 бонусных очков и ещё очки остатка Макса.
+uk	Ти отримуєш 25 бонусних очок і ще очки залишку Макса.
+es	Ganas 25 puntos extra y también los puntos sueltos de Max.
+pt	Você ganha 25 pontos de bônus e também os pontos mortos do Max.
+fr	Tu gagnes 25 points bonus, et aussi les points morts de Max.
+de	Du bekommst 25 Bonuspunkte und dazu die Restpunkte von Max.
+it	Prendi 25 punti bonus, e anche i punti morti di Max.
+pl	Dostajesz 25 punktów premii i jeszcze martwe punkty Maxa.
+cs	Dostaneš 25 bonusových bodů a k tomu Maxovy mrtvé body.
+#And Max cannot add his cards to your groups.
+ru	И Макс не может подложить свои карты в твои группы.
+uk	І Макс не може підкласти свої карти до твоїх груп.
+es	Y Max no puede añadir sus cartas a tus grupos.
+pt	E o Max não pode colocar as cartas dele nos seus grupos.
+fr	Et Max ne peut pas ajouter ses cartes à tes groupes.
+de	Und Max darf keine Karten an deine Gruppen anlegen.
+it	E Max non può aggiungere le sue carte ai tuoi gruppi.
+pl	A Max nie może dołożyć swoich kart do twoich grup.
+cs	A Max nemůže přiložit své karty k tvým skupinám.
+#Add your cards to Max's groups
+ru	Добавь свои карты в группы Макса
+uk	Додай свої карти до груп Макса
+es	Añade tus cartas a los grupos de Max
+pt	Coloque suas cartas nos grupos do Max
+fr	Ajoute tes cartes aux groupes de Max
+de	Leg deine Karten an die Gruppen von Max an
+it	Aggiungi le tue carte ai gruppi di Max
+pl	Dołóż swoje karty do grup Maxa
+cs	Přilož své karty k Maxovým skupinám
+#Max knocked.
+ru	Макс постучал.
+uk	Макс постукав.
+es	Max ha cerrado.
+pt	O Max bateu.
+fr	Max a frappé.
+de	Max hat geklopft.
+it	Max ha bussato.
+pl	Max zapukał.
+cs	Max zaklepal.
+#One of his groups is 5♥ 6♥ 7♥.
+ru	Одна из его групп — 5♥ 6♥ 7♥.
+uk	Одна з його груп — 5♥ 6♥ 7♥.
+es	Uno de sus grupos es 5♥ 6♥ 7♥.
+pt	Um dos grupos dele é 5♥ 6♥ 7♥.
+fr	Un de ses groupes est 5♥ 6♥ 7♥.
+de	Eine seiner Gruppen ist 5♥ 6♥ 7♥.
+it	Uno dei suoi gruppi è 5♥ 6♥ 7♥.
+pl	Jedna z jego grup to 5♥ 6♥ 7♥.
+cs	Jedna z jeho skupin je 5♥ 6♥ 7♥.
+#You have the 8♥.
+ru	У тебя есть 8♥.
+uk	У тебе є 8♥.
+es	Tienes el 8♥.
+pt	Você tem o 8♥.
+fr	Tu as le 8♥.
+de	Du hast die 8♥.
+it	Hai l’8♥.
+pl	Masz 8♥.
+cs	Máš 8♥.
+#What do you do with it?
+ru	Что ты с ней сделаешь?
+uk	Що ти з нею зробиш?
+es	¿Qué haces con ella?
+pt	O que você faz com ela?
+fr	Qu’en fais-tu ?
+de	Was machst du damit?
+it	Cosa ne fai?
+pl	Co z nią zrobisz?
+cs	Co s ní uděláš?
+#Add it to Max's group!
+ru	Добавь её в группу Макса!
+uk	Додай її до групи Макса!
+es	¡Añádela al grupo de Max!
+pt	Coloque no grupo do Max!
+fr	Ajoute-la au groupe de Max !
+de	Leg sie an die Gruppe von Max an!
+it	Aggiungila al gruppo di Max!
+pl	Dołóż ją do grupy Maxa!
+cs	Přilož ji k Maxově skupině!
+#The 8♥ comes right after the 7♥.
+ru	8♥ идёт сразу после 7♥.
+uk	8♥ іде одразу після 7♥.
+es	El 8♥ va justo después del 7♥.
+pt	O 8♥ vem logo depois do 7♥.
+fr	Le 8♥ vient juste après le 7♥.
+de	Die 8♥ kommt direkt nach der 7♥.
+it	L’8♥ viene subito dopo il 7♥.
+pl	8♥ jest zaraz po 7♥.
+cs	8♥ jde hned po 7♥.
+#Now it is not your deadwood anymore, so you have 8 points less.
+ru	Теперь это уже не твой остаток, и у тебя на 8 очков меньше.
+uk	Тепер це вже не твій залишок, і в тебе на 8 очок менше.
+es	Ahora ya no son tus puntos sueltos, así que tienes 8 puntos menos.
+pt	Agora ela não é mais ponto morto seu, então você tem 8 pontos a menos.
+fr	Maintenant, ce n’est plus un de tes points morts : tu as 8 points de moins.
+de	Jetzt sind das keine Restpunkte mehr für dich, also hast du 8 Punkte weniger.
+it	Ora non è più un tuo punto morto, quindi hai 8 punti in meno.
+pl	Teraz to już nie twoje martwe punkty, więc masz o 8 punktów mniej.
+cs	Teď už to nejsou tvé mrtvé body, takže máš o 8 bodů méně.
+#Throw away {0}
+ru	Сбросить {0}
+uk	Скинути {0}
+es	Tirar {0}
+pt	Jogar fora {0}
+fr	Jeter {0}
+de	{0} abwerfen
+it	Butta via {0}
+pl	Odrzuć {0}
+cs	Odhodit {0}
+#Throw away a card
+ru	Сбросить карту
+uk	Скинути карту
+es	Tirar una carta
+pt	Jogar fora uma carta
+fr	Jeter une carte
+de	Eine Karte abwerfen
+it	Butta via una carta
+pl	Odrzuć kartę
+cs	Odhodit kartu
+#Throw away {0} and keep playing
+ru	Сбросить {0} и играть дальше
+uk	Скинути {0} і грати далі
+es	Tirar {0} y seguir jugando
+pt	Jogar fora {0} e continuar
+fr	Jeter {0} et continuer
+de	{0} abwerfen und weiterspielen
+it	Butta via {0} e continua
+pl	Odrzuć {0} i graj dalej
+cs	Odhodit {0} a hrát dál
+#Knock and throw away {0}
+ru	Постучать и сбросить {0}
+uk	Постукати й скинути {0}
+es	Cerrar y tirar {0}
+pt	Bater e jogar fora {0}
+fr	Frapper et jeter {0}
+de	Klopfen und {0} abwerfen
+it	Bussa e butta via {0}
+pl	Zapukaj i odrzuć {0}
+cs	Zaklepat a odhodit {0}
+#Go gin and throw away {0}
+ru	Сделать джин и сбросить {0}
+uk	Зробити джин і скинути {0}
+es	Hacer gin y tirar {0}
+pt	Fazer gin e jogar fora {0}
+fr	Faire gin et jeter {0}
+de	Gin machen und {0} abwerfen
+it	Fai gin e butta via {0}
+pl	Zrób gin i odrzuć {0}
+cs	Udělat gin a odhodit {0}
+#Add {0} to Max's group {1}
+ru	Добавить {0} в группу Макса {1}
+uk	Додати {0} до групи Макса {1}
+es	Añadir {0} al grupo {1} de Max
+pt	Colocar {0} no grupo {1} do Max
+fr	Ajouter {0} au groupe {1} de Max
+de	{0} an Max’ Gruppe {1} anlegen
+it	Aggiungi {0} al gruppo {1} di Max
+pl	Dołóż {0} do grupy {1} Maxa
+cs	Přiložit {0} k Maxově skupině {1}
+#Add {0} to Max's group
+ru	Добавить {0} в группу Макса
+uk	Додати {0} до групи Макса
+es	Añadir {0} al grupo de Max
+pt	Colocar {0} no grupo do Max
+fr	Ajouter {0} au groupe de Max
+de	{0} an Max’ Gruppe anlegen
+it	Aggiungi {0} al gruppo di Max
+pl	Dołóż {0} do grupy Maxa
+cs	Přiložit {0} k Maxově skupině
+#Keep the {0}
+ru	Оставить {0}
+uk	Залишити {0}
+es	Quedarte el {0}
+pt	Ficar com o {0}
+fr	Garder le {0}
+de	{0} behalten
+it	Tieni il {0}
+pl	Zatrzymaj {0}
+cs	Nechat si {0}
+#Done adding cards
+ru	Больше нечего добавить
+uk	Більше нічого додати
+es	Ya no añado más
+pt	Terminei de colocar
+fr	J’ai fini d’ajouter
+de	Fertig mit Anlegen
+it	Ho finito di aggiungere
+pl	Koniec dokładania
+cs	Hotovo s přikládáním
+#Your groups: 0
+ru	Твои группы: 0
+uk	Твої групи: 0
+es	Tus grupos: 0
+pt	Seus grupos: 0
+fr	Tes groupes : 0
+de	Deine Gruppen: 0
+it	I tuoi gruppi: 0
+pl	Twoje grupy: 0
+cs	Tvoje skupiny: 0
+#Max's group 1
+ru	Группа Макса 1
+uk	Група Макса 1
+es	Grupo de Max 1
+pt	Grupo do Max 1
+fr	Groupe de Max 1
+de	Gruppe von Max 1
+it	Gruppo di Max 1
+pl	Grupa Maxa 1
+cs	Maxova skupina 1
+#Your group 1
+ru	Твоя группа 1
+uk	Твоя група 1
+es	Tu grupo 1
+pt	Seu grupo 1
+fr	Ton groupe 1
+de	Deine Gruppe 1
+it	Il tuo gruppo 1
+pl	Twoja grupa 1
+cs	Tvoje skupina 1
+#First face-up card
+ru	Первая открытая карта
+uk	Перша відкрита карта
+es	Primera carta boca arriba
+pt	Primeira carta virada
+fr	Première carte face visible
+de	Erste offene Karte
+it	Prima carta scoperta
+pl	Pierwsza odkryta karta
+cs	První otočená karta
+#Discard pile (face up)
+ru	Сброс (карты открыты)
+uk	Скид (карти відкриті)
+es	Pila de descarte (boca arriba)
+pt	Pilha de descarte (virada para cima)
+fr	Défausse (face visible)
+de	Ablagestapel (offen)
+it	Pila degli scarti (scoperta)
+pl	Stos odrzuconych (odkryty)
+cs	Odhazovací balíček (lícem nahoru)
+#Max took these from the discard pile
+ru	Макс взял эти карты из сброса
+uk	Макс узяв ці карти зі скиду
+es	Max cogió estas de la pila de descarte
+pt	O Max pegou estas da pilha de descarte
+fr	Max a pris celles-ci dans la défausse
+de	Diese hat Max vom Ablagestapel genommen
+it	Max ha preso queste dalla pila degli scarti
+pl	Max wziął te karty ze stosu odrzuconych
+cs	Tyhle si Max vzal z odhazovacího balíčku
+#Take the {0}.
+ru	Возьми {0}.
+uk	Візьми {0}.
+es	Coge el {0}.
+pt	Pegue o {0}.
+fr	Prends le {0}.
+de	Nimm die {0}.
+it	Prendi il {0}.
+pl	Weź {0}.
+cs	Vezmi si {0}.
+#It makes a group with cards you already have, so your deadwood goes down.
+ru	Она составит группу с твоими картами, и остаток уменьшится.
+uk	Вона складе групу з твоїми картами, і залишок зменшиться.
+es	Forma un grupo con cartas que ya tienes, así que tus puntos sueltos bajan.
+pt	Ela forma um grupo com cartas que você já tem, então seus pontos mortos caem.
+fr	Elle fait un groupe avec des cartes que tu as déjà, donc tes points morts baissent.
+de	Sie bildet eine Gruppe mit Karten, die du schon hast, also sinken deine Restpunkte.
+it	Fa un gruppo con carte che hai già, quindi i tuoi punti morti scendono.
+pl	Tworzy grupę z kartami, które już masz, więc martwe punkty spadają.
+cs	Udělá skupinu s kartami, které už máš, takže mrtvé body klesnou.
+#Take a card from the stock, the face-down pile.
+ru	Возьми карту из колоды, той, что рубашкой вверх.
+uk	Візьми карту з колоди, тієї, що сорочкою догори.
+es	Coge una carta del mazo, el montón boca abajo.
+pt	Pegue uma carta do monte, a pilha virada para baixo.
+fr	Prends une carte dans la pioche, le tas face cachée.
+de	Nimm eine Karte vom Stapel, dem verdeckten Stapel.
+it	Prendi una carta dal mazzo, quello a faccia in giù.
+pl	Weź kartę z talii, czyli zakrytego stosu.
+cs	Vezmi si kartu z balíčku, toho lícem dolů.
+#The {0} does not help you.
+ru	{0} тебе не поможет.
+uk	{0} тобі не допоможе.
+es	El {0} no te ayuda.
+pt	O {0} não te ajuda.
+fr	Le {0} ne t’aide pas.
+de	Die {0} hilft dir nicht.
+it	Il {0} non ti aiuta.
+pl	{0} ci nie pomoże.
+cs	{0} ti nepomůže.
+#If you took it, Max would see which cards you want.
+ru	Если взять её, Макс увидит, какие карты тебе нужны.
+uk	Якщо взяти її, Макс побачить, які карти тобі потрібні.
+es	Si la cogieras, Max vería qué cartas quieres.
+pt	Se você pegasse, o Max veria quais cartas você quer.
+fr	Si tu la prenais, Max verrait quelles cartes tu veux.
+de	Wenn du sie nimmst, sieht Max, welche Karten du willst.
+it	Se la prendessi, Max vedrebbe quali carte vuoi.
+pl	Gdybyś ją wziął, Max zobaczyłby, jakich kart chcesz.
+cs	Kdybys ji vzal, Max by viděl, jaké karty chceš.
+#Pass.
+ru	Пас.
+uk	Пас.
+es	Pasa.
+pt	Passe.
+fr	Passe.
+de	Passe.
+it	Passa.
+pl	Pasuj.
+cs	Pasuj.
+#The {0} does not make a group with your cards.
+ru	{0} не составляет группу с твоими картами.
+uk	{0} не складає групу з твоїми картами.
+es	El {0} no forma un grupo con tus cartas.
+pt	O {0} não forma um grupo com suas cartas.
+fr	Le {0} ne fait pas de groupe avec tes cartes.
+de	Die {0} bildet keine Gruppe mit deinen Karten.
+it	Il {0} non fa un gruppo con le tue carte.
+pl	{0} nie tworzy grupy z twoimi kartami.
+cs	{0} s tvými kartami skupinu neudělá.
+#Throw away the {0}.
+ru	Сбрось {0}.
+uk	Скинь {0}.
+es	Tira el {0}.
+pt	Jogue fora o {0}.
+fr	Jette le {0}.
+de	Wirf die {0} ab.
+it	Butta via il {0}.
+pl	Odrzuć {0}.
+cs	Odhoď {0}.
+#It is not in a group, and it is worth {0} points.
+ru	Она не в группе и стоит {0|one:# очко|few:# очка|many:# очков|other:# очка}.
+uk	Вона не в групі й коштує {0|one:# очко|few:# очки|many:# очок|other:# очка}.
+es	No está en un grupo y vale {0} puntos.
+pt	Ela não está em um grupo e vale {0} pontos.
+fr	Elle n’est dans aucun groupe et vaut {0} points.
+de	Sie ist in keiner Gruppe und zählt {0} Punkte.
+it	Non è in un gruppo e vale {0} punti.
+pl	Nie jest w grupie i jest warta {0|one:# punkt|few:# punkty|many:# punktów|other:# punktu}.
+cs	Není ve skupině a má {0|one:# bod|few:# body|many:# bodu|other:# bodů}.
+#It is not in a group, and it is worth 1 point.
+ru	Она не в группе и стоит 1 очко.
+uk	Вона не в групі й коштує 1 очко.
+es	No está en un grupo y vale 1 punto.
+pt	Ela não está em um grupo e vale 1 ponto.
+fr	Elle n’est dans aucun groupe et vaut 1 point.
+de	Sie ist in keiner Gruppe und zählt 1 Punkt.
+it	Non è in un gruppo e vale 1 punto.
+pl	Nie jest w grupie i jest warta 1 punkt.
+cs	Není ve skupině a má 1 bod.
+#Your deadwood goes down to {0}.
+ru	Остаток станет {0}.
+uk	Залишок стане {0}.
+es	Tus puntos sueltos bajan a {0}.
+pt	Seus pontos mortos caem para {0}.
+fr	Tes points morts descendent à {0}.
+de	Deine Restpunkte sinken auf {0}.
+it	I tuoi punti morti scendono a {0}.
+pl	Martwe punkty spadną do {0}.
+cs	Mrtvé body klesnou na {0}.
+#Knock and throw away the {0}.
+ru	Постучи и сбрось {0}.
+uk	Постукай і скинь {0}.
+es	Cierra y tira el {0}.
+pt	Bata e jogue fora o {0}.
+fr	Frappe et jette le {0}.
+de	Klopf und wirf die {0} ab.
+it	Bussa e butta via il {0}.
+pl	Zapukaj i odrzuć {0}.
+cs	Zaklepej a odhoď {0}.
+#Your deadwood is then {0}.
+ru	Тогда остаток будет {0}.
+uk	Тоді залишок буде {0}.
+es	Entonces tendrás {0} puntos sueltos.
+pt	Aí seus pontos mortos ficam em {0}.
+fr	Tes points morts font alors {0}.
+de	Deine Restpunkte sind dann {0}.
+it	I tuoi punti morti saranno {0}.
+pl	Wtedy martwe punkty to {0}.
+cs	Mrtvé body pak budou {0}.
+#That is 10 or less, so you can stop the round now, before Max gets better cards.
+ru	Это 10 или меньше, так что можно закончить раунд сейчас, пока у Макса не появились карты получше.
+uk	Це 10 або менше, тож можна закінчити раунд зараз, поки в Макса не з’явилися кращі карти.
+es	Eso es 10 o menos, así que puedes terminar la ronda ya, antes de que Max consiga mejores cartas.
+pt	Isso é 10 ou menos, então você pode parar a rodada agora, antes de o Max conseguir cartas melhores.
+fr	C’est 10 ou moins : tu peux arrêter la manche maintenant, avant que Max ait de meilleures cartes.
+de	Das sind 10 oder weniger, also kannst du die Runde jetzt beenden, bevor Max bessere Karten bekommt.
+it	È 10 o meno, quindi puoi chiudere il turno adesso, prima che Max trovi carte migliori.
+pl	To 10 lub mniej, więc możesz teraz zakończyć rundę, zanim Max dostanie lepsze karty.
+cs	To je 10 nebo míň, takže můžeš kolo ukončit teď, než Max dostane lepší karty.
+#Throw away the {0}, and all your other cards are in groups.
+ru	Сбрось {0}, и все остальные карты будут в группах.
+uk	Скинь {0}, і всі інші карти будуть у групах.
+es	Tira el {0} y todas tus demás cartas quedan en grupos.
+pt	Jogue fora o {0}, e todas as outras cartas ficam em grupos.
+fr	Jette le {0}, et toutes tes autres cartes sont dans des groupes.
+de	Wirf die {0} ab, dann sind alle anderen Karten in Gruppen.
+it	Butta via il {0} e tutte le altre carte sono in gruppi.
+pl	Odrzuć {0}, a wszystkie pozostałe karty będą w grupach.
+cs	Odhoď {0} a všechny ostatní karty jsou ve skupinách.
+#You get 25 bonus points, and Max cannot add his cards to your groups.
+ru	Ты получаешь 25 бонусных очков, и Макс не может подложить карты в твои группы.
+uk	Ти отримуєш 25 бонусних очок, і Макс не може підкласти карти до твоїх груп.
+es	Ganas 25 puntos extra, y Max no puede añadir sus cartas a tus grupos.
+pt	Você ganha 25 pontos de bônus, e o Max não pode colocar cartas nos seus grupos.
+fr	Tu gagnes 25 points bonus, et Max ne peut pas ajouter ses cartes à tes groupes.
+de	Du bekommst 25 Bonuspunkte, und Max darf keine Karten an deine Gruppen anlegen.
+it	Prendi 25 punti bonus, e Max non può aggiungere carte ai tuoi gruppi.
+pl	Dostajesz 25 punktów premii, a Max nie może dołożyć kart do twoich grup.
+cs	Dostaneš 25 bonusových bodů a Max nemůže přiložit karty k tvým skupinám.
+#Add the {0} to Max's group.
+ru	Добавь {0} в группу Макса.
+uk	Додай {0} до групи Макса.
+es	Añade el {0} al grupo de Max.
+pt	Coloque o {0} no grupo do Max.
+fr	Ajoute le {0} au groupe de Max.
+de	Leg die {0} an die Gruppe von Max an.
+it	Aggiungi il {0} al gruppo di Max.
+pl	Dołóż {0} do grupy Maxa.
+cs	Přilož {0} k Maxově skupině.
+#It fits there, so it does not count against you anymore.
+ru	Она туда подходит, и больше не считается против тебя.
+uk	Вона туди підходить і більше не рахується проти тебе.
+es	Encaja ahí, así que ya no cuenta en tu contra.
+pt	Ela encaixa ali, então não conta mais contra você.
+fr	Elle va là, donc elle ne compte plus contre toi.
+de	Sie passt dort, also zählt sie nicht mehr gegen dich.
+it	Ci sta bene, quindi non conta più contro di te.
+pl	Pasuje tam, więc już się nie liczy przeciwko tobie.
+cs	Hodí se tam, takže se ti už nepočítá.
+#None of your other cards fit in Max's groups.
+ru	Больше ни одна твоя карта не подходит к группам Макса.
+uk	Більше жодна твоя карта не підходить до груп Макса.
+es	Ninguna de tus otras cartas encaja en los grupos de Max.
+pt	Nenhuma das suas outras cartas encaixa nos grupos do Max.
+fr	Aucune de tes autres cartes ne va dans les groupes de Max.
+de	Keine deiner anderen Karten passt an die Gruppen von Max.
+it	Nessun’altra tua carta sta nei gruppi di Max.
+pl	Żadna z twoich pozostałych kart nie pasuje do grup Maxa.
+cs	Žádná další tvoje karta se k Maxovým skupinám nehodí.
+#Tap “Done adding cards” to count the points.
+ru	Нажми «Больше нечего добавить», чтобы посчитать очки.
+uk	Натисни «Більше нічого додати», щоб порахувати очки.
+es	Toca «Ya no añado más» para contar los puntos.
+pt	Toque em “Terminei de colocar” para contar os pontos.
+fr	Touche « J’ai fini d’ajouter » pour compter les points.
+de	Tippe auf „Fertig mit Anlegen“, um die Punkte zu zählen.
+it	Tocca «Ho finito di aggiungere» per contare i punti.
+pl	Dotknij „Koniec dokładania”, żeby policzyć punkty.
+cs	Klepni na „Hotovo s přikládáním“ a spočítají se body.
+#Start the next round.
+ru	Начни следующий раунд.
+uk	Почни наступний раунд.
+es	Empieza la siguiente ronda.
+pt	Comece a próxima rodada.
+fr	Commence la manche suivante.
+de	Starte die nächste Runde.
+it	Inizia il turno successivo.
+pl	Zacznij następną rundę.
+cs	Začni další kolo.
+#Count your deadwood: add up the cards that are not in a group.
+ru	Посчитай свой остаток: сложи карты, которые не в группе.
+uk	Порахуй свій залишок: додай карти, що не в групі.
+es	Cuenta tus puntos sueltos: suma las cartas que no están en un grupo.
+pt	Conte seus pontos mortos: some as cartas que não estão em um grupo.
+fr	Compte tes points morts : additionne les cartes qui ne sont pas dans un groupe.
+de	Zähl deine Restpunkte: Rechne die Karten zusammen, die in keiner Gruppe sind.
+it	Conta i tuoi punti morti: somma le carte che non sono in un gruppo.
+pl	Policz martwe punkty: dodaj karty, które nie są w grupie.
+cs	Spočítej mrtvé body: sečti karty, které nejsou ve skupině.
+#Look at the face-up card on top of the discard pile.
+ru	Посмотри на открытую карту сверху сброса.
+uk	Подивися на відкриту карту згори скиду.
+es	Mira la carta boca arriba encima de la pila de descarte.
+pt	Olhe a carta virada em cima da pilha de descarte.
+fr	Regarde la carte visible sur le dessus de la défausse.
+de	Schau dir die offene Karte oben auf dem Ablagestapel an.
+it	Guarda la carta scoperta in cima alla pila degli scarti.
+pl	Spójrz na odkrytą kartę na wierzchu stosu odrzuconych.
+cs	Podívej se na otočenou kartu navrchu odhazovacího balíčku.
+#Does it make a group with your cards?
+ru	Получится ли с ней группа из твоих карт?
+uk	Чи вийде з нею група з твоїх карт?
+es	¿Forma un grupo con tus cartas?
+pt	Ela forma um grupo com suas cartas?
+fr	Est-ce qu’elle fait un groupe avec tes cartes ?
+de	Bildet sie eine Gruppe mit deinen Karten?
+it	Fa un gruppo con le tue carte?
+pl	Czy tworzy grupę z twoimi kartami?
+cs	Udělá s tvými kartami skupinu?
+#Pretend you throw one card away.
+ru	Представь, что ты сбросил одну карту.
+uk	Уяви, що ти скинув одну карту.
+es	Imagina que tiras una carta.
+pt	Imagine que você jogou uma carta fora.
+fr	Imagine que tu jettes une carte.
+de	Stell dir vor, du wirfst eine Karte ab.
+it	Immagina di buttare via una carta.
+pl	Wyobraź sobie, że odrzucasz jedną kartę.
+cs	Představ si, že jednu kartu odhodíš.
+#Then add up the cards that are not in a group.
+ru	Потом сложи карты, которые не в группе.
+uk	Потім додай карти, що не в групі.
+es	Luego suma las cartas que no están en un grupo.
+pt	Depois some as cartas que não estão em um grupo.
+fr	Puis additionne les cartes qui ne sont pas dans un groupe.
+de	Dann rechne die Karten zusammen, die in keiner Gruppe sind.
+it	Poi somma le carte che non sono in un gruppo.
+pl	Potem dodaj karty, które nie są w grupie.
+cs	Pak sečti karty, které nejsou ve skupině.
+#Is it 10 or less?
+ru	Получилось 10 или меньше?
+uk	Вийшло 10 або менше?
+es	¿Es 10 o menos?
+pt	Dá 10 ou menos?
+fr	Ça fait 10 ou moins ?
+de	Sind es 10 oder weniger?
+it	Fa 10 o meno?
+pl	Wychodzi 10 albo mniej?
+cs	Je to 10 nebo míň?
+#Can you throw one card away and have all the others in groups?
+ru	Можно сбросить одну карту так, чтобы все остальные были в группах?
+uk	Чи можна скинути одну карту так, щоб усі інші були в групах?
+es	¿Puedes tirar una carta y tener todas las demás en grupos?
+pt	Dá para jogar uma carta fora e ter todas as outras em grupos?
+fr	Peux-tu jeter une carte et avoir toutes les autres dans des groupes ?
+de	Kannst du eine Karte abwerfen, sodass alle anderen in Gruppen sind?
+it	Puoi buttare via una carta e avere tutte le altre in gruppi?
+pl	Czy możesz odrzucić jedną kartę i mieć wszystkie pozostałe w grupach?
+cs	Můžeš odhodit jednu kartu a mít všechny ostatní ve skupinách?
+#Look at Max's groups.
+ru	Посмотри на группы Макса.
+uk	Подивися на групи Макса.
+es	Mira los grupos de Max.
+pt	Olhe os grupos do Max.
+fr	Regarde les groupes de Max.
+de	Schau dir die Gruppen von Max an.
+it	Guarda i gruppi di Max.
+pl	Spójrz na grupy Maxa.
+cs	Podívej se na Maxovy skupiny.
+#Can one of your loose cards join one of them?
+ru	Подходит ли к одной из них твоя лишняя карта?
+uk	Чи підходить до однієї з них твоя зайва карта?
+es	¿Puede una de tus cartas sueltas unirse a alguno?
+pt	Uma das suas cartas soltas pode entrar em algum deles?
+fr	Une de tes cartes seules peut-elle aller dans l’un d’eux ?
+de	Passt eine deiner einzelnen Karten an eine davon?
+it	Una delle tue carte sciolte può unirsi a uno di loro?
+pl	Czy któraś z twoich luźnych kart pasuje do jednej z nich?
+cs	Hodí se některá tvoje volná karta k jedné z nich?
+#Keep your groups together.
+ru	Не разбивай свои группы.
+uk	Не розбивай свої групи.
+es	Mantén tus grupos juntos.
+pt	Mantenha seus grupos juntos.
+fr	Garde tes groupes ensemble.
+de	Halte deine Gruppen zusammen.
+it	Tieni insieme i tuoi gruppi.
+pl	Nie rozbijaj swoich grup.
+cs	Nerozbíjej své skupiny.
+#Which loose card is worth the most points?
+ru	Какая лишняя карта стоит больше всего очков?
+uk	Яка зайва карта коштує найбільше очок?
+es	¿Qué carta suelta vale más puntos?
+pt	Qual carta solta vale mais pontos?
+fr	Quelle carte seule vaut le plus de points ?
+de	Welche einzelne Karte zählt die meisten Punkte?
+it	Quale carta sciolta vale più punti?
+pl	Która luźna karta jest warta najwięcej punktów?
+cs	Která volná karta má nejvíc bodů?
+#You could have knocked here.
+ru	Здесь можно было постучать.
+uk	Тут можна було постукати.
+es	Aquí podías haber cerrado.
+pt	Aqui você podia ter batido.
+fr	Ici, tu pouvais frapper.
+de	Hier hättest du klopfen können.
+it	Qui potevi bussare.
+pl	Tu mogłeś zapukać.
+cs	Tady jsi mohl zaklepat.
+#Your deadwood was 10 or less.
+ru	Твой остаток был 10 или меньше.
+uk	Твій залишок був 10 або менше.
+es	Tus puntos sueltos eran 10 o menos.
+pt	Seus pontos mortos eram 10 ou menos.
+fr	Tes points morts faisaient 10 ou moins.
+de	Deine Restpunkte waren 10 oder weniger.
+it	I tuoi punti morti erano 10 o meno.
+pl	Miałeś 10 martwych punktów albo mniej.
+cs	Měl jsi 10 mrtvých bodů nebo míň.
+#You had gin!
+ru	У тебя был джин!
+uk	У тебе був джин!
+es	¡Tenías gin!
+pt	Você tinha gin!
+fr	Tu avais gin !
+de	Du hattest Gin!
+it	Avevi gin!
+pl	Miałeś gin!
+cs	Měl jsi gin!
+#All your cards except one were in groups.
+ru	Все твои карты, кроме одной, были в группах.
+uk	Усі твої карти, крім однієї, були в групах.
+es	Todas tus cartas menos una estaban en grupos.
+pt	Todas as suas cartas, menos uma, estavam em grupos.
+fr	Toutes tes cartes sauf une étaient dans des groupes.
+de	Alle deine Karten außer einer waren in Gruppen.
+it	Tutte le tue carte tranne una erano in gruppi.
+pl	Wszystkie twoje karty oprócz jednej były w grupach.
+cs	Všechny tvé karty kromě jedné byly ve skupinách.
+#If you throw away the {0}, you keep more deadwood than if you throw away the {1}.
+ru	Если сбросить {0}, остаток будет больше, чем если сбросить {1}.
+uk	Якщо скинути {0}, залишок буде більший, ніж якщо скинути {1}.
+es	Si tiras el {0}, te quedan más puntos sueltos que si tiras el {1}.
+pt	Se você jogar fora o {0}, fica com mais pontos mortos do que jogando fora o {1}.
+fr	Si tu jettes le {0}, tu gardes plus de points morts que si tu jettes le {1}.
+de	Wenn du die {0} abwirfst, behältst du mehr Restpunkte, als wenn du die {1} abwirfst.
+it	Se butti via il {0}, ti restano più punti morti che buttando via il {1}.
+pl	Jeśli odrzucisz {0}, zostanie ci więcej martwych punktów niż po odrzuceniu {1}.
+cs	Když odhodíš {0}, zůstane ti víc mrtvých bodů, než když odhodíš {1}.
+#That face-up card would have made a group with your cards.
+ru	Та открытая карта составила бы группу с твоими картами.
+uk	Та відкрита карта склала б групу з твоїми картами.
+es	Esa carta boca arriba habría formado un grupo con tus cartas.
+pt	Aquela carta virada teria formado um grupo com suas cartas.
+fr	Cette carte visible aurait fait un groupe avec tes cartes.
+de	Diese offene Karte hätte eine Gruppe mit deinen Karten gebildet.
+it	Quella carta scoperta avrebbe fatto un gruppo con le tue carte.
+pl	Ta odkryta karta utworzyłaby grupę z twoimi kartami.
+cs	Ta otočená karta by s tvými kartami udělala skupinu.
+#One of your cards could still join Max's groups.
+ru	Одна из твоих карт ещё подходила к группам Макса.
+uk	Одна з твоїх карт ще підходила до груп Макса.
+es	Una de tus cartas todavía podía unirse a los grupos de Max.
+pt	Uma das suas cartas ainda podia entrar nos grupos do Max.
+fr	Une de tes cartes pouvait encore aller dans les groupes de Max.
+de	Eine deiner Karten hätte noch an die Gruppen von Max gepasst.
+it	Una delle tue carte poteva ancora unirsi ai gruppi di Max.
+pl	Jedna z twoich kart wciąż pasowała do grup Maxa.
+cs	Jedna tvoje karta se k Maxovým skupinám ještě hodila.
+#Add up the cards that are not in a group.
+ru	Сложи карты, которые не в группе.
+uk	Додай карти, що не в групі.
+es	Suma las cartas que no están en un grupo.
+pt	Some as cartas que não estão em um grupo.
+fr	Additionne les cartes qui ne sont pas dans un groupe.
+de	Rechne die Karten zusammen, die in keiner Gruppe sind.
+it	Somma le carte che non sono in un gruppo.
+pl	Dodaj karty, które nie są w grupie.
+cs	Sečti karty, které nejsou ve skupině.
+#Throw away the one worth the most points.
+ru	Сбрось ту, что стоит больше всего очков.
+uk	Скинь ту, що коштує найбільше очок.
+es	Tira la que más puntos vale.
+pt	Jogue fora a que vale mais pontos.
+fr	Jette celle qui vaut le plus de points.
+de	Wirf die ab, die die meisten Punkte zählt.
+it	Butta via quella che vale più punti.
+pl	Odrzuć tę, która jest warta najwięcej punktów.
+cs	Odhoď tu, která má nejvíc bodů.
+#Never break up a group you already finished.
+ru	Никогда не разбивай группу, которую уже собрал.
+uk	Ніколи не розбивай групу, яку вже зібрав.
+es	Nunca rompas un grupo que ya terminaste.
+pt	Nunca desmanche um grupo que você já completou.
+fr	Ne casse jamais un groupe que tu as déjà terminé.
+de	Brich nie eine Gruppe auf, die schon fertig ist.
+it	Non rompere mai un gruppo che hai già finito.
+pl	Nigdy nie rozbijaj grupy, którą już skończyłeś.
+cs	Nikdy nerozbíjej skupinu, kterou už máš hotovou.
+#Pretend you throw one card away, then add up your loose cards.
+ru	Представь, что сбросил одну карту, и сложи свои лишние карты.
+uk	Уяви, що скинув одну карту, і додай свої зайві карти.
+es	Imagina que tiras una carta y suma tus cartas sueltas.
+pt	Imagine que jogou uma carta fora e some suas cartas soltas.
+fr	Imagine que tu jettes une carte, puis additionne tes cartes seules.
+de	Stell dir vor, du wirfst eine Karte ab, und rechne dann deine einzelnen Karten zusammen.
+it	Immagina di buttare via una carta, poi somma le tue carte sciolte.
+pl	Wyobraź sobie, że odrzucasz jedną kartę, i dodaj swoje luźne karty.
+cs	Představ si, že jednu kartu odhodíš, a pak sečti své volné karty.
+#10 or less: knock now!
+ru	10 или меньше: стучи сейчас!
+uk	10 або менше: стукай зараз!
+es	10 o menos: ¡cierra ya!
+pt	10 ou menos: bata agora!
+fr	10 ou moins : frappe maintenant !
+de	10 oder weniger: Klopf jetzt!
+it	10 o meno: bussa adesso!
+pl	10 lub mniej: pukaj teraz!
+cs	10 nebo míň: zaklepej hned!
+#0: that is gin, which is even better.
+ru	0: это джин, а он ещё лучше.
+uk	0: це джин, а він ще кращий.
+es	0: eso es gin, y es todavía mejor.
+pt	0: isso é gin, que é melhor ainda.
+fr	0 : c’est gin, et c’est encore mieux.
+de	0: Das ist Gin, und das ist noch besser.
+it	0: quello è gin, che è ancora meglio.
+pl	0: to gin, a to jeszcze lepiej.
+cs	0: to je gin, a ten je ještě lepší.
+#You have two groups and five loose cards: K♥, 9♠, 6♥, 2♦ and A♥.
+ru	У тебя две группы и пять лишних карт: K♥, 9♠, 6♥, 2♦ и A♥.
+uk	У тебе дві групи й п’ять зайвих карт: K♥, 9♠, 6♥, 2♦ і A♥.
+es	Tienes dos grupos y cinco cartas sueltas: K♥, 9♠, 6♥, 2♦ y A♥.
+pt	Você tem dois grupos e cinco cartas soltas: K♥, 9♠, 6♥, 2♦ e A♥.
+fr	Tu as deux groupes et cinq cartes seules : K♥, 9♠, 6♥, 2♦ et A♥.
+de	Du hast zwei Gruppen und fünf einzelne Karten: K♥, 9♠, 6♥, 2♦ und A♥.
+it	Hai due gruppi e cinque carte sciolte: K♥, 9♠, 6♥, 2♦ e A♥.
+pl	Masz dwie grupy i pięć luźnych kart: K♥, 9♠, 6♥, 2♦ i A♥.
+cs	Máš dvě skupiny a pět volných karet: K♥, 9♠, 6♥, 2♦ a A♥.
+#Which card do you throw away?
+ru	Какую карту сбросишь?
+uk	Яку карту скинеш?
+es	¿Qué carta tiras?
+pt	Qual carta você joga fora?
+fr	Quelle carte jettes-tu ?
+de	Welche Karte wirfst du ab?
+it	Quale carta butti via?
+pl	Którą kartę odrzucasz?
+cs	Kterou kartu odhodíš?
+#The K♥ is the loose card worth the most points.
+ru	K♥ — лишняя карта, которая стоит больше всего.
+uk	K♥ — зайва карта, що коштує найбільше.
+es	El K♥ es la carta suelta que más puntos vale.
+pt	O K♥ é a carta solta que vale mais pontos.
+fr	Le K♥ est la carte seule qui vaut le plus de points.
+de	Die K♥ ist die einzelne Karte mit den meisten Punkten.
+it	Il K♥ è la carta sciolta che vale più punti.
+pl	K♥ to luźna karta warta najwięcej punktów.
+cs	K♥ je volná karta s nejvíc body.
+#Throwing it away makes your deadwood 10 points smaller, so you can knock sooner.
+ru	Если сбросить её, остаток станет на 10 очков меньше, и стучать можно будет раньше.
+uk	Якщо скинути її, залишок стане на 10 очок менший, і стукати можна буде раніше.
+es	Si la tiras, tus puntos sueltos bajan 10 y puedes cerrar antes.
+pt	Jogando ela fora, seus pontos mortos caem 10 e você pode bater mais cedo.
+fr	En la jetant, tes points morts baissent de 10, et tu peux frapper plus tôt.
+de	Wenn du sie abwirfst, sinken deine Restpunkte um 10, und du kannst früher klopfen.
+it	Se la butti via, i tuoi punti morti scendono di 10 e puoi bussare prima.
+pl	Gdy ją odrzucisz, martwe punkty spadną o 10 i szybciej zapukasz.
+cs	Když ji odhodíš, mrtvé body klesnou o 10 a můžeš zaklepat dřív.
+#Your group 7♦ 8♦ 9♦ 10♦ is finished.
+ru	Твоя группа 7♦ 8♦ 9♦ 10♦ уже собрана.
+uk	Твоя група 7♦ 8♦ 9♦ 10♦ уже зібрана.
+es	Tu grupo 7♦ 8♦ 9♦ 10♦ está terminado.
+pt	Seu grupo 7♦ 8♦ 9♦ 10♦ está completo.
+fr	Ton groupe 7♦ 8♦ 9♦ 10♦ est terminé.
+de	Deine Gruppe 7♦ 8♦ 9♦ 10♦ ist fertig.
+it	Il tuo gruppo 7♦ 8♦ 9♦ 10♦ è finito.
+pl	Twoja grupa 7♦ 8♦ 9♦ 10♦ jest skończona.
+cs	Tvoje skupina 7♦ 8♦ 9♦ 10♦ je hotová.
+#Which card do you throw away: K♠, 10♦ or J♣?
+ru	Какую карту сбросишь: K♠, 10♦ или J♣?
+uk	Яку карту скинеш: K♠, 10♦ чи J♣?
+es	¿Qué carta tiras: K♠, 10♦ o J♣?
+pt	Qual carta você joga fora: K♠, 10♦ ou J♣?
+fr	Quelle carte jettes-tu : K♠, 10♦ ou J♣ ?
+de	Welche Karte wirfst du ab: K♠, 10♦ oder J♣?
+it	Quale carta butti via: K♠, 10♦ o J♣?
+pl	Którą kartę odrzucasz: K♠, 10♦ czy J♣?
+cs	Kterou kartu odhodíš: K♠, 10♦, nebo J♣?
+#Keep your group together and throw away the K♠, your biggest loose card.
+ru	Не разбивай группу и сбрось K♠ — твою самую большую лишнюю карту.
+uk	Не розбивай групу й скинь K♠ — твою найбільшу зайву карту.
+es	No rompas tu grupo y tira el K♠, tu carta suelta más alta.
+pt	Mantenha o grupo e jogue fora o K♠, sua carta solta mais alta.
+fr	Garde ton groupe et jette le K♠, ta plus grosse carte seule.
+de	Lass deine Gruppe zusammen und wirf die K♠ ab, deine größte einzelne Karte.
+it	Tieni insieme il gruppo e butta via il K♠, la tua carta sciolta più alta.
+pl	Nie rozbijaj grupy i odrzuć K♠, swoją największą luźną kartę.
+cs	Nerozbíjej skupinu a odhoď K♠, svou největší volnou kartu.
+#If you break up the group or your two Jacks, you have more deadwood.
+ru	Если разбить группу или двух валетов, остаток будет больше.
+uk	Якщо розбити групу чи двох валетів, залишок буде більший.
+es	Si rompes el grupo o tus dos Jotas, tendrás más puntos sueltos.
+pt	Se você desmanchar o grupo ou seus dois Valetes, fica com mais pontos mortos.
+fr	Si tu casses le groupe ou tes deux Valets, tu as plus de points morts.
+de	Wenn du die Gruppe oder deine zwei Buben auseinandernimmst, hast du mehr Restpunkte.
+it	Se rompi il gruppo o i tuoi due Fanti, hai più punti morti.
+pl	Jeśli rozbijesz grupę albo dwa walety, będziesz mieć więcej martwych punktów.
+cs	Když rozbiješ skupinu nebo dva kluky, budeš mít víc mrtvých bodů.
+#If you throw away the K♠, all your other cards are in groups.
+ru	Если сбросить K♠, все остальные карты будут в группах.
+uk	Якщо скинути K♠, усі інші карти будуть у групах.
+es	Si tiras el K♠, todas tus demás cartas están en grupos.
+pt	Se você jogar fora o K♠, todas as outras cartas estão em grupos.
+fr	Si tu jettes le K♠, toutes tes autres cartes sont dans des groupes.
+de	Wenn du die K♠ abwirfst, sind alle anderen Karten in Gruppen.
+it	Se butti via il K♠, tutte le altre carte sono in gruppi.
+pl	Jeśli odrzucisz K♠, wszystkie pozostałe karty są w grupach.
+cs	Když odhodíš K♠, všechny ostatní karty jsou ve skupinách.
+#If you throw away the 4♣, you can knock with 10.
+ru	Если сбросить 4♣, можно постучать с 10.
+uk	Якщо скинути 4♣, можна постукати з 10.
+es	Si tiras el 4♣, puedes cerrar con 10.
+pt	Se você jogar fora o 4♣, pode bater com 10.
+fr	Si tu jettes le 4♣, tu peux frapper avec 10.
+de	Wenn du die 4♣ abwirfst, kannst du mit 10 klopfen.
+it	Se butti via il 4♣, puoi bussare con 10.
+pl	Jeśli odrzucisz 4♣, możesz zapukać z 10.
+cs	Když odhodíš 4♣, můžeš zaklepat s 10.
+#Which is better?
+ru	Что лучше?
+uk	Що краще?
+es	¿Qué es mejor?
+pt	O que é melhor?
+fr	Qu’est-ce qui est mieux ?
+de	Was ist besser?
+it	Cosa è meglio?
+pl	Co jest lepsze?
+cs	Co je lepší?
+#Gin always wins the round and gives 25 bonus points.
+ru	Джин всегда выигрывает раунд и даёт 25 бонусных очков.
+uk	Джин завжди виграє раунд і дає 25 бонусних очок.
+es	El gin siempre gana la ronda y da 25 puntos extra.
+pt	Gin sempre ganha a rodada e dá 25 pontos de bônus.
+fr	Le gin gagne toujours la manche et rapporte 25 points bonus.
+de	Gin gewinnt immer die Runde und bringt 25 Bonuspunkte.
+it	Il gin vince sempre il turno e dà 25 punti bonus.
+pl	Gin zawsze wygrywa rundę i daje 25 punktów premii.
+cs	Gin vždycky vyhraje kolo a dá 25 bonusových bodů.
+#If you knock with 10, Max may have 10 or less too, and then Max wins the round.
+ru	Если постучать с 10, у Макса тоже может быть 10 или меньше, и тогда раунд выиграет Макс.
+uk	Якщо постукати з 10, у Макса теж може бути 10 або менше, і тоді раунд виграє Макс.
+es	Si cierras con 10, Max puede tener 10 o menos también, y entonces gana Max la ronda.
+pt	Se você bater com 10, o Max pode ter 10 ou menos também, e aí o Max ganha a rodada.
+fr	Si tu frappes avec 10, Max peut avoir 10 ou moins lui aussi, et alors c’est Max qui gagne la manche.
+de	Wenn du mit 10 klopfst, hat Max vielleicht auch 10 oder weniger, und dann gewinnt Max die Runde.
+it	Se bussi con 10, anche Max può avere 10 o meno, e allora vince Max il turno.
+pl	Jeśli zapukasz z 10, Max też może mieć 10 lub mniej, i wtedy to Max wygra rundę.
+cs	Když zaklepeš s 10, Max může mít taky 10 nebo míň, a pak kolo vyhraje Max.
+#Only 3 cards are left in the stock.
+ru	В колоде осталось всего 3 карты.
+uk	У колоді лишилося лише 3 карти.
+es	Solo quedan 3 cartas en el mazo.
+pt	Só restam 3 cartas no monte.
+fr	Il ne reste que 3 cartes dans la pioche.
+de	Im Stapel sind nur noch 3 Karten.
+it	Nel mazzo restano solo 3 carte.
+pl	W talii zostały tylko 3 karty.
+cs	V balíčku zbývají jen 3 karty.
+#If you throw away the K♣, only the A♥ is not in a group.
+ru	Если сбросить K♣, вне группы останется только A♥.
+uk	Якщо скинути K♣, поза групою лишиться тільки A♥.
+es	Si tiras el K♣, solo el A♥ queda fuera de un grupo.
+pt	Se você jogar fora o K♣, só o A♥ fica fora de um grupo.
+fr	Si tu jettes le K♣, seul l’A♥ n’est pas dans un groupe.
+de	Wenn du die K♣ abwirfst, ist nur das A♥ in keiner Gruppe.
+it	Se butti via il K♣, solo l’A♥ non è in un gruppo.
+pl	Jeśli odrzucisz K♣, tylko A♥ nie będzie w grupie.
+cs	Když odhodíš K♣, jen A♥ nebude ve skupině.
+#Knock now, or keep playing for gin?
+ru	Стучать сейчас или играть дальше ради джина?
+uk	Стукати зараз чи грати далі заради джина?
+es	¿Cierras ya o sigues jugando para hacer gin?
+pt	Bater agora ou continuar jogando para fazer gin?
+fr	Frapper maintenant, ou continuer pour faire gin ?
+de	Jetzt klopfen oder weiterspielen für Gin?
+it	Bussi adesso o continui per fare gin?
+pl	Pukać teraz czy grać dalej o gin?
+cs	Zaklepat hned, nebo hrát dál na gin?
+#Knock now!
+ru	Стучи сейчас!
+uk	Стукай зараз!
+es	¡Cierra ya!
+pt	Bata agora!
+fr	Frappe maintenant !
+de	Klopf jetzt!
+it	Bussa adesso!
+pl	Pukaj teraz!
+cs	Zaklepej hned!
+#The stock is almost empty.
+ru	Колода почти закончилась.
+uk	Колода майже скінчилася.
+es	El mazo está casi vacío.
+pt	O monte está quase vazio.
+fr	La pioche est presque vide.
+de	Der Stapel ist fast leer.
+it	Il mazzo è quasi vuoto.
+pl	Talia jest prawie pusta.
+cs	Balíček je skoro prázdný.
+#When only 2 cards are left, the round ends and nobody gets points.
+ru	Когда остаются только 2 карты, раунд заканчивается, и никто не получает очков.
+uk	Коли лишаються тільки 2 карти, раунд закінчується, і ніхто не отримує очок.
+es	Cuando solo quedan 2 cartas, la ronda termina y nadie gana puntos.
+pt	Quando só restam 2 cartas, a rodada acaba e ninguém ganha pontos.
+fr	Quand il ne reste que 2 cartes, la manche s’arrête et personne ne marque.
+de	Wenn nur noch 2 Karten übrig sind, endet die Runde, und niemand bekommt Punkte.
+it	Quando restano solo 2 carte, il turno finisce e nessuno prende punti.
+pl	Gdy zostaną tylko 2 karty, runda się kończy i nikt nie dostaje punktów.
+cs	Když zbývají jen 2 karty, kolo skončí a nikdo nedostane body.
+#Knock now with 1 point of deadwood and win the points.
+ru	Стучи сейчас с остатком в 1 очко и забирай очки.
+uk	Стукай зараз із залишком в 1 очко й забирай очки.
+es	Cierra ya con 1 punto suelto y gana los puntos.
+pt	Bata agora com 1 ponto morto e ganhe os pontos.
+fr	Frappe maintenant avec 1 point mort et gagne les points.
+de	Klopf jetzt mit 1 Restpunkt und hol dir die Punkte.
+it	Bussa adesso con 1 punto morto e prendi i punti.
+pl	Zapukaj teraz z 1 martwym punktem i zgarnij punkty.
+cs	Zaklepej hned s 1 mrtvým bodem a vezmi si body.
+#The face-up card is 9♣.
+ru	Открытая карта — 9♣.
+uk	Відкрита карта — 9♣.
+es	La carta boca arriba es el 9♣.
+pt	A carta virada é o 9♣.
+fr	La carte visible est le 9♣.
+de	Die offene Karte ist die 9♣.
+it	La carta scoperta è il 9♣.
+pl	Odkryta karta to 9♣.
+cs	Otočená karta je 9♣.
+#You have 9♥ and 9♠.
+ru	У тебя есть 9♥ и 9♠.
+uk	У тебе є 9♥ і 9♠.
+es	Tienes el 9♥ y el 9♠.
+pt	Você tem o 9♥ e o 9♠.
+fr	Tu as le 9♥ et le 9♠.
+de	Du hast 9♥ und 9♠.
+it	Hai il 9♥ e il 9♠.
+pl	Masz 9♥ i 9♠.
+cs	Máš 9♥ a 9♠.
+#Do you take the 9♣, or a hidden card from the stock?
+ru	Берёшь 9♣ или закрытую карту из колоды?
+uk	Береш 9♣ чи закриту карту з колоди?
+es	¿Coges el 9♣ o una carta oculta del mazo?
+pt	Você pega o 9♣ ou uma carta escondida do monte?
+fr	Tu prends le 9♣, ou une carte cachée de la pioche ?
+de	Nimmst du die 9♣ oder eine verdeckte Karte vom Stapel?
+it	Prendi il 9♣ o una carta coperta dal mazzo?
+pl	Bierzesz 9♣ czy zakrytą kartę z talii?
+cs	Vezmeš si 9♣, nebo skrytou kartu z balíčku?
+#With it you have three 9s, and that is a group right away.
+ru	С ней у тебя три девятки, и это сразу группа.
+uk	З нею в тебе три дев’ятки, і це одразу група.
+es	Con ella tienes tres 9, y eso ya es un grupo.
+pt	Com ela você tem três 9, e isso já é um grupo.
+fr	Avec elle, tu as trois 9, et c’est tout de suite un groupe.
+de	Damit hast du drei 9er, und das ist sofort eine Gruppe.
+it	Con questa hai tre 9, ed è subito un gruppo.
+pl	Z nią masz trzy dziewiątki, a to od razu grupa.
+cs	S ní máš tři devítky, a to je hned skupina.
+#A hidden card from the stock only helps you sometimes.
+ru	Закрытая карта из колоды помогает только иногда.
+uk	Закрита карта з колоди допомагає лише іноді.
+es	Una carta oculta del mazo solo te ayuda a veces.
+pt	Uma carta escondida do monte só ajuda às vezes.
+fr	Une carte cachée de la pioche ne t’aide que parfois.
+de	Eine verdeckte Karte vom Stapel hilft dir nur manchmal.
+it	Una carta coperta dal mazzo ti aiuta solo a volte.
+pl	Zakryta karta z talii pomaga tylko czasem.
+cs	Skrytá karta z balíčku ti pomůže jen někdy.
+#⏩ Skip ahead and play Max
+ru	⏩ Пропустить и сыграть с Максом
+uk	⏩ Пропустити й зіграти з Максом
+es	⏩ Saltar y jugar con Max
+pt	⏩ Pular e jogar com o Max
+fr	⏩ Passer et jouer avec Max
+de	⏩ Überspringen und gegen Max spielen
+it	⏩ Salta e gioca con Max
+pl	⏩ Pomiń i zagraj z Maxem
+cs	⏩ Přeskočit a hrát s Maxem

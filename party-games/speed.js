@@ -273,7 +273,7 @@
   const pileName = (v, i) => (i === 0 ? "the left pile" : "the right pile") + (v.tops && v.tops[i] ? " (" + label(v.tops[i]) + ")" : "");
   function why(v, a) {
     if (!a) return "";
-    if (a.type === "flip") return "Nobody can play, so turn new cards onto the center piles.";
+    if (a.type === "flip") return "Nobody can play, so turn new cards onto the middle piles.";
     if (a.type === "wait") return "None of your cards fits. Wait for a new card on the piles.";
     const c = cardIn(v, a.id);
     const t = (v.tops || []).slice();
@@ -284,7 +284,7 @@
   }
   function nudge(v) {
     if (v.stuck) return "Nobody can play: turn new cards.";
-    return "Look for a card one higher or one lower than a top card. Ace and king connect. Pick the one that lets your next card follow.";
+    return "Look for a card one higher or one lower than a top card. Ace and King go together. Pick the one that lets your next card follow.";
   }
   function judge(v, a) {
     const rec = recommend(v);
@@ -348,12 +348,18 @@
     };
   }
   const TOPICS = [
-    "Speed is a race: get rid of all your cards first. There are no turns, so play as fast as you can.",
-    "You hold five cards and draw back up to five from your own pile after every card you play.",
-    "Play a card one rank higher or lower than either center card, in any suit. Ace and king connect: K–A–2.",
-    "When nobody can play, both players turn new cards onto the center piles. Pick plays that let your next card follow.",
+    "Speed is a race! Be the first to get rid of all your cards.\nThere are no turns. Both players play at the same time, as fast as they can.",
+    "You hold 5 cards in your hand.\nEvery time you play a card, take a new one from your own pile, so you have 5 again.\nIn the middle there are two piles. You can play on either one.",
+    "You can play a card that is one number higher or one number lower than a middle card. The suit does not matter.\nAce and King go together: K, A, 2.\nIf nobody can play, both players turn over new cards onto the middle piles.",
+    "Before you play, look one card ahead.\nPick the card that lets another card from your hand follow, like 6, then 7, then 8.",
   ];
-  const GOAL_TEXT = "Empty your hand and your pile before your opponent: play fast, and chain your cards.";
+  const GOAL_TEXT = "Be the first to get rid of all your cards. Play fast, and pick cards that let your next card follow.";
+  const EXAMPLES = {
+    2: [
+      { label: "On a 5 you can play a 4 or a 6", cards: ["4♥", "5♣", "6♠"] },
+      { label: "Ace and King go together", cards: ["K♠", "A♦", "2♣"] },
+    ],
+  };
   function lessons(K) {
     const { q, option } = K;
     const C = (x) => ({ r: x.slice(0, -1), s: x.slice(-1) });
@@ -361,32 +367,32 @@
     return [
       q(
         "One up or one down",
-        "The center cards are 5♣ and J♦. You hold 6♥ 7♠ 8♦ Q♣ 2♠. Which play starts the longest run?",
-        "6♥ on 5♣ lets 7♠ and 8♦ follow on the same pile, and Q♣ still fits on J♦. Q♣ first leaves fewer follow-ups.",
+        "The middle cards are 5♣ and J♦. You have 6♥ 7♠ 8♦ Q♣ 2♠. Which play lets the most cards follow?",
+        "Put 6♥ on 5♣. Then 7♠ and 8♦ can follow on the same pile, and Q♣ still fits on J♦. If you play Q♣ first, fewer cards can follow.",
         position({ seed: 61, hand: ["6♥", "7♠", "8♦", "Q♣", "2♠"], tops: ["5♣", "J♦"] }),
         [on("Q♣ → J♦", "Q♣", 1), on("6♥ → 5♣", "6♥", 0)],
         1,
       ),
       q(
-        "Ace and king connect",
-        "The center cards are K♠ and 9♥. You hold A♦ 4♣ 4♥ 8♣ 2♠. Which play is best?",
-        "An ace goes on a king (K–A–2), and then your 2♠ follows on the ace while 8♣ still fits on 9♥.",
+        "Ace and King go together",
+        "The middle cards are K♠ and 9♥. You have A♦ 4♣ 4♥ 8♣ 2♠. Which play is best?",
+        "An Ace can go on a King (K, A, 2). Then your 2♠ can follow on the Ace, and 8♣ still fits on 9♥.",
         position({ seed: 62, hand: ["A♦", "4♣", "4♥", "8♣", "2♠"], tops: ["K♠", "9♥"] }),
         [on("8♣ → 9♥", "8♣", 1), on("A♦ → K♠", "A♦", 0)],
         1,
       ),
       q(
         "Keep both piles working",
-        "The center cards are 4♠ and 10♦. You hold 5♥ 3♣ J♠ Q♦ 6♣. Which play is best?",
-        "J♠ on 10♦ lets Q♦ follow there, and 5♥ or 3♣ still fit on 4♠: every card in your hand stays in play.",
+        "The middle cards are 4♠ and 10♦. You have 5♥ 3♣ J♠ Q♦ 6♣. Which play is best?",
+        "Put J♠ on 10♦, and Q♦ can follow there. 5♥ or 3♣ still fit on 4♠. Every card in your hand can still be played.",
         position({ seed: 63, hand: ["5♥", "3♣", "J♠", "Q♦", "6♣"], tops: ["4♠", "10♦"] }),
         [on("3♣ → 4♠", "3♣", 0), on("5♥ → 4♠", "5♥", 0), on("J♠ → 10♦", "J♠", 1)],
         2,
       ),
       q(
         "Pick the pile",
-        "The center cards are 6♠ and 8♥. You hold 7♦ 9♣ 10♠ 2♣ 2♥. Which play is best?",
-        "9♣ on 8♥ lets 10♠ follow, and 7♦ still fits on 6♠. Putting 7♦ on 8♥ would leave 9♣ and 10♠ with nowhere to go.",
+        "The middle cards are 6♠ and 8♥. You have 7♦ 9♣ 10♠ 2♣ 2♥. Which play is best?",
+        "Put 9♣ on 8♥, and 10♠ can follow. 7♦ still fits on 6♠. If you put 7♦ on 8♥, the 9♣ and 10♠ have nowhere to go.",
         position({ seed: 64, hand: ["7♦", "9♣", "10♠", "2♣", "2♥"], tops: ["6♠", "8♥"] }),
         [on("7♦ → 8♥", "7♦", 1), on("7♦ → 6♠", "7♦", 0), on("9♣ → 8♥", "9♣", 1)],
         2,
@@ -403,8 +409,8 @@
         id: "dr-sc-speed1",
         tag: "speed-chains",
         game: "speed",
-        ask: "Your last three cards: 6♥ 4♣ 3♠. Your opponent has two cards left. The center cards are 5♣ and 2♦. Which play wins the race?",
-        explain: "6♥ on 5♣, then 3♠ on 2♦ and 4♣ on 3♠: all three go. 4♣ on 5♣ first leaves 6♥ with nowhere to go.",
+        ask: "Your last three cards: 6♥ 4♣ 3♠. Max has two cards left. The middle cards are 5♣ and 2♦. Which play wins the race?",
+        explain: "Put 6♥ on 5♣. Then 3♠ goes on 2♦, and 4♣ goes on 3♠: all three are gone! If you put 4♣ on 5♣ first, the 6♥ has nowhere to go.",
         build: position({ seed: 71, hand: ["6♥", "4♣", "3♠"], tops: ["5♣", "2♦"], opp: ["9♣", "10♥"], draw: 0, oppHand: 2, oppDraw: 0 }),
         options: [on("4♣ → 5♣", "4♣", 0), on("6♥ → 5♣", "6♥", 0)],
         good: 1,
@@ -414,8 +420,8 @@
         id: "dr-sc-speed2",
         tag: "speed-chains",
         game: "speed",
-        ask: "Your last two cards: 7♦ 9♣. Your opponent has two cards left. The center cards are 6♠ and 8♥. Where does 7♦ go?",
-        explain: "7♦ on 6♠ keeps 8♥ open for your 9♣. On 8♥ it covers the only spot for the 9, and your opponent can go out first.",
+        ask: "Your last two cards: 7♦ 9♣. Max has two cards left. The middle cards are 6♠ and 8♥. Where does 7♦ go?",
+        explain: "Put 7♦ on 6♠, so 8♥ stays open for your 9♣. If you put it on 8♥, the 9 has no place, and Max can finish first.",
         build: position({ seed: 72, hand: ["7♦", "9♣"], tops: ["6♠", "8♥"], opp: ["5♣", "4♥"], draw: 0, oppHand: 2, oppDraw: 0 }),
         options: [on("7♦ → 8♥", "7♦", 1), on("7♦ → 6♠", "7♦", 0)],
         good: 1,
@@ -447,7 +453,7 @@
     K.pill(m, "Your cards left: " + v.left[v.seat]);
     K.pill(m, "Max's cards left: " + v.left[1 - v.seat]);
     node.append(m);
-    K.row(node, "Center piles", (v.tops || []).filter(Boolean));
+    K.row(node, "Middle piles", (v.tops || []).filter(Boolean));
   }
   function actionLabel(a, v, hide) {
     if (a.type === "flip") return "Turn new cards";
@@ -461,6 +467,8 @@
     label: actionLabel,
     topics: TOPICS,
     goal: GOAL_TEXT,
+    plain: true,
+    examples: EXAMPLES,
     prepare(s) {
       s.alt = true;
       s.ready = [false, false];

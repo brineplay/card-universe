@@ -1,0 +1,1290 @@
+#You and your partner (North) are a team.
+ru	Ты и твой партнёр (Север) — одна команда.
+uk	Ти і твій партнер (Північ) — одна команда.
+es	Tú y tu compañero (Norte) sois un equipo.
+pt	Você e seu parceiro (Norte) são um time.
+fr	Toi et ton partenaire (Nord), vous êtes une équipe.
+de	Du und dein Partner (Nord) seid ein Team.
+it	Tu e il tuo compagno (Nord) siete una squadra.
+pl	Ty i twój partner (Północ) jesteście drużyną.
+cs	Ty a tvůj partner (Sever) jste tým.
+#You play against East and West.
+ru	Вы играете против Востока и Запада.
+uk	Ви граєте проти Сходу й Заходу.
+es	Jugáis contra Este y Oeste.
+pt	Vocês jogam contra Leste e Oeste.
+fr	Vous jouez contre Est et Ouest.
+de	Ihr spielt gegen Ost und West.
+it	Giocate contro Est e Ovest.
+pl	Gracie przeciwko Wschodowi i Zachodowi.
+cs	Hrajete proti Východu a Západu.
+#First you say how many tricks your team will win.
+ru	Сначала вы говорите, сколько взяток выиграет ваша команда.
+uk	Спершу ви кажете, скільки взяток виграє ваша команда.
+es	Primero decís cuántas bazas ganará vuestro equipo.
+pt	Primeiro vocês dizem quantas vazas o time vai ganhar.
+fr	D’abord, vous dites combien de levées votre équipe va gagner.
+de	Zuerst sagt ihr, wie viele Stiche euer Team gewinnt.
+it	Prima dite quante prese vincerà la vostra squadra.
+pl	Najpierw mówicie, ile lew wygra wasza drużyna.
+cs	Nejdřív řeknete, kolik zdvihů váš tým získá.
+#Then you try to win at least that many.
+ru	Потом стараетесь выиграть не меньше.
+uk	Потім намагаєтеся виграти не менше.
+es	Luego intentáis ganar al menos esas.
+pt	Depois tentam ganhar pelo menos essas.
+fr	Ensuite, vous essayez d’en gagner au moins autant.
+de	Dann versucht ihr, mindestens so viele zu gewinnen.
+it	Poi cercate di vincerne almeno altrettante.
+pl	Potem staracie się wygrać co najmniej tyle.
+cs	Pak se snažíte získat aspoň tolik.
+#There are 52 cards, and everyone gets 13.
+ru	Всего 52 карты, каждый получает 13.
+uk	Усього 52 карти, кожен отримує 13.
+es	Hay 52 cartas y cada uno recibe 13.
+pt	São 52 cartas, e cada um recebe 13.
+fr	Il y a 52 cartes, et chacun en reçoit 13.
+de	Es gibt 52 Karten, und jeder bekommt 13.
+it	Ci sono 52 carte e ognuno ne riceve 13.
+pl	Jest 52 karty, każdy dostaje 13.
+cs	Je 52 karet a každý dostane 13.
+#A trick: everyone puts down one card, and the best card wins all four.
+ru	Взятка: каждый кладёт одну карту, и лучшая карта забирает все четыре.
+uk	Взятка: кожен кладе одну карту, і найкраща карта забирає всі чотири.
+es	Una baza: cada uno pone una carta, y la mejor se lleva las cuatro.
+pt	Uma vaza: cada um põe uma carta, e a melhor leva as quatro.
+fr	Une levée : chacun pose une carte, et la meilleure gagne les quatre.
+de	Ein Stich: Jeder legt eine Karte, und die beste Karte gewinnt alle vier.
+it	Una presa: ognuno mette giù una carta e la migliore vince tutte e quattro.
+pl	Lewa: każdy kładzie jedną kartę, a najlepsza zabiera wszystkie cztery.
+cs	Zdvih: každý položí jednu kartu a nejlepší karta vezme všechny čtyři.
+#Count your points: Ace = 4, King = 3, Queen = 2, Jack = 1.
+ru	Посчитай очки: туз = 4, король = 3, дама = 2, валет = 1.
+uk	Порахуй очки: туз = 4, король = 3, дама = 2, валет = 1.
+es	Cuenta tus puntos: As = 4, Rey = 3, Reina = 2, Jota = 1.
+pt	Conte seus pontos: Ás = 4, Rei = 3, Dama = 2, Valete = 1.
+fr	Compte tes points : As = 4, Roi = 3, Dame = 2, Valet = 1.
+de	Zähl deine Punkte: Ass = 4, König = 3, Dame = 2, Bube = 1.
+it	Conta i tuoi punti: Asso = 4, Re = 3, Donna = 2, Fante = 1.
+pl	Policz punkty: As = 4, Król = 3, Dama = 2, Walet = 1.
+cs	Spočítej body: eso = 4, král = 3, dáma = 2, kluk = 1.
+#More points means a stronger hand.
+ru	Больше очков — сильнее рука.
+uk	Більше очок — сильніша рука.
+es	Más puntos es una mano más fuerte.
+pt	Mais pontos quer dizer mão mais forte.
+fr	Plus de points, c’est une main plus forte.
+de	Mehr Punkte heißt: stärkere Hand.
+it	Più punti vuol dire una mano più forte.
+pl	Więcej punktów to silniejsza ręka.
+cs	Víc bodů znamená silnější ruku.
+#First comes the bidding.
+ru	Сначала идёт торговля.
+uk	Спершу йде торгівля.
+es	Primero viene la subasta.
+pt	Primeiro vem o leilão.
+fr	D’abord viennent les enchères.
+de	Zuerst wird geboten.
+it	Prima c’è la licitazione.
+pl	Najpierw jest licytacja.
+cs	Nejdřív je dražba.
+#You take turns.
+ru	Вы ходите по очереди.
+uk	Ви ходите по черзі.
+es	Habláis por turnos.
+pt	Vocês falam um de cada vez.
+fr	Vous parlez chacun votre tour.
+de	Ihr seid der Reihe nach dran.
+it	Parlate a turno.
+pl	Mówicie po kolei.
+cs	Střídáte se.
+#You can pass, or make a bid like 1♠.
+ru	Можно сказать «пас» или сделать заявку, например 1♠.
+uk	Можна сказати «пас» або зробити заявку, наприклад 1♠.
+es	Puedes pasar o hacer una oferta como 1♠.
+pt	Você pode passar ou fazer um lance como 1♠.
+fr	Tu peux passer ou faire une enchère comme 1♠.
+de	Du kannst passen oder ein Gebot wie 1♠ machen.
+it	Puoi passare o fare una dichiarazione come 1♠.
+pl	Możesz spasować albo zalicytować, na przykład 1♠.
+cs	Můžeš pasovat nebo dražit, třeba 1♠.
+#The number in a bid is how many tricks over 6 you will win.
+ru	Число в заявке — сколько взяток сверх 6 вы выиграете.
+uk	Число в заявці — скільки взяток понад 6 ви виграєте.
+es	El número de la oferta dice cuántas bazas ganaréis por encima de 6.
+pt	O número do lance é quantas vazas além de 6 vocês vão ganhar.
+fr	Le chiffre de l’enchère, c’est combien de levées vous gagnerez en plus de 6.
+de	Die Zahl im Gebot sagt, wie viele Stiche über 6 ihr gewinnt.
+it	Il numero della dichiarazione dice quante prese oltre 6 vincerete.
+pl	Liczba w odzywce mówi, ile lew ponad 6 wygracie.
+cs	Číslo v dražbě říká, kolik zdvihů nad 6 získáte.
+#1♠ means 7 tricks, and 4♠ means 10 tricks.
+ru	1♠ значит 7 взяток, а 4♠ значит 10 взяток.
+uk	1♠ означає 7 взяток, а 4♠ означає 10 взяток.
+es	1♠ son 7 bazas, y 4♠ son 10 bazas.
+pt	1♠ quer dizer 7 vazas, e 4♠ quer dizer 10 vazas.
+fr	1♠ veut dire 7 levées, et 4♠ veut dire 10 levées.
+de	1♠ heißt 7 Stiche, und 4♠ heißt 10 Stiche.
+it	1♠ vuol dire 7 prese, e 4♠ vuol dire 10 prese.
+pl	1♠ to 7 lew, a 4♠ to 10 lew.
+cs	1♠ znamená 7 zdvihů a 4♠ znamená 10 zdvihů.
+#The suit in the bid becomes the trump suit.
+ru	Масть в заявке становится козырной.
+uk	Масть у заявці стає козирною.
+es	El palo de la oferta es el palo de triunfo.
+pt	O naipe do lance vira o trunfo.
+fr	La couleur de l’enchère devient l’atout.
+de	Die Farbe im Gebot wird Trumpf.
+it	Il seme della dichiarazione diventa la briscola.
+pl	Kolor z odzywki staje się atutem.
+cs	Barva z dražby se stane trumfem.
+#A trump beats every card of the other suits.
+ru	Козырь бьёт любую карту других мастей.
+uk	Козир б’є будь-яку карту інших мастей.
+es	Un triunfo gana a cualquier carta de los otros palos.
+pt	Um trunfo vence qualquer carta dos outros naipes.
+fr	Un atout bat toutes les cartes des autres couleurs.
+de	Ein Trumpf schlägt jede Karte der anderen Farben.
+it	Una briscola batte ogni carta degli altri semi.
+pl	Atut bije każdą kartę innych kolorów.
+cs	Trumf přebije každou kartu jiných barev.
+#NT means no trumps.
+ru	NT значит «без козырей».
+uk	NT означає «без козирів».
+es	NT significa sin triunfo.
+pt	NT quer dizer sem trunfo.
+fr	NT veut dire sans atout.
+de	NT heißt ohne Trumpf.
+it	NT vuol dire senza briscola.
+pl	NT znaczy bez atu.
+cs	NT znamená bez trumfů.
+#The last bid is the contract.
+ru	Последняя заявка — это контракт.
+uk	Остання заявка — це контракт.
+es	La última oferta es el contrato.
+pt	O último lance é o contrato.
+fr	La dernière enchère, c’est le contrat.
+de	Das letzte Gebot ist der Kontrakt.
+it	L’ultima dichiarazione è il contratto.
+pl	Ostatnia odzywka to kontrakt.
+cs	Poslední dražba je závazek.
+#It is your team's promise.
+ru	Это обещание вашей команды.
+uk	Це обіцянка вашої команди.
+es	Es la promesa de vuestro equipo.
+pt	É a promessa do seu time.
+fr	C’est la promesse de votre équipe.
+de	Das ist das Versprechen eures Teams.
+it	È la promessa della vostra squadra.
+pl	To obietnica waszej drużyny.
+cs	Je to slib vašeho týmu.
+#The player who made the last bid is called the declarer.
+ru	Игрок, сделавший последнюю заявку, называется разыгрывающим.
+uk	Гравець, який зробив останню заявку, називається розігрувачем.
+es	El jugador que hizo la última oferta se llama declarante.
+pt	Quem fez o último lance se chama declarante.
+fr	Le joueur qui a fait la dernière enchère s’appelle le déclarant.
+de	Wer das letzte Gebot gemacht hat, heißt Alleinspieler.
+it	Chi ha fatto l’ultima dichiarazione si chiama giocante.
+pl	Gracz, który dał ostatnią odzywkę, to rozgrywający.
+cs	Hráč, který dal poslední dražbu, je hlavní hráč.
+#The player on the declarer's left puts down the first card.
+ru	Игрок слева от разыгрывающего кладёт первую карту.
+uk	Гравець ліворуч від розігрувача кладе першу карту.
+es	El jugador a la izquierda del declarante pone la primera carta.
+pt	Quem está à esquerda do declarante põe a primeira carta.
+fr	Le joueur à gauche du déclarant pose la première carte.
+de	Der Spieler links vom Alleinspieler legt die erste Karte.
+it	Il giocatore alla sinistra del giocante mette giù la prima carta.
+pl	Gracz po lewej rozgrywającego kładzie pierwszą kartę.
+cs	Hráč nalevo od hlavního hráče položí první kartu.
+#Then the declarer's partner puts all their cards face up.
+ru	Потом партнёр разыгрывающего открывает все свои карты.
+uk	Потім партнер розігрувача відкриває всі свої карти.
+es	Luego el compañero del declarante pone todas sus cartas boca arriba.
+pt	Depois o parceiro do declarante vira todas as cartas para cima.
+fr	Puis le partenaire du déclarant pose toutes ses cartes face visible.
+de	Dann legt der Partner des Alleinspielers alle Karten offen hin.
+it	Poi il compagno del giocante scopre tutte le sue carte.
+pl	Potem partner rozgrywającego odkrywa wszystkie swoje karty.
+cs	Pak partner hlavního hráče otočí všechny své karty lícem nahoru.
+#These cards are called the dummy, and the declarer plays them too.
+ru	Эти карты называются болван, и разыгрывающий тоже ходит ими.
+uk	Ці карти називаються болван, і розігрувач теж ходить ними.
+es	Esas cartas se llaman el muerto, y el declarante también las juega.
+pt	Essas cartas se chamam morto, e o declarante joga com elas também.
+fr	Ces cartes s’appellent le mort, et le déclarant les joue aussi.
+de	Diese Karten heißen Dummy, und der Alleinspieler spielt sie auch.
+it	Queste carte si chiamano il morto, e le gioca anche il giocante.
+pl	Te karty to dziadek, i rozgrywający też nimi gra.
+cs	Těmto kartám se říká stůl a hlavní hráč jimi hraje taky.
+#If you have a card of the suit that was played first, you must play it.
+ru	Если у тебя есть карта той масти, с которой начали, ты должен её положить.
+uk	Якщо в тебе є карта тієї масті, з якої почали, ти мусиш її покласти.
+es	Si tienes una carta del palo que salió primero, tienes que jugarla.
+pt	Se você tem uma carta do naipe que saiu primeiro, tem que jogá-la.
+fr	Si tu as une carte de la couleur jouée en premier, tu dois la jouer.
+de	Wenn du eine Karte der zuerst gespielten Farbe hast, musst du sie spielen.
+it	Se hai una carta del seme giocato per primo, devi giocarla.
+pl	Jeśli masz kartę w kolorze, który zagrano pierwszy, musisz ją dołożyć.
+cs	Když máš kartu barvy, která se hrála první, musíš ji dát.
+#If you do not, you can play a trump or any other card.
+ru	Если нет, можно положить козырь или любую другую карту.
+uk	Якщо ні, можна покласти козир або будь-яку іншу карту.
+es	Si no, puedes jugar un triunfo o cualquier otra carta.
+pt	Se não tiver, pode jogar um trunfo ou qualquer outra carta.
+fr	Sinon, tu peux jouer un atout ou n’importe quelle autre carte.
+de	Wenn nicht, kannst du Trumpf oder irgendeine andere Karte spielen.
+it	Se no, puoi giocare una briscola o qualsiasi altra carta.
+pl	Jeśli nie, możesz dać atut albo dowolną inną kartę.
+cs	Když ne, můžeš dát trumf nebo jakoukoli jinou kartu.
+#The highest trump wins the trick.
+ru	Старший козырь забирает взятку.
+uk	Найстарший козир забирає взятку.
+es	El triunfo más alto gana la baza.
+pt	O trunfo mais alto ganha a vaza.
+fr	L’atout le plus fort gagne la levée.
+de	Der höchste Trumpf gewinnt den Stich.
+it	La briscola più alta vince la presa.
+pl	Najwyższy atut bierze lewę.
+cs	Nejvyšší trumf vezme zdvih.
+#With no trump, the highest card of the first suit wins.
+ru	Без козыря побеждает старшая карта той масти, с которой начали.
+uk	Без козиря перемагає найстарша карта тієї масті, з якої почали.
+es	Sin triunfo, gana la carta más alta del primer palo.
+pt	Sem trunfo, ganha a carta mais alta do primeiro naipe.
+fr	Sans atout, la carte la plus forte de la première couleur gagne.
+de	Ohne Trumpf gewinnt die höchste Karte der ersten Farbe.
+it	Senza briscola vince la carta più alta del primo seme.
+pl	Bez atutu wygrywa najwyższa karta pierwszego koloru.
+cs	Bez trumfu vyhraje nejvyšší karta první barvy.
+#Start the bidding when you have 12 points or more.
+ru	Начинай торговлю, когда у тебя 12 очков или больше.
+uk	Починай торгівлю, коли в тебе 12 очок або більше.
+es	Abre la subasta cuando tengas 12 puntos o más.
+pt	Abra o leilão quando tiver 12 pontos ou mais.
+fr	Ouvre les enchères quand tu as 12 points ou plus.
+de	Eröffne das Bieten, wenn du 12 Punkte oder mehr hast.
+it	Apri la licitazione quando hai 12 punti o più.
+pl	Otwieraj licytację, gdy masz 12 punktów albo więcej.
+cs	Zahaj dražbu, když máš 12 bodů nebo víc.
+#If your partner bids a suit and you have 3 or 4 cards of it, bid that suit too.
+ru	Если партнёр назвал масть, а у тебя 3 или 4 карты этой масти, тоже назови её.
+uk	Якщо партнер назвав масть, а в тебе 3 або 4 карти цієї масті, теж назви її.
+es	Si tu compañero dice un palo y tienes 3 o 4 cartas de él, di ese palo tú también.
+pt	Se o parceiro disser um naipe e você tiver 3 ou 4 cartas dele, diga esse naipe também.
+fr	Si ton partenaire annonce une couleur et que tu en as 3 ou 4 cartes, annonce-la aussi.
+de	Wenn dein Partner eine Farbe bietet und du 3 oder 4 Karten davon hast, biete sie auch.
+it	Se il tuo compagno dichiara un seme e tu ne hai 3 o 4 carte, dichiaralo anche tu.
+pl	Jeśli partner licytuje kolor, a ty masz w nim 3 albo 4 karty, licytuj go też.
+cs	Když partner draží barvu a ty máš 3 nebo 4 karty té barvy, draž ji taky.
+#When you and your partner have 25 points together, bid high: 3NT, 4♥ or 4♠.
+ru	Когда у вас с партнёром вместе 25 очков, заявляй высоко: 3NT, 4♥ или 4♠.
+uk	Коли у вас із партнером разом 25 очок, заявляй високо: 3NT, 4♥ або 4♠.
+es	Cuando tu compañero y tú tengáis 25 puntos juntos, apuesta alto: 3NT, 4♥ o 4♠.
+pt	Quando você e o parceiro tiverem 25 pontos juntos, dê um lance alto: 3NT, 4♥ ou 4♠.
+fr	Quand vous avez 25 points à vous deux, enchéris haut : 3NT, 4♥ ou 4♠.
+de	Wenn ihr zusammen 25 Punkte habt, biete hoch: 3NT, 4♥ oder 4♠.
+it	Quando tu e il tuo compagno avete 25 punti insieme, dichiara alto: 3NT, 4♥ o 4♠.
+pl	Gdy razem z partnerem macie 25 punktów, licytuj wysoko: 3NT, 4♥ albo 4♠.
+cs	Když máte s partnerem dohromady 25 bodů, draž vysoko: 3NT, 4♥ nebo 4♠.
+#That gives lots of points.
+ru	Это даёт много очков.
+uk	Це дає багато очок.
+es	Eso da muchos puntos.
+pt	Isso dá muitos pontos.
+fr	Ça rapporte beaucoup de points.
+de	Das bringt viele Punkte.
+it	Così fai tanti punti.
+pl	To daje dużo punktów.
+cs	To dá hodně bodů.
+#When you play, win a trick with your smallest card that is still good enough.
+ru	Когда играешь, бери взятку самой маленькой картой, которой хватает.
+uk	Коли граєш, бери взятку найменшою картою, якої вистачає.
+es	Al jugar, gana la baza con tu carta más baja que sirva.
+pt	Na hora de jogar, ganhe a vaza com a menor carta que dê conta.
+fr	Quand tu joues, gagne la levée avec ta plus petite carte qui suffit.
+de	Beim Spielen gewinnst du den Stich mit deiner kleinsten Karte, die reicht.
+it	Quando giochi, vinci la presa con la carta più bassa che basta.
+pl	Kiedy grasz, bierz lewę najmniejszą kartą, która wystarczy.
+cs	Když hraješ, ber zdvih nejmenší kartou, která ještě stačí.
+#If your partner is already winning the trick, play a small card.
+ru	Если взятку уже берёт партнёр, положи маленькую карту.
+uk	Якщо взятку вже бере партнер, поклади маленьку карту.
+es	Si tu compañero ya gana la baza, juega una carta baja.
+pt	Se o parceiro já está ganhando a vaza, jogue uma carta baixa.
+fr	Si ton partenaire gagne déjà la levée, joue une petite carte.
+de	Wenn dein Partner den Stich schon gewinnt, spiel eine kleine Karte.
+it	Se il tuo compagno sta già vincendo la presa, gioca una carta bassa.
+pl	Jeśli partner już bierze lewę, daj małą kartę.
+cs	Když zdvih už bere partner, dej malou kartu.
+#You and your partner are a team.
+ru	Ты и твой партнёр — одна команда.
+uk	Ти і твій партнер — одна команда.
+es	Tú y tu compañero sois un equipo.
+pt	Você e seu parceiro são um time.
+fr	Toi et ton partenaire, vous êtes une équipe.
+de	Du und dein Partner seid ein Team.
+it	Tu e il tuo compagno siete una squadra.
+pl	Ty i twój partner jesteście drużyną.
+cs	Ty a tvůj partner jste tým.
+#Say how many tricks your team can win, then win at least that many.
+ru	Скажи, сколько взяток выиграет твоя команда, и выиграй не меньше.
+uk	Скажи, скільки взяток виграє твоя команда, і виграй не менше.
+es	Di cuántas bazas puede ganar tu equipo y gana al menos esas.
+pt	Diga quantas vazas seu time pode ganhar e ganhe pelo menos essas.
+fr	Dis combien de levées ton équipe peut gagner, puis gagne-en au moins autant.
+de	Sag, wie viele Stiche dein Team schafft, und gewinne mindestens so viele.
+it	Di’ quante prese può vincere la tua squadra, poi vincine almeno altrettante.
+pl	Powiedz, ile lew wygra twoja drużyna, i wygraj co najmniej tyle.
+cs	Řekni, kolik zdvihů tvůj tým získá, a pak získej aspoň tolik.
+#Points: 4, 3, 2 and 1
+ru	Очки: 4, 3, 2 и 1
+uk	Очки: 4, 3, 2 і 1
+es	Puntos: 4, 3, 2 y 1
+pt	Pontos: 4, 3, 2 e 1
+fr	Points : 4, 3, 2 et 1
+de	Punkte: 4, 3, 2 und 1
+it	Punti: 4, 3, 2 e 1
+pl	Punkty: 4, 3, 2 i 1
+cs	Body: 4, 3, 2 a 1
+#A trick: the A♠ wins all four
+ru	Взятка: A♠ забирает все четыре
+uk	Взятка: A♠ забирає всі чотири
+es	Una baza: el A♠ se lleva las cuatro
+pt	Uma vaza: o A♠ leva as quatro
+fr	Une levée : l’A♠ gagne les quatre
+de	Ein Stich: Das A♠ gewinnt alle vier
+it	Una presa: l’A♠ vince tutte e quattro
+pl	Lewa: A♠ zabiera wszystkie cztery
+cs	Zdvih: A♠ vezme všechny čtyři
+#Start the bidding
+ru	Начни торговлю
+uk	Почни торгівлю
+es	Abre la subasta
+pt	Abra o leilão
+fr	Ouvre les enchères
+de	Eröffne das Bieten
+it	Apri la licitazione
+pl	Otwórz licytację
+cs	Zahaj dražbu
+#You start the bidding.
+ru	Ты начинаешь торговлю.
+uk	Ти починаєш торгівлю.
+es	Tú abres la subasta.
+pt	Você abre o leilão.
+fr	C’est toi qui ouvres les enchères.
+de	Du fängst mit dem Bieten an.
+it	Apri tu la licitazione.
+pl	Ty zaczynasz licytację.
+cs	Dražbu začínáš ty.
+#That is 13 points and five spades.
+ru	Это 13 очков и пять пик.
+uk	Це 13 очок і п’ять пік.
+es	Son 13 puntos y cinco picas.
+pt	São 13 pontos e cinco espadas.
+fr	Ça fait 13 points et cinq piques.
+de	Das sind 13 Punkte und fünf Pik.
+it	Sono 13 punti e cinque picche.
+pl	To 13 punktów i pięć pików.
+cs	To je 13 bodů a pět piků.
+#What do you say?
+ru	Что ты скажешь?
+uk	Що ти скажеш?
+es	¿Qué dices?
+pt	O que você diz?
+fr	Que dis-tu ?
+de	Was sagst du?
+it	Cosa dici?
+pl	Co mówisz?
+cs	Co řekneš?
+#With 12 points or more, you start the bidding.
+ru	С 12 очками или больше ты начинаешь торговлю.
+uk	З 12 очками або більше ти починаєш торгівлю.
+es	Con 12 puntos o más, abres la subasta.
+pt	Com 12 pontos ou mais, você abre o leilão.
+fr	Avec 12 points ou plus, tu ouvres les enchères.
+de	Mit 12 Punkten oder mehr fängst du an zu bieten.
+it	Con 12 punti o più, apri la licitazione.
+pl	Z 12 punktami albo więcej otwierasz licytację.
+cs	S 12 body nebo víc zahajuješ dražbu.
+#You have five spades, so say spades: 1♠.
+ru	У тебя пять пик, так что назови пики: 1♠.
+uk	У тебе п’ять пік, тож назви піки: 1♠.
+es	Tienes cinco picas, así que di picas: 1♠.
+pt	Você tem cinco espadas, então diga espadas: 1♠.
+fr	Tu as cinq piques, alors annonce pique : 1♠.
+de	Du hast fünf Pik, also biete Pik: 1♠.
+it	Hai cinque picche, quindi dichiara picche: 1♠.
+pl	Masz pięć pików, więc licytuj piki: 1♠.
+cs	Máš pět piků, tak draž piky: 1♠.
+#Bid 1NT
+ru	Заяви 1NT
+uk	Заяви 1NT
+es	Di 1NT
+pt	Diga 1NT
+fr	Annonce 1NT
+de	Biete 1NT
+it	Dichiara 1NT
+pl	Licytuj 1NT
+cs	Draž 1NT
+#That is 15 points, and you have cards in every suit.
+ru	Это 15 очков, и у тебя есть карты всех мастей.
+uk	Це 15 очок, і в тебе є карти всіх мастей.
+es	Son 15 puntos, y tienes cartas de todos los palos.
+pt	São 15 pontos, e você tem cartas de todos os naipes.
+fr	Ça fait 15 points, et tu as des cartes dans chaque couleur.
+de	Das sind 15 Punkte, und du hast Karten in jeder Farbe.
+it	Sono 15 punti e hai carte di ogni seme.
+pl	To 15 punktów i masz karty w każdym kolorze.
+cs	To je 15 bodů a máš karty všech barev.
+#With 15, 16 or 17 points and cards in every suit, say 1NT.
+ru	С 15, 16 или 17 очками и картами всех мастей говори 1NT.
+uk	З 15, 16 або 17 очками й картами всіх мастей кажи 1NT.
+es	Con 15, 16 o 17 puntos y cartas de todos los palos, di 1NT.
+pt	Com 15, 16 ou 17 pontos e cartas de todos os naipes, diga 1NT.
+fr	Avec 15, 16 ou 17 points et des cartes dans chaque couleur, annonce 1NT.
+de	Mit 15, 16 oder 17 Punkten und Karten in jeder Farbe sagst du 1NT.
+it	Con 15, 16 o 17 punti e carte di ogni seme, dichiara 1NT.
+pl	Z 15, 16 albo 17 punktami i kartami w każdym kolorze mów 1NT.
+cs	S 15, 16 nebo 17 body a kartami všech barev řekni 1NT.
+#That one bid tells your partner a lot about your hand.
+ru	Одна эта заявка многое говорит партнёру о твоей руке.
+uk	Одна ця заявка багато каже партнерові про твою руку.
+es	Esa sola oferta le cuenta mucho a tu compañero sobre tu mano.
+pt	Esse lance sozinho conta muito ao parceiro sobre sua mão.
+fr	Cette seule enchère dit beaucoup de choses sur ta main à ton partenaire.
+de	Dieses eine Gebot verrät deinem Partner viel über deine Hand.
+it	Questa sola dichiarazione dice molto al tuo compagno sulla tua mano.
+pl	Ta jedna odzywka mówi partnerowi dużo o twojej ręce.
+cs	Tahle jedna dražba řekne partnerovi hodně o tvé ruce.
+#Help your partner's suit
+ru	Поддержи масть партнёра
+uk	Підтримай масть партнера
+es	Apoya el palo de tu compañero
+pt	Apoie o naipe do parceiro
+fr	Soutiens la couleur de ton partenaire
+de	Unterstütze die Farbe deines Partners
+it	Appoggia il seme del tuo compagno
+pl	Wesprzyj kolor partnera
+cs	Podpoř partnerovu barvu
+#That is 7 points and four hearts.
+ru	Это 7 очков и четыре червы.
+uk	Це 7 очок і чотири чирви.
+es	Son 7 puntos y cuatro corazones.
+pt	São 7 pontos e quatro copas.
+fr	Ça fait 7 points et quatre cœurs.
+de	Das sind 7 Punkte und vier Herz.
+it	Sono 7 punti e quattro cuori.
+pl	To 7 punktów i cztery kiery.
+cs	To je 7 bodů a čtyři srdce.
+#You have four hearts and 6 to 9 points, so say 2♥.
+ru	У тебя четыре червы и от 6 до 9 очков, так что говори 2♥.
+uk	У тебе чотири чирви й від 6 до 9 очок, тож кажи 2♥.
+es	Tienes cuatro corazones y de 6 a 9 puntos, así que di 2♥.
+pt	Você tem quatro copas e de 6 a 9 pontos, então diga 2♥.
+fr	Tu as quatre cœurs et 6 à 9 points, alors annonce 2♥.
+de	Du hast vier Herz und 6 bis 9 Punkte, also sag 2♥.
+it	Hai quattro cuori e da 6 a 9 punti, quindi dichiara 2♥.
+pl	Masz cztery kiery i od 6 do 9 punktów, więc mów 2♥.
+cs	Máš čtyři srdce a 6 až 9 bodů, tak řekni 2♥.
+#Now your partner knows you like hearts too.
+ru	Теперь партнёр знает, что черви нравятся и тебе.
+uk	Тепер партнер знає, що чирви подобаються й тобі.
+es	Ahora tu compañero sabe que a ti también te gustan los corazones.
+pt	Agora o parceiro sabe que você também gosta de copas.
+fr	Maintenant ton partenaire sait que tu aimes aussi les cœurs.
+de	Jetzt weiß dein Partner, dass du Herz auch magst.
+it	Ora il tuo compagno sa che anche a te piacciono i cuori.
+pl	Teraz partner wie, że ty też lubisz kiery.
+cs	Teď partner ví, že srdce se líbí i tobě.
+#Bid high with enough points
+ru	Заявляй высоко, когда очков хватает
+uk	Заявляй високо, коли очок вистачає
+es	Apuesta alto con puntos suficientes
+pt	Lance alto com pontos suficientes
+fr	Enchéris haut avec assez de points
+de	Biete hoch mit genug Punkten
+it	Dichiara alto con abbastanza punti
+pl	Licytuj wysoko, gdy masz dość punktów
+cs	Draž vysoko, když máš dost bodů
+#Your partner said 1NT.
+ru	Партнёр сказал 1NT.
+uk	Партнер сказав 1NT.
+es	Tu compañero dijo 1NT.
+pt	Seu parceiro disse 1NT.
+fr	Ton partenaire a dit 1NT.
+de	Dein Partner hat 1NT gesagt.
+it	Il tuo compagno ha detto 1NT.
+pl	Partner powiedział 1NT.
+cs	Partner řekl 1NT.
+#That means 15 to 17 points.
+ru	Это значит от 15 до 17 очков.
+uk	Це означає від 15 до 17 очок.
+es	Eso significa de 15 a 17 puntos.
+pt	Isso quer dizer de 15 a 17 pontos.
+fr	Ça veut dire 15 à 17 points.
+de	Das heißt 15 bis 17 Punkte.
+it	Vuol dire da 15 a 17 punti.
+pl	To znaczy od 15 do 17 punktów.
+cs	To znamená 15 až 17 bodů.
+#Your 10 points and your partner's 15 to 17 make at least 25 together.
+ru	Твои 10 очков и 15–17 партнёра вместе дают не меньше 25.
+uk	Твої 10 очок і 15–17 партнера разом дають щонайменше 25.
+es	Tus 10 puntos y los 15 a 17 de tu compañero suman al menos 25.
+pt	Seus 10 pontos e os 15 a 17 do parceiro somam pelo menos 25.
+fr	Tes 10 points et les 15 à 17 de ton partenaire font au moins 25 ensemble.
+de	Deine 10 Punkte und die 15 bis 17 deines Partners sind zusammen mindestens 25.
+it	I tuoi 10 punti e i 15–17 del tuo compagno fanno almeno 25 insieme.
+pl	Twoje 10 punktów i 15–17 partnera dają razem co najmniej 25.
+cs	Tvých 10 bodů a partnerových 15 až 17 dá dohromady aspoň 25.
+#That is enough to bid high: say 3NT.
+ru	Этого хватает, чтобы заявить высоко: скажи 3NT.
+uk	Цього вистачає, щоб заявити високо: скажи 3NT.
+es	Es suficiente para apostar alto: di 3NT.
+pt	É o bastante para um lance alto: diga 3NT.
+fr	C’est assez pour enchérir haut : annonce 3NT.
+de	Das reicht, um hoch zu bieten: Sag 3NT.
+it	Basta per dichiarare alto: di’ 3NT.
+pl	To wystarczy, żeby licytować wysoko: powiedz 3NT.
+cs	To stačí na vysokou dražbu: řekni 3NT.
+#Win with a smaller card
+ru	Бери взятку картой поменьше
+uk	Бери взятку меншою картою
+es	Gana con una carta más baja
+pt	Ganhe com uma carta menor
+fr	Gagne avec une carte plus petite
+de	Gewinne mit einer kleineren Karte
+it	Vinci con una carta più bassa
+pl	Wygraj mniejszą kartą
+cs	Vyhraj menší kartou
+#You won the bidding with {0}.
+ru	Ты выиграл торговлю с заявкой {0}.
+uk	Ти виграв торгівлю із заявкою {0}.
+es	Ganaste la subasta con {0}.
+pt	Você ganhou o leilão com {0}.
+fr	Tu as remporté les enchères avec {0}.
+de	Du hast das Bieten mit {0} gewonnen.
+it	Hai vinto la licitazione con {0}.
+pl	Wygrałeś licytację odzywką {0}.
+cs	Vyhrál jsi dražbu s {0}.
+#You won the bidding with {0}, and you have no clubs.
+ru	Ты выиграл торговлю с заявкой {0}, и у тебя нет треф.
+uk	Ти виграв торгівлю із заявкою {0}, і в тебе немає треф.
+es	Ganaste la subasta con {0} y no tienes tréboles.
+pt	Você ganhou o leilão com {0} e não tem paus.
+fr	Tu as remporté les enchères avec {0}, et tu n’as pas de trèfle.
+de	Du hast das Bieten mit {0} gewonnen und hast kein Kreuz.
+it	Hai vinto la licitazione con {0} e non hai fiori.
+pl	Wygrałeś licytację odzywką {0} i nie masz trefli.
+cs	Vyhrál jsi dražbu s {0} a nemáš žádné kříže.
+#West won the bidding with {0}.
+ru	Запад выиграл торговлю с заявкой {0}.
+uk	Захід виграв торгівлю із заявкою {0}.
+es	Oeste ganó la subasta con {0}.
+pt	Oeste ganhou o leilão com {0}.
+fr	Ouest a remporté les enchères avec {0}.
+de	West hat das Bieten mit {0} gewonnen.
+it	Ovest ha vinto la licitazione con {0}.
+pl	Zachód wygrał licytację odzywką {0}.
+cs	Západ vyhrál dražbu s {0}.
+#West plays {0}, the dummy plays {1} and East plays {2}.
+ru	Запад кладёт {0}, болван — {1}, а Восток — {2}.
+uk	Захід кладе {0}, болван — {1}, а Схід — {2}.
+es	Oeste juega {0}, el muerto juega {1} y Este juega {2}.
+pt	Oeste joga {0}, o morto joga {1} e Leste joga {2}.
+fr	Ouest joue {0}, le mort joue {1} et Est joue {2}.
+de	West spielt {0}, der Dummy spielt {1} und Ost spielt {2}.
+it	Ovest gioca {0}, il morto gioca {1} ed Est gioca {2}.
+pl	Zachód kładzie {0}, dziadek {1}, a Wschód {2}.
+cs	Západ zahraje {0}, stůl {1} a Východ {2}.
+#West plays {0}, the dummy plays {1}, and East's {2} is winning.
+ru	Запад кладёт {0}, болван — {1}, и пока выигрывает {2} Востока.
+uk	Захід кладе {0}, болван — {1}, і поки виграє {2} Сходу.
+es	Oeste juega {0}, el muerto juega {1} y va ganando el {2} de Este.
+pt	Oeste joga {0}, o morto joga {1}, e o {2} de Leste está ganhando.
+fr	Ouest joue {0}, le mort joue {1}, et le {2} d’Est gagne pour l’instant.
+de	West spielt {0}, der Dummy spielt {1}, und Osts {2} gewinnt gerade.
+it	Ovest gioca {0}, il morto gioca {1} e per ora vince il {2} di Est.
+pl	Zachód kładzie {0}, dziadek {1}, a na razie wygrywa {2} Wschodu.
+cs	Západ zahraje {0}, stůl {1} a zatím vyhrává {2} Východu.
+#You play last.
+ru	Ты ходишь последним.
+uk	Ти ходиш останнім.
+es	Juegas el último.
+pt	Você joga por último.
+fr	Tu joues en dernier.
+de	Du spielst als Letzter.
+it	Giochi per ultimo.
+pl	Grasz ostatni.
+cs	Hraješ poslední.
+#You have ♦A J 3.
+ru	У тебя ♦A J 3.
+uk	У тебе ♦A J 3.
+es	Tienes ♦A J 3.
+pt	Você tem ♦A J 3.
+fr	Tu as ♦A J 3.
+de	Du hast ♦A J 3.
+it	Hai ♦A J 3.
+pl	Masz ♦A J 3.
+cs	Máš ♦A J 3.
+#Both the Ace and the Jack beat the 10.
+ru	И туз, и валет бьют 10.
+uk	І туз, і валет б’ють 10.
+es	Tanto el As como la Jota ganan al 10.
+pt	Tanto o Ás quanto o Valete vencem o 10.
+fr	L’As et le Valet battent tous les deux le 10.
+de	Ass und Bube schlagen beide die 10.
+it	Sia l’Asso sia il Fante battono il 10.
+pl	I As, i Walet biją 10.
+cs	Eso i kluk přebijí 10.
+#Use the smaller one, ♦J.
+ru	Используй меньшую, ♦J.
+uk	Використай меншу, ♦J.
+es	Usa la más baja, ♦J.
+pt	Use a menor, ♦J.
+fr	Utilise la plus petite, ♦J.
+de	Nimm die kleinere, ♦J.
+it	Usa la più bassa, ♦J.
+pl	Użyj mniejszej, ♦J.
+cs	Použij menší, ♦J.
+#Keep your Ace to win another trick later.
+ru	Оставь туза, чтобы потом взять ещё одну взятку.
+uk	Залиш туза, щоб потім узяти ще одну взятку.
+es	Guarda tu As para ganar otra baza después.
+pt	Guarde seu Ás para ganhar outra vaza depois.
+fr	Garde ton As pour gagner une autre levée plus tard.
+de	Behalte dein Ass, um später noch einen Stich zu gewinnen.
+it	Tieni l’Asso per vincere un’altra presa dopo.
+pl	Zachowaj Asa, żeby wziąć później kolejną lewę.
+cs	Nech si eso, ať později vezmeš další zdvih.
+#Your partner (North) plays {0}, and East plays {1}.
+ru	Партнёр (Север) кладёт {0}, а Восток — {1}.
+uk	Партнер (Північ) кладе {0}, а Схід — {1}.
+es	Tu compañero (Norte) juega {0} y Este juega {1}.
+pt	Seu parceiro (Norte) joga {0} e Leste joga {1}.
+fr	Ton partenaire (Nord) joue {0}, et Est joue {1}.
+de	Dein Partner (Nord) spielt {0}, und Ost spielt {1}.
+it	Il tuo compagno (Nord) gioca {0} ed Est gioca {1}.
+pl	Partner (Północ) kładzie {0}, a Wschód {1}.
+cs	Partner (Sever) zahraje {0} a Východ {1}.
+#Your partner's Ace already wins this trick.
+ru	Туз партнёра уже берёт эту взятку.
+uk	Туз партнера вже бере цю взятку.
+es	El As de tu compañero ya gana esta baza.
+pt	O Ás do parceiro já ganha esta vaza.
+fr	L’As de ton partenaire gagne déjà cette levée.
+de	Das Ass deines Partners gewinnt diesen Stich schon.
+it	L’Asso del tuo compagno vince già questa presa.
+pl	As partnera już bierze tę lewę.
+cs	Partnerovo eso už tenhle zdvih bere.
+#Play a small card (♣5) and keep your King.
+ru	Положи маленькую карту (♣5) и оставь короля.
+uk	Поклади маленьку карту (♣5) і залиш короля.
+es	Juega una carta baja (♣5) y guarda tu Rey.
+pt	Jogue uma carta baixa (♣5) e guarde seu Rei.
+fr	Joue une petite carte (♣5) et garde ton Roi.
+de	Spiel eine kleine Karte (♣5) und behalte deinen König.
+it	Gioca una carta bassa (♣5) e tieni il Re.
+pl	Daj małą kartę (♣5) i zachowaj Króla.
+cs	Dej malou kartu (♣5) a nech si krále.
+#It can win its own trick later.
+ru	Потом он сможет взять свою взятку.
+uk	Потім він зможе взяти свою взятку.
+es	Luego puede ganar su propia baza.
+pt	Depois ele pode ganhar a própria vaza.
+fr	Il pourra gagner sa propre levée plus tard.
+de	Er kann später einen eigenen Stich gewinnen.
+it	Più avanti può vincere una presa tutta sua.
+pl	Później może wziąć własną lewę.
+cs	Později může vzít svůj vlastní zdvih.
+#Your partner said 1♠.
+ru	Партнёр сказал 1♠.
+uk	Партнер сказав 1♠.
+es	Tu compañero dijo 1♠.
+pt	Seu parceiro disse 1♠.
+fr	Ton partenaire a dit 1♠.
+de	Dein Partner hat 1♠ gesagt.
+it	Il tuo compagno ha detto 1♠.
+pl	Partner powiedział 1♠.
+cs	Partner řekl 1♠.
+#Your partner said 1♥.
+ru	Партнёр сказал 1♥.
+uk	Партнер сказав 1♥.
+es	Tu compañero dijo 1♥.
+pt	Seu parceiro disse 1♥.
+fr	Ton partenaire a dit 1♥.
+de	Dein Partner hat 1♥ gesagt.
+it	Il tuo compagno ha detto 1♥.
+pl	Partner powiedział 1♥.
+cs	Partner řekl 1♥.
+#Your partner said 1NT (15 to 17 points).
+ru	Партнёр сказал 1NT (от 15 до 17 очков).
+uk	Партнер сказав 1NT (від 15 до 17 очок).
+es	Tu compañero dijo 1NT (de 15 a 17 puntos).
+pt	Seu parceiro disse 1NT (de 15 a 17 pontos).
+fr	Ton partenaire a dit 1NT (15 à 17 points).
+de	Dein Partner hat 1NT gesagt (15 bis 17 Punkte).
+it	Il tuo compagno ha detto 1NT (da 15 a 17 punti).
+pl	Partner powiedział 1NT (od 15 do 17 punktów).
+cs	Partner řekl 1NT (15 až 17 bodů).
+#You have four spades and 14 points: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+ru	У тебя четыре пики и 14 очков: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+uk	У тебе чотири піки й 14 очок: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+es	Tienes cuatro picas y 14 puntos: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+pt	Você tem quatro espadas e 14 pontos: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+fr	Tu as quatre piques et 14 points : ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+de	Du hast vier Pik und 14 Punkte: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+it	Hai quattro picche e 14 punti: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+pl	Masz cztery piki i 14 punktów: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+cs	Máš čtyři piky a 14 bodů: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4.
+#Together you have at least 26 points and lots of spades.
+ru	Вместе у вас не меньше 26 очков и много пик.
+uk	Разом у вас щонайменше 26 очок і багато пік.
+es	Juntos tenéis al menos 26 puntos y muchas picas.
+pt	Juntos vocês têm pelo menos 26 pontos e muitas espadas.
+fr	À vous deux, vous avez au moins 26 points et beaucoup de piques.
+de	Zusammen habt ihr mindestens 26 Punkte und viele Pik.
+it	Insieme avete almeno 26 punti e tante picche.
+pl	Razem macie co najmniej 26 punktów i dużo pików.
+cs	Dohromady máte aspoň 26 bodů a hodně piků.
+#So bid high: 4♠.
+ru	Так что заявляй высоко: 4♠.
+uk	Тож заявляй високо: 4♠.
+es	Así que apuesta alto: 4♠.
+pt	Então dê um lance alto: 4♠.
+fr	Alors enchéris haut : 4♠.
+de	Also biete hoch: 4♠.
+it	Quindi dichiara alto: 4♠.
+pl	Więc licytuj wysoko: 4♠.
+cs	Tak draž vysoko: 4♠.
+#If you say 2♠, your partner might stop too low.
+ru	Если скажешь 2♠, партнёр может остановиться слишком низко.
+uk	Якщо скажеш 2♠, партнер може зупинитися надто низько.
+es	Si dices 2♠, tu compañero podría quedarse demasiado bajo.
+pt	Se você disser 2♠, o parceiro pode parar baixo demais.
+fr	Si tu dis 2♠, ton partenaire risque de s’arrêter trop bas.
+de	Wenn du 2♠ sagst, hört dein Partner vielleicht zu niedrig auf.
+it	Se dici 2♠, il tuo compagno potrebbe fermarsi troppo in basso.
+pl	Jeśli powiesz 2♠, partner może zatrzymać się za nisko.
+cs	Když řekneš 2♠, partner se možná zastaví moc nízko.
+#You have only 5 points and no long suit: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+ru	У тебя всего 5 очков и нет длинной масти: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+uk	У тебе лише 5 очок і немає довгої масті: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+es	Solo tienes 5 puntos y ningún palo largo: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+pt	Você tem só 5 pontos e nenhum naipe longo: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+fr	Tu n’as que 5 points et pas de couleur longue : ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+de	Du hast nur 5 Punkte und keine lange Farbe: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+it	Hai solo 5 punti e nessun seme lungo: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+pl	Masz tylko 5 punktów i żadnego długiego koloru: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+cs	Máš jen 5 bodů a žádnou dlouhou barvu: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4.
+#Even at best, your team has only 22 points.
+ru	Даже в лучшем случае у вашей команды всего 22 очка.
+uk	Навіть у найкращому разі у вашої команди лише 22 очки.
+es	Como mucho, tu equipo tiene solo 22 puntos.
+pt	No máximo, seu time tem só 22 pontos.
+fr	Au mieux, ton équipe n’a que 22 points.
+de	Selbst bestenfalls hat dein Team nur 22 Punkte.
+it	Al massimo la tua squadra ha solo 22 punti.
+pl	Nawet w najlepszym razie wasza drużyna ma tylko 22 punkty.
+cs	I v nejlepším případě má tvůj tým jen 22 bodů.
+#That is not enough to go higher.
+ru	Этого мало, чтобы идти выше.
+uk	Цього замало, щоб іти вище.
+es	No basta para subir más.
+pt	Não dá para subir mais.
+fr	Ça ne suffit pas pour monter plus haut.
+de	Das reicht nicht, um höher zu gehen.
+it	Non basta per salire di più.
+pl	To za mało, żeby iść wyżej.
+cs	To nestačí, abys šel výš.
+#Pass: 1NT is just right.
+ru	Пас: 1NT — как раз то, что нужно.
+uk	Пас: 1NT — саме те, що треба.
+es	Pasa: 1NT es justo lo correcto.
+pt	Passe: 1NT está certinho.
+fr	Passe : 1NT, c’est parfait.
+de	Pass: 1NT passt genau.
+it	Passa: 1NT va benissimo.
+pl	Pas: 1NT jest w sam raz.
+cs	Pas: 1NT je přesně tak akorát.
+#You have ♥A 10 3.
+ru	У тебя ♥A 10 3.
+uk	У тебе ♥A 10 3.
+es	Tienes ♥A 10 3.
+pt	Você tem ♥A 10 3.
+fr	Tu as ♥A 10 3.
+de	Du hast ♥A 10 3.
+it	Hai ♥A 10 3.
+pl	Masz ♥A 10 3.
+cs	Máš ♥A 10 3.
+#Your ♥10 already beats the 9.
+ru	Твоя ♥10 уже бьёт 9.
+uk	Твоя ♥10 вже б’є 9.
+es	Tu ♥10 ya gana al 9.
+pt	Seu ♥10 já vence o 9.
+fr	Ton ♥10 bat déjà le 9.
+de	Deine ♥10 schlägt die 9 schon.
+it	Il tuo ♥10 batte già il 9.
+pl	Twoja ♥10 już bije 9.
+cs	Tvoje ♥10 už přebije 9.
+#Do not waste your Ace.
+ru	Не трать туза зря.
+uk	Не витрачай туза марно.
+es	No malgastes tu As.
+pt	Não desperdice seu Ás.
+fr	Ne gaspille pas ton As.
+de	Verschwende dein Ass nicht.
+it	Non sprecare l’Asso.
+pl	Nie marnuj Asa.
+cs	Neplýtvej esem.
+#Keep it to win another heart trick later.
+ru	Оставь его, чтобы потом взять ещё одну взятку в червах.
+uk	Залиш його, щоб потім узяти ще одну взятку в чирвах.
+es	Guárdalo para ganar otra baza de corazones después.
+pt	Guarde-o para ganhar outra vaza de copas depois.
+fr	Garde-le pour gagner une autre levée à cœur plus tard.
+de	Behalte es, um später noch einen Herz-Stich zu gewinnen.
+it	Tienilo per vincere un’altra presa a cuori dopo.
+pl	Zachowaj go, żeby wziąć później kolejną lewę w kierach.
+cs	Nech si ho, ať později vezmeš další zdvih v srdcích.
+#Your trumps are ♠A J 9 4 2.
+ru	Твои козыри: ♠A J 9 4 2.
+uk	Твої козирі: ♠A J 9 4 2.
+es	Tus triunfos son ♠A J 9 4 2.
+pt	Seus trunfos são ♠A J 9 4 2.
+fr	Tes atouts sont ♠A J 9 4 2.
+de	Deine Trümpfe sind ♠A J 9 4 2.
+it	Le tue briscole sono ♠A J 9 4 2.
+pl	Twoje atuty to ♠A J 9 4 2.
+cs	Tvoje trumfy jsou ♠A J 9 4 2.
+#How do you win the trick?
+ru	Как взять взятку?
+uk	Як узяти взятку?
+es	¿Cómo ganas la baza?
+pt	Como você ganha a vaza?
+fr	Comment gagnes-tu la levée ?
+de	Wie gewinnst du den Stich?
+it	Come vinci la presa?
+pl	Jak weźmiesz lewę?
+cs	Jak vezmeš zdvih?
+#Any trump wins this trick, so use your smallest one, ♠2.
+ru	Эту взятку берёт любой козырь, так что используй самый маленький, ♠2.
+uk	Цю взятку бере будь-який козир, тож використай найменший, ♠2.
+es	Cualquier triunfo gana esta baza, así que usa el más bajo, ♠2.
+pt	Qualquer trunfo ganha esta vaza, então use o menor, ♠2.
+fr	N’importe quel atout gagne cette levée, alors utilise le plus petit, ♠2.
+de	Jeder Trumpf gewinnt diesen Stich, also nimm den kleinsten, ♠2.
+it	Qualsiasi briscola vince questa presa, quindi usa la più bassa, ♠2.
+pl	Każdy atut bierze tę lewę, więc użyj najmniejszego, ♠2.
+cs	Tenhle zdvih vezme jakýkoli trumf, tak použij nejmenší, ♠2.
+#Your Ace and Jack can still win tricks later.
+ru	Туз и валет ещё возьмут взятки потом.
+uk	Туз і валет ще візьмуть взятки потім.
+es	Tu As y tu Jota aún pueden ganar bazas después.
+pt	Seu Ás e seu Valete ainda podem ganhar vazas depois.
+fr	Ton As et ton Valet peuvent encore gagner des levées plus tard.
+de	Dein Ass und dein Bube können später noch Stiche gewinnen.
+it	L’Asso e il Fante possono ancora vincere prese dopo.
+pl	As i Walet mogą jeszcze wziąć lewy później.
+cs	Eso a kluk můžou později ještě vzít zdvihy.
+#Trump with {0}
+ru	Покрыть козырем {0}
+uk	Покрити козирем {0}
+es	Fallar con {0}
+pt	Cortar com {0}
+fr	Couper avec {0}
+de	Mit {0} stechen
+it	Taglia con {0}
+pl	Przebij atutem {0}
+cs	Přebij trumfem {0}
+#You have ♠A 6.
+ru	У тебя ♠A 6.
+uk	У тебе ♠A 6.
+es	Tienes ♠A 6.
+pt	Você tem ♠A 6.
+fr	Tu as ♠A 6.
+de	Du hast ♠A 6.
+it	Hai ♠A 6.
+pl	Masz ♠A 6.
+cs	Máš ♠A 6.
+#You have ♣K 8 5.
+ru	У тебя ♣K 8 5.
+uk	У тебе ♣K 8 5.
+es	Tienes ♣K 8 5.
+pt	Você tem ♣K 8 5.
+fr	Tu as ♣K 8 5.
+de	Du hast ♣K 8 5.
+it	Hai ♣K 8 5.
+pl	Masz ♣K 8 5.
+cs	Máš ♣K 8 5.
+#You have ♦K Q 5.
+ru	У тебя ♦K Q 5.
+uk	У тебе ♦K Q 5.
+es	Tienes ♦K Q 5.
+pt	Você tem ♦K Q 5.
+fr	Tu as ♦K Q 5.
+de	Du hast ♦K Q 5.
+it	Hai ♦K Q 5.
+pl	Masz ♦K Q 5.
+cs	Máš ♦K Q 5.
+#Your partner's King is already winning.
+ru	Король партнёра уже выигрывает.
+uk	Король партнера вже виграє.
+es	El Rey de tu compañero ya va ganando.
+pt	O Rei do parceiro já está ganhando.
+fr	Le Roi de ton partenaire gagne déjà.
+de	Der König deines Partners gewinnt schon.
+it	Il Re del tuo compagno sta già vincendo.
+pl	Król partnera już wygrywa.
+cs	Partnerův král už vyhrává.
+#Play ♠6 and keep your Ace.
+ru	Положи ♠6 и оставь туза.
+uk	Поклади ♠6 і залиш туза.
+es	Juega ♠6 y guarda tu As.
+pt	Jogue ♠6 e guarde seu Ás.
+fr	Joue ♠6 et garde ton As.
+de	Spiel ♠6 und behalte dein Ass.
+it	Gioca ♠6 e tieni l’Asso.
+pl	Daj ♠6 i zachowaj Asa.
+cs	Dej ♠6 a nech si eso.
+#It can win a spade trick of its own later.
+ru	Потом он сам возьмёт взятку в пиках.
+uk	Потім він сам візьме взятку в піках.
+es	Luego puede ganar una baza de picas por sí solo.
+pt	Depois ele pode ganhar uma vaza de espadas sozinho.
+fr	Il pourra gagner une levée à pique tout seul plus tard.
+de	Es kann später selbst einen Pik-Stich gewinnen.
+it	Più avanti può vincere da solo una presa a picche.
+pl	Później sam weźmie lewę w pikach.
+cs	Později sám vezme zdvih v pikách.
+#Your partner already wins the trick.
+ru	Партнёр уже берёт взятку.
+uk	Партнер уже бере взятку.
+es	Tu compañero ya gana la baza.
+pt	O parceiro já ganha a vaza.
+fr	Ton partenaire gagne déjà la levée.
+de	Dein Partner gewinnt den Stich schon.
+it	Il tuo compagno vince già la presa.
+pl	Partner już bierze lewę.
+cs	Partner už bere zdvih.
+#Play ♦5 and keep your King and Queen.
+ru	Положи ♦5 и оставь короля и даму.
+uk	Поклади ♦5 і залиш короля й даму.
+es	Juega ♦5 y guarda tu Rey y tu Reina.
+pt	Jogue ♦5 e guarde seu Rei e sua Dama.
+fr	Joue ♦5 et garde ton Roi et ta Dame.
+de	Spiel ♦5 und behalte König und Dame.
+it	Gioca ♦5 e tieni il Re e la Donna.
+pl	Daj ♦5 i zachowaj Króla i Damę.
+cs	Dej ♦5 a nech si krále a dámu.
+#Now that the Ace is gone, they can win tricks later.
+ru	Туза уже нет, так что потом они смогут взять взятки.
+uk	Туза вже немає, тож потім вони зможуть узяти взятки.
+es	Ahora que el As ya salió, pueden ganar bazas después.
+pt	Agora que o Ás já saiu, eles podem ganhar vazas depois.
+fr	Maintenant que l’As est parti, ils pourront gagner des levées plus tard.
+de	Jetzt, wo das Ass weg ist, können sie später Stiche gewinnen.
+it	Ora che l’Asso è uscito, potranno vincere prese dopo.
+pl	Skoro Asa już nie ma, mogą później wziąć lewy.
+cs	Eso už je pryč, takže později můžou vzít zdvihy.
+#With {0} points you have nothing better to say, and passing tells your partner your hand is not strong.
+ru	С {0|one:# очком|other:# очками} лучше ничего не сказать, а пас говорит партнёру, что рука не сильная.
+uk	З {0|one:# очком|other:# очками} краще нічого не сказати, а пас каже партнерові, що рука не сильна.
+es	Con {0} puntos no tienes nada mejor que decir, y pasar le dice a tu compañero que tu mano no es fuerte.
+pt	Com {0} pontos não há nada melhor a dizer, e passar mostra ao parceiro que sua mão não é forte.
+fr	Avec {0} points, tu n’as rien de mieux à dire, et passer montre à ton partenaire que ta main n’est pas forte.
+de	Mit {0} Punkten gibt es nichts Besseres zu sagen, und Passen zeigt deinem Partner, dass deine Hand nicht stark ist.
+it	Con {0} punti non hai niente di meglio da dire, e passare dice al tuo compagno che la tua mano non è forte.
+pl	Z {0|one:# punktem|other:# punktami} nie masz nic lepszego do powiedzenia, a pas mówi partnerowi, że ręka nie jest silna.
+cs	S {0|one:# bodem|other:# body} nemáš nic lepšího, co říct, a pas řekne partnerovi, že ruka není silná.
+#Either they bid too high for your team's points, or you ask your partner to pick a suit.
+ru	Либо они заявили слишком высоко для очков вашей команды, либо ты просишь партнёра выбрать масть.
+uk	Або вони заявили надто високо для очок вашої команди, або ти просиш партнера вибрати масть.
+es	O han ofrecido demasiado alto para los puntos de tu equipo, o le pides a tu compañero que elija un palo.
+pt	Ou eles deram um lance alto demais para os pontos do seu time, ou você pede ao parceiro para escolher um naipe.
+fr	Soit ils ont enchéri trop haut pour les points de ton équipe, soit tu demandes à ton partenaire de choisir une couleur.
+de	Entweder haben sie zu hoch für die Punkte deines Teams geboten, oder du bittest deinen Partner, eine Farbe zu wählen.
+it	O hanno dichiarato troppo alto per i punti della tua squadra, o chiedi al tuo compagno di scegliere un seme.
+pl	Albo zalicytowali za wysoko jak na punkty waszej drużyny, albo prosisz partnera, żeby wybrał kolor.
+cs	Buď dražili moc vysoko na body vašeho týmu, nebo žádáš partnera, ať vybere barvu.
+#You think your team will keep its promise, so the points double again.
+ru	Ты думаешь, что команда выполнит обещание, поэтому очки снова удваиваются.
+uk	Ти думаєш, що команда виконає обіцянку, тому очки знову подвоюються.
+es	Crees que tu equipo cumplirá su promesa, así que los puntos se doblan otra vez.
+pt	Você acha que seu time vai cumprir a promessa, então os pontos dobram de novo.
+fr	Tu penses que ton équipe tiendra sa promesse, donc les points doublent encore.
+de	Du glaubst, dein Team hält sein Versprechen, also verdoppeln sich die Punkte noch einmal.
+it	Pensi che la tua squadra manterrà la promessa, quindi i punti raddoppiano ancora.
+pl	Myślisz, że drużyna dotrzyma obietnicy, więc punkty znowu się podwajają.
+cs	Myslíš, že tým slib splní, takže se body znovu zdvojnásobí.
+#You have {0} points and good cards in every suit, so NT (no trumps) fits your hand.
+ru	У тебя {0|one:# очко|few:# очка|many:# очков|other:# очка} и хорошие карты во всех мастях, так что NT (без козырей) подходит твоей руке.
+uk	У тебе {0|one:# очко|few:# очки|many:# очок|other:# очка} й добрі карти в усіх мастях, тож NT (без козирів) пасує твоїй руці.
+es	Tienes {0} puntos y buenas cartas en todos los palos, así que NT (sin triunfo) va bien con tu mano.
+pt	Você tem {0} pontos e boas cartas em todos os naipes, então NT (sem trunfo) combina com sua mão.
+fr	Tu as {0} points et de bonnes cartes dans chaque couleur, donc NT (sans atout) va bien avec ta main.
+de	Du hast {0} Punkte und gute Karten in jeder Farbe, also passt NT (ohne Trumpf) zu deiner Hand.
+it	Hai {0} punti e buone carte in ogni seme, quindi NT (senza briscola) va bene per la tua mano.
+pl	Masz {0|one:# punkt|few:# punkty|many:# punktów|other:# punktu} i dobre karty w każdym kolorze, więc NT (bez atu) pasuje do twojej ręki.
+cs	Máš {0|one:# bod|few:# body|many:# bodů|other:# bodu} a dobré karty ve všech barvách, takže NT (bez trumfů) se k tvé ruce hodí.
+#With {0} points and {1} cards in {2}, this tells your partner about your hand.
+ru	С {0|one:# очком|other:# очками} и {1|one:# картой|other:# картами} {2} ты так рассказываешь партнёру о своей руке.
+uk	З {0|one:# очком|other:# очками} і {1|one:# картою|other:# картами} {2} ти так розповідаєш партнерові про свою руку.
+es	Con {0} puntos y {1} cartas de {2}, así le cuentas a tu compañero cómo es tu mano.
+pt	Com {0} pontos e {1} cartas de {2}, assim você conta ao parceiro como é sua mão.
+fr	Avec {0} points et {1} cartes à {2}, tu montres ta main à ton partenaire.
+de	Mit {0} Punkten und {1} Karten in {2} erzählst du deinem Partner so von deiner Hand.
+it	Con {0} punti e {1} carte di {2}, così racconti al tuo compagno com’è la tua mano.
+pl	Z {0|one:# punktem|other:# punktami} i {1|one:# kartą|other:# kartami} w {2} mówisz tak partnerowi o swojej ręce.
+cs	S {0|one:# bodem|other:# body} a {1|one:# kartou|other:# kartami} v {2} tím řekneš partnerovi o své ruce.
+#Starting with your strongest or longest suit helps your team win tricks.
+ru	Если начать с самой сильной или длинной масти, команда возьмёт больше взяток.
+uk	Якщо почати з найсильнішої чи найдовшої масті, команда візьме більше взяток.
+es	Empezar con tu palo más fuerte o más largo ayuda a tu equipo a ganar bazas.
+pt	Começar com seu naipe mais forte ou mais longo ajuda o time a ganhar vazas.
+fr	Commencer par ta couleur la plus forte ou la plus longue aide ton équipe à gagner des levées.
+de	Wenn du mit deiner stärksten oder längsten Farbe anfängst, gewinnt dein Team mehr Stiche.
+it	Iniziare dal seme più forte o più lungo aiuta la tua squadra a vincere prese.
+pl	Zaczynanie od najsilniejszego albo najdłuższego koloru pomaga drużynie brać lewy.
+cs	Když začneš nejsilnější nebo nejdelší barvou, pomůžeš týmu brát zdvihy.
+#You have no {0} left, and a trump wins the trick.
+ru	У тебя больше нет {0}, а козырь берёт взятку.
+uk	У тебе більше немає {0}, а козир бере взятку.
+es	Ya no te quedan {0}, y un triunfo gana la baza.
+pt	Você não tem mais {0}, e um trunfo ganha a vaza.
+fr	Tu n’as plus de {0}, et un atout gagne la levée.
+de	Du hast kein {0} mehr, und ein Trumpf gewinnt den Stich.
+it	Non hai più {0}, e una briscola vince la presa.
+pl	Nie masz już {0}, a atut bierze lewę.
+cs	Už nemáš žádné {0} a trumf vezme zdvih.
+#You have no card of the first suit, and this card helps you the least.
+ru	У тебя нет карты первой масти, а эта карта помогает тебе меньше всего.
+uk	У тебе немає карти першої масті, а ця карта допомагає тобі найменше.
+es	No tienes cartas del primer palo, y esta carta es la que menos te ayuda.
+pt	Você não tem carta do primeiro naipe, e esta carta é a que menos ajuda.
+fr	Tu n’as pas de carte de la première couleur, et cette carte t’aide le moins.
+de	Du hast keine Karte der ersten Farbe, und diese Karte hilft dir am wenigsten.
+it	Non hai carte del primo seme, e questa carta è quella che ti aiuta meno.
+pl	Nie masz karty pierwszego koloru, a ta karta pomaga ci najmniej.
+cs	Nemáš kartu první barvy a tahle karta ti pomáhá nejmíň.
+#It is the smallest card that does the job.
+ru	Это самая маленькая карта, которой хватает.
+uk	Це найменша карта, якої вистачає.
+es	Es la carta más baja que sirve.
+pt	É a menor carta que dá conta.
+fr	C’est la plus petite carte qui suffit.
+de	Das ist die kleinste Karte, die reicht.
+it	È la carta più bassa che basta.
+pl	To najmniejsza karta, która wystarczy.
+cs	Je to nejmenší karta, která stačí.
+#Win the trick if you can, and play a small card if your partner is already winning.
+ru	Бери взятку, если можешь, а если уже выигрывает партнёр, клади маленькую карту.
+uk	Бери взятку, якщо можеш, а якщо вже виграє партнер, клади маленьку карту.
+es	Gana la baza si puedes, y juega una carta baja si tu compañero ya va ganando.
+pt	Ganhe a vaza se puder, e jogue uma carta baixa se o parceiro já estiver ganhando.
+fr	Gagne la levée si tu peux, et joue une petite carte si ton partenaire gagne déjà.
+de	Gewinne den Stich, wenn du kannst, und spiel klein, wenn dein Partner schon gewinnt.
+it	Vinci la presa se puoi, e gioca una carta bassa se il tuo compagno sta già vincendo.
+pl	Bierz lewę, jeśli możesz, a jeśli partner już wygrywa, daj małą kartę.
+cs	Vezmi zdvih, když můžeš, a když už vyhrává partner, dej malou kartu.
+#Count your points (Ace 4, King 3, Queen 2, Jack 1) and find your longest suit.
+ru	Посчитай очки (туз 4, король 3, дама 2, валет 1) и найди самую длинную масть.
+uk	Порахуй очки (туз 4, король 3, дама 2, валет 1) і знайди найдовшу масть.
+es	Cuenta tus puntos (As 4, Rey 3, Reina 2, Jota 1) y busca tu palo más largo.
+pt	Conte seus pontos (Ás 4, Rei 3, Dama 2, Valete 1) e ache seu naipe mais longo.
+fr	Compte tes points (As 4, Roi 3, Dame 2, Valet 1) et trouve ta couleur la plus longue.
+de	Zähl deine Punkte (Ass 4, König 3, Dame 2, Bube 1) und such deine längste Farbe.
+it	Conta i punti (Asso 4, Re 3, Donna 2, Fante 1) e trova il seme più lungo.
+pl	Policz punkty (As 4, Król 3, Dama 2, Walet 1) i znajdź najdłuższy kolor.
+cs	Spočítej body (eso 4, král 3, dáma 2, kluk 1) a najdi nejdelší barvu.
+#What do you want to tell your partner?
+ru	Что ты хочешь сказать партнёру?
+uk	Що ти хочеш сказати партнерові?
+es	¿Qué quieres decirle a tu compañero?
+pt	O que você quer contar ao parceiro?
+fr	Que veux-tu dire à ton partenaire ?
+de	Was willst du deinem Partner sagen?
+it	Cosa vuoi dire al tuo compagno?
+pl	Co chcesz powiedzieć partnerowi?
+cs	Co chceš partnerovi říct?
+#Which suit can win your team the most tricks?
+ru	Какая масть принесёт команде больше всего взяток?
+uk	Яка масть принесе команді найбільше взяток?
+es	¿Qué palo puede darle más bazas a tu equipo?
+pt	Qual naipe pode dar mais vazas ao seu time?
+fr	Quelle couleur peut faire gagner le plus de levées à ton équipe ?
+de	Mit welcher Farbe gewinnt dein Team die meisten Stiche?
+it	Quale seme può far vincere più prese alla tua squadra?
+pl	Który kolor da drużynie najwięcej lew?
+cs	Která barva dá týmu nejvíc zdvihů?
+#Start with your longest suit, or with high cards in a row like K Q J.
+ru	Начни с самой длинной масти или со старших карт подряд, например K Q J.
+uk	Почни з найдовшої масті або зі старших карт підряд, наприклад K Q J.
+es	Empieza con tu palo más largo o con cartas altas seguidas, como K Q J.
+pt	Comece com seu naipe mais longo ou com cartas altas em sequência, como K Q J.
+fr	Commence par ta couleur la plus longue, ou par des grosses cartes qui se suivent comme K Q J.
+de	Fang mit deiner längsten Farbe an oder mit hohen Karten hintereinander wie K Q J.
+it	Inizia con il seme più lungo o con carte alte in fila come K Q J.
+pl	Zacznij od najdłuższego koloru albo od wysokich kart po kolei, jak K Q J.
+cs	Začni nejdelší barvou nebo vysokými kartami za sebou, třeba K Q J.
+#Who is winning this trick right now?
+ru	Кто сейчас берёт эту взятку?
+uk	Хто зараз бере цю взятку?
+es	¿Quién va ganando esta baza ahora?
+pt	Quem está ganhando esta vaza agora?
+fr	Qui gagne cette levée en ce moment ?
+de	Wer gewinnt diesen Stich gerade?
+it	Chi sta vincendo questa presa adesso?
+pl	Kto teraz bierze tę lewę?
+cs	Kdo teď bere tenhle zdvih?
+#If it is your partner, play a small card.
+ru	Если партнёр, положи маленькую карту.
+uk	Якщо партнер, поклади маленьку карту.
+es	Si es tu compañero, juega una carta baja.
+pt	Se for o parceiro, jogue uma carta baixa.
+fr	Si c’est ton partenaire, joue une petite carte.
+de	Wenn es dein Partner ist, spiel eine kleine Karte.
+it	Se è il tuo compagno, gioca una carta bassa.
+pl	Jeśli partner, daj małą kartę.
+cs	Když partner, dej malou kartu.
+#If not, can you win it with a small card?
+ru	Если нет, можешь взять её маленькой картой?
+uk	Якщо ні, чи можеш узяти її маленькою картою?
+es	Si no, ¿puedes ganarla con una carta baja?
+pt	Se não, dá para ganhar com uma carta baixa?
+fr	Sinon, peux-tu la gagner avec une petite carte ?
+de	Wenn nicht, kannst du ihn mit einer kleinen Karte gewinnen?
+it	Se no, puoi vincerla con una carta bassa?
+pl	Jeśli nie, czy weźmiesz ją małą kartą?
+cs	Když ne, vezmeš ho malou kartou?
+#Your hand was good enough to bid: {0}.
+ru	Твоя рука была достаточно сильной для заявки: {0}.
+uk	Твоя рука була досить сильною для заявки: {0}.
+es	Tu mano era buena para ofrecer: {0}.
+pt	Sua mão era boa o bastante para um lance: {0}.
+fr	Ta main était assez bonne pour enchérir : {0}.
+de	Deine Hand war gut genug für ein Gebot: {0}.
+it	La tua mano era abbastanza buona per dichiarare: {0}.
+pl	Twoja ręka była dość dobra na odzywkę: {0}.
+cs	Tvoje ruka byla dost dobrá na dražbu: {0}.
+#Passing was enough here.
+ru	Здесь хватало паса.
+uk	Тут вистачало пасу.
+es	Aquí bastaba con pasar.
+pt	Aqui bastava passar.
+fr	Ici, passer suffisait.
+de	Passen hätte hier gereicht.
+it	Qui bastava passare.
+pl	Tu wystarczył pas.
+cs	Tady stačil pas.
+#Bidding again could go too high.
+ru	Новая заявка могла зайти слишком высоко.
+uk	Нова заявка могла зайти надто високо.
+es	Volver a ofrecer podía subir demasiado.
+pt	Dar outro lance podia subir demais.
+fr	Enchérir encore risquait d’aller trop haut.
+de	Noch ein Gebot könnte zu hoch gehen.
+it	Dichiarare ancora poteva portare troppo in alto.
+pl	Kolejna odzywka mogła pójść za wysoko.
+cs	Další dražba mohla jít moc vysoko.
+#{0} goes higher than your hand needs.
+ru	{0} — выше, чем нужно твоей руке.
+uk	{0} — вище, ніж потрібно твоїй руці.
+es	{0} sube más de lo que tu mano necesita.
+pt	{0} vai mais alto do que sua mão precisa.
+fr	{0} monte plus haut que ta main ne le demande.
+de	{0} geht höher, als deine Hand braucht.
+it	{0} va più in alto di quanto serva alla tua mano.
+pl	{0} to wyżej, niż potrzebuje twoja ręka.
+cs	{0} jde výš, než tvoje ruka potřebuje.
+#{0} was enough.
+ru	Хватало {0}.
+uk	Вистачало {0}.
+es	Bastaba con {0}.
+pt	Bastava {0}.
+fr	{0} suffisait.
+de	{0} hätte gereicht.
+it	Bastava {0}.
+pl	Wystarczyło {0}.
+cs	Stačilo {0}.
+#The {0} was enough.
+ru	Хватало {0}.
+uk	Вистачало {0}.
+es	Bastaba con el {0}.
+pt	Bastava o {0}.
+fr	Le {0} suffisait.
+de	{0} hätte gereicht.
+it	Bastava il {0}.
+pl	Wystarczyło {0}.
+cs	Stačilo {0}.
+#Your team has enough points for more: {0}.
+ru	У вашей команды хватает очков на большее: {0}.
+uk	У вашої команди вистачає очок на більше: {0}.
+es	Tu equipo tiene puntos para más: {0}.
+pt	Seu time tem pontos para mais: {0}.
+fr	Ton équipe a assez de points pour plus : {0}.
+de	Dein Team hat genug Punkte für mehr: {0}.
+it	La tua squadra ha punti per qualcosa di più: {0}.
+pl	Wasza drużyna ma punkty na więcej: {0}.
+cs	Váš tým má body na víc: {0}.
+#Your partner was already winning.
+ru	Партнёр уже выигрывал.
+uk	Партнер уже вигравав.
+es	Tu compañero ya iba ganando.
+pt	O parceiro já estava ganhando.
+fr	Ton partenaire gagnait déjà.
+de	Dein Partner hat schon gewonnen.
+it	Il tuo compagno stava già vincendo.
+pl	Partner już wygrywał.
+cs	Partner už vyhrával.
+#Play the {0} and save your {1}.
+ru	Положи {0} и сбереги {1}.
+uk	Поклади {0} і збережи {1}.
+es	Juega el {0} y guarda tu {1}.
+pt	Jogue o {0} e guarde seu {1}.
+fr	Joue le {0} et garde ton {1}.
+de	Spiel {0} und heb dir {1} auf.
+it	Gioca il {0} e conserva il {1}.
+pl	Daj {0} i zachowaj {1}.
+cs	Dej {0} a ušetři si {1}.
+#Keep your higher cards for later tricks.
+ru	Старшие карты оставь на следующие взятки.
+uk	Старші карти залиш на наступні взятки.
+es	Guarda tus cartas altas para bazas posteriores.
+pt	Guarde as cartas altas para as próximas vazas.
+fr	Garde tes grosses cartes pour les levées suivantes.
+de	Heb deine höheren Karten für spätere Stiche auf.
+it	Tieni le carte più alte per le prese dopo.
+pl	Wyższe karty zachowaj na kolejne lewy.
+cs	Vyšší karty si nech na další zdvihy.
+#Tricks: your team {0}, theirs {1}
+ru	Взятки: у вас {0}, у них {1}
+uk	Взятки: у вас {0}, у них {1}
+es	Bazas: tu equipo {0}, ellos {1}
+pt	Vazas: seu time {0}, eles {1}
+fr	Levées : ton équipe {0}, eux {1}
+de	Stiche: dein Team {0}, die anderen {1}
+it	Prese: la tua squadra {0}, loro {1}
+pl	Lewy: twoja drużyna {0}, oni {1}
+cs	Zdvihy: tvůj tým {0}, oni {1}
+#Play the {0} first.
+ru	Начни с {0}.
+uk	Почни з {0}.
+es	Sal con el {0}.
+pt	Comece com o {0}.
+fr	Commence par le {0}.
+de	Spiel zuerst {0}.
+it	Inizia con il {0}.
+pl	Zacznij od {0}.
+cs	Začni kartou {0}.
+#Play the {0}, a trump.
+ru	Положи {0}, это козырь.
+uk	Поклади {0}, це козир.
+es	Juega el {0}, un triunfo.
+pt	Jogue o {0}, um trunfo.
+fr	Joue le {0}, un atout.
+de	Spiel {0}, einen Trumpf.
+it	Gioca il {0}, una briscola.
+pl	Daj {0}, to atut.
+cs	Dej {0}, to je trumf.

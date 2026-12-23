@@ -1,0 +1,1060 @@
+#Be the first to reach 121 points.
+ru	Первым набери 121 очко.
+uk	Першим набери 121 очко.
+es	Sé el primero en llegar a 121 puntos.
+pt	Seja o primeiro a chegar a 121 pontos.
+fr	Sois le premier à atteindre 121 points.
+de	Sei der Erste mit 121 Punkten.
+it	Arriva per primo a 121 punti.
+pl	Bądź pierwszy, kto zdobędzie 121 punktów.
+cs	Buď první, kdo získá 121 bodů.
+#You get points by making 15, pairs and runs with your cards.
+ru	Очки дают 15, пары и ряды подряд из твоих карт.
+uk	Очки дають 15, пари й ряди підряд із твоїх карт.
+es	Ganas puntos haciendo 15, parejas y escaleras con tus cartas.
+pt	Você ganha pontos fazendo 15, pares e sequências com suas cartas.
+fr	Tu gagnes des points en faisant 15, des paires et des suites avec tes cartes.
+de	Du bekommst Punkte für 15, Paare und Reihen mit deinen Karten.
+it	Fai punti con 15, coppie e scale con le tue carte.
+pl	Punkty dostajesz za 15, pary i ciągi ze swoich kart.
+cs	Body dostaneš za 15, páry a postupky ze svých karet.
+#You get points while you play your cards, and again when you count your hand.
+ru	Очки дают, пока ты кладёшь карты, и ещё раз, когда считаешь свою руку.
+uk	Очки дають, поки ти кладеш карти, і ще раз, коли рахуєш свою руку.
+es	Ganas puntos mientras juegas tus cartas y otra vez cuando cuentas tu mano.
+pt	Você ganha pontos enquanto joga suas cartas e de novo quando conta sua mão.
+fr	Tu gagnes des points en jouant tes cartes, puis encore quand tu comptes ta main.
+de	Du bekommst Punkte, während du deine Karten spielst, und noch einmal, wenn du deine Hand zählst.
+it	Fai punti mentre giochi le carte e di nuovo quando conti la tua mano.
+pl	Punkty dostajesz, kiedy kładziesz karty, i jeszcze raz, kiedy liczysz swoją rękę.
+cs	Body dostáváš, když hraješ karty, a znovu, když počítáš svou ruku.
+#You each put 2 cards face down in a small extra pile called the crib.
+ru	Каждый кладёт 2 карты рубашкой вверх в маленькую отдельную стопку. Она называется криб.
+uk	Кожен кладе 2 карти сорочкою вгору в маленьку окрему купку. Вона називається кріб.
+es	Cada uno pone 2 cartas boca abajo en un montoncito aparte llamado la cuna.
+pt	Cada um põe 2 cartas viradas para baixo num montinho extra chamado crib.
+fr	Chacun pose 2 cartes face cachée dans un petit tas à part appelé le crib.
+de	Jeder legt 2 Karten verdeckt auf einen kleinen Extrastapel, die Krippe.
+it	Ognuno mette 2 carte coperte in un mucchietto a parte chiamato crib.
+pl	Każdy kładzie 2 karty zakryte na mały dodatkowy stosik. Nazywa się krib.
+cs	Každý dá 2 karty lícem dolů na malou hromádku navíc. Říká se jí krib.
+#The crib belongs to the dealer, the player who gave out the cards.
+ru	Криб принадлежит сдающему, то есть тому, кто раздавал карты.
+uk	Кріб належить роздавачеві, тобто тому, хто роздавав карти.
+es	La cuna es del que reparte, el jugador que dio las cartas.
+pt	O crib é de quem deu as cartas.
+fr	Le crib appartient au donneur, celui qui a distribué les cartes.
+de	Die Krippe gehört dem Geber, also dem, der die Karten verteilt hat.
+it	Il crib è del mazziere, cioè di chi ha dato le carte.
+pl	Krib należy do rozdającego, czyli tego, kto rozdał karty.
+cs	Krib patří rozdávajícímu, tedy tomu, kdo rozdal karty.
+#Then one card from the deck is turned face up.
+ru	Потом одну карту из колоды переворачивают лицом вверх.
+uk	Потім одну карту з колоди перевертають лицем догори.
+es	Luego se da la vuelta a una carta del mazo.
+pt	Depois uma carta do baralho é virada para cima.
+fr	Puis on retourne une carte du paquet face visible.
+de	Dann wird eine Karte vom Stapel aufgedeckt.
+it	Poi si scopre una carta del mazzo.
+pl	Potem jedną kartę z talii odkrywa się.
+cs	Pak se jedna karta z balíčku otočí lícem nahoru.
+#It is called the starter card.
+ru	Это стартовая карта.
+uk	Це стартова карта.
+es	Se llama la carta inicial.
+pt	Ela se chama carta inicial.
+fr	C’est la carte de départ.
+de	Das ist die Startkarte.
+it	Si chiama carta iniziale.
+pl	To karta startowa.
+cs	Je to startovní karta.
+#Everyone may count it with their own cards.
+ru	Каждый может считать её вместе со своими картами.
+uk	Кожен може рахувати її разом зі своїми картами.
+es	Todos pueden contarla con sus propias cartas.
+pt	Todo mundo pode contá-la com as próprias cartas.
+fr	Tout le monde peut la compter avec ses propres cartes.
+de	Jeder darf sie zu seinen eigenen Karten zählen.
+it	Tutti possono contarla con le proprie carte.
+pl	Każdy może liczyć ją razem ze swoimi kartami.
+cs	Každý si ji může počítat ke svým kartám.
+#Card values: an Ace is 1, number cards are their number, and J, Q and K are 10.
+ru	Сколько стоят карты: туз = 1, карты с числом стоят своё число, а J, Q и K стоят 10.
+uk	Скільки коштують карти: туз = 1, карти з числом коштують своє число, а J, Q і K коштують 10.
+es	Valor de las cartas: el As vale 1, las cartas con número valen su número, y J, Q y K valen 10.
+pt	Valor das cartas: o Ás vale 1, as cartas com número valem o número, e J, Q e K valem 10.
+fr	Valeur des cartes : l’As vaut 1, les cartes à chiffre valent leur chiffre, et J, Q et K valent 10.
+de	Kartenwerte: Ein Ass ist 1, Zahlenkarten zählen ihre Zahl, und J, Q und K sind 10.
+it	Valore delle carte: l’Asso vale 1, le carte con numero valgono il loro numero, e J, Q e K valgono 10.
+pl	Wartość kart: As to 1, karty z liczbą są warte swoją liczbę, a J, Q i K są warte 10.
+cs	Hodnota karet: eso je 1, karty s číslem mají své číslo a J, Q a K jsou 10.
+#Now you take turns putting down one card each, and you add them up.
+ru	Теперь вы по очереди кладёте по одной карте и складываете их.
+uk	Тепер ви по черзі кладете по одній карті й додаєте їх.
+es	Ahora ponéis una carta cada uno por turnos y las vais sumando.
+pt	Agora vocês se revezam pondo uma carta cada e vão somando.
+fr	Maintenant, vous posez chacun une carte à tour de rôle et vous les additionnez.
+de	Jetzt legt ihr abwechselnd je eine Karte hin und zählt sie zusammen.
+it	Ora a turno mettete giù una carta a testa e le sommate.
+pl	Teraz na zmianę kładziecie po jednej karcie i je dodajecie.
+cs	Teď se střídáte, každý položí jednu kartu, a sčítáte je.
+#This sum is called the count.
+ru	Это число называется сумма.
+uk	Це число називається сума.
+es	Esa suma se llama la cuenta.
+pt	Essa soma se chama contagem.
+fr	Ce nombre s’appelle le total.
+de	Diese Zahl heißt Summe.
+it	Questa somma si chiama conteggio.
+pl	Ta liczba nazywa się suma.
+cs	Tomuhle číslu se říká součet.
+#It can never go over 31.
+ru	Она никогда не может быть больше 31.
+uk	Вона ніколи не може бути більшою за 31.
+es	Nunca puede pasar de 31.
+pt	Ela nunca pode passar de 31.
+fr	Il ne peut jamais dépasser 31.
+de	Sie darf nie über 31 gehen.
+it	Non può mai superare 31.
+pl	Nigdy nie może przekroczyć 31.
+cs	Nikdy nesmí přesáhnout 31.
+#You get points right away when the count is 15 or 31 (2 points), when your card has the same number as the last card, a pair (2 points), or when you finish a run like 3 4 5 (1 point for each card).
+ru	Очки дают сразу: когда сумма 15 или 31 (2 очка), когда у твоей карты то же число, что у последней, это пара (2 очка), или когда ты заканчиваешь ряд подряд, как 3 4 5 (1 очко за каждую карту).
+uk	Очки дають одразу: коли сума 15 або 31 (2 очки), коли твоя карта має те саме число, що й остання, це пара (2 очки), або коли ти закінчуєш ряд підряд, як 3 4 5 (1 очко за кожну карту).
+es	Ganas puntos enseguida cuando la cuenta es 15 o 31 (2 puntos), cuando tu carta tiene el mismo número que la última, una pareja (2 puntos), o cuando terminas una escalera como 3 4 5 (1 punto por carta).
+pt	Você ganha pontos na hora quando a contagem é 15 ou 31 (2 pontos), quando sua carta tem o mesmo número que a última, um par (2 pontos), ou quando completa uma sequência como 3 4 5 (1 ponto por carta).
+fr	Tu gagnes des points tout de suite quand le total fait 15 ou 31 (2 points), quand ta carte a le même chiffre que la dernière, une paire (2 points), ou quand tu finis une suite comme 3 4 5 (1 point par carte).
+de	Du bekommst sofort Punkte, wenn die Summe 15 oder 31 ist (2 Punkte), wenn deine Karte dieselbe Zahl wie die letzte hat, ein Paar (2 Punkte), oder wenn du eine Reihe wie 3 4 5 fertig machst (1 Punkt pro Karte).
+it	Fai subito punti quando il conteggio è 15 o 31 (2 punti), quando la tua carta ha lo stesso numero dell’ultima, una coppia (2 punti), o quando finisci una scala come 3 4 5 (1 punto per carta).
+pl	Punkty dostajesz od razu, gdy suma to 15 albo 31 (2 punkty), gdy twoja karta ma tę samą liczbę co ostatnia, to para (2 punkty), albo gdy kończysz ciąg jak 3 4 5 (1 punkt za każdą kartę).
+cs	Body dostaneš hned, když je součet 15 nebo 31 (2 body), když má tvoje karta stejné číslo jako poslední, to je pár (2 body), nebo když dokončíš postupku jako 3 4 5 (1 bod za každou kartu).
+#If every card in your hand would make the count go over 31, you say Go.
+ru	Если любая твоя карта сделает сумму больше 31, ты говоришь «Пас».
+uk	Якщо будь-яка твоя карта зробить суму більшою за 31, ти кажеш «Пас».
+es	Si cualquier carta de tu mano haría pasar la cuenta de 31, dices «Go».
+pt	Se qualquer carta da sua mão faria a contagem passar de 31, você diz «Go».
+fr	Si chaque carte de ta main ferait dépasser 31, tu dis « Go ».
+de	Wenn jede Karte in deiner Hand die Summe über 31 bringen würde, sagst du „Go“.
+it	Se ogni carta che hai farebbe superare 31, dici «Go».
+pl	Jeśli każda twoja karta przekroczyłaby 31, mówisz „Go”.
+cs	Když by každá tvoje karta přesáhla 31, řekneš „Go“.
+#At the end, you count your 4 cards together with the starter card.
+ru	В конце ты считаешь свои 4 карты вместе со стартовой картой.
+uk	Наприкінці ти рахуєш свої 4 карти разом зі стартовою картою.
+es	Al final, cuentas tus 4 cartas junto con la carta inicial.
+pt	No final, você conta suas 4 cartas junto com a carta inicial.
+fr	À la fin, tu comptes tes 4 cartes avec la carte de départ.
+de	Am Ende zählst du deine 4 Karten zusammen mit der Startkarte.
+it	Alla fine conti le tue 4 carte insieme alla carta iniziale.
+pl	Na koniec liczysz swoje 4 karty razem z kartą startową.
+cs	Na konci si spočítáš své 4 karty spolu se startovní kartou.
+#Every group of cards that adds up to 15 gets 2 points.
+ru	Каждая группа карт, которая в сумме даёт 15, приносит 2 очка.
+uk	Кожна група карт, яка разом дає 15, приносить 2 очки.
+es	Cada grupo de cartas que suma 15 da 2 puntos.
+pt	Cada grupo de cartas que soma 15 vale 2 pontos.
+fr	Chaque groupe de cartes qui fait 15 rapporte 2 points.
+de	Jede Kartengruppe, die zusammen 15 ergibt, bringt 2 Punkte.
+it	Ogni gruppo di carte che fa 15 vale 2 punti.
+pl	Każda grupa kart, która daje razem 15, to 2 punkty.
+cs	Každá skupina karet, která dá dohromady 15, má 2 body.
+#Every pair gets 2 points.
+ru	Каждая пара приносит 2 очка.
+uk	Кожна пара приносить 2 очки.
+es	Cada pareja da 2 puntos.
+pt	Cada par vale 2 pontos.
+fr	Chaque paire rapporte 2 points.
+de	Jedes Paar bringt 2 Punkte.
+it	Ogni coppia vale 2 punti.
+pl	Każda para to 2 punkty.
+cs	Každý pár má 2 body.
+#Every run of 3 or more cards in a row gets 1 point for each card.
+ru	Каждый ряд из 3 или больше карт подряд приносит 1 очко за каждую карту.
+uk	Кожен ряд із 3 або більше карт підряд приносить 1 очко за кожну карту.
+es	Cada escalera de 3 o más cartas seguidas da 1 punto por carta.
+pt	Cada sequência de 3 ou mais cartas seguidas vale 1 ponto por carta.
+fr	Chaque suite de 3 cartes ou plus qui se suivent rapporte 1 point par carte.
+de	Jede Reihe aus 3 oder mehr Karten hintereinander bringt 1 Punkt pro Karte.
+it	Ogni scala di 3 o più carte in fila vale 1 punto per carta.
+pl	Każdy ciąg z 3 lub więcej kart po kolei to 1 punkt za każdą kartę.
+cs	Každá postupka ze 3 nebo více karet za sebou má 1 bod za každou kartu.
+#The dealer also counts the crib.
+ru	Сдающий ещё считает криб.
+uk	Роздавач ще рахує кріб.
+es	El que reparte también cuenta la cuna.
+pt	Quem deu as cartas também conta o crib.
+fr	Le donneur compte aussi le crib.
+de	Der Geber zählt auch die Krippe.
+it	Il mazziere conta anche il crib.
+pl	Rozdający liczy też krib.
+cs	Rozdávající počítá i krib.
+#Keep cards that add up to 15, like 5 and 10, or 7 and 8.
+ru	Оставляй карты, которые вместе дают 15, например 5 и 10 или 7 и 8.
+uk	Залишай карти, які разом дають 15, наприклад 5 і 10 або 7 і 8.
+es	Guarda cartas que sumen 15, como 5 y 10, o 7 y 8.
+pt	Guarde cartas que somem 15, como 5 e 10, ou 7 e 8.
+fr	Garde des cartes qui font 15, comme 5 et 10, ou 7 et 8.
+de	Behalte Karten, die zusammen 15 ergeben, wie 5 und 10 oder 7 und 8.
+it	Tieni carte che fanno 15, come 5 e 10, o 7 e 8.
+pl	Zostawiaj karty, które dają razem 15, na przykład 5 i 10 albo 7 i 8.
+cs	Nechávej si karty, které dají dohromady 15, třeba 5 a 10 nebo 7 a 8.
+#Keep pairs and cards in a row, like 6 7 8.
+ru	Оставляй пары и карты подряд, например 6 7 8.
+uk	Залишай пари й карти підряд, наприклад 6 7 8.
+es	Guarda parejas y cartas seguidas, como 6 7 8.
+pt	Guarde pares e cartas seguidas, como 6 7 8.
+fr	Garde les paires et les cartes qui se suivent, comme 6 7 8.
+de	Behalte Paare und Karten hintereinander, wie 6 7 8.
+it	Tieni coppie e carte in fila, come 6 7 8.
+pl	Zostawiaj pary i karty po kolei, na przykład 6 7 8.
+cs	Nechávej si páry a karty za sebou, třeba 6 7 8.
+#When Max deals, do not put 5s or pairs in his crib.
+ru	Когда сдаёт Макс, не клади пятёрки и пары в его криб.
+uk	Коли роздає Макс, не клади п’ятірки й пари в його кріб.
+es	Cuando reparte Max, no pongas 5 ni parejas en su cuna.
+pt	Quando o Max dá as cartas, não ponha 5 nem pares no crib dele.
+fr	Quand Max distribue, ne mets pas de 5 ni de paires dans son crib.
+de	Wenn Max gibt, leg keine 5er und keine Paare in seine Krippe.
+it	Quando dà le carte Max, non mettere 5 o coppie nel suo crib.
+pl	Kiedy rozdaje Max, nie dawaj piątek ani par do jego kribu.
+cs	Když rozdává Max, nedávej do jeho kribu pětky ani páry.
+#When you start, put down a card under 5.
+ru	Когда начинаешь ты, клади карту меньше 5.
+uk	Коли починаєш ти, клади карту меншу за 5.
+es	Cuando empiezas tú, pon una carta menor que 5.
+pt	Quando você começa, ponha uma carta menor que 5.
+fr	Quand tu commences, pose une carte plus petite que 5.
+de	Wenn du anfängst, leg eine Karte unter 5.
+it	Quando inizi tu, metti giù una carta sotto il 5.
+pl	Kiedy zaczynasz, połóż kartę mniejszą niż 5.
+cs	Když začínáš, polož kartu menší než 5.
+#Then Max cannot make 15 with just one card.
+ru	Тогда Макс не сможет сделать 15 одной картой.
+uk	Тоді Макс не зможе зробити 15 однією картою.
+es	Así Max no puede hacer 15 con una sola carta.
+pt	Assim o Max não consegue fazer 15 com uma carta só.
+fr	Alors Max ne peut pas faire 15 avec une seule carte.
+de	Dann kann Max mit nur einer Karte keine 15 machen.
+it	Così Max non può fare 15 con una sola carta.
+pl	Wtedy Max nie zrobi 15 jedną kartą.
+cs	Pak Max nemůže udělat 15 jen jednou kartou.
+#You are the dealer, so the crib is yours.
+ru	Сдаёшь ты, значит криб твой.
+uk	Роздаєш ти, отже кріб твій.
+es	Repartes tú, así que la cuna es tuya.
+pt	Você deu as cartas, então o crib é seu.
+fr	C’est toi qui distribues, donc le crib est à toi.
+de	Du bist der Geber, also gehört die Krippe dir.
+it	Il mazziere sei tu, quindi il crib è tuo.
+pl	Ty rozdajesz, więc krib jest twój.
+cs	Rozdáváš ty, takže krib je tvůj.
+#Your six cards: {0}.
+ru	Твои шесть карт: {0}.
+uk	Твої шість карт: {0}.
+es	Tus seis cartas: {0}.
+pt	Suas seis cartas: {0}.
+fr	Tes six cartes : {0}.
+de	Deine sechs Karten: {0}.
+it	Le tue sei carte: {0}.
+pl	Twoje sześć kart: {0}.
+cs	Tvých šest karet: {0}.
+#Which two do you put in the crib?
+ru	Какие две ты положишь в криб?
+uk	Які дві ти покладеш у кріб?
+es	¿Qué dos pones en la cuna?
+pt	Quais duas você põe no crib?
+fr	Lesquelles mets-tu dans le crib ?
+de	Welche zwei legst du in die Krippe?
+it	Quali due metti nel crib?
+pl	Które dwie dasz do kribu?
+cs	Které dvě dáš do kribu?
+#5♥ 5♣ J♠ 10♦ make 15 four times (each 5 with each 10-card), and the two 5s are a pair.
+ru	5♥ 5♣ J♠ 10♦ дают 15 четыре раза (каждая 5 с каждой картой по 10), а две пятёрки — это пара.
+uk	5♥ 5♣ J♠ 10♦ дають 15 чотири рази (кожна 5 з кожною картою по 10), а дві п’ятірки — це пара.
+es	5♥ 5♣ J♠ 10♦ hacen 15 cuatro veces (cada 5 con cada carta de 10), y los dos 5 son una pareja.
+pt	5♥ 5♣ J♠ 10♦ fazem 15 quatro vezes (cada 5 com cada carta de 10), e os dois 5 são um par.
+fr	5♥ 5♣ J♠ 10♦ font 15 quatre fois (chaque 5 avec chaque carte à 10), et les deux 5 sont une paire.
+de	5♥ 5♣ J♠ 10♦ ergeben viermal 15 (jede 5 mit jeder 10er-Karte), und die zwei 5er sind ein Paar.
+it	5♥ 5♣ J♠ 10♦ fanno 15 quattro volte (ogni 5 con ogni carta da 10), e i due 5 sono una coppia.
+pl	5♥ 5♣ J♠ 10♦ dają 15 cztery razy (każda 5 z każdą kartą za 10), a dwie piątki to para.
+cs	5♥ 5♣ J♠ 10♦ dají 15 čtyřikrát (každá 5 s každou kartou za 10) a dvě pětky jsou pár.
+#That is already 10 points!
+ru	Это уже 10 очков!
+uk	Це вже 10 очок!
+es	¡Eso ya son 10 puntos!
+pt	Isso já são 10 pontos!
+fr	Ça fait déjà 10 points !
+de	Das sind schon 10 Punkte!
+it	Sono già 10 punti!
+pl	To już 10 punktów!
+cs	To je už 10 bodů!
+#K♣ and 2♠ do not help, and the crib is yours anyway.
+ru	K♣ и 2♠ не помогают, а криб всё равно твой.
+uk	K♣ і 2♠ не допомагають, а кріб усе одно твій.
+es	K♣ y 2♠ no ayudan, y la cuna es tuya de todos modos.
+pt	K♣ e 2♠ não ajudam, e o crib é seu de qualquer jeito.
+fr	K♣ et 2♠ n’aident pas, et le crib est à toi de toute façon.
+de	K♣ und 2♠ helfen nicht, und die Krippe gehört sowieso dir.
+it	K♣ e 2♠ non aiutano, e il crib è tuo comunque.
+pl	K♣ i 2♠ nie pomagają, a krib i tak jest twój.
+cs	K♣ a 2♠ nepomáhají a krib je stejně tvůj.
+#The four cards you keep ({0}) get points together.
+ru	Четыре карты, которые ты оставляешь ({0}), вместе дают очки.
+uk	Чотири карти, які ти залишаєш ({0}), разом дають очки.
+es	Las cuatro cartas que guardas ({0}) dan puntos juntas.
+pt	As quatro cartas que você guarda ({0}) valem pontos juntas.
+fr	Les quatre cartes que tu gardes ({0}) rapportent des points ensemble.
+de	Die vier Karten, die du behältst ({0}), bringen zusammen Punkte.
+it	Le quattro carte che tieni ({0}) fanno punti insieme.
+pl	Cztery karty, które zostawiasz ({0}), dają razem punkty.
+cs	Čtyři karty, které si necháš ({0}), dají dohromady body.
+#The crib is yours this round, so those two cards still count for you.
+ru	В этом раунде криб твой, так что эти две карты всё равно считаются тебе.
+uk	У цьому раунді кріб твій, тож ці дві карти все одно рахуються тобі.
+es	Esta ronda la cuna es tuya, así que esas dos cartas también cuentan para ti.
+pt	Nesta rodada o crib é seu, então essas duas cartas ainda contam para você.
+fr	Le crib est à toi cette manche, donc ces deux cartes comptent quand même pour toi.
+de	Diese Runde gehört die Krippe dir, also zählen die zwei Karten trotzdem für dich.
+it	In questo round il crib è tuo, quindi quelle due carte contano comunque per te.
+pl	W tej rundzie krib jest twój, więc te dwie karty i tak liczą się dla ciebie.
+cs	Toto kolo je krib tvůj, takže ty dvě karty se ti stejně počítají.
+#Keep the four cards that make 15s, pairs and runs together.
+ru	Оставь четыре карты, которые вместе дают 15, пары и ряды подряд.
+uk	Залиш чотири карти, які разом дають 15, пари й ряди підряд.
+es	Guarda las cuatro cartas que juntas hacen 15, parejas y escaleras.
+pt	Guarde as quatro cartas que juntas fazem 15, pares e sequências.
+fr	Garde les quatre cartes qui font ensemble des 15, des paires et des suites.
+de	Behalte die vier Karten, die zusammen 15er, Paare und Reihen ergeben.
+it	Tieni le quattro carte che insieme fanno 15, coppie e scale.
+pl	Zostaw cztery karty, które razem dają 15, pary i ciągi.
+cs	Nech si čtyři karty, které spolu dají 15, páry a postupky.
+#Keeping {0} usually gets more points than the cards you kept.
+ru	Если оставить {0}, обычно выходит больше очков, чем с твоими картами.
+uk	Якщо залишити {0}, зазвичай виходить більше очок, ніж із твоїми картами.
+es	Guardar {0} suele dar más puntos que las cartas que guardaste.
+pt	Guardar {0} costuma dar mais pontos do que as cartas que você guardou.
+fr	Garder {0} rapporte en général plus de points que les cartes que tu as gardées.
+de	Mit {0} bekommst du meistens mehr Punkte als mit den Karten, die du behalten hast.
+it	Tenere {0} di solito fa più punti delle carte che hai tenuto.
+pl	Zostawienie {0} zwykle daje więcej punktów niż karty, które zostawiłeś.
+cs	Když si necháš {0}, obvykle dostaneš víc bodů než s kartami, které sis nechal.
+#The crib is yours
+ru	Криб твой
+uk	Кріб твій
+es	La cuna es tuya
+pt	O crib é seu
+fr	Le crib est à toi
+de	Die Krippe gehört dir
+it	Il crib è tuo
+pl	Krib jest twój
+cs	Krib je tvůj
+#Do not help Max's crib
+ru	Не помогай крибу Макса
+uk	Не допомагай крібу Макса
+es	No ayudes a la cuna de Max
+pt	Não ajude o crib do Max
+fr	N’aide pas le crib de Max
+de	Hilf Max’ Krippe nicht
+it	Non aiutare il crib di Max
+pl	Nie pomagaj kribowi Maxa
+cs	Nepomáhej Maxovu kribu
+#Max deals, so the crib is his.
+ru	Сдаёт Макс, значит криб его.
+uk	Роздає Макс, отже кріб його.
+es	Reparte Max, así que la cuna es suya.
+pt	O Max deu as cartas, então o crib é dele.
+fr	C’est Max qui distribue, donc le crib est à lui.
+de	Max gibt, also gehört die Krippe ihm.
+it	Il mazziere è Max, quindi il crib è suo.
+pl	Rozdaje Max, więc krib jest jego.
+cs	Rozdává Max, takže krib je jeho.
+#You have 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+ru	У тебя 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+uk	У тебе 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+es	Tienes 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+pt	Você tem 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+fr	Tu as 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+de	Du hast 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+it	Hai 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+pl	Masz 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+cs	Máš 7♠ 8♥ 9♦ K♣ 5♦ 2♣.
+#Which two do you give to his crib?
+ru	Какие две ты отдашь в его криб?
+uk	Які дві ти віддаси в його кріб?
+es	¿Qué dos le das a su cuna?
+pt	Quais duas você dá para o crib dele?
+fr	Lesquelles donnes-tu à son crib ?
+de	Welche zwei gibst du in seine Krippe?
+it	Quali due dai al suo crib?
+pl	Które dwie oddasz do jego kribu?
+cs	Které dvě dáš do jeho kribu?
+#Give him K♣ and 2♣.
+ru	Отдай ему K♣ и 2♣.
+uk	Віддай йому K♣ і 2♣.
+es	Dale K♣ y 2♣.
+pt	Dê a ele K♣ e 2♣.
+fr	Donne-lui K♣ et 2♣.
+de	Gib ihm K♣ und 2♣.
+it	Dagli K♣ e 2♣.
+pl	Daj mu K♣ i 2♣.
+cs	Dej mu K♣ a 2♣.
+#You keep 7♠ 8♥ 9♦ 5♦: a run (7 8 9) and a 15 (7 and 8).
+ru	Ты оставляешь 7♠ 8♥ 9♦ 5♦: ряд подряд (7 8 9) и 15 (7 и 8).
+uk	Ти залишаєш 7♠ 8♥ 9♦ 5♦: ряд підряд (7 8 9) і 15 (7 і 8).
+es	Te quedas 7♠ 8♥ 9♦ 5♦: una escalera (7 8 9) y un 15 (7 y 8).
+pt	Você fica com 7♠ 8♥ 9♦ 5♦: uma sequência (7 8 9) e um 15 (7 e 8).
+fr	Tu gardes 7♠ 8♥ 9♦ 5♦ : une suite (7 8 9) et un 15 (7 et 8).
+de	Du behältst 7♠ 8♥ 9♦ 5♦: eine Reihe (7 8 9) und eine 15 (7 und 8).
+it	Tieni 7♠ 8♥ 9♦ 5♦: una scala (7 8 9) e un 15 (7 e 8).
+pl	Zostawiasz 7♠ 8♥ 9♦ 5♦: ciąg (7 8 9) i 15 (7 i 8).
+cs	Necháš si 7♠ 8♥ 9♦ 5♦: postupku (7 8 9) a 15 (7 a 8).
+#And your 5 does not go to Max.
+ru	И твоя пятёрка не уходит Максу.
+uk	І твоя п’ятірка не йде Максові.
+es	Y tu 5 no va para Max.
+pt	E o seu 5 não vai para o Max.
+fr	Et ton 5 ne va pas à Max.
+de	Und deine 5 geht nicht an Max.
+it	E il tuo 5 non va a Max.
+pl	A twoja piątka nie trafia do Maxa.
+cs	A tvoje pětka nejde Maxovi.
+#K♣ and 2♣ are bad cards for his crib.
+ru	K♣ и 2♣ — плохие карты для его криба.
+uk	K♣ і 2♣ — погані карти для його кріба.
+es	K♣ y 2♣ son malas cartas para su cuna.
+pt	K♣ e 2♣ são cartas ruins para o crib dele.
+fr	K♣ et 2♣ sont de mauvaises cartes pour son crib.
+de	K♣ und 2♣ sind schlechte Karten für seine Krippe.
+it	K♣ e 2♣ sono carte scarse per il suo crib.
+pl	K♣ i 2♣ to słabe karty dla jego kribu.
+cs	K♣ a 2♣ jsou pro jeho krib špatné karty.
+#And these two cards will not help Max's crib.
+ru	И эти две карты не помогут крибу Макса.
+uk	І ці дві карти не допоможуть крібу Макса.
+es	Y estas dos cartas no ayudarán a la cuna de Max.
+pt	E essas duas cartas não vão ajudar o crib do Max.
+fr	Et ces deux cartes n’aideront pas le crib de Max.
+de	Und diese zwei Karten helfen Max’ Krippe nicht.
+it	E queste due carte non aiuteranno il crib di Max.
+pl	A te dwie karty nie pomogą kribowi Maxa.
+cs	A tyhle dvě karty Maxovu kribu nepomůžou.
+#The crib is Max's
+ru	Криб у Макса
+uk	Кріб у Макса
+es	La cuna es de Max
+pt	O crib é do Max
+fr	Le crib est à Max
+de	Die Krippe gehört Max
+it	Il crib è di Max
+pl	Krib jest Maxa
+cs	Krib je Maxův
+#Max plays 8♣.
+ru	Макс кладёт 8♣.
+uk	Макс кладе 8♣.
+es	Max juega 8♣.
+pt	O Max joga 8♣.
+fr	Max joue 8♣.
+de	Max spielt 8♣.
+it	Max gioca 8♣.
+pl	Max kładzie 8♣.
+cs	Max zahraje 8♣.
+#Max plays 6♠.
+ru	Макс кладёт 6♠.
+uk	Макс кладе 6♠.
+es	Max juega 6♠.
+pt	O Max joga 6♠.
+fr	Max joue 6♠.
+de	Max spielt 6♠.
+it	Max gioca 6♠.
+pl	Max kładzie 6♠.
+cs	Max zahraje 6♠.
+#You have 7♥, 4♠, K♦ and A♣.
+ru	У тебя 7♥, 4♠, K♦ и A♣.
+uk	У тебе 7♥, 4♠, K♦ і A♣.
+es	Tienes 7♥, 4♠, K♦ y A♣.
+pt	Você tem 7♥, 4♠, K♦ e A♣.
+fr	Tu as 7♥, 4♠, K♦ et A♣.
+de	Du hast 7♥, 4♠, K♦ und A♣.
+it	Hai 7♥, 4♠, K♦ e A♣.
+pl	Masz 7♥, 4♠, K♦ i A♣.
+cs	Máš 7♥, 4♠, K♦ a A♣.
+#You have 6♥, Q♦, 2♣ and A♦.
+ru	У тебя 6♥, Q♦, 2♣ и A♦.
+uk	У тебе 6♥, Q♦, 2♣ і A♦.
+es	Tienes 6♥, Q♦, 2♣ y A♦.
+pt	Você tem 6♥, Q♦, 2♣ e A♦.
+fr	Tu as 6♥, Q♦, 2♣ et A♦.
+de	Du hast 6♥, Q♦, 2♣ und A♦.
+it	Hai 6♥, Q♦, 2♣ e A♦.
+pl	Masz 6♥, Q♦, 2♣ i A♦.
+cs	Máš 6♥, Q♦, 2♣ a A♦.
+#You have 3♣, 5♥, 10♠ and K♦.
+ru	У тебя 3♣, 5♥, 10♠ и K♦.
+uk	У тебе 3♣, 5♥, 10♠ і K♦.
+es	Tienes 3♣, 5♥, 10♠ y K♦.
+pt	Você tem 3♣, 5♥, 10♠ e K♦.
+fr	Tu as 3♣, 5♥, 10♠ et K♦.
+de	Du hast 3♣, 5♥, 10♠ und K♦.
+it	Hai 3♣, 5♥, 10♠ e K♦.
+pl	Masz 3♣, 5♥, 10♠ i K♦.
+cs	Máš 3♣, 5♥, 10♠ a K♦.
+#You have 7♦, 2♣ and 4♥.
+ru	У тебя 7♦, 2♣ и 4♥.
+uk	У тебе 7♦, 2♣ і 4♥.
+es	Tienes 7♦, 2♣ y 4♥.
+pt	Você tem 7♦, 2♣ e 4♥.
+fr	Tu as 7♦, 2♣ et 4♥.
+de	Du hast 7♦, 2♣ und 4♥.
+it	Hai 7♦, 2♣ e 4♥.
+pl	Masz 7♦, 2♣ i 4♥.
+cs	Máš 7♦, 2♣ a 4♥.
+#Which card do you play?
+ru	Какую карту ты положишь?
+uk	Яку карту ти покладеш?
+es	¿Qué carta juegas?
+pt	Qual carta você joga?
+fr	Quelle carte joues-tu ?
+de	Welche Karte spielst du?
+it	Quale carta giochi?
+pl	Którą kartę zagrasz?
+cs	Kterou kartu zahraješ?
+#The 7♥!
+ru	7♥!
+uk	7♥!
+es	¡El 7♥!
+pt	O 7♥!
+fr	Le 7♥ !
+de	Die 7♥!
+it	Il 7♥!
+pl	7♥!
+cs	7♥!
+#The 6♥!
+ru	6♥!
+uk	6♥!
+es	¡El 6♥!
+pt	O 6♥!
+fr	Le 6♥ !
+de	Die 6♥!
+it	Il 6♥!
+pl	6♥!
+cs	6♥!
+#The 7♦!
+ru	7♦!
+uk	7♦!
+es	¡El 7♦!
+pt	O 7♦!
+fr	Le 7♦ !
+de	Die 7♦!
+it	Il 7♦!
+pl	7♦!
+cs	7♦!
+#The 3♣!
+ru	3♣!
+uk	3♣!
+es	¡El 3♣!
+pt	O 3♣!
+fr	Le 3♣ !
+de	Die 3♣!
+it	Il 3♣!
+pl	3♣!
+cs	3♣!
+#8 and 7 make 15, so you get 2 points right away.
+ru	8 и 7 дают 15, поэтому ты сразу получаешь 2 очка.
+uk	8 і 7 дають 15, тож ти одразу отримуєш 2 очки.
+es	8 y 7 hacen 15, así que ganas 2 puntos enseguida.
+pt	8 e 7 fazem 15, então você ganha 2 pontos na hora.
+fr	8 et 7 font 15, donc tu gagnes 2 points tout de suite.
+de	8 und 7 ergeben 15, also bekommst du sofort 2 Punkte.
+it	8 e 7 fanno 15, quindi fai subito 2 punti.
+pl	8 i 7 dają 15, więc od razu dostajesz 2 punkty.
+cs	8 a 7 dají 15, takže hned dostaneš 2 body.
+#The count becomes {0}, and you get {1} points right away.
+ru	Сумма становится {0}, и ты сразу получаешь {1|one:# очко|few:# очка|many:# очков|other:# очка}.
+uk	Сума стає {0}, і ти одразу отримуєш {1|one:# очко|few:# очки|many:# очок|other:# очка}.
+es	La cuenta pasa a {0} y ganas {1} puntos enseguida.
+pt	A contagem vai para {0} e você ganha {1} pontos na hora.
+fr	Le total passe à {0} et tu gagnes {1} points tout de suite.
+de	Die Summe wird {0}, und du bekommst sofort {1} Punkte.
+it	Il conteggio arriva a {0} e fai subito {1} punti.
+pl	Suma wynosi teraz {0} i od razu dostajesz {1|one:# punkt|few:# punkty|many:# punktów|other:# punktu}.
+cs	Součet je teď {0} a hned dostaneš {1|one:# bod|few:# body|many:# bodů|other:# bodu}.
+#The count becomes {0}, and you get {1} point right away.
+ru	Сумма становится {0}, и ты сразу получаешь {1} очко.
+uk	Сума стає {0}, і ти одразу отримуєш {1} очко.
+es	La cuenta pasa a {0} y ganas {1} punto enseguida.
+pt	A contagem vai para {0} e você ganha {1} ponto na hora.
+fr	Le total passe à {0} et tu gagnes {1} point tout de suite.
+de	Die Summe wird {0}, und du bekommst sofort {1} Punkt.
+it	Il conteggio arriva a {0} e fai subito {1} punto.
+pl	Suma wynosi teraz {0} i od razu dostajesz {1} punkt.
+cs	Součet je teď {0} a hned dostaneš {1} bod.
+#Add up: which of your cards makes 15, 31, a pair or a run with the cards on the table?
+ru	Посчитай: какая твоя карта даёт 15, 31, пару или ряд подряд с картами на столе?
+uk	Порахуй: яка твоя карта дає 15, 31, пару або ряд підряд із картами на столі?
+es	Suma: ¿qué carta tuya hace 15, 31, una pareja o una escalera con las cartas de la mesa?
+pt	Some: qual carta sua faz 15, 31, um par ou uma sequência com as cartas da mesa?
+fr	Additionne : laquelle de tes cartes fait 15, 31, une paire ou une suite avec les cartes sur la table ?
+de	Rechne nach: Welche deiner Karten macht mit den Karten auf dem Tisch 15, 31, ein Paar oder eine Reihe?
+it	Somma: quale tua carta fa 15, 31, una coppia o una scala con le carte sul tavolo?
+pl	Policz: która twoja karta daje 15, 31, parę albo ciąg z kartami na stole?
+cs	Sečti: která tvoje karta dá s kartami na stole 15, 31, pár nebo postupku?
+#The count becomes {0}.
+ru	Сумма становится {0}.
+uk	Сума стає {0}.
+es	La cuenta pasa a {0}.
+pt	A contagem vai para {0}.
+fr	Le total passe à {0}.
+de	Die Summe wird {0}.
+it	Il conteggio arriva a {0}.
+pl	Suma wynosi teraz {0}.
+cs	Součet je teď {0}.
+#That does not give Max an easy 15 or 31.
+ru	Так Макс не сделает лёгкие 15 или 31.
+uk	Так Макс не зробить легкі 15 або 31.
+es	Así Max no tiene un 15 o un 31 fácil.
+pt	Assim o Max não ganha um 15 ou 31 fácil.
+fr	Comme ça, Max n’a pas de 15 ou de 31 facile.
+de	So bekommt Max keine leichte 15 oder 31.
+it	Così Max non ha un 15 o un 31 facile.
+pl	Wtedy Max nie zrobi łatwo 15 ani 31.
+cs	Tak Max nemá snadnou 15 ani 31.
+#The {0} would have got {1} points here.
+ru	{0} принесла бы здесь {1|one:# очко|few:# очка|many:# очков|other:# очка}.
+uk	{0} принесла б тут {1|one:# очко|few:# очки|many:# очок|other:# очка}.
+es	Con {0} habrías ganado {1} puntos aquí.
+pt	Com {0} você teria ganhado {1} pontos aqui.
+fr	Avec {0}, tu aurais gagné {1} points ici.
+de	Mit {0} hättest du hier {1} Punkte bekommen.
+it	Con {0} qui avresti fatto {1} punti.
+pl	{0} dałaby tu {1|one:# punkt|few:# punkty|many:# punktów|other:# punktu}.
+cs	{0} by tady dala {1|one:# bod|few:# body|many:# bodů|other:# bodu}.
+#The {0} would have got {1} point here.
+ru	{0} принесла бы здесь {1} очко.
+uk	{0} принесла б тут {1} очко.
+es	Con {0} habrías ganado {1} punto aquí.
+pt	Com {0} você teria ganhado {1} ponto aqui.
+fr	Avec {0}, tu aurais gagné {1} point ici.
+de	Mit {0} hättest du hier {1} Punkt bekommen.
+it	Con {0} qui avresti fatto {1} punto.
+pl	{0} dałaby tu {1} punkt.
+cs	{0} by tady dala {1} bod.
+#Starter card
+ru	Стартовая карта
+uk	Стартова карта
+es	Carta inicial
+pt	Carta inicial
+fr	Carte de départ
+de	Startkarte
+it	Carta iniziale
+pl	Karta startowa
+cs	Startovní karta
+#Cards added up so far
+ru	Карты, которые уже сложены
+uk	Карти, які вже додано
+es	Cartas sumadas hasta ahora
+pt	Cartas somadas até agora
+fr	Cartes déjà additionnées
+de	Bisher zusammengezählte Karten
+it	Carte sommate finora
+pl	Karty dodane do tej pory
+cs	Karty sečtené zatím
+#Make a pair
+ru	Сделай пару
+uk	Зроби пару
+es	Haz una pareja
+pt	Faça um par
+fr	Fais une paire
+de	Mach ein Paar
+it	Fai una coppia
+pl	Zrób parę
+cs	Udělej pár
+#Which card gets points now?
+ru	Какая карта даст очки сейчас?
+uk	Яка карта дасть очки зараз?
+es	¿Qué carta da puntos ahora?
+pt	Qual carta vale pontos agora?
+fr	Quelle carte rapporte des points maintenant ?
+de	Welche Karte bringt jetzt Punkte?
+it	Quale carta fa punti adesso?
+pl	Która karta da teraz punkty?
+cs	Která karta teď dá body?
+#Two 6s one after the other are a pair: 2 points.
+ru	Две шестёрки подряд — это пара: 2 очка.
+uk	Дві шістки поспіль — це пара: 2 очки.
+es	Dos 6 seguidos son una pareja: 2 puntos.
+pt	Dois 6 seguidos são um par: 2 pontos.
+fr	Deux 6 l’un après l’autre font une paire : 2 points.
+de	Zwei 6er hintereinander sind ein Paar: 2 Punkte.
+it	Due 6 uno dopo l’altro sono una coppia: 2 punti.
+pl	Dwie szóstki po sobie to para: 2 punkty.
+cs	Dvě šestky po sobě jsou pár: 2 body.
+#Your other cards get nothing.
+ru	Другие твои карты ничего не дают.
+uk	Інші твої карти нічого не дають.
+es	Tus otras cartas no dan nada.
+pt	Suas outras cartas não valem nada.
+fr	Tes autres cartes ne rapportent rien.
+de	Deine anderen Karten bringen nichts.
+it	Le tue altre carte non fanno niente.
+pl	Twoje inne karty nic nie dają.
+cs	Tvoje ostatní karty nedají nic.
+#Start with a small card
+ru	Начни с маленькой карты
+uk	Почни з маленької карти
+es	Empieza con una carta baja
+pt	Comece com uma carta baixa
+fr	Commence par une petite carte
+de	Fang mit einer kleinen Karte an
+it	Inizia con una carta bassa
+pl	Zacznij od małej karty
+cs	Začni malou kartou
+#Which card is the safest to start with?
+ru	С какой карты безопаснее всего начать?
+uk	З якої карти найбезпечніше почати?
+es	¿Con qué carta es más seguro empezar?
+pt	Qual é a carta mais segura para começar?
+fr	Quelle carte est la plus sûre pour commencer ?
+de	Mit welcher Karte fängst du am sichersten an?
+it	Con quale carta è più sicuro iniziare?
+pl	Od której karty najbezpieczniej zacząć?
+cs	Kterou kartou je nejbezpečnější začít?
+#Then the count is 3, and no single card can make 15.
+ru	Тогда сумма 3, и одной картой 15 не сделать.
+uk	Тоді сума 3, і однією картою 15 не зробити.
+es	Entonces la cuenta es 3, y ninguna carta sola puede hacer 15.
+pt	Aí a contagem é 3, e nenhuma carta sozinha faz 15.
+fr	Le total est alors 3, et aucune carte seule ne peut faire 15.
+de	Dann ist die Summe 3, und keine einzelne Karte macht 15.
+it	Così il conteggio è 3 e nessuna carta da sola fa 15.
+pl	Wtedy suma to 3 i żadna pojedyncza karta nie da 15.
+cs	Pak je součet 3 a žádná jedna karta neudělá 15.
+#If you start with the 5♥, Max can play a 10 to make 15.
+ru	Если начать с 5♥, Макс положит 10 и сделает 15.
+uk	Якщо почати з 5♥, Макс покладе 10 і зробить 15.
+es	Si empiezas con el 5♥, Max puede jugar un 10 y hacer 15.
+pt	Se você começar com o 5♥, o Max pode jogar um 10 e fazer 15.
+fr	Si tu commences par le 5♥, Max peut jouer un 10 pour faire 15.
+de	Wenn du mit der 5♥ anfängst, kann Max eine 10 spielen und 15 machen.
+it	Se inizi con il 5♥, Max può giocare un 10 e fare 15.
+pl	Jeśli zaczniesz od 5♥, Max położy 10 i zrobi 15.
+cs	Když začneš 5♥, Max může zahrát 10 a udělat 15.
+#If you start with the 10♠, a 5 makes 15.
+ru	Если начать с 10♠, пятёрка сделает 15.
+uk	Якщо почати з 10♠, п’ятірка зробить 15.
+es	Si empiezas con el 10♠, un 5 hace 15.
+pt	Se você começar com o 10♠, um 5 faz 15.
+fr	Si tu commences par le 10♠, un 5 fait 15.
+de	Wenn du mit der 10♠ anfängst, macht eine 5 die 15.
+it	Se inizi con il 10♠, un 5 fa 15.
+pl	Jeśli zaczniesz od 10♠, piątka da 15.
+cs	Když začneš 10♠, pětka udělá 15.
+#Start with the {0}
+ru	Начать с {0}
+uk	Почати з {0}
+es	Empezar con {0}
+pt	Começar com {0}
+fr	Commencer par {0}
+de	Mit {0} anfangen
+it	Inizia con {0}
+pl	Zacznij od {0}
+cs	Začni kartou {0}
+#Start with the {0}.
+ru	Начни с {0}.
+uk	Почни з {0}.
+es	Empieza con {0}.
+pt	Comece com {0}.
+fr	Commence par {0}.
+de	Fang mit {0} an.
+it	Inizia con {0}.
+pl	Zacznij od {0}.
+cs	Začni kartou {0}.
+#After a card under 5, Max cannot make 15 with just one card.
+ru	После карты меньше 5 Макс не сможет сделать 15 одной картой.
+uk	Після карти меншої за 5 Макс не зможе зробити 15 однією картою.
+es	Después de una carta menor que 5, Max no puede hacer 15 con una sola carta.
+pt	Depois de uma carta menor que 5, o Max não consegue fazer 15 com uma carta só.
+fr	Après une carte plus petite que 5, Max ne peut pas faire 15 avec une seule carte.
+de	Nach einer Karte unter 5 kann Max mit nur einer Karte keine 15 machen.
+it	Dopo una carta sotto il 5, Max non può fare 15 con una sola carta.
+pl	Po karcie mniejszej niż 5 Max nie zrobi 15 jedną kartą.
+cs	Po kartě menší než 5 Max nemůže udělat 15 jen jednou kartou.
+#With the count at {0}, Max can make {1} with a 10, J, Q or K.
+ru	Когда сумма {0}, Макс может сделать {1} картой 10, J, Q или K.
+uk	Коли сума {0}, Макс може зробити {1} картою 10, J, Q або K.
+es	Con la cuenta en {0}, Max puede hacer {1} con un 10, J, Q o K.
+pt	Com a contagem em {0}, o Max pode fazer {1} com um 10, J, Q ou K.
+fr	Avec un total de {0}, Max peut faire {1} avec un 10, J, Q ou K.
+de	Bei Summe {0} kann Max mit einer 10, J, Q oder K {1} machen.
+it	Con il conteggio a {0}, Max può fare {1} con un 10, J, Q o K.
+pl	Przy sumie {0} Max może zrobić {1} kartą 10, J, Q albo K.
+cs	Při součtu {0} může Max udělat {1} kartou 10, J, Q nebo K.
+#Make 31
+ru	Сделай 31
+uk	Зроби 31
+es	Haz 31
+pt	Faça 31
+fr	Fais 31
+de	Mach 31
+it	Fai 31
+pl	Zrób 31
+cs	Udělej 31
+#The count is 24.
+ru	Сумма — 24.
+uk	Сума — 24.
+es	La cuenta es 24.
+pt	A contagem é 24.
+fr	Le total est de 24.
+de	Die Summe ist 24.
+it	Il conteggio è 24.
+pl	Suma wynosi 24.
+cs	Součet je 24.
+#24 and 7 make 31.
+ru	24 и 7 дают 31.
+uk	24 і 7 дають 31.
+es	24 y 7 hacen 31.
+pt	24 e 7 fazem 31.
+fr	24 et 7 font 31.
+de	24 und 7 ergeben 31.
+it	24 e 7 fanno 31.
+pl	24 i 7 dają 31.
+cs	24 a 7 dají 31.
+#You get 2 points, and the count starts again from 0.
+ru	Ты получаешь 2 очка, и сумма снова начинается с 0.
+uk	Ти отримуєш 2 очки, і сума знову починається з 0.
+es	Ganas 2 puntos y la cuenta vuelve a empezar desde 0.
+pt	Você ganha 2 pontos e a contagem recomeça do 0.
+fr	Tu gagnes 2 points et le total repart de 0.
+de	Du bekommst 2 Punkte, und die Summe fängt wieder bei 0 an.
+it	Fai 2 punti e il conteggio riparte da 0.
+pl	Dostajesz 2 punkty, a suma zaczyna się znowu od 0.
+cs	Dostaneš 2 body a součet začne znovu od 0.
+#The 2♣ makes 26, and that gets nothing.
+ru	С 2♣ будет 26, а это ничего не даёт.
+uk	З 2♣ буде 26, а це нічого не дає.
+es	El 2♣ hace 26, y eso no da nada.
+pt	O 2♣ faz 26, e isso não vale nada.
+fr	Le 2♣ fait 26, et ça ne rapporte rien.
+de	Die 2♣ macht 26, und das bringt nichts.
+it	Il 2♣ fa 26, e non fa punti.
+pl	2♣ da 26, a to nic nie daje.
+cs	2♣ dá 26 a to nic nepřinese.
+#You need just 2 more points to win.
+ru	Тебе нужно ещё всего 2 очка, чтобы выиграть.
+uk	Тобі потрібно ще лише 2 очки, щоб виграти.
+es	Solo te faltan 2 puntos para ganar.
+pt	Faltam só 2 pontos para você ganhar.
+fr	Il ne te manque que 2 points pour gagner.
+de	Dir fehlen nur noch 2 Punkte zum Sieg.
+it	Ti mancano solo 2 punti per vincere.
+pl	Brakuje ci tylko 2 punktów do wygranej.
+cs	K výhře ti chybí už jen 2 body.
+#8 and 7 make 15.
+ru	8 и 7 дают 15.
+uk	8 і 7 дають 15.
+es	8 y 7 hacen 15.
+pt	8 e 7 fazem 15.
+fr	8 et 7 font 15.
+de	8 und 7 ergeben 15.
+it	8 e 7 fanno 15.
+pl	8 i 7 dają 15.
+cs	8 a 7 dají 15.
+#That is 2 points, and you win the game right away.
+ru	Это 2 очка, и ты сразу выигрываешь игру.
+uk	Це 2 очки, і ти одразу виграєш гру.
+es	Son 2 puntos y ganas la partida enseguida.
+pt	São 2 pontos e você ganha a partida na hora.
+fr	Ça fait 2 points et tu gagnes la partie tout de suite.
+de	Das sind 2 Punkte, und du gewinnst sofort das Spiel.
+it	Sono 2 punti e vinci subito la partita.
+pl	To 2 punkty i od razu wygrywasz grę.
+cs	To jsou 2 body a hned vyhraješ hru.
+#That is 2 points, and you win.
+ru	Это 2 очка, и ты выигрываешь.
+uk	Це 2 очки, і ти виграєш.
+es	Son 2 puntos y ganas.
+pt	São 2 pontos e você ganha.
+fr	Ça fait 2 points et tu gagnes.
+de	Das sind 2 Punkte, und du gewinnst.
+it	Sono 2 punti e vinci.
+pl	To 2 punkty i wygrywasz.
+cs	To jsou 2 body a vyhraješ.
+#You are the dealer.
+ru	Сдаёшь ты.
+uk	Роздаєш ти.
+es	Repartes tú.
+pt	Você deu as cartas.
+fr	C’est toi qui distribues.
+de	Du bist der Geber.
+it	Il mazziere sei tu.
+pl	Ty rozdajesz.
+cs	Rozdáváš ty.
+#Which two go in your crib?
+ru	Какие две пойдут в твой криб?
+uk	Які дві підуть у твій кріб?
+es	¿Qué dos van a tu cuna?
+pt	Quais duas vão para o seu crib?
+fr	Lesquelles vont dans ton crib ?
+de	Welche zwei kommen in deine Krippe?
+it	Quali due vanno nel tuo crib?
+pl	Które dwie idą do twojego kribu?
+cs	Které dvě půjdou do tvého kribu?
+#Keep 5♥ 5♣ J♠ 10♦: four 15s and a pair.
+ru	Оставь 5♥ 5♣ J♠ 10♦: четыре раза 15 и пара.
+uk	Залиш 5♥ 5♣ J♠ 10♦: чотири рази 15 і пара.
+es	Guarda 5♥ 5♣ J♠ 10♦: cuatro 15 y una pareja.
+pt	Guarde 5♥ 5♣ J♠ 10♦: quatro 15 e um par.
+fr	Garde 5♥ 5♣ J♠ 10♦ : quatre 15 et une paire.
+de	Behalte 5♥ 5♣ J♠ 10♦: viermal 15 und ein Paar.
+it	Tieni 5♥ 5♣ J♠ 10♦: quattro 15 e una coppia.
+pl	Zostaw 5♥ 5♣ J♠ 10♦: cztery razy 15 i para.
+cs	Nech si 5♥ 5♣ J♠ 10♦: čtyřikrát 15 a pár.
+#K♣ and 2♠ do not help.
+ru	K♣ и 2♠ не помогают.
+uk	K♣ і 2♠ не допомагають.
+es	K♣ y 2♠ no ayudan.
+pt	K♣ e 2♠ não ajudam.
+fr	K♣ et 2♠ n’aident pas.
+de	K♣ und 2♠ helfen nicht.
+it	K♣ e 2♠ non aiutano.
+pl	K♣ i 2♠ nie pomagają.
+cs	K♣ a 2♠ nepomáhají.
+#Keep 4 5 6 6.
+ru	Оставь 4 5 6 6.
+uk	Залиш 4 5 6 6.
+es	Guarda 4 5 6 6.
+pt	Guarde 4 5 6 6.
+fr	Garde 4 5 6 6.
+de	Behalte 4 5 6 6.
+it	Tieni 4 5 6 6.
+pl	Zostaw 4 5 6 6.
+cs	Nech si 4 5 6 6.
+#That is two runs (4 5 6 twice), a pair and two 15s: 12 points.
+ru	Это два ряда подряд (4 5 6 два раза), пара и два раза 15: 12 очков.
+uk	Це два ряди підряд (4 5 6 двічі), пара і двічі 15: 12 очок.
+es	Son dos escaleras (4 5 6 dos veces), una pareja y dos 15: 12 puntos.
+pt	São duas sequências (4 5 6 duas vezes), um par e dois 15: 12 pontos.
+fr	Ça fait deux suites (4 5 6 deux fois), une paire et deux 15 : 12 points.
+de	Das sind zwei Reihen (zweimal 4 5 6), ein Paar und zweimal 15: 12 Punkte.
+it	Sono due scale (4 5 6 due volte), una coppia e due 15: 12 punti.
+pl	To dwa ciągi (4 5 6 dwa razy), para i dwa razy 15: 12 punktów.
+cs	To jsou dvě postupky (4 5 6 dvakrát), pár a dvakrát 15: 12 bodů.
+#K♠ and 9♦ go in your own crib.
+ru	K♠ и 9♦ идут в твой собственный криб.
+uk	K♠ і 9♦ ідуть у твій власний кріб.
+es	K♠ y 9♦ van a tu propia cuna.
+pt	K♠ e 9♦ vão para o seu próprio crib.
+fr	K♠ et 9♦ vont dans ton propre crib.
+de	K♠ und 9♦ kommen in deine eigene Krippe.
+it	K♠ e 9♦ vanno nel tuo crib.
+pl	K♠ i 9♦ idą do twojego własnego kribu.
+cs	K♠ a 9♦ jdou do tvého vlastního kribu.
+#This turns up the starter card, and everyone may count it with their cards.
+ru	Так открывается стартовая карта, и каждый может считать её со своими картами.
+uk	Так відкривається стартова карта, і кожен може рахувати її зі своїми картами.
+es	Así sale la carta inicial, y todos pueden contarla con sus cartas.
+pt	Assim aparece a carta inicial, e todo mundo pode contá-la com as suas cartas.
+fr	Ça retourne la carte de départ, et tout le monde peut la compter avec ses cartes.
+de	So wird die Startkarte aufgedeckt, und jeder darf sie zu seinen Karten zählen.
+it	Così si scopre la carta iniziale, e tutti possono contarla con le proprie carte.
+pl	Tak odkrywa się karta startowa i każdy może liczyć ją ze swoimi kartami.
+cs	Tím se otočí startovní karta a každý si ji může počítat ke svým kartám.
+#Cut the deck to turn up the starter card.
+ru	Сними колоду, чтобы открыть стартовую карту.
+uk	Зніми колоду, щоб відкрити стартову карту.
+es	Corta el mazo para sacar la carta inicial.
+pt	Corte o baralho para virar a carta inicial.
+fr	Coupe le paquet pour retourner la carte de départ.
+de	Heb ab, um die Startkarte aufzudecken.
+it	Taglia il mazzo per scoprire la carta iniziale.
+pl	Przełóż talię, żeby odkryć kartę startową.
+cs	Sejmi balíček a otoč startovní kartu.
+#Every card in your hand would make the count go over 31.
+ru	Любая твоя карта сделает сумму больше 31.
+uk	Будь-яка твоя карта зробить суму більшою за 31.
+es	Cualquier carta de tu mano haría pasar la cuenta de 31.
+pt	Qualquer carta da sua mão faria a contagem passar de 31.
+fr	Chaque carte de ta main ferait dépasser 31.
+de	Jede Karte in deiner Hand würde die Summe über 31 bringen.
+it	Ogni carta che hai farebbe superare 31.
+pl	Każda twoja karta przekroczyłaby 31.
+cs	Každá tvoje karta by přesáhla 31.
+#Count what your four kept cards are worth together: 15s, pairs and runs.
+ru	Посчитай, сколько вместе стоят четыре оставленные карты: 15, пары и ряды подряд.
+uk	Порахуй, скільки разом варті чотири залишені карти: 15, пари й ряди підряд.
+es	Cuenta cuánto valen juntas las cuatro cartas que guardas: 15, parejas y escaleras.
+pt	Conte quanto valem juntas as quatro cartas que você guarda: 15, pares e sequências.
+fr	Compte ce que valent ensemble les quatre cartes que tu gardes : 15, paires et suites.
+de	Zähle, was deine vier behaltenen Karten zusammen wert sind: 15er, Paare und Reihen.
+it	Conta quanto valgono insieme le quattro carte che tieni: 15, coppie e scale.
+pl	Policz, ile razem są warte cztery zostawione karty: 15, pary i ciągi.
+cs	Spočítej, kolik mají dohromady čtyři karty, které si necháš: 15, páry a postupky.
+#Then think: whose crib gets the other two?
+ru	Потом подумай: в чей криб пойдут другие две?
+uk	Потім подумай: у чий кріб підуть інші дві?
+es	Luego piensa: ¿a la cuna de quién van las otras dos?
+pt	Depois pense: para o crib de quem vão as outras duas?
+fr	Puis réfléchis : dans le crib de qui vont les deux autres ?
+de	Dann überleg: In wessen Krippe kommen die anderen zwei?
+it	Poi pensa: nel crib di chi vanno le altre due?
+pl	Potem pomyśl: do czyjego kribu idą pozostałe dwie?
+cs	Pak přemýšlej: do čího kribu půjdou ty další dvě?
+#Add your card to the count.
+ru	Прибавь свою карту к сумме.
+uk	Додай свою карту до суми.
+es	Suma tu carta a la cuenta.
+pt	Some sua carta à contagem.
+fr	Ajoute ta carte au total.
+de	Zähl deine Karte zur Summe dazu.
+it	Aggiungi la tua carta al conteggio.
+pl	Dodaj swoją kartę do sumy.
+cs	Přičti svou kartu k součtu.
+#15 or 31 gets 2 points, and so does a pair with the last card.
+ru	15 или 31 дают 2 очка, и пара с последней картой тоже.
+uk	15 або 31 дають 2 очки, і пара з останньою картою теж.
+es	15 o 31 dan 2 puntos, y una pareja con la última carta también.
+pt	15 ou 31 valem 2 pontos, e um par com a última carta também.
+fr	15 ou 31 rapportent 2 points, et une paire avec la dernière carte aussi.
+de	15 oder 31 bringen 2 Punkte, ein Paar mit der letzten Karte auch.
+it	15 o 31 valgono 2 punti, e anche una coppia con l’ultima carta.
+pl	15 albo 31 dają 2 punkty, para z ostatnią kartą też.
+cs	15 nebo 31 dají 2 body a pár s poslední kartou taky.
+#Try not to leave the count at 5 or 21.
+ru	Старайся не оставлять сумму 5 или 21.
+uk	Намагайся не залишати суму 5 або 21.
+es	Intenta no dejar la cuenta en 5 o 21.
+pt	Tente não deixar a contagem em 5 ou 21.
+fr	Essaie de ne pas laisser le total à 5 ou 21.
+de	Versuch, die Summe nicht bei 5 oder 21 zu lassen.
+it	Cerca di non lasciare il conteggio a 5 o 21.
+pl	Staraj się nie zostawiać sumy 5 albo 21.
+cs	Snaž se nenechat součet na 5 nebo 21.
+#15: 2 points
+ru	15: 2 очка
+uk	15: 2 очки
+es	15: 2 puntos
+pt	15: 2 pontos
+fr	15 : 2 points
+de	15: 2 Punkte
+it	15: 2 punti
+pl	15: 2 punkty
+cs	15: 2 body
+#A pair: 2 points
+ru	Пара: 2 очка
+uk	Пара: 2 очки
+es	Una pareja: 2 puntos
+pt	Um par: 2 pontos
+fr	Une paire : 2 points
+de	Ein Paar: 2 Punkte
+it	Una coppia: 2 punti
+pl	Para: 2 punkty
+cs	Pár: 2 body
+#A run: 3 points
+ru	Ряд подряд: 3 очка
+uk	Ряд підряд: 3 очки
+es	Una escalera: 3 puntos
+pt	Uma sequência: 3 pontos
+fr	Une suite : 3 points
+de	Eine Reihe: 3 Punkte
+it	Una scala: 3 punti
+pl	Ciąg: 3 punkty
+cs	Postupka: 3 body
