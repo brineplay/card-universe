@@ -1,0 +1,2550 @@
+#You and your partner (across the table) are a team.
+ru	Ты и твой партнёр (напротив) — одна команда.
+uk	Ти і твій партнер (навпроти) — одна команда.
+es	Tú y tu compañero (enfrente) sois un equipo.
+pt	Você e seu parceiro (à sua frente) são um time.
+fr	Toi et ton partenaire (en face), vous êtes une équipe.
+de	Du und dein Partner (gegenüber) seid ein Team.
+it	Tu e il tuo compagno (di fronte) siete una squadra.
+pl	Ty i twój partner (naprzeciwko) jesteście drużyną.
+cs	Ty a tvůj partner (naproti) jste tým.
+#Hearts are trump.
+ru	Козыри — червы.
+uk	Козирі — чирви.
+es	Triunfan los corazones.
+pt	O trunfo é copas.
+fr	L’atout est cœur.
+de	Herz ist Trumpf.
+it	La briscola è cuori.
+pl	Atuty to kiery.
+cs	Trumfy jsou srdce.
+#Clubs are trump.
+ru	Козыри — трефы.
+uk	Козирі — трефи.
+es	Triunfan los tréboles.
+pt	O trunfo é paus.
+fr	L’atout est trèfle.
+de	Kreuz ist Trumpf.
+it	La briscola è fiori.
+pl	Atuty to trefle.
+cs	Trumfy jsou kříže.
+#Spades are trump.
+ru	Козыри — пики.
+uk	Козирі — піки.
+es	Triunfan las picas.
+pt	O trunfo é espadas.
+fr	L’atout est pique.
+de	Pik ist Trumpf.
+it	La briscola è picche.
+pl	Atuty to piki.
+cs	Trumfy jsou piky.
+#Diamonds are trump.
+ru	Козыри — бубны.
+uk	Козирі — бубни.
+es	Triunfan los diamantes.
+pt	O trunfo é ouros.
+fr	L’atout est carreau.
+de	Karo ist Trumpf.
+it	La briscola è quadri.
+pl	Atuty to kara.
+cs	Trumfy jsou kára.
+#Spades are trump, and you have no diamonds.
+ru	Козыри — пики, а бубен у тебя нет.
+uk	Козирі — піки, а бубон у тебе немає.
+es	Triunfan las picas y no tienes diamantes.
+pt	O trunfo é espadas, e você não tem ouros.
+fr	L’atout est pique, et tu n’as pas de carreau.
+de	Pik ist Trumpf, und du hast kein Karo.
+it	La briscola è picche e non hai quadri.
+pl	Atuty to piki, a nie masz kar.
+cs	Trumfy jsou piky a nemáš kára.
+#Spades are trump, and you have no hearts.
+ru	Козыри — пики, а черв у тебя нет.
+uk	Козирі — піки, а чирв у тебе немає.
+es	Triunfan las picas y no tienes corazones.
+pt	O trunfo é espadas, e você não tem copas.
+fr	L’atout est pique, et tu n’as pas de cœur.
+de	Pik ist Trumpf, und du hast kein Herz.
+it	La briscola è picche e non hai cuori.
+pl	Atuty to piki, a nie masz kierów.
+cs	Trumfy jsou piky a nemáš srdce.
+#A smaller card would have been enough.
+ru	Хватило бы карты поменьше.
+uk	Вистачило б меншої карти.
+es	Habría bastado una carta más baja.
+pt	Uma carta menor teria bastado.
+fr	Une carte plus petite aurait suffi.
+de	Eine kleinere Karte hätte gereicht.
+it	Sarebbe bastata una carta più bassa.
+pl	Wystarczyłaby mniejsza karta.
+cs	Stačila by menší karta.
+#A smaller card would have won the trick too.
+ru	Карта поменьше тоже взяла бы взятку.
+uk	Менша карта теж узяла б взятку.
+es	Una carta más baja también habría ganado la baza.
+pt	Uma carta menor também teria ganhado a vaza.
+fr	Une carte plus petite aurait aussi gagné la levée.
+de	Eine kleinere Karte hätte den Stich auch gewonnen.
+it	Anche una carta più bassa avrebbe vinto la presa.
+pl	Mniejsza karta też wzięłaby lewę.
+cs	Menší karta by zdvih vzala taky.
+#That card could not win the trick.
+ru	Эта карта не могла взять взятку.
+uk	Ця карта не могла взяти взятку.
+es	Esa carta no podía ganar la baza.
+pt	Essa carta não podia ganhar a vaza.
+fr	Cette carte ne pouvait pas gagner la levée.
+de	Diese Karte konnte den Stich nicht gewinnen.
+it	Quella carta non poteva vincere la presa.
+pl	Ta karta nie mogła wziąć lewy.
+cs	Tahle karta zdvih vzít nemohla.
+#A smaller one was enough.
+ru	Хватило бы карты поменьше.
+uk	Вистачило б меншої.
+es	Bastaba una más baja.
+pt	Uma menor bastava.
+fr	Une plus petite suffisait.
+de	Eine kleinere hätte gereicht.
+it	Ne bastava una più bassa.
+pl	Wystarczyła mniejsza.
+cs	Stačila menší.
+#Your partner was already winning.
+ru	Партнёр уже выигрывал.
+uk	Партнер уже вигравав.
+es	Tu compañero ya iba ganando.
+pt	O parceiro já estava ganhando.
+fr	Ton partenaire gagnait déjà.
+de	Dein Partner hat schon gewonnen.
+it	Il tuo compagno stava già vincendo.
+pl	Partner już wygrywał.
+cs	Partner už vyhrával.
+#Your partner was winning.
+ru	Партнёр выигрывал.
+uk	Партнер вигравав.
+es	Tu compañero iba ganando.
+pt	O parceiro estava ganhando.
+fr	Ton partenaire gagnait.
+de	Dein Partner lag vorn.
+it	Il tuo compagno stava vincendo.
+pl	Partner wygrywał.
+cs	Partner vyhrával.
+#Your partner is winning.
+ru	Партнёр выигрывает.
+uk	Партнер виграє.
+es	Tu compañero va ganando.
+pt	O parceiro está ganhando.
+fr	Ton partenaire gagne.
+de	Dein Partner liegt vorn.
+it	Il tuo compagno sta vincendo.
+pl	Partner wygrywa.
+cs	Partner vyhrává.
+#Your partner is winning this trick.
+ru	Эту взятку берёт партнёр.
+uk	Цю взятку бере партнер.
+es	Tu compañero va ganando esta baza.
+pt	O parceiro está ganhando esta vaza.
+fr	Ton partenaire gagne cette levée.
+de	Dein Partner gewinnt diesen Stich.
+it	Il tuo compagno sta vincendo questa presa.
+pl	Partner bierze tę lewę.
+cs	Tenhle zdvih bere partner.
+#Your partner already wins.
+ru	Партнёр уже выигрывает.
+uk	Партнер уже виграє.
+es	Tu compañero ya gana.
+pt	O parceiro já ganha.
+fr	Ton partenaire gagne déjà.
+de	Dein Partner gewinnt schon.
+it	Il tuo compagno vince già.
+pl	Partner już wygrywa.
+cs	Partner už vyhrává.
+#Who is winning the trick?
+ru	Кто берёт взятку?
+uk	Хто бере взятку?
+es	¿Quién va ganando la baza?
+pt	Quem está ganhando a vaza?
+fr	Qui gagne la levée ?
+de	Wer gewinnt den Stich?
+it	Chi sta vincendo la presa?
+pl	Kto bierze lewę?
+cs	Kdo bere zdvih?
+#Which card?
+ru	Какую карту?
+uk	Яку карту?
+es	¿Qué carta?
+pt	Qual carta?
+fr	Quelle carte ?
+de	Welche Karte?
+it	Quale carta?
+pl	Którą kartę?
+cs	Kterou kartu?
+#Which trump?
+ru	Каким козырем?
+uk	Яким козирем?
+es	¿Qué triunfo?
+pt	Qual trunfo?
+fr	Quel atout ?
+de	Welcher Trumpf?
+it	Quale briscola?
+pl	Którym atutem?
+cs	Kterým trumfem?
+#Which trump is best?
+ru	Какой козырь лучше?
+uk	Який козир кращий?
+es	¿Qué triunfo es mejor?
+pt	Qual trunfo é melhor?
+fr	Quel atout est le meilleur ?
+de	Welcher Trumpf ist am besten?
+it	Quale briscola è meglio?
+pl	Który atut jest najlepszy?
+cs	Který trumf je nejlepší?
+#Which spade?
+ru	Какую пику?
+uk	Яку піку?
+es	¿Qué pica?
+pt	Qual espada?
+fr	Quel pique ?
+de	Welche Pik?
+it	Quale picche?
+pl	Którego pika?
+cs	Který pik?
+#What do you play?
+ru	Что ты кладёшь?
+uk	Що ти кладеш?
+es	¿Qué juegas?
+pt	O que você joga?
+fr	Que joues-tu ?
+de	Was spielst du?
+it	Cosa giochi?
+pl	Co zagrasz?
+cs	Co zahraješ?
+#You play last.
+ru	Ты ходишь последним.
+uk	Ти ходиш останнім.
+es	Juegas el último.
+pt	Você joga por último.
+fr	Tu joues en dernier.
+de	Du spielst als Letzter.
+it	Giochi per ultimo.
+pl	Grasz ostatni.
+cs	Hraješ poslední.
+#You play last and have no clubs.
+ru	Ты ходишь последним, и треф у тебя нет.
+uk	Ти ходиш останнім, і треф у тебе немає.
+es	Juegas el último y no tienes tréboles.
+pt	Você joga por último e não tem paus.
+fr	Tu joues en dernier et tu n’as pas de trèfle.
+de	Du spielst als Letzter und hast kein Kreuz.
+it	Giochi per ultimo e non hai fiori.
+pl	Grasz ostatni i nie masz trefli.
+cs	Hraješ poslední a nemáš kříže.
+#You play last and have no diamonds.
+ru	Ты ходишь последним, и бубен у тебя нет.
+uk	Ти ходиш останнім, і бубон у тебе немає.
+es	Juegas el último y no tienes diamantes.
+pt	Você joga por último e não tem ouros.
+fr	Tu joues en dernier et tu n’as pas de carreau.
+de	Du spielst als Letzter und hast kein Karo.
+it	Giochi per ultimo e non hai quadri.
+pl	Grasz ostatni i nie masz kar.
+cs	Hraješ poslední a nemáš kára.
+#You play last, so any trump wins the trick.
+ru	Ты ходишь последним, так что взятку возьмёт любой козырь.
+uk	Ти ходиш останнім, тож взятку візьме будь-який козир.
+es	Juegas el último, así que cualquier triunfo gana la baza.
+pt	Você joga por último, então qualquer trunfo ganha a vaza.
+fr	Tu joues en dernier, donc n’importe quel atout gagne la levée.
+de	Du spielst als Letzter, also gewinnt jeder Trumpf den Stich.
+it	Giochi per ultimo, quindi qualsiasi briscola vince la presa.
+pl	Grasz ostatni, więc każdy atut weźmie lewę.
+cs	Hraješ poslední, takže zdvih vezme jakýkoli trumf.
+#You can play any card.
+ru	Можно положить любую карту.
+uk	Можна покласти будь-яку карту.
+es	Puedes jugar cualquier carta.
+pt	Você pode jogar qualquer carta.
+fr	Tu peux jouer n’importe quelle carte.
+de	Du darfst jede Karte spielen.
+it	Puoi giocare qualsiasi carta.
+pl	Możesz zagrać dowolną kartę.
+cs	Můžeš zahrát jakoukoli kartu.
+#Both cards win the trick.
+ru	Обе карты берут взятку.
+uk	Обидві карти беруть взятку.
+es	Las dos cartas ganan la baza.
+pt	As duas cartas ganham a vaza.
+fr	Les deux cartes gagnent la levée.
+de	Beide Karten gewinnen den Stich.
+it	Entrambe le carte vincono la presa.
+pl	Obie karty biorą lewę.
+cs	Obě karty zdvih vezmou.
+#Both win.
+ru	Обе выигрывают.
+uk	Обидві виграють.
+es	Las dos ganan.
+pt	As duas ganham.
+fr	Les deux gagnent.
+de	Beide gewinnen.
+it	Vincono entrambe.
+pl	Obie wygrywają.
+cs	Obě vyhrají.
+#If not, give away as few points as you can.
+ru	Если нет, отдай как можно меньше очков.
+uk	Якщо ні, віддай якомога менше очок.
+es	Si no, regala los menos puntos posibles.
+pt	Se não, entregue o mínimo de pontos possível.
+fr	Sinon, donne le moins de points possible.
+de	Wenn nicht, gib so wenig Punkte wie möglich ab.
+it	Se no, regala meno punti possibile.
+pl	Jeśli nie, oddaj jak najmniej punktów.
+cs	Když ne, dej co nejmíň bodů.
+#Trump when you have none of the suit
+ru	Бей козырем, если нужной масти нет
+uk	Бий козирем, якщо потрібної масті немає
+es	Usa un triunfo si no tienes del palo
+pt	Use trunfo quando não tiver o naipe
+fr	Coupe quand tu n’as pas la couleur
+de	Stich mit Trumpf, wenn dir die Farbe fehlt
+it	Usa la briscola se non hai il seme
+pl	Bij atutem, gdy nie masz koloru
+cs	Přebij trumfem, když barvu nemáš
+#You won the bidding.
+ru	Ты выиграл торговлю.
+uk	Ти виграв торгівлю.
+es	Ganaste la subasta.
+pt	Você ganhou o leilão.
+fr	Tu as remporté les enchères.
+de	Du hast das Bieten gewonnen.
+it	Hai vinto la licitazione.
+pl	Wygrałeś licytację.
+cs	Vyhrál jsi dražbu.
+#Everyone gets 5 cards.
+ru	Каждый получает 5 карт.
+uk	Кожен отримує 5 карт.
+es	Cada uno recibe 5 cartas.
+pt	Cada um recebe 5 cartas.
+fr	Chacun reçoit 5 cartes.
+de	Jeder bekommt 5 Karten.
+it	Ognuno riceve 5 carte.
+pl	Każdy dostaje 5 kart.
+cs	Každý dostane 5 karet.
+#In each round you try to win at least 3 of the 5 tricks.
+ru	В каждом раунде старайтесь взять хотя бы 3 взятки из 5.
+uk	У кожному раунді намагайтеся взяти хоча б 3 взятки з 5.
+es	En cada ronda intentáis ganar al menos 3 de las 5 bazas.
+pt	Em cada rodada, tentem ganhar pelo menos 3 das 5 vazas.
+fr	À chaque manche, vous essayez de gagner au moins 3 des 5 levées.
+de	In jeder Runde versucht ihr, mindestens 3 der 5 Stiche zu gewinnen.
+it	In ogni round cercate di vincere almeno 3 delle 5 prese.
+pl	W każdej rundzie staracie się wziąć co najmniej 3 z 5 lew.
+cs	V každém kole se snažíte získat aspoň 3 z 5 zdvihů.
+#The first team to get 10 points wins.
+ru	Побеждает команда, которая первой наберёт 10 очков.
+uk	Перемагає команда, яка першою набере 10 очок.
+es	Gana el primer equipo que llegue a 10 puntos.
+pt	Ganha o primeiro time a chegar a 10 pontos.
+fr	La première équipe à 10 points gagne.
+de	Das Team, das zuerst 10 Punkte hat, gewinnt.
+it	Vince la prima squadra che arriva a 10 punti.
+pl	Wygrywa drużyna, która pierwsza zdobędzie 10 punktów.
+cs	Vyhraje tým, který první získá 10 bodů.
+#Only 24 cards are used: 9, 10, J, Q, K and A.
+ru	Играют только 24 карты: 9, 10, J, Q, K и A.
+uk	Грають лише 24 карти: 9, 10, J, Q, K і A.
+es	Solo se usan 24 cartas: 9, 10, J, Q, K y A.
+pt	Só se usam 24 cartas: 9, 10, J, Q, K e A.
+fr	On n’utilise que 24 cartes : 9, 10, J, Q, K et A.
+de	Es gibt nur 24 Karten: 9, 10, J, Q, K und A.
+it	Si usano solo 24 carte: 9, 10, J, Q, K e A.
+pl	Gra się tylko 24 kartami: 9, 10, J, Q, K i A.
+cs	Hraje se jen s 24 kartami: 9, 10, J, Q, K a A.
+#A trick: everyone puts down one card, and the best card wins all four.
+ru	Взятка: каждый кладёт одну карту, и лучшая карта забирает все четыре.
+uk	Взятка: кожен кладе одну карту, і найкраща карта забирає всі чотири.
+es	Una baza: cada uno pone una carta, y la mejor se lleva las cuatro.
+pt	Uma vaza: cada um põe uma carta, e a melhor leva as quatro.
+fr	Une levée : chacun pose une carte, et la meilleure gagne les quatre.
+de	Ein Stich: Jeder legt eine Karte, und die beste Karte gewinnt alle vier.
+it	Una presa: ognuno mette giù una carta e la migliore vince tutte e quattro.
+pl	Lewa: każdy kładzie jedną kartę, a najlepsza zabiera wszystkie cztery.
+cs	Zdvih: každý položí jednu kartu a nejlepší karta vezme všechny čtyři.
+#One suit becomes trump.
+ru	Одна масть становится козырной.
+uk	Одна масть стає козирною.
+es	Un palo se convierte en triunfo.
+pt	Um naipe vira trunfo.
+fr	Une couleur devient l’atout.
+de	Eine Farbe wird Trumpf.
+it	Un seme diventa briscola.
+pl	Jeden kolor staje się atutem.
+cs	Jedna barva se stane trumfem.
+#A trump beats every card of the other suits.
+ru	Козырь бьёт любую карту других мастей.
+uk	Козир б’є будь-яку карту інших мастей.
+es	Un triunfo gana a cualquier carta de los otros palos.
+pt	Um trunfo vence qualquer carta dos outros naipes.
+fr	Un atout bat toutes les cartes des autres couleurs.
+de	Ein Trumpf schlägt jede Karte der anderen Farben.
+it	Una briscola batte ogni carta degli altri semi.
+pl	Atut bije każdą kartę innych kolorów.
+cs	Trumf přebije každou kartu jiných barev.
+#The best card is the Jack of the trump suit.
+ru	Самая сильная карта — валет козырной масти.
+uk	Найсильніша карта — валет козирної масті.
+es	La mejor carta es la Jota del palo de triunfo.
+pt	A melhor carta é o Valete do naipe de trunfo.
+fr	La meilleure carte est le Valet d’atout.
+de	Die beste Karte ist der Bube der Trumpffarbe.
+it	La carta migliore è il Fante di briscola.
+pl	Najlepsza karta to Walet w kolorze atutowym.
+cs	Nejlepší karta je kluk trumfové barvy.
+#The second best is the other Jack of the same color.
+ru	Вторая по силе — другой валет того же цвета.
+uk	Друга за силою — інший валет того самого кольору.
+es	La segunda mejor es la otra Jota del mismo color.
+pt	A segunda melhor é o outro Valete da mesma cor.
+fr	La deuxième meilleure est l’autre Valet de la même couleur (rouge ou noir).
+de	Die zweitbeste ist der andere Bube in derselben Farbe (rot oder schwarz).
+it	La seconda migliore è l’altro Fante dello stesso colore.
+pl	Druga najlepsza to drugi Walet w tym samym kolorze (czerwonym lub czarnym).
+cs	Druhá nejlepší je druhý kluk stejné barvy (červené nebo černé).
+#It counts as a trump too.
+ru	Он тоже считается козырем.
+uk	Він теж вважається козирем.
+es	También cuenta como triunfo.
+pt	Ele também conta como trunfo.
+fr	Il compte aussi comme un atout.
+de	Er zählt auch als Trumpf.
+it	Conta anche lui come briscola.
+pl	On też liczy się jako atut.
+cs	Počítá se taky jako trumf.
+#After the two Jacks come the A, K, Q, 10 and 9 of trump.
+ru	После двух валетов идут A, K, Q, 10 и 9 козырной масти.
+uk	Після двох валетів ідуть A, K, Q, 10 і 9 козирної масті.
+es	Después de las dos Jotas vienen el A, K, Q, 10 y 9 de triunfo.
+pt	Depois dos dois Valetes vêm A, K, Q, 10 e 9 de trunfo.
+fr	Après les deux Valets viennent l’A, le K, la Q, le 10 et le 9 d’atout.
+de	Nach den zwei Buben kommen A, K, Q, 10 und 9 in Trumpf.
+it	Dopo i due Fanti vengono A, K, Q, 10 e 9 di briscola.
+pl	Po dwóch Waletach są A, K, Q, 10 i 9 atutowe.
+cs	Po dvou klucích přijdou A, K, Q, 10 a 9 trumfové barvy.
+#One card is turned face up.
+ru	Одну карту открывают.
+uk	Одну карту відкривають.
+es	Se pone una carta boca arriba.
+pt	Uma carta é virada para cima.
+fr	On retourne une carte face visible.
+de	Eine Karte wird aufgedeckt.
+it	Si scopre una carta.
+pl	Jedną kartę się odkrywa.
+cs	Jedna karta se otočí lícem nahoru.
+#Everyone in turn can say yes to make its suit trump, or pass.
+ru	Каждый по очереди может согласиться сделать её масть козырной или сказать «пас».
+uk	Кожен по черзі може погодитися зробити її масть козирною або сказати «пас».
+es	Por turnos, cada uno puede decir que sí para que su palo sea triunfo, o pasar.
+pt	Cada um, na sua vez, pode dizer sim para tornar o naipe dela trunfo, ou passar.
+fr	Chacun à son tour peut dire oui pour que sa couleur devienne l’atout, ou passer.
+de	Der Reihe nach kann jeder Ja sagen, damit ihre Farbe Trumpf wird, oder passen.
+it	A turno, ognuno può dire sì per far diventare briscola il suo seme, o passare.
+pl	Każdy po kolei może się zgodzić, żeby jej kolor był atutem, albo spasować.
+cs	Každý může postupně říct ano, aby se její barva stala trumfem, nebo pasovat.
+#If everyone passes, you can name another suit as trump.
+ru	Если все спасовали, можно назвать козырем другую масть.
+uk	Якщо всі спасували, можна назвати козирем іншу масть.
+es	Si todos pasan, se puede elegir otro palo como triunfo.
+pt	Se todos passarem, dá para escolher outro naipe como trunfo.
+fr	Si tout le monde passe, on peut choisir une autre couleur comme atout.
+de	Wenn alle passen, darf man eine andere Farbe als Trumpf nennen.
+it	Se tutti passano, si può scegliere un altro seme come briscola.
+pl	Jeśli wszyscy spasują, można wybrać inny kolor na atut.
+cs	Když všichni pasují, můžeš zvolit jinou barvu jako trumf.
+#If your hand is very strong, you can play alone, without your partner.
+ru	Если рука очень сильная, можно играть одному, без партнёра.
+uk	Якщо рука дуже сильна, можна грати самому, без партнера.
+es	Si tu mano es muy fuerte, puedes jugar solo, sin tu compañero.
+pt	Se sua mão for muito forte, você pode jogar sozinho, sem o parceiro.
+fr	Si ta main est très forte, tu peux jouer seul, sans ton partenaire.
+de	Wenn deine Hand sehr stark ist, kannst du allein spielen, ohne deinen Partner.
+it	Se la tua mano è molto forte, puoi giocare da solo, senza il compagno.
+pl	Jeśli ręka jest bardzo silna, możesz grać sam, bez partnera.
+cs	Když máš velmi silnou ruku, můžeš hrát sám, bez partnera.
+#That gives more points.
+ru	Это даёт больше очков.
+uk	Це дає більше очок.
+es	Eso da más puntos.
+pt	Isso dá mais pontos.
+fr	Ça rapporte plus de points.
+de	Das bringt mehr Punkte.
+it	Così fai più punti.
+pl	To daje więcej punktów.
+cs	To dá víc bodů.
+#If you have a card of the suit that was played first, you must play it.
+ru	Если у тебя есть карта той масти, с которой начали, ты должен её положить.
+uk	Якщо в тебе є карта тієї масті, з якої почали, ти мусиш її покласти.
+es	Si tienes una carta del palo que salió primero, tienes que jugarla.
+pt	Se você tem uma carta do naipe que saiu primeiro, tem que jogá-la.
+fr	Si tu as une carte de la couleur jouée en premier, tu dois la jouer.
+de	Wenn du eine Karte der zuerst gespielten Farbe hast, musst du sie spielen.
+it	Se hai una carta del seme giocato per primo, devi giocarla.
+pl	Jeśli masz kartę w kolorze, który zagrano pierwszy, musisz ją dołożyć.
+cs	Když máš kartu barvy, která se hrála první, musíš ji dát.
+#The highest trump wins the trick.
+ru	Старший козырь забирает взятку.
+uk	Найстарший козир забирає взятку.
+es	El triunfo más alto gana la baza.
+pt	O trunfo mais alto ganha a vaza.
+fr	L’atout le plus fort gagne la levée.
+de	Der höchste Trumpf gewinnt den Stich.
+it	La briscola più alta vince la presa.
+pl	Najwyższy atut bierze lewę.
+cs	Nejvyšší trumf vezme zdvih.
+#With no trump, the highest card of the first suit wins.
+ru	Без козыря побеждает старшая карта той масти, с которой начали.
+uk	Без козиря перемагає найстарша карта тієї масті, з якої почали.
+es	Sin triunfo, gana la carta más alta del primer palo.
+pt	Sem trunfo, ganha a carta mais alta do primeiro naipe.
+fr	Sans atout, la carte la plus forte de la première couleur gagne.
+de	Ohne Trumpf gewinnt die höchste Karte der ersten Farbe.
+it	Senza briscola vince la carta più alta del primo seme.
+pl	Bez atutu wygrywa najwyższa karta pierwszego koloru.
+cs	Bez trumfu vyhraje nejvyšší karta první barvy.
+#If your team chose trump but wins fewer than 3 tricks, the other team gets 2 points.
+ru	Если твоя команда выбрала козырь, но взяла меньше 3 взяток, другая команда получает 2 очка.
+uk	Якщо твоя команда вибрала козир, але взяла менше 3 взяток, інша команда отримує 2 очки.
+es	Si tu equipo eligió el triunfo pero gana menos de 3 bazas, el otro equipo gana 2 puntos.
+pt	Se seu time escolheu o trunfo mas ganhou menos de 3 vazas, o outro time ganha 2 pontos.
+fr	Si ton équipe a choisi l’atout mais gagne moins de 3 levées, l’autre équipe marque 2 points.
+de	Wenn dein Team Trumpf gewählt hat, aber weniger als 3 Stiche gewinnt, bekommt das andere Team 2 Punkte.
+it	Se la tua squadra ha scelto la briscola ma vince meno di 3 prese, l’altra squadra fa 2 punti.
+pl	Jeśli twoja drużyna wybrała atut, ale wzięła mniej niż 3 lewy, druga drużyna dostaje 2 punkty.
+cs	Když tvůj tým zvolil trumf, ale získá méně než 3 zdvihy, druhý tým dostane 2 body.
+#Only choose trump when you have 3 good trumps, or 2 trumps and an Ace.
+ru	Выбирай козырь, только если у тебя 3 хороших козыря или 2 козыря и туз.
+uk	Вибирай козир, лише якщо в тебе 3 добрі козирі або 2 козирі й туз.
+es	Elige triunfo solo si tienes 3 triunfos buenos, o 2 triunfos y un As.
+pt	Escolha trunfo só quando tiver 3 trunfos bons, ou 2 trunfos e um Ás.
+fr	Choisis l’atout seulement si tu as 3 bons atouts, ou 2 atouts et un As.
+de	Wähle Trumpf nur mit 3 guten Trümpfen oder 2 Trümpfen und einem Ass.
+it	Scegli la briscola solo se hai 3 briscole buone, o 2 briscole e un Asso.
+pl	Wybieraj atut tylko z 3 dobrymi atutami albo 2 atutami i Asem.
+cs	Trumf vybírej, jen když máš 3 dobré trumfy nebo 2 trumfy a eso.
+#If your team chose trump, start with a trump.
+ru	Если козырь выбрала твоя команда, начинай с козыря.
+uk	Якщо козир вибрала твоя команда, починай із козиря.
+es	Si tu equipo eligió el triunfo, empieza con un triunfo.
+pt	Se seu time escolheu o trunfo, comece com um trunfo.
+fr	Si ton équipe a choisi l’atout, commence par un atout.
+de	Wenn dein Team Trumpf gewählt hat, fang mit Trumpf an.
+it	Se la tua squadra ha scelto la briscola, inizia con una briscola.
+pl	Jeśli atut wybrała twoja drużyna, zaczynaj od atutu.
+cs	Když trumf zvolil tvůj tým, začni trumfem.
+#If your partner is winning the trick, play a small card.
+ru	Если взятку уже берёт партнёр, положи маленькую карту.
+uk	Якщо взятку вже бере партнер, поклади маленьку карту.
+es	Si tu compañero ya gana la baza, juega una carta baja.
+pt	Se o parceiro já está ganhando a vaza, jogue uma carta baixa.
+fr	Si ton partenaire gagne déjà la levée, joue une petite carte.
+de	Wenn dein Partner den Stich schon gewinnt, spiel eine kleine Karte.
+it	Se il tuo compagno sta già vincendo la presa, gioca una carta bassa.
+pl	Jeśli partner już bierze lewę, daj małą kartę.
+cs	Když zdvih už bere partner, dej malou kartu.
+#If you have to win, win with your smallest card that is still good enough.
+ru	Если нужно взять взятку, бери самой маленькой картой, которой хватает.
+uk	Якщо треба взяти взятку, бери найменшою картою, якої вистачає.
+es	Si tienes que ganar, gana con tu carta más baja que sirva.
+pt	Se precisar ganhar, ganhe com a menor carta que dê conta.
+fr	Si tu dois gagner, gagne avec ta plus petite carte qui suffit.
+de	Wenn du gewinnen musst, nimm deine kleinste Karte, die reicht.
+it	Se devi vincere, vinci con la carta più bassa che basta.
+pl	Jeśli musisz wygrać, bierz najmniejszą kartą, która wystarczy.
+cs	Když musíš vyhrát, vyhraj nejmenší kartou, která ještě stačí.
+#Win 3 of the 5 tricks, and be the first team to get 10 points.
+ru	Берите 3 взятки из 5 и первыми наберите 10 очков.
+uk	Беріть 3 взятки з 5 і першими наберіть 10 очок.
+es	Ganad 3 de las 5 bazas y sed el primer equipo en llegar a 10 puntos.
+pt	Ganhem 3 das 5 vazas e sejam o primeiro time a chegar a 10 pontos.
+fr	Gagnez 3 des 5 levées et soyez la première équipe à 10 points.
+de	Gewinnt 3 der 5 Stiche und seid als Erste bei 10 Punkten.
+it	Vincete 3 prese su 5 e arrivate per primi a 10 punti.
+pl	Bierzcie 3 z 5 lew i jako pierwsi zdobądźcie 10 punktów.
+cs	Získejte 3 z 5 zdvihů a buďte první tým s 10 body.
+#You and your partner are a team.
+ru	Ты и твой партнёр — одна команда.
+uk	Ти і твій партнер — одна команда.
+es	Tú y tu compañero sois un equipo.
+pt	Você e seu parceiro são um time.
+fr	Toi et ton partenaire, vous êtes une équipe.
+de	Du und dein Partner seid ein Team.
+it	Tu e il tuo compagno siete una squadra.
+pl	Ty i twój partner jesteście drużyną.
+cs	Ty a tvůj partner jste tým.
+#Hearts are trump: the two best cards
+ru	Козыри — червы: две лучшие карты
+uk	Козирі — чирви: дві найкращі карти
+es	Triunfan los corazones: las dos mejores cartas
+pt	Trunfo copas: as duas melhores cartas
+fr	Atout cœur : les deux meilleures cartes
+de	Herz ist Trumpf: die zwei besten Karten
+it	Briscola cuori: le due carte migliori
+pl	Atuty kiery: dwie najlepsze karty
+cs	Trumfy srdce: dvě nejlepší karty
+#Then come these trumps
+ru	Потом идут эти козыри
+uk	Потім ідуть ці козирі
+es	Luego vienen estos triunfos
+pt	Depois vêm estes trunfos
+fr	Puis viennent ces atouts
+de	Dann kommen diese Trümpfe
+it	Poi vengono queste briscole
+pl	Potem są te atuty
+cs	Pak přijdou tyto trumfy
+#Say yes to the {0}.
+ru	Соглашайся на {0}.
+uk	Погоджуйся на {0}.
+es	Di que sí al {0}.
+pt	Diga sim ao {0}.
+fr	Dis oui au {0}.
+de	Sag Ja zur {0}.
+it	Di’ sì al {0}.
+pl	Zgódź się na {0}.
+cs	Řekni ano kartě {0}.
+#With {0} as trump you have {1} trump cards.
+ru	Если козыри {0}, у тебя {1|one:# козырь|few:# козыря|many:# козырей|other:# козыря}.
+uk	Якщо козирі {0}, у тебе {1|one:# козир|few:# козирі|many:# козирів|other:# козиря}.
+es	Con {0} de triunfo tienes {1} triunfos.
+pt	Com {0} de trunfo você tem {1} trunfos.
+fr	Avec {0} à l’atout, tu as {1} atouts.
+de	Mit {0} als Trumpf hast du {1} Trümpfe.
+it	Con {0} di briscola hai {1} briscole.
+pl	Gdy atutem są {0}, masz {1|one:# atut|few:# atuty|many:# atutów|other:# atutu}.
+cs	Když jsou trumfy {0}, máš {1|one:# trumf|few:# trumfy|many:# trumfů|other:# trumfu}.
+#That is enough to win 3 tricks with your partner.
+ru	Этого хватит, чтобы с партнёром взять 3 взятки.
+uk	Цього вистачить, щоб із партнером узяти 3 взятки.
+es	Basta para ganar 3 bazas con tu compañero.
+pt	Dá para ganhar 3 vazas com o parceiro.
+fr	C’est assez pour gagner 3 levées avec ton partenaire.
+de	Das reicht für 3 Stiche mit deinem Partner.
+it	Basta per vincere 3 prese con il tuo compagno.
+pl	To wystarczy, żeby z partnerem wziąć 3 lewy.
+cs	To stačí na 3 zdvihy s partnerem.
+#Play alone.
+ru	Играй один.
+uk	Грай сам.
+es	Juega solo.
+pt	Jogue sozinho.
+fr	Joue seul.
+de	Spiel allein.
+it	Gioca da solo.
+pl	Graj sam.
+cs	Hraj sám.
+#With {0} as trump, your hand can win all 5 tricks without help.
+ru	Если козыри {0}, твоя рука возьмёт все 5 взяток без помощи.
+uk	Якщо козирі {0}, твоя рука візьме всі 5 взяток без допомоги.
+es	Con {0} de triunfo, tu mano puede ganar las 5 bazas sin ayuda.
+pt	Com {0} de trunfo, sua mão pode ganhar as 5 vazas sem ajuda.
+fr	Avec {0} à l’atout, ta main peut gagner les 5 levées sans aide.
+de	Mit {0} als Trumpf kann deine Hand alle 5 Stiche ohne Hilfe gewinnen.
+it	Con {0} di briscola, la tua mano può vincere tutte e 5 le prese senza aiuto.
+pl	Gdy atutem są {0}, twoja ręka weźmie wszystkie 5 lew bez pomocy.
+cs	Když jsou trumfy {0}, tvoje ruka vezme všech 5 zdvihů bez pomoci.
+#That gives 4 points.
+ru	Это даёт 4 очка.
+uk	Це дає 4 очки.
+es	Eso da 4 puntos.
+pt	Isso dá 4 pontos.
+fr	Ça rapporte 4 points.
+de	Das bringt 4 Punkte.
+it	Così fai 4 punti.
+pl	To daje 4 punkty.
+cs	To dá 4 body.
+#With {0} as trump, your hand is too weak to be sure of 3 tricks.
+ru	Если козыри {0}, твоя рука слишком слабая, чтобы точно взять 3 взятки.
+uk	Якщо козирі {0}, твоя рука надто слабка, щоб точно взяти 3 взятки.
+es	Con {0} de triunfo, tu mano es demasiado débil para asegurar 3 bazas.
+pt	Com {0} de trunfo, sua mão é fraca demais para garantir 3 vazas.
+fr	Avec {0} à l’atout, ta main est trop faible pour être sûre de 3 levées.
+de	Mit {0} als Trumpf ist deine Hand zu schwach für sichere 3 Stiche.
+it	Con {0} di briscola, la tua mano è troppo debole per essere sicura di 3 prese.
+pl	Gdy atutem są {0}, twoja ręka jest za słaba, żeby na pewno wziąć 3 lewy.
+cs	Když jsou trumfy {0}, tvoje ruka je moc slabá na jisté 3 zdvihy.
+#None of the other suits gives you enough trump cards.
+ru	Ни одна другая масть не даёт тебе достаточно козырей.
+uk	Жодна інша масть не дає тобі достатньо козирів.
+es	Ningún otro palo te da suficientes triunfos.
+pt	Nenhum outro naipe te dá trunfos suficientes.
+fr	Aucune autre couleur ne te donne assez d’atouts.
+de	Keine andere Farbe gibt dir genug Trümpfe.
+it	Nessun altro seme ti dà abbastanza briscole.
+pl	Żaden inny kolor nie daje ci dość atutów.
+cs	Žádná jiná barva ti nedá dost trumfů.
+#Make {0} trump.
+ru	Сделай {0} козырями.
+uk	Зроби {0} козирями.
+es	Haz que {0} sea triunfo.
+pt	Faça {0} ser trunfo.
+fr	Choisis {0} comme atout.
+de	Mach {0} zu Trumpf.
+it	Scegli {0} come briscola.
+pl	Wybierz {0} na atut.
+cs	Zvol {0} jako trumf.
+#Make {0} trump
+ru	Козыри {0}
+uk	Козирі {0}
+es	Triunfo {0}
+pt	Trunfo {0}
+fr	Atout {0}
+de	{0} ist Trumpf
+it	Briscola {0}
+pl	Atut {0}
+cs	Trumf {0}
+#Make {0} trump and play alone
+ru	Козыри {0}, играть одному
+uk	Козирі {0}, грати самому
+es	Triunfo {0} y jugar solo
+pt	Trunfo {0} e jogar sozinho
+fr	Atout {0} et jouer seul
+de	{0} ist Trumpf, allein spielen
+it	Briscola {0} e gioca da solo
+pl	Atut {0} i graj sam
+cs	Trumf {0} a hrát sám
+#Your hand is strongest in that suit, and its Jacks become the two best cards.
+ru	В этой масти твоя рука сильнее всего, и её валеты станут двумя лучшими картами.
+uk	У цій масті твоя рука найсильніша, і її валети стануть двома найкращими картами.
+es	Tu mano es más fuerte en ese palo, y sus Jotas pasan a ser las dos mejores cartas.
+pt	Sua mão é mais forte nesse naipe, e os Valetes dele viram as duas melhores cartas.
+fr	Ta main est la plus forte dans cette couleur, et ses Valets deviennent les deux meilleures cartes.
+de	In dieser Farbe ist deine Hand am stärksten, und ihre Buben werden die zwei besten Karten.
+it	La tua mano è più forte in quel seme, e i suoi Fanti diventano le due carte migliori.
+pl	W tym kolorze twoja ręka jest najsilniejsza, a jego Walety staną się dwiema najlepszymi kartami.
+cs	V té barvě máš nejsilnější ruku a její kluci se stanou dvěma nejlepšími kartami.
+#It is your weakest card.
+ru	Это твоя самая слабая карта.
+uk	Це твоя найслабша карта.
+es	Es tu carta más débil.
+pt	É sua carta mais fraca.
+fr	C’est ta carte la plus faible.
+de	Das ist deine schwächste Karte.
+it	È la tua carta più debole.
+pl	To twoja najsłabsza karta.
+cs	Je to tvoje nejslabší karta.
+#Without that suit, you can play a trump when someone plays it later.
+ru	Без этой масти ты сможешь бить козырем, когда её потом сыграют.
+uk	Без цієї масті ти зможеш бити козирем, коли її потім зіграють.
+es	Sin ese palo, podrás jugar un triunfo cuando alguien lo juegue después.
+pt	Sem esse naipe, você pode jogar um trunfo quando alguém jogá-lo depois.
+fr	Sans cette couleur, tu pourras jouer un atout quand quelqu’un la jouera plus tard.
+de	Ohne diese Farbe kannst du Trumpf spielen, wenn sie später jemand spielt.
+it	Senza quel seme, potrai giocare una briscola quando qualcuno lo giocherà dopo.
+pl	Bez tego koloru zagrasz atut, gdy ktoś go później zagra.
+cs	Bez té barvy můžeš dát trumf, až ji někdo později zahraje.
+#Starting with a trump takes trumps away from the other team, so your other good cards are safe.
+ru	Если начать с козыря, у другой команды станет меньше козырей, и твои другие хорошие карты будут в безопасности.
+uk	Якщо почати з козиря, в іншої команди стане менше козирів, і твої інші добрі карти будуть у безпеці.
+es	Empezar con un triunfo le quita triunfos al otro equipo, así tus otras cartas buenas están a salvo.
+pt	Começar com trunfo tira trunfos do outro time, e suas outras cartas boas ficam seguras.
+fr	Commencer par un atout enlève des atouts à l’autre équipe, alors tes autres bonnes cartes sont à l’abri.
+de	Mit Trumpf anzufangen nimmt dem anderen Team Trümpfe weg, so sind deine anderen guten Karten sicher.
+it	Iniziare con una briscola toglie briscole all’altra squadra, così le tue altre carte buone sono al sicuro.
+pl	Zaczęcie od atutu zabiera atuty drugiej drużynie, więc twoje inne dobre karty są bezpieczne.
+cs	Když začneš trumfem, druhý tým přijde o trumfy a tvoje další dobré karty jsou v bezpečí.
+#An Ace of a suit that is not trump usually wins the trick right away.
+ru	Туз некозырной масти обычно сразу берёт взятку.
+uk	Туз некозирної масті зазвичай одразу бере взятку.
+es	Un As de un palo que no es triunfo suele ganar la baza enseguida.
+pt	Um Ás de um naipe que não é trunfo costuma ganhar a vaza na hora.
+fr	Un As d’une couleur qui n’est pas l’atout gagne souvent la levée tout de suite.
+de	Ein Ass einer Farbe, die nicht Trumpf ist, gewinnt den Stich meist sofort.
+it	Un Asso di un seme che non è briscola di solito vince subito la presa.
+pl	As w kolorze, który nie jest atutem, zwykle od razu bierze lewę.
+cs	Eso v barvě, která není trumfová, obvykle hned vezme zdvih.
+#Play the {0} first, a small card.
+ru	Начни с {0}, это маленькая карта.
+uk	Почни з {0}, це маленька карта.
+es	Sal con el {0}, una carta baja.
+pt	Comece com o {0}, uma carta baixa.
+fr	Commence par le {0}, une petite carte.
+de	Spiel zuerst {0}, eine kleine Karte.
+it	Inizia con il {0}, una carta bassa.
+pl	Zacznij od {0}, małej karty.
+cs	Začni kartou {0}, malou kartou.
+#Keep your strong cards for later tricks.
+ru	Сильные карты оставь на следующие взятки.
+uk	Сильні карти залиш на наступні взятки.
+es	Guarda tus cartas fuertes para bazas posteriores.
+pt	Guarde suas cartas fortes para as próximas vazas.
+fr	Garde tes cartes fortes pour les levées suivantes.
+de	Heb deine starken Karten für spätere Stiche auf.
+it	Tieni le carte forti per le prese dopo.
+pl	Mocne karty zachowaj na kolejne lewy.
+cs	Silné karty si nech na další zdvihy.
+#So play your smallest card, the {0}, and keep the strong ones.
+ru	Так что положи самую маленькую карту, {0}, а сильные оставь.
+uk	Тож поклади найменшу карту, {0}, а сильні залиш.
+es	Así que juega tu carta más baja, el {0}, y guarda las fuertes.
+pt	Então jogue sua menor carta, o {0}, e guarde as fortes.
+fr	Alors joue ta plus petite carte, le {0}, et garde les fortes.
+de	Also spiel deine kleinste Karte, {0}, und behalte die starken.
+it	Quindi gioca la carta più bassa, il {0}, e tieni quelle forti.
+pl	Więc daj najmniejszą kartę, {0}, a mocne zachowaj.
+cs	Tak dej nejmenší kartu, {0}, a silné si nech.
+#It is the smallest card that beats everything played so far.
+ru	Это самая маленькая карта, которая бьёт всё, что уже сыграно.
+uk	Це найменша карта, яка б’є все, що вже зіграно.
+es	Es la carta más baja que gana a todo lo jugado hasta ahora.
+pt	É a menor carta que vence tudo o que já foi jogado.
+fr	C’est la plus petite carte qui bat tout ce qui a été joué.
+de	Das ist die kleinste Karte, die alles bisher Gespielte schlägt.
+it	È la carta più bassa che batte tutto ciò che è stato giocato.
+pl	To najmniejsza karta, która bije wszystko, co już zagrano.
+cs	Je to nejmenší karta, která přebije všechno, co se zatím zahrálo.
+#You cannot win this trick, so throw away your least useful card, the {0}.
+ru	Эту взятку не взять, так что сбрось самую ненужную карту, {0}.
+uk	Цю взятку не взяти, тож скинь найнепотрібнішу карту, {0}.
+es	No puedes ganar esta baza, así que tira tu carta menos útil, el {0}.
+pt	Você não pode ganhar esta vaza, então descarte sua carta menos útil, o {0}.
+fr	Tu ne peux pas gagner cette levée, alors jette ta carte la moins utile, le {0}.
+de	Diesen Stich kannst du nicht gewinnen, also wirf deine unnützeste Karte ab, {0}.
+it	Non puoi vincere questa presa, quindi scarta la carta meno utile, il {0}.
+pl	Tej lewy nie weźmiesz, więc wyrzuć najmniej przydatną kartę, {0}.
+cs	Tenhle zdvih nevezmeš, tak odhoď nejméně užitečnou kartu, {0}.
+#Count your trump cards.
+ru	Посчитай свои козыри.
+uk	Порахуй свої козирі.
+es	Cuenta tus triunfos.
+pt	Conte seus trunfos.
+fr	Compte tes atouts.
+de	Zähl deine Trümpfe.
+it	Conta le tue briscole.
+pl	Policz swoje atuty.
+cs	Spočítej své trumfy.
+#Remember: both Jacks of the trump color are trumps.
+ru	Помни: оба валета цвета козыря — тоже козыри.
+uk	Пам’ятай: обидва валети кольору козиря — теж козирі.
+es	Recuerda: las dos Jotas del color del triunfo son triunfos.
+pt	Lembre: os dois Valetes da cor do trunfo são trunfos.
+fr	N’oublie pas : les deux Valets de la couleur de l’atout sont des atouts.
+de	Denk dran: Beide Buben in der Trumpffarbe (rot oder schwarz) sind Trümpfe.
+it	Ricorda: i due Fanti del colore della briscola sono briscole.
+pl	Pamiętaj: oba Walety w kolorze atutu to atuty.
+cs	Pamatuj: oba kluci barvy trumfu jsou trumfy.
+#If this suit were trump, how many tricks could you and your partner win?
+ru	Если бы эта масть была козырной, сколько взяток вы с партнёром взяли бы?
+uk	Якби ця масть була козирною, скільки взяток ви з партнером узяли б?
+es	Si este palo fuera triunfo, ¿cuántas bazas podríais ganar tu compañero y tú?
+pt	Se este naipe fosse trunfo, quantas vazas você e o parceiro ganhariam?
+fr	Si cette couleur était l’atout, combien de levées pourriez-vous gagner, toi et ton partenaire ?
+de	Wenn diese Farbe Trumpf wäre, wie viele Stiche könntet du und dein Partner gewinnen?
+it	Se questo seme fosse briscola, quante prese potreste vincere tu e il tuo compagno?
+pl	Gdyby ten kolor był atutem, ile lew wzięlibyście z partnerem?
+cs	Kdyby tahle barva byla trumf, kolik zdvihů byste s partnerem získali?
+#You need 3.
+ru	Нужно 3.
+uk	Потрібно 3.
+es	Necesitas 3.
+pt	Você precisa de 3.
+fr	Il en faut 3.
+de	Du brauchst 3.
+it	Te ne servono 3.
+pl	Potrzebujesz 3.
+cs	Potřebuješ 3.
+#Which card is least likely to win a trick?
+ru	Какая карта меньше всего шансов имеет взять взятку?
+uk	Яка карта має найменше шансів узяти взятку?
+es	¿Qué carta tiene menos posibilidades de ganar una baza?
+pt	Qual carta tem menos chance de ganhar uma vaza?
+fr	Quelle carte a le moins de chances de gagner une levée ?
+de	Welche Karte gewinnt am wenigsten wahrscheinlich einen Stich?
+it	Quale carta ha meno probabilità di vincere una presa?
+pl	Która karta ma najmniejszą szansę wziąć lewę?
+cs	Která karta má nejmenší šanci vzít zdvih?
+#If you throw away your only card of a suit, you can trump that suit later.
+ru	Если сбросишь единственную карту масти, потом сможешь бить эту масть козырем.
+uk	Якщо скинеш єдину карту масті, потім зможеш бити цю масть козирем.
+es	Si tiras tu única carta de un palo, luego podrás fallar ese palo con triunfo.
+pt	Se você descartar sua única carta de um naipe, depois pode cortar esse naipe com trunfo.
+fr	Si tu jettes ta seule carte d’une couleur, tu pourras couper cette couleur plus tard.
+de	Wenn du deine einzige Karte einer Farbe abwirfst, kannst du diese Farbe später stechen.
+it	Se scarti l’unica carta di un seme, dopo puoi tagliare quel seme con la briscola.
+pl	Jeśli wyrzucisz jedyną kartę w kolorze, później przebijesz ten kolor atutem.
+cs	Když odhodíš svou jedinou kartu nějaké barvy, můžeš ji později přebít trumfem.
+#Who is winning this trick right now?
+ru	Кто сейчас берёт эту взятку?
+uk	Хто зараз бере цю взятку?
+es	¿Quién va ganando esta baza ahora?
+pt	Quem está ganhando esta vaza agora?
+fr	Qui gagne cette levée en ce moment ?
+de	Wer gewinnt diesen Stich gerade?
+it	Chi sta vincendo questa presa adesso?
+pl	Kto teraz bierze tę lewę?
+cs	Kdo teď bere tenhle zdvih?
+#If it is your partner, you can keep your good cards.
+ru	Если партнёр, можешь сберечь хорошие карты.
+uk	Якщо партнер, можеш зберегти добрі карти.
+es	Si es tu compañero, puedes guardar tus cartas buenas.
+pt	Se for o parceiro, você pode guardar suas cartas boas.
+fr	Si c’est ton partenaire, tu peux garder tes bonnes cartes.
+de	Wenn es dein Partner ist, kannst du deine guten Karten behalten.
+it	Se è il tuo compagno, puoi tenere le carte buone.
+pl	Jeśli partner, możesz zachować dobre karty.
+cs	Když partner, můžeš si dobré karty nechat.
+#Your hand was strong enough to choose trump here.
+ru	Твоя рука была достаточно сильной, чтобы здесь выбрать козырь.
+uk	Твоя рука була досить сильною, щоб тут вибрати козир.
+es	Tu mano era bastante fuerte para elegir triunfo aquí.
+pt	Sua mão era forte o bastante para escolher trunfo aqui.
+fr	Ta main était assez forte pour choisir l’atout ici.
+de	Deine Hand war stark genug, um hier Trumpf zu wählen.
+it	La tua mano era abbastanza forte per scegliere la briscola qui.
+pl	Twoja ręka była dość silna, żeby tu wybrać atut.
+cs	Tvoje ruka byla dost silná, abys tu zvolil trumf.
+#That trump suit was risky.
+ru	Этот козырь был рискованным.
+uk	Цей козир був ризикованим.
+es	Ese triunfo era arriesgado.
+pt	Esse trunfo era arriscado.
+fr	Cet atout était risqué.
+de	Diese Trumpffarbe war riskant.
+it	Quella briscola era rischiosa.
+pl	Ten atut był ryzykowny.
+cs	Tenhle trumf byl riskantní.
+#Without 3 good trump cards, your team may win fewer than 3 tricks and lose 2 points.
+ru	Без 3 хороших козырей команда может взять меньше 3 взяток и потерять 2 очка.
+uk	Без 3 добрих козирів команда може взяти менше 3 взяток і втратити 2 очки.
+es	Sin 3 triunfos buenos, tu equipo puede ganar menos de 3 bazas y perder 2 puntos.
+pt	Sem 3 trunfos bons, seu time pode ganhar menos de 3 vazas e perder 2 pontos.
+fr	Sans 3 bons atouts, ton équipe risque de gagner moins de 3 levées et de perdre 2 points.
+de	Ohne 3 gute Trümpfe gewinnt dein Team vielleicht weniger als 3 Stiche und verliert 2 Punkte.
+it	Senza 3 briscole buone, la tua squadra può vincere meno di 3 prese e perdere 2 punti.
+pl	Bez 3 dobrych atutów drużyna może wziąć mniej niż 3 lewy i stracić 2 punkty.
+cs	Bez 3 dobrých trumfů může tým získat méně než 3 zdvihy a ztratit 2 body.
+#Cannot be trump now: {0}
+ru	Сейчас не может быть козырем: {0}
+uk	Зараз не може бути козирем: {0}
+es	Ahora no puede ser triunfo: {0}
+pt	Agora não pode ser trunfo: {0}
+fr	Ne peut plus être l’atout : {0}
+de	Jetzt nicht als Trumpf möglich: {0}
+it	Ora non può essere briscola: {0}
+pl	Teraz nie może być atutem: {0}
+cs	Teď nemůže být trumf: {0}
+#Your team's tricks: {0}
+ru	Взятки команды: {0}
+uk	Взятки команди: {0}
+es	Bazas de tu equipo: {0}
+pt	Vazas do seu time: {0}
+fr	Levées de ton équipe : {0}
+de	Stiche deines Teams: {0}
+it	Prese della tua squadra: {0}
+pl	Lewy drużyny: {0}
+cs	Zdvihy týmu: {0}
+#Face-up card
+ru	Открытая карта
+uk	Відкрита карта
+es	Carta boca arriba
+pt	Carta virada
+fr	Carte retournée
+de	Aufgedeckte Karte
+it	Carta scoperta
+pl	Odkryta karta
+cs	Otočená karta
+#Make it trump
+ru	Сделать козырем
+uk	Зробити козирем
+es	Que sea triunfo
+pt	Tornar trunfo
+fr	En faire l’atout
+de	Zu Trumpf machen
+it	Rendila briscola
+pl	Niech będzie atutem
+cs	Udělat trumfem
+#Make it trump and play alone
+ru	Сделать козырем и играть одному
+uk	Зробити козирем і грати самому
+es	Que sea triunfo y jugar solo
+pt	Tornar trunfo e jogar sozinho
+fr	En faire l’atout et jouer seul
+de	Zu Trumpf machen und allein spielen
+it	Rendila briscola e gioca da solo
+pl	Atut i graj sam
+cs	Udělat trumfem a hrát sám
+#Pick it up and make it trump
+ru	Взять её и сделать козырем
+uk	Взяти її і зробити козирем
+es	Recogerla y que sea triunfo
+pt	Pegar e tornar trunfo
+fr	La prendre et en faire l’atout
+de	Aufnehmen und zu Trumpf machen
+it	Prendila e rendila briscola
+pl	Weź ją i niech będzie atutem
+cs	Vzít ji a udělat trumfem
+#Pick it up and play alone
+ru	Взять её и играть одному
+uk	Взяти її і грати самому
+es	Recogerla y jugar solo
+pt	Pegar e jogar sozinho
+fr	La prendre et jouer seul
+de	Aufnehmen und allein spielen
+it	Prendila e gioca da solo
+pl	Weź ją i graj sam
+cs	Vzít ji a hrát sám
+#Say yes with a strong hand
+ru	Соглашайся с сильной рукой
+uk	Погоджуйся із сильною рукою
+es	Di que sí con una mano fuerte
+pt	Diga sim com uma mão forte
+fr	Dis oui avec une main forte
+de	Sag Ja mit einer starken Hand
+it	Di’ sì con una mano forte
+pl	Zgadzaj się z silną ręką
+cs	Řekni ano se silnou rukou
+#The face-up card is 9♥.
+ru	Открытая карта — 9♥.
+uk	Відкрита карта — 9♥.
+es	La carta boca arriba es el 9♥.
+pt	A carta virada é o 9♥.
+fr	La carte retournée est le 9♥.
+de	Die aufgedeckte Karte ist die 9♥.
+it	La carta scoperta è il 9♥.
+pl	Odkryta karta to 9♥.
+cs	Otočená karta je 9♥.
+#The face-up card is A♠.
+ru	Открытая карта — A♠.
+uk	Відкрита карта — A♠.
+es	La carta boca arriba es el A♠.
+pt	A carta virada é o A♠.
+fr	La carte retournée est l’A♠.
+de	Die aufgedeckte Karte ist das A♠.
+it	La carta scoperta è l’A♠.
+pl	Odkryta karta to A♠.
+cs	Otočená karta je A♠.
+#The face-up card is 10♣.
+ru	Открытая карта — 10♣.
+uk	Відкрита карта — 10♣.
+es	La carta boca arriba es el 10♣.
+pt	A carta virada é o 10♣.
+fr	La carte retournée est le 10♣.
+de	Die aufgedeckte Karte ist die 10♣.
+it	La carta scoperta è il 10♣.
+pl	Odkryta karta to 10♣.
+cs	Otočená karta je 10♣.
+#The face-up card is J♦, and the other team is dealing.
+ru	Открытая карта — J♦, и сдаёт другая команда.
+uk	Відкрита карта — J♦, і роздає інша команда.
+es	La carta boca arriba es la J♦, y reparte el otro equipo.
+pt	A carta virada é o J♦, e o outro time está dando as cartas.
+fr	La carte retournée est le J♦, et c’est l’autre équipe qui distribue.
+de	Die aufgedeckte Karte ist der J♦, und das andere Team gibt.
+it	La carta scoperta è il J♦, e dà le carte l’altra squadra.
+pl	Odkryta karta to J♦, a rozdaje druga drużyna.
+cs	Otočená karta je J♦ a rozdává druhý tým.
+#You have J♥, J♦, A♥, K♣ and 10♠.
+ru	У тебя J♥, J♦, A♥, K♣ и 10♠.
+uk	У тебе J♥, J♦, A♥, K♣ і 10♠.
+es	Tienes J♥, J♦, A♥, K♣ y 10♠.
+pt	Você tem J♥, J♦, A♥, K♣ e 10♠.
+fr	Tu as J♥, J♦, A♥, K♣ et 10♠.
+de	Du hast J♥, J♦, A♥, K♣ und 10♠.
+it	Hai J♥, J♦, A♥, K♣ e 10♠.
+pl	Masz J♥, J♦, A♥, K♣ i 10♠.
+cs	Máš J♥, J♦, A♥, K♣ a 10♠.
+#You have 9♠, 10♥, Q♦, K♣ and 9♣.
+ru	У тебя 9♠, 10♥, Q♦, K♣ и 9♣.
+uk	У тебе 9♠, 10♥, Q♦, K♣ і 9♣.
+es	Tienes 9♠, 10♥, Q♦, K♣ y 9♣.
+pt	Você tem 9♠, 10♥, Q♦, K♣ e 9♣.
+fr	Tu as 9♠, 10♥, Q♦, K♣ et 9♣.
+de	Du hast 9♠, 10♥, Q♦, K♣ und 9♣.
+it	Hai 9♠, 10♥, Q♦, K♣ e 9♣.
+pl	Masz 9♠, 10♥, Q♦, K♣ i 9♣.
+cs	Máš 9♠, 10♥, Q♦, K♣ a 9♣.
+#You have J♣, J♠, A♣, K♣ and A♦.
+ru	У тебя J♣, J♠, A♣, K♣ и A♦.
+uk	У тебе J♣, J♠, A♣, K♣ і A♦.
+es	Tienes J♣, J♠, A♣, K♣ y A♦.
+pt	Você tem J♣, J♠, A♣, K♣ e A♦.
+fr	Tu as J♣, J♠, A♣, K♣ et A♦.
+de	Du hast J♣, J♠, A♣, K♣ und A♦.
+it	Hai J♣, J♠, A♣, K♣ e A♦.
+pl	Masz J♣, J♠, A♣, K♣ i A♦.
+cs	Máš J♣, J♠, A♣, K♣ a A♦.
+#You have J♠, A♠, K♠, 10♠ and 9♣.
+ru	У тебя J♠, A♠, K♠, 10♠ и 9♣.
+uk	У тебе J♠, A♠, K♠, 10♠ і 9♣.
+es	Tienes J♠, A♠, K♠, 10♠ y 9♣.
+pt	Você tem J♠, A♠, K♠, 10♠ e 9♣.
+fr	Tu as J♠, A♠, K♠, 10♠ et 9♣.
+de	Du hast J♠, A♠, K♠, 10♠ und 9♣.
+it	Hai J♠, A♠, K♠, 10♠ e 9♣.
+pl	Masz J♠, A♠, K♠, 10♠ i 9♣.
+cs	Máš J♠, A♠, K♠, 10♠ a 9♣.
+#Do you make hearts trump, or pass?
+ru	Сделаешь червы козырями или спасуешь?
+uk	Зробиш чирви козирями чи спасуєш?
+es	¿Haces triunfo los corazones o pasas?
+pt	Você torna copas trunfo ou passa?
+fr	Tu choisis cœur comme atout, ou tu passes ?
+de	Machst du Herz zu Trumpf oder passt du?
+it	Rendi briscola cuori o passi?
+pl	Wybierasz kiery na atut czy pasujesz?
+cs	Zvolíš srdce jako trumf, nebo pasuješ?
+#Do you make spades trump, or pass?
+ru	Сделаешь пики козырями или спасуешь?
+uk	Зробиш піки козирями чи спасуєш?
+es	¿Haces triunfo las picas o pasas?
+pt	Você torna espadas trunfo ou passa?
+fr	Tu choisis pique comme atout, ou tu passes ?
+de	Machst du Pik zu Trumpf oder passt du?
+it	Rendi briscola picche o passi?
+pl	Wybierasz piki na atut czy pasujesz?
+cs	Zvolíš piky jako trumf, nebo pasuješ?
+#Do you make clubs trump, or pass?
+ru	Сделаешь трефы козырями или спасуешь?
+uk	Зробиш трефи козирями чи спасуєш?
+es	¿Haces triunfo los tréboles o pasas?
+pt	Você torna paus trunfo ou passa?
+fr	Tu choisis trèfle comme atout, ou tu passes ?
+de	Machst du Kreuz zu Trumpf oder passt du?
+it	Rendi briscola fiori o passi?
+pl	Wybierasz trefle na atut czy pasujesz?
+cs	Zvolíš kříže jako trumf, nebo pasuješ?
+#Do you make diamonds trump, or pass?
+ru	Сделаешь бубны козырями или спасуешь?
+uk	Зробиш бубни козирями чи спасуєш?
+es	¿Haces triunfo los diamantes o pasas?
+pt	Você torna ouros trunfo ou passa?
+fr	Tu choisis carreau comme atout, ou tu passes ?
+de	Machst du Karo zu Trumpf oder passt du?
+it	Rendi briscola quadri o passi?
+pl	Wybierasz kara na atut czy pasujesz?
+cs	Zvolíš kára jako trumf, nebo pasuješ?
+#With hearts as trump, you have J♥ (the best card), J♦ (the second best) and A♥.
+ru	Если козыри — червы, у тебя J♥ (лучшая карта), J♦ (вторая по силе) и A♥.
+uk	Якщо козирі — чирви, у тебе J♥ (найкраща карта), J♦ (друга за силою) і A♥.
+es	Con corazones de triunfo, tienes la J♥ (la mejor carta), la J♦ (la segunda) y el A♥.
+pt	Com copas de trunfo, você tem o J♥ (a melhor carta), o J♦ (a segunda melhor) e o A♥.
+fr	Avec cœur à l’atout, tu as le J♥ (la meilleure carte), le J♦ (la deuxième) et l’A♥.
+de	Mit Herz als Trumpf hast du J♥ (die beste Karte), J♦ (die zweitbeste) und A♥.
+it	Con cuori di briscola, hai il J♥ (la carta migliore), il J♦ (la seconda) e l’A♥.
+pl	Gdy atutem są kiery, masz J♥ (najlepszą kartę), J♦ (drugą najlepszą) i A♥.
+cs	Když jsou trumfy srdce, máš J♥ (nejlepší kartu), J♦ (druhou nejlepší) a A♥.
+#Those are the 3 best trumps.
+ru	Это 3 лучших козыря.
+uk	Це 3 найкращі козирі.
+es	Son los 3 mejores triunfos.
+pt	São os 3 melhores trunfos.
+fr	Ce sont les 3 meilleurs atouts.
+de	Das sind die 3 besten Trümpfe.
+it	Sono le 3 briscole migliori.
+pl	To 3 najlepsze atuty.
+cs	To jsou 3 nejlepší trumfy.
+#Those are the 4 best trumps.
+ru	Это 4 лучших козыря.
+uk	Це 4 найкращі козирі.
+es	Son los 4 mejores triunfos.
+pt	São os 4 melhores trunfos.
+fr	Ce sont les 4 meilleurs atouts.
+de	Das sind die 4 besten Trümpfe.
+it	Sono le 4 briscole migliori.
+pl	To 4 najlepsze atuty.
+cs	To jsou 4 nejlepší trumfy.
+#That is plenty for 3 tricks.
+ru	Этого вполне хватит на 3 взятки.
+uk	Цього цілком вистачить на 3 взятки.
+es	Es más que suficiente para 3 bazas.
+pt	É mais do que suficiente para 3 vazas.
+fr	C’est largement assez pour 3 levées.
+de	Das reicht locker für 3 Stiche.
+it	Basta e avanza per 3 prese.
+pl	To spokojnie wystarczy na 3 lewy.
+cs	To bohatě stačí na 3 zdvihy.
+#Pass a weak hand
+ru	Пасуй со слабой рукой
+uk	Пасуй зі слабкою рукою
+es	Pasa con una mano débil
+pt	Passe com uma mão fraca
+fr	Passe avec une main faible
+de	Pass mit einer schwachen Hand
+it	Passa con una mano debole
+pl	Pasuj ze słabą ręką
+cs	Pasuj se slabou rukou
+#With spades as trump, you would have only the 9♠.
+ru	Если козыри — пики, у тебя была бы только 9♠.
+uk	Якщо козирі — піки, у тебе була б лише 9♠.
+es	Con picas de triunfo, solo tendrías el 9♠.
+pt	Com espadas de trunfo, você teria só o 9♠.
+fr	Avec pique à l’atout, tu n’aurais que le 9♠.
+de	Mit Pik als Trumpf hättest du nur die 9♠.
+it	Con picche di briscola, avresti solo il 9♠.
+pl	Gdyby atutem były piki, miałbyś tylko 9♠.
+cs	Kdyby byly trumfy piky, měl bys jen 9♠.
+#And the dealer, from the other team, would pick up the A♠.
+ru	А сдающий из другой команды забрал бы A♠.
+uk	А роздавач з іншої команди забрав би A♠.
+es	Y el que reparte, del otro equipo, se llevaría el A♠.
+pt	E quem dá as cartas, do outro time, pegaria o A♠.
+fr	Et le donneur, de l’autre équipe, prendrait l’A♠.
+de	Und der Geber vom anderen Team würde das A♠ aufnehmen.
+it	E il mazziere, dell’altra squadra, prenderebbe l’A♠.
+pl	A rozdający z drugiej drużyny wziąłby A♠.
+cs	A rozdávající z druhého týmu by si vzal A♠.
+#Pass and wait.
+ru	Пасуй и жди.
+uk	Пасуй і чекай.
+es	Pasa y espera.
+pt	Passe e espere.
+fr	Passe et attends.
+de	Pass und warte ab.
+it	Passa e aspetta.
+pl	Pasuj i czekaj.
+cs	Pasuj a čekej.
+#Let your partner win
+ru	Дай партнёру взять взятку
+uk	Дай партнерові взяти взятку
+es	Deja ganar a tu compañero
+pt	Deixe o parceiro ganhar
+fr	Laisse gagner ton partenaire
+de	Lass deinen Partner gewinnen
+it	Lascia vincere il tuo compagno
+pl	Pozwól partnerowi wygrać
+cs	Nech partnera vyhrát
+#Your partner played A♦, and it is winning.
+ru	Партнёр положил A♦, и она выигрывает.
+uk	Партнер поклав A♦, і вона виграє.
+es	Tu compañero jugó el A♦ y va ganando.
+pt	Seu parceiro jogou o A♦, e ele está ganhando.
+fr	Ton partenaire a joué l’A♦, et il gagne.
+de	Dein Partner hat das A♦ gespielt, und es gewinnt.
+it	Il tuo compagno ha giocato l’A♦ e sta vincendo.
+pl	Partner zagrał A♦ i ten wygrywa.
+cs	Partner zahrál A♦ a vyhrává.
+#You have K♦ and 9♦, so you must play a diamond.
+ru	У тебя K♦ и 9♦, так что надо класть бубну.
+uk	У тебе K♦ і 9♦, тож треба класти бубну.
+es	Tienes K♦ y 9♦, así que debes jugar un diamante.
+pt	Você tem K♦ e 9♦, então precisa jogar ouros.
+fr	Tu as K♦ et 9♦, donc tu dois jouer carreau.
+de	Du hast K♦ und 9♦, also musst du Karo spielen.
+it	Hai K♦ e 9♦, quindi devi giocare quadri.
+pl	Masz K♦ i 9♦, więc musisz dać karo.
+cs	Máš K♦ a 9♦, takže musíš dát káro.
+#Which one?
+ru	Какую?
+uk	Яку?
+es	¿Cuál?
+pt	Qual?
+fr	Laquelle ?
+de	Welche?
+it	Quale?
+pl	Którą?
+cs	Kterou?
+#Your partner's Ace already wins the trick.
+ru	Туз партнёра уже берёт взятку.
+uk	Туз партнера вже бере взятку.
+es	El As de tu compañero ya gana la baza.
+pt	O Ás do parceiro já ganha a vaza.
+fr	L’As de ton partenaire gagne déjà la levée.
+de	Das Ass deines Partners gewinnt den Stich schon.
+it	L’Asso del tuo compagno vince già la presa.
+pl	As partnera już bierze lewę.
+cs	Partnerovo eso už zdvih bere.
+#Play the 9♦ and keep the K♦.
+ru	Положи 9♦ и оставь K♦.
+uk	Поклади 9♦ і залиш K♦.
+es	Juega el 9♦ y guarda el K♦.
+pt	Jogue o 9♦ e guarde o K♦.
+fr	Joue le 9♦ et garde le K♦.
+de	Spiel die 9♦ und behalte den K♦.
+it	Gioca il 9♦ e tieni il K♦.
+pl	Daj 9♦ i zachowaj K♦.
+cs	Dej 9♦ a nech si K♦.
+#Play the 9♠ and keep the K♠.
+ru	Положи 9♠ и оставь K♠.
+uk	Поклади 9♠ і залиш K♠.
+es	Juega el 9♠ y guarda el K♠.
+pt	Jogue o 9♠ e guarde o K♠.
+fr	Joue le 9♠ et garde le K♠.
+de	Spiel die 9♠ und behalte den K♠.
+it	Gioca il 9♠ e tieni il K♠.
+pl	Daj 9♠ i zachowaj K♠.
+cs	Dej 9♠ a nech si K♠.
+#It is now the best diamond.
+ru	Теперь это лучшая бубна.
+uk	Тепер це найкраща бубна.
+es	Ahora es el mejor diamante.
+pt	Agora é a melhor carta de ouros.
+fr	C’est maintenant le meilleur carreau.
+de	Das ist jetzt die beste Karo-Karte.
+it	Ora è la carta di quadri migliore.
+pl	Teraz to najlepsze karo.
+cs	Teď je to nejlepší káro.
+#It is now the best spade.
+ru	Теперь это лучшая пика.
+uk	Тепер це найкраща піка.
+es	Ahora es la mejor pica.
+pt	Agora é a melhor carta de espadas.
+fr	C’est maintenant le meilleur pique.
+de	Das ist jetzt die beste Pik-Karte.
+it	Ora è la carta di picche migliore.
+pl	Teraz to najlepszy pik.
+cs	Teď je to nejlepší pik.
+#The other team played Q♥, and you play last.
+ru	Другая команда положила Q♥, а ты ходишь последним.
+uk	Інша команда поклала Q♥, а ти ходиш останнім.
+es	El otro equipo jugó la Q♥, y tú juegas el último.
+pt	O outro time jogou a Q♥, e você joga por último.
+fr	L’autre équipe a joué la Q♥, et tu joues en dernier.
+de	Das andere Team hat die Q♥ gespielt, und du spielst als Letzter.
+it	L’altra squadra ha giocato la Q♥ e tu giochi per ultimo.
+pl	Druga drużyna zagrała Q♥, a ty grasz ostatni.
+cs	Druhý tým zahrál Q♥ a ty hraješ poslední.
+#You have A♥ and K♥.
+ru	У тебя A♥ и K♥.
+uk	У тебе A♥ і K♥.
+es	Tienes A♥ y K♥.
+pt	Você tem A♥ e K♥.
+fr	Tu as A♥ et K♥.
+de	Du hast A♥ und K♥.
+it	Hai A♥ e K♥.
+pl	Masz A♥ i K♥.
+cs	Máš A♥ a K♥.
+#You have K♠ and 9♠.
+ru	У тебя K♠ и 9♠.
+uk	У тебе K♠ і 9♠.
+es	Tienes K♠ y 9♠.
+pt	Você tem K♠ e 9♠.
+fr	Tu as K♠ et 9♠.
+de	Du hast K♠ und 9♠.
+it	Hai K♠ e 9♠.
+pl	Masz K♠ i 9♠.
+cs	Máš K♠ a 9♠.
+#The K♥ is enough, so keep the A♥ for later.
+ru	Хватает K♥, так что A♥ оставь на потом.
+uk	Вистачає K♥, тож A♥ залиш на потім.
+es	Basta con el K♥, así que guarda el A♥ para después.
+pt	O K♥ basta, então guarde o A♥ para depois.
+fr	Le K♥ suffit, alors garde l’A♥ pour plus tard.
+de	Der K♥ reicht, also heb dir das A♥ für später auf.
+it	Basta il K♥, quindi tieni l’A♥ per dopo.
+pl	Wystarczy K♥, więc A♥ zachowaj na później.
+cs	Stačí K♥, tak si A♥ nech na později.
+#The other team played A♣, and you have no clubs.
+ru	Другая команда положила A♣, а треф у тебя нет.
+uk	Інша команда поклала A♣, а треф у тебе немає.
+es	El otro equipo jugó el A♣, y no tienes tréboles.
+pt	O outro time jogou o A♣, e você não tem paus.
+fr	L’autre équipe a joué l’A♣, et tu n’as pas de trèfle.
+de	Das andere Team hat das A♣ gespielt, und du hast kein Kreuz.
+it	L’altra squadra ha giocato l’A♣ e non hai fiori.
+pl	Druga drużyna zagrała A♣, a ty nie masz trefli.
+cs	Druhý tým zahrál A♣ a ty nemáš kříže.
+#You have 9♥, J♥ and K♠.
+ru	У тебя 9♥, J♥ и K♠.
+uk	У тебе 9♥, J♥ і K♠.
+es	Tienes 9♥, J♥ y K♠.
+pt	Você tem 9♥, J♥ e K♠.
+fr	Tu as 9♥, J♥ et K♠.
+de	Du hast 9♥, J♥ und K♠.
+it	Hai 9♥, J♥ e K♠.
+pl	Masz 9♥, J♥ i K♠.
+cs	Máš 9♥, J♥ a K♠.
+#Your smallest trump, the 9♥, wins the trick.
+ru	Твой самый маленький козырь, 9♥, берёт взятку.
+uk	Твій найменший козир, 9♥, бере взятку.
+es	Tu triunfo más bajo, el 9♥, gana la baza.
+pt	Seu menor trunfo, o 9♥, ganha a vaza.
+fr	Ton plus petit atout, le 9♥, gagne la levée.
+de	Dein kleinster Trumpf, die 9♥, gewinnt den Stich.
+it	La tua briscola più bassa, il 9♥, vince la presa.
+pl	Twój najmniejszy atut, 9♥, bierze lewę.
+cs	Tvůj nejmenší trumf, 9♥, vezme zdvih.
+#The J♥ is too good to use here.
+ru	J♥ слишком хорош, чтобы тратить его здесь.
+uk	J♥ надто добрий, щоб витрачати його тут.
+es	La J♥ es demasiado buena para usarla aquí.
+pt	O J♥ é bom demais para usar aqui.
+fr	Le J♥ est trop bon pour être utilisé ici.
+de	Der J♥ ist zu gut, um ihn hier zu benutzen.
+it	Il J♥ è troppo buono per usarlo qui.
+pl	J♥ jest za dobry, żeby go tu użyć.
+cs	J♥ je moc dobrý, abys ho tu použil.
+#You have both best Jacks and the A♣ and K♣.
+ru	У тебя оба лучших валета, а ещё A♣ и K♣.
+uk	У тебе обидва найкращі валети, а ще A♣ і K♣.
+es	Tienes las dos mejores Jotas, y el A♣ y el K♣.
+pt	Você tem os dois melhores Valetes, e o A♣ e o K♣.
+fr	Tu as les deux meilleurs Valets, et l’A♣ et le K♣.
+de	Du hast beide besten Buben und A♣ und K♣.
+it	Hai i due Fanti migliori, e l’A♣ e il K♣.
+pl	Masz oba najlepsze Walety oraz A♣ i K♣.
+cs	Máš oba nejlepší kluky a k tomu A♣ a K♣.
+#Making clubs trump wins almost every time.
+ru	Если сделать трефы козырями, почти всегда выиграешь.
+uk	Якщо зробити трефи козирями, майже завжди виграєш.
+es	Hacer triunfo los tréboles gana casi siempre.
+pt	Tornar paus trunfo ganha quase sempre.
+fr	Choisir trèfle comme atout gagne presque à chaque fois.
+de	Mit Kreuz als Trumpf gewinnst du fast immer.
+it	Con fiori di briscola vinci quasi sempre.
+pl	Atut trefl wygrywa prawie zawsze.
+cs	S kříži jako trumfem vyhraješ skoro vždycky.
+#You have no diamonds, and the dealer would get the J♦, the best card.
+ru	Бубен у тебя нет, а сдающий получил бы J♦, лучшую карту.
+uk	Бубон у тебе немає, а роздавач отримав би J♦, найкращу карту.
+es	No tienes diamantes, y el que reparte se llevaría la J♦, la mejor carta.
+pt	Você não tem ouros, e quem dá as cartas ficaria com o J♦, a melhor carta.
+fr	Tu n’as pas de carreau, et le donneur aurait le J♦, la meilleure carte.
+de	Du hast kein Karo, und der Geber bekäme den J♦, die beste Karte.
+it	Non hai quadri, e il mazziere prenderebbe il J♦, la carta migliore.
+pl	Nie masz kar, a rozdający dostałby J♦, najlepszą kartę.
+cs	Nemáš kára a rozdávající by dostal J♦, nejlepší kartu.
+#If everyone passes, you can name spades next.
+ru	Если все спасуют, потом можно назвать пики.
+uk	Якщо всі спасують, потім можна назвати піки.
+es	Si todos pasan, luego puedes elegir picas.
+pt	Se todos passarem, depois você pode escolher espadas.
+fr	Si tout le monde passe, tu pourras ensuite choisir pique.
+de	Wenn alle passen, kannst du danach Pik nennen.
+it	Se tutti passano, dopo puoi scegliere picche.
+pl	Jeśli wszyscy spasują, potem możesz wybrać piki.
+cs	Když všichni pasují, můžeš pak zvolit piky.
+#Your partner's A♠ is winning, and you play last.
+ru	A♠ партнёра выигрывает, а ты ходишь последним.
+uk	A♠ партнера виграє, а ти ходиш останнім.
+es	El A♠ de tu compañero va ganando, y tú juegas el último.
+pt	O A♠ do parceiro está ganhando, e você joga por último.
+fr	L’A♠ de ton partenaire gagne, et tu joues en dernier.
+de	Das A♠ deines Partners gewinnt, und du spielst als Letzter.
+it	L’A♠ del tuo compagno sta vincendo e tu giochi per ultimo.
+pl	A♠ partnera wygrywa, a ty grasz ostatni.
+cs	Partnerovo A♠ vyhrává a ty hraješ poslední.
+#The trick is already your team's.
+ru	Взятка уже за вашей командой.
+uk	Взятка вже за вашою командою.
+es	La baza ya es de tu equipo.
+pt	A vaza já é do seu time.
+fr	La levée est déjà à ton équipe.
+de	Der Stich gehört schon deinem Team.
+it	La presa è già della tua squadra.
+pl	Lewa już należy do waszej drużyny.
+cs	Zdvih už patří vašemu týmu.
+#The trick has Q♣, 10♣ and 9♣, and you have no clubs.
+ru	Во взятке Q♣, 10♣ и 9♣, а треф у тебя нет.
+uk	У взятці Q♣, 10♣ і 9♣, а треф у тебе немає.
+es	En la baza hay Q♣, 10♣ y 9♣, y no tienes tréboles.
+pt	Na vaza estão Q♣, 10♣ e 9♣, e você não tem paus.
+fr	La levée contient Q♣, 10♣ et 9♣, et tu n’as pas de trèfle.
+de	Im Stich liegen Q♣, 10♣ und 9♣, und du hast kein Kreuz.
+it	Nella presa ci sono Q♣, 10♣ e 9♣, e non hai fiori.
+pl	W lewie są Q♣, 10♣ i 9♣, a ty nie masz trefli.
+cs	Ve zdvihu jsou Q♣, 10♣ a 9♣ a ty nemáš kříže.
+#Any trump wins.
+ru	Берёт любой козырь.
+uk	Бере будь-який козир.
+es	Cualquier triunfo gana.
+pt	Qualquer trunfo ganha.
+fr	N’importe quel atout gagne.
+de	Jeder Trumpf gewinnt.
+it	Qualsiasi briscola vince.
+pl	Każdy atut wygrywa.
+cs	Vyhraje jakýkoli trumf.
+#Use the 9♥ and keep the J♥, the best card in the game, for a trick that matters.
+ru	Положи 9♥, а J♥, лучшую карту в игре, оставь для важной взятки.
+uk	Поклади 9♥, а J♥, найкращу карту в грі, залиш для важливої взятки.
+es	Usa el 9♥ y guarda la J♥, la mejor carta del juego, para una baza importante.
+pt	Use o 9♥ e guarde o J♥, a melhor carta do jogo, para uma vaza importante.
+fr	Utilise le 9♥ et garde le J♥, la meilleure carte du jeu, pour une levée importante.
+de	Nimm die 9♥ und heb dir den J♥, die beste Karte im Spiel, für einen wichtigen Stich auf.
+it	Usa il 9♥ e tieni il J♥, la carta migliore del gioco, per una presa importante.
+pl	Użyj 9♥, a J♥, najlepszą kartę w grze, zachowaj na ważną lewę.
+cs	Použij 9♥ a J♥, nejlepší kartu ve hře, si nech na důležitý zdvih.
+#The best card in the trick is K♦.
+ru	Лучшая карта во взятке — K♦.
+uk	Найкраща карта у взятці — K♦.
+es	La mejor carta de la baza es el K♦.
+pt	A melhor carta da vaza é o K♦.
+fr	La meilleure carte de la levée est le K♦.
+de	Die beste Karte im Stich ist der K♦.
+it	La carta migliore nella presa è il K♦.
+pl	Najlepsza karta w lewie to K♦.
+cs	Nejlepší karta ve zdvihu je K♦.
+#You have J♣ (the best card), 9♣ and A♠.
+ru	У тебя J♣ (лучшая карта), 9♣ и A♠.
+uk	У тебе J♣ (найкраща карта), 9♣ і A♠.
+es	Tienes la J♣ (la mejor carta), el 9♣ y el A♠.
+pt	Você tem o J♣ (a melhor carta), o 9♣ e o A♠.
+fr	Tu as le J♣ (la meilleure carte), le 9♣ et l’A♠.
+de	Du hast J♣ (die beste Karte), 9♣ und A♠.
+it	Hai il J♣ (la carta migliore), il 9♣ e l’A♠.
+pl	Masz J♣ (najlepszą kartę), 9♣ i A♠.
+cs	Máš J♣ (nejlepší kartu), 9♣ a A♠.
+#The 9♣ wins the trick just as well.
+ru	9♣ возьмёт взятку не хуже.
+uk	9♣ візьме взятку не гірше.
+es	El 9♣ gana la baza igual de bien.
+pt	O 9♣ ganha a vaza do mesmo jeito.
+fr	Le 9♣ gagne la levée tout aussi bien.
+de	Die 9♣ gewinnt den Stich genauso.
+it	Il 9♣ vince la presa lo stesso.
+pl	9♣ weźmie lewę tak samo.
+cs	9♣ vezme zdvih stejně dobře.
+#Using the J♣ here would waste your best card.
+ru	Если положить тут J♣, лучшая карта пропадёт зря.
+uk	Якщо покласти тут J♣, найкраща карта пропаде марно.
+es	Usar aquí la J♣ sería malgastar tu mejor carta.
+pt	Usar o J♣ aqui seria desperdiçar sua melhor carta.
+fr	Utiliser le J♣ ici gaspillerait ta meilleure carte.
+de	Den J♣ hier zu nehmen, verschwendet deine beste Karte.
+it	Usare qui il J♣ sprecherebbe la tua carta migliore.
+pl	Użycie tu J♣ zmarnowałoby twoją najlepszą kartę.
+cs	Použít tady J♣ by bylo plýtvání nejlepší kartou.
+#Your partner's A♣ is winning, and you have no clubs.
+ru	A♣ партнёра выигрывает, а треф у тебя нет.
+uk	A♣ партнера виграє, а треф у тебе немає.
+es	El A♣ de tu compañero va ganando, y no tienes tréboles.
+pt	O A♣ do parceiro está ganhando, e você não tem paus.
+fr	L’A♣ de ton partenaire gagne, et tu n’as pas de trèfle.
+de	Das A♣ deines Partners gewinnt, und du hast kein Kreuz.
+it	L’A♣ del tuo compagno sta vincendo e non hai fiori.
+pl	A♣ partnera wygrywa, a ty nie masz trefli.
+cs	Partnerovo A♣ vyhrává a ty nemáš kříže.
+#You have J♦, 10♦ and 9♠.
+ru	У тебя J♦, 10♦ и 9♠.
+uk	У тебе J♦, 10♦ і 9♠.
+es	Tienes J♦, 10♦ y 9♠.
+pt	Você tem J♦, 10♦ e 9♠.
+fr	Tu as J♦, 10♦ et 9♠.
+de	Du hast J♦, 10♦ und 9♠.
+it	Hai J♦, 10♦ e 9♠.
+pl	Masz J♦, 10♦ i 9♠.
+cs	Máš J♦, 10♦ a 9♠.
+#Throw away the 9♠ and keep both trumps.
+ru	Сбрось 9♠ и оставь оба козыря.
+uk	Скинь 9♠ і залиш обидва козирі.
+es	Tira el 9♠ y guarda los dos triunfos.
+pt	Descarte o 9♠ e guarde os dois trunfos.
+fr	Jette le 9♠ et garde tes deux atouts.
+de	Wirf die 9♠ ab und behalte beide Trümpfe.
+it	Scarta il 9♠ e tieni entrambe le briscole.
+pl	Wyrzuć 9♠ i zachowaj oba atuty.
+cs	Odhoď 9♠ a nech si oba trumfy.
+#The other team played K♣, your partner played 9♣, and the other opponent played the J♠, the best card.
+ru	Другая команда положила K♣, партнёр — 9♣, а второй соперник — J♠, лучшую карту.
+uk	Інша команда поклала K♣, партнер — 9♣, а другий суперник — J♠, найкращу карту.
+es	El otro equipo jugó el K♣, tu compañero el 9♣, y el otro rival la J♠, la mejor carta.
+pt	O outro time jogou o K♣, seu parceiro o 9♣, e o outro adversário o J♠, a melhor carta.
+fr	L’autre équipe a joué le K♣, ton partenaire le 9♣, et l’autre adversaire le J♠, la meilleure carte.
+de	Das andere Team hat den K♣ gespielt, dein Partner die 9♣, und der andere Gegner den J♠, die beste Karte.
+it	L’altra squadra ha giocato il K♣, il tuo compagno il 9♣ e l’altro avversario il J♠, la carta migliore.
+pl	Druga drużyna zagrała K♣, partner 9♣, a drugi rywal J♠, najlepszą kartę.
+cs	Druhý tým zahrál K♣, partner 9♣ a druhý soupeř J♠, nejlepší kartu.
+#You have no clubs: A♠, K♥ and 9♦.
+ru	Треф у тебя нет: A♠, K♥ и 9♦.
+uk	Треф у тебе немає: A♠, K♥ і 9♦.
+es	No tienes tréboles: A♠, K♥ y 9♦.
+pt	Você não tem paus: A♠, K♥ e 9♦.
+fr	Tu n’as pas de trèfle : A♠, K♥ et 9♦.
+de	Du hast kein Kreuz: A♠, K♥ und 9♦.
+it	Non hai fiori: A♠, K♥ e 9♦.
+pl	Nie masz trefli: A♠, K♥ i 9♦.
+cs	Nemáš kříže: A♠, K♥ a 9♦.
+#Nothing beats the J♠.
+ru	J♠ ничем не побить.
+uk	J♠ нічим не побити.
+es	Nada gana a la J♠.
+pt	Nada vence o J♠.
+fr	Rien ne bat le J♠.
+de	Nichts schlägt den J♠.
+it	Niente batte il J♠.
+pl	Nic nie bije J♠.
+cs	J♠ nic nepřebije.
+#Keep the A♠ for a later trick and throw away the 9♦.
+ru	Оставь A♠ на потом и сбрось 9♦.
+uk	Залиш A♠ на потім і скинь 9♦.
+es	Guarda el A♠ para otra baza y tira el 9♦.
+pt	Guarde o A♠ para outra vaza e descarte o 9♦.
+fr	Garde l’A♠ pour une autre levée et jette le 9♦.
+de	Heb dir das A♠ für später auf und wirf die 9♦ ab.
+it	Tieni l’A♠ per un’altra presa e scarta il 9♦.
+pl	Zachowaj A♠ na później i wyrzuć 9♦.
+cs	Nech si A♠ na později a odhoď 9♦.
+#Win with a smaller card
+ru	Бери взятку картой поменьше
+uk	Бери взятку меншою картою
+es	Gana con una carta más baja
+pt	Ganhe com uma carta menor
+fr	Gagne avec une carte plus petite
+de	Gewinne mit einer kleineren Karte
+it	Vinci con una carta più bassa
+pl	Wygraj mniejszą kartą
+cs	Vyhraj menší kartou
+#You get points two ways: by showing special groups of cards, called meld, and by winning tricks with point cards.
+ru	Очки дают двумя способами: за показ особых групп карт, они называются комбинациями, и за взятки с карт-очками.
+uk	Очки дають двома способами: за показ особливих груп карт, вони називаються комбінаціями, і за взятки з картами-очками.
+es	Ganas puntos de dos maneras: enseñando grupos especiales de cartas, llamados combinaciones, y ganando bazas con cartas de puntos.
+pt	Você ganha pontos de dois jeitos: mostrando grupos especiais de cartas, chamados combinações, e ganhando vazas com cartas de pontos.
+fr	On gagne des points de deux façons : en montrant des groupes spéciaux de cartes, les annonces, et en gagnant des levées avec des cartes à points.
+de	Punkte gibt es auf zwei Arten: für besondere Kartengruppen, die du zeigst (die Meldung), und für Stiche mit Punktkarten.
+it	Fai punti in due modi: mostrando gruppi speciali di carte, le combinazioni, e vincendo prese con carte che valgono punti.
+pl	Punkty zdobywa się na dwa sposoby: pokazując specjalne grupy kart, czyli meldunki, i biorąc lewy z kartami punktowymi.
+cs	Body dostaneš dvěma způsoby: když ukážeš zvláštní skupiny karet, kterým se říká kombinace, a když bereš zdvihy s bodovými kartami.
+#The first team to get 1,500 points wins.
+ru	Побеждает команда, которая первой наберёт 1500 очков.
+uk	Перемагає команда, яка першою набере 1500 очок.
+es	Gana el primer equipo que llegue a 1.500 puntos.
+pt	Ganha o primeiro time a chegar a 1.500 pontos.
+fr	La première équipe à 1 500 points gagne.
+de	Das Team, das zuerst 1.500 Punkte hat, gewinnt.
+it	Vince la prima squadra che arriva a 1.500 punti.
+pl	Wygrywa drużyna, która pierwsza zdobędzie 1500 punktów.
+cs	Vyhraje tým, který první získá 1 500 bodů.
+#There are 48 cards: two of each A, 10, K, Q, J and 9 in every suit.
+ru	Всего 48 карт: в каждой масти по две карты A, 10, K, Q, J и 9.
+uk	Усього 48 карт: у кожній масті по дві карти A, 10, K, Q, J і 9.
+es	Hay 48 cartas: dos de cada A, 10, K, Q, J y 9 en cada palo.
+pt	São 48 cartas: duas de cada A, 10, K, Q, J e 9 em cada naipe.
+fr	Il y a 48 cartes : deux de chaque A, 10, K, Q, J et 9 dans chaque couleur.
+de	Es gibt 48 Karten: in jeder Farbe je zwei A, 10, K, Q, J und 9.
+it	Ci sono 48 carte: due di ogni A, 10, K, Q, J e 9 in ogni seme.
+pl	Jest 48 kart: w każdym kolorze po dwie A, 10, K, Q, J i 9.
+cs	Je 48 karet: v každé barvě po dvou A, 10, K, Q, J a 9.
+#The order, from best to worst: A, 10, K, Q, J, 9.
+ru	Порядок от сильной к слабой: A, 10, K, Q, J, 9.
+uk	Порядок від сильної до слабкої: A, 10, K, Q, J, 9.
+es	El orden, de mejor a peor: A, 10, K, Q, J, 9.
+pt	A ordem, da melhor para a pior: A, 10, K, Q, J, 9.
+fr	L’ordre, de la meilleure à la plus faible : A, 10, K, Q, J, 9.
+de	Die Reihenfolge, von der besten zur schwächsten: A, 10, K, Q, J, 9.
+it	L’ordine, dalla migliore alla peggiore: A, 10, K, Q, J, 9.
+pl	Kolejność od najlepszej do najsłabszej: A, 10, K, Q, J, 9.
+cs	Pořadí od nejlepší po nejslabší: A, 10, K, Q, J, 9.
+#Yes, the 10 beats the King!
+ru	Да, 10 бьёт короля!
+uk	Так, 10 б’є короля!
+es	¡Sí, el 10 gana al Rey!
+pt	Sim, o 10 vence o Rei!
+fr	Oui, le 10 bat le Roi !
+de	Ja, die 10 schlägt den König!
+it	Sì, il 10 batte il Re!
+pl	Tak, 10 bije Króla!
+cs	Ano, 10 přebije krále!
+#Aces, 10s and Kings are point cards.
+ru	Тузы, десятки и короли — карты с очками.
+uk	Тузи, десятки й королі — карти з очками.
+es	Los Ases, los 10 y los Reyes son cartas de puntos.
+pt	Ases, 10 e Reis são cartas de pontos.
+fr	Les As, les 10 et les Rois sont des cartes à points.
+de	Asse, 10er und Könige sind Punktkarten.
+it	Assi, 10 e Re sono carte che valgono punti.
+pl	Asy, dziesiątki i Króle to karty punktowe.
+cs	Esa, desítky a králové jsou bodové karty.
+#Each one is worth 10 points.
+ru	Каждая стоит 10 очков.
+uk	Кожна коштує 10 очок.
+es	Cada una vale 10 puntos.
+pt	Cada uma vale 10 pontos.
+fr	Chacune vaut 10 points.
+de	Jede ist 10 Punkte wert.
+it	Ognuna vale 10 punti.
+pl	Każda jest warta 10 punktów.
+cs	Každá má 10 bodů.
+#The last trick is worth 10 points too.
+ru	Последняя взятка тоже стоит 10 очков.
+uk	Остання взятка теж коштує 10 очок.
+es	La última baza también vale 10 puntos.
+pt	A última vaza também vale 10 pontos.
+fr	La dernière levée vaut aussi 10 points.
+de	Der letzte Stich ist auch 10 Punkte wert.
+it	Anche l’ultima presa vale 10 punti.
+pl	Ostatnia lewa też jest warta 10 punktów.
+cs	Poslední zdvih má taky 10 bodů.
+#Meld is a special group of cards you show for points.
+ru	Комбинация — это особая группа карт, которую показывают ради очков.
+uk	Комбінація — це особлива група карт, яку показують заради очок.
+es	Una combinación es un grupo especial de cartas que enseñas para ganar puntos.
+pt	Combinação é um grupo especial de cartas que você mostra para ganhar pontos.
+fr	Une annonce est un groupe spécial de cartes que tu montres pour marquer des points.
+de	Eine Meldung ist eine besondere Kartengruppe, die du für Punkte zeigst.
+it	Una combinazione è un gruppo speciale di carte che mostri per fare punti.
+pl	Meldunek to specjalna grupa kart, którą pokazujesz za punkty.
+cs	Kombinace je zvláštní skupina karet, kterou ukážeš za body.
+#A King and Queen of the same suit (a marriage) is worth 20.
+ru	Король и дама одной масти (марьяж) стоят 20.
+uk	Король і дама однієї масті (мар’яж) коштують 20.
+es	Un Rey y una Reina del mismo palo (un matrimonio) valen 20.
+pt	Um Rei e uma Dama do mesmo naipe (um casamento) valem 20.
+fr	Un Roi et une Dame de la même couleur (un mariage) valent 20.
+de	König und Dame derselben Farbe (eine Hochzeit) sind 20 wert.
+it	Un Re e una Donna dello stesso seme (un matrimonio) valgono 20.
+pl	Król i Dama w tym samym kolorze (małżeństwo) są warte 20.
+cs	Král a dáma stejné barvy (manželství) mají 20.
+#A, 10, K, Q and J of trump (a run) is worth 150.
+ru	A, 10, K, Q и J козырной масти (серия) стоят 150.
+uk	A, 10, K, Q і J козирної масті (серія) коштують 150.
+es	A, 10, K, Q y J de triunfo (una escalera) valen 150.
+pt	A, 10, K, Q e J de trunfo (uma sequência) valem 150.
+fr	A, 10, K, Q et J d’atout (une séquence) valent 150.
+de	A, 10, K, Q und J in Trumpf (eine Folge) sind 150 wert.
+it	A, 10, K, Q e J di briscola (una scala) valgono 150.
+pl	A, 10, K, Q i J w atucie (sekwens) są warte 150.
+cs	A, 10, K, Q a J trumfové barvy (postupka) mají 150.
+#One Ace of each suit is worth 100.
+ru	По одному тузу каждой масти — 100.
+uk	По одному тузу кожної масті — 100.
+es	Un As de cada palo vale 100.
+pt	Um Ás de cada naipe vale 100.
+fr	Un As de chaque couleur vaut 100.
+de	Ein Ass jeder Farbe ist 100 wert.
+it	Un Asso per ogni seme vale 100.
+pl	Po jednym Asie w każdym kolorze to 100.
+cs	Jedno eso od každé barvy má 100.
+#First you bid: you say how many points your team will get.
+ru	Сначала торговля: ты говоришь, сколько очков наберёт твоя команда.
+uk	Спершу торгівля: ти кажеш, скільки очок набере твоя команда.
+es	Primero se puja: dices cuántos puntos conseguirá tu equipo.
+pt	Primeiro vem o lance: você diz quantos pontos seu time vai fazer.
+fr	D’abord on enchérit : tu dis combien de points ton équipe va marquer.
+de	Zuerst wird geboten: Du sagst, wie viele Punkte dein Team holt.
+it	Prima si dichiara: dici quanti punti farà la tua squadra.
+pl	Najpierw licytacja: mówisz, ile punktów zdobędzie twoja drużyna.
+cs	Nejdřív se draží: řekneš, kolik bodů tvůj tým získá.
+#The lowest bid is 250.
+ru	Самая маленькая заявка — 250.
+uk	Найменша заявка — 250.
+es	La puja más baja es 250.
+pt	O menor lance é 250.
+fr	L’enchère la plus basse est 250.
+de	Das kleinste Gebot ist 250.
+it	La dichiarazione più bassa è 250.
+pl	Najniższa odzywka to 250.
+cs	Nejnižší dražba je 250.
+#The player who bids the most chooses the trump suit.
+ru	Тот, кто заявил больше всех, выбирает козырную масть.
+uk	Той, хто заявив найбільше, вибирає козирну масть.
+es	Quien puja más elige el palo de triunfo.
+pt	Quem dá o maior lance escolhe o naipe de trunfo.
+fr	Celui qui enchérit le plus choisit l’atout.
+de	Wer am meisten bietet, wählt die Trumpffarbe.
+it	Chi dichiara di più sceglie il seme di briscola.
+pl	Kto zalicytuje najwięcej, wybiera kolor atutowy.
+cs	Kdo dá nejvyšší dražbu, vybere trumfovou barvu.
+#The bidder's partner passes 4 cards to the bidder, and the bidder passes 4 cards back.
+ru	Партнёр победителя торговли передаёт ему 4 карты, а тот отдаёт 4 карты обратно.
+uk	Партнер переможця торгівлі передає йому 4 карти, а той віддає 4 карти назад.
+es	El compañero del que ganó la puja le pasa 4 cartas, y él le devuelve 4.
+pt	O parceiro de quem ganhou o lance passa 4 cartas para ele, e ele devolve 4.
+fr	Le partenaire de celui qui a gagné l’enchère lui passe 4 cartes, et il en rend 4.
+de	Der Partner des Höchstbietenden gibt ihm 4 Karten, und er gibt 4 Karten zurück.
+it	Il compagno di chi ha vinto la dichiarazione gli passa 4 carte, e lui ne restituisce 4.
+pl	Partner zwycięzcy licytacji daje mu 4 karty, a on oddaje 4 karty z powrotem.
+cs	Partner vítěze dražby mu dá 4 karty a ten mu 4 karty vrátí.
+#Then everyone shows their meld, and the bidder plays the first card.
+ru	Потом все показывают комбинации, и победитель торговли кладёт первую карту.
+uk	Потім усі показують комбінації, і переможець торгівлі кладе першу карту.
+es	Luego todos enseñan sus combinaciones, y el que ganó la puja juega la primera carta.
+pt	Depois todos mostram suas combinações, e quem ganhou o lance joga a primeira carta.
+fr	Puis chacun montre ses annonces, et celui qui a gagné l’enchère joue la première carte.
+de	Dann zeigt jeder seine Meldung, und der Höchstbietende spielt die erste Karte.
+it	Poi tutti mostrano le combinazioni, e chi ha vinto la dichiarazione gioca la prima carta.
+pl	Potem wszyscy pokazują meldunki, a zwycięzca licytacji kładzie pierwszą kartę.
+cs	Pak všichni ukážou kombinace a vítěz dražby zahraje první kartu.
+#If you have a card of the suit that was played first, you must play it, and beat the best card if you can.
+ru	Если у тебя есть карта той масти, с которой начали, ты должен её положить и побить лучшую карту, если можешь.
+uk	Якщо в тебе є карта тієї масті, з якої почали, ти мусиш її покласти й побити найкращу карту, якщо можеш.
+es	Si tienes una carta del palo que salió primero, tienes que jugarla, y ganar a la mejor carta si puedes.
+pt	Se você tem uma carta do naipe que saiu primeiro, tem que jogá-la, e vencer a melhor carta se puder.
+fr	Si tu as une carte de la couleur jouée en premier, tu dois la jouer, et battre la meilleure carte si tu peux.
+de	Wenn du eine Karte der zuerst gespielten Farbe hast, musst du sie spielen und die beste Karte schlagen, wenn du kannst.
+it	Se hai una carta del seme giocato per primo, devi giocarla, e battere la carta migliore se puoi.
+pl	Jeśli masz kartę w kolorze, który zagrano pierwszy, musisz ją dołożyć i przebić najlepszą kartę, jeśli możesz.
+cs	Když máš kartu barvy, která se hrála první, musíš ji dát a přebít nejlepší kartu, když můžeš.
+#If you do not, play a trump.
+ru	Если нет, положи козырь.
+uk	Якщо ні, поклади козир.
+es	Si no, juega un triunfo.
+pt	Se não tiver, jogue um trunfo.
+fr	Sinon, joue un atout.
+de	Wenn nicht, spiel Trumpf.
+it	Se no, gioca una briscola.
+pl	Jeśli nie, daj atut.
+cs	Když ne, dej trumf.
+#Choose the suit where you have the most cards and the most meld as trump.
+ru	Выбирай козырем масть, где у тебя больше всего карт и комбинаций.
+uk	Вибирай козирем масть, де в тебе найбільше карт і комбінацій.
+es	Elige como triunfo el palo en el que tengas más cartas y más combinaciones.
+pt	Escolha como trunfo o naipe em que você tem mais cartas e mais combinações.
+fr	Choisis comme atout la couleur où tu as le plus de cartes et le plus d’annonces.
+de	Wähle als Trumpf die Farbe, in der du die meisten Karten und die größte Meldung hast.
+it	Scegli come briscola il seme in cui hai più carte e più combinazioni.
+pl	Na atut wybieraj kolor, w którym masz najwięcej kart i meldunków.
+cs	Jako trumf zvol barvu, ve které máš nejvíc karet a kombinací.
+#If your partner is winning the trick, give them a point card (A, 10 or K).
+ru	Если взятку берёт партнёр, отдай ему карту с очками (A, 10 или K).
+uk	Якщо взятку бере партнер, віддай йому карту з очками (A, 10 або K).
+es	Si tu compañero gana la baza, dale una carta de puntos (A, 10 o K).
+pt	Se o parceiro está ganhando a vaza, dê a ele uma carta de pontos (A, 10 ou K).
+fr	Si ton partenaire gagne la levée, donne-lui une carte à points (A, 10 ou K).
+de	Wenn dein Partner den Stich gewinnt, gib ihm eine Punktkarte (A, 10 oder K).
+it	Se il tuo compagno sta vincendo la presa, dagli una carta che vale punti (A, 10 o K).
+pl	Jeśli partner bierze lewę, daj mu kartę punktową (A, 10 albo K).
+cs	Když zdvih bere partner, dej mu bodovou kartu (A, 10 nebo K).
+#If you cannot win the trick, play a card with no points (Q, J or 9).
+ru	Если взятку не взять, клади карту без очков (Q, J или 9).
+uk	Якщо взятку не взяти, клади карту без очок (Q, J або 9).
+es	Si no puedes ganar la baza, juega una carta sin puntos (Q, J o 9).
+pt	Se não puder ganhar a vaza, jogue uma carta sem pontos (Q, J ou 9).
+fr	Si tu ne peux pas gagner la levée, joue une carte sans points (Q, J ou 9).
+de	Wenn du den Stich nicht gewinnen kannst, spiel eine Karte ohne Punkte (Q, J oder 9).
+it	Se non puoi vincere la presa, gioca una carta senza punti (Q, J o 9).
+pl	Jeśli nie weźmiesz lewy, daj kartę bez punktów (Q, J albo 9).
+cs	Když zdvih nevezmeš, dej kartu bez bodů (Q, J nebo 9).
+#Get the points you bid with meld and tricks, and be the first to reach 1,500 points.
+ru	Наберите заявленные очки комбинациями и взятками и первыми дойдите до 1500 очков.
+uk	Наберіть заявлені очки комбінаціями й взятками та першими дійдіть до 1500 очок.
+es	Conseguid los puntos que pujasteis con combinaciones y bazas, y llegad primero a 1.500 puntos.
+pt	Façam os pontos do lance com combinações e vazas, e cheguem primeiro a 1.500 pontos.
+fr	Marquez les points annoncés avec les annonces et les levées, et atteignez 1 500 points en premier.
+de	Holt die gebotenen Punkte mit Meldung und Stichen, und seid als Erste bei 1.500 Punkten.
+it	Fate i punti dichiarati con combinazioni e prese, e arrivate per primi a 1.500 punti.
+pl	Zdobądźcie zalicytowane punkty meldunkami i lewami, i jako pierwsi dojdźcie do 1500 punktów.
+cs	Získejte vydražené body kombinacemi a zdvihy a buďte první na 1 500 bodech.
+#A marriage: 20 points
+ru	Марьяж: 20 очков
+uk	Мар’яж: 20 очок
+es	Un matrimonio: 20 puntos
+pt	Um casamento: 20 pontos
+fr	Un mariage : 20 points
+de	Eine Hochzeit: 20 Punkte
+it	Un matrimonio: 20 punti
+pl	Małżeństwo: 20 punktów
+cs	Manželství: 20 bodů
+#A run in trump: 150 points
+ru	Серия в козырях: 150 очков
+uk	Серія в козирях: 150 очок
+es	Una escalera de triunfo: 150 puntos
+pt	Uma sequência de trunfo: 150 pontos
+fr	Une séquence à l’atout : 150 points
+de	Eine Folge in Trumpf: 150 Punkte
+it	Una scala di briscola: 150 punti
+pl	Sekwens w atucie: 150 punktów
+cs	Postupka v trumfech: 150 bodů
+#Point cards: 10 points each
+ru	Карты с очками: по 10 очков
+uk	Карти з очками: по 10 очок
+es	Cartas de puntos: 10 puntos cada una
+pt	Cartas de pontos: 10 pontos cada
+fr	Cartes à points : 10 points chacune
+de	Punktkarten: je 10 Punkte
+it	Carte da punti: 10 punti ciascuna
+pl	Karty punktowe: po 10 punktów
+cs	Bodové karty: po 10 bodech
+#With {0} as trump, your meld is worth {1}.
+ru	Если козыри {0}, твои комбинации стоят {1}.
+uk	Якщо козирі {0}, твої комбінації коштують {1}.
+es	Con {0} de triunfo, tus combinaciones valen {1}.
+pt	Com {0} de trunfo, suas combinações valem {1}.
+fr	Avec {0} à l’atout, tes annonces valent {1}.
+de	Mit {0} als Trumpf ist deine Meldung {1} wert.
+it	Con {0} di briscola, le tue combinazioni valgono {1}.
+pl	Gdy atutem są {0}, twoje meldunki są warte {1}.
+cs	Když jsou trumfy {0}, tvoje kombinace mají {1}.
+#Your trumps and Aces should also win many of the 250 trick points with your partner's help.
+ru	А козыри и тузы с помощью партнёра должны взять много из 250 очков во взятках.
+uk	А козирі й тузи з допомогою партнера мають узяти багато з 250 очок у взятках.
+es	Tus triunfos y Ases, con ayuda de tu compañero, también deberían ganar muchos de los 250 puntos de las bazas.
+pt	Seus trunfos e Ases, com a ajuda do parceiro, também devem ganhar muitos dos 250 pontos das vazas.
+fr	Tes atouts et tes As devraient aussi gagner beaucoup des 250 points des levées, avec l’aide de ton partenaire.
+de	Deine Trümpfe und Asse sollten mit Hilfe deines Partners auch viele der 250 Stichpunkte holen.
+it	Le tue briscole e i tuoi Assi, con l’aiuto del compagno, dovrebbero vincere molti dei 250 punti delle prese.
+pl	Twoje atuty i Asy z pomocą partnera powinny też wziąć wiele z 250 punktów w lewach.
+cs	Tvoje trumfy a esa by s partnerovou pomocí měly vzít i hodně z 250 bodů ve zdvizích.
+#Your meld and trumps are not strong enough for a higher bid.
+ru	Твои комбинации и козыри недостаточно сильны для заявки выше.
+uk	Твої комбінації й козирі недостатньо сильні для вищої заявки.
+es	Tus combinaciones y triunfos no son bastante fuertes para pujar más alto.
+pt	Suas combinações e trunfos não são fortes o bastante para um lance maior.
+fr	Tes annonces et tes atouts ne sont pas assez forts pour enchérir plus haut.
+de	Deine Meldung und Trümpfe sind nicht stark genug für ein höheres Gebot.
+it	Le tue combinazioni e briscole non sono abbastanza forti per dichiarare di più.
+pl	Twoje meldunki i atuty są za słabe na wyższą odzywkę.
+cs	Tvoje kombinace a trumfy nejsou dost silné na vyšší dražbu.
+#It gives you {0} meld points and your longest, strongest trump suit.
+ru	Так у тебя {0} очков в комбинациях и самая длинная и сильная козырная масть.
+uk	Так у тебе {0} очок у комбінаціях і найдовша й найсильніша козирна масть.
+es	Te da {0} puntos de combinaciones y tu palo de triunfo más largo y fuerte.
+pt	Isso te dá {0} pontos de combinações e seu naipe de trunfo mais longo e forte.
+fr	Ça te donne {0} points d’annonces et ta couleur d’atout la plus longue et la plus forte.
+de	Das gibt dir {0} Meldepunkte und deine längste, stärkste Trumpffarbe.
+it	Ti dà {0} punti di combinazioni e il seme di briscola più lungo e forte.
+pl	Daje ci {0} punktów z meldunków i najdłuższy, najsilniejszy kolor atutowy.
+cs	Dá ti {0} bodů v kombinacích a nejdelší, nejsilnější trumfovou barvu.
+#It is not part of your meld, and it is not a trump or an Ace.
+ru	Она не входит в твои комбинации и не козырь и не туз.
+uk	Вона не входить у твої комбінації і не козир і не туз.
+es	No forma parte de tus combinaciones, y no es triunfo ni As.
+pt	Ela não faz parte das suas combinações, e não é trunfo nem Ás.
+fr	Elle ne fait pas partie de tes annonces, et ce n’est ni un atout ni un As.
+de	Sie gehört nicht zu deiner Meldung und ist kein Trumpf und kein Ass.
+it	Non fa parte delle tue combinazioni, e non è né briscola né Asso.
+pl	Nie należy do twoich meldunków i nie jest atutem ani Asem.
+cs	Nepatří do tvých kombinací a není to trumf ani eso.
+#An Ace that nobody can beat wins the trick and its points.
+ru	Туз, которого никто не побьёт, берёт взятку и её очки.
+uk	Туз, якого ніхто не поб’є, бере взятку і її очки.
+es	Un As que nadie puede ganar se lleva la baza y sus puntos.
+pt	Um Ás que ninguém vence ganha a vaza e os pontos dela.
+fr	Un As que personne ne peut battre gagne la levée et ses points.
+de	Ein Ass, das niemand schlagen kann, gewinnt den Stich und seine Punkte.
+it	Un Asso che nessuno può battere vince la presa e i suoi punti.
+pl	As, którego nikt nie pobije, bierze lewę i jej punkty.
+cs	Eso, které nikdo nepřebije, vezme zdvih i jeho body.
+#You can spare it, so your high cards stay for later.
+ru	Без неё можно обойтись, а старшие карты останутся на потом.
+uk	Без неї можна обійтися, а старші карти залишаться на потім.
+es	Puedes prescindir de ella, y tus cartas altas quedan para después.
+pt	Você pode abrir mão dela, e suas cartas altas ficam para depois.
+fr	Tu peux t’en passer, et tes grosses cartes restent pour plus tard.
+de	Auf sie kannst du verzichten, und deine hohen Karten bleiben für später.
+it	Puoi farne a meno, così le carte alte restano per dopo.
+pl	Możesz się bez niej obejść, a wysokie karty zostaną na później.
+cs	Bez ní se obejdeš a vysoké karty ti zůstanou na později.
+#Your partner is winning, so give a point card: the {0} is worth 10 points.
+ru	Партнёр выигрывает, так что отдай карту с очками: {0} стоит 10 очков.
+uk	Партнер виграє, тож віддай карту з очками: {0} коштує 10 очок.
+es	Tu compañero va ganando, así que dale una carta de puntos: el {0} vale 10 puntos.
+pt	O parceiro está ganhando, então dê uma carta de pontos: o {0} vale 10 pontos.
+fr	Ton partenaire gagne, alors donne une carte à points : le {0} vaut 10 points.
+de	Dein Partner liegt vorn, also gib eine Punktkarte: {0} ist 10 Punkte wert.
+it	Il tuo compagno sta vincendo, quindi dagli una carta da punti: il {0} vale 10 punti.
+pl	Partner wygrywa, więc daj kartę punktową: {0} jest warta 10 punktów.
+cs	Partner vyhrává, tak mu dej bodovou kartu: {0} má 10 bodů.
+#Play the {0} and keep your stronger cards.
+ru	Положи {0} и оставь более сильные карты.
+uk	Поклади {0} і залиш сильніші карти.
+es	Juega el {0} y guarda tus cartas más fuertes.
+pt	Jogue o {0} e guarde suas cartas mais fortes.
+fr	Joue le {0} et garde tes cartes plus fortes.
+de	Spiel {0} und behalte deine stärkeren Karten.
+it	Gioca il {0} e tieni le carte più forti.
+pl	Daj {0} i zachowaj mocniejsze karty.
+cs	Dej {0} a silnější karty si nech.
+#Win the trick with the {0}, the smallest card that takes it.
+ru	Возьми взятку картой {0}, самой маленькой, которой хватает.
+uk	Візьми взятку картою {0}, найменшою, якої вистачає.
+es	Gana la baza con el {0}, la carta más baja que la gana.
+pt	Ganhe a vaza com o {0}, a menor carta que leva.
+fr	Gagne la levée avec le {0}, la plus petite carte qui la prend.
+de	Gewinne den Stich mit {0}, der kleinsten Karte, die ihn holt.
+it	Vinci la presa con il {0}, la carta più bassa che la prende.
+pl	Weź lewę kartą {0}, najmniejszą, która wystarczy.
+cs	Vezmi zdvih kartou {0}, nejmenší, která ho vezme.
+#You cannot win this trick, so play the {0} and give away as few points as you can.
+ru	Эту взятку не взять, так что положи {0} и отдай как можно меньше очков.
+uk	Цю взятку не взяти, тож поклади {0} і віддай якомога менше очок.
+es	No puedes ganar esta baza, así que juega el {0} y regala los menos puntos posibles.
+pt	Você não pode ganhar esta vaza, então jogue o {0} e entregue o mínimo de pontos.
+fr	Tu ne peux pas gagner cette levée, alors joue le {0} et donne le moins de points possible.
+de	Diesen Stich kannst du nicht gewinnen, also spiel {0} und gib so wenig Punkte wie möglich ab.
+it	Non puoi vincere questa presa, quindi gioca il {0} e regala meno punti possibile.
+pl	Tej lewy nie weźmiesz, więc daj {0} i oddaj jak najmniej punktów.
+cs	Tenhle zdvih nevezmeš, tak dej {0} a dej co nejmíň bodů.
+#Count your meld for your best trump suit and add about 100 for the tricks.
+ru	Посчитай комбинации для лучшей козырной масти и добавь около 100 за взятки.
+uk	Порахуй комбінації для найкращої козирної масті й додай близько 100 за взятки.
+es	Cuenta tus combinaciones con tu mejor palo de triunfo y suma unos 100 por las bazas.
+pt	Conte suas combinações com seu melhor naipe de trunfo e some uns 100 pelas vazas.
+fr	Compte tes annonces pour ta meilleure couleur d’atout et ajoute environ 100 pour les levées.
+de	Zähl deine Meldung für deine beste Trumpffarbe und rechne etwa 100 für die Stiche dazu.
+it	Conta le combinazioni con il tuo seme di briscola migliore e aggiungi circa 100 per le prese.
+pl	Policz meldunki dla najlepszego koloru atutowego i dodaj około 100 za lewy.
+cs	Spočítej kombinace pro nejlepší trumfovou barvu a přidej asi 100 za zdvihy.
+#Is that more than the bid?
+ru	Это больше заявки?
+uk	Це більше за заявку?
+es	¿Es más que la puja?
+pt	Isso é mais que o lance?
+fr	Est-ce plus que l’enchère ?
+de	Ist das mehr als das Gebot?
+it	È più della dichiarazione?
+pl	Czy to więcej niż odzywka?
+cs	Je to víc než dražba?
+#Keep your trumps, Aces and meld.
+ru	Оставь козыри, тузы и комбинации.
+uk	Залиш козирі, тузи й комбінації.
+es	Guarda tus triunfos, Ases y combinaciones.
+pt	Guarde seus trunfos, Ases e combinações.
+fr	Garde tes atouts, tes As et tes annonces.
+de	Behalte deine Trümpfe, Asse und deine Meldung.
+it	Tieni briscole, Assi e combinazioni.
+pl	Zachowaj atuty, Asy i meldunki.
+cs	Nech si trumfy, esa a kombinace.
+#Which other card is least useful?
+ru	Какая другая карта меньше всего нужна?
+uk	Яка інша карта найменш потрібна?
+es	¿Qué otra carta es la menos útil?
+pt	Qual outra carta é a menos útil?
+fr	Quelle autre carte est la moins utile ?
+de	Welche andere Karte ist am wenigsten nützlich?
+it	Quale altra carta è la meno utile?
+pl	Która inna karta jest najmniej przydatna?
+cs	Která jiná karta je nejméně užitečná?
+#If it is your partner, give a point card.
+ru	Если партнёр, отдай карту с очками.
+uk	Якщо партнер, віддай карту з очками.
+es	Si es tu compañero, dale una carta de puntos.
+pt	Se for o parceiro, dê uma carta de pontos.
+fr	Si c’est ton partenaire, donne une carte à points.
+de	Wenn es dein Partner ist, gib eine Punktkarte.
+it	Se è il tuo compagno, dagli una carta da punti.
+pl	Jeśli partner, daj kartę punktową.
+cs	Když partner, dej bodovou kartu.
+#A point card would have added 10 points.
+ru	Карта с очками добавила бы 10 очков.
+uk	Карта з очками додала б 10 очок.
+es	Una carta de puntos habría sumado 10 puntos.
+pt	Uma carta de pontos teria somado 10 pontos.
+fr	Une carte à points aurait ajouté 10 points.
+de	Eine Punktkarte hätte 10 Punkte gebracht.
+it	Una carta da punti avrebbe aggiunto 10 punti.
+pl	Karta punktowa dodałaby 10 punktów.
+cs	Bodová karta by přidala 10 bodů.
+#That gave the other team a point card in a trick you could not win.
+ru	Так ты отдал другой команде карту с очками во взятке, которую не мог взять.
+uk	Так ти віддав іншій команді карту з очками у взятці, яку не міг узяти.
+es	Así le diste al otro equipo una carta de puntos en una baza que no podías ganar.
+pt	Assim você deu ao outro time uma carta de pontos numa vaza que não dava para ganhar.
+fr	Tu as donné une carte à points à l’autre équipe dans une levée que tu ne pouvais pas gagner.
+de	Damit hast du dem anderen Team eine Punktkarte in einem Stich geschenkt, den du nicht gewinnen konntest.
+it	Così hai dato all’altra squadra una carta da punti in una presa che non potevi vincere.
+pl	Oddałeś drugiej drużynie kartę punktową w lewie, której nie mogłeś wziąć.
+cs	Dal jsi druhému týmu bodovou kartu ve zdvihu, který jsi nemohl vzít.
+#That bid is higher than your hand can get.
+ru	Эта заявка выше, чем может набрать твоя рука.
+uk	Ця заявка вища, ніж може набрати твоя рука.
+es	Esa puja es más alta de lo que tu mano puede conseguir.
+pt	Esse lance é maior do que sua mão consegue fazer.
+fr	Cette enchère est plus haute que ce que ta main peut marquer.
+de	Dieses Gebot ist höher, als deine Hand schaffen kann.
+it	Quella dichiarazione è più alta di quanto la tua mano possa fare.
+pl	Ta odzywka jest wyższa, niż twoja ręka może zdobyć.
+cs	Tahle dražba je vyšší, než tvoje ruka zvládne.
+#Your meld points: {0}
+ru	Очки в комбинациях: {0}
+uk	Очки в комбінаціях: {0}
+es	Tus puntos de combinaciones: {0}
+pt	Seus pontos de combinações: {0}
+fr	Tes points d’annonces : {0}
+de	Deine Meldepunkte: {0}
+it	I tuoi punti combinazione: {0}
+pl	Twoje punkty z meldunków: {0}
+cs	Tvoje body z kombinací: {0}
+#Your team's trick points: {0}
+ru	Очки команды во взятках: {0}
+uk	Очки команди у взятках: {0}
+es	Puntos de bazas de tu equipo: {0}
+pt	Pontos de vazas do seu time: {0}
+fr	Points de levées de ton équipe : {0}
+de	Stichpunkte deines Teams: {0}
+it	Punti presa della tua squadra: {0}
+pl	Punkty drużyny z lew: {0}
+cs	Body týmu ze zdvihů: {0}
+#Give {0}
+ru	Отдать {0}
+uk	Віддати {0}
+es	Dar {0}
+pt	Dar {0}
+fr	Donner {0}
+de	{0} abgeben
+it	Dai {0}
+pl	Oddaj {0}
+cs	Dát {0}
+#Which suit do you make trump?
+ru	Какую масть ты сделаешь козырем?
+uk	Яку масть ти зробиш козирем?
+es	¿Qué palo haces triunfo?
+pt	Qual naipe você escolhe como trunfo?
+fr	Quelle couleur choisis-tu comme atout ?
+de	Welche Farbe machst du zu Trumpf?
+it	Quale seme scegli come briscola?
+pl	Który kolor wybierasz na atut?
+cs	Kterou barvu zvolíš jako trumf?
+#Your hearts are A, 10, K, Q, J and 9.
+ru	Твои червы: A, 10, K, Q, J и 9.
+uk	Твої чирви: A, 10, K, Q, J і 9.
+es	Tus corazones son A, 10, K, Q, J y 9.
+pt	Suas copas são A, 10, K, Q, J e 9.
+fr	Tes cœurs sont A, 10, K, Q, J et 9.
+de	Deine Herz sind A, 10, K, Q, J und 9.
+it	I tuoi cuori sono A, 10, K, Q, J e 9.
+pl	Twoje kiery to A, 10, K, Q, J i 9.
+cs	Tvoje srdce jsou A, 10, K, Q, J a 9.
+#You also have one King and one Queen of clubs.
+ru	Ещё у тебя один король и одна дама треф.
+uk	Ще в тебе один король і одна дама треф.
+es	También tienes un Rey y una Reina de tréboles.
+pt	Você também tem um Rei e uma Dama de paus.
+fr	Tu as aussi un Roi et une Dame de trèfle.
+de	Du hast auch einen König und eine Dame in Kreuz.
+it	Hai anche un Re e una Donna di fiori.
+pl	Masz też jednego Króla i jedną Damę trefl.
+cs	Máš taky jednoho krále a jednu dámu křížovou.
+#With hearts as trump, you get a run (150 points), the 9 of trump (10 points) and six trumps.
+ru	Если козыри — червы, у тебя серия (150 очков), девятка козырей (10 очков) и шесть козырей.
+uk	Якщо козирі — чирви, у тебе серія (150 очок), дев’ятка козирів (10 очок) і шість козирів.
+es	Con corazones de triunfo, tienes una escalera (150 puntos), el 9 de triunfo (10 puntos) y seis triunfos.
+pt	Com copas de trunfo, você tem uma sequência (150 pontos), o 9 de trunfo (10 pontos) e seis trunfos.
+fr	Avec cœur à l’atout, tu as une séquence (150 points), le 9 d’atout (10 points) et six atouts.
+de	Mit Herz als Trumpf hast du eine Folge (150 Punkte), die Trumpf-9 (10 Punkte) und sechs Trümpfe.
+it	Con cuori di briscola, hai una scala (150 punti), il 9 di briscola (10 punti) e sei briscole.
+pl	Gdy atutem są kiery, masz sekwens (150 punktów), dziewiątkę atutową (10 punktów) i sześć atutów.
+cs	Když jsou trumfy srdce, máš postupku (150 bodů), trumfovou devítku (10 bodů) a šest trumfů.
+#Clubs would only give a marriage in trump (40 points).
+ru	Трефы дали бы только марьяж в козырях (40 очков).
+uk	Трефи дали б лише мар’яж у козирях (40 очок).
+es	Los tréboles solo darían un matrimonio de triunfo (40 puntos).
+pt	Paus daria só um casamento no trunfo (40 pontos).
+fr	Trèfle ne donnerait qu’un mariage d’atout (40 points).
+de	Kreuz gäbe nur eine Trumpf-Hochzeit (40 Punkte).
+it	Fiori darebbe solo un matrimonio di briscola (40 punti).
+pl	Trefle dałyby tylko małżeństwo w atucie (40 punktów).
+cs	Kříže by daly jen manželství v trumfech (40 bodů).
+#Bid on a strong hand
+ru	Заявляй с сильной рукой
+uk	Заявляй із сильною рукою
+es	Puja con una mano fuerte
+pt	Dê lance com uma mão forte
+fr	Enchéris avec une main forte
+de	Biete mit einer starken Hand
+it	Dichiara con una mano forte
+pl	Licytuj z silną ręką
+cs	Draž se silnou rukou
+#Nobody has bid yet.
+ru	Никто ещё не заявлял.
+uk	Ніхто ще не заявляв.
+es	Nadie ha pujado todavía.
+pt	Ninguém deu lance ainda.
+fr	Personne n’a encore enchéri.
+de	Noch hat niemand geboten.
+it	Nessuno ha ancora dichiarato.
+pl	Nikt jeszcze nie licytował.
+cs	Ještě nikdo nedražil.
+#You have a run in spades and one Ace of every suit.
+ru	У тебя серия в пиках и по одному тузу каждой масти.
+uk	У тебе серія в піках і по одному тузу кожної масті.
+es	Tienes una escalera de picas y un As de cada palo.
+pt	Você tem uma sequência de espadas e um Ás de cada naipe.
+fr	Tu as une séquence à pique et un As de chaque couleur.
+de	Du hast eine Folge in Pik und ein Ass jeder Farbe.
+it	Hai una scala a picche e un Asso per ogni seme.
+pl	Masz sekwens w pikach i po jednym Asie w każdym kolorze.
+cs	Máš postupku v pikách a jedno eso od každé barvy.
+#Do you start the bidding at 250?
+ru	Начнёшь торговлю с 250?
+uk	Почнеш торгівлю з 250?
+es	¿Empiezas la puja con 250?
+pt	Você abre o leilão com 250?
+fr	Tu ouvres les enchères à 250 ?
+de	Fängst du das Bieten mit 250 an?
+it	Apri la dichiarazione a 250?
+pl	Zaczynasz licytację od 250?
+cs	Zahájíš dražbu na 250?
+#Your meld alone is 250 or more (run 150, one Ace of each suit 100, and more).
+ru	Одни комбинации уже дают 250 или больше (серия 150, тузы всех мастей 100 и ещё).
+uk	Самі комбінації вже дають 250 або більше (серія 150, тузи всіх мастей 100 і ще).
+es	Solo tus combinaciones ya suman 250 o más (escalera 150, un As de cada palo 100, y más).
+pt	Só suas combinações já somam 250 ou mais (sequência 150, um Ás de cada naipe 100, e mais).
+fr	Tes annonces seules font déjà 250 ou plus (séquence 150, un As de chaque couleur 100, et plus).
+de	Deine Meldung allein ist schon 250 oder mehr (Folge 150, ein Ass jeder Farbe 100 und mehr).
+it	Le sole combinazioni fanno già 250 o più (scala 150, un Asso per seme 100, e altro).
+pl	Same meldunki dają już 250 lub więcej (sekwens 150, Asy we wszystkich kolorach 100 i więcej).
+cs	Jen kombinace už dají 250 nebo víc (postupka 150, eso od každé barvy 100 a další).
+#So 250 is a safe bid.
+ru	Так что 250 — надёжная заявка.
+uk	Тож 250 — надійна заявка.
+es	Así que 250 es una puja segura.
+pt	Então 250 é um lance seguro.
+fr	Donc 250 est une enchère sûre.
+de	Also ist 250 ein sicheres Gebot.
+it	Quindi 250 è una dichiarazione sicura.
+pl	Więc 250 to bezpieczna odzywka.
+cs	Takže 250 je bezpečná dražba.
+#Give your partner points
+ru	Отдай очки партнёру
+uk	Віддай очки партнерові
+es	Dale puntos a tu compañero
+pt	Dê pontos ao parceiro
+fr	Donne des points à ton partenaire
+de	Gib deinem Partner Punkte
+it	Dai punti al tuo compagno
+pl	Daj partnerowi punkty
+cs	Dej partnerovi body
+#Your partner played A♠, and nobody can beat it.
+ru	Партнёр положил A♠, и его никто не побьёт.
+uk	Партнер поклав A♠, і його ніхто не поб’є.
+es	Tu compañero jugó el A♠ y nadie puede ganarle.
+pt	Seu parceiro jogou o A♠, e ninguém pode vencê-lo.
+fr	Ton partenaire a joué l’A♠, et personne ne peut le battre.
+de	Dein Partner hat das A♠ gespielt, und niemand kann es schlagen.
+it	Il tuo compagno ha giocato l’A♠ e nessuno può batterlo.
+pl	Partner zagrał A♠ i nikt go nie pobije.
+cs	Partner zahrál A♠ a nikdo ho nepřebije.
+#You play last and must play a spade: 10♠ or 9♠?
+ru	Ты ходишь последним и должен положить пику: 10♠ или 9♠?
+uk	Ти ходиш останнім і мусиш покласти піку: 10♠ чи 9♠?
+es	Juegas el último y debes jugar una pica: ¿10♠ o 9♠?
+pt	Você joga por último e precisa jogar espadas: 10♠ ou 9♠?
+fr	Tu joues en dernier et dois jouer pique : 10♠ ou 9♠ ?
+de	Du spielst als Letzter und musst Pik spielen: 10♠ oder 9♠?
+it	Giochi per ultimo e devi giocare picche: 10♠ o 9♠?
+pl	Grasz ostatni i musisz dać pika: 10♠ czy 9♠?
+cs	Hraješ poslední a musíš dát pik: 10♠, nebo 9♠?
+#The trick is your team's.
+ru	Взятка за вашей командой.
+uk	Взятка за вашою командою.
+es	La baza es de tu equipo.
+pt	A vaza é do seu time.
+fr	La levée est à ton équipe.
+de	Der Stich gehört deinem Team.
+it	La presa è della tua squadra.
+pl	Lewa należy do waszej drużyny.
+cs	Zdvih patří vašemu týmu.
+#The 10♠ is a point card worth 10 points.
+ru	10♠ — карта с очками, она стоит 10 очков.
+uk	10♠ — карта з очками, вона коштує 10 очок.
+es	El 10♠ es una carta de puntos que vale 10 puntos.
+pt	O 10♠ é uma carta de pontos que vale 10 pontos.
+fr	Le 10♠ est une carte à points qui vaut 10 points.
+de	Die 10♠ ist eine Punktkarte und 10 Punkte wert.
+it	Il 10♠ è una carta da punti che vale 10 punti.
+pl	10♠ to karta punktowa warta 10 punktów.
+cs	10♠ je bodová karta za 10 bodů.
+#The 9♠ is worth nothing.
+ru	9♠ ничего не стоит.
+uk	9♠ нічого не коштує.
+es	El 9♠ no vale nada.
+pt	O 9♠ não vale nada.
+fr	Le 9♠ ne vaut rien.
+de	Die 9♠ ist nichts wert.
+it	Il 9♠ non vale niente.
+pl	9♠ nic nie jest warta.
+cs	9♠ nemá žádnou hodnotu.
+#The other team's A♥ is winning, and you cannot beat it.
+ru	A♥ другой команды выигрывает, и тебе его не побить.
+uk	A♥ іншої команди виграє, і тобі його не побити.
+es	El A♥ del otro equipo va ganando, y no puedes ganarle.
+pt	O A♥ do outro time está ganhando, e você não pode vencê-lo.
+fr	L’A♥ de l’autre équipe gagne, et tu ne peux pas le battre.
+de	Das A♥ des anderen Teams gewinnt, und du kannst es nicht schlagen.
+it	L’A♥ dell’altra squadra sta vincendo e non puoi batterlo.
+pl	A♥ drugiej drużyny wygrywa i nie możesz go pobić.
+cs	A♥ druhého týmu vyhrává a ty ho nepřebiješ.
+#You have K♥ and 9♥.
+ru	У тебя K♥ и 9♥.
+uk	У тебе K♥ і 9♥.
+es	Tienes K♥ y 9♥.
+pt	Você tem K♥ e 9♥.
+fr	Tu as K♥ et 9♥.
+de	Du hast K♥ und 9♥.
+it	Hai K♥ e 9♥.
+pl	Masz K♥ i 9♥.
+cs	Máš K♥ a 9♥.
+#The other team wins this trick.
+ru	Эту взятку берёт другая команда.
+uk	Цю взятку бере інша команда.
+es	Esta baza la gana el otro equipo.
+pt	O outro time ganha esta vaza.
+fr	L’autre équipe gagne cette levée.
+de	Diesen Stich gewinnt das andere Team.
+it	Questa presa la vince l’altra squadra.
+pl	Tę lewę bierze druga drużyna.
+cs	Tenhle zdvih bere druhý tým.
+#The K♥ would give them 10 more points, so play the 9♥.
+ru	K♥ дал бы им ещё 10 очков, так что положи 9♥.
+uk	K♥ дав би їм ще 10 очок, тож поклади 9♥.
+es	El K♥ les daría 10 puntos más, así que juega el 9♥.
+pt	O K♥ daria mais 10 pontos para eles, então jogue o 9♥.
+fr	Le K♥ leur donnerait 10 points de plus, alors joue le 9♥.
+de	Der K♥ würde ihnen 10 Punkte mehr geben, also spiel die 9♥.
+it	Il K♥ darebbe loro 10 punti in più, quindi gioca il 9♥.
+pl	K♥ dałby im 10 punktów więcej, więc daj 9♥.
+cs	K♥ by jim dal o 10 bodů víc, tak dej 9♥.
+#The trick has 10♦, 9♦ and K♦.
+ru	Во взятке 10♦, 9♦ и K♦.
+uk	У взятці 10♦, 9♦ і K♦.
+es	En la baza hay 10♦, 9♦ y K♦.
+pt	Na vaza estão 10♦, 9♦ e K♦.
+fr	La levée contient 10♦, 9♦ et K♦.
+de	Im Stich liegen 10♦, 9♦ und K♦.
+it	Nella presa ci sono 10♦, 9♦ e K♦.
+pl	W lewie są 10♦, 9♦ i K♦.
+cs	Ve zdvihu jsou 10♦, 9♦ a K♦.
+#You have 9♠, A♠ and K♣.
+ru	У тебя 9♠, A♠ и K♣.
+uk	У тебе 9♠, A♠ і K♣.
+es	Tienes 9♠, A♠ y K♣.
+pt	Você tem 9♠, A♠ e K♣.
+fr	Tu as 9♠, A♠ et K♣.
+de	Du hast 9♠, A♠ und K♣.
+it	Hai 9♠, A♠ e K♣.
+pl	Masz 9♠, A♠ i K♣.
+cs	Máš 9♠, A♠ a K♣.
+#The 9♠ is enough.
+ru	Хватит 9♠.
+uk	Вистачить 9♠.
+es	Basta con el 9♠.
+pt	O 9♠ basta.
+fr	Le 9♠ suffit.
+de	Die 9♠ reicht.
+it	Basta il 9♠.
+pl	Wystarczy 9♠.
+cs	Stačí 9♠.
+#Keep the A♠, the best trump, for later.
+ru	A♠, лучший козырь, оставь на потом.
+uk	A♠, найкращий козир, залиш на потім.
+es	Guarda el A♠, el mejor triunfo, para después.
+pt	Guarde o A♠, o melhor trunfo, para depois.
+fr	Garde l’A♠, le meilleur atout, pour plus tard.
+de	Heb dir das A♠, den besten Trumpf, für später auf.
+it	Tieni l’A♠, la briscola migliore, per dopo.
+pl	A♠, najlepszy atut, zachowaj na później.
+cs	A♠, nejlepší trumf, si nech na později.
+#Which suit is trump?
+ru	Какая масть будет козырной?
+uk	Яка масть буде козирною?
+es	¿Qué palo es triunfo?
+pt	Qual naipe é trunfo?
+fr	Quelle couleur est l’atout ?
+de	Welche Farbe ist Trumpf?
+it	Quale seme è briscola?
+pl	Który kolor jest atutem?
+cs	Která barva je trumf?
+#Your spades are A, A, 10, K, Q, J and 9, and you have Q♣ and K♣.
+ru	Твои пики: A, A, 10, K, Q, J и 9, и ещё у тебя Q♣ и K♣.
+uk	Твої піки: A, A, 10, K, Q, J і 9, і ще в тебе Q♣ і K♣.
+es	Tus picas son A, A, 10, K, Q, J y 9, y tienes Q♣ y K♣.
+pt	Suas espadas são A, A, 10, K, Q, J e 9, e você tem Q♣ e K♣.
+fr	Tes piques sont A, A, 10, K, Q, J et 9, et tu as Q♣ et K♣.
+de	Deine Pik sind A, A, 10, K, Q, J und 9, und du hast Q♣ und K♣.
+it	Le tue picche sono A, A, 10, K, Q, J e 9, e hai Q♣ e K♣.
+pl	Twoje piki to A, A, 10, K, Q, J i 9, i masz Q♣ i K♣.
+cs	Tvoje piky jsou A, A, 10, K, Q, J a 9 a máš Q♣ a K♣.
+#Spades give a run, the 9 of trump and seven trumps.
+ru	Пики дают серию, девятку козырей и семь козырей.
+uk	Піки дають серію, дев’ятку козирів і сім козирів.
+es	Las picas dan una escalera, el 9 de triunfo y siete triunfos.
+pt	Espadas dão uma sequência, o 9 de trunfo e sete trunfos.
+fr	Pique donne une séquence, le 9 d’atout et sept atouts.
+de	Pik gibt eine Folge, die Trumpf-9 und sieben Trümpfe.
+it	Picche danno una scala, il 9 di briscola e sette briscole.
+pl	Piki dają sekwens, dziewiątkę atutową i siedem atutów.
+cs	Piky dají postupku, trumfovou devítku a sedm trumfů.
+#Clubs give only a marriage and two trumps.
+ru	Трефы дают только марьяж и два козыря.
+uk	Трефи дають лише мар’яж і два козирі.
+es	Los tréboles dan solo un matrimonio y dos triunfos.
+pt	Paus dão só um casamento e dois trunfos.
+fr	Trèfle ne donne qu’un mariage et deux atouts.
+de	Kreuz gibt nur eine Hochzeit und zwei Trümpfe.
+it	Fiori danno solo un matrimonio e due briscole.
+pl	Trefle dają tylko małżeństwo i dwa atuty.
+cs	Kříže dají jen manželství a dva trumfy.
+#You have A, 10, K, Q and J of diamonds and four 9s in other suits.
+ru	У тебя A, 10, K, Q и J бубен и четыре девятки других мастей.
+uk	У тебе A, 10, K, Q і J бубон і чотири дев’ятки інших мастей.
+es	Tienes A, 10, K, Q y J de diamantes y cuatro 9 de otros palos.
+pt	Você tem A, 10, K, Q e J de ouros e quatro 9 de outros naipes.
+fr	Tu as A, 10, K, Q et J de carreau et quatre 9 dans d’autres couleurs.
+de	Du hast A, 10, K, Q und J in Karo und vier 9er in anderen Farben.
+it	Hai A, 10, K, Q e J di quadri e quattro 9 di altri semi.
+pl	Masz A, 10, K, Q i J kar oraz cztery dziewiątki w innych kolorach.
+cs	Máš A, 10, K, Q a J kárové a čtyři devítky jiných barev.
+#Hearts would give you only a marriage.
+ru	Червы дали бы только марьяж.
+uk	Чирви дали б лише мар’яж.
+es	Los corazones solo te darían un matrimonio.
+pt	Copas te dariam só um casamento.
+fr	Cœur ne te donnerait qu’un mariage.
+de	Herz gäbe dir nur eine Hochzeit.
+it	Cuori ti darebbe solo un matrimonio.
+pl	Kiery dałyby tylko małżeństwo.
+cs	Srdce by ti daly jen manželství.
+#Diamonds give a run and five trumps.
+ru	Бубны дают серию и пять козырей.
+uk	Бубни дають серію і п’ять козирів.
+es	Los diamantes dan una escalera y cinco triunfos.
+pt	Ouros dão uma sequência e cinco trunfos.
+fr	Carreau donne une séquence et cinq atouts.
+de	Karo gibt eine Folge und fünf Trümpfe.
+it	Quadri danno una scala e cinque briscole.
+pl	Kara dają sekwens i pięć atutów.
+cs	Kára dají postupku a pět trumfů.
+#Hearts would leave you with almost no trumps.
+ru	С червами у тебя почти не было бы козырей.
+uk	З чирвами в тебе майже не було б козирів.
+es	Con corazones casi no tendrías triunfos.
+pt	Com copas você ficaria quase sem trunfos.
+fr	Avec cœur, tu n’aurais presque pas d’atouts.
+de	Mit Herz hättest du fast keine Trümpfe.
+it	Con cuori non avresti quasi briscole.
+pl	Z kierami nie miałbyś prawie atutów.
+cs	Se srdci bys neměl skoro žádné trumfy.
+#The trick has three clubs.
+ru	Во взятке три трефы.
+uk	У взятці три трефи.
+es	En la baza hay tres tréboles.
+pt	Na vaza há três cartas de paus.
+fr	La levée contient trois trèfles.
+de	Im Stich liegen drei Kreuz.
+it	Nella presa ci sono tre fiori.
+pl	W lewie są trzy trefle.
+cs	Ve zdvihu jsou tři kříže.
+#You have 9♥ and A♥.
+ru	У тебя 9♥ и A♥.
+uk	У тебе 9♥ і A♥.
+es	Tienes 9♥ y A♥.
+pt	Você tem 9♥ e A♥.
+fr	Tu as 9♥ et A♥.
+de	Du hast 9♥ und A♥.
+it	Hai 9♥ e A♥.
+pl	Masz 9♥ i A♥.
+cs	Máš 9♥ a A♥.
+#The 9♥ is enough, and you keep the A♥ for a trick that needs it.
+ru	Хватит 9♥, а A♥ останется для взятки, где он нужен.
+uk	Вистачить 9♥, а A♥ залишиться для взятки, де він потрібен.
+es	Basta con el 9♥, y guardas el A♥ para una baza que lo necesite.
+pt	O 9♥ basta, e você guarda o A♥ para uma vaza que precise dele.
+fr	Le 9♥ suffit, et tu gardes l’A♥ pour une levée qui en a besoin.
+de	Die 9♥ reicht, und das A♥ bleibt für einen Stich, der es braucht.
+it	Basta il 9♥, e tieni l’A♥ per una presa che ne ha bisogno.
+pl	Wystarczy 9♥, a A♥ zostaje na lewę, która go potrzebuje.
+cs	Stačí 9♥ a A♥ si necháš na zdvih, kde bude potřeba.
+#The trick has A♥, 9♥ and 10♥.
+ru	Во взятке A♥, 9♥ и 10♥.
+uk	У взятці A♥, 9♥ і 10♥.
+es	En la baza hay A♥, 9♥ y 10♥.
+pt	Na vaza estão A♥, 9♥ e 10♥.
+fr	La levée contient A♥, 9♥ et 10♥.
+de	Im Stich liegen A♥, 9♥ und 10♥.
+it	Nella presa ci sono A♥, 9♥ e 10♥.
+pl	W lewie są A♥, 9♥ i 10♥.
+cs	Ve zdvihu jsou A♥, 9♥ a 10♥.
+#You have A♠ and J♠.
+ru	У тебя A♠ и J♠.
+uk	У тебе A♠ і J♠.
+es	Tienes A♠ y J♠.
+pt	Você tem A♠ e J♠.
+fr	Tu as A♠ et J♠.
+de	Du hast A♠ und J♠.
+it	Hai A♠ e J♠.
+pl	Masz A♠ i J♠.
+cs	Máš A♠ a J♠.
+#Any trump wins the trick and its points.
+ru	Любой козырь берёт взятку и её очки.
+uk	Будь-який козир бере взятку і її очки.
+es	Cualquier triunfo gana la baza y sus puntos.
+pt	Qualquer trunfo ganha a vaza e os pontos dela.
+fr	N’importe quel atout gagne la levée et ses points.
+de	Jeder Trumpf gewinnt den Stich und seine Punkte.
+it	Qualsiasi briscola vince la presa e i suoi punti.
+pl	Każdy atut bierze lewę i jej punkty.
+cs	Jakýkoli trumf vezme zdvih i jeho body.
+#The J♠ is enough, and you keep the A♠, your best trump, for later.
+ru	Хватит J♠, а A♠, твой лучший козырь, останется на потом.
+uk	Вистачить J♠, а A♠, твій найкращий козир, залишиться на потім.
+es	Basta con la J♠, y guardas el A♠, tu mejor triunfo, para después.
+pt	O J♠ basta, e você guarda o A♠, seu melhor trunfo, para depois.
+fr	Le J♠ suffit, et tu gardes l’A♠, ton meilleur atout, pour plus tard.
+de	Der J♠ reicht, und das A♠, dein bester Trumpf, bleibt für später.
+it	Basta il J♠, e tieni l’A♠, la tua briscola migliore, per dopo.
+pl	Wystarczy J♠, a A♠, najlepszy atut, zostaje na później.
+cs	Stačí J♠ a A♠, svůj nejlepší trumf, si necháš na později.
+#The other team played a trump on the spade, and you have no diamonds left.
+ru	Другая команда побила пику козырем, а бубен у тебя больше нет.
+uk	Інша команда побила піку козирем, а бубон у тебе більше немає.
+es	El otro equipo jugó un triunfo sobre la pica, y ya no te quedan diamantes.
+pt	O outro time jogou um trunfo na carta de espadas, e você não tem mais ouros.
+fr	L’autre équipe a coupé le pique avec un atout, et tu n’as plus de carreau.
+de	Das andere Team hat die Pik mit Trumpf gestochen, und du hast kein Karo mehr.
+it	L’altra squadra ha tagliato la picche con una briscola, e non hai più quadri.
+pl	Druga drużyna przebiła pika atutem, a ty nie masz już kar.
+cs	Druhý tým přebil pik trumfem a ty už nemáš kára.
+#You have 10♠, 9♠ and K♥.
+ru	У тебя 10♠, 9♠ и K♥.
+uk	У тебе 10♠, 9♠ і K♥.
+es	Tienes 10♠, 9♠ y K♥.
+pt	Você tem 10♠, 9♠ e K♥.
+fr	Tu as 10♠, 9♠ et K♥.
+de	Du hast 10♠, 9♠ und K♥.
+it	Hai 10♠, 9♠ e K♥.
+pl	Masz 10♠, 9♠ i K♥.
+cs	Máš 10♠, 9♠ a K♥.
+#This trick is lost.
+ru	Эта взятка проиграна.
+uk	Ця взятка програна.
+es	Esta baza está perdida.
+pt	Esta vaza está perdida.
+fr	Cette levée est perdue.
+de	Dieser Stich ist verloren.
+it	Questa presa è persa.
+pl	Ta lewa jest stracona.
+cs	Tenhle zdvih je ztracený.
+#The 9♠ costs nothing.
+ru	9♠ ничего не стоит.
+uk	9♠ нічого не коштує.
+es	El 9♠ no cuesta nada.
+pt	O 9♠ não custa nada.
+fr	Le 9♠ ne coûte rien.
+de	Die 9♠ kostet nichts.
+it	Il 9♠ non costa niente.
+pl	9♠ nic nie kosztuje.
+cs	9♠ nic nestojí.
+#The 10♠ would give away 10 points.
+ru	10♠ отдала бы 10 очков.
+uk	10♠ віддала б 10 очок.
+es	El 10♠ regalaría 10 puntos.
+pt	O 10♠ entregaria 10 pontos.
+fr	Le 10♠ donnerait 10 points.
+de	Die 10♠ würde 10 Punkte verschenken.
+it	Il 10♠ regalerebbe 10 punti.
+pl	10♠ oddałaby 10 punktów.
+cs	10♠ by dala pryč 10 bodů.
+#The other team plays A♦, and you cannot beat it.
+ru	Другая команда кладёт A♦, и тебе его не побить.
+uk	Інша команда кладе A♦, і тобі його не побити.
+es	El otro equipo juega el A♦, y no puedes ganarle.
+pt	O outro time joga o A♦, e você não pode vencê-lo.
+fr	L’autre équipe joue l’A♦, et tu ne peux pas le battre.
+de	Das andere Team spielt das A♦, und du kannst es nicht schlagen.
+it	L’altra squadra gioca l’A♦ e non puoi batterlo.
+pl	Druga drużyna kładzie A♦ i nie możesz go pobić.
+cs	Druhý tým zahraje A♦ a ty ho nepřebiješ.
+#You have K♦ and J♦.
+ru	У тебя K♦ и J♦.
+uk	У тебе K♦ і J♦.
+es	Tienes K♦ y J♦.
+pt	Você tem K♦ e J♦.
+fr	Tu as K♦ et J♦.
+de	Du hast K♦ und J♦.
+it	Hai K♦ e J♦.
+pl	Masz K♦ i J♦.
+cs	Máš K♦ a J♦.
+#The Ace wins.
+ru	Туз выигрывает.
+uk	Туз виграє.
+es	El As gana.
+pt	O Ás ganha.
+fr	L’As gagne.
+de	Das Ass gewinnt.
+it	Vince l’Asso.
+pl	As wygrywa.
+cs	Eso vyhraje.
+#Keep your King, a point card, and play the Jack, which is worth nothing.
+ru	Оставь короля, это карта с очками, и положи валета, он ничего не стоит.
+uk	Залиш короля, це карта з очками, і поклади валета, він нічого не коштує.
+es	Guarda tu Rey, una carta de puntos, y juega la Jota, que no vale nada.
+pt	Guarde seu Rei, uma carta de pontos, e jogue o Valete, que não vale nada.
+fr	Garde ton Roi, une carte à points, et joue le Valet, qui ne vaut rien.
+de	Behalte deinen König, eine Punktkarte, und spiel den Buben, der nichts wert ist.
+it	Tieni il Re, una carta da punti, e gioca il Fante, che non vale niente.
+pl	Zachowaj Króla, kartę punktową, i daj Waleta, który nic nie jest wart.
+cs	Nech si krále, bodovou kartu, a dej kluka, který nemá žádnou hodnotu.
