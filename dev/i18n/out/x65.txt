@@ -1,0 +1,1300 @@
+#Win all the cards.
+ru	Выиграй все карты.
+uk	Виграй усі карти.
+es	Gana todas las cartas.
+pt	Ganhe todas as cartas.
+fr	Gagne toutes les cartes.
+de	Gewinne alle Karten.
+it	Vinci tutte le carte.
+pl	Wygraj wszystkie karty.
+cs	Vyhraj všechny karty.
+#Take turns putting your top card on the pile, and slap the pile when you see a pair.
+ru	По очереди кладите верхнюю карту на стопку и хлопайте по стопке, когда видите пару.
+uk	По черзі кладіть верхню карту на стос і ляскайте по стосу, коли бачите пару.
+es	Por turnos, pon tu carta de arriba en el montón, y golpea el montón cuando veas una pareja.
+pt	Revezem-se pondo a carta de cima no monte, e batam no monte quando virem um par.
+fr	À tour de rôle, pose ta carte du dessus sur la pile, et tape la pile quand tu vois une paire.
+de	Legt abwechselnd eure oberste Karte auf den Stapel, und schlag auf den Stapel, wenn du ein Paar siehst.
+it	A turno metti la tua carta in cima sul mazzo, e batti sul mazzo quando vedi una coppia.
+pl	Na zmianę kładźcie wierzchnią kartę na stos i klepnij w stos, gdy zobaczysz parę.
+cs	Střídejte se a dávejte vrchní kartu na balíček, a když uvidíš pár, plácni na balíček.
+#You each have a face-down stack.
+ru	У каждого своя стопка рубашкой вверх.
+uk	У кожного свій стос сорочкою догори.
+es	Cada uno tiene un montón boca abajo.
+pt	Cada um tem um monte virado para baixo.
+fr	Chacun a un tas face cachée.
+de	Jeder hat einen verdeckten Stapel.
+it	Ognuno ha un mazzetto coperto.
+pl	Każdy ma swój zakryty stos.
+cs	Každý má svůj balíček lícem dolů.
+#Take turns: turn over your top card and put it on the middle pile.
+ru	По очереди переворачивайте верхнюю карту и кладите её на стопку в середине.
+uk	По черзі перевертайте верхню карту й кладіть її на стос посередині.
+es	Por turnos: da la vuelta a tu carta de arriba y ponla en el montón del centro.
+pt	Revezem-se: vire a carta de cima e ponha no monte do meio.
+fr	Chacun son tour : retourne ta carte du dessus et pose-la sur la pile du milieu.
+de	Abwechselnd: Dreh deine oberste Karte um und leg sie auf den Stapel in der Mitte.
+it	A turno: gira la tua carta in cima e mettila sul mazzo in mezzo.
+pl	Na zmianę: odwróć wierzchnią kartę i połóż ją na stosie na środku.
+cs	Střídejte se: otoč vrchní kartu a polož ji na balíček uprostřed.
+#J, Q, K and A are special cards.
+ru	J, Q, K и A — особые карты.
+uk	J, Q, K і A — особливі карти.
+es	J, Q, K y A son cartas especiales.
+pt	J, Q, K e A são cartas especiais.
+fr	J, Q, K et A sont des cartes spéciales.
+de	J, Q, K und A sind besondere Karten.
+it	J, Q, K e A sono carte speciali.
+pl	J, Q, K i A to specjalne karty.
+cs	J, Q, K a A jsou zvláštní karty.
+#When someone plays one, the next player must play a J, Q, K or A too.
+ru	Когда кто-то кладёт такую карту, следующий тоже должен положить J, Q, K или A.
+uk	Коли хтось кладе таку карту, наступний теж мусить покласти J, Q, K або A.
+es	Cuando alguien juega una, el siguiente también tiene que jugar una J, Q, K o A.
+pt	Quando alguém joga uma, o próximo também tem que jogar um J, Q, K ou A.
+fr	Quand quelqu’un en joue une, le joueur suivant doit aussi jouer un J, une Q, un K ou un A.
+de	Wenn jemand eine spielt, muss der Nächste auch J, Q, K oder A spielen.
+it	Quando qualcuno ne gioca una, il giocatore dopo deve giocare anche lui J, Q, K o A.
+pl	Gdy ktoś ją zagra, następny gracz też musi dać J, Q, K albo A.
+cs	Když ji někdo zahraje, další hráč musí taky dát J, Q, K nebo A.
+#They get 4 tries after an Ace, 3 after a King, 2 after a Queen and 1 after a Jack.
+ru	После туза у него 4 попытки, после короля 3, после дамы 2, после валета 1.
+uk	Після туза в нього 4 спроби, після короля 3, після дами 2, після валета 1.
+es	Tiene 4 intentos después de un As, 3 después de un Rey, 2 después de una Reina y 1 después de una Jota.
+pt	Ele tem 4 tentativas depois de um Ás, 3 depois de um Rei, 2 depois de uma Dama e 1 depois de um Valete.
+fr	Il a 4 essais après un As, 3 après un Roi, 2 après une Dame et 1 après un Valet.
+de	Nach einem Ass hat er 4 Versuche, nach einem König 3, nach einer Dame 2 und nach einem Buben 1.
+it	Ha 4 tentativi dopo un Asso, 3 dopo un Re, 2 dopo una Donna e 1 dopo un Fante.
+pl	Po Asie ma 4 próby, po Królu 3, po Damie 2, a po Walecie 1.
+cs	Po esu má 4 pokusy, po králi 3, po dámě 2 a po klukovi 1.
+#If they do not find one, the player who played the special card takes the whole pile.
+ru	Если не получилось, игрок с особой картой забирает всю стопку.
+uk	Якщо не вийшло, гравець з особливою картою забирає весь стос.
+es	Si no la encuentra, el jugador que jugó la carta especial se lleva todo el montón.
+pt	Se não encontrar, quem jogou a carta especial leva o monte todo.
+fr	S’il n’en trouve pas, celui qui a joué la carte spéciale prend toute la pile.
+de	Findet er keine, nimmt der Spieler mit der besonderen Karte den ganzen Stapel.
+it	Se non la trova, chi ha giocato la carta speciale prende tutto il mazzo.
+pl	Jeśli jej nie znajdzie, gracz ze specjalną kartą zabiera cały stos.
+cs	Když žádnou nenajde, hráč se zvláštní kartou si vezme celý balíček.
+#Two cards with the same number on top make a double, like 7 and 7.
+ru	Две карты с одинаковым числом сверху — это пара, например 7 и 7.
+uk	Дві карти з однаковим числом зверху — це пара, наприклад 7 і 7.
+es	Dos cartas con el mismo número arriba son un doble, como 7 y 7.
+pt	Duas cartas com o mesmo número em cima são um par, como 7 e 7.
+fr	Deux cartes avec le même chiffre en haut font un double, comme 7 et 7.
+de	Zwei Karten mit derselben Zahl oben sind ein Paar, wie 7 und 7.
+it	Due carte con lo stesso numero in cima sono una coppia, come 7 e 7.
+pl	Dwie karty z tą samą liczbą na wierzchu to para, na przykład 7 i 7.
+cs	Dvě karty se stejným číslem nahoře jsou dvojice, třeba 7 a 7.
+#A sandwich is two cards with the same number and one card between them, like 5, 10, 5.
+ru	Сэндвич — это две карты с одинаковым числом и одна карта между ними, например 5, 10, 5.
+uk	Сендвіч — це дві карти з однаковим числом і одна карта між ними, наприклад 5, 10, 5.
+es	Un sándwich son dos cartas con el mismo número y una carta en medio, como 5, 10, 5.
+pt	Um sanduíche são duas cartas com o mesmo número e uma carta no meio, como 5, 10, 5.
+fr	Un sandwich, c’est deux cartes avec le même chiffre et une carte entre les deux, comme 5, 10, 5.
+de	Ein Sandwich sind zwei Karten mit derselben Zahl und einer Karte dazwischen, wie 5, 10, 5.
+it	Un sandwich sono due carte con lo stesso numero e una carta in mezzo, come 5, 10, 5.
+pl	Kanapka to dwie karty z tą samą liczbą i jedna karta między nimi, na przykład 5, 10, 5.
+cs	Sendvič jsou dvě karty se stejným číslem a jedna karta mezi nimi, třeba 5, 10, 5.
+#When you see a double or a sandwich, slap the pile fast!
+ru	Увидел пару или сэндвич — быстро хлопни по стопке!
+uk	Побачив пару чи сендвіч — швидко лясни по стосу!
+es	Cuando veas un doble o un sándwich, ¡golpea el montón rápido!
+pt	Quando vir um par ou um sanduíche, bata no monte rápido!
+fr	Quand tu vois un double ou un sandwich, tape vite la pile !
+de	Wenn du ein Paar oder ein Sandwich siehst, schlag schnell auf den Stapel!
+it	Quando vedi una coppia o un sandwich, batti subito sul mazzo!
+pl	Gdy zobaczysz parę albo kanapkę, szybko klepnij w stos!
+cs	Když uvidíš dvojici nebo sendvič, rychle plácni na balíček!
+#The first player to slap wins the whole pile.
+ru	Кто первым хлопнет, забирает всю стопку.
+uk	Хто першим лясне, забирає весь стос.
+es	El primero en golpear se lleva todo el montón.
+pt	Quem bater primeiro leva o monte todo.
+fr	Le premier qui tape gagne toute la pile.
+de	Wer zuerst draufschlägt, gewinnt den ganzen Stapel.
+it	Chi batte per primo vince tutto il mazzo.
+pl	Kto pierwszy klepnie, wygrywa cały stos.
+cs	Kdo plácne první, vyhraje celý balíček.
+#Only slap when you really see a double or a sandwich.
+ru	Хлопай, только если точно видишь пару или сэндвич.
+uk	Ляскай, лише якщо точно бачиш пару чи сендвіч.
+es	Golpea solo cuando de verdad veas un doble o un sándwich.
+pt	Só bata quando realmente vir um par ou um sanduíche.
+fr	Ne tape que si tu vois vraiment un double ou un sandwich.
+de	Schlag nur drauf, wenn du wirklich ein Paar oder ein Sandwich siehst.
+it	Batti solo quando vedi davvero una coppia o un sandwich.
+pl	Klepij tylko, gdy naprawdę widzisz parę albo kanapkę.
+cs	Plácej jen tehdy, když opravdu vidíš dvojici nebo sendvič.
+#A wrong slap costs you a card.
+ru	За неправильный хлопок отдаёшь карту.
+uk	За неправильний ляпас віддаєш карту.
+es	Un golpe equivocado te cuesta una carta.
+pt	Uma batida errada custa uma carta.
+fr	Une mauvaise tape te coûte une carte.
+de	Ein falscher Schlag kostet dich eine Karte.
+it	Un colpo sbagliato ti costa una carta.
+pl	Złe klepnięcie kosztuje cię kartę.
+cs	Špatné plácnutí tě stojí kartu.
+#If you run out of cards, you are still in the game.
+ru	Если карты закончились, ты всё равно в игре.
+uk	Якщо карти закінчилися, ти все одно в грі.
+es	Si te quedas sin cartas, sigues en el juego.
+pt	Se suas cartas acabarem, você continua no jogo.
+fr	Si tu n’as plus de cartes, tu es toujours dans la partie.
+de	Wenn du keine Karten mehr hast, bist du trotzdem noch im Spiel.
+it	Se finisci le carte, sei ancora in gioco.
+pl	Jeśli skończą ci się karty, nadal jesteś w grze.
+cs	Když ti dojdou karty, pořád jsi ve hře.
+#Slap a right pile and you get cards again.
+ru	Хлопни по правильной стопке — и карты снова твои.
+uk	Лясни по правильному стосу — і карти знову твої.
+es	Golpea un montón correcto y vuelves a tener cartas.
+pt	Bata num monte certo e você volta a ter cartas.
+fr	Tape une bonne pile et tu as de nouveau des cartes.
+de	Schlag auf einen richtigen Stapel, und du hast wieder Karten.
+it	Batti su un mazzo giusto e riavrai delle carte.
+pl	Klepnij w dobry stos, a znowu będziesz mieć karty.
+cs	Plácni na správný balíček a zase budeš mít karty.
+#A double: slap!
+ru	Пара: хлопай!
+uk	Пара: ляскай!
+es	Un doble: ¡golpea!
+pt	Um par: bata!
+fr	Un double : tape !
+de	Ein Paar: draufschlagen!
+it	Una coppia: batti!
+pl	Para: klepnij!
+cs	Dvojice: plácni!
+#A sandwich: slap!
+ru	Сэндвич: хлопай!
+uk	Сендвіч: ляскай!
+es	Un sándwich: ¡golpea!
+pt	Um sanduíche: bata!
+fr	Un sandwich : tape !
+de	Ein Sandwich: draufschlagen!
+it	Un sandwich: batti!
+pl	Kanapka: klepnij!
+cs	Sendvič: plácni!
+#No pair: do not slap
+ru	Пары нет: не хлопай
+uk	Пари немає: не ляскай
+es	Sin pareja: no golpees
+pt	Sem par: não bata
+fr	Pas de paire : ne tape pas
+de	Kein Paar: nicht schlagen
+it	Nessuna coppia: non battere
+pl	Brak pary: nie klepij
+cs	Žádný pár: neplácej
+#The top two cards have the same number.
+ru	У двух верхних карт одинаковое число.
+uk	Дві верхні карти мають однакове число.
+es	Las dos cartas de arriba tienen el mismo número.
+pt	As duas cartas de cima têm o mesmo número.
+fr	Les deux cartes du dessus ont le même chiffre.
+de	Die zwei obersten Karten haben dieselbe Zahl.
+it	Le due carte in cima hanno lo stesso numero.
+pl	Dwie wierzchnie karty mają tę samą liczbę.
+cs	Dvě vrchní karty mají stejné číslo.
+#That is a double!
+ru	Это пара!
+uk	Це пара!
+es	¡Es un doble!
+pt	É um par!
+fr	C’est un double !
+de	Das ist ein Paar!
+it	È una coppia!
+pl	To para!
+cs	To je dvojice!
+#Slap first, and the whole pile is yours.
+ru	Хлопни первым, и вся стопка твоя.
+uk	Лясни першим, і весь стос твій.
+es	Golpea primero y todo el montón es tuyo.
+pt	Bata primeiro e o monte todo é seu.
+fr	Tape le premier, et toute la pile est à toi.
+de	Schlag als Erster drauf, dann gehört dir der ganze Stapel.
+it	Batti per primo e tutto il mazzo è tuo.
+pl	Klepnij pierwszy, a cały stos jest twój.
+cs	Plácni první a celý balíček je tvůj.
+#The top card has the same number as the card two below it.
+ru	У верхней карты то же число, что у карты на две ниже.
+uk	Верхня карта має те саме число, що й карта на дві нижче.
+es	La carta de arriba tiene el mismo número que la carta dos más abajo.
+pt	A carta de cima tem o mesmo número que a carta duas abaixo.
+fr	La carte du dessus a le même chiffre que la carte deux en dessous.
+de	Die oberste Karte hat dieselbe Zahl wie die Karte zwei darunter.
+it	La carta in cima ha lo stesso numero della carta due sotto.
+pl	Wierzchnia karta ma tę samą liczbę co karta dwie niżej.
+cs	Vrchní karta má stejné číslo jako karta o dvě níž.
+#That is a sandwich!
+ru	Это сэндвич!
+uk	Це сендвіч!
+es	¡Es un sándwich!
+pt	É um sanduíche!
+fr	C’est un sandwich !
+de	Das ist ein Sandwich!
+it	È un sandwich!
+pl	To kanapka!
+cs	To je sendvič!
+#Slap first, and the pile is yours.
+ru	Хлопни первым, и стопка твоя.
+uk	Лясни першим, і стос твій.
+es	Golpea primero y el montón es tuyo.
+pt	Bata primeiro e o monte é seu.
+fr	Tape le premier, et la pile est à toi.
+de	Schlag als Erster drauf, dann gehört dir der Stapel.
+it	Batti per primo e il mazzo è tuo.
+pl	Klepnij pierwszy, a stos jest twój.
+cs	Plácni první a balíček je tvůj.
+#Your special card worked, so the pile is yours.
+ru	Твоя особая карта сработала, так что стопка твоя.
+uk	Твоя особлива карта спрацювала, тож стос твій.
+es	Tu carta especial funcionó, así que el montón es tuyo.
+pt	Sua carta especial funcionou, então o monte é seu.
+fr	Ta carte spéciale a marché, donc la pile est à toi.
+de	Deine besondere Karte hat geklappt, also gehört dir der Stapel.
+it	La tua carta speciale ha funzionato, quindi il mazzo è tuo.
+pl	Twoja specjalna karta zadziałała, więc stos jest twój.
+cs	Tvoje zvláštní karta zabrala, takže balíček je tvůj.
+#Take it before anyone slaps it.
+ru	Забери её, пока никто не хлопнул.
+uk	Забери його, поки ніхто не ляснув.
+es	Llévatelo antes de que alguien lo golpee.
+pt	Pegue antes que alguém bata nele.
+fr	Prends-la avant que quelqu’un la tape.
+de	Nimm ihn, bevor jemand draufschlägt.
+it	Prendilo prima che qualcuno ci batta sopra.
+pl	Weź go, zanim ktoś klepnie.
+cs	Vezmi si ho, než na něj někdo plácne.
+#You must answer the special card.
+ru	Ты должен ответить на особую карту.
+uk	Ти мусиш відповісти на особливу карту.
+es	Tienes que responder a la carta especial.
+pt	Você precisa responder à carta especial.
+fr	Tu dois répondre à la carte spéciale.
+de	Du musst auf die besondere Karte antworten.
+it	Devi rispondere alla carta speciale.
+pl	Musisz odpowiedzieć na specjalną kartę.
+cs	Musíš odpovědět na zvláštní kartu.
+#Turn over up to {0} more cards and hope for a J, Q, K or A.
+ru	Переверни ещё до {0} карт и надейся на J, Q, K или A.
+uk	Переверни ще до {0} карт і сподівайся на J, Q, K або A.
+es	Da la vuelta a hasta {0} cartas más y espera una J, Q, K o A.
+pt	Vire até {0} cartas a mais e torça por um J, Q, K ou A.
+fr	Retourne jusqu’à {0} cartes de plus et espère un J, une Q, un K ou un A.
+de	Dreh bis zu {0} weitere Karten um und hoffe auf J, Q, K oder A.
+it	Gira fino a {0} carte in più e spera in un J, Q, K o A.
+pl	Odwróć jeszcze do {0} kart i licz na J, Q, K albo A.
+cs	Otoč až {0} dalších karet a doufej v J, Q, K nebo A.
+#There is nothing to slap.
+ru	Хлопать не по чему.
+uk	Ляскати нема по чому.
+es	No hay nada que golpear.
+pt	Não há nada para bater.
+fr	Il n’y a rien à taper.
+de	Hier gibt es nichts zum Draufschlagen.
+it	Non c’è niente su cui battere.
+pl	Nie ma w co klepać.
+cs	Není na co plácnout.
+#Turn over your top card and watch the pile.
+ru	Переверни верхнюю карту и следи за стопкой.
+uk	Переверни верхню карту й стеж за стосом.
+es	Da la vuelta a tu carta de arriba y mira el montón.
+pt	Vire a carta de cima e fique de olho no monte.
+fr	Retourne ta carte du dessus et surveille la pile.
+de	Dreh deine oberste Karte um und behalte den Stapel im Blick.
+it	Gira la carta in cima e guarda il mazzo.
+pl	Odwróć wierzchnią kartę i obserwuj stos.
+cs	Otoč vrchní kartu a sleduj balíček.
+#Watch the top three cards.
+ru	Следи за тремя верхними картами.
+uk	Стеж за трьома верхніми картами.
+es	Mira las tres cartas de arriba.
+pt	Fique de olho nas três cartas de cima.
+fr	Surveille les trois cartes du dessus.
+de	Achte auf die drei obersten Karten.
+it	Guarda le tre carte in cima.
+pl	Obserwuj trzy wierzchnie karty.
+cs	Sleduj tři vrchní karty.
+#Anyone can slap a double or a sandwich.
+ru	По паре или сэндвичу может хлопнуть любой.
+uk	По парі чи сендвічу може ляснути будь-хто.
+es	Cualquiera puede golpear un doble o un sándwich.
+pt	Qualquer um pode bater num par ou num sanduíche.
+fr	N’importe qui peut taper un double ou un sandwich.
+de	Jeder darf auf ein Paar oder ein Sandwich schlagen.
+it	Chiunque può battere su una coppia o un sandwich.
+pl	Każdy może klepnąć w parę albo kanapkę.
+cs	Na dvojici nebo sendvič může plácnout kdokoli.
+#Look at the top cards of the pile.
+ru	Посмотри на верхние карты стопки.
+uk	Подивися на верхні карти стосу.
+es	Mira las cartas de arriba del montón.
+pt	Olhe as cartas de cima do monte.
+fr	Regarde les cartes du dessus de la pile.
+de	Schau dir die obersten Karten des Stapels an.
+it	Guarda le carte in cima al mazzo.
+pl	Spójrz na wierzchnie karty stosu.
+cs	Podívej se na vrchní karty balíčku.
+#Is there a pair, right on top or with one card between?
+ru	Есть пара — прямо сверху или через одну карту?
+uk	Є пара — просто зверху чи через одну карту?
+es	¿Hay una pareja, justo arriba o con una carta en medio?
+pt	Tem um par, bem em cima ou com uma carta no meio?
+fr	Y a-t-il une paire, juste en haut ou avec une carte entre les deux ?
+de	Gibt es ein Paar, ganz oben oder mit einer Karte dazwischen?
+it	C’è una coppia, proprio in cima o con una carta in mezzo?
+pl	Czy jest para, na samej górze albo z jedną kartą pomiędzy?
+cs	Je tam pár, úplně nahoře nebo s jednou kartou mezi?
+#Your special card worked.
+ru	Твоя особая карта сработала.
+uk	Твоя особлива карта спрацювала.
+es	Tu carta especial funcionó.
+pt	Sua carta especial funcionou.
+fr	Ta carte spéciale a marché.
+de	Deine besondere Karte hat geklappt.
+it	La tua carta speciale ha funzionato.
+pl	Twoja specjalna karta zadziałała.
+cs	Tvoje zvláštní karta zabrala.
+#What do you do with the pile?
+ru	Что ты сделаешь со стопкой?
+uk	Що ти зробиш зі стосом?
+es	¿Qué haces con el montón?
+pt	O que você faz com o monte?
+fr	Que fais-tu de la pile ?
+de	Was machst du mit dem Stapel?
+it	Cosa fai con il mazzo?
+pl	Co robisz ze stosem?
+cs	Co uděláš s balíčkem?
+#No pair on the pile.
+ru	На стопке нет пары.
+uk	На стосі немає пари.
+es	No hay pareja en el montón.
+pt	Não há par no monte.
+fr	Pas de paire sur la pile.
+de	Kein Paar auf dem Stapel.
+it	Nessuna coppia sul mazzo.
+pl	Na stosie nie ma pary.
+cs	Na balíčku není pár.
+#What happens if you slap now?
+ru	Что будет, если хлопнуть сейчас?
+uk	Що буде, якщо ляснути зараз?
+es	¿Qué pasa si golpeas ahora?
+pt	O que acontece se você bater agora?
+fr	Que se passe-t-il si tu tapes maintenant ?
+de	Was passiert, wenn du jetzt draufschlägst?
+it	Cosa succede se batti adesso?
+pl	Co się stanie, jeśli klepniesz teraz?
+cs	Co se stane, když teď plácneš?
+#There is no double or sandwich, so slapping is wrong.
+ru	Здесь нет ни пары, ни сэндвича, так что хлопать нельзя.
+uk	Тут немає ні пари, ні сендвіча, тож ляскати не можна.
+es	No hay doble ni sándwich, así que golpear está mal.
+pt	Não há par nem sanduíche, então bater está errado.
+fr	Il n’y a ni double ni sandwich, donc taper est une erreur.
+de	Es gibt kein Paar und kein Sandwich, also ist Draufschlagen falsch.
+it	Non c’è né coppia né sandwich, quindi battere è sbagliato.
+pl	Nie ma pary ani kanapki, więc klepnięcie to błąd.
+cs	Není tu dvojice ani sendvič, takže plácnout je chyba.
+#Your top card goes under the pile.
+ru	Твоя верхняя карта уходит под стопку.
+uk	Твоя верхня карта йде під стос.
+es	Tu carta de arriba va debajo del montón.
+pt	Sua carta de cima vai para baixo do monte.
+fr	Ta carte du dessus va sous la pile.
+de	Deine oberste Karte kommt unter den Stapel.
+it	La tua carta in cima va sotto il mazzo.
+pl	Twoja wierzchnia karta idzie pod stos.
+cs	Tvoje vrchní karta jde pod balíček.
+#The other player just put 7♥ on 7♣.
+ru	Другой игрок только что положил 7♥ на 7♣.
+uk	Інший гравець щойно поклав 7♥ на 7♣.
+es	El otro jugador acaba de poner el 7♥ sobre el 7♣.
+pt	O outro jogador acabou de pôr o 7♥ sobre o 7♣.
+fr	L’autre joueur vient de poser le 7♥ sur le 7♣.
+de	Der andere Spieler hat gerade die 7♥ auf die 7♣ gelegt.
+it	L’altro giocatore ha appena messo il 7♥ sul 7♣.
+pl	Drugi gracz właśnie położył 7♥ na 7♣.
+cs	Druhý hráč právě dal 7♥ na 7♣.
+#Do you turn over your next card, or slap the pile?
+ru	Перевернёшь следующую карту или хлопнешь по стопке?
+uk	Перевернеш наступну карту чи ляснеш по стосу?
+es	¿Das la vuelta a tu siguiente carta o golpeas el montón?
+pt	Você vira a próxima carta ou bate no monte?
+fr	Tu retournes ta prochaine carte, ou tu tapes la pile ?
+de	Drehst du deine nächste Karte um oder schlägst du auf den Stapel?
+it	Giri la prossima carta o batti sul mazzo?
+pl	Odwracasz następną kartę czy klepiesz w stos?
+cs	Otočíš další kartu, nebo plácneš na balíček?
+#Two 7s on top make a double.
+ru	Две семёрки сверху — это пара.
+uk	Дві сімки зверху — це пара.
+es	Dos 7 arriba son un doble.
+pt	Dois 7 em cima são um par.
+fr	Deux 7 en haut font un double.
+de	Zwei 7er oben sind ein Paar.
+it	Due 7 in cima sono una coppia.
+pl	Dwie siódemki na wierzchu to para.
+cs	Dvě sedmičky nahoře jsou dvojice.
+#The first player to slap wins the whole pile, even when it is not their turn.
+ru	Кто первым хлопнет, забирает всю стопку, даже если сейчас не его ход.
+uk	Хто першим лясне, забирає весь стос, навіть якщо зараз не його хід.
+es	El primero en golpear se lleva todo el montón, aunque no sea su turno.
+pt	Quem bater primeiro leva o monte todo, mesmo que não seja a vez dele.
+fr	Le premier qui tape gagne toute la pile, même si ce n’est pas son tour.
+de	Wer zuerst draufschlägt, gewinnt den ganzen Stapel, auch wenn er nicht dran ist.
+it	Chi batte per primo vince tutto il mazzo, anche se non è il suo turno.
+pl	Kto pierwszy klepnie, wygrywa cały stos, nawet jeśli to nie jego kolej.
+cs	Kdo plácne první, vyhraje celý balíček, i když není na tahu.
+#The pile shows 5♠, then 10♦, then 5♥ on top.
+ru	На стопке 5♠, потом 10♦, а сверху 5♥.
+uk	На стосі 5♠, потім 10♦, а зверху 5♥.
+es	En el montón están 5♠, luego 10♦ y arriba 5♥.
+pt	No monte estão 5♠, depois 10♦ e em cima 5♥.
+fr	Sur la pile : 5♠, puis 10♦, puis 5♥ en haut.
+de	Auf dem Stapel liegen 5♠, dann 10♦ und oben 5♥.
+it	Sul mazzo ci sono 5♠, poi 10♦ e in cima 5♥.
+pl	Na stosie jest 5♠, potem 10♦, a na wierzchu 5♥.
+cs	Na balíčku je 5♠, pak 10♦ a nahoře 5♥.
+#Turn over a card, or slap?
+ru	Перевернёшь карту или хлопнешь?
+uk	Перевернеш карту чи ляснеш?
+es	¿Das la vuelta a una carta o golpeas?
+pt	Vira uma carta ou bate?
+fr	Tu retournes une carte, ou tu tapes ?
+de	Karte umdrehen oder draufschlagen?
+it	Giri una carta o batti?
+pl	Odwracasz kartę czy klepiesz?
+cs	Otočíš kartu, nebo plácneš?
+#Two 5s with one card between them make a sandwich.
+ru	Две пятёрки с картой между ними — это сэндвич.
+uk	Дві п’ятірки з картою між ними — це сендвіч.
+es	Dos 5 con una carta en medio son un sándwich.
+pt	Dois 5 com uma carta no meio são um sanduíche.
+fr	Deux 5 avec une carte entre les deux font un sandwich.
+de	Zwei 5er mit einer Karte dazwischen sind ein Sandwich.
+it	Due 5 con una carta in mezzo sono un sandwich.
+pl	Dwie piątki z kartą pomiędzy to kanapka.
+cs	Dvě pětky s kartou mezi nimi jsou sendvič.
+#Two 3s with one card between them make a sandwich.
+ru	Две тройки с картой между ними — это сэндвич.
+uk	Дві трійки з картою між ними — це сендвіч.
+es	Dos 3 con una carta en medio son un sándwich.
+pt	Dois 3 com uma carta no meio são um sanduíche.
+fr	Deux 3 avec une carte entre les deux font un sandwich.
+de	Zwei 3er mit einer Karte dazwischen sind ein Sandwich.
+it	Due 3 con una carta in mezzo sono un sandwich.
+pl	Dwie trójki z kartą pomiędzy to kanapka.
+cs	Dvě trojky s kartou mezi nimi jsou sendvič.
+#It wins the pile, just like a double.
+ru	Он забирает стопку, как и пара.
+uk	Він забирає стос, як і пара.
+es	Gana el montón, igual que un doble.
+pt	Ganha o monte, igual a um par.
+fr	Il gagne la pile, comme un double.
+de	Es gewinnt den Stapel, genau wie ein Paar.
+it	Vince il mazzo, proprio come una coppia.
+pl	Wygrywa stos, tak jak para.
+cs	Vyhraje balíček stejně jako dvojice.
+#The top cards are 6♣ and 8♦, with 3♠ below.
+ru	Сверху 6♣ и 8♦, а под ними 3♠.
+uk	Зверху 6♣ і 8♦, а під ними 3♠.
+es	Arriba están 6♣ y 8♦, con 3♠ debajo.
+pt	Em cima estão 6♣ e 8♦, com 3♠ embaixo.
+fr	En haut : 6♣ et 8♦, avec 3♠ en dessous.
+de	Oben liegen 6♣ und 8♦, darunter 3♠.
+it	In cima ci sono 6♣ e 8♦, con 3♠ sotto.
+pl	Na wierzchu są 6♣ i 8♦, a pod nimi 3♠.
+cs	Nahoře jsou 6♣ a 8♦, pod nimi 3♠.
+#It is your turn.
+ru	Твой ход.
+uk	Твій хід.
+es	Es tu turno.
+pt	É a sua vez.
+fr	C’est ton tour.
+de	Du bist dran.
+it	Tocca a te.
+pl	Twoja kolej.
+cs	Jsi na tahu.
+#There is no pair on top, so slapping is wrong and costs you a card.
+ru	Сверху нет пары, так что хлопать нельзя, это стоит карты.
+uk	Зверху немає пари, тож ляскати не можна, це коштує карти.
+es	No hay pareja arriba, así que golpear está mal y te cuesta una carta.
+pt	Não há par em cima, então bater está errado e custa uma carta.
+fr	Il n’y a pas de paire en haut, donc taper est une erreur et te coûte une carte.
+de	Oben ist kein Paar, also ist Draufschlagen falsch und kostet dich eine Karte.
+it	Non c’è una coppia in cima, quindi battere è sbagliato e ti costa una carta.
+pl	Na wierzchu nie ma pary, więc klepnięcie to błąd i kosztuje kartę.
+cs	Nahoře není pár, takže plácnout je chyba a stojí tě to kartu.
+#Turn over your top card.
+ru	Переверни верхнюю карту.
+uk	Переверни верхню карту.
+es	Da la vuelta a tu carta de arriba.
+pt	Vire a carta de cima.
+fr	Retourne ta carte du dessus.
+de	Dreh deine oberste Karte um.
+it	Gira la carta in cima.
+pl	Odwróć wierzchnią kartę.
+cs	Otoč vrchní kartu.
+#Answer the King
+ru	Ответь на короля
+uk	Відповідай на короля
+es	Responde al Rey
+pt	Responda ao Rei
+fr	Réponds au Roi
+de	Antworte auf den König
+it	Rispondi al Re
+pl	Odpowiedz na Króla
+cs	Odpověz na krále
+#The other player played a King.
+ru	Другой игрок положил короля.
+uk	Інший гравець поклав короля.
+es	El otro jugador jugó un Rey.
+pt	O outro jogador jogou um Rei.
+fr	L’autre joueur a joué un Roi.
+de	Der andere Spieler hat einen König gespielt.
+it	L’altro giocatore ha giocato un Re.
+pl	Drugi gracz zagrał Króla.
+cs	Druhý hráč zahrál krále.
+#You get 3 tries to turn over a J, Q, K or A.
+ru	У тебя 3 попытки перевернуть J, Q, K или A.
+uk	У тебе 3 спроби перевернути J, Q, K або A.
+es	Tienes 3 intentos para sacar una J, Q, K o A.
+pt	Você tem 3 tentativas para virar um J, Q, K ou A.
+fr	Tu as 3 essais pour retourner un J, une Q, un K ou un A.
+de	Du hast 3 Versuche, J, Q, K oder A umzudrehen.
+it	Hai 3 tentativi per girare un J, Q, K o A.
+pl	Masz 3 próby, żeby odwrócić J, Q, K albo A.
+cs	Máš 3 pokusy otočit J, Q, K nebo A.
+#What now?
+ru	Что теперь?
+uk	Що тепер?
+es	¿Y ahora?
+pt	E agora?
+fr	Et maintenant ?
+de	Was jetzt?
+it	E adesso?
+pl	Co teraz?
+cs	Co teď?
+#A King gives you 3 tries.
+ru	Король даёт тебе 3 попытки.
+uk	Король дає тобі 3 спроби.
+es	Un Rey te da 3 intentos.
+pt	Um Rei te dá 3 tentativas.
+fr	Un Roi te donne 3 essais.
+de	Ein König gibt dir 3 Versuche.
+it	Un Re ti dà 3 tentativi.
+pl	Król daje ci 3 próby.
+cs	Král ti dá 3 pokusy.
+#If you turn over a J, Q, K or A, now the other player must answer you.
+ru	Если перевернёшь J, Q, K или A, теперь отвечать должен другой игрок.
+uk	Якщо перевернеш J, Q, K або A, тепер відповідати мусить інший гравець.
+es	Si sacas una J, Q, K o A, ahora el otro jugador tiene que responderte.
+pt	Se você virar um J, Q, K ou A, agora o outro jogador tem que te responder.
+fr	Si tu retournes un J, une Q, un K ou un A, c’est l’autre joueur qui doit te répondre.
+de	Wenn du J, Q, K oder A umdrehst, muss jetzt der andere Spieler antworten.
+it	Se giri un J, Q, K o A, ora deve risponderti l’altro giocatore.
+pl	Jeśli odwrócisz J, Q, K albo A, teraz to drugi gracz musi odpowiedzieć.
+cs	Když otočíš J, Q, K nebo A, teď musí odpovědět druhý hráč.
+#If not, the other player takes the pile.
+ru	Если нет, стопку забирает другой игрок.
+uk	Якщо ні, стос забирає інший гравець.
+es	Si no, el otro jugador se lleva el montón.
+pt	Se não, o outro jogador leva o monte.
+fr	Sinon, l’autre joueur prend la pile.
+de	Wenn nicht, nimmt der andere Spieler den Stapel.
+it	Se no, l’altro giocatore prende il mazzo.
+pl	Jeśli nie, stos zabiera drugi gracz.
+cs	Když ne, balíček si vezme druhý hráč.
+#Your special card worked
+ru	Твоя особая карта сработала
+uk	Твоя особлива карта спрацювала
+es	Tu carta especial funcionó
+pt	Sua carta especial funcionou
+fr	Ta carte spéciale a marché
+de	Deine besondere Karte hat geklappt
+it	La tua carta speciale ha funzionato
+pl	Twoja specjalna karta zadziałała
+cs	Tvoje zvláštní karta zabrala
+#You played a Queen, and the other player turned over 4♦ and 9♣.
+ru	Ты положил даму, а другой игрок перевернул 4♦ и 9♣.
+uk	Ти поклав даму, а інший гравець перевернув 4♦ і 9♣.
+es	Jugaste una Reina, y el otro jugador sacó 4♦ y 9♣.
+pt	Você jogou uma Dama, e o outro jogador virou 4♦ e 9♣.
+fr	Tu as joué une Dame, et l’autre joueur a retourné 4♦ et 9♣.
+de	Du hast eine Dame gespielt, und der andere Spieler hat 4♦ und 9♣ umgedreht.
+it	Hai giocato una Donna e l’altro giocatore ha girato 4♦ e 9♣.
+pl	Zagrałeś Damę, a drugi gracz odwrócił 4♦ i 9♣.
+cs	Zahrál jsi dámu a druhý hráč otočil 4♦ a 9♣.
+#The pile is yours.
+ru	Стопка твоя.
+uk	Стос твій.
+es	El montón es tuyo.
+pt	O monte é seu.
+fr	La pile est à toi.
+de	Der Stapel gehört dir.
+it	Il mazzo è tuo.
+pl	Stos jest twój.
+cs	Balíček je tvůj.
+#Take the pile now.
+ru	Забери стопку сейчас.
+uk	Забери стос зараз.
+es	Llévate el montón ahora.
+pt	Pegue o monte agora.
+fr	Prends la pile maintenant.
+de	Nimm den Stapel jetzt.
+it	Prendi il mazzo adesso.
+pl	Weź stos teraz.
+cs	Vezmi si balíček hned.
+#Until you do, anyone who sees a double or a sandwich can still slap it away from you.
+ru	Пока не забрал, любой, кто увидит пару или сэндвич, может отхлопать её у тебя.
+uk	Поки не забрав, будь-хто, хто побачить пару чи сендвіч, може відляскати його в тебе.
+es	Mientras no lo hagas, cualquiera que vea un doble o un sándwich puede quitártelo con un golpe.
+pt	Enquanto não pegar, quem vir um par ou um sanduíche ainda pode bater e tirá-lo de você.
+fr	Tant que tu ne l’as pas prise, quelqu’un qui voit un double ou un sandwich peut encore te la prendre en tapant.
+de	Bis dahin kann jeder, der ein Paar oder ein Sandwich sieht, ihn dir noch wegschlagen.
+it	Finché non lo prendi, chi vede una coppia o un sandwich può ancora portartelo via battendo.
+pl	Dopóki go nie weźmiesz, każdy, kto zobaczy parę albo kanapkę, może ci go zabrać klepnięciem.
+cs	Dokud si ho nevezmeš, kdo uvidí dvojici nebo sendvič, ti ho může plácnutím vzít.
+#Take the whole pile
+ru	Забрать всю стопку
+uk	Забрати весь стос
+es	Llevarse todo el montón
+pt	Levar o monte todo
+fr	Prendre toute la pile
+de	Den ganzen Stapel nehmen
+it	Prendi tutto il mazzo
+pl	Weź cały stos
+cs	Vzít celý balíček
+#You have no cards left, but the pile shows J♥ on J♠.
+ru	У тебя не осталось карт, но на стопке J♥ на J♠.
+uk	У тебе не залишилося карт, але на стосі J♥ на J♠.
+es	No te quedan cartas, pero en el montón hay J♥ sobre J♠.
+pt	Você não tem mais cartas, mas no monte há J♥ sobre J♠.
+fr	Tu n’as plus de cartes, mais la pile montre J♥ sur J♠.
+de	Du hast keine Karten mehr, aber auf dem Stapel liegt J♥ auf J♠.
+it	Non hai più carte, ma sul mazzo c’è il J♥ sul J♠.
+pl	Nie masz już kart, ale na stosie leży J♥ na J♠.
+cs	Už nemáš karty, ale na balíčku je J♥ na J♠.
+#Can you still win it?
+ru	Можешь ещё её выиграть?
+uk	Чи можеш ще його виграти?
+es	¿Todavía puedes ganarlo?
+pt	Você ainda pode ganhá-lo?
+fr	Peux-tu encore la gagner ?
+de	Kannst du ihn noch gewinnen?
+it	Puoi ancora vincerlo?
+pl	Czy możesz go jeszcze wygrać?
+cs	Můžeš ho ještě vyhrát?
+#Yes!
+ru	Да!
+uk	Так!
+es	¡Sí!
+pt	Sim!
+fr	Oui !
+de	Ja!
+it	Sì!
+pl	Tak!
+cs	Ano!
+#With no cards you are still in the game, as long as you can slap a right pile.
+ru	Без карт ты всё равно в игре, пока можешь хлопнуть по правильной стопке.
+uk	Без карт ти все одно в грі, поки можеш ляснути по правильному стосу.
+es	Sin cartas sigues en el juego, mientras puedas golpear un montón correcto.
+pt	Sem cartas você continua no jogo, enquanto puder bater num monte certo.
+fr	Sans cartes, tu restes dans la partie tant que tu peux taper une bonne pile.
+de	Ohne Karten bist du noch im Spiel, solange du auf einen richtigen Stapel schlagen kannst.
+it	Senza carte sei ancora in gioco, finché puoi battere su un mazzo giusto.
+pl	Bez kart nadal jesteś w grze, dopóki możesz klepnąć w dobry stos.
+cs	Bez karet jsi pořád ve hře, dokud můžeš plácnout na správný balíček.
+#A double wins you the whole pile and puts you back in the game.
+ru	Пара принесёт тебе всю стопку и вернёт в игру.
+uk	Пара принесе тобі весь стос і поверне в гру.
+es	Un doble te da todo el montón y te devuelve al juego.
+pt	Um par te dá o monte todo e te põe de volta no jogo.
+fr	Un double te fait gagner toute la pile et te remet dans la partie.
+de	Ein Paar bringt dir den ganzen Stapel und holt dich zurück ins Spiel.
+it	Una coppia ti fa vincere tutto il mazzo e ti rimette in gioco.
+pl	Para da ci cały stos i przywróci cię do gry.
+cs	Dvojice ti dá celý balíček a vrátí tě do hry.
+#You have only 6 cards left, and it is your turn.
+ru	У тебя осталось всего 6 карт, и сейчас твой ход.
+uk	У тебе залишилося лише 6 карт, і зараз твій хід.
+es	Solo te quedan 6 cartas, y es tu turno.
+pt	Você só tem 6 cartas, e é a sua vez.
+fr	Il ne te reste que 6 cartes, et c’est ton tour.
+de	Du hast nur noch 6 Karten, und du bist dran.
+it	Ti restano solo 6 carte, e tocca a te.
+pl	Zostało ci tylko 6 kart i to twoja kolej.
+cs	Zbývá ti jen 6 karet a jsi na tahu.
+#The pile has 20 cards and shows 9♠ on 9♦.
+ru	В стопке 20 карт, сверху 9♠ на 9♦.
+uk	У стосі 20 карт, зверху 9♠ на 9♦.
+es	El montón tiene 20 cartas y muestra 9♠ sobre 9♦.
+pt	O monte tem 20 cartas e mostra 9♠ sobre 9♦.
+fr	La pile a 20 cartes et montre 9♠ sur 9♦.
+de	Der Stapel hat 20 Karten, oben liegt 9♠ auf 9♦.
+it	Il mazzo ha 20 carte e mostra 9♠ sul 9♦.
+pl	Stos ma 20 kart, na wierzchu 9♠ na 9♦.
+cs	Balíček má 20 karet a nahoře je 9♠ na 9♦.
+#A double wins all 20 cards.
+ru	Пара выигрывает все 20 карт.
+uk	Пара виграє всі 20 карт.
+es	Un doble gana las 20 cartas.
+pt	Um par ganha as 20 cartas.
+fr	Un double gagne les 20 cartes.
+de	Ein Paar gewinnt alle 20 Karten.
+it	Una coppia vince tutte e 20 le carte.
+pl	Para wygrywa wszystkie 20 kart.
+cs	Dvojice vyhraje všech 20 karet.
+#If you turn over a card first, the double is covered and the chance is gone.
+ru	Если сначала перевернёшь карту, пара закроется, и шанс пропадёт.
+uk	Якщо спершу перевернеш карту, пара закриється, і шанс зникне.
+es	Si das la vuelta a una carta primero, el doble queda tapado y la ocasión se pierde.
+pt	Se você virar uma carta antes, o par fica coberto e a chance acaba.
+fr	Si tu retournes une carte d’abord, le double est recouvert et la chance est passée.
+de	Wenn du zuerst eine Karte umdrehst, wird das Paar verdeckt und die Chance ist weg.
+it	Se giri prima una carta, la coppia viene coperta e l’occasione è persa.
+pl	Jeśli najpierw odwrócisz kartę, para zostanie zakryta i szansa przepadnie.
+cs	Když nejdřív otočíš kartu, dvojice se zakryje a šance je pryč.
+#The pile shows 3♥, then K♣, then 3♦ on top.
+ru	На стопке 3♥, потом K♣, а сверху 3♦.
+uk	На стосі 3♥, потім K♣, а зверху 3♦.
+es	En el montón están 3♥, luego K♣ y arriba 3♦.
+pt	No monte estão 3♥, depois K♣ e em cima 3♦.
+fr	Sur la pile : 3♥, puis K♣, puis 3♦ en haut.
+de	Auf dem Stapel liegen 3♥, dann K♣ und oben 3♦.
+it	Sul mazzo ci sono 3♥, poi K♣ e in cima 3♦.
+pl	Na stosie jest 3♥, potem K♣, a na wierzchu 3♦.
+cs	Na balíčku je 3♥, pak K♣ a nahoře 3♦.
+#Slap it, and the pile is yours.
+ru	Хлопни, и стопка твоя.
+uk	Лясни, і стос твій.
+es	Golpéalo y el montón es tuyo.
+pt	Bata e o monte é seu.
+fr	Tape-la, et la pile est à toi.
+de	Schlag drauf, dann gehört dir der Stapel.
+it	Battici sopra e il mazzo è tuo.
+pl	Klepnij, a stos jest twój.
+cs	Plácni a balíček je tvůj.
+#Tries left: {0}
+ru	Осталось попыток: {0}
+uk	Залишилося спроб: {0}
+es	Intentos restantes: {0}
+pt	Tentativas restantes: {0}
+fr	Essais restants : {0}
+de	Übrige Versuche: {0}
+it	Tentativi rimasti: {0}
+pl	Pozostałe próby: {0}
+cs	Zbývající pokusy: {0}
+#Turn over your card
+ru	Перевернуть карту
+uk	Перевернути карту
+es	Dar la vuelta a tu carta
+pt	Virar sua carta
+fr	Retourner ta carte
+de	Karte umdrehen
+it	Gira la tua carta
+pl	Odwróć kartę
+cs	Otočit kartu
+#Speed is a race!
+ru	Speed — это гонка!
+uk	Speed — це гонка!
+es	¡Speed es una carrera!
+pt	Speed é uma corrida!
+fr	Speed est une course !
+de	Speed ist ein Wettrennen!
+it	Speed è una gara!
+pl	Speed to wyścig!
+cs	Speed je závod!
+#Be the first to get rid of all your cards.
+ru	Первым избавься от всех своих карт.
+uk	Першим позбудься всіх своїх карт.
+es	Sé el primero en quedarte sin cartas.
+pt	Seja o primeiro a se livrar de todas as cartas.
+fr	Sois le premier à te débarrasser de toutes tes cartes.
+de	Werde als Erster alle deine Karten los.
+it	Sii il primo a liberarti di tutte le carte.
+pl	Jako pierwszy pozbądź się wszystkich kart.
+cs	Zbav se všech karet jako první.
+#There are no turns.
+ru	Ходов по очереди нет.
+uk	Ходів по черзі немає.
+es	No hay turnos.
+pt	Não há vez de ninguém.
+fr	Il n’y a pas de tours.
+de	Es gibt keine Runden, in denen man dran ist.
+it	Non ci sono turni.
+pl	Nie ma kolejek.
+cs	Nikdo se nestřídá.
+#Both players play at the same time, as fast as they can.
+ru	Оба игрока играют одновременно, как можно быстрее.
+uk	Обидва гравці грають одночасно, якомога швидше.
+es	Los dos juegan a la vez, lo más rápido que pueden.
+pt	Os dois jogam ao mesmo tempo, o mais rápido que conseguem.
+fr	Les deux joueurs jouent en même temps, aussi vite qu’ils peuvent.
+de	Beide spielen gleichzeitig, so schnell sie können.
+it	Entrambi giocano nello stesso momento, più veloce che possono.
+pl	Obaj gracze grają naraz, tak szybko, jak umieją.
+cs	Oba hráči hrají naráz, co nejrychleji umí.
+#You hold 5 cards in your hand.
+ru	У тебя в руке 5 карт.
+uk	У тебе в руці 5 карт.
+es	Tienes 5 cartas en la mano.
+pt	Você tem 5 cartas na mão.
+fr	Tu as 5 cartes en main.
+de	Du hast 5 Karten auf der Hand.
+it	Hai 5 carte in mano.
+pl	Masz w ręce 5 kart.
+cs	Máš v ruce 5 karet.
+#Every time you play a card, take a new one from your own pile, so you have 5 again.
+ru	Каждый раз, когда кладёшь карту, бери новую из своей стопки, чтобы снова было 5.
+uk	Щоразу, коли кладеш карту, бери нову зі свого стосу, щоб знову було 5.
+es	Cada vez que juegas una carta, coge una nueva de tu montón, para volver a tener 5.
+pt	Toda vez que jogar uma carta, pegue outra do seu monte, para ter 5 de novo.
+fr	Chaque fois que tu joues une carte, prends-en une nouvelle dans ton tas, pour en avoir de nouveau 5.
+de	Jedes Mal, wenn du eine Karte spielst, nimm eine neue von deinem Stapel, damit du wieder 5 hast.
+it	Ogni volta che giochi una carta, prendine una nuova dal tuo mazzetto, così ne hai di nuovo 5.
+pl	Za każdym razem, gdy zagrasz kartę, weź nową ze swojego stosu, żeby znowu mieć 5.
+cs	Pokaždé, když zahraješ kartu, vezmi si novou ze svého balíčku, abys měl zase 5.
+#In the middle there are two piles.
+ru	В середине две стопки.
+uk	Посередині два стоси.
+es	En el centro hay dos montones.
+pt	No meio há dois montes.
+fr	Au milieu, il y a deux piles.
+de	In der Mitte liegen zwei Stapel.
+it	In mezzo ci sono due mazzi.
+pl	Na środku są dwa stosy.
+cs	Uprostřed jsou dva balíčky.
+#You can play on either one.
+ru	Класть можно на любую.
+uk	Класти можна на будь-який.
+es	Puedes jugar en cualquiera de los dos.
+pt	Você pode jogar em qualquer um.
+fr	Tu peux jouer sur l’une ou l’autre.
+de	Du darfst auf jeden der beiden spielen.
+it	Puoi giocare su uno qualsiasi.
+pl	Możesz kłaść na którykolwiek.
+cs	Můžeš hrát na kterýkoli z nich.
+#You can play a card that is one number higher or one number lower than a middle card.
+ru	Можно положить карту на одно число больше или меньше, чем карта в середине.
+uk	Можна покласти карту на одне число більшу або меншу, ніж карта посередині.
+es	Puedes jugar una carta que sea un número más alta o más baja que una carta del centro.
+pt	Você pode jogar uma carta um número acima ou abaixo de uma carta do meio.
+fr	Tu peux jouer une carte qui a un chiffre de plus ou de moins qu’une carte du milieu.
+de	Du darfst eine Karte spielen, die eine Zahl höher oder niedriger ist als eine Karte in der Mitte.
+it	Puoi giocare una carta di un numero più alta o più bassa di una carta in mezzo.
+pl	Możesz zagrać kartę o jeden wyższą albo o jeden niższą niż karta na środku.
+cs	Můžeš zahrát kartu o jedno číslo vyšší nebo nižší než karta uprostřed.
+#The suit does not matter.
+ru	Масть не важна.
+uk	Масть не важлива.
+es	El palo no importa.
+pt	O naipe não importa.
+fr	La couleur ne compte pas.
+de	Die Farbe ist egal.
+it	Il seme non conta.
+pl	Kolor nie ma znaczenia.
+cs	Na barvě nezáleží.
+#Ace and King go together: K, A, 2.
+ru	Туз и король идут друг за другом: K, A, 2.
+uk	Туз і король ідуть один за одним: K, A, 2.
+es	El As y el Rey van juntos: K, A, 2.
+pt	Ás e Rei andam juntos: K, A, 2.
+fr	L’As et le Roi vont ensemble : K, A, 2.
+de	Ass und König gehören zusammen: K, A, 2.
+it	Asso e Re vanno insieme: K, A, 2.
+pl	As i Król idą po sobie: K, A, 2.
+cs	Eso a král jdou za sebou: K, A, 2.
+#Ace and King go together.
+ru	Туз и король идут друг за другом.
+uk	Туз і король ідуть один за одним.
+es	El As y el Rey van juntos.
+pt	Ás e Rei andam juntos.
+fr	L’As et le Roi vont ensemble.
+de	Ass und König gehören zusammen.
+it	Asso e Re vanno insieme.
+pl	As i Król idą po sobie.
+cs	Eso a král jdou za sebou.
+#Ace and King go together
+ru	Туз и король идут подряд
+uk	Туз і король ідуть підряд
+es	El As y el Rey van juntos
+pt	Ás e Rei andam juntos
+fr	L’As et le Roi vont ensemble
+de	Ass und König gehören zusammen
+it	Asso e Re vanno insieme
+pl	As i Król idą po sobie
+cs	Eso a král jdou za sebou
+#If nobody can play, both players turn over new cards onto the middle piles.
+ru	Если никто не может походить, оба игрока переворачивают новые карты на стопки в середине.
+uk	Якщо ніхто не може походити, обидва гравці перевертають нові карти на стоси посередині.
+es	Si nadie puede jugar, los dos jugadores ponen cartas nuevas en los montones del centro.
+pt	Se ninguém puder jogar, os dois viram cartas novas nos montes do meio.
+fr	Si personne ne peut jouer, les deux joueurs retournent de nouvelles cartes sur les piles du milieu.
+de	Wenn niemand spielen kann, drehen beide Spieler neue Karten auf die Stapel in der Mitte.
+it	Se nessuno può giocare, entrambi girano carte nuove sui mazzi in mezzo.
+pl	Jeśli nikt nie może zagrać, obaj gracze odkrywają nowe karty na stosy na środku.
+cs	Když nikdo nemůže hrát, oba hráči otočí nové karty na balíčky uprostřed.
+#Before you play, look one card ahead.
+ru	Перед ходом посмотри на карту вперёд.
+uk	Перед ходом подивися на карту вперед.
+es	Antes de jugar, piensa una carta más allá.
+pt	Antes de jogar, pense uma carta à frente.
+fr	Avant de jouer, regarde une carte plus loin.
+de	Bevor du spielst, denk eine Karte weiter.
+it	Prima di giocare, guarda una carta avanti.
+pl	Zanim zagrasz, pomyśl o karcie dalej.
+cs	Než zahraješ, mysli o kartu dopředu.
+#Pick the card that lets another card from your hand follow, like 6, then 7, then 8.
+ru	Выбирай карту, после которой можно положить ещё одну из руки, например 6, потом 7, потом 8.
+uk	Вибирай карту, після якої можна покласти ще одну з руки, наприклад 6, потім 7, потім 8.
+es	Elige la carta que deja que otra de tu mano vaya después, como 6, luego 7, luego 8.
+pt	Escolha a carta que deixa outra da sua mão vir depois, como 6, depois 7, depois 8.
+fr	Choisis la carte qui permet à une autre carte de ta main de suivre, comme 6, puis 7, puis 8.
+de	Wähle die Karte, nach der noch eine Karte aus deiner Hand passt, wie 6, dann 7, dann 8.
+it	Scegli la carta che lascia seguire un’altra carta della tua mano, come 6, poi 7, poi 8.
+pl	Wybierz kartę, po której pasuje kolejna z ręki, na przykład 6, potem 7, potem 8.
+cs	Vyber kartu, po které může jít další z ruky, třeba 6, pak 7, pak 8.
+#Play fast, and pick cards that let your next card follow.
+ru	Играй быстро и выбирай карты, после которых можно положить следующую.
+uk	Грай швидко й вибирай карти, після яких можна покласти наступну.
+es	Juega rápido y elige cartas que dejen ir la siguiente después.
+pt	Jogue rápido e escolha cartas que deixem a próxima vir depois.
+fr	Joue vite et choisis des cartes qui permettent à la suivante de suivre.
+de	Spiel schnell und wähle Karten, nach denen deine nächste Karte passt.
+it	Gioca veloce e scegli carte che lasciano seguire la prossima.
+pl	Graj szybko i wybieraj karty, po których pasuje następna.
+cs	Hraj rychle a vybírej karty, po kterých může jít další.
+#On a 5 you can play a 4 or a 6
+ru	На 5 можно положить 4 или 6
+uk	На 5 можна покласти 4 або 6
+es	Sobre un 5 puedes jugar un 4 o un 6
+pt	Num 5 você pode jogar um 4 ou um 6
+fr	Sur un 5, tu peux jouer un 4 ou un 6
+de	Auf eine 5 kannst du eine 4 oder eine 6 legen
+it	Su un 5 puoi giocare un 4 o un 6
+pl	Na 5 możesz dać 4 albo 6
+cs	Na 5 můžeš dát 4 nebo 6
+#Middle piles
+ru	Стопки в середине
+uk	Стоси посередині
+es	Montones del centro
+pt	Montes do meio
+fr	Piles du milieu
+de	Stapel in der Mitte
+it	Mazzi in mezzo
+pl	Stosy na środku
+cs	Balíčky uprostřed
+#Nobody can play, so turn new cards onto the middle piles.
+ru	Никто не может походить, так что переверни новые карты на стопки в середине.
+uk	Ніхто не може походити, тож переверни нові карти на стоси посередині.
+es	Nadie puede jugar, así que pon cartas nuevas en los montones del centro.
+pt	Ninguém pode jogar, então vire cartas novas nos montes do meio.
+fr	Personne ne peut jouer, alors retourne de nouvelles cartes sur les piles du milieu.
+de	Niemand kann spielen, also dreh neue Karten auf die Stapel in der Mitte.
+it	Nessuno può giocare, quindi gira carte nuove sui mazzi in mezzo.
+pl	Nikt nie może zagrać, więc odkryj nowe karty na stosy na środku.
+cs	Nikdo nemůže hrát, tak otoč nové karty na balíčky uprostřed.
+#None of your cards fits.
+ru	Ни одна твоя карта не подходит.
+uk	Жодна твоя карта не підходить.
+es	Ninguna de tus cartas encaja.
+pt	Nenhuma das suas cartas serve.
+fr	Aucune de tes cartes ne va.
+de	Keine deiner Karten passt.
+it	Nessuna delle tue carte va bene.
+pl	Żadna twoja karta nie pasuje.
+cs	Žádná tvoje karta nepasuje.
+#Wait for a new card on the piles.
+ru	Жди новую карту на стопках.
+uk	Чекай нову карту на стосах.
+es	Espera una carta nueva en los montones.
+pt	Espere uma carta nova nos montes.
+fr	Attends une nouvelle carte sur les piles.
+de	Warte auf eine neue Karte auf den Stapeln.
+it	Aspetta una carta nuova sui mazzi.
+pl	Poczekaj na nową kartę na stosach.
+cs	Počkej na novou kartu na balíčcích.
+#Look for a card one higher or one lower than a top card.
+ru	Ищи карту на одно больше или меньше верхней.
+uk	Шукай карту на одне більшу або меншу за верхню.
+es	Busca una carta un número más alta o más baja que una de arriba.
+pt	Procure uma carta um número acima ou abaixo de uma carta de cima.
+fr	Cherche une carte qui a un de plus ou un de moins qu’une carte du dessus.
+de	Such eine Karte, die eins höher oder niedriger ist als eine oberste Karte.
+it	Cerca una carta di uno più alta o più bassa di una carta in cima.
+pl	Szukaj karty o jeden wyższej albo niższej niż wierzchnia.
+cs	Hledej kartu o jedno vyšší nebo nižší než vrchní.
+#Pick the one that lets your next card follow.
+ru	Выбери ту, после которой можно положить следующую.
+uk	Вибери ту, після якої можна покласти наступну.
+es	Elige la que deja ir tu siguiente carta después.
+pt	Escolha a que deixa sua próxima carta vir depois.
+fr	Choisis celle qui permet à ta carte suivante de suivre.
+de	Nimm die, nach der deine nächste Karte passt.
+it	Scegli quella che lascia seguire la tua prossima carta.
+pl	Wybierz tę, po której pasuje twoja następna karta.
+cs	Vyber tu, po které může jít tvoje další karta.
+#The middle cards are 5♣ and J♦.
+ru	В середине 5♣ и J♦.
+uk	Посередині 5♣ і J♦.
+es	Las cartas del centro son 5♣ y J♦.
+pt	As cartas do meio são 5♣ e J♦.
+fr	Les cartes du milieu sont 5♣ et J♦.
+de	In der Mitte liegen 5♣ und J♦.
+it	Le carte in mezzo sono 5♣ e J♦.
+pl	Na środku leżą 5♣ i J♦.
+cs	Uprostřed jsou 5♣ a J♦.
+#The middle cards are K♠ and 9♥.
+ru	В середине K♠ и 9♥.
+uk	Посередині K♠ і 9♥.
+es	Las cartas del centro son K♠ y 9♥.
+pt	As cartas do meio são K♠ e 9♥.
+fr	Les cartes du milieu sont K♠ et 9♥.
+de	In der Mitte liegen K♠ und 9♥.
+it	Le carte in mezzo sono K♠ e 9♥.
+pl	Na środku leżą K♠ i 9♥.
+cs	Uprostřed jsou K♠ a 9♥.
+#The middle cards are 4♠ and 10♦.
+ru	В середине 4♠ и 10♦.
+uk	Посередині 4♠ і 10♦.
+es	Las cartas del centro son 4♠ y 10♦.
+pt	As cartas do meio são 4♠ e 10♦.
+fr	Les cartes du milieu sont 4♠ et 10♦.
+de	In der Mitte liegen 4♠ und 10♦.
+it	Le carte in mezzo sono 4♠ e 10♦.
+pl	Na środku leżą 4♠ i 10♦.
+cs	Uprostřed jsou 4♠ a 10♦.
+#The middle cards are 6♠ and 8♥.
+ru	В середине 6♠ и 8♥.
+uk	Посередині 6♠ і 8♥.
+es	Las cartas del centro son 6♠ y 8♥.
+pt	As cartas do meio são 6♠ e 8♥.
+fr	Les cartes du milieu sont 6♠ et 8♥.
+de	In der Mitte liegen 6♠ und 8♥.
+it	Le carte in mezzo sono 6♠ e 8♥.
+pl	Na środku leżą 6♠ i 8♥.
+cs	Uprostřed jsou 6♠ a 8♥.
+#The middle cards are 5♣ and 2♦.
+ru	В середине 5♣ и 2♦.
+uk	Посередині 5♣ і 2♦.
+es	Las cartas del centro son 5♣ y 2♦.
+pt	As cartas do meio são 5♣ e 2♦.
+fr	Les cartes du milieu sont 5♣ et 2♦.
+de	In der Mitte liegen 5♣ und 2♦.
+it	Le carte in mezzo sono 5♣ e 2♦.
+pl	Na środku leżą 5♣ i 2♦.
+cs	Uprostřed jsou 5♣ a 2♦.
+#Which play lets the most cards follow?
+ru	После какого хода можно положить больше всего карт?
+uk	Після якого ходу можна покласти найбільше карт?
+es	¿Qué jugada deja ir más cartas después?
+pt	Qual jogada deixa mais cartas virem depois?
+fr	Quel coup permet à le plus de cartes de suivre ?
+de	Nach welchem Zug passen die meisten Karten?
+it	Quale mossa lascia seguire più carte?
+pl	Po którym ruchu pasuje najwięcej kart?
+cs	Po kterém tahu může jít nejvíc karet?
+#Which play is best?
+ru	Какой ход лучше?
+uk	Який хід кращий?
+es	¿Qué jugada es mejor?
+pt	Qual jogada é melhor?
+fr	Quel coup est le meilleur ?
+de	Welcher Zug ist am besten?
+it	Quale mossa è migliore?
+pl	Który ruch jest najlepszy?
+cs	Který tah je nejlepší?
+#Which play wins the race?
+ru	Какой ход выигрывает гонку?
+uk	Який хід виграє гонку?
+es	¿Qué jugada gana la carrera?
+pt	Qual jogada vence a corrida?
+fr	Quel coup gagne la course ?
+de	Welcher Zug gewinnt das Rennen?
+it	Quale mossa vince la gara?
+pl	Który ruch wygrywa wyścig?
+cs	Který tah vyhraje závod?
+#Where does 7♦ go?
+ru	Куда положить 7♦?
+uk	Куди покласти 7♦?
+es	¿Dónde va el 7♦?
+pt	Onde vai o 7♦?
+fr	Où va le 7♦ ?
+de	Wohin kommt die 7♦?
+it	Dove va il 7♦?
+pl	Gdzie położyć 7♦?
+cs	Kam dát 7♦?
+#Put 6♥ on 5♣.
+ru	Положи 6♥ на 5♣.
+uk	Поклади 6♥ на 5♣.
+es	Pon el 6♥ sobre el 5♣.
+pt	Ponha o 6♥ sobre o 5♣.
+fr	Pose le 6♥ sur le 5♣.
+de	Leg die 6♥ auf die 5♣.
+it	Metti il 6♥ sul 5♣.
+pl	Połóż 6♥ na 5♣.
+cs	Dej 6♥ na 5♣.
+#Then 7♠ and 8♦ can follow on the same pile, and Q♣ still fits on J♦.
+ru	Потом на ту же стопку пойдут 7♠ и 8♦, а Q♣ ещё подходит на J♦.
+uk	Потім на той самий стос підуть 7♠ і 8♦, а Q♣ ще підходить на J♦.
+es	Luego 7♠ y 8♦ pueden ir en el mismo montón, y la Q♣ aún cabe sobre la J♦.
+pt	Depois 7♠ e 8♦ podem ir no mesmo monte, e a Q♣ ainda cabe no J♦.
+fr	Ensuite 7♠ et 8♦ peuvent suivre sur la même pile, et la Q♣ va encore sur le J♦.
+de	Dann passen 7♠ und 8♦ auf denselben Stapel, und die Q♣ passt noch auf den J♦.
+it	Poi 7♠ e 8♦ possono seguire sullo stesso mazzo, e la Q♣ va ancora sul J♦.
+pl	Potem na ten sam stos pójdą 7♠ i 8♦, a Q♣ dalej pasuje na J♦.
+cs	Pak na stejný balíček můžou jít 7♠ a 8♦ a Q♣ pořád pasuje na J♦.
+#If you play Q♣ first, fewer cards can follow.
+ru	Если сначала положить Q♣, следом пойдёт меньше карт.
+uk	Якщо спершу покласти Q♣, слідом піде менше карт.
+es	Si juegas primero la Q♣, pueden ir menos cartas después.
+pt	Se jogar a Q♣ primeiro, menos cartas podem vir depois.
+fr	Si tu joues la Q♣ d’abord, moins de cartes peuvent suivre.
+de	Wenn du zuerst die Q♣ spielst, passen weniger Karten danach.
+it	Se giochi prima la Q♣, possono seguire meno carte.
+pl	Jeśli najpierw zagrasz Q♣, pójdzie mniej kart.
+cs	Když zahraješ nejdřív Q♣, může jít méně karet.
+#An Ace can go on a King (K, A, 2).
+ru	Туз можно положить на короля (K, A, 2).
+uk	Туза можна покласти на короля (K, A, 2).
+es	Un As puede ir sobre un Rey (K, A, 2).
+pt	Um Ás pode ir sobre um Rei (K, A, 2).
+fr	Un As peut aller sur un Roi (K, A, 2).
+de	Ein Ass darf auf einen König (K, A, 2).
+it	Un Asso può andare su un Re (K, A, 2).
+pl	As może iść na Króla (K, A, 2).
+cs	Eso může jít na krále (K, A, 2).
+#Then your 2♠ can follow on the Ace, and 8♣ still fits on 9♥.
+ru	Потом на туза пойдёт твоя 2♠, а 8♣ ещё подходит на 9♥.
+uk	Потім на туза піде твоя 2♠, а 8♣ ще підходить на 9♥.
+es	Luego tu 2♠ puede ir sobre el As, y el 8♣ aún cabe sobre el 9♥.
+pt	Depois seu 2♠ pode ir sobre o Ás, e o 8♣ ainda cabe no 9♥.
+fr	Ensuite ton 2♠ peut suivre sur l’As, et le 8♣ va encore sur le 9♥.
+de	Dann passt deine 2♠ auf das Ass, und die 8♣ passt noch auf die 9♥.
+it	Poi il tuo 2♠ può seguire sull’Asso, e l’8♣ va ancora sul 9♥.
+pl	Potem na Asa pójdzie twoja 2♠, a 8♣ dalej pasuje na 9♥.
+cs	Pak tvoje 2♠ může jít na eso a 8♣ pořád pasuje na 9♥.
+#Put J♠ on 10♦, and Q♦ can follow there.
+ru	Положи J♠ на 10♦, и туда пойдёт Q♦.
+uk	Поклади J♠ на 10♦, і туди піде Q♦.
+es	Pon la J♠ sobre el 10♦, y la Q♦ puede ir después ahí.
+pt	Ponha o J♠ sobre o 10♦, e a Q♦ pode vir depois ali.
+fr	Pose le J♠ sur le 10♦, et la Q♦ peut suivre là.
+de	Leg den J♠ auf die 10♦, dann passt die Q♦ dort.
+it	Metti il J♠ sul 10♦, e lì può seguire la Q♦.
+pl	Połóż J♠ na 10♦, a tam pójdzie Q♦.
+cs	Dej J♠ na 10♦ a tam může jít Q♦.
+#5♥ or 3♣ still fit on 4♠.
+ru	5♥ или 3♣ ещё подходят на 4♠.
+uk	5♥ або 3♣ ще підходять на 4♠.
+es	El 5♥ o el 3♣ aún caben sobre el 4♠.
+pt	O 5♥ ou o 3♣ ainda cabem no 4♠.
+fr	Le 5♥ ou le 3♣ vont encore sur le 4♠.
+de	5♥ oder 3♣ passen noch auf die 4♠.
+it	Il 5♥ o il 3♣ vanno ancora sul 4♠.
+pl	5♥ albo 3♣ dalej pasują na 4♠.
+cs	5♥ nebo 3♣ pořád pasují na 4♠.
+#Every card in your hand can still be played.
+ru	Все карты в руке ещё можно сыграть.
+uk	Усі карти в руці ще можна зіграти.
+es	Todas las cartas de tu mano se pueden seguir jugando.
+pt	Todas as cartas da sua mão ainda podem ser jogadas.
+fr	Toutes les cartes de ta main peuvent encore être jouées.
+de	Jede Karte in deiner Hand kann noch gespielt werden.
+it	Tutte le carte in mano si possono ancora giocare.
+pl	Każdą kartę z ręki nadal można zagrać.
+cs	Každou kartu v ruce pořád můžeš zahrát.
+#Put 9♣ on 8♥, and 10♠ can follow.
+ru	Положи 9♣ на 8♥, и следом пойдёт 10♠.
+uk	Поклади 9♣ на 8♥, і слідом піде 10♠.
+es	Pon el 9♣ sobre el 8♥, y el 10♠ puede ir después.
+pt	Ponha o 9♣ sobre o 8♥, e o 10♠ pode vir depois.
+fr	Pose le 9♣ sur le 8♥, et le 10♠ peut suivre.
+de	Leg die 9♣ auf die 8♥, dann passt die 10♠ danach.
+it	Metti il 9♣ sull’8♥, e può seguire il 10♠.
+pl	Połóż 9♣ na 8♥, a potem pójdzie 10♠.
+cs	Dej 9♣ na 8♥ a pak může jít 10♠.
+#7♦ still fits on 6♠.
+ru	7♦ ещё подходит на 6♠.
+uk	7♦ ще підходить на 6♠.
+es	El 7♦ aún cabe sobre el 6♠.
+pt	O 7♦ ainda cabe no 6♠.
+fr	Le 7♦ va encore sur le 6♠.
+de	Die 7♦ passt noch auf die 6♠.
+it	Il 7♦ va ancora sul 6♠.
+pl	7♦ dalej pasuje na 6♠.
+cs	7♦ pořád pasuje na 6♠.
+#If you put 7♦ on 8♥, the 9♣ and 10♠ have nowhere to go.
+ru	Если положить 7♦ на 8♥, 9♣ и 10♠ некуда будет положить.
+uk	Якщо покласти 7♦ на 8♥, 9♣ і 10♠ нікуди буде покласти.
+es	Si pones el 7♦ sobre el 8♥, el 9♣ y el 10♠ no tienen dónde ir.
+pt	Se puser o 7♦ no 8♥, o 9♣ e o 10♠ ficam sem lugar.
+fr	Si tu poses le 7♦ sur le 8♥, le 9♣ et le 10♠ n’ont plus de place.
+de	Wenn du die 7♦ auf die 8♥ legst, haben 9♣ und 10♠ keinen Platz.
+it	Se metti il 7♦ sull’8♥, il 9♣ e il 10♠ non hanno dove andare.
+pl	Jeśli położysz 7♦ na 8♥, 9♣ i 10♠ nie będą miały gdzie iść.
+cs	Když dáš 7♦ na 8♥, 9♣ a 10♠ nebudou mít kam jít.
+#Your last three cards: 6♥ 4♣ 3♠.
+ru	Твои последние три карты: 6♥ 4♣ 3♠.
+uk	Твої останні три карти: 6♥ 4♣ 3♠.
+es	Tus últimas tres cartas: 6♥ 4♣ 3♠.
+pt	Suas últimas três cartas: 6♥ 4♣ 3♠.
+fr	Tes trois dernières cartes : 6♥ 4♣ 3♠.
+de	Deine letzten drei Karten: 6♥ 4♣ 3♠.
+it	Le tue ultime tre carte: 6♥ 4♣ 3♠.
+pl	Twoje ostatnie trzy karty: 6♥ 4♣ 3♠.
+cs	Tvoje poslední tři karty: 6♥ 4♣ 3♠.
+#Your last two cards: 7♦ 9♣.
+ru	Твои последние две карты: 7♦ 9♣.
+uk	Твої останні дві карти: 7♦ 9♣.
+es	Tus últimas dos cartas: 7♦ 9♣.
+pt	Suas últimas duas cartas: 7♦ 9♣.
+fr	Tes deux dernières cartes : 7♦ 9♣.
+de	Deine letzten zwei Karten: 7♦ 9♣.
+it	Le tue ultime due carte: 7♦ 9♣.
+pl	Twoje ostatnie dwie karty: 7♦ 9♣.
+cs	Tvoje poslední dvě karty: 7♦ 9♣.
+#Then 3♠ goes on 2♦, and 4♣ goes on 3♠: all three are gone!
+ru	Потом 3♠ на 2♦, а 4♣ на 3♠: все три ушли!
+uk	Потім 3♠ на 2♦, а 4♣ на 3♠: усі три пішли!
+es	Luego el 3♠ va sobre el 2♦, y el 4♣ sobre el 3♠: ¡las tres fuera!
+pt	Depois o 3♠ vai no 2♦, e o 4♣ no 3♠: as três foram!
+fr	Ensuite le 3♠ va sur le 2♦, et le 4♣ sur le 3♠ : les trois sont parties !
+de	Dann kommt die 3♠ auf die 2♦ und die 4♣ auf die 3♠: alle drei sind weg!
+it	Poi il 3♠ va sul 2♦, e il 4♣ sul 3♠: tutte e tre andate!
+pl	Potem 3♠ na 2♦, a 4♣ na 3♠: wszystkie trzy poszły!
+cs	Pak 3♠ na 2♦ a 4♣ na 3♠: všechny tři jsou pryč!
+#If you put 4♣ on 5♣ first, the 6♥ has nowhere to go.
+ru	Если сначала положить 4♣ на 5♣, 6♥ некуда будет положить.
+uk	Якщо спершу покласти 4♣ на 5♣, 6♥ нікуди буде покласти.
+es	Si pones primero el 4♣ sobre el 5♣, el 6♥ no tiene dónde ir.
+pt	Se puser o 4♣ no 5♣ primeiro, o 6♥ fica sem lugar.
+fr	Si tu poses d’abord le 4♣ sur le 5♣, le 6♥ n’a plus de place.
+de	Wenn du zuerst die 4♣ auf die 5♣ legst, hat die 6♥ keinen Platz.
+it	Se metti prima il 4♣ sul 5♣, il 6♥ non ha dove andare.
+pl	Jeśli najpierw położysz 4♣ na 5♣, 6♥ nie będzie miała gdzie iść.
+cs	Když nejdřív dáš 4♣ na 5♣, 6♥ nebude mít kam jít.
+#Put 7♦ on 6♠, so 8♥ stays open for your 9♣.
+ru	Положи 7♦ на 6♠, чтобы 8♥ осталась свободной для твоей 9♣.
+uk	Поклади 7♦ на 6♠, щоб 8♥ залишилася вільною для твоєї 9♣.
+es	Pon el 7♦ sobre el 6♠, así el 8♥ queda libre para tu 9♣.
+pt	Ponha o 7♦ no 6♠, assim o 8♥ fica livre para o seu 9♣.
+fr	Pose le 7♦ sur le 6♠, pour que le 8♥ reste libre pour ton 9♣.
+de	Leg die 7♦ auf die 6♠, damit die 8♥ für deine 9♣ frei bleibt.
+it	Metti il 7♦ sul 6♠, così l’8♥ resta libero per il tuo 9♣.
+pl	Połóż 7♦ na 6♠, żeby 8♥ zostało wolne dla twojej 9♣.
+cs	Dej 7♦ na 6♠, ať 8♥ zůstane volná pro tvou 9♣.
+#If you put it on 8♥, the 9 has no place, and Max can finish first.
+ru	Если положить её на 8♥, девятке будет некуда, и Макс может закончить первым.
+uk	Якщо покласти її на 8♥, дев’ятці буде нікуди, і Макс може закінчити першим.
+es	Si lo pones sobre el 8♥, el 9 no tiene sitio, y Max puede terminar primero.
+pt	Se puser no 8♥, o 9 fica sem lugar, e o Max pode terminar primeiro.
+fr	Si tu le poses sur le 8♥, le 9 n’a plus de place, et Max peut finir le premier.
+de	Wenn du sie auf die 8♥ legst, hat die 9 keinen Platz, und Max kann zuerst fertig werden.
+it	Se lo metti sull’8♥, il 9 non ha posto, e Max può finire per primo.
+pl	Jeśli położysz ją na 8♥, dziewiątka nie będzie miała miejsca, a Max może skończyć pierwszy.
+cs	Když ji dáš na 8♥, devítka nebude mít místo a Max může skončit první.
