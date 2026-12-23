@@ -954,46 +954,46 @@
       t = v.top && v.top[v.top.length - 1];
     switch (a.type) {
       case "draw":
-        return "Draw from the stock. You cannot use the top card of the pile right now, or the pile is too small to be worth it.";
+        return "Take a card from the stock, the face-down pile. The top card of the discard pile does not help you right now, or the pile is too small to bother.";
       case "pickup":
-        return "Take the pile. The " + label(t) + " fits your cards, and " + v.pileCount + " cards join your hand: more cards for melds and canastas.";
+        return "Take the pile! The " + label(t) + " matches your cards, and you get all " + v.pileCount + " cards. More cards means more melds and canastas.";
       case "stop":
-        return "The stock is empty and the pile does not help, so the hand ends here.";
+        return "The stock is empty and the pile does not help you, so the round ends here.";
       case "initial":
-        return "Lay down your first meld now. It is worth at least " + v.minimum[v.team] + " points, and after it the pile is easier to take.";
+        return "Put down your first meld now. It is worth at least " + v.minimum[v.team] + " points, and after it the pile is easier to take.";
       case "meld":
-        return "Meld your " + a.rank + "s. Melded cards score for your side and no longer count against you if the hand ends.";
+        return "Put down your " + a.rank + "s as a meld. Cards on the table win you points. Cards left in your hand cost you points at the end.";
       case "add":
-        return "Add the " + label(c) + " to your meld. Seven cards make a canasta.";
+        return "Add the " + label(c) + " to your meld. When a meld has 7 cards, it is a canasta.";
       case "goout":
-        return "Go out! Your side has the canastas it needs, and every card left in the other hands counts against them.";
+        return "Go out! You have the canastas you need. Every card Max still holds costs him points.";
       case "discard":
-        return "Discard the " + label(c) + ". It does not help your melds, and it is the card least likely to give the pile away.";
+        return "Throw away the " + label(c) + ". It does not help your melds, and Max probably cannot use it to take the pile.";
       case "next":
-        return "Start the next hand.";
+        return "Start the next round.";
     }
     return "";
   }
   function nudge(v, a) {
-    if (!a) return "Count what the pile is worth and look for pairs in your hand that match its top card.";
-    if (a.type === "draw" || a.type === "pickup") return "Look at the top card of the pile. Do you hold two of that rank, or a meld of it?";
-    if (a.type === "initial" || a.type === "meld" || a.type === "add") return "Which of your cards can go into a meld right now?";
-    if (a.type === "goout") return "Your side has enough canastas. Can everything but one card go into melds?";
-    return "Which card is least useful to you and to the next player?";
+    if (!a) return "Look at the top card of the discard pile. Do you have two cards with the same number?";
+    if (a.type === "draw" || a.type === "pickup") return "Look at the top card of the discard pile. Do you have two cards with that number, or a meld of it?";
+    if (a.type === "initial" || a.type === "meld" || a.type === "add") return "Which of your cards can make a meld right now?";
+    if (a.type === "goout") return "You have enough canastas. Can all your cards but one go into melds?";
+    return "Which card does not help you, and does not help Max either?";
   }
   function judge(v, a) {
     const rec = recommendView(v);
     if (!rec || !a || (rec.type === a.type && rec.id === a.id && rec.rank === a.rank)) return null;
-    if (rec.type === "pickup" && a.type === "draw") return "You could have taken the pile with " + v.pileCount + " cards.";
-    if (rec.type === "goout") return "You could have gone out here and ended the hand in your favor.";
-    if (rec.type === "initial") return "You had a first meld worth enough points.";
+    if (rec.type === "pickup" && a.type === "draw") return "You could have taken the pile with " + v.pileCount + " cards in it.";
+    if (rec.type === "goout") return "You could have gone out here and won the round.";
+    if (rec.type === "initial") return "You had enough points for your first meld.";
     if (a.type === "discard" && rec.type === "discard") {
       const c = cardIn(v, a.id);
-      if (c && isWild(c)) return "Discarding a wild card freezes the pile, but it also throws away 20 or 50 points of melding power.";
-      if (c && v.hand.filter((x) => x.r === c.r).length >= 2) return "The " + label(c) + " was part of a pair: pairs let you take the pile.";
+      if (c && isWild(c)) return "Throwing away a wild card blocks the pile, but you also lose a card worth 20 or 50 points.";
+      if (c && v.hand.filter((x) => x.r === c.r).length >= 2) return "The " + label(c) + " was part of a pair. Pairs let you take the pile.";
       const nt = (v.seat + 1) % v.counts.length;
       const nteam = v.counts.length === 4 ? nt % 2 : nt;
-      if (c && !v.frozen && v.initial[nteam] && v.melds[nteam].some((m) => m.r === c.r)) return "The next player has a meld of " + c.r + "s: that discard let them take the pile.";
+      if (c && !v.frozen && v.initial[nteam] && v.melds[nteam].some((m) => m.r === c.r)) return "Max has a meld of " + c.r + "s. That card let him take the pile.";
     }
     return null;
   }
@@ -1056,13 +1056,21 @@
       return s;
     };
   }
+  // 7.10.3: Coach Max's words in plain language (every game word is explained the first time it appears).
   const TOPICS = [
-    "Build melds of the same rank and canastas of seven cards. With four players you share melds with the partner opposite you. The first side to 5,000 points wins.",
-    "Two decks and four jokers. Jokers and twos are wild. A meld needs at least two natural cards and at most three wild cards. Red threes are bonus cards; black threes block the pile.",
-    "Each turn draw from the stock or take the whole discard pile, meld if you can, then discard one card. To take the pile you must use its top card in a meld at once. Your side's first meld must reach a minimum of points.",
-    "Keep pairs: they let you take the pile. Do not discard a rank the next player has melded. Black threes are safe discards. Go out when your side has the canastas it needs and the others hold many points.",
+    "Make groups of cards with the same number. A group of 7 cards is a canasta, and canastas win lots of points. The first side to 5,000 points wins.",
+    "You play with two decks and four jokers.\nA meld is a group of 3 or more cards with the same number, like 9♥ 9♦ 9♣. Kings, Queens and other letters work the same way.\nA meld with 7 cards is a canasta. Canastas win lots of points.\nJokers and 2s are wild: they can stand in for any card. A meld needs at least 2 real cards, and it may have up to 3 wild cards.\nRed 3s are bonus cards. Black 3s block the discard pile.\nCard points: joker = 50, Ace and 2 = 20, K to 8 = 10, 7 to 4 = 5.",
+    "Your turn has three parts.\n1. Take a hidden card from the stock (the face-down pile), or take the whole discard pile.\n2. Put down melds if you can.\n3. Throw one card onto the discard pile.\nTo take the discard pile, you must put its top card into a meld right away.\nYour very first meld must be worth enough points. The table shows how many.\nIf a wild card is in the discard pile, the pile is frozen. Then you need two real cards with the same number as the top card to take it.\nWhen you have 2 canastas, you may go out: put down all your cards but one and end the round.",
+    "Keep pairs of the same number. A pair lets you take the discard pile.\nDo not throw away a number that Max already has a meld of. He would take the whole pile.\nBlack 3s are safe to throw away.\nGo out when you have your canastas and Max still holds lots of cards.",
   ];
-  const GOAL = "Make canastas, take big discard piles and go out first to reach 5,000 points.";
+  const GOAL = "Make groups of cards with the same number. A group of 7 cards is a canasta, and it wins lots of points. Take big piles of cards, and be the first to play out all your cards. The first side to 5,000 points wins.";
+  const EXAMPLES = {
+    1: [
+      { label: "A meld: three 9s", cards: ["9♥", "9♦", "9♣"] },
+      { label: "Wild cards: 2s (jokers too)", cards: ["2♠", "2♥"] },
+      { label: "Red 3: bonus · Black 3: blocks the pile", cards: ["3♥", "3♣"] },
+    ],
+  };
   function lessons(K) {
     const { q, option } = K;
     const C = (x) => CODE(x);
@@ -1070,50 +1078,50 @@
     return [
       q(
         "Take a big pile",
-        "Your side has melded. The pile has 8 cards and its top card is 9♣. You hold 9♥ and 9♦. Draw from the stock, or take the pile?",
-        "Your natural pair of nines takes the pile: the 9♣ makes a meld at once and seven more cards join your hand.",
+        "You already have a meld on the table. The discard pile has 8 cards, and the top card is 9♣. You have 9♥ and 9♦. Do you take a card from the stock, or the whole pile?",
+        "Take the pile! With your two 9s, the 9♣ makes a meld right away. And you get 7 more cards too.",
         position({ seed: 41, phase: "draw", hand: ["9♥", "9♦", "K♠", "6♣", "4♦", "J♥", "Q♣", "7♠", "8♦"], melds: [["A♠", "A♥", "A♣"]], oppMelds: [["5♠", "5♥", "5♦"]], pile: ["4♣", "6♥", "10♠", "J♦", "8♣", "K♥", "Q♦", "9♣"] }),
-        [option("Draw from the stock", "draw"), option("Take the pile", "pickup")],
+        [option("Take a hidden card from the stock", "draw"), option("Take the whole discard pile", "pickup")],
         1,
       ),
       q(
         "The black three",
-        "The top of the pile is 3♣, a black three. You hold 3♠ and another 3♣. Can you take the pile?",
-        "A black three on top blocks the pile for this turn, even if you hold matching threes. Draw from the stock.",
+        "The top card of the discard pile is 3♣, a black 3. You have 3♠ and another 3♣. Can you take the pile?",
+        "No! A black 3 on top blocks the pile for this turn, even if you have more 3s. Take a card from the stock.",
         position({ seed: 42, phase: "draw", hand: ["3♠", "3♣", "K♠", "6♣", "4♦", "J♥", "Q♣", "7♠", "8♦"], melds: [["A♠", "A♥", "A♣"]], pile: ["4♣", "6♥", "10♠", "3♣"] }),
-        [option("Take the pile", "pickup"), option("Draw from the stock", "draw")],
+        [option("Take the whole discard pile", "pickup"), option("Take a hidden card from the stock", "draw")],
         1,
       ),
       q(
         "Your first meld",
-        "Your side has not melded and needs 50 points. You hold K♠ K♥ K♦ (30 points) and A♣ A♦ with a joker. What do you do?",
-        "Kings (30) plus aces with the joker (20 + 20 + 50) make 120, well over 50. Laying them down now scores and lets you take the pile more easily.",
+        "You have no melds yet. Your first meld must be worth 50 points. You have K♠ K♥ K♦ and A♣ A♦ and a joker. What do you do?",
+        "Put them down! Three Kings are 30 points. Two Aces and a joker are 90 more (20, 20 and 50). That makes 120, much more than 50. Now it is also easier to take the pile.",
         position({ seed: 43, phase: "play", hand: ["K♠", "K♥", "K♦", "A♣", "A♦", "JK", "6♣", "4♦", "J♥", "8♣", "7♠"] }),
-        [option("Lay down your first meld", "initial"), option("Discard 4♦", "discard", C("4♦"))],
+        [option("Put down your first meld", "initial"), option("Throw away 4♦", "discard", C("4♦"))],
         0,
       ),
       q(
-        "Do not feed the pile",
-        "The next player has a meld of jacks and the pile is not frozen. Which card do you discard: J♣, 3♠ or 6♦?",
-        "A jack lets the next player take the whole pile onto their meld. A black three blocks the pile for them, so it is the safest discard.",
+        "Do not give Max the pile",
+        "Max has a meld of Jacks. Which card do you throw away: J♣, 3♠ or 6♦?",
+        "The 3♠! A Jack would let Max put it on his meld and take the whole pile. A black 3 blocks the pile, so it is the safest card to throw away.",
         position({ seed: 44, phase: "play", hand: ["J♣", "3♠", "6♦", "K♥", "K♣", "9♠", "9♦", "A♥"], melds: [["Q♠", "Q♥", "Q♣"]], oppMelds: [["J♥", "J♦", "J♠"]], pile: ["4♣", "6♥", "10♠", "8♦", "7♣"] }),
-        [option("Discard J♣", "discard", C("J♣")), option("Discard 3♠", "discard", C("3♠")), option("Discard 6♦", "discard", C("6♦"))],
+        [option("Throw away J♣", "discard", C("J♣")), option("Throw away 3♠", "discard", C("3♠")), option("Throw away 6♦", "discard", C("6♦"))],
         1,
       ),
       q(
-        "Watch what they took",
-        "Your opponent took the pile and you saw two 7s go into their hand. Discard 7♥ or 5♣?",
-        "Your opponent holds a natural pair of sevens, so a 7 lets them take the pile even when it is frozen. Keep the 7 and throw the 5♣.",
+        "Remember what Max took",
+        "Max took the pile, and you saw two 7s go into his hand. Do you throw away the 7♥ or the 5♣?",
+        "Throw away the 5♣. Max has two 7s, so a 7 would let him take the pile again, even a frozen pile. Keep your 7.",
         position({ seed: 45, phase: "play", hand: ["7♥", "5♣", "K♥", "K♣", "9♠", "9♦", "A♥"], melds: [["Q♠", "Q♥", "Q♣"]], oppMelds: [["4♥", "4♦", "4♠"]], oppKnown: ["7♠", "7♦"], pile: ["10♠", "8♦"] }),
-        [option("Discard 7♥", "discard", C("7♥")), option("Discard 5♣", "discard", C("5♣"))],
+        [option("Throw away 7♥", "discard", C("7♥")), option("Throw away 5♣", "discard", C("5♣"))],
         1,
       ),
       q(
         "Going out",
-        "Your side has two canastas. You can meld everything except one card. Go out now, or discard and wait?",
-        "Going out scores 100, and every card left in your opponent's hand counts against them. Go out!",
+        "You have two canastas. You can put down all your cards except one. Go out now, or throw a card away and wait?",
+        "Go out! Going out wins 100 points. And every card Max still holds costs him points.",
         position({ seed: 46, phase: "play", hand: ["8♠", "8♦", "8♣", "K♦", "5♥"], melds: [["A♠", "A♥", "A♣", "A♦", "A♠", "A♥", "A♣"], ["K♠", "K♥", "K♣", "K♠", "K♥", "K♣", "2♣"]] }),
-        [option("Go out", "goout"), option("Discard 5♥", "discard", C("5♥"))],
+        [option("Go out", "goout"), option("Throw away 5♥", "discard", C("5♥"))],
         0,
       ),
     ].map((x, i) => Object.assign(x, { tag: TAGS[i] }));
@@ -1126,56 +1134,56 @@
       D(
         "dr-pc-can1",
         "pile-control",
-        "The pile holds 9 cards and shows Q♦. You hold Q♠ and Q♣. Take it or draw?",
-        "Nine cards is a big pile: they feed your melds for the rest of the hand.",
+        "The discard pile has 9 cards, and the top card is Q♦. You have Q♠ and Q♣. Do you take the pile, or a card from the stock?",
+        "Take the pile! 9 cards is a big pile. They help you make melds for the rest of the round.",
         { seed: 51, phase: "draw", hand: ["Q♠", "Q♣", "6♣", "4♦", "J♥", "7♠", "8♦", "5♠", "10♥"], melds: [["A♠", "A♥", "A♣"]], oppMelds: [["5♥", "5♦", "5♣"]], pile: ["4♣", "6♥", "10♠", "J♦", "8♣", "K♥", "9♣", "7♦", "Q♦"] },
-        [option("Draw from the stock", "draw"), option("Take the pile", "pickup")],
+        [option("Take a hidden card from the stock", "draw"), option("Take the whole discard pile", "pickup")],
         1,
       ),
       D(
         "dr-pc-can2",
         "pile-control",
-        "The next player melded sixes. Discard 6♣ or 4♦?",
-        "A six would give the next player the whole pile onto their meld. The 4♦ is safe.",
+        "Max has a meld of 6s. Do you throw away the 6♣ or the 4♦?",
+        "Throw away the 4♦. A 6 would give Max the whole pile. The 4♦ is safe.",
         { seed: 52, phase: "play", hand: ["6♣", "4♦", "K♥", "K♣", "9♠", "9♦", "J♠", "J♣"], melds: [["A♠", "A♥", "A♣"]], oppMelds: [["6♥", "6♦", "6♠"]], pile: ["10♠", "8♦", "7♣", "Q♥", "5♠", "10♦", "K♠"] },
-        [option("Discard 6♣", "discard", C("6♣")), option("Discard 4♦", "discard", C("4♦"))],
+        [option("Throw away 6♣", "discard", C("6♣")), option("Throw away 4♦", "discard", C("4♦"))],
         1,
       ),
       D(
         "dr-mt-can1",
         "meld-timing",
-        "You can go out now with your two canastas, or discard 5♥ and keep building. What is better?",
-        "Your opponent still holds many points. Going out ends the hand with your bonus and their cards counting against them.",
+        "You have two canastas and can go out now. Or you can throw away the 5♥ and keep playing. What is better?",
+        "Go out! Max still holds lots of points. Going out wins you a bonus, and his cards cost him points.",
         { seed: 53, phase: "play", hand: ["8♠", "8♦", "8♣", "K♦", "5♥"], melds: [["A♠", "A♥", "A♣", "A♦", "A♠", "A♥", "A♣"], ["K♠", "K♥", "K♣", "K♠", "K♥", "K♣", "2♣"]] },
-        [option("Go out", "goout"), option("Discard 5♥", "discard", C("5♥"))],
+        [option("Go out", "goout"), option("Throw away 5♥", "discard", C("5♥"))],
         0,
       ),
       D(
         "dr-mt-can2",
         "meld-timing",
-        "Only three cards are left in the stock and you hold your first meld. Meld now, or discard and wait?",
-        "The hand is about to end. Cards still in your hand count against you, so lay the meld down while you can.",
+        "Only 3 cards are left in the stock. You have a first meld in your hand. Put it down now, or throw a card away and wait?",
+        "Put it down now! The round is almost over. Cards still in your hand cost you points, so put the meld down while you can.",
         { seed: 54, phase: "play", stock: 3, hand: ["K♠", "K♥", "K♦", "A♣", "A♦", "JK", "6♣", "4♦", "J♥", "8♣", "7♠"], oppMelds: [["9♠", "9♥", "9♦", "9♣"]] },
-        [option("Lay down your first meld", "initial"), option("Discard 4♦", "discard", C("4♦"))],
+        [option("Put down your first meld", "initial"), option("Throw away 4♦", "discard", C("4♦"))],
         0,
       ),
       D(
         "dr-cm-can1",
         "card-memory",
-        "Your opponent took the pile with two 10s that you saw. Discard 10♥ or 4♠?",
-        "They hold a natural pair of tens: a 10 lets them take the pile. Throw the 4♠.",
+        "Max took the pile, and you saw two 10s go into his hand. Do you throw away the 10♥ or the 4♠?",
+        "Throw away the 4♠. Max has two 10s, so a 10 would let him take the pile.",
         { seed: 55, phase: "play", hand: ["10♥", "4♠", "K♥", "K♣", "9♠", "9♦", "A♥", "Q♥"], melds: [["J♠", "J♥", "J♣"]], oppMelds: [["5♥", "5♦", "5♠"]], oppKnown: ["10♠", "10♦"], pile: ["7♣", "8♦", "6♥", "Q♠", "J♦", "8♣"] },
-        [option("Discard 10♥", "discard", C("10♥")), option("Discard 4♠", "discard", C("4♠"))],
+        [option("Throw away 10♥", "discard", C("10♥")), option("Throw away 4♠", "discard", C("4♠"))],
         1,
         { known: [[1, { r: "10", s: "♠" }], [1, { r: "10", s: "♦" }]] },
       ),
       D(
         "dr-cm-can2",
         "card-memory",
-        "Your opponent took the pile with two kings that you saw. The pile has 8 cards again. Discard K♦ or 7♣?",
-        "They still hold that pair of kings, so a king hands them all 8 cards. The 7♣ gives nothing away.",
+        "Max took the pile, and you saw two Kings go into his hand. Now the pile has 8 cards again. Do you throw away the K♦ or the 7♣?",
+        "Throw away the 7♣. Max still has two Kings, so a King would give him all 8 cards. The 7♣ gives him nothing.",
         { seed: 56, phase: "play", hand: ["K♦", "7♣", "Q♠", "Q♦", "9♠", "9♦", "A♥", "J♥"], melds: [["J♠", "J♣", "J♦"]], oppMelds: [["5♥", "5♦", "5♠"]], oppKnown: ["K♠", "K♥"], pile: ["4♣", "6♥", "10♠", "8♦", "6♣", "Q♥", "10♦", "8♣"] },
-        [option("Discard K♦", "discard", C("K♦")), option("Discard 7♣", "discard", C("7♣"))],
+        [option("Throw away K♦", "discard", C("K♦")), option("Throw away 7♣", "discard", C("7♣"))],
         1,
         { known: [[1, { r: "K", s: "♠" }], [1, { r: "K", s: "♥" }]] },
       ),
@@ -1210,10 +1218,10 @@
   function practiceBoard(v, node, K) {
     const m = K.el("div", "coach-metrics");
     K.pill(m, "Stock: " + v.stock);
-    K.pill(m, "Pile: " + v.pileCount + (v.frozen ? " (frozen)" : ""));
+    K.pill(m, "Discard pile: " + v.pileCount + (v.frozen ? " (frozen)" : ""));
     K.pill(m, "First meld: " + (v.initial[v.team] ? "done" : v.minimum[v.team] + "+"));
     node.append(m);
-    K.row(node, "Top of the pile", v.top.slice(-1));
+    K.row(node, "Top of the discard pile", v.top.slice(-1));
     v.melds[v.team].forEach((mm) => K.row(node, "Your meld of " + mm.r + "s", mm.cards));
     v.melds.forEach((ms, t) => t !== v.team && ms.forEach((mm) => K.row(node, "Max's meld of " + mm.r + "s", mm.cards)));
     (v.known || []).forEach((k) => k.length && K.row(node, "Max holds (taken with the pile)", k));
@@ -1222,23 +1230,23 @@
     const c = a.id !== undefined ? cardIn(v, a.id) : null;
     switch (a.type) {
       case "draw":
-        return "Draw from the stock";
+        return "Take a hidden card from the stock";
       case "pickup":
-        return "Take the pile";
+        return "Take the whole discard pile";
       case "stop":
-        return "End the hand";
+        return "End the round";
       case "initial":
-        return "Lay down your first meld";
+        return "Put down your first meld";
       case "meld":
-        return a.rank ? "Meld your " + a.rank + "s" : "Meld";
+        return a.rank ? "Put down your " + a.rank + "s" : "Put down a meld";
       case "add":
         return "Add " + label(c) + " to a meld";
       case "goout":
         return "Go out";
       case "discard":
-        return "Discard " + (hide ? "a card" : label(c));
+        return "Throw away " + (hide ? "a card" : label(c));
       case "next":
-        return "Next hand";
+        return "Next round";
     }
     return "";
   }
@@ -1248,6 +1256,8 @@
     label: actionLabel,
     topics: TOPICS,
     goal: GOAL,
+    plain: true,
+    examples: EXAMPLES,
     prepare(s) {
       s.handOnly = true;
     },

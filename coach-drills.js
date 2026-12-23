@@ -51,7 +51,7 @@
     pegging: "Add your card to the count. 15 or 31 scores 2, and so does a pair with the last card. Avoid leaving 5 or 21.",
     "speed-chains": "Before you play, look one card ahead: pick the play that lets another card from your hand follow.",
     // Canasta and Egyptian Ratscrew (7.2)
-    "pile-control": "A big pile is worth taking if its top card fits a meld. When you discard, avoid cards the next player can add to their melds.",
+    "pile-control": "Take a big pile when its top card fits your cards. Do not throw away cards that fit the other player's melds.",
     "slap-timing": "Look at the top three cards. Two of a kind on top, or with one card between them: slap! Anything else: keep your hands still.",
   };
   // ---------- building positions ----------
