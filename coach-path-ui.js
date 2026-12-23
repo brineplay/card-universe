@@ -360,6 +360,13 @@
   }
   function drawAsk(x, box, go) {
     ask(box, x.prompt);
+    // A game word this lesson uses before any page taught it: explain it right here.
+    if (x.words && x.words.length) {
+      const w = el("div", "lp-words");
+      w.append(iconEl("p", "lp-words-title", "📖", x.words.length > 1 ? "New words" : "New word"));
+      x.words.forEach((t) => w.append(say(el("p", "", ""), t)));
+      box.append(w);
+    }
     const choose = (val, elx, group) => {
       if (run.checked) return;
       run.answer = val;

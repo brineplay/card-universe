@@ -237,6 +237,6 @@
   // The record once its final-position check is ready (the host sends it to the guests then).
   const ready = r => hashed.get(r) || Promise.resolve(r);
 
-  if (typeof document !== 'undefined' && !document.querySelector('link[href^="replay-local.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'replay-local.css?v=7110'; document.head.append(l); }
+  if (typeof document !== 'undefined' && !document.querySelector('link[href^="replay-local.css"]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'replay-local.css?v=7111'; document.head.append(l); }
   window.CUReplays = { ready, rebuild, comeback, hash, seed, begin, end, received, finished, list, get, save, update, remove, encode, decode, link, upload, send, forShare, SHED, get last() { return last; } };
 })();

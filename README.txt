@@ -1,3 +1,15 @@
+CARD UNIVERSE 7.11.1 — LESSONS THAT BUILD UP STEP BY STEP
+
+INSTALL: release on top of 7.11.0. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7111) and the language packs carry the new text (language pack version 7111).
+
+FIXED:
+- Lessons asked about things they had not taught yet. For example, the very first Gin Rummy lesson could ask what to do after Max knocks, before any lesson said what knocking is, and the second lesson asked about the stock and the discard pile right after the page about the cards. Every game's lessons now build up step by step.
+- Beginner level: the first lesson is the "How to win" page and easy card questions (tap a card with hearts, which card is higher). The second lesson asks only about the cards its page just showed ("Look at these cards. Which sentence is right?"). Questions about moves start in the third lesson, right after the page that explains the moves. Harder game moments start at the Easy level.
+- A lesson never uses a game word (knock, trick, trump, bid, meld, attack…) before a page of that game has explained it. When a harder question needs a word that no page explains, Coach Max explains it right there in a "📖 New word" box under the question.
+- War: "the same number means a war" now says "a battle", the word the War lessons teach.
+
+CHECKED: dev/path-check.cjs (node --test) now also checks that the Beginner level asks only about what its pages showed and that no lesson in any game uses an untaught game word; all lessons of all games built and every right answer checked; the new text through the real translator in all 9 other languages; dev/pages-smoke.js, dev/regression-checks.js, dev/games-check.cjs, dev/phone-nav-check.cjs and dev/offline-all-check.cjs.
+
 CARD UNIVERSE 7.11.0 — LESSONS FROM BEGINNER TO EXPERT
 
 INSTALL: release on top of 7.10.3. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement and save is kept. New files: coach-path.js, coach-path-ui.js and coach-path.css (Learn with Max page), kept on the device for playing without internet. The Learn with Max page now also loads the coins and shop scripts (economy.js and the files that go with it, as on the other pages) so infinite hearts can be bought there. Asset versions are bumped (?v=7110) and the language packs carry the new text (language pack version 7110).

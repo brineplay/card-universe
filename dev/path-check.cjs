@@ -4,6 +4,8 @@
 //  - lessons are the same every time (seeded), and a retry gives other questions
 //  - the saved progress (cu-profile.learn): normalize, finish, stars, unlocking, jump test, streak, daily goal
 //  - the cloud merge keeps the best of both devices
+//  - lessons build up (7.11.1): Beginner asks only about the cards and moves its pages showed, and no question
+//    uses a game word (knock, trick, trump…) before a page taught it, unless it explains the word right there
 // Run: node --test dev/path-check.cjs        (only one game: PATH_GAME=durak-throw node --test dev/path-check.cjs)
 "use strict";
 const test = require("node:test");
@@ -70,6 +72,46 @@ for (const id of games) {
     assert.ok(total >= P.STEPS * 5, id + ": " + total + " questions");
   });
 }
+
+test("Beginner lessons only ask about what their pages just showed", () => {
+  for (const id of games) {
+    for (let step = 0; step < 4; step++) for (let a = 0; a < 6; a++) {
+      const qs = P.build(id, step, a).questions;
+      for (const q of qs) {
+        assert.ok(["read", "basic", "page", "legal"].includes(q.type), id + " step " + step + ": " + q.type + " " + q.prompt);
+        if (q.type === "legal") assert.ok(step >= 2, id + " step " + step + ": a move question before the moves page");
+        assert.ok(!q.words, id + " step " + step + ": a word no page taught: " + q.prompt);
+      }
+      if (step === 0) assert.deepEqual(plain(qs.map((q) => q.type).filter((t) => t !== "basic")), ["read"], id + " lesson 1 is a page and easy card questions");
+    }
+  }
+});
+
+test("no question uses a game word before it is taught, unless it explains it", () => {
+  const glossed = new Set();
+  for (const id of games) {
+    for (let step = 0; step < P.STEPS; step++) for (let a = 0; a < 3; a++) {
+      for (const q of P.build(id, step, a).questions) {
+        if (q.kind === "read") continue;
+        const v = P.vet(id, q, step);
+        assert.ok(v.ok, id + " step " + step + " uses an untaught word: " + q.prompt);
+        assert.deepEqual(plain(q.words || []), plain(v.words), id + " step " + step + ": the words shown");
+        (q.words || []).forEach((w) => glossed.add(w));
+      }
+    }
+  }
+  if (!process.env.PATH_GAME) assert.ok(glossed.size >= 3, "some lessons explain a new word: " + glossed.size);
+  // Gin, the example from a player: lesson 1 never talks about knocking.
+  for (let a = 0; a < 20; a++) for (const q of P.build("gin", 0, a).questions) assert.ok(!/knock|deadwood|discard|stock/i.test(q.kind === "read" ? "" : P.textOf(q)), q.prompt);
+});
+
+test("a page question shows the cards of one example and its sentence is the right answer", () => {
+  const q = P.build("gin", 1, 0).questions.find((x) => x.type === "page");
+  assert.ok(q, "gin lesson 2 has a page question");
+  assert.ok(P.check(q, q.good));
+  assert.ok(q.options.length >= 2);
+  for (let i = 0; i < q.options.length; i++) if (i !== q.good) assert.ok(!P.check(q, i));
+});
 
 test("a lesson is the same every time, a retry brings other questions", () => {
   for (const id of games.slice(0, 6)) {
