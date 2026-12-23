@@ -1,0 +1,143 @@
+/* Card Universe 7.11 — lesson path on tutorial.html (coach-path-ui.js). Dark felt + gold like coach.css,
+   one color per level: Beginner green, Easy teal, Medium blue, Hard orange, Expert purple and gold. */
+.lp-u0{--lp:#46b06f;--lp-dark:#2a7447;--lp-soft:#46b06f26}
+.lp-u1{--lp:#2fa8a3;--lp-dark:#1b6d69;--lp-soft:#2fa8a326}
+.lp-u2{--lp:#5b8ae6;--lp-dark:#355ba6;--lp-soft:#5b8ae626}
+.lp-u3{--lp:#e7813f;--lp-dark:#a5531f;--lp-soft:#e7813f26}
+.lp-u4{--lp:#b784ea;--lp-dark:#7a4ca8;--lp-soft:#e5c58226}
+body.lp-playing .coach-hero,body.lp-playing .coach-controls,body.lp-playing .coach-shell>.cu-panel,body.lp-playing .coach-header{display:none}
+.lp-home{display:grid;gap:14px;margin:0 0 22px}
+.lp-top{display:grid;gap:12px}
+.lp-head h2{font-size:clamp(23px,3.6vw,34px);line-height:1.14;letter-spacing:-.8px;margin:0}
+.lp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lp-stat{display:grid;gap:2px;align-content:center;padding:10px 12px;border-radius:14px;border:1px solid #4c6a59;background:#1b3125;min-height:58px;text-align:left}
+.lp-stat b{font-size:16px;color:#fff3d2;white-space:nowrap}
+.lp-stat small{font-size:11.5px;color:#adc2b2;font-weight:650}
+.lp-streak.on b{color:#ffb24a}
+.cu-coach-app button.lp-goal{position:relative;overflow:hidden;padding:10px 12px;background:linear-gradient(90deg,#e5c58233 var(--p,0%),#1b3125 var(--p,0%));border-color:#4c6a59}
+.cu-coach-app button.lp-goal.done{border-color:#e5c582}
+.cu-coach-app button.lp-heartbar{display:flex;align-items:center;gap:10px;width:100%;margin-top:8px;padding:9px 12px;border-radius:14px;border:1px solid #6b3b48;background:#2a1a20;color:#f6e9ec;text-align:left;font:inherit;cursor:pointer}
+.cu-coach-app button.lp-heartbar:hover{border-color:#c25b74}
+.lp-heartbar b{font-size:16px;min-width:2.2em}
+.lp-heartbar span{font-weight:700}
+.lp-heartbar small{margin-left:auto;color:#e4b9c3;font-size:12px;text-align:right}
+.cu-coach-app button.lp-heartbar.on{border-color:#c25b74;background:#3a1e27}
+.lp-shop{display:grid;gap:8px;justify-items:start;padding:12px 14px;border-radius:14px;border:1px solid #c25b74;background:#2a1a20;color:#f6e9ec;text-align:left}
+.lp-shop p{margin:0}
+.lp-shop-title{font-weight:800;font-size:17px}
+.lp-shop-price{color:#e4b9c3;font-size:14px}
+.lp-shop-msg{color:#ffd28a;font-size:14px;min-height:1em}
+.lp-shop-msg:empty{display:none}
+.lp-failed .lp-shop{margin-top:14px;width:min(460px,100%)}
+.lp-hearts.lp-inf{color:#ff8fa8}
+.lp-goals{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px;border-radius:14px;border:1px solid #4c6a59;background:#16271e}
+.lp-goals p{flex-basis:100%;margin:0 0 2px;color:#d3ddd0}
+.lp-switch{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cu-coach-app button.lp-game{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:9px 16px;border-radius:14px;border:1px solid #e5c58288;background:linear-gradient(135deg,#2c4d3b,#1d3428)}
+.lp-game-name{font-size:19px;font-weight:850;color:#fff3d2}
+.lp-game-more{font-size:12px;color:#e5c582}
+.lp-level{padding:6px 12px;border-radius:999px;background:var(--lp-soft);border:1px solid var(--lp);color:#fff;font-weight:800;font-size:13px}
+.lp-picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:12px;border-radius:16px;border:1px solid #4c6a59;background:#132219;max-height:min(60vh,520px);overflow:auto}
+.cu-coach-app button.lp-pick{position:relative;display:grid;gap:3px;text-align:left;padding:10px 12px 14px;border-radius:12px;min-height:62px}
+.cu-coach-app button.lp-pick.on{border-color:#e5c582;background:#33553f}
+.lp-pick-name{font-weight:800;font-size:14px}
+.lp-pick small{font-size:11.5px;color:#adc2b2}
+.lp-pick-bar{position:absolute;left:10px;right:10px;bottom:6px;height:4px;border-radius:4px;background:linear-gradient(90deg,#e5c582 var(--p,0%),#ffffff1a var(--p,0%))}
+.lp-path{display:grid;gap:8px;padding-bottom:8px}
+.lp-unit{display:grid;gap:6px}
+.lp-banner{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,var(--lp),var(--lp-dark));box-shadow:0 5px 0 #0004,inset 0 1px #ffffff30;color:#fff}
+.lp-u4 .lp-banner{background:linear-gradient(135deg,#8b5cc4,#5b3a8a 55%,#a77d2c)}
+.lp-banner h3{margin:2px 0;font-size:20px;color:#fff;letter-spacing:-.3px}
+.lp-banner-kicker{margin:0;font-size:11px;font-weight:850;letter-spacing:1.6px;text-transform:uppercase;opacity:.9}
+.lp-banner-about{margin:0;font-size:13.5px;opacity:.95}
+.cu-coach-app button.lp-banner-btn{flex:0 0 auto;min-height:40px;padding:8px 12px;font-size:13px;background:#0003;border-color:#fff6;color:#fff;border-radius:12px}
+.lp-nodes{display:grid;justify-items:center;gap:20px;padding:18px 0 22px}
+.lp-node-wrap{position:relative;display:grid;justify-items:center;transform:translateX(calc(var(--x) * min(48px,11vw)))}
+.cu-coach-app button.lp-node{width:74px;height:70px;min-height:0;border-radius:50%;padding:0;display:grid;place-items:center;border:0;background:#3a4c42;box-shadow:0 7px 0 #222e28;color:#8fa497;transition:transform .12s,box-shadow .12s}
+.cu-coach-app button.lp-node:active{transform:translateY(5px);box-shadow:0 2px 0 #222e28}
+.cu-coach-app button.lp-node.done,.cu-coach-app button.lp-node.current{background:var(--lp);box-shadow:0 7px 0 var(--lp-dark);color:#fff}
+.cu-coach-app button.lp-node.done{background:linear-gradient(160deg,#f3d685,#d9a93c);box-shadow:0 7px 0 #9c7520;color:#5a3d06}
+.cu-coach-app button.lp-node:hover:not(:disabled){filter:brightness(1.08)}
+.cu-coach-app button.lp-node.current{outline:6px solid var(--lp-soft);outline-offset:4px;animation:lp-bob 1.6s ease-in-out infinite}
+.cu-coach-app button.lp-node.test{border-radius:22px;width:82px}
+.lp-node-icon{font-size:28px;line-height:1;font-weight:900}
+.lp-node.locked .lp-node-icon{filter:grayscale(1);opacity:.6;font-size:24px}
+.lp-node-stars{margin-top:10px;font-size:13px;letter-spacing:1px;color:#f1d896}
+.lp-start{position:absolute;bottom:calc(100% + 6px);padding:5px 10px;border-radius:10px;background:#fff;color:var(--lp-dark);font-weight:900;font-size:12px;letter-spacing:1px;box-shadow:0 3px 0 #0003;white-space:nowrap;animation:lp-bob 1.6s ease-in-out infinite}
+.lp-start:after{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-top-color:#fff}
+.lp-pop{position:relative;z-index:3;margin-top:12px;width:min(300px,86vw);padding:14px 16px;border-radius:16px;background:var(--lp);color:#fff;box-shadow:0 10px 26px #0007;text-align:left;display:grid;gap:6px}
+.lp-pop h4{margin:0;font-size:18px}
+.lp-pop p{margin:0;font-size:14px}
+.lp-pop-kicker{font-size:11px!important;font-weight:850;letter-spacing:1.4px;text-transform:uppercase;opacity:.9}
+.lp-pop-small{font-size:12.5px!important;opacity:.92}
+.cu-coach-app .lp-pop button.primary{margin-top:6px;background:#fff;color:var(--lp-dark);border:0;box-shadow:0 4px 0 #0003;font-weight:900}
+.lp-trophy{display:grid;justify-items:center;gap:6px;padding:10px 0 4px;color:#adc2b2;text-align:center}
+.lp-trophy p{margin:0;font-size:14px}
+.lp-trophy-cup{font-size:46px;filter:grayscale(1);opacity:.5}
+.lp-trophy.won .lp-trophy-cup{filter:none;opacity:1}
+.lp-trophy.won{color:#f1d896;font-weight:800}
+@keyframes lp-bob{50%{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.cu-coach-app button.lp-node.current,.lp-start{animation:none}}
+html.reduce-motion .cu-coach-app button.lp-node.current,html.reduce-motion .lp-start{animation:none}
+/* lesson player */
+.lp-play{display:grid;gap:14px;min-height:calc(100vh - 140px);align-content:start;padding-bottom:150px}
+.lp-loading{text-align:center;color:#d3ddd0;padding:60px 0}
+.lp-bar{display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5;padding:10px 0;background:linear-gradient(#0d1b14,#0d1b14ee 70%,#0d1b1400)}
+.cu-coach-app button.lp-close{min-height:40px;width:40px;padding:0;border-radius:50%;background:transparent;border-color:#4c6a59;font-size:18px}
+.lp-progress{flex:1;height:16px;-webkit-appearance:none;appearance:none;border:0;border-radius:10px;background:#2a3d33;overflow:hidden}
+.lp-progress::-webkit-progress-bar{background:#2a3d33;border-radius:10px}
+.lp-progress::-webkit-progress-value{background:linear-gradient(#7fe0a0,#46b06f);border-radius:10px;transition:width .3s}
+.lp-progress::-moz-progress-bar{background:linear-gradient(#7fe0a0,#46b06f);border-radius:10px}
+.lp-hearts{font-weight:900;color:#ff8a8a;white-space:nowrap}
+.lp-q{display:grid;gap:12px}
+.lp-kicker{margin:0;font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:#e5c582}
+.lp-ask{display:flex;gap:12px;align-items:flex-start}
+.lp-max{flex:0 0 auto;width:52px;height:52px;border-radius:50%;border:2px solid #e5c582}
+.lp-prompt{position:relative;margin:0;padding:12px 15px;border-radius:16px;border:1px solid #4c6a59;background:#1e3428;font-size:clamp(17px,2.4vw,21px);font-weight:750;line-height:1.35;color:#fff7df}
+.lp-prompt:before{content:"";position:absolute;left:-8px;top:18px;border:7px solid transparent;border-right-color:#4c6a59;border-left:0}
+.lp-board{margin:0}
+.lp-q .coach-table-group h3{margin:4px 0 0;font-size:13px;color:#adc2b2;font-weight:750}
+.lp-pick-cards .coach-card-row{gap:8px}
+.lp-pick-cards .coach-card{width:64px;height:92px;cursor:pointer;transition:transform .1s}
+.lp-pick-cards .coach-card .coach-card-center{font-size:28px}
+.coach-card.lp-good{outline:4px solid #6fe09a!important;box-shadow:0 0 0 7px #6fe09a33,0 4px 8px #0004}
+.coach-card.lp-bad{outline:4px solid #ff7a7a!important}
+.lp-options{display:grid;gap:9px}
+.cu-coach-app .lp-checked button:disabled{opacity:1;cursor:default}
+.cu-coach-app .lp-checked .lp-dim{opacity:.45!important}
+.cu-coach-app .lp-options button{min-height:52px;font-size:16px;text-align:left;border-radius:14px;border-width:2px;box-shadow:0 4px 0 #0003;background:#1f3629}
+.cu-coach-app .lp-options button[aria-pressed="true"]{border-color:#f2d081;background:#2f4b3a}
+.cu-coach-app .lp-options button.lp-good{border-color:#6fe09a;background:#1f5236;opacity:1}
+.cu-coach-app .lp-options button.lp-bad{border-color:#ff7a7a;background:#5a2427;opacity:1}
+.lp-read h2{margin:0;font-size:clamp(22px,3.2vw,30px);color:#fff3d2}
+.lp-new{margin:0;justify-self:start;padding:4px 10px;border-radius:999px;background:#e5c58233;color:#f1d896;font-weight:850;font-size:12px;letter-spacing:.8px}
+.lp-read-text{display:grid;gap:8px;padding:14px 16px;border-radius:16px;border:1px solid #4c6a59;background:#1a2f24}
+.lp-read-text p{margin:0;font-size:17px;line-height:1.5;color:#eef3ea}
+.lp-foot{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:14px max(16px,calc((100vw - 1000px)/2)) calc(14px + env(safe-area-inset-bottom));background:#0f1d16f2;border-top:2px solid #2a3d33;backdrop-filter:blur(6px)}
+.lp-foot[data-state="right"]{background:#173f29f5;border-top-color:#46b06f}
+.lp-foot[data-state="wrong"]{background:#43191cf5;border-top-color:#d1545a}
+.lp-feedback{flex:1;min-width:0;display:grid;gap:3px;max-height:34vh;overflow:auto}
+.lp-feedback strong{font-size:19px}
+.lp-foot[data-state="right"] .lp-feedback strong{color:#8ff0b2}
+.lp-foot[data-state="wrong"] .lp-feedback strong{color:#ffa1a1}
+.lp-feedback p{margin:0;font-size:14.5px;line-height:1.4;color:#f1f4ee}
+.cu-coach-app button.lp-go{flex:0 0 auto;min-width:150px;min-height:52px;border-radius:14px;font-size:16px;font-weight:900;border:0;background:linear-gradient(#f3d685,#d9a93c);color:#2b2006;box-shadow:0 5px 0 #9c7520}
+.cu-coach-app button.lp-go:disabled{background:#2f4036;color:#8fa497;box-shadow:0 5px 0 #1b2620;opacity:1}
+.cu-coach-app .lp-foot[data-state="right"] button.lp-go,.cu-coach-app .lp-foot[data-state="right"] button.lp-go:hover:not(:disabled){background:linear-gradient(#8ff0b2,#46b06f);box-shadow:0 5px 0 #2a7447;color:#0b2716}
+.cu-coach-app .lp-foot[data-state="wrong"] button.lp-go,.cu-coach-app .lp-foot[data-state="wrong"] button.lp-go:hover:not(:disabled){background:linear-gradient(#ffb0b0,#e06469);box-shadow:0 5px 0 #8f2f35;color:#2b0709}
+@media (max-width:560px){.lp-foot{flex-direction:column;align-items:stretch}.cu-coach-app button.lp-go{width:100%}.lp-feedback{max-height:28vh}.lp-stat b{font-size:14px}.lp-stat{padding:8px 9px}}
+/* result */
+.lp-result{display:grid;justify-items:center;gap:10px;text-align:center;padding:20px 0}
+.lp-result h2{margin:0;font-size:clamp(26px,4vw,38px);color:#fff3d2}
+.lp-result-icon{font-size:64px;line-height:1}
+.lp-result-stars{margin:0;font-size:38px;letter-spacing:4px;color:#f3d685}
+.lp-result-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(460px,100%)}
+.lp-result-card{display:grid;gap:4px;padding:12px 8px;border-radius:14px;border:2px solid #4c6a59;background:#1a2f24}
+.lp-result-card small{font-size:11.5px;color:#adc2b2;font-weight:750}
+.lp-result-card b{font-size:20px;color:#fff3d2}
+.lp-result-card.xp{border-color:#e5c582}.lp-result-card.acc{border-color:#46b06f}.lp-result-card.fire{border-color:#e7813f}
+.lp-result-note{margin:0;font-weight:750;color:#f1d896}
+.lp-result-small{margin:0;font-size:12.5px;color:#adc2b2}
+.lp-result-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+.lp-result-actions button{min-width:160px}
+.lp-failed .lp-result-icon{filter:none}

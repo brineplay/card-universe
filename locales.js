@@ -4,7 +4,7 @@
    CardLocales.t(text) translates one string; the page translator below also translates
    everything that reaches the screen (text, placeholders, tooltips, alerts and confirms). */
 (function(){if(window.CardLocales)return;
-const KEY='card-universe-app-language',V='7103';
+const KEY='card-universe-app-language',V='7110';
 const options=[['en','English'],['ru','Русский'],['uk','Українська'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['pl','Polski'],['cs','Čeština']];
 const names={"es":["Carlos","Miguel","Alejandro","Daniel","David"],"uk":["Іван","Дмитро","Олександр","Андрій","Максим"],"cs":["Jan","Michal","Tomáš","Petr","Martin"],"de":["Lukas","Michael","Alexander","Daniel","David"],"fr":["Jean","Michel","Alexandre","Louis","Hugo"],"pt":["João","Miguel","Alexandre","Daniel","Pedro"],"pl":["Jan","Michał","Aleksander","Piotr","Adam"],"it":["Giovanni","Michele","Alessandro","Luca","Marco"]};
 // 7.6.1: a first visit opens in the phone's or computer's language when the game has it (English otherwise),
@@ -27,8 +27,10 @@ function fill(v,args){return v.replace(/\{(\d+)(?:\|([^}]*))?\}/g,(m,i,forms)=>{
 function core(t,depth){
  let v=S.get(t);if(v!==undefined)return v;
  if(/\d/.test(t)){const nums=t.match(NUM)||[];v=N.get(t.replace(NUM,'{#}'));if(v!==undefined){let i=0;return v.replace(NUM,()=>nums[i++]??'')}}
- for(const p of P){if(p.longest&&!t.includes(p.longest))continue;const m=p.re.exec(t);if(!m)continue;const args=[];p.order.forEach((slot,i)=>{args[slot]=depth<3?tr(m[i+1],depth+1):m[i+1]});return fill(p.v,args)}
+ for(const p of P){if(p.longest&&!t.includes(p.longest))continue;const m=p.re.exec(t);if(!m)continue;const args=[];p.order.forEach((slot,i)=>{args[slot]=depth<5?tr(m[i+1],depth+1):m[i+1]});return fill(p.v,args)}
  return undefined}
+// 7.11.0: only whole strings are kept in the cache. A piece looked up deep inside a sentence keeps its card names
+// untranslated (depth limit), and caching that piece made the same card show in English everywhere afterwards.
 function tr(text,depth=0){if(!S||typeof text!=='string'||!LETTERS.test(text))return text;
  const c=cache.get(text);if(c!==undefined)return c;
  const lead=text.match(/^\s*/)[0],trail=text.match(/\s*$/)[0],t=text.trim();let out;
@@ -38,7 +40,7 @@ function tr(text,depth=0){if(!S||typeof text!=='string'||!LETTERS.test(text))ret
  if(out===undefined){const m=/^([^A-Za-z0-9¡¿"'“‘(]*)(.*?)([\s:：·…→←!?.,;)]*)$/s.exec(t);if(m&&(m[1]||m[3])&&LETTERS.test(m[2])){const x=core(m[2],depth);if(x!==undefined)out=m[1]+x+m[3]}}
  if(out===undefined&&/ · | — | – | \+ |\n/.test(t)){const parts=t.split(/( · | — | – | \+ |\n)/);if(parts.length>1){const done=parts.map((p,i)=>i%2?p:tr(p,depth+1));if(done.some((p,i)=>p!==parts[i]))out=done.join('')}}
  if(out===undefined&&depth<3){const parts=t.split(/(?<=[.!?…])\s+(?=[A-Z0-9¡¿"“‘(♠♥♦♣])/);if(parts.length>1){const done=parts.map(p=>tr(p,depth+1));if(done.some((p,i)=>p!==parts[i]))out=done.join(' ')}}
- const res=out===undefined?text:lead+out+trail;if(cache.size>5000)cache.clear();cache.set(text,res);return res}
+ const res=out===undefined?text:lead+out+trail;if(!depth){if(cache.size>5000)cache.clear();cache.set(text,res)}return res}
 function t(s,l){if(l&&l!==lang)return s;return tr(s)}
 /* page translator */
 const SKIP=new Set(['SCRIPT','STYLE','TEXTAREA','CODE','PRE','NOSCRIPT','svg','SVG']),ATTRS=['placeholder','title','aria-label','alt','data-tip'],done=new WeakMap();

@@ -1,0 +1,21 @@
+CARD UNIVERSE 7.11.0 — LESSONS FROM BEGINNER TO EXPERT
+
+INSTALL: release on top of 7.10.3. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement and save is kept. New files: coach-path.js, coach-path-ui.js and coach-path.css (Learn with Max page), kept on the device for playing without internet. The Learn with Max page now also loads the coins and shop scripts (economy.js and the files that go with it, as on the other pages) so infinite hearts can be bought there. Asset versions are bumped (?v=7110) and the language packs carry the new text (language pack version 7110).
+
+NEW:
+- Learn step by step: every one of the 38 games now has its own lesson path on the Learn with Max page, from Beginner to Expert, like a language-learning app.
+- Five levels in every game: First steps, Play your cards, Smart moves, Tricky spots and Master. Each level has 3 short lessons and a test. Pass the test to open the next level, or take a level's test early to jump ahead.
+- A lesson is a few quick questions: tap the right card, pick the best move, count the cards that fit, name a poker hand and more. Easy lessons teach the cards and the rules, hard ones are real game moments where you choose the move a good player makes.
+- Coach Max tells you right away if an answer is right, and why. A wrong answer comes back at the end of the lesson so you can try it again.
+- Tests have hearts: 3 mistakes (2 at Master level) and the test stops, so practice a little and try again. Lessons have no hearts.
+- Infinite hearts: buy them once for 100,000 coins (tap ❤️ Infinite hearts at the top of the lessons, or on the Out of hearts screen) and a test never stops because of mistakes. Mistakes still cost stars. They are saved with your account like anything else you buy.
+- Earn up to 3 stars and XP for every lesson, keep a daily streak and choose a daily goal (Relaxed, Regular, Serious or Super).
+- "Play with Max" in every level starts a practice match against Max to try what you learned.
+- Lessons are for practice: they give no coins, no season pass XP and do not change your stats or rank.
+- Your lesson progress is saved with your account, so it follows you to other devices, and it works without internet.
+- All new text is in the app's 10 languages, in the same simple words as the 7.10.3 lessons.
+
+FIXED:
+- Other languages: some card names inside Coach Max's longer explanations (for example in Durak) stayed in English after the same card had been shown once. They are now translated every time.
+
+CHECKED: every lesson of every game (all 20 steps of all 38 games) is built and every right answer checked by dev/path-check.cjs (node --test), which also checks the infinite hearts purchase and the save; lessons played to the end on a phone in English and Russian; every lesson sentence through the real translator in all 9 other languages; dev/pages-smoke.js, dev/regression-checks.js, dev/games-check.cjs, dev/phone-nav-check.cjs and dev/offline-all-check.cjs.

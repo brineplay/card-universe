@@ -97,6 +97,8 @@ function mergeEconomy(bRaw,lRaw,rRaw){
  if(added.length){const cutoff=new Date(Date.now()-35*86400000).toISOString().slice(0,10);m.history=[...mergeArr(r.history),...added].filter(e=>!e||!e.date||e.date>=cutoff).sort((x,y)=>String(x?.date).localeCompare(String(y?.date))).slice(-700)}
  const baseOwned=new Set(mergeArr(b.owned));
  m.owned=[...new Set([...mergeArr(r.owned),...mergeArr(l.owned).filter(id=>!baseOwned.has(id))])];
+ // 7.11.0 infinite lesson hearts (coach-path.js): bought on both devices since the base was paid twice by the coin sum above; this device's payment is given back.
+ if(!baseOwned.has('perk:lesson-hearts')&&mergeArr(l.owned).includes('perk:lesson-hearts')&&mergeArr(r.owned).includes('perk:lesson-hearts'))m.coins+=100000;
  // Box openings (7.5.1) this device made since the base: their counts, log entries and the ids of offline
  // openings the server still has to confirm (boxes.pending) are kept on top of the cloud copy.
  const obj0=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
@@ -282,9 +284,11 @@ function mergeProfile(bRaw,lRaw,rRaw){
  if(!b||!l||!r)return null;
  const m={...r};
  for(const k of ['games','wins'])m[k]=mergeAdd(r[k],l[k],b[k]);
- for(const k of Object.keys(l))if(!['games','wins','seen','coach','hub',...(window.CUMastery?['mastery']:[]),...(window.CUCustom?['customGames']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];if(l.hub||r.hub)m.hub=mergeHub(b.hub,l.hub,r.hub);
+ for(const k of Object.keys(l))if(!['games','wins','seen','coach','hub',...(window.CUMastery?['mastery']:[]),...(window.CUPath?['learn']:[]),...(window.CUCustom?['customGames']:[])].includes(k)&&JSON.stringify(l[k])!==JSON.stringify(b[k]))m[k]=l[k];if(l.hub||r.hub)m.hub=mergeHub(b.hub,l.hub,r.hub);
  if(Array.isArray(l.seen)||Array.isArray(r.seen))m.seen=[...new Set([...mergeArr(r.seen),...mergeArr(l.seen)])].slice(-200);
  if(window.CUMastery&&(l.mastery||r.mastery))m.mastery=CUMastery.merge(b.mastery,l.mastery,r.mastery);
+ // 7.11 lesson path: stars per step and XP per day keep the higher value (coach-path.js merge).
+ if(window.CUPath&&(l.learn||r.learn))m.learn=CUPath.merge(b.learn,l.learn,r.learn);
   // 7.4 custom game presets: per preset, the newest change (or delete) wins (custom-rules.js merge).
   if(window.CUCustom&&(l.customGames||r.customGames))m.customGames=CUCustom.merge(b.customGames,l.customGames,r.customGames);if(l.coach||r.coach){const c={...(r.coach||{})};for(const k of ['seen','completed','practiced','guidedWins'])c[k]=[...new Set([...mergeArr(r.coach?.[k]),...mergeArr(l.coach?.[k])])];m.coach=c}
  return JSON.stringify(m);
@@ -928,7 +932,7 @@ function flushOnLeave(){
 const start=async()=>{
  try{
   if(!window.CARD_UNIVERSE_API?.url)throw Error('No Card Universe API configuration');
-  const B=await import('./cu-backend.js?v=7103');
+  const B=await import('./cu-backend.js?v=7110');
   // Never show the guest state before the saved sign-in has been restored.
   await B.auth.authStateReady();
   sdk={A:B.A,auth:B.auth,api:B.api,F:null,db:null};ready=true;
