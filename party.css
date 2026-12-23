@@ -127,3 +127,43 @@ html[data-table=midnight] .party-board{background:#1d2d4a!important}html[data-ta
 @media(prefers-reduced-motion:reduce){.party-app .cu-gm-meld.legal,.party-app .gin-pile .fcard.legal,.party-app .cu-gm-pop{animation:none}}
 #prankTools{margin-top:12px;padding-top:10px;border-top:1px solid #d9ad6555}#prankTools h3{margin:0 0 4px;font-size:16px}#prankTools p{font-size:12px;margin:0 0 8px}#prankTarget{display:block;margin:4px 0 8px;max-width:100%}.prank-buttons{display:flex;flex-wrap:wrap;gap:6px}.prank-buttons button{margin:0}
 .cu-gotcha{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:2147483001;width:min(440px,92vw);display:flex;gap:10px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:#302b1d;border:2px solid #d9ad65;color:#ffedc6;box-shadow:0 14px 40px #000a;font-size:16px;line-height:1.4}.cu-gotcha b{display:block;font-size:18px;color:#ffd27a}.cu-gotcha button{margin-left:auto;flex:none;min-width:40px;min-height:40px}
+
+/* 7.12 admin tools: a small 🛠️ button next to the game title opens the tools as a panel on top of the table;
+   other hands show on the table as small real cards in the player's own design, and the deck picker is a grid of cards. */
+.party-app .match-title-tools{display:flex;align-items:center;gap:8px;flex:none}
+.party-app .admin-tools-toggle{position:relative;width:42px;height:42px;min-width:42px;min-height:42px;padding:0;border-radius:50%;display:inline-grid;place-items:center;font-size:19px;line-height:1;border:1px solid #d9ad65;background:#302b1d;box-shadow:0 2px 8px #0006}
+.party-app .admin-tools-toggle[hidden]{display:none}
+.party-app .admin-tools-toggle[aria-expanded=true]{background:#d9ad65;box-shadow:0 0 0 3px #d9ad6555}
+.party-app .admin-tools-toggle.on::after{content:"";position:absolute;top:1px;right:1px;width:10px;height:10px;border-radius:50%;background:#ff5a6e;border:2px solid #17120a}
+.cu-sr{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+.party-app #sandboxTools.admin-sandbox-tools{position:fixed;z-index:80;top:max(10px,env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(440px,calc(100vw - 20px));max-height:min(78vh,640px);max-height:min(78dvh,640px);overflow:auto;margin:0;padding:12px 14px;box-shadow:0 18px 50px #000d,0 0 0 1px #0008;overscroll-behavior:contain}
+.party-app .admin-tools-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 4px}
+.party-app .admin-tools-head h2{margin:0!important}
+.party-app #sandboxClose{width:36px;height:36px;min-height:36px;padding:0;border-radius:50%;font-size:20px;line-height:1;flex:none}
+.party-app #sandboxTools #sandboxAccessNote{font-size:12px;line-height:1.35;margin:4px 0 8px}
+.party-app .sandbox-deck-cards{display:flex;flex-wrap:wrap;gap:4px;max-height:220px;overflow:auto;padding:6px;border-radius:10px;background:#0006;margin-bottom:8px}
+.party-app .sandbox-pick{padding:0;margin:0;border:0;background:none;min-height:0;border-radius:6px;pointer-events:auto;cursor:pointer;outline-offset:2px}
+.party-app .sandbox-pick.chosen{box-shadow:0 0 0 3px #f3c766;transform:translateY(-3px)}
+.party-app .sandbox-peek{margin:0 0 8px;padding:7px 8px;border-radius:12px;border:1px solid #e8b85d77;background:linear-gradient(135deg,#500c18aa,#18060acc)}
+.party-app .sandbox-peek[hidden]{display:none}
+.party-app .sandbox-peek .sandbox-hand{margin:0;padding:0;background:none}
+.party-app .cu-peek-row{display:grid;gap:3px}
+.party-app .cu-peek-row strong{display:flex;gap:6px;align-items:baseline;font-size:11px;font-weight:800;color:#ffe3a3;line-height:1.2}
+.party-app .cu-peek-count{font-weight:600;opacity:.72}
+.party-app .cu-peek-cards{display:flex;flex-wrap:wrap;gap:3px;margin:0}
+.party-app .cu-peek-face{display:block;flex:none;line-height:0}
+.party-app span.cu-peek-face{pointer-events:none}
+.party-app .cu-peek-face>.fcard{zoom:.5;margin:0!important;transform:none!important;rotate:none!important;translate:none!important;animation:none!important;transition:none!important;opacity:1!important;filter:none!important;cursor:inherit}
+/* 7.12: overlapping card groups are spread by hand-layout.js (fitStacks); a covered card shows only its corner. */
+.party-app .gin-group.cu-stack-fit>.fcard+.fcard{margin-left:var(--stack-ml,-30px)!important}
+.party-app .cn-cards.cu-stack-fit{padding-left:var(--stack-pad,30px)!important}
+.party-app .cn-cards.cu-stack-fit>.fcard{margin-left:var(--stack-ml,-30px)!important}
+.party-app .cn-cards.cu-stack-fit>.fcard.cn-newrank{margin-left:calc(var(--stack-ml,-30px) + 12px)!important}
+.party-app .fcard.cu-covered>:is(.rank,.pip,.caption){visibility:hidden}
+.party-app .fcard.cu-covered>.corner:not(.bottom){font-weight:900}
+/* 7.12: each bot's peeked cards are one row: the name and count on the left, the cards beside them. */
+.party-app .cu-peek-row{grid-template-columns:58px minmax(0,1fr)!important;align-items:center;column-gap:6px}
+.party-app .cu-peek-row>strong{display:grid!important;gap:1px!important;align-content:center;min-width:0}
+.party-app .cu-peek-row .cu-peek-who{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.party-app .cu-peek-row .cu-peek-count{font-size:10px}
+.party-app .cu-peek-face.sandbox-card{padding:0!important;border:0!important;background:none!important;border-radius:0}

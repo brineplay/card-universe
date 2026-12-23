@@ -47,8 +47,11 @@ async function room(browser, admin, guestName = 'Gabi') {
 
 async function peekAndPranks(browser) {
   const { host, guest } = await room(browser, true);
+  // 7.12: the tools are behind a small 🛠️ button next to the game's title.
+  ok('admin host: the admin tools button shows, the panel starts closed', await host.isVisible('#sandboxToggle') && !(await host.isVisible('#sandboxTools')));
+  await host.click('#sandboxToggle');
   ok('admin host: admin tools and pranks show', await host.isVisible('#sandboxTools') && await host.isVisible('#prankTools'));
-  ok('guest: no admin tools', !(await guest.isVisible('#sandboxTools')));
+  ok('guest: no admin tools', !(await guest.isVisible('#sandboxToggle')) && !(await guest.isVisible('#sandboxTools')));
   // Pranks: every kind on the guest's screen.
   const seen = {};
   for (const kind of ['flip', 'dance', 'backs', 'tomato', 'horn', 'lost']) {
@@ -80,6 +83,7 @@ async function peekAndPranks(browser) {
   await waitFor(async () => (await host.$$('#sandboxHands .sandbox-hand')).length > 0, 8000);
   await sleep(800);
   ok('peek: the host sees the guest’s hand', (await host.$$('#sandboxHands .sandbox-card')).length > 0);
+  ok('peek: the hand is drawn as real cards on the table and the panel closes', (await host.$$('#playArea #sandboxHands .sandbox-card .fcard')).length > 0 && !(await host.isVisible('#sandboxTools')));
   ok('peek: the guest is not told during the game', !(await guest.isVisible('#sandboxBanner')) && !(await guest.$('.cu-gotcha')));
   ok('peek: the host is told what happens at the end', /When the game ends, everyone sees/.test(await host.textContent('#sandboxNotice')));
   // The game ends.
@@ -96,6 +100,7 @@ async function peekAndPranks(browser) {
 
 async function leaveEarly(browser) {
   const { host, guest } = await room(browser, true, 'Lea');
+  await host.click('#sandboxToggle');
   await host.click('#sandboxReveal');
   await sleep(800);
   ok('leave: nothing shown to the guest during the game', !(await guest.$('.cu-gotcha')));
@@ -107,7 +112,7 @@ async function leaveEarly(browser) {
 
 async function regularHost(browser) {
   const { host, guest } = await room(browser, false);
-  ok('regular host: no admin tools or pranks', !(await host.isVisible('#sandboxTools')) && !(await host.isVisible('#prankTools')));
+  ok('regular host: no admin tools or pranks', !(await host.isVisible('#sandboxToggle')) && !(await host.isVisible('#sandboxTools')) && !(await host.isVisible('#prankTools')));
   ok('regular host: no page errors', !host.errors.length && !guest.errors.length, [...host.errors, ...guest.errors].slice(0, 3).join(' ; '));
   await host.context().close(); await guest.context().close();
 }

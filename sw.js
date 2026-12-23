@@ -16,6 +16,7 @@ ASSETS.push('./haptics.js?v=7110');
 ASSETS.push('./games-meta.js?v=7110','./party-games/bots.js?v=7110','./party-games/classic-bots.js?v=7110','./party-games/gin.js?v=7110','./party-games/gin-ui.js?v=7110');
 ASSETS.push('./ui-style.js?v=7110','./ui-styles.css?v=7110','./inter-latin.woff2','./inter-cyrillic.woff2');
 ASSETS.push('./home-hub.js?v=7110','./home-hub.css?v=7110');
+ASSETS.push('./phone-compact.css?v=7110');
 ASSETS.push('./puzzles.html','./puzzles.css?v=7110','./puzzles.js?v=7110','./puzzle-solver.js?v=7110','./puzzle-coach.js?v=7110','./puzzle-bank.js?v=7110');
 ASSETS.push('./clubs.html','./clubs.js?v=7110','./clubs.css?v=7110','./club-emblem.js?v=7110','./admin-clubs.js?v=7110');
 ASSETS.push('./review.html','./review.js?v=7110','./review.css?v=7110','./coach-analyzer.js?v=7110');

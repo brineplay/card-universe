@@ -458,7 +458,7 @@ $('giftForm').onsubmit=async e=>{
 
 // An explicitly advertised, opt-in mode for the verified administrator's own hosted party.
 // Private hands are rendered locally on the host; no extra hand data is broadcast.
-let sandboxReveal=false,sandboxDeckOpen=false,sandboxBusy=false,sandboxWant=['adminTools','adminSandbox'].some(key=>new URLSearchParams(location.search).get(key)==='1');
+let sandboxReveal=false,sandboxDeckOpen=false,sandboxBusy=false,sandboxPanel=false,sandboxPick='',sandboxWant=['adminTools','adminSandbox'].some(key=>new URLSearchParams(location.search).get(key)==='1');
 // 7.6: also in games against bots only (role 'local' with every other seat a bot), where nobody else is affected.
 const botsOnly=()=>role==='local'&&!!room&&room.players.length>1&&room.players.every((p,i)=>i===0||p.bot);
 // 7.6.1: games against bots also work for the administrator without internet (CUAdmin.offline: the device where they last signed in).
@@ -473,8 +473,13 @@ async function sandboxVerify(){
  catch(_){return false}
 }
 function sandboxCard(c){if(!c)return 'Hidden';let f=state?.kind==='uno'&&state.side&&c.alt?c.alt:c;return f.t!==undefined?(f.c+' '+(({d1:'Draw 1',d2:'Draw 2',d4:'Draw 4',d5:'Draw 5',d6:'Draw 6',d10:'Draw 10',r4:'Reverse +4',all:'Skip all',hit:'Hit twice',target:'Target +2',wild:'Wild',powerall:'All power',link:'Link',team:'Team exchange',partner:'Partner discard'})[f.t]||f.t)):f.r+f.s}
+// 7.12: the administrator sees other hands and the deck as small real cards in their own card design, sorted like a
+// sorted hand (suits apart, low to high; the trump suit last; UNO cards by colour).
+function sandboxFace(c){return state?.kind==='uno'&&state.side&&c&&c.alt?c.alt:c}
+function sandboxSort(list){const so={'♠':0,'♥':1,'♣':2,'♦':3},tr=state?.trump;return list.slice().sort((x,y)=>{let a=sandboxFace(x)||{},b=sandboxFace(y)||{};if(a.c||b.c)return String(a.c||'').localeCompare(String(b.c||''))||String(a.t??'').localeCompare(String(b.t??''),undefined,{numeric:true});return (a.r==='JK')-(b.r==='JK')||(tr?(a.s===tr)-(b.s===tr):0)||(so[a.s]??9)-(so[b.s]??9)||(a.v??0)-(b.v??0)})}
+function sandboxMini(c,cls,tag='span'){let w=el(tag,'cu-peek-face '+cls),f=card(sandboxFace(c));delete f.dataset.cid;w.append(f);w.title=sandboxCard(c);return w}
 // adminSandbox is a backwards-compatible ROUND result flag, never a lobby setting.
-function resetSandboxRound(){room.adminSandbox=false;room.sandboxNotice='';room.peeked='';sandboxReveal=false;sandboxDeckOpen=false}
+function resetSandboxRound(){room.adminSandbox=false;room.sandboxNotice='';room.peeked='';sandboxReveal=false;sandboxDeckOpen=false;sandboxPick=''}
 function sandboxCompatible(r){return r.players.filter(p=>!p.bot).every(p=>p.sandboxV1===true)}
 function sandboxPlaying(){return sandboxSignedIn()&&room?.phase==='match'&&!!state&&sandboxCompatible(room)}
 // 7.6.3: pranks (admin-pranks.js). The administrator hosting the party sends one to a player or everyone; it only plays an
@@ -506,22 +511,29 @@ function renderSandbox(r){
  if(modified&&!secret){if(r.peeked&&r.phase==='end')gotchaLine($('sandboxNotice'),r.peeked,role==='host');else txt('sandboxNotice',r.sandboxNotice||(r.peeked&&role==='host'?'Only you see this for now. When the game ends, everyone sees that you peeked.':'No rewards or recorded stats for this modified round.'))}
  if(r.peeked&&r.phase==='end'&&role==='guest')showGotcha(r.peeked,gotchaKey(r));
  let playing=sandboxSignedIn()&&r.phase==='match'&&!!state,compatible=sandboxCompatible(r);
- show('sandboxTools',playing);
- let hands=$('sandboxHands'),choices=$('sandboxDeck'),previous=choices.value;
- hands.replaceChildren();choices.replaceChildren();
+ // 7.12: the tools sit behind a small 🛠️ button next to the game's title and open as a panel on top of the table.
+ if(!playing)sandboxPanel=false;
+ show('sandboxToggle',playing);show('sandboxTools',playing&&sandboxPanel);
+ $('sandboxToggle').setAttribute('aria-expanded',String(playing&&sandboxPanel));$('sandboxToggle').classList.toggle('on',sandboxReveal||sandboxDeckOpen);
+ let hands=$('sandboxHands'),choices=$('sandboxDeck'),deckCards=$('sandboxDeckCards'),previous=sandboxPick||choices.value;
+ hands.replaceChildren();choices.replaceChildren();deckCards.replaceChildren();
  if(!playing||!compatible){sandboxReveal=false;sandboxDeckOpen=false}
  show('sandboxPicker',playing&&compatible&&sandboxDeckOpen);
+ show('sandboxHands',playing&&compatible&&sandboxReveal);
  if(!playing)return;
  txt('sandboxAccessNote',compatible?(botsOnly()?'Game against bots: seeing the bots’ cards keeps the game counting as usual. Taking a card from the deck means this game gives no rewards or stats.':'See other hands: nobody is told until the game ends, then everyone sees that you peeked. Taking a card from the deck tells everyone right away. Either one means this round counts for nobody.'):'Admin tools require all players to use version 5.5.11 or later. Normal play is unaffected.');
  $('sandboxReveal').textContent=sandboxReveal?(botsOnly()?'Hide bots’ cards':'Hide other hands'):(botsOnly()?'👁 See bots’ cards':'👁 See other hands');
  $('sandboxReveal').disabled=sandboxBusy||!compatible;
- if(sandboxReveal)r.players.forEach((p,i)=>{if(i===0)return;let box=el('div','sandbox-hand');box.append(el('strong','',p.name+' · '+state.h[i].length+' cards'));let cells=el('div','sandbox-cards');for(let c of state.h[i])cells.append(el('span','sandbox-card',sandboxCard(c)));box.append(cells);hands.append(box)});
+ if(sandboxReveal)r.players.forEach((p,i)=>{if(i===0)return;let box=el('div','sandbox-hand cu-peek-row'),head=el('strong'),who=el('span','cu-peek-who',p.name);who.dataset.noTranslate='';head.append(who,el('span','cu-peek-count',state.h[i].length+' cards'));box.append(head);let cells=el('div','sandbox-cards cu-peek-cards');cells.dataset.noTranslate='';for(let c of sandboxSort(state.h[i]))cells.append(sandboxMini(c,'sandbox-card'));box.append(cells);hands.append(box)});
  let deck=compatible?E.sandboxAvailable(state,0):[];
  $('sandboxOpenDeck').textContent=sandboxDeckOpen?'Close deck picker':'🃏 Choose a card from the deck';
  $('sandboxOpenDeck').disabled=sandboxBusy||!compatible||(!sandboxDeckOpen&&!deck.length);
  if(sandboxDeckOpen){
+  deck=sandboxSort(deck);
   for(let c of deck){let x=el('option','',sandboxCard(c));x.value=String(c.id);choices.append(x)}
   if(deck.some(c=>String(c.id)===previous))choices.value=previous;
+  sandboxPick=choices.value;
+  for(let c of deck){let b=sandboxMini(c,'sandbox-pick','button');b.type='button';b.setAttribute('role','option');b.setAttribute('aria-label',sandboxCard(c));let on=String(c.id)===choices.value;b.setAttribute('aria-selected',String(on));b.classList.toggle('chosen',on);b.disabled=sandboxBusy;b.onclick=()=>{choices.value=String(c.id);sandboxPick=choices.value;deckCards.querySelectorAll('.sandbox-pick').forEach(x=>{let y=x===b;x.classList.toggle('chosen',y);x.setAttribute('aria-selected',String(y))})};deckCards.append(b)}
  }
  $('sandboxGrant').disabled=sandboxBusy||!sandboxDeckOpen||!deck.length;
  txt('sandboxDeckHint',!compatible?'':deck.length?'Choose a real card from the remaining deck.':'Available on your turn when there are cards left to draw. Some games have no draw pile.');
@@ -529,13 +541,14 @@ function renderSandbox(r){
 }
 async function inspectSandboxHands(){
  if(sandboxBusy||!sandboxPlaying())return;
- if(sandboxReveal){sandboxReveal=false;renderSandbox(room);return}
+ // The panel closes so the table, with the other hands on it, is in view.
+ if(sandboxReveal){sandboxReveal=false;sandboxPanel=false;renderSandbox(room);return}
  sandboxBusy=true;const e=epoch,r=room.round;
  try{if(!await sandboxVerify()||e!==epoch||!sandboxPlaying()||room.round!==r)return;
   // 7.6.3: against bots only, seeing their cards keeps the game counting as usual.
   // 7.6.3: with other people at the table, peeking is a prank with a reveal: nobody is told during the game, and when it ends
   // (or a player leaves, or the connection drops) every other player sees "Gotcha!" with the host's name. The round counts for nobody.
-  if(!botsOnly()){room.adminSandbox=true;room.peeked=String(room.players[0]?.name||'Admin').slice(0,40)}sandboxReveal=true;broadcast();
+  if(!botsOnly()){room.adminSandbox=true;room.peeked=String(room.players[0]?.name||'Admin').slice(0,40)}sandboxReveal=true;sandboxPanel=false;broadcast();
  }finally{sandboxBusy=false;if(room)renderSandbox(room)}
 }
 async function openSandboxDeck(){
@@ -554,10 +567,13 @@ async function grantSandboxCard(){
  sandboxBusy=true;renderSandbox(room);
  try{if(!await sandboxVerify()||e!==epoch||!sandboxPlaying()||room.round!==r||state.rev!==rev||!sandboxDeckOpen)return;
   if(!E.sandboxTake(state,0,cardId)){notice('That card is no longer available.');return}
-  room.adminSandbox=true;room.sandboxNotice='Admin added one card from the deck to their own hand.';settle();broadcast();
+  room.adminSandbox=true;room.sandboxNotice='Admin added one card from the deck to their own hand.';sandboxPick='';settle();broadcast();
  }finally{sandboxBusy=false;if(room)renderSandbox(room)}
 }
 $('sandboxReveal').onclick=inspectSandboxHands;
+$('sandboxToggle').onclick=()=>{sandboxPanel=!sandboxPanel;if(room)renderSandbox(room);if(sandboxPanel)$('sandboxClose').focus()};
+$('sandboxClose').onclick=()=>{sandboxPanel=false;if(room)renderSandbox(room);$('sandboxToggle').focus()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sandboxPanel){sandboxPanel=false;if(room)renderSandbox(room)}});
 $('sandboxOpenDeck').onclick=openSandboxDeck;
 $('sandboxGrant').onclick=grantSandboxCard;
 window.addEventListener('cu-cloud-status',()=>{if(snapshot?.room)renderSandbox(snapshot.room)});
