@@ -1,3 +1,17 @@
+CARD UNIVERSE 7.10.3 — LESSONS A YOUNG KID CAN FOLLOW
+
+INSTALL: release on top of 7.10.2. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement and save is kept. Asset versions are bumped (?v=7103) and the language packs carry the new text (language pack version 7103).
+
+NEW:
+- Every Learn with Max lesson is rewritten in short, plain sentences that a 5 or 6 year old can follow. Hard words are explained the first time they come up, or replaced with simple ones.
+- Gin Rummy, Canasta, Cribbage, Bridge, Euchre, Pinochle, Ratscrew and Speed: new lesson pages, questions, hints and answers. Coach Max now explains each move in simple words.
+- Gin Rummy now starts with the lesson pages before the first exercise, like the other games.
+- The first lesson pages of all the other games (every UNO version, Durak, Hearts, Spades, Rummy, Go Fish, War, 21, Blackjack, Solitaire and the rest) are written in simple words too.
+- Lesson pages show real cards next to the rule, for example a group in Gin Rummy, a beaten card in Durak or the cards that cost points in Hearts.
+- All new text is in the app's 10 languages.
+
+CHECKED: every lesson sentence through the real translator in all 9 other languages (nothing left in English), dev/engine-check.js, dev/games-check.cjs, dev/coach-drills-verify.cjs, dev/pages-smoke.js, and the lessons on a phone in English and Russian.
+
 CARD UNIVERSE 7.10.2 — PREDICT AND WIN, INVITE REWARDS AND REPLAYS
 
 INSTALL: release on top of 7.10.1. The server runs database migration 024 by itself when it starts (new tables for predictions and invite rewards, replay links for games played on a device); no new server settings and no paid services, and every existing account, coin, achievement and save is kept. New files: arena-predict.js and predict.css (Arena), invite-rewards.js and invite-rewards.css (loaded on every page), replay-local.js and replay-local.css (party games and the replay page); all of them are kept on the device for playing without internet. Asset versions are bumped (?v=7102) and the language packs carry the new text (language pack version 7102).

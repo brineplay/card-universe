@@ -137,9 +137,9 @@ window.CUNavBack={prev:navPrev,stack:navLoad};
 window.CUMenu={open:openMenu,close:closeMenu,info:menuInfo};
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
-if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=7102';s.async=true;doc.head.append(s)}
+if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=7103';s.async=true;doc.head.append(s)}
 // 7.3: challenge toasts, friends' activity and party invitations on every page (social-live.js).
-if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=7102';s.async=true;doc.head.append(s)}
+if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=7103';s.async=true;doc.head.append(s)}
 // Invite rewards: counts a new player's games on this device (invite-rewards.js).
-if(!window.CUInvites&&!doc.querySelector('script[src*="invite-rewards.js"]')){const s=doc.createElement('script');s.src='invite-rewards.js?v=7102';s.async=true;doc.head.append(s)}
+if(!window.CUInvites&&!doc.querySelector('script[src*="invite-rewards.js"]')){const s=doc.createElement('script');s.src='invite-rewards.js?v=7103';s.async=true;doc.head.append(s)}
 })();
