@@ -1,0 +1,222 @@
+/* Card Universe 7.12 — compact phone layout.
+   On phones held upright a game, its table and your hand fit on one screen with little or no scrolling:
+   the page header, the game's title row and the scoreboard become slim rows, the seats are short rows
+   (picture beside the name), the empty parts of the table are smaller and the hand's card-layout switch
+   is a slim row of icons. Loaded last on the game pages and Home, so it wins over the older layers;
+   nothing changes on tablets and computers. Every rule starts with html:not(#cu-compact) so it outranks
+   the page and UI-style layers (that adds the weight of an id; no element has that id). */
+@media (max-width:700px){
+/* ---- Card layout switch (hand-layout.js) on every game page: icons only, no help line ---- */
+html:not(#cu-compact) .hand-layout-bar{margin:4px 0!important;gap:6px!important}
+html:not(#cu-compact) .hand-layout-bar .hand-layout-label{font-size:10px}
+html:not(#cu-compact) .hand-layout-bar button{min-height:30px!important;padding:3px 8px!important}
+html:not(#cu-compact) .hand-layout-bar button span{font-size:10px}
+html:not(#cu-compact) .hand-layout-note{display:none!important}
+
+/* ---- Hand dock: a little tighter ---- */
+html:not(#cu-compact) .cu-hand-dock{margin-top:6px!important;padding-top:6px!important}
+html:not(#cu-compact) .cu-hand-dock>.hand-heading,html:not(#cu-compact) .cu-hand-dock>.hand-head{margin:0 0 4px!important;min-height:0!important}
+html:not(#cu-compact) .cu-hand-dock>.actions,html:not(#cu-compact) .cu-hand-dock>#choices{margin-top:6px!important}
+html:not(#cu-compact) .cu-hand-dock .cu-player-id .cu-player-picture,html:not(#cu-compact) .cu-hand-dock .cu-player-id .cu-portrait{width:28px!important;height:28px!important;min-width:28px!important}
+html:not(#cu-compact) .cu-hand-dock .actions button,html:not(#cu-compact) .cu-hand-dock .party-choices button{min-height:42px}
+
+/* ================= Party table (party.html) during a game ================= */
+html:not(#cu-compact) .party-app:has(#match:not([hidden]))>header{padding-top:2px!important;padding-bottom:6px!important;margin-bottom:6px!important;min-height:0!important}
+html:not(#cu-compact) .party-app:has(#match:not([hidden]))>header .cu-back,html:not(#cu-compact) .party-app:has(#match:not([hidden]))>header button,html:not(#cu-compact) .party-app:has(#match:not([hidden]))>header .cu-select{min-height:34px!important;height:auto;padding-top:4px!important;padding-bottom:4px!important;font-size:12px!important}
+html:not(#cu-compact) .party-app #room:has(#match:not([hidden]))>.party-room-head{padding:5px 8px!important;margin-bottom:6px!important;flex-wrap:nowrap!important;align-items:center}
+html:not(#cu-compact) .party-app #room:has(#match:not([hidden]))>.party-room-head .kicker,html:not(#cu-compact) .party-app #room:has(#match:not([hidden]))>.party-room-head #roomNote{display:none!important}
+html:not(#cu-compact) .party-app #room:has(#match:not([hidden]))>.party-room-head h2{font-size:15px!important;letter-spacing:.5px!important;margin:0!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:not(#cu-compact) .party-app #room:has(#match:not([hidden]))>.party-room-head button{min-height:32px!important;padding:4px 8px!important;font-size:11px!important}
+html:not(#cu-compact) .party-app #match .match-title{padding:6px 8px 6px 12px!important;margin:0 0 6px!important;min-height:0!important}
+html:not(#cu-compact) .party-app #match .match-title .kicker{font-size:9px!important;margin:0!important;line-height:1.1}
+html:not(#cu-compact) .party-app #match .match-title h2{font-size:18px!important;margin:1px 0 0!important;line-height:1.15}
+html:not(#cu-compact) .party-app #match .match-title button{min-height:36px!important}
+html:not(#cu-compact) .party-app #match .match-title #gameRules{padding:4px 10px!important;font-size:12px!important}
+html:not(#cu-compact) .party-app #match .admin-tools-toggle{width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;font-size:16px!important}
+html:not(#cu-compact) .party-app #turnClock:empty{display:none}
+html:not(#cu-compact) .party-app .admin-sandbox-banner{padding:7px 10px!important;margin:0 0 6px!important}
+html:not(#cu-compact) .party-app .admin-sandbox-banner p{font-size:11px!important;margin:2px 0!important}
+html:not(#cu-compact) .party-app .admin-sandbox-banner strong{font-size:12px!important}
+html:not(#cu-compact) .party-app #playArea>.party-board{padding:8px!important}
+
+/* Seats: a short row each, the picture beside the name. Up to three seats share the row evenly. */
+html:not(#cu-compact) .party-app .party-board .seat-grid{gap:5px!important;margin-bottom:6px!important}
+html:not(#cu-compact) .party-app .party-board .seat-grid:not(:has(>.seat:nth-child(4))){grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+html:not(#cu-compact) .party-app .party-board .seat{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:7px;row-gap:0;align-items:center;align-content:center;text-align:left!important;padding:5px 7px!important;min-height:0!important;border-radius:10px!important}
+html:not(#cu-compact) .party-app .party-board .seat>.lobby-avatar,html:not(#cu-compact) .party-app .party-board .seat>.cu-avatar,html:not(#cu-compact) .party-app .party-board .seat>.cu-portrait{grid-column:1;grid-row:1 / span 6;width:32px!important;height:32px!important;min-width:32px!important;margin:0!important;font-size:16px!important;align-self:center}
+html:not(#cu-compact) .party-app .party-board .seat>.lobby-avatar :is(.cu-portrait,svg,img){width:100%!important;height:100%!important;min-width:0!important;margin:0!important}
+html:not(#cu-compact) .party-app .party-board .seat>.lobby-avatar{position:relative;overflow:visible}
+html:not(#cu-compact) .party-app .party-board .seat>:not(.lobby-avatar):not(.cu-avatar):not(.cu-portrait){grid-column:2;margin:0!important;justify-self:start;max-width:100%}
+html:not(#cu-compact) .party-app .party-board .seat>b{font-size:12px!important;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:not(#cu-compact) .party-app .party-board .seat>small{font-size:10px!important;line-height:1.25;margin-top:1px!important}
+html:not(#cu-compact) .party-app .party-board .seat .mini-backs{height:14px!important;margin-top:2px!important;justify-content:flex-start!important}
+html:not(#cu-compact) .party-app .party-board .seat .cu-admin-badge,html:not(#cu-compact) .party-app .party-board .seat [class*=badge]{transform:scale(.85);transform-origin:left center}
+html:not(#cu-compact) .party-app .party-board .table-meta{margin:2px 0!important;font-size:11px!important}
+html:not(#cu-compact) .party-app .party-board .match-status{padding:6px 8px!important;margin-top:6px!important;font-size:12px!important;min-height:0!important}
+
+/* Gin Rummy table: the score boxes are one slim line each. */
+html:not(#cu-compact) .party-app .gin-scorebar{gap:6px!important;margin:4px 0 6px!important}
+html:not(#cu-compact) .party-app .gin-scorebar .gin-score{padding:5px 9px!important;min-height:0!important}
+html:not(#cu-compact) .party-app .gin-scorebar .gin-score *{line-height:1.15}
+html:not(#cu-compact) .party-app .gin-piles{gap:18px!important;margin:2px 0!important}
+html:not(#cu-compact) .party-app .gin-piles .fcard{width:50px!important;height:74px!important}
+
+/* ================= Card games page (library.html) and UNO during a game ================= */
+html:not(#cu-compact) main.classic-app:has(#game:not([hidden]))>header,html:not(#cu-compact) main.uno-app:has(#game:not([hidden]))>header{padding-top:2px!important;padding-bottom:6px!important;margin-bottom:6px!important;min-height:0!important}
+html:not(#cu-compact) main.classic-app:has(#game:not([hidden]))>header .logo{font-size:15px!important;line-height:1!important}
+html:not(#cu-compact) main.classic-app:has(#game:not([hidden]))>header .logo small{display:none}
+html:not(#cu-compact) main.classic-app:has(#game:not([hidden]))>header button,html:not(#cu-compact) main.classic-app:has(#game:not([hidden]))>header .cu-select,html:not(#cu-compact) main.uno-app:has(#game:not([hidden]))>header button,html:not(#cu-compact) main.uno-app:has(#game:not([hidden]))>header .cu-select{min-height:34px!important;height:auto;padding-top:4px!important;padding-bottom:4px!important;font-size:12px!important}
+html:not(#cu-compact) main:has(#game:not([hidden])) .cu-play-switch{display:none!important}
+html:not(#cu-compact) #game>.row:first-child{margin-bottom:6px!important;align-items:center;gap:8px}
+html:not(#cu-compact) #game>.row:first-child #title{font-size:19px!important;line-height:1.15}
+html:not(#cu-compact) #game>.row:first-child #subtitle{font-size:11px!important;margin-top:1px}
+html:not(#cu-compact) #game>.row:first-child #home{min-height:36px!important;padding:4px 12px!important;font-size:13px!important}
+html:not(#cu-compact) #game>.row:first-child .cu-peek-icon{width:36px!important;height:36px!important;min-width:36px!important;min-height:36px!important;font-size:17px!important}
+
+/* Scoreboard: one slim line. */
+html:not(#cu-compact) #seriesScore .series-score{padding:6px 8px!important;margin-bottom:6px!important;position:relative}
+html:not(#cu-compact) #seriesScore .series-top{margin:0 0 4px!important;padding-right:84px}
+html:not(#cu-compact) #seriesScore .series-top b{font-size:11px!important}
+html:not(#cu-compact) #seriesScore .series-top small{font-size:10px!important}
+html:not(#cu-compact) #seriesScore .series-grid{gap:4px!important}
+html:not(#cu-compact) #seriesScore .series-player{padding:3px 7px!important;min-height:0!important;align-items:center}
+html:not(#cu-compact) #seriesScore .series-player strong{font-size:16px!important;line-height:1.1}
+html:not(#cu-compact) #seriesScore .series-player small{font-size:10px!important}
+html:not(#cu-compact) #seriesScore .cu-player-picture,html:not(#cu-compact) #seriesScore .cu-portrait{width:22px!important;height:22px!important;min-width:22px!important}
+html:not(#cu-compact) #seriesScore .reset-score,html:not(#cu-compact) #seriesScore #resetScore{position:absolute;top:4px;right:6px;min-height:24px!important;padding:2px 8px!important;font-size:10px!important}
+
+/* Table: shorter seats and an empty battle area that does not take half the screen. */
+html:not(#cu-compact) #game .board{padding:8px!important}
+html:not(#cu-compact) #game .players{gap:5px!important;margin-bottom:6px!important}
+html:not(#cu-compact) #game .players .player{padding:5px 7px!important;min-height:0!important}
+html:not(#cu-compact) #game .players .backs{margin-top:3px!important}
+html:not(#cu-compact) #game .stock{min-height:0!important;padding:4px 6px!important;margin:4px 0!important}
+html:not(#cu-compact) #game .durak-arena.empty-arena{min-height:78px!important;padding:6px!important}
+html:not(#cu-compact) #game .arena-empty{padding:4px!important;gap:2px!important}
+html:not(#cu-compact) #game .arena-empty .empty-mark{width:28px!important;height:28px!important;font-size:15px!important;margin:0 auto 2px!important}
+html:not(#cu-compact) #game .arena-empty b{font-size:13px!important}
+html:not(#cu-compact) #game .arena-empty small{font-size:10px!important}
+html:not(#cu-compact) #game .status{padding:6px 8px!important;margin-top:6px!important;font-size:12px!important;min-height:0!important}
+html:not(#cu-compact) #game .hand-heading{margin-top:6px!important}
+html:not(#cu-compact) #game .cu-peek{margin-bottom:6px!important}
+}
+
+/* ================= Home (index.html) =================
+   Every section stays, in the same order, but shorter: about 40% less to scroll on a phone. */
+@media (max-width:700px){
+html:not(#cu-compact) .cu-dashboard{row-gap:10px!important}
+html:not(#cu-compact) .cu-dashboard>section,html:not(#cu-compact) .cu-dashboard>nav,html:not(#cu-compact) .cu-dashboard>div{margin-top:0!important;margin-bottom:10px!important}
+html:not(#cu-compact) .cu-dashboard>.cu-heading-row{margin:4px 0 6px!important}
+html:not(#cu-compact) .cu-dashboard .cu-heading-row h2{font-size:17px!important}
+html:not(#cu-compact) .cu-home-header{padding-top:4px!important;padding-bottom:6px!important;min-height:0!important;margin-bottom:8px!important}
+html:not(#cu-compact) .cu-home-header .cu-logo{width:40px!important;height:40px!important}
+html:not(#cu-compact) .cu-home-header .cu-wallet-pill,html:not(#cu-compact) .cu-home-header .cu-profile-pill{min-height:42px!important;height:42px!important;padding-top:2px!important;padding-bottom:2px!important}
+html:not(#cu-compact) .cu-home-header .cu-profile-pill{width:42px!important}
+/* Shortcuts: one slim row of icons. */
+html:not(#cu-compact) .cu-quick{gap:6px!important}
+html:not(#cu-compact) .cu-quick .cu-quick-item{min-height:56px!important;height:auto!important;padding:6px 2px!important;gap:3px!important}
+html:not(#cu-compact) .cu-quick .cu-quick-ico{font-size:20px!important;height:22px!important;line-height:22px!important}
+html:not(#cu-compact) .cu-quick .cu-quick-item strong{font-size:10px!important;line-height:1.15!important}
+/* Hero: one line of title and its button, no card fan. */
+html:not(#cu-compact) .cu-home-hero{min-height:0!important;padding:12px 14px!important}
+html:not(#cu-compact) .cu-home-hero h1{font-size:22px!important;line-height:1.1!important;margin:0 0 8px!important;max-width:none!important}
+html:not(#cu-compact) .cu-home-hero p{display:none!important}
+html:not(#cu-compact) .cu-home-hero .cu-hero-button{min-height:38px!important;padding:7px 14px!important;font-size:14px!important}
+html:not(#cu-compact) .cu-home-hero .cu-hero-deck{transform:scale(.72);transform-origin:right bottom;opacity:.85}
+/* Holiday, challenges and pet cards: slim rows. */
+html:not(#cu-compact) .cu-holiday-card{min-height:0!important;padding:9px 12px!important;gap:10px!important}
+html:not(#cu-compact) .cu-holiday-card .cu-holiday-art{width:46px!important;height:46px!important;flex:none}
+html:not(#cu-compact) .cu-holiday-card .cu-holiday-art svg{width:100%!important;height:100%!important}
+html:not(#cu-compact) .cu-holiday-card .cu-holiday-text{gap:2px!important}
+html:not(#cu-compact) .cu-holiday-card .cu-holiday-text strong{font-size:15px!important}
+html:not(#cu-compact) .cu-holiday-card .cu-holiday-text em{font-size:10px!important}
+html:not(#cu-compact) .cu-ch-home-card,html:not(#cu-compact) .cu-lg-home-card{min-height:0!important;padding:9px 12px!important}
+html:not(#cu-compact) .cu-ch-home-card .cu-ch-home-flame{width:40px!important;height:40px!important;font-size:22px!important}
+html:not(#cu-compact) .cu-lg-home-card .cu-lg-home-pet{width:44px!important;height:44px!important}
+html:not(#cu-compact) .cu-ch-home-copy strong,html:not(#cu-compact) .cu-lg-home-copy strong{font-size:15px!important}
+/* Daily reward: smaller day tiles, the rule in one short line. */
+html:not(#cu-compact) .cu-daily{padding:10px 12px!important}
+html:not(#cu-compact) .cu-daily .cu-daily-head{margin-bottom:8px!important;min-height:0!important}
+html:not(#cu-compact) .cu-daily .cu-daily-claim{min-height:36px!important;padding:6px 12px!important}
+html:not(#cu-compact) .cu-daily .cu-daily-days{gap:4px!important}
+html:not(#cu-compact) .cu-daily .cu-daily-days li{min-height:0!important;padding:4px 2px!important;gap:1px!important}
+html:not(#cu-compact) .cu-daily .cu-daily-days li b{font-size:15px!important;line-height:1.1!important}
+html:not(#cu-compact) .cu-daily .cu-daily-days li small,html:not(#cu-compact) .cu-daily .cu-daily-days li span{font-size:10px!important}
+html:not(#cu-compact) .cu-daily .cu-daily-note{font-size:10px!important;margin:6px 0 0!important;line-height:1.3!important}
+/* Your games: an empty list is one short line. */
+html:not(#cu-compact) .cu-playhub .cu-playhub-empty{padding:10px 12px!important;margin:0!important;font-size:12px!important}
+html:not(#cu-compact) .cu-playhub .cu-playhub-empty a{min-height:34px!important;margin-top:6px!important}
+/* Play: six short tiles. */
+html:not(#cu-compact) .cu-launch{gap:6px!important}
+html:not(#cu-compact) .cu-launch .cu-launch-tile{min-height:72px!important;height:auto!important;padding:8px 9px!important;gap:2px!important}
+html:not(#cu-compact) .cu-launch .cu-launch-icon{width:26px!important;height:26px!important;font-size:15px!important;margin-bottom:2px!important}
+html:not(#cu-compact) .cu-launch .cu-launch-tile strong{font-size:14px!important}
+html:not(#cu-compact) .cu-launch .cu-launch-tile small{font-size:10px!important;line-height:1.2!important}
+/* This season: the pass, the career and the world tour are short cards; puzzles and clubs side by side. */
+html:not(#cu-compact) .cu-hub-grid{gap:8px!important}
+html:not(#cu-compact) .cu-hub-card{min-height:0!important;padding:10px 12px!important;gap:3px!important}
+html:not(#cu-compact) .cu-hub-card strong{font-size:16px!important;line-height:1.2!important}
+html:not(#cu-compact) .cu-hub-card .cu-hub-kicker{font-size:10px!important}
+html:not(#cu-compact) .cu-hub-card .cu-hub-meta{font-size:10px!important;margin-top:2px!important}
+html:not(#cu-compact) .cu-hub-card .cu-hub-bar{margin-top:4px!important}
+html:not(#cu-compact) .cu-hub-card .cu-hub-level{transform:scale(.72);transform-origin:right top}
+html:not(#cu-compact) .cu-hub-card.cu-hub-club p,html:not(#cu-compact) .cu-hub-card.cu-hub-club .cu-hub-meta{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* Quests & collection: slim icon buttons. */
+html:not(#cu-compact) .cu-home-club{gap:6px!important}
+html:not(#cu-compact) .cu-home-club a{min-height:52px!important;height:auto!important;padding:6px 2px!important;gap:2px!important}
+html:not(#cu-compact) .cu-home-club a span{font-size:18px!important}
+html:not(#cu-compact) .cu-home-club a strong{font-size:10px!important}
+}
+
+/* Home, second pass: the hero is one short row, daily challenges and the pet lounge sit side by side. */
+@media (max-width:700px){
+html:not(#cu-compact) .cu-dashboard{flex-flow:row wrap!important;column-gap:10px!important;align-content:flex-start;align-items:stretch}
+html:not(#cu-compact) .cu-dashboard>*{flex:0 0 100%;max-width:100%;min-width:0;box-sizing:border-box}
+html:not(#cu-compact) .cu-dashboard>#cuChallengesHome:not([hidden]),html:not(#cu-compact) .cu-dashboard>#cuLoungeHome:not([hidden]){flex:1 1 calc(50% - 5px);max-width:none;display:flex}
+html:not(#cu-compact) #cuChallengesHome>a,html:not(#cu-compact) #cuLoungeHome>a{flex:1;flex-wrap:wrap;align-content:center;gap:4px 8px!important;padding:9px 10px!important;min-width:0}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-go,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-go{display:none!important}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy{min-width:0;flex:1 1 90px}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy strong,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy strong{font-size:13px!important;line-height:1.2!important;white-space:normal!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy small,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy small,html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy em,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy em{font-size:10px!important;line-height:1.25!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal!important}
+html:not(#cu-compact) .cu-home-hero{flex-direction:row!important;align-items:center}
+html:not(#cu-compact) .cu-home-hero .cu-hero-content{display:flex!important;align-items:center;justify-content:space-between;gap:10px;width:100%;max-width:none!important}
+html:not(#cu-compact) .cu-home-hero h1{font-size:19px!important;margin:0!important;flex:1;min-width:0}
+html:not(#cu-compact) .cu-home-hero .cu-hero-button{flex:none;white-space:nowrap}
+html:not(#cu-compact) .cu-home-hero .cu-hero-deck{display:none!important}
+html:not(#cu-compact) .cu-holiday-card .cu-holiday-text small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;display:block}
+html:not(#cu-compact) .cu-daily .cu-daily-note{display:none!important}
+}
+
+/* Home, This season: two cards to a row (the season pass, the career, the world tour, puzzles; clubs across). */
+@media (max-width:700px) and (min-width:340px){
+html:not(#cu-compact) .cu-hub-grid{grid-template-columns:1fr 1fr!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-card{grid-column:auto!important;min-height:0!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-card:last-child:nth-child(odd){grid-column:1/-1!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-card strong{font-size:14px!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-card .cu-hub-meta{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-pass .cu-hub-level{position:absolute!important;top:6px!important;right:6px!important;transform:scale(.62)!important;transform-origin:right top!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-pass{position:relative;padding-right:44px!important}
+}
+
+/* Party table: four seats are two short rows of two, five or six are two rows of three; a long list of
+   choices (bids, "Ask James · 6") is a tight grid instead of a tall column. */
+@media (max-width:700px){
+html:not(#cu-compact) .party-app .party-board .seat-grid:has(>.seat:nth-child(4)):not(:has(>.seat:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:not(#cu-compact) .party-app .party-board .seat-grid:has(>.seat:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+html:not(#cu-compact) .party-app .party-board .seat-grid:has(>.seat:nth-child(5)) .seat{column-gap:5px;padding:4px 5px!important}
+html:not(#cu-compact) .party-app .party-board .seat-grid:has(>.seat:nth-child(5)) .seat>.lobby-avatar{width:26px!important;height:26px!important;min-width:26px!important}
+html:not(#cu-compact) .party-app .party-choices:has(>button:nth-child(5)){display:grid!important;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:5px!important}
+html:not(#cu-compact) .party-app .party-choices:has(>button:nth-child(5))>button{min-height:36px!important;padding:4px 6px!important;font-size:12px!important;margin:0!important;width:auto!important}
+}
+
+/* Card games page and UNO: each bot's seat is a short row too (picture beside the name and count). */
+@media (max-width:700px){
+html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head)),html:not(#cu-compact) #game .bots .bot{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:7px;row-gap:1px;align-items:center;align-content:center;text-align:left!important;padding:5px 7px!important;min-height:0!important}
+html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head))>.avatar,html:not(#cu-compact) #game .bots .bot>.avatar{grid-column:1;grid-row:1 / span 6;width:30px!important;height:30px!important;min-width:30px!important;font-size:17px!important;line-height:30px!important;margin:0!important;align-self:center}
+html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head))>:not(.avatar),html:not(#cu-compact) #game .bots .bot>:not(.avatar){grid-column:2;margin:0!important;justify-self:start;max-width:100%}
+html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head))>b,html:not(#cu-compact) #game .bots .bot>b{font-size:12px!important;line-height:1.2}
+html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head))>:is(small,.muted,.bot-persona),html:not(#cu-compact) #game .bots .bot>:is(small,.muted,.bot-persona){font-size:10px!important;line-height:1.25}
+html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head)) .backs,html:not(#cu-compact) #game .bots .bot .backs{margin-top:2px!important;justify-content:flex-start!important;min-height:0!important}
+html:not(#cu-compact) #game .bots{gap:5px!important;margin-bottom:6px!important}
+html:not(#cu-compact) #game>.row:first-child h2#title{font-size:19px!important;margin:0!important}
+}

@@ -33,16 +33,28 @@ html[data-card-motion=reduced] .cu-admin-item::before{animation:none}
 .admin-needs-net > :not(.admin-net-note){opacity:.55}
 .admin-needs-net a[aria-disabled="true"]{pointer-events:none}
 
-/* 7.6.3 See the bots' cards in solo games (admin-peek.js) */
-.cu-peek{margin:0 0 12px;padding:10px 12px;border-radius:14px;border:1px solid rgba(220,60,80,.45);background:linear-gradient(135deg,rgba(120,16,32,.45),rgba(40,8,14,.55))}
-.cu-peek-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
-.cu-peek-btn{min-height:40px;padding:8px 14px;border-radius:12px;border:1px solid #e8b85d;background:#2a0a10;color:#ffe3a3;font-weight:800;cursor:pointer}
-.cu-peek-btn[aria-pressed="true"]{background:#e8b85d;color:#2a0a10}
-.cu-peek-note{flex:1 1 200px;opacity:.8;line-height:1.35}
-.cu-peek-hands{display:grid;gap:8px;margin-top:10px}
-.cu-peek-row{display:grid;gap:5px;padding:8px 10px;border-radius:10px;background:rgba(0,0,0,.28)}
-.cu-peek-row strong{font-size:.92em}
-.cu-peek-cards{display:flex;flex-wrap:wrap;gap:5px}
+/* 7.6.3 See the bots' cards in solo games (admin-peek.js).
+   7.12: a small round 👁 button next to the game title; the bots' cards are small real cards in the player's own design. */
+.cu-sr{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+.cu-peek-head{gap:8px}
+.cu-peek-btn.cu-peek-icon{flex:none;margin-left:auto;width:40px;height:40px;min-width:40px;min-height:40px;padding:0;border-radius:50%;display:inline-grid;place-items:center;border:1px solid #e8b85d;background:#2a0a10;color:#ffe3a3;font-size:19px;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0006}
+.cu-peek-btn.cu-peek-icon[hidden]{display:none}
+.cu-peek-btn.cu-peek-icon[aria-pressed="true"]{background:#e8b85d;color:#2a0a10;box-shadow:0 0 0 3px #e8b85d55,0 2px 8px #0006}
+.cu-peek{margin:0 0 10px;padding:7px 8px;border-radius:12px;border:1px solid rgba(232,184,93,.45);background:linear-gradient(135deg,rgba(80,12,24,.55),rgba(24,6,10,.6))}
+.cu-peek[hidden]{display:none}
+.cu-peek-hands,.sandbox-peek{display:grid;gap:6px}
+.cu-peek-row{display:grid;gap:3px;padding:0;background:none}
+.cu-peek-row strong{display:flex;gap:6px;align-items:baseline;font-size:11px;font-weight:800;color:#ffe3a3;line-height:1.2}
+.cu-peek-count{font-weight:600;opacity:.72}
+.cu-peek-cards{display:flex;flex-wrap:wrap;gap:3px}
+.cu-peek-face{display:block;flex:none;pointer-events:none;line-height:0}
+.cu-peek-face>*{zoom:var(--cu-peek-zoom,.52);margin:0!important;transform:none!important;rotate:none!important;translate:none!important;animation:none!important;transition:none!important;opacity:1!important;filter:none!important;box-shadow:0 1px 3px #0008!important;cursor:default!important}
+.cu-peek-empty{opacity:.6}
 .cu-peek-card{min-width:30px;padding:4px 7px;border-radius:7px;background:#f6f1e6;color:#17191d;font-weight:800;text-align:center;font-size:.92em;line-height:1.2}
 .cu-peek-card.red{color:#c0262d}
 .cu-peek-card.colored{background:var(--peek);color:#fff;text-shadow:0 1px 1px rgba(0,0,0,.45)}
+/* 7.12: each bot's peeked cards are one row: the name and count on the left, the cards beside them. */
+.cu-peek-row{grid-template-columns:58px minmax(0,1fr)!important;align-items:center;column-gap:6px}
+.cu-peek-row>strong{display:grid!important;gap:1px!important;align-content:center;min-width:0}
+.cu-peek-row .cu-peek-who{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cu-peek-row .cu-peek-count{font-size:10px}

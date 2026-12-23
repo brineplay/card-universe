@@ -19,5 +19,33 @@ const sync=()=>{const top=d.getBoundingClientRect().top,h=phone.matches&&parent.
  const now=parent.offsetHeight>0;if(now&&!shown&&phone.matches&&board){const top=board.getBoundingClientRect().top+scrollY-8;if(scrollY<top)requestAnimationFrame(()=>window.scrollTo({top,behavior:'smooth'}))}shown=now};
 if(typeof ResizeObserver==='function'){const ro=new ResizeObserver(sync);ro.observe(d);ro.observe(parent)}else window.addEventListener('resize',sync);
 let raf=0;window.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;sync()})},{passive:true});window.addEventListener('resize',sync);phone.addEventListener&&phone.addEventListener('change',sync);sync()}
-window.addEventListener('cu-cloud-applied',()=>{let m=localStorage.getItem(KEY);mode=valid.includes(m)?m:'row';refresh()});window.CardHand={refresh,select,get:()=>mode};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+// 7.12: overlapping cards (Gin Rummy melds and deadwood, the knock summary, the Canasta hand) are spread as wide
+// as the space allows: the overlap is only as tight as it must be to keep the fewest rows, a group wider than the
+// hand gets its own tighter overlap, and a card mostly covered by the next one hides its big middle mark
+// (class cu-covered) so only its clear corner shows.
+const STACKS='.gin-groups,.gin-arranged',FLAT='.cn-cards';
+const cardsOf=e=>Array.from(e.children).filter(c=>c.matches('.fcard,.card'));
+// The room there is: the box itself, but never more than the hand area it sits in (a box inside a sideways-scrolling
+// hand grows with its cards, so its own width alone is not the space on screen).
+const roomOf=box=>{const h=box.closest('#friendHand,#hand');if(!h)return box.clientWidth;const cs=getComputedStyle(h);return Math.min(box.clientWidth,h.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight))};
+function fitGroups(box){const groups=Array.from(box.children).filter(g=>cardsOf(g).length);if(!groups.length)return;
+ const W=roomOf(box),w=cardsOf(groups[0])[0].offsetWidth;if(!W||!w)return;
+ const gap=parseFloat(getComputedStyle(box).columnGap)||0;
+ const info=groups.map(g=>{const cs=getComputedStyle(g);return {g,n:cardsOf(g).length,e:parseFloat(cs.paddingLeft)+parseFloat(cs.paddingRight)+parseFloat(cs.borderLeftWidth)+parseFloat(cs.borderRightWidth)}});
+ const own=(x,s)=>x.n<2?s:Math.min(s,(W-x.e-w)/(x.n-1));
+ const rows=s=>{let r=1,line=0;for(const x of info){const gw=x.e+w+(x.n-1)*own(x,s);if(line&&line+gap+gw>W+.5){r++;line=gw}else line+=(line?gap:0)+gw}return r};
+ const hi=w+4,lo=Math.max(18,Math.min(30,w*.5)),best=rows(lo);let s=lo;for(let t=hi;t>=lo;t-=1)if(rows(t)<=best){s=t;break}
+ for(const x of info){x.g.style.setProperty('--stack-ml',(Math.max(10,own(x,s))-w).toFixed(1)+'px');x.g.classList.add('cu-stack-fit')}}
+// A flat row that wraps (Canasta): every card, also the first of a line, is pulled left by the overlap, and the
+// row's left padding gives that back. A card that starts a new rank keeps 12px more room.
+function fitFlat(box){const cards=cardsOf(box);if(!cards.length)return;const w=cards[0].offsetWidth,R=roomOf(box);if(!w||R<=0)return;
+ const fresh=cards.map(c=>c.classList.contains('cn-newrank'));
+ const rows=s=>{const W=R-(w-s)-8;let r=1,line=0;cards.forEach((c,i)=>{const add=s+(fresh[i]&&line?12:0);if(line&&line+add>W+.5){r++;line=s}else line+=add});return r};
+ const lo=Math.max(18,w-30),hi=w+3,best=rows(lo);let s=lo;for(let t=hi;t>=lo;t-=1)if(rows(t)<=best){s=t;break}
+ box.style.setProperty('--stack-ml',(s-w).toFixed(1)+'px');box.style.setProperty('--stack-pad',(w-s+4).toFixed(1)+'px');box.classList.add('cu-stack-fit')}
+function markCovered(root){root.querySelectorAll('.gin-group,'+FLAT).forEach(g=>{const cards=cardsOf(g);cards.forEach((c,i)=>{const n=cards[i+1];let covered=false;if(n){const a=c.getBoundingClientRect(),b=n.getBoundingClientRect();covered=Math.abs(a.top-b.top)<6&&b.left>a.left&&b.left<a.left+a.width*.72}c.classList.toggle('cu-covered',covered)})})}
+function fitStacks(root){root=root||document;root.querySelectorAll(STACKS).forEach(fitGroups);root.querySelectorAll(FLAT).forEach(fitFlat);markCovered(root)}
+let fitRaf=0;const fitSoon=()=>{if(!fitRaf)fitRaf=requestAnimationFrame(()=>{fitRaf=0;fitStacks()})};
+function watchStacks(){if(typeof MutationObserver!=='function')return;new MutationObserver(fitSoon).observe(document.body,{childList:true,subtree:true});window.addEventListener('resize',fitSoon);fitSoon()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watchStacks);else watchStacks();window.addEventListener('cu-cloud-applied',()=>{let m=localStorage.getItem(KEY);mode=valid.includes(m)?m:'row';refresh()});window.CardHand={refresh,select,get:()=>mode,fitStacks};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
