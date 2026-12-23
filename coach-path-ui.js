@@ -176,7 +176,7 @@
     } else {
       box.append(el("p", "", info.test ? n + " questions · " + (P.infiniteHearts() ? "∞" : info.def.hearts) + " hearts · +" + P.XP.test + " XP" : n + " questions · +" + P.XP.lesson + " XP"));
       if (stars[i]) { const best = el("p", "lp-pop-small", "Your best:"); best.append(" ", el("span", "lp-pop-stars", starText(stars[i]))); box.append(best); }
-      box.append(btn(stars[i] ? "Practice again" : "Start", () => start(i), "primary"));
+      box.append(btn(stars[i] ? "Practice again" : "Start lesson", () => start(i), "primary"));
     }
     return box;
   }

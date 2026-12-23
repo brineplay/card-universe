@@ -1644,16 +1644,16 @@ de	Dein Bestes:
 it	Il tuo record:
 pl	Twój najlepszy wynik:
 cs	Tvůj nejlepší výsledek:
-#Start
-ru	Начать
-uk	Почати
-es	Empezar
-pt	Começar
-fr	Commencer
-de	Starten
-it	Inizia
-pl	Zacznij
-cs	Začít
+#Start lesson
+ru	Начать урок
+uk	Почати урок
+es	Empezar lección
+pt	Começar lição
+fr	Commencer la leçon
+de	Lektion starten
+it	Inizia la lezione
+pl	Zacznij lekcję
+cs	Začít lekci
 #Not started
 ru	Не начато
 uk	Не розпочато
