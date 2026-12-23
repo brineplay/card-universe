@@ -220,3 +220,124 @@ html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head)) .backs,
 html:not(#cu-compact) #game .bots{gap:5px!important;margin-bottom:6px!important}
 html:not(#cu-compact) #game>.row:first-child h2#title{font-size:19px!important;margin:0!important}
 }
+
+/* 7.12.1 — one screen for a game on a phone, like mobile card games: the page itself never scrolls.
+   The title row sits at the top, your hand and its buttons at the bottom, and the table fills the space in
+   between (if a big table ever needs more room, only the table scrolls). Card games page and UNO (#game),
+   and the party table while a hand is being played (#playArea). The match activity log is hidden on phones. */
+@media (max-width:700px) and (orientation:portrait){
+html:not(#cu-compact) body:has(#game:not([hidden])),html:not(#cu-compact) body:has(#playArea:not([hidden])){height:100vh;height:100dvh;overflow:hidden!important;overscroll-behavior:none}
+html:not(#cu-compact) main:has(>#game:not([hidden])),html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])){height:100vh;height:100dvh;min-height:0!important;box-sizing:border-box;display:flex!important;flex-direction:column;overflow:hidden!important;padding-top:max(6px,env(safe-area-inset-top,0px))!important;padding-bottom:0!important;margin-bottom:0!important}
+html:not(#cu-compact) main:has(>#game:not([hidden]))>*:not(header):not(#game),html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>*:not(header):not(#room):not(dialog):not(#notice):not(.chat-panel):not(.chat-open):not(.reaction-dock){display:none!important}
+html:not(#cu-compact) main:has(>#game:not([hidden]))>header,html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>header{flex:none}
+html:not(#cu-compact) main>#game:not([hidden]){flex:1 1 auto;min-height:0;display:flex!important;flex-direction:column;overflow:hidden;margin:0!important}
+html:not(#cu-compact) main>#game:not([hidden])>*{flex:none}
+html:not(#cu-compact) main>#game:not([hidden])>details.activity{display:none!important}
+html:not(#cu-compact) main>#game:not([hidden])>.board{flex:1 1 auto;min-height:0;overflow-x:hidden!important;overflow-y:auto!important;align-content:space-evenly;margin:0!important}
+html:not(#cu-compact) main>#game:not([hidden])>.hand-heading{margin-top:6px!important}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>#room{flex:1 1 auto;min-height:0;display:flex!important;flex-direction:column;overflow:hidden}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>#room>*{flex:none}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>#room>#score{display:none!important}
+html:not(#cu-compact) main.party-app #room>#match:has(>#playArea:not([hidden])){flex:1 1 auto;min-height:0;display:flex!important;flex-direction:column;overflow:hidden}
+html:not(#cu-compact) main.party-app #match:has(>#playArea:not([hidden]))>*{flex:none}
+html:not(#cu-compact) main.party-app #match>#playArea:not([hidden]){flex:1 1 auto;min-height:0;display:flex!important;flex-direction:column;overflow:hidden}
+html:not(#cu-compact) main.party-app #playArea:not([hidden])>*{flex:none}
+html:not(#cu-compact) main.party-app #playArea:not([hidden])>.party-board{flex:1 1 auto;min-height:0;overflow-x:hidden!important;overflow-y:auto!important;margin:0!important;display:flex!important;flex-direction:column;justify-content:space-evenly}
+html:not(#cu-compact) main.party-app #playArea:not([hidden])>.party-board>*{flex:none}
+/* The hand is part of the screen now, not a panel stuck to the bottom of a long page. */
+html:not(#cu-compact) :is(#game,#playArea) .cu-hand-dock{position:relative!important;bottom:auto!important;margin:6px -6px 0!important;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px))!important}
+html:not(#cu-compact) :is(#game,#playArea)>.hand-layout-bar{margin:4px 0 0!important}
+}
+
+/* 7.12.1 — while a game is on, the top of the screen is one slim bar (like mobile card games): the language
+   picker and the version number wait on the menu screens, Fullscreen is just its icon, and the scoreboard is one
+   row of names and points with a small ↺ to reset it. */
+@media (max-width:700px) and (orientation:portrait){
+html:not(#cu-compact) body:has(#game:not([hidden])) main>header,html:not(#cu-compact) body:has(#playArea:not([hidden])) main>header{min-height:0!important;padding-top:0!important;padding-bottom:4px!important;margin-bottom:4px!important;flex-wrap:nowrap!important;gap:6px!important}
+html:not(#cu-compact) body:has(#game:not([hidden])) main>header :is(.cu-select[data-cu-select-for="appLangSelect"],#appLangSelect,.version),html:not(#cu-compact) body:has(#playArea:not([hidden])) main>header :is(.cu-select[data-cu-select-for="appLangSelect"],#appLangSelect,#lang,small){display:none!important}
+html:not(#cu-compact) body:has(#game:not([hidden])) main>header>div{flex-wrap:nowrap!important;min-width:0}
+html:not(#cu-compact) body:has(#game:not([hidden])) main>header .full-label{font-size:0!important}
+html:not(#cu-compact) body:has(#game:not([hidden])) main>header .full-label::first-letter{font-size:16px}
+html:not(#cu-compact) body:has(#game:not([hidden])) main>header :is(button,.btn){min-height:34px!important;padding-block:4px!important}
+html:not(#cu-compact) #game:not([hidden])>.row:first-child{margin-bottom:6px!important}
+html:not(#cu-compact) #game:not([hidden]) #seriesScore{display:flex;align-items:center;gap:6px;margin-bottom:6px}
+html:not(#cu-compact) #game:not([hidden]) #seriesScore>.series-score{flex:1 1 auto;min-width:0;margin:0!important;padding:4px 6px!important}
+html:not(#cu-compact) #game:not([hidden]) #seriesScore .series-top{display:none!important}
+html:not(#cu-compact) #game:not([hidden]) #seriesScore #resetScore{position:static!important;flex:none;width:34px;height:34px;min-width:34px;min-height:34px!important;padding:0!important;border-radius:50%;font-size:0!important;display:grid;place-items:center}
+html:not(#cu-compact) #game:not([hidden]) #seriesScore #resetScore::before{content:"↺";font-size:17px;line-height:1}
+html:not(#cu-compact) :is(#game,#playArea) .hand-layout-bar .hand-layout-label{display:none!important}
+html:not(#cu-compact) :is(#game,#playArea) .hand-layout-bar{justify-content:flex-end!important;min-height:0!important}
+}
+
+/* 7.12.1 — the table, like mobile card games: opponents are a slim strip along the top (name, card count and card backs;
+   the bots' play style stays on the menu), the deck and trump in one row, and the play area gets the rest. */
+@media (max-width:700px) and (orientation:portrait){
+html:not(#cu-compact) #game:not([hidden]) .bot-persona{display:none!important}
+html:not(#cu-compact) #game:not([hidden]) .durak-arena{min-height:104px!important;padding:6px!important}
+html:not(#cu-compact) #game:not([hidden]) .arena-progress{margin:5px 0 6px!important}
+html:not(#cu-compact) #game:not([hidden]) .durak-match #stock,html:not(#cu-compact) .durak-match #game:not([hidden]) #stock{padding:4px 0!important}
+html:not(#cu-compact) #game:not([hidden])>.board>.status,html:not(#cu-compact) #game:not([hidden]) #status.status{margin-top:6px!important;padding:6px 10px!important;min-height:0!important}
+html:not(#cu-compact) #game:not([hidden]) .hand,html:not(#cu-compact) #game:not([hidden]) #hand{padding-block:9px!important;min-height:0!important;margin-block:5px!important}
+}
+/* Short phones (iPhone SE, mini): a little smaller hand and table so both fit without shrinking the table much. */
+@media (max-width:700px) and (orientation:portrait) and (max-height:760px){
+html:not(#cu-compact) :is(#game,#playArea):not([hidden]) .hand-heading{margin-top:2px!important}
+html:not(#cu-compact) :is(#game,#playArea):not([hidden]) .hand-heading :is(button,#sort){min-height:30px!important;padding-block:3px!important}
+html:not(#cu-compact) .durak-match #hand .card,html:not(#cu-compact) #game:not([hidden]).durak-match #hand .card{width:60px!important;height:88px!important}
+html:not(#cu-compact) #game:not([hidden]) .durak-arena{min-height:92px!important}
+html:not(#cu-compact) #game:not([hidden]) .player,html:not(#cu-compact) #game:not([hidden]) .bot{padding-block:5px!important}
+html:not(#cu-compact) #game:not([hidden]) .avatar{margin-bottom:2px!important}
+html:not(#cu-compact) #game:not([hidden]) #actions button,html:not(#cu-compact) #game:not([hidden]) .actions button{min-height:40px!important}
+}
+
+/* 7.12.1 — party table on a phone: the page's top bar steps aside while a hand is played (Leave is right there in
+   the room bar), and the room bar and the game's title bar are one slim line each. */
+@media (max-width:700px) and (orientation:portrait){
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>header{display:none!important}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important;padding:4px 6px!important;margin:0 0 4px!important;min-height:0!important}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head>div:first-child{flex:1 1 auto;min-width:0}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head :is(#roomType,#roomNote){display:none!important}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head #roomCode{font-size:14px!important;margin:0!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head button{min-height:32px!important;padding:3px 10px!important;font-size:12px!important;flex:none}
+html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head :is(#inviteQR,#renameParty,#cuInviteFriend){display:none!important}
+html:not(#cu-compact) main.party-app #match:has(>#playArea:not([hidden]))>.match-title{padding:5px 8px!important;margin:0 0 5px!important;min-height:0!important;align-items:center!important}
+html:not(#cu-compact) main.party-app #match:has(>#playArea:not([hidden]))>.match-title .kicker{font-size:9px!important;margin:0!important}
+html:not(#cu-compact) main.party-app #match:has(>#playArea:not([hidden]))>.match-title h2{font-size:17px!important;margin:0!important}
+html:not(#cu-compact) main.party-app #match:has(>#playArea:not([hidden]))>.match-title button{min-height:32px!important;padding:3px 10px!important}
+html:not(#cu-compact) main.party-app #match:has(>#playArea:not([hidden]))>#turnClock:empty{display:none!important}
+}
+
+/* ================= Home, 7.12.1 redesign =================
+   Cleaner phone Home: every card is a tidy row with its picture on the left and its words on the right, so
+   nothing sits on top of anything. Play is two columns of short rows; daily challenges and the pet lounge are
+   full-width rows with the streak number as a small tag on the flame's corner. */
+@media (max-width:700px){
+html:not(#cu-compact) .cu-launch{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}
+html:not(#cu-compact) .cu-launch .cu-launch-tile{display:grid!important;grid-template-columns:38px minmax(0,1fr)!important;grid-template-rows:auto auto;column-gap:10px!important;row-gap:1px!important;align-items:center!important;align-content:center!important;justify-content:stretch!important;min-height:58px!important;height:auto!important;padding:9px 10px!important;border-radius:14px!important}
+html:not(#cu-compact) .cu-launch .cu-launch-tile .cu-launch-icon{position:static!important;grid-column:1;grid-row:1 / span 2;width:38px!important;min-width:38px!important;height:38px!important;margin:0!important;padding:0!important;font-size:19px!important;border-radius:11px!important}
+html:not(#cu-compact) .cu-launch .cu-launch-tile .cu-launch-icon.cu-launch-uno{font-size:12px!important;letter-spacing:-.3px}
+html:not(#cu-compact) .cu-launch .cu-launch-tile strong{grid-column:2;grid-row:1;align-self:end;font-size:14.5px!important;line-height:1.15!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+html:not(#cu-compact) .cu-launch .cu-launch-tile small{grid-column:2;grid-row:2;align-self:start;font-size:10.5px!important;line-height:1.2!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+html:not(#cu-compact) .cu-launch .cu-launch-tile>:not(.cu-launch-icon):not(strong):not(small){display:none!important}
+html:not(#cu-compact) .cu-dashboard>#cuChallengesHome:not([hidden]),html:not(#cu-compact) .cu-dashboard>#cuLoungeHome:not([hidden]){flex:0 0 100%!important;max-width:100%!important;display:block!important}
+html:not(#cu-compact) #cuChallengesHome>a,html:not(#cu-compact) #cuLoungeHome>a{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:12px!important;padding:9px 12px!important;min-height:0!important}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-flame{width:42px!important;height:42px!important;min-width:42px;font-size:22px!important;border-radius:13px!important;flex:none}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-flame b{right:-5px!important;bottom:-5px!important;top:auto!important;min-width:19px!important;height:19px!important;font-size:10.5px!important;padding:0 4px!important}
+html:not(#cu-compact) #cuLoungeHome .cu-lg-home-pet{width:42px!important;height:42px!important;min-width:42px;flex:none}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy{flex:1 1 auto!important;min-width:0!important;display:grid!important;gap:2px!important}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy>*,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy>*{white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;display:block!important;-webkit-line-clamp:unset!important;min-width:0}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy strong,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy strong{font-size:14.5px!important;line-height:1.2!important}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy small,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy small,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy em{font-size:10.5px!important;line-height:1.25!important}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-dots{display:flex!important;gap:4px!important;margin:1px 0!important}
+html:not(#cu-compact) #cuChallengesHome .cu-ch-home-go,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-go{display:block!important;flex:none;opacity:.7}
+}
+/* Clubs: one short row (emblem, name, one line about it). */
+@media (max-width:700px){
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-club{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:10px!important;row-gap:1px!important;align-items:center;padding:8px 12px!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-club>.cu-hub-kicker{display:none!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-club>.cu-hub-club-row{display:contents!important}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-club .cu-hub-emblem{grid-column:1;grid-row:1 / span 2;width:34px!important;height:34px!important;font-size:22px!important;margin:0!important;display:grid;place-items:center}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-club strong{grid-column:2;grid-row:1;align-self:end}
+html:not(#cu-compact) .cu-hub-grid>.cu-hub-club>.cu-hub-meta{grid-column:2;grid-row:2;align-self:start;-webkit-line-clamp:1!important;margin:0!important}
+}
+@media (max-width:700px){html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy :is(strong,small,em),html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy :is(strong,small,em){white-space:nowrap!important;display:block!important;overflow:hidden!important;text-overflow:ellipsis!important}}

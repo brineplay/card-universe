@@ -1,3 +1,21 @@
+CARD UNIVERSE 7.12.1 — ONE SCREEN FOR EVERY GAME
+
+INSTALL: release on top of 7.12.0. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7121).
+
+NEW:
+- No more scrolling in a game on a phone held upright. The game is one screen, like a mobile card game: a slim bar at the top, the table in the middle and your hand with its buttons at the bottom. The page itself never moves. On the Card games page, in UNO and at the party table.
+- Your whole hand always fits across the screen. When the cards don't fit side by side they overlap a little, like a hand held in real life, instead of running off the right edge. A card that is mostly covered shows only its clear corner.
+- The table makes room for itself: the opponents are a slim strip along the top (name, card count and card backs), and when a table holds more than fits on a short phone, everything on it is drawn a little smaller so you still see all of it.
+- While a game is on, the top bar is one slim line: the language picker and version wait on the menu screens, Fullscreen is just its icon, and the scoreboard is one row of names and points with a small ↺ to reset it. At the party table the room bar and the game's title are one slim line each.
+- Home has a cleaner look on phones: the Play buttons are tidy rows with the picture on the left and the name on the right, daily challenges and the pet lounge are full-width rows with the streak number as a small tag on the flame, and Clubs is one short row. Nothing sits on top of anything any more.
+- Administrators: the bots' cards (👁 and 🛠️ → See other hands) float over the top of the table instead of pushing the table and your hand down, so the screen keeps its size whether they are shown or not.
+
+FIXED:
+- Home on phones: the Play buttons' icons covered the game names, and the daily challenges flame and its number covered the heading.
+- Durak and other games on phones: the hand could run off the right edge of the screen, hiding the last cards.
+
+CHECKED: every game on the Card games page, UNO and the party games (Gin Rummy, Canasta, Hearts, Spades, Bridge, Cribbage, Euchre, Speed, President, Blackjack and more) on 430×932, 390×844 and 375×667 phones; Home at 430, 390 and 360 wide; dev/party-admin-e2e.cjs, dev/pages-smoke.js, dev/phone-nav-check.cjs, dev/games-check.cjs, dev/offline-all-check.cjs, dev/games-e2e.cjs (all but the Coach Max practice hand, which already failed on 7.12.0), dev/games-canasta-e2e.cjs and dev/bots-e2e.cjs.
+
 CARD UNIVERSE 7.12.0 — EVERYTHING FITS ON YOUR PHONE
 
 INSTALL: release on top of 7.11.1. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. New file: phone-compact.css (Home, the Card games page, UNO and the party table), kept on the device for playing without internet. Asset versions are bumped (?v=7120).
