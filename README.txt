@@ -1,3 +1,14 @@
+CARD UNIVERSE 7.12.2 — NO SCROLLING WHILE YOU PLAY, EVERYWHERE
+
+INSTALL: release on top of 7.12.1. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. New files: phone-fit.js and phone-fit.css, kept on the device for playing without internet. Asset versions are bumped (?v=7122).
+
+NEW:
+- Every screen where you play now fits one phone screen held upright, not only the card games, UNO and the party table. That covers daily puzzles, lessons and practice hands with Coach Max, card tricks (Watch Max and Perform), Poker (Texas Hold'em and Five-Card Draw), Solitaire, replays, Coach Max's match reviews and Arena matches.
+- While you play, the rest of the page and the bottom bar step aside and the page itself never scrolls. When a screen holds more than fits, everything on it is drawn a little smaller so you still see all of it. Only a very long text, too small to read if shrunk further, scrolls inside its own screen.
+- A play screen that has no back button of its own gets a small ← in the corner, which takes you back the same way as the page's own back link.
+
+CHECKED: every page of the game on 390×844 and 375×667 phones, with the play screens opened (puzzles at every level, lessons, practice with Max, card tricks, both kinds of poker, Solitaire); dev/pages-smoke.js, dev/phone-nav-check.cjs, dev/puzzles/walkthrough.cjs, dev/magic-check.cjs, dev/magic-show-check.cjs, dev/coach-e2e.cjs, dev/coach-review-walk.js, dev/replays-check.cjs, dev/story-check.cjs, dev/career-check.cjs and dev/offline-all-check.cjs.
+
 CARD UNIVERSE 7.12.1 — ONE SCREEN FOR EVERY GAME
 
 INSTALL: release on top of 7.12.0. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7121).
