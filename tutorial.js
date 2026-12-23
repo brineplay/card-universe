@@ -103,9 +103,10 @@ function renderLesson(){
  }
  if(topic){
   $('stepTitle').textContent=topicNames[step];
-  let intro=el('div','coach-topic');for(const line of String(step===0?B.goals[id]:S(L.entries[id].topics[step])).split('\n'))if(line.trim())intro.append(el('p','',line.trim()));body.append(intro);
-  // Modules can show real cards next to a page (coach.examples[step] = [{label, cards:['7♣',…]}]): a picture of a group says more than a rule.
-  const ex=L.modCoach&&L.modCoach(id)?.examples?.[step];if(ex){let b=el('div','coach-lesson-board coach-examples');for(const g of ex)row(b,g.label,g.cards.map(x=>({r:x.slice(0,-1),s:x.slice(-1)})));body.append(b)}
+  let intro=el('div','coach-topic');for(const line of String(step===0?B.goals[id]:L.entries[id].topics[step]).split('\n'))if(line.trim())intro.append(el('p','',line.trim()));body.append(intro);
+  // Lesson pages are hand-written in plain words (7.10.3), so they skip B.simple. Pages can show real cards
+  // (coach.examples or deckExamples [step] = [{label, cards:['7♣',…]}]): a picture of a group says more than a rule.
+  const ex=(L.modCoach&&L.modCoach(id)?.examples||L.deckExamples?.[id])?.[step];if(ex){let b=el('div','coach-lesson-board coach-examples');for(const g of ex)row(b,g.label,g.cards.map(x=>({r:x.slice(0,-1),s:x.slice(-1)})));body.append(b)}
   if(step===0)speak(['Hi! I’m Max. Let’s learn '+L.entries[id].name+' together, one small step at a time.','First: how do you win?']);
   else if(step===1)speak('The draw pile is where you pick up cards. A hand means all the cards you hold. Hearts ♥, diamonds ♦, clubs ♣ and spades ♠ are the four symbols on regular cards. A, J, Q and K mean Ace, Jack, Queen and King.');
   else if(step===2)speak('This is what you do on your turn.');
