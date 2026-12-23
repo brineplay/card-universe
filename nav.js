@@ -17,7 +17,7 @@ const labels={es:['Inicio','Jugar','Arena','Misiones','Menú'],uk:['Головн
 const lang=()=>window.CardLocales?.get()||doc.documentElement.lang||'en';
 let dock;
 function visible(id){const e=$(id);return !!e&&!e.hidden&&e.style.display!=='none'&&!e.closest('[hidden]')}
-function activeMatch(){return page==='arena.html'&&visible('arMatch')||page==='poker.html'&&visible('pkGame')||Array.from(doc.querySelectorAll?.('.dialog')||[]).some(e=>!e.hidden&&e.style.display!=='none')||(page==='uno.html'||page==='library.html')&&visible('game')||page==='party.html'&&(doc.querySelector('.party-app')?.dataset.screen==='match'||visible('spectatorScreen'))||page==='friend.html'&&(visible('match')||visible('handover'))||page==='solitaire.html'||page==='tutorial.html'&&visible('practiceArea')}
+function activeMatch(){return page==='arena.html'&&visible('arMatch')||page==='poker.html'&&visible('pkGame')||Array.from(doc.querySelectorAll?.('.dialog')||[]).some(e=>!e.hidden&&e.style.display!=='none')||(page==='uno.html'||page==='library.html')&&visible('game')||page==='party.html'&&(doc.querySelector('.party-app')?.dataset.screen==='match'||visible('spectatorScreen'))||page==='friend.html'&&(visible('match')||visible('handover'))||page==='solitaire.html'||page==='tutorial.html'&&(visible('practiceArea')||visible('pathPlay'))}
 function update(){if(!dock)return;let hide=activeMatch();if(dock.hidden!==hide)dock.hidden=hide;if(hide)closeMenu(false,true);if(root.classList.contains('cu-dock-visible')===hide)root.classList.toggle('cu-dock-visible',!hide);
  let l=lang(),current=currentTab();[...dock.children].forEach((a,i)=>{let value=l==='ru'?tabs[i][3]:(labels[l]?.[i]||tabs[i][2]);let t=a.querySelector('.cu-nav-label');if(t.textContent!==value)t.textContent=value;if(a.getAttribute('aria-label')!==value)a.setAttribute('aria-label',value);if(a.dataset.tab===current){if(a.getAttribute('aria-current')!=='page')a.setAttribute('aria-current','page')}else if(a.hasAttribute('aria-current'))a.removeAttribute('aria-current')});
 }
@@ -137,9 +137,9 @@ window.CUNavBack={prev:navPrev,stack:navLoad};
 window.CUMenu={open:openMenu,close:closeMenu,info:menuInfo};
 if(doc.readyState==='loading')doc.addEventListener('DOMContentLoaded',init);else init();
 // Anonymous usage statistics (players can switch them off in Settings).
-if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=7103';s.async=true;doc.head.append(s)}
+if(!window.CUStats&&!doc.querySelector('script[src*="stats.js"]')){const s=doc.createElement('script');s.src='stats.js?v=7110';s.async=true;doc.head.append(s)}
 // 7.3: challenge toasts, friends' activity and party invitations on every page (social-live.js).
-if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=7103';s.async=true;doc.head.append(s)}
+if(!window.CUSocialLive&&!doc.querySelector('script[src*="social-live.js"]')){const s=doc.createElement('script');s.src='social-live.js?v=7110';s.async=true;doc.head.append(s)}
 // Invite rewards: counts a new player's games on this device (invite-rewards.js).
-if(!window.CUInvites&&!doc.querySelector('script[src*="invite-rewards.js"]')){const s=doc.createElement('script');s.src='invite-rewards.js?v=7103';s.async=true;doc.head.append(s)}
+if(!window.CUInvites&&!doc.querySelector('script[src*="invite-rewards.js"]')){const s=doc.createElement('script');s.src='invite-rewards.js?v=7110';s.async=true;doc.head.append(s)}
 })();
