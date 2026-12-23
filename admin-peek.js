@@ -6,6 +6,8 @@
 // as real (small) cards in the player's own card design, sorted like a sorted hand. A page passes each card as
 // { html, text, red, color, label }: html is the page's own card markup; text is the fallback chip. The open view
 // follows the game by itself (it redraws when a bot's hand changes).
+// 7.12.1: the open view floats over the top of the table instead of pushing the table and your hand down, so the
+// screen keeps its size and layout whether the bots' cards are shown or not.
 (() => {
   'use strict';
   const T = (en) => en; // locales.js translates the text on the page
@@ -74,6 +76,16 @@
     if (!on || !box || box.hidden) return;
     const all = hands(), s = signature(all);
     if (s !== sig) { sig = s; draw(all); }
+    place();
+  }
+  // The view is laid over the table: it starts where the table starts and never takes room of its own.
+  function place() {
+    const game = document.getElementById('game');
+    const board = game && game.querySelector('.board,#board');
+    if (!box || !game) return;
+    const top = board ? board.offsetTop : (box.previousElementSibling ? box.previousElementSibling.offsetTop + box.previousElementSibling.offsetHeight : 0);
+    box.style.top = Math.max(0, top) + 'px';
+    if (board) box.style.maxHeight = Math.max(120, Math.round(board.offsetHeight * 0.7)) + 'px';
   }
   function update() {
     if (!box) return;
@@ -90,6 +102,7 @@
     const all = hands();
     sig = signature(all);
     draw(all);
+    place();
     // The view follows the game while it is open: a bot that plays or draws is shown at once.
     timer = setInterval(tick, 500);
   }

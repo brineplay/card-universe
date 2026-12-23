@@ -36,3 +36,10 @@ dialog.cu-choice-sheet::backdrop{background:#04080640!important;backdrop-filter:
 dialog.cu-choice-sheet[open]{position:fixed!important;inset:max(10px,env(safe-area-inset-top,0px)) 0 auto 0!important;margin:0 auto!important;transform:none!important;width:min(520px,calc(100vw - 20px))!important;max-height:46vh!important;max-height:46dvh!important;overflow:auto!important;box-shadow:0 14px 40px #000c!important}
 .dialog.cu-choice-sheet{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#04080640!important;place-items:start center!important;align-items:start!important;padding-top:max(10px,env(safe-area-inset-top,0px))!important}
 .dialog.cu-choice-sheet>div{max-height:46vh;max-height:46dvh;overflow:auto;box-shadow:0 14px 40px #000c}
+/* 7.12.1: a row hand that is wider than a phone overlaps to fit (hand-layout.js sets --fit-margin), with no sideways scrolling. */
+#hand[data-hand-layout=row][data-hand-fit],#friendHand[data-hand-layout=row][data-hand-fit]{gap:0!important;overflow-x:hidden!important;justify-content:center!important}
+#hand[data-hand-layout=row][data-hand-fit]>:is(.card,.fcard),#friendHand[data-hand-layout=row][data-hand-fit]>:is(.card,.fcard){flex:none;margin-inline-start:var(--fit-margin,0px)!important;margin-inline-end:0!important;position:relative}
+#hand[data-hand-layout=row][data-hand-fit]>:first-child,#friendHand[data-hand-layout=row][data-hand-fit]>:first-child{margin-inline-start:0!important}
+#hand>.card.cu-covered>.pip,#hand>.card.cu-covered>.corner.br,#friendHand>.fcard.cu-covered>:is(.rank,.pip,.caption){visibility:hidden}
+/* 7.12.1 — a table with more than fits on a phone screen is drawn a little smaller instead of scrolling. */
+[data-table-fit]>:not(.cu-peek):not(.sandbox-peek){zoom:var(--cu-table-zoom,1)}
