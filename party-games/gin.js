@@ -831,50 +831,50 @@
     const rest = c ? (v.hand || []).filter((x) => x.id !== c.id) : null;
     switch (a.type) {
       case "take":
-        return "Take the " + label(top) + ". It joins cards you already hold in a meld, so your deadwood goes down.";
+        return "Take the " + label(top) + ". It makes a group with cards you already have, so your deadwood goes down.";
       case "draw":
-        return "Draw from the stock. The " + label(top) + " does not fit with your cards, and taking it would show Max what you collect.";
+        return "Take a card from the stock, the face-down pile. The " + label(top) + " does not help you. If you took it, Max would see which cards you want.";
       case "pass":
-        return "Pass. The " + label(top) + " does not join a meld in your hand.";
+        return "Pass. The " + label(top) + " does not make a group with your cards.";
       case "discard":
-        return "Throw away the " + label(c) + ". It is not part of a meld and it costs " + pts(c) + " points. Your deadwood becomes " + arrange(rest).dw + ".";
+        return "Throw away the " + label(c) + ". It is not in a group, and it is worth " + pts(c) + (pts(c) === 1 ? " point" : " points") + ". Your deadwood goes down to " + arrange(rest).dw + ".";
       case "knock":
-        return "Knock and discard the " + label(c) + ". Your deadwood is then " + arrange(rest).dw + ", which is 10 or less, so you can end the hand before Max improves.";
+        return "Knock and throw away the " + label(c) + ". Your deadwood is then " + arrange(rest).dw + ". That is 10 or less, so you can stop the round now, before Max gets better cards.";
       case "gin":
-        return "Go gin: discard the " + label(c) + " and every other card is in a meld. Gin earns 25 extra points and Max cannot lay off.";
+        return "Go gin! Throw away the " + label(c) + ", and all your other cards are in groups. You get 25 bonus points, and Max cannot add his cards to your groups.";
       case "layoff":
-        return "Lay off the " + label(c) + " on Max's meld. It fits there, so it no longer counts against you.";
+        return "Add the " + label(c) + " to Max's group. It fits there, so it does not count against you anymore.";
       case "done":
-        return "None of your other cards fit on Max's melds. Tap Done to score the hand.";
+        return "None of your other cards fit in Max's groups. Tap “Done adding cards” to count the points.";
       case "next":
-        return "Start the next hand.";
+        return "Start the next round.";
     }
     return "";
   }
   function nudge(v, a) {
-    if (!a) return "Count your deadwood: the points of the cards that are not in a meld.";
+    if (!a) return "Count your deadwood: add up the cards that are not in a group.";
     if (a.type === "take" || a.type === "draw" || a.type === "pass")
-      return "Look at the top card of the discard pile. Does it make a set or a run with cards you hold?";
-    if (a.type === "knock") return "Count your deadwood after a discard. Is it 10 or less?";
-    if (a.type === "gin") return "Can you discard a card and have every other card in a meld?";
-    if (a.type === "layoff" || a.type === "done") return "Look at Max's melds. Does one of your loose cards extend a set or a run?";
-    return "Keep your melds together. Which loose card costs you the most points?";
+      return "Look at the face-up card on top of the discard pile. Does it make a group with your cards?";
+    if (a.type === "knock") return "Pretend you throw one card away. Then add up the cards that are not in a group. Is it 10 or less?";
+    if (a.type === "gin") return "Can you throw one card away and have all the others in groups?";
+    if (a.type === "layoff" || a.type === "done") return "Look at Max's groups. Can one of your loose cards join one of them?";
+    return "Keep your groups together. Which loose card is worth the most points?";
   }
   function judge(v, a) {
     const rec = recommendView(v);
     if (!rec || !a || (rec.type === a.type && rec.id === a.id && rec.meld === a.meld)) return null;
-    if (a.type === "discard" && rec.type === "knock") return "You could have knocked here: your deadwood was low enough.";
-    if (a.type === "discard" && rec.type === "gin") return "You had gin! Every card but one was in a meld.";
+    if (a.type === "discard" && rec.type === "knock") return "You could have knocked here. Your deadwood was 10 or less.";
+    if (a.type === "discard" && rec.type === "gin") return "You had gin! All your cards except one were in groups.";
     if (a.type === "discard" && rec.type === "discard") {
       const c = cardIn(v, a.id),
         b = cardIn(v, rec.id);
       const dwA = arrange(v.hand.filter((x) => x.id !== a.id)).dw,
         dwB = arrange(v.hand.filter((x) => x.id !== rec.id)).dw;
-      if (dwA > dwB) return "Throwing the " + label(c) + " keeps more deadwood than throwing the " + label(b) + ".";
+      if (dwA > dwB) return "If you throw away the " + label(c) + ", you keep more deadwood than if you throw away the " + label(b) + ".";
       return null;
     }
-    if (a.type === "draw" && rec.type === "take") return "The discard would have joined a meld in your hand.";
-    if (a.type === "done" && rec.type === "layoff") return "One of your cards still fitted on Max's melds.";
+    if (a.type === "draw" && rec.type === "take") return "That face-up card would have made a group with your cards.";
+    if (a.type === "done" && rec.type === "layoff") return "One of your cards could still join Max's groups.";
     return null;
   }
   // Positions for lessons and drills: exact cards for the player, the upcard, optional known opponent cards;
@@ -933,13 +933,23 @@
       return s;
     };
   }
+  // 7.10.3: Coach Max's words for Gin, written so a six-year-old can follow them. Every game word the real table
+  // shows (meld, deadwood, stock, discard pile, knock, gin, lay off) is explained the first time it appears.
   const TOPICS = [
-    "Reach 100 points before your opponent. You win a hand by knocking with less deadwood than your opponent, or by going gin.",
-    "52 cards, ten each. A meld is three or four cards of one rank, or three or more cards in a row of one suit. Ace is low. Cards outside melds are deadwood: Ace 1, number cards their value, J, Q and K 10.",
-    "Each turn draw one card, from the stock or the top of the discard pile, then discard one. With 10 or less deadwood you may knock; with none you go gin. After a knock the other player lays off cards on the knocker's melds.",
-    "Throw away high unmatched cards early. Watch which cards your opponent picks up and do not feed them. Knock as soon as your deadwood is low, unless you are close to gin.",
+    "Make groups with your cards. Cards that are not in a group are called deadwood. Deadwood is bad: it costs you points. The first player to get 100 points wins.",
+    "You and Max get 10 cards each. You want to put your cards into groups.\nA group can be 3 or 4 cards with the same number, like 7♣ 7♦ 7♥.\nA group can also be 3 or more cards in a row with the same shape, like 4♠ 5♠ 6♠. The Ace comes before the 2, so A♥ 2♥ 3♥ is a row, but Q♥ K♥ A♥ is not.\nA group is called a meld. Cards that are not in a meld are called deadwood.\nDeadwood costs points: an Ace is 1, a 7 is 7, and J, Q and K are 10 each. The game puts your cards into groups for you.",
+    "Your turn has two parts.\n1. Take one card: a hidden card from the face-down pile (the stock), or the top card of the face-up pile (the discard pile).\n2. Throw one card away onto the discard pile.\nWhen your deadwood is 10 points or less, you may knock. Knocking means: stop, this round is over!\nIf you have no deadwood at all, you go gin. Gin is the best way to end a round.\nWhen someone knocks, the other player may add loose cards to the knocker's groups. This is called laying off.\nThen you both count your deadwood. The smaller number wins the round. If it is a tie, the player who did not knock wins.",
+    "Throw away big cards that are not in a group, like K, Q and J.\nKeep cards that could soon make a group.\nWatch which cards Max picks up, and do not throw away cards he wants.\nKnock as soon as your deadwood is 10 or less, unless you need just one more card for gin.",
   ];
-  const GOAL = "Win hands by knocking with low deadwood or by going gin, and reach 100 points first.";
+  // Real cards shown under a lesson page (tutorial.js): what a group looks like, and what is left over.
+  const EXAMPLES = {
+    1: [
+      { label: "Same number: a group", cards: ["7♣", "7♦", "7♥"] },
+      { label: "In a row, same shape: a group", cards: ["4♠", "5♠", "6♠"] },
+      { label: "Not a group: deadwood", cards: ["K♣", "9♦", "2♠"] },
+    ],
+  };
+  const GOAL = "Make groups with your cards. Cards that are not in a group are called deadwood, and they cost you points. Get your deadwood small, then end the round. The first player to get 100 points wins.";
   const LAY = { hand: ["8♥", "K♣", "Q♠", "2♦", "2♥", "9♠", "J♠", "4♣", "A♦", "10♣"], opp: ["5♥", "6♥", "7♥", "3♠", "3♦", "3♣", "10♦", "J♦", "Q♦", "A♣"] };
   const LAY_SPEC = { seed: 16, phase: "layoff", knock: true, hand: LAY.hand, opp: LAY.opp };
   const layMeld = () => position(LAY_SPEC)().knock.melds.findIndex((m) => m.some((c) => c.r === "7" && c.s === "♥"));
@@ -949,51 +959,51 @@
     const TAGS = ["meld-timing", "meld-timing", "deadwood", "knock-timing", "knock-timing", "deadwood"];
     return [
       q(
-        "Take the upcard or pass",
-        "The deal is done and the upcard is 7♥. You hold 7♣ and 7♦. Take the upcard or pass?",
-        "7♥ makes a set with 7♣ and 7♦, so taking it turns three loose cards into a meld.",
+        "The first card: take it or not?",
+        "The round starts with one card face up: the 7♥. You already have 7♣ and 7♦. Do you take the 7♥?",
+        "Take it! 7♣ 7♦ 7♥ are three cards with the same number. That is a group, called a meld. Three loose cards just became one group.",
         position({ seed: 11, phase: "offer", hand: ["7♣", "7♦", "K♠", "Q♥", "9♣", "4♠", "2♦", "J♦", "5♣", "8♥"], top: "7♥" }),
-        [option("Take 7♥", "take"), option("Pass", "pass")],
+        [option("Take 7♥", "take"), option("Pass, do not take it", "pass")],
         0,
       ),
       q(
-        "Draw or take the discard",
-        "You hold 5♠ 6♠ and the discard pile shows 4♠. Take the 4♠ or draw from the stock?",
-        "4♠ completes the run 4♠ 5♠ 6♠. A card that finishes a meld is worth taking from the discard pile.",
+        "Take the card you need",
+        "You have 5♠ and 6♠. The face-up card on the discard pile is 4♠. Do you take the 4♠, or a hidden card from the stock?",
+        "Take the 4♠! 4♠ 5♠ 6♠ are in a row and all spades. That makes a group. When the face-up card finishes a group, take it.",
         position({ seed: 12, phase: "draw", hand: ["5♠", "6♠", "K♣", "Q♦", "9♥", "J♠", "2♣", "8♦", "10♥", "3♥"], top: "4♠" }),
-        [option("Draw from the stock", "draw"), option("Take 4♠", "take")],
+        [option("Take a hidden card from the stock", "draw"), option("Take 4♠", "take")],
         1,
       ),
       q(
-        "Throw your highest loose card",
-        "You have two melds and five loose cards: K♣, 9♦, 3♥, 2♠ and A♣. Which card should you discard?",
-        "K♣ is not in a meld and costs 10 points, the most of your loose cards. Throwing it lowers your deadwood the most.",
+        "Throw away your biggest loose card",
+        "You have two groups and five loose cards: K♣, 9♦, 3♥, 2♠ and A♣. You must throw one card away. Which one?",
+        "The K♣! It is not in a group, and a King is worth 10 points. That is the most of all your loose cards. Throwing it away makes your deadwood go down the most.",
         position({ seed: 13, phase: "discard", hand: ["4♠", "5♠", "6♠", "8♣", "8♥", "8♦", "K♣", "9♦", "3♥", "2♠", "A♣"] }),
-        [option("Discard 2♠", "discard", C("2♠")), option("Discard K♣", "discard", C("K♣")), option("Discard 8♣", "discard", C("8♣"))],
+        [option("Throw away 2♠", "discard", C("2♠")), option("Throw away K♣", "discard", C("K♣")), option("Throw away 8♣", "discard", C("8♣"))],
         1,
       ),
       q(
-        "Knock with 10 or less",
-        "After you discard K♦ your loose cards are 3♣, 2♥ and A♠: 6 points. What is the strongest move?",
-        "With 6 deadwood (10 or less) you may knock: discard K♦ face down and end the hand while Max still holds many points.",
+        "Knock when you have 10 or less",
+        "If you throw away the K♦, your loose cards are 3♣, 2♥ and A♠. 3 and 2 and 1 make 6 points. What is the best move?",
+        "Knock! Your deadwood is 6. That is 10 or less, so you are allowed to knock. Knocking stops the round now, while Max still has lots of points in his hand.",
         position({ seed: 14, phase: "discard", hand: ["4♠", "5♠", "6♠", "7♠", "9♣", "9♥", "9♦", "K♦", "3♣", "2♥", "A♠"] }),
-        [option("Discard K♦ and keep playing", "discard", C("K♦")), option("Knock, discarding K♦", "knock", C("K♦")), option("Gin with K♦", "gin", C("K♦"))],
+        [option("Throw away K♦ and keep playing", "discard", C("K♦")), option("Knock and throw away K♦", "knock", C("K♦")), option("Go gin and throw away K♦", "gin", C("K♦"))],
         1,
       ),
       q(
-        "Go gin",
-        "Discard 8♣ and every other card is in a meld. What do you do?",
-        "No deadwood at all is gin. Gin scores 25 extra points plus Max's deadwood, and Max cannot lay off.",
+        "Gin: no loose cards at all",
+        "If you throw away the 8♣, all your other cards are in groups. What do you do?",
+        "Go gin! Gin means you have no deadwood at all. You get 25 bonus points, and Max's deadwood points too. And Max cannot add his cards to your groups.",
         position({ seed: 15, phase: "discard", hand: ["2♥", "3♥", "4♥", "5♥", "J♠", "J♦", "J♣", "6♦", "7♦", "8♦", "8♣"] }),
-        [option("Knock, discarding 8♣", "knock", C("8♣")), option("Go gin, discarding 8♣", "gin", C("8♣")), option("Discard 8♣", "discard", C("8♣"))],
+        [option("Knock and throw away 8♣", "knock", C("8♣")), option("Go gin and throw away 8♣", "gin", C("8♣")), option("Throw away 8♣ and keep playing", "discard", C("8♣"))],
         1,
       ),
       q(
-        "Lay off after a knock",
-        "Max knocked with the run 5♥ 6♥ 7♥ among his melds. You hold 8♥. What should you do with it?",
-        "8♥ extends Max's run 5♥ 6♥ 7♥. Laying it off removes 8 points from your deadwood.",
+        "Add your cards to Max's groups",
+        "Max knocked. One of his groups is 5♥ 6♥ 7♥. You have the 8♥. What do you do with it?",
+        "Add it to Max's group! The 8♥ comes right after the 7♥. Now it is not your deadwood anymore, so you have 8 points less. This is called laying off.",
         position(LAY_SPEC),
-        [option("Lay off 8♥ on the run", "layoff", C("8♥"), { meld: layMeld() }), option("Done: keep 8♥", "done")],
+        [option("Add 8♥ to Max's group", "layoff", C("8♥"), { meld: layMeld() }), option("Keep the 8♥", "done")],
         0,
       ),
     ].map((x, i) => Object.assign(x, { tag: TAGS[i] }));
@@ -1008,10 +1018,10 @@
         id: "dr-dw-gin1",
         tag: "deadwood",
         game: "gin",
-        ask: "You hold two melds and five loose cards: K♥, 9♠, 6♥, 2♦ and A♥. Which card do you discard?",
-        explain: "K♥ is the loose card that costs the most. Throwing it cuts your deadwood by 10 and brings a knock closer.",
+        ask: "You have two groups and five loose cards: K♥, 9♠, 6♥, 2♦ and A♥. Which card do you throw away?",
+        explain: "The K♥ is the loose card worth the most points. Throwing it away makes your deadwood 10 points smaller, so you can knock sooner.",
         build: position({ seed: 31, phase: "discard", turns: 3, hand: ["3♣", "4♣", "5♣", "Q♠", "Q♥", "Q♦", "K♥", "9♠", "6♥", "2♦", "A♥"] }),
-        options: [option("Discard 2♦", "discard", C("2♦")), option("Discard K♥", "discard", C("K♥")), option("Discard Q♠", "discard", C("Q♠"))],
+        options: [option("Throw away 2♦", "discard", C("2♦")), option("Throw away K♥", "discard", C("K♥")), option("Throw away Q♠", "discard", C("Q♠"))],
         good: 1,
         check: "rollout",
       },
@@ -1019,10 +1029,10 @@
         id: "dr-dw-gin2",
         tag: "deadwood",
         game: "gin",
-        ask: "Your run 7♦ 8♦ 9♦ 10♦ is complete. Which card do you discard: K♠, 10♦ or J♣?",
-        explain: "Keep the run together and throw K♠, the highest loose card. Breaking the run or the pair of jacks leaves more deadwood.",
+        ask: "Your group 7♦ 8♦ 9♦ 10♦ is finished. Which card do you throw away: K♠, 10♦ or J♣?",
+        explain: "Keep your group together and throw away the K♠, your biggest loose card. If you break up the group or your two Jacks, you have more deadwood.",
         build: position({ seed: 32, phase: "discard", turns: 3, hand: ["7♦", "8♦", "9♦", "10♦", "J♣", "J♥", "5♠", "K♠", "4♥", "3♣", "A♠"] }),
-        options: [option("Discard 10♦", "discard", C("10♦")), option("Discard J♣", "discard", C("J♣")), option("Discard K♠", "discard", C("K♠"))],
+        options: [option("Throw away 10♦", "discard", C("10♦")), option("Throw away J♣", "discard", C("J♣")), option("Throw away K♠", "discard", C("K♠"))],
         good: 2,
         check: "rollout",
       },
@@ -1031,10 +1041,10 @@
         measure: "points",
         tag: "knock-timing",
         game: "gin",
-        ask: "Discarding K♠ leaves every other card in a meld. Discarding 4♣ lets you knock with 10. Which is better?",
-        explain: "Gin can never be undercut and scores 25 extra. A knock with 10 deadwood can lose to an undercut.",
+        ask: "If you throw away the K♠, all your other cards are in groups. If you throw away the 4♣, you can knock with 10. Which is better?",
+        explain: "Go gin! Gin always wins the round and gives 25 bonus points. If you knock with 10, Max may have 10 or less too, and then Max wins the round.",
         build: position({ seed: 33, phase: "discard", turns: 5, hand: ["A♣", "2♣", "3♣", "4♣", "7♠", "7♥", "7♦", "9♥", "10♥", "J♥", "K♠"] }),
-        options: [option("Knock, discarding 4♣", "knock", C("4♣")), option("Go gin, discarding K♠", "gin", C("K♠"))],
+        options: [option("Knock and throw away 4♣", "knock", C("4♣")), option("Go gin and throw away K♠", "gin", C("K♠"))],
         good: 1,
         check: "rollout",
       },
@@ -1043,10 +1053,10 @@
         measure: "points",
         tag: "knock-timing",
         game: "gin",
-        ask: "Only 3 cards are left in the stock. Discard K♣ and only A♥ is outside your melds. Knock now, or keep playing for gin?",
-        explain: "You will not draw again: after Max's turn only two cards are left and the hand is void. Knock now with 1 deadwood and take the points.",
+        ask: "Only 3 cards are left in the stock. If you throw away the K♣, only the A♥ is not in a group. Knock now, or keep playing for gin?",
+        explain: "Knock now! The stock is almost empty. When only 2 cards are left, the round ends and nobody gets points. Knock now with 1 point of deadwood and win the points.",
         build: position({ seed: 34, phase: "discard", turns: 12, stock: 3, hand: ["5♠", "6♠", "7♠", "Q♣", "Q♦", "Q♥", "8♦", "9♦", "10♦", "A♥", "K♣"] }),
-        options: [option("Discard K♣ and keep playing", "discard", C("K♣")), option("Knock, discarding K♣", "knock", C("K♣"))],
+        options: [option("Throw away K♣ and keep playing", "discard", C("K♣")), option("Knock and throw away K♣", "knock", C("K♣"))],
         good: 1,
         check: "rollout",
       },
@@ -1054,10 +1064,10 @@
         id: "dr-mt-gin1",
         tag: "meld-timing",
         game: "gin",
-        ask: "The discard pile shows 9♣. You hold 9♥ and 9♠. Take the 9♣ or draw from the stock?",
-        explain: "9♣ completes a set of nines at once. A card from the stock only helps you sometimes.",
+        ask: "The face-up card is 9♣. You have 9♥ and 9♠. Do you take the 9♣, or a hidden card from the stock?",
+        explain: "Take the 9♣! With it you have three 9s, and that is a group right away. A hidden card from the stock only helps you sometimes.",
         build: position({ seed: 35, phase: "draw", turns: 2, hand: ["9♥", "9♠", "K♦", "Q♣", "J♠", "2♥", "3♦", "6♣", "7♥", "4♠"], top: "9♣" }),
-        options: [option("Draw from the stock", "draw"), option("Take 9♣", "take")],
+        options: [option("Take a hidden card from the stock", "draw"), option("Take 9♣", "take")],
         good: 1,
         check: "rollout",
       },
@@ -1099,14 +1109,15 @@
     const m = K.el("div", "coach-metrics");
     K.pill(m, "Cards to draw: " + v.stock);
     K.pill(m, "Your deadwood: " + v.deadwood);
-    K.pill(m, "Your melds: " + v.mine.melds.length);
+    K.pill(m, "Your groups: " + v.mine.melds.length);
     node.append(m);
-    if (v.knock && v.phase === "layoff") v.knock.melds.forEach((mm, i) => K.row(node, "Max's meld " + (i + 1), mm));
-    K.row(node, v.phase === "offer" ? "Upcard" : "Discard pile", v.top);
-    if (v.oppKnown && v.oppKnown.length) K.row(node, "Max holds (taken from the discard)", v.oppKnown);
+    // Only the opponent's knock melds get their own rows: after your own knock they are already "Your group" rows.
+    if (v.knock && v.phase === "layoff" && v.knock.p !== (v.seat === undefined ? 0 : v.seat)) v.knock.melds.forEach((mm, i) => K.row(node, "Max's group " + (i + 1), mm));
+    K.row(node, v.phase === "offer" ? "First face-up card" : "Discard pile (face up)", v.top);
+    if (v.oppKnown && v.oppKnown.length) K.row(node, "Max took these from the discard pile", v.oppKnown);
     if (v.mine.melds.length) {
       const byId = new Map(v.hand.map((c) => [c.id, c]));
-      v.mine.melds.forEach((ids, i) => K.row(node, "Your meld " + (i + 1), ids.map((id) => byId.get(id))));
+      v.mine.melds.forEach((ids, i) => K.row(node, "Your group " + (i + 1), ids.map((id) => byId.get(id))));
     }
   }
   function actionLabel(a, v, hide) {
@@ -1116,21 +1127,21 @@
       case "take":
         return "Take " + label(top) + " from the discard pile";
       case "draw":
-        return "Draw from the stock";
+        return "Take a hidden card from the stock";
       case "pass":
-        return "Pass";
+        return "Pass, do not take it";
       case "discard":
-        return "Discard " + (hide ? "a card" : label(c));
+        return "Throw away " + (hide ? "a card" : label(c));
       case "knock":
-        return "Knock, discarding " + label(c);
+        return "Knock and throw away " + label(c);
       case "gin":
-        return "Go gin, discarding " + label(c);
+        return "Go gin and throw away " + label(c);
       case "layoff":
-        return "Lay off " + label(c) + " on meld " + (a.meld + 1);
+        return "Add " + label(c) + " to Max's group " + (a.meld + 1);
       case "done":
-        return "Done laying off";
+        return "Done adding cards";
       case "next":
-        return "Next hand";
+        return "Next round";
     }
     return "";
   }
@@ -1140,6 +1151,8 @@
     label: actionLabel,
     topics: TOPICS,
     goal: GOAL,
+    plain: true,
+    examples: EXAMPLES,
     // practice and lessons: one hand is one match
     prepare(s) {
       s.handOnly = true;
