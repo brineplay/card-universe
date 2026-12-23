@@ -1518,42 +1518,42 @@
   };
   function why(v, a) {
     if (!a) return "";
-    if (a.type === "next") return "Start the next deal.";
+    if (a.type === "next") return "Start the next round.";
     if (v.phase === "auction") {
       const f = features(v.hand || []);
       const c = fromMove(a);
-      if (c.type === "pass") return "Pass. With " + f.hcp + " points there is no better call here, and passing tells partner your hand is limited.";
-      if (c.type === "double") return "Double. Either they bid too high for the points your side holds, or (right after their opening) you ask partner to choose a suit.";
-      if (c.type === "redouble") return "Redouble. You expect to make the contract, so the score doubles again.";
-      if (c.strain === "N") return "Bid " + bidName(a) + ". You have " + f.hcp + " points and stoppers, so notrump suits the hand.";
-      return "Bid " + bidName(a) + ". With " + f.hcp + " points and " + f.len[c.strain] + " cards in " + SUIT_OF[c.strain] + ", this shows your hand to partner.";
+      if (c.type === "pass") return "Pass. With " + f.hcp + " points you have nothing better to say, and passing tells your partner your hand is not strong.";
+      if (c.type === "double") return "Double. Either they bid too high for your team's points, or you ask your partner to pick a suit.";
+      if (c.type === "redouble") return "Redouble. You think your team will keep its promise, so the points double again.";
+      if (c.strain === "N") return "Bid " + bidName(a) + ". You have " + f.hcp + " points and good cards in every suit, so NT (no trumps) fits your hand.";
+      return "Bid " + bidName(a) + ". With " + f.hcp + " points and " + f.len[c.strain] + " cards in " + SUIT_OF[c.strain] + ", this tells your partner about your hand.";
     }
     const c = cardOf(v, a.id);
     if (!c) return "";
-    if (!v.trick.length) return "Lead the " + label(c) + ". Leading from your strongest or longest suit sets up tricks for your side.";
+    if (!v.trick.length) return "Play the " + label(c) + " first. Starting with your strongest or longest suit helps your team win tricks.";
     const lead = v.trick[0].card.s;
     if (c.s !== lead) {
       const trump = v.contract && SUIT_OF[v.contract.strain];
-      return c.s === trump ? "Ruff with the " + label(c) + ". You have no " + lead + " left, and a trump wins the trick." : "Discard the " + label(c) + ". You cannot follow suit, and it is your least useful card.";
+      return c.s === trump ? "Play the " + label(c) + ", a trump. You have no " + lead + " left, and a trump wins the trick." : "Throw away the " + label(c) + ". You have no card of the first suit, and this card helps you the least.";
     }
-    return "Play the " + label(c) + ". It is the cheapest card that does the job: win the trick when you can, and play low when your partner already wins it.";
+    return "Play the " + label(c) + ". It is the smallest card that does the job. Win the trick if you can, and play a small card if your partner is already winning.";
   }
   function nudge(v, a) {
-    if (v.phase === "auction") return "Count your points (ace 4, king 3, queen 2, jack 1) and your longest suit. What does that tell partner?";
-    if (!v.trick || !v.trick.length) return "Which suit gives your side the most tricks? Start with a strong sequence or your longest suit.";
-    return "Who is winning the trick right now? If it is your partner, play low. If not, can you win it cheaply?";
+    if (v.phase === "auction") return "Count your points (Ace 4, King 3, Queen 2, Jack 1) and find your longest suit. What do you want to tell your partner?";
+    if (!v.trick || !v.trick.length) return "Which suit can win your team the most tricks? Start with your longest suit, or with high cards in a row like K Q J.";
+    return "Who is winning this trick right now? If it is your partner, play a small card. If not, can you win it with a small card?";
   }
   function judge(v, a) {
     const rec = recommendView(v);
     if (!rec || !a || (rec.type === a.type && rec.id === a.id && rec.bid === a.bid)) return null;
     if (v.phase === "auction") {
-      if (rec.type === "bid" && a.type === "pass") return "Your hand was worth a bid: " + bidName(rec) + ".";
-      if (rec.type === "pass" && a.type === "bid") return "Passing was enough here. Bidding again risks going too high.";
+      if (rec.type === "bid" && a.type === "pass") return "Your hand was good enough to bid: " + bidName(rec) + ".";
+      if (rec.type === "pass" && a.type === "bid") return "Passing was enough here. Bidding again could go too high.";
       if (rec.type === "bid" && a.type === "bid") {
         const r = fromMove(rec),
           x = fromMove(a);
-        if (x.level > r.level) return bidName(a) + " goes higher than the hand needs. " + bidName(rec) + " was enough.";
-        if (x.level < r.level) return "Your side has enough points for more: " + bidName(rec) + ".";
+        if (x.level > r.level) return bidName(a) + " goes higher than your hand needs. " + bidName(rec) + " was enough.";
+        if (x.level < r.level) return "Your team has enough points for more: " + bidName(rec) + ".";
       }
       return null;
     }
@@ -1561,7 +1561,7 @@
       b = cardOf(v, rec.id);
     if (!c || !b || !v.trick.length) return null;
     const win = trickWinner(v.trick, v.contract && SUIT_OF[v.contract.strain]);
-    if (side(win) === side(v.seatToPlay) && c.v > b.v && c.s === b.s) return "Your partner was already winning: the " + label(b) + " saves your " + label(c) + ".";
+    if (side(win) === side(v.seatToPlay) && c.v > b.v && c.s === b.s) return "Your partner was already winning. Play the " + label(b) + " and save your " + label(c) + ".";
     if (c.s === b.s && c.v > b.v) return "The " + label(b) + " was enough. Keep your higher cards for later tricks.";
     return null;
   }
@@ -1614,53 +1614,59 @@
     };
   }
   const TOPICS = [
-    "Two partnerships: you and your partner (North) against East and West. Bid for a contract, then try to win at least the number of tricks you promised.",
-    "52 cards, 13 each. In the auction each player bids a number of tricks above six and a trump suit or notrump (NT), or passes. The highest bid becomes the contract. Count points: ace 4, king 3, queen 2, jack 1.",
-    "The player left of the declarer leads, then dummy's hand goes face up and the declarer plays it. Follow suit if you can; otherwise you may trump. The highest trump, or the highest card of the suit led, wins the trick.",
-    "With your partner: open with 12 or more points, raise partner's suit when you hold three or four cards of it, and aim for game (3NT, 4♥, 4♠) with 25 points between you. In play, win cheaply and do not beat your partner's winning card.",
+    "You and your partner (North) are a team. You play against East and West.\nFirst you say how many tricks your team will win. Then you try to win at least that many.",
+    "There are 52 cards, and everyone gets 13.\nA trick: everyone puts down one card, and the best card wins all four.\nCount your points: Ace = 4, King = 3, Queen = 2, Jack = 1. More points means a stronger hand.\nFirst comes the bidding. You take turns. You can pass, or make a bid like 1♠.\nThe number in a bid is how many tricks over 6 you will win. 1♠ means 7 tricks, and 4♠ means 10 tricks.\nThe suit in the bid becomes the trump suit. A trump beats every card of the other suits. NT means no trumps.\nThe last bid is the contract. It is your team's promise.",
+    "The player who made the last bid is called the declarer.\nThe player on the declarer's left puts down the first card.\nThen the declarer's partner puts all their cards face up. These cards are called the dummy, and the declarer plays them too.\nIf you have a card of the suit that was played first, you must play it. If you do not, you can play a trump or any other card.\nThe highest trump wins the trick. With no trump, the highest card of the first suit wins.",
+    "Start the bidding when you have 12 points or more.\nIf your partner bids a suit and you have 3 or 4 cards of it, bid that suit too.\nWhen you and your partner have 25 points together, bid high: 3NT, 4♥ or 4♠. That gives lots of points.\nWhen you play, win a trick with your smallest card that is still good enough.\nIf your partner is already winning the trick, play a small card.",
   ];
-  const GOAL = "Bid the contract your partnership can make, then take at least that many tricks. Score more points than the other side over four deals.";
+  const GOAL = "You and your partner are a team. Say how many tricks your team can win, then win at least that many.";
+  const EXAMPLES = {
+    1: [
+      { label: "Points: 4, 3, 2 and 1", cards: ["A♠", "K♥", "Q♦", "J♣"] },
+      { label: "A trick: the A♠ wins all four", cards: ["5♠", "K♠", "A♠", "9♠"] },
+    ],
+  };
   function lessons(K) {
     const { q, option } = K;
     const B_ = (label, bid) => option(label, "bid", null, { bid });
     const TAGS = ["bid-accuracy", "bid-accuracy", "bid-accuracy", "bid-accuracy", "cheap-win", "partner-overtake"];
     return [
       q(
-        "Open the bidding",
-        "You are the dealer with ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2: 13 points and five spades. What do you call?",
-        "With 12 or more points you open. A five-card major is shown first: 1♠.",
+        "Start the bidding",
+        "You start the bidding. You have ♠A K 9 7 4 ♥K 6 ♦Q 8 3 ♣J 5 2. That is 13 points and five spades. What do you say?",
+        "With 12 points or more, you start the bidding. You have five spades, so say spades: 1♠.",
         position({ seed: 41, dealer: 0, hands: { 0: "AS KS 9S 7S 4S KH 6H QD 8D 3D JC 5C 2C" } }),
         [option("Pass", "pass"), B_("1♠", "1S"), B_("1NT", "1N")],
         1,
       ),
       q(
-        "Open 1NT",
-        "You are the dealer with ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2: 15 points and no short suit. What do you call?",
-        "15 to 17 points with an even shape (no singleton, at most one doubleton) opens 1NT. One bid tells partner almost everything.",
+        "Bid 1NT",
+        "You start the bidding. You have ♠K Q 4 ♥A J 7 3 ♦K 10 5 ♣Q 6 2. That is 15 points, and you have cards in every suit. What do you say?",
+        "With 15, 16 or 17 points and cards in every suit, say 1NT. That one bid tells your partner a lot about your hand.",
         position({ seed: 42, dealer: 0, hands: { 0: "KS QS 4S AH JH 7H 3H KD 10D 5D QC 6C 2C" } }),
         [B_("1♥", "1H"), B_("1NT", "1N"), B_("2NT", "2N")],
         1,
       ),
       q(
-        "Raise your partner",
-        "Your partner opened 1♥. You hold ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2: 7 points and four hearts. What do you call?",
-        "Four cards in partner's major and 6 to 9 points: raise to 2♥. Partner now knows you have a fit.",
+        "Help your partner's suit",
+        "Your partner said 1♥. You have ♠8 5 ♥K 9 7 2 ♦A 6 4 3 ♣10 8 2. That is 7 points and four hearts. What do you say?",
+        "You have four hearts and 6 to 9 points, so say 2♥. Now your partner knows you like hearts too.",
         position({ seed: 43, dealer: 2, hands: { 0: "8S 5S KH 9H 7H 2H AD 6D 4D 3D 10C 8C 2C", 2: "AS QS 4S AH QH JH 8H 3H KD 7D 5D 4C 3C" }, calls: ["1H", "P"] }),
         [option("Pass", "pass"), B_("2♥", "2H"), B_("4♥", "4H")],
         1,
       ),
       q(
-        "Bid game with enough points",
-        "Partner opened 1NT (15 to 17). You hold ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 points. What do you call?",
-        "10 plus partner's 15 to 17 makes at least 25: enough for game. Bid 3NT.",
+        "Bid high with enough points",
+        "Your partner said 1NT. That means 15 to 17 points. You have ♠Q 7 3 ♥K J 5 ♦A 9 6 2 ♣8 4 3: 10 points. What do you say?",
+        "Your 10 points and your partner's 15 to 17 make at least 25 together. That is enough to bid high: say 3NT.",
         position({ seed: 44, dealer: 2, hands: { 0: "QS 7S 3S KH JH 5H AD 9D 6D 2D 8C 4C 3C", 2: "AS JS 5S AH 9H 4H KD QD 3D KC 9C 7C 2C" }, calls: ["1N", "P"] }),
         [option("Pass", "pass"), B_("2NT", "2N"), B_("3NT", "3N")],
         2,
       ),
       q(
-        "Win cheaply",
-        "You declare 1NT. West leads ♦4, dummy plays ♦2 and East plays ♦10. You are last to play and hold ♦A J 3. Which card do you play?",
-        "Both the ace and the jack win, so play the cheaper one: ♦J. Your ace still controls the suit later.",
+        "Win with a smaller card",
+        "You won the bidding with 1NT. West plays ♦4, the dummy plays ♦2 and East plays ♦10. You play last. You have ♦A J 3. Which card do you play?",
+        "Both the Ace and the Jack beat the 10. Use the smaller one, ♦J. Keep your Ace to win another trick later.",
         position({
           seed: 45,
           dealer: 0,
@@ -1673,8 +1679,8 @@
       ),
       q(
         "Do not beat your partner",
-        "West declares 1♦. Your partner (North) leads ♣A and East follows with ♣4. You hold ♣K 8 5. Which card do you play?",
-        "Partner's ace already wins the trick. Play low (♣5) and keep the king to win a trick of its own later.",
+        "West won the bidding with 1♦. Your partner (North) plays ♣A, and East plays ♣4. You have ♣K 8 5. Which card do you play?",
+        "Your partner's Ace already wins this trick. Play a small card (♣5) and keep your King. It can win its own trick later.",
         position({
           seed: 46,
           dealer: 1,
@@ -1700,8 +1706,8 @@
       {
         id: "dr-bid-br1",
         tag: "bid-accuracy",
-        ask: "Partner opened 1♠. You hold four spades and 14 points: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. What do you call?",
-        explain: "Your side has at least 26 points and a spade fit: bid the game, 4♠. 2♠ would let partner pass in a partscore.",
+        ask: "Your partner said 1♠. You have four spades and 14 points: ♠K 9 6 3 ♥A K 7 4 ♦A 7 2 ♣8 4. What do you say?",
+        explain: "Together you have at least 26 points and lots of spades. So bid high: 4♠. If you say 2♠, your partner might stop too low.",
         spec: { seed: 51, dealer: 2, hands: { 0: "KS 9S 6S 3S AH KH 7H 4H AD 7D 2D 8C 4C", 2: "AS QS JS 8S 4S QH 3H KD 9D 5D 6C 3C 2C" }, calls: ["1S", "P"] },
         options: [B_("2♠", "2S"), B_("4♠", "4S"), option("Pass", "pass")],
         good: 1,
@@ -1710,8 +1716,8 @@
       {
         id: "dr-bid-br2",
         tag: "bid-accuracy",
-        ask: "Partner opened 1NT (15 to 17). You hold 5 points and no long suit: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. What do you call?",
-        explain: "Even with partner's best hand your side has 22 points at most. Pass: 1NT is the right contract.",
+        ask: "Your partner said 1NT (15 to 17 points). You have only 5 points and no long suit: ♠9 7 4 ♥Q 8 5 ♦J 6 3 2 ♣K 7 4. What do you say?",
+        explain: "Even at best, your team has only 22 points. That is not enough to go higher. Pass: 1NT is just right.",
         spec: { seed: 52, dealer: 2, hands: { 0: "9S 7S 4S QH 8H 5H JD 6D 3D 2D KC 7C 4C", 2: "AS QS 3S AH JH 4H AD QD 5D QC 9C 3C 2C" }, calls: ["1N", "P"] },
         options: [option("Pass", "pass"), B_("3NT", "3N"), B_("2NT", "2N")],
         good: 0,
@@ -1720,8 +1726,8 @@
       {
         id: "dr-cw-br1",
         tag: "cheap-win",
-        ask: "You declare 4♠. West leads ♥8, dummy plays ♥2 and East plays ♥9. You are last to play with ♥A 10 3. Which card do you play?",
-        explain: "♥10 already beats the 9. Winning with the ace would waste it; keep it to win another heart trick later.",
+        ask: "You won the bidding with 4♠. West plays ♥8, the dummy plays ♥2 and East plays ♥9. You play last. You have ♥A 10 3. Which card do you play?",
+        explain: "Your ♥10 already beats the 9. Do not waste your Ace. Keep it to win another heart trick later.",
         spec: {
           seed: 53,
           dealer: 0,
@@ -1736,8 +1742,8 @@
       {
         id: "dr-cw-br2",
         tag: "cheap-win",
-        ask: "You declare 4♠ and have no clubs. West leads ♣5, dummy plays ♣2 and East's ♣K is winning. Your trumps are ♠A J 9 4 2. How do you win the trick?",
-        explain: "Any trump wins this trick, so ruff with the lowest, ♠2. The ace and jack still win tricks later.",
+        ask: "You won the bidding with 4♠, and you have no clubs. West plays ♣5, the dummy plays ♣2, and East's ♣K is winning. Your trumps are ♠A J 9 4 2. How do you win the trick?",
+        explain: "Any trump wins this trick, so use your smallest one, ♠2. Your Ace and Jack can still win tricks later.",
         spec: {
           seed: 54,
           dealer: 0,
@@ -1745,15 +1751,15 @@
           calls: ["1S", "P", "3S", "P", "4S", "P", "P", "P"],
           plays: ["5C", "2C", "KC"],
         },
-        options: [option("Ruff with ♠A", "play", CODE("A♠")), option("Ruff with ♠2", "play", CODE("2♠")), option("Discard ♦2", "play", CODE("2♦"))],
+        options: [option("Trump with ♠A", "play", CODE("A♠")), option("Trump with ♠2", "play", CODE("2♠")), option("Throw away ♦2", "play", CODE("2♦"))],
         good: 1,
         known: [2],
       },
       {
         id: "dr-po-br1",
         tag: "partner-overtake",
-        ask: "West declares 4♥. Your partner (North) leads ♠K and East follows with ♠8. You hold ♠A 6. Which card do you play?",
-        explain: "Partner's king is already winning. Play ♠6 and keep your ace: it wins a spade trick of its own later.",
+        ask: "West won the bidding with 4♥. Your partner (North) plays ♠K, and East plays ♠8. You have ♠A 6. Which card do you play?",
+        explain: "Your partner's King is already winning. Play ♠6 and keep your Ace. It can win a spade trick of its own later.",
         spec: {
           seed: 55,
           dealer: 1,
@@ -1768,8 +1774,8 @@
       {
         id: "dr-po-br2",
         tag: "partner-overtake",
-        ask: "West declares 2♠. Your partner (North) leads ♦A and East follows with ♦7. You hold ♦K Q 5. Which card do you play?",
-        explain: "Partner already wins the trick. Play ♦5 and keep the king and queen: they become winners now that the ace is gone.",
+        ask: "West won the bidding with 2♠. Your partner (North) plays ♦A, and East plays ♦7. You have ♦K Q 5. Which card do you play?",
+        explain: "Your partner already wins the trick. Play ♦5 and keep your King and Queen. Now that the Ace is gone, they can win tricks later.",
         spec: {
           seed: 56,
           dealer: 1,
@@ -1821,7 +1827,7 @@
     const m = K.el("div", "coach-metrics");
     if (v.contract) {
       K.pill(m, "Contract: {0} by {1}".replace("{0}", callText({ type: "bid", level: v.contract.level, strain: v.contract.strain }) + ["", " X", " XX"][v.contract.doubled]).replace("{1}", K.nameOf(v.contract.declarer)));
-      K.pill(m, "Tricks: your side {0}, theirs {1}".replace("{0}", v.tricks[side(v.seat)]).replace("{1}", v.tricks[1 - side(v.seat)]));
+      K.pill(m, "Tricks: your team {0}, theirs {1}".replace("{0}", v.tricks[side(v.seat)]).replace("{1}", v.tricks[1 - side(v.seat)]));
     } else K.pill(m, "Your points: " + v.hcp);
     if (v.phase === "auction")
       K.pill(m, v.auction.length ? "Bidding: {0}".replace("{0}", v.auction.map((x) => K.nameOf(x.p) + " " + callText(x.call)).join(", ")) : "Bidding: you start");
@@ -1834,7 +1840,7 @@
     if (a.type === "pass") return "Pass";
     if (a.type === "double") return "Double";
     if (a.type === "redouble") return "Redouble";
-    if (a.type === "next") return "Next deal";
+    if (a.type === "next") return "Next round";
     if (a.type === "play") {
       const c = cardOf(v, a.id);
       // the declarer also plays the dummy's cards, which are not in v.hand
@@ -1849,6 +1855,8 @@
     label: actionLabel,
     topics: TOPICS,
     goal: GOAL,
+    plain: true,
+    examples: EXAMPLES,
     // practice and lessons: one deal is one match
     prepare(s) {
       s.handOnly = true;
