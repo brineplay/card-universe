@@ -29,7 +29,7 @@ const goals={
  "nine":"Put down all your cards by building four lines of cards. Every line starts with a 9.",
  "akulina":"Make pairs and get rid of your cards. Do not be the one left with the Queen of spades (Q♠).",
  "101":"Be the first to put down all your cards. Some cards make the next player take more cards.",
- "cheat":"Get rid of your cards. Put one card down face down and say what it is. You can tell the truth, or fib!",
+ "cheat":"Get rid of all your cards. Put 1 to 3 cards face down and say what they are. You can tell the truth, or fib!",
  "president":"Be the first to put down all your cards. Each card must be higher than the last one. In this game, 2 is the highest card.",
  "hearts":"Try to get the fewest points. Each ♥ costs 1 point, and the Q♠ costs 13.",
  "spades":"Work with your teammate. Say how many times your team will win the four cards, then win at least that many.",
@@ -66,7 +66,7 @@ function why(id,v,a,playerName=()=> 'Max'){if(modCoach(id)&&modCoach(id).why)ret
  case 'play':
   if(v.kind==='uno'){let match=v.pen?'The special card adds to the extra cards the next player must take.':c?.c==='wild'?'Wild cards can be played without matching a color.':c?.c===v.active?'Its '+v.active+' color matches the table.':c?.t===top?.t?'Its number or picture matches the table.':'This card has a matching second color and your power is on.';return 'Tap '+cn+'. '+match+' '+(id==='wild'&&c?.t==='wild'?'All cards are Wild in this version.':specialWhy(c?.t))+(c?.t==='d4'&&!['mercy','chaos','wild'].includes(id)?' You can use Draw Four only when you have no card of the color to match.':'')+(['mercy','chaos'].includes(id)&&c?.t==='7'?' A 7 exchanges hands with another player.':'')+(['mercy','chaos'].includes(id)&&c?.t==='0'?' A 0 passes everyone’s cards to the next player.':'')+(a.color?' Choose '+colors(a.color)+' so everyone matches that color next.':'')+(a.target!=null?' Choose '+nm(a.target)+'.':'')}
   if(id==='eights'||id==='101'){let explain=c?.r==='8'&&id==='eights'||c?.r==='Q'&&id==='101'?'This card lets you choose a new card symbol.':sameSymbol?'The card symbol matches.':'Its number or letter matches the card on the table.';return 'Tap '+cn+'. '+explain+(a.color?' Choose '+symbol(a.color)+'.':'')+(id==='101'&&['6','7','A'].includes(c?.r)?' This special card affects the next player.':'')}
-  if(id==='cheat')return 'Tap '+cn+' to put it face down. You are saying it is '+rank(v.claim)+'. '+(String(c?.r)===String(v.claim)?'You are telling the truth.':'It is a different card; Max may check what you said.');
+  if(id==='cheat')return v.phase==='respond'?'Tap '+cn+' to add it face down. You are saying it is '+rank(v.claim)+'. '+(String(c?.r)===String(v.claim)?'You are telling the truth.':'It is a different card; Max may check what you said.'):'Tap '+cn+' to put it face down. You can put down up to 3 cards, then say what they are.';
   if(id==='president')return 'Tap '+cn+'. '+(c?.r==='2'?'A 2 beats every other card in this game.':'You can play it to start or beat the last card played. Higher cards beat lower ones.');
   if(id==='nine')return 'Tap '+cn+'. '+(c?.r==='9'?'A 9 starts a new line for that symbol.':'It fits next to a card already in the line, with the same symbol.');
   if(id==='rummy')return 'Tap '+cn+' to put it down and finish your turn. Keep the cards that can form a group.';
@@ -89,8 +89,10 @@ function why(id,v,a,playerName=()=> 'Max'){if(modCoach(id)&&modCoach(id).why)ret
  case 'marriage':return 'Play '+cn+' and announce your matching King and Queen. This earns extra points and makes their symbol stronger.';
  case 'point':return 'Tap '+nm(a.target)+'. This player receives one vote, which can make them pick up a card.';
  case 'roulette':return 'Choose '+colors(a.color)+'. Cards will be drawn until that color appears.';
- case 'challenge':return 'Tap Check the card. If Max did not tell the truth, Max takes the pile. If Max was truthful, you take it.';
- case 'accept':return 'Tap Believe Max. The face-down card stays hidden and play moves on to the next number or letter.';
+ case 'challenge':return 'Tap Don’t believe! The last cards are turned over. If one of them is not what Max said, Max takes the pile. If they are all true, you take it.';
+ case 'accept':return 'Tap I believe. The cards stay hidden and the next player decides. If everyone believes, the pile is set aside.';
+ case 'claim':return v.phase==='lead'?'Say what your face-down cards are: '+rank(a.rank)+'. It can be the truth, or a fib.':'Put your face-down cards on the pile as '+rank(a.rank)+' too.';
+ case 'back':return 'Take your face-down cards back into your hand.';
  case 'meld':return 'Put these three together: '+[a.id,a.b,a.c].map(i=>card(v.hand.find(c=>c.id===i))).join(', ')+'. They match by number or letter, or follow one another with the same symbol.';
  case 'layoff':return 'Add '+cn+' to the group already on the table. It fits with those cards and leaves your hand.';
  default:return 'Follow the highlighted button to continue. Watch how the table changes.';

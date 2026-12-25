@@ -1,0 +1,559 @@
+#Don’t believe!
+ru	Не верю!
+uk	Не вірю!
+es	¡No te creo!
+pt	Não acredito!
+fr	Je ne te crois pas !
+de	Glaub ich nicht!
+it	Non ci credo!
+pl	Nie wierzę!
+cs	Nevěřím!
+#I believe
+ru	Верю
+uk	Вірю
+es	Te creo
+pt	Acredito
+fr	Je te crois
+de	Glaub ich
+it	Ci credo
+pl	Wierzę
+cs	Věřím
+#I don't believe
+ru	Не верю
+uk	Не вірю
+es	No te creo
+pt	Não acredito
+fr	Je ne te crois pas
+de	Glaub ich nicht
+it	Non ci credo
+pl	Nie wierzę
+cs	Nevěřím
+#Take back
+ru	Забрать назад
+uk	Забрати назад
+es	Recoger
+pt	Pegar de volta
+fr	Reprendre
+de	Zurücknehmen
+it	Riprendi
+pl	Zabierz z powrotem
+cs	Vzít zpět
+#Say
+ru	Сказать
+uk	Сказати
+es	Decir
+pt	Dizer
+fr	Annoncer
+de	Ansagen
+it	Dichiara
+pl	Powiedz
+cs	Ohlásit
+#Say: {0}
+ru	Сказать: {0}
+uk	Сказати: {0}
+es	Decir: {0}
+pt	Dizer: {0}
+fr	Annoncer : {0}
+de	Ansagen: {0}
+it	Dichiara: {0}
+pl	Powiedz: {0}
+cs	Ohlásit: {0}
+#Add: {0}
+ru	Добавить: {0}
+uk	Додати: {0}
+es	Añadir: {0}
+pt	Adicionar: {0}
+fr	Ajouter : {0}
+de	Dazulegen: {0}
+it	Aggiungi: {0}
+pl	Dołóż: {0}
+cs	Přidat: {0}
+#Put face down
+ru	Положить рубашкой вверх
+uk	Покласти сорочкою догори
+es	Poner boca abajo
+pt	Pôr virada para baixo
+fr	Poser face cachée
+de	Verdeckt hinlegen
+it	Metti coperta
+pl	Połóż zakrytą
+cs	Položit lícem dolů
+#Put {0} face down
+ru	Положить {0} рубашкой вверх
+uk	Покласти {0} сорочкою догори
+es	Poner {0} boca abajo
+pt	Pôr {0} virada para baixo
+fr	Poser {0} face cachée
+de	{0} verdeckt hinlegen
+it	Metti {0} coperta
+pl	Połóż {0} zakrytą
+cs	Položit {0} lícem dolů
+#Rank
+ru	Ранг
+uk	Ранг
+es	Valor
+pt	Valor
+fr	Valeur
+de	Rang
+it	Valore
+pl	Figura
+cs	Hodnota
+#New round
+ru	Новый круг
+uk	Нове коло
+es	Nueva ronda
+pt	Nova rodada
+fr	Nouveau tour
+de	Neue Runde
+it	Nuovo giro
+pl	Nowa runda
+cs	Nové kolo
+#Ready to put down
+ru	Готовы положить
+uk	Готові покласти
+es	Listas para poner
+pt	Prontas para pôr
+fr	Prêtes à poser
+de	Bereit zum Hinlegen
+it	Pronte da mettere giù
+pl	Gotowe do położenia
+cs	Připraveno k položení
+#is putting down cards
+ru	кладёт карты
+uk	кладе карти
+es	está poniendo cartas
+pt	está pondo cartas
+fr	pose des cartes
+de	legt Karten hin
+it	sta mettendo giù carte
+pl	kładzie karty
+cs	pokládá karty
+#True!
+ru	Правда!
+uk	Правда!
+es	¡Era verdad!
+pt	Era verdade!
+fr	C’était vrai !
+de	Stimmt!
+it	Era vero!
+pl	Prawda!
+cs	Pravda!
+#A lie!
+ru	Обман!
+uk	Обман!
+es	¡Mentira!
+pt	Mentira!
+fr	Mensonge !
+de	Gelogen!
+it	Bugia!
+pl	Kłamstwo!
+cs	Lež!
+#You take the pile
+ru	Вы забираете стопку
+uk	Ви забираєте стопку
+es	Te llevas el montón
+pt	Você leva a pilha
+fr	Tu prends la pile
+de	Du nimmst den Stapel
+it	Prendi tu la pila
+pl	Zabierasz stos
+cs	Bereš si balíček
+#takes the pile
+ru	забирает стопку
+uk	забирає стопку
+es	se lleva el montón
+pt	leva a pilha
+fr	prend la pile
+de	nimmt den Stapel
+it	prende la pila
+pl	zabiera stos
+cs	si bere balíček
+#Everyone believed.
+ru	Все поверили.
+uk	Усі повірили.
+es	Todos se lo creyeron.
+pt	Todos acreditaram.
+fr	Tout le monde a cru.
+de	Alle haben es geglaubt.
+it	Tutti ci hanno creduto.
+pl	Wszyscy uwierzyli.
+cs	Všichni uvěřili.
+#The pile is set aside
+ru	Стопка ушла в бито
+uk	Стопка пішла у відбій
+es	El montón se aparta
+pt	A pilha é posta de lado
+fr	La pile est mise de côté
+de	Der Stapel kommt beiseite
+it	La pila viene messa da parte
+pl	Stos idzie na bok
+cs	Balíček jde stranou
+#Everyone believed. The pile is set aside
+ru	Все поверили. Стопка ушла в бито
+uk	Усі повірили. Стопка пішла у відбій
+es	Todos se lo creyeron. El montón se aparta
+pt	Todos acreditaram. A pilha é posta de lado
+fr	Tout le monde a cru. La pile est mise de côté
+de	Alle haben es geglaubt. Der Stapel kommt beiseite
+it	Tutti ci hanno creduto. La pila viene messa da parte
+pl	Wszyscy uwierzyli. Stos idzie na bok
+cs	Všichni uvěřili. Balíček jde stranou
+#Fours set aside
+ru	Сброшенные четвёрки
+uk	Скинуті четвірки
+es	Cuartetos apartados
+pt	Quadras postas de lado
+fr	Carrés mis de côté
+de	Vierlinge beiseite
+it	Poker scartati
+pl	Odłożone czwórki
+cs	Odložené čtveřice
+#Add more cards (up to 3) or say what they are.
+ru	Добавьте ещё карты (до 3) или скажите, что это.
+uk	Додайте ще карти (до 3) або скажіть, що це.
+es	Añade más cartas (hasta 3) o di qué son.
+pt	Adicione mais cartas (até 3) ou diga o que são.
+fr	Ajoute des cartes (jusqu’à 3) ou annonce ce qu’elles sont.
+de	Leg mehr Karten dazu (bis zu 3) oder sag, was sie sind.
+it	Aggiungi altre carte (fino a 3) o di’ cosa sono.
+pl	Dołóż więcej kart (do 3) albo powiedz, co to jest.
+cs	Přidej další karty (až 3), nebo řekni, co to je.
+#Add more cards (up to 3) or put them down.
+ru	Добавьте ещё карты (до 3) или положите их.
+uk	Додайте ще карти (до 3) або покладіть їх.
+es	Añade más cartas (hasta 3) o ponlas.
+pt	Adicione mais cartas (até 3) ou ponha-as.
+fr	Ajoute des cartes (jusqu’à 3) ou pose-les.
+de	Leg mehr Karten dazu (bis zu 3) oder leg sie hin.
+it	Aggiungi altre carte (fino a 3) o mettile giù.
+pl	Dołóż więcej kart (do 3) albo je połóż.
+cs	Přidej další karty (až 3), nebo je polož.
+#Your lead: tap 1 to 3 cards to put face down.
+ru	Ваш ход: выберите от 1 до 3 карт, они лягут рубашкой вверх.
+uk	Ваш хід: виберіть від 1 до 3 карт, вони ляжуть сорочкою догори.
+es	Te toca empezar: toca de 1 a 3 cartas para ponerlas boca abajo.
+pt	Sua vez de começar: toque em 1 a 3 cartas para pô-las viradas para baixo.
+fr	À toi de commencer : touche 1 à 3 cartes pour les poser face cachée.
+de	Du fängst an: Tippe 1 bis 3 Karten an, um sie verdeckt hinzulegen.
+it	Tocca a te iniziare: tocca da 1 a 3 carte da mettere coperte.
+pl	Zaczynasz: dotknij od 1 do 3 kart, aby położyć je zakryte.
+cs	Začínáš: klepni na 1 až 3 karty a polož je lícem dolů.
+#Believe, add cards of the same rank, or don’t believe.
+ru	Верю, добавить карты того же ранга или «Не верю!».
+uk	Вірю, додати карти того ж рангу або «Не вірю!».
+es	Créetelo, añade cartas del mismo valor o di que no te lo crees.
+pt	Acredite, adicione cartas do mesmo valor ou diga que não acredita.
+fr	Crois-le, ajoute des cartes de la même valeur, ou dis que tu n’y crois pas.
+de	Glauben, Karten mit demselben Rang dazulegen oder nicht glauben.
+it	Credici, aggiungi carte dello stesso valore o di’ che non ci credi.
+pl	Uwierz, dołóż karty tej samej figury albo powiedz, że nie wierzysz.
+cs	Uvěř, přidej karty stejné hodnoty, nebo řekni, že nevěříš.
+#Верю — не верю. All cards are dealt. Put 1–3 cards face down and say their rank, for example “3 × K”. The next player says “I believe” (the turn passes on), adds 1–3 more cards of the same rank, or says “Don’t believe!” and turns over the last cards. A liar takes the whole pile; if the cards were true, the checker takes it. When everyone believes, the pile is set aside. Four of a kind leave your hand. First empty hand wins.
+uk	Вірю — не вірю. Роздаються всі карти. Покладіть 1–3 карти сорочкою догори й назвіть ранг, наприклад «3 × K». Наступний гравець каже «Вірю» (хід переходить далі), докладає ще 1–3 карти того ж рангу або каже «Не вірю!» і відкриває останні карти. Обманщик забирає всю стопку; якщо карти правдиві, її забирає той, хто перевіряв. Якщо всі повірили, стопка йде у відбій. Чотири однакові карти скидаються. Перемагає той, у кого першим не залишилося карт.
+es	«Veriu — ne veriu» (Cheat). Se reparten todas las cartas. Pon de 1 a 3 cartas boca abajo y di su valor, por ejemplo «3 × K». El siguiente jugador dice «Te creo» (el turno pasa), añade de 1 a 3 cartas más del mismo valor, o dice «¡No te creo!» y da la vuelta a las últimas cartas. El mentiroso se lleva todo el montón; si las cartas eran verdad, se lo lleva quien comprobó. Si todos se lo creen, el montón se aparta. Los cuartetos salen de tu mano. Gana quien se queda primero sin cartas.
+pt	«Veriu — ne veriu» (Cheat). Todas as cartas são distribuídas. Ponha de 1 a 3 cartas viradas para baixo e diga o valor, por exemplo «3 × K». O próximo jogador diz «Acredito» (a vez passa), adiciona mais 1 a 3 cartas do mesmo valor, ou diz «Não acredito!» e vira as últimas cartas. O mentiroso leva a pilha toda; se as cartas eram verdadeiras, quem conferiu leva. Se todos acreditam, a pilha é posta de lado. Quadras saem da sua mão. Ganha quem ficar primeiro sem cartas.
+fr	«Veriu — ne veriu» (Cheat). Toutes les cartes sont distribuées. Pose 1 à 3 cartes face cachée et annonce leur valeur, par exemple « 3 × K ». Le joueur suivant dit « Je te crois » (le tour passe), ajoute 1 à 3 cartes de la même valeur, ou dit « Je ne te crois pas ! » et retourne les dernières cartes. Le menteur prend toute la pile ; si les cartes étaient vraies, c’est celui qui a vérifié qui la prend. Si tout le monde y croit, la pile est mise de côté. Les carrés quittent ta main. Le premier sans cartes gagne.
+de	Werju – ne werju (Cheat). Alle Karten werden ausgeteilt. Leg 1–3 Karten verdeckt hin und sag ihren Rang an, zum Beispiel „3 × K“. Der nächste Spieler sagt „Glaub ich“ (der Zug geht weiter), legt 1–3 weitere Karten desselben Rangs dazu oder sagt „Glaub ich nicht!“ und dreht die letzten Karten um. Wer gelogen hat, nimmt den ganzen Stapel; waren die Karten echt, nimmt ihn der Prüfer. Glauben es alle, kommt der Stapel beiseite. Vier gleiche Karten verlassen deine Hand. Wer zuerst keine Karten mehr hat, gewinnt.
+it	Verju — ne verju (Cheat). Si distribuiscono tutte le carte. Metti da 1 a 3 carte coperte e dichiara il valore, per esempio «3 × K». Il giocatore dopo dice «Ci credo» (il turno passa), aggiunge altre 1–3 carte dello stesso valore, oppure dice «Non ci credo!» e gira le ultime carte. Chi ha mentito prende tutta la pila; se le carte erano vere, la prende chi ha controllato. Se tutti ci credono, la pila viene messa da parte. I poker escono dalla tua mano. Vince chi resta per primo senza carte.
+pl	Wierzę — nie wierzę (Cheat). Rozdaje się wszystkie karty. Połóż od 1 do 3 kart zakrytych i powiedz, jaka to figura, na przykład „3 × K”. Następny gracz mówi „Wierzę” (ruch przechodzi dalej), dokłada 1–3 karty tej samej figury albo mówi „Nie wierzę!” i odkrywa ostatnie karty. Kłamca bierze cały stos; jeśli karty były prawdziwe, bierze go sprawdzający. Gdy wszyscy uwierzą, stos idzie na bok. Cztery takie same karty odkłada się z ręki. Wygrywa ten, kto pierwszy pozbędzie się kart.
+cs	Věřím — nevěřím (Cheat). Rozdají se všechny karty. Polož 1–3 karty lícem dolů a ohlas jejich hodnotu, například „3 × K“. Další hráč řekne „Věřím“ (tah jde dál), přidá 1–3 další karty stejné hodnoty, nebo řekne „Nevěřím!“ a otočí poslední karty. Lhář si bere celý balíček; pokud byly karty pravdivé, bere si ho ten, kdo kontroloval. Když všichni uvěří, balíček jde stranou. Čtveřice odcházejí z ruky. Vyhrává, kdo se první zbaví karet.
+#Get rid of all your cards. Put 1 to 3 cards face down and say what they are. You can tell the truth, or fib!
+ru	Избавьтесь от всех карт. Кладите от 1 до 3 карт рубашкой вверх и говорите, что это за карты. Можно сказать правду, а можно соврать!
+uk	Позбудьтеся всіх карт. Кладіть від 1 до 3 карт сорочкою догори й кажіть, що це за карти. Можна сказати правду, а можна збрехати!
+es	Deshazte de todas tus cartas. Pon de 1 a 3 cartas boca abajo y di qué son. ¡Puedes decir la verdad o mentir!
+pt	Livre-se de todas as suas cartas. Ponha de 1 a 3 cartas viradas para baixo e diga o que são. Pode dizer a verdade ou mentir!
+fr	Débarrasse-toi de toutes tes cartes. Pose 1 à 3 cartes face cachée et annonce ce qu’elles sont. Tu peux dire la vérité, ou bluffer !
+de	Werde alle deine Karten los. Leg 1 bis 3 Karten verdeckt hin und sag, was sie sind. Du darfst die Wahrheit sagen oder flunkern!
+it	Liberati di tutte le carte. Metti da 1 a 3 carte coperte e di’ cosa sono. Puoi dire la verità, oppure bluffare!
+pl	Pozbądź się wszystkich kart. Połóż od 1 do 3 kart zakrytych i powiedz, co to za karty. Możesz mówić prawdę albo blefować!
+cs	Zbav se všech karet. Polož 1 až 3 karty lícem dolů a řekni, co jsou zač. Můžeš říct pravdu, nebo zalhat!
+#On your turn, put 1, 2 or 3 cards face down on the pile and say what they are, for example two Kings.
+ru	В свой ход положите 1, 2 или 3 карты рубашкой вверх в стопку и скажите, что это, например «два короля».
+uk	У свій хід покладіть 1, 2 або 3 карти сорочкою догори в стопку й скажіть, що це, наприклад «два королі».
+es	En tu turno, pon 1, 2 o 3 cartas boca abajo en el montón y di qué son, por ejemplo dos reyes.
+pt	Na sua vez, ponha 1, 2 ou 3 cartas viradas para baixo na pilha e diga o que são, por exemplo dois reis.
+fr	À ton tour, pose 1, 2 ou 3 cartes face cachée sur la pile et annonce ce qu’elles sont, par exemple deux rois.
+de	Wenn du dran bist, leg 1, 2 oder 3 Karten verdeckt auf den Stapel und sag, was sie sind, zum Beispiel zwei Könige.
+it	Al tuo turno metti 1, 2 o 3 carte coperte sulla pila e di’ cosa sono, per esempio due re.
+pl	W swoim ruchu połóż na stos 1, 2 lub 3 karty zakryte i powiedz, co to jest, na przykład dwa króle.
+cs	Ve svém tahu polož na balíček 1, 2 nebo 3 karty lícem dolů a řekni, co jsou zač, například dva krále.
+#Your cards can really be Kings, or something else.
+ru	Ваши карты могут и правда быть королями, а могут быть чем-то другим.
+uk	Ваші карти можуть справді бути королями, а можуть бути чимось іншим.
+es	Tus cartas pueden ser reyes de verdad, o cualquier otra cosa.
+pt	Suas cartas podem ser reis de verdade, ou outra coisa.
+fr	Tes cartes peuvent vraiment être des rois, ou autre chose.
+de	Deine Karten können wirklich Könige sein oder etwas anderes.
+it	Le tue carte possono essere davvero re, oppure altro.
+pl	Twoje karty mogą naprawdę być królami albo czymś innym.
+cs	Tvoje karty můžou být opravdu králové, nebo něco jiného.
+#The next player can add 1 to 3 more cards and say they are Kings too.
+ru	Следующий игрок может доложить ещё от 1 до 3 карт и сказать, что это тоже короли.
+uk	Наступний гравець може докласти ще від 1 до 3 карт і сказати, що це теж королі.
+es	El siguiente jugador puede añadir de 1 a 3 cartas más y decir que también son reyes.
+pt	O próximo jogador pode adicionar mais 1 a 3 cartas e dizer que também são reis.
+fr	Le joueur suivant peut ajouter 1 à 3 cartes et dire que ce sont aussi des rois.
+de	Der nächste Spieler kann 1 bis 3 weitere Karten dazulegen und sagen, dass es auch Könige sind.
+it	Il giocatore dopo può aggiungere altre 1–3 carte e dire che sono re anche quelle.
+pl	Następny gracz może dołożyć od 1 do 3 kart i powiedzieć, że to też króle.
+cs	Další hráč může přidat 1 až 3 karty a říct, že jsou to taky králové.
+#Or the next player says I believe, and the turn passes on. If everyone believes, the pile is set aside.
+ru	Или следующий игрок говорит «Верю», и ход переходит дальше. Если все поверили, стопка уходит в бито.
+uk	Або наступний гравець каже «Вірю», і хід переходить далі. Якщо всі повірили, стопка йде у відбій.
+es	O el siguiente jugador dice «Te creo» y el turno pasa. Si todos se lo creen, el montón se aparta.
+pt	Ou o próximo jogador diz «Acredito» e a vez passa. Se todos acreditam, a pilha é posta de lado.
+fr	Ou le joueur suivant dit « Je te crois » et le tour passe. Si tout le monde y croit, la pile est mise de côté.
+de	Oder der nächste Spieler sagt „Glaub ich“, und der Zug geht weiter. Glauben es alle, kommt der Stapel beiseite.
+it	Oppure il giocatore dopo dice «Ci credo» e il turno passa. Se tutti ci credono, la pila viene messa da parte.
+pl	Albo następny gracz mówi „Wierzę” i ruch przechodzi dalej. Gdy wszyscy uwierzą, stos idzie na bok.
+cs	Nebo další hráč řekne „Věřím“ a tah jde dál. Když všichni uvěří, balíček jde stranou.
+#Or they say I don't believe and turn over the last cards.
+ru	Или он говорит «Не верю» и открывает последние карты.
+uk	Або він каже «Не вірю» і відкриває останні карти.
+es	O dice «No te creo» y da la vuelta a las últimas cartas.
+pt	Ou diz «Não acredito» e vira as últimas cartas.
+fr	Ou il dit « Je ne te crois pas » et retourne les dernières cartes.
+de	Oder er sagt „Glaub ich nicht“ und dreht die letzten Karten um.
+it	Oppure dice «Non ci credo» e gira le ultime carte.
+pl	Albo mówi „Nie wierzę” i odkrywa ostatnie karty.
+cs	Nebo řekne „Nevěřím“ a otočí poslední karty.
+#If one of them was a fib, the fibber takes the whole pile. If they were all true, the checker takes it.
+ru	Если среди них есть обман, обманщик забирает всю стопку. Если все карты правдивые, стопку забирает проверяющий.
+uk	Якщо серед них є обман, обманщик забирає всю стопку. Якщо всі карти правдиві, стопку забирає той, хто перевіряв.
+es	Si alguna era mentira, el mentiroso se lleva todo el montón. Si todas eran verdad, se lo lleva quien comprobó.
+pt	Se alguma era mentira, o mentiroso leva a pilha toda. Se todas eram verdadeiras, quem conferiu leva.
+fr	Si l’une d’elles était un bluff, le bluffeur prend toute la pile. Si elles étaient toutes vraies, c’est le vérificateur qui la prend.
+de	War eine davon geflunkert, nimmt der Flunkerer den ganzen Stapel. Waren alle echt, nimmt ihn der Prüfer.
+it	Se una di loro era una bugia, chi ha mentito prende tutta la pila. Se erano tutte vere, la prende chi ha controllato.
+pl	Jeśli któraś była blefem, blefujący bierze cały stos. Jeśli wszystkie były prawdziwe, bierze go sprawdzający.
+cs	Pokud byla některá lež, lhář si bere celý balíček. Pokud byly všechny pravdivé, bere si ho ten, kdo kontroloval.
+#Four cards of the same number or letter leave your hand.
+ru	Четыре карты одного числа или буквы уходят из руки.
+uk	Чотири карти одного числа або літери йдуть із руки.
+es	Cuatro cartas del mismo número o letra salen de tu mano.
+pt	Quatro cartas do mesmo número ou letra saem da sua mão.
+fr	Quatre cartes du même chiffre ou de la même lettre quittent ta main.
+de	Vier Karten mit derselben Zahl oder demselben Buchstaben verlassen deine Hand.
+it	Quattro carte con lo stesso numero o la stessa lettera escono dalla tua mano.
+pl	Cztery karty z tą samą liczbą lub literą odchodzą z ręki.
+cs	Čtyři karty se stejným číslem nebo písmenem odcházejí z ruky.
+#If you hold three Kings, nobody can really put down two more.
+ru	Если у вас три короля, никто не может на самом деле положить ещё двух.
+uk	Якщо у вас три королі, ніхто не може насправді покласти ще двох.
+es	Si tienes tres reyes, nadie puede poner de verdad dos más.
+pt	Se você tem três reis, ninguém pode pôr de verdade mais dois.
+fr	Si tu as trois rois, personne ne peut vraiment en poser deux de plus.
+de	Hast du drei Könige, kann niemand wirklich noch zwei hinlegen.
+it	Se hai tre re, nessuno può davvero metterne giù altri due.
+pl	Jeśli masz trzy króle, nikt nie może naprawdę położyć dwóch kolejnych.
+cs	Když máš tři krále, nikdo nemůže doopravdy položit další dva.
+#Tap {0} to add it face down. You are saying it is {1}. {2}
+ru	Нажмите {0}, чтобы доложить её рубашкой вверх. Вы говорите, что это {1}. {2}
+uk	Натисніть {0}, щоб докласти її сорочкою догори. Ви кажете, що це {1}. {2}
+es	Toca {0} para añadirla boca abajo. Estás diciendo que es {1}. {2}
+pt	Toque em {0} para adicioná-la virada para baixo. Você está dizendo que é {1}. {2}
+fr	Touche {0} pour l’ajouter face cachée. Tu dis que c’est {1}. {2}
+de	Tippe {0} an, um sie verdeckt dazuzulegen. Du sagst, es ist {1}. {2}
+it	Tocca {0} per aggiungerla coperta. Stai dicendo che è {1}. {2}
+pl	Dotknij {0}, aby dołożyć ją zakrytą. Mówisz, że to {1}. {2}
+cs	Klepni na {0} a přidej ji lícem dolů. Říkáš, že je to {1}. {2}
+#Tap {0} to add it face down.
+ru	Нажмите {0}, чтобы доложить её рубашкой вверх.
+uk	Натисніть {0}, щоб докласти її сорочкою догори.
+es	Toca {0} para añadirla boca abajo.
+pt	Toque em {0} para adicioná-la virada para baixo.
+fr	Touche {0} pour l’ajouter face cachée.
+de	Tippe {0} an, um sie verdeckt dazuzulegen.
+it	Tocca {0} per aggiungerla coperta.
+pl	Dotknij {0}, aby dołożyć ją zakrytą.
+cs	Klepni na {0} a přidej ji lícem dolů.
+#Tap {0} to put it face down. You can put down up to 3 cards, then say what they are.
+ru	Нажмите {0}, чтобы положить её рубашкой вверх. Можно положить до 3 карт, а потом сказать, что это.
+uk	Натисніть {0}, щоб покласти її сорочкою догори. Можна покласти до 3 карт, а потім сказати, що це.
+es	Toca {0} para ponerla boca abajo. Puedes poner hasta 3 cartas y luego decir qué son.
+pt	Toque em {0} para pô-la virada para baixo. Pode pôr até 3 cartas e depois dizer o que são.
+fr	Touche {0} pour la poser face cachée. Tu peux poser jusqu’à 3 cartes, puis annoncer ce qu’elles sont.
+de	Tippe {0} an, um sie verdeckt hinzulegen. Du kannst bis zu 3 Karten hinlegen und dann sagen, was sie sind.
+it	Tocca {0} per metterla coperta. Puoi mettere fino a 3 carte, poi dire cosa sono.
+pl	Dotknij {0}, aby położyć ją zakrytą. Możesz położyć do 3 kart, a potem powiedzieć, co to jest.
+cs	Klepni na {0} a polož ji lícem dolů. Můžeš položit až 3 karty a pak říct, co jsou zač.
+#You can put down up to 3 cards, then say what they are.
+ru	Можно положить до 3 карт, а потом сказать, что это.
+uk	Можна покласти до 3 карт, а потім сказати, що це.
+es	Puedes poner hasta 3 cartas y luego decir qué son.
+pt	Pode pôr até 3 cartas e depois dizer o que são.
+fr	Tu peux poser jusqu’à 3 cartes, puis annoncer ce qu’elles sont.
+de	Du kannst bis zu 3 Karten hinlegen und dann sagen, was sie sind.
+it	Puoi mettere fino a 3 carte, poi dire cosa sono.
+pl	Możesz położyć do 3 kart, a potem powiedzieć, co to jest.
+cs	Můžeš položit až 3 karty a pak říct, co jsou zač.
+#Tap Don’t believe! The last cards are turned over. If one of them is not what Max said, Max takes the pile. If they are all true, you take it.
+ru	Нажмите «Не верю!». Последние карты открываются. Если хоть одна не та, что сказал Макс, Макс забирает стопку. Если все правдивые, её забираете вы.
+uk	Натисніть «Не вірю!». Останні карти відкриваються. Якщо хоч одна не та, що сказав Макс, Макс забирає стопку. Якщо всі правдиві, її забираєте ви.
+es	Toca «¡No te creo!». Se dan la vuelta las últimas cartas. Si alguna no es lo que dijo Max, Max se lleva el montón. Si todas son verdad, te lo llevas tú.
+pt	Toque em «Não acredito!». As últimas cartas são viradas. Se alguma não for o que Max disse, Max leva a pilha. Se todas forem verdadeiras, você leva.
+fr	Touche « Je ne te crois pas ! ». Les dernières cartes sont retournées. Si l’une n’est pas ce que Max a dit, Max prend la pile. Si elles sont toutes vraies, c’est toi qui la prends.
+de	Tippe auf „Glaub ich nicht!“. Die letzten Karten werden umgedreht. Ist eine davon nicht das, was Max gesagt hat, nimmt Max den Stapel. Sind alle echt, nimmst du ihn.
+it	Tocca «Non ci credo!». Le ultime carte vengono girate. Se una non è quello che ha detto Max, Max prende la pila. Se sono tutte vere, la prendi tu.
+pl	Dotknij „Nie wierzę!”. Ostatnie karty zostają odkryte. Jeśli któraś nie jest tym, co powiedział Max, Max bierze stos. Jeśli wszystkie są prawdziwe, bierzesz go ty.
+cs	Klepni na „Nevěřím!“. Poslední karty se otočí. Pokud některá není to, co Max řekl, Max si bere balíček. Pokud jsou všechny pravdivé, bereš si ho ty.
+#Tap I believe. The cards stay hidden and the next player decides. If everyone believes, the pile is set aside.
+ru	Нажмите «Верю». Карты остаются закрытыми, и решает следующий игрок. Если все поверили, стопка уходит в бито.
+uk	Натисніть «Вірю». Карти залишаються закритими, і вирішує наступний гравець. Якщо всі повірили, стопка йде у відбій.
+es	Toca «Te creo». Las cartas siguen ocultas y decide el siguiente jugador. Si todos se lo creen, el montón se aparta.
+pt	Toque em «Acredito». As cartas continuam escondidas e o próximo jogador decide. Se todos acreditam, a pilha é posta de lado.
+fr	Touche « Je te crois ». Les cartes restent cachées et c’est au joueur suivant de décider. Si tout le monde y croit, la pile est mise de côté.
+de	Tippe auf „Glaub ich“. Die Karten bleiben verdeckt, und der nächste Spieler entscheidet. Glauben es alle, kommt der Stapel beiseite.
+it	Tocca «Ci credo». Le carte restano coperte e decide il giocatore dopo. Se tutti ci credono, la pila viene messa da parte.
+pl	Dotknij „Wierzę”. Karty zostają zakryte, a decyduje następny gracz. Gdy wszyscy uwierzą, stos idzie na bok.
+cs	Klepni na „Věřím“. Karty zůstanou skryté a rozhodne další hráč. Když všichni uvěří, balíček jde stranou.
+#Say what your face-down cards are: {0}. It can be the truth, or a fib.
+ru	Скажите, что за карты вы положили: {0}. Это может быть правда, а может быть обман.
+uk	Скажіть, що за карти ви поклали: {0}. Це може бути правда, а може бути обман.
+es	Di qué son tus cartas boca abajo: {0}. Puede ser verdad o mentira.
+pt	Diga o que são suas cartas viradas para baixo: {0}. Pode ser verdade ou mentira.
+fr	Annonce ce que sont tes cartes face cachée : {0}. Ça peut être vrai, ou un bluff.
+de	Sag, was deine verdeckten Karten sind: {0}. Das kann wahr sein oder geflunkert.
+it	Di’ cosa sono le tue carte coperte: {0}. Può essere la verità o una bugia.
+pl	Powiedz, co to za zakryte karty: {0}. To może być prawda albo blef.
+cs	Řekni, co jsou tvoje karty lícem dolů: {0}. Může to být pravda, nebo lež.
+#Put your face-down cards on the pile as {0} too.
+ru	Положите свои закрытые карты в стопку тоже как {0}.
+uk	Покладіть свої закриті карти в стопку теж як {0}.
+es	Pon tus cartas boca abajo en el montón, también como {0}.
+pt	Ponha suas cartas viradas para baixo na pilha, também como {0}.
+fr	Pose tes cartes face cachée sur la pile, elles aussi comme {0}.
+de	Leg deine verdeckten Karten auch als {0} auf den Stapel.
+it	Metti le tue carte coperte sulla pila, anche loro come {0}.
+pl	Połóż swoje zakryte karty na stos, też jako {0}.
+cs	Polož své karty lícem dolů na balíček, taky jako {0}.
+#Take your face-down cards back into your hand.
+ru	Заберите закрытые карты обратно в руку.
+uk	Заберіть закриті карти назад у руку.
+es	Devuelve tus cartas boca abajo a tu mano.
+pt	Pegue suas cartas viradas para baixo de volta para a mão.
+fr	Reprends tes cartes face cachée en main.
+de	Nimm deine verdeckten Karten zurück auf die Hand.
+it	Riprendi in mano le tue carte coperte.
+pl	Weź zakryte karty z powrotem do ręki.
+cs	Vezmi si karty lícem dolů zpátky do ruky.
+#Count how many of that card you hold yourself. Could Max really have that many?
+ru	Посчитайте, сколько таких карт у вас самих. Может ли у Макса правда быть столько?
+uk	Порахуйте, скільки таких карт у вас самих. Чи може в Макса справді бути стільки?
+es	Cuenta cuántas de esa carta tienes tú. ¿De verdad puede tener Max tantas?
+pt	Conte quantas dessa carta você mesmo tem. Max pode mesmo ter tantas?
+fr	Compte combien de cette carte tu as toi-même. Max peut-il vraiment en avoir autant ?
+de	Zähl, wie viele dieser Karte du selbst hast. Kann Max wirklich so viele haben?
+it	Conta quante di quella carta hai tu. Max può davvero averne così tante?
+pl	Policz, ile takich kart masz sam. Czy Max naprawdę może mieć ich tyle?
+cs	Spočítej, kolik takových karet máš sám. Může jich Max opravdu mít tolik?
+#Put down cards that really are the rank you say, then nobody can catch you.
+ru	Кладите карты, которые и правда того ранга, что вы называете, — тогда вас никто не поймает.
+uk	Кладіть карти, які справді того рангу, що ви називаєте, — тоді вас ніхто не впіймає.
+es	Pon cartas que de verdad sean del valor que dices; así nadie te pillará.
+pt	Ponha cartas que sejam mesmo do valor que você diz; assim ninguém te pega.
+fr	Pose des cartes qui sont vraiment de la valeur annoncée : personne ne pourra te prendre.
+de	Leg Karten hin, die wirklich den angesagten Rang haben, dann kann dich niemand erwischen.
+it	Metti carte che sono davvero del valore che dichiari: così nessuno può smascherarti.
+pl	Kładź karty, które naprawdę są tą figurą, którą mówisz, wtedy nikt cię nie złapie.
+cs	Pokládej karty, které opravdu mají hodnotu, kterou říkáš, a nikdo tě nenachytá.
+#Add a true card
+ru	Доложите правдивую карту
+uk	Докладіть правдиву карту
+es	Añade una carta verdadera
+pt	Adicione uma carta verdadeira
+fr	Ajoute une vraie carte
+de	Leg eine echte Karte dazu
+it	Aggiungi una carta vera
+pl	Dołóż prawdziwą kartę
+cs	Přidej pravdivou kartu
+#Max put down two cards and said two sixes. You want to add one card and say it is a six too. Which card tells the truth?
+ru	Макс положил две карты и сказал «две шестёрки». Вы хотите доложить одну карту и сказать, что это тоже шестёрка. Какая карта будет правдой?
+uk	Макс поклав дві карти й сказав «дві шістки». Ви хочете докласти одну карту й сказати, що це теж шістка. Яка карта буде правдою?
+es	Max puso dos cartas y dijo dos seises. Quieres añadir una carta y decir que también es un seis. ¿Qué carta dice la verdad?
+pt	Max pôs duas cartas e disse dois seis. Você quer adicionar uma carta e dizer que também é um seis. Qual carta diz a verdade?
+fr	Max a posé deux cartes en annonçant deux six. Tu veux ajouter une carte et dire que c’est aussi un six. Quelle carte dit la vérité ?
+de	Max hat zwei Karten hingelegt und zwei Sechsen angesagt. Du willst eine Karte dazulegen und sagen, dass es auch eine Sechs ist. Welche Karte sagt die Wahrheit?
+it	Max ha messo due carte e ha detto due sei. Vuoi aggiungere una carta e dire che è anche lei un sei. Quale carta dice la verità?
+pl	Max położył dwie karty i powiedział: dwie szóstki. Chcesz dołożyć jedną kartę i powiedzieć, że to też szóstka. Która karta mówi prawdę?
+cs	Max položil dvě karty a řekl dvě šestky. Chceš přidat jednu kartu a říct, že je to taky šestka. Která karta říká pravdu?
+#6♥ really is a six, so if someone checks your card, the checker takes the pile.
+ru	6♥ — это правда шестёрка, так что если кто-то проверит вашу карту, стопку заберёт проверяющий.
+uk	6♥ — це справді шістка, тож якщо хтось перевірить вашу карту, стопку забере той, хто перевіряв.
+es	6♥ es de verdad un seis, así que si alguien comprueba tu carta, quien comprobó se lleva el montón.
+pt	6♥ é mesmo um seis, então se alguém conferir sua carta, quem conferiu leva a pilha.
+fr	6♥ est vraiment un six : si quelqu’un vérifie ta carte, c’est le vérificateur qui prend la pile.
+de	6♥ ist wirklich eine Sechs: Prüft jemand deine Karte, nimmt der Prüfer den Stapel.
+it	6♥ è davvero un sei, quindi se qualcuno controlla la tua carta, chi ha controllato prende la pila.
+pl	6♥ naprawdę jest szóstką, więc jeśli ktoś sprawdzi twoją kartę, sprawdzający bierze stos.
+cs	6♥ je opravdu šestka, takže když někdo tvou kartu zkontroluje, bere si balíček ten, kdo kontroloval.
+#Catch an impossible claim
+ru	Поймайте невозможное заявление
+uk	Впіймайте неможливу заяву
+es	Pilla una jugada imposible
+pt	Pegue uma jogada impossível
+fr	Démasque une annonce impossible
+de	Erwische eine unmögliche Ansage
+it	Smaschera una dichiarazione impossibile
+pl	Złap niemożliwą deklarację
+cs	Nachytej nemožné ohlášení
+#Max says he put down two sixes. You hold three sixes yourself. What should you do?
+ru	Макс говорит, что положил две шестёрки. У вас самих три шестёрки. Что делать?
+uk	Макс каже, що поклав дві шістки. У вас самих три шістки. Що робити?
+es	Max dice que puso dos seises. Tú tienes tres seises. ¿Qué deberías hacer?
+pt	Max diz que pôs dois seis. Você tem três seis. O que você deve fazer?
+fr	Max dit qu’il a posé deux six. Tu as toi-même trois six. Que dois-tu faire ?
+de	Max sagt, er hat zwei Sechsen hingelegt. Du selbst hast drei Sechsen. Was solltest du tun?
+it	Max dice di aver messo due sei. Tu hai tre sei. Cosa dovresti fare?
+pl	Max mówi, że położył dwie szóstki. Ty masz trzy szóstki. Co powinieneś zrobić?
+cs	Max říká, že položil dvě šestky. Ty sám máš tři šestky. Co bys měl udělat?
+#There are only four sixes, and three are in your hand. Max cannot have two, so say I don't believe and Max takes the pile.
+ru	Шестёрок всего четыре, и три из них у вас. У Макса не может быть двух, так что скажите «Не верю», и Макс заберёт стопку.
+uk	Шісток лише чотири, і три з них у вас. У Макса не може бути двох, тож скажіть «Не вірю», і Макс забере стопку.
+es	Solo hay cuatro seises y tres están en tu mano. Max no puede tener dos, así que di «No te creo» y Max se lleva el montón.
+pt	Só existem quatro seis e três estão na sua mão. Max não pode ter dois, então diga «Não acredito» e Max leva a pilha.
+fr	Il n’y a que quatre six et trois sont dans ta main. Max ne peut pas en avoir deux : dis « Je ne te crois pas » et Max prend la pile.
+de	Es gibt nur vier Sechsen, und drei sind in deiner Hand. Max kann keine zwei haben, also sag „Glaub ich nicht“, und Max nimmt den Stapel.
+it	Ci sono solo quattro sei e tre sono nella tua mano. Max non può averne due, quindi di’ «Non ci credo» e Max prende la pila.
+pl	Są tylko cztery szóstki, a trzy masz w ręce. Max nie może mieć dwóch, więc powiedz „Nie wierzę”, a Max weźmie stos.
+cs	Šestky jsou jen čtyři a tři máš v ruce. Max nemůže mít dvě, tak řekni „Nevěřím“ a Max si vezme balíček.
+#Max puts two cards face down and says they are two Kings. You hold three Kings. What should you do?
+ru	Макс кладёт две карты рубашкой вверх и говорит, что это два короля. У вас три короля. Что делать?
+uk	Макс кладе дві карти сорочкою догори й каже, що це два королі. У вас три королі. Що робити?
+es	Max pone dos cartas boca abajo y dice que son dos reyes. Tú tienes tres reyes. ¿Qué deberías hacer?
+pt	Max põe duas cartas viradas para baixo e diz que são dois reis. Você tem três reis. O que você deve fazer?
+fr	Max pose deux cartes face cachée et dit que ce sont deux rois. Tu as trois rois. Que dois-tu faire ?
+de	Max legt zwei Karten verdeckt hin und sagt, es sind zwei Könige. Du hast drei Könige. Was solltest du tun?
+it	Max mette due carte coperte e dice che sono due re. Tu hai tre re. Cosa dovresti fare?
+pl	Max kładzie dwie karty zakryte i mówi, że to dwa króle. Masz trzy króle. Co powinieneś zrobić?
+cs	Max položí dvě karty lícem dolů a řekne, že jsou to dva králové. Ty máš tři krále. Co bys měl udělat?
+#There are only four Kings and three are in your hand. Max cannot have two, so say I don't believe.
+ru	Королей всего четыре, и три из них у вас. У Макса не может быть двух, так что скажите «Не верю».
+uk	Королів лише чотири, і три з них у вас. У Макса не може бути двох, тож скажіть «Не вірю».
+es	Solo hay cuatro reyes y tres están en tu mano. Max no puede tener dos, así que di «No te creo».
+pt	Só existem quatro reis e três estão na sua mão. Max não pode ter dois, então diga «Não acredito».
+fr	Il n’y a que quatre rois et trois sont dans ta main. Max ne peut pas en avoir deux : dis « Je ne te crois pas ».
+de	Es gibt nur vier Könige, und drei sind in deiner Hand. Max kann keine zwei haben, also sag „Glaub ich nicht“.
+it	Ci sono solo quattro re e tre sono nella tua mano. Max non può averne due, quindi di’ «Non ci credo».
+pl	Są tylko cztery króle, a trzy masz w ręce. Max nie może mieć dwóch, więc powiedz „Nie wierzę”.
+cs	Králové jsou jen čtyři a tři máš v ruce. Max nemůže mít dva, tak řekni „Nevěřím“.
+#Max says his three face-down cards are 9s. Look at your hand: you hold 9♠, 9♥ and 9♦. What should you do?
+ru	Макс говорит, что его три закрытые карты — девятки. Посмотрите на свои карты: у вас 9♠, 9♥ и 9♦. Что делать?
+uk	Макс каже, що його три закриті карти — дев’ятки. Подивіться на свої карти: у вас 9♠, 9♥ і 9♦. Що робити?
+es	Max dice que sus tres cartas boca abajo son nueves. Mira tu mano: tienes 9♠, 9♥ y 9♦. ¿Qué deberías hacer?
+pt	Max diz que as suas três cartas viradas para baixo são noves. Olhe sua mão: você tem 9♠, 9♥ e 9♦. O que você deve fazer?
+fr	Max dit que ses trois cartes face cachée sont des 9. Regarde ta main : tu as 9♠, 9♥ et 9♦. Que dois-tu faire ?
+de	Max sagt, seine drei verdeckten Karten sind Neunen. Schau auf deine Hand: Du hast 9♠, 9♥ und 9♦. Was solltest du tun?
+it	Max dice che le sue tre carte coperte sono dei 9. Guarda la tua mano: hai 9♠, 9♥ e 9♦. Cosa dovresti fare?
+pl	Max mówi, że jego trzy zakryte karty to dziewiątki. Spójrz na swoją rękę: masz 9♠, 9♥ i 9♦. Co powinieneś zrobić?
+cs	Max říká, že jeho tři karty lícem dolů jsou devítky. Podívej se do ruky: máš 9♠, 9♥ a 9♦. Co bys měl udělat?
+#Three of the four 9s are in your hand, so Max cannot have three. Say I don't believe and Max takes the pile.
+ru	Три из четырёх девяток у вас, так что у Макса не может быть трёх. Скажите «Не верю», и Макс заберёт стопку.
+uk	Три з чотирьох дев’яток у вас, тож у Макса не може бути трьох. Скажіть «Не вірю», і Макс забере стопку.
+es	Tres de los cuatro nueves están en tu mano, así que Max no puede tener tres. Di «No te creo» y Max se lleva el montón.
+pt	Três dos quatro noves estão na sua mão, então Max não pode ter três. Diga «Não acredito» e Max leva a pilha.
+fr	Trois des quatre 9 sont dans ta main, donc Max ne peut pas en avoir trois. Dis « Je ne te crois pas » et Max prend la pile.
+de	Drei der vier Neunen sind in deiner Hand, also kann Max keine drei haben. Sag „Glaub ich nicht“, und Max nimmt den Stapel.
+it	Tre dei quattro 9 sono nella tua mano, quindi Max non può averne tre. Di’ «Non ci credo» e Max prende la pila.
+pl	Trzy z czterech dziewiątek masz w ręce, więc Max nie może mieć trzech. Powiedz „Nie wierzę”, a Max weźmie stos.
+cs	Tři ze čtyř devítek máš v ruce, takže Max nemůže mít tři. Řekni „Nevěřím“ a Max si vezme balíček.

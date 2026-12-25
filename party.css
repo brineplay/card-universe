@@ -170,3 +170,12 @@ html[data-table=midnight] .party-board{background:#1d2d4a!important}html[data-ta
 /* 7.12.1 — the bots' cards float over the top of the table instead of pushing the table and your hand down. */
 .party-app .party-board:has(>.sandbox-peek){position:relative}
 .party-app .party-board>.sandbox-peek{position:absolute;top:6px;left:6px;right:6px;z-index:40;margin:0;max-height:70%;box-sizing:border-box;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;background:linear-gradient(135deg,rgba(80,12,24,.94),rgba(24,6,10,.95));box-shadow:0 10px 26px #000a}
+/* Cheat · Верю — не верю (7.12.3) */
+.cheat-row{display:flex;align-items:center;justify-content:center;gap:14px;width:100%}
+.cheat-pile.cheat-empty{opacity:.35}
+.cheat-info{display:flex;flex-direction:column;gap:2px;text-align:left}
+.cheat-claim{font-size:1.1em}
+.cheat-stage,.cheat-check{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;width:100%}
+.cheat-cards{display:flex;gap:4px}
+.cheat-check.lie>b{color:#ff8a80}
+.cheat-check.true>b{color:#9be7a0}

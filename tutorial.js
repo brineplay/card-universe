@@ -53,7 +53,7 @@ function board(v,node){const MC=L.modCoach&&L.modCoach(v.id);if(MC&&MC.board){no
  if(v.total!==undefined)pill(m,'Your points: '+v.total);
  if(v.pot!==undefined)pill(m,'Battle pot: '+v.pot);
  if(v.id==='president'&&practice?.lastRank>=0)pill(m,'Higher cards only');
- if(v.id==='cheat'){pill(m,'Claim: '+v.claim);pill(m,'Pile: '+v.pileCount);if(v.claimed)pill(m,nameOf(v.claimed.p)+' claimed '+v.claimed.rank)}
+ if(v.id==='cheat'){pill(m,v.claim?'Rank · '+v.claim:'New round');pill(m,'Pile: '+v.pileCount);if(v.claimed)pill(m,nameOf(v.claimed.p)+': '+v.claimed.count+' × '+v.claimed.rank);if(v.staged)pill(m,'Ready to put down · '+v.stage.map(c=>c.r+c.s).join(' '));if(v.check&&v.check.type==='check')pill(m,(v.check.truth?'True!':'A lie!')+' · '+v.check.cards.map(c=>c.r+c.s).join(' '))}
  if(v.bid!==undefined&&v.bid!==null)pill(m,'Promise: '+v.bid);
  if(v.target!==undefined)pill(m,'Pick from '+nameOf(v.target));
  if(v.books)pill(m,'Groups of four: '+v.books.map((n,i)=>nameOf(i)+' '+n).join(' · '));
@@ -159,7 +159,7 @@ function actionCard(v,a){return v.hand.find(c=>c.id===a.id)}
 function labelAction(a,v,hide=false){const MC=L.modCoach&&L.modCoach(v.id);if(MC&&MC.label){const t=MC.label(a,v,hide);if(t)return t}
  let c=hide?'a face-down card':cardName(actionCard(v,a));let target=a.target!==null&&a.target!==undefined?' → '+nameOf(a.target):'',color=a.color?' → '+colorText(a.color):'';
  switch(a.type){
-  case 'play':return 'Play '+c+color+target;
+  case 'play':return v.id==='cheat'?'Put '+c+' face down':'Play '+c+color+target;
   case 'attack':return 'Attack with '+c;
   case 'beat':return 'Cover card '+(a.pair+1)+' with '+c;
   case 'transfer':return 'Transfer '+c+target;
@@ -177,8 +177,10 @@ function labelAction(a,v,hide=false){const MC=L.modCoach&&L.modCoach(v.id);if(MC
   case 'marriage':return 'Declare marriage with '+c;
   case 'point':return 'Vote for '+nameOf(a.target);
   case 'roulette':return 'Choose '+colorText(a.color);
-  case 'challenge':return 'Check the card';
-  case 'accept':return 'Believe Max';
+  case 'challenge':return 'Don’t believe!';
+  case 'accept':return 'I believe';
+  case 'claim':return (v.phase==='lead'?'Say: ':'Add: ')+(v.staged||1)+' × '+a.rank;
+  case 'back':return 'Take back';
   case 'meld':return 'Group '+[a.id,a.b,a.c].map(i=>cardName(v.hand.find(x=>x.id===i))).join(' · ');
   case 'layoff':return 'Add '+c+' to group '+(a.meld+1);
   default:return a.type

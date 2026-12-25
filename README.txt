@@ -1,3 +1,18 @@
+CARD UNIVERSE 7.12.3 — CHEAT PLAYS LIKE «ВЕРЮ — НЕ ВЕРЮ»
+
+INSTALL: release on top of 7.12.2. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7123) and the language packs carry the new text (language pack version 7123).
+
+NEW:
+- Cheat now follows the Russian rules of Верю — не верю. All cards are dealt (36 cards for 2–4 players, 52 for 5–6). On your lead you put 1, 2 or 3 cards face down and say their rank, for example "3 × K". You can tell the truth or fib.
+- The next player has three choices: add 1–3 more cards "of the same rank", say "I believe" (the turn passes on to the next player, who decides about the same cards), or say "Don't believe!" and turn the last cards over.
+- If any of the turned cards is not the rank that was said, the fibber takes the whole pile and the checker leads the next round. If they were all true, the checker takes the pile and the next player leads.
+- If everyone believes, the pile is set aside face down and the player who put the last cards leads again.
+- Four cards of one rank leave your hand at once (face up, for everyone to see). The first player with no cards left wins, as long as the cards they put down last are not caught as a fib.
+- On the table you see the pile, who said what ("James: 2 × 6"), the cards you are about to put down (only to you), and after a check the turned cards and who took the pile.
+- Bots bluff, add and check by the odds from their own hand (how many of that rank they hold), and the bold ones fib more. Coach Max's Cheat lessons, practice drills and guided match teach the new rules.
+
+CHECKED: dev/engine-check.js (guided routes, lessons, bot play of every party mode at every player count), dev/coach-drills-verify.cjs, node --test dev/path-check.cjs, node --test dev/games-check.cjs, node --test dev/bots-classic.cjs, Cheat played to the end against bots on a 390×844 phone in English and Russian, the Coach Max Cheat lesson on a phone, and the new text in all 9 other languages.
+
 CARD UNIVERSE 7.12.2 — NO SCROLLING WHILE YOU PLAY, EVERYWHERE
 
 INSTALL: release on top of 7.12.1. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. New files: phone-fit.js and phone-fit.css, kept on the device for playing without internet. Asset versions are bumped (?v=7122).
