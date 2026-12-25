@@ -1,48 +1,48 @@
-const CACHE='uno-universe-v7.12.2';
-const ASSETS=["./admin.html","./admin.js?v=7122","./club.html", "./economy.js?v=7122", "./puzzle-core.js?v=7122", "./pass-core.js?v=7122", "./boxes-data.js?v=7122", "./boxes-core.js?v=7122", "./boxes-ui.js?v=7122", "./boxes.css?v=7122", "./club-core.js?v=7122", "./cosmetic-assets.js?v=7122", "./cosmetics.js?v=7122", "./rarity.js?v=7122", "./rarity.css?v=7122", "./avatar-art.js?v=7122", "./club.js?v=7122", "./pass.html", "./pass.js?v=7122", "./pass.css?v=7122", "./club.css?v=7122", "./cosmetics.css?v=7122", "./cu-classic-casino-0.webp", "./cu-classic-casino-1.webp", "./cu-classic-casino-2.webp", "./cu-classic-casino-3.webp", "./cu-classic-casino-4.webp", "./cu-classic-casino-5.webp", "./cu-dark-marble-0.webp", "./cu-dark-marble-1.webp", "./cu-dark-marble-2.webp", "./cu-dark-marble-3.webp", "./cu-dark-marble-4.webp", "./cu-dark-marble-5.webp", "./cu-frames.webp", "./cu-gold-luxury-0.webp", "./cu-gold-luxury-1.webp", "./cu-gold-luxury-2.webp", "./cu-gold-luxury-3.webp", "./cu-gold-luxury-4.webp", "./cu-gold-luxury-5.webp", "./cu-icons.webp", "./cu-matte-black-0.webp", "./cu-matte-black-1.webp", "./cu-matte-black-2.webp", "./cu-matte-black-3.webp", "./cu-matte-black-4.webp", "./cu-matte-black-5.webp", "./cu-neon-cyber-0.webp", "./cu-neon-cyber-1.webp", "./cu-neon-cyber-2.webp", "./cu-neon-cyber-3.webp", "./cu-neon-cyber-4.webp", "./cu-neon-cyber-5.webp", "./cu-rustic-engraving-0.webp", "./cu-rustic-engraving-1.webp", "./cu-rustic-engraving-2.webp", "./cu-rustic-engraving-3.webp", "./cu-rustic-engraving-4.webp", "./cu-rustic-engraving-5.webp", "./cu-table-black-leather.webp", "./cu-table-blue-felt.webp", "./cu-table-dark-walnut.webp", "./cu-table-emerald-casino.webp", "./cu-table-green-felt.webp", "./cu-table-white-marble.webp"].concat(['./library.html','./cloud-sync.js?v=7122','./coach-mastery.js?v=7122','./polish.js?v=7122','./polish.css?v=7122','./account.html','./account-config.js?v=7122','./account.js?v=7122','./ACCOUNT_SETUP.txt','./locales.js?v=7122','./invite-qr.js?v=7122','./profile.html','./profile.js?v=7122','./solitaire.html','./solitaire.js?v=7122','./party.html','./party.css?v=7122','./party-engine.js?v=7122','./party.js?v=7122','./hand-layout.css?v=7122','./hand-layout.js?v=7122','./','./index.html','./uno.html','./friend.html','./friend.css?v=7122','./friend.js?v=7122','./friend-engine.js?v=7122','./motion.js?v=7122','./games.js?v=7122','./i18n.js?v=7122','./manifest.webmanifest','./icon-192.png','./icon-512.png','./design.css?v=7122']);
-ASSETS.push('./quest-hud.js?v=7122','./quest-hud.css?v=7122');
-ASSETS.push('./admin-items.js?v=7122','./admin-items.css?v=7122','./admin-perks.js?v=7122','./admin-peek.js?v=7122','./admin-pranks.js?v=7122');
-ASSETS.push('./cu-backend.js?v=7122','./move-home.js?v=7122');
+const CACHE='uno-universe-v7.12.3';
+const ASSETS=["./admin.html","./admin.js?v=7123","./club.html", "./economy.js?v=7123", "./puzzle-core.js?v=7123", "./pass-core.js?v=7123", "./boxes-data.js?v=7123", "./boxes-core.js?v=7123", "./boxes-ui.js?v=7123", "./boxes.css?v=7123", "./club-core.js?v=7123", "./cosmetic-assets.js?v=7123", "./cosmetics.js?v=7123", "./rarity.js?v=7123", "./rarity.css?v=7123", "./avatar-art.js?v=7123", "./club.js?v=7123", "./pass.html", "./pass.js?v=7123", "./pass.css?v=7123", "./club.css?v=7123", "./cosmetics.css?v=7123", "./cu-classic-casino-0.webp", "./cu-classic-casino-1.webp", "./cu-classic-casino-2.webp", "./cu-classic-casino-3.webp", "./cu-classic-casino-4.webp", "./cu-classic-casino-5.webp", "./cu-dark-marble-0.webp", "./cu-dark-marble-1.webp", "./cu-dark-marble-2.webp", "./cu-dark-marble-3.webp", "./cu-dark-marble-4.webp", "./cu-dark-marble-5.webp", "./cu-frames.webp", "./cu-gold-luxury-0.webp", "./cu-gold-luxury-1.webp", "./cu-gold-luxury-2.webp", "./cu-gold-luxury-3.webp", "./cu-gold-luxury-4.webp", "./cu-gold-luxury-5.webp", "./cu-icons.webp", "./cu-matte-black-0.webp", "./cu-matte-black-1.webp", "./cu-matte-black-2.webp", "./cu-matte-black-3.webp", "./cu-matte-black-4.webp", "./cu-matte-black-5.webp", "./cu-neon-cyber-0.webp", "./cu-neon-cyber-1.webp", "./cu-neon-cyber-2.webp", "./cu-neon-cyber-3.webp", "./cu-neon-cyber-4.webp", "./cu-neon-cyber-5.webp", "./cu-rustic-engraving-0.webp", "./cu-rustic-engraving-1.webp", "./cu-rustic-engraving-2.webp", "./cu-rustic-engraving-3.webp", "./cu-rustic-engraving-4.webp", "./cu-rustic-engraving-5.webp", "./cu-table-black-leather.webp", "./cu-table-blue-felt.webp", "./cu-table-dark-walnut.webp", "./cu-table-emerald-casino.webp", "./cu-table-green-felt.webp", "./cu-table-white-marble.webp"].concat(['./library.html','./cloud-sync.js?v=7123','./coach-mastery.js?v=7123','./polish.js?v=7123','./polish.css?v=7123','./account.html','./account-config.js?v=7123','./account.js?v=7123','./ACCOUNT_SETUP.txt','./locales.js?v=7123','./invite-qr.js?v=7123','./profile.html','./profile.js?v=7123','./solitaire.html','./solitaire.js?v=7123','./party.html','./party.css?v=7123','./party-engine.js?v=7123','./party.js?v=7123','./hand-layout.css?v=7123','./hand-layout.js?v=7123','./','./index.html','./uno.html','./friend.html','./friend.css?v=7123','./friend.js?v=7123','./friend-engine.js?v=7123','./motion.js?v=7123','./games.js?v=7123','./i18n.js?v=7123','./manifest.webmanifest','./icon-192.png','./icon-512.png','./design.css?v=7123']);
+ASSETS.push('./quest-hud.js?v=7123','./quest-hud.css?v=7123');
+ASSETS.push('./admin-items.js?v=7123','./admin-items.css?v=7123','./admin-perks.js?v=7123','./admin-peek.js?v=7123','./admin-pranks.js?v=7123');
+ASSETS.push('./cu-backend.js?v=7123','./move-home.js?v=7123');
 ASSETS.push(...["./cu-texture-black-leather.webp", "./cu-texture-blue-felt.webp", "./cu-texture-burgundy-felt.webp", "./cu-texture-carbon-fiber.webp", "./cu-texture-dark-walnut.webp", "./cu-texture-emerald-casino.webp", "./cu-texture-green-felt.webp", "./cu-texture-honey-oak.webp", "./cu-texture-midnight-denim.webp", "./cu-texture-royal-velvet.webp", "./cu-texture-slate-stone.webp", "./cu-texture-white-marble.webp", "./cu-texture-platinum-arena.webp", "./cu-texture-diamond-arena.webp", "./cu-aurora-prism-0.webp", "./cu-aurora-prism-1.webp", "./cu-aurora-prism-2.webp", "./cu-aurora-prism-3.webp", "./cu-aurora-prism-4.webp", "./cu-aurora-prism-5.webp", "./cu-frosted-silver-0.webp", "./cu-frosted-silver-1.webp", "./cu-frosted-silver-2.webp", "./cu-frosted-silver-3.webp", "./cu-frosted-silver-4.webp", "./cu-frosted-silver-5.webp", "./cu-rose-gold-0.webp", "./cu-rose-gold-1.webp", "./cu-rose-gold-2.webp", "./cu-rose-gold-3.webp", "./cu-rose-gold-4.webp", "./cu-rose-gold-5.webp", "./cu-royal-sapphire-0.webp", "./cu-royal-sapphire-1.webp", "./cu-royal-sapphire-2.webp", "./cu-royal-sapphire-3.webp", "./cu-royal-sapphire-4.webp", "./cu-royal-sapphire-5.webp"]);
-ASSETS.push('./tutorial.html','./coach-entry.js?v=7122','./coach-lessons.js?v=7122','./coach-beginner.js?v=7122','./coach-paths.js?v=7122','./tutorial.js?v=7122','./coach.css?v=7122','./coach-max.png');
-ASSETS.push('./magic.html','./magic-engine.js?v=7122','./magic-tricks.js?v=7122','./magic-anim.js?v=7122','./magic.js?v=7122','./magic.css?v=7122');
-ASSETS.push('./favicon.ico','./settings.html','./nav.css?v=7122','./nav.js?v=7122','./app-ux.js?v=7122','./app-ux.css?v=7122','./tour.js?v=7122','./tour.css?v=7122','./daily-reward.js?v=7122','./daily.css?v=7122','./achievements-ui.js?v=7122','./achievements.css?v=7122');
-ASSETS.push('./poker.html','./poker.css?v=7122','./poker-engine.js?v=7122','./poker-wallet.js?v=7122','./poker.js?v=7122');
-ASSETS.push('./arena.html','./arena.css?v=7122','./arena.js?v=7122');
-ASSETS.push('./stats.html','./stats.css?v=7122','./stats.js?v=7122','./stats-admin.js?v=7122');
-ASSETS.push('./reminders.js?v=7122','./notify-badge.png');
-ASSETS.push('./haptics.js?v=7122');
+ASSETS.push('./tutorial.html','./coach-entry.js?v=7123','./coach-lessons.js?v=7123','./coach-beginner.js?v=7123','./coach-paths.js?v=7123','./tutorial.js?v=7123','./coach.css?v=7123','./coach-max.png');
+ASSETS.push('./magic.html','./magic-engine.js?v=7123','./magic-tricks.js?v=7123','./magic-anim.js?v=7123','./magic.js?v=7123','./magic.css?v=7123');
+ASSETS.push('./favicon.ico','./settings.html','./nav.css?v=7123','./nav.js?v=7123','./app-ux.js?v=7123','./app-ux.css?v=7123','./tour.js?v=7123','./tour.css?v=7123','./daily-reward.js?v=7123','./daily.css?v=7123','./achievements-ui.js?v=7123','./achievements.css?v=7123');
+ASSETS.push('./poker.html','./poker.css?v=7123','./poker-engine.js?v=7123','./poker-wallet.js?v=7123','./poker.js?v=7123');
+ASSETS.push('./arena.html','./arena.css?v=7123','./arena.js?v=7123');
+ASSETS.push('./stats.html','./stats.css?v=7123','./stats.js?v=7123','./stats-admin.js?v=7123');
+ASSETS.push('./reminders.js?v=7123','./notify-badge.png');
+ASSETS.push('./haptics.js?v=7123');
 // 7.2 game modules: registry, bot framework, engines and table UIs
-ASSETS.push('./games-meta.js?v=7122','./party-games/bots.js?v=7122','./party-games/classic-bots.js?v=7122','./party-games/gin.js?v=7122','./party-games/gin-ui.js?v=7122');
-ASSETS.push('./ui-style.js?v=7122','./ui-styles.css?v=7122','./inter-latin.woff2','./inter-cyrillic.woff2');
-ASSETS.push('./home-hub.js?v=7122','./home-hub.css?v=7122');
-ASSETS.push('./phone-compact.css?v=7122');
-ASSETS.push('./phone-fit.css?v=7122','./phone-fit.js?v=7122');
-ASSETS.push('./puzzles.html','./puzzles.css?v=7122','./puzzles.js?v=7122','./puzzle-solver.js?v=7122','./puzzle-coach.js?v=7122','./puzzle-bank.js?v=7122');
-ASSETS.push('./clubs.html','./clubs.js?v=7122','./clubs.css?v=7122','./club-emblem.js?v=7122','./admin-clubs.js?v=7122');
-ASSETS.push('./review.html','./review.js?v=7122','./review.css?v=7122','./coach-analyzer.js?v=7122');
-ASSETS.push('./ace-tear.js?v=7122','./ace-tear.css?v=7122');
-ASSETS.push('./coach-hints.js?v=7122','./coach-adapt.js?v=7122','./coach-drills.js?v=7122','./coach-academy.js?v=7122','./coach-academy.css?v=7122');
-ASSETS.push('./coach-path.js?v=7122','./coach-path-ui.js?v=7122','./coach-path.css?v=7122');
-ASSETS.push('./party-games/cribbage.js?v=7122','./party-games/cribbage-ui.js?v=7122','./party-games/speed.js?v=7122','./party-games/speed-ui.js?v=7122'); // Cribbage, Speed (7.2)
-ASSETS.push('./party-games/bridge.js?v=7122','./party-games/bridge-ui.js?v=7122');
-ASSETS.push('./party-games/euchre.js?v=7122','./party-games/pinochle.js?v=7122','./party-games/euchre-pinochle-ui.js?v=7122');
-ASSETS.push('./party-games/canasta.js?v=7122','./party-games/canasta-ui.js?v=7122','./party-games/ratscrew.js?v=7122','./party-games/ratscrew-ui.js?v=7122');
-ASSETS.push('./championships.html','./championship.js?v=7122','./championship.css?v=7122','./champ-art.js?v=7122','./admin-champ.js?v=7122');
-ASSETS.push('./friends.html','./friends.js?v=7122','./friends.css?v=7122','./replay.html','./replay.js?v=7122','./replay.css?v=7122','./social-live.js?v=7122','./social-live.css?v=7122','./social-arena.js?v=7122')
-ASSETS.push('./support.html','./support.js?v=7122','./support.css?v=7122','./whats-new.html','./whats-new.js?v=7122','./whats-new-data.js?v=7122','./whats-new-latest.js?v=7122','./help-notes.js?v=7122','./admin-support.js?v=7122'); // 7.4 Help & feedback, What's new
-ASSETS.push('./history.html','./play-hub.js?v=7122','./play-hub.css?v=7122','./match-history.js?v=7122'); // 7.4 play hub
-ASSETS.push('./access.js?v=7122','./access.css?v=7122','./sound.js?v=7122','./ux-kit.js?v=7122','./offline.html');
-ASSETS.push('./nearby.js?v=7122','./nearby.css?v=7122','./qr-scan-lib.js?v=7122'); // 7.5 nearby play without internet
-ASSETS.push('./offline-all.js?v=7122'); // 7.5.2 keep everything on this device
-ASSETS.push('./career.html','./career-core.js?v=7122','./career.js?v=7122','./career.css?v=7122'); // 7.9 career: the Card Voyage
-ASSETS.push('./story.html','./story-core.js?v=7122','./story.js?v=7122','./story.css?v=7122'); // 7.9 Coach Max's World Tour
-ASSETS.push('./challenges.html','./challenges-core.js?v=7122','./challenges.js?v=7122','./challenges.css?v=7122'); // 7.9 daily challenges, card album, weekly modes
-ASSETS.push('./lounge.html','./lounge-core.js?v=7122','./lounge.js?v=7122','./lounge.css?v=7122'); // 7.10 lounge and pets
-ASSETS.push('./holiday.html','./holiday.js?v=7122','./holiday.css?v=7122','./snowfall.js?v=7122'); // 7.9 Winter Festival (Christmas event, snow on every page)
-ASSETS.push('./party-night.js?v=7122','./party-night.css?v=7122','./magic-show.js?v=7122'); // 7.9 party night and magic show
-ASSETS.push('./custom.html','./custom.js?v=7122','./custom.css?v=7122','./custom-rules.js?v=7122','./custom-party.js?v=7122');
-ASSETS.push('./arena-predict.js?v=7122','./predict.css?v=7122','./invite-rewards.js?v=7122','./invite-rewards.css?v=7122','./replay-local.js?v=7122','./replay-local.css?v=7122'); // predict and win, invite rewards, replays of games on a device
+ASSETS.push('./games-meta.js?v=7123','./party-games/bots.js?v=7123','./party-games/classic-bots.js?v=7123','./party-games/gin.js?v=7123','./party-games/gin-ui.js?v=7123');
+ASSETS.push('./ui-style.js?v=7123','./ui-styles.css?v=7123','./inter-latin.woff2','./inter-cyrillic.woff2');
+ASSETS.push('./home-hub.js?v=7123','./home-hub.css?v=7123');
+ASSETS.push('./phone-compact.css?v=7123');
+ASSETS.push('./phone-fit.css?v=7123','./phone-fit.js?v=7123');
+ASSETS.push('./puzzles.html','./puzzles.css?v=7123','./puzzles.js?v=7123','./puzzle-solver.js?v=7123','./puzzle-coach.js?v=7123','./puzzle-bank.js?v=7123');
+ASSETS.push('./clubs.html','./clubs.js?v=7123','./clubs.css?v=7123','./club-emblem.js?v=7123','./admin-clubs.js?v=7123');
+ASSETS.push('./review.html','./review.js?v=7123','./review.css?v=7123','./coach-analyzer.js?v=7123');
+ASSETS.push('./ace-tear.js?v=7123','./ace-tear.css?v=7123');
+ASSETS.push('./coach-hints.js?v=7123','./coach-adapt.js?v=7123','./coach-drills.js?v=7123','./coach-academy.js?v=7123','./coach-academy.css?v=7123');
+ASSETS.push('./coach-path.js?v=7123','./coach-path-ui.js?v=7123','./coach-path.css?v=7123');
+ASSETS.push('./party-games/cribbage.js?v=7123','./party-games/cribbage-ui.js?v=7123','./party-games/speed.js?v=7123','./party-games/speed-ui.js?v=7123'); // Cribbage, Speed (7.2)
+ASSETS.push('./party-games/bridge.js?v=7123','./party-games/bridge-ui.js?v=7123');
+ASSETS.push('./party-games/euchre.js?v=7123','./party-games/pinochle.js?v=7123','./party-games/euchre-pinochle-ui.js?v=7123');
+ASSETS.push('./party-games/canasta.js?v=7123','./party-games/canasta-ui.js?v=7123','./party-games/ratscrew.js?v=7123','./party-games/ratscrew-ui.js?v=7123');
+ASSETS.push('./championships.html','./championship.js?v=7123','./championship.css?v=7123','./champ-art.js?v=7123','./admin-champ.js?v=7123');
+ASSETS.push('./friends.html','./friends.js?v=7123','./friends.css?v=7123','./replay.html','./replay.js?v=7123','./replay.css?v=7123','./social-live.js?v=7123','./social-live.css?v=7123','./social-arena.js?v=7123')
+ASSETS.push('./support.html','./support.js?v=7123','./support.css?v=7123','./whats-new.html','./whats-new.js?v=7123','./whats-new-data.js?v=7123','./whats-new-latest.js?v=7123','./help-notes.js?v=7123','./admin-support.js?v=7123'); // 7.4 Help & feedback, What's new
+ASSETS.push('./history.html','./play-hub.js?v=7123','./play-hub.css?v=7123','./match-history.js?v=7123'); // 7.4 play hub
+ASSETS.push('./access.js?v=7123','./access.css?v=7123','./sound.js?v=7123','./ux-kit.js?v=7123','./offline.html');
+ASSETS.push('./nearby.js?v=7123','./nearby.css?v=7123','./qr-scan-lib.js?v=7123'); // 7.5 nearby play without internet
+ASSETS.push('./offline-all.js?v=7123'); // 7.5.2 keep everything on this device
+ASSETS.push('./career.html','./career-core.js?v=7123','./career.js?v=7123','./career.css?v=7123'); // 7.9 career: the Card Voyage
+ASSETS.push('./story.html','./story-core.js?v=7123','./story.js?v=7123','./story.css?v=7123'); // 7.9 Coach Max's World Tour
+ASSETS.push('./challenges.html','./challenges-core.js?v=7123','./challenges.js?v=7123','./challenges.css?v=7123'); // 7.9 daily challenges, card album, weekly modes
+ASSETS.push('./lounge.html','./lounge-core.js?v=7123','./lounge.js?v=7123','./lounge.css?v=7123'); // 7.10 lounge and pets
+ASSETS.push('./holiday.html','./holiday.js?v=7123','./holiday.css?v=7123','./snowfall.js?v=7123'); // 7.9 Winter Festival (Christmas event, snow on every page)
+ASSETS.push('./party-night.js?v=7123','./party-night.css?v=7123','./magic-show.js?v=7123'); // 7.9 party night and magic show
+ASSETS.push('./custom.html','./custom.js?v=7123','./custom.css?v=7123','./custom-rules.js?v=7123','./custom-party.js?v=7123');
+ASSETS.push('./arena-predict.js?v=7123','./predict.css?v=7123','./invite-rewards.js?v=7123','./invite-rewards.css?v=7123','./replay-local.js?v=7123','./replay-local.css?v=7123'); // predict and win, invite rewards, replays of games on a device
 // 7.5.1: the icon and frame sprites are part of every page's look, so they are kept offline from the start (they
 // used to be kept only once seen, and pages showed empty icons offline). The other art (card designs) is kept
 // once it has shown, and the deck and back you play with are kept right away (message 'cu-keep-offline').

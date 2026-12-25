@@ -36,7 +36,7 @@
     "nine", "akulina", "101", "cheat", "president", "hearts", "spades", "rummy", "thousand",
   ]);
   // Games where search adds nothing: no real choices (war), or pure luck (akulina picks a face-down card).
-  const NO_SEARCH = new Set(["war", "akulina"]);
+  const NO_SEARCH = new Set(["war", "akulina", "cheat"]);
   const UNO_DRAW = { d1: 1, d2: 2, d4: 4, d5: 5, r4: 4, d6: 6, d10: 10 };
   const UNO_HIT = ["skip", "skip2", "all", "d1", "d2", "d4", "d5", "d6", "d10", "r4", "hit", "attack"];
   const K1000 = { A: 11, 10: 10, K: 4, Q: 3, J: 2, 9: 0 };
@@ -357,47 +357,13 @@
     return out;
   }
 
-  /* ---------------- Cheat ---------------- */
-  function cheat(v, cfg) {
-    const hand = v.hand,
-      card = (a) => hand.find((c) => c.id === a.id);
-    const out = [];
-    if (v.phase === "challenge") {
-      const c = v.claimed;
-      const mine = count(hand, (x) => x.r === c.rank);
-      const left = 4 - mine;
-      const theirs = v.counts[c.p] + 1;
-      const unknown = Math.max(theirs, v.counts.reduce((n, x, i) => n + (i === v.seat ? 0 : x), 0) + (v.pileCount || 0));
-      // Chance the claimer really held the rank: 1 - C(unknown-left, theirs) / C(unknown, theirs).
-      let none = 1;
-      for (let i = 0; i < theirs; i++) none *= Math.max(0, unknown - left - i) / Math.max(1, unknown - i);
-      const truth = left <= 0 ? 0 : 1 - none;
-      const pile = v.pileCount || 1;
-      const thr = 0.5 + 0.18 * cfg.bluff - 0.1 * cfg.patience - (pile > 8 ? 0.08 : 0);
-      let challenge = truth < thr || v.counts[c.p] === 0 || (v.counts[c.p] <= 1 && truth < 0.85);
-      for (const a of v.legal) out.push({ a, v: a.type === (challenge ? "challenge" : "accept") ? 10 : 0 });
-      return out;
-    }
-    const claim = v.claim;
-    const ci = RANK.indexOf(claim);
-    // Ranks you will be asked to claim on your next turns (the claim moves one rank each turn).
-    const soon = (r) => {
-      const k = RANK.indexOf(r);
-      for (let t = 1; t <= 6; t++) if ((ci + v.n * t) % 13 === k) return t;
-      return 9;
-    };
-    for (const a of v.legal) {
-      const c = card(a);
-      let val;
-      if (c.r === claim) val = 100 - count(hand, (x) => x.r === claim) * 0.1;
-      else {
-        // A lie: give up the card you need last, and keep pairs for later honest claims.
-        val = 10 + soon(c.r) * 2 - count(hand, (x) => x.r === c.r) * 1.5;
-        if (hand.length === 1) val += 50;
-      }
-      out.push({ a, v: val });
-    }
-    return out;
+  /* ---------------- Cheat (Верю — не верю) ---------------- */
+  // The engine's view-only plan (PartyEngine.cheatPick): believe, add or check by the odds from your own hand; lead
+  // with the rank you hold most of. Bold and tricky personas bluff and check a little more.
+  function cheat(v, cfg, rand) {
+    const E = root.PartyEngine;
+    const pick = E && E.cheatPick ? E.cheatPick(v, rand, cfg.bluff || 0) : v.legal[0];
+    return v.legal.map((a) => ({ a, v: sameAction(a, pick) ? 10 : a.type === "back" ? -50 : 0 }));
   }
 
   /* ---------------- President ---------------- */
@@ -652,7 +618,7 @@
     else if (v.id === "fish") list = fish(v, cfg, rand);
     else if (v.id === "ochko" || v.id === "blackjack") list = twenty(v, cfg);
     else if (v.id === "nine") list = nine(v, cfg);
-    else if (v.id === "cheat") list = cheat(v, cfg);
+    else if (v.id === "cheat") list = cheat(v, cfg, rand);
     else if (v.id === "president") list = president(v, cfg);
     else if (v.id === "hearts") list = hearts(v, cfg);
     else if (v.id === "spades") list = spades(v, cfg);
@@ -681,7 +647,7 @@
   // Mask once per decision: every card the seat cannot see becomes an anonymous slot and goes to one pool.
   function mask(s, p, view) {
     const fixed = visibleIds(view);
-    const pub = s.id === "cheat" ? new Set(["discard"]) : PUBLIC;
+    const pub = s.id === "cheat" ? new Set() : PUBLIC;
     const m = clone(s);
     for (const k of SKIP) delete m[k];
     const hidden = new Map();

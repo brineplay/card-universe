@@ -402,22 +402,16 @@
     [opt("Ask Max for 2s", "ask", null, { rank: "2", target: 1 }), opt("Ask Max for Qs", "ask", null, { rank: "Q", target: 1 }), opt("Ask Max for 6s", "ask", null, { rank: "6", target: 1 })], 1);
 
   // ===== Calling bluffs (bluff-call), Cheat =====
-  const cheatClaim = (rank, claim) => () => {
-    const s = rig("cheat", { hand: SU.map((x) => C(rank, x)).concat([C(3, "♦"), C(10, "♣")]), claim });
-    const c = s.h[1].pop();
-    s.pile = [c];
-    s.claimed = { p: 1, rank: String(rank), card: c };
-    s.phase = "challenge";
-    return s;
-  };
+  const cheatClaim = (rank, count) => () =>
+    rig("cheat", { hand: SU.slice(0, 3).map((x) => C(rank, x)).concat([C(7, "♦"), C(10, "♣")]), claimed: { rank: String(rank), count } });
   add("dr-bc-cheat1", "bluff-call", "cheat",
-    "Max puts a card face down and says it is a King. You hold all four Kings. What should you do?",
-    "There are only four Kings and you hold them all. Max cannot be telling the truth, so check the card.",
-    cheatClaim("K", 11), [opt("Believe Max", "accept"), opt("Check the card", "challenge")], 1);
+    "Max puts two cards face down and says they are two Kings. You hold three Kings. What should you do?",
+    "There are only four Kings and three are in your hand. Max cannot have two, so say I don't believe.",
+    cheatClaim("K", 2), [opt("I believe", "accept"), opt("I don't believe", "challenge")], 1);
   add("dr-bc-cheat2", "bluff-call", "cheat",
-    "Max says his face-down card is a 9. Look at your hand: you hold 9♠, 9♥, 9♦ and 9♣. What should you do?",
-    "All four 9s are in your hand, so Max's card cannot be a 9. Check it and Max takes the pile.",
-    cheatClaim(9, 7), [opt("Believe Max", "accept"), opt("Check the card", "challenge")], 1);
+    "Max says his three face-down cards are 9s. Look at your hand: you hold 9♠, 9♥ and 9♦. What should you do?",
+    "Three of the four 9s are in your hand, so Max cannot have three. Say I don't believe and Max takes the pile.",
+    cheatClaim(9, 3), [opt("I believe", "accept"), opt("I don't believe", "challenge")], 1);
 
   // ===== Laying down sets (meld-timing), Rummy =====
   add("dr-mt-rummy1", "meld-timing", "rummy",

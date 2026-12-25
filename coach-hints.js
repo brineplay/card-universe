@@ -141,8 +141,9 @@
       return asks.slice().sort((x, y) => held(y.rank) - held(x.rank) || (v.counts[y.target] || 0) - (v.counts[x.target] || 0))[0];
     }
     if (id === "cheat") {
-      if (v.phase === "challenge") return a.find((x) => x.type === (count(hand, (c) => c.r === v.claimed?.rank) >= 4 ? "challenge" : "accept")) || a[0];
-      return plays.find((x) => cardOf(x)?.r === v.claim) || plays.slice().sort((x, y) => count(hand, (c) => c.r === cardOf(x).r) - count(hand, (c) => c.r === cardOf(y).r))[0] || a[0];
+      // The bots' own plan from your view, without the random bluffs: true cards first, check unlikely claims.
+      const E = root.PartyEngine;
+      return (E && E.cheatPick && E.cheatPick(v, () => 0.5, 0, true)) || a[0];
     }
     if (id === "president") {
       if (!plays.length) return a[0];
@@ -189,7 +190,7 @@
       return "You start this set. Pick a card that is safe to lead.";
     }
     if (id === "fish") return "Ask for a number you already hold several of.";
-    if (id === "cheat") return v.phase === "challenge" ? "Count how many of that card you hold yourself. Could Max really have one?" : "Do you have a card that matches the number you must say?";
+    if (id === "cheat") return v.phase === "respond" && !v.staged ? "Count how many of that card you hold yourself. Could Max really have that many?" : "Put down cards that really are the rank you say, then nobody can catch you.";
     if (id === "rummy") return "Look for three cards that belong together: the same number, or three in a row with the same symbol.";
     if (id === "president") return "Play your lowest card that is allowed. Save the 2 for later.";
     if (id === "nine") return "Which card fits next to a card already in a line?";
@@ -263,7 +264,7 @@
       if (held(a.rank) < held(rec.rank)) return out("ask-choice");
       return null;
     }
-    if (id === "cheat" && a.type === "accept" && count(hand, (x) => x.r === v.claimed?.rank) >= 4) return out("bluff-call");
+    if (id === "cheat" && a.type === "accept" && v.claimed && v.claimed.count > 4 - count(hand, (x) => x.r === v.claimed.rank)) return out("bluff-call");
     if (id === "rummy") {
       if (a.type === "play" && legal.some((x) => x.type === "meld" || x.type === "layoff")) return out("meld-timing");
       if (a.type === "draw" && rec.type === "drawDiscard") return out("tempo");
