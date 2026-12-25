@@ -1,3 +1,14 @@
+CARD UNIVERSE 7.12.4 — SCROLL AND LEAVE ON EVERY PLAY SCREEN
+
+INSTALL: release on top of 7.12.3. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7124).
+
+FIXED:
+- Lessons on phones: the Check / Continue bar at the bottom (with Max's "Great!" or "Not quite.") covered the cards and the answer choices, and you could not scroll down to them. The lesson now keeps room above that bar, so everything shows, and a long lesson screen scrolls all the way to its end.
+- Coach Max's guided match and Rules & examples on phones had no way out: the small ← in the corner that 7.12.2 added to screens without a back button of their own never showed. It shows again, and on the Coach Max page it takes you back to the lessons (the path and the list of games). Replays and Coach Max's match reviews get their ← too.
+- A play screen that scrolls keeps where you scrolled it when something on it changes, instead of jumping back to the top.
+
+CHECKED: Coach Max lessons on 375×667 phones (Gin Rummy, Canasta and Bridge at the Expert level, right and wrong answers: nothing hidden under the bar, every part reachable by scrolling), the guided match and Rules & examples (the ← shows and goes back to the lessons), dev/phone-nav-check.cjs, dev/pages-smoke.js, dev/coach-e2e.cjs, dev/puzzles/walkthrough.cjs, dev/replays-check.cjs and dev/magic-check.cjs.
+
 CARD UNIVERSE 7.12.3 — CHEAT PLAYS LIKE «ВЕРЮ — НЕ ВЕРЮ»
 
 INSTALL: release on top of 7.12.2. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7123) and the language packs carry the new text (language pack version 7123).

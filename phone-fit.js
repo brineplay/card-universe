@@ -1,4 +1,4 @@
-// Card Universe 7.12.2 (7.12.3) — every screen where you play is one phone screen.
+// Card Universe 7.12.2 (7.12.4) — every screen where you play is one phone screen.
 // On a phone held upright, while you play (a daily puzzle, a lesson or practice hand with Coach Max, a card trick,
 // poker, solitaire, a replay or Coach Max's review of a match, an arena match) that screen fills the phone and the
 // page itself never scrolls: the rest of the page steps aside (the bottom bar too; each of these screens has its own
@@ -25,7 +25,7 @@
   const KEEP = new Set(['SCRIPT', 'STYLE', 'LINK', 'META', 'DIALOG', 'TEMPLATE', 'NOSCRIPT']);
   let root = null, off = [], raf = 0, back = null;
   // A screen with no way out of its own gets a small ← that does what the page's own back link does.
-  // 7.12.3: only real ways out count. Coach Max's "Rules & examples" (#exitPractice) is not one: it opens the lesson
+  // 7.12.4: only real ways out count. Coach Max's "Rules & examples" (#exitPractice) is not one: it opens the lesson
   // inside the same page, which itself had no way out, so the guided match and the lesson trapped you.
   const OWN_BACK = '.cu-back,.club-back,[id$="Back"],[id$="back"],[id^="close"],[id$="Close"],[id$="Leave"],[id$="leave"],[id$="Lobby"],#pkPause,.lp-close,[aria-label="Close"]';
   // Where the ← goes. On the Coach Max page it goes back to the lessons (the path and the list of games), where the
