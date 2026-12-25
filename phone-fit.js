@@ -1,4 +1,4 @@
-// Card Universe 7.12.2 — every screen where you play is one phone screen.
+// Card Universe 7.12.2 (7.12.4) — every screen where you play is one phone screen.
 // On a phone held upright, while you play (a daily puzzle, a lesson or practice hand with Coach Max, a card trick,
 // poker, solitaire, a replay or Coach Max's review of a match, an arena match) that screen fills the phone and the
 // page itself never scrolls: the rest of the page steps aside (the bottom bar too; each of these screens has its own
@@ -25,13 +25,17 @@
   const KEEP = new Set(['SCRIPT', 'STYLE', 'LINK', 'META', 'DIALOG', 'TEMPLATE', 'NOSCRIPT']);
   let root = null, off = [], raf = 0, back = null;
   // A screen with no way out of its own gets a small ← that does what the page's own back link does.
-  const OWN_BACK = '.cu-back,.club-back,[id$="Back"],[id$="back"],[id^="exit"],[id^="close"],[id$="Close"],[id$="Leave"],[id$="leave"],[id$="Lobby"],.lp-close,[aria-label="Close"]';
-  const PAGE_BACK = 'a.cu-back,a.club-back,header a[href],#back';
+  // 7.12.4: only real ways out count. Coach Max's "Rules & examples" (#exitPractice) is not one: it opens the lesson
+  // inside the same page, which itself had no way out, so the guided match and the lesson trapped you.
+  const OWN_BACK = '.cu-back,.club-back,[id$="Back"],[id$="back"],[id^="close"],[id$="Close"],[id$="Leave"],[id$="leave"],[id$="Lobby"],#pkPause,.lp-close,[aria-label="Close"]';
+  // Where the ← goes. On the Coach Max page it goes back to the lessons (the path and the list of games), where the
+  // page's own "← Game library" link is; elsewhere it does what the page's own back link does.
+  const PAGE_BACK = { 'tutorial.html': '#catalogBtn' }[PAGE] || 'a.cu-back,a.club-back,header a[href],#back';
 
   function release() {
     off.forEach((e) => e.classList.remove('cu-fit-off'));
     off = [];
-    if (root) { root.classList.remove('cu-fit-root', 'cu-fit-scroll', 'cu-fit-hasback'); root.style.removeProperty('--cu-fit-zoom'); }
+    if (root) { root.classList.remove('cu-fit-root', 'cu-fit-scroll', 'cu-fit-hasback'); root.style.removeProperty('--cu-fit-zoom'); root.style.removeProperty('padding-bottom'); }
     if (back) back.classList.remove('on');
     root = null;
     document.documentElement.classList.remove('cu-fit-on');
@@ -52,7 +56,8 @@
     document.documentElement.classList.add('cu-fit-on');
     for (let x = e; x && x.parentElement && x !== document.body; x = x.parentElement) {
       for (const s of x.parentElement.children) {
-        if (s === x || KEEP.has(s.tagName) || s.classList.contains('cu-fit-off')) continue;
+        // The ← itself is one of the body's children: it must never step aside (7.12.2 hid it, so it never showed).
+        if (s === x || s === back || KEEP.has(s.tagName) || s.classList.contains('cu-fit-off')) continue;
         const pos = getComputedStyle(s).position;
         if (pos === 'fixed' && !s.classList.contains('cu-bottom-nav')) continue;
         s.classList.add('cu-fit-off'); off.push(s);
@@ -64,11 +69,27 @@
     if (page && back) { back.classList.add('on'); back.onclick = () => page.click(); back.title = (page.textContent || '').trim() || 'Back'; e.classList.add('cu-fit-hasback'); }
     fit();
   }
+  // A bar fixed to the bottom of the phone inside the screen (the lesson's Check / Continue bar with Max's answer)
+  // covers the end of the screen. Keep that much room free at the bottom, so nothing is hidden under it and, when the
+  // screen scrolls, its last part can still be scrolled up above the bar. Measured in the screen's own (zoomed) units.
+  function reserve() {
+    root.style.removeProperty('padding-bottom');
+    const vh = window.innerHeight, vw = window.innerWidth;
+    const box = root.getBoundingClientRect(), scale = root.clientHeight ? box.height / root.clientHeight : 1;
+    let bar = 0;
+    for (const x of root.querySelectorAll('*')) {
+      const r = x.getBoundingClientRect();
+      if (r.width < vw * 0.5 || r.bottom < vh - 6 || r.bottom > vh + 6 || r.top < vh * 0.35 || getComputedStyle(x).position !== 'fixed') continue;
+      bar = Math.max(bar, vh - r.top);
+    }
+    if (bar > 0 && scale > 0) root.style.setProperty('padding-bottom', Math.ceil(bar / scale + 8) + 'px', 'important');
+  }
   // The screen is drawn smaller until all of it fits (each pass measures again: smaller text wraps less).
   function fit() {
     if (!root) return;
     root.classList.remove('cu-fit-scroll');
     root.style.setProperty('--cu-fit-zoom', '1');
+    reserve();
     let z = 1;
     for (let i = 0; i < 5; i++) {
       const room = root.clientHeight, need = root.scrollHeight;
@@ -77,19 +98,21 @@
       if (next >= z) break;
       z = next;
       root.style.setProperty('--cu-fit-zoom', z.toFixed(3));
+      reserve();
       if (z <= MIN) break;
     }
     if (root.scrollHeight > root.clientHeight + 1) root.classList.add('cu-fit-scroll');
   }
   function update() {
     raf = 0;
-    const was = root;
+    const was = root, top = root ? root.scrollTop : 0;
     release();
     if (!phone()) return;
     const e = pick();
     if (!e) return;
     apply(e);
-    if (e !== was) { try { window.scrollTo(0, 0); } catch (_) {} }
+    // The same screen measured again (a card played, Max's answer shown) keeps where you had scrolled it to.
+    if (e === was) { if (top) e.scrollTop = top; } else { try { window.scrollTo(0, 0); } catch (_) {} }
   }
   const soon = () => { if (!raf) raf = requestAnimationFrame(update); };
   function start() {
