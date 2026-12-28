@@ -13,7 +13,7 @@ html.classList.add('cu-ux');
 const visible=e=>!!e&&!e.hidden&&e.style.display!=='none'&&!e.closest('[hidden]');
 
 // ---- Play switcher -------------------------------------------------------
-const PLAY=[['library.html','♠','Card games','Карты'],['uno.html','🌈','UNO','UNO'],['poker.html','♦','Poker','Покер'],['solitaire.html','♣','Solitaire','Косынка'],['party.html','👥','With friends','С друзьями'],['puzzles.html','🧩','Puzzles','Головоломки'],['tutorial.html','🎓','Learn','Обучение']];
+const PLAY=[['library.html','♠','Card games','Карты'],['uno.html','🌈','UNO','UNO'],['party.html','👥','With friends','С друзьями'],['poker.html','♦','Poker','Покер'],['solitaire.html','♣','Solitaire','Косынка'],['puzzles.html','🧩','Puzzles','Головоломки'],['tutorial.html','🎓','Learn','Обучение']];
 const unoGames=new Set(['classic','mercy','flip','wild','attack','flex','go','junior','party','teams','chaos']);
 function activePlay(){if(page==='party.html'&&solo)return unoGames.has(query.get('game'))?'uno.html':'library.html';return page}
 let switcher=null;

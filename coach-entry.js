@@ -24,7 +24,7 @@ function offer(id,continuePlay){
 }
 // Online and same-device live rounds must never be blocked by a tutorial modal.
 function notice(id){if(!ids.has(id)||progress().seen.includes(id)||progress().completed.includes(id))return;
- mark(id);let prior=document.getElementById('cuCoachNotice');prior?.remove();let n=document.createElement('aside');n.id='cuCoachNotice';n.className='cu-coach-notice';let body=document.createElement('div');let p=document.createElement('b');p.textContent=tr('New game? Coach Max can help.','Новая игра? Макс поможет.');body.append(p,link(id,true));let close=button('×',()=>n.remove(),'cu-coach-dismiss');close.setAttribute('aria-label',tr('Dismiss','Закрыть'));n.append(portrait(),body,close);document.body.append(n);setTimeout(()=>n.remove(),12000)
+ mark(id);let prior=document.getElementById('cuCoachNotice');prior?.remove();let n=document.createElement('aside');n.id='cuCoachNotice';n.className='cu-coach-notice';let body=document.createElement('div');let p=document.createElement('b');p.textContent=tr('New game? Coach Max can help.','Новая игра? Макс поможет.');body.append(p,link(id,true));let close=button('×',()=>n.remove(),'cu-coach-dismiss');close.setAttribute('aria-label',tr('Dismiss','Закрыть'));n.append(portrait(),body,close);document.body.append(n);setTimeout(()=>n.remove(),8000)
 }
 root.CUCoach={ids,names,name,href,link,mountLink,portrait,offer,notice,progress,mark};
 })(window);

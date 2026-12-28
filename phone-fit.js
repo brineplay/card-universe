@@ -20,8 +20,11 @@
     'arena.html': ['#arMatch'],
   }[PAGE];
   if (!SCREENS || !window.matchMedia) return;
-  const MIN = 0.62;
-  const phone = () => matchMedia('(max-width:700px) and (orientation:portrait)').matches;
+  const MIN = 0.62, MIN_SHORT = 0.5;
+  // A phone held sideways has little height: its screen may shrink further before it scrolls.
+  const floor = () => (innerHeight < 500 ? MIN_SHORT : MIN);
+  // 7.13: every device, not only phones held upright (an iPad, a phone held sideways, a computer).
+  const phone = () => true;
   const KEEP = new Set(['SCRIPT', 'STYLE', 'LINK', 'META', 'DIALOG', 'TEMPLATE', 'NOSCRIPT']);
   let root = null, off = [], raf = 0, back = null;
   // A screen with no way out of its own gets a small ← that does what the page's own back link does.
@@ -94,14 +97,37 @@
     for (let i = 0; i < 5; i++) {
       const room = root.clientHeight, need = root.scrollHeight;
       if (!room || need <= room + 1) break;
-      const next = Math.max(MIN, Math.min(z - 0.01, (z * room) / need));
+      const next = Math.max(floor(), Math.min(z - 0.01, (z * room) / need));
       if (next >= z) break;
       z = next;
       root.style.setProperty('--cu-fit-zoom', z.toFixed(3));
       reserve();
-      if (z <= MIN) break;
+      if (z <= floor()) break;
     }
+    if (z === 1) grow();
     if (root.scrollHeight > root.clientHeight + 1) root.classList.add('cu-fit-scroll');
+  }
+  // 7.13: on an iPad or a computer a screen with room to spare is drawn bigger (up to about 1.4×), so its cards and
+  // text are not small in the middle of a big empty screen. A phone keeps its size.
+  const growMax = () => Math.max(1, Math.min(1.45, window.innerWidth / 600, window.innerHeight / 760));
+  function natural() {
+    const r = root.getBoundingClientRect(), scale = root.clientHeight ? r.height / root.clientHeight : 1;
+    let bottom = r.top;
+    for (const c of root.children) { if (!c.getClientRects().length || getComputedStyle(c).position === 'fixed') continue; bottom = Math.max(bottom, c.getBoundingClientRect().bottom); }
+    return (bottom - r.top) / (scale || 1) + parseFloat(getComputedStyle(root).paddingBottom || 0);
+  }
+  function grow() {
+    const max = growMax();
+    if (max <= 1.02) return;
+    let z = Math.min(max, root.clientHeight / Math.max(1, natural()));
+    if (z <= 1.03) return;
+    for (let i = 0; i < 4; i++) {
+      root.style.setProperty('--cu-fit-zoom', z.toFixed(3));
+      reserve();
+      if (root.scrollHeight <= root.clientHeight + 1) return;
+      z = Math.max(1, z * 0.94);
+      if (z <= 1.03) { root.style.setProperty('--cu-fit-zoom', '1'); reserve(); return; }
+    }
   }
   function update() {
     raf = 0;

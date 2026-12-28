@@ -43,3 +43,6 @@ dialog.cu-choice-sheet[open]{position:fixed!important;inset:max(10px,env(safe-ar
 #hand>.card.cu-covered>.pip,#hand>.card.cu-covered>.corner.br,#friendHand>.fcard.cu-covered>:is(.rank,.pip,.caption){visibility:hidden}
 /* 7.12.1 — a table with more than fits on a phone screen is drawn a little smaller instead of scrolling. */
 [data-table-fit]>:not(.cu-peek):not(.sandbox-peek){zoom:var(--cu-table-zoom,1)}
+/* 7.13: a big hand in two overlapping rows (hand-layout.js sets data-hand-fit="2" and --fit-top on the second row). */
+#hand[data-hand-layout=row][data-hand-fit="2"],#friendHand[data-hand-layout=row][data-hand-fit="2"]{flex-wrap:wrap!important;row-gap:0!important;align-content:flex-start}
+#hand[data-hand-layout=row][data-hand-fit="2"]>:is(.card,.fcard),#friendHand[data-hand-layout=row][data-hand-fit="2"]>:is(.card,.fcard){margin-top:var(--fit-top,0px)!important}
