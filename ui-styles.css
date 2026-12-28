@@ -103,11 +103,11 @@ html[data-ui-style] body *{scrollbar-color:var(--ui-line-2) transparent}
 html[data-ui-style] body :focus-visible{outline:2px solid var(--ui-accent)!important;outline-offset:2px!important}
 
 /* ---------- Buttons ---------- */
-html[data-ui-style] body button:not(.card):not(.cu-nav-item):not([class*="swatch"]):not(.part-option),html[data-ui-style] body a.btn,html[data-ui-style] body .club-btn,html[data-ui-style] body .club-back,html[data-ui-style] body .wallet,html[data-ui-style] body .ar-btn,html[data-ui-style] body .arena button,html[data-ui-style] body .arena .ar-btn{
+html[data-ui-style] body button:not(.card):not([class*="card"]):not([class*="Card"]):not(.cu-nav-item):not([class*="swatch"]):not(.part-option),html[data-ui-style] body a.btn,html[data-ui-style] body .club-btn,html[data-ui-style] body .club-back,html[data-ui-style] body .wallet,html[data-ui-style] body .ar-btn,html[data-ui-style] body .arena button,html[data-ui-style] body .arena .ar-btn{
   background:var(--ui-surface-2);color:var(--ui-text);border:1px solid var(--ui-line-2);border-radius:var(--ui-r-sm);
   box-shadow:none;font-weight:600;text-shadow:none;transition:background-color .15s,border-color .15s,color .15s}
-html[data-ui-style] body button:not(.card):not(.cu-nav-item):not(.part-option):hover:not(:disabled),html[data-ui-style] body a.btn:hover,html[data-ui-style] body .club-btn:hover,html[data-ui-style] body .club-back:hover,html[data-ui-style] body .ar-btn:hover{background:var(--ui-surface-3);border-color:var(--ui-line-3);filter:none}
-html[data-ui-style] body button:not(.card):active:not(:disabled){filter:none;transform:none}
+html[data-ui-style] body button:not(.card):not([class*="card"]):not([class*="Card"]):not(.cu-nav-item):not(.part-option):hover:not(:disabled),html[data-ui-style] body a.btn:hover,html[data-ui-style] body .club-btn:hover,html[data-ui-style] body .club-back:hover,html[data-ui-style] body .ar-btn:hover{background:var(--ui-surface-3);border-color:var(--ui-line-3);filter:none}
+html[data-ui-style] body button:not(.card):not([class*="card"]):not([class*="Card"]):active:not(:disabled){filter:none;transform:none}
 
 /* Primary actions: solid gold, flat. */
 html[data-ui-style] body .primary,html[data-ui-style] body .actions .primary,html[data-ui-style] body button.primary,html[data-ui-style] body .cu-hero-button,html[data-ui-style] body .club-gold,html[data-ui-style] body .arena .ar-primary,html[data-ui-style] body #start,html[data-ui-style] body #create,html[data-ui-style] body .party-primary,html[data-ui-style] body .cu-primary,html[data-ui-style] body .gold,html[data-ui-style] body .ar-primary{

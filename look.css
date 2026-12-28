@@ -1,0 +1,151 @@
+/* Card Universe 7.13 — one look on every device.
+   Loaded last on every page. Rules start with html:not(#cu-look):not(#cu-x) so they outrank the older page layers, the
+   UI styles and phone-compact.css (that adds an id's weight; no element has that id). */
+
+/* ================= While you play: nothing but the game ================= */
+/* The holiday snow and the "swipe sideways" note step aside during a match on every device. */
+html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden])),:has(#spectatorScreen:not([hidden]))) #cuHolidaySnow,
+html.cu-fit-on:not(#cu-look):not(#cu-x) #cuHolidaySnow{display:none!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea) .hand-layout-note{display:none!important}
+/* The hand and its buttons keep clear of the home bar on iPhones and iPads. */
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock{padding-bottom:max(8px,env(safe-area-inset-bottom,0px))!important}
+
+/* Tablets and computers: the game uses the screen like a tablet card game, bigger hand, roomy table. */
+@media (min-width:701px) and (min-height:640px){
+html:not(#cu-look):not(#cu-x) main:has(>#game:not([hidden])),html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])){max-width:min(1180px,100%)!important;margin-inline:auto!important;padding-inline:max(16px,env(safe-area-inset-left,0px))!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock{border-radius:20px 20px 0 0}
+}
+
+/* Phones held sideways (short screens): slim everything so the table and the hand both fit. */
+@media (max-height:500px) and (orientation:landscape){
+html:not(#cu-look):not(#cu-x) main:has(>#game:not([hidden])),html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])){padding-top:max(4px,env(safe-area-inset-top,0px))!important;padding-left:max(10px,env(safe-area-inset-left,0px))!important;padding-right:max(10px,env(safe-area-inset-right,0px))!important;max-width:none!important}
+html:not(#cu-look):not(#cu-x) body:has(#game:not([hidden])) main{position:relative}
+html:not(#cu-look):not(#cu-x) body:has(#game:not([hidden])) main>header{position:absolute!important;top:max(4px,env(safe-area-inset-top,0px));right:max(150px,calc(env(safe-area-inset-right,0px) + 140px));z-index:6;padding:0!important;margin:0!important;border:0!important;background:none!important;width:auto!important}
+html:not(#cu-look):not(#cu-x) body:has(#game:not([hidden])) main>header :is(.logo,.brand,.version){display:none!important}
+html:not(#cu-look):not(#cu-x) #game:not([hidden]) #seriesScore{display:none!important}
+html:not(#cu-look):not(#cu-x) body:has(#game:not([hidden])) main>header :is(button,.btn,a){min-height:30px!important;padding-block:2px!important;font-size:12px!important}
+html:not(#cu-look):not(#cu-x) #game:not([hidden])>.row:first-child{margin:0 0 3px!important}
+html:not(#cu-look):not(#cu-x) #game:not([hidden])>.row:first-child h2{font-size:15px!important}
+html:not(#cu-look):not(#cu-x) #game:not([hidden])>.row:first-child :is(button,a){min-height:30px!important;padding-block:2px!important;font-size:12px!important}
+html:not(#cu-look):not(#cu-x) #game:not([hidden]) #seriesScore{margin-bottom:3px!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .hand-layout-bar{display:none!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock{margin:3px 0 0!important;padding-top:3px!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(.hand-heading,.hand-head){margin:0 0 2px!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(.hand-heading,.hand-head) :is(button,#sort){min-height:28px!important;padding-block:2px!important}
+html:not(#cu-look):not(#cu-x) #game:not([hidden]) #hand{padding-block:4px!important;margin-block:2px!important}
+html:not(#cu-look):not(#cu-x) #game:not([hidden]) #hand .card{width:52px!important;height:78px!important}
+html:not(#cu-look):not(#cu-x) #playArea:not([hidden]) #friendHand .fcard{width:50px!important;height:76px!important}
+html:not(#cu-look):not(#cu-x) #playArea:not([hidden]) #friendHand{min-height:0!important;padding-block:3px!important}
+html:not(#cu-look):not(#cu-x) #playArea:not([hidden]) #friendHand .fcard .rank{font-size:22px!important}
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) #room{position:relative}
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head{position:absolute!important;top:0;right:0;z-index:6;background:none!important;border:0!important;box-shadow:none!important;padding:6px 8px!important;margin:0!important;width:auto!important}
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head>div:first-child{display:none!important}
+html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title{padding-right:84px!important;margin-bottom:3px!important;padding-block:3px!important}
+html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title .kicker{display:none!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(#actions,.actions,#choices,.party-choices) button{min-height:34px!important;padding-block:3px!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(#actions,.actions,#choices,.party-choices){margin-top:3px!important}
+}
+
+/* Play screens fitted by phone-fit.js (puzzles, lessons, poker, solitaire, tricks, replays, arena matches) on bigger
+   screens: centred in a comfortable width instead of stretched edge to edge. */
+@media (min-width:701px){
+html.cu-fit-on:not(#cu-look):not(#cu-x) .cu-fit-root{padding-left:max(20px,calc((100vw - 1120px) / 2))!important;padding-right:max(20px,calc((100vw - 1120px) / 2))!important;padding-top:max(14px,env(safe-area-inset-top,0px))!important}
+html.cu-fit-on:not(#cu-look):not(#cu-x) .cu-fit-root.cu-fit-hasback{padding-top:calc(max(14px,env(safe-area-inset-top,0px)) + 44px)!important}
+html.cu-fit-on:not(#cu-look):not(#cu-x) .cu-fit-back.on{top:max(12px,env(safe-area-inset-top,0px));left:max(16px,calc((100vw - 1120px) / 2))}
+}
+
+/* ================= Navigation: a side rail on iPads held sideways and computers ================= */
+/* A phone keeps the bar at the bottom. An iPad held upright gets it docked edge to edge (not a phone-sized bar
+   floating in the middle). From 1024 px wide the tabs become a rail down the left side, like tablet apps. */
+@media (min-width:701px) and (max-width:1023.98px){
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav{width:100%!important;max-width:none!important;border-radius:0!important;border-left:0!important;border-right:0!important;padding-left:max(24px,env(safe-area-inset-left,0px))!important;padding-right:max(24px,env(safe-area-inset-right,0px))!important}
+}
+@media (min-width:1024px) and (min-height:560px){
+html:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible{padding-left:96px!important;box-sizing:border-box}
+html:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible main{padding-bottom:32px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav{top:0!important;bottom:0!important;left:0!important;right:auto!important;margin:0!important;width:96px!important;max-width:96px!important;height:auto!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;gap:6px!important;padding:max(20px,env(safe-area-inset-top,0px)) 10px max(20px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))!important;border-radius:0!important;border:0!important;border-right:1px solid #ffffff14!important;box-shadow:4px 0 24px #0005!important;overflow-y:auto}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item{flex:none!important;min-height:64px!important;width:100%!important;font-size:11px!important;gap:5px!important;border-radius:14px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[aria-current=page]::after{left:-10px;top:50%;bottom:auto!important;width:3px!important;height:26px!important;transform:translateY(-50%)}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=arena]{order:-1;margin:2px 0 10px!important;min-height:78px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=arena] .cu-nav-icon{margin-top:0!important;width:52px!important;height:52px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=menu]{margin-top:auto!important}
+html:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible .cu-fit-root{left:96px!important}
+}
+
+/* ================= Home: Play comes first ================= */
+/* Right under the welcome card: the games (Card games, UNO, Arena, Poker, Solitaire, Learn) and your recent games,
+   then the day's gifts and rewards, then the season. On every device. */
+html:not(#cu-look):not(#cu-x) main.cu-dashboard{display:flex!important;flex-wrap:wrap;align-items:stretch}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>*{flex:1 1 100%;min-width:0;box-sizing:border-box}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>.cu-home-header{order:0}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuQuick{order:1}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuAnnouncement{order:2}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>.cu-home-hero{order:3}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>.cu-heading-row:has(+.cu-launch){order:4}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>.cu-launch{order:5}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuPlayHub{order:6}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuHoliday{order:7}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuDaily{order:8}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuChallengesHome{order:9}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuLoungeHome{order:10}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuSeasonHub{order:11}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>.cu-heading-row:not(:has(+.cu-launch)){order:12}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>.cu-home-club{order:13}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>#cuAdminTile{order:14}
+@media (min-width:701px){
+html:not(#cu-look):not(#cu-x) main.cu-dashboard{column-gap:16px}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>:is(#cuChallengesHome,#cuLoungeHome):not([hidden]){flex:1 1 calc(50% - 8px)}
+}
+@media (min-width:1024px){
+html:not(#cu-look):not(#cu-x) main.cu-dashboard{max-width:1120px!important}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>.cu-home-hero{min-height:0!important}
+html:not(#cu-look):not(#cu-x) main.cu-dashboard>:is(#cuHoliday,#cuDaily):not([hidden]){flex:1 1 calc(50% - 8px)}
+}
+@media (min-width:701px){
+/* The clubs card spans the row as one short line instead of a tall, mostly empty card. */
+html:not(#cu-look):not(#cu-x) .cu-hub-grid>.cu-hub-club{grid-column:1 / -1;min-height:0!important;height:auto!important}
+html:not(#cu-look):not(#cu-x) .cu-hub-grid{grid-auto-rows:auto!important}
+html:not(#cu-look):not(#cu-x) .cu-hub-grid>.cu-hub-card{min-height:132px}
+html:not(#cu-look):not(#cu-x) .cu-hub-grid>.cu-hub-club{min-height:0}
+html:not(#cu-look):not(#cu-x) .cu-home-hero .cu-hero-content{max-width:56%}
+}
+/* Notes that pop up over a page are solid cards, never see-through. */
+html:not(#cu-look):not(#cu-x) .cu-help-note{background:#1c2d24!important;background:linear-gradient(160deg,#22352a,#172820)!important;backdrop-filter:none!important}
+html[data-ui-style]:not(#cu-look):not(#cu-x) .cu-help-note{background:var(--ui-surface-2,#1a1e24)!important}
+
+/* ================= Party: the room card and the lobby ================= */
+/* The room code is one clear line (it used to break into a column of digits on phones); Leave sits beside it and
+   the invite tools are one even row under it. */
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important;padding:12px 14px!important;border-radius:18px!important;background:linear-gradient(135deg,#21382c,#18281f)!important;border:1px solid #ffffff1c!important;box-shadow:0 10px 30px #0004}
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head>div:first-child{flex:1 1 calc(100% - 110px)!important;min-width:0}
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head #roomCode{white-space:nowrap!important;overflow-wrap:normal!important;word-break:normal!important;overflow:hidden;text-overflow:ellipsis;font-size:clamp(24px,7vw,34px)!important;line-height:1.1!important;letter-spacing:.12em!important;font-variant-numeric:tabular-nums;font-weight:800;margin:2px 0!important}
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head #roomType{font-size:10.5px!important;letter-spacing:.12em!important;opacity:.85}
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head #roomNote{font-size:12px!important;margin:2px 0 0!important}
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head #leave{order:0;flex:none;align-self:flex-start}
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head>button:not(#leave):not([hidden]){order:1;flex:1 1 26%!important;min-width:0;min-height:40px!important;font-size:12.5px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:701px){
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head>div:first-child{flex:1 1 auto!important}
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head>button:not(#leave):not([hidden]){order:0;flex:none!important;padding-inline:14px!important}
+}
+/* The bot slider's scale: "0" at the left, "5 max · 6 seats total" at the right (it read "05 max"). */
+html:not(#cu-look):not(#cu-x) .party-app #majorSettings>.row.quiet{display:flex!important;justify-content:space-between!important;gap:12px}
+/* The lobby banner is a short line, not a big hero above the seats. */
+html:not(#cu-look):not(#cu-x) .party-app .lobby-banner{padding:12px 16px!important;min-height:0!important}
+html:not(#cu-look):not(#cu-x) .party-app .lobby-banner h1{font-size:22px!important;margin:2px 0!important;line-height:1.15!important}
+html:not(#cu-look):not(#cu-x) .party-app .lobby-banner .kicker{font-size:10px!important}
+html:not(#cu-look):not(#cu-x) .party-app .lobby-banner #lobbySubtitle{font-size:13px!important;margin:2px 0 8px!important}
+
+/* Coach Max's "New game? Coach Max can help" note: while a game is on it is a slim note at the top right, over the
+   opponents' strip, instead of covering the middle of the table and "Your turn" (it leaves by itself after 8 s). */
+html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden]))) .cu-coach-notice,html.cu-fit-on:not(#cu-look):not(#cu-x) .cu-coach-notice{top:max(8px,env(safe-area-inset-top,0px))!important;bottom:auto!important;right:max(8px,env(safe-area-inset-right,0px))!important;width:min(330px,calc(100% - 16px))!important;padding:6px 8px!important;gap:8px!important;border-radius:14px!important}
+html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden]))) .cu-coach-notice .cu-coach-portrait,html.cu-fit-on:not(#cu-look):not(#cu-x) .cu-coach-notice .cu-coach-portrait{width:34px!important;height:34px!important}
+html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden]))) .cu-coach-notice>div,html.cu-fit-on:not(#cu-look):not(#cu-x) .cu-coach-notice>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;min-width:0}
+html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden]))) .cu-coach-notice b{font-size:12px!important}
+html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden]))) .cu-coach-notice .cu-coach-link{margin:0!important;padding:4px 8px!important;font-size:11.5px!important;min-height:30px}
+html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden]))) .cu-coach-notice .cu-coach-dismiss{min-height:30px!important;width:30px!important;height:30px!important;padding:0!important}
+
+/* "Play with friends" under "Start match" on the Card games page and UNO (look.js). */
+html:not(#cu-look):not(#cu-x) .cu-friends-start{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px;min-height:46px;border-radius:14px;border:1px solid #e5c58266;background:#e5c58214;color:#f4dca3!important;font-weight:750;font-size:15px;text-decoration:none!important;box-sizing:border-box;width:100%}
+html:not(#cu-look):not(#cu-x) .cu-friends-start:hover{background:#e5c58226}
+html:not(#cu-look):not(#cu-x) .cu-friends-start[hidden]{display:none!important}
+html[data-ui-style]:not(#cu-look):not(#cu-x) .cu-friends-start{border-color:var(--ui-accent-line);background:var(--ui-accent-soft);color:var(--ui-accent)!important}

@@ -5,7 +5,7 @@
    is a slim row of icons. Loaded last on the game pages and Home, so it wins over the older layers;
    nothing changes on tablets and computers. Every rule starts with html:not(#cu-compact) so it outranks
    the page and UI-style layers (that adds the weight of an id; no element has that id). */
-@media (max-width:700px){
+@media (max-width:700px),(max-height:500px){
 /* ---- Card layout switch (hand-layout.js) on every game page: icons only, no help line ---- */
 html:not(#cu-compact) .hand-layout-bar{margin:4px 0!important;gap:6px!important}
 html:not(#cu-compact) .hand-layout-bar .hand-layout-label{font-size:10px}
@@ -169,7 +169,7 @@ html:not(#cu-compact) .cu-home-club a strong{font-size:10px!important}
 }
 
 /* Home, second pass: the hero is one short row, daily challenges and the pet lounge sit side by side. */
-@media (max-width:700px){
+@media (max-width:700px),(max-height:500px){
 html:not(#cu-compact) .cu-dashboard{flex-flow:row wrap!important;column-gap:10px!important;align-content:flex-start;align-items:stretch}
 html:not(#cu-compact) .cu-dashboard>*{flex:0 0 100%;max-width:100%;min-width:0;box-sizing:border-box}
 html:not(#cu-compact) .cu-dashboard>#cuChallengesHome:not([hidden]),html:not(#cu-compact) .cu-dashboard>#cuLoungeHome:not([hidden]){flex:1 1 calc(50% - 5px);max-width:none;display:flex}
@@ -200,7 +200,7 @@ html:not(#cu-compact) .cu-hub-grid>.cu-hub-pass{position:relative;padding-right:
 
 /* Party table: four seats are two short rows of two, five or six are two rows of three; a long list of
    choices (bids, "Ask James · 6") is a tight grid instead of a tall column. */
-@media (max-width:700px){
+@media (max-width:700px),(max-height:500px){
 html:not(#cu-compact) .party-app .party-board .seat-grid:has(>.seat:nth-child(4)):not(:has(>.seat:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
 html:not(#cu-compact) .party-app .party-board .seat-grid:has(>.seat:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))!important}
 html:not(#cu-compact) .party-app .party-board .seat-grid:has(>.seat:nth-child(5)) .seat{column-gap:5px;padding:4px 5px!important}
@@ -210,7 +210,7 @@ html:not(#cu-compact) .party-app .party-choices:has(>button:nth-child(5))>button
 }
 
 /* Card games page and UNO: each bot's seat is a short row too (picture beside the name and count). */
-@media (max-width:700px){
+@media (max-width:700px),(max-height:500px){
 html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head)),html:not(#cu-compact) #game .bots .bot{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:7px;row-gap:1px;align-items:center;align-content:center;text-align:left!important;padding:5px 7px!important;min-height:0!important}
 html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head))>.avatar,html:not(#cu-compact) #game .bots .bot>.avatar{grid-column:1;grid-row:1 / span 6;width:30px!important;height:30px!important;min-width:30px!important;font-size:17px!important;line-height:30px!important;margin:0!important;align-self:center}
 html:not(#cu-compact) #game .players .player:not(:has(.durak-seat-head))>:not(.avatar),html:not(#cu-compact) #game .bots .bot>:not(.avatar){grid-column:2;margin:0!important;justify-self:start;max-width:100%}
@@ -225,7 +225,7 @@ html:not(#cu-compact) #game>.row:first-child h2#title{font-size:19px!important;m
    The title row sits at the top, your hand and its buttons at the bottom, and the table fills the space in
    between (if a big table ever needs more room, only the table scrolls). Card games page and UNO (#game),
    and the party table while a hand is being played (#playArea). The match activity log is hidden on phones. */
-@media (max-width:700px) and (orientation:portrait){
+@media all{
 html:not(#cu-compact) body:has(#game:not([hidden])),html:not(#cu-compact) body:has(#playArea:not([hidden])){height:100vh;height:100dvh;overflow:hidden!important;overscroll-behavior:none}
 html:not(#cu-compact) main:has(>#game:not([hidden])),html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])){height:100vh;height:100dvh;min-height:0!important;box-sizing:border-box;display:flex!important;flex-direction:column;overflow:hidden!important;padding-top:max(6px,env(safe-area-inset-top,0px))!important;padding-bottom:0!important;margin-bottom:0!important}
 html:not(#cu-compact) main:has(>#game:not([hidden]))>*:not(header):not(#game),html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>*:not(header):not(#room):not(dialog):not(#notice):not(.chat-panel):not(.chat-open):not(.reaction-dock){display:none!important}
@@ -252,7 +252,7 @@ html:not(#cu-compact) :is(#game,#playArea)>.hand-layout-bar{margin:4px 0 0!impor
 /* 7.12.1 — while a game is on, the top of the screen is one slim bar (like mobile card games): the language
    picker and the version number wait on the menu screens, Fullscreen is just its icon, and the scoreboard is one
    row of names and points with a small ↺ to reset it. */
-@media (max-width:700px) and (orientation:portrait){
+@media all{
 html:not(#cu-compact) body:has(#game:not([hidden])) main>header,html:not(#cu-compact) body:has(#playArea:not([hidden])) main>header{min-height:0!important;padding-top:0!important;padding-bottom:4px!important;margin-bottom:4px!important;flex-wrap:nowrap!important;gap:6px!important}
 html:not(#cu-compact) body:has(#game:not([hidden])) main>header :is(.cu-select[data-cu-select-for="appLangSelect"],#appLangSelect,.version),html:not(#cu-compact) body:has(#playArea:not([hidden])) main>header :is(.cu-select[data-cu-select-for="appLangSelect"],#appLangSelect,#lang,small){display:none!important}
 html:not(#cu-compact) body:has(#game:not([hidden])) main>header>div{flex-wrap:nowrap!important;min-width:0}
@@ -271,7 +271,7 @@ html:not(#cu-compact) :is(#game,#playArea) .hand-layout-bar{justify-content:flex
 
 /* 7.12.1 — the table, like mobile card games: opponents are a slim strip along the top (name, card count and card backs;
    the bots' play style stays on the menu), the deck and trump in one row, and the play area gets the rest. */
-@media (max-width:700px) and (orientation:portrait){
+@media all{
 html:not(#cu-compact) #game:not([hidden]) .bot-persona{display:none!important}
 html:not(#cu-compact) #game:not([hidden]) .durak-arena{min-height:104px!important;padding:6px!important}
 html:not(#cu-compact) #game:not([hidden]) .arena-progress{margin:5px 0 6px!important}
@@ -280,7 +280,7 @@ html:not(#cu-compact) #game:not([hidden])>.board>.status,html:not(#cu-compact) #
 html:not(#cu-compact) #game:not([hidden]) .hand,html:not(#cu-compact) #game:not([hidden]) #hand{padding-block:9px!important;min-height:0!important;margin-block:5px!important}
 }
 /* Short phones (iPhone SE, mini): a little smaller hand and table so both fit without shrinking the table much. */
-@media (max-width:700px) and (orientation:portrait) and (max-height:760px){
+@media (max-width:700px) and (orientation:portrait) and (max-height:760px),(max-height:500px){
 html:not(#cu-compact) :is(#game,#playArea):not([hidden]) .hand-heading{margin-top:2px!important}
 html:not(#cu-compact) :is(#game,#playArea):not([hidden]) .hand-heading :is(button,#sort){min-height:30px!important;padding-block:3px!important}
 html:not(#cu-compact) .durak-match #hand .card,html:not(#cu-compact) #game:not([hidden]).durak-match #hand .card{width:60px!important;height:88px!important}
@@ -292,7 +292,7 @@ html:not(#cu-compact) #game:not([hidden]) #actions button,html:not(#cu-compact) 
 
 /* 7.12.1 — party table on a phone: the page's top bar steps aside while a hand is played (Leave is right there in
    the room bar), and the room bar and the game's title bar are one slim line each. */
-@media (max-width:700px) and (orientation:portrait){
+@media all{
 html:not(#cu-compact) main.party-app:has(#playArea:not([hidden]))>header{display:none!important}
 html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:6px!important;padding:4px 6px!important;margin:0 0 4px!important;min-height:0!important}
 html:not(#cu-compact) main.party-app:has(#playArea:not([hidden])) .party-room-head>div:first-child{flex:1 1 auto;min-width:0}

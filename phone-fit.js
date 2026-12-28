@@ -20,8 +20,11 @@
     'arena.html': ['#arMatch'],
   }[PAGE];
   if (!SCREENS || !window.matchMedia) return;
-  const MIN = 0.62;
-  const phone = () => matchMedia('(max-width:700px) and (orientation:portrait)').matches;
+  const MIN = 0.62, MIN_SHORT = 0.5;
+  // A phone held sideways has little height: its screen may shrink further before it scrolls.
+  const floor = () => (innerHeight < 500 ? MIN_SHORT : MIN);
+  // 7.13: every device, not only phones held upright (an iPad, a phone held sideways, a computer).
+  const phone = () => true;
   const KEEP = new Set(['SCRIPT', 'STYLE', 'LINK', 'META', 'DIALOG', 'TEMPLATE', 'NOSCRIPT']);
   let root = null, off = [], raf = 0, back = null;
   // A screen with no way out of its own gets a small ← that does what the page's own back link does.
@@ -94,12 +97,12 @@
     for (let i = 0; i < 5; i++) {
       const room = root.clientHeight, need = root.scrollHeight;
       if (!room || need <= room + 1) break;
-      const next = Math.max(MIN, Math.min(z - 0.01, (z * room) / need));
+      const next = Math.max(floor(), Math.min(z - 0.01, (z * room) / need));
       if (next >= z) break;
       z = next;
       root.style.setProperty('--cu-fit-zoom', z.toFixed(3));
       reserve();
-      if (z <= MIN) break;
+      if (z <= floor()) break;
     }
     if (root.scrollHeight > root.clientHeight + 1) root.classList.add('cu-fit-scroll');
   }
