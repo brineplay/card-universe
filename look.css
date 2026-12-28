@@ -37,10 +37,6 @@ html:not(#cu-look):not(#cu-x) #game:not([hidden]) #hand .card{width:52px!importa
 html:not(#cu-look):not(#cu-x) #playArea:not([hidden]) #friendHand .fcard{width:50px!important;height:76px!important}
 html:not(#cu-look):not(#cu-x) #playArea:not([hidden]) #friendHand{min-height:0!important;padding-block:3px!important}
 html:not(#cu-look):not(#cu-x) #playArea:not([hidden]) #friendHand .fcard .rank{font-size:22px!important}
-html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) #room{position:relative}
-html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head{position:absolute!important;top:0;right:0;z-index:6;background:none!important;border:0!important;box-shadow:none!important;padding:6px 8px!important;margin:0!important;width:auto!important}
-html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head>div:first-child{display:none!important}
-html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title{padding-right:84px!important;margin-bottom:3px!important;padding-block:3px!important}
 html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title .kicker{display:none!important}
 html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(#actions,.actions,#choices,.party-choices) button{min-height:34px!important;padding-block:3px!important}
 html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(#actions,.actions,#choices,.party-choices){margin-top:3px!important}
@@ -149,3 +145,48 @@ html:not(#cu-look):not(#cu-x) .cu-friends-start{display:flex;align-items:center;
 html:not(#cu-look):not(#cu-x) .cu-friends-start:hover{background:#e5c58226}
 html:not(#cu-look):not(#cu-x) .cu-friends-start[hidden]{display:none!important}
 html[data-ui-style]:not(#cu-look):not(#cu-x) .cu-friends-start{border-color:var(--ui-accent-line);background:var(--ui-accent-soft);color:var(--ui-accent)!important}
+
+/* ================= Party table while a hand is played: one slim bar ================= */
+/* The room bar ("Play with bots", the room code) steps aside during a hand: the game's title bar carries Rules and
+   Leave on one line, on every device. The room code is back in the lobby and between games. */
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) #room{position:relative}
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head{position:absolute!important;top:0;right:0;z-index:6;background:none!important;border:0!important;box-shadow:none!important;padding:6px 8px!important;margin:0!important;width:auto!important}
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head>div:first-child{display:none!important}
+html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title{padding-right:84px!important;margin-bottom:3px!important;padding-block:3px!important}
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head>button:not(#leave){display:none!important}
+html:not(#cu-look):not(#cu-x) main.party-app:has(#playArea:not([hidden])) .party-room-head #leave{min-height:34px!important;padding:4px 12px!important;font-size:12.5px!important}
+html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title{min-height:46px;box-sizing:border-box}
+/* Long lists of choices (Spades bids 0–13, Go Fish asks): small even keys, so the table keeps its room. */
+html:not(#cu-look):not(#cu-x) .party-app .party-choices:has(>button:nth-child(9)){display:grid!important;grid-template-columns:repeat(auto-fill,minmax(64px,1fr))!important;gap:5px!important}
+html:not(#cu-look):not(#cu-x) .party-app .party-choices:has(>button:nth-child(9))>button{min-height:36px!important;padding:3px 4px!important;font-size:12.5px!important;margin:0!important;width:auto!important;grid-column:auto!important}
+
+/* ================= Bigger screens: bigger cards in your hand ================= */
+/* The whole hand area (its heading, the cards and the buttons) is drawn larger on an iPad or a computer, so cards
+   are as big as on a tablet card game. hand-layout.js measures inside it, so the overlap still fits the width. */
+@media (min-width:701px) and (min-height:900px){
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(.cu-hand-dock,.hand-layout-bar){zoom:1.32}
+}
+@media (min-width:701px) and (min-height:640px) and (max-height:899.98px){
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) :is(.cu-hand-dock,.hand-layout-bar){zoom:1.12}
+}
+/* A card in your hand that overlaps the next one shows a big, clear corner: the rank above the suit. */
+html:not(#cu-look):not(#cu-x) #friendHand>.fcard:not(.cu-skinned):not(.uno)>.corner:not(.bottom){font-size:13.5px!important;width:min-content;text-align:center;line-height:1.02!important;top:4px!important;left:4px!important;font-weight:850}
+html:not(#cu-look):not(#cu-x) #friendHand>.fcard.uno:not(.cu-skinned)>.corner:not(.bottom){font-size:14px!important;font-weight:900}
+
+/* Phones held sideways: the hand and its buttons share one band at the bottom (cards on the left, the heading and
+   the buttons in a column on the right), so the table keeps most of the short screen. */
+@media (max-height:500px) and (orientation:landscape){
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(150px,30vw);grid-template-areas:"hand head" "hand acts";grid-template-rows:auto 1fr;column-gap:10px;row-gap:4px;align-items:start}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(.hand-heading,.hand-head){grid-area:head;flex-wrap:wrap;gap:4px;font-size:12px}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(#hand,#friendHand){grid-area:hand;align-self:center;margin:0!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(.actions,#actions,#choices,.party-choices,.hand-hint){grid-area:acts;margin:0!important;display:grid!important;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:4px!important;align-content:start;max-height:42vh;overflow-y:auto}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(.actions,#actions,#choices,.party-choices)>*{width:auto!important;margin:0!important;min-height:34px!important;font-size:12px!important;padding:3px 6px!important;grid-column:auto!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(.actions,#actions,#choices,.party-choices)>:only-child,html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(.actions,#actions,#choices,.party-choices):not(:has(>:nth-child(3)))>*{grid-column:1 / -1!important}
+html:not(#cu-look):not(#cu-x) :is(#game,#playArea):not([hidden]) .cu-hand-dock .cu-player-id .cu-player-name{display:none}
+}
+@media (max-height:500px) and (orientation:landscape){
+/* Sideways the screen is wide: every seat sits in one row along the top of the table. */
+html:not(#cu-look):not(#cu-x) .party-app .party-board .seat-grid{grid-template-columns:none!important;grid-auto-flow:column!important;grid-auto-columns:minmax(0,1fr)!important}
+html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title{min-height:40px!important;padding-block:4px!important;align-items:center!important;overflow:visible!important}
+html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title h2{font-size:16px!important;line-height:1.25!important}
+}
