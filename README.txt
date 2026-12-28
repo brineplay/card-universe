@@ -1,3 +1,25 @@
+CARD UNIVERSE 7.13.0 — A NEW LOOK ON EVERY DEVICE
+
+INSTALL: release on top of 7.12.4. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7130). Two new files: look.css and look.js (also in the offline copy).
+
+NEW:
+- Every device gets its own layout. Phones keep the bottom bar. A phone turned sideways gets a slim side rail, and games put your hand on the left and the buttons on the right, so nothing needs scrolling and text keeps its size. An iPad held upright gets a full-width bottom bar and a two-column Home. An iPad held sideways and computers get a side rail on the left and a wider two-column Home, so more fits without scrolling.
+- Games fill the screen on every device instead of needing a scroll on iPads and computers. On a bigger screen the table and the cards grow to use the room; on a small one the table shrinks only as far as it stays readable.
+- Big hands (Hearts, Spades, President, Cheat and any hand of 8 or more cards) are laid out in two readable rows instead of one row of thin slivers. Covered cards show their rank and suit in the corner.
+- "Play with friends" is now in every game setup (Card games and UNO) and second in the Play switcher, so you no longer have to go back to Home to start a party room for the game you picked.
+- Home puts Play right under the welcome card, then Your games, the daily challenge and the rest.
+
+FIXED:
+- UNO cards and card suits lost their colours when a UI style from the shop was equipped: in UNO Blitz and the other weekly modes, same-device UNO and every party game, every card looked the same. The colours show again with every UI style.
+- The party room code showed as a column of digits on phones. The room card is redesigned: the code on one line in large letters, with Invite QR, Copy code, Name and Leave as even buttons under it.
+- Party room settings: "05 max" and other labels squashed together on phones are spaced out again.
+- During a party match the room header is one slim bar, so the table and your hand get the screen.
+- Coach Max's tip during play is a small note in the corner that leaves after 8 seconds instead of covering the table.
+- Holiday snow and the hand layout note no longer cover the cards while you play.
+- Help notes on Home no longer show behind the game tiles.
+
+CHECKED: every party game solo with bots at 390×844, 844×390 (sideways), 820×1180 (iPad), 1180×820 (iPad sideways) and 1440×900, with no page scrolling while playing; Card games, UNO and every weekly mode, Solitaire, Poker, Puzzles, lessons, career, story, card tricks and replays from their own entry points; same-device UNO with a UI style; online party rooms with two guests; dev/pages-smoke.js, dev/phone-nav-check.cjs (3,140 checks), dev/haptics-check.cjs, dev/regression-checks.js, dev/party-scenarios.js, dev/party-sweep.js and dev/career-check.cjs.
+
 CARD UNIVERSE 7.12.4 — SCROLL AND LEAVE ON EVERY PLAY SCREEN
 
 INSTALL: release on top of 7.12.3. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7124).
