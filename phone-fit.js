@@ -104,7 +104,30 @@
       reserve();
       if (z <= floor()) break;
     }
+    if (z === 1) grow();
     if (root.scrollHeight > root.clientHeight + 1) root.classList.add('cu-fit-scroll');
+  }
+  // 7.13: on an iPad or a computer a screen with room to spare is drawn bigger (up to about 1.4×), so its cards and
+  // text are not small in the middle of a big empty screen. A phone keeps its size.
+  const growMax = () => Math.max(1, Math.min(1.45, window.innerWidth / 600, window.innerHeight / 760));
+  function natural() {
+    const r = root.getBoundingClientRect(), scale = root.clientHeight ? r.height / root.clientHeight : 1;
+    let bottom = r.top;
+    for (const c of root.children) { if (!c.getClientRects().length || getComputedStyle(c).position === 'fixed') continue; bottom = Math.max(bottom, c.getBoundingClientRect().bottom); }
+    return (bottom - r.top) / (scale || 1) + parseFloat(getComputedStyle(root).paddingBottom || 0);
+  }
+  function grow() {
+    const max = growMax();
+    if (max <= 1.02) return;
+    let z = Math.min(max, root.clientHeight / Math.max(1, natural()));
+    if (z <= 1.03) return;
+    for (let i = 0; i < 4; i++) {
+      root.style.setProperty('--cu-fit-zoom', z.toFixed(3));
+      reserve();
+      if (root.scrollHeight <= root.clientHeight + 1) return;
+      z = Math.max(1, z * 0.94);
+      if (z <= 1.03) { root.style.setProperty('--cu-fit-zoom', '1'); reserve(); return; }
+    }
   }
   function update() {
     raf = 0;

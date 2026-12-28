@@ -35,6 +35,14 @@
     document.getElementById('variant')?.addEventListener('change', sync);
     new MutationObserver(label).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
   }
-  function start() { friendsButton(); }
+  // Party page: the room code (digits only) is shown spaced out like a code; a label like "Play with bots" is not.
+  function roomCode() {
+    const e = document.getElementById('roomCode');
+    if (!e) return;
+    const mark = () => e.classList.toggle('cu-code-digits', /^\d{4,}$/.test((e.textContent || '').trim()));
+    mark();
+    new MutationObserver(mark).observe(e, { childList: true, characterData: true, subtree: true });
+  }
+  function start() { friendsButton(); roomCode(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

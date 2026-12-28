@@ -2,6 +2,10 @@
    Loaded last on every page. Rules start with html:not(#cu-look):not(#cu-x) so they outrank the older page layers, the
    UI styles and phone-compact.css (that adds an id's weight; no element has that id). */
 
+/* Turning a phone sideways must not blow the text up (iPhone Safari and Android enlarge text in landscape unless told
+   not to); the layout below adapts to the orientation instead. */
+html{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+
 /* ================= While you play: nothing but the game ================= */
 /* The holiday snow and the "swipe sideways" note step aside during a match on every device. */
 html:not(#cu-look):not(#cu-x) body:is(:has(#game:not([hidden])),:has(#playArea:not([hidden])),:has(#spectatorScreen:not([hidden]))) #cuHolidaySnow,
@@ -67,6 +71,18 @@ html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=arena] .cu-na
 html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=menu]{margin-top:auto!important}
 html:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible .cu-fit-root{left:96px!important}
 }
+/* A phone held sideways: the same rail, narrower, so the short screen is not cut by a bar along the bottom. */
+@media (max-height:500px) and (orientation:landscape) and (min-width:560px){
+html:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible{padding-left:72px!important;box-sizing:border-box}
+html:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible main{padding-bottom:32px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav{top:0!important;bottom:0!important;left:0!important;right:auto!important;margin:0!important;width:72px!important;max-width:72px!important;height:auto!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;align-items:stretch!important;gap:2px!important;padding:max(8px,env(safe-area-inset-top,0px)) 6px max(8px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))!important;border-radius:0!important;border:0!important;border-right:1px solid #ffffff14!important;box-shadow:4px 0 24px #0005!important;overflow-y:auto}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item{flex:none!important;min-height:48px!important;width:100%!important;font-size:9.5px!important;gap:5px!important;border-radius:14px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[aria-current=page]::after{left:-10px;top:50%;bottom:auto!important;width:3px!important;height:26px!important;transform:translateY(-50%)}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=arena]{order:-1;margin:2px 0 10px!important;min-height:58px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=arena] .cu-nav-icon{margin-top:0!important;width:40px!important;height:40px!important}
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav .cu-nav-item[data-tab=menu]{margin-top:auto!important}
+html:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible .cu-fit-root{left:72px!important}
+}
 
 /* ================= Home: Play comes first ================= */
 /* Right under the welcome card: the games (Card games, UNO, Arena, Poker, Solitaire, Learn) and your recent games,
@@ -103,10 +119,10 @@ html:not(#cu-look):not(#cu-x) .cu-hub-grid>.cu-hub-club{grid-column:1 / -1;min-h
 html:not(#cu-look):not(#cu-x) .cu-hub-grid{grid-auto-rows:auto!important}
 html:not(#cu-look):not(#cu-x) .cu-hub-grid>.cu-hub-card{min-height:132px}
 html:not(#cu-look):not(#cu-x) .cu-hub-grid>.cu-hub-club{min-height:0}
-html:not(#cu-look):not(#cu-x) .cu-home-hero .cu-hero-content{max-width:56%}
 }
+@media (min-width:701px) and (min-height:501px){html:not(#cu-look):not(#cu-x) .cu-home-hero .cu-hero-content{max-width:56%}}
 /* Notes that pop up over a page are solid cards, never see-through. */
-html:not(#cu-look):not(#cu-x) .cu-help-note{background:#1c2d24!important;background:linear-gradient(160deg,#22352a,#172820)!important;backdrop-filter:none!important}
+html:not(#cu-look):not(#cu-x) .cu-help-note{z-index:1100!important;background:#1c2d24!important;background:linear-gradient(160deg,#22352a,#172820)!important;backdrop-filter:none!important}
 html[data-ui-style]:not(#cu-look):not(#cu-x) .cu-help-note{background:var(--ui-surface-2,#1a1e24)!important}
 
 /* ================= Party: the room card and the lobby ================= */
@@ -190,3 +206,25 @@ html:not(#cu-look):not(#cu-x) .party-app .party-board .seat-grid{grid-template-c
 html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title{min-height:40px!important;padding-block:4px!important;align-items:center!important;overflow:visible!important}
 html:not(#cu-look):not(#cu-x) main.party-app #match:has(>#playArea:not([hidden]))>.match-title h2{font-size:16px!important;line-height:1.25!important}
 }
+html:not(#cu-look):not(#cu-x) .cu-bottom-nav[hidden]{display:none!important}
+
+/* Solitaire on a phone held sideways: cards sized by the screen's height, so the tableau fits without scrolling. */
+@media (max-height:500px) and (orientation:landscape){
+html:not(#cu-look):not(#cu-x) body.cu-solitaire main .board{max-width:calc(7 * 52px + 6 * 5px)!important;margin:6px auto 0!important;grid-template-columns:repeat(7,52px)!important;justify-content:center}
+html:not(#cu-look):not(#cu-x) body.cu-solitaire main .card{width:52px!important;font-size:14px!important}
+html:not(#cu-look):not(#cu-x) body.cu-solitaire main .column{min-height:80px!important}
+html:not(#cu-look):not(#cu-x) body.cu-solitaire main .column .card+.card{margin-top:-58px!important}
+html:not(#cu-look):not(#cu-x) body.cu-solitaire main .help,html:not(#cu-look):not(#cu-x) body.cu-solitaire main .cu-solitaire-profile{display:none!important}
+html:not(#cu-look):not(#cu-x) body.cu-solitaire main>header h1{font-size:18px!important;margin:0!important}
+}
+@media (min-width:701px) and (min-height:501px){
+html:not(#cu-look):not(#cu-x) body.cu-solitaire main .board{max-width:min(100%,calc((100dvh - 250px) * 1.6),860px)!important;margin-inline:auto!important}
+}
+/* While a play screen is fitted (puzzles, lessons, poker...) the side rail steps aside too: nothing but the game. */
+html.cu-fit-on:not(#cu-look):not(#cu-x) .cu-bottom-nav{display:none!important}
+html.cu-fit-on:not(#cu-look):not(#cu-x) body.cu-app-nav.cu-dock-visible .cu-fit-root{left:0!important}
+
+/* Big titles keep their tight look at every size (a fixed −1.7 px squeezed small titles into "Gamenight"). */
+html:not(#cu-look):not(#cu-x) :is(.cu-hero-content,.hero,.party-hero,.friend-hero,.coach-hero,.pk-hero) h1{letter-spacing:-.025em!important}
+/* The room line is spaced out only when it is a code of digits (look.js marks it), not "Play with bots". */
+html:not(#cu-look):not(#cu-x) .party-app #room>.party-room-head #roomCode:not(.cu-code-digits){letter-spacing:0!important;font-size:clamp(20px,5.5vw,26px)!important}

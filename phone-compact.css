@@ -103,7 +103,7 @@ html:not(#cu-compact) #game .cu-peek{margin-bottom:6px!important}
 
 /* ================= Home (index.html) =================
    Every section stays, in the same order, but shorter: about 40% less to scroll on a phone. */
-@media (max-width:700px){
+@media (max-width:700px),(max-height:500px){
 html:not(#cu-compact) .cu-dashboard{row-gap:10px!important}
 html:not(#cu-compact) .cu-dashboard>section,html:not(#cu-compact) .cu-dashboard>nav,html:not(#cu-compact) .cu-dashboard>div{margin-top:0!important;margin-bottom:10px!important}
 html:not(#cu-compact) .cu-dashboard>.cu-heading-row{margin:4px 0 6px!important}
@@ -188,7 +188,7 @@ html:not(#cu-compact) .cu-daily .cu-daily-note{display:none!important}
 }
 
 /* Home, This season: two cards to a row (the season pass, the career, the world tour, puzzles; clubs across). */
-@media (max-width:700px) and (min-width:340px){
+@media (max-width:700px) and (min-width:340px),(max-height:500px){
 html:not(#cu-compact) .cu-hub-grid{grid-template-columns:1fr 1fr!important}
 html:not(#cu-compact) .cu-hub-grid>.cu-hub-card{grid-column:auto!important;min-height:0!important}
 html:not(#cu-compact) .cu-hub-grid>.cu-hub-card:last-child:nth-child(odd){grid-column:1/-1!important}
@@ -311,7 +311,7 @@ html:not(#cu-compact) main.party-app #match:has(>#playArea:not([hidden]))>#turnC
    Cleaner phone Home: every card is a tidy row with its picture on the left and its words on the right, so
    nothing sits on top of anything. Play is two columns of short rows; daily challenges and the pet lounge are
    full-width rows with the streak number as a small tag on the flame's corner. */
-@media (max-width:700px){
+@media (max-width:700px),(max-height:500px){
 html:not(#cu-compact) .cu-launch{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}
 html:not(#cu-compact) .cu-launch .cu-launch-tile{display:grid!important;grid-template-columns:38px minmax(0,1fr)!important;grid-template-rows:auto auto;column-gap:10px!important;row-gap:1px!important;align-items:center!important;align-content:center!important;justify-content:stretch!important;min-height:58px!important;height:auto!important;padding:9px 10px!important;border-radius:14px!important}
 html:not(#cu-compact) .cu-launch .cu-launch-tile .cu-launch-icon{position:static!important;grid-column:1;grid-row:1 / span 2;width:38px!important;min-width:38px!important;height:38px!important;margin:0!important;padding:0!important;font-size:19px!important;border-radius:11px!important}
@@ -332,7 +332,7 @@ html:not(#cu-compact) #cuChallengesHome .cu-ch-home-dots{display:flex!important;
 html:not(#cu-compact) #cuChallengesHome .cu-ch-home-go,html:not(#cu-compact) #cuLoungeHome .cu-lg-home-go{display:block!important;flex:none;opacity:.7}
 }
 /* Clubs: one short row (emblem, name, one line about it). */
-@media (max-width:700px){
+@media (max-width:700px),(max-height:500px){
 html:not(#cu-compact) .cu-hub-grid>.cu-hub-club{display:grid!important;grid-template-columns:auto minmax(0,1fr);column-gap:10px!important;row-gap:1px!important;align-items:center;padding:8px 12px!important}
 html:not(#cu-compact) .cu-hub-grid>.cu-hub-club>.cu-hub-kicker{display:none!important}
 html:not(#cu-compact) .cu-hub-grid>.cu-hub-club>.cu-hub-club-row{display:contents!important}
@@ -340,4 +340,4 @@ html:not(#cu-compact) .cu-hub-grid>.cu-hub-club .cu-hub-emblem{grid-column:1;gri
 html:not(#cu-compact) .cu-hub-grid>.cu-hub-club strong{grid-column:2;grid-row:1;align-self:end}
 html:not(#cu-compact) .cu-hub-grid>.cu-hub-club>.cu-hub-meta{grid-column:2;grid-row:2;align-self:start;-webkit-line-clamp:1!important;margin:0!important}
 }
-@media (max-width:700px){html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy :is(strong,small,em),html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy :is(strong,small,em){white-space:nowrap!important;display:block!important;overflow:hidden!important;text-overflow:ellipsis!important}}
+@media (max-width:700px),(max-height:500px){html:not(#cu-compact) #cuChallengesHome .cu-ch-home-copy :is(strong,small,em),html:not(#cu-compact) #cuLoungeHome .cu-lg-home-copy :is(strong,small,em){white-space:nowrap!important;display:block!important;overflow:hidden!important;text-overflow:ellipsis!important}}
