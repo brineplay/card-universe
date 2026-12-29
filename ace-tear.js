@@ -8,9 +8,103 @@
   if (window.CUAceTear) return;
   const SUITS = [['♠', 'spades', false], ['♥', 'hearts', true], ['♦', 'diamonds', true], ['♣', 'clubs', false]];
   const SOUND_KEY = 'cu-ace-tear-sound';
+  const NAME_MAX = 20;
   const doc = document;
   let dlg = null, stage = null, card = null, crack = null, hint = null, after = null, countEl = null, soundBtn = null;
+  let titleEl = null, nameIn = null, nameX = null;
   let suit = 0, torn = 0, busy = false, drag = null, audio = null, onClose = null;
+  // 7.13.1: "Whose ace?" (requested by Restik). The name is written on the ace and the screen calls it that
+  // person's ace ("Tear Mark's ace", "Порвать туза Марка"). Kept only while the page is open: never saved or sent.
+  let who = '';
+
+  /* ---------- "Mark's ace" in every language ---------- */
+  // Russian, Ukrainian, Polish and Czech put the name in the genitive (Марк → Марка, Оксана → Оксани, Marek → Marka).
+  // These are the regular first-name endings plus the common exceptions; a name they don't know stays as typed.
+  const caseOf = (w, s) => (w.length > 1 && w === w.toUpperCase() && w !== w.toLowerCase() ? s.toUpperCase() : s);
+  const swap = (w, cut, add) => w.slice(0, w.length - cut) + caseOf(w, add);
+  const whole = (w, to) => (w === w.toUpperCase() ? to.toUpperCase() : w[0] + to.slice(1));
+  function ruGen(w, i) {
+    const l = w.toLowerCase();
+    if (l.length < 2 || !/^[а-яё]+$/.test(l)) return w;
+    const odd = { 'павел': 'павла', 'лев': 'льва', 'пётр': 'петра', 'петр': 'петра', 'любовь': 'любови', 'мать': 'матери', 'дочь': 'дочери' };
+    if (odd[l]) return whole(w, odd[l]);
+    if (i > 0 && /(ова|ева|ёва|ина|ына)$/.test(l)) return swap(w, 1, 'ой');
+    if (/(ская|цкая)$/.test(l)) return swap(w, 2, 'ой');
+    if (/(ский|цкий|ый)$/.test(l)) return swap(w, 2, 'ого');
+    if (/[аеёиоуыэюя]й$/.test(l) || /ь$/.test(l)) return swap(w, 1, 'я');
+    if (/я$/.test(l)) return swap(w, 1, 'и');
+    if (/[гкхжшщч]а$/.test(l)) return swap(w, 1, 'и');
+    if (/а$/.test(l)) return swap(w, 1, 'ы');
+    if (/[бвгджзклмнпрстфхцчшщ]$/.test(l)) return swap(w, 0, 'а');
+    return w;
+  }
+  function ukGen(w, i) {
+    const l = w.toLowerCase();
+    if (l.length < 2 || !/^[а-щьюяґєії'’ʼ]+$/.test(l)) return w;
+    const odd = { 'лев': 'лева', 'любов': 'любові', 'ігор': 'ігоря' };
+    if (odd[l]) return whole(w, odd[l]);
+    if (i > 0 && /(ова|ева|єва|іна|ина)$/.test(l)) return swap(w, 1, 'ої');
+    if (/(ська|цька)$/.test(l)) return swap(w, 1, 'ої');
+    if (/(ський|цький|ий)$/.test(l)) return swap(w, 2, 'ого');
+    if (/[аеиоуії]й$/.test(l) || /ь$/.test(l)) return swap(w, 1, 'я');
+    if (/ія$/.test(l)) return swap(w, 1, 'ї');
+    if (/я$/.test(l)) return swap(w, 1, 'і');
+    if (/[жчшщ]а$/.test(l)) return swap(w, 1, 'і');
+    if (/а$/.test(l)) return swap(w, 1, 'и');
+    if (/о$/.test(l)) return swap(w, 1, 'а');
+    if (/[бвгґджзклмнпрстфхцчшщ]$/.test(l)) return swap(w, 0, 'а');
+    return w;
+  }
+  function plGen(w) {
+    const l = w.toLowerCase();
+    if (l.length < 2 || !/^[a-ząćęłńóśźż]+$/.test(l)) return w;
+    const odd = { 'paweł': 'pawła', 'kacper': 'kacpra', 'aleksander': 'aleksandra' };
+    if (odd[l]) return whole(w, odd[l]);
+    if (l.length > 3 && /ek$/.test(l)) return swap(w, 2, 'ka');
+    if (/[kg]a$/.test(l)) return swap(w, 1, 'i');
+    if (/[sznc]ia$/.test(l)) return swap(w, 1, '');
+    if (/ia$/.test(l)) return swap(w, 1, 'i');
+    if (/ja$/.test(l)) return swap(w, 2, 'i');
+    if (/la$/.test(l)) return swap(w, 1, 'i');
+    if (/a$/.test(l)) return swap(w, 1, 'y');
+    if (/o$/.test(l)) return swap(w, 1, 'a');
+    if (/[bcćdfghjklłmnńprsśtwzźż]$/.test(l)) return swap(w, 0, 'a');
+    return w;
+  }
+  function csGen(w) {
+    const l = w.toLowerCase();
+    if (l.length < 2 || !/^[a-záčďéěíňóřšťúůýž]+$/.test(l)) return w;
+    const odd = { 'pavel': 'pavla', 'karel': 'karla' };
+    if (odd[l]) return whole(w, odd[l]);
+    if (l.length > 3 && /ek$/.test(l)) return swap(w, 2, 'ka');
+    if (/í$/.test(l)) return swap(w, 0, 'ho');
+    if (/[šžčřcjťďň]a$/.test(l)) return swap(w, 1, 'i');
+    if (/a$/.test(l)) return swap(w, 1, 'y');
+    if (/[šžčřcjťďň]$/.test(l)) return swap(w, 0, 'e');
+    if (/[bdfghklmnprstvwxz]$/.test(l)) return swap(w, 0, 'a');
+    return w;
+  }
+  const words = (n, f) => n.split(' ').map((w, i) => w.split('-').map((p) => f(p, i)).join('-')).join(' ');
+  const enOwn = (n) => n + (/s$/i.test(n) ? '’' : '’s');
+  const deOwn = (n) => n + (/(s|ß|x|z|ce)$/i.test(n) ? '’' : 's');
+  const frDe = (n) => (/^[aeiouyàâäéèêëîïôöûüœæ]/i.test(n) ? 'd’' : 'de ') + n;
+  const NAMED = {
+    en: { title: (n) => 'Tear ' + enOwn(n) + ' ace', hint: (n) => 'Swipe across ' + enOwn(n) + ' ace to tear it.' },
+    ru: { title: (n) => 'Порвать туза ' + words(n, ruGen), hint: (n) => 'Проведите пальцем через туза ' + words(n, ruGen) + ', чтобы порвать его.' },
+    uk: { title: (n) => 'Порвати туза ' + words(n, ukGen), hint: (n) => 'Проведіть пальцем через туза ' + words(n, ukGen) + ', щоб порвати його.' },
+    de: { title: (n) => deOwn(n) + ' Ass zerreißen', hint: (n) => 'Wische quer über ' + deOwn(n) + ' Ass, um es zu zerreißen.' },
+    fr: { title: (n) => 'Déchirer l’as ' + frDe(n), hint: (n) => 'Faites glisser votre doigt d’un bord à l’autre de l’as ' + frDe(n) + ' pour le déchirer.' },
+    es: { title: (n) => 'Romper el as de ' + n, hint: (n) => 'Desliza el dedo de lado a lado del as de ' + n + ' para romperlo.' },
+    it: { title: (n) => 'Strappa l’asso di ' + n, hint: (n) => 'Scorri il dito da un lato all’altro dell’asso di ' + n + ' per strapparlo.' },
+    pt: { title: (n) => 'Rasgar o ás de ' + n, hint: (n) => 'Deslize o dedo de um lado ao outro do ás de ' + n + ' para rasgá-lo.' },
+    pl: { title: (n) => 'Podrzyj asa ' + words(n, plGen), hint: (n) => 'Przeciągnij palcem przez asa ' + words(n, plGen) + ', aby go podrzeć.' },
+    cs: { title: (n) => 'Roztrhnout eso ' + words(n, csGen), hint: (n) => 'Přejeď prstem přes eso ' + words(n, csGen) + ' a roztrhni ho.' },
+  };
+  const named = (n, lang) => {
+    const L = NAMED[lang || window.CardLocales?.lang] || NAMED.en;
+    return { title: L.title(n), hint: L.hint(n) };
+  };
+  const tidy = (s) => String(s || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, NAME_MAX).trim();
 
   const reduced = () => {
     try {
@@ -49,7 +143,40 @@
       };
       f.append(corner('tl'), el('span', 'cut-pip', s), corner('br'));
     }
+    sign(f);
     return f;
+  }
+  // The name, written across the ace in marker. It tears with the card: both halves carry their part of it.
+  function sign(f) {
+    let s = f.querySelector(':scope > .cut-sign');
+    if (!who) { s?.remove(); return; }
+    if (!s) {
+      s = el('span', 'cut-sign');
+      s.setAttribute('aria-hidden', 'true');
+      s.dataset.userText = '';
+      f.append(s);
+    }
+    s.textContent = who;
+    s.style.setProperty('--cut-sign', Math.min(17, 112 / Math.max(1, [...who].length)).toFixed(1) + 'cqw');
+  }
+  // Text with the name in it is already in the player's language, so the page translator leaves it alone.
+  function say(node, text, own) {
+    node.textContent = text;
+    if (own) node.setAttribute('data-no-translate', '');
+    else node.removeAttribute('data-no-translate');
+  }
+  function restHint() {
+    hint.classList.remove('cut-nudge');
+    if (who) say(hint, named(who).hint, true);
+    else say(hint, 'Swipe across the card to tear it.');
+  }
+  function relabel() {
+    if (who) say(titleEl, named(who).title, true);
+    else say(titleEl, 'Tear the ace');
+    if (!card.hidden && !busy && !hint.classList.contains('cut-nudge')) restHint();
+    const f = card.querySelector('.cut-face');
+    if (f) sign(f);
+    nameX.hidden = !nameIn.value;
   }
   function deal() {
     card.replaceChildren(face(suit));
@@ -58,8 +185,7 @@
     card.append(crack);
     card.hidden = false;
     after.hidden = true;
-    hint.textContent = 'Swipe across the card to tear it.';
-    hint.classList.remove('cut-nudge');
+    restHint();
     if (!reduced() && card.animate) {
       card.animate(
         [{ transform: 'translateY(-40px) rotateY(90deg) scale(.85)', opacity: 0 }, { transform: 'none', opacity: 1 }],
@@ -225,11 +351,11 @@
     ripSound();
     buzz([14, 24, 22, 18, 46]);
     torn++;
-    hint.textContent = 'Torn!';
+    say(hint, 'Torn!');
     hint.classList.add('cut-pop');
     setTimeout(() => {
       hint.classList.remove('cut-pop');
-      hint.textContent = '';
+      say(hint, '');
       countEl.textContent = 'Aces torn: ' + torn;
       after.hidden = false;
       busy = false;
@@ -327,7 +453,7 @@
     card.style.transform = '';
     crack.replaceChildren();
     if (!tried) return;
-    hint.textContent = 'Not quite. Swipe all the way across.';
+    say(hint, 'Not quite. Swipe all the way across.');
     hint.classList.remove('cut-nudge');
     void hint.offsetWidth;
     hint.classList.add('cut-nudge');
@@ -361,10 +487,30 @@
     close.type = 'button';
     close.onclick = () => dlg.close();
     top.append(soundBtn, close);
-    const title = el('h2', 'cut-title', 'Tear the ace');
+    const title = titleEl = el('h2', 'cut-title', 'Tear the ace');
     title.id = 'cutTitle';
     hint = el('p', 'cut-hint');
     hint.setAttribute('aria-live', 'polite');
+    // "Whose ace?": type a name and the ace becomes that person's.
+    const whoRow = el('div', 'cut-who');
+    const whoLabel = el('label', 'cut-who-label', 'Whose ace?');
+    whoLabel.htmlFor = 'cutWho';
+    const box = el('span', 'cut-who-box');
+    nameIn = el('input', 'cut-who-input');
+    Object.assign(nameIn, { id: 'cutWho', type: 'text', maxLength: NAME_MAX, placeholder: 'Type a name', autocomplete: 'off', spellcheck: false, enterKeyHint: 'done' });
+    nameIn.setAttribute('autocapitalize', 'words');
+    nameIn.addEventListener('input', () => { who = tidy(nameIn.value); relabel(); });
+    nameIn.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { e.preventDefault(); nameIn.blur(); }
+    });
+    nameIn.addEventListener('blur', () => { if (nameIn.value !== who) nameIn.value = who; nameX.hidden = !who; });
+    nameX = el('button', 'cut-who-x', '✕');
+    nameX.type = 'button';
+    nameX.setAttribute('aria-label', 'Remove the name');
+    nameX.hidden = true;
+    nameX.onclick = () => { nameIn.value = ''; who = ''; relabel(); nameIn.focus({ preventScroll: true }); };
+    box.append(nameIn, nameX);
+    whoRow.append(whoLabel, box);
     stage = el('div', 'cut-stage');
     card = el('div', 'cut-card');
     card.tabIndex = 0;
@@ -396,7 +542,7 @@
     row.append(again, done);
     after.append(countEl, row);
     const foot = el('p', 'cut-foot', 'Just for fun: nothing is saved or rewarded.');
-    dlg.append(top, title, hint, stage, after, foot);
+    dlg.append(top, title, hint, whoRow, stage, after, foot);
     dlg.addEventListener('close', () => {
       drag = null;
       busy = false;
@@ -417,9 +563,12 @@
     torn = 0;
     busy = false;
     doc.documentElement.classList.add('cut-lock');
+    if (typeof opts.name === 'string') who = tidy(opts.name);
+    nameIn.value = who;
+    relabel();
     try { dlg.showModal(); } catch (e) { dlg.setAttribute('open', ''); }
     deal();
     return true;
   }
-  window.CUAceTear = { open, chord, ragged, along, walk };
+  window.CUAceTear = { open, chord, ragged, along, walk, named };
 })();

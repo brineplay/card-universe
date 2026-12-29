@@ -1,0 +1,30 @@
+#Whose ace?
+ru	Чей туз?
+uk	Чий туз?
+es	¿De quién es el as?
+pt	De quem é o ás?
+fr	À qui est l’as ?
+de	Wessen Ass?
+it	Di chi è l’asso?
+pl	Czyj as?
+cs	Čí je to eso?
+#Type a name
+ru	Введите имя
+uk	Введіть ім’я
+es	Escribe un nombre
+pt	Digite um nome
+fr	Écrivez un prénom
+de	Namen eingeben
+it	Scrivi un nome
+pl	Wpisz imię
+cs	Napiš jméno
+#Remove the name
+ru	Убрать имя
+uk	Прибрати ім’я
+es	Quitar el nombre
+pt	Remover o nome
+fr	Retirer le prénom
+de	Namen entfernen
+it	Togli il nome
+pl	Usuń imię
+cs	Smazat jméno
