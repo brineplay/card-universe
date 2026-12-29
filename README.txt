@@ -1,3 +1,13 @@
+CARD UNIVERSE 7.13.1 — WRITE A NAME ON THE ACE
+
+INSTALL: release on top of 7.13.0. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7131) and the language packs carry the new text (language pack version 7131).
+
+NEW:
+- Tear the ace: type a name in "Whose ace?" and the ace becomes that person's. The name is written across the ace in marker and tears with it, and the screen says "Tear Mark's ace" (in Russian "Порвать туза Марка", with the name in the right form: Марк → Марка, Оксана → Оксаны, Дядя Ваня → Дяди Вани). The name stays for "Tear another" until you change or clear it. It works with every card design and in every language, and like the rest of Tear the ace it is never saved or sent.
+- Tear the ace on a phone turned sideways: the words and the name are on the left and the ace on the right, so the ace keeps its size instead of shrinking to a stamp.
+
+CHECKED: Tear the ace opened from a match end screen at 390×844, 375×667, 844×390 and 667×375, with no name, a short name, a two-word name and a 20-letter name, on the classic white ace and the Gold Luxury design, in English and Russian (and the name forms in Ukrainian, Polish and Czech): swipe and tap tearing, Tear another keeps the name, ✕ clears it, nothing scrolls sideways and no errors. dev/pages-smoke.js passes.
+
 CARD UNIVERSE 7.13.0 — A NEW LOOK ON EVERY DEVICE
 
 INSTALL: release on top of 7.12.4. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7130). Two new files: look.css and look.js (also in the offline copy).
