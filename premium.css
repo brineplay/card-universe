@@ -93,7 +93,7 @@ html:not(#pr-a):not(#pr-b) :is(button,a.btn,.tile,.cu-launch-tile,.cu-quick-item
 html:not(#pr-a):not(#pr-b) .cu-nav-item:active{scale:.92;transition-duration:70ms}
 
 /* Primary action: warm gold, lit from above, with a soft glow instead of a hard ledge. */
-html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.primary,.actions .primary,.cu-hero-button,#start,#pkStart,.pk-gold,.cu-tour-go,.pr-primary):not(:disabled){
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.primary,.actions .primary,.cu-hero-button,#start,#pkStart,.pk-gold,.cu-tour-go,.pr-primary):not(:disabled):not(#arenaPartyLink){
   background:linear-gradient(180deg,var(--pr-gold-hi) 0%,var(--pr-gold) 46%,#d9a94c 100%)!important;
   color:var(--pr-gold-ink)!important;border:1px solid rgba(255,240,200,.75)!important;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 0 rgba(120,80,20,.28),0 1px 0 #8a6428,0 10px 26px -10px rgba(233,196,106,.7)!important;
@@ -102,6 +102,9 @@ html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.primary,.actions .primary,.
 @media (hover:hover){
   html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.primary,.cu-hero-button,#start,#pkStart,.pk-gold):hover:not(:disabled){filter:brightness(1.05) saturate(1.05);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 0 rgba(120,80,20,.28),0 1px 0 #8a6428,0 14px 34px -10px rgba(233,196,106,.85)!important}
 }
+/* One gold action per screen: "Find online players · Arena" under Create online party is a gold-outlined
+   secondary action. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) #arenaPartyLink{background:rgba(233,196,106,.06)!important;border:1px solid rgba(233,196,106,.45)!important;color:var(--pr-gold-hi)!important;box-shadow:none!important}
 /* Plain buttons (no special class of their own): a quiet glass surface with a hairline edge. */
 html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(button:not([class]),button.cu-has-ico,a.btn,.pk-secondary,.cu-coach-secondary):not(:disabled):not([aria-pressed=true]):not([aria-selected=true]):not([aria-current]){
   background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025)),rgba(18,32,26,.9)!important;
@@ -275,6 +278,16 @@ html:not(#pr-a):not(#pr-b) :is(.board .status,.pk-turn).pr-flash{animation:pr-st
 html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options{background:rgba(255,255,255,.04)!important;border:1px solid var(--pr-line)!important;border-radius:12px!important;padding:3px!important}
 html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button{background:transparent!important;border:0!important;box-shadow:none!important;color:var(--pr-ink-2)!important}
 html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button[aria-pressed=true],html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button.active,html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button.on{background:rgba(233,196,106,.16)!important;color:var(--pr-gold-hi)!important;box-shadow:inset 0 0 0 1px rgba(233,196,106,.35)!important}
+
+/* Big screens (computers, iPads sideways): the table has room, so its words are easier to read. */
+@media (min-width:1024px) and (min-height:720px){
+  html:not(#pr-a):not(#pr-b) .board .durak-seat-head b{font-size:15px!important}
+  html:not(#pr-a):not(#pr-b) .board :is(.seat-role,.bot-persona){font-size:12px!important}
+  html:not(#pr-a):not(#pr-b) .board .seat-count{font-size:22px!important}
+  html:not(#pr-a):not(#pr-b) .board .durak-stock-item span{font-size:11.5px!important;letter-spacing:.06em;text-transform:uppercase;color:rgba(246,241,228,.7)!important}
+  html:not(#pr-a):not(#pr-b) .board .durak-stock-item strong{font-size:18px!important}
+  html:not(#pr-a):not(#pr-b) .board .status{font-size:14.5px!important}
+}
 
 /* ---- Each game its own atmosphere (only on the original table; a table from the shop keeps its look). */
 /* Blackjack: a casino blue-teal felt with the classic printed arc. */

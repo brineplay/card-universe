@@ -76,6 +76,7 @@
     party: '<path d="M4 20.5 8.5 7.8l7.7 7.7z"/><path d="M13.5 8.5c1-2.2 3-3 5-2.6M15.5 11.5c1.6-.6 3.3-.2 4.5 1M11 5.5c.2-1.2-.2-2.3-1-3"/><path d="M19 3.5h.01M20.5 8.5h.01M16 2.5h.01"/>',
     magic: '<path d="m4 20 11-11M13 4.5v2M17.5 9h2M16 6l1.4-1.4M18 12.5l-1.4-1.4"/><path d="m13.5 8 2.5 2.5"/>',
     close: '<path d="M6 6l12 12M18 6 6 18"/>',
+    expand: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
     sound: '<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/>',
     vibrate: '<rect x="7.5" y="3.5" width="9" height="17" rx="2"/><path d="M4.5 8v8M19.5 8v8M2.5 10v4M21.5 10v4"/>',
     text: '<path d="M4 19 9 5h1l5 14M6 14h7"/><path d="M15.5 19l2.8-7.5h.4L21.5 19M16.5 16.5h4"/>',
@@ -153,6 +154,12 @@
       e.insertAdjacentHTML('afterbegin', svg(k) + ' ');
       e.classList.add('pr-ico-btn');
     }
+  }
+
+  // Icon-only buttons that start out empty (UNO's fullscreen button) get their icon.
+  function emptyButtons() {
+    const f = doc.getElementById('fullscreen');
+    if (f && !f.textContent.trim() && !f.querySelector('svg')) f.innerHTML = svg('expand');
   }
 
   /* ------------------------------------------------------------------ which game */
@@ -429,7 +436,7 @@
   function sweep() {
     queued = false;
     try {
-      iconSlots(doc); iconButtons(doc); iconLeads(doc);
+      iconSlots(doc); iconButtons(doc); iconLeads(doc); emptyButtons();
       markGame(); settleHands(); lobbyArrivals(); flashStatus(); coins(); pokerResult();
       hookEconomy();
     } catch (e) { /* decoration only */ }
