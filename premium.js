@@ -14,7 +14,11 @@
   const doc = document, html = doc.documentElement;
   const PAGE = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   const reduced = () => html.dataset.cardMotion === 'reduced' || matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const SVGNS = 'http://www.w3.org/2000/svg';
+  // Entrance animations only when the page opens in front of the player: a page opened in the background
+  // (or in a hidden pane) shows at once instead of waiting for an animation that is not being drawn.
+  // (ui-style.js sets pr-anim in <head>; it comes off once the entrance is over.)
+  if (doc.visibilityState === 'hidden' || reduced()) html.classList.remove('pr-anim');
+  setTimeout(() => html.classList.remove('pr-anim'), 1400);
 
   /* ------------------------------------------------------------------ icons */
   // 24×24 line icons, drawn for Card Universe (round caps, 1.9 stroke).
@@ -135,7 +139,7 @@
     }
   }
   // Text that starts with an emoji and a space ("👥 Play with friends") in a few known controls.
-  const LEAD = '.cu-friends-start,#create,#join,#local,#nearby,#arenaFind,.cu-menu-tile>b,.cu-coach-link';
+  const LEAD = '.cu-friends-start,#create,#join,#local,#nearby,#arenaFind,.cu-menu-tile>b,.cu-coach-link,.cu-hub-kicker';
   function iconLeads(rootEl) {
     for (const e of rootEl.querySelectorAll(LEAD)) {
       const n = e.firstChild;
@@ -300,15 +304,17 @@
     x.scale(dpr, dpr);
     const colors = ['#f8e3a6', '#e9c46a', '#c8963e', '#ffffff', '#46d39a', '#ef5a5f', '#6fb6ff'];
     const parts = Array.from({ length: count }, (_, i) => {
-      const side = i % 2 ? 1 : -1;
-      return { x: W / 2 + side * (W * .18), y: H * .42, vx: side * (-2 - Math.random() * 6) + (Math.random() - .5) * 3, vy: -7 - Math.random() * 8, r: Math.random() * Math.PI, vr: (Math.random() - .5) * .3, w: 5 + Math.random() * 6, h: 8 + Math.random() * 8, col: colors[i % colors.length], s: Math.random() < .25 };
+      // Two cannons in the lower corners shoot up and in.
+      const left = i % 2 === 0;
+      const sp = Math.min(1.4, Math.max(.7, W / 700));
+      return { x: left ? -10 : W + 10, y: H * .78, vx: (left ? 1 : -1) * (4 + Math.random() * 9) * sp, vy: -(11 + Math.random() * 9) * Math.min(1.25, Math.max(.8, H / 800)), r: Math.random() * Math.PI, vr: (Math.random() - .5) * .3, w: 5 + Math.random() * 6, h: 8 + Math.random() * 8, col: colors[i % colors.length], s: Math.random() < .25 };
     });
     const t0 = performance.now();
     (function tick(now) {
       const k = (now - t0) / 1000;
       x.clearRect(0, 0, W, H);
       for (const p of parts) {
-        p.vy += .28; p.vx *= .992; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+        p.vy += .32; p.vx *= .985; p.vy *= .995; p.x += p.vx; p.y += p.vy; p.r += p.vr;
         x.save(); x.translate(p.x, p.y); x.rotate(p.r);
         x.globalAlpha = Math.max(0, 1 - Math.max(0, k - 1.6) / .8);
         x.fillStyle = p.col;

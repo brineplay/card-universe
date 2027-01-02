@@ -72,17 +72,17 @@ html:not([data-ui-style]):not(#pr-a):not(#pr-b) body:not(.cu-holiday-page){
 ::view-transition-new(root){animation:pr-vt-in 260ms var(--pr-ease) both}
 @keyframes pr-vt-out{to{opacity:0}}
 @keyframes pr-vt-in{from{opacity:0}}
-html:not(#pr-a):not(#pr-b) body>main{animation:pr-page-in 320ms var(--pr-ease) backwards}
-@keyframes pr-page-in{from{opacity:0}to{opacity:1}}
+html.pr-anim:not(#pr-a):not(#pr-b) body>main{animation:pr-page-in 320ms var(--pr-ease) backwards}
+@keyframes pr-page-in{from{opacity:.001}to{opacity:1}}
 html.pr-leaving:not(#pr-a):not(#pr-b) body>main{opacity:0;transition:opacity 140ms var(--pr-ease-in)}
 /* Sections on menu screens settle in one after another (not on play screens). */
-html:not(#pr-a):not(#pr-b) body:not(:has(#game:not([hidden]),#playArea:not([hidden]),#pkGame:not([hidden]))) main>:is(section,nav,header,.hero,.cu-home-hero,.tiles,.grid,.cu-launch,.cu-quick,.cu-heading-row,.library-head,.setup){animation:pr-rise 420ms var(--pr-ease) backwards}
-html:not(#pr-a):not(#pr-b) main>:nth-child(2){animation-delay:30ms!important}
-html:not(#pr-a):not(#pr-b) main>:nth-child(3){animation-delay:60ms!important}
-html:not(#pr-a):not(#pr-b) main>:nth-child(4){animation-delay:90ms!important}
-html:not(#pr-a):not(#pr-b) main>:nth-child(5){animation-delay:120ms!important}
-html:not(#pr-a):not(#pr-b) main>:nth-child(6){animation-delay:150ms!important}
-html:not(#pr-a):not(#pr-b) main>:nth-child(n+7){animation-delay:180ms!important}
+html.pr-anim:not(#pr-a):not(#pr-b) body:not(:has(#game:not([hidden]),#playArea:not([hidden]),#pkGame:not([hidden]))) main>:is(section,nav,header,.hero,.cu-home-hero,.tiles,.grid,.cu-launch,.cu-quick,.cu-heading-row,.library-head,.setup){animation:pr-rise 420ms var(--pr-ease) backwards}
+html.pr-anim:not(#pr-a):not(#pr-b) main>:nth-child(2){animation-delay:30ms!important}
+html.pr-anim:not(#pr-a):not(#pr-b) main>:nth-child(3){animation-delay:60ms!important}
+html.pr-anim:not(#pr-a):not(#pr-b) main>:nth-child(4){animation-delay:90ms!important}
+html.pr-anim:not(#pr-a):not(#pr-b) main>:nth-child(5){animation-delay:120ms!important}
+html.pr-anim:not(#pr-a):not(#pr-b) main>:nth-child(6){animation-delay:150ms!important}
+html.pr-anim:not(#pr-a):not(#pr-b) main>:nth-child(n+7){animation-delay:180ms!important}
 @keyframes pr-rise{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
 
 /* ============================================================ 3. Buttons */
@@ -182,6 +182,7 @@ html:not(#pr-a):not(#pr-b) .cu-launch-icon.pr-ico-slot>.pr-ico{width:22px;height
 html:not(#pr-a):not(#pr-b) .cu-menu-ico.pr-ico-slot>.pr-ico{width:22px;height:22px}
 html:not(#pr-a):not(#pr-b) .cu-ps-icon.pr-ico-slot>.pr-ico{width:16px;height:16px}
 html:not(#pr-a):not(#pr-b) .cu-emoji.pr-ico-btn::before{content:none!important;display:none!important}
+html:not(#pr-a):not(#pr-b) .cu-hub-kicker>.pr-ico:first-child{width:1.15em;height:1.15em;margin-inline-end:.35em;color:var(--pr-gold)}
 html:not(#pr-a):not(#pr-b) .pr-ico-btn>.pr-ico:first-child{margin-inline-end:.45em;width:1.05em;height:1.05em;opacity:.92}
 
 /* ============================================================ 7. Dialogs, sheets and toasts */
