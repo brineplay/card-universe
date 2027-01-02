@@ -90,6 +90,9 @@
     flag: '<path d="M5 21V4M5 4.5h11.5l-2 4 2 4H5"/>',
     check: '<path d="m4.5 12.5 5 5 10-11"/>',
     x: '<path d="M6 6l12 12M18 6 6 18"/>',
+    coin: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v9M14.6 9.3c-.5-.8-1.5-1.3-2.6-1.3-1.5 0-2.6.8-2.6 1.9 0 2.6 5.4 1.3 5.4 4.1 0 1.1-1.2 2-2.8 2-1.2 0-2.3-.6-2.8-1.4"/>',
+    bot: '<rect x="4.5" y="8" width="15" height="11" rx="3"/><path d="M12 8V4.5M9 13h.01M15 13h.01M9.5 16h5"/><circle cx="12" cy="4" r=".6"/>',
+    tv: '<rect x="3" y="6.5" width="18" height="12" rx="2.5"/><path d="m8.5 3 3.5 3.5L15.5 3"/>',
   };
   const EMOJI = {
     '🌈': 'uno', '👥': 'friends', '👫': 'friends', '🧑‍🤝‍🧑': 'friends', '🧩': 'puzzle', '🎓': 'learn', '🎟️': 'ticket', '🎟': 'ticket', '🛡️': 'shield', '🛡': 'shield',
@@ -99,7 +102,7 @@
     '🎁': 'gift', '📊': 'chart', '🔔': 'bell', '💬': 'chat', '✉️': 'mail', '👑': 'crown', '🗳️': 'vote', '🗳': 'vote', '🎲': 'dice', '▶': 'play', '▶️': 'play',
     '⏱️': 'timer', '🐾': 'paw', '🏠': 'home', '🛠️': 'tools', '🛠': 'tools', '👁': 'eye', '👁️': 'eye', '⭐': 'star', '🏅': 'medal', '🥇': 'medal', '⚡': 'bolt',
     '✎': 'edit', '✏️': 'edit', '📅': 'calendar', '🗓️': 'calendar', '🕘': 'history', '📜': 'history', '🎄': 'tree', '🃏': 'cards', '🪄': 'magic', '🎩': 'magic',
-    '⚔️': 'trophy', '🏟️': 'trophy',
+    '⚔️': 'trophy', '🏟️': 'trophy', '★': 'star', '🪙': 'coin', '💰': 'coin', '🔓': 'lock', '🤖': 'bot', '📺': 'tv', '✉': 'mail',
     '🔊': 'sound', '🔈': 'sound', '🎵': 'sound', '📳': 'vibrate', '🗣️': 'chat', '🔤': 'text', '🎨': 'palette', '♿': 'user', '🌙': 'moon', '🧠': 'sparkle',
     '❓': 'help', '🆘': 'help', '📨': 'mail', '📝': 'edit', 'ℹ️': 'help', '🏁': 'flag', '🚩': 'flag', '📣': 'bell', '🔒': 'lock', '🧹': 'refresh', '🗑️': 'x',
   };
@@ -139,7 +142,8 @@
     }
   }
   // Text that starts with an emoji and a space ("👥 Play with friends") in a few known controls.
-  const LEAD = '.cu-friends-start,#create,#join,#local,#nearby,#arenaFind,.cu-menu-tile>b,.cu-coach-link,.cu-hub-kicker';
+  const LEAD = '.cu-friends-start,#create,#join,#local,#nearby,#arenaFind,.cu-menu-tile>b,.cu-coach-link,.cu-hub-kicker,' +
+    '.club-header h1,.admin-jump a,.cu-profile-collection>.cu-link,.cu-profile-shell .panel>h2,.ar-btn,.ar-tabs>button,[data-tab]';
   function iconLeads(rootEl) {
     for (const e of rootEl.querySelectorAll(LEAD)) {
       const n = e.firstChild;
@@ -162,8 +166,14 @@
 
   // Icon-only buttons that start out empty (UNO's fullscreen button) get their icon.
   function emptyButtons() {
-    const f = doc.getElementById('fullscreen');
-    if (f && !f.textContent.trim() && !f.querySelector('svg')) f.innerHTML = svg('expand');
+    // Header buttons that are just an emoji (⚙ match options) and say what they do in aria-label.
+    for (const b of doc.querySelectorAll('main>header button[aria-label]')) {
+      if (b.children.length) continue;
+      const k = keyOf(b.textContent);
+      if (!k) continue;
+      b.classList.add('pr-ico-only');
+      b.innerHTML = svg(k);
+    }
   }
 
   /* ------------------------------------------------------------------ which game */
@@ -413,21 +423,6 @@
   }
 
   /* ------------------------------------------------------------------ page fade (fallback) */
-  function pageFade() {
-    if ('CSSViewTransitionRule' in window) return; // the browser cross-fades pages itself (premium.css)
-    doc.addEventListener('click', (e) => {
-      if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || reduced()) return;
-      const a = e.target.closest?.('a[href]');
-      if (!a || a.target && a.target !== '_self' || a.hasAttribute('download')) return;
-      const u = new URL(a.href, location.href);
-      if (u.origin !== location.origin || (u.pathname === location.pathname && u.search === location.search)) return;
-      if (!/\.html$|\/$/.test(u.pathname)) return;
-      e.preventDefault();
-      html.classList.add('pr-leaving');
-      setTimeout(() => { location.href = u.href; }, 130);
-    });
-    addEventListener('pageshow', () => html.classList.remove('pr-leaving'));
-  }
 
   /* ------------------------------------------------------------------ toasts (for other scripts) */
   function toast(text, ms = 2400) {
@@ -454,7 +449,6 @@
     addEventListener('cu-economy-change', queue);
     addEventListener('app-language', queue);
     tooltips();
-    pageFade();
   }
   window.CUPremium = { icon: (k) => (P[k] ? svg(k) : ''), toast, confetti };
   if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', start); else start();

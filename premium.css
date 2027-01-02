@@ -54,7 +54,7 @@ html:not(#pr-a):not(#pr-b) *{-webkit-tap-highlight-color:transparent}
 html:not(#pr-a):not(#pr-b) :is(a,button,select,input,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--pr-gold)!important;outline-offset:3px!important}
 
 /* The page background: deep emerald with a warm light from the top, the same on every screen. */
-html:not([data-ui-style]):not(#pr-a):not(#pr-b) body:not(.cu-holiday-page){
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) body:not(.cu-holiday-page):not(.cu-career-page):not(.cu-story-page){
   background:
     radial-gradient(1100px 520px at 50% -180px,rgba(46,112,80,.42),transparent 70%),
     radial-gradient(700px 420px at 100% 0,rgba(233,196,106,.06),transparent 70%),
@@ -64,17 +64,11 @@ html:not([data-ui-style]):not(#pr-a):not(#pr-b) body:not(.cu-holiday-page){
 }
 
 /* ============================================================ 2. Page transitions */
-/* Moving between pages cross-fades (browsers with cross-document view transitions), and every page's
-   content rises in gently as it opens. Opacity only on <main>: a transform there would capture the
-   fixed-position card flights. */
-@view-transition{navigation:auto}
-::view-transition-old(root){animation:pr-vt-out 160ms var(--pr-ease-in) both}
-::view-transition-new(root){animation:pr-vt-in 260ms var(--pr-ease) both}
-@keyframes pr-vt-out{to{opacity:0}}
-@keyframes pr-vt-in{from{opacity:0}}
+/* Every page's content rises in gently as it opens. Navigation itself is never held back (no
+   cross-document view transition: browsers abort those when a tap lands mid-fade). Opacity only on
+   <main>: a transform there would capture the fixed-position card flights. */
 html.pr-anim:not(#pr-a):not(#pr-b) body>main{animation:pr-page-in 320ms var(--pr-ease) backwards}
 @keyframes pr-page-in{from{opacity:.001}to{opacity:1}}
-html.pr-leaving:not(#pr-a):not(#pr-b) body>main{opacity:0;transition:opacity 140ms var(--pr-ease-in)}
 /* Sections on menu screens settle in one after another (not on play screens). */
 html.pr-anim:not(#pr-a):not(#pr-b) body:not(:has(#game:not([hidden]),#playArea:not([hidden]),#pkGame:not([hidden]))) main>:is(section,nav,header,.hero,.cu-home-hero,.tiles,.grid,.cu-launch,.cu-quick,.cu-heading-row,.library-head,.setup){animation:pr-rise 420ms var(--pr-ease) backwards}
 html.pr-anim:not(#pr-a):not(#pr-b) main>:nth-child(2){animation-delay:30ms!important}
@@ -180,6 +174,8 @@ html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-menu-group>:is(h3,b,strong,.
 html:not(#pr-a):not(#pr-b) .cu-quick-ico.pr-ico-slot>.pr-ico{width:24px;height:24px;color:var(--pr-gold-hi)}
 html:not(#pr-a):not(#pr-b) .cu-launch-icon.pr-ico-slot>.pr-ico{width:22px;height:22px}
 html:not(#pr-a):not(#pr-b) .cu-menu-ico.pr-ico-slot>.pr-ico{width:22px;height:22px}
+html:not(#pr-a):not(#pr-b) .cu-profile-collection>.cu-link>svg.pr-ico{width:22px;height:22px;display:block;margin:0 auto 2px;color:var(--pr-gold-hi)}
+html:not(#pr-a):not(#pr-b) .cu-profile-collection>.cu-link>.pr-ico-slot>.pr-ico{color:var(--pr-gold-hi)}
 html:not(#pr-a):not(#pr-b) .cu-ps-icon.pr-ico-slot>.pr-ico{width:16px;height:16px}
 html:not(#pr-a):not(#pr-b) .cu-emoji.pr-ico-btn::before{content:none!important;display:none!important}
 html:not(#pr-a):not(#pr-b) .cu-hub-kicker>.pr-ico:first-child{width:1.15em;height:1.15em;margin-inline-end:.35em;color:var(--pr-gold)}
@@ -238,8 +234,8 @@ html:not(#pr-a):not(#pr-b) :is(.bot.current,.player.current,.seat.current) .avat
 
 /* Your turn: the hand's dock lights up with a gold edge and says so. */
 html:not(#pr-a):not(#pr-b) .cu-hand-dock{transition:box-shadow var(--pr-slow) var(--pr-ease),border-color var(--pr-slow) var(--pr-ease)}
-html:not(#pr-a):not(#pr-b) .cu-hand-dock:has(.hand .legal,.hand .card.playable){box-shadow:inset 0 1px 0 rgba(233,196,106,.55),0 -14px 40px -22px rgba(233,196,106,.55)!important}
-html:not(#pr-a):not(#pr-b) .cu-hand-dock:has(.hand .legal) .cu-hand-info::after{content:var(--pr-your-turn,"Your turn");display:inline-flex;align-items:center;gap:6px;margin-inline-start:8px;padding:3px 9px 3px 8px;border-radius:999px;font:800 10.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--pr-gold-ink);background:linear-gradient(180deg,var(--pr-gold-hi),var(--pr-gold));box-shadow:0 4px 14px -6px rgba(233,196,106,.9);animation:pr-chip-in 420ms var(--pr-spring) backwards,pr-chip-breathe 2.2s 420ms ease-in-out infinite;white-space:nowrap}
+html:not(#pr-a):not(#pr-b) .cu-hand-dock:has(.hand .legal,.hand .card.playable),html:is([data-pr-game=blackjack],[data-pr-game=ochko]):not(#pr-a):not(#pr-b) .cu-hand-dock:has(.actions button:not(:disabled)){box-shadow:inset 0 1px 0 rgba(233,196,106,.55),0 -14px 40px -22px rgba(233,196,106,.55)!important}
+html:not(#pr-a):not(#pr-b) .cu-hand-dock:has(.hand .legal) .cu-hand-info::after,html:is([data-pr-game=blackjack],[data-pr-game=ochko]):not(#pr-a):not(#pr-b) .cu-hand-dock:has(.actions button:not(:disabled)) .cu-hand-info::after{content:var(--pr-your-turn,"Your turn");display:inline-flex;align-items:center;gap:6px;margin-inline-start:8px;padding:3px 9px 3px 8px;border-radius:999px;font:800 10.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--pr-gold-ink);background:linear-gradient(180deg,var(--pr-gold-hi),var(--pr-gold));box-shadow:0 4px 14px -6px rgba(233,196,106,.9);animation:pr-chip-in 420ms var(--pr-spring) backwards,pr-chip-breathe 2.2s 420ms ease-in-out infinite;white-space:nowrap}
 @keyframes pr-chip-in{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
 @keyframes pr-chip-breathe{0%,100%{box-shadow:0 4px 14px -6px rgba(233,196,106,.9)}50%{box-shadow:0 4px 20px -4px rgba(233,196,106,1)}}
 html:lang(ru){--pr-your-turn:"Ваш ход"}html:lang(uk){--pr-your-turn:"Ваш хід"}html:lang(es){--pr-your-turn:"Tu turno"}html:lang(de){--pr-your-turn:"Du bist dran"}html:lang(fr){--pr-your-turn:"À vous"}html:lang(pt){--pr-your-turn:"Sua vez"}html:lang(it){--pr-your-turn:"Tocca a te"}html:lang(pl){--pr-your-turn:"Twój ruch"}html:lang(cs){--pr-your-turn:"Jsi na tahu"}
@@ -373,6 +369,21 @@ html[data-card-motion=reduced] :is(button,a.btn,.tile,.cu-launch-tile,.cu-quick-
 @media (prefers-reduced-motion:reduce){
   html:not(#pr-a):not(#pr-b) :is(main,main>*,.dialog,.dialog>div,dialog,.cu-coach-offer,.cu-tour-card,.pk-panel,.cu-sheet,.toast,.cu-toast,.pr-toast,.bot,.player,.seat,.pk-seat,.twenty-seat,.cu-nav-icon,.pk-card,.pr-card-in,.pr-land,.pr-coin-bump,.pr-result-badge,.pr-plus,.status,.pk-turn,#modalBody>p,[aria-busy=true],.pr-skeleton),
   html:not(#pr-a):not(#pr-b) :is(.cu-hand-info,[aria-busy=true],.pr-skeleton)::after{animation:none!important}
-  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
 }
 html[data-card-motion=reduced] .pr-confetti,html[data-card-motion=reduced] .pr-coin-fly,html[data-card-motion=reduced] .pr-plus{display:none!important}
+
+/* ============================================================ 14. Phones held sideways */
+/* The swipe hint shared the buttons' grid cell and printed over UNO!/Draw; sideways the hand already fits. */
+@media (max-height:500px) and (orientation:landscape){
+html:not(#pr-a):not(#pr-b) :is(#game,#playArea):not([hidden]) .cu-hand-dock>.hand-hint:not(#pr-c):not(#pr-d){display:none!important}
+/* The buttons keep to their own cells (a 100px minimum made UNO!, Draw and Pass overlap), and the heading sits
+   tight so the table gets the height. */
+html:not(#pr-a):not(#pr-b) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(.actions,#actions,#choices,.party-choices)>:not(#pr-c){min-width:0!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html:not(#pr-a):not(#pr-b) :is(#game,#playArea):not([hidden]) .cu-hand-dock>:is(.hand-heading,.hand-head):not(#pr-c){margin-top:0!important;row-gap:2px}
+html:not(#pr-a):not(#pr-b) :is(#game,#playArea):not([hidden]) .cu-hand-dock .cu-hand-info:not(#pr-c){display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px}
+}
+html:not(#pr-a):not(#pr-b) .pr-ico-only>.pr-ico{width:18px;height:18px;flex:none}
+/* UNO's fullscreen button: a drawn icon (the page rewrites its text when fullscreen changes, so CSS, not DOM). */
+html:not(#pr-a):not(#pr-b) #fullscreen:not(#pr-c){font-size:0!important;width:40px;min-width:40px;display:inline-grid;place-items:center;padding-inline:0!important}
+html:not(#pr-a):not(#pr-b) #fullscreen:not(#pr-c)>.full-label{display:none}
+html:not(#pr-a):not(#pr-b) #fullscreen:not(#pr-c)::before{content:""!important;display:block;width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'/%3E%3C/svg%3E") center/contain no-repeat}
