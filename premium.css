@@ -1,0 +1,364 @@
+/* Card Universe 7.14 — Premium: one design language over every screen.
+   Loaded last on every page, after look.css. It changes how things look and move, never what they do:
+   no sizes that the one-screen game layouts measure, no transforms on anything that holds cards in flight
+   (card flights are position:fixed and need untransformed ancestors), no game logic.
+
+   Two prefixes:
+   - P  html:not(#pr-a):not(#pr-b)                     structure and motion, with every UI style
+   - D  html:not([data-ui-style]):not(#pr-a):not(#pr-b) colours of the original look only, so a UI style
+                                                       bought in the shop keeps its own colours
+   Both carry two ids' weight, like look.css, and win over the older layers because they load later. */
+
+/* ============================================================ 0. Tokens */
+:root{
+  --pr-ink:#f6f1e4;--pr-ink-2:#b9c6bc;--pr-ink-3:#87988c;
+  --pr-bg-0:#050b08;--pr-bg-1:#08120e;--pr-bg-2:#0c1a14;
+  --pr-surface:rgba(20,36,29,.74);--pr-surface-2:rgba(28,48,39,.82);--pr-surface-hi:rgba(38,62,50,.9);
+  --pr-line:rgba(255,255,255,.075);--pr-line-2:rgba(255,255,255,.13);--pr-line-gold:rgba(233,196,106,.42);
+  --pr-gold:#e9c46a;--pr-gold-hi:#f8e3a6;--pr-gold-lo:#b98935;--pr-gold-ink:#241906;
+  --pr-emerald:#2f9e72;--pr-danger:#ef5a5f;--pr-success:#46d39a;--pr-info:#6fb6ff;
+  --pr-r-xs:8px;--pr-r-sm:11px;--pr-r:14px;--pr-r-lg:20px;--pr-r-xl:26px;
+  --pr-sh-1:inset 0 1px 0 rgba(255,255,255,.05),0 1px 2px rgba(0,0,0,.35);
+  --pr-sh-2:inset 0 1px 0 rgba(255,255,255,.06),0 10px 28px -10px rgba(0,0,0,.65);
+  --pr-sh-3:inset 0 1px 0 rgba(255,255,255,.07),0 28px 70px -18px rgba(0,0,0,.78);
+  --pr-glow-gold:0 0 0 1px rgba(233,196,106,.55),0 0 22px -2px rgba(233,196,106,.45);
+  --pr-ease:cubic-bezier(.2,.8,.2,1);
+  --pr-ease-in:cubic-bezier(.4,0,1,1);
+  --pr-spring:cubic-bezier(.34,1.45,.64,1);
+  --pr-fast:140ms;--pr-mid:240ms;--pr-slow:420ms;
+}
+@supports (transition-timing-function:linear(0,1)){
+  :root{--pr-spring:linear(0,.009,.035 2.1%,.141 4.4%,.723 12.9%,.938 16.7%,1.017 19.9%,1.061 23.2%,1.074 26.9%,1.065 30.8%,1.016 41.5%,.996 49%,.993 56.6%,1 74.4%,1)}
+}
+
+/* ============================================================ 1. Type and base */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b){background:var(--pr-bg-0)}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) body{
+  font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-feature-settings:"cv11","ss01","ss03";
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;
+}
+/* Headings: one family, tight tracking, calm weight. Card faces keep their own type. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(h1,h2,h3):not(:is(.card,.pk-card,.fcard,.vector-card) *){font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;text-wrap:balance}
+html:not(#pr-a):not(#pr-b) :is(h1):not(:is(.card,.pk-card,.fcard) *){letter-spacing:-.028em}
+html:not(#pr-a):not(#pr-b) :is(h2,h3):not(:is(.card,.pk-card,.fcard) *){letter-spacing:-.018em}
+html:not(#pr-a):not(#pr-b) :is(p,small,li){text-wrap:pretty}
+/* Numbers that count (coins, scores, chips, timers) do not jiggle as they change. */
+html:not(#pr-a):not(#pr-b) :is(#homeCoins,.cu-wallet-pill,.cu-menu-coins,.series-player strong,#pkPot,#pkStack,#pkChips,.pk-seat small,#handcount,#deckcount,.cu-coin,.coins,[class*=coin] b,[class*=coin] strong,time){font-variant-numeric:tabular-nums}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) ::selection{background:rgba(233,196,106,.35);color:#fff}
+html:not(#pr-a):not(#pr-b) *{-webkit-tap-highlight-color:transparent}
+@media (pointer:fine){
+  html:not([data-ui-style]):not(#pr-a):not(#pr-b) *{scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.16) transparent}
+}
+/* Keyboard focus: one clear gold ring everywhere (mouse and touch clicks do not show it). */
+html:not(#pr-a):not(#pr-b) :is(a,button,select,input,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--pr-gold)!important;outline-offset:3px!important}
+
+/* The page background: deep emerald with a warm light from the top, the same on every screen. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) body:not(.cu-holiday-page){
+  background:
+    radial-gradient(1100px 520px at 50% -180px,rgba(46,112,80,.42),transparent 70%),
+    radial-gradient(700px 420px at 100% 0,rgba(233,196,106,.06),transparent 70%),
+    radial-gradient(900px 600px at 0 100%,rgba(16,60,44,.35),transparent 70%),
+    linear-gradient(180deg,var(--pr-bg-2),var(--pr-bg-1) 42%,var(--pr-bg-0))!important;
+  background-attachment:fixed!important;
+}
+
+/* ============================================================ 2. Page transitions */
+/* Moving between pages cross-fades (browsers with cross-document view transitions), and every page's
+   content rises in gently as it opens. Opacity only on <main>: a transform there would capture the
+   fixed-position card flights. */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:pr-vt-out 160ms var(--pr-ease-in) both}
+::view-transition-new(root){animation:pr-vt-in 260ms var(--pr-ease) both}
+@keyframes pr-vt-out{to{opacity:0}}
+@keyframes pr-vt-in{from{opacity:0}}
+html:not(#pr-a):not(#pr-b) body>main{animation:pr-page-in 320ms var(--pr-ease) backwards}
+@keyframes pr-page-in{from{opacity:0}to{opacity:1}}
+html.pr-leaving:not(#pr-a):not(#pr-b) body>main{opacity:0;transition:opacity 140ms var(--pr-ease-in)}
+/* Sections on menu screens settle in one after another (not on play screens). */
+html:not(#pr-a):not(#pr-b) body:not(:has(#game:not([hidden]),#playArea:not([hidden]),#pkGame:not([hidden]))) main>:is(section,nav,header,.hero,.cu-home-hero,.tiles,.grid,.cu-launch,.cu-quick,.cu-heading-row,.library-head,.setup){animation:pr-rise 420ms var(--pr-ease) backwards}
+html:not(#pr-a):not(#pr-b) main>:nth-child(2){animation-delay:30ms!important}
+html:not(#pr-a):not(#pr-b) main>:nth-child(3){animation-delay:60ms!important}
+html:not(#pr-a):not(#pr-b) main>:nth-child(4){animation-delay:90ms!important}
+html:not(#pr-a):not(#pr-b) main>:nth-child(5){animation-delay:120ms!important}
+html:not(#pr-a):not(#pr-b) main>:nth-child(6){animation-delay:150ms!important}
+html:not(#pr-a):not(#pr-b) main>:nth-child(n+7){animation-delay:180ms!important}
+@keyframes pr-rise{from{opacity:0;translate:0 10px}to{opacity:1;translate:0 0}}
+
+/* ============================================================ 3. Buttons */
+/* Every button answers the finger: a quick springy press. `scale` (not transform) so it adds to any
+   transform a button already has (fanned cards, tilted tiles). */
+html:not(#pr-a):not(#pr-b) :is(button,a.btn,.tile,.cu-launch-tile,.cu-quick-item,.cu-menu-tile,.cu-hero-button,.cu-nav-item,[role=button]){transition:scale var(--pr-mid) var(--pr-spring),translate var(--pr-mid) var(--pr-ease),background-color var(--pr-fast) ease,border-color var(--pr-fast) ease,box-shadow var(--pr-mid) var(--pr-ease),color var(--pr-fast) ease,opacity var(--pr-fast) ease,filter var(--pr-fast) ease}
+html:not(#pr-a):not(#pr-b) :is(button,a.btn,.tile,.cu-launch-tile,.cu-quick-item,.cu-menu-tile,.cu-hero-button,[role=button]):active:not(:disabled):not([aria-disabled=true]){scale:.965;transition-duration:70ms}
+html:not(#pr-a):not(#pr-b) .cu-nav-item:active{scale:.92;transition-duration:70ms}
+
+/* Primary action: warm gold, lit from above, with a soft glow instead of a hard ledge. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.primary,.actions .primary,.cu-hero-button,#start,#pkStart,.pk-gold,.cu-tour-go,.pr-primary):not(:disabled){
+  background:linear-gradient(180deg,var(--pr-gold-hi) 0%,var(--pr-gold) 46%,#d9a94c 100%)!important;
+  color:var(--pr-gold-ink)!important;border:1px solid rgba(255,240,200,.75)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 0 rgba(120,80,20,.28),0 1px 0 #8a6428,0 10px 26px -10px rgba(233,196,106,.7)!important;
+  text-shadow:0 1px 0 rgba(255,255,255,.35);letter-spacing:.005em;
+}
+@media (hover:hover){
+  html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.primary,.cu-hero-button,#start,#pkStart,.pk-gold):hover:not(:disabled){filter:brightness(1.05) saturate(1.05);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -2px 0 rgba(120,80,20,.28),0 1px 0 #8a6428,0 14px 34px -10px rgba(233,196,106,.85)!important}
+}
+/* Plain buttons (no special class of their own): a quiet glass surface with a hairline edge. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(button:not([class]),button.cu-has-ico,a.btn,.pk-secondary,.cu-coach-secondary):not(:disabled):not([aria-pressed=true]):not([aria-selected=true]):not([aria-current]){
+  background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025)),rgba(18,32,26,.9)!important;
+  border:1px solid var(--pr-line-2)!important;color:var(--pr-ink)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 4px 14px -8px rgba(0,0,0,.7)!important;
+}
+@media (hover:hover){
+  html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(button:not([class]),button.cu-has-ico,a.btn,.pk-secondary,.cu-coach-secondary):hover:not(:disabled):not([aria-pressed=true]):not([aria-selected=true]):not([aria-current]){background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.04)),rgba(24,42,34,.95)!important;border-color:rgba(255,255,255,.22)!important}
+}
+html:not(#pr-a):not(#pr-b) button:disabled:not(.card){cursor:not-allowed}
+/* Chosen option in a row of choices (1 bot · 2 bots · 3 bots, and the like). */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) button:not([class]):is([aria-pressed=true],[aria-selected=true]){background:linear-gradient(180deg,rgba(233,196,106,.24),rgba(233,196,106,.1))!important;border:1px solid rgba(233,196,106,.6)!important;color:var(--pr-gold-hi)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 0 3px rgba(233,196,106,.1)!important}
+/* UNO! keeps its red, with the same lighting. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .uno-app #uno:not(:disabled){background:linear-gradient(180deg,#ff6a78,#e0314a 55%,#b81f37)!important;border-color:#ff9aa5!important;color:#fff7d6!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 0 #7d1426,0 10px 26px -10px rgba(239,60,85,.8)!important;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+
+/* ============================================================ 4. Tiles and surfaces */
+/* Game tiles, launch tiles, quick access and menu tiles lift toward the pointer and glow on the edge. */
+@media (hover:hover) and (pointer:fine){
+  html:not(#pr-a):not(#pr-b) :is(.tile,.cu-launch-tile,.cu-quick-item,.cu-menu-tile,.pr-lift):hover:not(:disabled){translate:0 -3px;box-shadow:0 18px 36px -16px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.16)!important}
+}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.tile,.cu-launch-tile){border-color:rgba(255,255,255,.12)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 22px -14px rgba(0,0,0,.9)!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.tile,.cu-launch-tile)::before{opacity:.85}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .tile.selected{box-shadow:0 0 0 2px var(--pr-gold),0 0 0 6px rgba(233,196,106,.14),0 16px 34px -16px rgba(233,196,106,.5)!important;border-color:transparent!important}
+
+/* Hero banners: a single light source and a finer edge. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.hero,.cu-home-hero){border-color:rgba(233,196,106,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 30px 60px -30px rgba(0,0,0,.9)!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.hero,.cu-home-hero) h1{background:linear-gradient(180deg,#fffaf0 30%,#e6dcc2);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .uno-app .hero h1{background:none;color:inherit!important}
+
+/* Section headings: a clear hierarchy (title, then quiet meta). */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.library-head,.section-title,.cu-heading-row) :is(h2,b){font-weight:800}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.library-head,.section-title) :is(span,.muted){color:var(--pr-ink-3)!important;font-weight:600}
+
+/* Version labels next to logos: present for support, quiet for everyone else. */
+html:not(#pr-a):not(#pr-b) :is(.cu-home-version,header .logo small,.version){opacity:.55;letter-spacing:.06em!important}
+
+/* Inputs and selects: a recessed well with a gold focus. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(input[type=text],input[type=email],input[type=password],input[type=search],input[type=number],input:not([type]),textarea){background:rgba(4,10,7,.55)!important;border:1px solid var(--pr-line-2)!important;border-radius:var(--pr-r-sm)!important;color:var(--pr-ink)!important;box-shadow:inset 0 2px 6px rgba(0,0,0,.35)!important;transition:border-color var(--pr-fast),box-shadow var(--pr-mid)}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(input,textarea):focus{border-color:var(--pr-line-gold)!important;box-shadow:inset 0 2px 6px rgba(0,0,0,.35),0 0 0 4px rgba(233,196,106,.14)!important;outline:none}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(input,textarea)::placeholder{color:var(--pr-ink-3)}
+
+/* ============================================================ 5. Navigation */
+/* Bottom bar (phones, iPad upright): frosted glass that floats above the page. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-bottom-nav{background:linear-gradient(180deg,rgba(18,32,26,.78),rgba(8,16,12,.92))!important;-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border-color:rgba(255,255,255,.09)!important;box-shadow:0 -1px 0 rgba(255,255,255,.04),0 -18px 40px -20px rgba(0,0,0,.9)!important}
+html:not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item{position:relative}
+html:not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item .cu-nav-icon{transition:scale var(--pr-mid) var(--pr-spring),translate var(--pr-mid) var(--pr-spring)}
+html:not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item[aria-current=page] .cu-nav-icon{scale:1.08}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item[aria-current=page]:not([data-tab=arena]){background:linear-gradient(180deg,rgba(233,196,106,.16),rgba(233,196,106,.05))!important;border-color:rgba(233,196,106,.32)!important;color:var(--pr-gold-hi)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item:not([aria-current=page]):not([data-tab=arena]){color:var(--pr-ink-2)!important}
+@media (hover:hover){html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item:not([aria-current=page]):not([data-tab=arena]):hover{color:var(--pr-ink)!important;background:rgba(255,255,255,.05)!important}}
+/* Arena, the centre button: a slow breathing glow, so the ranked game is easy to find. */
+html:not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item[data-tab=arena] .cu-nav-icon{animation:pr-arena-glow 3.6s ease-in-out infinite}
+@keyframes pr-arena-glow{0%,100%{box-shadow:0 6px 18px -6px rgba(233,196,106,.55),0 0 0 0 rgba(233,196,106,0)}50%{box-shadow:0 6px 22px -4px rgba(233,196,106,.8),0 0 0 6px rgba(233,196,106,.08)}}
+/* Side rail (computers, iPad sideways, phones sideways). */
+@media (min-width:1024px) and (min-height:560px),(max-height:500px) and (orientation:landscape) and (min-width:560px){
+  html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-bottom-nav{background:linear-gradient(90deg,rgba(10,20,15,.96),rgba(12,24,18,.9))!important;border-right:1px solid rgba(255,255,255,.07)!important;box-shadow:12px 0 40px -24px rgba(0,0,0,.9)!important}
+  html:not(#pr-a):not(#pr-b) .cu-bottom-nav .cu-nav-item[aria-current=page]::after{background:linear-gradient(180deg,var(--pr-gold-hi),var(--pr-gold-lo))!important;border-radius:3px!important}
+}
+/* Play switcher (Card games · UNO · With friends …): one row of calm chips; the current one is gold. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-play-switch a,html:not([data-ui-style]):not(#pr-a):not(#pr-b) [class*=play-switch] a{border-color:var(--pr-line-2)!important;background:rgba(255,255,255,.035)!important;color:var(--pr-ink-2)!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.cu-play-switch,[class*=play-switch]) a[aria-current=page]{background:linear-gradient(180deg,var(--pr-gold-hi),var(--pr-gold))!important;color:var(--pr-gold-ink)!important;border-color:transparent!important;box-shadow:0 8px 20px -10px rgba(233,196,106,.8)!important}
+/* Menu sheet: it slides up with a spring and its tiles share one quiet surface with a coloured icon. */
+html:not(#pr-a):not(#pr-b) .cu-menu-sheet{transition-timing-function:var(--pr-spring)!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-menu-sheet{background:linear-gradient(180deg,rgba(22,40,32,.97),rgba(9,18,14,.98))!important;border-color:rgba(255,255,255,.09)!important;box-shadow:0 -30px 80px -20px rgba(0,0,0,.9)!important}
+html:not(#pr-a):not(#pr-b) .cu-menu-backdrop{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-menu-tile{border-color:rgba(255,255,255,.1)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .cu-menu-group>:is(h3,b,strong,.cu-menu-label):first-child{color:var(--pr-gold)!important;letter-spacing:.14em!important}
+
+/* ============================================================ 6. Icons (premium.js swaps emoji for line icons) */
+.pr-ico{display:inline-block;width:1.1em;height:1.1em;vertical-align:-.16em;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pr-ico-slot{display:inline-grid!important;place-items:center}
+.pr-ico-slot>.pr-ico{width:min(1.15em,26px);height:min(1.15em,26px)}
+html:not(#pr-a):not(#pr-b) .cu-quick-ico.pr-ico-slot>.pr-ico{width:24px;height:24px;color:var(--pr-gold-hi)}
+html:not(#pr-a):not(#pr-b) .cu-launch-icon.pr-ico-slot>.pr-ico{width:22px;height:22px}
+html:not(#pr-a):not(#pr-b) .cu-menu-ico.pr-ico-slot>.pr-ico{width:22px;height:22px}
+html:not(#pr-a):not(#pr-b) .cu-ps-icon.pr-ico-slot>.pr-ico{width:16px;height:16px}
+html:not(#pr-a):not(#pr-b) .cu-emoji.pr-ico-btn::before{content:none!important;display:none!important}
+html:not(#pr-a):not(#pr-b) .pr-ico-btn>.pr-ico:first-child{margin-inline-end:.45em;width:1.05em;height:1.05em;opacity:.92}
+
+/* ============================================================ 7. Dialogs, sheets and toasts */
+html:not(#pr-a):not(#pr-b) .dialog:not([hidden]){animation:pr-fade 200ms var(--pr-ease) both;-webkit-backdrop-filter:blur(8px) saturate(1.1);backdrop-filter:blur(8px) saturate(1.1)}
+html:not(#pr-a):not(#pr-b) .dialog:not([hidden])>div{animation:pr-pop 380ms var(--pr-spring) backwards}
+html:not(#pr-a):not(#pr-b) dialog[open]{animation:pr-pop 360ms var(--pr-spring) backwards}
+html:not(#pr-a):not(#pr-b) dialog[open]::backdrop{background:rgba(2,6,4,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:pr-fade 200ms var(--pr-ease) both}
+html:not(#pr-a):not(#pr-b) :is(.cu-coach-offer,.cu-tour-card,.pk-panel:not([hidden]),.cu-sheet:not([hidden])){animation:pr-pop 380ms var(--pr-spring) backwards}
+@keyframes pr-fade{from{opacity:0}to{opacity:1}}
+@keyframes pr-pop{from{opacity:0;scale:.94;translate:0 8px}to{opacity:1;scale:1;translate:0 0}}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .dialog>div{border:1px solid rgba(233,196,106,.22)!important;box-shadow:var(--pr-sh-3)!important;background:linear-gradient(180deg,rgba(28,50,40,.98),rgba(14,27,21,.99))!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .dialog #close{border-radius:999px!important;width:40px;min-height:40px!important;padding:0!important}
+/* Toasts from the app (bottom messages): slide and fade. */
+html:not(#pr-a):not(#pr-b) :is(.toast,.cu-toast,.pr-toast){animation:pr-toast-in 420ms var(--pr-spring) backwards}
+@keyframes pr-toast-in{from{opacity:0;translate:0 14px;scale:.96}to{opacity:1;translate:0 0;scale:1}}
+.pr-toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:3000;transform:translateX(-50%);max-width:min(92vw,440px);padding:11px 16px;border-radius:14px;background:linear-gradient(180deg,rgba(32,56,45,.97),rgba(16,30,24,.98));border:1px solid rgba(233,196,106,.3);color:var(--pr-ink);font:600 14px/1.35 Inter,system-ui,sans-serif;box-shadow:var(--pr-sh-3);pointer-events:none;text-align:center}
+.pr-toast.out{opacity:0;translate:0 10px;transition:opacity 220ms var(--pr-ease-in),translate 220ms var(--pr-ease-in)}
+
+/* Tooltips for icon-only buttons (computers and keyboards). */
+.pr-tip{position:fixed;z-index:4000;pointer-events:none;padding:6px 10px;border-radius:9px;background:rgba(8,14,11,.96);border:1px solid rgba(255,255,255,.12);color:#f3efe3;font:600 12px/1.3 Inter,system-ui,sans-serif;letter-spacing:.01em;box-shadow:0 10px 30px -8px rgba(0,0,0,.8);white-space:nowrap;opacity:0;translate:0 4px;transition:opacity 140ms ease,translate 180ms var(--pr-ease)}
+.pr-tip.on{opacity:1;translate:0 0}
+
+/* ============================================================ 8. Loading and empty states */
+/* Skeleton shimmer for anything waiting on data (aria-busy) and for the app's "Checking …" placeholders. */
+html:not(#pr-a):not(#pr-b) :is([aria-busy=true],.pr-skeleton){position:relative;overflow:hidden}
+html:not(#pr-a):not(#pr-b) :is([aria-busy=true],.pr-skeleton)::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.06) 45%,rgba(255,255,255,.1) 50%,rgba(255,255,255,.06) 55%,transparent 80%);background-size:220% 100%;animation:pr-shimmer 1.4s linear infinite;pointer-events:none;border-radius:inherit}
+@keyframes pr-shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+/* Empty states (dashed boxes): centred, calm, with a little breathing room. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.cu-empty,.empty,.cu-home-empty,[class$=-empty]){border-color:rgba(255,255,255,.12)!important;color:var(--pr-ink-2)}
+/* The page-load progress line from ux-kit: gold with a glow. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.cu-progress,.cu-loadbar,#cuLoadBar){background:linear-gradient(90deg,var(--pr-gold-lo),var(--pr-gold-hi))!important;box-shadow:0 0 12px rgba(233,196,106,.7)!important}
+
+/* ============================================================ 9. Coins and rewards */
+html:not(#pr-a):not(#pr-b) .pr-coin-bump{animation:pr-coin-bump 700ms var(--pr-spring)}
+@keyframes pr-coin-bump{0%{scale:1}25%{scale:1.16;filter:brightness(1.35) drop-shadow(0 0 10px rgba(233,196,106,.9))}100%{scale:1;filter:none}}
+.pr-coin-fly{position:fixed;z-index:3500;width:22px;height:22px;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 35% 30%,#fff6c8,#f1c75b 45%,#a8761f 100%);box-shadow:0 0 0 1px #7a5312 inset,0 4px 10px rgba(0,0,0,.45),0 0 14px rgba(241,199,91,.6)}
+.pr-plus{position:fixed;z-index:3500;pointer-events:none;font:800 15px/1 Inter,system-ui,sans-serif;color:#ffe08a;text-shadow:0 2px 8px rgba(0,0,0,.6),0 0 12px rgba(233,196,106,.7);animation:pr-plus 1100ms var(--pr-ease) both}
+@keyframes pr-plus{0%{opacity:0;translate:0 6px;scale:.8}15%{opacity:1;scale:1.1}100%{opacity:0;translate:0 -34px;scale:1}}
+
+/* ============================================================ 10. Game tables */
+/* Light over the felt: a soft spotlight in the centre and a vignette at the rail. Drawn with ::after at
+   z-index:-1 so it sits on the felt and under every card. Rare tables keep their own living effect. */
+html:not(#pr-a):not(#pr-b) .cu-table-surface:not([data-cu-rarity=epic]):not([data-cu-rarity=legendary]):not([data-cu-rarity=mythic])::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;background:radial-gradient(120% 90% at 50% 38%,rgba(255,244,214,.10),rgba(255,244,214,0) 55%),radial-gradient(140% 120% at 50% 50%,transparent 58%,rgba(0,0,0,.42) 100%)}
+/* A thin brass line around the rail. */
+html:not(#pr-a):not(#pr-b) :is(.board.cu-table-surface,.pk-table.cu-table-surface){outline:1px solid rgba(233,196,106,.28);outline-offset:3px}
+
+/* Seats: whose turn it is glows and breathes. */
+html:not(#pr-a):not(#pr-b) :is(.bot,.player,.seat,.pk-seat,.twenty-seat){transition:box-shadow var(--pr-mid) var(--pr-ease),border-color var(--pr-mid) var(--pr-ease),background-color var(--pr-mid) var(--pr-ease),opacity var(--pr-mid) var(--pr-ease)}
+html:not(#pr-a):not(#pr-b) :is(.bot.current,.player.current,.seat.current,.bot.active,.pk-seat.active,.pk-seat.turn,.twenty-seat.active-seat){animation:pr-turn 2.2s ease-in-out infinite;border-color:var(--pr-gold)!important}
+@keyframes pr-turn{0%,100%{box-shadow:inset 0 0 0 1px rgba(233,196,106,.75),0 0 0 0 rgba(233,196,106,0),0 0 18px -4px rgba(233,196,106,.45)}50%{box-shadow:inset 0 0 0 1px rgba(233,196,106,.95),0 0 0 4px rgba(233,196,106,.12),0 0 28px -2px rgba(233,196,106,.6)}}
+html:not(#pr-a):not(#pr-b) :is(.bot,.player,.seat) .avatar{box-shadow:0 0 0 2px rgba(0,0,0,.25),0 4px 10px rgba(0,0,0,.35)}
+html:not(#pr-a):not(#pr-b) :is(.bot.current,.player.current,.seat.current) .avatar{box-shadow:0 0 0 2px var(--pr-gold),0 0 16px rgba(233,196,106,.55)}
+
+/* Your turn: the hand's dock lights up with a gold edge and says so. */
+html:not(#pr-a):not(#pr-b) .cu-hand-dock{transition:box-shadow var(--pr-slow) var(--pr-ease),border-color var(--pr-slow) var(--pr-ease)}
+html:not(#pr-a):not(#pr-b) .cu-hand-dock:has(.hand .legal,.hand .card.playable){box-shadow:inset 0 1px 0 rgba(233,196,106,.55),0 -14px 40px -22px rgba(233,196,106,.55)!important}
+html:not(#pr-a):not(#pr-b) .cu-hand-dock:has(.hand .legal) .cu-hand-info::after{content:var(--pr-your-turn,"Your turn");display:inline-flex;align-items:center;gap:6px;margin-inline-start:8px;padding:3px 9px 3px 8px;border-radius:999px;font:800 10.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--pr-gold-ink);background:linear-gradient(180deg,var(--pr-gold-hi),var(--pr-gold));box-shadow:0 4px 14px -6px rgba(233,196,106,.9);animation:pr-chip-in 420ms var(--pr-spring) backwards,pr-chip-breathe 2.2s 420ms ease-in-out infinite;white-space:nowrap}
+@keyframes pr-chip-in{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+@keyframes pr-chip-breathe{0%,100%{box-shadow:0 4px 14px -6px rgba(233,196,106,.9)}50%{box-shadow:0 4px 20px -4px rgba(233,196,106,1)}}
+html:lang(ru){--pr-your-turn:"Ваш ход"}html:lang(uk){--pr-your-turn:"Ваш хід"}html:lang(es){--pr-your-turn:"Tu turno"}html:lang(de){--pr-your-turn:"Du bist dran"}html:lang(fr){--pr-your-turn:"À vous"}html:lang(pt){--pr-your-turn:"Sua vez"}html:lang(it){--pr-your-turn:"Tocca a te"}html:lang(pl){--pr-your-turn:"Twój ruch"}html:lang(cs){--pr-your-turn:"Jsi na tahu"}
+
+/* Cards in your hand: depth, a lift toward the pointer, and a clear ring on the ones you can play. */
+html:not(#pr-a):not(#pr-b) :is(.hand,#friendHand,.pk-hand) :is(.card,.fcard,.pk-card){transition:translate 200ms var(--pr-ease),scale 220ms var(--pr-spring),box-shadow 200ms var(--pr-ease),filter 200ms ease}
+html:not(#pr-a):not(#pr-b) .hand .card:not(.legal):not(:disabled){box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 2px 0 rgba(0,0,0,.25),0 10px 18px -10px rgba(0,0,0,.8)}
+html:not(#pr-a):not(#pr-b) :is(.card.legal,.hand .legal){outline:none!important;box-shadow:0 0 0 2px #f3d27f,0 0 0 5px rgba(243,210,127,.16),0 12px 24px -8px rgba(243,210,127,.45)!important}
+@media (hover:hover) and (pointer:fine){
+  html:not(#pr-a):not(#pr-b) :is(.hand,#friendHand) :is(.card,.fcard):not(:disabled):hover{translate:0 -12px;z-index:5}
+  html:not(#pr-a):not(#pr-b) .pk-hand .pk-card:hover{translate:0 -8px}
+}
+html:not(#pr-a):not(#pr-b) :is(.hand,#friendHand) :is(.card.selected,.fcard.selected,.card[aria-pressed=true],.fcard[aria-pressed=true]){translate:0 -14px;box-shadow:0 0 0 2px #fff2c4,0 0 0 6px rgba(243,210,127,.3),0 18px 30px -10px rgba(243,210,127,.6)!important;z-index:6}
+/* Cards you cannot play right now step back a little (on your turn only, so a waiting hand stays bright). */
+html:not(#pr-a):not(#pr-b) .hand:has(.legal) .card:disabled:not(.legal){filter:brightness(.7) saturate(.75)!important}
+/* A card that just arrived in your hand settles into place (premium.js marks it). */
+html:not(#pr-a):not(#pr-b) .pr-card-in{animation:pr-card-in 420ms var(--pr-spring) backwards}
+@keyframes pr-card-in{from{opacity:0;translate:0 26px;scale:.86}to{opacity:1;translate:0 0;scale:1}}
+/* The card just played onto the table lands with a small bounce. */
+html:not(#pr-a):not(#pr-b) .pr-land{animation:pr-land 380ms var(--pr-spring) backwards}
+@keyframes pr-land{from{scale:1.12;filter:brightness(1.25)}to{scale:1;filter:none}}
+
+/* Party lobby: seats fill with a slide and a short gold flash; open seats breathe softly. */
+html:not(#pr-a):not(#pr-b) .roster-item.pr-join{animation:pr-join 620ms var(--pr-spring) backwards,pr-join-glow 1.2s var(--pr-ease)}
+@keyframes pr-join{from{opacity:0;translate:-14px 0;scale:.96}to{opacity:1;translate:0 0;scale:1}}
+@keyframes pr-join-glow{0%,30%{box-shadow:0 0 0 2px rgba(233,196,106,.7),0 0 24px rgba(233,196,106,.45)}100%{box-shadow:none}}
+html:not(#pr-a):not(#pr-b) .roster-item.empty-seat{animation:pr-seat-wait 2.8s ease-in-out infinite}
+@keyframes pr-seat-wait{0%,100%{opacity:.55}50%{opacity:.85}}
+html[data-card-motion=reduced] .roster-item{animation:none!important}
+
+/* Status line on the felt: a readable dark pill. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) :is(.board .status,.pk-turn){background:rgba(4,12,9,.62)!important;border:1px solid rgba(255,255,255,.1)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);letter-spacing:.005em}
+html:not(#pr-a):not(#pr-b) :is(.board .status,.pk-turn).pr-flash{animation:pr-status 520ms var(--pr-ease)}
+@keyframes pr-status{0%{box-shadow:0 0 0 0 rgba(233,196,106,.0)}30%{box-shadow:0 0 0 2px rgba(233,196,106,.55),0 0 22px rgba(233,196,106,.35)}100%{box-shadow:0 0 0 0 rgba(233,196,106,0)}}
+
+/* The Row / Rows / Fan switch: a compact segmented control. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options{background:rgba(255,255,255,.04)!important;border:1px solid var(--pr-line)!important;border-radius:12px!important;padding:3px!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button{background:transparent!important;border:0!important;box-shadow:none!important;color:var(--pr-ink-2)!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button[aria-pressed=true],html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button.active,html:not([data-ui-style]):not(#pr-a):not(#pr-b) .hand-layout-options button.on{background:rgba(233,196,106,.16)!important;color:var(--pr-gold-hi)!important;box-shadow:inset 0 0 0 1px rgba(233,196,106,.35)!important}
+
+/* ---- Each game its own atmosphere (only on the original table; a table from the shop keeps its look). */
+/* Blackjack: a casino blue-teal felt with the classic printed arc. */
+html[data-cu-table=original][data-pr-game=blackjack]:not(#pr-a):not(#pr-b) .board.cu-table-surface::after{background:
+  radial-gradient(120% 90% at 50% 30%,rgba(255,244,214,.10),rgba(255,244,214,0) 55%),
+  radial-gradient(140% 120% at 50% 50%,transparent 58%,rgba(0,0,0,.45) 100%),
+  radial-gradient(160% 90% at 50% -12%,transparent 61.6%,rgba(247,226,170,.34) 62%,rgba(247,226,170,.34) 62.5%,transparent 63%),
+  linear-gradient(rgba(12,74,96,.62),rgba(8,52,70,.62));mix-blend-mode:normal}
+html[data-cu-table=original][data-pr-game=blackjack]:not(#pr-a):not(#pr-b) .board.cu-table-surface{outline-color:rgba(247,226,170,.32)}
+/* UNO: a midnight table under a spotlight, so the colours of the cards carry the scene. */
+html[data-cu-table=original].uno-page:not(#pr-a):not(#pr-b) #board.cu-table-surface::after,html[data-cu-table=original] main.uno-app:not(#pr-b) #board.cu-table-surface::after{background:
+  radial-gradient(90% 70% at 50% 45%,rgba(255,255,255,.08),transparent 60%),
+  radial-gradient(60% 50% at 20% 20%,rgba(230,50,70,.16),transparent 70%),
+  radial-gradient(60% 50% at 80% 80%,rgba(40,120,230,.16),transparent 70%),
+  radial-gradient(140% 120% at 50% 50%,transparent 55%,rgba(0,0,0,.5) 100%),
+  linear-gradient(rgba(16,14,34,.7),rgba(10,10,24,.72))}
+html[data-cu-table=original]:not(#pr-a):not(#pr-b) main.uno-app #board.cu-table-surface{outline-color:rgba(255,220,101,.3)}
+/* UNO: the current colour glows behind the discard pile (premium.js reads it). */
+html:not(#pr-a):not(#pr-b) main.uno-app #top{transition:filter var(--pr-slow) var(--pr-ease)}
+html[data-pr-uno-color=red]:not(#pr-a):not(#pr-b) main.uno-app #top{filter:drop-shadow(0 0 18px rgba(240,60,80,.75))}
+html[data-pr-uno-color=blue]:not(#pr-a):not(#pr-b) main.uno-app #top{filter:drop-shadow(0 0 18px rgba(60,140,255,.75))}
+html[data-pr-uno-color=green]:not(#pr-a):not(#pr-b) main.uno-app #top{filter:drop-shadow(0 0 18px rgba(50,200,110,.7))}
+html[data-pr-uno-color=yellow]:not(#pr-a):not(#pr-b) main.uno-app #top{filter:drop-shadow(0 0 18px rgba(255,210,60,.7))}
+/* Durak: deep emerald with a warm lamp — the classic card-club table (the default light above). */
+html[data-cu-table=original][data-pr-game=durak]:not(#pr-a):not(#pr-b) .board.cu-table-surface::after{background:radial-gradient(110% 80% at 50% 40%,rgba(255,236,190,.13),rgba(255,236,190,0) 55%),radial-gradient(140% 120% at 50% 50%,transparent 55%,rgba(0,0,0,.48) 100%)}
+
+/* Poker: an oval table with a padded leather rail. */
+html:not(#pr-a):not(#pr-b) #pkTable.pk-table{border-radius:min(160px,22vw)/min(120px,18vw)!important}
+html[data-cu-table=original]:not(#pr-a):not(#pr-b) #pkTable.pk-table{outline:9px solid #24160f;outline-offset:0;margin:10px!important;border-width:2px!important}
+html[data-cu-table=original]:not(#pr-a):not(#pr-b) #pkTable.pk-table::after{background:radial-gradient(70% 60% at 50% 48%,rgba(255,244,214,.12),transparent 65%),radial-gradient(140% 120% at 50% 50%,transparent 52%,rgba(0,0,0,.5) 100%),radial-gradient(closest-side,transparent calc(100% - 3px),rgba(255,255,255,.0))}
+@media (max-width:700px){
+  html[data-cu-table=original]:not(#pr-a):not(#pr-b) #pkTable.pk-table{outline-width:6px;margin:7px!important}
+}
+/* Seats and the status float on the oval as rounded pills instead of cutting across it. */
+html:not(#pr-a):not(#pr-b) #pkTable .pk-seats{max-width:min(560px,86%);margin-inline:auto!important}
+html:not(#pr-a):not(#pr-b) #pkTable .pk-turn{max-width:min(520px,80%);margin-inline:auto!important;border-radius:999px!important}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .pk-seat{background:rgba(4,12,9,.55)!important;border:1px solid rgba(255,255,255,.1)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:18px!important}
+html:not(#pr-a):not(#pr-b) .pk-seat.folded{opacity:.5}
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) .pk-pot strong{color:var(--pr-gold-hi)!important;text-shadow:0 2px 12px rgba(233,196,106,.45)}
+html:not(#pr-a):not(#pr-b) .pk-card.empty{border-style:dashed!important;border-color:rgba(255,255,255,.16)!important;background:rgba(0,0,0,.12)!important}
+/* Poker cards: a real card, with a crisp edge, paper tone and depth. */
+html:not(#pr-a):not(#pr-b) .pk-card:not(.empty):not(.back){background:linear-gradient(160deg,#fffdf8,#f4ecdb)!important;border:1px solid rgba(0,0,0,.18)!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),0 2px 0 rgba(0,0,0,.2),0 14px 24px -12px rgba(0,0,0,.75)!important;color:#17201b}
+html:not(#pr-a):not(#pr-b) .pk-card.red:not(.empty){color:#c2213a}
+html:not(#pr-a):not(#pr-b) .pk-board .pk-card:not(.empty){animation:pr-flip-in 520ms var(--pr-ease) backwards}
+@keyframes pr-flip-in{0%{opacity:0;transform:perspective(600px) rotateY(80deg) scale(.9)}60%{opacity:1}100%{transform:none}}
+html:not(#pr-a):not(#pr-b) #pkActions button{min-height:48px}
+
+/* ============================================================ 11. Match results */
+html:not(#pr-a):not(#pr-b) .dialog.pr-win>div{border-color:rgba(243,210,127,.6)!important;box-shadow:0 0 0 1px rgba(243,210,127,.35),0 0 60px -10px rgba(243,210,127,.45),var(--pr-sh-3)!important}
+html:not(#pr-a):not(#pr-b) .dialog.pr-win #modalTitle,html:not(#pr-a):not(#pr-b) .pr-win-title{background:linear-gradient(180deg,#fff6d6,#f0c766 60%,#c9902f);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+html:not(#pr-a):not(#pr-b) .dialog.pr-win #modalBody>p:first-child,html:not(#pr-a):not(#pr-b) .dialog.pr-loss #modalBody>p:first-child{animation:pr-result-line 620ms 120ms var(--pr-spring) backwards}
+@keyframes pr-result-line{from{opacity:0;scale:.8;translate:0 6px}to{opacity:1;scale:1;translate:0 0}}
+html:not(#pr-a):not(#pr-b) .dialog.pr-loss>div{border-color:rgba(255,255,255,.14)!important}
+html:not(#pr-a):not(#pr-b) .dialog.pr-loss>div{animation:pr-pop 380ms var(--pr-spring) backwards,pr-shake 420ms 200ms var(--pr-ease)}
+@keyframes pr-shake{0%,100%{translate:0 0}25%{translate:-4px 0}50%{translate:3px 0}75%{translate:-2px 0}}
+.pr-confetti{position:fixed;inset:0;z-index:2999;pointer-events:none}
+.pr-result-badge{display:grid;place-items:center;width:66px;height:66px;margin:2px auto 10px;border-radius:50%;font-size:30px;line-height:1;animation:pr-badge 700ms var(--pr-spring) backwards}
+.pr-result-badge.win{background:radial-gradient(circle at 35% 30%,#fff3c4,#f0c15a 55%,#a9721e);box-shadow:0 0 0 4px rgba(240,193,90,.18),0 0 40px rgba(240,193,90,.55);color:#3b2605}
+.pr-result-badge.loss{background:radial-gradient(circle at 35% 30%,#4f6a5d,#24382f 70%);box-shadow:0 0 0 4px rgba(255,255,255,.06);color:#dce6df}
+.pr-result-badge .pr-ico{width:32px;height:32px;stroke-width:2.2}
+@keyframes pr-badge{0%{opacity:0;scale:.3;rotate:-25deg}100%{opacity:1;scale:1;rotate:0deg}}
+
+/* ============================================================ 12. Headers and small fixes */
+/* Page headers: the back button on the first line, a large title under it, read from the left — the same
+   on every page (titles used to sit on the right next to the back button on some pages). */
+html:not(#pr-a):not(#pr-b) header.cu-profile-header{display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:flex-start!important;gap:6px 10px!important}
+html:not(#pr-a):not(#pr-b) header.cu-profile-header>h1{order:3;flex:1 0 100%!important;text-align:start!important;margin:2px 0 0!important}
+html:not(#pr-a):not(#pr-b) header.cu-profile-header>:not(h1):not(.cu-back):last-child{margin-inline-start:auto!important}
+/* Titles that sat on the right next to a back button read from the left like every other page. */
+html:not(#pr-a):not(#pr-b) main>header:has(>:is(a,button):first-child)>:is(h1,h2):last-child{text-align:start}
+/* Holiday snow: fewer distractions on menu screens (it already steps aside during a match). */
+html:not(#pr-a):not(#pr-b) #cuHolidaySnow{opacity:.55}
+/* Links: gold, underlined on hover only. */
+html:not([data-ui-style]):not(#pr-a):not(#pr-b) main a:not([class]):not(:has(*)){color:var(--pr-gold-hi);text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* ============================================================ 13. Reduced motion */
+/* The app's own Animations switch (Settings) and the system setting both turn every effect here off.
+   Only the effects this file adds: the game's own motion follows its own switch (motion.js). */
+html[data-card-motion=reduced] :is(main,main>*,.dialog,.dialog>div,dialog,dialog::backdrop,.cu-coach-offer,.cu-tour-card,.pk-panel,.cu-sheet,.toast,.cu-toast,.pr-toast,.bot,.player,.seat,.pk-seat,.twenty-seat,.cu-nav-icon,.pk-card,.pr-card-in,.pr-land,.pr-coin-bump,.pr-result-badge,.pr-plus,.status,.pk-turn,#modalBody>p,[aria-busy=true],.pr-skeleton),
+html[data-card-motion=reduced] :is(.cu-hand-info,[aria-busy=true],.pr-skeleton)::after{animation:none!important}
+html[data-card-motion=reduced] :is(button,a.btn,.tile,.cu-launch-tile,.cu-quick-item,.cu-menu-tile,.cu-nav-item,.card,.fcard,.pk-card){transition-duration:1ms!important}
+@media (prefers-reduced-motion:reduce){
+  html:not(#pr-a):not(#pr-b) :is(main,main>*,.dialog,.dialog>div,dialog,.cu-coach-offer,.cu-tour-card,.pk-panel,.cu-sheet,.toast,.cu-toast,.pr-toast,.bot,.player,.seat,.pk-seat,.twenty-seat,.cu-nav-icon,.pk-card,.pr-card-in,.pr-land,.pr-coin-bump,.pr-result-badge,.pr-plus,.status,.pk-turn,#modalBody>p,[aria-busy=true],.pr-skeleton),
+  html:not(#pr-a):not(#pr-b) :is(.cu-hand-info,[aria-busy=true],.pr-skeleton)::after{animation:none!important}
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+}
+html[data-card-motion=reduced] .pr-confetti,html[data-card-motion=reduced] .pr-coin-fly,html[data-card-motion=reduced] .pr-plus{display:none!important}

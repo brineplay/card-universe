@@ -19,6 +19,7 @@ ASSETS.push('./home-hub.js?v=7131','./home-hub.css?v=7131');
 ASSETS.push('./phone-compact.css?v=7131');
 ASSETS.push('./phone-fit.css?v=7131','./phone-fit.js?v=7131');
 ASSETS.push('./look.css?v=7131','./look.js?v=7131');
+ASSETS.push('./premium.css?v=7131','./premium.js?v=7131');
 ASSETS.push('./puzzles.html','./puzzles.css?v=7131','./puzzles.js?v=7131','./puzzle-solver.js?v=7131','./puzzle-coach.js?v=7131','./puzzle-bank.js?v=7131');
 ASSETS.push('./clubs.html','./clubs.js?v=7131','./clubs.css?v=7131','./club-emblem.js?v=7131','./admin-clubs.js?v=7131');
 ASSETS.push('./review.html','./review.js?v=7131','./review.css?v=7131','./coach-analyzer.js?v=7131');
