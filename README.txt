@@ -1,3 +1,22 @@
+CARD UNIVERSE 7.14.0 — A PREMIUM NEW LOOK
+
+INSTALL: release on top of 7.13.1. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7140). Two new files: premium.css and premium.js (also in the offline copy). The 7.13 layouts for every device are kept.
+
+NEW:
+- A new look everywhere: deep emerald and gold, one typeface, softer glass panels, and the same buttons, cards and headers on every screen. Gold is kept for the main action on each screen.
+- Clean line icons in place of emoji on Home, the menu, the Play switcher, settings, quests, profile, the Arena, the admin pages and the game buttons. They follow the colour of the UI style you equip.
+- Motion that feels like a real table: screens rise in gently, buttons press in with a spring, new cards slide into your hand, players arriving in a party lobby pop in, coins count up with a "+N", and a win ends with gold confetti and a Victory badge (a loss gets a calm Defeat badge). Nothing waits for an animation, and "Reduced motion" in Settings (or your device's setting) turns all of it off.
+- Your turn is impossible to miss: the player whose turn it is glows, and when it is yours your hand lights up and says "Your turn" (in every language), in UNO, Durak, the other card games, Blackjack and Twenty-one.
+- Each big game has its own table: UNO a midnight table that glows in the colour in play, Durak a warm lamp over the felt, Blackjack a teal felt with its arc, and Poker an oval table with a leather rail, a turn pill and cards that flip onto the board.
+- On iPads and computers the names, card counts, trump and table messages are bigger and easier to read.
+- Headers, back buttons and page titles line up the same way on every page. Career and the Story keep their own sea and night colours.
+
+FIXED:
+- UNO on a phone turned sideways: the swipe hint printed over the UNO!, Draw and Pass buttons, and the buttons overlapped each other. The buttons now keep to their own space and the table shows both piles in full.
+- UNO's fullscreen button showed an empty box on some phones; it has an icon again.
+
+CHECKED: every page at 390×844, 360×740, 844×390, 820×1180, 1180×820 and 1440×900; UNO, Durak, Blackjack and Poker played on phone, sideways phone, iPad and computer; English, Russian, German and Czech. dev/pages-smoke.js, dev/regression-checks.js, dev/phone-nav-check.cjs (3,140 checks), dev/party-scenarios.js and dev/party-sweep.js with 3 players (every party game to the end) pass with no errors. Tested on staging before going live.
+
 CARD UNIVERSE 7.13.1 — WRITE A NAME ON THE ACE
 
 INSTALL: release on top of 7.13.0. Only the game files change: no server changes, no database migration, no new settings, and every account, coin, achievement, save and lesson star is kept. Asset versions are bumped (?v=7131) and the language packs carry the new text (language pack version 7131).

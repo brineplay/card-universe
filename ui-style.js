@@ -33,3 +33,6 @@
   window.addEventListener('storage',function(e){if(e.key===KEY)apply()});
   document.addEventListener('DOMContentLoaded',apply);
 })();
+// 7.14: pages open with a short entrance animation (premium.css), only when the page opens in front of the
+// player and animations are on. Set here, before anything is drawn, so nothing flashes.
+(function(){try{var r=localStorage.getItem('card-motion-mode')||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches?'reduced':'full');if(document.visibilityState!=='hidden'&&r!=='reduced')document.documentElement.classList.add('pr-anim')}catch(e){}})();
